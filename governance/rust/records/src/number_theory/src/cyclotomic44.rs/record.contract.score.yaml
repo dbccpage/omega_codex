@@ -1,0 +1,145 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/cyclotomic44.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/cyclotomic44.rs",
+      "sha256": "d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/cyclotomic44.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:cyclotomic44",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/cyclotomic44.rs",
+        "sha256": "d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Clean-room exact arithmetic in `Q(zeta_44)`. This field supports the d=11 odd-prime Weyl control. It contains eleventh roots of unity, `i`, and the quadratic Gauss normalization `sqrt(11)`.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Cyc44",
+      "c1_44",
+      "icyc_44",
+      "sqrt11_44",
+      "BoundaryRecord7a8ed5e8",
+      "BoundaryError7a8ed5e8"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1305,
+      "original_paths": [
+        "code/rust/src/number_theory/src/cyclotomic44.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/cyclotomic44.rs\",\n    \"sha256\": \"d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/cyclotomic44.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:cyclotomic44\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Clean-room exact arithmetic in `Q(zeta_44)`. This field supports the d=11 odd-prime Weyl control. It contains eleventh roots of unity, `i`, and the quadratic Gauss normalization `sqrt(11)`.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Cyc44\",\n    \"c1_44\",\n    \"icyc_44\",\n    \"sqrt11_44\",\n    \"BoundaryRecord7a8ed5e8\",\n    \"BoundaryError7a8ed5e8\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/cyclotomic44.rs\",\n      \"sha256\": \"d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/cyclotomic44.rs",
+          "sha256": "d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/cyclotomic44.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:cyclotomic44",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/cyclotomic44.rs",
+            "sha256": "d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Clean-room exact arithmetic in `Q(zeta_44)`. This field supports the d=11 odd-prime Weyl control. It contains eleventh roots of unity, `i`, and the quadratic Gauss normalization `sqrt(11)`.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Cyc44",
+          "c1_44",
+          "icyc_44",
+          "sqrt11_44",
+          "BoundaryRecord7a8ed5e8",
+          "BoundaryError7a8ed5e8"
+        ]
+      },
+      "sha256": "3349ca4f59a1576570e53ff56fc5eacf107421b113574aa8e2d6ce4308c0b0de"
+    }
+  ],
+  "current_contract": "3349ca4f59a1576570e53ff56fc5eacf107421b113574aa8e2d6ce4308c0b0de",
+  "current_scoring": "2176a6e0b298d92c9447c201c412b8567dbe618e6216467c959ffd1efee2ebb6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1622,
+      "original_paths": [
+        "code/rust/src/number_theory/src/cyclotomic44.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/cyclotomic44.rs\",\n    \"sha256\": \"d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=58, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/cyclotomic44.rs\",\n      \"sha256\": \"d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=293, methods=28, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 58,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 293,\n    \"max_nesting\": 4,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/cyclotomic44.rs",
+          "sha256": "d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=58, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/cyclotomic44.rs",
+            "sha256": "d0750897f15ab6747d767c10b10fbdf63c094b3b97a58b54312abb81670b3a62"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=293, methods=28, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 58,
+          "file_max_ccn": 9,
+          "file_nloc": 293,
+          "max_nesting": 4,
+          "own_tests": 3
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "2176a6e0b298d92c9447c201c412b8567dbe618e6216467c959ffd1efee2ebb6"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeThree/Identification.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeThree/Identification.lean",
+      "sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeThree/Identification.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeThree/Identification.lean",
+        "sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeThree/Identification.lean (128 lines, 9917 bytes): 6 theorems/lemmas, 5 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Minima",
+      "Branches",
+      "Reversals",
+      "Persistent",
+      "Alternating",
+      "Run",
+      "runs",
+      "total",
+      "graphs",
+      "accepted_identifications",
+      "bounded_branches",
+      "reversal_minima",
+      "preserved_separations",
+      "g05",
+      "equalAt01",
+      "g05_two_insertions",
+      "alternating_exhaustion"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1362,
+      "original_paths": [
+        "lean4/Reasoning/GradeThree/Identification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeThree/Identification.lean\",\n    \"sha256\": \"e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeThree/Identification.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeThree/Identification.lean\",\n      \"sha256\": \"e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeThree/Identification.lean (128 lines, 9917 bytes): 6 theorems/lemmas, 5 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Minima\",\n    \"Branches\",\n    \"Reversals\",\n    \"Persistent\",\n    \"Alternating\",\n    \"Run\",\n    \"runs\",\n    \"total\",\n    \"graphs\",\n    \"accepted_identifications\",\n    \"bounded_branches\",\n    \"reversal_minima\",\n    \"preserved_separations\",\n    \"g05\",\n    \"equalAt01\",\n    \"g05_two_insertions\",\n    \"alternating_exhaustion\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeThree/Identification.lean",
+          "sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeThree/Identification.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeThree/Identification.lean",
+            "sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeThree/Identification.lean (128 lines, 9917 bytes): 6 theorems/lemmas, 5 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Minima",
+          "Branches",
+          "Reversals",
+          "Persistent",
+          "Alternating",
+          "Run",
+          "runs",
+          "total",
+          "graphs",
+          "accepted_identifications",
+          "bounded_branches",
+          "reversal_minima",
+          "preserved_separations",
+          "g05",
+          "equalAt01",
+          "g05_two_insertions",
+          "alternating_exhaustion"
+        ]
+      },
+      "sha256": "aa2f06ace11fad88deea239ac6f68087df642cc22bbcfcc8c6e2295013dc92af"
+    }
+  ],
+  "current_contract": "aa2f06ace11fad88deea239ac6f68087df642cc22bbcfcc8c6e2295013dc92af",
+  "current_scoring": "c79ed4de0f350d3871a7cb75931830a751f8e8b3ce4c8fb3d0145954041360eb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "lean4/Reasoning/GradeThree/Identification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeThree/Identification.lean\",\n    \"sha256\": \"e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeThree/Identification.lean\",\n      \"sha256\": \"e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 128,\n    \"size_bytes\": 9917,\n    \"sorry_count\": 0,\n    \"struct_count\": 6,\n    \"theorem_count\": 6\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeThree/Identification.lean",
+          "sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeThree/Identification.lean",
+            "sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 128,
+          "size_bytes": 9917,
+          "sorry_count": 0,
+          "struct_count": 6,
+          "theorem_count": 6
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c79ed4de0f350d3871a7cb75931830a751f8e8b3ce4c8fb3d0145954041360eb"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+      "sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ArchiveOwedCensus",
+    "symbols": [
+      "inventoryNames",
+      "obligationNames",
+      "names",
+      "five_file_partition",
+      "Census",
+      "recorded",
+      "fileBuckets",
+      "paperCounts",
+      "subtotal",
+      "file_conservation",
+      "coverage_rows",
+      "distinctCount",
+      "distinct_le_input",
+      "digest_bound_at_pin",
+      "gapEntries",
+      "gaps_conservation",
+      "paper_conservation",
+      "historical_dag_fields",
+      "copyDir",
+      "readPaths",
+      "Registers",
+      "recordCheck",
+      "snapshot_scope"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean at sha256 0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+        "sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a"
+      }
+    ]
+  },
+  "current_contract": "b6a8ed5eed24c7e890ccaf07e5251eb353653412d46ab94f791b371a582f08bb",
+  "current_scoring": "6bbb7db2847f619c1414e90f94534616f8bc562c46b13c73c8594be4bc0057c2",
+  "contract_history": [
+    {
+      "sha256": "b6a8ed5eed24c7e890ccaf07e5251eb353653412d46ab94f791b371a582f08bb",
+      "bytes": 1595,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+          "sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ArchiveOwedCensus",
+        "symbols": [
+          "inventoryNames",
+          "obligationNames",
+          "names",
+          "five_file_partition",
+          "Census",
+          "recorded",
+          "fileBuckets",
+          "paperCounts",
+          "subtotal",
+          "file_conservation",
+          "coverage_rows",
+          "distinctCount",
+          "distinct_le_input",
+          "digest_bound_at_pin",
+          "gapEntries",
+          "gaps_conservation",
+          "paper_conservation",
+          "historical_dag_fields",
+          "copyDir",
+          "readPaths",
+          "Registers",
+          "recordCheck",
+          "snapshot_scope"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean at sha256 0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+            "sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean\",\n    \"sha256\": \"0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:ArchiveOwedCensus\",\n  \"symbols\": [\n    \"inventoryNames\",\n    \"obligationNames\",\n    \"names\",\n    \"five_file_partition\",\n    \"Census\",\n    \"recorded\",\n    \"fileBuckets\",\n    \"paperCounts\",\n    \"subtotal\",\n    \"file_conservation\",\n    \"coverage_rows\",\n    \"distinctCount\",\n    \"distinct_le_input\",\n    \"digest_bound_at_pin\",\n    \"gapEntries\",\n    \"gaps_conservation\",\n    \"paper_conservation\",\n    \"historical_dag_fields\",\n    \"copyDir\",\n    \"readPaths\",\n    \"Registers\",\n    \"recordCheck\",\n    \"snapshot_scope\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean at sha256 0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean\",\n      \"sha256\": \"0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "6bbb7db2847f619c1414e90f94534616f8bc562c46b13c73c8594be4bc0057c2",
+      "bytes": 1187,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+          "sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 135,
+          "size_bytes": 4345,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean",
+            "sha256": "0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean\",\n    \"sha256\": \"0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 135,\n    \"size_bytes\": 4345,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean\",\n      \"sha256\": \"0be04b806040cb3a90dfccc4e7efd255747839359ff0188b12b03e0d31e6952a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean"
+      ]
+    }
+  ]
+}

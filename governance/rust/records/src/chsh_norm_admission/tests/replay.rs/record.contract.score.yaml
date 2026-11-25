@@ -42,11 +42,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Port of the Python CHSH test corpus plus equality with the recorded replay receipt.",
+    "rebind_note": "Relocated package. Existing evidence and assessment retained.",
     "role": "test suite",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "df03ee414a2c553dab287a7e357def9dcea4176f20b156dd10632de56e02b6eb",
-    "subject": "code/rust/src/chsh_norm_admission/tests/replay.rs",
-    "rebind_note": "Relocated package. Existing evidence and assessment retained."
+    "subject": "code/rust/src/chsh_norm_admission/tests/replay.rs"
   },
   "contract_history": [
     {
@@ -201,11 +201,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Port of the Python CHSH test corpus plus equality with the recorded replay receipt.",
+        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained. The only test edit points the same equality assertion to the restored receipt.",
         "role": "test suite",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "9e3520589883e0e2afa7ae9af8eebe9fb4b2ef6ccfc7ff5291569a946e503ace",
-        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/tests/replay.rs",
-        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained. The only test edit points the same equality assertion to the restored receipt."
+        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/tests/replay.rs"
       },
       "sha256": "34b8d02d47d67256252e010c8f1c53bfc6fd8840aa581d432c4b40b3a77b2696"
     },
@@ -255,11 +255,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Port of the Python CHSH test corpus plus equality with the recorded replay receipt.",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "role": "test suite",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "df03ee414a2c553dab287a7e357def9dcea4176f20b156dd10632de56e02b6eb",
-        "subject": "code/rust/src/chsh_norm_admission/tests/replay.rs",
-        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+        "subject": "code/rust/src/chsh_norm_admission/tests/replay.rs"
       },
       "sha256": "8f702222f4c7dd2e000fe4f1c691d6770f68af80acd44b4f16750bcbf2a8e219"
     }

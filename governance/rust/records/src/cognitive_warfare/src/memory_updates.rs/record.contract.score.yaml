@@ -1,0 +1,153 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+      "sha256": "61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/memory_updates.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:memory_updates",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/future_memory.rs",
+        "sha256": "39409c530c0c794450617ce0f4eeb821fc2a04fffe355e67ad0fd9a38d5908ba"
+      },
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/memory_updates.rs",
+        "sha256": "bd72d36ce98b162f3b6ef786b2356a804a59277642c4203213083a3ba9e710f7"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/cognitive_warfare/src/memory_updates.rs in crate inquiry-boundary.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ContractError",
+      "check_memory_contract",
+      "FutureMemory",
+      "minimum_future_memory"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1386,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/memory_updates.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/memory_updates.rs\",\n    \"sha256\": \"61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/memory_updates.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:memory_updates\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/cognitive_warfare/src/memory_updates.rs in crate inquiry-boundary.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ContractError\",\n    \"check_memory_contract\",\n    \"FutureMemory\",\n    \"minimum_future_memory\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/future_memory.rs\",\n      \"sha256\": \"39409c530c0c794450617ce0f4eeb821fc2a04fffe355e67ad0fd9a38d5908ba\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/memory_updates.rs\",\n      \"sha256\": \"bd72d36ce98b162f3b6ef786b2356a804a59277642c4203213083a3ba9e710f7\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+          "sha256": "61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/memory_updates.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:memory_updates",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/future_memory.rs",
+            "sha256": "39409c530c0c794450617ce0f4eeb821fc2a04fffe355e67ad0fd9a38d5908ba"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/memory_updates.rs",
+            "sha256": "bd72d36ce98b162f3b6ef786b2356a804a59277642c4203213083a3ba9e710f7"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/cognitive_warfare/src/memory_updates.rs in crate inquiry-boundary.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ContractError",
+          "check_memory_contract",
+          "FutureMemory",
+          "minimum_future_memory"
+        ]
+      },
+      "sha256": "5f52f917e3b1953e5b91102a1f14cea07416f24e22bacd24c54068df7d060912"
+    }
+  ],
+  "current_contract": "5f52f917e3b1953e5b91102a1f14cea07416f24e22bacd24c54068df7d060912",
+  "current_scoring": "a0fed2262ec3c0eab2fbab15638430c953bdeacd5f7d856ed887160466049af1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1807,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/memory_updates.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/memory_updates.rs\",\n    \"sha256\": \"61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=6) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=16, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/future_memory.rs\",\n      \"sha256\": \"39409c530c0c794450617ce0f4eeb821fc2a04fffe355e67ad0fd9a38d5908ba\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/memory_updates.rs\",\n      \"sha256\": \"bd72d36ce98b162f3b6ef786b2356a804a59277642c4203213083a3ba9e710f7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=76, methods=2, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 16,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 76,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 6\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/memory_updates.rs",
+          "sha256": "61d0ab5eeb313434649d64a1fd0c530be7a185c660087fe65e357a13f666826a"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=6) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=16, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/future_memory.rs",
+            "sha256": "39409c530c0c794450617ce0f4eeb821fc2a04fffe355e67ad0fd9a38d5908ba"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/memory_updates.rs",
+            "sha256": "bd72d36ce98b162f3b6ef786b2356a804a59277642c4203213083a3ba9e710f7"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=76, methods=2, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 6,
+          "cognitive_upper_bound": 16,
+          "file_max_ccn": 10,
+          "file_nloc": 76,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a0fed2262ec3c0eab2fbab15638430c953bdeacd5f7d856ed887160466049af1"
+    }
+  ]
+}

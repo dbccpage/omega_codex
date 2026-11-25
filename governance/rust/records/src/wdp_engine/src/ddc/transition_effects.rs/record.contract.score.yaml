@@ -1,0 +1,160 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/ddc/transition_effects.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/ddc/transition_effects.rs",
+      "sha256": "33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-transition_effects.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite event-effect quotient and replay-congruence reference kernel. Events are compared by their complete transition tables on one declared finite state carrier. Raw semantic equality is kept...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EffectOwner",
+      "EffectKind",
+      "Refusal",
+      "TransitionEffectsError",
+      "canonical_id",
+      "EventV1",
+      "FiniteTransitionSystemV1",
+      "EffectReceiptV1",
+      "effect_receipt",
+      "semantic_effect_classes",
+      "events_commute",
+      "trace_rewrite_equivalent",
+      "solver_trace_allowed",
+      "checked_invariant_b8dbe3b2",
+      "as_str",
+      "new",
+      "validate_identifier",
+      "validate_digest",
+      "sort_json_value",
+      "to_canonical_value",
+      "event",
+      "step",
+      "replay",
+      "governance_multiset",
+      "protected_control_sequence"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/transition_effects.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/transition_effects.rs\",\n    \"sha256\": \"33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-transition_effects.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite event-effect quotient and replay-congruence reference kernel. Events are compared by their complete transition tables on one declared finite state carrier. Raw semantic equality is kept...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"EffectOwner\",\n    \"EffectKind\",\n    \"Refusal\",\n    \"TransitionEffectsError\",\n    \"canonical_id\",\n    \"EventV1\",\n    \"FiniteTransitionSystemV1\",\n    \"EffectReceiptV1\",\n    \"effect_receipt\",\n    \"semantic_effect_classes\",\n    \"events_commute\",\n    \"trace_rewrite_equivalent\",\n    \"solver_trace_allowed\",\n    \"checked_invariant_b8dbe3b2\",\n    \"as_str\",\n    \"new\",\n    \"validate_identifier\",\n    \"validate_digest\",\n    \"sort_json_value\",\n    \"to_canonical_value\",\n    \"event\",\n    \"step\",\n    \"replay\",\n    \"governance_multiset\",\n    \"protected_control_sequence\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/transition_effects.rs",
+          "sha256": "33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-transition_effects.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite event-effect quotient and replay-congruence reference kernel. Events are compared by their complete transition tables on one declared finite state carrier. Raw semantic equality is kept...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EffectOwner",
+          "EffectKind",
+          "Refusal",
+          "TransitionEffectsError",
+          "canonical_id",
+          "EventV1",
+          "FiniteTransitionSystemV1",
+          "EffectReceiptV1",
+          "effect_receipt",
+          "semantic_effect_classes",
+          "events_commute",
+          "trace_rewrite_equivalent",
+          "solver_trace_allowed",
+          "checked_invariant_b8dbe3b2",
+          "as_str",
+          "new",
+          "validate_identifier",
+          "validate_digest",
+          "sort_json_value",
+          "to_canonical_value",
+          "event",
+          "step",
+          "replay",
+          "governance_multiset",
+          "protected_control_sequence"
+        ]
+      },
+      "sha256": "3bb8365323de8f408baade1ad42d7bfe07c597b646da97d319252ff4ff98c01d"
+    }
+  ],
+  "current_contract": "3bb8365323de8f408baade1ad42d7bfe07c597b646da97d319252ff4ff98c01d",
+  "current_scoring": "f5a4668e54deac2f8fde9d5002140b10e28743222b890805e93b05cb5c4da4c5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1509,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/transition_effects.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/transition_effects.rs\",\n    \"sha256\": \"33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=77, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/ddc/transition_effects.rs\",\n      \"sha256\": \"33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/transition_effects.rs",
+          "sha256": "33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=77, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/ddc/transition_effects.rs",
+            "sha256": "33beeb804400fcb337ce516028b47662a837728f43a8c375bee27d639d83a8a1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f5a4668e54deac2f8fde9d5002140b10e28743222b890805e93b05cb5c4da4c5"
+    }
+  ]
+}

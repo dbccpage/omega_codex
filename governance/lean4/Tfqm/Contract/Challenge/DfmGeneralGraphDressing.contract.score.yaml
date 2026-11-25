@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+      "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:DfmGeneralGraphDressing",
+    "symbols": [
+      "contract.dfm_general_graph_dressing."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean at sha256 2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+        "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "59fd34ede8c169fe0f2e4e8c2fa8239b91fdbaacb62e30eba166c22cea5f272e",
+      "bytes": 1067,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/dfm_general_graph_dressing.lean",
+          "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/dfm_general_graph_dressing",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.dfm_general_graph_dressing.«FiniteGraphDressing.neutralizable_iff_closed_walks_forest»",
+          "contract.dfm_general_graph_dressing.«FiniteGraphDressing.tree_dressing_iff»",
+          "contract.dfm_general_graph_dressing.«FiniteGraphDressing.neutralizers_constant»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/dfm_general_graph_dressing.lean\",\n    \"sha256\": \"2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/dfm_general_graph_dressing\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.dfm_general_graph_dressing.«FiniteGraphDressing.neutralizable_iff_closed_walks_forest»\",\n    \"contract.dfm_general_graph_dressing.«FiniteGraphDressing.tree_dressing_iff»\",\n    \"contract.dfm_general_graph_dressing.«FiniteGraphDressing.neutralizers_constant»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/dfm_general_graph_dressing.lean"
+      ]
+    },
+    {
+      "sha256": "f8220f6bc828238849270032f1b10e072037213fead83f24da6b54625e1736fe",
+      "bytes": 1187,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+          "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:DfmGeneralGraphDressing",
+        "symbols": [
+          "contract.dfm_general_graph_dressing."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean at sha256 2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+            "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean\",\n    \"sha256\": \"2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:DfmGeneralGraphDressing\",\n  \"symbols\": [\n    \"contract.dfm_general_graph_dressing.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean at sha256 2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean\",\n      \"sha256\": \"2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean"
+      ]
+    }
+  ],
+  "current_contract": "f8220f6bc828238849270032f1b10e072037213fead83f24da6b54625e1736fe",
+  "current_scoring": "c0ca9aea88da7cd86fa6edd291676d072b728a8c2a2ea003804466c8a4f6bf44",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "052602f3cb5527fb15bcd1a9d5caf79762e4a9fd4f4139f216ba2bb4f332484e",
+      "bytes": 861,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/dfm_general_graph_dressing.lean",
+          "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 30,
+          "size_bytes": 1829,
+          "sorry_count": 3,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/dfm_general_graph_dressing.lean\",\n    \"sha256\": \"2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 30,\n    \"size_bytes\": 1829,\n    \"sorry_count\": 3,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/dfm_general_graph_dressing.lean"
+      ]
+    },
+    {
+      "sha256": "c0ca9aea88da7cd86fa6edd291676d072b728a8c2a2ea003804466c8a4f6bf44",
+      "bytes": 1233,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+          "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 30,
+          "size_bytes": 1829,
+          "theorem_count": 3,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean",
+            "sha256": "2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean\",\n    \"sha256\": \"2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 30,\n    \"size_bytes\": 1829,\n    \"theorem_count\": 3,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean\",\n      \"sha256\": \"2b7a887a27c3d8c13151484e7c150bb6d3572d7362e12fab56f0fe7724e3f077\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/DfmGeneralGraphDressing.lean"
+      ]
+    }
+  ]
+}

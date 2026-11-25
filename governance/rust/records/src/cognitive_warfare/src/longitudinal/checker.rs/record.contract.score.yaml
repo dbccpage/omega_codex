@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/longitudinal/checker.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/longitudinal/checker.rs",
+      "sha256": "f4a59e3dba11e2b737d3ef31a962e67d5751a6dba6874a1e40ec993035cb0346"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/longitudinal/checker.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:longitudinal:checker",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Reconstruct evidence, costs, retention, and custody without consulting the policy.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "check_round",
+      "check_truth",
+      "check_coverage",
+      "check_episode"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1017,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/longitudinal/checker.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/longitudinal/checker.rs\",\n    \"sha256\": \"f4a59e3dba11e2b737d3ef31a962e67d5751a6dba6874a1e40ec993035cb0346\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/longitudinal/checker.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:longitudinal:checker\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Reconstruct evidence, costs, retention, and custody without consulting the policy.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"check_round\",\n    \"check_truth\",\n    \"check_coverage\",\n    \"check_episode\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/longitudinal/checker.rs",
+          "sha256": "f4a59e3dba11e2b737d3ef31a962e67d5751a6dba6874a1e40ec993035cb0346"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/longitudinal/checker.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:longitudinal:checker",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Reconstruct evidence, costs, retention, and custody without consulting the policy.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "check_round",
+          "check_truth",
+          "check_coverage",
+          "check_episode"
+        ]
+      },
+      "sha256": "c23117e02be09398bb522c947bf0817447a14c2fab20fcf83eca80bed8b45259"
+    }
+  ],
+  "current_contract": "c23117e02be09398bb522c947bf0817447a14c2fab20fcf83eca80bed8b45259",
+  "current_scoring": "40ebf354584986db190d30dc49bf24d862b7d4a5e92d9d056e030b596337d6af",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1468,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/longitudinal/checker.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/longitudinal/checker.rs\",\n    \"sha256\": \"f4a59e3dba11e2b737d3ef31a962e67d5751a6dba6874a1e40ec993035cb0346\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=60, cognitive_upper_bound=129, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=743, methods=17, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 129,\n    \"file_max_ccn\": 60,\n    \"file_nloc\": 743,\n    \"max_nesting\": 5,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/longitudinal/checker.rs",
+          "sha256": "f4a59e3dba11e2b737d3ef31a962e67d5751a6dba6874a1e40ec993035cb0346"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=60, cognitive_upper_bound=129, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=743, methods=17, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 129,
+          "file_max_ccn": 60,
+          "file_nloc": 743,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "40ebf354584986db190d30dc49bf24d862b7d4a5e92d9d056e030b596337d6af"
+    }
+  ]
+}

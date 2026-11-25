@@ -1,0 +1,247 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/CycleGaugeBounds.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+      "sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Reasoning:CycleGaugeBounds",
+    "symbols": [
+      "gauge_fixed_l2_zero_difference",
+      "gauge_fixed_lp_zero_difference",
+      "gauge_fixed_kernel_trivial",
+      "l1c_t01_coercivity_bound",
+      "l1_quotient_subadditive",
+      "circulation",
+      "leastWeight",
+      "quotientCost",
+      "circulation_residual",
+      "quotientCost_invariant",
+      "quotientCost_lower_bound",
+      "quotientCost_is_minimum",
+      "quotientCost_subadditive"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Reasoning/CycleGaugeBounds.lean at sha256 b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+        "sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1385,
+      "original_paths": [
+        "lean4/Reasoning/CycleGaugeBounds.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n    \"sha256\": \"09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/CycleGaugeBounds.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n      \"sha256\": \"09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/CycleGaugeBounds.lean (100 lines, 4532 bytes): 10 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"gauge_fixed_l2_zero_difference\",\n    \"gauge_fixed_lp_zero_difference\",\n    \"gauge_fixed_kernel_trivial\",\n    \"l1c_t01_coercivity_bound\",\n    \"l1_quotient_subadditive\",\n    \"circulation\",\n    \"leastWeight\",\n    \"quotientCost\",\n    \"circulation_residual\",\n    \"quotientCost_invariant\",\n    \"quotientCost_lower_bound\",\n    \"quotientCost_is_minimum\",\n    \"quotientCost_subadditive\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+          "sha256": "09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/CycleGaugeBounds.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+            "sha256": "09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/CycleGaugeBounds.lean (100 lines, 4532 bytes): 10 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "gauge_fixed_l2_zero_difference",
+          "gauge_fixed_lp_zero_difference",
+          "gauge_fixed_kernel_trivial",
+          "l1c_t01_coercivity_bound",
+          "l1_quotient_subadditive",
+          "circulation",
+          "leastWeight",
+          "quotientCost",
+          "circulation_residual",
+          "quotientCost_invariant",
+          "quotientCost_lower_bound",
+          "quotientCost_is_minimum",
+          "quotientCost_subadditive"
+        ]
+      },
+      "sha256": "f9526693e855938d6ff5557f024b4f6351041d4eb78ec6a07fd70546f7ed7c0b"
+    },
+    {
+      "sha256": "8e1dd360d7a73207ce94d31873652202d6e75f241e5180865f4218a9065574db",
+      "bytes": 1443,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+          "sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Reasoning:CycleGaugeBounds",
+        "symbols": [
+          "gauge_fixed_l2_zero_difference",
+          "gauge_fixed_lp_zero_difference",
+          "gauge_fixed_kernel_trivial",
+          "l1c_t01_coercivity_bound",
+          "l1_quotient_subadditive",
+          "circulation",
+          "leastWeight",
+          "quotientCost",
+          "circulation_residual",
+          "quotientCost_invariant",
+          "quotientCost_lower_bound",
+          "quotientCost_is_minimum",
+          "quotientCost_subadditive"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Reasoning/CycleGaugeBounds.lean at sha256 b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+            "sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n    \"sha256\": \"b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning:CycleGaugeBounds\",\n  \"symbols\": [\n    \"gauge_fixed_l2_zero_difference\",\n    \"gauge_fixed_lp_zero_difference\",\n    \"gauge_fixed_kernel_trivial\",\n    \"l1c_t01_coercivity_bound\",\n    \"l1_quotient_subadditive\",\n    \"circulation\",\n    \"leastWeight\",\n    \"quotientCost\",\n    \"circulation_residual\",\n    \"quotientCost_invariant\",\n    \"quotientCost_lower_bound\",\n    \"quotientCost_is_minimum\",\n    \"quotientCost_subadditive\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Reasoning/CycleGaugeBounds.lean at sha256 b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n      \"sha256\": \"b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/CycleGaugeBounds.lean"
+      ]
+    }
+  ],
+  "current_contract": "8e1dd360d7a73207ce94d31873652202d6e75f241e5180865f4218a9065574db",
+  "current_scoring": "80a75d453779fa963d2c0a4feb40443508c57ccae248b13f2f42a3b4879683a4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1012,
+      "original_paths": [
+        "lean4/Reasoning/CycleGaugeBounds.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n    \"sha256\": \"09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n      \"sha256\": \"09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 100,\n    \"size_bytes\": 4532,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 10\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+          "sha256": "09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+            "sha256": "09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 100,
+          "size_bytes": 4532,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 10
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "20a928b74ed3de4232c0450862c2e6e7704986f848e706a4ee76e1b1a1284d67"
+    },
+    {
+      "sha256": "80a75d453779fa963d2c0a4feb40443508c57ccae248b13f2f42a3b4879683a4",
+      "bytes": 1158,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+          "sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 100,
+          "size_bytes": 4526,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 13
+        },
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/CycleGaugeBounds.lean",
+            "sha256": "b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n    \"sha256\": \"b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 100,\n    \"size_bytes\": 4526,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 13\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/CycleGaugeBounds.lean\",\n      \"sha256\": \"b5a3a38c9dc9b481f863e56c9549eb14c57a6facccf192469f9e66e1a13a5208\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/CycleGaugeBounds.lean"
+      ]
+    }
+  ]
+}

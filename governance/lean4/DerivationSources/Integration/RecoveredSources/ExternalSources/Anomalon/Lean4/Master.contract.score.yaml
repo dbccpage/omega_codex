@@ -1,0 +1,204 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+      "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:Master",
+    "symbols": [],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean at sha256 95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+        "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a"
+      }
+    ]
+  },
+  "current_contract": "55d69165fb56193a976a11caecf37b84440b59282fecf68bc778446da75afb94",
+  "current_scoring": "61bd988ef3f402db01daf61d088639071af836bb9b17fc57262dc36bb75b04d6",
+  "contract_history": [
+    {
+      "sha256": "e7b61708e5743d68ec01fbd104129870818acfd3b8ab821e851ae902a1b73e0d",
+      "bytes": 1297,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean",
+          "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:Master",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean at sha256 95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean",
+            "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean\",\n    \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:Master\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean at sha256 95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean\",\n      \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean"
+      ]
+    },
+    {
+      "sha256": "55d69165fb56193a976a11caecf37b84440b59282fecf68bc778446da75afb94",
+      "bytes": 1289,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+          "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:Master",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean at sha256 95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+            "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean\",\n    \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:Master\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean at sha256 95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean\",\n      \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "d1ea78eb6b6c616ccbe35ff5a45856657c53b2b00a354014d32b656ee45e031c",
+      "bytes": 1274,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean",
+          "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 14,
+          "size_bytes": 559,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean",
+            "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean\",\n    \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 14,\n    \"size_bytes\": 559,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean\",\n      \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Master.lean"
+      ]
+    },
+    {
+      "sha256": "61bd988ef3f402db01daf61d088639071af836bb9b17fc57262dc36bb75b04d6",
+      "bytes": 1270,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+          "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 14,
+          "size_bytes": 559,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean",
+            "sha256": "95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean\",\n    \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 14,\n    \"size_bytes\": 559,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean\",\n      \"sha256\": \"95370620f6b6fdf58e66eb5d59fe489ffcee1b76eb84cc36c312c0e19fcdcb2a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Master.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+      "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:Core:CoreL02541PrimitiveSpineSummaryGate",
+    "symbols": [
+      "EpkPrimitiveSpineSummary",
+      "EpkPrimitiveSpineSummaryWithCertificate",
+      "EpkPrimitiveSpineReady",
+      "epk_spine_delta_descends_iff_congruent",
+      "epk_spine_delta_no_factor_of_not_congruent",
+      "epk_spine_delta_no_factor_of_zeroRel_ne",
+      "epk_spine_invariant_descends_iff_congruent",
+      "epk_spine_raw_phi_noncongruent_blocks_classifier",
+      "epk_spine_repair_boundary_repaired_iff",
+      "epk_spine_summary_terminal_status_matches_classifier",
+      "epk_spine_certificate_implies_exact",
+      "epk_spine_certificate_implies_admissible_witnessed_exact",
+      "epk_spine_not_ready_iff_repaired_without_certificate",
+      "epk_spine_ready_decomposes",
+      "missing_source_obstruction_blocks_epk_spine_ready",
+      "missing_new_carrier_blocks_epk_spine_ready",
+      "certified_epk_spine_does_not_force_global_green"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean at sha256 e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+        "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb"
+      }
+    ]
+  },
+  "current_contract": "95aa47df2f60960fb6f2e8ac2273b1eb69c0824d4f51e984af31e36f1a160629",
+  "current_scoring": "69ee457b6e1b8bbb626a30a8862d3d7fd3508dddfe477f17e6e9155ff8a82a0a",
+  "contract_history": [
+    {
+      "sha256": "98403250965b855f55422f48689557918a7a72aeef39f7b59cd209f4f8aa9d41",
+      "bytes": 2190,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:archive:core:core_l025_41_primitive_spine_summary_gate",
+        "symbols": [
+          "EpkPrimitiveSpineSummary",
+          "EpkPrimitiveSpineSummaryWithCertificate",
+          "EpkPrimitiveSpineReady",
+          "epk_spine_delta_descends_iff_congruent",
+          "epk_spine_delta_no_factor_of_not_congruent",
+          "epk_spine_delta_no_factor_of_zeroRel_ne",
+          "epk_spine_invariant_descends_iff_congruent",
+          "epk_spine_raw_phi_noncongruent_blocks_classifier",
+          "epk_spine_repair_boundary_repaired_iff",
+          "epk_spine_summary_terminal_status_matches_classifier",
+          "epk_spine_certificate_implies_exact",
+          "epk_spine_certificate_implies_admissible_witnessed_exact",
+          "epk_spine_not_ready_iff_repaired_without_certificate",
+          "epk_spine_ready_decomposes",
+          "missing_source_obstruction_blocks_epk_spine_ready",
+          "missing_new_carrier_blocks_epk_spine_ready",
+          "certified_epk_spine_does_not_force_global_green"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean at sha256 e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+            "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean\",\n    \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:archive:core:core_l025_41_primitive_spine_summary_gate\",\n  \"symbols\": [\n    \"EpkPrimitiveSpineSummary\",\n    \"EpkPrimitiveSpineSummaryWithCertificate\",\n    \"EpkPrimitiveSpineReady\",\n    \"epk_spine_delta_descends_iff_congruent\",\n    \"epk_spine_delta_no_factor_of_not_congruent\",\n    \"epk_spine_delta_no_factor_of_zeroRel_ne\",\n    \"epk_spine_invariant_descends_iff_congruent\",\n    \"epk_spine_raw_phi_noncongruent_blocks_classifier\",\n    \"epk_spine_repair_boundary_repaired_iff\",\n    \"epk_spine_summary_terminal_status_matches_classifier\",\n    \"epk_spine_certificate_implies_exact\",\n    \"epk_spine_certificate_implies_admissible_witnessed_exact\",\n    \"epk_spine_not_ready_iff_repaired_without_certificate\",\n    \"epk_spine_ready_decomposes\",\n    \"missing_source_obstruction_blocks_epk_spine_ready\",\n    \"missing_new_carrier_blocks_epk_spine_ready\",\n    \"certified_epk_spine_does_not_force_global_green\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean at sha256 e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean\",\n      \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+      ]
+    },
+    {
+      "sha256": "95aa47df2f60960fb6f2e8ac2273b1eb69c0824d4f51e984af31e36f1a160629",
+      "bytes": 2162,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+          "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:Core:CoreL02541PrimitiveSpineSummaryGate",
+        "symbols": [
+          "EpkPrimitiveSpineSummary",
+          "EpkPrimitiveSpineSummaryWithCertificate",
+          "EpkPrimitiveSpineReady",
+          "epk_spine_delta_descends_iff_congruent",
+          "epk_spine_delta_no_factor_of_not_congruent",
+          "epk_spine_delta_no_factor_of_zeroRel_ne",
+          "epk_spine_invariant_descends_iff_congruent",
+          "epk_spine_raw_phi_noncongruent_blocks_classifier",
+          "epk_spine_repair_boundary_repaired_iff",
+          "epk_spine_summary_terminal_status_matches_classifier",
+          "epk_spine_certificate_implies_exact",
+          "epk_spine_certificate_implies_admissible_witnessed_exact",
+          "epk_spine_not_ready_iff_repaired_without_certificate",
+          "epk_spine_ready_decomposes",
+          "missing_source_obstruction_blocks_epk_spine_ready",
+          "missing_new_carrier_blocks_epk_spine_ready",
+          "certified_epk_spine_does_not_force_global_green"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean at sha256 e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+            "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean\",\n    \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:Core:CoreL02541PrimitiveSpineSummaryGate\",\n  \"symbols\": [\n    \"EpkPrimitiveSpineSummary\",\n    \"EpkPrimitiveSpineSummaryWithCertificate\",\n    \"EpkPrimitiveSpineReady\",\n    \"epk_spine_delta_descends_iff_congruent\",\n    \"epk_spine_delta_no_factor_of_not_congruent\",\n    \"epk_spine_delta_no_factor_of_zeroRel_ne\",\n    \"epk_spine_invariant_descends_iff_congruent\",\n    \"epk_spine_raw_phi_noncongruent_blocks_classifier\",\n    \"epk_spine_repair_boundary_repaired_iff\",\n    \"epk_spine_summary_terminal_status_matches_classifier\",\n    \"epk_spine_certificate_implies_exact\",\n    \"epk_spine_certificate_implies_admissible_witnessed_exact\",\n    \"epk_spine_not_ready_iff_repaired_without_certificate\",\n    \"epk_spine_ready_decomposes\",\n    \"missing_source_obstruction_blocks_epk_spine_ready\",\n    \"missing_new_carrier_blocks_epk_spine_ready\",\n    \"certified_epk_spine_does_not_force_global_green\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean at sha256 e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean\",\n      \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "b77c8a70544ffa63a74a777ace06f5298b2f07c3ab211ef3831790315e1f5fa0",
+      "bytes": 1311,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 239,
+          "size_bytes": 10805,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 17
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+            "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean\",\n    \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 239,\n    \"size_bytes\": 10805,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 17\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean\",\n      \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+      ]
+    },
+    {
+      "sha256": "69ee457b6e1b8bbb626a30a8862d3d7fd3508dddfe477f17e6e9155ff8a82a0a",
+      "bytes": 1297,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+          "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 239,
+          "size_bytes": 10805,
+          "theorem_count": 14,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 17
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean",
+            "sha256": "e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean\",\n    \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 239,\n    \"size_bytes\": 10805,\n    \"theorem_count\": 14,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 17\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean\",\n      \"sha256\": \"e08e7c97d3e99e131cfd4efe7db4885682fabfa04125a4926e352b07c14aa9cb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02541PrimitiveSpineSummaryGate.lean"
+      ]
+    }
+  ]
+}

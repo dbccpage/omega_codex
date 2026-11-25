@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+      "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ObserverAdapterCompleteness.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ObserverAdapterCompleteness.lean (407 lines, 19306 bytes): 27 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FiberConstant",
+      "unique_factorization_iff",
+      "tuple_map_onto",
+      "PartialFiberMatch",
+      "mapped_partial_eq_iff",
+      "adapted_undefined_iff",
+      "unique_partial_operation_adapter_iff",
+      "partial_adapter_reflects_definedness",
+      "partial_operation_family_adapter_iff",
+      "partial_operation_family_adapter_unique",
+      "unique_predicate_adapter_iff",
+      "total_semantic_family_adapter_iff",
+      "total_semantic_family_adapter_unique",
+      "complete_recovery_iff_injective",
+      "joint_report_kernel_iff",
+      "faithful_completion_retains_joint_report",
+      "faithful_completion_iff_joint_fiber_constancy",
+      "JointImage",
+      "jointCompletion",
+      "joint_completion_onto",
+      "joint_completion_recovers_both_fields",
+      "unique_joint_completion_comparison_iff",
+      "indistinguishable_admitted_completions_refute_recovery",
+      "missing_product_field_cannot_be_recovered",
+      "partial_definedness_countermodel",
+      "partial_output_fiber_countermodel",
+      "predicate_truth_countermodel",
+      "missing_surjectivity_refutes_uniqueness",
+      "missing_memory_update_countermodel",
+      "missing_terminalizer_countermodel",
+      "DeclaredAction",
+      "missing_policy_countermodel"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2291,
+      "original_paths": [
+        "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ObserverAdapterCompleteness.lean\",\n    \"sha256\": \"97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ObserverAdapterCompleteness.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ObserverAdapterCompleteness.lean\",\n      \"sha256\": \"97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ObserverAdapterCompleteness.lean (407 lines, 19306 bytes): 27 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"FiberConstant\",\n    \"unique_factorization_iff\",\n    \"tuple_map_onto\",\n    \"PartialFiberMatch\",\n    \"mapped_partial_eq_iff\",\n    \"adapted_undefined_iff\",\n    \"unique_partial_operation_adapter_iff\",\n    \"partial_adapter_reflects_definedness\",\n    \"partial_operation_family_adapter_iff\",\n    \"partial_operation_family_adapter_unique\",\n    \"unique_predicate_adapter_iff\",\n    \"total_semantic_family_adapter_iff\",\n    \"total_semantic_family_adapter_unique\",\n    \"complete_recovery_iff_injective\",\n    \"joint_report_kernel_iff\",\n    \"faithful_completion_retains_joint_report\",\n    \"faithful_completion_iff_joint_fiber_constancy\",\n    \"JointImage\",\n    \"jointCompletion\",\n    \"joint_completion_onto\",\n    \"joint_completion_recovers_both_fields\",\n    \"unique_joint_completion_comparison_iff\",\n    \"indistinguishable_admitted_completions_refute_recovery\",\n    \"missing_product_field_cannot_be_recovered\",\n    \"partial_definedness_countermodel\",\n    \"partial_output_fiber_countermodel\",\n    \"predicate_truth_countermodel\",\n    \"missing_surjectivity_refutes_uniqueness\",\n    \"missing_memory_update_countermodel\",\n    \"missing_terminalizer_countermodel\",\n    \"DeclaredAction\",\n    \"missing_policy_countermodel\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+          "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ObserverAdapterCompleteness.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+            "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ObserverAdapterCompleteness.lean (407 lines, 19306 bytes): 27 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FiberConstant",
+          "unique_factorization_iff",
+          "tuple_map_onto",
+          "PartialFiberMatch",
+          "mapped_partial_eq_iff",
+          "adapted_undefined_iff",
+          "unique_partial_operation_adapter_iff",
+          "partial_adapter_reflects_definedness",
+          "partial_operation_family_adapter_iff",
+          "partial_operation_family_adapter_unique",
+          "unique_predicate_adapter_iff",
+          "total_semantic_family_adapter_iff",
+          "total_semantic_family_adapter_unique",
+          "complete_recovery_iff_injective",
+          "joint_report_kernel_iff",
+          "faithful_completion_retains_joint_report",
+          "faithful_completion_iff_joint_fiber_constancy",
+          "JointImage",
+          "jointCompletion",
+          "joint_completion_onto",
+          "joint_completion_recovers_both_fields",
+          "unique_joint_completion_comparison_iff",
+          "indistinguishable_admitted_completions_refute_recovery",
+          "missing_product_field_cannot_be_recovered",
+          "partial_definedness_countermodel",
+          "partial_output_fiber_countermodel",
+          "predicate_truth_countermodel",
+          "missing_surjectivity_refutes_uniqueness",
+          "missing_memory_update_countermodel",
+          "missing_terminalizer_countermodel",
+          "DeclaredAction",
+          "missing_policy_countermodel"
+        ]
+      },
+      "sha256": "65577688fbb5df22f9a0d72f6de60cfc919464a8786cf48796838239bfe0bcab"
+    }
+  ],
+  "current_contract": "65577688fbb5df22f9a0d72f6de60cfc919464a8786cf48796838239bfe0bcab",
+  "current_scoring": "88e8ca6bfadfe0526811df6b4218cd2d82500f303314c998e164b7377fce6410",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1055,
+      "original_paths": [
+        "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ObserverAdapterCompleteness.lean\",\n    \"sha256\": \"97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ObserverAdapterCompleteness.lean\",\n      \"sha256\": \"97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 407,\n    \"size_bytes\": 19306,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 27\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+          "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ObserverAdapterCompleteness.lean",
+            "sha256": "97bdac1e3919c830b55c79ba4471d65e640bdf0476c1a24f1b2d478e750a3a0e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 407,
+          "size_bytes": 19306,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 27
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "88e8ca6bfadfe0526811df6b4218cd2d82500f303314c998e164b7377fce6410"
+    }
+  ]
+}

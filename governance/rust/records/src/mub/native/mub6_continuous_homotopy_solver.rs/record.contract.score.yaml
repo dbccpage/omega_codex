@@ -3,40 +3,35 @@
   "artifact": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
-      "sha256": "ac3361bd3ddd09c564ddab3340bbc39d4c08d297cbb05fa70b2f01bc995f7d64"
+      "sha256": "e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
-        "sha256": "ac3361bd3ddd09c564ddab3340bbc39d4c08d297cbb05fa70b2f01bc995f7d64"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_continuous_homotopy_solver.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs and live SHA-256 e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "ac3361bd3ddd09c564ddab3340bbc39d4c08d297cbb05fa70b2f01bc995f7d64",
-    "subject": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs"
+    "symbols": [
+      "FIREWALL",
+      "global_min_margin",
+      "boundary_circulation_gamma",
+      "archimedean_radius_sq",
+      "SliceCertificate",
+      "canonical_chart_certificates",
+      "InterfaceHomotopy",
+      "canonical_interface_homotopies",
+      "HomotopyVerificationReport",
+      "run_continuous_boundary_homotopy_solver"
+    ]
   },
   "contract_history": [
     {
@@ -308,10 +303,49 @@
         "subject": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs"
       },
       "sha256": "c3639baa26e4849bd043647e21f9adf18b7f36a8c09418cb0a587e6524011065"
+    },
+    {
+      "bytes": 1387,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs\",\n    \"sha256\": \"e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_continuous_homotopy_solver.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"FIREWALL\",\n    \"global_min_margin\",\n    \"boundary_circulation_gamma\",\n    \"archimedean_radius_sq\",\n    \"SliceCertificate\",\n    \"canonical_chart_certificates\",\n    \"InterfaceHomotopy\",\n    \"canonical_interface_homotopies\",\n    \"HomotopyVerificationReport\",\n    \"run_continuous_boundary_homotopy_solver\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs and live SHA-256 e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
+          "sha256": "e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_continuous_homotopy_solver.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs and live SHA-256 e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FIREWALL",
+          "global_min_margin",
+          "boundary_circulation_gamma",
+          "archimedean_radius_sq",
+          "SliceCertificate",
+          "canonical_chart_certificates",
+          "InterfaceHomotopy",
+          "canonical_interface_homotopies",
+          "HomotopyVerificationReport",
+          "run_continuous_boundary_homotopy_solver"
+        ]
+      },
+      "sha256": "2ff9b41f6f67d73f93c9507e8b641f16b44a370bb2238245559fb63de22be760"
     }
   ],
-  "current_contract": "c3639baa26e4849bd043647e21f9adf18b7f36a8c09418cb0a587e6524011065",
-  "current_scoring": "e696a1c37eaabe6d267bbd5d3ce34d267cac3d7168c085b5543740d3000b7d35",
+  "current_contract": "2ff9b41f6f67d73f93c9507e8b641f16b44a370bb2238245559fb63de22be760",
+  "current_scoring": "75bab4bf069b0bca783eeef589502952cc3febd59cc24343a7ab2cab2f793082",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_continuous_homotopy_solver.rs.contract.yaml": "cf6a7bc7f57fb62da18a756ac425b835a7139ad34b2587c54da775c0acbeff5a",
@@ -1106,6 +1140,63 @@
         "score_token": null
       },
       "sha256": "e696a1c37eaabe6d267bbd5d3ce34d267cac3d7168c085b5543740d3000b7d35"
+    },
+    {
+      "bytes": 1865,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs\",\n    \"sha256\": \"e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_continuous_homotopy_solver.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=6, cognitive_upper_bound=12, max_nesting=2 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 308,\n    \"file_total_ccn\": 19,\n    \"file_max_ccn\": 6,\n    \"cognitive_upper_bound\": 12,\n    \"max_nesting\": 2,\n    \"method_count\": 19\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs\",\n      \"sha256\": \"e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
+          "sha256": "e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_continuous_homotopy_solver.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=6, cognitive_upper_bound=12, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
+            "sha256": "e9d37770cc5955ce06c3447796bee63fb1a2730a870fb03ed5daa73d9a6d27b7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 12,
+          "file_max_ccn": 6,
+          "file_nloc": 308,
+          "file_total_ccn": 19,
+          "max_nesting": 2,
+          "method_count": 19
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "75bab4bf069b0bca783eeef589502952cc3febd59cc24343a7ab2cab2f793082"
     }
   ]
 }

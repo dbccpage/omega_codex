@@ -1,0 +1,158 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/shift_minimum_bounds.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/shift_minimum_bounds.rs",
+      "sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-shift_minimum_bounds.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16206 (`SHIFTMINIMUMBOUNDS`). Finite census of `lean4/WitnessedDifference/ShiftMinimumBounds.lean`. The Lean file is not changed. `reverse_cost_le` and `minimum_bounds` stay there. This ce...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "TERM_MAX",
+      "ATOM_LEN_MAX",
+      "POTENTIAL_VALUES",
+      "ShiftCensus",
+      "list_in_census",
+      "potential_in_box",
+      "loop_sum",
+      "two_way_sum",
+      "phi1_excess",
+      "phi1_reverse",
+      "reverse_cost_le",
+      "floor_le_shift",
+      "box_upper_holds",
+      "integer_census",
+      "square",
+      "nat_abs",
+      "phi1",
+      "upper_bound",
+      "atom_kinds",
+      "potentials",
+      "record",
+      "walk",
+      "shift_minimum_bounds_census",
+      "shift_minimum_bounds_outside_rows_are_not_counted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1584,
+      "original_paths": [
+        "code/rust/src/spine/succession/shift_minimum_bounds.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/shift_minimum_bounds.rs\",\n    \"sha256\": \"e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-shift_minimum_bounds.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16206 (`SHIFTMINIMUMBOUNDS`). Finite census of `lean4/WitnessedDifference/ShiftMinimumBounds.lean`. The Lean file is not changed. `reverse_cost_le` and `minimum_bounds` stay there. This ce...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TERM_MAX\",\n    \"ATOM_LEN_MAX\",\n    \"POTENTIAL_VALUES\",\n    \"ShiftCensus\",\n    \"list_in_census\",\n    \"potential_in_box\",\n    \"loop_sum\",\n    \"two_way_sum\",\n    \"phi1_excess\",\n    \"phi1_reverse\",\n    \"reverse_cost_le\",\n    \"floor_le_shift\",\n    \"box_upper_holds\",\n    \"integer_census\",\n    \"square\",\n    \"nat_abs\",\n    \"phi1\",\n    \"upper_bound\",\n    \"atom_kinds\",\n    \"potentials\",\n    \"record\",\n    \"walk\",\n    \"shift_minimum_bounds_census\",\n    \"shift_minimum_bounds_outside_rows_are_not_counted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/shift_minimum_bounds.rs",
+          "sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-shift_minimum_bounds.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16206 (`SHIFTMINIMUMBOUNDS`). Finite census of `lean4/WitnessedDifference/ShiftMinimumBounds.lean`. The Lean file is not changed. `reverse_cost_le` and `minimum_bounds` stay there. This ce...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TERM_MAX",
+          "ATOM_LEN_MAX",
+          "POTENTIAL_VALUES",
+          "ShiftCensus",
+          "list_in_census",
+          "potential_in_box",
+          "loop_sum",
+          "two_way_sum",
+          "phi1_excess",
+          "phi1_reverse",
+          "reverse_cost_le",
+          "floor_le_shift",
+          "box_upper_holds",
+          "integer_census",
+          "square",
+          "nat_abs",
+          "phi1",
+          "upper_bound",
+          "atom_kinds",
+          "potentials",
+          "record",
+          "walk",
+          "shift_minimum_bounds_census",
+          "shift_minimum_bounds_outside_rows_are_not_counted"
+        ]
+      },
+      "sha256": "6daeafeb21b872b4decc6359ee7655c3bcbc86867cde9ca324c543c9af940e58"
+    }
+  ],
+  "current_contract": "6daeafeb21b872b4decc6359ee7655c3bcbc86867cde9ca324c543c9af940e58",
+  "current_scoring": "f214261ac5832b87eface34cec61da1369b13ad1e938c8584c5e4a075ea3c374",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1508,
+      "original_paths": [
+        "code/rust/src/spine/succession/shift_minimum_bounds.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/shift_minimum_bounds.rs\",\n    \"sha256\": \"e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=49, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/shift_minimum_bounds.rs\",\n      \"sha256\": \"e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/shift_minimum_bounds.rs",
+          "sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=49, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/shift_minimum_bounds.rs",
+            "sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f214261ac5832b87eface34cec61da1369b13ad1e938c8584c5e4a075ea3c374"
+    }
+  ]
+}

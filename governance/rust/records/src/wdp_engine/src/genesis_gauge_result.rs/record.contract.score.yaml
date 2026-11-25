@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/genesis_gauge_result.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/genesis_gauge_result.rs",
+      "sha256": "3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-genesis_gauge_result.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Actual source-23 result key, raising and obstruction observations. Raw nonnegative assertion tables remain distinct from their result key. All arithmetic, gauge normalization and orbit transpo...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Source23Error",
+      "Source23Key",
+      "Source23Certificate",
+      "Source23SumProfile",
+      "integers",
+      "Source23State",
+      "Source23Run",
+      "checked_invariant_fc823bdb",
+      "try_new",
+      "empty",
+      "n",
+      "r",
+      "s",
+      "excess",
+      "table",
+      "normal_table",
+      "result_key",
+      "same_result",
+      "rewrite",
+      "align_to",
+      "raise_terms",
+      "raise_term",
+      "plain_state",
+      "plain_cost",
+      "nothing_certificate",
+      "sum_profile",
+      "replay",
+      "states",
+      "raised_terms",
+      "final_state",
+      "assertion_additions",
+      "then",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1700,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/genesis_gauge_result.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/genesis_gauge_result.rs\",\n    \"sha256\": \"3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-genesis_gauge_result.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Actual source-23 result key, raising and obstruction observations. Raw nonnegative assertion tables remain distinct from their result key. All arithmetic, gauge normalization and orbit transpo...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Source23Error\",\n    \"Source23Key\",\n    \"Source23Certificate\",\n    \"Source23SumProfile\",\n    \"integers\",\n    \"Source23State\",\n    \"Source23Run\",\n    \"checked_invariant_fc823bdb\",\n    \"try_new\",\n    \"empty\",\n    \"n\",\n    \"r\",\n    \"s\",\n    \"excess\",\n    \"table\",\n    \"normal_table\",\n    \"result_key\",\n    \"same_result\",\n    \"rewrite\",\n    \"align_to\",\n    \"raise_terms\",\n    \"raise_term\",\n    \"plain_state\",\n    \"plain_cost\",\n    \"nothing_certificate\",\n    \"sum_profile\",\n    \"replay\",\n    \"states\",\n    \"raised_terms\",\n    \"final_state\",\n    \"assertion_additions\",\n    \"then\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/genesis_gauge_result.rs",
+          "sha256": "3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-genesis_gauge_result.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Actual source-23 result key, raising and obstruction observations. Raw nonnegative assertion tables remain distinct from their result key. All arithmetic, gauge normalization and orbit transpo...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Source23Error",
+          "Source23Key",
+          "Source23Certificate",
+          "Source23SumProfile",
+          "integers",
+          "Source23State",
+          "Source23Run",
+          "checked_invariant_fc823bdb",
+          "try_new",
+          "empty",
+          "n",
+          "r",
+          "s",
+          "excess",
+          "table",
+          "normal_table",
+          "result_key",
+          "same_result",
+          "rewrite",
+          "align_to",
+          "raise_terms",
+          "raise_term",
+          "plain_state",
+          "plain_cost",
+          "nothing_certificate",
+          "sum_profile",
+          "replay",
+          "states",
+          "raised_terms",
+          "final_state",
+          "assertion_additions",
+          "then",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "5f8ac094c2ccfae2a3bdbf1983a51e94ff2e18d8ee35741496181cf080adf795"
+    }
+  ],
+  "current_contract": "5f8ac094c2ccfae2a3bdbf1983a51e94ff2e18d8ee35741496181cf080adf795",
+  "current_scoring": "2668058a84fbccb09e031b17176c84a16086f5316e017bceee865d766dcdbf60",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/genesis_gauge_result.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/genesis_gauge_result.rs\",\n    \"sha256\": \"3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=38, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/genesis_gauge_result.rs\",\n      \"sha256\": \"3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/genesis_gauge_result.rs",
+          "sha256": "3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=38, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/genesis_gauge_result.rs",
+            "sha256": "3581f588dfe7fc82c44e95995a2deaac3388c5660ebe9a7a9f43e51501b8e4ee"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "2668058a84fbccb09e031b17176c84a16086f5316e017bceee865d766dcdbf60"
+    }
+  ]
+}

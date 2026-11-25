@@ -1,0 +1,208 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+      "sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ProgrammeProtocols",
+    "symbols": [
+      "Doc",
+      "reports",
+      "protocols",
+      "notes",
+      "docs",
+      "fileRow",
+      "inventory_complete",
+      "exact_partition",
+      "Archive",
+      "archives",
+      "inputs",
+      "pinned",
+      "outside",
+      "exact_archive_subset",
+      "Bytes",
+      "Digest256",
+      "ManifestMatch",
+      "self_match",
+      "listed_lengths_identify",
+      "byte_identity_within_catalogue",
+      "fixed_reading_of_equal_bytes",
+      "Reading",
+      "digest_not_prose_truth",
+      "digest_not_semantic_equivalence",
+      "saysOne",
+      "changed_content_control",
+      "CrossKey",
+      "slot",
+      "keyAt",
+      "keyAt_slot",
+      "slot_keyAt",
+      "crosswalk_bijective",
+      "UnitClass",
+      "classes",
+      "six_classes",
+      "hits",
+      "binSum",
+      "classification_conservation",
+      "classified_counts",
+      "putM23",
+      "m23Counts",
+      "m23_writes_own_counts",
+      "preserves_DER_10535"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean at sha256 51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+        "sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580"
+      }
+    ]
+  },
+  "current_contract": "efa8309e9051dee30f9b13676f19f29e888faae5e8c482892022b64fbc6b610a",
+  "current_scoring": "dd940f657920e968a0d64bf5c298a254913837d0330313a337a84feea8af10a1",
+  "contract_history": [
+    {
+      "sha256": "efa8309e9051dee30f9b13676f19f29e888faae5e8c482892022b64fbc6b610a",
+      "bytes": 1989,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+          "sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:Source:ProgrammeProtocols",
+        "symbols": [
+          "Doc",
+          "reports",
+          "protocols",
+          "notes",
+          "docs",
+          "fileRow",
+          "inventory_complete",
+          "exact_partition",
+          "Archive",
+          "archives",
+          "inputs",
+          "pinned",
+          "outside",
+          "exact_archive_subset",
+          "Bytes",
+          "Digest256",
+          "ManifestMatch",
+          "self_match",
+          "listed_lengths_identify",
+          "byte_identity_within_catalogue",
+          "fixed_reading_of_equal_bytes",
+          "Reading",
+          "digest_not_prose_truth",
+          "digest_not_semantic_equivalence",
+          "saysOne",
+          "changed_content_control",
+          "CrossKey",
+          "slot",
+          "keyAt",
+          "keyAt_slot",
+          "slot_keyAt",
+          "crosswalk_bijective",
+          "UnitClass",
+          "classes",
+          "six_classes",
+          "hits",
+          "binSum",
+          "classification_conservation",
+          "classified_counts",
+          "putM23",
+          "m23Counts",
+          "m23_writes_own_counts",
+          "preserves_DER_10535"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean at sha256 51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+            "sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean\",\n    \"sha256\": \"51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:Source:ProgrammeProtocols\",\n  \"symbols\": [\n    \"Doc\",\n    \"reports\",\n    \"protocols\",\n    \"notes\",\n    \"docs\",\n    \"fileRow\",\n    \"inventory_complete\",\n    \"exact_partition\",\n    \"Archive\",\n    \"archives\",\n    \"inputs\",\n    \"pinned\",\n    \"outside\",\n    \"exact_archive_subset\",\n    \"Bytes\",\n    \"Digest256\",\n    \"ManifestMatch\",\n    \"self_match\",\n    \"listed_lengths_identify\",\n    \"byte_identity_within_catalogue\",\n    \"fixed_reading_of_equal_bytes\",\n    \"Reading\",\n    \"digest_not_prose_truth\",\n    \"digest_not_semantic_equivalence\",\n    \"saysOne\",\n    \"changed_content_control\",\n    \"CrossKey\",\n    \"slot\",\n    \"keyAt\",\n    \"keyAt_slot\",\n    \"slot_keyAt\",\n    \"crosswalk_bijective\",\n    \"UnitClass\",\n    \"classes\",\n    \"six_classes\",\n    \"hits\",\n    \"binSum\",\n    \"classification_conservation\",\n    \"classified_counts\",\n    \"putM23\",\n    \"m23Counts\",\n    \"m23_writes_own_counts\",\n    \"preserves_DER_10535\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean at sha256 51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean\",\n      \"sha256\": \"51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "dd940f657920e968a0d64bf5c298a254913837d0330313a337a84feea8af10a1",
+      "bytes": 1190,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+          "sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 237,
+          "size_bytes": 9132,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 43
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+            "sha256": "51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean\",\n    \"sha256\": \"51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 237,\n    \"size_bytes\": 9132,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 43\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean\",\n      \"sha256\": \"51446772bf4a3834a8548df99c970e36024d228fef31fc84c8f7db1706469580\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean"
+      ]
+    }
+  ]
+}

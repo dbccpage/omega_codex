@@ -1,0 +1,161 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf30.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf30.rs",
+      "sha256": "b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf30.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF30, constraint-forcing anti-recitation: forced prefix, forbidden comparators, the size bound, and sorting by the 0-1 principle. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf30...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "good",
+      "run",
+      "network",
+      "predicate",
+      "bad_task",
+      "malformed",
+      "the_family_is_registered_under_its_names",
+      "a_network_that_keeps_the_constraints_and_sorts_is_certified",
+      "the_recited_textbook_network_breaks_the_constraints_although_it_sorts",
+      "a_network_that_keeps_the_prefix_but_does_not_sort_is_refused",
+      "the_forced_prefix_must_be_the_start_of_the_network",
+      "a_forbidden_comparator_anywhere_in_the_network_is_refused",
+      "the_size_bound_admits_exactly_that_many_comparators",
+      "the_empty_network_leaves_every_unsorted_input_unsorted",
+      "the_network_runs_its_comparators_in_order",
+      "unsorted_inputs_come_in_counting_order_with_the_first_wire_most_significant",
+      "a_reply_without_a_network_list_is_malformed",
+      "a_comparator_that_is_not_an_ordered_pair_of_wires_is_malformed",
+      "the_highest_wire_is_a_valid_end_of_a_comparator",
+      "a_missing_reply_is_refused_without_a_predicate",
+      "the_number_of_wires_is_an_exact_integer_from_two_to_ten",
+      "the_task_s_own_comparators_and_bound_are_read_strictly"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2177,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf30.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf30.rs\",\n    \"sha256\": \"b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf30.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF30, constraint-forcing anti-recitation: forced prefix, forbidden comparators, the size bound, and sorting by the 0-1 principle. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf30...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"good\",\n    \"run\",\n    \"network\",\n    \"predicate\",\n    \"bad_task\",\n    \"malformed\",\n    \"the_family_is_registered_under_its_names\",\n    \"a_network_that_keeps_the_constraints_and_sorts_is_certified\",\n    \"the_recited_textbook_network_breaks_the_constraints_although_it_sorts\",\n    \"a_network_that_keeps_the_prefix_but_does_not_sort_is_refused\",\n    \"the_forced_prefix_must_be_the_start_of_the_network\",\n    \"a_forbidden_comparator_anywhere_in_the_network_is_refused\",\n    \"the_size_bound_admits_exactly_that_many_comparators\",\n    \"the_empty_network_leaves_every_unsorted_input_unsorted\",\n    \"the_network_runs_its_comparators_in_order\",\n    \"unsorted_inputs_come_in_counting_order_with_the_first_wire_most_significant\",\n    \"a_reply_without_a_network_list_is_malformed\",\n    \"a_comparator_that_is_not_an_ordered_pair_of_wires_is_malformed\",\n    \"the_highest_wire_is_a_valid_end_of_a_comparator\",\n    \"a_missing_reply_is_refused_without_a_predicate\",\n    \"the_number_of_wires_is_an_exact_integer_from_two_to_ten\",\n    \"the_task_s_own_comparators_and_bound_are_read_strictly\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf30.rs",
+          "sha256": "b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf30.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF30, constraint-forcing anti-recitation: forced prefix, forbidden comparators, the size bound, and sorting by the 0-1 principle. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf30...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "good",
+          "run",
+          "network",
+          "predicate",
+          "bad_task",
+          "malformed",
+          "the_family_is_registered_under_its_names",
+          "a_network_that_keeps_the_constraints_and_sorts_is_certified",
+          "the_recited_textbook_network_breaks_the_constraints_although_it_sorts",
+          "a_network_that_keeps_the_prefix_but_does_not_sort_is_refused",
+          "the_forced_prefix_must_be_the_start_of_the_network",
+          "a_forbidden_comparator_anywhere_in_the_network_is_refused",
+          "the_size_bound_admits_exactly_that_many_comparators",
+          "the_empty_network_leaves_every_unsorted_input_unsorted",
+          "the_network_runs_its_comparators_in_order",
+          "unsorted_inputs_come_in_counting_order_with_the_first_wire_most_significant",
+          "a_reply_without_a_network_list_is_malformed",
+          "a_comparator_that_is_not_an_ordered_pair_of_wires_is_malformed",
+          "the_highest_wire_is_a_valid_end_of_a_comparator",
+          "a_missing_reply_is_refused_without_a_predicate",
+          "the_number_of_wires_is_an_exact_integer_from_two_to_ten",
+          "the_task_s_own_comparators_and_bound_are_read_strictly"
+        ]
+      },
+      "sha256": "4b4148f7e52386e7c3cd2cbdf16d274e110d7e344813beeb9553018326be7707"
+    }
+  ],
+  "current_contract": "4b4148f7e52386e7c3cd2cbdf16d274e110d7e344813beeb9553018326be7707",
+  "current_scoring": "2e27d9a8748c0d6967a80ba8d1bb26b192f656e3397f98af7a64eaf9b4e136be",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf30.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf30.rs\",\n    \"sha256\": \"b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf30.rs\",\n      \"sha256\": \"b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf30.rs",
+          "sha256": "b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf30.rs",
+            "sha256": "b3f31a59df02f90477a94bd6ef47ccb368e34b2d881d98e3c56e6e477e2e5459"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "2e27d9a8748c0d6967a80ba8d1bb26b192f656e3397f98af7a64eaf9b4e136be"
+    }
+  ]
+}

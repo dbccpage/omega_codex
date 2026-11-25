@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/natural_trans.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/natural_trans.rs",
+      "sha256": "41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:natural_trans.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/natural_trans.rs and live SHA-256 41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Natural Transformations — Spec Section 2. A natural transformation η : F ⇒ G between functors F, G : C → D assigns to each object A in C a morphism η_A : F(A) → G(A) in D, such that the naturality square commutes: For all f: A → B in C: η_B",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "NaturalIsomorphism",
+      "NaturalTransformation",
+      "DeclaredFiniteNatTrans",
+      "ValidatedFiniteNatTrans",
+      "validate_natural_transformation_between",
+      "check_component_boundaries",
+      "check_naturality_square",
+      "BoundaryRecord783d25e3",
+      "BoundaryError783d25e3"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1507,
+      "original_paths": [
+        "code/rust/src/category_theory/src/natural_trans.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/natural_trans.rs\",\n    \"sha256\": \"41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:natural_trans.rs\",\n  \"purpose\": \"Natural Transformations — Spec Section 2. A natural transformation η : F ⇒ G between functors F, G : C → D assigns to each object A in C a morphism η_A : F(A) → G(A) in D, such that the naturality square commutes: For all f: A → B in C: η_B\",\n  \"symbols\": [\n    \"NaturalIsomorphism\",\n    \"NaturalTransformation\",\n    \"DeclaredFiniteNatTrans\",\n    \"ValidatedFiniteNatTrans\",\n    \"validate_natural_transformation_between\",\n    \"check_component_boundaries\",\n    \"check_naturality_square\",\n    \"BoundaryRecord783d25e3\",\n    \"BoundaryError783d25e3\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/natural_trans.rs and live SHA-256 41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/natural_trans.rs",
+          "sha256": "41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:natural_trans.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/natural_trans.rs and live SHA-256 41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Natural Transformations — Spec Section 2. A natural transformation η : F ⇒ G between functors F, G : C → D assigns to each object A in C a morphism η_A : F(A) → G(A) in D, such that the naturality square commutes: For all f: A → B in C: η_B",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "NaturalIsomorphism",
+          "NaturalTransformation",
+          "DeclaredFiniteNatTrans",
+          "ValidatedFiniteNatTrans",
+          "validate_natural_transformation_between",
+          "check_component_boundaries",
+          "check_naturality_square",
+          "BoundaryRecord783d25e3",
+          "BoundaryError783d25e3"
+        ]
+      },
+      "sha256": "93fc5a5d6477e235d9ba7b0211003970fc991db1c650647396873754c60b36a6"
+    }
+  ],
+  "current_contract": "93fc5a5d6477e235d9ba7b0211003970fc991db1c650647396873754c60b36a6",
+  "current_scoring": "960cd3b62bd01b8a02fb9a1ab41f150cab0bf138acbff979ff735a4efea1a798",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1852,
+      "original_paths": [
+        "code/rust/src/category_theory/src/natural_trans.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/natural_trans.rs\",\n    \"sha256\": \"41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:natural_trans.rs, AuthorityEffect=None, and 9 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=11, cognitive_upper_bound=39, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 356,\n    \"file_total_ccn\": 47,\n    \"file_max_ccn\": 11,\n    \"cognitive_upper_bound\": 39,\n    \"max_nesting\": 2,\n    \"method_count\": 17\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/natural_trans.rs\",\n      \"sha256\": \"41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/natural_trans.rs",
+          "sha256": "41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:natural_trans.rs, AuthorityEffect=None, and 9 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=11, cognitive_upper_bound=39, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/natural_trans.rs",
+            "sha256": "41297e7379c6e643363a27cb7ddc3b81d8b5310c871f1b95aee341734c8d1d63"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 39,
+          "file_max_ccn": 11,
+          "file_nloc": 356,
+          "file_total_ccn": 47,
+          "max_nesting": 2,
+          "method_count": 17
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "960cd3b62bd01b8a02fb9a1ab41f150cab0bf138acbff979ff735a4efea1a798"
+    }
+  ]
+}

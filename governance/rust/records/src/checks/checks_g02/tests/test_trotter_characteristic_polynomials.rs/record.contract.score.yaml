@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+      "sha256": "1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Tests of the Trotter cochain response matrices and characteristic polynomials (DER-49). Computed here, exactly: matrix dimension, kernel dimension (4M - 1 at r = 1/10 for M = 1..4), inertia, the staggered Rayleigh quotient, the geometric mu",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "tenth",
+      "big",
+      "test_closed_form_m1_at_one_tenth",
+      "test_closed_form_m2_at_one_tenth",
+      "test_closed_form_m3_at_one_tenth",
+      "test_staggered_negative_variance_decay",
+      "check_response",
+      "test_exact_response_matrix_m1",
+      "test_exact_response_matrix_m2",
+      "test_exact_response_matrix_m3",
+      "test_exact_response_matrix_m4",
+      "test_factored_evaluation_equals_direct_words",
+      "check_declared_roots",
+      "test_m1_roots_and_multiplicities_match_lean",
+      "test_m2_roots_and_multiplicities_match_lean",
+      "test_m3_roots_and_multiplicities_match_lean",
+      "test_m1_faddeev_leverrier_charpoly",
+      "test_m2_faddeev_leverrier_charpoly",
+      "layers",
+      "test_cyclic_permutation_trace_invariance",
+      "test_word_reversal_transpose_law",
+      "test_non_cyclic_word_order_trace_split",
+      "test_invalid_parameters_raise_value_error",
+      "test_self_check_passes",
+      "test_claim_hygiene"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2138,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs\",\n    \"sha256\": \"1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Tests of the Trotter cochain response matrices and characteristic polynomials (DER-49). Computed here, exactly: matrix dimension, kernel dimension (4M - 1 at r = 1/10 for M = 1..4), inertia, the staggered Rayleigh quotient, the geometric mu\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"tenth\",\n    \"big\",\n    \"test_closed_form_m1_at_one_tenth\",\n    \"test_closed_form_m2_at_one_tenth\",\n    \"test_closed_form_m3_at_one_tenth\",\n    \"test_staggered_negative_variance_decay\",\n    \"check_response\",\n    \"test_exact_response_matrix_m1\",\n    \"test_exact_response_matrix_m2\",\n    \"test_exact_response_matrix_m3\",\n    \"test_exact_response_matrix_m4\",\n    \"test_factored_evaluation_equals_direct_words\",\n    \"check_declared_roots\",\n    \"test_m1_roots_and_multiplicities_match_lean\",\n    \"test_m2_roots_and_multiplicities_match_lean\",\n    \"test_m3_roots_and_multiplicities_match_lean\",\n    \"test_m1_faddeev_leverrier_charpoly\",\n    \"test_m2_faddeev_leverrier_charpoly\",\n    \"layers\",\n    \"test_cyclic_permutation_trace_invariance\",\n    \"test_word_reversal_transpose_law\",\n    \"test_non_cyclic_word_order_trace_split\",\n    \"test_invalid_parameters_raise_value_error\",\n    \"test_self_check_passes\",\n    \"test_claim_hygiene\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+          "sha256": "1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Tests of the Trotter cochain response matrices and characteristic polynomials (DER-49). Computed here, exactly: matrix dimension, kernel dimension (4M - 1 at r = 1/10 for M = 1..4), inertia, the staggered Rayleigh quotient, the geometric mu",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "tenth",
+          "big",
+          "test_closed_form_m1_at_one_tenth",
+          "test_closed_form_m2_at_one_tenth",
+          "test_closed_form_m3_at_one_tenth",
+          "test_staggered_negative_variance_decay",
+          "check_response",
+          "test_exact_response_matrix_m1",
+          "test_exact_response_matrix_m2",
+          "test_exact_response_matrix_m3",
+          "test_exact_response_matrix_m4",
+          "test_factored_evaluation_equals_direct_words",
+          "check_declared_roots",
+          "test_m1_roots_and_multiplicities_match_lean",
+          "test_m2_roots_and_multiplicities_match_lean",
+          "test_m3_roots_and_multiplicities_match_lean",
+          "test_m1_faddeev_leverrier_charpoly",
+          "test_m2_faddeev_leverrier_charpoly",
+          "layers",
+          "test_cyclic_permutation_trace_invariance",
+          "test_word_reversal_transpose_law",
+          "test_non_cyclic_word_order_trace_split",
+          "test_invalid_parameters_raise_value_error",
+          "test_self_check_passes",
+          "test_claim_hygiene"
+        ]
+      },
+      "sha256": "77ac4ba7167d3d7b0933caba2b1a34946951cbcfd7d080d26de60045206a562f"
+    }
+  ],
+  "current_contract": "77ac4ba7167d3d7b0933caba2b1a34946951cbcfd7d080d26de60045206a562f",
+  "current_scoring": "8aa73b426ade8b1c03ed8a91c2a89e5083b30d376655b4534ab80f93441c775f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1519,
+      "original_paths": [
+        "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs\",\n    \"sha256\": \"1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=20, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=7, cognitive_upper_bound=2, max_nesting=2\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs\",\n      \"sha256\": \"1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 2,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 257,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 20,\n    \"tests_total\": 20\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+          "sha256": "1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=20, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=7, cognitive_upper_bound=2, max_nesting=2"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+            "sha256": "1b8def537a28c27e6db0380c7dc4b01005e9a49f1df34113f5abd4d981e20e64"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 2,
+          "file_max_ccn": 7,
+          "file_nloc": 257,
+          "max_nesting": 2,
+          "tests_attributed_external": 0,
+          "tests_own": 20,
+          "tests_total": 20
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "8aa73b426ade8b1c03ed8a91c2a89e5083b30d376655b4534ab80f93441c775f"
+    }
+  ]
+}

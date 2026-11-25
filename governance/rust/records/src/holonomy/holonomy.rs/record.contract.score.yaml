@@ -3,40 +3,32 @@
   "artifact": "code/rust/src/holonomy/holonomy.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/holonomy.rs",
-      "sha256": "369f3d4a8b2fdffb3d33be41bc0e06f1198f9bea2fff201f81d55be08b63ec9e"
+      "sha256": "344522de38ab4a4e9fb2fa6fa6cbcf5785053232fd84319f584ebc10a44e2f1d"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/holonomy.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/holonomy/holonomy.rs",
-        "sha256": "369f3d4a8b2fdffb3d33be41bc0e06f1198f9bea2fff201f81d55be08b63ec9e"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:holonomy:holonomy",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Path holonomy, loop products, Wilson loop traces, and topological cycle pairings. AuthorityEffect: None. Governing Rule: RULE[user_global] (Ordered product evaluation, Zero-Float Law).",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "369f3d4a8b2fdffb3d33be41bc0e06f1198f9bea2fff201f81d55be08b63ec9e",
-    "subject": "code/rust/src/holonomy/holonomy.rs"
+    "symbols": [
+      "HolonomyLoop",
+      "compute_path_holonomy",
+      "compute_loop_holonomy",
+      "wilson_loop_trace",
+      "is_flat",
+      "cycle_homology_pairing",
+      "HolonomyEngine"
+    ]
   },
   "contract_history": [
     {
@@ -877,10 +869,46 @@
         "subject": "code/rust/src/holonomy/holonomy.rs"
       },
       "sha256": "a6cc33795b98b07a85e1bd5e78c5648de761ed78f3972ba3555d678933c14368"
+    },
+    {
+      "bytes": 1133,
+      "original_paths": [
+        "code/rust/src/holonomy/holonomy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/holonomy.rs\",\n    \"sha256\": \"344522de38ab4a4e9fb2fa6fa6cbcf5785053232fd84319f584ebc10a44e2f1d\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/holonomy.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:holonomy\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Path holonomy, loop products, Wilson loop traces, and topological cycle pairings. AuthorityEffect: None. Governing Rule: RULE[user_global] (Ordered product evaluation, Zero-Float Law).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"HolonomyLoop\",\n    \"compute_path_holonomy\",\n    \"compute_loop_holonomy\",\n    \"wilson_loop_trace\",\n    \"is_flat\",\n    \"cycle_homology_pairing\",\n    \"HolonomyEngine\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/holonomy.rs",
+          "sha256": "344522de38ab4a4e9fb2fa6fa6cbcf5785053232fd84319f584ebc10a44e2f1d"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/holonomy.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:holonomy",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Path holonomy, loop products, Wilson loop traces, and topological cycle pairings. AuthorityEffect: None. Governing Rule: RULE[user_global] (Ordered product evaluation, Zero-Float Law).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "HolonomyLoop",
+          "compute_path_holonomy",
+          "compute_loop_holonomy",
+          "wilson_loop_trace",
+          "is_flat",
+          "cycle_homology_pairing",
+          "HolonomyEngine"
+        ]
+      },
+      "sha256": "fc278ebea8e35e9494645af1910dded712e338fe4fe35390cf5f2b96b9151a89"
     }
   ],
-  "current_contract": "a6cc33795b98b07a85e1bd5e78c5648de761ed78f3972ba3555d678933c14368",
-  "current_scoring": "d2099336789e8e6456ad52d03f7c1dcbbf4c3f8bec0922c36f0cc911add571c7",
+  "current_contract": "fc278ebea8e35e9494645af1910dded712e338fe4fe35390cf5f2b96b9151a89",
+  "current_scoring": "a46583b2136473d94b9153b4db7cc2bda2ed0559b3cf0c9455e8d2eaa72e57d9",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/holonomy.rs.contract.yaml": "cded7f7b270c1cb0ab23a95680ca74a4426737f22c5993237471c36db2fe3b78",
@@ -2318,6 +2346,58 @@
         "score_token": null
       },
       "sha256": "d2099336789e8e6456ad52d03f7c1dcbbf4c3f8bec0922c36f0cc911add571c7"
+    },
+    {
+      "bytes": 1458,
+      "original_paths": [
+        "code/rust/src/holonomy/holonomy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/holonomy.rs\",\n    \"sha256\": \"344522de38ab4a4e9fb2fa6fa6cbcf5785053232fd84319f584ebc10a44e2f1d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=16, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=123, methods=9, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 16,\n    \"file_max_ccn\": 11,\n    \"file_nloc\": 123,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/holonomy.rs",
+          "sha256": "344522de38ab4a4e9fb2fa6fa6cbcf5785053232fd84319f584ebc10a44e2f1d"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=11, cognitive_upper_bound=16, max_nesting=2 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=123, methods=9, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 16,
+          "file_max_ccn": 11,
+          "file_nloc": 123,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a46583b2136473d94b9153b4db7cc2bda2ed0559b3cf0c9455e8d2eaa72e57d9"
     }
   ]
 }

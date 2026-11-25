@@ -1,0 +1,279 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+      "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:DistanceForm",
+    "symbols": [
+      "entry",
+      "form",
+      "diagonalZero",
+      "formPositive",
+      "table_pos",
+      "table_own_neg",
+      "table_near_degenerate",
+      "table_near_diagonal",
+      "table_mut",
+      "pos_diagonal_zero",
+      "pos_form_positive",
+      "pos_first_nonpositive",
+      "own_neg_diagonal_zero",
+      "own_neg_form_positive",
+      "own_neg_first_nonpositive",
+      "near_degenerate_diagonal_zero",
+      "near_degenerate_form_positive",
+      "near_degenerate_first_nonpositive",
+      "near_diagonal_diagonal_zero",
+      "near_diagonal_form_positive",
+      "near_diagonal_first_nonpositive",
+      "mut_diagonal_zero",
+      "mut_form_positive",
+      "mut_first_nonpositive"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean at sha256 58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+        "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b"
+      }
+    ]
+  },
+  "current_contract": "4d01e212c711e09245b161b33e77d086370c980a7a3759d02b383e5a24534cf3",
+  "current_scoring": "367f54153dbfad7e9f5c2cc89ecc4ec19d7d946ff435fd07ae8ec3abb3c0aa11",
+  "contract_history": [
+    {
+      "sha256": "1b4ca04ef6324f83092fab3edcf02b1eda02c8528c5f9acb3c3b1a9955167638",
+      "bytes": 2096,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean",
+          "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:DistanceForm",
+        "symbols": [
+          "entry",
+          "form",
+          "diagonalZero",
+          "formPositive",
+          "table_pos",
+          "table_own_neg",
+          "table_near_degenerate",
+          "table_near_diagonal",
+          "table_mut",
+          "pos_diagonal_zero",
+          "pos_form_positive",
+          "pos_first_nonpositive",
+          "own_neg_diagonal_zero",
+          "own_neg_form_positive",
+          "own_neg_first_nonpositive",
+          "near_degenerate_diagonal_zero",
+          "near_degenerate_form_positive",
+          "near_degenerate_first_nonpositive",
+          "near_diagonal_diagonal_zero",
+          "near_diagonal_form_positive",
+          "near_diagonal_first_nonpositive",
+          "mut_diagonal_zero",
+          "mut_form_positive",
+          "mut_first_nonpositive"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean at sha256 58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean",
+            "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean\",\n    \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:DistanceForm\",\n  \"symbols\": [\n    \"entry\",\n    \"form\",\n    \"diagonalZero\",\n    \"formPositive\",\n    \"table_pos\",\n    \"table_own_neg\",\n    \"table_near_degenerate\",\n    \"table_near_diagonal\",\n    \"table_mut\",\n    \"pos_diagonal_zero\",\n    \"pos_form_positive\",\n    \"pos_first_nonpositive\",\n    \"own_neg_diagonal_zero\",\n    \"own_neg_form_positive\",\n    \"own_neg_first_nonpositive\",\n    \"near_degenerate_diagonal_zero\",\n    \"near_degenerate_form_positive\",\n    \"near_degenerate_first_nonpositive\",\n    \"near_diagonal_diagonal_zero\",\n    \"near_diagonal_form_positive\",\n    \"near_diagonal_first_nonpositive\",\n    \"mut_diagonal_zero\",\n    \"mut_form_positive\",\n    \"mut_first_nonpositive\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean at sha256 58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean\",\n      \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean"
+      ]
+    },
+    {
+      "sha256": "4d01e212c711e09245b161b33e77d086370c980a7a3759d02b383e5a24534cf3",
+      "bytes": 2080,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+          "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:DistanceForm",
+        "symbols": [
+          "entry",
+          "form",
+          "diagonalZero",
+          "formPositive",
+          "table_pos",
+          "table_own_neg",
+          "table_near_degenerate",
+          "table_near_diagonal",
+          "table_mut",
+          "pos_diagonal_zero",
+          "pos_form_positive",
+          "pos_first_nonpositive",
+          "own_neg_diagonal_zero",
+          "own_neg_form_positive",
+          "own_neg_first_nonpositive",
+          "near_degenerate_diagonal_zero",
+          "near_degenerate_form_positive",
+          "near_degenerate_first_nonpositive",
+          "near_diagonal_diagonal_zero",
+          "near_diagonal_form_positive",
+          "near_diagonal_first_nonpositive",
+          "mut_diagonal_zero",
+          "mut_form_positive",
+          "mut_first_nonpositive"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean at sha256 58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+            "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean\",\n    \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:DistanceForm\",\n  \"symbols\": [\n    \"entry\",\n    \"form\",\n    \"diagonalZero\",\n    \"formPositive\",\n    \"table_pos\",\n    \"table_own_neg\",\n    \"table_near_degenerate\",\n    \"table_near_diagonal\",\n    \"table_mut\",\n    \"pos_diagonal_zero\",\n    \"pos_form_positive\",\n    \"pos_first_nonpositive\",\n    \"own_neg_diagonal_zero\",\n    \"own_neg_form_positive\",\n    \"own_neg_first_nonpositive\",\n    \"near_degenerate_diagonal_zero\",\n    \"near_degenerate_form_positive\",\n    \"near_degenerate_first_nonpositive\",\n    \"near_diagonal_diagonal_zero\",\n    \"near_diagonal_form_positive\",\n    \"near_diagonal_first_nonpositive\",\n    \"mut_diagonal_zero\",\n    \"mut_form_positive\",\n    \"mut_first_nonpositive\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean at sha256 58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean\",\n      \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "dc8bcd6519bab967706f57a6b9fc6252b92b1a9ebb43804a8806a58b95b9632c",
+      "bytes": 1351,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean",
+          "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 94,
+          "size_bytes": 4175,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean",
+            "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean\",\n    \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 94,\n    \"size_bytes\": 4175,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean\",\n      \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean"
+      ]
+    },
+    {
+      "sha256": "367f54153dbfad7e9f5c2cc89ecc4ec19d7d946ff435fd07ae8ec3abb3c0aa11",
+      "bytes": 1343,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+          "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 94,
+          "size_bytes": 4175,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean",
+            "sha256": "58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean\",\n    \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 94,\n    \"size_bytes\": 4175,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean\",\n      \"sha256\": \"58500cc1c4fd440ea58994c270e84c330e51e23c6d8fbbddb1d1753988eb8b3b\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean"
+      ]
+    }
+  ]
+}

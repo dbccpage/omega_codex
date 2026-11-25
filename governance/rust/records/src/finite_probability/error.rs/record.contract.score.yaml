@@ -3,40 +3,34 @@
   "artifact": "code/rust/src/finite_probability/error.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/error.rs",
-      "sha256": "20f6dae59e451a8a3e05d8efadb8ad625fb347b9774f703656bb93fd91da5ab4"
+      "sha256": "bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/error.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:error",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/error.rs",
-        "sha256": "20f6dae59e451a8a3e05d8efadb8ad625fb347b9774f703656bb93fd91da5ab4"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "sha256": "bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Refusals of the finite-carrier, simplex and stochastic-map layer. Every constructor and operation in [`crate::finite_set`], [`crate::simplex`], [`crate::stochastic_map`] and [`crate::markov_chain`] reports a bad argument as one of these values. None of them panics on caller data, and none is a strin",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "20f6dae59e451a8a3e05d8efadb8ad625fb347b9774f703656bb93fd91da5ab4",
-    "subject": "code/rust/src/finite_probability/error.rs"
+    "symbols": [
+      "ClassicalShadowError",
+      "BoundaryRecorde5d91f1c",
+      "BoundaryErrore5d91f1c"
+    ]
   },
   "contract_history": [
     {
@@ -202,10 +196,48 @@
         "subject": "code/rust/src/finite_probability/error.rs"
       },
       "sha256": "70cee4f8248bcb71d3f37098368baeb06afaf7ceb5d12549d9b6c78d0fb87ead"
+    },
+    {
+      "bytes": 1362,
+      "original_paths": [
+        "code/rust/src/finite_probability/error.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/error.rs\",\n    \"sha256\": \"bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/error.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:error\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Refusals of the finite-carrier, simplex and stochastic-map layer. Every constructor and operation in [`crate::finite_set`], [`crate::simplex`], [`crate::stochastic_map`] and [`crate::markov_chain`] reports a bad argument as one of these values. None of them panics on caller data, and none is a strin\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ClassicalShadowError\",\n    \"BoundaryRecorde5d91f1c\",\n    \"BoundaryErrore5d91f1c\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/error.rs\",\n      \"sha256\": \"bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/error.rs",
+          "sha256": "bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/error.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:error",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/error.rs",
+            "sha256": "bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Refusals of the finite-carrier, simplex and stochastic-map layer. Every constructor and operation in [`crate::finite_set`], [`crate::simplex`], [`crate::stochastic_map`] and [`crate::markov_chain`] reports a bad argument as one of these values. None of them panics on caller data, and none is a strin",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClassicalShadowError",
+          "BoundaryRecorde5d91f1c",
+          "BoundaryErrore5d91f1c"
+        ]
+      },
+      "sha256": "438710d05f61a1505ac9c5d39b1b1245a0ee934500148208a646cc74c7f848c9"
     }
   ],
-  "current_contract": "70cee4f8248bcb71d3f37098368baeb06afaf7ceb5d12549d9b6c78d0fb87ead",
-  "current_scoring": "64c6de40ecc279b4aeaba47c698e0acd6c5e413f0385e7f316d9f132d52088be",
+  "current_contract": "438710d05f61a1505ac9c5d39b1b1245a0ee934500148208a646cc74c7f848c9",
+  "current_scoring": "bbc597ad87aeb2367a812642e2fbcddd1d8e7c90859746157d8ea47dcd5ddfc8",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/error.rs.contract.yaml": "69deeb96751e26109888c0eb05279af4f3d88f6834aafea981fe9d755ed9f9e0",
@@ -533,6 +565,63 @@
         "score_token": null
       },
       "sha256": "64c6de40ecc279b4aeaba47c698e0acd6c5e413f0385e7f316d9f132d52088be"
+    },
+    {
+      "bytes": 1613,
+      "original_paths": [
+        "code/rust/src/finite_probability/error.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/error.rs\",\n    \"sha256\": \"bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/error.rs\",\n      \"sha256\": \"bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=128, methods=7, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 4,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 128,\n    \"max_nesting\": 1,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/error.rs",
+          "sha256": "bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/error.rs",
+            "sha256": "bff7f5186956924e62654a83fde90ad7d0330569fe67863afcff322df8307758"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=128, methods=7, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 4,
+          "file_max_ccn": 4,
+          "file_nloc": 128,
+          "max_nesting": 1,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "bbc597ad87aeb2367a812642e2fbcddd1d8e7c90859746157d8ea47dcd5ddfc8"
     }
   ]
 }

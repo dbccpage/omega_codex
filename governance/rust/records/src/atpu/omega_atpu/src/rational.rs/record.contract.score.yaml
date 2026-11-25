@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/atpu/omega_atpu/src/rational.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/atpu/omega_atpu/src/rational.rs",
+      "sha256": "d51aa45f79dca1778ab7798af70a1f0180692db05d73eafa62e74f3367aa1536"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/rational.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:atpu:omega_atpu:src:rational",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Rank over Q, certified by one mod-p certificate plus an integer kernel. Lemma (lower bound). If `rank(A mod p) >= r` then `rank_Q(A) >= r`. Proof: over a field, rank is the largest size of a minor that does not vanish. Some `r x r` minor of `A` is nonzero mod p; it is an integer, so it is nonzero; s",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "IntegerKernelCertificate",
+      "RationalRankCertificate",
+      "PrimeRank",
+      "RationalUnresolved",
+      "integer_kernel_entries",
+      "integer_kernel",
+      "rational_rank_certificate",
+      "check_integer_kernel",
+      "check_rational_unresolved",
+      "check_rational_rank",
+      "max_abs_entry"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1412,
+      "original_paths": [
+        "code/rust/src/atpu/omega_atpu/src/rational.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/omega_atpu/src/rational.rs\",\n    \"sha256\": \"d51aa45f79dca1778ab7798af70a1f0180692db05d73eafa62e74f3367aa1536\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/rational.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:atpu:omega_atpu:src:rational\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Rank over Q, certified by one mod-p certificate plus an integer kernel. Lemma (lower bound). If `rank(A mod p) >= r` then `rank_Q(A) >= r`. Proof: over a field, rank is the largest size of a minor that does not vanish. Some `r x r` minor of `A` is nonzero mod p; it is an integer, so it is nonzero; s\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"IntegerKernelCertificate\",\n    \"RationalRankCertificate\",\n    \"PrimeRank\",\n    \"RationalUnresolved\",\n    \"integer_kernel_entries\",\n    \"integer_kernel\",\n    \"rational_rank_certificate\",\n    \"check_integer_kernel\",\n    \"check_rational_unresolved\",\n    \"check_rational_rank\",\n    \"max_abs_entry\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/omega_atpu/src/rational.rs",
+          "sha256": "d51aa45f79dca1778ab7798af70a1f0180692db05d73eafa62e74f3367aa1536"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/rational.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:atpu:omega_atpu:src:rational",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Rank over Q, certified by one mod-p certificate plus an integer kernel. Lemma (lower bound). If `rank(A mod p) >= r` then `rank_Q(A) >= r`. Proof: over a field, rank is the largest size of a minor that does not vanish. Some `r x r` minor of `A` is nonzero mod p; it is an integer, so it is nonzero; s",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "IntegerKernelCertificate",
+          "RationalRankCertificate",
+          "PrimeRank",
+          "RationalUnresolved",
+          "integer_kernel_entries",
+          "integer_kernel",
+          "rational_rank_certificate",
+          "check_integer_kernel",
+          "check_rational_unresolved",
+          "check_rational_rank",
+          "max_abs_entry"
+        ]
+      },
+      "sha256": "e689119ac6346d16cd15d287b0d701e6549f622eccc9c3534e5c9982f995d71d"
+    }
+  ],
+  "current_contract": "e689119ac6346d16cd15d287b0d701e6549f622eccc9c3534e5c9982f995d71d",
+  "current_scoring": "e9853013f1a30622f05897482679fd5d3506816d51401fbb6c407366f84dff5c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1447,
+      "original_paths": [
+        "code/rust/src/atpu/omega_atpu/src/rational.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/omega_atpu/src/rational.rs\",\n    \"sha256\": \"d51aa45f79dca1778ab7798af70a1f0180692db05d73eafa62e74f3367aa1536\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=22, cognitive_upper_bound=67, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=301, methods=12, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 67,\n    \"file_max_ccn\": 22,\n    \"file_nloc\": 301,\n    \"max_nesting\": 4,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/omega_atpu/src/rational.rs",
+          "sha256": "d51aa45f79dca1778ab7798af70a1f0180692db05d73eafa62e74f3367aa1536"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=22, cognitive_upper_bound=67, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=301, methods=12, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 67,
+          "file_max_ccn": 22,
+          "file_nloc": 301,
+          "max_nesting": 4,
+          "own_tests": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e9853013f1a30622f05897482679fd5d3506816d51401fbb6c407366f84dff5c"
+    }
+  ]
+}

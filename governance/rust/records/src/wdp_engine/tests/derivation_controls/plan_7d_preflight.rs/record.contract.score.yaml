@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs",
+      "sha256": "8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-plan_7d_preflight.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Staged PFP runner dependency, path, and budget-reservation preflight control for PLAN-7D-PREFLIGHT.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RunnerPreflightConfig",
+      "PreflightDecision",
+      "evaluate_runner_preflight",
+      "collate_reservation",
+      "BoundaryRecord00ae280a",
+      "BoundaryError00ae280a",
+      "runner_preflight_blocks_unguarded_legacy_live_and_retains_unknown_cost",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "l4_boundary_admits_and_refuses_00ae280a"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1446,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs\",\n    \"sha256\": \"8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-plan_7d_preflight.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Staged PFP runner dependency, path, and budget-reservation preflight control for PLAN-7D-PREFLIGHT.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RunnerPreflightConfig\",\n    \"PreflightDecision\",\n    \"evaluate_runner_preflight\",\n    \"collate_reservation\",\n    \"BoundaryRecord00ae280a\",\n    \"BoundaryError00ae280a\",\n    \"runner_preflight_blocks_unguarded_legacy_live_and_retains_unknown_cost\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"l4_boundary_admits_and_refuses_00ae280a\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs",
+          "sha256": "8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-plan_7d_preflight.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Staged PFP runner dependency, path, and budget-reservation preflight control for PLAN-7D-PREFLIGHT.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RunnerPreflightConfig",
+          "PreflightDecision",
+          "evaluate_runner_preflight",
+          "collate_reservation",
+          "BoundaryRecord00ae280a",
+          "BoundaryError00ae280a",
+          "runner_preflight_blocks_unguarded_legacy_live_and_retains_unknown_cost",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "l4_boundary_admits_and_refuses_00ae280a"
+        ]
+      },
+      "sha256": "e455730efd2e1de70d59984aa2689de673b64da90f4bdc774fce46822974d2e3"
+    }
+  ],
+  "current_contract": "e455730efd2e1de70d59984aa2689de673b64da90f4bdc774fce46822974d2e3",
+  "current_scoring": "e2376b85e27ed0ad7e82cc4a2a616468891b621f2589ec522ce7d7f3414ada95",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1566,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs\",\n    \"sha256\": \"8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=15, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs\",\n      \"sha256\": \"8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 7\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs",
+          "sha256": "8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=15, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_7d_preflight.rs",
+            "sha256": "8aa08f7539725a1b09047c37536040b08361da9541494095179d35d8f07a15ee"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 7
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "e2376b85e27ed0ad7e82cc4a2a616468891b621f2589ec522ce7d7f3414ada95"
+    }
+  ]
+}

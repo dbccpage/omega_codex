@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+      "sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/GrammarCeilingBound.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+        "sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeOne/GrammarCeilingBound.lean (10 lines, 338 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "expressivity_norm_le_grammar_ceiling"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1090,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/GrammarCeilingBound.lean\",\n    \"sha256\": \"a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/GrammarCeilingBound.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/GrammarCeilingBound.lean\",\n      \"sha256\": \"a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeOne/GrammarCeilingBound.lean (10 lines, 338 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"expressivity_norm_le_grammar_ceiling\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+          "sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/GrammarCeilingBound.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+            "sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeOne/GrammarCeilingBound.lean (10 lines, 338 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "expressivity_norm_le_grammar_ceiling"
+        ]
+      },
+      "sha256": "3416e01618ba708421c1bdd3dfac6525798ff2270293fe3af00a2c8973dff1c7"
+    }
+  ],
+  "current_contract": "3416e01618ba708421c1bdd3dfac6525798ff2270293fe3af00a2c8973dff1c7",
+  "current_scoring": "a40ea9bbee04cf89b9e29fdce5f8583ab801f3147012e931435641989d2c4481",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1033,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/GrammarCeilingBound.lean\",\n    \"sha256\": \"a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/GrammarCeilingBound.lean\",\n      \"sha256\": \"a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 10,\n    \"size_bytes\": 338,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+          "sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+            "sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 10,
+          "size_bytes": 338,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a40ea9bbee04cf89b9e29fdce5f8583ab801f3147012e931435641989d2c4481"
+    }
+  ]
+}

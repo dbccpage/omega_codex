@@ -1,0 +1,362 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/NativeHistoryGuard.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/NativeHistoryGuard.lean",
+      "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:NativeHistoryGuard",
+    "symbols": [
+      "legal",
+      "legal_eq_replay",
+      "legal_depth_congr",
+      "legal_clip",
+      "legal_removals",
+      "DepthEquivalent",
+      "removals_separate",
+      "depth_equivalent_iff",
+      "sufficient_report_injective",
+      "all_depths_force_injective",
+      "clipped_add_transition",
+      "clipped_remove_transition",
+      "fixed_depth_is_not_stable",
+      "clipped_report_inhabitant",
+      "sufficient_reserve",
+      "every_finite_depth_has_a_safe_state",
+      "no_unrestricted_safe_native_state",
+      "clipped_depth_restriction",
+      "saturated_profile_has_no_native_representative"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/NativeHistoryGuard.lean at sha256 0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/NativeHistoryGuard.lean",
+        "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1858,
+      "original_paths": [
+        "lean4/NativeHistoryGuard.contract.score.yaml#native-history-NativeHistoryGuard"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/NativeHistoryGuard.lean\",\n    \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n  },\n  \"boundaries\": [\n    \"Formalizes one assertion cell of the Source-25 transition system only; no full-interpreter, native or Python correspondence claim.\",\n    \"Substantive proof below the repository L4 capability floor; acceptance needs an exact-hash finite_proof_example pin from the maintainer.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean:native-history:NativeHistoryGuard\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/native_history_lean_replay.json\",\n      \"sha256\": \"1c16eb2b1dffec8e1d1c0a492b192d1ab714d5463167158132943b22de9ae492\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"legal agrees with replay; depth-clipped legality; removal words separate counts; any sufficient report is injective on canonical representatives; no fixed depth is stable; every finite depth has a safe state but no unrestricted safe native state exists.\"\n  ],\n  \"purpose\": \"Exact future-legality quotient of the one Source-25 assertion cell: legality, depth equivalence, sufficient reports and the finite-versus-unrestricted distinction.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DepthEquivalent\",\n    \"all_depths_force_injective\",\n    \"clipped_add_transition\",\n    \"clipped_depth_restriction\",\n    \"clipped_remove_transition\",\n    \"clipped_report_inhabitant\",\n    \"depth_equivalent_iff\",\n    \"every_finite_depth_has_a_safe_state\",\n    \"fixed_depth_is_not_stable\",\n    \"legal\",\n    \"legal_clip\",\n    \"legal_depth_congr\",\n    \"legal_eq_replay\",\n    \"legal_removals\",\n    \"no_unrestricted_safe_native_state\",\n    \"removals_separate\",\n    \"saturated_profile_has_no_native_representative\",\n    \"sufficient_report_injective\",\n    \"sufficient_reserve\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/NativeHistoryGuard.lean",
+          "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+        },
+        "boundaries": [
+          "Formalizes one assertion cell of the Source-25 transition system only; no full-interpreter, native or Python correspondence claim.",
+          "Substantive proof below the repository L4 capability floor; acceptance needs an exact-hash finite_proof_example pin from the maintainer."
+        ],
+        "contract_urn": "urn:tfqm:lean:native-history:NativeHistoryGuard",
+        "evidence": [
+          {
+            "path": "dag/research/native_history_lean_replay.json",
+            "sha256": "1c16eb2b1dffec8e1d1c0a492b192d1ab714d5463167158132943b22de9ae492"
+          }
+        ],
+        "owned_invariants": [
+          "legal agrees with replay; depth-clipped legality; removal words separate counts; any sufficient report is injective on canonical representatives; no fixed depth is stable; every finite depth has a safe state but no unrestricted safe native state exists."
+        ],
+        "purpose": "Exact future-legality quotient of the one Source-25 assertion cell: legality, depth equivalence, sufficient reports and the finite-versus-unrestricted distinction.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DepthEquivalent",
+          "all_depths_force_injective",
+          "clipped_add_transition",
+          "clipped_depth_restriction",
+          "clipped_remove_transition",
+          "clipped_report_inhabitant",
+          "depth_equivalent_iff",
+          "every_finite_depth_has_a_safe_state",
+          "fixed_depth_is_not_stable",
+          "legal",
+          "legal_clip",
+          "legal_depth_congr",
+          "legal_eq_replay",
+          "legal_removals",
+          "no_unrestricted_safe_native_state",
+          "removals_separate",
+          "saturated_profile_has_no_native_representative",
+          "sufficient_report_injective",
+          "sufficient_reserve"
+        ]
+      },
+      "sha256": "e0f3a10332e3a52a8bcc4691f2c8df5b86ca983880af8b4c87a1df9f100e1c37"
+    },
+    {
+      "sha256": "fba97f4856f8fde5442792a01f73cd0929be4ab3da9cc2a7508bfe36577df794",
+      "bytes": 1321,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/NativeHistoryGuard.lean",
+          "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/NativeHistoryGuard",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "legal",
+          "legal_eq_replay",
+          "legal_depth_congr",
+          "legal_clip",
+          "legal_removals",
+          "DepthEquivalent",
+          "removals_separate",
+          "depth_equivalent_iff",
+          "sufficient_report_injective",
+          "all_depths_force_injective",
+          "clipped_add_transition",
+          "clipped_remove_transition",
+          "fixed_depth_is_not_stable",
+          "clipped_report_inhabitant",
+          "sufficient_reserve",
+          "every_finite_depth_has_a_safe_state",
+          "no_unrestricted_safe_native_state",
+          "clipped_depth_restriction",
+          "saturated_profile_has_no_native_representative"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/NativeHistoryGuard.lean\",\n    \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/NativeHistoryGuard\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"legal\",\n    \"legal_eq_replay\",\n    \"legal_depth_congr\",\n    \"legal_clip\",\n    \"legal_removals\",\n    \"DepthEquivalent\",\n    \"removals_separate\",\n    \"depth_equivalent_iff\",\n    \"sufficient_report_injective\",\n    \"all_depths_force_injective\",\n    \"clipped_add_transition\",\n    \"clipped_remove_transition\",\n    \"fixed_depth_is_not_stable\",\n    \"clipped_report_inhabitant\",\n    \"sufficient_reserve\",\n    \"every_finite_depth_has_a_safe_state\",\n    \"no_unrestricted_safe_native_state\",\n    \"clipped_depth_restriction\",\n    \"saturated_profile_has_no_native_representative\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/NativeHistoryGuard.lean"
+      ]
+    },
+    {
+      "sha256": "affa4da72be814c637a2fcc3fe5c0f7da2401bc2a51274fe472459e2c0bb1bf8",
+      "bytes": 1619,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/NativeHistoryGuard.lean",
+          "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:NativeHistoryGuard",
+        "symbols": [
+          "legal",
+          "legal_eq_replay",
+          "legal_depth_congr",
+          "legal_clip",
+          "legal_removals",
+          "DepthEquivalent",
+          "removals_separate",
+          "depth_equivalent_iff",
+          "sufficient_report_injective",
+          "all_depths_force_injective",
+          "clipped_add_transition",
+          "clipped_remove_transition",
+          "fixed_depth_is_not_stable",
+          "clipped_report_inhabitant",
+          "sufficient_reserve",
+          "every_finite_depth_has_a_safe_state",
+          "no_unrestricted_safe_native_state",
+          "clipped_depth_restriction",
+          "saturated_profile_has_no_native_representative"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/NativeHistoryGuard.lean at sha256 0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/NativeHistoryGuard.lean",
+            "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/NativeHistoryGuard.lean\",\n    \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:NativeHistoryGuard\",\n  \"symbols\": [\n    \"legal\",\n    \"legal_eq_replay\",\n    \"legal_depth_congr\",\n    \"legal_clip\",\n    \"legal_removals\",\n    \"DepthEquivalent\",\n    \"removals_separate\",\n    \"depth_equivalent_iff\",\n    \"sufficient_report_injective\",\n    \"all_depths_force_injective\",\n    \"clipped_add_transition\",\n    \"clipped_remove_transition\",\n    \"fixed_depth_is_not_stable\",\n    \"clipped_report_inhabitant\",\n    \"sufficient_reserve\",\n    \"every_finite_depth_has_a_safe_state\",\n    \"no_unrestricted_safe_native_state\",\n    \"clipped_depth_restriction\",\n    \"saturated_profile_has_no_native_representative\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/NativeHistoryGuard.lean at sha256 0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/NativeHistoryGuard.lean\",\n      \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/NativeHistoryGuard.lean"
+      ]
+    }
+  ],
+  "current_contract": "affa4da72be814c637a2fcc3fe5c0f7da2401bc2a51274fe472459e2c0bb1bf8",
+  "current_scoring": "82e3b92e6c11d22acc5da8e5f0fe1bd35855c9e78965449563e4bf5bf9c18c77",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2294,
+      "original_paths": [
+        "lean4/NativeHistoryGuard.contract.score.yaml#native-history-NativeHistoryGuard"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/NativeHistoryGuard.lean\",\n    \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n  },\n  \"assessment_id\": \"native-history-NativeHistoryGuard\",\n  \"basis\": {\n    \"G1\": \"dag/research/qm_native_history_guard.md section 7 binds claim NG1 and its reports to this file, and the statements match. The file carries no AuthorityEffect line and no claim ID, which caps G1 at D.\",\n    \"G2\": \"Exact natural-number arithmetic and finite event lists; Option models refusal of a removal at zero. No float, real number or truncated subtraction stands in for an integer quantity. Kernel replay passed.\",\n    \"G3\": \"Core Lean only. Admission scan clean (no sorry, admit, user axiom, native_decide, unsafe or partial); every theorem audited with Lean.collectAxioms uses at most propext and Quot.sound.\",\n    \"G4\": \"Build (no warnings) and a whole-module axiom audit are recorded in the replay receipt. Mutation accounting and target coverage are not established.\",\n    \"G5\": \"Small structurally recursive definitions; the longest proof is about 25 lines. No production lifecycle or performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-27T05:43:50.737134+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/native_history_lean_replay.json\",\n      \"sha256\": \"1c16eb2b1dffec8e1d1c0a492b192d1ab714d5463167158132943b22de9ae492\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Seventeen theorems general over Nat and event lists (legal_eq_replay, legal_clip, sufficient_report_injective, fixed_depth_is_not_stable, no_unrestricted_safe_native_state). Research grade on a bounded domain; no L4 production architecture is claimed.\",\n  \"open_higher_grade_findings\": [\n    \"Formalizes one assertion cell of the Source-25 transition system only; no full-interpreter, native or Python correspondence claim.\",\n    \"Substantive proof below the repository L4 capability floor; acceptance needs an exact-hash finite_proof_example pin from the maintainer.\"\n  ],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/NativeHistoryGuard.lean",
+          "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+        },
+        "assessment_id": "native-history-NativeHistoryGuard",
+        "basis": {
+          "G1": "dag/research/qm_native_history_guard.md section 7 binds claim NG1 and its reports to this file, and the statements match. The file carries no AuthorityEffect line and no claim ID, which caps G1 at D.",
+          "G2": "Exact natural-number arithmetic and finite event lists; Option models refusal of a removal at zero. No float, real number or truncated subtraction stands in for an integer quantity. Kernel replay passed.",
+          "G3": "Core Lean only. Admission scan clean (no sorry, admit, user axiom, native_decide, unsafe or partial); every theorem audited with Lean.collectAxioms uses at most propext and Quot.sound.",
+          "G4": "Build (no warnings) and a whole-module axiom audit are recorded in the replay receipt. Mutation accounting and target coverage are not established.",
+          "G5": "Small structurally recursive definitions; the longest proof is about 25 lines. No production lifecycle or performance claim."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-27T05:43:50.737134+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/native_history_lean_replay.json",
+            "sha256": "1c16eb2b1dffec8e1d1c0a492b192d1ab714d5463167158132943b22de9ae492"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Seventeen theorems general over Nat and event lists (legal_eq_replay, legal_clip, sufficient_report_injective, fixed_depth_is_not_stable, no_unrestricted_safe_native_state). Research grade on a bounded domain; no L4 production architecture is claimed.",
+        "open_higher_grade_findings": [
+          "Formalizes one assertion cell of the Source-25 transition system only; no full-interpreter, native or Python correspondence claim.",
+          "Substantive proof below the repository L4 capability floor; acceptance needs an exact-hash finite_proof_example pin from the maintainer."
+        ],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "43a7baf8657316520fd88cf0a39d2bd6c42f7a5f5318f8e3650166040c825f43"
+    },
+    {
+      "sha256": "0ef92f7df9d039b30a4c535b4ed4e3eb45a8f2e4bac2c8ee8a2d2c93026d8c14",
+      "bytes": 988,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/NativeHistoryGuard.lean",
+          "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/NativeHistoryGuard.lean",
+            "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 195,
+          "size_bytes": 6812,
+          "sorry_count": 0,
+          "theorem_count": 17
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/NativeHistoryGuard.lean\",\n    \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/NativeHistoryGuard.lean\",\n      \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 195,\n    \"size_bytes\": 6812,\n    \"sorry_count\": 0,\n    \"theorem_count\": 17\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/NativeHistoryGuard.lean"
+      ]
+    },
+    {
+      "sha256": "82e3b92e6c11d22acc5da8e5f0fe1bd35855c9e78965449563e4bf5bf9c18c77",
+      "bytes": 1152,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/NativeHistoryGuard.lean",
+          "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 195,
+          "size_bytes": 6812,
+          "theorem_count": 17,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/NativeHistoryGuard.lean",
+            "sha256": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/NativeHistoryGuard.lean\",\n    \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 195,\n    \"size_bytes\": 6812,\n    \"theorem_count\": 17,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/NativeHistoryGuard.lean\",\n      \"sha256\": \"0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/NativeHistoryGuard.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/po000_exact.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
+      "sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-po000_exact.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact scalar, matrix and real-root kernels for the PO-000 `24 g^2` short-time defect chain (`po000_24g2.rs`). * [`Cx`] is a Gaussian rational `re + i im` with `BigRational` parts. * [`Mat`] is...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Q",
+      "qi",
+      "qr",
+      "two_pow_neg",
+      "ExactError",
+      "Cx",
+      "Mat",
+      "embed",
+      "ptrace",
+      "Iv",
+      "Poly",
+      "charpoly",
+      "squarefree_parts",
+      "simplest_between",
+      "real_roots",
+      "spectrum",
+      "trace_norm",
+      "op_norm",
+      "new",
+      "real",
+      "zero",
+      "one",
+      "i",
+      "add",
+      "sub",
+      "mul",
+      "scale",
+      "conj",
+      "mul_neg_i",
+      "is_zero",
+      "zeros",
+      "identity",
+      "from_fn",
+      "from_entries",
+      "dim",
+      "get",
+      "zip",
+      "scale_cx",
+      "comm",
+      "anti",
+      "dagger",
+      "trace",
+      "kron",
+      "is_hermitian",
+      "bit",
+      "sub_index",
+      "env_index",
+      "check_sites",
+      "point",
+      "is_point",
+      "contains",
+      "mul_nonneg",
+      "scale_nonneg",
+      "max",
+      "abs",
+      "coeffs",
+      "degree",
+      "lead",
+      "eval",
+      "deriv",
+      "monic",
+      "divrem",
+      "exact_div",
+      "gcd"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1961,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/po000_exact.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/po000_exact.rs\",\n    \"sha256\": \"21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-po000_exact.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact scalar, matrix and real-root kernels for the PO-000 `24 g^2` short-time defect chain (`po000_24g2.rs`). * [`Cx`] is a Gaussian rational `re + i im` with `BigRational` parts. * [`Mat`] is...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Q\",\n    \"qi\",\n    \"qr\",\n    \"two_pow_neg\",\n    \"ExactError\",\n    \"Cx\",\n    \"Mat\",\n    \"embed\",\n    \"ptrace\",\n    \"Iv\",\n    \"Poly\",\n    \"charpoly\",\n    \"squarefree_parts\",\n    \"simplest_between\",\n    \"real_roots\",\n    \"spectrum\",\n    \"trace_norm\",\n    \"op_norm\",\n    \"new\",\n    \"real\",\n    \"zero\",\n    \"one\",\n    \"i\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"scale\",\n    \"conj\",\n    \"mul_neg_i\",\n    \"is_zero\",\n    \"zeros\",\n    \"identity\",\n    \"from_fn\",\n    \"from_entries\",\n    \"dim\",\n    \"get\",\n    \"zip\",\n    \"scale_cx\",\n    \"comm\",\n    \"anti\",\n    \"dagger\",\n    \"trace\",\n    \"kron\",\n    \"is_hermitian\",\n    \"bit\",\n    \"sub_index\",\n    \"env_index\",\n    \"check_sites\",\n    \"point\",\n    \"is_point\",\n    \"contains\",\n    \"mul_nonneg\",\n    \"scale_nonneg\",\n    \"max\",\n    \"abs\",\n    \"coeffs\",\n    \"degree\",\n    \"lead\",\n    \"eval\",\n    \"deriv\",\n    \"monic\",\n    \"divrem\",\n    \"exact_div\",\n    \"gcd\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
+          "sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-po000_exact.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact scalar, matrix and real-root kernels for the PO-000 `24 g^2` short-time defect chain (`po000_24g2.rs`). * [`Cx`] is a Gaussian rational `re + i im` with `BigRational` parts. * [`Mat`] is...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Q",
+          "qi",
+          "qr",
+          "two_pow_neg",
+          "ExactError",
+          "Cx",
+          "Mat",
+          "embed",
+          "ptrace",
+          "Iv",
+          "Poly",
+          "charpoly",
+          "squarefree_parts",
+          "simplest_between",
+          "real_roots",
+          "spectrum",
+          "trace_norm",
+          "op_norm",
+          "new",
+          "real",
+          "zero",
+          "one",
+          "i",
+          "add",
+          "sub",
+          "mul",
+          "scale",
+          "conj",
+          "mul_neg_i",
+          "is_zero",
+          "zeros",
+          "identity",
+          "from_fn",
+          "from_entries",
+          "dim",
+          "get",
+          "zip",
+          "scale_cx",
+          "comm",
+          "anti",
+          "dagger",
+          "trace",
+          "kron",
+          "is_hermitian",
+          "bit",
+          "sub_index",
+          "env_index",
+          "check_sites",
+          "point",
+          "is_point",
+          "contains",
+          "mul_nonneg",
+          "scale_nonneg",
+          "max",
+          "abs",
+          "coeffs",
+          "degree",
+          "lead",
+          "eval",
+          "deriv",
+          "monic",
+          "divrem",
+          "exact_div",
+          "gcd"
+        ]
+      },
+      "sha256": "b06d2027b04ab4359a63c0a44367cc9790792613e8fe60835849d6e24bf61033"
+    }
+  ],
+  "current_contract": "b06d2027b04ab4359a63c0a44367cc9790792613e8fe60835849d6e24bf61033",
+  "current_scoring": "1256dd0eea1a769c34a2892c5d33556d9ccf662920be6896640855d5639e2c9f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1488,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/po000_exact.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/po000_exact.rs\",\n    \"sha256\": \"21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=122, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/po000_exact.rs\",\n      \"sha256\": \"21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
+          "sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=122, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
+            "sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1256dd0eea1a769c34a2892c5d33556d9ccf662920be6896640855d5639e2c9f"
+    }
+  ]
+}

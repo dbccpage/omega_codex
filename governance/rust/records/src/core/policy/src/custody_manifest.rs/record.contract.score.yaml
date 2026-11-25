@@ -1,0 +1,224 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/policy/src/custody_manifest.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/policy/src/custody_manifest.rs",
+      "sha256": "ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-custody_manifest.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Custody Manifest V2, Line-Ending Normalized Checksums, Zenodo Release Envelope and Lean 4 Axiom Census Audit Gate. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CUSTODY_MANIFEST_V2_SCHEMA",
+      "ADMITTED_LEAN_AXIOMS",
+      "DEFINITIONAL_THEOREMS",
+      "UNQUALIFIED_SHORT_NAMES",
+      "PLATFORM_TRIPLE_PATTERNS",
+      "CustodyError",
+      "CustodyGateStatus",
+      "ManifestEntry",
+      "normalize_line_endings_and_bom",
+      "compute_file_attestation",
+      "parse_manifest_content",
+      "validate_two_tier_parity",
+      "ZenodoRelatedIdentifier",
+      "ZenodoMetadata",
+      "validate_zenodo_metadata",
+      "verify_zenodo_companions",
+      "LeanDeclarationCensus",
+      "AxiomCensusReport",
+      "parse_lean_axiom_report",
+      "CustodyGateInput",
+      "AxiomCensusSummary",
+      "CustodyGateOutcome",
+      "evaluate_custody_gate",
+      "check_manifest_self_refs_and_zips",
+      "require_zenodo_keys",
+      "require_nonempty_zenodo_string",
+      "require_nonempty_identifier_field",
+      "parse_zenodo_related_identifiers",
+      "parse_zenodo_scalar_fields",
+      "verify_readme_companion",
+      "verify_cff_companion",
+      "detect_platform_triple_leaks",
+      "try_parse_axiom_header_line",
+      "parse_axiom_declaration_line",
+      "verify_axiom_header_counts",
+      "audit_single_declaration",
+      "extract_declaration_name",
+      "extract_axioms_list",
+      "check_root_path_lengths",
+      "verify_indexed_entries_on_disk",
+      "verify_manifest_self_hash_in_sums",
+      "evaluate_two_tier_manifests",
+      "evaluate_single_tier_manifest",
+      "resolve_manifest_paths",
+      "read_manifest_and_sums",
+      "evaluate_manifest_stage",
+      "load_zenodo_companions",
+      "evaluate_zenodo_stage",
+      "summarize_axiom_census_errors",
+      "evaluate_axiom_census_stage",
+      "test_line_ending_normalization_and_bom_detection",
+      "test_manifest_parsing_and_duplicate_rejection",
+      "test_two_tier_parity_validation",
+      "test_zenodo_metadata_validation",
+      "test_lean_axiom_census_auditing"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2822,
+      "original_paths": [
+        "code/rust/src/core/policy/src/custody_manifest.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/custody_manifest.rs\",\n    \"sha256\": \"ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_policy:code-rust-src-core-policy-src-custody_manifest.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Custody Manifest V2, Line-Ending Normalized Checksums, Zenodo Release Envelope and Lean 4 Axiom Census Audit Gate. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CUSTODY_MANIFEST_V2_SCHEMA\",\n    \"ADMITTED_LEAN_AXIOMS\",\n    \"DEFINITIONAL_THEOREMS\",\n    \"UNQUALIFIED_SHORT_NAMES\",\n    \"PLATFORM_TRIPLE_PATTERNS\",\n    \"CustodyError\",\n    \"CustodyGateStatus\",\n    \"ManifestEntry\",\n    \"normalize_line_endings_and_bom\",\n    \"compute_file_attestation\",\n    \"parse_manifest_content\",\n    \"validate_two_tier_parity\",\n    \"ZenodoRelatedIdentifier\",\n    \"ZenodoMetadata\",\n    \"validate_zenodo_metadata\",\n    \"verify_zenodo_companions\",\n    \"LeanDeclarationCensus\",\n    \"AxiomCensusReport\",\n    \"parse_lean_axiom_report\",\n    \"CustodyGateInput\",\n    \"AxiomCensusSummary\",\n    \"CustodyGateOutcome\",\n    \"evaluate_custody_gate\",\n    \"check_manifest_self_refs_and_zips\",\n    \"require_zenodo_keys\",\n    \"require_nonempty_zenodo_string\",\n    \"require_nonempty_identifier_field\",\n    \"parse_zenodo_related_identifiers\",\n    \"parse_zenodo_scalar_fields\",\n    \"verify_readme_companion\",\n    \"verify_cff_companion\",\n    \"detect_platform_triple_leaks\",\n    \"try_parse_axiom_header_line\",\n    \"parse_axiom_declaration_line\",\n    \"verify_axiom_header_counts\",\n    \"audit_single_declaration\",\n    \"extract_declaration_name\",\n    \"extract_axioms_list\",\n    \"check_root_path_lengths\",\n    \"verify_indexed_entries_on_disk\",\n    \"verify_manifest_self_hash_in_sums\",\n    \"evaluate_two_tier_manifests\",\n    \"evaluate_single_tier_manifest\",\n    \"resolve_manifest_paths\",\n    \"read_manifest_and_sums\",\n    \"evaluate_manifest_stage\",\n    \"load_zenodo_companions\",\n    \"evaluate_zenodo_stage\",\n    \"summarize_axiom_census_errors\",\n    \"evaluate_axiom_census_stage\",\n    \"test_line_ending_normalization_and_bom_detection\",\n    \"test_manifest_parsing_and_duplicate_rejection\",\n    \"test_two_tier_parity_validation\",\n    \"test_zenodo_metadata_validation\",\n    \"test_lean_axiom_census_auditing\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/custody_manifest.rs",
+          "sha256": "ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-custody_manifest.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Custody Manifest V2, Line-Ending Normalized Checksums, Zenodo Release Envelope and Lean 4 Axiom Census Audit Gate. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CUSTODY_MANIFEST_V2_SCHEMA",
+          "ADMITTED_LEAN_AXIOMS",
+          "DEFINITIONAL_THEOREMS",
+          "UNQUALIFIED_SHORT_NAMES",
+          "PLATFORM_TRIPLE_PATTERNS",
+          "CustodyError",
+          "CustodyGateStatus",
+          "ManifestEntry",
+          "normalize_line_endings_and_bom",
+          "compute_file_attestation",
+          "parse_manifest_content",
+          "validate_two_tier_parity",
+          "ZenodoRelatedIdentifier",
+          "ZenodoMetadata",
+          "validate_zenodo_metadata",
+          "verify_zenodo_companions",
+          "LeanDeclarationCensus",
+          "AxiomCensusReport",
+          "parse_lean_axiom_report",
+          "CustodyGateInput",
+          "AxiomCensusSummary",
+          "CustodyGateOutcome",
+          "evaluate_custody_gate",
+          "check_manifest_self_refs_and_zips",
+          "require_zenodo_keys",
+          "require_nonempty_zenodo_string",
+          "require_nonempty_identifier_field",
+          "parse_zenodo_related_identifiers",
+          "parse_zenodo_scalar_fields",
+          "verify_readme_companion",
+          "verify_cff_companion",
+          "detect_platform_triple_leaks",
+          "try_parse_axiom_header_line",
+          "parse_axiom_declaration_line",
+          "verify_axiom_header_counts",
+          "audit_single_declaration",
+          "extract_declaration_name",
+          "extract_axioms_list",
+          "check_root_path_lengths",
+          "verify_indexed_entries_on_disk",
+          "verify_manifest_self_hash_in_sums",
+          "evaluate_two_tier_manifests",
+          "evaluate_single_tier_manifest",
+          "resolve_manifest_paths",
+          "read_manifest_and_sums",
+          "evaluate_manifest_stage",
+          "load_zenodo_companions",
+          "evaluate_zenodo_stage",
+          "summarize_axiom_census_errors",
+          "evaluate_axiom_census_stage",
+          "test_line_ending_normalization_and_bom_detection",
+          "test_manifest_parsing_and_duplicate_rejection",
+          "test_two_tier_parity_validation",
+          "test_zenodo_metadata_validation",
+          "test_lean_axiom_census_auditing"
+        ]
+      },
+      "sha256": "1eae14097bcf349ad38b0288e9f9aa6a5a6751c7dc813f51db3ed17a93ada9bd"
+    }
+  ],
+  "current_contract": "1eae14097bcf349ad38b0288e9f9aa6a5a6751c7dc813f51db3ed17a93ada9bd",
+  "current_scoring": "3f2af4e99da4411b26ca84b454ef29c45f0b04d6ff87a9ef36d75ee0eb16d2c0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1656,
+      "original_paths": [
+        "code/rust/src/core/policy/src/custody_manifest.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/custody_manifest.rs\",\n    \"sha256\": \"ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=11; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=195, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/policy/src/custody_manifest.rs\",\n      \"sha256\": \"ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6\"\n    },\n    {\n      \"path\": \"code/rust/tests/tfqm_engine/tests/custody_manifest_falsification.rs\",\n      \"sha256\": \"137f1c75ac77111f8bd7f9d5c5232b97375079bc8082db67def94bfae413fe59\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/custody_manifest.rs",
+          "sha256": "ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=11; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=195, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/policy/src/custody_manifest.rs",
+            "sha256": "ebf8d3cfc9f67606556cebe2a7abe4fef8b7b436763e433a16fcd36e4737e1a6"
+          },
+          {
+            "path": "code/rust/tests/tfqm_engine/tests/custody_manifest_falsification.rs",
+            "sha256": "137f1c75ac77111f8bd7f9d5c5232b97375079bc8082db67def94bfae413fe59"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3f2af4e99da4411b26ca84b454ef29c45f0b04d6ff87a9ef36d75ee0eb16d2c0"
+    }
+  ]
+}

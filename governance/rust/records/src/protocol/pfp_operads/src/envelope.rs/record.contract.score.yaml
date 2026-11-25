@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/envelope.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/envelope.rs",
+      "sha256": "1087860135b5c3cda5946fa8fe0d33b060423b938f858734274ee2b26f367b09"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-envelope.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The reply envelope of the full-slot workflows: a slot report, operad candidates and DDC moves. AuthorityEffect: None. Contract: urn:pfp-operads:envelope:v1 The structure rules and their error...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "COLOUR_TYPE",
+      "TASK_RESULT",
+      "TaskValueColour",
+      "Licensed",
+      "LICENSED",
+      "Quote",
+      "Candidate",
+      "CandidateTyping",
+      "EnvelopeReport",
+      "typings",
+      "envelope",
+      "TypingReport",
+      "typing",
+      "as_str",
+      "found_in",
+      "json_number_equals_usize",
+      "arity_agrees",
+      "blank",
+      "distinct",
+      "slot_errors",
+      "unknown_reference",
+      "candidate_errors",
+      "move_errors",
+      "licensed_as"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1528,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/envelope.rs\",\n    \"sha256\": \"1087860135b5c3cda5946fa8fe0d33b060423b938f858734274ee2b26f367b09\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-envelope.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The reply envelope of the full-slot workflows: a slot report, operad candidates and DDC moves. AuthorityEffect: None. Contract: urn:pfp-operads:envelope:v1 The structure rules and their error...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"COLOUR_TYPE\",\n    \"TASK_RESULT\",\n    \"TaskValueColour\",\n    \"Licensed\",\n    \"LICENSED\",\n    \"Quote\",\n    \"Candidate\",\n    \"CandidateTyping\",\n    \"EnvelopeReport\",\n    \"typings\",\n    \"envelope\",\n    \"TypingReport\",\n    \"typing\",\n    \"as_str\",\n    \"found_in\",\n    \"json_number_equals_usize\",\n    \"arity_agrees\",\n    \"blank\",\n    \"distinct\",\n    \"slot_errors\",\n    \"unknown_reference\",\n    \"candidate_errors\",\n    \"move_errors\",\n    \"licensed_as\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/envelope.rs",
+          "sha256": "1087860135b5c3cda5946fa8fe0d33b060423b938f858734274ee2b26f367b09"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-envelope.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The reply envelope of the full-slot workflows: a slot report, operad candidates and DDC moves. AuthorityEffect: None. Contract: urn:pfp-operads:envelope:v1 The structure rules and their error...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "COLOUR_TYPE",
+          "TASK_RESULT",
+          "TaskValueColour",
+          "Licensed",
+          "LICENSED",
+          "Quote",
+          "Candidate",
+          "CandidateTyping",
+          "EnvelopeReport",
+          "typings",
+          "envelope",
+          "TypingReport",
+          "typing",
+          "as_str",
+          "found_in",
+          "json_number_equals_usize",
+          "arity_agrees",
+          "blank",
+          "distinct",
+          "slot_errors",
+          "unknown_reference",
+          "candidate_errors",
+          "move_errors",
+          "licensed_as"
+        ]
+      },
+      "sha256": "126f9c53b07f159c3e886fbe8dc59d88ba4182f0874e50fcd181ec72fff00309"
+    }
+  ],
+  "current_contract": "126f9c53b07f159c3e886fbe8dc59d88ba4182f0874e50fcd181ec72fff00309",
+  "current_scoring": "def5b966311434b1f43b4405f62bded273153838f3a47b232989dd888e1c477c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/envelope.rs\",\n    \"sha256\": \"1087860135b5c3cda5946fa8fe0d33b060423b938f858734274ee2b26f367b09\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=27; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=23, cognitive_upper_bound=63, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/envelope.rs\",\n      \"sha256\": \"ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/grounding.rs\",\n      \"sha256\": \"62597facd05d5ddd6febc50f7a230766cca70839c88b80b8ec54ec363b57f617\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/envelope.rs",
+          "sha256": "1087860135b5c3cda5946fa8fe0d33b060423b938f858734274ee2b26f367b09"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=27; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=23, cognitive_upper_bound=63, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/envelope.rs",
+            "sha256": "ce6ff8bac8ec06cebaa0610069774340ae596a7d7e35727720b222adce4ac0d7"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/grounding.rs",
+            "sha256": "62597facd05d5ddd6febc50f7a230766cca70839c88b80b8ec54ec363b57f617"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "def5b966311434b1f43b4405f62bded273153838f3a47b232989dd888e1c477c"
+    }
+  ]
+}

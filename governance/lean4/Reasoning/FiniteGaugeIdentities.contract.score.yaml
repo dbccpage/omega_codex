@@ -1,0 +1,166 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteGaugeIdentities.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/FiniteGaugeIdentities.lean (243 lines, 9240 bytes): 14 theorems/lemmas, 7 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "diagExpectation3",
+      "purityDiag3",
+      "purityRankOneExpanded3",
+      "plusMinusExpectation",
+      "Mat2Int",
+      "Mat2Int.mul",
+      "diagMat2",
+      "traceZeroDetNeg",
+      "int_mul_self_nonneg",
+      "gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+      "gs001_maximal_symmetry_direction_independence_and_gauge_proportionality",
+      "unit_transport_without_radial_decomposition",
+      "ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy",
+      "ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation",
+      "qm020_thm4_hilbert_lift_redundancy",
+      "qm020_thm6_p1_scope_fence",
+      "qm020_thm7_representation_capacity",
+      "qm003_c17_diagonal_composable_factorization",
+      "qm003_c17_off_diagonal_obstruction_to_diagonal_factorization",
+      "power_rule_p2_unique_even_exponent",
+      "trace_zero_pinching_contraction",
+      "qm032_finite_feynman_interference_vs_stochastic"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1941,
+      "original_paths": [
+        "lean4/Reasoning/FiniteGaugeIdentities.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/FiniteGaugeIdentities.lean\",\n    \"sha256\": \"08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/FiniteGaugeIdentities.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/FiniteGaugeIdentities.lean\",\n      \"sha256\": \"08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/FiniteGaugeIdentities.lean (243 lines, 9240 bytes): 14 theorems/lemmas, 7 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"diagExpectation3\",\n    \"purityDiag3\",\n    \"purityRankOneExpanded3\",\n    \"plusMinusExpectation\",\n    \"Mat2Int\",\n    \"Mat2Int.mul\",\n    \"diagMat2\",\n    \"traceZeroDetNeg\",\n    \"int_mul_self_nonneg\",\n    \"gs003_coordinate_l1_weighted_sum_and_orbit_collapse\",\n    \"gs001_maximal_symmetry_direction_independence_and_gauge_proportionality\",\n    \"unit_transport_without_radial_decomposition\",\n    \"ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy\",\n    \"ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation\",\n    \"qm020_thm4_hilbert_lift_redundancy\",\n    \"qm020_thm6_p1_scope_fence\",\n    \"qm020_thm7_representation_capacity\",\n    \"qm003_c17_diagonal_composable_factorization\",\n    \"qm003_c17_off_diagonal_obstruction_to_diagonal_factorization\",\n    \"power_rule_p2_unique_even_exponent\",\n    \"trace_zero_pinching_contraction\",\n    \"qm032_finite_feynman_interference_vs_stochastic\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+          "sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/FiniteGaugeIdentities.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+            "sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/FiniteGaugeIdentities.lean (243 lines, 9240 bytes): 14 theorems/lemmas, 7 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "diagExpectation3",
+          "purityDiag3",
+          "purityRankOneExpanded3",
+          "plusMinusExpectation",
+          "Mat2Int",
+          "Mat2Int.mul",
+          "diagMat2",
+          "traceZeroDetNeg",
+          "int_mul_self_nonneg",
+          "gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+          "gs001_maximal_symmetry_direction_independence_and_gauge_proportionality",
+          "unit_transport_without_radial_decomposition",
+          "ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy",
+          "ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation",
+          "qm020_thm4_hilbert_lift_redundancy",
+          "qm020_thm6_p1_scope_fence",
+          "qm020_thm7_representation_capacity",
+          "qm003_c17_diagonal_composable_factorization",
+          "qm003_c17_off_diagonal_obstruction_to_diagonal_factorization",
+          "power_rule_p2_unique_even_exponent",
+          "trace_zero_pinching_contraction",
+          "qm032_finite_feynman_interference_vs_stochastic"
+        ]
+      },
+      "sha256": "cc2cca8f5fcebfff9b9aa5fc2640b1a1a3498b31fb25d828b3f5efa212a4e4f1"
+    }
+  ],
+  "current_contract": "cc2cca8f5fcebfff9b9aa5fc2640b1a1a3498b31fb25d828b3f5efa212a4e4f1",
+  "current_scoring": "a4e6d5a1176ab799e9ea932cdbfbbaff313652580b4554c2c3a5dc987d52ea40",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1022,
+      "original_paths": [
+        "lean4/Reasoning/FiniteGaugeIdentities.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/FiniteGaugeIdentities.lean\",\n    \"sha256\": \"08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/FiniteGaugeIdentities.lean\",\n      \"sha256\": \"08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 7,\n    \"line_count\": 243,\n    \"size_bytes\": 9240,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 14\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+          "sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+            "sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 7,
+          "line_count": 243,
+          "size_bytes": 9240,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 14
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a4e6d5a1176ab799e9ea932cdbfbbaff313652580b4554c2c3a5dc987d52ea40"
+    }
+  ]
+}

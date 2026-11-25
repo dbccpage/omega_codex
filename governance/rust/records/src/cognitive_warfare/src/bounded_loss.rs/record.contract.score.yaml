@@ -1,0 +1,195 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/bounded_loss.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/bounded_loss.rs",
+      "sha256": "298fa878b49f796d7b9ba420f1a9be9cb66202e9de148c5e2ec03ec8eafe676b"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/bounded_loss.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:bounded_loss",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/bounded_loss.rs",
+        "sha256": "09fe8db7ff333ba29ae2934d53b79e70e5d0f506d9b67ffa708d6c25cc91d620"
+      },
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/deficiency.rs",
+        "sha256": "e0bbc2cd62d4eb16b60f2185a38791a68e7b7aee9079928889e8286b99c29c5a"
+      },
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/deficiency_composition.rs",
+        "sha256": "d8f96e28a3060af282a93332746535cafab4dfd3cd408d27a22f0f20e5610548"
+      },
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/primal_slacks.rs",
+        "sha256": "3ea5af26d6131e87357b3e172df2a84168ad53e14b26b6636ce1f839a460caaa"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/cognitive_warfare/src/bounded_loss.rs in crate inquiry-boundary.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LossError",
+      "LossBound",
+      "bounded_loss",
+      "SimulationError",
+      "StochasticKernel",
+      "RiskCase",
+      "WeightedEvent",
+      "DeficiencyError",
+      "SimulationCase",
+      "PrimalError",
+      "SimulationChain",
+      "CompositionError",
+      "ComposedSimulation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1894,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/bounded_loss.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/bounded_loss.rs\",\n    \"sha256\": \"298fa878b49f796d7b9ba420f1a9be9cb66202e9de148c5e2ec03ec8eafe676b\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/bounded_loss.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:bounded_loss\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/cognitive_warfare/src/bounded_loss.rs in crate inquiry-boundary.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LossError\",\n    \"LossBound\",\n    \"bounded_loss\",\n    \"SimulationError\",\n    \"StochasticKernel\",\n    \"RiskCase\",\n    \"WeightedEvent\",\n    \"DeficiencyError\",\n    \"SimulationCase\",\n    \"PrimalError\",\n    \"SimulationChain\",\n    \"CompositionError\",\n    \"ComposedSimulation\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/bounded_loss.rs\",\n      \"sha256\": \"09fe8db7ff333ba29ae2934d53b79e70e5d0f506d9b67ffa708d6c25cc91d620\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/deficiency.rs\",\n      \"sha256\": \"e0bbc2cd62d4eb16b60f2185a38791a68e7b7aee9079928889e8286b99c29c5a\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/deficiency_composition.rs\",\n      \"sha256\": \"d8f96e28a3060af282a93332746535cafab4dfd3cd408d27a22f0f20e5610548\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/primal_slacks.rs\",\n      \"sha256\": \"3ea5af26d6131e87357b3e172df2a84168ad53e14b26b6636ce1f839a460caaa\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/bounded_loss.rs",
+          "sha256": "298fa878b49f796d7b9ba420f1a9be9cb66202e9de148c5e2ec03ec8eafe676b"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/bounded_loss.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:bounded_loss",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/bounded_loss.rs",
+            "sha256": "09fe8db7ff333ba29ae2934d53b79e70e5d0f506d9b67ffa708d6c25cc91d620"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/deficiency.rs",
+            "sha256": "e0bbc2cd62d4eb16b60f2185a38791a68e7b7aee9079928889e8286b99c29c5a"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/deficiency_composition.rs",
+            "sha256": "d8f96e28a3060af282a93332746535cafab4dfd3cd408d27a22f0f20e5610548"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/primal_slacks.rs",
+            "sha256": "3ea5af26d6131e87357b3e172df2a84168ad53e14b26b6636ce1f839a460caaa"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/cognitive_warfare/src/bounded_loss.rs in crate inquiry-boundary.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LossError",
+          "LossBound",
+          "bounded_loss",
+          "SimulationError",
+          "StochasticKernel",
+          "RiskCase",
+          "WeightedEvent",
+          "DeficiencyError",
+          "SimulationCase",
+          "PrimalError",
+          "SimulationChain",
+          "CompositionError",
+          "ComposedSimulation"
+        ]
+      },
+      "sha256": "33687005befe3287d517fe041a239207473928807c405082d5f0ba5e6d04d6c5"
+    }
+  ],
+  "current_contract": "33687005befe3287d517fe041a239207473928807c405082d5f0ba5e6d04d6c5",
+  "current_scoring": "c52162cbe40a150a02f2b4c1e41a0f67f70807190573d734d4eddb808a9e55f7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2149,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/bounded_loss.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/bounded_loss.rs\",\n    \"sha256\": \"298fa878b49f796d7b9ba420f1a9be9cb66202e9de148c5e2ec03ec8eafe676b\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=0, external=16) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=67, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/bounded_loss.rs\",\n      \"sha256\": \"09fe8db7ff333ba29ae2934d53b79e70e5d0f506d9b67ffa708d6c25cc91d620\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/deficiency.rs\",\n      \"sha256\": \"e0bbc2cd62d4eb16b60f2185a38791a68e7b7aee9079928889e8286b99c29c5a\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/deficiency_composition.rs\",\n      \"sha256\": \"d8f96e28a3060af282a93332746535cafab4dfd3cd408d27a22f0f20e5610548\"\n    },\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/primal_slacks.rs\",\n      \"sha256\": \"3ea5af26d6131e87357b3e172df2a84168ad53e14b26b6636ce1f839a460caaa\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=477, methods=16, public_symbols=13).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 67,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 477,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 16\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/bounded_loss.rs",
+          "sha256": "298fa878b49f796d7b9ba420f1a9be9cb66202e9de148c5e2ec03ec8eafe676b"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=0, external=16) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=67, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/bounded_loss.rs",
+            "sha256": "09fe8db7ff333ba29ae2934d53b79e70e5d0f506d9b67ffa708d6c25cc91d620"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/deficiency.rs",
+            "sha256": "e0bbc2cd62d4eb16b60f2185a38791a68e7b7aee9079928889e8286b99c29c5a"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/deficiency_composition.rs",
+            "sha256": "d8f96e28a3060af282a93332746535cafab4dfd3cd408d27a22f0f20e5610548"
+          },
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/primal_slacks.rs",
+            "sha256": "3ea5af26d6131e87357b3e172df2a84168ad53e14b26b6636ce1f839a460caaa"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=477, methods=16, public_symbols=13).",
+        "metrics": {
+          "attributed_external_tests": 16,
+          "cognitive_upper_bound": 67,
+          "file_max_ccn": 9,
+          "file_nloc": 477,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "c52162cbe40a150a02f2b4c1e41a0f67f70807190573d734d4eddb808a9e55f7"
+    }
+  ]
+}

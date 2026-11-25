@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs",
+      "sha256": "cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:electroweak_dfm_weinberg_control.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs and live SHA-256 cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Qi",
+      "Vec2Qi",
+      "Mat2Qi",
+      "su2_doublet_dressing_matrix",
+      "Qm220ElectroweakDfmWeinbergReport",
+      "evaluate_qm220_electroweak_dfm_weinberg",
+      "BoundaryRecordd7c59771",
+      "BoundaryErrord7c59771"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs\",\n    \"sha256\": \"cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:electroweak_dfm_weinberg_control.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"Qi\",\n    \"Vec2Qi\",\n    \"Mat2Qi\",\n    \"su2_doublet_dressing_matrix\",\n    \"Qm220ElectroweakDfmWeinbergReport\",\n    \"evaluate_qm220_electroweak_dfm_weinberg\",\n    \"BoundaryRecordd7c59771\",\n    \"BoundaryErrord7c59771\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs and live SHA-256 cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs",
+          "sha256": "cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:electroweak_dfm_weinberg_control.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs and live SHA-256 cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Qi",
+          "Vec2Qi",
+          "Mat2Qi",
+          "su2_doublet_dressing_matrix",
+          "Qm220ElectroweakDfmWeinbergReport",
+          "evaluate_qm220_electroweak_dfm_weinberg",
+          "BoundaryRecordd7c59771",
+          "BoundaryErrord7c59771"
+        ]
+      },
+      "sha256": "c5095603fbedc0fbf90bd79d63bf893b9676e4b2eb8f67c27edb88d0e54481ff"
+    }
+  ],
+  "current_contract": "c5095603fbedc0fbf90bd79d63bf893b9676e4b2eb8f67c27edb88d0e54481ff",
+  "current_scoring": "cfdd91bd839cbd877c18735bd333d2fdf16fe6b6f06cc70c7d95c30b63cf25b6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1990,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs\",\n    \"sha256\": \"cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:electroweak_dfm_weinberg_control.rs, AuthorityEffect=None, and 8 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=45, max_nesting=2 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 568,\n    \"file_total_ccn\": 69,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 45,\n    \"max_nesting\": 2,\n    \"method_count\": 34\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs\",\n      \"sha256\": \"cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs",
+          "sha256": "cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:electroweak_dfm_weinberg_control.rs, AuthorityEffect=None, and 8 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=45, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs",
+            "sha256": "cbfa2bf9823789e017077b8eda78bf340694f1c391306e922da1f965ce2e674d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 45,
+          "file_max_ccn": 10,
+          "file_nloc": 568,
+          "file_total_ccn": 69,
+          "max_nesting": 2,
+          "method_count": 34
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "cfdd91bd839cbd877c18735bd333d2fdf16fe6b6f06cc70c7d95c30b63cf25b6"
+    }
+  ]
+}

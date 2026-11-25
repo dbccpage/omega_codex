@@ -1,0 +1,234 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+      "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N019ObserverRobustControlOfObstructionDiagnostics:Lean4:ObserverRobustControlCore",
+    "symbols": [
+      "getCoord",
+      "weightedNorm",
+      "totalNorm",
+      "Observer",
+      "ObserverBundle",
+      "AdmissibleObserver",
+      "BundleAdmissible",
+      "coord_le_weightedNorm",
+      "observer_bounds_coordinate"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean at sha256 fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+        "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0"
+      }
+    ]
+  },
+  "current_contract": "1594c322ca106256eb10753c773779912be528efdc128a54c158c19de639a819",
+  "current_scoring": "1b5cf28fdb3ac3863fda24301c5beb7fa37c7fe8e65084bdaca7a3cbd10a7348",
+  "contract_history": [
+    {
+      "sha256": "9135b5f1c69bdcd6ed0e1deb5a33abeaeadf617f24c53c850dedfcb04459419c",
+      "bytes": 1779,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+          "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:019_observer_robust_control_of_obstruction_diagnostics:lean4:ObserverRobustControlCore",
+        "symbols": [
+          "getCoord",
+          "weightedNorm",
+          "totalNorm",
+          "Observer",
+          "ObserverBundle",
+          "AdmissibleObserver",
+          "BundleAdmissible",
+          "coord_le_weightedNorm",
+          "observer_bounds_coordinate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean at sha256 fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+            "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean\",\n    \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:019_observer_robust_control_of_obstruction_diagnostics:lean4:ObserverRobustControlCore\",\n  \"symbols\": [\n    \"getCoord\",\n    \"weightedNorm\",\n    \"totalNorm\",\n    \"Observer\",\n    \"ObserverBundle\",\n    \"AdmissibleObserver\",\n    \"BundleAdmissible\",\n    \"coord_le_weightedNorm\",\n    \"observer_bounds_coordinate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean at sha256 fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean\",\n      \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean"
+      ]
+    },
+    {
+      "sha256": "1594c322ca106256eb10753c773779912be528efdc128a54c158c19de639a819",
+      "bytes": 1747,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+          "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N019ObserverRobustControlOfObstructionDiagnostics:Lean4:ObserverRobustControlCore",
+        "symbols": [
+          "getCoord",
+          "weightedNorm",
+          "totalNorm",
+          "Observer",
+          "ObserverBundle",
+          "AdmissibleObserver",
+          "BundleAdmissible",
+          "coord_le_weightedNorm",
+          "observer_bounds_coordinate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean at sha256 fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+            "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean\",\n    \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N019ObserverRobustControlOfObstructionDiagnostics:Lean4:ObserverRobustControlCore\",\n  \"symbols\": [\n    \"getCoord\",\n    \"weightedNorm\",\n    \"totalNorm\",\n    \"Observer\",\n    \"ObserverBundle\",\n    \"AdmissibleObserver\",\n    \"BundleAdmissible\",\n    \"coord_le_weightedNorm\",\n    \"observer_bounds_coordinate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean at sha256 fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean\",\n      \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "be2ec1e656e90d4784efadc5818bbef1b7c5ecc4f6b990fa439fee162c1dec6b",
+      "bytes": 1414,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+          "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 101,
+          "size_bytes": 3553,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean",
+            "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean\",\n    \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 101,\n    \"size_bytes\": 3553,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean\",\n      \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/ObserverRobustControlCore.lean"
+      ]
+    },
+    {
+      "sha256": "1b5cf28fdb3ac3863fda24301c5beb7fa37c7fe8e65084bdaca7a3cbd10a7348",
+      "bytes": 1398,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+          "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 101,
+          "size_bytes": 3553,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 9
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean",
+            "sha256": "fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean\",\n    \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 101,\n    \"size_bytes\": 3553,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 9\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean\",\n      \"sha256\": \"fa5e5a6ada5304d4fe1576e57f6712624b2465b06d0e99cdc534f98cf387cbc0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/ObserverRobustControlCore.lean"
+      ]
+    }
+  ]
+}

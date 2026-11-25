@@ -1,0 +1,156 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs",
+      "sha256": "f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-remaining_claim_closure.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite checks that accompany `lean4/RemainingClaimClosure.lean`. AuthorityEffect: None. Contract: urn:pfp-operads:remaining-claim-closure:v1 What this module supports: exact counts, leaf-span...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "l1_ge_abs_sum",
+      "one_edge_carrier",
+      "admit_split",
+      "staged_max_le",
+      "named_arity_rows",
+      "leaf_faithful",
+      "faithful_append",
+      "WorkflowDagReport",
+      "inspect_workflow_dag",
+      "inspect_workflow_dag_file",
+      "potential_follows_forest",
+      "tree_edge_shift_matches",
+      "chord_support_is_identity",
+      "chord_error_residual",
+      "rat",
+      "graph_of",
+      "along",
+      "crosses",
+      "l1_bound_and_one_edge_attainment",
+      "admit_split_identity_and_named_arities",
+      "nonfaithful_leaf_side_stays_nonfaithful",
+      "workflow_dag_earlier_order_and_empty_pilot_counterexamples",
+      "path_chord_and_star_use_the_shipped_graph"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1774,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs\",\n    \"sha256\": \"f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-remaining_claim_closure.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite checks that accompany `lean4/RemainingClaimClosure.lean`. AuthorityEffect: None. Contract: urn:pfp-operads:remaining-claim-closure:v1 What this module supports: exact counts, leaf-span...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"l1_ge_abs_sum\",\n    \"one_edge_carrier\",\n    \"admit_split\",\n    \"staged_max_le\",\n    \"named_arity_rows\",\n    \"leaf_faithful\",\n    \"faithful_append\",\n    \"WorkflowDagReport\",\n    \"inspect_workflow_dag\",\n    \"inspect_workflow_dag_file\",\n    \"potential_follows_forest\",\n    \"tree_edge_shift_matches\",\n    \"chord_support_is_identity\",\n    \"chord_error_residual\",\n    \"rat\",\n    \"graph_of\",\n    \"along\",\n    \"crosses\",\n    \"l1_bound_and_one_edge_attainment\",\n    \"admit_split_identity_and_named_arities\",\n    \"nonfaithful_leaf_side_stays_nonfaithful\",\n    \"workflow_dag_earlier_order_and_empty_pilot_counterexamples\",\n    \"path_chord_and_star_use_the_shipped_graph\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs",
+          "sha256": "f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-remaining_claim_closure.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite checks that accompany `lean4/RemainingClaimClosure.lean`. AuthorityEffect: None. Contract: urn:pfp-operads:remaining-claim-closure:v1 What this module supports: exact counts, leaf-span...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "l1_ge_abs_sum",
+          "one_edge_carrier",
+          "admit_split",
+          "staged_max_le",
+          "named_arity_rows",
+          "leaf_faithful",
+          "faithful_append",
+          "WorkflowDagReport",
+          "inspect_workflow_dag",
+          "inspect_workflow_dag_file",
+          "potential_follows_forest",
+          "tree_edge_shift_matches",
+          "chord_support_is_identity",
+          "chord_error_residual",
+          "rat",
+          "graph_of",
+          "along",
+          "crosses",
+          "l1_bound_and_one_edge_attainment",
+          "admit_split_identity_and_named_arities",
+          "nonfaithful_leaf_side_stays_nonfaithful",
+          "workflow_dag_earlier_order_and_empty_pilot_counterexamples",
+          "path_chord_and_star_use_the_shipped_graph"
+        ]
+      },
+      "sha256": "504a0ff90ddb51a9248c42c0852a90751f6d06a08ceae34a0fec1196f30c4fc9"
+    }
+  ],
+  "current_contract": "504a0ff90ddb51a9248c42c0852a90751f6d06a08ceae34a0fec1196f30c4fc9",
+  "current_scoring": "f882c0b680273f8dd2dbe77f37746f880697956bd6b6a9a6e2fdd2bca6a048f9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs\",\n    \"sha256\": \"f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=35, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs\",\n      \"sha256\": \"f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs",
+          "sha256": "f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=35, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/src/remaining_claim_closure.rs",
+            "sha256": "f4a62ab99c9e98da4451e0b35ab7db65346071d4903723123fe5f2af345b1687"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f882c0b680273f8dd2dbe77f37746f880697956bd6b6a9a6e2fdd2bca6a048f9"
+    }
+  ]
+}

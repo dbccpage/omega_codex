@@ -1,0 +1,210 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Atpu/AtpuC5Census.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Atpu/AtpuC5Census.lean",
+      "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Atpu:AtpuC5Census",
+    "symbols": [
+      "main"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Atpu/AtpuC5Census.lean at sha256 204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Atpu/AtpuC5Census.lean",
+        "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df"
+      }
+    ]
+  },
+  "current_contract": "1216e0b399740a75a51eca76877b6c9ea63a8e43802456df69f797216ee9ea93",
+  "current_scoring": "42ffe9bfb163cd3d6354e2b3ecf1b698f8e8ddc27a931b1944ba89c91dadfbc2",
+  "contract_history": [
+    {
+      "sha256": "040dbc0acc65e85711f8f3cf1e9063305fd8a6a78924ff0703547e0cd62aee84",
+      "bytes": 1035,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/atpu/AtpuC5Census.lean",
+          "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:atpu:AtpuC5Census",
+        "symbols": [
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/atpu/AtpuC5Census.lean at sha256 204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/atpu/AtpuC5Census.lean",
+            "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/atpu/AtpuC5Census.lean\",\n    \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:atpu:AtpuC5Census\",\n  \"symbols\": [\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/atpu/AtpuC5Census.lean at sha256 204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/atpu/AtpuC5Census.lean\",\n      \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/atpu/AtpuC5Census.lean"
+      ]
+    },
+    {
+      "sha256": "1216e0b399740a75a51eca76877b6c9ea63a8e43802456df69f797216ee9ea93",
+      "bytes": 1035,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Atpu/AtpuC5Census.lean",
+          "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Atpu:AtpuC5Census",
+        "symbols": [
+          "main"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Atpu/AtpuC5Census.lean at sha256 204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Atpu/AtpuC5Census.lean",
+            "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Atpu/AtpuC5Census.lean\",\n    \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Atpu:AtpuC5Census\",\n  \"symbols\": [\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Atpu/AtpuC5Census.lean at sha256 204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Atpu/AtpuC5Census.lean\",\n      \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Atpu/AtpuC5Census.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "24e1cf4ad3f384609ca3c7a64be335a846fea05b0980d4d1cda97eecd9214978",
+      "bytes": 1135,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/atpu/AtpuC5Census.lean",
+          "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 6,
+          "size_bytes": 241,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/atpu/AtpuC5Census.lean",
+            "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/atpu/AtpuC5Census.lean\",\n    \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 6,\n    \"size_bytes\": 241,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/atpu/AtpuC5Census.lean\",\n      \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/atpu/AtpuC5Census.lean"
+      ]
+    },
+    {
+      "sha256": "42ffe9bfb163cd3d6354e2b3ecf1b698f8e8ddc27a931b1944ba89c91dadfbc2",
+      "bytes": 1135,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Atpu/AtpuC5Census.lean",
+          "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 6,
+          "size_bytes": 241,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Atpu/AtpuC5Census.lean",
+            "sha256": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Atpu/AtpuC5Census.lean\",\n    \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 6,\n    \"size_bytes\": 241,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Atpu/AtpuC5Census.lean\",\n      \"sha256\": \"204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Atpu/AtpuC5Census.lean"
+      ]
+    }
+  ]
+}

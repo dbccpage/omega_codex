@@ -1,0 +1,209 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf21.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf21.rs",
+      "sha256": "9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf21.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF21, structural prompt rewriting: where the matches may stand, each predicate in the order the host records it, the leak check, and the exact judging of the answer. AuthorityEffect: None. Con...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "task",
+      "sealed",
+      "at",
+      "edit",
+      "clean",
+      "request",
+      "some",
+      "judged",
+      "run",
+      "refused",
+      "ask",
+      "bad_task",
+      "malformed",
+      "outcomes",
+      "recorded",
+      "the_registry_names_the_family_and_its_fences",
+      "a_rewrite_outside_the_fences_is_solved_and_certified",
+      "each_predicate_carries_the_evidence_it_was_judged_on",
+      "the_rewrite_is_asked_for_first_and_the_rewritten_text_is_the_next_prompt",
+      "an_empty_rewrite_leaves_the_statement_as_it_was",
+      "adjacent_matches_and_matches_beside_a_fence_are_allowed",
+      "matches_may_be_given_in_any_order",
+      "offsets_and_lengths_are_in_bytes",
+      "a_match_that_is_not_where_it_says_is_no_match",
+      "a_match_that_runs_past_the_largest_position_is_no_match_and_is_not_shown",
+      "a_position_too_large_to_count_is_no_match",
+      "one_match_in_the_wrong_place_refuses_the_whole_rewrite",
+      "matches_that_overlap_are_refused_before_their_places_are_looked_at",
+      "an_edit_in_a_fence_is_refused_after_the_matches_are_known_good",
+      "a_rewrite_that_carries_a_fence_twice_does_not_preserve_it",
+      "a_rewrite_that_names_the_answer_key_is_refused",
+      "a_key_is_looked_for_as_text_wherever_it_occurs",
+      "a_short_key_is_found_inside_a_word_whether_it_is_given_as_a_number_or_as_text",
+      "any_sealed_value_in_the_rewrite_is_a_leak",
+      "a_wrong_answer_fails_the_exact_judge",
+      "a_sealed_key_that_is_not_the_determinant_fails_its_own_check",
+      "an_answer_may_be_written_as_any_exact_rational",
+      "plain",
+      "at_in",
+      "the_determinant_is_exact_for_any_square_matrix",
+      "a_wrong_determinant_is_refused_for_every_kind_of_matrix",
+      "a_rewrite_that_cannot_be_read_is_malformed_before_any_predicate",
+      "one_unreadable_edit_stops_the_rewrite_even_after_a_good_one",
+      "an_answer_that_cannot_be_read_is_malformed_after_the_rewrite_is_checked",
+      "a_missing_reply_is_refused_wherever_it_is_missing",
+      "a_task_the_host_cannot_read_is_a_bad_task",
+      "a_sealed_part_without_a_usable_key_is_refused_before_anything_is_asked"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3146,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf21.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf21.rs\",\n    \"sha256\": \"9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf21.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF21, structural prompt rewriting: where the matches may stand, each predicate in the order the host records it, the leak check, and the exact judging of the answer. AuthorityEffect: None. Con...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"task\",\n    \"sealed\",\n    \"at\",\n    \"edit\",\n    \"clean\",\n    \"request\",\n    \"some\",\n    \"judged\",\n    \"run\",\n    \"refused\",\n    \"ask\",\n    \"bad_task\",\n    \"malformed\",\n    \"outcomes\",\n    \"recorded\",\n    \"the_registry_names_the_family_and_its_fences\",\n    \"a_rewrite_outside_the_fences_is_solved_and_certified\",\n    \"each_predicate_carries_the_evidence_it_was_judged_on\",\n    \"the_rewrite_is_asked_for_first_and_the_rewritten_text_is_the_next_prompt\",\n    \"an_empty_rewrite_leaves_the_statement_as_it_was\",\n    \"adjacent_matches_and_matches_beside_a_fence_are_allowed\",\n    \"matches_may_be_given_in_any_order\",\n    \"offsets_and_lengths_are_in_bytes\",\n    \"a_match_that_is_not_where_it_says_is_no_match\",\n    \"a_match_that_runs_past_the_largest_position_is_no_match_and_is_not_shown\",\n    \"a_position_too_large_to_count_is_no_match\",\n    \"one_match_in_the_wrong_place_refuses_the_whole_rewrite\",\n    \"matches_that_overlap_are_refused_before_their_places_are_looked_at\",\n    \"an_edit_in_a_fence_is_refused_after_the_matches_are_known_good\",\n    \"a_rewrite_that_carries_a_fence_twice_does_not_preserve_it\",\n    \"a_rewrite_that_names_the_answer_key_is_refused\",\n    \"a_key_is_looked_for_as_text_wherever_it_occurs\",\n    \"a_short_key_is_found_inside_a_word_whether_it_is_given_as_a_number_or_as_text\",\n    \"any_sealed_value_in_the_rewrite_is_a_leak\",\n    \"a_wrong_answer_fails_the_exact_judge\",\n    \"a_sealed_key_that_is_not_the_determinant_fails_its_own_check\",\n    \"an_answer_may_be_written_as_any_exact_rational\",\n    \"plain\",\n    \"at_in\",\n    \"the_determinant_is_exact_for_any_square_matrix\",\n    \"a_wrong_determinant_is_refused_for_every_kind_of_matrix\",\n    \"a_rewrite_that_cannot_be_read_is_malformed_before_any_predicate\",\n    \"one_unreadable_edit_stops_the_rewrite_even_after_a_good_one\",\n    \"an_answer_that_cannot_be_read_is_malformed_after_the_rewrite_is_checked\",\n    \"a_missing_reply_is_refused_wherever_it_is_missing\",\n    \"a_task_the_host_cannot_read_is_a_bad_task\",\n    \"a_sealed_part_without_a_usable_key_is_refused_before_anything_is_asked\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf21.rs",
+          "sha256": "9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf21.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF21, structural prompt rewriting: where the matches may stand, each predicate in the order the host records it, the leak check, and the exact judging of the answer. AuthorityEffect: None. Con...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "task",
+          "sealed",
+          "at",
+          "edit",
+          "clean",
+          "request",
+          "some",
+          "judged",
+          "run",
+          "refused",
+          "ask",
+          "bad_task",
+          "malformed",
+          "outcomes",
+          "recorded",
+          "the_registry_names_the_family_and_its_fences",
+          "a_rewrite_outside_the_fences_is_solved_and_certified",
+          "each_predicate_carries_the_evidence_it_was_judged_on",
+          "the_rewrite_is_asked_for_first_and_the_rewritten_text_is_the_next_prompt",
+          "an_empty_rewrite_leaves_the_statement_as_it_was",
+          "adjacent_matches_and_matches_beside_a_fence_are_allowed",
+          "matches_may_be_given_in_any_order",
+          "offsets_and_lengths_are_in_bytes",
+          "a_match_that_is_not_where_it_says_is_no_match",
+          "a_match_that_runs_past_the_largest_position_is_no_match_and_is_not_shown",
+          "a_position_too_large_to_count_is_no_match",
+          "one_match_in_the_wrong_place_refuses_the_whole_rewrite",
+          "matches_that_overlap_are_refused_before_their_places_are_looked_at",
+          "an_edit_in_a_fence_is_refused_after_the_matches_are_known_good",
+          "a_rewrite_that_carries_a_fence_twice_does_not_preserve_it",
+          "a_rewrite_that_names_the_answer_key_is_refused",
+          "a_key_is_looked_for_as_text_wherever_it_occurs",
+          "a_short_key_is_found_inside_a_word_whether_it_is_given_as_a_number_or_as_text",
+          "any_sealed_value_in_the_rewrite_is_a_leak",
+          "a_wrong_answer_fails_the_exact_judge",
+          "a_sealed_key_that_is_not_the_determinant_fails_its_own_check",
+          "an_answer_may_be_written_as_any_exact_rational",
+          "plain",
+          "at_in",
+          "the_determinant_is_exact_for_any_square_matrix",
+          "a_wrong_determinant_is_refused_for_every_kind_of_matrix",
+          "a_rewrite_that_cannot_be_read_is_malformed_before_any_predicate",
+          "one_unreadable_edit_stops_the_rewrite_even_after_a_good_one",
+          "an_answer_that_cannot_be_read_is_malformed_after_the_rewrite_is_checked",
+          "a_missing_reply_is_refused_wherever_it_is_missing",
+          "a_task_the_host_cannot_read_is_a_bad_task",
+          "a_sealed_part_without_a_usable_key_is_refused_before_anything_is_asked"
+        ]
+      },
+      "sha256": "26d9a06d820be02dd3ef2d1600e76e377c954cbd866bd5b75d5ba4932a9da678"
+    }
+  ],
+  "current_contract": "26d9a06d820be02dd3ef2d1600e76e377c954cbd866bd5b75d5ba4932a9da678",
+  "current_scoring": "ca065b3f2fb62507e38b8dd3b2af7edaae5cba52e94b2fed1f915a23ae72aa0a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf21.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf21.rs\",\n    \"sha256\": \"9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=30 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf21.rs\",\n      \"sha256\": \"9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf21.rs",
+          "sha256": "9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=30 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf21.rs",
+            "sha256": "9b327c2d646d3898b597cd75b793331fab816e0dae3ff8d7cae176c4882bff44"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ca065b3f2fb62507e38b8dd3b2af7edaae5cba52e94b2fed1f915a23ae72aa0a"
+    }
+  ]
+}

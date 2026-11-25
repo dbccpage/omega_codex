@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/operads/src/operad_runtime.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/operads/src/operad_runtime.rs",
+      "sha256": "214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-operad_runtime.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Bounded planar inventory terms, normalized by the existing sovereign kernel.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "execute",
+      "BoundaryRecord776740b9",
+      "BoundaryError776740b9",
+      "checked_invariant_776740b9",
+      "bad",
+      "sha",
+      "port",
+      "primitive",
+      "parse_wire_pair",
+      "extract_wire_op",
+      "substitute_children",
+      "term",
+      "eval_native_sum",
+      "eval_target",
+      "eval",
+      "execution_plan",
+      "reindex_reference",
+      "load_inventory",
+      "verify_guards",
+      "build_reindexed_term",
+      "evaluate_if_requested",
+      "apply_reindexing",
+      "resolve_canonical_term",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "request",
+      "explicit_order_routes_values_and_plan_references",
+      "malformed_input_orders_refuse_before_native_evaluation",
+      "pair",
+      "sub",
+      "key",
+      "nested_reindexing_disjoint_interchange_and_units",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1863,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/operad_runtime.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/operad_runtime.rs\",\n    \"sha256\": \"214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-operad_runtime.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Bounded planar inventory terms, normalized by the existing sovereign kernel.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"execute\",\n    \"BoundaryRecord776740b9\",\n    \"BoundaryError776740b9\",\n    \"checked_invariant_776740b9\",\n    \"bad\",\n    \"sha\",\n    \"port\",\n    \"primitive\",\n    \"parse_wire_pair\",\n    \"extract_wire_op\",\n    \"substitute_children\",\n    \"term\",\n    \"eval_native_sum\",\n    \"eval_target\",\n    \"eval\",\n    \"execution_plan\",\n    \"reindex_reference\",\n    \"load_inventory\",\n    \"verify_guards\",\n    \"build_reindexed_term\",\n    \"evaluate_if_requested\",\n    \"apply_reindexing\",\n    \"resolve_canonical_term\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"request\",\n    \"explicit_order_routes_values_and_plan_references\",\n    \"malformed_input_orders_refuse_before_native_evaluation\",\n    \"pair\",\n    \"sub\",\n    \"key\",\n    \"nested_reindexing_disjoint_interchange_and_units\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/operad_runtime.rs",
+          "sha256": "214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-operad_runtime.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Bounded planar inventory terms, normalized by the existing sovereign kernel.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "execute",
+          "BoundaryRecord776740b9",
+          "BoundaryError776740b9",
+          "checked_invariant_776740b9",
+          "bad",
+          "sha",
+          "port",
+          "primitive",
+          "parse_wire_pair",
+          "extract_wire_op",
+          "substitute_children",
+          "term",
+          "eval_native_sum",
+          "eval_target",
+          "eval",
+          "execution_plan",
+          "reindex_reference",
+          "load_inventory",
+          "verify_guards",
+          "build_reindexed_term",
+          "evaluate_if_requested",
+          "apply_reindexing",
+          "resolve_canonical_term",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "request",
+          "explicit_order_routes_values_and_plan_references",
+          "malformed_input_orders_refuse_before_native_evaluation",
+          "pair",
+          "sub",
+          "key",
+          "nested_reindexing_disjoint_interchange_and_units",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "a029faa06ff33081eb601631a98d8323a196a6fa471c36e042bde9ef42ca3283"
+    }
+  ],
+  "current_contract": "a029faa06ff33081eb601631a98d8323a196a6fa471c36e042bde9ef42ca3283",
+  "current_scoring": "efccd5c9c991dc5bc53d65f41eb6f70feaa3d43cd93bf7ec27ab1fab97139967",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/operad_runtime.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/operad_runtime.rs\",\n    \"sha256\": \"214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=45, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/operads/src/operad_runtime.rs\",\n      \"sha256\": \"214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/operad_runtime.rs",
+          "sha256": "214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=45, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/operads/src/operad_runtime.rs",
+            "sha256": "214bdc8967be2218619d9144e5ba87fe5d57a5d5f0210bce3158cada1d7af76d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "efccd5c9c991dc5bc53d65f41eb6f70feaa3d43cd93bf7ec27ab1fab97139967"
+    }
+  ]
+}

@@ -3,40 +3,47 @@
   "artifact": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
-      "sha256": "540ea4e7a28baa6c0e7c6250e6a680246bc6cfe5b11eb0cf6e9eda797c8de084"
+      "sha256": "145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "code-quality-source-identity-repair-2026-10-26",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
-        "sha256": "540ea4e7a28baa6c0e7c6250e6a680246bc6cfe5b11eb0cf6e9eda797c8de084"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_szollosi_t5_cover.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_szollosi_t5_cover.rs and live SHA-256 145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "NOT_A_CERTIFICATE: evaluates known roots only; no cover (corrected 2026-10-21). Despite its file name this module does not produce a cover of the ray torus T^5. The evaluation runs over the 120 *known* root boxes loaded from the replay file",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "540ea4e7a28baa6c0e7c6250e6a680246bc6cfe5b11eb0cf6e9eda797c8de084",
-    "subject": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs"
+    "symbols": [
+      "epsilon_tolerance",
+      "certified_pair_gap_bound",
+      "RayBox10D",
+      "uniformize_root_box_scaled",
+      "uniformize_root_box",
+      "special_point_p0_system",
+      "eval_quad_comp_interval",
+      "LeafDisposition",
+      "evaluate_box_disposition",
+      "SzollosiT5CoverReceipt",
+      "GENERIC_COVER_SCHEMA_VERSION",
+      "SzollosiGenericCoverReceipt",
+      "RADIUS_COVER_SCHEMA_VERSION",
+      "SzollosiRadiusCoverReceipt",
+      "certified_parameter_radius_delta",
+      "certified_inv_jacobian_norm_bound",
+      "certified_parameter_sensitivity_bound",
+      "load_special_replay",
+      "load_generic_replay",
+      "generic_sample_system",
+      "is_unbiased_ray_pair_d3",
+      "verify_dim3_f3_unbiased_ray_pair_exists"
+    ]
   },
   "contract_history": [
     {
@@ -406,10 +413,61 @@
         "subject": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs"
       },
       "sha256": "00e41095a2c8c7e0d3754fde9fd97fb10a75ab2d14541c7d85a477495a0ce847"
+    },
+    {
+      "bytes": 1903,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_szollosi_t5_cover.rs\",\n    \"sha256\": \"145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_szollosi_t5_cover.rs\",\n  \"purpose\": \"NOT_A_CERTIFICATE: evaluates known roots only; no cover (corrected 2026-10-21). Despite its file name this module does not produce a cover of the ray torus T^5. The evaluation runs over the 120 *known* root boxes loaded from the replay file\",\n  \"symbols\": [\n    \"epsilon_tolerance\",\n    \"certified_pair_gap_bound\",\n    \"RayBox10D\",\n    \"uniformize_root_box_scaled\",\n    \"uniformize_root_box\",\n    \"special_point_p0_system\",\n    \"eval_quad_comp_interval\",\n    \"LeafDisposition\",\n    \"evaluate_box_disposition\",\n    \"SzollosiT5CoverReceipt\",\n    \"GENERIC_COVER_SCHEMA_VERSION\",\n    \"SzollosiGenericCoverReceipt\",\n    \"RADIUS_COVER_SCHEMA_VERSION\",\n    \"SzollosiRadiusCoverReceipt\",\n    \"certified_parameter_radius_delta\",\n    \"certified_inv_jacobian_norm_bound\",\n    \"certified_parameter_sensitivity_bound\",\n    \"load_special_replay\",\n    \"load_generic_replay\",\n    \"generic_sample_system\",\n    \"is_unbiased_ray_pair_d3\",\n    \"verify_dim3_f3_unbiased_ray_pair_exists\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_szollosi_t5_cover.rs and live SHA-256 145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
+          "sha256": "145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_szollosi_t5_cover.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_szollosi_t5_cover.rs and live SHA-256 145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "NOT_A_CERTIFICATE: evaluates known roots only; no cover (corrected 2026-10-21). Despite its file name this module does not produce a cover of the ray torus T^5. The evaluation runs over the 120 *known* root boxes loaded from the replay file",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "epsilon_tolerance",
+          "certified_pair_gap_bound",
+          "RayBox10D",
+          "uniformize_root_box_scaled",
+          "uniformize_root_box",
+          "special_point_p0_system",
+          "eval_quad_comp_interval",
+          "LeafDisposition",
+          "evaluate_box_disposition",
+          "SzollosiT5CoverReceipt",
+          "GENERIC_COVER_SCHEMA_VERSION",
+          "SzollosiGenericCoverReceipt",
+          "RADIUS_COVER_SCHEMA_VERSION",
+          "SzollosiRadiusCoverReceipt",
+          "certified_parameter_radius_delta",
+          "certified_inv_jacobian_norm_bound",
+          "certified_parameter_sensitivity_bound",
+          "load_special_replay",
+          "load_generic_replay",
+          "generic_sample_system",
+          "is_unbiased_ray_pair_d3",
+          "verify_dim3_f3_unbiased_ray_pair_exists"
+        ]
+      },
+      "sha256": "918a2d71cf150348fab6be08617885ca91436ac7360f6610643980bf3776ce57"
     }
   ],
-  "current_contract": "00e41095a2c8c7e0d3754fde9fd97fb10a75ab2d14541c7d85a477495a0ce847",
-  "current_scoring": "01a5ccc12a3eacd80e2c01c26717dc2d976f5b45eb75470171e0b05f9f67344b",
+  "current_contract": "918a2d71cf150348fab6be08617885ca91436ac7360f6610643980bf3776ce57",
+  "current_scoring": "d978162fec118dc3b7e8b0ab54b72f9e8ca3355a0f53eb36a311a2980d079bfa",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_szollosi_t5_cover.rs.contract.yaml": "d7793cbd9947e633e99c4ec59e837162bd3650c9f964fdf7795579caf582daa6",
@@ -1553,6 +1611,63 @@
         "score_token": null
       },
       "sha256": "01a5ccc12a3eacd80e2c01c26717dc2d976f5b45eb75470171e0b05f9f67344b"
+    },
+    {
+      "bytes": 1840,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_szollosi_t5_cover.rs\",\n    \"sha256\": \"145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_szollosi_t5_cover.rs, AuthorityEffect=None, and 22 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Reachable production panic risk detected by static scan: prod_unwrap_count=8, prod_panic_count=0.\",\n    \"G4\": \"Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=58, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 1014,\n    \"file_total_ccn\": 78,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 58,\n    \"max_nesting\": 3,\n    \"method_count\": 38\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/native/mub6_szollosi_t5_cover.rs\",\n      \"sha256\": \"145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
+          "sha256": "145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_szollosi_t5_cover.rs, AuthorityEffect=None, and 22 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Reachable production panic risk detected by static scan: prod_unwrap_count=8, prod_panic_count=0.",
+          "G4": "Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=58, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
+            "sha256": "145f7f7f69c3bcb9f8d3b0bd9728a9264474ba369ce8a0f7c53c74ba28562138"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 58,
+          "file_max_ccn": 7,
+          "file_nloc": 1014,
+          "file_total_ccn": 78,
+          "max_nesting": 3,
+          "method_count": 38
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "d978162fec118dc3b7e8b0ab54b72f9e8ca3355a0f53eb36a311a2980d079bfa"
     }
   ]
 }

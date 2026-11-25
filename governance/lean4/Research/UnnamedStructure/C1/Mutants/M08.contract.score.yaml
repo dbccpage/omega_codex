@@ -1,0 +1,204 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+      "sha256": "2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C1:Mutants:M08",
+    "symbols": [],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C1/Mutants/M08.lean at sha256 2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+        "sha256": "2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746"
+      }
+    ]
+  },
+  "current_contract": "e1e249d00a0a1fbb2672c76cbadacaaaf0bd03763c31059e6a134f34fd3bcef6",
+  "current_scoring": "d48b8db10e0155eb780da09269a298cafa0673211d9e517465233d9543486007",
+  "contract_history": [
+    {
+      "sha256": "8423f2a17b094221adfc1d7c85338900269335af16aea4ba07c419baa398035b",
+      "bytes": 1117,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/research/unnamed_structure/C1/mutants/M08.lean",
+          "sha256": "e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:research:unnamed_structure:C1:mutants:M08",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/research/unnamed_structure/C1/mutants/M08.lean at sha256 e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/research/unnamed_structure/C1/mutants/M08.lean",
+            "sha256": "e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/research/unnamed_structure/C1/mutants/M08.lean\",\n    \"sha256\": \"e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:research:unnamed_structure:C1:mutants:M08\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/research/unnamed_structure/C1/mutants/M08.lean at sha256 e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/research/unnamed_structure/C1/mutants/M08.lean\",\n      \"sha256\": \"e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/research/unnamed_structure/C1/mutants/M08.lean"
+      ]
+    },
+    {
+      "sha256": "e1e249d00a0a1fbb2672c76cbadacaaaf0bd03763c31059e6a134f34fd3bcef6",
+      "bytes": 1113,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+          "sha256": "2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Research:UnnamedStructure:C1:Mutants:M08",
+        "symbols": [],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C1/Mutants/M08.lean at sha256 2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+            "sha256": "2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Research/UnnamedStructure/C1/Mutants/M08.lean\",\n    \"sha256\": \"2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Research:UnnamedStructure:C1:Mutants:M08\",\n  \"symbols\": [],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Research/UnnamedStructure/C1/Mutants/M08.lean at sha256 2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Research/UnnamedStructure/C1/Mutants/M08.lean\",\n      \"sha256\": \"2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "782d79f2a27fe4e910428210c5b52be1fc74240b73d82d4f7eb1fdccf32c8292",
+      "bytes": 1183,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/research/unnamed_structure/C1/mutants/M08.lean",
+          "sha256": "e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 6,
+          "size_bytes": 221,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/research/unnamed_structure/C1/mutants/M08.lean",
+            "sha256": "e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/research/unnamed_structure/C1/mutants/M08.lean\",\n    \"sha256\": \"e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 6,\n    \"size_bytes\": 221,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/research/unnamed_structure/C1/mutants/M08.lean\",\n      \"sha256\": \"e981583e5598a1a67a6f0aa4eb88d4c74d973323f1419f34a8168a25ff045b6f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/research/unnamed_structure/C1/mutants/M08.lean"
+      ]
+    },
+    {
+      "sha256": "d48b8db10e0155eb780da09269a298cafa0673211d9e517465233d9543486007",
+      "bytes": 1181,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+          "sha256": "2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 6,
+          "size_bytes": 220,
+          "theorem_count": 0,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 0
+        },
+        "evidence": [
+          {
+            "path": "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean",
+            "sha256": "2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Research/UnnamedStructure/C1/Mutants/M08.lean\",\n    \"sha256\": \"2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 6,\n    \"size_bytes\": 220,\n    \"theorem_count\": 0,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 0\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Research/UnnamedStructure/C1/Mutants/M08.lean\",\n      \"sha256\": \"2a9eb25fda1246bd9ad8658192d6c2d69cc8af790d1b40f85089f05d3c8c3746\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Research/UnnamedStructure/C1/Mutants/M08.lean"
+      ]
+    }
+  ]
+}

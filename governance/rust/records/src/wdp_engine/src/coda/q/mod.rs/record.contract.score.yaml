@@ -1,0 +1,210 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/coda/q/mod.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/coda/q/mod.rs",
+      "sha256": "3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-mod.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Strict Q-continuum policy layer. This module owns the Q policy implementation; `omega_q` re-exports it. It does not move Q DTOs out of `engine_types`. It validates the mandatory Q packet, gate...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "admission",
+      "authority",
+      "bridge_admission",
+      "bridge_packet",
+      "coda_cs_adapter",
+      "coda_stack",
+      "continuum",
+      "descent",
+      "errors",
+      "finite_qm_types",
+      "finite_shadow_exact",
+      "ledger",
+      "nine_condition_uplift",
+      "packet",
+      "probe",
+      "product_vertical_slice",
+      "spectral_layer_binding",
+      "spectral_membrane",
+      "transport",
+      "zeta",
+      "BoundaryRecord007be9bf",
+      "BoundaryError007be9bf",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "valid_packet",
+      "valid_qheld_request",
+      "rejects_packet_without_carrier",
+      "rejects_packet_without_composition",
+      "rejects_packet_without_observer",
+      "rejects_packet_without_finite_predictions",
+      "rejects_packet_without_transport",
+      "rejects_packet_without_residual",
+      "rejects_packet_without_terminal_request",
+      "invalid_qheld_is_classified_and_recorded_as_residual",
+      "terminal_within_scope_requires_supported_witness",
+      "terminal_within_scope_requires_no_in_scope_residuals",
+      "records_residual_without_authority",
+      "demotes_authority_after_in_scope_residual",
+      "representation_transport_requires_full_packet",
+      "continuum_claim_without_topology_is_refused",
+      "valid_ihara_zeta_candidate",
+      "admits_ihara_zeta_graph_rh_as_valid_q_packet",
+      "rejects_classical_rh_claim_without_finite_shadow",
+      "enforces_shadow_cannot_decode_source_directionality",
+      "maps_holonomy_artifact_without_terminal_overclaim",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2666,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/mod.rs\",\n    \"sha256\": \"3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-mod.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Strict Q-continuum policy layer. This module owns the Q policy implementation; `omega_q` re-exports it. It does not move Q DTOs out of `engine_types`. It validates the mandatory Q packet, gate...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"admission\",\n    \"authority\",\n    \"bridge_admission\",\n    \"bridge_packet\",\n    \"coda_cs_adapter\",\n    \"coda_stack\",\n    \"continuum\",\n    \"descent\",\n    \"errors\",\n    \"finite_qm_types\",\n    \"finite_shadow_exact\",\n    \"ledger\",\n    \"nine_condition_uplift\",\n    \"packet\",\n    \"probe\",\n    \"product_vertical_slice\",\n    \"spectral_layer_binding\",\n    \"spectral_membrane\",\n    \"transport\",\n    \"zeta\",\n    \"BoundaryRecord007be9bf\",\n    \"BoundaryError007be9bf\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"valid_packet\",\n    \"valid_qheld_request\",\n    \"rejects_packet_without_carrier\",\n    \"rejects_packet_without_composition\",\n    \"rejects_packet_without_observer\",\n    \"rejects_packet_without_finite_predictions\",\n    \"rejects_packet_without_transport\",\n    \"rejects_packet_without_residual\",\n    \"rejects_packet_without_terminal_request\",\n    \"invalid_qheld_is_classified_and_recorded_as_residual\",\n    \"terminal_within_scope_requires_supported_witness\",\n    \"terminal_within_scope_requires_no_in_scope_residuals\",\n    \"records_residual_without_authority\",\n    \"demotes_authority_after_in_scope_residual\",\n    \"representation_transport_requires_full_packet\",\n    \"continuum_claim_without_topology_is_refused\",\n    \"valid_ihara_zeta_candidate\",\n    \"admits_ihara_zeta_graph_rh_as_valid_q_packet\",\n    \"rejects_classical_rh_claim_without_finite_shadow\",\n    \"enforces_shadow_cannot_decode_source_directionality\",\n    \"maps_holonomy_artifact_without_terminal_overclaim\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/mod.rs",
+          "sha256": "3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-mod.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Strict Q-continuum policy layer. This module owns the Q policy implementation; `omega_q` re-exports it. It does not move Q DTOs out of `engine_types`. It validates the mandatory Q packet, gate...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "admission",
+          "authority",
+          "bridge_admission",
+          "bridge_packet",
+          "coda_cs_adapter",
+          "coda_stack",
+          "continuum",
+          "descent",
+          "errors",
+          "finite_qm_types",
+          "finite_shadow_exact",
+          "ledger",
+          "nine_condition_uplift",
+          "packet",
+          "probe",
+          "product_vertical_slice",
+          "spectral_layer_binding",
+          "spectral_membrane",
+          "transport",
+          "zeta",
+          "BoundaryRecord007be9bf",
+          "BoundaryError007be9bf",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "valid_packet",
+          "valid_qheld_request",
+          "rejects_packet_without_carrier",
+          "rejects_packet_without_composition",
+          "rejects_packet_without_observer",
+          "rejects_packet_without_finite_predictions",
+          "rejects_packet_without_transport",
+          "rejects_packet_without_residual",
+          "rejects_packet_without_terminal_request",
+          "invalid_qheld_is_classified_and_recorded_as_residual",
+          "terminal_within_scope_requires_supported_witness",
+          "terminal_within_scope_requires_no_in_scope_residuals",
+          "records_residual_without_authority",
+          "demotes_authority_after_in_scope_residual",
+          "representation_transport_requires_full_packet",
+          "continuum_claim_without_topology_is_refused",
+          "valid_ihara_zeta_candidate",
+          "admits_ihara_zeta_graph_rh_as_valid_q_packet",
+          "rejects_classical_rh_claim_without_finite_shadow",
+          "enforces_shadow_cannot_decode_source_directionality",
+          "maps_holonomy_artifact_without_terminal_overclaim",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "59eb2581d269f13f920d9d16c708893247a2de385cb8361facfc8849b9d98753"
+    }
+  ],
+  "current_contract": "59eb2581d269f13f920d9d16c708893247a2de385cb8361facfc8849b9d98753",
+  "current_scoring": "7a31a5ae4a7ebec47a128200860f973c46bba69d085a9782a669cf56d09cb063",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1484,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/mod.rs\",\n    \"sha256\": \"3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=19 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/coda/q/mod.rs\",\n      \"sha256\": \"3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/mod.rs",
+          "sha256": "3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=19 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/coda/q/mod.rs",
+            "sha256": "3e36c7f6f41328e12f0ac915fc3f15bc8d3c7ea87245c061fc8d064f8ee714bb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7a31a5ae4a7ebec47a128200860f973c46bba69d085a9782a669cf56d09cb063"
+    }
+  ]
+}

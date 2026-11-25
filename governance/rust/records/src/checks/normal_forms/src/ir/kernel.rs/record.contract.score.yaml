@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+      "sha256": "ffc4eeee008274d437b1d497b78eec5b2176685e87bd31f9136e61119637e338"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "WDP / OBNF witness micro-kernel (NF-IR layer 1). Ports `normal_forms/ir_kernel.py`. A kernel is the triple (carrier X, collapse map F: X -> Y, protected law L). [`evaluate_nf_kernel`] checks the level 00 admitted cut (support floor, irrefle",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Row",
+      "CollapsedImage",
+      "ConstructiveWitnessPair",
+      "LawMode",
+      "NFKernelSpec",
+      "KernelEvaluationReceipt",
+      "tuple_repr",
+      "str_tuple_repr",
+      "str_list",
+      "evaluate_nf_kernel",
+      "evaluate_nf_kernel_with",
+      "ordered_union",
+      "lower_fd_to_kernel_spec",
+      "evaluate_fds_via_kernel",
+      "lower_coda_mur_to_kernel_spec"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1516,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/ir/kernel.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/ir/kernel.rs\",\n    \"sha256\": \"ffc4eeee008274d437b1d497b78eec5b2176685e87bd31f9136e61119637e338\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/ir/kernel.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"WDP / OBNF witness micro-kernel (NF-IR layer 1). Ports `normal_forms/ir_kernel.py`. A kernel is the triple (carrier X, collapse map F: X -> Y, protected law L). [`evaluate_nf_kernel`] checks the level 00 admitted cut (support floor, irrefle\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Row\",\n    \"CollapsedImage\",\n    \"ConstructiveWitnessPair\",\n    \"LawMode\",\n    \"NFKernelSpec\",\n    \"KernelEvaluationReceipt\",\n    \"tuple_repr\",\n    \"str_tuple_repr\",\n    \"str_list\",\n    \"evaluate_nf_kernel\",\n    \"evaluate_nf_kernel_with\",\n    \"ordered_union\",\n    \"lower_fd_to_kernel_spec\",\n    \"evaluate_fds_via_kernel\",\n    \"lower_coda_mur_to_kernel_spec\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+          "sha256": "ffc4eeee008274d437b1d497b78eec5b2176685e87bd31f9136e61119637e338"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "WDP / OBNF witness micro-kernel (NF-IR layer 1). Ports `normal_forms/ir_kernel.py`. A kernel is the triple (carrier X, collapse map F: X -> Y, protected law L). [`evaluate_nf_kernel`] checks the level 00 admitted cut (support floor, irrefle",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Row",
+          "CollapsedImage",
+          "ConstructiveWitnessPair",
+          "LawMode",
+          "NFKernelSpec",
+          "KernelEvaluationReceipt",
+          "tuple_repr",
+          "str_tuple_repr",
+          "str_list",
+          "evaluate_nf_kernel",
+          "evaluate_nf_kernel_with",
+          "ordered_union",
+          "lower_fd_to_kernel_spec",
+          "evaluate_fds_via_kernel",
+          "lower_coda_mur_to_kernel_spec"
+        ]
+      },
+      "sha256": "401907fb3892ef57ef92ff8f508a0aca64f7ee29430df19f3bc4d1b446bd49c1"
+    }
+  ],
+  "current_contract": "401907fb3892ef57ef92ff8f508a0aca64f7ee29430df19f3bc4d1b446bd49c1",
+  "current_scoring": "7b1f24f61476ef7232d255ad0e9a063bb9d2d5fc2bb2149f59b19c67ea553ca6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1256,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/ir/kernel.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/ir/kernel.rs\",\n    \"sha256\": \"ffc4eeee008274d437b1d497b78eec5b2176685e87bd31f9136e61119637e338\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=22, cognitive_upper_bound=107, max_nesting=4\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 107,\n    \"file_max_ccn\": 22,\n    \"file_nloc\": 775,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/ir/kernel.rs",
+          "sha256": "ffc4eeee008274d437b1d497b78eec5b2176685e87bd31f9136e61119637e338"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=22, cognitive_upper_bound=107, max_nesting=4"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 107,
+          "file_max_ccn": 22,
+          "file_nloc": 775,
+          "max_nesting": 4,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "7b1f24f61476ef7232d255ad0e9a063bb9d2d5fc2bb2149f59b19c67ea553ca6"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+      "sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/RationalRepair.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+        "sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeTwo/RationalRepair.lean (483 lines, 20343 bytes): 47 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "rat_le_refl",
+      "neg_le_neg",
+      "sub_add_cancel_q",
+      "magnitude",
+      "magnitude_nonneg",
+      "le_magnitude",
+      "neg_le_magnitude",
+      "add_le_add",
+      "mul_le_mul_of_nonneg_left",
+      "mul_le_mul_of_nonneg_right",
+      "magnitude_add",
+      "sum",
+      "sum_add",
+      "sum_congr",
+      "sum_le_sum",
+      "sum_mul_left",
+      "applyMatrix",
+      "apply_add",
+      "repairCost",
+      "image_shift_costs",
+      "Vector3",
+      "linePotential",
+      "planePotential",
+      "lineReadout",
+      "planeReadout",
+      "line_quotient_coordinates",
+      "plane_quotient_coordinates",
+      "line_readout_section",
+      "plane_readout_section",
+      "weightedDefectCost",
+      "packet_cost_lower",
+      "packet_minima",
+      "sum_swap",
+      "sum_sub",
+      "magnitude_sum",
+      "sumRange",
+      "sum_append",
+      "prefix_step",
+      "prefix_indicator",
+      "prefix_telescope",
+      "cyclicCoboundary",
+      "circulation_unchanged",
+      "cycleCost",
+      "scalar_cycle_lower",
+      "concentratedPotential",
+      "concentrated_residual",
+      "scalar_cycle_attains",
+      "vectorCycleCost",
+      "vector_cost_by_coordinate",
+      "vector_cycle_minimum",
+      "magnitude_of_nonpos",
+      "magnitude_mul",
+      "weightedL1",
+      "columnMass",
+      "weighted_matrix_column_bound",
+      "basis",
+      "apply_basis",
+      "basis_mass",
+      "weighted_operator_norm",
+      "triangleWeights",
+      "triangleClaims",
+      "vector_triangle_minimum",
+      "incidence",
+      "two_by_three_operator_norm"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2482,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/RationalRepair.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/RationalRepair.lean\",\n    \"sha256\": \"000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/RationalRepair.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/RationalRepair.lean\",\n      \"sha256\": \"000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeTwo/RationalRepair.lean (483 lines, 20343 bytes): 47 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rat_le_refl\",\n    \"neg_le_neg\",\n    \"sub_add_cancel_q\",\n    \"magnitude\",\n    \"magnitude_nonneg\",\n    \"le_magnitude\",\n    \"neg_le_magnitude\",\n    \"add_le_add\",\n    \"mul_le_mul_of_nonneg_left\",\n    \"mul_le_mul_of_nonneg_right\",\n    \"magnitude_add\",\n    \"sum\",\n    \"sum_add\",\n    \"sum_congr\",\n    \"sum_le_sum\",\n    \"sum_mul_left\",\n    \"applyMatrix\",\n    \"apply_add\",\n    \"repairCost\",\n    \"image_shift_costs\",\n    \"Vector3\",\n    \"linePotential\",\n    \"planePotential\",\n    \"lineReadout\",\n    \"planeReadout\",\n    \"line_quotient_coordinates\",\n    \"plane_quotient_coordinates\",\n    \"line_readout_section\",\n    \"plane_readout_section\",\n    \"weightedDefectCost\",\n    \"packet_cost_lower\",\n    \"packet_minima\",\n    \"sum_swap\",\n    \"sum_sub\",\n    \"magnitude_sum\",\n    \"sumRange\",\n    \"sum_append\",\n    \"prefix_step\",\n    \"prefix_indicator\",\n    \"prefix_telescope\",\n    \"cyclicCoboundary\",\n    \"circulation_unchanged\",\n    \"cycleCost\",\n    \"scalar_cycle_lower\",\n    \"concentratedPotential\",\n    \"concentrated_residual\",\n    \"scalar_cycle_attains\",\n    \"vectorCycleCost\",\n    \"vector_cost_by_coordinate\",\n    \"vector_cycle_minimum\",\n    \"magnitude_of_nonpos\",\n    \"magnitude_mul\",\n    \"weightedL1\",\n    \"columnMass\",\n    \"weighted_matrix_column_bound\",\n    \"basis\",\n    \"apply_basis\",\n    \"basis_mass\",\n    \"weighted_operator_norm\",\n    \"triangleWeights\",\n    \"triangleClaims\",\n    \"vector_triangle_minimum\",\n    \"incidence\",\n    \"two_by_three_operator_norm\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+          "sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/RationalRepair.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+            "sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeTwo/RationalRepair.lean (483 lines, 20343 bytes): 47 theorems/lemmas, 21 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rat_le_refl",
+          "neg_le_neg",
+          "sub_add_cancel_q",
+          "magnitude",
+          "magnitude_nonneg",
+          "le_magnitude",
+          "neg_le_magnitude",
+          "add_le_add",
+          "mul_le_mul_of_nonneg_left",
+          "mul_le_mul_of_nonneg_right",
+          "magnitude_add",
+          "sum",
+          "sum_add",
+          "sum_congr",
+          "sum_le_sum",
+          "sum_mul_left",
+          "applyMatrix",
+          "apply_add",
+          "repairCost",
+          "image_shift_costs",
+          "Vector3",
+          "linePotential",
+          "planePotential",
+          "lineReadout",
+          "planeReadout",
+          "line_quotient_coordinates",
+          "plane_quotient_coordinates",
+          "line_readout_section",
+          "plane_readout_section",
+          "weightedDefectCost",
+          "packet_cost_lower",
+          "packet_minima",
+          "sum_swap",
+          "sum_sub",
+          "magnitude_sum",
+          "sumRange",
+          "sum_append",
+          "prefix_step",
+          "prefix_indicator",
+          "prefix_telescope",
+          "cyclicCoboundary",
+          "circulation_unchanged",
+          "cycleCost",
+          "scalar_cycle_lower",
+          "concentratedPotential",
+          "concentrated_residual",
+          "scalar_cycle_attains",
+          "vectorCycleCost",
+          "vector_cost_by_coordinate",
+          "vector_cycle_minimum",
+          "magnitude_of_nonpos",
+          "magnitude_mul",
+          "weightedL1",
+          "columnMass",
+          "weighted_matrix_column_bound",
+          "basis",
+          "apply_basis",
+          "basis_mass",
+          "weighted_operator_norm",
+          "triangleWeights",
+          "triangleClaims",
+          "vector_triangle_minimum",
+          "incidence",
+          "two_by_three_operator_norm"
+        ]
+      },
+      "sha256": "3eefe5841efc2fd39267b3b8d2f7647a95e784c65e8a1cc71f22f95329717446"
+    }
+  ],
+  "current_contract": "3eefe5841efc2fd39267b3b8d2f7647a95e784c65e8a1cc71f22f95329717446",
+  "current_scoring": "c23f78aebf4bed589c18bf2c0ec8b762175d8cddfd025bc64962c96f60660cbc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1028,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/RationalRepair.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/RationalRepair.lean\",\n    \"sha256\": \"000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/RationalRepair.lean\",\n      \"sha256\": \"000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 21,\n    \"line_count\": 483,\n    \"size_bytes\": 20343,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 47\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+          "sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+            "sha256": "000829ac046ab691398177e7b7234a82e35b6df7b4a8f1c871138f10f01fa56b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 21,
+          "line_count": 483,
+          "size_bytes": 20343,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 47
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c23f78aebf4bed589c18bf2c0ec8b762175d8cddfd025bc64962c96f60660cbc"
+    }
+  ]
+}

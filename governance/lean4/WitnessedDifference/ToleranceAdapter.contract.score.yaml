@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+      "sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ToleranceAdapter.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+        "sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ToleranceAdapter.lean (286 lines, 10045 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "absRat",
+      "absRat_nonneg",
+      "absRat_eq_zero_iff",
+      "absRat_add_le",
+      "absRat_neg_sub",
+      "Dist2",
+      "l1",
+      "pairDefect",
+      "IsTolerant",
+      "pairDefect_nonneg",
+      "pairDefect_eq_zero_iff",
+      "isTolerant_zero_iff",
+      "IsTolerant_mono",
+      "Dist4",
+      "marginal",
+      "l1_4",
+      "marginal_sub",
+      "l1_marginal_le",
+      "tolerant_of_within",
+      "fibreMass",
+      "sum_fibreMass",
+      "repairDist4",
+      "repairWeight_nonneg",
+      "fibreMass_repair",
+      "l1_repair",
+      "marginal_transport",
+      "restrict_extend",
+      "avgMarginal",
+      "scaleDist2",
+      "sum_avgMarginal",
+      "exists_repair",
+      "two_context_tolerance_iff",
+      "adaptTol",
+      "adaptTol_eq_inr_iff",
+      "adaptTol_succeeds_iff",
+      "adaptTol_mono",
+      "adaptTol_zero_iff_adapt",
+      "tolerant_adapter_signature"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1866,
+      "original_paths": [
+        "lean4/WitnessedDifference/ToleranceAdapter.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ToleranceAdapter.lean\",\n    \"sha256\": \"80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ToleranceAdapter.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ToleranceAdapter.lean\",\n      \"sha256\": \"80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ToleranceAdapter.lean (286 lines, 10045 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"absRat\",\n    \"absRat_nonneg\",\n    \"absRat_eq_zero_iff\",\n    \"absRat_add_le\",\n    \"absRat_neg_sub\",\n    \"Dist2\",\n    \"l1\",\n    \"pairDefect\",\n    \"IsTolerant\",\n    \"pairDefect_nonneg\",\n    \"pairDefect_eq_zero_iff\",\n    \"isTolerant_zero_iff\",\n    \"IsTolerant_mono\",\n    \"Dist4\",\n    \"marginal\",\n    \"l1_4\",\n    \"marginal_sub\",\n    \"l1_marginal_le\",\n    \"tolerant_of_within\",\n    \"fibreMass\",\n    \"sum_fibreMass\",\n    \"repairDist4\",\n    \"repairWeight_nonneg\",\n    \"fibreMass_repair\",\n    \"l1_repair\",\n    \"marginal_transport\",\n    \"restrict_extend\",\n    \"avgMarginal\",\n    \"scaleDist2\",\n    \"sum_avgMarginal\",\n    \"exists_repair\",\n    \"two_context_tolerance_iff\",\n    \"adaptTol\",\n    \"adaptTol_eq_inr_iff\",\n    \"adaptTol_succeeds_iff\",\n    \"adaptTol_mono\",\n    \"adaptTol_zero_iff_adapt\",\n    \"tolerant_adapter_signature\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+          "sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ToleranceAdapter.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+            "sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ToleranceAdapter.lean (286 lines, 10045 bytes): 26 theorems/lemmas, 11 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "absRat",
+          "absRat_nonneg",
+          "absRat_eq_zero_iff",
+          "absRat_add_le",
+          "absRat_neg_sub",
+          "Dist2",
+          "l1",
+          "pairDefect",
+          "IsTolerant",
+          "pairDefect_nonneg",
+          "pairDefect_eq_zero_iff",
+          "isTolerant_zero_iff",
+          "IsTolerant_mono",
+          "Dist4",
+          "marginal",
+          "l1_4",
+          "marginal_sub",
+          "l1_marginal_le",
+          "tolerant_of_within",
+          "fibreMass",
+          "sum_fibreMass",
+          "repairDist4",
+          "repairWeight_nonneg",
+          "fibreMass_repair",
+          "l1_repair",
+          "marginal_transport",
+          "restrict_extend",
+          "avgMarginal",
+          "scaleDist2",
+          "sum_avgMarginal",
+          "exists_repair",
+          "two_context_tolerance_iff",
+          "adaptTol",
+          "adaptTol_eq_inr_iff",
+          "adaptTol_succeeds_iff",
+          "adaptTol_mono",
+          "adaptTol_zero_iff_adapt",
+          "tolerant_adapter_signature"
+        ]
+      },
+      "sha256": "78195c0d2e5b49fb676f977425a5577baca5a40055d104fb19d7fef2544a2a77"
+    }
+  ],
+  "current_contract": "78195c0d2e5b49fb676f977425a5577baca5a40055d104fb19d7fef2544a2a77",
+  "current_scoring": "49a4915c62f5f0c4d8db4ac4a9ae49609199843f6831f4947c9063c35437a123",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1034,
+      "original_paths": [
+        "lean4/WitnessedDifference/ToleranceAdapter.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ToleranceAdapter.lean\",\n    \"sha256\": \"80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ToleranceAdapter.lean\",\n      \"sha256\": \"80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 286,\n    \"size_bytes\": 10045,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 26\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+          "sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ToleranceAdapter.lean",
+            "sha256": "80ea476538ed9971c7ae67a3c3fbadcecbebf5fac35daee7a1084fd743036ed3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 286,
+          "size_bytes": 10045,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 26
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "49a4915c62f5f0c4d8db4ac4a9ae49609199843f6831f4947c9063c35437a123"
+    }
+  ]
+}

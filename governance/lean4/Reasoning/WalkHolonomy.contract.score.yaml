@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/WalkHolonomy.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/WalkHolonomy.lean",
+      "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/WalkHolonomy.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/WalkHolonomy.lean",
+        "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/WalkHolonomy.lean (225 lines, 8620 bytes): 16 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Graph",
+      "Walk",
+      "tally",
+      "length",
+      "append",
+      "reverse",
+      "tally_append",
+      "tally_reverse",
+      "Exact",
+      "ClosedZero",
+      "PathIndep",
+      "exact_tally",
+      "exact_closed_zero",
+      "closed_zero_iff_path_indep",
+      "closed_zero_exact",
+      "exact_iff_closed_zero",
+      "transport",
+      "transport_append",
+      "transport_reverse",
+      "exact_transport_indep",
+      "tally_length_bound",
+      "reunion",
+      "twoStep",
+      "direct",
+      "reunion_tallies",
+      "reunion_scream",
+      "reunion_not_exact",
+      "chain",
+      "chain_exact_not_descending",
+      "oneLink",
+      "separate_exact_unequal"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "lean4/Reasoning/WalkHolonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/WalkHolonomy.lean\",\n    \"sha256\": \"a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/WalkHolonomy.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/WalkHolonomy.lean\",\n      \"sha256\": \"a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/WalkHolonomy.lean (225 lines, 8620 bytes): 16 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Graph\",\n    \"Walk\",\n    \"tally\",\n    \"length\",\n    \"append\",\n    \"reverse\",\n    \"tally_append\",\n    \"tally_reverse\",\n    \"Exact\",\n    \"ClosedZero\",\n    \"PathIndep\",\n    \"exact_tally\",\n    \"exact_closed_zero\",\n    \"closed_zero_iff_path_indep\",\n    \"closed_zero_exact\",\n    \"exact_iff_closed_zero\",\n    \"transport\",\n    \"transport_append\",\n    \"transport_reverse\",\n    \"exact_transport_indep\",\n    \"tally_length_bound\",\n    \"reunion\",\n    \"twoStep\",\n    \"direct\",\n    \"reunion_tallies\",\n    \"reunion_scream\",\n    \"reunion_not_exact\",\n    \"chain\",\n    \"chain_exact_not_descending\",\n    \"oneLink\",\n    \"separate_exact_unequal\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/WalkHolonomy.lean",
+          "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/WalkHolonomy.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/WalkHolonomy.lean",
+            "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/WalkHolonomy.lean (225 lines, 8620 bytes): 16 theorems/lemmas, 13 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Graph",
+          "Walk",
+          "tally",
+          "length",
+          "append",
+          "reverse",
+          "tally_append",
+          "tally_reverse",
+          "Exact",
+          "ClosedZero",
+          "PathIndep",
+          "exact_tally",
+          "exact_closed_zero",
+          "closed_zero_iff_path_indep",
+          "closed_zero_exact",
+          "exact_iff_closed_zero",
+          "transport",
+          "transport_append",
+          "transport_reverse",
+          "exact_transport_indep",
+          "tally_length_bound",
+          "reunion",
+          "twoStep",
+          "direct",
+          "reunion_tallies",
+          "reunion_scream",
+          "reunion_not_exact",
+          "chain",
+          "chain_exact_not_descending",
+          "oneLink",
+          "separate_exact_unequal"
+        ]
+      },
+      "sha256": "c57767a173bfffe0ad54f99fd6b0c9f358312979d21b5909352015635057a03f"
+    }
+  ],
+  "current_contract": "c57767a173bfffe0ad54f99fd6b0c9f358312979d21b5909352015635057a03f",
+  "current_scoring": "3592aeb8d7fb1ab45bfd31aecf67742613cdc258f4205632877d7d426c861307",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1005,
+      "original_paths": [
+        "lean4/Reasoning/WalkHolonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/WalkHolonomy.lean\",\n    \"sha256\": \"a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/WalkHolonomy.lean\",\n      \"sha256\": \"a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 13,\n    \"line_count\": 225,\n    \"size_bytes\": 8620,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/WalkHolonomy.lean",
+          "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/WalkHolonomy.lean",
+            "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 13,
+          "line_count": 225,
+          "size_bytes": 8620,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3592aeb8d7fb1ab45bfd31aecf67742613cdc258f4205632877d7d426c861307"
+    }
+  ]
+}

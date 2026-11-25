@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/homology/src/primitive_decomposition.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/homology/src/primitive_decomposition.rs",
+      "sha256": "eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:primitive_decomposition.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/homology/src/primitive_decomposition.rs and live SHA-256 eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "§ 6: Primitive Decomposition A proposed split $S = \\bigsqcup_i S_i$ is licensed only when quotient separability is certified: $$C^1_S = \\bigoplus_i C^1_{S_i}, \\quad \\text{im}(d_0) \\cap C^1_S = \\bigoplus_i \\text{im}(d_{0,i})$$ Only then may ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PrimitiveStatus",
+      "DirectSumSplit",
+      "SplitError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1280,
+      "original_paths": [
+        "code/rust/src/homology/src/primitive_decomposition.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/primitive_decomposition.rs\",\n    \"sha256\": \"eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_homology:src:homology:src:primitive_decomposition.rs\",\n  \"purpose\": \"§ 6: Primitive Decomposition A proposed split $S = \\\\bigsqcup_i S_i$ is licensed only when quotient separability is certified: $$C^1_S = \\\\bigoplus_i C^1_{S_i}, \\\\quad \\\\text{im}(d_0) \\\\cap C^1_S = \\\\bigoplus_i \\\\text{im}(d_{0,i})$$ Only then may \",\n  \"symbols\": [\n    \"PrimitiveStatus\",\n    \"DirectSumSplit\",\n    \"SplitError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/homology/src/primitive_decomposition.rs and live SHA-256 eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/primitive_decomposition.rs",
+          "sha256": "eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:primitive_decomposition.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/homology/src/primitive_decomposition.rs and live SHA-256 eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "§ 6: Primitive Decomposition A proposed split $S = \\bigsqcup_i S_i$ is licensed only when quotient separability is certified: $$C^1_S = \\bigoplus_i C^1_{S_i}, \\quad \\text{im}(d_0) \\cap C^1_S = \\bigoplus_i \\text{im}(d_{0,i})$$ Only then may ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PrimitiveStatus",
+          "DirectSumSplit",
+          "SplitError"
+        ]
+      },
+      "sha256": "ed98c1fed287ffdeb5b372b388ec356237e1fad5f96dded6b3d931a0ee929a05"
+    }
+  ],
+  "current_contract": "ed98c1fed287ffdeb5b372b388ec356237e1fad5f96dded6b3d931a0ee929a05",
+  "current_scoring": "a3d46a1be002fdd8e6e5260a06833d8ea0085223425f8f139ee8ca64eaedd0b9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1851,
+      "original_paths": [
+        "code/rust/src/homology/src/primitive_decomposition.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/primitive_decomposition.rs\",\n    \"sha256\": \"eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:primitive_decomposition.rs, AuthorityEffect=None, and 3 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=24, max_nesting=3 -> C.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 119,\n    \"file_total_ccn\": 31,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 24,\n    \"max_nesting\": 3,\n    \"method_count\": 9\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/homology/src/primitive_decomposition.rs\",\n      \"sha256\": \"eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/primitive_decomposition.rs",
+          "sha256": "eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:primitive_decomposition.rs, AuthorityEffect=None, and 3 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=24, max_nesting=3 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/homology/src/primitive_decomposition.rs",
+            "sha256": "eed49340f83ae1def4bef95377cc7713048b08c0c1a0d1ff910d609e0f4f53a2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 24,
+          "file_max_ccn": 7,
+          "file_nloc": 119,
+          "file_total_ccn": 31,
+          "max_nesting": 3,
+          "method_count": 9
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a3d46a1be002fdd8e6e5260a06833d8ea0085223425f8f139ee8ca64eaedd0b9"
+    }
+  ]
+}

@@ -10167,6 +10167,66 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.ValidTimelikeJunction",
+      "source": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",
+      "theorems_checked": 25,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.MetricInducedReggeHolonomy",
+      "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
+      "theorems_checked": 71,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ChalmersCoreBridge",
+      "source": "lean4/WitnessedDifference/ChalmersCoreBridge.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.CechToHolonomyBridge",
+      "source": "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.DyadicEncounterHandover",
+      "source": "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "WitnessedDifference.ReggeRenormalizationGate",
+      "source": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -175516,6 +175576,339 @@
           "experiments/computation/from_u0_to_computation/paper.md"
         ]
       }
+    },
+    {
+      "id": "DER-16573",
+      "code": "CHALMERS-PATH2-JUNCTION",
+      "title": "Timelike arm-junction pairing, S3 vertex regauging invariance, and SR shadow obstruction",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Couples Reasoning.EncounterClocks timelike (u, v) legs with 4-leg interferometer arm pairings and S3 plaquette connections, separating unordered leg-bag quotients (-16 vs 0) and obstructing SRShadowView against tidal holonomy (e vs c021) across 1,296 vertex regaugings on S0_lean_core_host.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+        "lean_module": "WitnessedDifference.ValidTimelikeJunction",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",
+        "lean_theorems": [
+          "valid_timelike_sq_and_pos",
+          "leg_uv_product_eq_dtau_sq",
+          "junctionCrossUV_twice_eq_uv",
+          "arm_interval_eq_dtau_sq_plus_cross",
+          "mulS3_assoc",
+          "invS3_mul_cancel_left",
+          "cancelMidS3",
+          "cancelMid2S3",
+          "hol_regauge_raw",
+          "plaquette_holonomy_regauge_conjugation",
+          "conj_e_eq_e",
+          "conj_c021_props",
+          "bareLeg_leBool_total",
+          "bareLeg_leBool_antisymm",
+          "bareLeg_leBool_trans",
+          "insertLeg_comm",
+          "sortBareLegs_swap01",
+          "sortBareLegs_swap12",
+          "sortBareLegs_swap23",
+          "lorentzLeg_flipDx_toBare",
+          "q_bag_bare_invariances",
+          "valid_timelike_junction_sep",
+          "sr_only_terms_loses_gr_readout",
+          "regauge_invariance_across_all_vertex_gauges",
+          "encounter_clocks_uv_calibration_bridge"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16574",
+      "code": "CHALMERS-PATH1-METRIC-REGGE",
+      "title": "Metric-induced SO(4) Regge hinge holonomy from Cayley-Menger Schur inner products",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Derives So4Q star-loop holonomy directly from exact Cayley-Menger normal determinants and Schur-complement inner products on Pythagorean plane rotations, enforcing cyclic shared-face metric compatibility (sectorsMetricCompatibleB) on MetricHingeStar, separating flatMetricLoop (4*p_+ = 4) from curvedMetricLoop (m_22 = 277729/390625, 4*p_+ = 1336708/390625) with four hostile term-drop and ungluable-5-sector mimics on S0_lean_core_host; OWE-10705 remains OWED.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+        "lean_module": "WitnessedDifference.MetricInducedReggeHolonomy",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
+        "lean_theorems": [
+          "det_mat4",
+          "fin4_all",
+          "sumFin4_expand",
+          "matId4_eq",
+          "matTrans_trans",
+          "matTrans_mul",
+          "matTrans_id",
+          "trace4_mul_comm",
+          "So4Q.ext",
+          "So4Q.mul_assoc",
+          "So4Q.id_mul",
+          "So4Q.mul_id",
+          "So4Q.trace_conj",
+          "So4Q.conj_ne_id_of_ne_id",
+          "So4Q.e22_conj_of_stabilizesE2",
+          "q_zero_add",
+          "q_add_zero",
+          "q_zero_mul",
+          "q_mul_zero",
+          "q_one_mul",
+          "q_mul_one",
+          "q_cs_sq",
+          "q_neg_sq",
+          "q_sq_neg",
+          "q_cross_neg_r",
+          "q_cross_neg_l",
+          "planeRotMat_orthogLeft_01",
+          "planeRotMat_orthogLeft_12",
+          "planeRotMat_orthogLeft_23",
+          "planeRotMat_orthogLeft_02",
+          "planeRotMat_orthogLeft_03",
+          "planeRotMat_orthogLeft_13",
+          "planeRotMat_orthogLeft",
+          "planeRotMat_orthogRight_01",
+          "planeRotMat_orthogRight_12",
+          "planeRotMat_orthogRight_23",
+          "planeRotMat_orthogRight_02",
+          "planeRotMat_orthogRight_03",
+          "planeRotMat_orthogRight_13",
+          "planeRotMat_orthogRight",
+          "planeRotMat_det1",
+          "pyth_mul",
+          "planeRot_mul_01",
+          "planeRot_mul_12",
+          "planeRot_mul_23",
+          "planeRot_mul_02",
+          "planeRot_mul_03",
+          "planeRot_mul_13",
+          "planeRot_mul",
+          "planeRot_1_0",
+          "pyth_neg_sin",
+          "concrete_sectors_schur_values",
+          "ungluable_five_asymmetric_sectors_rejected",
+          "planeRot_congr",
+          "flatFourSectorStar_holonomy",
+          "flatThreeSectorStar_holonomy",
+          "curvedFourSectorStar_holonomy",
+          "curvedFiveSectorStar_holonomy",
+          "planeRot_ne_id_of_c_ne_one",
+          "curved_comm_13_entry",
+          "star_holonomy_examples",
+          "flatMetricLoop_holonomy",
+          "curvedMetricLoop_holonomy_eq",
+          "curvedMetricLoop_m22",
+          "curvedMetricLoop_holonomy_ne_id",
+          "curvedMetricLoop_pPlus",
+          "metric_induced_loop_sep_of",
+          "metric_induced_loop_sep",
+          "hostile_drop_pythagorean_normal_rotation",
+          "hostile_drop_clock_phase_calibration",
+          "hostile_drop_hinge_orientation_gluing"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
+          "code/rust/src/omega_general_relativity/src/certified_dihedral.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-16575",
+      "code": "CHALMERS-CORE-BRIDGE",
+      "title": "Mainline enacted-carrier, S3 conjugacy, and Prop. 2 dark-copy collision bridge",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Mainlines S3 group laws, mRefl (9x12 = 108 transitions), PiShadowTerms regauging commutation, bare-shadow zero-leak separation, PubliclyGrounded null-lift invariance, and Gate 0 EnactedCarrierPi x Bool dark-copy collision witness on S0_lean_core_host.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ChalmersCoreBridge.lean",
+        "lean_module": "WitnessedDifference.ChalmersCoreBridge",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json",
+        "lean_theorems": [
+          "s3_group_and_conjugacy_laws",
+          "core_mRefl_108_transition_count",
+          "hol_regauge_conjugation",
+          "evalS3_conj_fixed_eq",
+          "core_enacted_carrier_pi_shadow_commutation_and_erasure",
+          "core_publicly_grounded_bridge_preserves_null_lifts",
+          "core_bare_shadow_terms_zero_leak",
+          "chalmers_core_bridge_obstruction_witness"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16576",
+      "code": "CHALMERS-PATH3-CECH-HOLONOMY",
+      "title": "C5 Z2 Cech contextuality, CH-07 19-sector Q(sqrt(2)) cocycle, and S3 tidal holonomy bridge",
+      "bucket": "DERIVED",
+      "status_detail": "DERIVED_CONDITIONALLY",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Bridges C5 5-qubit cycle-graph vs maximally mixed 180-entry 2-marginal report equality and 5-context stabilizer separation (unnormalized 32 vs 0; normalized 1 vs 0) with nonzero H1Z2 class, CH-07 19-sector 12-qubit triangle cocycle bounds ((9+3*sqrt(2))/16 > 5/8 > 1/2), and S3 tidal loop invariance across 1,296 vertex regaugings with zero Z2 homomorphism detectors on S0_lean_core_host and ruler_presentation_terms.",
+      "holds_on": [
+        "S0_lean_core_host",
+        "ruler_presentation_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/CechToHolonomyBridge.lean",
+        "lean_module": "WitnessedDifference.CechToHolonomyBridge",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json",
+        "lean_theorems": [
+          "c5_report_shape",
+          "c5_action_marginals",
+          "c5_equal_reports",
+          "c5_stabilizer_values",
+          "c5_no_stabilizer_from_report",
+          "c5_basis_parity_zero",
+          "c5_parity_class_nonzero",
+          "c5_retraction_defect",
+          "ch07_19_sector_triangle_bounds",
+          "gr_tidal_loop_regauge_invariant",
+          "no_z2_hom_detects_s3_commutator",
+          "cech_to_holonomy_bridge",
+          "hostile_drop_qmPhaseTerms_collapses_ghz_and_c5",
+          "hostile_drop_grHolonomyTerms_collapses_tidal_detector"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+          "code/rust/tests/spine/information.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/cech_to_holonomy_bridge.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-16577",
+      "code": "CHALMERS-PATH4-DYADIC-HANDOVER",
+      "title": "Dyadic encounter handover, 2-bit sealed testimony lower bound, and Prop. 2 dark-copy persistence",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Separates intersubjective O_coord from public packets (0/16), establishes 16/16 descent on sealed testimony with a k >= 4 (2-bit) extra-symbol lower bound on deterministic q_pub x Fin k decoders, preserves dark-copy non-factoring across 64 Prop. 2 states, and isolates 5 hostile mimics on S0_lean_core_host.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/DyadicEncounterHandover.lean",
+        "lean_module": "WitnessedDifference.DyadicEncounterHandover",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json",
+        "lean_theorems": [
+          "dyadic_public_insufficiency",
+          "dyadic_sealed_descends_and_needs_two_bits",
+          "dyadic_handover_coord_vs_stalk",
+          "hostile_drop_survives_nt_bijection",
+          "hostile_drop_all_null_quantified",
+          "hostile_drop_shared_sheet_terms",
+          "hostile_drop_no_signalling",
+          "hostile_drop_verdict_certificate_dark_twin"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+          "code/rust/tests/spine/information.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/dyadic_encounter_handover.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-16578",
+      "code": "CHALMERS-PATH5-REGGE-RENORM",
+      "title": "Dyadic Regge UV regulator convergence vs shape-regularity blow-up and TriSqLinks obstruction",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "Unifies dyadic 4^(-n) discrete Ricci convergence and exact 8-child box volume scaling with shape-regularity negative controls, finite TriSqLinks area/deficit obstructions, F-02 bare-shadow erasure, and exact 4D freudenthal_refine_16 volume conservation on S0_lean_core_host; OWE-10706 remains OWED.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
+        "lean_module": "WitnessedDifference.ReggeRenormalizationGate",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json",
+        "lean_theorems": [
+          "m6_renorm_uv_regulator",
+          "hostile_drop_shape_regularity_refinement_dichotomy",
+          "hostile_drop_triSqLinks_and_f02_shadow_gate"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
+          "code/rust/tests/spine/information.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+        ],
+        "rust_modules": [
+          "code/rust/src/spine/information/regge_renormalization_gate.rs",
+          "code/rust/src/omega_general_relativity/src/exact_regge/refinement.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -242628,6 +243021,192 @@
       "to": "OWE-51",
       "kind": "motivates_bridge",
       "note": "Unifies finite boundary projections across witness lists, support, counting, signs, and Z[i] without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16573",
+      "kind": "supplies_terms",
+      "note": "Supplies S0_lean_core_host verification host."
+    },
+    {
+      "from": "DER-16570",
+      "to": "DER-16573",
+      "kind": "derives",
+      "note": "Imports EncounterClocks timelike calibration laws and validTimelike legs."
+    },
+    {
+      "from": "DER-16565",
+      "to": "DER-16573",
+      "kind": "derives",
+      "note": "Specializes core discrete interferometer witness structures."
+    },
+    {
+      "from": "DER-16566",
+      "to": "DER-16573",
+      "kind": "derives",
+      "note": "Couples S3 regauged holonomy readout across timelike arm pairings."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16574",
+      "kind": "supplies_terms",
+      "note": "Supplies S0_lean_core_host verification host."
+    },
+    {
+      "from": "DER-14502",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "Uses LocalGlobalObstructionSchema separation frame."
+    },
+    {
+      "from": "DER-16573",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "Lifts timelike arm loops to metric-induced SO(4) Schur holonomy."
+    },
+    {
+      "from": "DER-16568",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "Builds on closed interferometer Regge star and clock phase calibration."
+    },
+    {
+      "from": "DER-16574",
+      "to": "OWE-10705",
+      "kind": "extends_to",
+      "note": "Supplies metric-induced SO(4) star holonomy bridge; OWE-10705 remains OWED for full 3+1D dynamics."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16575",
+      "kind": "supplies_terms",
+      "note": "Supplies S0_lean_core_host verification host."
+    },
+    {
+      "from": "DER-14502",
+      "to": "DER-16575",
+      "kind": "derives",
+      "note": "Connects core carrier shadows into LocalGlobalObstructionSchema."
+    },
+    {
+      "from": "DER-16565",
+      "to": "DER-16575",
+      "kind": "derives",
+      "note": "Mainlines S3, mRefl, and EnactedCarrierPi shadow primitives."
+    },
+    {
+      "from": "DER-16569",
+      "to": "DER-16575",
+      "kind": "derives",
+      "note": "Mainlines Prop. 2 dark-copy collision and PubliclyGrounded null-lift invariance."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16576",
+      "kind": "supplies_terms",
+      "note": "Supplies S0_lean_core_host verification host."
+    },
+    {
+      "from": "OWE-10707",
+      "to": "DER-16576",
+      "kind": "supplies_terms",
+      "note": "Supplies ruler_presentation_terms for nonabelian S3 curvature shadow separation."
+    },
+    {
+      "from": "DER-14501",
+      "to": "DER-16576",
+      "kind": "derives",
+      "note": "Uses CechContextCohomology Z2 H1Z2 obstruction and parity functionals."
+    },
+    {
+      "from": "DER-14603",
+      "to": "DER-16576",
+      "kind": "derives",
+      "note": "Uses ClassicalZeroClassRetract section/retraction parity defect."
+    },
+    {
+      "from": "DER-14701",
+      "to": "DER-16576",
+      "kind": "derives",
+      "note": "Uses NonabelianCurvatureShadow commutator vanishing under abelian shadows."
+    },
+    {
+      "from": "DER-16575",
+      "to": "DER-16576",
+      "kind": "derives",
+      "note": "Uses ChalmersCoreBridge S3 and enacted shadow carrier."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16577",
+      "kind": "supplies_terms",
+      "note": "Supplies S0_lean_core_host verification host."
+    },
+    {
+      "from": "DER-16571",
+      "to": "DER-16577",
+      "kind": "derives",
+      "note": "Composes EncounterTestimony pulse/sealedAnswer into dyadic two-booth trials."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-16577",
+      "kind": "derives",
+      "note": "Uses ReportDescent Descends and fin_injective_le 2-bit lower bound."
+    },
+    {
+      "from": "DER-15022",
+      "to": "DER-16577",
+      "kind": "derives",
+      "note": "Uses ResidueRefinement report extension laws."
+    },
+    {
+      "from": "DER-12611",
+      "to": "DER-16577",
+      "kind": "derives",
+      "note": "Uses NoSignallingCore 2x2x2x2 checkNoSignalling soundness and tables."
+    },
+    {
+      "from": "DER-16575",
+      "to": "DER-16577",
+      "kind": "derives",
+      "note": "Uses ChalmersCoreBridge Prop. 2 dark-copy and encounter closure terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16578",
+      "kind": "supplies_terms",
+      "note": "Supplies S0_lean_core_host verification host."
+    },
+    {
+      "from": "DER-15012",
+      "to": "DER-16578",
+      "kind": "derives",
+      "note": "Uses CurvatureRefinement dyadic contraction vs torus-cap/lantern/hemisphere controls."
+    },
+    {
+      "from": "DER-15009",
+      "to": "DER-16578",
+      "kind": "derives",
+      "note": "Uses FiniteCorrespondenceGate ReggeSqLinkPres non-descent witnesses."
+    },
+    {
+      "from": "DER-16207",
+      "to": "DER-16578",
+      "kind": "derives",
+      "note": "Uses BoxSubdivision exact 8-child volume conservation."
+    },
+    {
+      "from": "DER-16574",
+      "to": "DER-16578",
+      "kind": "derives",
+      "note": "Pairs metric-induced star holonomy with UV refinement regulator bounds."
+    },
+    {
+      "from": "DER-16578",
+      "to": "OWE-10706",
+      "kind": "extends_to",
+      "note": "Extends dyadic Regge renormalization gate toward OWE-10706; OWE-10706 remains OWED."
     }
   ],
   "terms_catalog": {
@@ -242750,7 +243329,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2089,
+      "count": 2095,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -242763,9 +243342,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2089 derived results (checked by 23391 constructive Lean 4.33.0 theorems across 961 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23520 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4790-node derivation DAG is explicitly typed as DERIVED (2089), OWED (2691), or IMAGINED (10), all 23391 theorems across 961 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4796-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2691), or IMAGINED (10), all 23520 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

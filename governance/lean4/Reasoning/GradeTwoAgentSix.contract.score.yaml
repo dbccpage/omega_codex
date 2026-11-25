@@ -1,0 +1,174 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeTwoAgentSix.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeTwoAgentSix.lean",
+      "sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwoAgentSix.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeTwoAgentSix.lean (185 lines, 8030 bytes): 15 theorems/lemmas, 10 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sameAnswers",
+      "refine",
+      "refine_is_kernel_meet",
+      "refine_is_coarsest",
+      "det3",
+      "isingCharPoly",
+      "ising_char_poly_factorization",
+      "counterLiveCount",
+      "counterStates",
+      "counter_live_count",
+      "counter_twice",
+      "counter_moore_state_count",
+      "counterfactualAnswers",
+      "counterfactual_membership",
+      "preconditionValues",
+      "precondition_exact",
+      "shown_from_complete_cases",
+      "refuted_from_one_case",
+      "missing_case_refuses_shown",
+      "separation_blocks_identification",
+      "ReleaseRow",
+      "releaseRowValid",
+      "releaseValid",
+      "release_valid_iff",
+      "diamond_chord_defect_census",
+      "prism_chord_defect_census"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1689,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwoAgentSix.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwoAgentSix.lean\",\n    \"sha256\": \"86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwoAgentSix.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwoAgentSix.lean\",\n      \"sha256\": \"86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeTwoAgentSix.lean (185 lines, 8030 bytes): 15 theorems/lemmas, 10 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sameAnswers\",\n    \"refine\",\n    \"refine_is_kernel_meet\",\n    \"refine_is_coarsest\",\n    \"det3\",\n    \"isingCharPoly\",\n    \"ising_char_poly_factorization\",\n    \"counterLiveCount\",\n    \"counterStates\",\n    \"counter_live_count\",\n    \"counter_twice\",\n    \"counter_moore_state_count\",\n    \"counterfactualAnswers\",\n    \"counterfactual_membership\",\n    \"preconditionValues\",\n    \"precondition_exact\",\n    \"shown_from_complete_cases\",\n    \"refuted_from_one_case\",\n    \"missing_case_refuses_shown\",\n    \"separation_blocks_identification\",\n    \"ReleaseRow\",\n    \"releaseRowValid\",\n    \"releaseValid\",\n    \"release_valid_iff\",\n    \"diamond_chord_defect_census\",\n    \"prism_chord_defect_census\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwoAgentSix.lean",
+          "sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwoAgentSix.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwoAgentSix.lean",
+            "sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeTwoAgentSix.lean (185 lines, 8030 bytes): 15 theorems/lemmas, 10 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sameAnswers",
+          "refine",
+          "refine_is_kernel_meet",
+          "refine_is_coarsest",
+          "det3",
+          "isingCharPoly",
+          "ising_char_poly_factorization",
+          "counterLiveCount",
+          "counterStates",
+          "counter_live_count",
+          "counter_twice",
+          "counter_moore_state_count",
+          "counterfactualAnswers",
+          "counterfactual_membership",
+          "preconditionValues",
+          "precondition_exact",
+          "shown_from_complete_cases",
+          "refuted_from_one_case",
+          "missing_case_refuses_shown",
+          "separation_blocks_identification",
+          "ReleaseRow",
+          "releaseRowValid",
+          "releaseValid",
+          "release_valid_iff",
+          "diamond_chord_defect_census",
+          "prism_chord_defect_census"
+        ]
+      },
+      "sha256": "7e8e500fca6d36ea6c376b407764b551984d9cc002dacec6ccc5344da02625e1"
+    }
+  ],
+  "current_contract": "7e8e500fca6d36ea6c376b407764b551984d9cc002dacec6ccc5344da02625e1",
+  "current_scoring": "76a47065a464c1ab18173d8dfeed3c1f9b4de287c266fa0a0af30d7a86d561a3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1013,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwoAgentSix.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwoAgentSix.lean\",\n    \"sha256\": \"86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwoAgentSix.lean\",\n      \"sha256\": \"86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 10,\n    \"line_count\": 185,\n    \"size_bytes\": 8030,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 15\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwoAgentSix.lean",
+          "sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwoAgentSix.lean",
+            "sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 10,
+          "line_count": 185,
+          "size_bytes": 8030,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 15
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "76a47065a464c1ab18173d8dfeed3c1f9b4de287c266fa0a0af30d7a86d561a3"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/src/hash.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/src/hash.rs",
+      "sha256": "61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-hash.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Primitive — **fingerprint**: the replay hash. Crate boundary: coda-carrier. Source: `export.regime_sha256`, which hashes a sorted-key JSON serialisation of the regime, and `verify_full_export`...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "fnv1a64",
+      "regime_fingerprint",
+      "hex",
+      "FnvLawError",
+      "certify_incremental",
+      "fmt",
+      "absorb",
+      "verify_fnv_constants",
+      "taken",
+      "extending_the_state_matches_the_concatenation",
+      "an_empty_block_is_refused",
+      "equal_regimes_have_equal_fingerprints_and_a_change_moves_it",
+      "a_supply_does_not_move_the_fingerprint"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1458,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/hash.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/hash.rs\",\n    \"sha256\": \"61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-hash.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Primitive — **fingerprint**: the replay hash. Crate boundary: coda-carrier. Source: `export.regime_sha256`, which hashes a sorted-key JSON serialisation of the regime, and `verify_full_export`...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fnv1a64\",\n    \"regime_fingerprint\",\n    \"hex\",\n    \"FnvLawError\",\n    \"certify_incremental\",\n    \"fmt\",\n    \"absorb\",\n    \"verify_fnv_constants\",\n    \"taken\",\n    \"extending_the_state_matches_the_concatenation\",\n    \"an_empty_block_is_refused\",\n    \"equal_regimes_have_equal_fingerprints_and_a_change_moves_it\",\n    \"a_supply_does_not_move_the_fingerprint\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/hash.rs",
+          "sha256": "61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-hash.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Primitive — **fingerprint**: the replay hash. Crate boundary: coda-carrier. Source: `export.regime_sha256`, which hashes a sorted-key JSON serialisation of the regime, and `verify_full_export`...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fnv1a64",
+          "regime_fingerprint",
+          "hex",
+          "FnvLawError",
+          "certify_incremental",
+          "fmt",
+          "absorb",
+          "verify_fnv_constants",
+          "taken",
+          "extending_the_state_matches_the_concatenation",
+          "an_empty_block_is_refused",
+          "equal_regimes_have_equal_fingerprints_and_a_change_moves_it",
+          "a_supply_does_not_move_the_fingerprint"
+        ]
+      },
+      "sha256": "c1352061244dbe691faee45a080dbfff0cf6e2fbe15f7dd914126888c0d04d3f"
+    }
+  ],
+  "current_contract": "c1352061244dbe691faee45a080dbfff0cf6e2fbe15f7dd914126888c0d04d3f",
+  "current_scoring": "3f85bdad3c5654cb266a704e410d13420eed602afaade2fdd0c14933d291b107",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1500,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/hash.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/hash.rs\",\n    \"sha256\": \"61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=10, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/src/hash.rs\",\n      \"sha256\": \"61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/hash.rs",
+          "sha256": "61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=10, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/src/hash.rs",
+            "sha256": "61681c1262f3550d01a5b138c782239088ec546a874d4fbdecdc0ed3cf551f98"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "3f85bdad3c5654cb266a704e410d13420eed602afaade2fdd0c14933d291b107"
+    }
+  ]
+}

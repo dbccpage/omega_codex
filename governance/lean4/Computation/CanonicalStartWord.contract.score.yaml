@@ -1,0 +1,166 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/CanonicalStartWord.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/CanonicalStartWord.lean",
+      "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:CanonicalStartWord",
+    "symbols": [
+      "bits",
+      "canonical",
+      "start_rep",
+      "write",
+      "nameWord",
+      "write_pos",
+      "name_injective",
+      "render",
+      "render_zero",
+      "render_pos",
+      "update",
+      "updateR",
+      "finish",
+      "invariant",
+      "remaining",
+      "steps",
+      "stepsR",
+      "exhausted",
+      "renderR",
+      "start_name_computable",
+      "closure_under_start",
+      "interpreter_bundle"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/CanonicalStartWord.lean at sha256 c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/CanonicalStartWord.lean",
+        "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c"
+      }
+    ]
+  },
+  "current_contract": "1c33d4b5bff6cb82dd5f1bf9c54be679851314624519f9d15952b3b5baf22bdf",
+  "current_scoring": "8a09a1e3efde6b78e5e218ba1ecc9d0ce5bc113960a9e8e6d3c3e84e086e087f",
+  "contract_history": [
+    {
+      "sha256": "1c33d4b5bff6cb82dd5f1bf9c54be679851314624519f9d15952b3b5baf22bdf",
+      "bytes": 1458,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CanonicalStartWord.lean",
+          "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:CanonicalStartWord",
+        "symbols": [
+          "bits",
+          "canonical",
+          "start_rep",
+          "write",
+          "nameWord",
+          "write_pos",
+          "name_injective",
+          "render",
+          "render_zero",
+          "render_pos",
+          "update",
+          "updateR",
+          "finish",
+          "invariant",
+          "remaining",
+          "steps",
+          "stepsR",
+          "exhausted",
+          "renderR",
+          "start_name_computable",
+          "closure_under_start",
+          "interpreter_bundle"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/CanonicalStartWord.lean at sha256 c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/CanonicalStartWord.lean",
+            "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CanonicalStartWord.lean\",\n    \"sha256\": \"c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:CanonicalStartWord\",\n  \"symbols\": [\n    \"bits\",\n    \"canonical\",\n    \"start_rep\",\n    \"write\",\n    \"nameWord\",\n    \"write_pos\",\n    \"name_injective\",\n    \"render\",\n    \"render_zero\",\n    \"render_pos\",\n    \"update\",\n    \"updateR\",\n    \"finish\",\n    \"invariant\",\n    \"remaining\",\n    \"steps\",\n    \"stepsR\",\n    \"exhausted\",\n    \"renderR\",\n    \"start_name_computable\",\n    \"closure_under_start\",\n    \"interpreter_bundle\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/CanonicalStartWord.lean at sha256 c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CanonicalStartWord.lean\",\n      \"sha256\": \"c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CanonicalStartWord.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "8a09a1e3efde6b78e5e218ba1ecc9d0ce5bc113960a9e8e6d3c3e84e086e087f",
+      "bytes": 1166,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/CanonicalStartWord.lean",
+          "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 201,
+          "size_bytes": 9798,
+          "theorem_count": 15,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 22
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/CanonicalStartWord.lean",
+            "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/CanonicalStartWord.lean\",\n    \"sha256\": \"c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 201,\n    \"size_bytes\": 9798,\n    \"theorem_count\": 15,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 22\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/CanonicalStartWord.lean\",\n      \"sha256\": \"c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/CanonicalStartWord.lean"
+      ]
+    }
+  ]
+}

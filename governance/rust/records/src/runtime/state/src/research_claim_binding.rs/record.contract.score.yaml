@@ -1,0 +1,159 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+      "sha256": "7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/state/src/research_claim_binding.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:state:src:research_claim_binding",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+        "sha256": "7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "S07-001 paper-claim to program binding. The verifier binds one claim to frozen source, Rust, Lean, citation, and witness identities. It emits evidence only: it cannot publish a paper, activate a gate, record human promotion, or create authority.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CLAIM_BINDING_PACKET_SCHEMA_V1",
+      "CLAIM_BINDING_VERIFICATION_SCHEMA_V1",
+      "ClaimSourceKindV1",
+      "ClaimSourceBindingV1",
+      "RustClaimWitnessV1",
+      "LeanClaimWitnessV1",
+      "ClaimWitnessPlanV1",
+      "ResearchClaimBindingPacketV1",
+      "ClaimBindingObservationV1",
+      "ClaimBindingVerificationV1",
+      "ResearchClaimBindingError",
+      "claim_binding_packet_sha256_v1",
+      "verify_research_claim_binding_v1"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1711,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/research_claim_binding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/research_claim_binding.rs\",\n    \"sha256\": \"7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/state/src/research_claim_binding.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:state:src:research_claim_binding\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"S07-001 paper-claim to program binding. The verifier binds one claim to frozen source, Rust, Lean, citation, and witness identities. It emits evidence only: it cannot publish a paper, activate a gate, record human promotion, or create authority.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CLAIM_BINDING_PACKET_SCHEMA_V1\",\n    \"CLAIM_BINDING_VERIFICATION_SCHEMA_V1\",\n    \"ClaimSourceKindV1\",\n    \"ClaimSourceBindingV1\",\n    \"RustClaimWitnessV1\",\n    \"LeanClaimWitnessV1\",\n    \"ClaimWitnessPlanV1\",\n    \"ResearchClaimBindingPacketV1\",\n    \"ClaimBindingObservationV1\",\n    \"ClaimBindingVerificationV1\",\n    \"ResearchClaimBindingError\",\n    \"claim_binding_packet_sha256_v1\",\n    \"verify_research_claim_binding_v1\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/research_claim_binding.rs\",\n      \"sha256\": \"7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+          "sha256": "7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/state/src/research_claim_binding.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:state:src:research_claim_binding",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+            "sha256": "7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "S07-001 paper-claim to program binding. The verifier binds one claim to frozen source, Rust, Lean, citation, and witness identities. It emits evidence only: it cannot publish a paper, activate a gate, record human promotion, or create authority.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CLAIM_BINDING_PACKET_SCHEMA_V1",
+          "CLAIM_BINDING_VERIFICATION_SCHEMA_V1",
+          "ClaimSourceKindV1",
+          "ClaimSourceBindingV1",
+          "RustClaimWitnessV1",
+          "LeanClaimWitnessV1",
+          "ClaimWitnessPlanV1",
+          "ResearchClaimBindingPacketV1",
+          "ClaimBindingObservationV1",
+          "ClaimBindingVerificationV1",
+          "ResearchClaimBindingError",
+          "claim_binding_packet_sha256_v1",
+          "verify_research_claim_binding_v1"
+        ]
+      },
+      "sha256": "d6f2697e49e5018ce8e369e889d655653ee8bc166574ebf054c86a959aec4539"
+    }
+  ],
+  "current_contract": "d6f2697e49e5018ce8e369e889d655653ee8bc166574ebf054c86a959aec4539",
+  "current_scoring": "a49d696b4db209d6b03bd23730fe28260bf3032c327ed328988e190af4fca147",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/research_claim_binding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/research_claim_binding.rs\",\n    \"sha256\": \"7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=32, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/research_claim_binding.rs\",\n      \"sha256\": \"7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=334, methods=15, public_symbols=13).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 32,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 334,\n    \"max_nesting\": 2,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+          "sha256": "7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=32, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/research_claim_binding.rs",
+            "sha256": "7677bcea344662595497540669118c72d33f6766148297e4c5e88fc7e29a6fe1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=334, methods=15, public_symbols=13).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 32,
+          "file_max_ccn": 10,
+          "file_nloc": 334,
+          "max_nesting": 2,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a49d696b4db209d6b03bd23730fe28260bf3032c327ed328988e190af4fca147"
+    }
+  ]
+}

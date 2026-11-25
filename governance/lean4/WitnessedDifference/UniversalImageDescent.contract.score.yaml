@@ -1,0 +1,154 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+      "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/UniversalImageDescent.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+        "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/UniversalImageDescent.lean (175 lines, 8355 bytes): 12 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "allAlong",
+      "PropFiberConstant",
+      "allAlong_adjunction",
+      "allAlong_sound",
+      "allAlong_maximal",
+      "allAlong_greatest_sound",
+      "allAlong_exact_iff",
+      "propFiberConstant_iff_descent",
+      "allAlong_comp",
+      "allAlong_and",
+      "allAlong_off_image",
+      "onePoint",
+      "offImage_vacuous",
+      "collapse",
+      "mixed_fiber_exact_fails",
+      "disjunction_not_distributed"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1458,
+      "original_paths": [
+        "lean4/WitnessedDifference/UniversalImageDescent.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/UniversalImageDescent.lean\",\n    \"sha256\": \"412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/UniversalImageDescent.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/UniversalImageDescent.lean\",\n      \"sha256\": \"412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/UniversalImageDescent.lean (175 lines, 8355 bytes): 12 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"allAlong\",\n    \"PropFiberConstant\",\n    \"allAlong_adjunction\",\n    \"allAlong_sound\",\n    \"allAlong_maximal\",\n    \"allAlong_greatest_sound\",\n    \"allAlong_exact_iff\",\n    \"propFiberConstant_iff_descent\",\n    \"allAlong_comp\",\n    \"allAlong_and\",\n    \"allAlong_off_image\",\n    \"onePoint\",\n    \"offImage_vacuous\",\n    \"collapse\",\n    \"mixed_fiber_exact_fails\",\n    \"disjunction_not_distributed\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+          "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/UniversalImageDescent.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+            "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/UniversalImageDescent.lean (175 lines, 8355 bytes): 12 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "allAlong",
+          "PropFiberConstant",
+          "allAlong_adjunction",
+          "allAlong_sound",
+          "allAlong_maximal",
+          "allAlong_greatest_sound",
+          "allAlong_exact_iff",
+          "propFiberConstant_iff_descent",
+          "allAlong_comp",
+          "allAlong_and",
+          "allAlong_off_image",
+          "onePoint",
+          "offImage_vacuous",
+          "collapse",
+          "mixed_fiber_exact_fails",
+          "disjunction_not_distributed"
+        ]
+      },
+      "sha256": "017cde29068540066cfbfbe5f8f9366cbb75963073593213013d7973386c8e5f"
+    }
+  ],
+  "current_contract": "017cde29068540066cfbfbe5f8f9366cbb75963073593213013d7973386c8e5f",
+  "current_scoring": "9956014ca12ff1dd22f226a64539822cebfc4421e9efdc2e58c34b0f53e02dc2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "lean4/WitnessedDifference/UniversalImageDescent.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/UniversalImageDescent.lean\",\n    \"sha256\": \"412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/UniversalImageDescent.lean\",\n      \"sha256\": \"412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 175,\n    \"size_bytes\": 8355,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+          "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/UniversalImageDescent.lean",
+            "sha256": "412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 175,
+          "size_bytes": 8355,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9956014ca12ff1dd22f226a64539822cebfc4421e9efdc2e58c34b0f53e02dc2"
+    }
+  ]
+}

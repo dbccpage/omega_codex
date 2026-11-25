@@ -1,0 +1,217 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/record_log.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/record_log.rs",
+      "sha256": "cf6c7a8a86c445ea7d5c8f62c0553a159e119b62d6f801122665b177ca730b6f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-record_log.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Record log with an independently retained head (ticket EXE-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/event_log.md`; C1...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LOG_DOMAIN",
+      "CHECKPOINT_SCHEMA",
+      "LogRefusal",
+      "LogConfig",
+      "HeadCheckpoint",
+      "Ack",
+      "Completeness",
+      "RecordLog",
+      "genesis",
+      "RequestReadback",
+      "RequestRow",
+      "Served",
+      "ServeError",
+      "timestamp_request",
+      "EffectRecovery",
+      "EffectJournal",
+      "refuse",
+      "fmt",
+      "from_log",
+      "io",
+      "sha256_hex",
+      "default",
+      "as_str",
+      "is_identifier",
+      "publish_checkpoint",
+      "MoveFileExW",
+      "durable_write",
+      "segment_path",
+      "pin_path",
+      "create",
+      "run_id",
+      "segments",
+      "records",
+      "payloads",
+      "put_blob",
+      "blob",
+      "roll_over",
+      "append_unacknowledged",
+      "checkpoint",
+      "append",
+      "queue_witness",
+      "recover",
+      "judge",
+      "execute_once",
+      "serve_once",
+      "serve_bound_once",
+      "pending_request",
+      "resolve_pending",
+      "record_request_outcome",
+      "request_state",
+      "tlv",
+      "new",
+      "pointer",
+      "intend",
+      "store_output",
+      "observe"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2067,
+      "original_paths": [
+        "code/rust/src/core/replay/src/record_log.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/record_log.rs\",\n    \"sha256\": \"cf6c7a8a86c445ea7d5c8f62c0553a159e119b62d6f801122665b177ca730b6f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-record_log.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Record log with an independently retained head (ticket EXE-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/event_log.md`; C1...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LOG_DOMAIN\",\n    \"CHECKPOINT_SCHEMA\",\n    \"LogRefusal\",\n    \"LogConfig\",\n    \"HeadCheckpoint\",\n    \"Ack\",\n    \"Completeness\",\n    \"RecordLog\",\n    \"genesis\",\n    \"RequestReadback\",\n    \"RequestRow\",\n    \"Served\",\n    \"ServeError\",\n    \"timestamp_request\",\n    \"EffectRecovery\",\n    \"EffectJournal\",\n    \"refuse\",\n    \"fmt\",\n    \"from_log\",\n    \"io\",\n    \"sha256_hex\",\n    \"default\",\n    \"as_str\",\n    \"is_identifier\",\n    \"publish_checkpoint\",\n    \"MoveFileExW\",\n    \"durable_write\",\n    \"segment_path\",\n    \"pin_path\",\n    \"create\",\n    \"run_id\",\n    \"segments\",\n    \"records\",\n    \"payloads\",\n    \"put_blob\",\n    \"blob\",\n    \"roll_over\",\n    \"append_unacknowledged\",\n    \"checkpoint\",\n    \"append\",\n    \"queue_witness\",\n    \"recover\",\n    \"judge\",\n    \"execute_once\",\n    \"serve_once\",\n    \"serve_bound_once\",\n    \"pending_request\",\n    \"resolve_pending\",\n    \"record_request_outcome\",\n    \"request_state\",\n    \"tlv\",\n    \"new\",\n    \"pointer\",\n    \"intend\",\n    \"store_output\",\n    \"observe\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/record_log.rs",
+          "sha256": "cf6c7a8a86c445ea7d5c8f62c0553a159e119b62d6f801122665b177ca730b6f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-record_log.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Record log with an independently retained head (ticket EXE-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/event_log.md`; C1...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LOG_DOMAIN",
+          "CHECKPOINT_SCHEMA",
+          "LogRefusal",
+          "LogConfig",
+          "HeadCheckpoint",
+          "Ack",
+          "Completeness",
+          "RecordLog",
+          "genesis",
+          "RequestReadback",
+          "RequestRow",
+          "Served",
+          "ServeError",
+          "timestamp_request",
+          "EffectRecovery",
+          "EffectJournal",
+          "refuse",
+          "fmt",
+          "from_log",
+          "io",
+          "sha256_hex",
+          "default",
+          "as_str",
+          "is_identifier",
+          "publish_checkpoint",
+          "MoveFileExW",
+          "durable_write",
+          "segment_path",
+          "pin_path",
+          "create",
+          "run_id",
+          "segments",
+          "records",
+          "payloads",
+          "put_blob",
+          "blob",
+          "roll_over",
+          "append_unacknowledged",
+          "checkpoint",
+          "append",
+          "queue_witness",
+          "recover",
+          "judge",
+          "execute_once",
+          "serve_once",
+          "serve_bound_once",
+          "pending_request",
+          "resolve_pending",
+          "record_request_outcome",
+          "request_state",
+          "tlv",
+          "new",
+          "pointer",
+          "intend",
+          "store_output",
+          "observe"
+        ]
+      },
+      "sha256": "cbe5e2f1c3f3c10db034abb0c36ab64d066e0f04558af86d1f2cdf3fb76ac330"
+    }
+  ],
+  "current_contract": "cbe5e2f1c3f3c10db034abb0c36ab64d066e0f04558af86d1f2cdf3fb76ac330",
+  "current_scoring": "eab5ba6d412e00adaa5482888da410535293826f673077ae36cc3c5f100b3dc6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1241,
+      "original_paths": [
+        "code/rust/src/core/replay/src/record_log.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/record_log.rs\",\n    \"sha256\": \"cf6c7a8a86c445ea7d5c8f62c0553a159e119b62d6f801122665b177ca730b6f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Non-test Rust source has 1/2 unsafe block(s) lacking // SAFETY: comment (RULE_RS_004).\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=18, cognitive_upper_bound=100, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/record_log.rs",
+          "sha256": "cf6c7a8a86c445ea7d5c8f62c0553a159e119b62d6f801122665b177ca730b6f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Non-test Rust source has 1/2 unsafe block(s) lacking // SAFETY: comment (RULE_RS_004).",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=18, cognitive_upper_bound=100, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "eab5ba6d412e00adaa5482888da410535293826f673077ae36cc3c5f100b3dc6"
+    }
+  ]
+}

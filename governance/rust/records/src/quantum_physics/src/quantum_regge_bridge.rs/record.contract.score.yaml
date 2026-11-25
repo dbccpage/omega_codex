@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs",
+      "sha256": "1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_regge_bridge.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_regge_bridge.rs and live SHA-256 1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Quantum Regge Calculus & Finite Quantum Mechanics Bridge (Hamber §8, Ponzano–Regge, MTW §42.11). Connects finite-dimensional quantum mechanics, spin networks, and simplicial geometry: 1. **Quantum Area Spectrum on Simplices**: Hinges carry ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "SimplicialSpinNetworkState",
+      "DiscreteMiniSuperspaceWheelerDeWitt",
+      "AnisotropicBianchiWheelerDeWitt",
+      "simplicial_dirac_to_matrix",
+      "simplicial_dirac_spectrum",
+      "simplicial_dirac_thermal_state",
+      "simplicial_dirac_thermal_cmatrix",
+      "simplicial_dirac_dephasing_channel",
+      "simplicial_dirac_dissipation_channel",
+      "BoundaryRecord279e9ca5",
+      "BoundaryError279e9ca5"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1661,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_regge_bridge.rs\",\n    \"sha256\": \"1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_regge_bridge.rs\",\n  \"purpose\": \"Quantum Regge Calculus & Finite Quantum Mechanics Bridge (Hamber §8, Ponzano–Regge, MTW §42.11). Connects finite-dimensional quantum mechanics, spin networks, and simplicial geometry: 1. **Quantum Area Spectrum on Simplices**: Hinges carry \",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"SimplicialSpinNetworkState\",\n    \"DiscreteMiniSuperspaceWheelerDeWitt\",\n    \"AnisotropicBianchiWheelerDeWitt\",\n    \"simplicial_dirac_to_matrix\",\n    \"simplicial_dirac_spectrum\",\n    \"simplicial_dirac_thermal_state\",\n    \"simplicial_dirac_thermal_cmatrix\",\n    \"simplicial_dirac_dephasing_channel\",\n    \"simplicial_dirac_dissipation_channel\",\n    \"BoundaryRecord279e9ca5\",\n    \"BoundaryError279e9ca5\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/quantum_regge_bridge.rs and live SHA-256 1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs",
+          "sha256": "1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_regge_bridge.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_regge_bridge.rs and live SHA-256 1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Quantum Regge Calculus & Finite Quantum Mechanics Bridge (Hamber §8, Ponzano–Regge, MTW §42.11). Connects finite-dimensional quantum mechanics, spin networks, and simplicial geometry: 1. **Quantum Area Spectrum on Simplices**: Hinges carry ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "SimplicialSpinNetworkState",
+          "DiscreteMiniSuperspaceWheelerDeWitt",
+          "AnisotropicBianchiWheelerDeWitt",
+          "simplicial_dirac_to_matrix",
+          "simplicial_dirac_spectrum",
+          "simplicial_dirac_thermal_state",
+          "simplicial_dirac_thermal_cmatrix",
+          "simplicial_dirac_dephasing_channel",
+          "simplicial_dirac_dissipation_channel",
+          "BoundaryRecord279e9ca5",
+          "BoundaryError279e9ca5"
+        ]
+      },
+      "sha256": "689d5f32422b6ad71d5403b37cddafa2d253fd18664090ec8609ff138101f4ad"
+    }
+  ],
+  "current_contract": "689d5f32422b6ad71d5403b37cddafa2d253fd18664090ec8609ff138101f4ad",
+  "current_scoring": "3f56be4b278af4111ccdc3622365f3cf4b95b60eb9653f83cc5bf2b0782e4953",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1885,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_regge_bridge.rs\",\n    \"sha256\": \"1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_regge_bridge.rs, AuthorityEffect=None, and 12 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=133, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 915,\n    \"file_total_ccn\": 163,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 133,\n    \"max_nesting\": 3,\n    \"method_count\": 49\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/quantum_regge_bridge.rs\",\n      \"sha256\": \"1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs",
+          "sha256": "1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_regge_bridge.rs, AuthorityEffect=None, and 12 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=133, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/quantum_regge_bridge.rs",
+            "sha256": "1ea6596ac3b6101bb2cd7324bd4249ad014c6bde3befcb8a3d267232471c9549"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 133,
+          "file_max_ccn": 10,
+          "file_nloc": 915,
+          "file_total_ccn": 163,
+          "max_nesting": 3,
+          "method_count": 49
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3f56be4b278af4111ccdc3622365f3cf4b95b60eb9653f83cc5bf2b0782e4953"
+    }
+  ]
+}

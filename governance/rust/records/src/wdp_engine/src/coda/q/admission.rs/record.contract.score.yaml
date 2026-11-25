@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/coda/q/admission.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/coda/q/admission.rs",
+      "sha256": "6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-admission.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module admission.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CandidateKind",
+      "QAdmissionRequest",
+      "AdmissionDecision",
+      "QAdmissionGate",
+      "BoundaryRecord74386cdd",
+      "BoundaryError74386cdd",
+      "checked_invariant_74386cdd",
+      "new",
+      "with_finite_shadow",
+      "with_refinement_relation",
+      "with_declared_topology",
+      "with_convergence_certificate_route",
+      "with_descent_trigger",
+      "record_residual",
+      "classify_admission",
+      "admit_qheld",
+      "terminal_for_error",
+      "residual_for_error",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "valid_packet",
+      "complete_qheld_request",
+      "rejects_qheld_without_finite_shadow",
+      "rejects_qheld_without_refinement_route",
+      "rejects_qheld_without_declared_topology",
+      "rejects_qheld_without_convergence_certificate_route",
+      "rejects_qheld_without_descent_trigger",
+      "packet_cannot_self_declare_terminal_within_scope",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1927,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/admission.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/admission.rs\",\n    \"sha256\": \"6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-admission.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module admission.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CandidateKind\",\n    \"QAdmissionRequest\",\n    \"AdmissionDecision\",\n    \"QAdmissionGate\",\n    \"BoundaryRecord74386cdd\",\n    \"BoundaryError74386cdd\",\n    \"checked_invariant_74386cdd\",\n    \"new\",\n    \"with_finite_shadow\",\n    \"with_refinement_relation\",\n    \"with_declared_topology\",\n    \"with_convergence_certificate_route\",\n    \"with_descent_trigger\",\n    \"record_residual\",\n    \"classify_admission\",\n    \"admit_qheld\",\n    \"terminal_for_error\",\n    \"residual_for_error\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"valid_packet\",\n    \"complete_qheld_request\",\n    \"rejects_qheld_without_finite_shadow\",\n    \"rejects_qheld_without_refinement_route\",\n    \"rejects_qheld_without_declared_topology\",\n    \"rejects_qheld_without_convergence_certificate_route\",\n    \"rejects_qheld_without_descent_trigger\",\n    \"packet_cannot_self_declare_terminal_within_scope\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/admission.rs",
+          "sha256": "6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-admission.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module admission.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CandidateKind",
+          "QAdmissionRequest",
+          "AdmissionDecision",
+          "QAdmissionGate",
+          "BoundaryRecord74386cdd",
+          "BoundaryError74386cdd",
+          "checked_invariant_74386cdd",
+          "new",
+          "with_finite_shadow",
+          "with_refinement_relation",
+          "with_declared_topology",
+          "with_convergence_certificate_route",
+          "with_descent_trigger",
+          "record_residual",
+          "classify_admission",
+          "admit_qheld",
+          "terminal_for_error",
+          "residual_for_error",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "valid_packet",
+          "complete_qheld_request",
+          "rejects_qheld_without_finite_shadow",
+          "rejects_qheld_without_refinement_route",
+          "rejects_qheld_without_declared_topology",
+          "rejects_qheld_without_convergence_certificate_route",
+          "rejects_qheld_without_descent_trigger",
+          "packet_cannot_self_declare_terminal_within_scope",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "2b797d01c31d62bf5a3cab8774a4a4f05f48d59429125eadbe37af232bac24cb"
+    }
+  ],
+  "current_contract": "2b797d01c31d62bf5a3cab8774a4a4f05f48d59429125eadbe37af232bac24cb",
+  "current_scoring": "d2d75490a57242aa0ee26b25d7fb09b5a748de401e65387ec9127379d15d0bc7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1485,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/admission.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/admission.rs\",\n    \"sha256\": \"6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=17, max_nesting=1 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/coda/q/admission.rs\",\n      \"sha256\": \"6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/admission.rs",
+          "sha256": "6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=7 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=17, max_nesting=1 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/coda/q/admission.rs",
+            "sha256": "6df241c0c1f8692ef57363f34058347dd5f0c623904222f3a1aed0f87ace37e9"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d2d75490a57242aa0ee26b25d7fb09b5a748de401e65387ec9127379d15d0bc7"
+    }
+  ]
+}

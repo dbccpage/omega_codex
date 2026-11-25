@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+      "sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/EnergySlopeExperiment.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+        "sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/EnergySlopeExperiment.lean (162 lines, 7188 bytes): 9 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "hamCoeffs",
+      "fixture_polynomial_slope",
+      "H0",
+      "S0",
+      "grid5P",
+      "pNeg1",
+      "pPos1",
+      "fixture_values_at_q0_m1_k1",
+      "slotPairToGrid",
+      "fixture_two_slot_energy_collapse",
+      "energyKernel5",
+      "fixture_slope_not_recoverable_from_energy_quotient",
+      "fixture_pair_obstruction_H_vs_HS",
+      "presH_id",
+      "presH_id_run",
+      "fixture_identity_never_separates",
+      "shift5",
+      "presH_shift",
+      "fixture_one_shift_separates_shortest",
+      "compression_pullback_behavioralEq_iff"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1583,
+      "original_paths": [
+        "lean4/WitnessedDifference/EnergySlopeExperiment.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/EnergySlopeExperiment.lean\",\n    \"sha256\": \"29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/EnergySlopeExperiment.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/EnergySlopeExperiment.lean\",\n      \"sha256\": \"29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/EnergySlopeExperiment.lean (162 lines, 7188 bytes): 9 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"hamCoeffs\",\n    \"fixture_polynomial_slope\",\n    \"H0\",\n    \"S0\",\n    \"grid5P\",\n    \"pNeg1\",\n    \"pPos1\",\n    \"fixture_values_at_q0_m1_k1\",\n    \"slotPairToGrid\",\n    \"fixture_two_slot_energy_collapse\",\n    \"energyKernel5\",\n    \"fixture_slope_not_recoverable_from_energy_quotient\",\n    \"fixture_pair_obstruction_H_vs_HS\",\n    \"presH_id\",\n    \"presH_id_run\",\n    \"fixture_identity_never_separates\",\n    \"shift5\",\n    \"presH_shift\",\n    \"fixture_one_shift_separates_shortest\",\n    \"compression_pullback_behavioralEq_iff\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+          "sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/EnergySlopeExperiment.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+            "sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/EnergySlopeExperiment.lean (162 lines, 7188 bytes): 9 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "hamCoeffs",
+          "fixture_polynomial_slope",
+          "H0",
+          "S0",
+          "grid5P",
+          "pNeg1",
+          "pPos1",
+          "fixture_values_at_q0_m1_k1",
+          "slotPairToGrid",
+          "fixture_two_slot_energy_collapse",
+          "energyKernel5",
+          "fixture_slope_not_recoverable_from_energy_quotient",
+          "fixture_pair_obstruction_H_vs_HS",
+          "presH_id",
+          "presH_id_run",
+          "fixture_identity_never_separates",
+          "shift5",
+          "presH_shift",
+          "fixture_one_shift_separates_shortest",
+          "compression_pullback_behavioralEq_iff"
+        ]
+      },
+      "sha256": "ac886c73d4264afade459bcae2cfdc5b3032644864de98fef43901935ba84f9f"
+    }
+  ],
+  "current_contract": "ac886c73d4264afade459bcae2cfdc5b3032644864de98fef43901935ba84f9f",
+  "current_scoring": "69f23735b9b802dddb003d677bfb86f59a0483676dbc859b8bcf31a7b1a601f6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "lean4/WitnessedDifference/EnergySlopeExperiment.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/EnergySlopeExperiment.lean\",\n    \"sha256\": \"29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/EnergySlopeExperiment.lean\",\n      \"sha256\": \"29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 162,\n    \"size_bytes\": 7188,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+          "sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/EnergySlopeExperiment.lean",
+            "sha256": "29714fcd4084c083d94ea4e68bb5a3283d86cb2769b321872ac6f702ad55bebd"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 162,
+          "size_bytes": 7188,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "69f23735b9b802dddb003d677bfb86f59a0483676dbc859b8bcf31a7b1a601f6"
+    }
+  ]
+}

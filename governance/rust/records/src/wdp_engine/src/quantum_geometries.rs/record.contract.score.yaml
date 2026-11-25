@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/quantum_geometries.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/quantum_geometries.rs",
+      "sha256": "a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-quantum_geometries.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module quantum_geometries.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "QuantumGeometryReceipt",
+      "QuantumDensityStalk",
+      "CptpChannel",
+      "QuantumObserverBundle",
+      "BoundaryRecorda9d8673f",
+      "BoundaryErrora9d8673f",
+      "checked_invariant_a9d8673f",
+      "new",
+      "from_pure_vector",
+      "maximally_mixed",
+      "try_density",
+      "to_gaussian",
+      "trace",
+      "is_symmetric",
+      "is_positive_semidefinite",
+      "is_valid_density_matrix",
+      "classical_population_shadow",
+      "trace_distance_squared_2x2",
+      "trace_distance_2x2",
+      "classical_shadow_contraction_slack_2x2",
+      "has_valid_shape",
+      "classical_l1_distance",
+      "identity",
+      "validate_kraus_shapes",
+      "sum_kraus_transpose_product",
+      "accumulate_kt_k",
+      "verify_identity_completeness",
+      "to_exact_kraus",
+      "apply",
+      "multiply_square",
+      "accumulate_times_transpose",
+      "to_gaussian_matrix",
+      "evaluate_edge_defect_2x2",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "test_density_stalk_validity_and_shadow",
+      "test_psd_is_exact_in_every_dimension",
+      "test_cptp_channel_trace_preservation",
+      "test_schatten_to_classical_contraction",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2171,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/quantum_geometries.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/quantum_geometries.rs\",\n    \"sha256\": \"a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-quantum_geometries.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module quantum_geometries.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"QuantumGeometryReceipt\",\n    \"QuantumDensityStalk\",\n    \"CptpChannel\",\n    \"QuantumObserverBundle\",\n    \"BoundaryRecorda9d8673f\",\n    \"BoundaryErrora9d8673f\",\n    \"checked_invariant_a9d8673f\",\n    \"new\",\n    \"from_pure_vector\",\n    \"maximally_mixed\",\n    \"try_density\",\n    \"to_gaussian\",\n    \"trace\",\n    \"is_symmetric\",\n    \"is_positive_semidefinite\",\n    \"is_valid_density_matrix\",\n    \"classical_population_shadow\",\n    \"trace_distance_squared_2x2\",\n    \"trace_distance_2x2\",\n    \"classical_shadow_contraction_slack_2x2\",\n    \"has_valid_shape\",\n    \"classical_l1_distance\",\n    \"identity\",\n    \"validate_kraus_shapes\",\n    \"sum_kraus_transpose_product\",\n    \"accumulate_kt_k\",\n    \"verify_identity_completeness\",\n    \"to_exact_kraus\",\n    \"apply\",\n    \"multiply_square\",\n    \"accumulate_times_transpose\",\n    \"to_gaussian_matrix\",\n    \"evaluate_edge_defect_2x2\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"test_density_stalk_validity_and_shadow\",\n    \"test_psd_is_exact_in_every_dimension\",\n    \"test_cptp_channel_trace_preservation\",\n    \"test_schatten_to_classical_contraction\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/quantum_geometries.rs",
+          "sha256": "a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-quantum_geometries.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module quantum_geometries.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "QuantumGeometryReceipt",
+          "QuantumDensityStalk",
+          "CptpChannel",
+          "QuantumObserverBundle",
+          "BoundaryRecorda9d8673f",
+          "BoundaryErrora9d8673f",
+          "checked_invariant_a9d8673f",
+          "new",
+          "from_pure_vector",
+          "maximally_mixed",
+          "try_density",
+          "to_gaussian",
+          "trace",
+          "is_symmetric",
+          "is_positive_semidefinite",
+          "is_valid_density_matrix",
+          "classical_population_shadow",
+          "trace_distance_squared_2x2",
+          "trace_distance_2x2",
+          "classical_shadow_contraction_slack_2x2",
+          "has_valid_shape",
+          "classical_l1_distance",
+          "identity",
+          "validate_kraus_shapes",
+          "sum_kraus_transpose_product",
+          "accumulate_kt_k",
+          "verify_identity_completeness",
+          "to_exact_kraus",
+          "apply",
+          "multiply_square",
+          "accumulate_times_transpose",
+          "to_gaussian_matrix",
+          "evaluate_edge_defect_2x2",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "test_density_stalk_validity_and_shadow",
+          "test_psd_is_exact_in_every_dimension",
+          "test_cptp_channel_trace_preservation",
+          "test_schatten_to_classical_contraction",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "b6873389c1b29b756eb5ace9536e2936915961420698c99e24a78483ffe45776"
+    }
+  ],
+  "current_contract": "b6873389c1b29b756eb5ace9536e2936915961420698c99e24a78483ffe45776",
+  "current_scoring": "ab3744241df440f1f3ec5508509e63b113378df4931a891aad0ec6ec7565b205",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1489,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/quantum_geometries.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/quantum_geometries.rs\",\n    \"sha256\": \"a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=101, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/quantum_geometries.rs\",\n      \"sha256\": \"a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/quantum_geometries.rs",
+          "sha256": "a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=101, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/quantum_geometries.rs",
+            "sha256": "a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ab3744241df440f1f3ec5508509e63b113378df4931a891aad0ec6ec7565b205"
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+      "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-src-lib.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+        "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "# Obstruction-class transfer test AuthorityEffect: None. This crate measures; it licenses nothing. Question: when a solved case's recorded repair steps are replayed on another case, does \"same obstruction class\" predict exact success, and how far down a declared ladder of sameness (L1..L5) does that",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Graph",
+      "new",
+      "n",
+      "edges",
+      "betti",
+      "edge_index",
+      "relabel",
+      "is_connected",
+      "permutations",
+      "map_cochain",
+      "canonical_tree",
+      "chords",
+      "integrate",
+      "defect",
+      "fundamental_cycle",
+      "class_coords",
+      "Instance",
+      "key",
+      "WeightedGraph",
+      "Family",
+      "MAX_VERIFIED_N",
+      "validate_max_n",
+      "enumerate_graphs",
+      "coordinate_vectors",
+      "enumerate_family",
+      "CertifiedPhi1",
+      "certify_phi1",
+      "TraceStep",
+      "op",
+      "Trace",
+      "word",
+      "Refusal",
+      "code",
+      "record_trace",
+      "replay",
+      "chord_map_from_vertex_map",
+      "Injection",
+      "gauge_transport",
+      "Level",
+      "name"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2121,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n    \"sha256\": \"87331e324919471e8ccc001c3cf055e24dabc6c7aad1f2ea913937e8fb077e24\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"# Obstruction-class transfer test AuthorityEffect: None. This crate measures; it licenses nothing. Question: when a solved case's recorded repair steps are replayed on another case, does \\\"same...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Graph\",\n    \"permutations\",\n    \"map_cochain\",\n    \"canonical_tree\",\n    \"chords\",\n    \"integrate\",\n    \"defect\",\n    \"fundamental_cycle\",\n    \"class_coords\",\n    \"Instance\",\n    \"WeightedGraph\",\n    \"Family\",\n    \"enumerate_graphs\",\n    \"coordinate_vectors\",\n    \"enumerate_family\",\n    \"CertifiedPhi1\",\n    \"certify_phi1\",\n    \"TraceStep\",\n    \"Trace\",\n    \"Refusal\",\n    \"record_trace\",\n    \"replay\",\n    \"chord_map_from_vertex_map\",\n    \"Injection\",\n    \"gauge_transport\",\n    \"Level\",\n    \"classify\",\n    \"Outcome\",\n    \"score\",\n    \"Cohort\",\n    \"new\",\n    \"n\",\n    \"edges\",\n    \"betti\",\n    \"edge_index\",\n    \"relabel\",\n    \"is_connected\",\n    \"adjacency\",\n    \"rec\",\n    \"dphi\",\n    \"support\",\n    \"key\",\n    \"canonical_edges\",\n    \"automorphisms\",\n    \"fmt_vec\",\n    \"q\",\n    \"op\",\n    \"word\",\n    \"code\",\n    \"find\",\n    \"name\",\n    \"reverse_labels\",\n    \"add_coboundary\",\n    \"generate_pairs\",\n    \"add\",\n    \"sha256_hex\",\n    \"census\",\n    \"record\",\n    \"outcome_rank\",\n    \"run\",\n    \"receipt_json\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+          "sha256": "87331e324919471e8ccc001c3cf055e24dabc6c7aad1f2ea913937e8fb077e24"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "# Obstruction-class transfer test AuthorityEffect: None. This crate measures; it licenses nothing. Question: when a solved case's recorded repair steps are replayed on another case, does \"same...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Graph",
+          "permutations",
+          "map_cochain",
+          "canonical_tree",
+          "chords",
+          "integrate",
+          "defect",
+          "fundamental_cycle",
+          "class_coords",
+          "Instance",
+          "WeightedGraph",
+          "Family",
+          "enumerate_graphs",
+          "coordinate_vectors",
+          "enumerate_family",
+          "CertifiedPhi1",
+          "certify_phi1",
+          "TraceStep",
+          "Trace",
+          "Refusal",
+          "record_trace",
+          "replay",
+          "chord_map_from_vertex_map",
+          "Injection",
+          "gauge_transport",
+          "Level",
+          "classify",
+          "Outcome",
+          "score",
+          "Cohort",
+          "new",
+          "n",
+          "edges",
+          "betti",
+          "edge_index",
+          "relabel",
+          "is_connected",
+          "adjacency",
+          "rec",
+          "dphi",
+          "support",
+          "key",
+          "canonical_edges",
+          "automorphisms",
+          "fmt_vec",
+          "q",
+          "op",
+          "word",
+          "code",
+          "find",
+          "name",
+          "reverse_labels",
+          "add_coboundary",
+          "generate_pairs",
+          "add",
+          "sha256_hex",
+          "census",
+          "record",
+          "outcome_rank",
+          "run",
+          "receipt_json"
+        ]
+      },
+      "sha256": "164dcf27098f271617c1418bc5ff840d7d67e45a25f61ee0f1759d4c0dc5d73c"
+    },
+    {
+      "bytes": 2092,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n    \"sha256\": \"15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-src-lib.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n      \"sha256\": \"15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"# Obstruction-class transfer test AuthorityEffect: None. This crate measures; it licenses nothing. Question: when a solved case's recorded repair steps are replayed on another case, does \\\"same obstruction class\\\" predict exact success, and how far down a declared ladder of sameness (L1..L5) does that\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Graph\",\n    \"new\",\n    \"n\",\n    \"edges\",\n    \"betti\",\n    \"edge_index\",\n    \"relabel\",\n    \"is_connected\",\n    \"permutations\",\n    \"map_cochain\",\n    \"canonical_tree\",\n    \"chords\",\n    \"integrate\",\n    \"defect\",\n    \"fundamental_cycle\",\n    \"class_coords\",\n    \"Instance\",\n    \"key\",\n    \"WeightedGraph\",\n    \"Family\",\n    \"MAX_VERIFIED_N\",\n    \"validate_max_n\",\n    \"enumerate_graphs\",\n    \"coordinate_vectors\",\n    \"enumerate_family\",\n    \"CertifiedPhi1\",\n    \"certify_phi1\",\n    \"TraceStep\",\n    \"op\",\n    \"Trace\",\n    \"word\",\n    \"Refusal\",\n    \"code\",\n    \"record_trace\",\n    \"replay\",\n    \"chord_map_from_vertex_map\",\n    \"Injection\",\n    \"gauge_transport\",\n    \"Level\",\n    \"name\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+          "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_obstruction_transfer:code-rust-src-protocol-obstruction_transfer-src-lib.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+            "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "# Obstruction-class transfer test AuthorityEffect: None. This crate measures; it licenses nothing. Question: when a solved case's recorded repair steps are replayed on another case, does \"same obstruction class\" predict exact success, and how far down a declared ladder of sameness (L1..L5) does that",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Graph",
+          "new",
+          "n",
+          "edges",
+          "betti",
+          "edge_index",
+          "relabel",
+          "is_connected",
+          "permutations",
+          "map_cochain",
+          "canonical_tree",
+          "chords",
+          "integrate",
+          "defect",
+          "fundamental_cycle",
+          "class_coords",
+          "Instance",
+          "key",
+          "WeightedGraph",
+          "Family",
+          "MAX_VERIFIED_N",
+          "validate_max_n",
+          "enumerate_graphs",
+          "coordinate_vectors",
+          "enumerate_family",
+          "CertifiedPhi1",
+          "certify_phi1",
+          "TraceStep",
+          "op",
+          "Trace",
+          "word",
+          "Refusal",
+          "code",
+          "record_trace",
+          "replay",
+          "chord_map_from_vertex_map",
+          "Injection",
+          "gauge_transport",
+          "Level",
+          "name"
+        ]
+      },
+      "sha256": "70a165928090a3bd78fbbe7349d8dee37504aa387e16af42f5a8762dee7d0671"
+    }
+  ],
+  "current_contract": "70a165928090a3bd78fbbe7349d8dee37504aa387e16af42f5a8762dee7d0671",
+  "current_scoring": "9965efe708e372d7de451e0609e2550655315a323ba606c66fc1dfc82ade16fb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1491,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n    \"sha256\": \"87331e324919471e8ccc001c3cf055e24dabc6c7aad1f2ea913937e8fb077e24\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=32, cognitive_upper_bound=243, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/tests/transfer.rs\",\n      \"sha256\": \"c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+          "sha256": "87331e324919471e8ccc001c3cf055e24dabc6c7aad1f2ea913937e8fb077e24"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=32, cognitive_upper_bound=243, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/tests/transfer.rs",
+            "sha256": "c4199361deb4b3fc7e48d29b83a2aef867007b348ebb5814a86cf11e69badae7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "2ccc8e1e1c21d08fd5648a19ccf57746e25f51ffc0bb3e2af418f799f1e2b5d0"
+    },
+    {
+      "bytes": 1645,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n    \"sha256\": \"15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own #[test] items or attributed external tests recorded (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=26, eff_ccn=26, cognitive_upper_bound=22, max_nesting=7 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n      \"sha256\": \"15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=1152, methods=52, public_symbols=40).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 22,\n    \"file_max_ccn\": 26,\n    \"file_nloc\": 1152,\n    \"max_nesting\": 7,\n    \"own_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+          "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own #[test] items or attributed external tests recorded (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=26, eff_ccn=26, cognitive_upper_bound=22, max_nesting=7 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+            "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=1152, methods=52, public_symbols=40).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 22,
+          "file_max_ccn": 26,
+          "file_nloc": 1152,
+          "max_nesting": 7,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "8dafba01b1c94912e798704f7c88b77a961168de31259ef68f33faa364e4346d"
+    },
+    {
+      "bytes": 1635,
+      "original_paths": [
+        "code/rust/src/protocol/obstruction_transfer/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n    \"sha256\": \"15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own #[test] items or attributed external tests recorded (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=34, cognitive_upper_bound=245, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/obstruction_transfer/src/lib.rs\",\n      \"sha256\": \"15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=1152, methods=52, public_symbols=40).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 245,\n    \"file_max_ccn\": 34,\n    \"file_nloc\": 1152,\n    \"max_nesting\": 5,\n    \"own_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+          "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own #[test] items or attributed external tests recorded (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=34, cognitive_upper_bound=245, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/obstruction_transfer/src/lib.rs",
+            "sha256": "15cb62e7448290208175ade3acdff9a49b3a5347625dae16c96fe130452b503d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=1152, methods=52, public_symbols=40).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 245,
+          "file_max_ccn": 34,
+          "file_nloc": 1152,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9965efe708e372d7de451e0609e2550655315a323ba606c66fc1dfc82ade16fb"
+    }
+  ]
+}

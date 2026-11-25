@@ -1,0 +1,837 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/SectorFormUniqueness.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/SectorFormUniqueness.lean",
+      "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:SectorFormUniqueness",
+    "symbols": [
+      "pair",
+      "pair_self",
+      "DisjointSupport",
+      "SectorAdditive",
+      "l1_disjoint_additive",
+      "qf_add_vec",
+      "mulVec_single_one'",
+      "pair_single_single",
+      "qf_single",
+      "disjoint_single_single",
+      "single_ne_zero",
+      "offdiag_pair_sum_eq_zero",
+      "transpose_entry",
+      "offdiag_eq_zero",
+      "eq_diagonal_of_sectorAdditive",
+      "qf_diagonal",
+      "qf_transpose",
+      "symmPart",
+      "symmPart_transpose",
+      "symmPart_apply",
+      "qf_symmPart",
+      "sectorAdditive_symmPart",
+      "qf_eq_sum_diag_sq_of_sectorAdditive",
+      "permute",
+      "permute_single",
+      "Invariant",
+      "TransitiveOn",
+      "diag_eq_of_invariant",
+      "diag_const_of_transitive",
+      "Generated",
+      "permute_one",
+      "permute_mul",
+      "permute_inv_left",
+      "permute_inv_right",
+      "invariant_one",
+      "invariant_mul",
+      "invariant_inv",
+      "invariant_of_generated",
+      "eq_smul_one",
+      "eq_smul_one_generated",
+      "qf_eq_scale_dot",
+      "pair_smul_one",
+      "pair_eq_scale_dot",
+      "scale_pos",
+      "unique_of_normalized",
+      "unique_up_to_scale",
+      "pair_diagonal_eq_zero_of_disjoint",
+      "diagonal_sectorAdditive",
+      "one_sectorAdditive",
+      "dot_permute",
+      "one_invariant",
+      "one_posdef",
+      "eq_one_of_normalized",
+      "diag12",
+      "diag12_transpose",
+      "diag12_sectorAdditive",
+      "diag12_qf",
+      "diag12_posdef",
+      "diag12_not_invariant_swap",
+      "diag12_not_scalar"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/SectorFormUniqueness.lean at sha256 f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/SectorFormUniqueness.lean",
+        "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2118,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/SectorFormUniqueness.lean\nsource_sha256: 2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:inner-product-uniqueness:2a08c38a779ba3b7cba8\nsymbols:\n- DisjointSupport\n- Invariant\n- SectorAdditive\n- S₂\n- S₂_transitive\n- TransitiveOn\n- diag12\n- diag12_not_invariant_swap\n- diag12_not_scalar\n- diag12_posdef\n- diag12_qf\n- diag12_sectorAdditive\n- diag12_transpose\n- diag_const_of_transitive\n- diag_eq_of_invariant\n- diagonal_sectorAdditive\n- disjoint_single_single\n- dot_permute\n- eq_diagonal_of_sectorAdditive\n- eq_one_of_normalized\n- eq_smul_one\n- eq_smul_one_generated\n- invariant_inv\n- invariant_mul\n- invariant_of_generated\n- invariant_one\n- l1_disjoint_additive\n- mulVec_single_one\n- offdiag_eq_zero\n- offdiag_pair_sum_eq_zero\n- one_invariant\n- one_posdef\n- one_sectorAdditive\n- pair\n- pair_diagonal_eq_zero_of_disjoint\n- pair_eq_scale_dot\n- pair_self\n- pair_single_single\n- pair_smul_one\n- permute\n- permute_inv_left\n- permute_inv_right\n- permute_mul\n- permute_one\n- permute_single\n- permute_swap_one\n- permute_swap_zero\n- qf_add_vec\n- qf_diagonal\n- qf_eq_scale_dot\n- qf_eq_sum_diag_sq_of_sectorAdditive\n- qf_single\n- qf_symmPart\n- qf_transpose\n- scale_pos\n- sectorAdditive_symmPart\n- single_ne_zero\n- symmPart\n- symmPart_apply\n- symmPart_transpose\n- transpose_entry\n- unif12\n- unif12_apply\n- unif12_invariant\n- unif12_not_scalar\n- unif12_not_sectorAdditive\n- unif12_posdef\n- unif12_qf\n- unif12_transpose\n- unique_of_normalized\n- unique_up_to_scale\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The carrier, the scalar field Q and the quadratic shape of the readout are supplied; the two laws are\n  hypotheses; the scale is a unit choice.\n- Nothing derives the carrier from primitive difference.\nevidence:\n- dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "The carrier, the scalar field Q and the quadratic shape of the readout are supplied; the two laws are hypotheses; the scale is a unit choice.",
+          "Nothing derives the carrier from primitive difference."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:inner-product-uniqueness:2a08c38a779ba3b7cba8",
+        "evidence": [
+          "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be",
+        "subject": "lean4/SectorFormUniqueness.lean",
+        "symbols": [
+          "DisjointSupport",
+          "Invariant",
+          "SectorAdditive",
+          "S₂",
+          "S₂_transitive",
+          "TransitiveOn",
+          "diag12",
+          "diag12_not_invariant_swap",
+          "diag12_not_scalar",
+          "diag12_posdef",
+          "diag12_qf",
+          "diag12_sectorAdditive",
+          "diag12_transpose",
+          "diag_const_of_transitive",
+          "diag_eq_of_invariant",
+          "diagonal_sectorAdditive",
+          "disjoint_single_single",
+          "dot_permute",
+          "eq_diagonal_of_sectorAdditive",
+          "eq_one_of_normalized",
+          "eq_smul_one",
+          "eq_smul_one_generated",
+          "invariant_inv",
+          "invariant_mul",
+          "invariant_of_generated",
+          "invariant_one",
+          "l1_disjoint_additive",
+          "mulVec_single_one",
+          "offdiag_eq_zero",
+          "offdiag_pair_sum_eq_zero",
+          "one_invariant",
+          "one_posdef",
+          "one_sectorAdditive",
+          "pair",
+          "pair_diagonal_eq_zero_of_disjoint",
+          "pair_eq_scale_dot",
+          "pair_self",
+          "pair_single_single",
+          "pair_smul_one",
+          "permute",
+          "permute_inv_left",
+          "permute_inv_right",
+          "permute_mul",
+          "permute_one",
+          "permute_single",
+          "permute_swap_one",
+          "permute_swap_zero",
+          "qf_add_vec",
+          "qf_diagonal",
+          "qf_eq_scale_dot",
+          "qf_eq_sum_diag_sq_of_sectorAdditive",
+          "qf_single",
+          "qf_symmPart",
+          "qf_transpose",
+          "scale_pos",
+          "sectorAdditive_symmPart",
+          "single_ne_zero",
+          "symmPart",
+          "symmPart_apply",
+          "symmPart_transpose",
+          "transpose_entry",
+          "unif12",
+          "unif12_apply",
+          "unif12_invariant",
+          "unif12_not_scalar",
+          "unif12_not_sectorAdditive",
+          "unif12_posdef",
+          "unif12_qf",
+          "unif12_transpose",
+          "unique_of_normalized",
+          "unique_up_to_scale"
+        ]
+      },
+      "sha256": "54613700c134fc70606ff2336ae819f273b838c027042755c159f58fd132e1c1"
+    },
+    {
+      "bytes": 2130,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/SectorFormUniqueness.lean\nsource_sha256: 2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:inner-product-uniqueness:2a08c38a779ba3b7cba8\nsymbols:\n- DisjointSupport\n- Generated\n- Invariant\n- SectorAdditive\n- S₂\n- S₂_transitive\n- TransitiveOn\n- diag12\n- diag12_not_invariant_swap\n- diag12_not_scalar\n- diag12_posdef\n- diag12_qf\n- diag12_sectorAdditive\n- diag12_transpose\n- diag_const_of_transitive\n- diag_eq_of_invariant\n- diagonal_sectorAdditive\n- disjoint_single_single\n- dot_permute\n- eq_diagonal_of_sectorAdditive\n- eq_one_of_normalized\n- eq_smul_one\n- eq_smul_one_generated\n- invariant_inv\n- invariant_mul\n- invariant_of_generated\n- invariant_one\n- l1_disjoint_additive\n- mulVec_single_one\n- offdiag_eq_zero\n- offdiag_pair_sum_eq_zero\n- one_invariant\n- one_posdef\n- one_sectorAdditive\n- pair\n- pair_diagonal_eq_zero_of_disjoint\n- pair_eq_scale_dot\n- pair_self\n- pair_single_single\n- pair_smul_one\n- permute\n- permute_inv_left\n- permute_inv_right\n- permute_mul\n- permute_one\n- permute_single\n- permute_swap_one\n- permute_swap_zero\n- qf_add_vec\n- qf_diagonal\n- qf_eq_scale_dot\n- qf_eq_sum_diag_sq_of_sectorAdditive\n- qf_single\n- qf_symmPart\n- qf_transpose\n- scale_pos\n- sectorAdditive_symmPart\n- single_ne_zero\n- symmPart\n- symmPart_apply\n- symmPart_transpose\n- transpose_entry\n- unif12\n- unif12_apply\n- unif12_invariant\n- unif12_not_scalar\n- unif12_not_sectorAdditive\n- unif12_posdef\n- unif12_qf\n- unif12_transpose\n- unique_of_normalized\n- unique_up_to_scale\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- The carrier, the scalar field Q and the quadratic shape of the readout are supplied; the two laws are\n  hypotheses; the scale is a unit choice.\n- Nothing derives the carrier from primitive difference.\nevidence:\n- dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "The carrier, the scalar field Q and the quadratic shape of the readout are supplied; the two laws are hypotheses; the scale is a unit choice.",
+          "Nothing derives the carrier from primitive difference."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:inner-product-uniqueness:2a08c38a779ba3b7cba8",
+        "evidence": [
+          "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be",
+        "subject": "lean4/SectorFormUniqueness.lean",
+        "symbols": [
+          "DisjointSupport",
+          "Generated",
+          "Invariant",
+          "SectorAdditive",
+          "S₂",
+          "S₂_transitive",
+          "TransitiveOn",
+          "diag12",
+          "diag12_not_invariant_swap",
+          "diag12_not_scalar",
+          "diag12_posdef",
+          "diag12_qf",
+          "diag12_sectorAdditive",
+          "diag12_transpose",
+          "diag_const_of_transitive",
+          "diag_eq_of_invariant",
+          "diagonal_sectorAdditive",
+          "disjoint_single_single",
+          "dot_permute",
+          "eq_diagonal_of_sectorAdditive",
+          "eq_one_of_normalized",
+          "eq_smul_one",
+          "eq_smul_one_generated",
+          "invariant_inv",
+          "invariant_mul",
+          "invariant_of_generated",
+          "invariant_one",
+          "l1_disjoint_additive",
+          "mulVec_single_one",
+          "offdiag_eq_zero",
+          "offdiag_pair_sum_eq_zero",
+          "one_invariant",
+          "one_posdef",
+          "one_sectorAdditive",
+          "pair",
+          "pair_diagonal_eq_zero_of_disjoint",
+          "pair_eq_scale_dot",
+          "pair_self",
+          "pair_single_single",
+          "pair_smul_one",
+          "permute",
+          "permute_inv_left",
+          "permute_inv_right",
+          "permute_mul",
+          "permute_one",
+          "permute_single",
+          "permute_swap_one",
+          "permute_swap_zero",
+          "qf_add_vec",
+          "qf_diagonal",
+          "qf_eq_scale_dot",
+          "qf_eq_sum_diag_sq_of_sectorAdditive",
+          "qf_single",
+          "qf_symmPart",
+          "qf_transpose",
+          "scale_pos",
+          "sectorAdditive_symmPart",
+          "single_ne_zero",
+          "symmPart",
+          "symmPart_apply",
+          "symmPart_transpose",
+          "transpose_entry",
+          "unif12",
+          "unif12_apply",
+          "unif12_invariant",
+          "unif12_not_scalar",
+          "unif12_not_sectorAdditive",
+          "unif12_posdef",
+          "unif12_qf",
+          "unif12_transpose",
+          "unique_of_normalized",
+          "unique_up_to_scale"
+        ]
+      },
+      "sha256": "11dc9022053de9c996233557f6846947d94f31bac1ee5ee282d8db58f9417f95"
+    },
+    {
+      "bytes": 1588,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormUniqueness.lean\",\n    \"sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormUniqueness.lean\",\n      \"sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\",\n  \"subject\": \"lean4/SectorFormUniqueness.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormUniqueness.lean",
+          "sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormUniqueness.lean",
+            "sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be",
+        "subject": "lean4/SectorFormUniqueness.lean"
+      },
+      "sha256": "4ab3edd2f291678dbb04596eaa7a689b20b2d7bee0f612b5f872f34b94073ab1"
+    },
+    {
+      "bytes": 1588,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormUniqueness.lean\",\n    \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormUniqueness.lean\",\n      \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\",\n  \"subject\": \"lean4/SectorFormUniqueness.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormUniqueness.lean",
+          "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormUniqueness.lean",
+            "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be",
+        "subject": "lean4/SectorFormUniqueness.lean"
+      },
+      "sha256": "3b9bda8418c6dbdbaf19bf60519d2e21a4843b993bd147229cde3ae53d29a8b4"
+    },
+    {
+      "sha256": "05c1f4736e4e2b2855bc30b84bf4ee8957f72b0723d0708321ad63a0090d4aab",
+      "bytes": 2246,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/SectorFormUniqueness.lean",
+          "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/SectorFormUniqueness",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "pair",
+          "pair_self",
+          "DisjointSupport",
+          "SectorAdditive",
+          "l1_disjoint_additive",
+          "qf_add_vec",
+          "mulVec_single_one'",
+          "pair_single_single",
+          "qf_single",
+          "disjoint_single_single",
+          "single_ne_zero",
+          "offdiag_pair_sum_eq_zero",
+          "transpose_entry",
+          "offdiag_eq_zero",
+          "eq_diagonal_of_sectorAdditive",
+          "qf_diagonal",
+          "qf_transpose",
+          "symmPart",
+          "symmPart_transpose",
+          "symmPart_apply",
+          "qf_symmPart",
+          "sectorAdditive_symmPart",
+          "qf_eq_sum_diag_sq_of_sectorAdditive",
+          "permute",
+          "permute_single",
+          "Invariant",
+          "TransitiveOn",
+          "diag_eq_of_invariant",
+          "diag_const_of_transitive",
+          "Generated",
+          "permute_one",
+          "permute_mul",
+          "permute_inv_left",
+          "permute_inv_right",
+          "invariant_one",
+          "invariant_mul",
+          "invariant_inv",
+          "invariant_of_generated",
+          "eq_smul_one",
+          "eq_smul_one_generated",
+          "qf_eq_scale_dot",
+          "pair_smul_one",
+          "pair_eq_scale_dot",
+          "scale_pos",
+          "unique_of_normalized",
+          "unique_up_to_scale",
+          "pair_diagonal_eq_zero_of_disjoint",
+          "diagonal_sectorAdditive",
+          "one_sectorAdditive",
+          "dot_permute",
+          "one_invariant",
+          "one_posdef",
+          "eq_one_of_normalized",
+          "diag12",
+          "diag12_transpose",
+          "diag12_sectorAdditive",
+          "diag12_qf",
+          "diag12_posdef",
+          "diag12_not_invariant_swap",
+          "diag12_not_scalar",
+          "unif12",
+          "unif12_apply",
+          "unif12_transpose",
+          "unif12_qf"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/SectorFormUniqueness.lean\",\n    \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/SectorFormUniqueness\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"pair\",\n    \"pair_self\",\n    \"DisjointSupport\",\n    \"SectorAdditive\",\n    \"l1_disjoint_additive\",\n    \"qf_add_vec\",\n    \"mulVec_single_one'\",\n    \"pair_single_single\",\n    \"qf_single\",\n    \"disjoint_single_single\",\n    \"single_ne_zero\",\n    \"offdiag_pair_sum_eq_zero\",\n    \"transpose_entry\",\n    \"offdiag_eq_zero\",\n    \"eq_diagonal_of_sectorAdditive\",\n    \"qf_diagonal\",\n    \"qf_transpose\",\n    \"symmPart\",\n    \"symmPart_transpose\",\n    \"symmPart_apply\",\n    \"qf_symmPart\",\n    \"sectorAdditive_symmPart\",\n    \"qf_eq_sum_diag_sq_of_sectorAdditive\",\n    \"permute\",\n    \"permute_single\",\n    \"Invariant\",\n    \"TransitiveOn\",\n    \"diag_eq_of_invariant\",\n    \"diag_const_of_transitive\",\n    \"Generated\",\n    \"permute_one\",\n    \"permute_mul\",\n    \"permute_inv_left\",\n    \"permute_inv_right\",\n    \"invariant_one\",\n    \"invariant_mul\",\n    \"invariant_inv\",\n    \"invariant_of_generated\",\n    \"eq_smul_one\",\n    \"eq_smul_one_generated\",\n    \"qf_eq_scale_dot\",\n    \"pair_smul_one\",\n    \"pair_eq_scale_dot\",\n    \"scale_pos\",\n    \"unique_of_normalized\",\n    \"unique_up_to_scale\",\n    \"pair_diagonal_eq_zero_of_disjoint\",\n    \"diagonal_sectorAdditive\",\n    \"one_sectorAdditive\",\n    \"dot_permute\",\n    \"one_invariant\",\n    \"one_posdef\",\n    \"eq_one_of_normalized\",\n    \"diag12\",\n    \"diag12_transpose\",\n    \"diag12_sectorAdditive\",\n    \"diag12_qf\",\n    \"diag12_posdef\",\n    \"diag12_not_invariant_swap\",\n    \"diag12_not_scalar\",\n    \"unif12\",\n    \"unif12_apply\",\n    \"unif12_transpose\",\n    \"unif12_qf\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/SectorFormUniqueness.lean"
+      ]
+    },
+    {
+      "sha256": "55a5bb3e4f9530f4cc98706e757eb0786d8bb62c2299dc296385cd8d6b6088bf",
+      "bytes": 2473,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/SectorFormUniqueness.lean",
+          "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SectorFormUniqueness",
+        "symbols": [
+          "pair",
+          "pair_self",
+          "DisjointSupport",
+          "SectorAdditive",
+          "l1_disjoint_additive",
+          "qf_add_vec",
+          "mulVec_single_one'",
+          "pair_single_single",
+          "qf_single",
+          "disjoint_single_single",
+          "single_ne_zero",
+          "offdiag_pair_sum_eq_zero",
+          "transpose_entry",
+          "offdiag_eq_zero",
+          "eq_diagonal_of_sectorAdditive",
+          "qf_diagonal",
+          "qf_transpose",
+          "symmPart",
+          "symmPart_transpose",
+          "symmPart_apply",
+          "qf_symmPart",
+          "sectorAdditive_symmPart",
+          "qf_eq_sum_diag_sq_of_sectorAdditive",
+          "permute",
+          "permute_single",
+          "Invariant",
+          "TransitiveOn",
+          "diag_eq_of_invariant",
+          "diag_const_of_transitive",
+          "Generated",
+          "permute_one",
+          "permute_mul",
+          "permute_inv_left",
+          "permute_inv_right",
+          "invariant_one",
+          "invariant_mul",
+          "invariant_inv",
+          "invariant_of_generated",
+          "eq_smul_one",
+          "eq_smul_one_generated",
+          "qf_eq_scale_dot",
+          "pair_smul_one",
+          "pair_eq_scale_dot",
+          "scale_pos",
+          "unique_of_normalized",
+          "unique_up_to_scale",
+          "pair_diagonal_eq_zero_of_disjoint",
+          "diagonal_sectorAdditive",
+          "one_sectorAdditive",
+          "dot_permute",
+          "one_invariant",
+          "one_posdef",
+          "eq_one_of_normalized",
+          "diag12",
+          "diag12_transpose",
+          "diag12_sectorAdditive",
+          "diag12_qf",
+          "diag12_posdef",
+          "diag12_not_invariant_swap",
+          "diag12_not_scalar"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/SectorFormUniqueness.lean at sha256 f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/SectorFormUniqueness.lean",
+            "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/SectorFormUniqueness.lean\",\n    \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SectorFormUniqueness\",\n  \"symbols\": [\n    \"pair\",\n    \"pair_self\",\n    \"DisjointSupport\",\n    \"SectorAdditive\",\n    \"l1_disjoint_additive\",\n    \"qf_add_vec\",\n    \"mulVec_single_one'\",\n    \"pair_single_single\",\n    \"qf_single\",\n    \"disjoint_single_single\",\n    \"single_ne_zero\",\n    \"offdiag_pair_sum_eq_zero\",\n    \"transpose_entry\",\n    \"offdiag_eq_zero\",\n    \"eq_diagonal_of_sectorAdditive\",\n    \"qf_diagonal\",\n    \"qf_transpose\",\n    \"symmPart\",\n    \"symmPart_transpose\",\n    \"symmPart_apply\",\n    \"qf_symmPart\",\n    \"sectorAdditive_symmPart\",\n    \"qf_eq_sum_diag_sq_of_sectorAdditive\",\n    \"permute\",\n    \"permute_single\",\n    \"Invariant\",\n    \"TransitiveOn\",\n    \"diag_eq_of_invariant\",\n    \"diag_const_of_transitive\",\n    \"Generated\",\n    \"permute_one\",\n    \"permute_mul\",\n    \"permute_inv_left\",\n    \"permute_inv_right\",\n    \"invariant_one\",\n    \"invariant_mul\",\n    \"invariant_inv\",\n    \"invariant_of_generated\",\n    \"eq_smul_one\",\n    \"eq_smul_one_generated\",\n    \"qf_eq_scale_dot\",\n    \"pair_smul_one\",\n    \"pair_eq_scale_dot\",\n    \"scale_pos\",\n    \"unique_of_normalized\",\n    \"unique_up_to_scale\",\n    \"pair_diagonal_eq_zero_of_disjoint\",\n    \"diagonal_sectorAdditive\",\n    \"one_sectorAdditive\",\n    \"dot_permute\",\n    \"one_invariant\",\n    \"one_posdef\",\n    \"eq_one_of_normalized\",\n    \"diag12\",\n    \"diag12_transpose\",\n    \"diag12_sectorAdditive\",\n    \"diag12_qf\",\n    \"diag12_posdef\",\n    \"diag12_not_invariant_swap\",\n    \"diag12_not_scalar\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/SectorFormUniqueness.lean at sha256 f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/SectorFormUniqueness.lean\",\n      \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/SectorFormUniqueness.lean"
+      ]
+    }
+  ],
+  "current_contract": "55a5bb3e4f9530f4cc98706e757eb0786d8bb62c2299dc296385cd8d6b6088bf",
+  "current_scoring": "9d7a455dab068028b502afd0c3c4fb8bb01ec7ed1ff5a99da0079467b76a498d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/SectorFormUniqueness.lean.contract.yaml": "11dc9022053de9c996233557f6846947d94f31bac1ee5ee282d8db58f9417f95",
+    "lean4/SectorFormUniqueness.lean.score.yaml": "d7bc5cb2e04ef7f14f834030454699f46814f023e038c21c2da64360080a8980"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 912,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/SectorFormUniqueness.lean\nsource_sha256: 2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be",
+        "subject": "lean4/SectorFormUniqueness.lean"
+      },
+      "sha256": "d7bc5cb2e04ef7f14f834030454699f46814f023e038c21c2da64360080a8980"
+    },
+    {
+      "bytes": 1582,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormUniqueness.lean\",\n    \"sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormUniqueness.lean\",\n      \"sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormUniqueness.lean",
+          "sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormUniqueness.lean",
+            "sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "d2b9c8a2ee0bdb4c8468f18de588359f5e7d096457eaeb4395afc49f0a9a89c6"
+    },
+    {
+      "bytes": 2015,
+      "original_paths": [
+        "lean4/SectorFormUniqueness.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SectorFormUniqueness.lean\",\n    \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/SectorFormUniqueness.lean\",\n      \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/SectorFormUniqueness.lean\",\n    \"from_sha256\": \"2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SectorFormUniqueness.lean",
+          "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/SectorFormUniqueness.lean",
+            "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/SectorFormUniqueness.lean",
+          "from_sha256": "2a08c38a779ba3b7cba8520f9134cfe8e9c8a5020d063c8d316c37e78aef79be",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ad03852f6e97fc383349af11e5e7d8edc10275a0f1828251141aaba562a82f59"
+    },
+    {
+      "sha256": "0201894d03d022c1c9e313db0753646269a6a95382f5ddfe9cc0cd5dc709e4ad",
+      "bytes": 1152,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/SectorFormUniqueness.lean",
+          "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/SectorFormUniqueness.lean",
+            "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+          },
+          {
+            "path": "lean4/tfqm/SectorFormUniqueness.lean.doc.yaml",
+            "sha256": "4127f59704048b89bcda558de3382a03782e1e002c8e5a889078d329a28b047d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 558,
+          "size_bytes": 26211,
+          "sorry_count": 0,
+          "theorem_count": 61
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/SectorFormUniqueness.lean\",\n    \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/SectorFormUniqueness.lean\",\n      \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n    },\n    {\n      \"path\": \"lean4/tfqm/SectorFormUniqueness.lean.doc.yaml\",\n      \"sha256\": \"4127f59704048b89bcda558de3382a03782e1e002c8e5a889078d329a28b047d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 558,\n    \"size_bytes\": 26211,\n    \"sorry_count\": 0,\n    \"theorem_count\": 61\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/SectorFormUniqueness.lean"
+      ]
+    },
+    {
+      "sha256": "9d7a455dab068028b502afd0c3c4fb8bb01ec7ed1ff5a99da0079467b76a498d",
+      "bytes": 1157,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/SectorFormUniqueness.lean",
+          "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 558,
+          "size_bytes": 26211,
+          "theorem_count": 61,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 71
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/SectorFormUniqueness.lean",
+            "sha256": "f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/SectorFormUniqueness.lean\",\n    \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 558,\n    \"size_bytes\": 26211,\n    \"theorem_count\": 61,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 71\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/SectorFormUniqueness.lean\",\n      \"sha256\": \"f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/SectorFormUniqueness.lean"
+      ]
+    }
+  ]
+}

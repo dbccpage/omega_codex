@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+      "sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicCircleCharacters.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+        "sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/DyadicCircleCharacters.lean (79 lines, 3115 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "InArc",
+      "EventuallyInArc",
+      "restrict_eq",
+      "arc_lifts_agree",
+      "eventuallyInArc_iff_integer",
+      "no_half_turn_iff_zero"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1205,
+      "original_paths": [
+        "lean4/WitnessedDifference/DyadicCircleCharacters.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DyadicCircleCharacters.lean\",\n    \"sha256\": \"5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DyadicCircleCharacters.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DyadicCircleCharacters.lean\",\n      \"sha256\": \"5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/DyadicCircleCharacters.lean (79 lines, 3115 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"InArc\",\n    \"EventuallyInArc\",\n    \"restrict_eq\",\n    \"arc_lifts_agree\",\n    \"eventuallyInArc_iff_integer\",\n    \"no_half_turn_iff_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicCircleCharacters.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+            "sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/DyadicCircleCharacters.lean (79 lines, 3115 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "InArc",
+          "EventuallyInArc",
+          "restrict_eq",
+          "arc_lifts_agree",
+          "eventuallyInArc_iff_integer",
+          "no_half_turn_iff_zero"
+        ]
+      },
+      "sha256": "f89705c53d01d33a8b363cdf1ef9767fcedeba8b478c039e769787a0731e753e"
+    }
+  ],
+  "current_contract": "f89705c53d01d33a8b363cdf1ef9767fcedeba8b478c039e769787a0731e753e",
+  "current_scoring": "3ba57122249a63044d644af53ff5b8676d238de9cd24ab5e4742b3aaefb223f0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "lean4/WitnessedDifference/DyadicCircleCharacters.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DyadicCircleCharacters.lean\",\n    \"sha256\": \"5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DyadicCircleCharacters.lean\",\n      \"sha256\": \"5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 79,\n    \"size_bytes\": 3115,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+            "sha256": "5db5746894795f20d54a2090711c87ecf54610808030052e5a8c3076c7e58790"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 79,
+          "size_bytes": 3115,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3ba57122249a63044d644af53ff5b8676d238de9cd24ab5e4742b3aaefb223f0"
+    }
+  ]
+}

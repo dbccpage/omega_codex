@@ -1,0 +1,193 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+      "sha256": "366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/state/src/coda4_transition_coverage.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:state:src:coda4_transition_coverage",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+        "sha256": "366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Bounded S06-002 / CODA-4 typed DDA transition coverage. The existing DDA alphabet names the eight lawful operation classes and `op_verification` checks each operation against a concrete cochain-state transition. This module closes the next finite orchestration gap: one frozen registry contains every",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CODA4_PACKET_SCHEMA_VERSION",
+      "CODA4_RECEIPT_SCHEMA_VERSION",
+      "CODA4_VERIFICATION_SCHEMA_VERSION",
+      "S06_002_FROZEN_BASE",
+      "S06_002_PACKET_ID",
+      "S06_002_GOAL_ID",
+      "S06_002_OBSERVER_ID",
+      "S06_002_PRODUCER_ID",
+      "S06_002_AUTHORITY_WITNESS_ID",
+      "S06_002_EVIDENCE_CEILING",
+      "S06_002_LIFT_RESIDUAL_ID",
+      "S06_002_UNKNOWN_CLASS_ID",
+      "S06_001_VERIFICATION_PATH",
+      "CODA3_RECEIPT_PATH",
+      "S06_002_WRITE_SURFACE",
+      "S06_002_SOURCE_MANIFEST",
+      "S06_002_INPUT_ARTIFACTS",
+      "FrozenCoda4SourceV1",
+      "Coda4ArtifactBindingV1",
+      "Coda4BudgetsV1",
+      "FrozenCoda4ObserverV1",
+      "RegisteredTransitionModeV1",
+      "RegisteredTransitionClassV1",
+      "BinaryMapSpecV1",
+      "CochainStateSpecV1",
+      "Coda4TransitionCoveragePacketV1",
+      "TransitionOutcomeV1",
+      "TransitionExecutionReceiptV1",
+      "UnknownTransitionRefusalV1",
+      "Coda4TransitionCoverageReceiptV1"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2276,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/coda4_transition_coverage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/coda4_transition_coverage.rs\",\n    \"sha256\": \"366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/state/src/coda4_transition_coverage.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:state:src:coda4_transition_coverage\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Bounded S06-002 / CODA-4 typed DDA transition coverage. The existing DDA alphabet names the eight lawful operation classes and `op_verification` checks each operation against a concrete cochain-state transition. This module closes the next finite orchestration gap: one frozen registry contains every\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CODA4_PACKET_SCHEMA_VERSION\",\n    \"CODA4_RECEIPT_SCHEMA_VERSION\",\n    \"CODA4_VERIFICATION_SCHEMA_VERSION\",\n    \"S06_002_FROZEN_BASE\",\n    \"S06_002_PACKET_ID\",\n    \"S06_002_GOAL_ID\",\n    \"S06_002_OBSERVER_ID\",\n    \"S06_002_PRODUCER_ID\",\n    \"S06_002_AUTHORITY_WITNESS_ID\",\n    \"S06_002_EVIDENCE_CEILING\",\n    \"S06_002_LIFT_RESIDUAL_ID\",\n    \"S06_002_UNKNOWN_CLASS_ID\",\n    \"S06_001_VERIFICATION_PATH\",\n    \"CODA3_RECEIPT_PATH\",\n    \"S06_002_WRITE_SURFACE\",\n    \"S06_002_SOURCE_MANIFEST\",\n    \"S06_002_INPUT_ARTIFACTS\",\n    \"FrozenCoda4SourceV1\",\n    \"Coda4ArtifactBindingV1\",\n    \"Coda4BudgetsV1\",\n    \"FrozenCoda4ObserverV1\",\n    \"RegisteredTransitionModeV1\",\n    \"RegisteredTransitionClassV1\",\n    \"BinaryMapSpecV1\",\n    \"CochainStateSpecV1\",\n    \"Coda4TransitionCoveragePacketV1\",\n    \"TransitionOutcomeV1\",\n    \"TransitionExecutionReceiptV1\",\n    \"UnknownTransitionRefusalV1\",\n    \"Coda4TransitionCoverageReceiptV1\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/coda4_transition_coverage.rs\",\n      \"sha256\": \"366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+          "sha256": "366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/state/src/coda4_transition_coverage.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:state:src:coda4_transition_coverage",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+            "sha256": "366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Bounded S06-002 / CODA-4 typed DDA transition coverage. The existing DDA alphabet names the eight lawful operation classes and `op_verification` checks each operation against a concrete cochain-state transition. This module closes the next finite orchestration gap: one frozen registry contains every",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CODA4_PACKET_SCHEMA_VERSION",
+          "CODA4_RECEIPT_SCHEMA_VERSION",
+          "CODA4_VERIFICATION_SCHEMA_VERSION",
+          "S06_002_FROZEN_BASE",
+          "S06_002_PACKET_ID",
+          "S06_002_GOAL_ID",
+          "S06_002_OBSERVER_ID",
+          "S06_002_PRODUCER_ID",
+          "S06_002_AUTHORITY_WITNESS_ID",
+          "S06_002_EVIDENCE_CEILING",
+          "S06_002_LIFT_RESIDUAL_ID",
+          "S06_002_UNKNOWN_CLASS_ID",
+          "S06_001_VERIFICATION_PATH",
+          "CODA3_RECEIPT_PATH",
+          "S06_002_WRITE_SURFACE",
+          "S06_002_SOURCE_MANIFEST",
+          "S06_002_INPUT_ARTIFACTS",
+          "FrozenCoda4SourceV1",
+          "Coda4ArtifactBindingV1",
+          "Coda4BudgetsV1",
+          "FrozenCoda4ObserverV1",
+          "RegisteredTransitionModeV1",
+          "RegisteredTransitionClassV1",
+          "BinaryMapSpecV1",
+          "CochainStateSpecV1",
+          "Coda4TransitionCoveragePacketV1",
+          "TransitionOutcomeV1",
+          "TransitionExecutionReceiptV1",
+          "UnknownTransitionRefusalV1",
+          "Coda4TransitionCoverageReceiptV1"
+        ]
+      },
+      "sha256": "10ab39b6f0c90de00ff88c1f6cdf01acdf47e52e616f8de3670c19e10679e52f"
+    }
+  ],
+  "current_contract": "10ab39b6f0c90de00ff88c1f6cdf01acdf47e52e616f8de3670c19e10679e52f",
+  "current_scoring": "958585d232ba1046f7923784faa382e2d2dba5fd1b62c245df7a7cc4361c4b7f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1661,
+      "original_paths": [
+        "code/rust/src/runtime/state/src/coda4_transition_coverage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/state/src/coda4_transition_coverage.rs\",\n    \"sha256\": \"366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=108, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/state/src/coda4_transition_coverage.rs\",\n      \"sha256\": \"366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1300, methods=55, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 108,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 1300,\n    \"max_nesting\": 2,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+          "sha256": "366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=10, cognitive_upper_bound=108, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/state/src/coda4_transition_coverage.rs",
+            "sha256": "366807820c19e69b5c3e53cb91fc7f3eee53710dd12a88d6f76acccbf3e970b8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1300, methods=55, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 108,
+          "file_max_ccn": 10,
+          "file_nloc": 1300,
+          "max_nesting": 2,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "958585d232ba1046f7923784faa382e2d2dba5fd1b62c245df7a7cc4361c4b7f"
+    }
+  ]
+}

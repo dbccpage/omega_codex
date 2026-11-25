@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs",
+      "sha256": "0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-meron_hamiltonian_bridge.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module meron_hamiltonian_bridge.rs in crate engine_certifiers.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LoopDescriptor",
+      "LoopSkeleton",
+      "BridgeCheckSummary",
+      "LCK_HAMILTONIAN_FAMILY_ID",
+      "LoopExtractionPacket",
+      "LoopExtractionSummary",
+      "LoopGraphEdge",
+      "LoopGraphExtractionPacket",
+      "LoopGraphExtractionSummary",
+      "LoopOrientationSignEvidence",
+      "LoopOrientationSignExtractionPacket",
+      "LoopOrientationSignExtractionSummary",
+      "LoopGraphWithDerivedOrientationSignsPacket",
+      "LoopGraphWithDerivedOrientationSignsSummary",
+      "LoopGraphWithAutoOrientationSignsPacket",
+      "LoopGraphWithAutoOrientationSignsSummary",
+      "LocalOperatorKind",
+      "LocalHamiltonianMatrixElement",
+      "OperatorToSuccessorGraphPacket",
+      "OperatorToSuccessorGraphSummary",
+      "OperatorToSuccessorGraphWithDerivedSignsPacket",
+      "OperatorToSuccessorGraphWithDerivedSignsSummary",
+      "OperatorToSuccessorGraphWithAutoSignsPacket",
+      "OperatorToSuccessorGraphWithAutoSignsSummary",
+      "LckSymbolicLocalMatrixRow",
+      "LckSymbolicLocalMatrixPacket",
+      "LckSymbolicLocalMatrixSummary",
+      "LckSymbolicLocalMatrixDerivedSignPacket",
+      "LckSymbolicLocalMatrixDerivedSignSummary",
+      "LckSymbolicLocalMatrixAutoSignPacket",
+      "sign_factor",
+      "is_meron",
+      "spatial_bond",
+      "lck_single_spin_h_matrix",
+      "lck_single_spin_h_entry",
+      "validate_two_site_spin_state",
+      "canonical_for_loop",
+      "validate_binary",
+      "loop_sign",
+      "derive_loop_signs",
+      "derive_orientation_signs",
+      "verify",
+      "hu_onsite_element",
+      "signed_matrix_element",
+      "derive_operator_packet",
+      "verify_successor_states",
+      "verify_transport_continuity",
+      "validate_occupancy_vector",
+      "validate_global_shape",
+      "local_state",
+      "derive_local_row",
+      "derive_local_rows",
+      "verify_global_successor_occupancies",
+      "verify_global_transport_continuity",
+      "new",
+      "site_count",
+      "row_count",
+      "expected_loop",
+      "occupancy",
+      "local_pair_for_hu",
+      "push_hj_row",
+      "push_hu_row",
+      "rows",
+      "rows_per_loop"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2982,
+      "original_paths": [
+        "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs\",\n    \"sha256\": \"0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-meron_hamiltonian_bridge.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module meron_hamiltonian_bridge.rs in crate engine_certifiers.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LoopDescriptor\",\n    \"LoopSkeleton\",\n    \"BridgeCheckSummary\",\n    \"LCK_HAMILTONIAN_FAMILY_ID\",\n    \"LoopExtractionPacket\",\n    \"LoopExtractionSummary\",\n    \"LoopGraphEdge\",\n    \"LoopGraphExtractionPacket\",\n    \"LoopGraphExtractionSummary\",\n    \"LoopOrientationSignEvidence\",\n    \"LoopOrientationSignExtractionPacket\",\n    \"LoopOrientationSignExtractionSummary\",\n    \"LoopGraphWithDerivedOrientationSignsPacket\",\n    \"LoopGraphWithDerivedOrientationSignsSummary\",\n    \"LoopGraphWithAutoOrientationSignsPacket\",\n    \"LoopGraphWithAutoOrientationSignsSummary\",\n    \"LocalOperatorKind\",\n    \"LocalHamiltonianMatrixElement\",\n    \"OperatorToSuccessorGraphPacket\",\n    \"OperatorToSuccessorGraphSummary\",\n    \"OperatorToSuccessorGraphWithDerivedSignsPacket\",\n    \"OperatorToSuccessorGraphWithDerivedSignsSummary\",\n    \"OperatorToSuccessorGraphWithAutoSignsPacket\",\n    \"OperatorToSuccessorGraphWithAutoSignsSummary\",\n    \"LckSymbolicLocalMatrixRow\",\n    \"LckSymbolicLocalMatrixPacket\",\n    \"LckSymbolicLocalMatrixSummary\",\n    \"LckSymbolicLocalMatrixDerivedSignPacket\",\n    \"LckSymbolicLocalMatrixDerivedSignSummary\",\n    \"LckSymbolicLocalMatrixAutoSignPacket\",\n    \"sign_factor\",\n    \"is_meron\",\n    \"spatial_bond\",\n    \"lck_single_spin_h_matrix\",\n    \"lck_single_spin_h_entry\",\n    \"validate_two_site_spin_state\",\n    \"canonical_for_loop\",\n    \"validate_binary\",\n    \"loop_sign\",\n    \"derive_loop_signs\",\n    \"derive_orientation_signs\",\n    \"verify\",\n    \"hu_onsite_element\",\n    \"signed_matrix_element\",\n    \"derive_operator_packet\",\n    \"verify_successor_states\",\n    \"verify_transport_continuity\",\n    \"validate_occupancy_vector\",\n    \"validate_global_shape\",\n    \"local_state\",\n    \"derive_local_row\",\n    \"derive_local_rows\",\n    \"verify_global_successor_occupancies\",\n    \"verify_global_transport_continuity\",\n    \"new\",\n    \"site_count\",\n    \"row_count\",\n    \"expected_loop\",\n    \"occupancy\",\n    \"local_pair_for_hu\",\n    \"push_hj_row\",\n    \"push_hu_row\",\n    \"rows\",\n    \"rows_per_loop\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-meron_hamiltonian_bridge.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module meron_hamiltonian_bridge.rs in crate engine_certifiers.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LoopDescriptor",
+          "LoopSkeleton",
+          "BridgeCheckSummary",
+          "LCK_HAMILTONIAN_FAMILY_ID",
+          "LoopExtractionPacket",
+          "LoopExtractionSummary",
+          "LoopGraphEdge",
+          "LoopGraphExtractionPacket",
+          "LoopGraphExtractionSummary",
+          "LoopOrientationSignEvidence",
+          "LoopOrientationSignExtractionPacket",
+          "LoopOrientationSignExtractionSummary",
+          "LoopGraphWithDerivedOrientationSignsPacket",
+          "LoopGraphWithDerivedOrientationSignsSummary",
+          "LoopGraphWithAutoOrientationSignsPacket",
+          "LoopGraphWithAutoOrientationSignsSummary",
+          "LocalOperatorKind",
+          "LocalHamiltonianMatrixElement",
+          "OperatorToSuccessorGraphPacket",
+          "OperatorToSuccessorGraphSummary",
+          "OperatorToSuccessorGraphWithDerivedSignsPacket",
+          "OperatorToSuccessorGraphWithDerivedSignsSummary",
+          "OperatorToSuccessorGraphWithAutoSignsPacket",
+          "OperatorToSuccessorGraphWithAutoSignsSummary",
+          "LckSymbolicLocalMatrixRow",
+          "LckSymbolicLocalMatrixPacket",
+          "LckSymbolicLocalMatrixSummary",
+          "LckSymbolicLocalMatrixDerivedSignPacket",
+          "LckSymbolicLocalMatrixDerivedSignSummary",
+          "LckSymbolicLocalMatrixAutoSignPacket",
+          "sign_factor",
+          "is_meron",
+          "spatial_bond",
+          "lck_single_spin_h_matrix",
+          "lck_single_spin_h_entry",
+          "validate_two_site_spin_state",
+          "canonical_for_loop",
+          "validate_binary",
+          "loop_sign",
+          "derive_loop_signs",
+          "derive_orientation_signs",
+          "verify",
+          "hu_onsite_element",
+          "signed_matrix_element",
+          "derive_operator_packet",
+          "verify_successor_states",
+          "verify_transport_continuity",
+          "validate_occupancy_vector",
+          "validate_global_shape",
+          "local_state",
+          "derive_local_row",
+          "derive_local_rows",
+          "verify_global_successor_occupancies",
+          "verify_global_transport_continuity",
+          "new",
+          "site_count",
+          "row_count",
+          "expected_loop",
+          "occupancy",
+          "local_pair_for_hu",
+          "push_hj_row",
+          "push_hu_row",
+          "rows",
+          "rows_per_loop"
+        ]
+      },
+      "sha256": "361d5e8a4d698b0cf49a041ddfbd465282af1f90bb39c0d98f7bac1e9a06fc7a"
+    }
+  ],
+  "current_contract": "361d5e8a4d698b0cf49a041ddfbd465282af1f90bb39c0d98f7bac1e9a06fc7a",
+  "current_scoring": "eb3dc4f2d3f4f65ba6ca0237e1309c293b96315360967ab97822e20cd1a7695a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1513,
+      "original_paths": [
+        "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs\",\n    \"sha256\": \"0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=53 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=222, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs\",\n      \"sha256\": \"0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs",
+          "sha256": "0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=53 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=222, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/certifiers/src/meron_hamiltonian_bridge.rs",
+            "sha256": "0d6ce3490d14e53626669bf4f66e7e9118b336464c29fccd90450fd54404846c"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "eb3dc4f2d3f4f65ba6ca0237e1309c293b96315360967ab97822e20cd1a7695a"
+    }
+  ]
+}

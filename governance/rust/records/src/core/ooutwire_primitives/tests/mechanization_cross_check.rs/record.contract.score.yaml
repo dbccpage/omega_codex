@@ -1,0 +1,169 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs",
+      "sha256": "f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-tests-mechanization_cross_check.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Automated mechanical cross-check between the Rust replication and Python's `000_mechanization_run.json`. Compares all witness fields in the 16 shared executable/refusal rows. Five paper-only/p...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryRecord6047c9f1",
+      "BoundaryError6047c9f1",
+      "get",
+      "as_str",
+      "as_f64",
+      "as_array",
+      "new",
+      "peek",
+      "next",
+      "skip_whitespace",
+      "parse_value",
+      "parse_null",
+      "parse_bool",
+      "parse_string",
+      "parse_number",
+      "parse_array",
+      "parse_object",
+      "parse_json",
+      "source_text",
+      "display_exact",
+      "cross_check",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "l4_boundary_admits_and_refuses_6047c9f1"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1693,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs\",\n    \"sha256\": \"f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-tests-mechanization_cross_check.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Automated mechanical cross-check between the Rust replication and Python's `000_mechanization_run.json`. Compares all witness fields in the 16 shared executable/refusal rows. Five paper-only/p...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryRecord6047c9f1\",\n    \"BoundaryError6047c9f1\",\n    \"get\",\n    \"as_str\",\n    \"as_f64\",\n    \"as_array\",\n    \"new\",\n    \"peek\",\n    \"next\",\n    \"skip_whitespace\",\n    \"parse_value\",\n    \"parse_null\",\n    \"parse_bool\",\n    \"parse_string\",\n    \"parse_number\",\n    \"parse_array\",\n    \"parse_object\",\n    \"parse_json\",\n    \"source_text\",\n    \"display_exact\",\n    \"cross_check\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"l4_boundary_admits_and_refuses_6047c9f1\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs",
+          "sha256": "f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-tests-mechanization_cross_check.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Automated mechanical cross-check between the Rust replication and Python's `000_mechanization_run.json`. Compares all witness fields in the 16 shared executable/refusal rows. Five paper-only/p...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryRecord6047c9f1",
+          "BoundaryError6047c9f1",
+          "get",
+          "as_str",
+          "as_f64",
+          "as_array",
+          "new",
+          "peek",
+          "next",
+          "skip_whitespace",
+          "parse_value",
+          "parse_null",
+          "parse_bool",
+          "parse_string",
+          "parse_number",
+          "parse_array",
+          "parse_object",
+          "parse_json",
+          "source_text",
+          "display_exact",
+          "cross_check",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "l4_boundary_admits_and_refuses_6047c9f1"
+        ]
+      },
+      "sha256": "c626e0fe2446062f77daaab570f9e0111d277cdbfedf5dad62ca0532a3ada7c5"
+    }
+  ],
+  "current_contract": "c626e0fe2446062f77daaab570f9e0111d277cdbfedf5dad62ca0532a3ada7c5",
+  "current_scoring": "19f098a115e8bdb51c13c03635db7ef9f890ab33d334268f161c39c3f2d0f91c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1572,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs\",\n    \"sha256\": \"f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=99, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs\",\n      \"sha256\": \"f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 20\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs",
+          "sha256": "f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=99, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/tests/mechanization_cross_check.rs",
+            "sha256": "f72de5c155f8371b283ca046d68ef23380a286b931a2273644b7da1574efe1fa"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 20
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "19f098a115e8bdb51c13c03635db7ef9f890ab33d334268f161c39c3f2d0f91c"
+    }
+  ]
+}

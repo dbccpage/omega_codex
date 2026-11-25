@@ -1,0 +1,228 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+      "sha256": "be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+        "sha256": "be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean (572 lines, 22598 bytes): 42 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Presentation",
+      "viewQ",
+      "questions",
+      "viewQ_eq_iff",
+      "sepB_eq_false_iff",
+      "verdictB_eq_false_iff",
+      "verdictB_false_iff_sigEq",
+      "sep_irrefl",
+      "sep_witness_ne",
+      "verdict_irrefl",
+      "verdict_witness_ne",
+      "separation_fact_not_law",
+      "Sharp",
+      "sharp_iff_fiberIdentity",
+      "sharp_iff_presentationIdentity",
+      "verdict_ceiling",
+      "sigList_questions_length",
+      "sigList_questions_bounded",
+      "sigCode",
+      "sigCode_lt",
+      "verdict_false_of_sigCode_eq",
+      "resolution_ceiling",
+      "not_sharp_of_many_fibers",
+      "bitView",
+      "bitObserver",
+      "bitObserver_length",
+      "mem_bitView",
+      "bool_eq_of_iff",
+      "bitObserver_kernel",
+      "bitObserver_sharp",
+      "posOf",
+      "posOf_cons",
+      "posOf_lt",
+      "posOf_inj",
+      "mem_dedupL",
+      "dedupL_nodup",
+      "nodup_getD_inj",
+      "getD_mem",
+      "classList",
+      "classList_length",
+      "sigList_single",
+      "fiberIdx",
+      "mem_classList_of_mem",
+      "fiberIdx_lt",
+      "fiberIdx_eq_iff",
+      "sharp_observable_of_fibers_le",
+      "classRep",
+      "classRep_spec",
+      "not_sharp_observable_of_fibers_gt",
+      "sharp_observable_iff",
+      "absolute_observer_iff",
+      "no_absolute_observer_of_large_carrier",
+      "absolute_observer_two_points"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2384,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean\",\n    \"sha256\": \"be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean\",\n      \"sha256\": \"be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean (572 lines, 22598 bytes): 42 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Presentation\",\n    \"viewQ\",\n    \"questions\",\n    \"viewQ_eq_iff\",\n    \"sepB_eq_false_iff\",\n    \"verdictB_eq_false_iff\",\n    \"verdictB_false_iff_sigEq\",\n    \"sep_irrefl\",\n    \"sep_witness_ne\",\n    \"verdict_irrefl\",\n    \"verdict_witness_ne\",\n    \"separation_fact_not_law\",\n    \"Sharp\",\n    \"sharp_iff_fiberIdentity\",\n    \"sharp_iff_presentationIdentity\",\n    \"verdict_ceiling\",\n    \"sigList_questions_length\",\n    \"sigList_questions_bounded\",\n    \"sigCode\",\n    \"sigCode_lt\",\n    \"verdict_false_of_sigCode_eq\",\n    \"resolution_ceiling\",\n    \"not_sharp_of_many_fibers\",\n    \"bitView\",\n    \"bitObserver\",\n    \"bitObserver_length\",\n    \"mem_bitView\",\n    \"bool_eq_of_iff\",\n    \"bitObserver_kernel\",\n    \"bitObserver_sharp\",\n    \"posOf\",\n    \"posOf_cons\",\n    \"posOf_lt\",\n    \"posOf_inj\",\n    \"mem_dedupL\",\n    \"dedupL_nodup\",\n    \"nodup_getD_inj\",\n    \"getD_mem\",\n    \"classList\",\n    \"classList_length\",\n    \"sigList_single\",\n    \"fiberIdx\",\n    \"mem_classList_of_mem\",\n    \"fiberIdx_lt\",\n    \"fiberIdx_eq_iff\",\n    \"sharp_observable_of_fibers_le\",\n    \"classRep\",\n    \"classRep_spec\",\n    \"not_sharp_observable_of_fibers_gt\",\n    \"sharp_observable_iff\",\n    \"absolute_observer_iff\",\n    \"no_absolute_observer_of_large_carrier\",\n    \"absolute_observer_two_points\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+          "sha256": "be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+            "sha256": "be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean (572 lines, 22598 bytes): 42 theorems/lemmas, 11 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Presentation",
+          "viewQ",
+          "questions",
+          "viewQ_eq_iff",
+          "sepB_eq_false_iff",
+          "verdictB_eq_false_iff",
+          "verdictB_false_iff_sigEq",
+          "sep_irrefl",
+          "sep_witness_ne",
+          "verdict_irrefl",
+          "verdict_witness_ne",
+          "separation_fact_not_law",
+          "Sharp",
+          "sharp_iff_fiberIdentity",
+          "sharp_iff_presentationIdentity",
+          "verdict_ceiling",
+          "sigList_questions_length",
+          "sigList_questions_bounded",
+          "sigCode",
+          "sigCode_lt",
+          "verdict_false_of_sigCode_eq",
+          "resolution_ceiling",
+          "not_sharp_of_many_fibers",
+          "bitView",
+          "bitObserver",
+          "bitObserver_length",
+          "mem_bitView",
+          "bool_eq_of_iff",
+          "bitObserver_kernel",
+          "bitObserver_sharp",
+          "posOf",
+          "posOf_cons",
+          "posOf_lt",
+          "posOf_inj",
+          "mem_dedupL",
+          "dedupL_nodup",
+          "nodup_getD_inj",
+          "getD_mem",
+          "classList",
+          "classList_length",
+          "sigList_single",
+          "fiberIdx",
+          "mem_classList_of_mem",
+          "fiberIdx_lt",
+          "fiberIdx_eq_iff",
+          "sharp_observable_of_fibers_le",
+          "classRep",
+          "classRep_spec",
+          "not_sharp_observable_of_fibers_gt",
+          "sharp_observable_iff",
+          "absolute_observer_iff",
+          "no_absolute_observer_of_large_carrier",
+          "absolute_observer_two_points"
+        ]
+      },
+      "sha256": "d8faebd940126d8df2a82518ca20468c971e131a873020ee63c6731472d87128"
+    }
+  ],
+  "current_contract": "d8faebd940126d8df2a82518ca20468c971e131a873020ee63c6731472d87128",
+  "current_scoring": "ed5012b32ee844831912ec62c7d2f0bbcbfeeb3bc247f0afd9f16b909e6eeb9c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1072,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean\",\n    \"sha256\": \"be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean\",\n      \"sha256\": \"be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 572,\n    \"size_bytes\": 22598,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 42\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+          "sha256": "be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean",
+            "sha256": "be5c080a4df4d724d28c7c100372b4d749043911fee6da5eb52483f8a2177d9a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 572,
+          "size_bytes": 22598,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 42
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ed5012b32ee844831912ec62c7d2f0bbcbfeeb3bc247f0afd9f16b909e6eeb9c"
+    }
+  ]
+}

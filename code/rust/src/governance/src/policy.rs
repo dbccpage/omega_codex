@@ -25,6 +25,8 @@ pub const BASELINE_SCHEMA: &str = "tfqm.governance-baseline.v1";
 pub const MODE_ENV: &str = "TFQM_GOVERNANCE";
 /// Canonical root directory for folder-per-source Rust governance records.
 pub const RUST_RECORDS_DIR: &str = "governance/rust/records";
+/// Canonical root directory for Lean 4 governance contract records (mirrors `lean4/`).
+pub const LEAN_RECORDS_DIR: &str = "governance/lean4";
 /// Canonical contract-score filename inside each Rust source's record folder.
 pub const CANONICAL_RECORD_NAME: &str = "record.contract.score.yaml";
 
@@ -33,9 +35,10 @@ pub const CANONICAL_RECORD_NAME: &str = "record.contract.score.yaml";
 pub enum CompanionResolution {
     /// Single companion path to inspect (canonical folder or legacy sibling fallback).
     Resolved(String),
-    /// Both a canonical record folder entry and a legacy sibling sidecar exist simultaneously.
+    /// Both a canonical record entry (`governance/rust/records/` or `governance/lean4/`)
+    /// and a legacy sibling sidecar exist simultaneously.
     Conflict {
-        /// Canonical path under `governance/rust/records/`.
+        /// Canonical path under `governance/rust/records/` or `governance/lean4/`.
         canonical: String,
         /// Legacy sibling sidecar path next to the source file.
         legacy: String,
@@ -260,11 +263,25 @@ impl Policy {
         Some(format!("{RUST_RECORDS_DIR}/{sub}/{CANONICAL_RECORD_NAME}"))
     }
 
+    /// Canonical companion path under `governance/lean4/` for a Lean source under `lean4/`.
+    pub fn canonical_lean_record_path(&self, rel_path: &str, exists: impl Fn(&str) -> bool) -> Option<String> {
+        let sub_src = rel_path.strip_prefix("lean4/")?;
+        if sub_src.is_empty() {
+            return None;
+        }
+        let legacy = self.companion_path(rel_path, exists);
+        let sub = legacy.strip_prefix("lean4/")?;
+        Some(format!("{LEAN_RECORDS_DIR}/{sub}"))
+    }
+
     /// Resolve a source's companion path, checking canonical `governance/rust/records/`
-    /// before legacy siblings and rejecting dual-location conflicts.
+    /// or `governance/lean4/` before legacy siblings and rejecting dual-location conflicts.
     pub fn resolve_companion(&self, rel_path: &str, exists: impl Fn(&str) -> bool) -> CompanionResolution {
         let legacy = self.companion_path(rel_path, &exists);
-        match self.canonical_rust_record_path(rel_path) {
+        match self
+            .canonical_rust_record_path(rel_path)
+            .or_else(|| self.canonical_lean_record_path(rel_path, &exists))
+        {
             Some(canonical) => {
                 let has_canonical = exists(&canonical);
                 let has_legacy = exists(&legacy);
@@ -285,6 +302,15 @@ impl Policy {
             return None;
         }
         Some(format!("code/rust/{inner}"))
+    }
+
+    /// Invert a canonical Lean companion path under `governance/lean4/` to its `lean4/...` equivalent.
+    pub fn canonical_lean_companion_to_legacy(record_path: &str) -> Option<String> {
+        let inner = record_path.strip_prefix("governance/lean4/")?;
+        if inner.is_empty() {
+            return None;
+        }
+        Some(format!("lean4/{inner}"))
     }
 }
 
@@ -830,6 +856,40 @@ pub(crate) mod tests {
             value["support_exceptions"] = serde_json::json!({path: pin});
             assert!(Policy::from_json(&value.to_string()).is_err(), "{path}");
         }
+    }
+
+    #[test]
+    fn canonical_lean_records_mirror_lean4_and_detect_conflicts() {
+        let p = policy();
+        let none = |_: &str| false;
+        assert_eq!(
+            p.canonical_lean_record_path("lean4/Tfqm/Foo.lean", none).as_deref(),
+            Some("governance/lean4/Tfqm/Foo.contract.score.yaml")
+        );
+        assert_eq!(p.canonical_lean_record_path("code/rust/src/a.rs", none), None);
+        assert_eq!(
+            Policy::canonical_lean_companion_to_legacy("governance/lean4/Tfqm/Foo.contract.score.yaml").as_deref(),
+            Some("lean4/Tfqm/Foo.contract.score.yaml")
+        );
+        assert_eq!(
+            p.resolve_companion("lean4/Tfqm/Foo.lean", none),
+            CompanionResolution::Resolved("governance/lean4/Tfqm/Foo.contract.score.yaml".into())
+        );
+        let both = |c: &str| {
+            c == "governance/lean4/Tfqm/Foo.contract.score.yaml" || c == "lean4/Tfqm/Foo.contract.score.yaml"
+        };
+        assert_eq!(
+            p.resolve_companion("lean4/Tfqm/Foo.lean", both),
+            CompanionResolution::Conflict {
+                canonical: "governance/lean4/Tfqm/Foo.contract.score.yaml".into(),
+                legacy: "lean4/Tfqm/Foo.contract.score.yaml".into(),
+            }
+        );
+        let only_legacy = |c: &str| c == "lean4/Tfqm/Foo.contract.score.yaml";
+        assert_eq!(
+            p.resolve_companion("lean4/Tfqm/Foo.lean", only_legacy),
+            CompanionResolution::Resolved("lean4/Tfqm/Foo.contract.score.yaml".into())
+        );
     }
 
 }

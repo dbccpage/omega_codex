@@ -3,40 +3,50 @@
   "artifact": "code/rust/src/mub/deep_run/tests.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/deep_run/tests.rs",
-      "sha256": "2a391af5a8f048dd2f822f35464a70c47fb18331931f07e764e8b7ba43c4f3fa"
+      "sha256": "1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/deep_run/tests.rs",
-        "sha256": "2a391af5a8f048dd2f822f35464a70c47fb18331931f07e764e8b7ba43c4f3fa"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:deep_run:tests.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/deep_run/tests.rs and live SHA-256 1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "test or verification harness",
+    "purpose": "Rust source module code/rust/src/mub/deep_run/tests.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "2a391af5a8f048dd2f822f35464a70c47fb18331931f07e764e8b7ba43c4f3fa",
-    "subject": "code/rust/src/mub/deep_run/tests.rs"
+    "symbols": [
+      "crate_root",
+      "deep_run_report",
+      "deep_run_replays_are_missing_obligations_without_apache_crate",
+      "deep_run_refuses_theorem_promotion_after_pinned_target",
+      "deep_run_receipt_checks_pinned_h_transport",
+      "deep_run_audits_current_sources_as_not_global_atlas",
+      "deep_run_includes_basis_gluing_gate",
+      "deep_run_includes_mub6_cochain_obstruction",
+      "deep_run_records_corrected_d10_wall_status",
+      "deep_run_includes_exact_prime_controls",
+      "deep_run_includes_odd_prime_gauss_certificate_gate",
+      "deep_run_includes_exact_d6_composite_lower_control",
+      "deep_run_includes_exact_prime_power_control",
+      "assert_exact_complete_control",
+      "assert_stratification_control",
+      "assert_tensor_lower_control",
+      "deep_run_includes_exact_d9_odd_prime_power_control",
+      "deep_run_includes_finite_projector_prime_power_controls",
+      "deep_run_includes_odd_prime_power_field_theorem_gate",
+      "deep_run_includes_odd_prime_power_parametric_gate",
+      "deep_run_includes_char_two_parametric_gate",
+      "deep_run_includes_cyclotomic120_d10_lower_control",
+      "deep_run_includes_dimension_stratification_gate",
+      "deep_run_includes_composite_tensor_family_gate",
+      "deep_run_includes_odd_prime_weyl_schema_gate"
+    ]
   },
   "contract_history": [
     {
@@ -309,10 +319,64 @@
         "subject": "code/rust/src/mub/deep_run/tests.rs"
       },
       "sha256": "775b3f9d337dbac7d2669db6036622bc3e776b1241427fd2f8b48d5f54eb8f1b"
+    },
+    {
+      "bytes": 2235,
+      "original_paths": [
+        "code/rust/src/mub/deep_run/tests.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/deep_run/tests.rs\",\n    \"sha256\": \"1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:deep_run:tests.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/deep_run/tests.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"crate_root\",\n    \"deep_run_report\",\n    \"deep_run_replays_are_missing_obligations_without_apache_crate\",\n    \"deep_run_refuses_theorem_promotion_after_pinned_target\",\n    \"deep_run_receipt_checks_pinned_h_transport\",\n    \"deep_run_audits_current_sources_as_not_global_atlas\",\n    \"deep_run_includes_basis_gluing_gate\",\n    \"deep_run_includes_mub6_cochain_obstruction\",\n    \"deep_run_records_corrected_d10_wall_status\",\n    \"deep_run_includes_exact_prime_controls\",\n    \"deep_run_includes_odd_prime_gauss_certificate_gate\",\n    \"deep_run_includes_exact_d6_composite_lower_control\",\n    \"deep_run_includes_exact_prime_power_control\",\n    \"assert_exact_complete_control\",\n    \"assert_stratification_control\",\n    \"assert_tensor_lower_control\",\n    \"deep_run_includes_exact_d9_odd_prime_power_control\",\n    \"deep_run_includes_finite_projector_prime_power_controls\",\n    \"deep_run_includes_odd_prime_power_field_theorem_gate\",\n    \"deep_run_includes_odd_prime_power_parametric_gate\",\n    \"deep_run_includes_char_two_parametric_gate\",\n    \"deep_run_includes_cyclotomic120_d10_lower_control\",\n    \"deep_run_includes_dimension_stratification_gate\",\n    \"deep_run_includes_composite_tensor_family_gate\",\n    \"deep_run_includes_odd_prime_weyl_schema_gate\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/deep_run/tests.rs and live SHA-256 1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/deep_run/tests.rs",
+          "sha256": "1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:deep_run:tests.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/deep_run/tests.rs and live SHA-256 1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/deep_run/tests.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "crate_root",
+          "deep_run_report",
+          "deep_run_replays_are_missing_obligations_without_apache_crate",
+          "deep_run_refuses_theorem_promotion_after_pinned_target",
+          "deep_run_receipt_checks_pinned_h_transport",
+          "deep_run_audits_current_sources_as_not_global_atlas",
+          "deep_run_includes_basis_gluing_gate",
+          "deep_run_includes_mub6_cochain_obstruction",
+          "deep_run_records_corrected_d10_wall_status",
+          "deep_run_includes_exact_prime_controls",
+          "deep_run_includes_odd_prime_gauss_certificate_gate",
+          "deep_run_includes_exact_d6_composite_lower_control",
+          "deep_run_includes_exact_prime_power_control",
+          "assert_exact_complete_control",
+          "assert_stratification_control",
+          "assert_tensor_lower_control",
+          "deep_run_includes_exact_d9_odd_prime_power_control",
+          "deep_run_includes_finite_projector_prime_power_controls",
+          "deep_run_includes_odd_prime_power_field_theorem_gate",
+          "deep_run_includes_odd_prime_power_parametric_gate",
+          "deep_run_includes_char_two_parametric_gate",
+          "deep_run_includes_cyclotomic120_d10_lower_control",
+          "deep_run_includes_dimension_stratification_gate",
+          "deep_run_includes_composite_tensor_family_gate",
+          "deep_run_includes_odd_prime_weyl_schema_gate"
+        ]
+      },
+      "sha256": "a020e705dcac78e77ddc13e2f68786d4ccf2bfbff9aec74c6d6bce60aaae68cd"
     }
   ],
-  "current_contract": "775b3f9d337dbac7d2669db6036622bc3e776b1241427fd2f8b48d5f54eb8f1b",
-  "current_scoring": "f3530a7c2a78aca17ad2cf77b76061592bc2463d0c7d4d980b045e339844744b",
+  "current_contract": "a020e705dcac78e77ddc13e2f68786d4ccf2bfbff9aec74c6d6bce60aaae68cd",
+  "current_scoring": "3c77564c89b7c20f2a13c04f67496e566aa0068ffd1d34ae1a28c3dfad840fb4",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/deep_run/tests.rs.contract.yaml": "200edb6265ea390673706679b9e00a6091e71dfd6fa907d625c8daf32abfc589",
@@ -965,6 +1029,63 @@
         "score_token": null
       },
       "sha256": "f3530a7c2a78aca17ad2cf77b76061592bc2463d0c7d4d980b045e339844744b"
+    },
+    {
+      "bytes": 1792,
+      "original_paths": [
+        "code/rust/src/mub/deep_run/tests.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/deep_run/tests.rs\",\n    \"sha256\": \"1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:deep_run:tests.rs, AuthorityEffect=None, and 25 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=30, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 1000,\n    \"file_total_ccn\": 5,\n    \"file_max_ccn\": 1,\n    \"cognitive_upper_bound\": 0,\n    \"max_nesting\": 1,\n    \"method_count\": 35\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/mub/deep_run/tests.rs\",\n      \"sha256\": \"1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/deep_run/tests.rs",
+          "sha256": "1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:deep_run:tests.rs, AuthorityEffect=None, and 25 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=30, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/mub/deep_run/tests.rs",
+            "sha256": "1cb77158167b33030b3c29f68f08393ece46def7c5a0cf4f1d48153f93b2bd04"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 1000,
+          "file_total_ccn": 5,
+          "max_nesting": 1,
+          "method_count": 35
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "3c77564c89b7c20f2a13c04f67496e566aa0068ffd1d34ae1a28c3dfad840fb4"
     }
   ]
 }

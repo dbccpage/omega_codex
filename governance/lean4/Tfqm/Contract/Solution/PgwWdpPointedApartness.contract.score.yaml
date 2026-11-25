@@ -1,0 +1,203 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+      "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgwWdpPointedApartness",
+    "symbols": [
+      "contract.pgw_wdp_pointed_apartness."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean at sha256 677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+        "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "fd63a392b640208fd64c4b7e1317b142498b44ecaba9ba41467f06e4badd1a68",
+      "bytes": 915,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean",
+          "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/pgw_wdp_pointed_apartness",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_wdp_pointed_apartness.«WitnessedDifference.PointedRelation.pointed_relation_independence_fin»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean\",\n    \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/pgw_wdp_pointed_apartness\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_wdp_pointed_apartness.«WitnessedDifference.PointedRelation.pointed_relation_independence_fin»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean"
+      ]
+    },
+    {
+      "sha256": "5d9647ff1689efafa1a33dacdd429be2f304d26a64745964bb2f827c2f09ee51",
+      "bytes": 1178,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+          "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgwWdpPointedApartness",
+        "symbols": [
+          "contract.pgw_wdp_pointed_apartness."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean at sha256 677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+            "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean\",\n    \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:PgwWdpPointedApartness\",\n  \"symbols\": [\n    \"contract.pgw_wdp_pointed_apartness.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean at sha256 677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean\",\n      \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean"
+      ]
+    }
+  ],
+  "current_contract": "5d9647ff1689efafa1a33dacdd429be2f304d26a64745964bb2f827c2f09ee51",
+  "current_scoring": "0ec82ef95d66dde8a00b0f1d3a7783d0b14152ef6adf9e395a3c0eacaebcc7e7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "de23caa206d50a91cf00de2d1e645e63573566d67b2cb6c8f9f667956e1fc9c2",
+      "bytes": 1035,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean",
+          "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean",
+            "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 12,
+          "size_bytes": 902,
+          "sorry_count": 0,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean\",\n    \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean\",\n      \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 12,\n    \"size_bytes\": 902,\n    \"sorry_count\": 0,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pgw_wdp_pointed_apartness.lean"
+      ]
+    },
+    {
+      "sha256": "0ec82ef95d66dde8a00b0f1d3a7783d0b14152ef6adf9e395a3c0eacaebcc7e7",
+      "bytes": 1192,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+          "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 12,
+          "size_bytes": 902,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean",
+            "sha256": "677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean\",\n    \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 12,\n    \"size_bytes\": 902,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean\",\n      \"sha256\": \"677c433801fbbeb114b95d6baea2830d988753f4011aaeefa579d6099bc0d5b6\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgwWdpPointedApartness.lean"
+      ]
+    }
+  ]
+}

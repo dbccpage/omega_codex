@@ -1,0 +1,440 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/CertificatePilot.lean",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/CertificatePilot.lean",
+      "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:CertificatePilot",
+    "symbols": [
+      "zipWith_mul_eq_zero_of_all_zero",
+      "general_evaluation_soundness",
+      "p",
+      "q",
+      "r",
+      "a0",
+      "a1",
+      "a2",
+      "pilot_identity",
+      "pilot_identity_sub",
+      "pilot_branch_elimination",
+      "Expr",
+      "evalExpr",
+      "sumProdExpr",
+      "evalExpr_sumProdExpr",
+      "Monomial",
+      "zeroMonomial",
+      "varMonomial",
+      "mulMonomial",
+      "Term",
+      "mulTerm",
+      "mulTerms",
+      "addTerms",
+      "subTerms",
+      "powTerms",
+      "exprToTerms",
+      "insertTerm",
+      "reduceTerms",
+      "allDistinct",
+      "hashExpr",
+      "hashSources",
+      "Certificate",
+      "CertificateSound",
+      "expectedVarNames",
+      "expectedPilotSources",
+      "checkCertificate",
+      "pilotSources",
+      "pilotMultipliers",
+      "validPilotCertificate",
+      "validPilotCertificate_sound",
+      "check_certificate_soundness",
+      "corruptedCert_signFlip",
+      "corruptedCert_changedSource",
+      "corruptedCert_omittedQ",
+      "corruptedCert_badVarMap",
+      "corruptedCert_substitutedSources",
+      "corruptedCert_unregisteredBranch"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/CertificatePilot.lean at sha256 4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/CertificatePilot.lean",
+        "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "lean4/CertificatePilot.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CertificatePilot.lean\",\n    \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CertificatePilot.lean\",\n      \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\",\n  \"subject\": \"lean4/CertificatePilot.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CertificatePilot.lean",
+          "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/CertificatePilot.lean",
+            "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66",
+        "subject": "lean4/CertificatePilot.lean"
+      },
+      "sha256": "d6cdea52d062e8682f03c8ef598a45242a7e61139bb7e815337ab9568b0af7f5"
+    },
+    {
+      "sha256": "cfbe486fc6ddf721f6846219de3180ad3b11107929863147355d4d22c16b1fb3",
+      "bytes": 1775,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/CertificatePilot.lean",
+          "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/CertificatePilot",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "zipWith_mul_eq_zero_of_all_zero",
+          "general_evaluation_soundness",
+          "p",
+          "q",
+          "r",
+          "a0",
+          "a1",
+          "a2",
+          "pilot_identity",
+          "pilot_identity_sub",
+          "pilot_branch_elimination",
+          "Expr",
+          "evalExpr",
+          "sumProdExpr",
+          "evalExpr_sumProdExpr",
+          "Monomial",
+          "zeroMonomial",
+          "varMonomial",
+          "mulMonomial",
+          "Term",
+          "mulTerm",
+          "mulTerms",
+          "addTerms",
+          "subTerms",
+          "powTerms",
+          "exprToTerms",
+          "insertTerm",
+          "reduceTerms",
+          "allDistinct",
+          "hashExpr",
+          "hashSources",
+          "Certificate",
+          "CertificateSound",
+          "expectedVarNames",
+          "expectedPilotSources",
+          "checkCertificate",
+          "pilotSources",
+          "pilotMultipliers",
+          "validPilotCertificate",
+          "validPilotCertificate_sound",
+          "check_certificate_soundness",
+          "corruptedCert_signFlip",
+          "corruptedCert_changedSource",
+          "corruptedCert_omittedQ",
+          "corruptedCert_badVarMap",
+          "corruptedCert_substitutedSources",
+          "corruptedCert_unregisteredBranch"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/CertificatePilot.lean\",\n    \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/CertificatePilot\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"zipWith_mul_eq_zero_of_all_zero\",\n    \"general_evaluation_soundness\",\n    \"p\",\n    \"q\",\n    \"r\",\n    \"a0\",\n    \"a1\",\n    \"a2\",\n    \"pilot_identity\",\n    \"pilot_identity_sub\",\n    \"pilot_branch_elimination\",\n    \"Expr\",\n    \"evalExpr\",\n    \"sumProdExpr\",\n    \"evalExpr_sumProdExpr\",\n    \"Monomial\",\n    \"zeroMonomial\",\n    \"varMonomial\",\n    \"mulMonomial\",\n    \"Term\",\n    \"mulTerm\",\n    \"mulTerms\",\n    \"addTerms\",\n    \"subTerms\",\n    \"powTerms\",\n    \"exprToTerms\",\n    \"insertTerm\",\n    \"reduceTerms\",\n    \"allDistinct\",\n    \"hashExpr\",\n    \"hashSources\",\n    \"Certificate\",\n    \"CertificateSound\",\n    \"expectedVarNames\",\n    \"expectedPilotSources\",\n    \"checkCertificate\",\n    \"pilotSources\",\n    \"pilotMultipliers\",\n    \"validPilotCertificate\",\n    \"validPilotCertificate_sound\",\n    \"check_certificate_soundness\",\n    \"corruptedCert_signFlip\",\n    \"corruptedCert_changedSource\",\n    \"corruptedCert_omittedQ\",\n    \"corruptedCert_badVarMap\",\n    \"corruptedCert_substitutedSources\",\n    \"corruptedCert_unregisteredBranch\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/CertificatePilot.lean"
+      ]
+    },
+    {
+      "sha256": "79790260e69f9b780f0d9dd4adfc837a00ae088f2c314f68e4fdebac1c78aaeb",
+      "bytes": 2069,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/CertificatePilot.lean",
+          "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:CertificatePilot",
+        "symbols": [
+          "zipWith_mul_eq_zero_of_all_zero",
+          "general_evaluation_soundness",
+          "p",
+          "q",
+          "r",
+          "a0",
+          "a1",
+          "a2",
+          "pilot_identity",
+          "pilot_identity_sub",
+          "pilot_branch_elimination",
+          "Expr",
+          "evalExpr",
+          "sumProdExpr",
+          "evalExpr_sumProdExpr",
+          "Monomial",
+          "zeroMonomial",
+          "varMonomial",
+          "mulMonomial",
+          "Term",
+          "mulTerm",
+          "mulTerms",
+          "addTerms",
+          "subTerms",
+          "powTerms",
+          "exprToTerms",
+          "insertTerm",
+          "reduceTerms",
+          "allDistinct",
+          "hashExpr",
+          "hashSources",
+          "Certificate",
+          "CertificateSound",
+          "expectedVarNames",
+          "expectedPilotSources",
+          "checkCertificate",
+          "pilotSources",
+          "pilotMultipliers",
+          "validPilotCertificate",
+          "validPilotCertificate_sound",
+          "check_certificate_soundness",
+          "corruptedCert_signFlip",
+          "corruptedCert_changedSource",
+          "corruptedCert_omittedQ",
+          "corruptedCert_badVarMap",
+          "corruptedCert_substitutedSources",
+          "corruptedCert_unregisteredBranch"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/CertificatePilot.lean at sha256 4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/CertificatePilot.lean",
+            "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/CertificatePilot.lean\",\n    \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:CertificatePilot\",\n  \"symbols\": [\n    \"zipWith_mul_eq_zero_of_all_zero\",\n    \"general_evaluation_soundness\",\n    \"p\",\n    \"q\",\n    \"r\",\n    \"a0\",\n    \"a1\",\n    \"a2\",\n    \"pilot_identity\",\n    \"pilot_identity_sub\",\n    \"pilot_branch_elimination\",\n    \"Expr\",\n    \"evalExpr\",\n    \"sumProdExpr\",\n    \"evalExpr_sumProdExpr\",\n    \"Monomial\",\n    \"zeroMonomial\",\n    \"varMonomial\",\n    \"mulMonomial\",\n    \"Term\",\n    \"mulTerm\",\n    \"mulTerms\",\n    \"addTerms\",\n    \"subTerms\",\n    \"powTerms\",\n    \"exprToTerms\",\n    \"insertTerm\",\n    \"reduceTerms\",\n    \"allDistinct\",\n    \"hashExpr\",\n    \"hashSources\",\n    \"Certificate\",\n    \"CertificateSound\",\n    \"expectedVarNames\",\n    \"expectedPilotSources\",\n    \"checkCertificate\",\n    \"pilotSources\",\n    \"pilotMultipliers\",\n    \"validPilotCertificate\",\n    \"validPilotCertificate_sound\",\n    \"check_certificate_soundness\",\n    \"corruptedCert_signFlip\",\n    \"corruptedCert_changedSource\",\n    \"corruptedCert_omittedQ\",\n    \"corruptedCert_badVarMap\",\n    \"corruptedCert_substitutedSources\",\n    \"corruptedCert_unregisteredBranch\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/CertificatePilot.lean at sha256 4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/CertificatePilot.lean\",\n      \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/CertificatePilot.lean"
+      ]
+    }
+  ],
+  "current_contract": "79790260e69f9b780f0d9dd4adfc837a00ae088f2c314f68e4fdebac1c78aaeb",
+  "current_scoring": "359c38fe83ceaec86b448718329f35c1a3cac82f37db767a2bd4fa84f9eec0b8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1574,
+      "original_paths": [
+        "lean4/CertificatePilot.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CertificatePilot.lean\",\n    \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CertificatePilot.lean\",\n      \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CertificatePilot.lean",
+          "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/CertificatePilot.lean",
+            "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "dbdd6f1e70a7511ada4c5f752b9d41a37362542f4873a81defcfe02d7cd62258"
+    },
+    {
+      "sha256": "6856c0468643238c31511cf63feef7ce38b888005eed133ae9c5eb6245972836",
+      "bytes": 984,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/CertificatePilot.lean",
+          "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/CertificatePilot.lean",
+            "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 436,
+          "size_bytes": 17003,
+          "sorry_count": 0,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/CertificatePilot.lean\",\n    \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/CertificatePilot.lean\",\n      \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 436,\n    \"size_bytes\": 17003,\n    \"sorry_count\": 0,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/CertificatePilot.lean"
+      ]
+    },
+    {
+      "sha256": "359c38fe83ceaec86b448718329f35c1a3cac82f37db767a2bd4fa84f9eec0b8",
+      "bytes": 1148,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/CertificatePilot.lean",
+          "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 436,
+          "size_bytes": 17003,
+          "theorem_count": 8,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 47
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/CertificatePilot.lean",
+            "sha256": "4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/CertificatePilot.lean\",\n    \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 436,\n    \"size_bytes\": 17003,\n    \"theorem_count\": 8,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 47\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/CertificatePilot.lean\",\n      \"sha256\": \"4d52f139602e5f41d1fe018ab90f53d5b405bc923c0c1028baf25de05788cc66\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/CertificatePilot.lean"
+      ]
+    }
+  ]
+}

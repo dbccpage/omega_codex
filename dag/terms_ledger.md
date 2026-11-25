@@ -20,7 +20,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 23, `R4`: 16, `R5`: 12, `R6`: 22, `R7`: 21
 - Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 20, `R4`: 12, `R5`: 10, `R6`: 15, `R7`: 17
 - Catalog terms: 116 (`OPEN`: 90, retired: 26)
-- `S0_lean_core_host` holders: 2219
+- `S0_lean_core_host` holders: 2225
 - `recovered_claim_intake_2026_11_16` holders: 2401
 - Open obligations (`next_owed`): 1348 open, 1065 ready
 
@@ -31,7 +31,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 41 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 31 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 69 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 2219 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 2225 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -121,7 +121,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | record_totals_map_terms | OWE-35 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | DISCHARGED_BY DER-14202 |
 | recovered_claim_intake_2026_11_16 | OWE-3000 | OPEN_PROOF_OBLIGATION | 2401 | - | B-INTAKE | OPEN |
 | rule_label_map_capability_terms | OWE-25 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
-| ruler_presentation_terms | OWE-10707 | OPEN_PROOF_OBLIGATION | 3 | - | B-GEO | NEEDED DER-14701 |
+| ruler_presentation_terms | OWE-10707 | OPEN_PROOF_OBLIGATION | 4 | - | B-GEO, NONE | NEEDED DER-14701 |
 | short_certificate_length_for_reach | OWE-10900 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | simplicial_metric_edge_terms | IMG-08 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | snf_retirement_intake_2026_11_17 | OWE-7999 | OPEN_PROOF_OBLIGATION | 72 | - | B-INTAKE | OPEN |

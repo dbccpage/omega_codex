@@ -13683,6 +13683,84 @@
     "rationale": "The exact widened torus cover gives the strict overlap separation for each of the six supplied triples and the declared closed perturbations."
   },
   {
+    "dag_id": "DER-16573",
+    "code": "CHALMERS-PATH2-JUNCTION",
+    "statement_sha256": "4c26cc15dbcbf1d89daed3985e87e46a301f96f763fc11433bb2b102e8cd2b18",
+    "primary": "special-relativity",
+    "secondary": [
+      "general-relativity",
+      "formal-verification"
+    ],
+    "role": "characterization",
+    "slug": "timelike-junction-holonomy-separation",
+    "rationale": "Separates proper-time equality from closed-loop holonomy on valid timelike histories and checks vertex-gauge invariance across finite gauges."
+  },
+  {
+    "dag_id": "DER-16574",
+    "code": "CHALMERS-PATH1-METRIC-REGGE",
+    "statement_sha256": "fc0c39d95ba4246e54c87fc157dae5f6b7403e4b9428fc074da9ead541d688c7",
+    "primary": "general-relativity",
+    "secondary": [
+      "combinatorial-geometry",
+      "group-theory"
+    ],
+    "role": "construction",
+    "slug": "cayley-menger-schur-regge-holonomy",
+    "rationale": "Constructs rational SO(4) star-loop holonomy from Cayley-Menger determinants and Schur-complement inner products with cyclic shared-face metric compatibility on finite hinge stars; general 4D recovery remains open under OWE-10705."
+  },
+  {
+    "dag_id": "DER-16575",
+    "code": "CHALMERS-CORE-BRIDGE",
+    "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",
+    "primary": "sets-and-relations",
+    "secondary": [
+      "philosophy-of-mind",
+      "formal-verification"
+    ],
+    "role": "characterization",
+    "slug": "enacted-carrier-obstruction-schema-bridge",
+    "rationale": "Connects the finite enacted-carrier shadow schema to mainline pullback-obstruction types and checks five term-drop countermodels."
+  },
+  {
+    "dag_id": "DER-16576",
+    "code": "CHALMERS-PATH3-CECH-HOLONOMY",
+    "statement_sha256": "81632c535d286c976b0f07ba22e9422b1d2ca14fe9404a2e99152a0e5f8c293f",
+    "primary": "algebraic-topology",
+    "secondary": [
+      "quantum-entanglement",
+      "general-relativity"
+    ],
+    "role": "characterization",
+    "slug": "cech-parity-to-holonomy-obstruction-bridge",
+    "rationale": "Links C5 five-qubit cycle-graph vs maximally mixed reports and stabilizer expectations, nineteen-sector triangle bounds, and S_3 commutator non-detection on finite carriers."
+  },
+  {
+    "dag_id": "DER-16577",
+    "code": "CHALMERS-PATH4-DYADIC-HANDOVER",
+    "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",
+    "primary": "information-theory",
+    "secondary": [
+      "epistemology",
+      "codes"
+    ],
+    "role": "bound",
+    "slug": "dyadic-sealed-testimony-two-bit-bound",
+    "rationale": "Establishes a two-bit extra-symbol lower bound on deterministic public-packet decoders for sixteen-state dyadic handover and checks dark-copy non-factoring across sixty-four states."
+  },
+  {
+    "dag_id": "DER-16578",
+    "code": "CHALMERS-PATH5-REGGE-RENORM",
+    "statement_sha256": "a8b0de1430b8e1b53b9394c5132050dfd107abc0d0217a762ff823a3e0275aba",
+    "primary": "quantum-gravity",
+    "secondary": [
+      "combinatorial-geometry",
+      "numerical-analysis"
+    ],
+    "role": "characterization",
+    "slug": "dyadic-regge-refinement-and-shape-regularity-gate",
+    "rationale": "Contrasts dyadic discrete curvature scaling and Freudenthal sixteen-child volume conservation with shape-regularity failure controls; continuum recovery remains open under OWE-10706."
+  },
+  {
     "dag_id": "DER-16600",
     "code": "FINITE-RECOVERY-16600",
     "statement_sha256": "5a6120d81c096b7a732c252022ae053fdbaf488213ca8e8a4544d8dbfadd7689",

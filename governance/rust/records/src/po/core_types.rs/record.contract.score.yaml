@@ -1,0 +1,175 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/po/core_types.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/po/core_types.rs",
+      "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:po:code-rust-src-po-core_types.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Refusal outcomes, Gaussian rationals and an exact rational matrix for the Projection Obstruction port. Ported from `code/python/src/po/core.py` (omega_codex, 2026-11-12). Reconstructed, not co...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RefusalCode",
+      "Refused",
+      "Outcome",
+      "q",
+      "qr",
+      "qv",
+      "GaussianRational",
+      "RationalMatrix",
+      "abs_sum",
+      "as_str",
+      "new",
+      "invalid",
+      "fmt",
+      "from_ints",
+      "add",
+      "sub",
+      "mul",
+      "scale",
+      "div",
+      "neg",
+      "conj",
+      "norm_sq",
+      "from_rows",
+      "from_i64",
+      "zeros",
+      "identity",
+      "get",
+      "is_zero",
+      "transpose",
+      "matmul",
+      "matvec",
+      "zip_with",
+      "rref",
+      "rank",
+      "nullspace"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1522,
+      "original_paths": [
+        "code/rust/src/po/core_types.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/po/core_types.rs\",\n    \"sha256\": \"35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:po:code-rust-src-po-core_types.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Refusal outcomes, Gaussian rationals and an exact rational matrix for the Projection Obstruction port. Ported from `code/python/src/po/core.py` (omega_codex, 2026-11-12). Reconstructed, not co...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RefusalCode\",\n    \"Refused\",\n    \"Outcome\",\n    \"q\",\n    \"qr\",\n    \"qv\",\n    \"GaussianRational\",\n    \"RationalMatrix\",\n    \"abs_sum\",\n    \"as_str\",\n    \"new\",\n    \"invalid\",\n    \"fmt\",\n    \"from_ints\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"scale\",\n    \"div\",\n    \"neg\",\n    \"conj\",\n    \"norm_sq\",\n    \"from_rows\",\n    \"from_i64\",\n    \"zeros\",\n    \"identity\",\n    \"get\",\n    \"is_zero\",\n    \"transpose\",\n    \"matmul\",\n    \"matvec\",\n    \"zip_with\",\n    \"rref\",\n    \"rank\",\n    \"nullspace\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/po/core_types.rs",
+          "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:po:code-rust-src-po-core_types.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Refusal outcomes, Gaussian rationals and an exact rational matrix for the Projection Obstruction port. Ported from `code/python/src/po/core.py` (omega_codex, 2026-11-12). Reconstructed, not co...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RefusalCode",
+          "Refused",
+          "Outcome",
+          "q",
+          "qr",
+          "qv",
+          "GaussianRational",
+          "RationalMatrix",
+          "abs_sum",
+          "as_str",
+          "new",
+          "invalid",
+          "fmt",
+          "from_ints",
+          "add",
+          "sub",
+          "mul",
+          "scale",
+          "div",
+          "neg",
+          "conj",
+          "norm_sq",
+          "from_rows",
+          "from_i64",
+          "zeros",
+          "identity",
+          "get",
+          "is_zero",
+          "transpose",
+          "matmul",
+          "matvec",
+          "zip_with",
+          "rref",
+          "rank",
+          "nullspace"
+        ]
+      },
+      "sha256": "5198781a1fb319c36dbe9b3f0f4fee4f571a00841c80baa5dcd96007fe664426"
+    }
+  ],
+  "current_contract": "5198781a1fb319c36dbe9b3f0f4fee4f571a00841c80baa5dcd96007fe664426",
+  "current_scoring": "ba50aafe4c7a6dd8f010efb1ed09eb6453746ff53834398777f094acbc04d80c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1229,
+      "original_paths": [
+        "code/rust/src/po/core_types.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/po/core_types.rs\",\n    \"sha256\": \"35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=48, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/po/core_types.rs",
+          "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=48, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ba50aafe4c7a6dd8f010efb1ed09eb6453746ff53834398777f094acbc04d80c"
+    }
+  ]
+}

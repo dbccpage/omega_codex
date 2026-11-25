@@ -3,40 +3,37 @@
   "artifact": "code/rust/src/finite_probability/paired_tests.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/paired_tests.rs",
-      "sha256": "7db3c060bc9745b4c2af8ce795234d5f7a021e692bf814ffa0bafe053e067359"
+      "sha256": "2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/paired_tests.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:paired_tests",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/paired_tests.rs",
-        "sha256": "7db3c060bc9745b4c2af8ce795234d5f7a021e692bf814ffa0bafe053e067359"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        "sha256": "2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "test or verification harness",
+    "purpose": "Exact Rational Paired Statistics (U08). Enforces: - Exact two-sided McNemar test p-value in BigRational: p = min(1, 2 * sum_{i=0}^{min(b,c)} binom(n, i) / 2^n) where n = b + c. - Exact rational Clopper-Pearson / Wilson intervals. - No float approximations. AuthorityEffect: None (const).",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "7db3c060bc9745b4c2af8ce795234d5f7a021e692bf814ffa0bafe053e067359",
-    "subject": "code/rust/src/finite_probability/paired_tests.rs"
+    "symbols": [
+      "binom",
+      "mcnemar_exact",
+      "McNemarReportV1",
+      "evaluate_mcnemar",
+      "BoundaryRecordf33449a7",
+      "BoundaryErrorf33449a7"
+    ]
   },
   "contract_history": [
     {
@@ -114,10 +111,51 @@
         "subject": "code/rust/src/finite_probability/paired_tests.rs"
       },
       "sha256": "6afde188c5755795f39ea597f9c792a46e496f0e8c62a0d8ec3350dd738d52dd"
+    },
+    {
+      "bytes": 1430,
+      "original_paths": [
+        "code/rust/src/finite_probability/paired_tests.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/paired_tests.rs\",\n    \"sha256\": \"2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/paired_tests.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:paired_tests\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact Rational Paired Statistics (U08). Enforces: - Exact two-sided McNemar test p-value in BigRational: p = min(1, 2 * sum_{i=0}^{min(b,c)} binom(n, i) / 2^n) where n = b + c. - Exact rational Clopper-Pearson / Wilson intervals. - No float approximations. AuthorityEffect: None (const).\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"binom\",\n    \"mcnemar_exact\",\n    \"McNemarReportV1\",\n    \"evaluate_mcnemar\",\n    \"BoundaryRecordf33449a7\",\n    \"BoundaryErrorf33449a7\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/paired_tests.rs\",\n      \"sha256\": \"2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/paired_tests.rs",
+          "sha256": "2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/paired_tests.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:paired_tests",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/paired_tests.rs",
+            "sha256": "2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact Rational Paired Statistics (U08). Enforces: - Exact two-sided McNemar test p-value in BigRational: p = min(1, 2 * sum_{i=0}^{min(b,c)} binom(n, i) / 2^n) where n = b + c. - Exact rational Clopper-Pearson / Wilson intervals. - No float approximations. AuthorityEffect: None (const).",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "binom",
+          "mcnemar_exact",
+          "McNemarReportV1",
+          "evaluate_mcnemar",
+          "BoundaryRecordf33449a7",
+          "BoundaryErrorf33449a7"
+        ]
+      },
+      "sha256": "b047812e2ed59c37537e474ce6de7a3a0dd5a18bc09993d30e4316964294cff4"
     }
   ],
-  "current_contract": "6afde188c5755795f39ea597f9c792a46e496f0e8c62a0d8ec3350dd738d52dd",
-  "current_scoring": "8eee6b0abf3863bb2fe57369f2fa8ae2937d9f163b4df09fd0b7e1f4b65b3edc",
+  "current_contract": "b047812e2ed59c37537e474ce6de7a3a0dd5a18bc09993d30e4316964294cff4",
+  "current_scoring": "d64b844132aff17ac3ffd4cb9671b11b25def4f95616eabb07fcc1b257ad7f5a",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/paired_tests.rs.contract.yaml": "2175c046da79b6e4e145013aff33cdf003d02c72f1a4de57efaf423115ec418a",
@@ -335,6 +373,63 @@
         "score_token": null
       },
       "sha256": "8eee6b0abf3863bb2fe57369f2fa8ae2937d9f163b4df09fd0b7e1f4b65b3edc"
+    },
+    {
+      "bytes": 1624,
+      "original_paths": [
+        "code/rust/src/finite_probability/paired_tests.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/paired_tests.rs\",\n    \"sha256\": \"2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=5, cognitive_upper_bound=12, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/paired_tests.rs\",\n      \"sha256\": \"2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=152, methods=11, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 12,\n    \"file_max_ccn\": 5,\n    \"file_nloc\": 152,\n    \"max_nesting\": 1,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/paired_tests.rs",
+          "sha256": "2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=5, cognitive_upper_bound=12, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/paired_tests.rs",
+            "sha256": "2e65d8a4a0b3d97b5cfe48399d71f56cb32074fd96b65e4ca22247f175365613"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=152, methods=11, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 12,
+          "file_max_ccn": 5,
+          "file_nloc": 152,
+          "max_nesting": 1,
+          "own_tests": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d64b844132aff17ac3ffd4cb9671b11b25def4f95616eabb07fcc1b257ad7f5a"
     }
   ]
 }

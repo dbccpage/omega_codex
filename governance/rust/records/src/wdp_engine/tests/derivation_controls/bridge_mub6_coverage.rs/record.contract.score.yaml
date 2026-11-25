@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs",
+      "sha256": "a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-bridge_mub6_coverage.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact finite control witness for `BRIDGE-MUB6-COVERAGE` (`bridge_mub6_coverage`). Evaluates the declared finite carrier invariant and refuses out-of-scope promotion via `reject_unreplayed_mub6...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Witness",
+      "witness",
+      "reject_unreplayed_mub6_fourier_or_float_search",
+      "BoundaryRecord0a68266a",
+      "BoundaryError0a68266a",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "bridge_mub6_coverage_witness_matches_derivation",
+      "bridge_mub6_coverage_refuses_unreplayed_mub6_fourier_or_float_search",
+      "l4_boundary_admits_and_refuses_0a68266a"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1571,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs\",\n    \"sha256\": \"a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-bridge_mub6_coverage.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact finite control witness for `BRIDGE-MUB6-COVERAGE` (`bridge_mub6_coverage`). Evaluates the declared finite carrier invariant and refuses out-of-scope promotion via `reject_unreplayed_mub6...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Witness\",\n    \"witness\",\n    \"reject_unreplayed_mub6_fourier_or_float_search\",\n    \"BoundaryRecord0a68266a\",\n    \"BoundaryError0a68266a\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"bridge_mub6_coverage_witness_matches_derivation\",\n    \"bridge_mub6_coverage_refuses_unreplayed_mub6_fourier_or_float_search\",\n    \"l4_boundary_admits_and_refuses_0a68266a\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs",
+          "sha256": "a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-bridge_mub6_coverage.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact finite control witness for `BRIDGE-MUB6-COVERAGE` (`bridge_mub6_coverage`). Evaluates the declared finite carrier invariant and refuses out-of-scope promotion via `reject_unreplayed_mub6...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Witness",
+          "witness",
+          "reject_unreplayed_mub6_fourier_or_float_search",
+          "BoundaryRecord0a68266a",
+          "BoundaryError0a68266a",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "bridge_mub6_coverage_witness_matches_derivation",
+          "bridge_mub6_coverage_refuses_unreplayed_mub6_fourier_or_float_search",
+          "l4_boundary_admits_and_refuses_0a68266a"
+        ]
+      },
+      "sha256": "b2881527a65963ac624d3ee4967d96997798acef8f47897f5e14dc87eba59c6e"
+    }
+  ],
+  "current_contract": "b2881527a65963ac624d3ee4967d96997798acef8f47897f5e14dc87eba59c6e",
+  "current_scoring": "a5f213fb7f7cac900c211c4c14195ff2e2c82858918c1cae7bb1800a26893041",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1571,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs\",\n    \"sha256\": \"a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=8, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs\",\n      \"sha256\": \"a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs",
+          "sha256": "a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=8, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_mub6_coverage.rs",
+            "sha256": "a3f9e14767098d05e1652bf08e41950ea9dbbe254c00d85f1cde32a4e6eee4e1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "a5f213fb7f7cac900c211c4c14195ff2e2c82858918c1cae7bb1800a26893041"
+    }
+  ]
+}

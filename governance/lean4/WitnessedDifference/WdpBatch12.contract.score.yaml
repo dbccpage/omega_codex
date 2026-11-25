@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/WdpBatch12.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+      "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WdpBatch12.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+        "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/WdpBatch12.lean (497 lines, 23847 bytes): 19 theorems/lemmas, 43 defs/abbrevs, 7 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EngineCont",
+      "allEngineConts",
+      "EngineDecl",
+      "ruleObsCount",
+      "validityClauseCount",
+      "contCapCount1",
+      "contCapCount2",
+      "engineCapCount1",
+      "engineCapCount2",
+      "engineCapCount1_bounds",
+      "allEngines",
+      "seedLiteralEngines",
+      "contSubsetBool",
+      "engineDeclSubsetBool",
+      "engine_not_subset_opposite_measure",
+      "minEngineE4",
+      "minEngineE1",
+      "seedLiteralMinEngine",
+      "c1_engine_class_144_and_no_initial",
+      "engine_census_tie_counts",
+      "BridgeWindow",
+      "bridgePairDefect",
+      "BridgeDirectedStep",
+      "IsBridgeDirectedStepCert",
+      "bridgePairDefect_false_iff",
+      "bridgeIdAdj",
+      "bridgeIdAdj_is_cert",
+      "bridgeEdge01",
+      "bridgeEdge10",
+      "bridgePairDefect_not_directed_step_cert",
+      "CausalDiamondPrice",
+      "diamondPriceCurl",
+      "diamond_price_curl_zero_iff",
+      "pg_wdp_genesis_bridge_scoped_finite_slice",
+      "regimeBeforeUniformRule",
+      "regimeAfterUniformRule",
+      "tfq_0385_uniform_rule_erases_separation_and_no_return",
+      "FiniteBridgeSystem",
+      "PreservesAndReflectsBridge",
+      "o02_preservation_reflection_comp",
+      "o02_collision_refutes_preservation_reflection",
+      "wdp_bridge_o02_scoped_preservation_reflection_characterization",
+      "GInt12",
+      "gintAdd",
+      "gintConj",
+      "gintMul",
+      "gintNormSq",
+      "int_sq_nonneg",
+      "gintNormSq_nonneg",
+      "GMat2",
+      "gmatZero",
+      "gmatId",
+      "gmatAdd",
+      "gmatDagger",
+      "gmatMul",
+      "gmatGram",
+      "gmatTrace",
+      "gmatFrobSq",
+      "gmatFrobSq_nonneg",
+      "gintMul_conj_left_re",
+      "gmat_born_numerator_identity",
+      "gmatBasis0",
+      "gmatPlus",
+      "gmatAccept0"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2674,
+      "original_paths": [
+        "lean4/WitnessedDifference/WdpBatch12.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WdpBatch12.lean\",\n    \"sha256\": \"46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WdpBatch12.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WdpBatch12.lean\",\n      \"sha256\": \"46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/WdpBatch12.lean (497 lines, 23847 bytes): 19 theorems/lemmas, 43 defs/abbrevs, 7 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"EngineCont\",\n    \"allEngineConts\",\n    \"EngineDecl\",\n    \"ruleObsCount\",\n    \"validityClauseCount\",\n    \"contCapCount1\",\n    \"contCapCount2\",\n    \"engineCapCount1\",\n    \"engineCapCount2\",\n    \"engineCapCount1_bounds\",\n    \"allEngines\",\n    \"seedLiteralEngines\",\n    \"contSubsetBool\",\n    \"engineDeclSubsetBool\",\n    \"engine_not_subset_opposite_measure\",\n    \"minEngineE4\",\n    \"minEngineE1\",\n    \"seedLiteralMinEngine\",\n    \"c1_engine_class_144_and_no_initial\",\n    \"engine_census_tie_counts\",\n    \"BridgeWindow\",\n    \"bridgePairDefect\",\n    \"BridgeDirectedStep\",\n    \"IsBridgeDirectedStepCert\",\n    \"bridgePairDefect_false_iff\",\n    \"bridgeIdAdj\",\n    \"bridgeIdAdj_is_cert\",\n    \"bridgeEdge01\",\n    \"bridgeEdge10\",\n    \"bridgePairDefect_not_directed_step_cert\",\n    \"CausalDiamondPrice\",\n    \"diamondPriceCurl\",\n    \"diamond_price_curl_zero_iff\",\n    \"pg_wdp_genesis_bridge_scoped_finite_slice\",\n    \"regimeBeforeUniformRule\",\n    \"regimeAfterUniformRule\",\n    \"tfq_0385_uniform_rule_erases_separation_and_no_return\",\n    \"FiniteBridgeSystem\",\n    \"PreservesAndReflectsBridge\",\n    \"o02_preservation_reflection_comp\",\n    \"o02_collision_refutes_preservation_reflection\",\n    \"wdp_bridge_o02_scoped_preservation_reflection_characterization\",\n    \"GInt12\",\n    \"gintAdd\",\n    \"gintConj\",\n    \"gintMul\",\n    \"gintNormSq\",\n    \"int_sq_nonneg\",\n    \"gintNormSq_nonneg\",\n    \"GMat2\",\n    \"gmatZero\",\n    \"gmatId\",\n    \"gmatAdd\",\n    \"gmatDagger\",\n    \"gmatMul\",\n    \"gmatGram\",\n    \"gmatTrace\",\n    \"gmatFrobSq\",\n    \"gmatFrobSq_nonneg\",\n    \"gintMul_conj_left_re\",\n    \"gmat_born_numerator_identity\",\n    \"gmatBasis0\",\n    \"gmatPlus\",\n    \"gmatAccept0\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+          "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WdpBatch12.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+            "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/WdpBatch12.lean (497 lines, 23847 bytes): 19 theorems/lemmas, 43 defs/abbrevs, 7 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EngineCont",
+          "allEngineConts",
+          "EngineDecl",
+          "ruleObsCount",
+          "validityClauseCount",
+          "contCapCount1",
+          "contCapCount2",
+          "engineCapCount1",
+          "engineCapCount2",
+          "engineCapCount1_bounds",
+          "allEngines",
+          "seedLiteralEngines",
+          "contSubsetBool",
+          "engineDeclSubsetBool",
+          "engine_not_subset_opposite_measure",
+          "minEngineE4",
+          "minEngineE1",
+          "seedLiteralMinEngine",
+          "c1_engine_class_144_and_no_initial",
+          "engine_census_tie_counts",
+          "BridgeWindow",
+          "bridgePairDefect",
+          "BridgeDirectedStep",
+          "IsBridgeDirectedStepCert",
+          "bridgePairDefect_false_iff",
+          "bridgeIdAdj",
+          "bridgeIdAdj_is_cert",
+          "bridgeEdge01",
+          "bridgeEdge10",
+          "bridgePairDefect_not_directed_step_cert",
+          "CausalDiamondPrice",
+          "diamondPriceCurl",
+          "diamond_price_curl_zero_iff",
+          "pg_wdp_genesis_bridge_scoped_finite_slice",
+          "regimeBeforeUniformRule",
+          "regimeAfterUniformRule",
+          "tfq_0385_uniform_rule_erases_separation_and_no_return",
+          "FiniteBridgeSystem",
+          "PreservesAndReflectsBridge",
+          "o02_preservation_reflection_comp",
+          "o02_collision_refutes_preservation_reflection",
+          "wdp_bridge_o02_scoped_preservation_reflection_characterization",
+          "GInt12",
+          "gintAdd",
+          "gintConj",
+          "gintMul",
+          "gintNormSq",
+          "int_sq_nonneg",
+          "gintNormSq_nonneg",
+          "GMat2",
+          "gmatZero",
+          "gmatId",
+          "gmatAdd",
+          "gmatDagger",
+          "gmatMul",
+          "gmatGram",
+          "gmatTrace",
+          "gmatFrobSq",
+          "gmatFrobSq_nonneg",
+          "gintMul_conj_left_re",
+          "gmat_born_numerator_identity",
+          "gmatBasis0",
+          "gmatPlus",
+          "gmatAccept0"
+        ]
+      },
+      "sha256": "7faf9f2bbbcb8d0f0d69f8e4e15d03eb09e5ca1c1ba54e8f682236ea0b92c353"
+    }
+  ],
+  "current_contract": "7faf9f2bbbcb8d0f0d69f8e4e15d03eb09e5ca1c1ba54e8f682236ea0b92c353",
+  "current_scoring": "7713af0e25ff93332836a1b6f72a54e7c6ec31fd7678fec9c955afb0ce487277",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1022,
+      "original_paths": [
+        "lean4/WitnessedDifference/WdpBatch12.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WdpBatch12.lean\",\n    \"sha256\": \"46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WdpBatch12.lean\",\n      \"sha256\": \"46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 43,\n    \"line_count\": 497,\n    \"size_bytes\": 23847,\n    \"sorry_count\": 0,\n    \"struct_count\": 7,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+          "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WdpBatch12.lean",
+            "sha256": "46c7934ecf486ad869ab78aa85d24642bb6676574868fcd33d7559440f05119c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 43,
+          "line_count": 497,
+          "size_bytes": 23847,
+          "sorry_count": 0,
+          "struct_count": 7,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7713af0e25ff93332836a1b6f72a54e7c6ec31fd7678fec9c955afb0ce487277"
+    }
+  ]
+}

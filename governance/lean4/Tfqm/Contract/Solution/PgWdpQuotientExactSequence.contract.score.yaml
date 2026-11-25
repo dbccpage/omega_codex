@@ -1,0 +1,221 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+      "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgWdpQuotientExactSequence",
+    "symbols": [
+      "contract.pg_wdp_quotient_exact_sequence."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean at sha256 129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+        "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "2b03d5651a2333cd5879b63963a758e8f015e95d66a503ab7fca7acc029bd1c8",
+      "bytes": 2598,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean",
+          "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/pg_wdp_quotient_exact_sequence",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pg_wdp_quotient_exact_sequence.«WitnessedDifference.Obstruction.kappa_well_defined»",
+          "contract.pg_wdp_quotient_exact_sequence.«WitnessedDifference.Obstruction.closure_ratio_le_opnorm»",
+          "contract.pg_wdp_quotient_exact_sequence.«WitnessedDifference.Obstruction.closure_ratio_nonneg»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.exact_sequence»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.finrank_sequence»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.no_natural_section»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.section_unique_of_subsingleton»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.exists_unique_invariant_section_of_trivial»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.window_instance_no_natural_section»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.diag_unique»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.isPhi_zero_iff»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.seminorm_instance»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.opbound_of_columns»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.columns_of_opbound»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma2_repair»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma2_nonneg»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma_le_opnorm_phi»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma_at_minimiser_le»",
+          "contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma_bound_fails_instance»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean\",\n    \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/pg_wdp_quotient_exact_sequence\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pg_wdp_quotient_exact_sequence.«WitnessedDifference.Obstruction.kappa_well_defined»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WitnessedDifference.Obstruction.closure_ratio_le_opnorm»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WitnessedDifference.Obstruction.closure_ratio_nonneg»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.exact_sequence»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.finrank_sequence»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.no_natural_section»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.section_unique_of_subsingleton»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.exists_unique_invariant_section_of_trivial»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.window_instance_no_natural_section»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.diag_unique»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.isPhi_zero_iff»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.seminorm_instance»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.opbound_of_columns»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.columns_of_opbound»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma2_repair»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma2_nonneg»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma_le_opnorm_phi»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma_at_minimiser_le»\",\n    \"contract.pg_wdp_quotient_exact_sequence.«WdpQuotientSequence.gamma_bound_fails_instance»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean"
+      ]
+    },
+    {
+      "sha256": "1e9e9273c1e7f7ad7cfa775bd6516f6837ee1a32bfaa0ccfa875e15412a1471a",
+      "bytes": 1199,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+          "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:PgWdpQuotientExactSequence",
+        "symbols": [
+          "contract.pg_wdp_quotient_exact_sequence."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean at sha256 129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+            "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean\",\n    \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:PgWdpQuotientExactSequence\",\n  \"symbols\": [\n    \"contract.pg_wdp_quotient_exact_sequence.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean at sha256 129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean\",\n      \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean"
+      ]
+    }
+  ],
+  "current_contract": "1e9e9273c1e7f7ad7cfa775bd6516f6837ee1a32bfaa0ccfa875e15412a1471a",
+  "current_scoring": "3dfe70166313ab55d024e631da684b6be99685e2a7ce6e0b19cb72ee7871f1a4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "c78dec1a19796f71ec4b323a243420b1143fabf0f3395b664a27d3b0e4265ac9",
+      "bytes": 1049,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean",
+          "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean",
+            "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 216,
+          "size_bytes": 12937,
+          "sorry_count": 0,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean\",\n    \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean\",\n      \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 216,\n    \"size_bytes\": 12937,\n    \"sorry_count\": 0,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/pg_wdp_quotient_exact_sequence.lean"
+      ]
+    },
+    {
+      "sha256": "3dfe70166313ab55d024e631da684b6be99685e2a7ce6e0b19cb72ee7871f1a4",
+      "bytes": 1204,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+          "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 216,
+          "size_bytes": 12937,
+          "theorem_count": 19,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean",
+            "sha256": "129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean\",\n    \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 216,\n    \"size_bytes\": 12937,\n    \"theorem_count\": 19,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean\",\n      \"sha256\": \"129326d7bfd318222c48353ed63c4a90b809d26e2077c1e69b08783e5ba2116d\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/PgWdpQuotientExactSequence.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+      "sha256": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalBoostGroup.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+        "sha256": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/RationalBoostGroup.lean (226 lines, 8976 bytes): 28 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Normalized",
+      "compose",
+      "boost_comp",
+      "compose_norm",
+      "normalized_compose",
+      "compose_comm",
+      "compose_assoc",
+      "identity_normalized",
+      "boost_identity",
+      "compose_identity",
+      "inverse_normalized",
+      "compose_inverse",
+      "boost_inverse",
+      "doppler",
+      "doppler_compose",
+      "doppler_mul_conjugate",
+      "doppler_times_conjugate",
+      "doppler_ne_zero",
+      "conjugate_eq_inv",
+      "two_ne_zero",
+      "fromDoppler",
+      "fromDoppler_sum",
+      "fromDoppler_diff",
+      "fromDoppler_normalized",
+      "fromDoppler_doppler",
+      "eq_fromDoppler",
+      "doppler_injective",
+      "add_pos",
+      "fromDoppler_time_positive",
+      "doppler_compose_pos",
+      "three_fifths_doppler",
+      "three_fifths_twice"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1793,
+      "original_paths": [
+        "lean4/WitnessedDifference/RationalBoostGroup.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/RationalBoostGroup.lean\",\n    \"sha256\": \"17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RationalBoostGroup.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/RationalBoostGroup.lean\",\n      \"sha256\": \"17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/RationalBoostGroup.lean (226 lines, 8976 bytes): 28 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Normalized\",\n    \"compose\",\n    \"boost_comp\",\n    \"compose_norm\",\n    \"normalized_compose\",\n    \"compose_comm\",\n    \"compose_assoc\",\n    \"identity_normalized\",\n    \"boost_identity\",\n    \"compose_identity\",\n    \"inverse_normalized\",\n    \"compose_inverse\",\n    \"boost_inverse\",\n    \"doppler\",\n    \"doppler_compose\",\n    \"doppler_mul_conjugate\",\n    \"doppler_times_conjugate\",\n    \"doppler_ne_zero\",\n    \"conjugate_eq_inv\",\n    \"two_ne_zero\",\n    \"fromDoppler\",\n    \"fromDoppler_sum\",\n    \"fromDoppler_diff\",\n    \"fromDoppler_normalized\",\n    \"fromDoppler_doppler\",\n    \"eq_fromDoppler\",\n    \"doppler_injective\",\n    \"add_pos\",\n    \"fromDoppler_time_positive\",\n    \"doppler_compose_pos\",\n    \"three_fifths_doppler\",\n    \"three_fifths_twice\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+          "sha256": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalBoostGroup.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+            "sha256": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/RationalBoostGroup.lean (226 lines, 8976 bytes): 28 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Normalized",
+          "compose",
+          "boost_comp",
+          "compose_norm",
+          "normalized_compose",
+          "compose_comm",
+          "compose_assoc",
+          "identity_normalized",
+          "boost_identity",
+          "compose_identity",
+          "inverse_normalized",
+          "compose_inverse",
+          "boost_inverse",
+          "doppler",
+          "doppler_compose",
+          "doppler_mul_conjugate",
+          "doppler_times_conjugate",
+          "doppler_ne_zero",
+          "conjugate_eq_inv",
+          "two_ne_zero",
+          "fromDoppler",
+          "fromDoppler_sum",
+          "fromDoppler_diff",
+          "fromDoppler_normalized",
+          "fromDoppler_doppler",
+          "eq_fromDoppler",
+          "doppler_injective",
+          "add_pos",
+          "fromDoppler_time_positive",
+          "doppler_compose_pos",
+          "three_fifths_doppler",
+          "three_fifths_twice"
+        ]
+      },
+      "sha256": "e3cb8829a5956dde644e831097610d3e186b51ff72245f4ba1819499b451ac22"
+    }
+  ],
+  "current_contract": "e3cb8829a5956dde644e831097610d3e186b51ff72245f4ba1819499b451ac22",
+  "current_scoring": "58460ebc19be51ed5746c90109e8c0ae095a7d2c93a5f02ab23c0a6a569ad818",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "lean4/WitnessedDifference/RationalBoostGroup.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/RationalBoostGroup.lean\",\n    \"sha256\": \"17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/RationalBoostGroup.lean\",\n      \"sha256\": \"17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 226,\n    \"size_bytes\": 8976,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 28\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+          "sha256": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/RationalBoostGroup.lean",
+            "sha256": "17ad7d8e70db882b378b09036734706223cca070ad6cf68ebb7ec82c9019d7c9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 226,
+          "size_bytes": 8976,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 28
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "58460ebc19be51ed5746c90109e8c0ae095a7d2c93a5f02ab23c0a6a569ad818"
+    }
+  ]
+}

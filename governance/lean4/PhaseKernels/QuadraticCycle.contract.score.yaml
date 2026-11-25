@@ -1,0 +1,188 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/PhaseKernels/QuadraticCycle.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/PhaseKernels/QuadraticCycle.lean",
+      "sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:PhaseKernels:QuadraticCycle",
+    "symbols": [
+      "IsPrime",
+      "coprime_of_not_dvd",
+      "euclid",
+      "odd_prime_not_dvd_four",
+      "realign_iff",
+      "mode_period",
+      "all_modes_period",
+      "least_period",
+      "npow",
+      "eigen_is_wave",
+      "eigen_root",
+      "wave_is_eigen",
+      "coef",
+      "sumRange",
+      "conv",
+      "row",
+      "rpow",
+      "isZeroMod",
+      "scalarQ",
+      "pattern",
+      "p3_a1",
+      "p3_a2",
+      "p5_a1",
+      "p5_a2",
+      "p5_a3",
+      "p5_a4",
+      "p7_a1",
+      "p7_a3",
+      "p7_a6",
+      "patternN",
+      "p3_a3_never",
+      "p5_a5_never",
+      "p2_a1_never"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/PhaseKernels/QuadraticCycle.lean at sha256 2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/PhaseKernels/QuadraticCycle.lean",
+        "sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a"
+      }
+    ]
+  },
+  "current_contract": "d361fe86612a6b933592260138bdca72b9881541e8dee64437bed671ada3423f",
+  "current_scoring": "aa7c664f1cb15e436d7bed27b67fd2709d7bb84131357c3cbc345837cd4a3303",
+  "contract_history": [
+    {
+      "sha256": "d361fe86612a6b933592260138bdca72b9881541e8dee64437bed671ada3423f",
+      "bytes": 1602,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/PhaseKernels/QuadraticCycle.lean",
+          "sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:PhaseKernels:QuadraticCycle",
+        "symbols": [
+          "IsPrime",
+          "coprime_of_not_dvd",
+          "euclid",
+          "odd_prime_not_dvd_four",
+          "realign_iff",
+          "mode_period",
+          "all_modes_period",
+          "least_period",
+          "npow",
+          "eigen_is_wave",
+          "eigen_root",
+          "wave_is_eigen",
+          "coef",
+          "sumRange",
+          "conv",
+          "row",
+          "rpow",
+          "isZeroMod",
+          "scalarQ",
+          "pattern",
+          "p3_a1",
+          "p3_a2",
+          "p5_a1",
+          "p5_a2",
+          "p5_a3",
+          "p5_a4",
+          "p7_a1",
+          "p7_a3",
+          "p7_a6",
+          "patternN",
+          "p3_a3_never",
+          "p5_a5_never",
+          "p2_a1_never"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/PhaseKernels/QuadraticCycle.lean at sha256 2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/PhaseKernels/QuadraticCycle.lean",
+            "sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/PhaseKernels/QuadraticCycle.lean\",\n    \"sha256\": \"2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:PhaseKernels:QuadraticCycle\",\n  \"symbols\": [\n    \"IsPrime\",\n    \"coprime_of_not_dvd\",\n    \"euclid\",\n    \"odd_prime_not_dvd_four\",\n    \"realign_iff\",\n    \"mode_period\",\n    \"all_modes_period\",\n    \"least_period\",\n    \"npow\",\n    \"eigen_is_wave\",\n    \"eigen_root\",\n    \"wave_is_eigen\",\n    \"coef\",\n    \"sumRange\",\n    \"conv\",\n    \"row\",\n    \"rpow\",\n    \"isZeroMod\",\n    \"scalarQ\",\n    \"pattern\",\n    \"p3_a1\",\n    \"p3_a2\",\n    \"p5_a1\",\n    \"p5_a2\",\n    \"p5_a3\",\n    \"p5_a4\",\n    \"p7_a1\",\n    \"p7_a3\",\n    \"p7_a6\",\n    \"patternN\",\n    \"p3_a3_never\",\n    \"p5_a5_never\",\n    \"p2_a1_never\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/PhaseKernels/QuadraticCycle.lean at sha256 2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/PhaseKernels/QuadraticCycle.lean\",\n      \"sha256\": \"2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/PhaseKernels/QuadraticCycle.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "aa7c664f1cb15e436d7bed27b67fd2709d7bb84131357c3cbc345837cd4a3303",
+      "bytes": 1160,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/PhaseKernels/QuadraticCycle.lean",
+          "sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 242,
+          "size_bytes": 9725,
+          "theorem_count": 22,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "lean4/PhaseKernels/QuadraticCycle.lean",
+            "sha256": "2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/PhaseKernels/QuadraticCycle.lean\",\n    \"sha256\": \"2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 242,\n    \"size_bytes\": 9725,\n    \"theorem_count\": 22,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/PhaseKernels/QuadraticCycle.lean\",\n      \"sha256\": \"2b04dc15fb8b08f29f2815fdad0243079b41c81ca9614d61ff7faca980a97c4a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/PhaseKernels/QuadraticCycle.lean"
+      ]
+    }
+  ]
+}

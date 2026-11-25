@@ -1,0 +1,294 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+      "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:Constitution",
+    "symbols": [
+      "Policy",
+      "GWorld",
+      "freshName",
+      "towerBlock",
+      "closeBlocks",
+      "nextFamily",
+      "nextFamily_tower_singleton",
+      "closeBlocks_complete_repair",
+      "closeBlocks_complete_aug",
+      "nextFamily_stop",
+      "towerGen",
+      "towerBlock_eq",
+      "freshName_fresh_on_tower",
+      "freshName_not_fresh_generally",
+      "driver_reproduces_tower",
+      "nextFamily_complete",
+      "budget_replenishment_represented",
+      "genWorld",
+      "gen_growth",
+      "gen_three_quiescent",
+      "tower_driver_autonomy",
+      "ConstitutionDesc",
+      "kernelDesc",
+      "interpStep",
+      "interp_describe",
+      "bools",
+      "allDescs",
+      "allDescs_length",
+      "allDescs_complete"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean at sha256 785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+        "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f"
+      }
+    ]
+  },
+  "current_contract": "b010e4f5c90263e29b25aca7dc8c3121ab105d4108326e02bd0642f8c013dc79",
+  "current_scoring": "3535fa50c12cce63024f1f9d3c861eb4c705c8c484b6a2da195dbf0891e06cc7",
+  "contract_history": [
+    {
+      "sha256": "28c416e9444f05b7548caa8bbcfb87adeddd279dff4e8cce965f94ac46a0cce9",
+      "bytes": 2041,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+          "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:Constitution",
+        "symbols": [
+          "Policy",
+          "GWorld",
+          "freshName",
+          "towerBlock",
+          "closeBlocks",
+          "nextFamily",
+          "nextFamily_tower_singleton",
+          "closeBlocks_complete_repair",
+          "closeBlocks_complete_aug",
+          "nextFamily_stop",
+          "towerGen",
+          "towerBlock_eq",
+          "freshName_fresh_on_tower",
+          "freshName_not_fresh_generally",
+          "driver_reproduces_tower",
+          "nextFamily_complete",
+          "budget_replenishment_represented",
+          "genWorld",
+          "gen_growth",
+          "gen_three_quiescent",
+          "tower_driver_autonomy",
+          "ConstitutionDesc",
+          "kernelDesc",
+          "interpStep",
+          "interp_describe",
+          "bools",
+          "allDescs",
+          "allDescs_length",
+          "allDescs_complete"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean at sha256 785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+            "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean\",\n    \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:19L57G1:lean4:Derivation:Constitution\",\n  \"symbols\": [\n    \"Policy\",\n    \"GWorld\",\n    \"freshName\",\n    \"towerBlock\",\n    \"closeBlocks\",\n    \"nextFamily\",\n    \"nextFamily_tower_singleton\",\n    \"closeBlocks_complete_repair\",\n    \"closeBlocks_complete_aug\",\n    \"nextFamily_stop\",\n    \"towerGen\",\n    \"towerBlock_eq\",\n    \"freshName_fresh_on_tower\",\n    \"freshName_not_fresh_generally\",\n    \"driver_reproduces_tower\",\n    \"nextFamily_complete\",\n    \"budget_replenishment_represented\",\n    \"genWorld\",\n    \"gen_growth\",\n    \"gen_three_quiescent\",\n    \"tower_driver_autonomy\",\n    \"ConstitutionDesc\",\n    \"kernelDesc\",\n    \"interpStep\",\n    \"interp_describe\",\n    \"bools\",\n    \"allDescs\",\n    \"allDescs_length\",\n    \"allDescs_complete\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean at sha256 785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean\",\n      \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean"
+      ]
+    },
+    {
+      "sha256": "b010e4f5c90263e29b25aca7dc8c3121ab105d4108326e02bd0642f8c013dc79",
+      "bytes": 2037,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+          "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:Constitution",
+        "symbols": [
+          "Policy",
+          "GWorld",
+          "freshName",
+          "towerBlock",
+          "closeBlocks",
+          "nextFamily",
+          "nextFamily_tower_singleton",
+          "closeBlocks_complete_repair",
+          "closeBlocks_complete_aug",
+          "nextFamily_stop",
+          "towerGen",
+          "towerBlock_eq",
+          "freshName_fresh_on_tower",
+          "freshName_not_fresh_generally",
+          "driver_reproduces_tower",
+          "nextFamily_complete",
+          "budget_replenishment_represented",
+          "genWorld",
+          "gen_growth",
+          "gen_three_quiescent",
+          "tower_driver_autonomy",
+          "ConstitutionDesc",
+          "kernelDesc",
+          "interpStep",
+          "interp_describe",
+          "bools",
+          "allDescs",
+          "allDescs_length",
+          "allDescs_complete"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean at sha256 785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+            "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean\",\n    \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:N19L57G1:Lean4:Derivation:Constitution\",\n  \"symbols\": [\n    \"Policy\",\n    \"GWorld\",\n    \"freshName\",\n    \"towerBlock\",\n    \"closeBlocks\",\n    \"nextFamily\",\n    \"nextFamily_tower_singleton\",\n    \"closeBlocks_complete_repair\",\n    \"closeBlocks_complete_aug\",\n    \"nextFamily_stop\",\n    \"towerGen\",\n    \"towerBlock_eq\",\n    \"freshName_fresh_on_tower\",\n    \"freshName_not_fresh_generally\",\n    \"driver_reproduces_tower\",\n    \"nextFamily_complete\",\n    \"budget_replenishment_represented\",\n    \"genWorld\",\n    \"gen_growth\",\n    \"gen_three_quiescent\",\n    \"tower_driver_autonomy\",\n    \"ConstitutionDesc\",\n    \"kernelDesc\",\n    \"interpStep\",\n    \"interp_describe\",\n    \"bools\",\n    \"allDescs\",\n    \"allDescs_length\",\n    \"allDescs_complete\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean at sha256 785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean\",\n      \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "ed5c9fb0c93b44bd732aad74eb6d34a3c5ddbce7f57fe5113e4d591c4524d567",
+      "bytes": 1311,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+          "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 393,
+          "size_bytes": 16406,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 29
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+            "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean\",\n    \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 393,\n    \"size_bytes\": 16406,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 29\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean\",\n      \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean"
+      ]
+    },
+    {
+      "sha256": "3535fa50c12cce63024f1f9d3c861eb4c705c8c484b6a2da195dbf0891e06cc7",
+      "bytes": 1309,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+          "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 393,
+          "size_bytes": 16406,
+          "theorem_count": 16,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 29
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean",
+            "sha256": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean\",\n    \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 393,\n    \"size_bytes\": 16406,\n    \"theorem_count\": 16,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 29\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean\",\n      \"sha256\": \"785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean"
+      ]
+    }
+  ]
+}

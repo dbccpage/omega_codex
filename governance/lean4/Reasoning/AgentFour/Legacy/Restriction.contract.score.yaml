@@ -1,0 +1,180 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+      "sha256": "627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Restriction.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+        "sha256": "627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/Restriction.lean (259 lines, 8764 bytes): 8 theorems/lemmas, 17 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LinearOp",
+      "LinearState",
+      "initLinearState",
+      "fetchLinear",
+      "stepLinearOp",
+      "stepLinearFetched",
+      "stepLinear",
+      "runLinear",
+      "observeLinear",
+      "linear_halted_step",
+      "linear_run_zero",
+      "FullOp",
+      "FullState",
+      "initFullState",
+      "fetchFull",
+      "stepFullOp",
+      "stepFullFetched",
+      "stepFull",
+      "runFull",
+      "observeFull",
+      "embedLinearOp",
+      "embedLinearProg",
+      "embedLinearState",
+      "project_embedLinearState",
+      "fetch_embed",
+      "linear_step_embed_op",
+      "linear_step_embed_fetched",
+      "linear_step_embed",
+      "linear_embed_step_observe"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1674,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Restriction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Restriction.lean\",\n    \"sha256\": \"627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Restriction.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Restriction.lean\",\n      \"sha256\": \"627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/Restriction.lean (259 lines, 8764 bytes): 8 theorems/lemmas, 17 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LinearOp\",\n    \"LinearState\",\n    \"initLinearState\",\n    \"fetchLinear\",\n    \"stepLinearOp\",\n    \"stepLinearFetched\",\n    \"stepLinear\",\n    \"runLinear\",\n    \"observeLinear\",\n    \"linear_halted_step\",\n    \"linear_run_zero\",\n    \"FullOp\",\n    \"FullState\",\n    \"initFullState\",\n    \"fetchFull\",\n    \"stepFullOp\",\n    \"stepFullFetched\",\n    \"stepFull\",\n    \"runFull\",\n    \"observeFull\",\n    \"embedLinearOp\",\n    \"embedLinearProg\",\n    \"embedLinearState\",\n    \"project_embedLinearState\",\n    \"fetch_embed\",\n    \"linear_step_embed_op\",\n    \"linear_step_embed_fetched\",\n    \"linear_step_embed\",\n    \"linear_embed_step_observe\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+          "sha256": "627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Restriction.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+            "sha256": "627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/Restriction.lean (259 lines, 8764 bytes): 8 theorems/lemmas, 17 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LinearOp",
+          "LinearState",
+          "initLinearState",
+          "fetchLinear",
+          "stepLinearOp",
+          "stepLinearFetched",
+          "stepLinear",
+          "runLinear",
+          "observeLinear",
+          "linear_halted_step",
+          "linear_run_zero",
+          "FullOp",
+          "FullState",
+          "initFullState",
+          "fetchFull",
+          "stepFullOp",
+          "stepFullFetched",
+          "stepFull",
+          "runFull",
+          "observeFull",
+          "embedLinearOp",
+          "embedLinearProg",
+          "embedLinearState",
+          "project_embedLinearState",
+          "fetch_embed",
+          "linear_step_embed_op",
+          "linear_step_embed_fetched",
+          "linear_step_embed",
+          "linear_embed_step_observe"
+        ]
+      },
+      "sha256": "4abba07049c160a9cc6f6c441c098730da5ecc931d4d7e6c36fe2c9e89815496"
+    }
+  ],
+  "current_contract": "4abba07049c160a9cc6f6c441c098730da5ecc931d4d7e6c36fe2c9e89815496",
+  "current_scoring": "a172e813f635d978d6fd5ebd0c6163341b7a5513cbb0b4c673ad21ecdc275ae9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Restriction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Restriction.lean\",\n    \"sha256\": \"627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Restriction.lean\",\n      \"sha256\": \"627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 17,\n    \"line_count\": 259,\n    \"size_bytes\": 8764,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 8\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+          "sha256": "627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Restriction.lean",
+            "sha256": "627b9420228309bbef7f8b289458664c409f07c85e4680e2faefa649a8f460a1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 17,
+          "line_count": 259,
+          "size_bytes": 8764,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 8
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "a172e813f635d978d6fd5ebd0c6163341b7a5513cbb0b4c673ad21ecdc275ae9"
+    }
+  ]
+}

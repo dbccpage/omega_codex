@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/solvers/src/cert_reasoning_gates.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/solvers/src/cert_reasoning_gates.rs",
+      "sha256": "d7989d2cb3791f500963c886bbe98dd8dfefb7b438b6b1ead047220b409cdf0a"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/solvers/src/cert_reasoning_gates.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:solvers:src:cert_reasoning_gates",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Finite reasoning gate checks and typed refusal receipts for Stage 8. Implements finite checks corresponding to: - `DER-13002` (`descends_iff_fibre_constant`): report-fibre descent gate. - `DER-13004` (`closure_iff` and `residue_iff`): joint report-family closure gate. - `DER-13003` (`exact_iff_close",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_HOLONOMY_PLACES",
+      "MAX_HOLONOMY_LINKS",
+      "MAX_HOLONOMY_CLOSED_WALKS",
+      "MAX_HOLONOMY_WALK_STEPS",
+      "MAX_HOLONOMY_TOTAL_WALK_STEPS",
+      "GateKind",
+      "RefusalCode",
+      "WalkDirection",
+      "WalkStep",
+      "RefusalWitnessPayload",
+      "GateRefusalReceipt",
+      "GateOutcome",
+      "GateContext",
+      "DescentGateInput",
+      "DescentCertificate",
+      "check_descent_gate",
+      "ClosureGateInput",
+      "ClosureCertificate",
+      "check_closure_gate",
+      "DirectedLink",
+      "ClosedWalkSpec",
+      "HolonomyGateInput",
+      "HolonomyExactCertificate",
+      "check_holonomy_gate",
+      "ClaimBucket",
+      "ClaimSpec",
+      "TermBookSpec",
+      "RecordFiberSpec",
+      "LocalCheckerReceipt",
+      "EvidenceSpan"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1847,
+      "original_paths": [
+        "code/rust/src/solvers/src/cert_reasoning_gates.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/cert_reasoning_gates.rs\",\n    \"sha256\": \"d7989d2cb3791f500963c886bbe98dd8dfefb7b438b6b1ead047220b409cdf0a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/solvers/src/cert_reasoning_gates.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:solvers:src:cert_reasoning_gates\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Finite reasoning gate checks and typed refusal receipts for Stage 8. Implements finite checks corresponding to: - `DER-13002` (`descends_iff_fibre_constant`): report-fibre descent gate. - `DER-13004` (`closure_iff` and `residue_iff`): joint report-family closure gate. - `DER-13003` (`exact_iff_close\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_HOLONOMY_PLACES\",\n    \"MAX_HOLONOMY_LINKS\",\n    \"MAX_HOLONOMY_CLOSED_WALKS\",\n    \"MAX_HOLONOMY_WALK_STEPS\",\n    \"MAX_HOLONOMY_TOTAL_WALK_STEPS\",\n    \"GateKind\",\n    \"RefusalCode\",\n    \"WalkDirection\",\n    \"WalkStep\",\n    \"RefusalWitnessPayload\",\n    \"GateRefusalReceipt\",\n    \"GateOutcome\",\n    \"GateContext\",\n    \"DescentGateInput\",\n    \"DescentCertificate\",\n    \"check_descent_gate\",\n    \"ClosureGateInput\",\n    \"ClosureCertificate\",\n    \"check_closure_gate\",\n    \"DirectedLink\",\n    \"ClosedWalkSpec\",\n    \"HolonomyGateInput\",\n    \"HolonomyExactCertificate\",\n    \"check_holonomy_gate\",\n    \"ClaimBucket\",\n    \"ClaimSpec\",\n    \"TermBookSpec\",\n    \"RecordFiberSpec\",\n    \"LocalCheckerReceipt\",\n    \"EvidenceSpan\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/cert_reasoning_gates.rs",
+          "sha256": "d7989d2cb3791f500963c886bbe98dd8dfefb7b438b6b1ead047220b409cdf0a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/solvers/src/cert_reasoning_gates.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:solvers:src:cert_reasoning_gates",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Finite reasoning gate checks and typed refusal receipts for Stage 8. Implements finite checks corresponding to: - `DER-13002` (`descends_iff_fibre_constant`): report-fibre descent gate. - `DER-13004` (`closure_iff` and `residue_iff`): joint report-family closure gate. - `DER-13003` (`exact_iff_close",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_HOLONOMY_PLACES",
+          "MAX_HOLONOMY_LINKS",
+          "MAX_HOLONOMY_CLOSED_WALKS",
+          "MAX_HOLONOMY_WALK_STEPS",
+          "MAX_HOLONOMY_TOTAL_WALK_STEPS",
+          "GateKind",
+          "RefusalCode",
+          "WalkDirection",
+          "WalkStep",
+          "RefusalWitnessPayload",
+          "GateRefusalReceipt",
+          "GateOutcome",
+          "GateContext",
+          "DescentGateInput",
+          "DescentCertificate",
+          "check_descent_gate",
+          "ClosureGateInput",
+          "ClosureCertificate",
+          "check_closure_gate",
+          "DirectedLink",
+          "ClosedWalkSpec",
+          "HolonomyGateInput",
+          "HolonomyExactCertificate",
+          "check_holonomy_gate",
+          "ClaimBucket",
+          "ClaimSpec",
+          "TermBookSpec",
+          "RecordFiberSpec",
+          "LocalCheckerReceipt",
+          "EvidenceSpan"
+        ]
+      },
+      "sha256": "44836b26cd062d9e3b7cfc09bec9f3e9b5de2b35786a91c458bf3ddbf0f15226"
+    }
+  ],
+  "current_contract": "44836b26cd062d9e3b7cfc09bec9f3e9b5de2b35786a91c458bf3ddbf0f15226",
+  "current_scoring": "2e6f35f05b272f113be45dce5f2c8601208a82583483b9ea3815725dc787faf9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1461,
+      "original_paths": [
+        "code/rust/src/solvers/src/cert_reasoning_gates.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/cert_reasoning_gates.rs\",\n    \"sha256\": \"d7989d2cb3791f500963c886bbe98dd8dfefb7b438b6b1ead047220b409cdf0a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=60, cognitive_upper_bound=498, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=2896, methods=67, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 498,\n    \"file_max_ccn\": 60,\n    \"file_nloc\": 2896,\n    \"max_nesting\": 5,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/cert_reasoning_gates.rs",
+          "sha256": "d7989d2cb3791f500963c886bbe98dd8dfefb7b438b6b1ead047220b409cdf0a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=60, cognitive_upper_bound=498, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=2896, methods=67, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 498,
+          "file_max_ccn": 60,
+          "file_nloc": 2896,
+          "max_nesting": 5,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "2e6f35f05b272f113be45dce5f2c8601208a82583483b9ea3815725dc787faf9"
+    }
+  ]
+}

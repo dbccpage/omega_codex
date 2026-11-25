@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/families/wf06.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/families/wf06.rs",
+      "sha256": "15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf06.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF6, dialect sweep: pose each linear system in several dialects that keep its answer, and grade every reply with the one WF7 check. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_CAPSULES",
+      "FAMILY",
+      "permutation",
+      "scalars",
+      "dialect",
+      "item",
+      "distinct",
+      "place",
+      "entry",
+      "fits",
+      "row",
+      "decoded",
+      "pose",
+      "sweep",
+      "validate",
+      "plain",
+      "pair",
+      "accepted",
+      "walk"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1358,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf06.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf06.rs\",\n    \"sha256\": \"15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf06.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF6, dialect sweep: pose each linear system in several dialects that keep its answer, and grade every reply with the one WF7 check. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_CAPSULES\",\n    \"FAMILY\",\n    \"permutation\",\n    \"scalars\",\n    \"dialect\",\n    \"item\",\n    \"distinct\",\n    \"place\",\n    \"entry\",\n    \"fits\",\n    \"row\",\n    \"decoded\",\n    \"pose\",\n    \"sweep\",\n    \"validate\",\n    \"plain\",\n    \"pair\",\n    \"accepted\",\n    \"walk\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf06.rs",
+          "sha256": "15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-wf06.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF6, dialect sweep: pose each linear system in several dialects that keep its answer, and grade every reply with the one WF7 check. AuthorityEffect: None. Contract: urn:pfp-operads:families-wf...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_CAPSULES",
+          "FAMILY",
+          "permutation",
+          "scalars",
+          "dialect",
+          "item",
+          "distinct",
+          "place",
+          "entry",
+          "fits",
+          "row",
+          "decoded",
+          "pose",
+          "sweep",
+          "validate",
+          "plain",
+          "pair",
+          "accepted",
+          "walk"
+        ]
+      },
+      "sha256": "f671c6e20805c6eb281595a179e6c36c2b90f2ba6d8da2479c5fb90a34044a80"
+    }
+  ],
+  "current_contract": "f671c6e20805c6eb281595a179e6c36c2b90f2ba6d8da2479c5fb90a34044a80",
+  "current_scoring": "5bbedc6b59d68abfd4a44afb62edb571c2caa9fd1ade2fa5cc4929cc94b8a8f6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/wf06.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/wf06.rs\",\n    \"sha256\": \"15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=19; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=20, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf06.rs\",\n      \"sha256\": \"061e73db20482c447ef6992eebc7593f366db274512582a75f96c55250254ec5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/wf06.rs",
+          "sha256": "15d62b1769b851ac3a09804cc6a9093047e071fa82e7dcace39bc3aed726758c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=19; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=20, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf06.rs",
+            "sha256": "061e73db20482c447ef6992eebc7593f366db274512582a75f96c55250254ec5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5bbedc6b59d68abfd4a44afb62edb571c2caa9fd1ade2fa5cc4929cc94b8a8f6"
+    }
+  ]
+}

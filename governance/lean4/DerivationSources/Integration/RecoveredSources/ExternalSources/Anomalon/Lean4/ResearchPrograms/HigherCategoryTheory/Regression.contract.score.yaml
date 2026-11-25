@@ -1,0 +1,231 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+      "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:Regression",
+    "symbols": [
+      "boolCategory",
+      "twistedUnitMonoidal",
+      "regressionBicategory",
+      "nonidentity_unitors_are_not_strict",
+      "twistedComparisons",
+      "nonidentity_functor_comparisons_are_not_strict",
+      "twistedTransformation",
+      "nonidentity_transformation_comparisons_are_not_strict"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean at sha256 eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+        "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120"
+      }
+    ]
+  },
+  "current_contract": "e79a6b5b9cdd7efc52e0dc0393aa2e422dc5eee939b44597c35e6d1d78dd9297",
+  "current_scoring": "3d8ae0c5ff6fc8ae351c49a5a770ba40e7434122aadc58c784a7c0b410666811",
+  "contract_history": [
+    {
+      "sha256": "f1f15e572700a7f8202288bb9192057016e80f0384d2d0dbd470ac0d249f4977",
+      "bytes": 1766,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+          "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:higher_category_theory:Regression",
+        "symbols": [
+          "boolCategory",
+          "twistedUnitMonoidal",
+          "regressionBicategory",
+          "nonidentity_unitors_are_not_strict",
+          "twistedComparisons",
+          "nonidentity_functor_comparisons_are_not_strict",
+          "twistedTransformation",
+          "nonidentity_transformation_comparisons_are_not_strict"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean at sha256 eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+            "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean\",\n    \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:higher_category_theory:Regression\",\n  \"symbols\": [\n    \"boolCategory\",\n    \"twistedUnitMonoidal\",\n    \"regressionBicategory\",\n    \"nonidentity_unitors_are_not_strict\",\n    \"twistedComparisons\",\n    \"nonidentity_functor_comparisons_are_not_strict\",\n    \"twistedTransformation\",\n    \"nonidentity_transformation_comparisons_are_not_strict\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean at sha256 eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean\",\n      \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean"
+      ]
+    },
+    {
+      "sha256": "e79a6b5b9cdd7efc52e0dc0393aa2e422dc5eee939b44597c35e6d1d78dd9297",
+      "bytes": 1746,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+          "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:Regression",
+        "symbols": [
+          "boolCategory",
+          "twistedUnitMonoidal",
+          "regressionBicategory",
+          "nonidentity_unitors_are_not_strict",
+          "twistedComparisons",
+          "nonidentity_functor_comparisons_are_not_strict",
+          "twistedTransformation",
+          "nonidentity_transformation_comparisons_are_not_strict"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean at sha256 eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+            "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean\",\n    \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:Regression\",\n  \"symbols\": [\n    \"boolCategory\",\n    \"twistedUnitMonoidal\",\n    \"regressionBicategory\",\n    \"nonidentity_unitors_are_not_strict\",\n    \"twistedComparisons\",\n    \"nonidentity_functor_comparisons_are_not_strict\",\n    \"twistedTransformation\",\n    \"nonidentity_transformation_comparisons_are_not_strict\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean at sha256 eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean\",\n      \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "ddc1fa8ce0d4aec4793835d406defcf22d8fcdf284522c69ec56c1402f12b5dc",
+      "bytes": 1365,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+          "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 76,
+          "size_bytes": 2959,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+            "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean\",\n    \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 76,\n    \"size_bytes\": 2959,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean\",\n      \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean"
+      ]
+    },
+    {
+      "sha256": "3d8ae0c5ff6fc8ae351c49a5a770ba40e7434122aadc58c784a7c0b410666811",
+      "bytes": 1355,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+          "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 76,
+          "size_bytes": 2959,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean",
+            "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean\",\n    \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 76,\n    \"size_bytes\": 2959,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean\",\n      \"sha256\": \"eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/Regression.lean"
+      ]
+    }
+  ]
+}

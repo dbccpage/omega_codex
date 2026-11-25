@@ -1,0 +1,202 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/composition.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/composition.rs",
+      "sha256": "e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-composition.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module composition.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_GRID_PAIRS",
+      "MAX_TARGET_STATES",
+      "MAX_TABLE_ENTRIES",
+      "Decoders",
+      "local_decoders",
+      "decoders_are_left_inverse",
+      "pairing_table",
+      "dump_right_table",
+      "pushforward",
+      "lift_along_first",
+      "JointState",
+      "outcome_marginal_a",
+      "outcome_marginal_b",
+      "BilinearForm",
+      "composite_state_from_bilinear",
+      "FormReceipt",
+      "composite_state_from_form",
+      "PrBoxFixture",
+      "pr_box_fixture",
+      "BoundaryRecorde51e471e",
+      "BoundaryErrore51e471e",
+      "invalid",
+      "validate_composition_table_target_count",
+      "check_table_size",
+      "new",
+      "entries",
+      "n_a",
+      "n_b",
+      "marginal_a",
+      "marginal_b",
+      "apply_instrument_on_b",
+      "apply_instrument_on_a",
+      "pushforward_along_first",
+      "pushforward_presentation_a",
+      "evaluate",
+      "show",
+      "indicator",
+      "effect_grid",
+      "check_form_grid_budget",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1996,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/composition.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/composition.rs\",\n    \"sha256\": \"e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-composition.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module composition.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_GRID_PAIRS\",\n    \"MAX_TARGET_STATES\",\n    \"MAX_TABLE_ENTRIES\",\n    \"Decoders\",\n    \"local_decoders\",\n    \"decoders_are_left_inverse\",\n    \"pairing_table\",\n    \"dump_right_table\",\n    \"pushforward\",\n    \"lift_along_first\",\n    \"JointState\",\n    \"outcome_marginal_a\",\n    \"outcome_marginal_b\",\n    \"BilinearForm\",\n    \"composite_state_from_bilinear\",\n    \"FormReceipt\",\n    \"composite_state_from_form\",\n    \"PrBoxFixture\",\n    \"pr_box_fixture\",\n    \"BoundaryRecorde51e471e\",\n    \"BoundaryErrore51e471e\",\n    \"invalid\",\n    \"validate_composition_table_target_count\",\n    \"check_table_size\",\n    \"new\",\n    \"entries\",\n    \"n_a\",\n    \"n_b\",\n    \"marginal_a\",\n    \"marginal_b\",\n    \"apply_instrument_on_b\",\n    \"apply_instrument_on_a\",\n    \"pushforward_along_first\",\n    \"pushforward_presentation_a\",\n    \"evaluate\",\n    \"show\",\n    \"indicator\",\n    \"effect_grid\",\n    \"check_form_grid_budget\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/composition.rs",
+          "sha256": "e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-composition.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module composition.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_GRID_PAIRS",
+          "MAX_TARGET_STATES",
+          "MAX_TABLE_ENTRIES",
+          "Decoders",
+          "local_decoders",
+          "decoders_are_left_inverse",
+          "pairing_table",
+          "dump_right_table",
+          "pushforward",
+          "lift_along_first",
+          "JointState",
+          "outcome_marginal_a",
+          "outcome_marginal_b",
+          "BilinearForm",
+          "composite_state_from_bilinear",
+          "FormReceipt",
+          "composite_state_from_form",
+          "PrBoxFixture",
+          "pr_box_fixture",
+          "BoundaryRecorde51e471e",
+          "BoundaryErrore51e471e",
+          "invalid",
+          "validate_composition_table_target_count",
+          "check_table_size",
+          "new",
+          "entries",
+          "n_a",
+          "n_b",
+          "marginal_a",
+          "marginal_b",
+          "apply_instrument_on_b",
+          "apply_instrument_on_a",
+          "pushforward_along_first",
+          "pushforward_presentation_a",
+          "evaluate",
+          "show",
+          "indicator",
+          "effect_grid",
+          "check_form_grid_budget",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "7d8ad6d6702240c6227e01da2e705916918ff1d83cef0ddb748e8a1d96625a6f"
+    }
+  ],
+  "current_contract": "7d8ad6d6702240c6227e01da2e705916918ff1d83cef0ddb748e8a1d96625a6f",
+  "current_scoring": "a59b990ffcf8a28138a58fc5fb72a07b0bb3b1d18011b4eec29232ec9ff7ec4d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1474,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/composition.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/composition.rs\",\n    \"sha256\": \"e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=70, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/composition.rs\",\n      \"sha256\": \"e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/composition.rs",
+          "sha256": "e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=70, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/composition.rs",
+            "sha256": "e686f6af55f10fa5afd9b2c8093fec1e1fe0d444cfc858b351ff7e5fe0ffbd19"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a59b990ffcf8a28138a58fc5fb72a07b0bb3b1d18011b4eec29232ec9ff7ec4d"
+    }
+  ]
+}

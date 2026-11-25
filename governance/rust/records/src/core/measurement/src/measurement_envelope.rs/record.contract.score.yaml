@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/measurement/src/measurement_envelope.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/measurement/src/measurement_envelope.rs",
+      "sha256": "10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-measurement_envelope.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Measurement Envelope Provides provenance-first measurement wrappers with full traceability. Contract: measurement_contract.md",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MeasurementId",
+      "RawEvidenceLabel",
+      "MeasurementEnvelope",
+      "ArtifactRef",
+      "ArtifactId",
+      "ArtifactFamily",
+      "DomainArtifactKind",
+      "SchemaVersion",
+      "MeasurementProducerRef",
+      "ReplayRef",
+      "CertificateId",
+      "WitnessId",
+      "BoundaryRecorde2b933aa",
+      "BoundaryErrore2b933aa",
+      "fact_label",
+      "is_evidence_only",
+      "is_fact_only",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "create_test_envelope",
+      "measurement_envelope_records_source_ref",
+      "measurement_envelope_records_hashes",
+      "measurement_authority_effect_defaults_to_evidence_only",
+      "raw_measurement_remains_evidence_when_claimed_provenance_changes",
+      "measurement_envelope_records_schema_hash",
+      "measurement_envelope_records_range_behavior",
+      "measurement_envelope_records_producer_ref",
+      "scalarized_display_score_forbidden_for_governance",
+      "measurement_value_alone_has_no_authority",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2096,
+      "original_paths": [
+        "code/rust/src/core/measurement/src/measurement_envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/measurement/src/measurement_envelope.rs\",\n    \"sha256\": \"10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-measurement_envelope.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Measurement Envelope Provides provenance-first measurement wrappers with full traceability. Contract: measurement_contract.md\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MeasurementId\",\n    \"RawEvidenceLabel\",\n    \"MeasurementEnvelope\",\n    \"ArtifactRef\",\n    \"ArtifactId\",\n    \"ArtifactFamily\",\n    \"DomainArtifactKind\",\n    \"SchemaVersion\",\n    \"MeasurementProducerRef\",\n    \"ReplayRef\",\n    \"CertificateId\",\n    \"WitnessId\",\n    \"BoundaryRecorde2b933aa\",\n    \"BoundaryErrore2b933aa\",\n    \"fact_label\",\n    \"is_evidence_only\",\n    \"is_fact_only\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"create_test_envelope\",\n    \"measurement_envelope_records_source_ref\",\n    \"measurement_envelope_records_hashes\",\n    \"measurement_authority_effect_defaults_to_evidence_only\",\n    \"raw_measurement_remains_evidence_when_claimed_provenance_changes\",\n    \"measurement_envelope_records_schema_hash\",\n    \"measurement_envelope_records_range_behavior\",\n    \"measurement_envelope_records_producer_ref\",\n    \"scalarized_display_score_forbidden_for_governance\",\n    \"measurement_value_alone_has_no_authority\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/measurement/src/measurement_envelope.rs",
+          "sha256": "10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-measurement_envelope.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Measurement Envelope Provides provenance-first measurement wrappers with full traceability. Contract: measurement_contract.md",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MeasurementId",
+          "RawEvidenceLabel",
+          "MeasurementEnvelope",
+          "ArtifactRef",
+          "ArtifactId",
+          "ArtifactFamily",
+          "DomainArtifactKind",
+          "SchemaVersion",
+          "MeasurementProducerRef",
+          "ReplayRef",
+          "CertificateId",
+          "WitnessId",
+          "BoundaryRecorde2b933aa",
+          "BoundaryErrore2b933aa",
+          "fact_label",
+          "is_evidence_only",
+          "is_fact_only",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "create_test_envelope",
+          "measurement_envelope_records_source_ref",
+          "measurement_envelope_records_hashes",
+          "measurement_authority_effect_defaults_to_evidence_only",
+          "raw_measurement_remains_evidence_when_claimed_provenance_changes",
+          "measurement_envelope_records_schema_hash",
+          "measurement_envelope_records_range_behavior",
+          "measurement_envelope_records_producer_ref",
+          "scalarized_display_score_forbidden_for_governance",
+          "measurement_value_alone_has_no_authority",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "23d32c969f8c1b76eb465ceb11ed5f61928488a995dcdcb3bc6e6514c6de3b8e"
+    }
+  ],
+  "current_contract": "23d32c969f8c1b76eb465ceb11ed5f61928488a995dcdcb3bc6e6514c6de3b8e",
+  "current_scoring": "900004c8f49374f189ba09fe8ab82452c1fd50cd6d8e2872efec6d9f33ae2d02",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1516,
+      "original_paths": [
+        "code/rust/src/core/measurement/src/measurement_envelope.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/measurement/src/measurement_envelope.rs\",\n    \"sha256\": \"10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=5, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/measurement/src/measurement_envelope.rs\",\n      \"sha256\": \"10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/measurement/src/measurement_envelope.rs",
+          "sha256": "10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=10 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=5, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/measurement/src/measurement_envelope.rs",
+            "sha256": "10705f87488e7f18b4011aff976b629b3266f6a84b6765bd28f128ed3377485e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "900004c8f49374f189ba09fe8ab82452c1fd50cd6d8e2872efec6d9f33ae2d02"
+    }
+  ]
+}

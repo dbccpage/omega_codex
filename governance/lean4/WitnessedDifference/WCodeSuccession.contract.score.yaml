@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/WCodeSuccession.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/WCodeSuccession.lean",
+      "sha256": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WCodeSuccession.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/WCodeSuccession.lean",
+        "sha256": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/WCodeSuccession.lean (598 lines, 24573 bytes): 46 theorems/lemmas, 33 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "succArity",
+      "SuccCode",
+      "NCode",
+      "zeroC",
+      "succC",
+      "sup_false_eq_zeroC",
+      "sup_true_eq_succC",
+      "succC_ne_zeroC",
+      "ncode_ind",
+      "stepRec",
+      "stepRec_zero",
+      "stepRec_succ",
+      "iterRec",
+      "iterRec_zero",
+      "iterRec_succ",
+      "predC",
+      "predC_zero",
+      "predC_succ",
+      "succC_inj",
+      "stepRec_unique",
+      "iterRec_initial",
+      "eqbC",
+      "eqbC_refl",
+      "eqbC_eq_iff",
+      "instDecidableEqNCode",
+      "u0TagArity",
+      "SuccCodeU0",
+      "succCodeU0ToNCode",
+      "zeroU0",
+      "succU0",
+      "ncodeToSuccCodeU0",
+      "succCodeU0_right_inv",
+      "succCodeU0_left_inv",
+      "equivSuccCodeU0",
+      "addC",
+      "addC_zero_right",
+      "addC_succ_right",
+      "addC_zero_left",
+      "addC_succ_left",
+      "addC_assoc",
+      "addC_comm",
+      "addC_cancel_right",
+      "addC_cancel_left",
+      "addC_eq_zeroC",
+      "histPayload",
+      "histChildArity",
+      "OccHistCode",
+      "OccHist",
+      "nilH",
+      "consH",
+      "histRec",
+      "histRec_nil",
+      "histRec_cons",
+      "occHist_ind",
+      "appendH",
+      "appendH_nil_left",
+      "appendH_cons_left",
+      "countH",
+      "countH_nil",
+      "countH_cons",
+      "countH_append",
+      "countH_unique",
+      "HasTypeStepElim",
+      "ncodePointed"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2270,
+      "original_paths": [
+        "lean4/WitnessedDifference/WCodeSuccession.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WCodeSuccession.lean\",\n    \"sha256\": \"ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/WCodeSuccession.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WCodeSuccession.lean\",\n      \"sha256\": \"ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/WCodeSuccession.lean (598 lines, 24573 bytes): 46 theorems/lemmas, 33 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"succArity\",\n    \"SuccCode\",\n    \"NCode\",\n    \"zeroC\",\n    \"succC\",\n    \"sup_false_eq_zeroC\",\n    \"sup_true_eq_succC\",\n    \"succC_ne_zeroC\",\n    \"ncode_ind\",\n    \"stepRec\",\n    \"stepRec_zero\",\n    \"stepRec_succ\",\n    \"iterRec\",\n    \"iterRec_zero\",\n    \"iterRec_succ\",\n    \"predC\",\n    \"predC_zero\",\n    \"predC_succ\",\n    \"succC_inj\",\n    \"stepRec_unique\",\n    \"iterRec_initial\",\n    \"eqbC\",\n    \"eqbC_refl\",\n    \"eqbC_eq_iff\",\n    \"instDecidableEqNCode\",\n    \"u0TagArity\",\n    \"SuccCodeU0\",\n    \"succCodeU0ToNCode\",\n    \"zeroU0\",\n    \"succU0\",\n    \"ncodeToSuccCodeU0\",\n    \"succCodeU0_right_inv\",\n    \"succCodeU0_left_inv\",\n    \"equivSuccCodeU0\",\n    \"addC\",\n    \"addC_zero_right\",\n    \"addC_succ_right\",\n    \"addC_zero_left\",\n    \"addC_succ_left\",\n    \"addC_assoc\",\n    \"addC_comm\",\n    \"addC_cancel_right\",\n    \"addC_cancel_left\",\n    \"addC_eq_zeroC\",\n    \"histPayload\",\n    \"histChildArity\",\n    \"OccHistCode\",\n    \"OccHist\",\n    \"nilH\",\n    \"consH\",\n    \"histRec\",\n    \"histRec_nil\",\n    \"histRec_cons\",\n    \"occHist_ind\",\n    \"appendH\",\n    \"appendH_nil_left\",\n    \"appendH_cons_left\",\n    \"countH\",\n    \"countH_nil\",\n    \"countH_cons\",\n    \"countH_append\",\n    \"countH_unique\",\n    \"HasTypeStepElim\",\n    \"ncodePointed\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WCodeSuccession.lean",
+          "sha256": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/WCodeSuccession.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WCodeSuccession.lean",
+            "sha256": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/WCodeSuccession.lean (598 lines, 24573 bytes): 46 theorems/lemmas, 33 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "succArity",
+          "SuccCode",
+          "NCode",
+          "zeroC",
+          "succC",
+          "sup_false_eq_zeroC",
+          "sup_true_eq_succC",
+          "succC_ne_zeroC",
+          "ncode_ind",
+          "stepRec",
+          "stepRec_zero",
+          "stepRec_succ",
+          "iterRec",
+          "iterRec_zero",
+          "iterRec_succ",
+          "predC",
+          "predC_zero",
+          "predC_succ",
+          "succC_inj",
+          "stepRec_unique",
+          "iterRec_initial",
+          "eqbC",
+          "eqbC_refl",
+          "eqbC_eq_iff",
+          "instDecidableEqNCode",
+          "u0TagArity",
+          "SuccCodeU0",
+          "succCodeU0ToNCode",
+          "zeroU0",
+          "succU0",
+          "ncodeToSuccCodeU0",
+          "succCodeU0_right_inv",
+          "succCodeU0_left_inv",
+          "equivSuccCodeU0",
+          "addC",
+          "addC_zero_right",
+          "addC_succ_right",
+          "addC_zero_left",
+          "addC_succ_left",
+          "addC_assoc",
+          "addC_comm",
+          "addC_cancel_right",
+          "addC_cancel_left",
+          "addC_eq_zeroC",
+          "histPayload",
+          "histChildArity",
+          "OccHistCode",
+          "OccHist",
+          "nilH",
+          "consH",
+          "histRec",
+          "histRec_nil",
+          "histRec_cons",
+          "occHist_ind",
+          "appendH",
+          "appendH_nil_left",
+          "appendH_cons_left",
+          "countH",
+          "countH_nil",
+          "countH_cons",
+          "countH_append",
+          "countH_unique",
+          "HasTypeStepElim",
+          "ncodePointed"
+        ]
+      },
+      "sha256": "2ccf29f0920a131b2bdbef8c6ffc6022a5a0636a1f7c0dacffc95b1b21c67883"
+    }
+  ],
+  "current_contract": "2ccf29f0920a131b2bdbef8c6ffc6022a5a0636a1f7c0dacffc95b1b21c67883",
+  "current_scoring": "45c59a4494ce3819f764d986a95d836ae27554edd665dfa441d53a5542bad245",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "lean4/WitnessedDifference/WCodeSuccession.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/WCodeSuccession.lean\",\n    \"sha256\": \"ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/WCodeSuccession.lean\",\n      \"sha256\": \"ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 33,\n    \"line_count\": 598,\n    \"size_bytes\": 24573,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 46\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/WCodeSuccession.lean",
+          "sha256": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/WCodeSuccession.lean",
+            "sha256": "ad19522302816f36c2ca4a39f184325006eaff870b0b91683bfdfc82ba2767d1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 33,
+          "line_count": 598,
+          "size_bytes": 24573,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 46
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "45c59a4494ce3819f764d986a95d836ae27554edd665dfa441d53a5542bad245"
+    }
+  ]
+}

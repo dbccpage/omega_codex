@@ -1,0 +1,392 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+      "sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference:LeftTailMinimality",
+    "symbols": [
+      "no_ends_of_three_distinct",
+      "unit_has_no_ends",
+      "tri_has_no_ends",
+      "boolProd_has_no_ends",
+      "ends_forces_two",
+      "TypeApart",
+      "TypeSame",
+      "TypeTight",
+      "W0Prop",
+      "W0Type",
+      "typeApart_witness_forces_two",
+      "u0_gives_w0Prop_and_tight",
+      "w0Prop_tight_gives_ends",
+      "w0Prop_iff_ends_with_tight",
+      "triSide",
+      "triSwap",
+      "triTypeApart",
+      "triW0Prop",
+      "triW0Type",
+      "cand1_tri_countermodel",
+      "fourTypeApart",
+      "fourW0Prop",
+      "fourW0Type",
+      "cand1_four_point_countermodel",
+      "w0TypeReadout",
+      "w0Type_induces_bool_readout",
+      "w0Type_on_u0_implies_uniqueChoiceBool",
+      "RelPartner",
+      "PartnerUnique",
+      "FunctionalPartner",
+      "relPartner_forces_two",
+      "u0_gives_relPartner",
+      "relPartner_unique_two_point",
+      "relPartner_func_gives_ends",
+      "relPartner_unique_decidable_gives_ends",
+      "triStarPartner",
+      "cand2_tri_star_countermodel",
+      "k22Partner",
+      "cand2_k22_countermodel",
+      "LocalTwoBundle",
+      "GlobalSection",
+      "GlobalSection.ext",
+      "GlobalSection.swap",
+      "constBundle",
+      "constBundle_sections_ends",
+      "triNext",
+      "triFlip",
+      "cycle3Bundle",
+      "cycle3_sections_ends_iff_even_holonomy",
+      "twistedCycle3Bundle",
+      "cand3_twisted_cycle3_no_sections",
+      "Word1",
+      "unit_mark_atMostOne",
+      "word1_borrows_two",
+      "word1_has_no_ends",
+      "TwoWordCarrier",
+      "twoWordSwap",
+      "twoWord_orbit_gives_ends",
+      "absorbingStep",
+      "cand4_absorbing_not_free"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/WitnessedDifference/LeftTailMinimality.lean at sha256 8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+        "sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2677,
+      "original_paths": [
+        "lean4/WitnessedDifference/LeftTailMinimality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n    \"sha256\": \"05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/LeftTailMinimality.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n      \"sha256\": \"05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/LeftTailMinimality.lean (1045 lines, 43922 bytes): 35 theorems/lemmas, 33 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"no_ends_of_three_distinct\",\n    \"unit_has_no_ends\",\n    \"tri_has_no_ends\",\n    \"boolProd_has_no_ends\",\n    \"ends_forces_two\",\n    \"TypeApart\",\n    \"TypeSame\",\n    \"TypeTight\",\n    \"W0Prop\",\n    \"W0Type\",\n    \"typeApart_witness_forces_two\",\n    \"u0_gives_w0Prop_and_tight\",\n    \"w0Prop_tight_gives_ends\",\n    \"w0Prop_iff_ends_with_tight\",\n    \"triSide\",\n    \"triSwap\",\n    \"triTypeApart\",\n    \"triW0Prop\",\n    \"triW0Type\",\n    \"cand1_tri_countermodel\",\n    \"fourTypeApart\",\n    \"fourW0Prop\",\n    \"fourW0Type\",\n    \"cand1_four_point_countermodel\",\n    \"w0TypeReadout\",\n    \"w0Type_induces_bool_readout\",\n    \"w0Type_on_u0_implies_uniqueChoiceBool\",\n    \"RelPartner\",\n    \"PartnerUnique\",\n    \"FunctionalPartner\",\n    \"relPartner_forces_two\",\n    \"u0_gives_relPartner\",\n    \"relPartner_unique_two_point\",\n    \"relPartner_func_gives_ends\",\n    \"relPartner_unique_decidable_gives_ends\",\n    \"triStarPartner\",\n    \"cand2_tri_star_countermodel\",\n    \"k22Partner\",\n    \"cand2_k22_countermodel\",\n    \"LocalTwoBundle\",\n    \"GlobalSection\",\n    \"GlobalSection.ext\",\n    \"GlobalSection.swap\",\n    \"constBundle\",\n    \"constBundle_sections_ends\",\n    \"triNext\",\n    \"triFlip\",\n    \"cycle3Bundle\",\n    \"cycle3_sections_ends_iff_even_holonomy\",\n    \"twistedCycle3Bundle\",\n    \"cand3_twisted_cycle3_no_sections\",\n    \"Word1\",\n    \"unit_mark_atMostOne\",\n    \"word1_borrows_two\",\n    \"word1_has_no_ends\",\n    \"TwoWordCarrier\",\n    \"twoWordSwap\",\n    \"twoWord_orbit_gives_ends\",\n    \"absorbingStep\",\n    \"cand4_absorbing_not_free\",\n    \"growingStep\",\n    \"cand4_growing_no_two_cover\",\n    \"fullWordSwap\",\n    \"cand4_full_swap_fixes_empty\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+          "sha256": "05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/LeftTailMinimality.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+            "sha256": "05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/LeftTailMinimality.lean (1045 lines, 43922 bytes): 35 theorems/lemmas, 33 defs/abbrevs, 9 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "no_ends_of_three_distinct",
+          "unit_has_no_ends",
+          "tri_has_no_ends",
+          "boolProd_has_no_ends",
+          "ends_forces_two",
+          "TypeApart",
+          "TypeSame",
+          "TypeTight",
+          "W0Prop",
+          "W0Type",
+          "typeApart_witness_forces_two",
+          "u0_gives_w0Prop_and_tight",
+          "w0Prop_tight_gives_ends",
+          "w0Prop_iff_ends_with_tight",
+          "triSide",
+          "triSwap",
+          "triTypeApart",
+          "triW0Prop",
+          "triW0Type",
+          "cand1_tri_countermodel",
+          "fourTypeApart",
+          "fourW0Prop",
+          "fourW0Type",
+          "cand1_four_point_countermodel",
+          "w0TypeReadout",
+          "w0Type_induces_bool_readout",
+          "w0Type_on_u0_implies_uniqueChoiceBool",
+          "RelPartner",
+          "PartnerUnique",
+          "FunctionalPartner",
+          "relPartner_forces_two",
+          "u0_gives_relPartner",
+          "relPartner_unique_two_point",
+          "relPartner_func_gives_ends",
+          "relPartner_unique_decidable_gives_ends",
+          "triStarPartner",
+          "cand2_tri_star_countermodel",
+          "k22Partner",
+          "cand2_k22_countermodel",
+          "LocalTwoBundle",
+          "GlobalSection",
+          "GlobalSection.ext",
+          "GlobalSection.swap",
+          "constBundle",
+          "constBundle_sections_ends",
+          "triNext",
+          "triFlip",
+          "cycle3Bundle",
+          "cycle3_sections_ends_iff_even_holonomy",
+          "twistedCycle3Bundle",
+          "cand3_twisted_cycle3_no_sections",
+          "Word1",
+          "unit_mark_atMostOne",
+          "word1_borrows_two",
+          "word1_has_no_ends",
+          "TwoWordCarrier",
+          "twoWordSwap",
+          "twoWord_orbit_gives_ends",
+          "absorbingStep",
+          "cand4_absorbing_not_free",
+          "growingStep",
+          "cand4_growing_no_two_cover",
+          "fullWordSwap",
+          "cand4_full_swap_fixes_empty"
+        ]
+      },
+      "sha256": "094fbd00f4e3d6bbc56532dc898aeb9841ce31a79888012b708d4316dc92294a"
+    },
+    {
+      "sha256": "9511b8690f4e4ae23a1387076b95c26f5650015d63ee08ae26c4498a99691f49",
+      "bytes": 2624,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+          "sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference:LeftTailMinimality",
+        "symbols": [
+          "no_ends_of_three_distinct",
+          "unit_has_no_ends",
+          "tri_has_no_ends",
+          "boolProd_has_no_ends",
+          "ends_forces_two",
+          "TypeApart",
+          "TypeSame",
+          "TypeTight",
+          "W0Prop",
+          "W0Type",
+          "typeApart_witness_forces_two",
+          "u0_gives_w0Prop_and_tight",
+          "w0Prop_tight_gives_ends",
+          "w0Prop_iff_ends_with_tight",
+          "triSide",
+          "triSwap",
+          "triTypeApart",
+          "triW0Prop",
+          "triW0Type",
+          "cand1_tri_countermodel",
+          "fourTypeApart",
+          "fourW0Prop",
+          "fourW0Type",
+          "cand1_four_point_countermodel",
+          "w0TypeReadout",
+          "w0Type_induces_bool_readout",
+          "w0Type_on_u0_implies_uniqueChoiceBool",
+          "RelPartner",
+          "PartnerUnique",
+          "FunctionalPartner",
+          "relPartner_forces_two",
+          "u0_gives_relPartner",
+          "relPartner_unique_two_point",
+          "relPartner_func_gives_ends",
+          "relPartner_unique_decidable_gives_ends",
+          "triStarPartner",
+          "cand2_tri_star_countermodel",
+          "k22Partner",
+          "cand2_k22_countermodel",
+          "LocalTwoBundle",
+          "GlobalSection",
+          "GlobalSection.ext",
+          "GlobalSection.swap",
+          "constBundle",
+          "constBundle_sections_ends",
+          "triNext",
+          "triFlip",
+          "cycle3Bundle",
+          "cycle3_sections_ends_iff_even_holonomy",
+          "twistedCycle3Bundle",
+          "cand3_twisted_cycle3_no_sections",
+          "Word1",
+          "unit_mark_atMostOne",
+          "word1_borrows_two",
+          "word1_has_no_ends",
+          "TwoWordCarrier",
+          "twoWordSwap",
+          "twoWord_orbit_gives_ends",
+          "absorbingStep",
+          "cand4_absorbing_not_free"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/WitnessedDifference/LeftTailMinimality.lean at sha256 8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+            "sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n    \"sha256\": \"8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference:LeftTailMinimality\",\n  \"symbols\": [\n    \"no_ends_of_three_distinct\",\n    \"unit_has_no_ends\",\n    \"tri_has_no_ends\",\n    \"boolProd_has_no_ends\",\n    \"ends_forces_two\",\n    \"TypeApart\",\n    \"TypeSame\",\n    \"TypeTight\",\n    \"W0Prop\",\n    \"W0Type\",\n    \"typeApart_witness_forces_two\",\n    \"u0_gives_w0Prop_and_tight\",\n    \"w0Prop_tight_gives_ends\",\n    \"w0Prop_iff_ends_with_tight\",\n    \"triSide\",\n    \"triSwap\",\n    \"triTypeApart\",\n    \"triW0Prop\",\n    \"triW0Type\",\n    \"cand1_tri_countermodel\",\n    \"fourTypeApart\",\n    \"fourW0Prop\",\n    \"fourW0Type\",\n    \"cand1_four_point_countermodel\",\n    \"w0TypeReadout\",\n    \"w0Type_induces_bool_readout\",\n    \"w0Type_on_u0_implies_uniqueChoiceBool\",\n    \"RelPartner\",\n    \"PartnerUnique\",\n    \"FunctionalPartner\",\n    \"relPartner_forces_two\",\n    \"u0_gives_relPartner\",\n    \"relPartner_unique_two_point\",\n    \"relPartner_func_gives_ends\",\n    \"relPartner_unique_decidable_gives_ends\",\n    \"triStarPartner\",\n    \"cand2_tri_star_countermodel\",\n    \"k22Partner\",\n    \"cand2_k22_countermodel\",\n    \"LocalTwoBundle\",\n    \"GlobalSection\",\n    \"GlobalSection.ext\",\n    \"GlobalSection.swap\",\n    \"constBundle\",\n    \"constBundle_sections_ends\",\n    \"triNext\",\n    \"triFlip\",\n    \"cycle3Bundle\",\n    \"cycle3_sections_ends_iff_even_holonomy\",\n    \"twistedCycle3Bundle\",\n    \"cand3_twisted_cycle3_no_sections\",\n    \"Word1\",\n    \"unit_mark_atMostOne\",\n    \"word1_borrows_two\",\n    \"word1_has_no_ends\",\n    \"TwoWordCarrier\",\n    \"twoWordSwap\",\n    \"twoWord_orbit_gives_ends\",\n    \"absorbingStep\",\n    \"cand4_absorbing_not_free\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/WitnessedDifference/LeftTailMinimality.lean at sha256 8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n      \"sha256\": \"8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/WitnessedDifference/LeftTailMinimality.lean"
+      ]
+    }
+  ],
+  "current_contract": "9511b8690f4e4ae23a1387076b95c26f5650015d63ee08ae26c4498a99691f49",
+  "current_scoring": "1581fa471575c9560e98d0edbe77adfc7ca1a46ede55634bac47f3bda84c25f1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1039,
+      "original_paths": [
+        "lean4/WitnessedDifference/LeftTailMinimality.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n    \"sha256\": \"05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n      \"sha256\": \"05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 33,\n    \"line_count\": 1045,\n    \"size_bytes\": 43922,\n    \"sorry_count\": 0,\n    \"struct_count\": 9,\n    \"theorem_count\": 35\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+          "sha256": "05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+            "sha256": "05f35e6f0a5232abdc8f58ce47f21a361bf17478e395079be866fd3ca025f18e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 33,
+          "line_count": 1045,
+          "size_bytes": 43922,
+          "sorry_count": 0,
+          "struct_count": 9,
+          "theorem_count": 35
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "49e2aa593b909ae8cf2ed6072487c921974fa487c0cd1dc70c503852a8df985b"
+    },
+    {
+      "sha256": "1581fa471575c9560e98d0edbe77adfc7ca1a46ede55634bac47f3bda84c25f1",
+      "bytes": 1184,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+          "sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "D",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 1045,
+          "size_bytes": 43920,
+          "theorem_count": 35,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 77
+        },
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/LeftTailMinimality.lean",
+            "sha256": "8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n    \"sha256\": \"8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 1045,\n    \"size_bytes\": 43920,\n    \"theorem_count\": 35,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 77\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/LeftTailMinimality.lean\",\n      \"sha256\": \"8ef34bd6772422dc0a014d53a1d49a2d86d7708b05172b9820173d9d56c3c5e0\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/WitnessedDifference/LeftTailMinimality.lean"
+      ]
+    }
+  ]
+}

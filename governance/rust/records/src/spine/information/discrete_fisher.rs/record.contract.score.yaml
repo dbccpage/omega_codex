@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/discrete_fisher.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/discrete_fisher.rs",
+      "sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-discrete_fisher.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-336. A finite Fisher form on a chain of integers: the exact change when one entry moves, and three ways to write one term. Lean module mirrored: `WitnessedDifference.DiscreteFisher` (`lean...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "pair",
+      "energy",
+      "bump",
+      "step_change",
+      "forward_defect",
+      "amp_step_grid",
+      "rho_step_grid",
+      "energy_bump_on_chains",
+      "three_forms",
+      "forward_defect_signs"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1270,
+      "original_paths": [
+        "code/rust/src/spine/information/discrete_fisher.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/discrete_fisher.rs\",\n    \"sha256\": \"0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-discrete_fisher.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-336. A finite Fisher form on a chain of integers: the exact change when one entry moves, and three ways to write one term. Lean module mirrored: `WitnessedDifference.DiscreteFisher` (`lean...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"pair\",\n    \"energy\",\n    \"bump\",\n    \"step_change\",\n    \"forward_defect\",\n    \"amp_step_grid\",\n    \"rho_step_grid\",\n    \"energy_bump_on_chains\",\n    \"three_forms\",\n    \"forward_defect_signs\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/discrete_fisher.rs",
+          "sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-discrete_fisher.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-336. A finite Fisher form on a chain of integers: the exact change when one entry moves, and three ways to write one term. Lean module mirrored: `WitnessedDifference.DiscreteFisher` (`lean...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "pair",
+          "energy",
+          "bump",
+          "step_change",
+          "forward_defect",
+          "amp_step_grid",
+          "rho_step_grid",
+          "energy_bump_on_chains",
+          "three_forms",
+          "forward_defect_signs"
+        ]
+      },
+      "sha256": "a5c8e3272126a0383c555dc38d5635ed05bba2280b460990878a2b9afe13eabf"
+    }
+  ],
+  "current_contract": "a5c8e3272126a0383c555dc38d5635ed05bba2280b460990878a2b9afe13eabf",
+  "current_scoring": "9d847cd79af830ece4a58d79ad20e42f30e5d84086fc057e36a8f1f9fa2f58f9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1499,
+      "original_paths": [
+        "code/rust/src/spine/information/discrete_fisher.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/discrete_fisher.rs\",\n    \"sha256\": \"0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/discrete_fisher.rs\",\n      \"sha256\": \"0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/discrete_fisher.rs",
+          "sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/discrete_fisher.rs",
+            "sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9d847cd79af830ece4a58d79ad20e42f30e5d84086fc057e36a8f1f9fa2f58f9"
+    }
+  ]
+}

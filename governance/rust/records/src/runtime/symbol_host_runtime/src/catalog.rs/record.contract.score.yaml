@@ -1,0 +1,149 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+      "sha256": "7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/catalog.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:catalog",
+    "evidence": [
+      {
+        "path": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+        "sha256": "7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "The prompt anti-pattern / healthy-operation catalog, read from JSON. The data lives in `catalog/prompt_operads.v1.json` and is embedded at build time, so a deployed binary carries exactly the catalog it was built with. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CATALOG_JSON",
+      "REVIEW_CHECKS_JSON",
+      "WORK_PRICES_JSON",
+      "Catalog",
+      "ColourDef",
+      "OpposedPair",
+      "AntiPattern",
+      "HealthyOperation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1440,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/catalog.rs\",\n    \"sha256\": \"7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/catalog.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:runtime:symbol_host_runtime:src:catalog\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"The prompt anti-pattern / healthy-operation catalog, read from JSON. The data lives in `catalog/prompt_operads.v1.json` and is embedded at build time, so a deployed binary carries exactly the catalog it was built with. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CATALOG_JSON\",\n    \"REVIEW_CHECKS_JSON\",\n    \"WORK_PRICES_JSON\",\n    \"Catalog\",\n    \"ColourDef\",\n    \"OpposedPair\",\n    \"AntiPattern\",\n    \"HealthyOperation\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/catalog.rs\",\n      \"sha256\": \"7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+          "sha256": "7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/runtime/symbol_host_runtime/src/catalog.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:runtime:symbol_host_runtime:src:catalog",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+            "sha256": "7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "The prompt anti-pattern / healthy-operation catalog, read from JSON. The data lives in `catalog/prompt_operads.v1.json` and is embedded at build time, so a deployed binary carries exactly the catalog it was built with. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CATALOG_JSON",
+          "REVIEW_CHECKS_JSON",
+          "WORK_PRICES_JSON",
+          "Catalog",
+          "ColourDef",
+          "OpposedPair",
+          "AntiPattern",
+          "HealthyOperation"
+        ]
+      },
+      "sha256": "89d1dea894d47e6bce1f16835093ba12978336d8cef4e9fc47aeeb61352b2662"
+    }
+  ],
+  "current_contract": "89d1dea894d47e6bce1f16835093ba12978336d8cef4e9fc47aeeb61352b2662",
+  "current_scoring": "c61d0a5221b637c69b4df31db3d1609b0578a4e2edb3efea7b68ee4749ca2544",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1643,
+      "original_paths": [
+        "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/catalog.rs\",\n    \"sha256\": \"7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=9, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/runtime/symbol_host_runtime/src/catalog.rs\",\n      \"sha256\": \"7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=120, methods=5, public_symbols=8).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 9,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 120,\n    \"max_nesting\": 2,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+          "sha256": "7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=9, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/runtime/symbol_host_runtime/src/catalog.rs",
+            "sha256": "7a8db1267d162468ef789e01afd5577029f73636ed03d1e01228b590ad22f45a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=120, methods=5, public_symbols=8).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 9,
+          "file_max_ccn": 8,
+          "file_nloc": 120,
+          "max_nesting": 2,
+          "own_tests": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c61d0a5221b637c69b4df31db3d1609b0578a4e2edb3efea7b68ee4749ca2544"
+    }
+  ]
+}

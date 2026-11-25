@@ -1,0 +1,152 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+      "sha256": "f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Chain.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+        "sha256": "f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/Chain.lean (228 lines, 8993 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "nextOf",
+      "pairsOf",
+      "Chain",
+      "chain_functional",
+      "getLast",
+      "mem_pairsOf_snoc",
+      "chain_snoc",
+      "next_chain",
+      "iter_chain",
+      "init_chain",
+      "obs_functional",
+      "nextOf_of_single",
+      "nextOf_some",
+      "next_graph",
+      "iter_graph"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1303,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Chain.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chain.lean\",\n    \"sha256\": \"f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Chain.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chain.lean\",\n      \"sha256\": \"f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/Chain.lean (228 lines, 8993 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"nextOf\",\n    \"pairsOf\",\n    \"Chain\",\n    \"chain_functional\",\n    \"getLast\",\n    \"mem_pairsOf_snoc\",\n    \"chain_snoc\",\n    \"next_chain\",\n    \"iter_chain\",\n    \"init_chain\",\n    \"obs_functional\",\n    \"nextOf_of_single\",\n    \"nextOf_some\",\n    \"next_graph\",\n    \"iter_graph\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+          "sha256": "f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Chain.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+            "sha256": "f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/Chain.lean (228 lines, 8993 bytes): 12 theorems/lemmas, 3 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "nextOf",
+          "pairsOf",
+          "Chain",
+          "chain_functional",
+          "getLast",
+          "mem_pairsOf_snoc",
+          "chain_snoc",
+          "next_chain",
+          "iter_chain",
+          "init_chain",
+          "obs_functional",
+          "nextOf_of_single",
+          "nextOf_some",
+          "next_graph",
+          "iter_graph"
+        ]
+      },
+      "sha256": "7adc411fa51d794f3aa810843426596f7856d3af2c5041dad99afa10c460837d"
+    }
+  ],
+  "current_contract": "7adc411fa51d794f3aa810843426596f7856d3af2c5041dad99afa10c460837d",
+  "current_scoring": "5f94ad736f4d18defc02aa502b95b47e344f7c0f984843ad7b52b40bc2b44fae",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Chain.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chain.lean\",\n    \"sha256\": \"f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chain.lean\",\n      \"sha256\": \"f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 3,\n    \"line_count\": 228,\n    \"size_bytes\": 8993,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 12\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+          "sha256": "f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Chain.lean",
+            "sha256": "f0b5da8ea0d123876d2104e14cf520e9a8545f05ef8500327329638b2cb3d04b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 3,
+          "line_count": 228,
+          "size_bytes": 8993,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 12
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5f94ad736f4d18defc02aa502b95b47e344f7c0f984843ad7b52b40bc2b44fae"
+    }
+  ]
+}

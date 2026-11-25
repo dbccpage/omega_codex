@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+      "sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedSeventeenFamily.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+        "sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/H3SeedSeventeenFamily.lean (961 lines, 37940 bytes): 57 theorems/lemmas, 22 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "seventeenth_attainment_as_worded_refuted",
+      "braWritten",
+      "swappedGiven",
+      "given_ne_bra",
+      "swapped_ne_given",
+      "swapped_ne_bra",
+      "falling",
+      "letterSupply",
+      "falling_succ_le",
+      "falling_next_mul",
+      "mul_ne_zero_pos",
+      "falling_pos",
+      "div_eq_witness",
+      "letter_supply_one",
+      "letter_supply_ratio",
+      "pos_of_mul_pos_left",
+      "lt_of_mul_lt_mul_right",
+      "letter_supply_grows",
+      "no_finite_supply_bounds_stabilizer_one",
+      "sample_letters_25",
+      "baseCountA",
+      "named_round_at_least_base_count",
+      "named_round_eq_base_count_of_attaining",
+      "named_round_attained_at_two_targets",
+      "not_of_decide_false",
+      "decide_eq_false_of_not",
+      "GroupAct",
+      "erase1",
+      "mem_erase1_of_ne",
+      "mem_of_mem_erase1",
+      "not_mem_erase1_self",
+      "length_erase1_of_mem",
+      "nodup_erase1",
+      "length_eq_of_mutual",
+      "oneCopy",
+      "mem_oneCopy",
+      "oneCopy_nodup",
+      "nodup_filter",
+      "nodup_map_injOn",
+      "length_filter_split",
+      "left_inj",
+      "orbitOf",
+      "stabOf",
+      "fiberOf",
+      "fiber_length_eq_stab",
+      "length_by_fibers",
+      "orbit_mul_stabilizer",
+      "S2",
+      "mulS2",
+      "invS2",
+      "swap01",
+      "swap01_invol",
+      "map_id_list",
+      "map_id_pairs",
+      "rename_pointwise",
+      "rename_id",
+      "rename_comp",
+      "rename_swap_invol",
+      "actS2",
+      "actS2_mul",
+      "s2Elems",
+      "s2Act",
+      "fact",
+      "given_orbit_mul_stab_fact_two"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2518,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3SeedSeventeenFamily.lean\",\n    \"sha256\": \"c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/H3SeedSeventeenFamily.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3SeedSeventeenFamily.lean\",\n      \"sha256\": \"c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/H3SeedSeventeenFamily.lean (961 lines, 37940 bytes): 57 theorems/lemmas, 22 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"seventeenth_attainment_as_worded_refuted\",\n    \"braWritten\",\n    \"swappedGiven\",\n    \"given_ne_bra\",\n    \"swapped_ne_given\",\n    \"swapped_ne_bra\",\n    \"falling\",\n    \"letterSupply\",\n    \"falling_succ_le\",\n    \"falling_next_mul\",\n    \"mul_ne_zero_pos\",\n    \"falling_pos\",\n    \"div_eq_witness\",\n    \"letter_supply_one\",\n    \"letter_supply_ratio\",\n    \"pos_of_mul_pos_left\",\n    \"lt_of_mul_lt_mul_right\",\n    \"letter_supply_grows\",\n    \"no_finite_supply_bounds_stabilizer_one\",\n    \"sample_letters_25\",\n    \"baseCountA\",\n    \"named_round_at_least_base_count\",\n    \"named_round_eq_base_count_of_attaining\",\n    \"named_round_attained_at_two_targets\",\n    \"not_of_decide_false\",\n    \"decide_eq_false_of_not\",\n    \"GroupAct\",\n    \"erase1\",\n    \"mem_erase1_of_ne\",\n    \"mem_of_mem_erase1\",\n    \"not_mem_erase1_self\",\n    \"length_erase1_of_mem\",\n    \"nodup_erase1\",\n    \"length_eq_of_mutual\",\n    \"oneCopy\",\n    \"mem_oneCopy\",\n    \"oneCopy_nodup\",\n    \"nodup_filter\",\n    \"nodup_map_injOn\",\n    \"length_filter_split\",\n    \"left_inj\",\n    \"orbitOf\",\n    \"stabOf\",\n    \"fiberOf\",\n    \"fiber_length_eq_stab\",\n    \"length_by_fibers\",\n    \"orbit_mul_stabilizer\",\n    \"S2\",\n    \"mulS2\",\n    \"invS2\",\n    \"swap01\",\n    \"swap01_invol\",\n    \"map_id_list\",\n    \"map_id_pairs\",\n    \"rename_pointwise\",\n    \"rename_id\",\n    \"rename_comp\",\n    \"rename_swap_invol\",\n    \"actS2\",\n    \"actS2_mul\",\n    \"s2Elems\",\n    \"s2Act\",\n    \"fact\",\n    \"given_orbit_mul_stab_fact_two\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+          "sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedSeventeenFamily.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+            "sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/H3SeedSeventeenFamily.lean (961 lines, 37940 bytes): 57 theorems/lemmas, 22 defs/abbrevs, 6 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "seventeenth_attainment_as_worded_refuted",
+          "braWritten",
+          "swappedGiven",
+          "given_ne_bra",
+          "swapped_ne_given",
+          "swapped_ne_bra",
+          "falling",
+          "letterSupply",
+          "falling_succ_le",
+          "falling_next_mul",
+          "mul_ne_zero_pos",
+          "falling_pos",
+          "div_eq_witness",
+          "letter_supply_one",
+          "letter_supply_ratio",
+          "pos_of_mul_pos_left",
+          "lt_of_mul_lt_mul_right",
+          "letter_supply_grows",
+          "no_finite_supply_bounds_stabilizer_one",
+          "sample_letters_25",
+          "baseCountA",
+          "named_round_at_least_base_count",
+          "named_round_eq_base_count_of_attaining",
+          "named_round_attained_at_two_targets",
+          "not_of_decide_false",
+          "decide_eq_false_of_not",
+          "GroupAct",
+          "erase1",
+          "mem_erase1_of_ne",
+          "mem_of_mem_erase1",
+          "not_mem_erase1_self",
+          "length_erase1_of_mem",
+          "nodup_erase1",
+          "length_eq_of_mutual",
+          "oneCopy",
+          "mem_oneCopy",
+          "oneCopy_nodup",
+          "nodup_filter",
+          "nodup_map_injOn",
+          "length_filter_split",
+          "left_inj",
+          "orbitOf",
+          "stabOf",
+          "fiberOf",
+          "fiber_length_eq_stab",
+          "length_by_fibers",
+          "orbit_mul_stabilizer",
+          "S2",
+          "mulS2",
+          "invS2",
+          "swap01",
+          "swap01_invol",
+          "map_id_list",
+          "map_id_pairs",
+          "rename_pointwise",
+          "rename_id",
+          "rename_comp",
+          "rename_swap_invol",
+          "actS2",
+          "actS2_mul",
+          "s2Elems",
+          "s2Act",
+          "fact",
+          "given_orbit_mul_stab_fact_two"
+        ]
+      },
+      "sha256": "5fdc7317840bcbf7d71911f0b0c58689b7a8ed86f94ff2d3583793c228002ade"
+    }
+  ],
+  "current_contract": "5fdc7317840bcbf7d71911f0b0c58689b7a8ed86f94ff2d3583793c228002ade",
+  "current_scoring": "84db461118b3a5ee8b2a1152be066ca3ed66027a7a3037cb78445af441ce5b5d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3SeedSeventeenFamily.lean\",\n    \"sha256\": \"c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3SeedSeventeenFamily.lean\",\n      \"sha256\": \"c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 22,\n    \"line_count\": 961,\n    \"size_bytes\": 37940,\n    \"sorry_count\": 0,\n    \"struct_count\": 6,\n    \"theorem_count\": 57\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+          "sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3SeedSeventeenFamily.lean",
+            "sha256": "c261791204dca03382d9fd3f7148b9cce59b246ecc220b72cab1019d7909f35a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 22,
+          "line_count": 961,
+          "size_bytes": 37940,
+          "sorry_count": 0,
+          "struct_count": 6,
+          "theorem_count": 57
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "84db461118b3a5ee8b2a1152be066ca3ed66027a7a3037cb78445af441ce5b5d"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+      "sha256": "8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/HilbertLiftCompletion.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+        "sha256": "8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/HilbertLiftCompletion.lean (577 lines, 23900 bytes): 53 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "isum",
+      "isum_congr",
+      "isum_split",
+      "isum_eq_zero",
+      "isum_extend",
+      "isum_nonneg",
+      "ext",
+      "finInner",
+      "seqInner",
+      "embed",
+      "pad",
+      "ofFin",
+      "ext_ge",
+      "ofFin_embed",
+      "finInner_eq_seqInner",
+      "embed_isometry",
+      "pad_isometry",
+      "embed_refl",
+      "embed_comp",
+      "pad_pad",
+      "embed_injective",
+      "lagrange_row",
+      "lagrange_identity",
+      "cauchy_schwarz",
+      "finInner_cauchy_schwarz",
+      "trunc",
+      "bessel_split",
+      "bessel_truncation",
+      "truncation_tail",
+      "absI",
+      "absI_nonneg",
+      "absI_mul_self",
+      "supTo",
+      "l1To",
+      "supTo_nonneg",
+      "sup_sq_le_l2_sq",
+      "l2_sq_le_l1_sq",
+      "norm_chain",
+      "frac",
+      "recip",
+      "half",
+      "recip_mul",
+      "half_eq",
+      "frac_le_iff",
+      "frac_add",
+      "frac_zero",
+      "recip_nonneg",
+      "recip_antitone",
+      "recip_step",
+      "qsum",
+      "qsum_congr",
+      "qsum_eq_zero",
+      "qsum_split",
+      "harm",
+      "qsqdist",
+      "qabs",
+      "ql1dist",
+      "q_sub_self",
+      "q_sub_zero",
+      "harm_diff_lo",
+      "harm_diff_mid",
+      "qsqdist_harm",
+      "ql1dist_harm",
+      "q_add_le_add_left"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2210,
+      "original_paths": [
+        "lean4/WitnessedDifference/HilbertLiftCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/HilbertLiftCompletion.lean\",\n    \"sha256\": \"8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/HilbertLiftCompletion.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/HilbertLiftCompletion.lean\",\n      \"sha256\": \"8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/HilbertLiftCompletion.lean (577 lines, 23900 bytes): 53 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"isum\",\n    \"isum_congr\",\n    \"isum_split\",\n    \"isum_eq_zero\",\n    \"isum_extend\",\n    \"isum_nonneg\",\n    \"ext\",\n    \"finInner\",\n    \"seqInner\",\n    \"embed\",\n    \"pad\",\n    \"ofFin\",\n    \"ext_ge\",\n    \"ofFin_embed\",\n    \"finInner_eq_seqInner\",\n    \"embed_isometry\",\n    \"pad_isometry\",\n    \"embed_refl\",\n    \"embed_comp\",\n    \"pad_pad\",\n    \"embed_injective\",\n    \"lagrange_row\",\n    \"lagrange_identity\",\n    \"cauchy_schwarz\",\n    \"finInner_cauchy_schwarz\",\n    \"trunc\",\n    \"bessel_split\",\n    \"bessel_truncation\",\n    \"truncation_tail\",\n    \"absI\",\n    \"absI_nonneg\",\n    \"absI_mul_self\",\n    \"supTo\",\n    \"l1To\",\n    \"supTo_nonneg\",\n    \"sup_sq_le_l2_sq\",\n    \"l2_sq_le_l1_sq\",\n    \"norm_chain\",\n    \"frac\",\n    \"recip\",\n    \"half\",\n    \"recip_mul\",\n    \"half_eq\",\n    \"frac_le_iff\",\n    \"frac_add\",\n    \"frac_zero\",\n    \"recip_nonneg\",\n    \"recip_antitone\",\n    \"recip_step\",\n    \"qsum\",\n    \"qsum_congr\",\n    \"qsum_eq_zero\",\n    \"qsum_split\",\n    \"harm\",\n    \"qsqdist\",\n    \"qabs\",\n    \"ql1dist\",\n    \"q_sub_self\",\n    \"q_sub_zero\",\n    \"harm_diff_lo\",\n    \"harm_diff_mid\",\n    \"qsqdist_harm\",\n    \"ql1dist_harm\",\n    \"q_add_le_add_left\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+          "sha256": "8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/HilbertLiftCompletion.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+            "sha256": "8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/HilbertLiftCompletion.lean (577 lines, 23900 bytes): 53 theorems/lemmas, 19 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "isum",
+          "isum_congr",
+          "isum_split",
+          "isum_eq_zero",
+          "isum_extend",
+          "isum_nonneg",
+          "ext",
+          "finInner",
+          "seqInner",
+          "embed",
+          "pad",
+          "ofFin",
+          "ext_ge",
+          "ofFin_embed",
+          "finInner_eq_seqInner",
+          "embed_isometry",
+          "pad_isometry",
+          "embed_refl",
+          "embed_comp",
+          "pad_pad",
+          "embed_injective",
+          "lagrange_row",
+          "lagrange_identity",
+          "cauchy_schwarz",
+          "finInner_cauchy_schwarz",
+          "trunc",
+          "bessel_split",
+          "bessel_truncation",
+          "truncation_tail",
+          "absI",
+          "absI_nonneg",
+          "absI_mul_self",
+          "supTo",
+          "l1To",
+          "supTo_nonneg",
+          "sup_sq_le_l2_sq",
+          "l2_sq_le_l1_sq",
+          "norm_chain",
+          "frac",
+          "recip",
+          "half",
+          "recip_mul",
+          "half_eq",
+          "frac_le_iff",
+          "frac_add",
+          "frac_zero",
+          "recip_nonneg",
+          "recip_antitone",
+          "recip_step",
+          "qsum",
+          "qsum_congr",
+          "qsum_eq_zero",
+          "qsum_split",
+          "harm",
+          "qsqdist",
+          "qabs",
+          "ql1dist",
+          "q_sub_self",
+          "q_sub_zero",
+          "harm_diff_lo",
+          "harm_diff_mid",
+          "qsqdist_harm",
+          "ql1dist_harm",
+          "q_add_le_add_left"
+        ]
+      },
+      "sha256": "9f0806d6e483dcf8808938cee1c489964321de7fb85a66691a8a8e76a6020135"
+    }
+  ],
+  "current_contract": "9f0806d6e483dcf8808938cee1c489964321de7fb85a66691a8a8e76a6020135",
+  "current_scoring": "534f648a459bd918136683de630260a9c99ccd412f271601ff944dc6f0211fd0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1044,
+      "original_paths": [
+        "lean4/WitnessedDifference/HilbertLiftCompletion.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/HilbertLiftCompletion.lean\",\n    \"sha256\": \"8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/HilbertLiftCompletion.lean\",\n      \"sha256\": \"8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 19,\n    \"line_count\": 577,\n    \"size_bytes\": 23900,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 53\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+          "sha256": "8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/HilbertLiftCompletion.lean",
+            "sha256": "8b71227d33e2002e97eada42dc7fbf96295f3a7c76d39276e993164f08c0ba98"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 19,
+          "line_count": 577,
+          "size_bytes": 23900,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 53
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "534f648a459bd918136683de630260a9c99ccd412f271601ff944dc6f0211fd0"
+    }
+  ]
+}

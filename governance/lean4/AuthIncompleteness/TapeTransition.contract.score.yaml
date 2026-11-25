@@ -1,0 +1,264 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/AuthIncompleteness/TapeTransition.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+      "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:TapeTransition",
+    "symbols": [
+      "Configuration",
+      "TransitionResult",
+      "transition",
+      "nextConfiguration",
+      "transitionControl",
+      "ConfigurationContract",
+      "AdequateFor",
+      "Preserves",
+      "cleanTerminalContract",
+      "markedCellContract",
+      "fullConfigurationReport",
+      "transition_exposes_advance_stay_and_halt",
+      "transition_output_satisfies_clean_terminal_contract",
+      "transition_preserves_clean_terminal_contract",
+      "marked_contract_countertrace",
+      "transition_does_not_preserve_marked_cell_contract",
+      "shared_stay_control_splits_marked_cell_contract",
+      "shared_stay_control_blocks_control_only_contract_decider",
+      "full_configuration_report_adequate_for_marked_cell_contract",
+      "full_configuration_report_admits_marked_cell_decider",
+      "control_report_not_adequate_for_marked_cell_contract"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/AuthIncompleteness/TapeTransition.lean at sha256 107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+        "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd"
+      }
+    ]
+  },
+  "current_contract": "2fb87c5e2816729569234b641a8bdd49f91cb54d547df6c369e1dd004b039c3d",
+  "current_scoring": "04d2211d944ca7960a1f42d5b86535dae3d56eafc35efae5b0d4b9054f7c7606",
+  "contract_history": [
+    {
+      "sha256": "d49324e60b950df7bc7d95cfc5d3f82253a109fa7c68178723ce6ab7993679f5",
+      "bytes": 1577,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/AuthIncompleteness/TapeTransition.lean",
+        "source_sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+        "authority_effect": "None",
+        "contract_urn": "urn:finite-qm:authincomp:recovery:107069b58a46297b84b5",
+        "symbols": [
+          "AdequateFor",
+          "Configuration",
+          "ConfigurationContract",
+          "Preserves",
+          "TransitionResult",
+          "cleanTerminalContract",
+          "control_report_not_adequate_for_marked_cell_contract",
+          "fullConfigurationReport",
+          "full_configuration_report_adequate_for_marked_cell_contract",
+          "full_configuration_report_admits_marked_cell_decider",
+          "markedCellContract",
+          "marked_contract_countertrace",
+          "nextConfiguration",
+          "shared_stay_control_blocks_control_only_contract_decider",
+          "shared_stay_control_splits_marked_cell_contract",
+          "transition",
+          "transitionControl",
+          "transition_does_not_preserve_marked_cell_contract",
+          "transition_exposes_advance_stay_and_halt",
+          "transition_output_satisfies_clean_terminal_contract",
+          "transition_preserves_clean_terminal_contract"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and kernel or test receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "boundaries": [
+          "Finite models only; no Mathlib computability library is imported and no Turing-completeness, universality, halting, Rice or Goedel statement is made.",
+          "Statements are those of the recovered 2026-08-21 sources; only module names and a provenance header changed."
+        ],
+        "evidence": [
+          "papers/foundations/authorization_incompleteness/evidence/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/AuthIncompleteness/TapeTransition.lean\nsource_sha256: 107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd\nauthority_effect: None\ncontract_urn: urn:finite-qm:authincomp:recovery:107069b58a46297b84b5\nsymbols:\n- AdequateFor\n- Configuration\n- ConfigurationContract\n- Preserves\n- TransitionResult\n- cleanTerminalContract\n- control_report_not_adequate_for_marked_cell_contract\n- fullConfigurationReport\n- full_configuration_report_adequate_for_marked_cell_contract\n- full_configuration_report_admits_marked_cell_decider\n- markedCellContract\n- marked_contract_countertrace\n- nextConfiguration\n- shared_stay_control_blocks_control_only_contract_decider\n- shared_stay_control_splits_marked_cell_contract\n- transition\n- transitionControl\n- transition_does_not_preserve_marked_cell_contract\n- transition_exposes_advance_stay_and_halt\n- transition_output_satisfies_clean_terminal_contract\n- transition_preserves_clean_terminal_contract\nowned_invariants:\n- Only the literal definitions and declared bounded replay contract of this source are claimed.\n- Source bytes and kernel or test receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Finite models only; no Mathlib computability library is imported and no Turing-completeness, universality,\n  halting, Rice or Goedel statement is made.\n- Statements are those of the recovered 2026-08-21 sources; only module names and a provenance header\n  changed.\nevidence:\n- papers/foundations/authorization_incompleteness/evidence/README.md\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/TapeTransition.lean.contract.yaml"
+      ]
+    },
+    {
+      "sha256": "2fb87c5e2816729569234b641a8bdd49f91cb54d547df6c369e1dd004b039c3d",
+      "bytes": 1909,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+          "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:AuthIncompleteness:TapeTransition",
+        "symbols": [
+          "Configuration",
+          "TransitionResult",
+          "transition",
+          "nextConfiguration",
+          "transitionControl",
+          "ConfigurationContract",
+          "AdequateFor",
+          "Preserves",
+          "cleanTerminalContract",
+          "markedCellContract",
+          "fullConfigurationReport",
+          "transition_exposes_advance_stay_and_halt",
+          "transition_output_satisfies_clean_terminal_contract",
+          "transition_preserves_clean_terminal_contract",
+          "marked_contract_countertrace",
+          "transition_does_not_preserve_marked_cell_contract",
+          "shared_stay_control_splits_marked_cell_contract",
+          "shared_stay_control_blocks_control_only_contract_decider",
+          "full_configuration_report_adequate_for_marked_cell_contract",
+          "full_configuration_report_admits_marked_cell_decider",
+          "control_report_not_adequate_for_marked_cell_contract"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/AuthIncompleteness/TapeTransition.lean at sha256 107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+            "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/AuthIncompleteness/TapeTransition.lean\",\n    \"sha256\": \"107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:AuthIncompleteness:TapeTransition\",\n  \"symbols\": [\n    \"Configuration\",\n    \"TransitionResult\",\n    \"transition\",\n    \"nextConfiguration\",\n    \"transitionControl\",\n    \"ConfigurationContract\",\n    \"AdequateFor\",\n    \"Preserves\",\n    \"cleanTerminalContract\",\n    \"markedCellContract\",\n    \"fullConfigurationReport\",\n    \"transition_exposes_advance_stay_and_halt\",\n    \"transition_output_satisfies_clean_terminal_contract\",\n    \"transition_preserves_clean_terminal_contract\",\n    \"marked_contract_countertrace\",\n    \"transition_does_not_preserve_marked_cell_contract\",\n    \"shared_stay_control_splits_marked_cell_contract\",\n    \"shared_stay_control_blocks_control_only_contract_decider\",\n    \"full_configuration_report_adequate_for_marked_cell_contract\",\n    \"full_configuration_report_admits_marked_cell_decider\",\n    \"control_report_not_adequate_for_marked_cell_contract\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/AuthIncompleteness/TapeTransition.lean at sha256 107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AuthIncompleteness/TapeTransition.lean\",\n      \"sha256\": \"107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/TapeTransition.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "f00a448867d7c9f50b907b407ffaf8b103e2d7a4d5fb82eb5ce2782404c462a3",
+      "bytes": 896,
+      "record": {
+        "schema_id": "finite-qm.code-companion.v1",
+        "subject": "lean4/AuthIncompleteness/TapeTransition.lean",
+        "source_sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+        "authority_effect": "None",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "capability_level": null,
+        "engineering_grade": null,
+        "composite_score": null,
+        "assessment_status": "formal_scoring_not_performed",
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel and test receipts support only their stated bounded scopes.",
+        "evidence": [
+          "papers/foundations/authorization_incompleteness/evidence/README.md"
+        ]
+      },
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/AuthIncompleteness/TapeTransition.lean\nsource_sha256: 107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel and test receipts support\n  only their stated bounded scopes.\nevidence:\n- papers/foundations/authorization_incompleteness/evidence/README.md\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/TapeTransition.lean.score.yaml"
+      ]
+    },
+    {
+      "sha256": "04d2211d944ca7960a1f42d5b86535dae3d56eafc35efae5b0d4b9054f7c7606",
+      "bytes": 1172,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+          "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 223,
+          "size_bytes": 9721,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 21
+        },
+        "evidence": [
+          {
+            "path": "lean4/AuthIncompleteness/TapeTransition.lean",
+            "sha256": "107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/AuthIncompleteness/TapeTransition.lean\",\n    \"sha256\": \"107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 223,\n    \"size_bytes\": 9721,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 21\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AuthIncompleteness/TapeTransition.lean\",\n      \"sha256\": \"107069b58a46297b84b5eb2bd7366a5bdc16ce6a4564a444b80f1b69feb87ebd\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/AuthIncompleteness/TapeTransition.lean"
+      ]
+    }
+  ],
+  "legacy_paths": {
+    "lean4/AuthIncompleteness/TapeTransition.lean.contract.yaml": "d49324e60b950df7bc7d95cfc5d3f82253a109fa7c68178723ce6ab7993679f5",
+    "lean4/AuthIncompleteness/TapeTransition.lean.score.yaml": "f00a448867d7c9f50b907b407ffaf8b103e2d7a4d5fb82eb5ce2782404c462a3"
+  },
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted."
+}

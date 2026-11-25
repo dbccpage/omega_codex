@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/sciences/biology/src/gene_expression.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/sciences/biology/src/gene_expression.rs",
+      "sha256": "58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_biology:src:sciences:biology:src:gene_expression.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/sciences/biology/src/gene_expression.rs and live SHA-256 58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "`gene_expression` — finite dual-face object for `omega_biology`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_5de67585",
+      "BoundaryResult_5de67585",
+      "AUTHORITY_FENCE",
+      "GeneExpression",
+      "ExpressionSteadyState",
+      "ExpressionSteadyError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1355,
+      "original_paths": [
+        "code/rust/src/sciences/biology/src/gene_expression.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/biology/src/gene_expression.rs\",\n    \"sha256\": \"58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_biology:src:sciences:biology:src:gene_expression.rs\",\n  \"purpose\": \"`gene_expression` — finite dual-face object for `omega_biology`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.\",\n  \"symbols\": [\n    \"BoundaryError_5de67585\",\n    \"BoundaryResult_5de67585\",\n    \"AUTHORITY_FENCE\",\n    \"GeneExpression\",\n    \"ExpressionSteadyState\",\n    \"ExpressionSteadyError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/sciences/biology/src/gene_expression.rs and live SHA-256 58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/biology/src/gene_expression.rs",
+          "sha256": "58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_biology:src:sciences:biology:src:gene_expression.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/sciences/biology/src/gene_expression.rs and live SHA-256 58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "`gene_expression` — finite dual-face object for `omega_biology`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_5de67585",
+          "BoundaryResult_5de67585",
+          "AUTHORITY_FENCE",
+          "GeneExpression",
+          "ExpressionSteadyState",
+          "ExpressionSteadyError"
+        ]
+      },
+      "sha256": "81c435e3477fdc3a66768e2878e044f73cf7146f006e775ae56b4c3d7d21933d"
+    }
+  ],
+  "current_contract": "81c435e3477fdc3a66768e2878e044f73cf7146f006e775ae56b4c3d7d21933d",
+  "current_scoring": "7c521b8d3666ed2f9c3d79eddd8ff426942da0e8d1758804758d0b2d6804ba52",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1829,
+      "original_paths": [
+        "code/rust/src/sciences/biology/src/gene_expression.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/biology/src/gene_expression.rs\",\n    \"sha256\": \"58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_biology:src:sciences:biology:src:gene_expression.rs, AuthorityEffect=None, and 6 extracted symbols.\",\n    \"G2\": \"Non-Numeric profile checked against structural/wiring role; no arithmetic claims.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=6, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 103,\n    \"file_total_ccn\": 18,\n    \"file_max_ccn\": 10,\n    \"cognitive_upper_bound\": 6,\n    \"max_nesting\": 1,\n    \"method_count\": 10\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sciences/biology/src/gene_expression.rs\",\n      \"sha256\": \"58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/biology/src/gene_expression.rs",
+          "sha256": "58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_biology:src:sciences:biology:src:gene_expression.rs, AuthorityEffect=None, and 6 extracted symbols.",
+          "G2": "Non-Numeric profile checked against structural/wiring role; no arithmetic claims.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=10, cognitive_upper_bound=6, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/sciences/biology/src/gene_expression.rs",
+            "sha256": "58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 10,
+          "file_nloc": 103,
+          "file_total_ccn": 18,
+          "max_nesting": 1,
+          "method_count": 10
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7c521b8d3666ed2f9c3d79eddd8ff426942da0e8d1758804758d0b2d6804ba52"
+    }
+  ]
+}

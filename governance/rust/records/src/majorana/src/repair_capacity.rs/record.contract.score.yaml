@@ -1,0 +1,143 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/majorana/src/repair_capacity.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/majorana/src/repair_capacity.rs",
+      "sha256": "7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/majorana/src/repair_capacity.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:majorana:src:repair_capacity",
+    "evidence": [
+      {
+        "path": "code/rust/src/majorana/src/repair_capacity.rs",
+        "sha256": "7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Repair-capacity **diagnostic** helper (CODE_DEMO only). QM_102-shaped shadow: given a declared code / homology distance \\(d\\), the classical unique-decode repair radius is \\(t = \\lfloor(d-1)/2\\rfloor\\), which always satisfies \\(t < d/2\\). # Authority fence - **AuthorityEffect: None** - Does **not** ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "repair_capacity_from_distance",
+      "assert_repair_capacity_invariant",
+      "min_weight_nontrivial",
+      "BoundaryRecordb9919a78",
+      "BoundaryErrorb9919a78"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1464,
+      "original_paths": [
+        "code/rust/src/majorana/src/repair_capacity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/majorana/src/repair_capacity.rs\",\n    \"sha256\": \"7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/majorana/src/repair_capacity.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:majorana:src:repair_capacity\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Repair-capacity **diagnostic** helper (CODE_DEMO only). QM_102-shaped shadow: given a declared code / homology distance \\\\(d\\\\), the classical unique-decode repair radius is \\\\(t = \\\\lfloor(d-1)/2\\\\rfloor\\\\), which always satisfies \\\\(t < d/2\\\\). # Authority fence - **AuthorityEffect: None** - Does **not** \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"repair_capacity_from_distance\",\n    \"assert_repair_capacity_invariant\",\n    \"min_weight_nontrivial\",\n    \"BoundaryRecordb9919a78\",\n    \"BoundaryErrorb9919a78\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/majorana/src/repair_capacity.rs\",\n      \"sha256\": \"7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/majorana/src/repair_capacity.rs",
+          "sha256": "7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/majorana/src/repair_capacity.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:majorana:src:repair_capacity",
+        "evidence": [
+          {
+            "path": "code/rust/src/majorana/src/repair_capacity.rs",
+            "sha256": "7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Repair-capacity **diagnostic** helper (CODE_DEMO only). QM_102-shaped shadow: given a declared code / homology distance \\(d\\), the classical unique-decode repair radius is \\(t = \\lfloor(d-1)/2\\rfloor\\), which always satisfies \\(t < d/2\\). # Authority fence - **AuthorityEffect: None** - Does **not** ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "repair_capacity_from_distance",
+          "assert_repair_capacity_invariant",
+          "min_weight_nontrivial",
+          "BoundaryRecordb9919a78",
+          "BoundaryErrorb9919a78"
+        ]
+      },
+      "sha256": "fbe126a72ff6f821622ccb971d8d41955b3249bdf8cf16e8bdd42f1ba0ae3b49"
+    }
+  ],
+  "current_contract": "fbe126a72ff6f821622ccb971d8d41955b3249bdf8cf16e8bdd42f1ba0ae3b49",
+  "current_scoring": "3d0c742d9bb7788771be58bc8f2e3775961b80e5eab453dba0b220d8d2b6f6a4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1622,
+      "original_paths": [
+        "code/rust/src/majorana/src/repair_capacity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/majorana/src/repair_capacity.rs\",\n    \"sha256\": \"7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=7, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/majorana/src/repair_capacity.rs\",\n      \"sha256\": \"7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=166, methods=13, public_symbols=5).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 7,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 166,\n    \"max_nesting\": 2,\n    \"own_tests\": 4,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/majorana/src/repair_capacity.rs",
+          "sha256": "7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=7, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/majorana/src/repair_capacity.rs",
+            "sha256": "7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=166, methods=13, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 4,
+          "file_nloc": 166,
+          "max_nesting": 2,
+          "own_tests": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "3d0c742d9bb7788771be58bc8f2e3775961b80e5eab453dba0b220d8d2b6f6a4"
+    }
+  ]
+}

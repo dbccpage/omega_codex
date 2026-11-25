@@ -1,0 +1,240 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+      "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:LeastAction:ClassicalActionCounterexamples:Mutations:M5",
+    "symbols": [
+      "der_zero",
+      "der_one",
+      "der_neg",
+      "der_inv",
+      "gaussian_classical_equations",
+      "gaussian_residual",
+      "gaussian_residual_ne_zero",
+      "cs_derivatives",
+      "cs_classical_equations",
+      "cs_residual",
+      "cs_residual_ne_zero"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean at sha256 5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+        "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968"
+      }
+    ]
+  },
+  "current_contract": "960089706a4b7f6b2d3bdda7e4f21fffae7d0a5def480dce38a28445394143d1",
+  "current_scoring": "69ec4a1aa41b585b4c66e979a17897d03e774033cabac8af7202e8ce78b8daed",
+  "contract_history": [
+    {
+      "sha256": "283876733fa1b6f9414c30c09151c268705d4ff264ece674c13b80037bf6c3c3",
+      "bytes": 1616,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean",
+          "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:tfqm:derivations:evidence:least_action:classical_action_counterexamples:mutations:m5",
+        "symbols": [
+          "der_zero",
+          "der_one",
+          "der_neg",
+          "der_inv",
+          "gaussian_classical_equations",
+          "gaussian_residual",
+          "gaussian_residual_ne_zero",
+          "cs_derivatives",
+          "cs_classical_equations",
+          "cs_residual",
+          "cs_residual_ne_zero"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean at sha256 5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean",
+            "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean\",\n    \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:tfqm:derivations:evidence:least_action:classical_action_counterexamples:mutations:m5\",\n  \"symbols\": [\n    \"der_zero\",\n    \"der_one\",\n    \"der_neg\",\n    \"der_inv\",\n    \"gaussian_classical_equations\",\n    \"gaussian_residual\",\n    \"gaussian_residual_ne_zero\",\n    \"cs_derivatives\",\n    \"cs_classical_equations\",\n    \"cs_residual\",\n    \"cs_residual_ne_zero\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean at sha256 5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean\",\n      \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean"
+      ]
+    },
+    {
+      "sha256": "960089706a4b7f6b2d3bdda7e4f21fffae7d0a5def480dce38a28445394143d1",
+      "bytes": 1604,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+          "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:LeastAction:ClassicalActionCounterexamples:Mutations:M5",
+        "symbols": [
+          "der_zero",
+          "der_one",
+          "der_neg",
+          "der_inv",
+          "gaussian_classical_equations",
+          "gaussian_residual",
+          "gaussian_residual_ne_zero",
+          "cs_derivatives",
+          "cs_classical_equations",
+          "cs_residual",
+          "cs_residual_ne_zero"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean at sha256 5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+            "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean\",\n    \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:LeastAction:ClassicalActionCounterexamples:Mutations:M5\",\n  \"symbols\": [\n    \"der_zero\",\n    \"der_one\",\n    \"der_neg\",\n    \"der_inv\",\n    \"gaussian_classical_equations\",\n    \"gaussian_residual\",\n    \"gaussian_residual_ne_zero\",\n    \"cs_derivatives\",\n    \"cs_classical_equations\",\n    \"cs_residual\",\n    \"cs_residual_ne_zero\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean at sha256 5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean\",\n      \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "3490a6bedfb6b3491b74e728cc38c10c210dfa27d3b8eafc6bd64c6e2770dcaf",
+      "bytes": 1311,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean",
+          "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 279,
+          "size_bytes": 13191,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean",
+            "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean\",\n    \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 279,\n    \"size_bytes\": 13191,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean\",\n      \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/m5.lean"
+      ]
+    },
+    {
+      "sha256": "69ec4a1aa41b585b4c66e979a17897d03e774033cabac8af7202e8ce78b8daed",
+      "bytes": 1305,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+          "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 279,
+          "size_bytes": 13191,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 11
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean",
+            "sha256": "5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean\",\n    \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 279,\n    \"size_bytes\": 13191,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 11\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean\",\n      \"sha256\": \"5d7dcb2281068de5c7df8dde90bb3b6f59bfca35705f1dc84ab0b811a60bb968\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Tfqm/Derivations/Evidence/LeastAction/ClassicalActionCounterexamples/Mutations/M5.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+      "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N029TheAnomalonBoundary:Lean4:FiniteBoundary",
+    "symbols": [
+      "DefectStatus",
+      "classify",
+      "exact_closed_vanishes",
+      "unclosed_is_active",
+      "closed_nonexact_survives",
+      "applyD0",
+      "d1Zero",
+      "d1Face",
+      "c3_zero_coboundary",
+      "c3_exact_witness",
+      "c3_cycle_closed",
+      "c3_cycle_not_exact",
+      "filled_triangle_comp",
+      "filled_triangle_curvature",
+      "bad_square_not_complex",
+      "Continuation",
+      "ContinuationStatus",
+      "requestStatus",
+      "request_refusal",
+      "request_lift",
+      "request_restart",
+      "authorizeLift",
+      "authorize_positive",
+      "authorize_zero",
+      "promotesAuthority",
+      "anomalon_does_not_promote",
+      "KnowableRoles",
+      "rolesComplete",
+      "fullRoles",
+      "brokenRoles",
+      "full_roles_complete",
+      "broken_roles_incomplete"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean at sha256 e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+        "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+      }
+    ]
+  },
+  "current_contract": "0145af78ac2860965e72483d22ecdb7402d6e06fd8b1567a80df8a13ae8e16ff",
+  "current_scoring": "3ef8ddc36aedd1cb236c772c0c136d80b149361fb91c6ee36c2ad7d30478f74c",
+  "contract_history": [
+    {
+      "sha256": "1c4e09f2bccb332c6fea2ee41e27ec346ea2e693b0709e80edde987ae5678b38",
+      "bytes": 2167,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+          "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:029_the_anomalon_boundary:lean4:FiniteBoundary",
+        "symbols": [
+          "DefectStatus",
+          "classify",
+          "exact_closed_vanishes",
+          "unclosed_is_active",
+          "closed_nonexact_survives",
+          "applyD0",
+          "d1Zero",
+          "d1Face",
+          "c3_zero_coboundary",
+          "c3_exact_witness",
+          "c3_cycle_closed",
+          "c3_cycle_not_exact",
+          "filled_triangle_comp",
+          "filled_triangle_curvature",
+          "bad_square_not_complex",
+          "Continuation",
+          "ContinuationStatus",
+          "requestStatus",
+          "request_refusal",
+          "request_lift",
+          "request_restart",
+          "authorizeLift",
+          "authorize_positive",
+          "authorize_zero",
+          "promotesAuthority",
+          "anomalon_does_not_promote",
+          "KnowableRoles",
+          "rolesComplete",
+          "fullRoles",
+          "brokenRoles",
+          "full_roles_complete",
+          "broken_roles_incomplete"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean at sha256 e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+            "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean\",\n    \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:029_the_anomalon_boundary:lean4:FiniteBoundary\",\n  \"symbols\": [\n    \"DefectStatus\",\n    \"classify\",\n    \"exact_closed_vanishes\",\n    \"unclosed_is_active\",\n    \"closed_nonexact_survives\",\n    \"applyD0\",\n    \"d1Zero\",\n    \"d1Face\",\n    \"c3_zero_coboundary\",\n    \"c3_exact_witness\",\n    \"c3_cycle_closed\",\n    \"c3_cycle_not_exact\",\n    \"filled_triangle_comp\",\n    \"filled_triangle_curvature\",\n    \"bad_square_not_complex\",\n    \"Continuation\",\n    \"ContinuationStatus\",\n    \"requestStatus\",\n    \"request_refusal\",\n    \"request_lift\",\n    \"request_restart\",\n    \"authorizeLift\",\n    \"authorize_positive\",\n    \"authorize_zero\",\n    \"promotesAuthority\",\n    \"anomalon_does_not_promote\",\n    \"KnowableRoles\",\n    \"rolesComplete\",\n    \"fullRoles\",\n    \"brokenRoles\",\n    \"full_roles_complete\",\n    \"broken_roles_incomplete\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean at sha256 e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean\",\n      \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean"
+      ]
+    },
+    {
+      "sha256": "0145af78ac2860965e72483d22ecdb7402d6e06fd8b1567a80df8a13ae8e16ff",
+      "bytes": 2147,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+          "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N029TheAnomalonBoundary:Lean4:FiniteBoundary",
+        "symbols": [
+          "DefectStatus",
+          "classify",
+          "exact_closed_vanishes",
+          "unclosed_is_active",
+          "closed_nonexact_survives",
+          "applyD0",
+          "d1Zero",
+          "d1Face",
+          "c3_zero_coboundary",
+          "c3_exact_witness",
+          "c3_cycle_closed",
+          "c3_cycle_not_exact",
+          "filled_triangle_comp",
+          "filled_triangle_curvature",
+          "bad_square_not_complex",
+          "Continuation",
+          "ContinuationStatus",
+          "requestStatus",
+          "request_refusal",
+          "request_lift",
+          "request_restart",
+          "authorizeLift",
+          "authorize_positive",
+          "authorize_zero",
+          "promotesAuthority",
+          "anomalon_does_not_promote",
+          "KnowableRoles",
+          "rolesComplete",
+          "fullRoles",
+          "brokenRoles",
+          "full_roles_complete",
+          "broken_roles_incomplete"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean at sha256 e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+            "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean\",\n    \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N029TheAnomalonBoundary:Lean4:FiniteBoundary\",\n  \"symbols\": [\n    \"DefectStatus\",\n    \"classify\",\n    \"exact_closed_vanishes\",\n    \"unclosed_is_active\",\n    \"closed_nonexact_survives\",\n    \"applyD0\",\n    \"d1Zero\",\n    \"d1Face\",\n    \"c3_zero_coboundary\",\n    \"c3_exact_witness\",\n    \"c3_cycle_closed\",\n    \"c3_cycle_not_exact\",\n    \"filled_triangle_comp\",\n    \"filled_triangle_curvature\",\n    \"bad_square_not_complex\",\n    \"Continuation\",\n    \"ContinuationStatus\",\n    \"requestStatus\",\n    \"request_refusal\",\n    \"request_lift\",\n    \"request_restart\",\n    \"authorizeLift\",\n    \"authorize_positive\",\n    \"authorize_zero\",\n    \"promotesAuthority\",\n    \"anomalon_does_not_promote\",\n    \"KnowableRoles\",\n    \"rolesComplete\",\n    \"fullRoles\",\n    \"brokenRoles\",\n    \"full_roles_complete\",\n    \"broken_roles_incomplete\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean at sha256 e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean\",\n      \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "abb323f07b7145b662dea25d569446071f5eb3e0a2db065a339d19cfef5678c7",
+      "bytes": 1336,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+          "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 141,
+          "size_bytes": 4192,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean",
+            "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean\",\n    \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 141,\n    \"size_bytes\": 4192,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean\",\n      \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean"
+      ]
+    },
+    {
+      "sha256": "3ef8ddc36aedd1cb236c772c0c136d80b149361fb91c6ee36c2ad7d30478f74c",
+      "bytes": 1326,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+          "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 141,
+          "size_bytes": 4192,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 32
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+            "sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean\",\n    \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 141,\n    \"size_bytes\": 4192,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 32\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean\",\n      \"sha256\": \"e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean"
+      ]
+    }
+  ]
+}

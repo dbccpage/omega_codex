@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/src/lib.rs",
+      "sha256": "ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-lib.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Prompt Civilization: pure calculus for prompt evolution, genealogy, rank, and immune regulation. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "antimorphism",
+      "civilization",
+      "convergence",
+      "crossover",
+      "domain",
+      "ecology",
+      "evidence",
+      "fitness",
+      "forge",
+      "genealogy",
+      "immune",
+      "immunity",
+      "lamarckian",
+      "learning_signals",
+      "matching",
+      "metabolism",
+      "pharmacy",
+      "prompt_family",
+      "prompt_family_v2",
+      "rank",
+      "rank_port",
+      "record",
+      "society",
+      "authority_effect",
+      "RationalSpend",
+      "SpendError",
+      "try_rational_spend",
+      "fmt",
+      "gcd_i128",
+      "reduce_i128",
+      "sum_fractions_i128",
+      "numer",
+      "denom",
+      "a_half_plus_a_half_fills_the_unit_cap"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1646,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/lib.rs\",\n    \"sha256\": \"ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Prompt Civilization: pure calculus for prompt evolution, genealogy, rank, and immune regulation. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"antimorphism\",\n    \"civilization\",\n    \"convergence\",\n    \"crossover\",\n    \"domain\",\n    \"ecology\",\n    \"evidence\",\n    \"fitness\",\n    \"forge\",\n    \"genealogy\",\n    \"immune\",\n    \"immunity\",\n    \"lamarckian\",\n    \"learning_signals\",\n    \"matching\",\n    \"metabolism\",\n    \"pharmacy\",\n    \"prompt_family\",\n    \"prompt_family_v2\",\n    \"rank\",\n    \"rank_port\",\n    \"record\",\n    \"society\",\n    \"authority_effect\",\n    \"RationalSpend\",\n    \"SpendError\",\n    \"try_rational_spend\",\n    \"fmt\",\n    \"gcd_i128\",\n    \"reduce_i128\",\n    \"sum_fractions_i128\",\n    \"numer\",\n    \"denom\",\n    \"a_half_plus_a_half_fills_the_unit_cap\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/lib.rs",
+          "sha256": "ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Prompt Civilization: pure calculus for prompt evolution, genealogy, rank, and immune regulation. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "antimorphism",
+          "civilization",
+          "convergence",
+          "crossover",
+          "domain",
+          "ecology",
+          "evidence",
+          "fitness",
+          "forge",
+          "genealogy",
+          "immune",
+          "immunity",
+          "lamarckian",
+          "learning_signals",
+          "matching",
+          "metabolism",
+          "pharmacy",
+          "prompt_family",
+          "prompt_family_v2",
+          "rank",
+          "rank_port",
+          "record",
+          "society",
+          "authority_effect",
+          "RationalSpend",
+          "SpendError",
+          "try_rational_spend",
+          "fmt",
+          "gcd_i128",
+          "reduce_i128",
+          "sum_fractions_i128",
+          "numer",
+          "denom",
+          "a_half_plus_a_half_fills_the_unit_cap"
+        ]
+      },
+      "sha256": "a62ab629aa3e1e25719a7902763529f7fe323a6478d1d5419b7fc621974fdc19"
+    }
+  ],
+  "current_contract": "a62ab629aa3e1e25719a7902763529f7fe323a6478d1d5419b7fc621974fdc19",
+  "current_scoring": "5a3e39dc331a0118413ac6a3b502e51a79c9507c0d057c8f3abee1839e0f7d35",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/src/lib.rs\",\n    \"sha256\": \"ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=9, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/src/lib.rs\",\n      \"sha256\": \"ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/src/lib.rs",
+          "sha256": "ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=9, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/src/lib.rs",
+            "sha256": "ba458b856ab3384c61f22326b099e7e6ef599782f2be61531ba72d757577e508"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5a3e39dc331a0118413ac6a3b502e51a79c9507c0d057c8f3abee1839e0f7d35"
+    }
+  ]
+}

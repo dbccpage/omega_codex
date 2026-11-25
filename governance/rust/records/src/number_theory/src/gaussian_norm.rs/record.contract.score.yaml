@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/gaussian_norm.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/gaussian_norm.rs",
+      "sha256": "f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/gaussian_norm.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:gaussian_norm",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/gaussian_norm.rs",
+        "sha256": "f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Rational Gaussian norms and their exact odd-prime obstruction classes. Factorisation and two-square construction belong to the existing native owners. Budgets below apply separately to each positive integer submitted to those owners, not to a claimed whole-program instruction count. Exhaustion is an",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GaussianNormError",
+      "NormBudget",
+      "NormObstruction",
+      "norm_class",
+      "propose_obstruction",
+      "verify_obstruction",
+      "verify_norm",
+      "realize_norm",
+      "rational_phase"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1501,
+      "original_paths": [
+        "code/rust/src/number_theory/src/gaussian_norm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/gaussian_norm.rs\",\n    \"sha256\": \"f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/gaussian_norm.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:gaussian_norm\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Rational Gaussian norms and their exact odd-prime obstruction classes. Factorisation and two-square construction belong to the existing native owners. Budgets below apply separately to each positive integer submitted to those owners, not to a claimed whole-program instruction count. Exhaustion is an\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GaussianNormError\",\n    \"NormBudget\",\n    \"NormObstruction\",\n    \"norm_class\",\n    \"propose_obstruction\",\n    \"verify_obstruction\",\n    \"verify_norm\",\n    \"realize_norm\",\n    \"rational_phase\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/gaussian_norm.rs\",\n      \"sha256\": \"f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/gaussian_norm.rs",
+          "sha256": "f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/gaussian_norm.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:gaussian_norm",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/gaussian_norm.rs",
+            "sha256": "f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Rational Gaussian norms and their exact odd-prime obstruction classes. Factorisation and two-square construction belong to the existing native owners. Budgets below apply separately to each positive integer submitted to those owners, not to a claimed whole-program instruction count. Exhaustion is an",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GaussianNormError",
+          "NormBudget",
+          "NormObstruction",
+          "norm_class",
+          "propose_obstruction",
+          "verify_obstruction",
+          "verify_norm",
+          "realize_norm",
+          "rational_phase"
+        ]
+      },
+      "sha256": "58d28a1d1236423db0da086353897170d3b43695a53b7f2182afa3ecdbf21284"
+    }
+  ],
+  "current_contract": "58d28a1d1236423db0da086353897170d3b43695a53b7f2182afa3ecdbf21284",
+  "current_scoring": "61557cf7e9f226816331e25e55547986c7052f2b117c0fa227e9c8e28b4a43d4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "code/rust/src/number_theory/src/gaussian_norm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/gaussian_norm.rs\",\n    \"sha256\": \"f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=26, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/gaussian_norm.rs\",\n      \"sha256\": \"f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=231, methods=12, public_symbols=9).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 26,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 231,\n    \"max_nesting\": 2,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/gaussian_norm.rs",
+          "sha256": "f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=26, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/gaussian_norm.rs",
+            "sha256": "f5b8aab4946d26244050f002f4b846910c43753192fc1dea3ac911e6766d7760"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=231, methods=12, public_symbols=9).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 26,
+          "file_max_ccn": 8,
+          "file_nloc": 231,
+          "max_nesting": 2,
+          "own_tests": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "61557cf7e9f226816331e25e55547986c7052f2b117c0fa227e9c8e28b4a43d4"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/institution.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/institution.rs",
+      "sha256": "3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-institution.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite institution kernel: carrier, presentations, joint presentation, knowledge, separation redundancy, and the ten forces of `institution-forces/v1`. The definitions mirror the 19L57G1 Lean...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "WITNESS_SCHEMA",
+      "FORCES_SCHEMA",
+      "MAX_CARRIER_POINTS",
+      "MAX_MEMBERS",
+      "MAX_PAIR_WORK",
+      "MAX_FORCE_COST",
+      "MAX_STEPS",
+      "MAX_NAMED",
+      "MAX_NAME_BYTES",
+      "Refusal",
+      "Carrier",
+      "Presentation",
+      "Institution",
+      "Robustness",
+      "ExtensionCheck",
+      "InstitutionExtension",
+      "Ballot",
+      "BallotMap",
+      "corr",
+      "institution_from_witness_request",
+      "NamedTable",
+      "Retention",
+      "RuleScope",
+      "Rule",
+      "Ledger",
+      "ForceState",
+      "ForceId",
+      "KnowsEffect",
+      "ForceDetail",
+      "ForceReceipt",
+      "to_u64",
+      "code",
+      "new",
+      "points",
+      "len",
+      "is_empty",
+      "index_of",
+      "require",
+      "try_from",
+      "from",
+      "check_len",
+      "cmp_cols",
+      "sorted_by_cols",
+      "first_unresolved",
+      "class_count_cols",
+      "holds_for",
+      "carrier",
+      "members",
+      "cols",
+      "check_question",
+      "check_position",
+      "check_positions",
+      "pair_work",
+      "signature_at",
+      "signature",
+      "sig_eq",
+      "pq_index",
+      "pq",
+      "pq_table",
+      "representatives",
+      "class_count",
+      "knows",
+      "unresolved_pair",
+      "member_knows"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2213,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/institution.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/institution.rs\",\n    \"sha256\": \"3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-institution.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite institution kernel: carrier, presentations, joint presentation, knowledge, separation redundancy, and the ten forces of `institution-forces/v1`. The definitions mirror the 19L57G1 Lean...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"WITNESS_SCHEMA\",\n    \"FORCES_SCHEMA\",\n    \"MAX_CARRIER_POINTS\",\n    \"MAX_MEMBERS\",\n    \"MAX_PAIR_WORK\",\n    \"MAX_FORCE_COST\",\n    \"MAX_STEPS\",\n    \"MAX_NAMED\",\n    \"MAX_NAME_BYTES\",\n    \"Refusal\",\n    \"Carrier\",\n    \"Presentation\",\n    \"Institution\",\n    \"Robustness\",\n    \"ExtensionCheck\",\n    \"InstitutionExtension\",\n    \"Ballot\",\n    \"BallotMap\",\n    \"corr\",\n    \"institution_from_witness_request\",\n    \"NamedTable\",\n    \"Retention\",\n    \"RuleScope\",\n    \"Rule\",\n    \"Ledger\",\n    \"ForceState\",\n    \"ForceId\",\n    \"KnowsEffect\",\n    \"ForceDetail\",\n    \"ForceReceipt\",\n    \"to_u64\",\n    \"code\",\n    \"new\",\n    \"points\",\n    \"len\",\n    \"is_empty\",\n    \"index_of\",\n    \"require\",\n    \"try_from\",\n    \"from\",\n    \"check_len\",\n    \"cmp_cols\",\n    \"sorted_by_cols\",\n    \"first_unresolved\",\n    \"class_count_cols\",\n    \"holds_for\",\n    \"carrier\",\n    \"members\",\n    \"cols\",\n    \"check_question\",\n    \"check_position\",\n    \"check_positions\",\n    \"pair_work\",\n    \"signature_at\",\n    \"signature\",\n    \"sig_eq\",\n    \"pq_index\",\n    \"pq\",\n    \"pq_table\",\n    \"representatives\",\n    \"class_count\",\n    \"knows\",\n    \"unresolved_pair\",\n    \"member_knows\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/institution.rs",
+          "sha256": "3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-institution.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite institution kernel: carrier, presentations, joint presentation, knowledge, separation redundancy, and the ten forces of `institution-forces/v1`. The definitions mirror the 19L57G1 Lean...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "WITNESS_SCHEMA",
+          "FORCES_SCHEMA",
+          "MAX_CARRIER_POINTS",
+          "MAX_MEMBERS",
+          "MAX_PAIR_WORK",
+          "MAX_FORCE_COST",
+          "MAX_STEPS",
+          "MAX_NAMED",
+          "MAX_NAME_BYTES",
+          "Refusal",
+          "Carrier",
+          "Presentation",
+          "Institution",
+          "Robustness",
+          "ExtensionCheck",
+          "InstitutionExtension",
+          "Ballot",
+          "BallotMap",
+          "corr",
+          "institution_from_witness_request",
+          "NamedTable",
+          "Retention",
+          "RuleScope",
+          "Rule",
+          "Ledger",
+          "ForceState",
+          "ForceId",
+          "KnowsEffect",
+          "ForceDetail",
+          "ForceReceipt",
+          "to_u64",
+          "code",
+          "new",
+          "points",
+          "len",
+          "is_empty",
+          "index_of",
+          "require",
+          "try_from",
+          "from",
+          "check_len",
+          "cmp_cols",
+          "sorted_by_cols",
+          "first_unresolved",
+          "class_count_cols",
+          "holds_for",
+          "carrier",
+          "members",
+          "cols",
+          "check_question",
+          "check_position",
+          "check_positions",
+          "pair_work",
+          "signature_at",
+          "signature",
+          "sig_eq",
+          "pq_index",
+          "pq",
+          "pq_table",
+          "representatives",
+          "class_count",
+          "knows",
+          "unresolved_pair",
+          "member_knows"
+        ]
+      },
+      "sha256": "1a79f5895ed45536fbdd125bb548e09c2172852fcdbc605142a0f8c9e6351ec6"
+    }
+  ],
+  "current_contract": "1a79f5895ed45536fbdd125bb548e09c2172852fcdbc605142a0f8c9e6351ec6",
+  "current_scoring": "96ca30f7e273424aae1a8692665196593a1d40667d9214510c0e6ad8a4092100",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1488,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/institution.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/institution.rs\",\n    \"sha256\": \"3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=28, cognitive_upper_bound=116, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/institution.rs\",\n      \"sha256\": \"3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/institution.rs",
+          "sha256": "3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=28, cognitive_upper_bound=116, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/institution.rs",
+            "sha256": "3ff655cd9fbd147fc76c0415a18652dd46c309984522b7a8e5271b6402e01d80"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "96ca30f7e273424aae1a8692665196593a1d40667d9214510c0e6ad8a4092100"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/mub/examples/grade_two_agent_six/main.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/mub/examples/grade_two_agent_six/main.rs",
+      "sha256": "2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:examples:grade_two_agent_six:main.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/mub/examples/grade_two_agent_six/main.rs and live SHA-256 2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/mub/examples/grade_two_agent_six/main.rs in crate omega_mub.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1071,
+      "original_paths": [
+        "code/rust/src/mub/examples/grade_two_agent_six/main.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/examples/grade_two_agent_six/main.rs\",\n    \"sha256\": \"2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:examples:grade_two_agent_six:main.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/examples/grade_two_agent_six/main.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"main\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/examples/grade_two_agent_six/main.rs and live SHA-256 2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/examples/grade_two_agent_six/main.rs",
+          "sha256": "2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:examples:grade_two_agent_six:main.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/examples/grade_two_agent_six/main.rs and live SHA-256 2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/examples/grade_two_agent_six/main.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "main"
+        ]
+      },
+      "sha256": "bc53a38ea4a006e4f7dcb1f879df615dd5bd57d9f23d14eba7fd31a65af1552f"
+    }
+  ],
+  "current_contract": "bc53a38ea4a006e4f7dcb1f879df615dd5bd57d9f23d14eba7fd31a65af1552f",
+  "current_scoring": "2b4333fe649e7c2ba1826918fa4315bf5ab76f361826d45ee9f4d8853341f353",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1545,
+      "original_paths": [
+        "code/rust/src/mub/examples/grade_two_agent_six/main.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/examples/grade_two_agent_six/main.rs\",\n    \"sha256\": \"2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L1\",\n  \"level_basis\": \"Minimal test or example harness.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:examples:grade_two_agent_six:main.rs, AuthorityEffect=None, and 1 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 24,\n    \"file_total_ccn\": 1,\n    \"file_max_ccn\": 1,\n    \"cognitive_upper_bound\": 0,\n    \"max_nesting\": 0,\n    \"method_count\": 1\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L1E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/examples/grade_two_agent_six/main.rs",
+          "sha256": "2c97b7e0c7d2b5cd82024ac04dc07a7c612cb6ef27ee5846115b7540d219c20e"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:examples:grade_two_agent_six:main.rs, AuthorityEffect=None, and 1 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=1, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Minimal test or example harness.",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 1,
+          "file_nloc": 24,
+          "file_total_ccn": 1,
+          "max_nesting": 0,
+          "method_count": 1
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "2b4333fe649e7c2ba1826918fa4315bf5ab76f361826d45ee9f4d8853341f353"
+    }
+  ]
+}

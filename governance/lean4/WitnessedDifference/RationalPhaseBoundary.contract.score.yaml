@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+      "sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalPhaseBoundary.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+        "sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/RationalPhaseBoundary.lean (34 lines, 1774 bytes): 5 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "path_coboundary_telescopes",
+      "triangular_holonomy_gauge_invariant",
+      "declared_character_carries_path_identity",
+      "normalized_readouts_have_distinct_cross_products",
+      "both_normalization_denominators_positive"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1288,
+      "original_paths": [
+        "lean4/WitnessedDifference/RationalPhaseBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/RationalPhaseBoundary.lean\",\n    \"sha256\": \"616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/RationalPhaseBoundary.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/RationalPhaseBoundary.lean\",\n      \"sha256\": \"616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/RationalPhaseBoundary.lean (34 lines, 1774 bytes): 5 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"path_coboundary_telescopes\",\n    \"triangular_holonomy_gauge_invariant\",\n    \"declared_character_carries_path_identity\",\n    \"normalized_readouts_have_distinct_cross_products\",\n    \"both_normalization_denominators_positive\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+          "sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/RationalPhaseBoundary.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+            "sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/RationalPhaseBoundary.lean (34 lines, 1774 bytes): 5 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "path_coboundary_telescopes",
+          "triangular_holonomy_gauge_invariant",
+          "declared_character_carries_path_identity",
+          "normalized_readouts_have_distinct_cross_products",
+          "both_normalization_denominators_positive"
+        ]
+      },
+      "sha256": "3d760de68f17e7f76bc71c09bc3d97002640f4ea2eb6b64d6b38ed21c36cc76c"
+    }
+  ],
+  "current_contract": "3d760de68f17e7f76bc71c09bc3d97002640f4ea2eb6b64d6b38ed21c36cc76c",
+  "current_scoring": "2bca8fbe3be25b6bce2380d22aba2ef4b3223661a8ff770783e792a692b5cc2f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1040,
+      "original_paths": [
+        "lean4/WitnessedDifference/RationalPhaseBoundary.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/RationalPhaseBoundary.lean\",\n    \"sha256\": \"616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/RationalPhaseBoundary.lean\",\n      \"sha256\": \"616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 34,\n    \"size_bytes\": 1774,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+          "sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/RationalPhaseBoundary.lean",
+            "sha256": "616dacd956e12f4c43cfdcacf0dbbd9c12a3ce15c1f89f9874266f0892ad441b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 34,
+          "size_bytes": 1774,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2bca8fbe3be25b6bce2380d22aba2ef4b3223661a8ff770783e792a692b5cc2f"
+    }
+  ]
+}

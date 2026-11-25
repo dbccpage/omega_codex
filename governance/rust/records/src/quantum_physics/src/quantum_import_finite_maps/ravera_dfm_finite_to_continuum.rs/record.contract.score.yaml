@@ -1,0 +1,160 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs",
+      "sha256": "cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:ravera_dfm_finite_to_continuum.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs and live SHA-256 cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DfmMat3Qi",
+      "DfmMat4Q",
+      "CkmJarlskogBipartiteDfmReport",
+      "jarlskog_plaquette",
+      "evaluate_ckm_jarlskog_bipartite_dfm_control",
+      "Su3SpanningTreeVsLandauGribovReport",
+      "dfm_su3_block12",
+      "dfm_su3_block23",
+      "is_in_su3_qi",
+      "tree_dressing_field_su3",
+      "dress_su3_connection",
+      "evaluate_su3_spanning_tree_vs_landau_gribov_control",
+      "CartanReggeLorentzTetradDfmReport",
+      "minkowski_eta_mat4",
+      "rational_lorentz_boost_x",
+      "rational_spatial_rotation_yz",
+      "is_in_so_13_q",
+      "evaluate_cartan_regge_lorentz_tetrad_dfm_control",
+      "BoundaryRecordb1b5f748",
+      "BoundaryErrorb1b5f748"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1890,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs\",\n    \"sha256\": \"cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:ravera_dfm_finite_to_continuum.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"DfmMat3Qi\",\n    \"DfmMat4Q\",\n    \"CkmJarlskogBipartiteDfmReport\",\n    \"jarlskog_plaquette\",\n    \"evaluate_ckm_jarlskog_bipartite_dfm_control\",\n    \"Su3SpanningTreeVsLandauGribovReport\",\n    \"dfm_su3_block12\",\n    \"dfm_su3_block23\",\n    \"is_in_su3_qi\",\n    \"tree_dressing_field_su3\",\n    \"dress_su3_connection\",\n    \"evaluate_su3_spanning_tree_vs_landau_gribov_control\",\n    \"CartanReggeLorentzTetradDfmReport\",\n    \"minkowski_eta_mat4\",\n    \"rational_lorentz_boost_x\",\n    \"rational_spatial_rotation_yz\",\n    \"is_in_so_13_q\",\n    \"evaluate_cartan_regge_lorentz_tetrad_dfm_control\",\n    \"BoundaryRecordb1b5f748\",\n    \"BoundaryErrorb1b5f748\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs and live SHA-256 cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs",
+          "sha256": "cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:ravera_dfm_finite_to_continuum.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs and live SHA-256 cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DfmMat3Qi",
+          "DfmMat4Q",
+          "CkmJarlskogBipartiteDfmReport",
+          "jarlskog_plaquette",
+          "evaluate_ckm_jarlskog_bipartite_dfm_control",
+          "Su3SpanningTreeVsLandauGribovReport",
+          "dfm_su3_block12",
+          "dfm_su3_block23",
+          "is_in_su3_qi",
+          "tree_dressing_field_su3",
+          "dress_su3_connection",
+          "evaluate_su3_spanning_tree_vs_landau_gribov_control",
+          "CartanReggeLorentzTetradDfmReport",
+          "minkowski_eta_mat4",
+          "rational_lorentz_boost_x",
+          "rational_spatial_rotation_yz",
+          "is_in_so_13_q",
+          "evaluate_cartan_regge_lorentz_tetrad_dfm_control",
+          "BoundaryRecordb1b5f748",
+          "BoundaryErrorb1b5f748"
+        ]
+      },
+      "sha256": "689d7b661e7fcc8e5507309ac3f46e57c7ee4603099d37796dcfe5a10702c555"
+    }
+  ],
+  "current_contract": "689d7b661e7fcc8e5507309ac3f46e57c7ee4603099d37796dcfe5a10702c555",
+  "current_scoring": "9ed723f9e9a9f6b6b07ead6628107e8921afd4673571991e224cc62660dbb32d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1983,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs\",\n    \"sha256\": \"cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:ravera_dfm_finite_to_continuum.rs, AuthorityEffect=None, and 20 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=92, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 792,\n    \"file_total_ccn\": 96,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 92,\n    \"max_nesting\": 4,\n    \"method_count\": 41\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs\",\n      \"sha256\": \"cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs",
+          "sha256": "cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:quantum_import_finite_maps:ravera_dfm_finite_to_continuum.rs, AuthorityEffect=None, and 20 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=4, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=92, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs",
+            "sha256": "cdccf3ddaff0b0c05f44a78045e882a60beb53dfdbc6eee4a39a7cf47e2be6a9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 92,
+          "file_max_ccn": 8,
+          "file_nloc": 792,
+          "file_total_ccn": 96,
+          "max_nesting": 4,
+          "method_count": 41
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9ed723f9e9a9f6b6b07ead6628107e8921afd4673571991e224cc62660dbb32d"
+    }
+  ]
+}

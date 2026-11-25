@@ -1,0 +1,150 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/functional_classification.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/functional_classification.rs",
+      "sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-functional_classification.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-69, DER-252. Functional observer classification (linkage, stability, blind spots, faithfulness without tolerance) and the retention and functional signature census: 19 of 64 and 20 of 32 s...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "RetentionSignature",
+      "RetentionModel",
+      "retention_witness",
+      "FunctionalSignature",
+      "FunctionalModel",
+      "functional_witness",
+      "from_bits",
+      "rcrit",
+      "is_realizable_legacy",
+      "n",
+      "obs",
+      "signature",
+      "fcrit",
+      "tables",
+      "retention_count",
+      "retention_witnesses_match",
+      "retention_necessary_small_models",
+      "functional_count",
+      "functional_witnesses_match",
+      "functional_census_small_models"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1556,
+      "original_paths": [
+        "code/rust/src/spine/information/functional_classification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/functional_classification.rs\",\n    \"sha256\": \"578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-functional_classification.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-69, DER-252. Functional observer classification (linkage, stability, blind spots, faithfulness without tolerance) and the retention and functional signature census: 19 of 64 and 20 of 32 s...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"RetentionSignature\",\n    \"RetentionModel\",\n    \"retention_witness\",\n    \"FunctionalSignature\",\n    \"FunctionalModel\",\n    \"functional_witness\",\n    \"from_bits\",\n    \"rcrit\",\n    \"is_realizable_legacy\",\n    \"n\",\n    \"obs\",\n    \"signature\",\n    \"fcrit\",\n    \"tables\",\n    \"retention_count\",\n    \"retention_witnesses_match\",\n    \"retention_necessary_small_models\",\n    \"functional_count\",\n    \"functional_witnesses_match\",\n    \"functional_census_small_models\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/functional_classification.rs",
+          "sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-functional_classification.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-69, DER-252. Functional observer classification (linkage, stability, blind spots, faithfulness without tolerance) and the retention and functional signature census: 19 of 64 and 20 of 32 s...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "RetentionSignature",
+          "RetentionModel",
+          "retention_witness",
+          "FunctionalSignature",
+          "FunctionalModel",
+          "functional_witness",
+          "from_bits",
+          "rcrit",
+          "is_realizable_legacy",
+          "n",
+          "obs",
+          "signature",
+          "fcrit",
+          "tables",
+          "retention_count",
+          "retention_witnesses_match",
+          "retention_necessary_small_models",
+          "functional_count",
+          "functional_witnesses_match",
+          "functional_census_small_models"
+        ]
+      },
+      "sha256": "267aa62fe34703f43eee753f2bb7e9bb708ec54944ace93e8db4aadfe9565fee"
+    }
+  ],
+  "current_contract": "267aa62fe34703f43eee753f2bb7e9bb708ec54944ace93e8db4aadfe9565fee",
+  "current_scoring": "c4371c2fd6b03a67be2781336372aa42a854964ba9babccdf4ec0fefce0df002",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1521,
+      "original_paths": [
+        "code/rust/src/spine/information/functional_classification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/functional_classification.rs\",\n    \"sha256\": \"578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=13, cognitive_upper_bound=53, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/functional_classification.rs\",\n      \"sha256\": \"578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/functional_classification.rs",
+          "sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=13, cognitive_upper_bound=53, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/functional_classification.rs",
+            "sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "c4371c2fd6b03a67be2781336372aa42a854964ba9babccdf4ec0fefce0df002"
+    }
+  ]
+}

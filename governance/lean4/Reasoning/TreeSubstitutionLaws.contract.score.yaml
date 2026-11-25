@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+      "sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/TreeSubstitutionLaws.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+        "sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/TreeSubstitutionLaws.lean (286 lines, 11240 bytes): 75 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "step_preserves_source",
+      "step_preserves_fields",
+      "step_preserves_observations",
+      "step_exact_graph_delta",
+      "splice_left_unit",
+      "splice_right_unit",
+      "tree_fork",
+      "forest_fork",
+      "act_tree",
+      "act_identity",
+      "act_composition",
+      "act_inverse",
+      "action_boundary",
+      "flatten_unflatten",
+      "unflatten_flatten",
+      "graft_wellTyped",
+      "graft_boundary",
+      "graft_output",
+      "splice_refl",
+      "splice_comp",
+      "splice_outer_action",
+      "splice_inner_action",
+      "seed_is_generated",
+      "generated_minimal",
+      "generated_occurrence_nonempty",
+      "generated_occurrence_proper",
+      "generated_occurrence_retains_failure",
+      "failed_child_cannot_be_erased",
+      "output_failure_not_postcomposition_closed",
+      "rees_refl",
+      "rees_symm",
+      "rees_trans",
+      "rees_substitution_congr",
+      "compose_assoc",
+      "compose_left_identity",
+      "compose_right_identity",
+      "fill_compose",
+      "compose_index",
+      "fill_inputs",
+      "fill_wellTyped",
+      "typed_substitution",
+      "disjoint_substitution",
+      "right_index_reindexed",
+      "left_precedes_right",
+      "branch_terminating",
+      "branch_to_b",
+      "branch_to_c",
+      "branch_b_normal",
+      "branch_c_normal",
+      "branch_not_confluent",
+      "branch_not_locally_confluent",
+      "admittedStep_preserves_boundary",
+      "reachable_normal_forms_unique",
+      "admitted_normal_forms_unique_with_boundary",
+      "unique_at_index",
+      "select_unique_complete",
+      "select_correct",
+      "select_complete",
+      "select_none_iff",
+      "compositionContext_correct",
+      "compose_by_selected_fill",
+      "bound_label_ideal",
+      "typed_quotient_substitution",
+      "comp_assoc"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2707,
+      "original_paths": [
+        "lean4/Reasoning/TreeSubstitutionLaws.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/TreeSubstitutionLaws.lean\",\n    \"sha256\": \"0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/TreeSubstitutionLaws.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/TreeSubstitutionLaws.lean\",\n      \"sha256\": \"0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/TreeSubstitutionLaws.lean (286 lines, 11240 bytes): 75 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"step_preserves_source\",\n    \"step_preserves_fields\",\n    \"step_preserves_observations\",\n    \"step_exact_graph_delta\",\n    \"splice_left_unit\",\n    \"splice_right_unit\",\n    \"tree_fork\",\n    \"forest_fork\",\n    \"act_tree\",\n    \"act_identity\",\n    \"act_composition\",\n    \"act_inverse\",\n    \"action_boundary\",\n    \"flatten_unflatten\",\n    \"unflatten_flatten\",\n    \"graft_wellTyped\",\n    \"graft_boundary\",\n    \"graft_output\",\n    \"splice_refl\",\n    \"splice_comp\",\n    \"splice_outer_action\",\n    \"splice_inner_action\",\n    \"seed_is_generated\",\n    \"generated_minimal\",\n    \"generated_occurrence_nonempty\",\n    \"generated_occurrence_proper\",\n    \"generated_occurrence_retains_failure\",\n    \"failed_child_cannot_be_erased\",\n    \"output_failure_not_postcomposition_closed\",\n    \"rees_refl\",\n    \"rees_symm\",\n    \"rees_trans\",\n    \"rees_substitution_congr\",\n    \"compose_assoc\",\n    \"compose_left_identity\",\n    \"compose_right_identity\",\n    \"fill_compose\",\n    \"compose_index\",\n    \"fill_inputs\",\n    \"fill_wellTyped\",\n    \"typed_substitution\",\n    \"disjoint_substitution\",\n    \"right_index_reindexed\",\n    \"left_precedes_right\",\n    \"branch_terminating\",\n    \"branch_to_b\",\n    \"branch_to_c\",\n    \"branch_b_normal\",\n    \"branch_c_normal\",\n    \"branch_not_confluent\",\n    \"branch_not_locally_confluent\",\n    \"admittedStep_preserves_boundary\",\n    \"reachable_normal_forms_unique\",\n    \"admitted_normal_forms_unique_with_boundary\",\n    \"unique_at_index\",\n    \"select_unique_complete\",\n    \"select_correct\",\n    \"select_complete\",\n    \"select_none_iff\",\n    \"compositionContext_correct\",\n    \"compose_by_selected_fill\",\n    \"bound_label_ideal\",\n    \"typed_quotient_substitution\",\n    \"comp_assoc\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+          "sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/TreeSubstitutionLaws.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+            "sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/TreeSubstitutionLaws.lean (286 lines, 11240 bytes): 75 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "step_preserves_source",
+          "step_preserves_fields",
+          "step_preserves_observations",
+          "step_exact_graph_delta",
+          "splice_left_unit",
+          "splice_right_unit",
+          "tree_fork",
+          "forest_fork",
+          "act_tree",
+          "act_identity",
+          "act_composition",
+          "act_inverse",
+          "action_boundary",
+          "flatten_unflatten",
+          "unflatten_flatten",
+          "graft_wellTyped",
+          "graft_boundary",
+          "graft_output",
+          "splice_refl",
+          "splice_comp",
+          "splice_outer_action",
+          "splice_inner_action",
+          "seed_is_generated",
+          "generated_minimal",
+          "generated_occurrence_nonempty",
+          "generated_occurrence_proper",
+          "generated_occurrence_retains_failure",
+          "failed_child_cannot_be_erased",
+          "output_failure_not_postcomposition_closed",
+          "rees_refl",
+          "rees_symm",
+          "rees_trans",
+          "rees_substitution_congr",
+          "compose_assoc",
+          "compose_left_identity",
+          "compose_right_identity",
+          "fill_compose",
+          "compose_index",
+          "fill_inputs",
+          "fill_wellTyped",
+          "typed_substitution",
+          "disjoint_substitution",
+          "right_index_reindexed",
+          "left_precedes_right",
+          "branch_terminating",
+          "branch_to_b",
+          "branch_to_c",
+          "branch_b_normal",
+          "branch_c_normal",
+          "branch_not_confluent",
+          "branch_not_locally_confluent",
+          "admittedStep_preserves_boundary",
+          "reachable_normal_forms_unique",
+          "admitted_normal_forms_unique_with_boundary",
+          "unique_at_index",
+          "select_unique_complete",
+          "select_correct",
+          "select_complete",
+          "select_none_iff",
+          "compositionContext_correct",
+          "compose_by_selected_fill",
+          "bound_label_ideal",
+          "typed_quotient_substitution",
+          "comp_assoc"
+        ]
+      },
+      "sha256": "63409a63709f2db0bb6eb227a0d0fa7a15e1adc188089115a227ed1894fa34ed"
+    }
+  ],
+  "current_contract": "63409a63709f2db0bb6eb227a0d0fa7a15e1adc188089115a227ed1894fa34ed",
+  "current_scoring": "9eeb5e9eaa0c1d839d45a09b72fdac59ee95f497d68b8476e8342f57be78b639",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1021,
+      "original_paths": [
+        "lean4/Reasoning/TreeSubstitutionLaws.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/TreeSubstitutionLaws.lean\",\n    \"sha256\": \"0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/TreeSubstitutionLaws.lean\",\n      \"sha256\": \"0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 286,\n    \"size_bytes\": 11240,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 75\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+          "sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+            "sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 286,
+          "size_bytes": 11240,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 75
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9eeb5e9eaa0c1d839d45a09b72fdac59ee95f497d68b8476e8342f57be78b639"
+    }
+  ]
+}

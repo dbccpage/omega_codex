@@ -1,0 +1,302 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/ErasureCountingAndBarriers.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+      "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:ErasureCountingAndBarriers",
+    "symbols": [
+      "flipVec",
+      "flipVec_invol",
+      "flipVec_length",
+      "flipVec_ne_self_of_nonempty",
+      "evalList_flipVec",
+      "mixedBit_flip",
+      "checkAllMixed_flipVec",
+      "allBitsHead",
+      "allBitsHead_length",
+      "nodup_map_cons",
+      "allBitsHead_nodup",
+      "flipVec_mem_allBitsHead",
+      "allBitsHead_map_flip",
+      "filter_reverse_length",
+      "filter_map_eq_length",
+      "halfCount",
+      "totalCountHead",
+      "totalCountHead_eq_two_mul_halfCount",
+      "totalCountHead_mod_two_zero",
+      "poleSignedWeight",
+      "signed_sum_vanishes",
+      "fanoCompleteNat",
+      "fanoPatchNat",
+      "ag23TenNat",
+      "eq2NonLinearNat",
+      "mod2_blindness_countermodel",
+      "mod5_blindness_countermodel",
+      "ag23Ten_halfCount_one",
+      "hypertree_small_counts",
+      "fanoBreached7Nat",
+      "fanoBreachedLinear14Nat",
+      "checkStrictlyLinearNat",
+      "fano_unsealed_interior_breaks_mod5"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/ErasureCountingAndBarriers.lean at sha256 993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+        "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee"
+      }
+    ]
+  },
+  "current_contract": "ad7bcb51356f0926808d0265e3536f721e1b198cbbce9dcf8954a70c8c2e7f3d",
+  "current_scoring": "0f3add7785b5efb9dd6a3289ac94f4be3c2177273ad8a747207ac90e85ce0be8",
+  "contract_history": [
+    {
+      "sha256": "804c0963af109a8f35697fd618889e8a518fb71a4f823004ca69725d4f304f2a",
+      "bytes": 1863,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+          "sha256": "b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:ErasureCountingAndBarriers",
+        "symbols": [
+          "flipVec",
+          "flipVec_invol",
+          "flipVec_length",
+          "flipVec_ne_self_of_nonempty",
+          "evalList_flipVec",
+          "mixedBit_flip",
+          "checkAllMixed_flipVec",
+          "allBitsHead",
+          "allBitsHead_length",
+          "nodup_map_cons",
+          "allBitsHead_nodup",
+          "flipVec_mem_allBitsHead",
+          "allBitsHead_map_flip",
+          "filter_reverse_length",
+          "filter_map_eq_length",
+          "halfCount",
+          "totalCountHead",
+          "totalCountHead_eq_two_mul_halfCount",
+          "totalCountHead_mod_two_zero",
+          "poleSignedWeight",
+          "signed_sum_vanishes",
+          "fanoCompleteNat",
+          "fanoPatchNat",
+          "ag23TenNat",
+          "eq2NonLinearNat",
+          "mod2_blindness_countermodel",
+          "mod5_blindness_countermodel",
+          "ag23Ten_halfCount_one",
+          "hypertree_small_counts"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/ErasureCountingAndBarriers.lean at sha256 b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+            "sha256": "b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n    \"sha256\": \"b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:ErasureCountingAndBarriers\",\n  \"symbols\": [\n    \"flipVec\",\n    \"flipVec_invol\",\n    \"flipVec_length\",\n    \"flipVec_ne_self_of_nonempty\",\n    \"evalList_flipVec\",\n    \"mixedBit_flip\",\n    \"checkAllMixed_flipVec\",\n    \"allBitsHead\",\n    \"allBitsHead_length\",\n    \"nodup_map_cons\",\n    \"allBitsHead_nodup\",\n    \"flipVec_mem_allBitsHead\",\n    \"allBitsHead_map_flip\",\n    \"filter_reverse_length\",\n    \"filter_map_eq_length\",\n    \"halfCount\",\n    \"totalCountHead\",\n    \"totalCountHead_eq_two_mul_halfCount\",\n    \"totalCountHead_mod_two_zero\",\n    \"poleSignedWeight\",\n    \"signed_sum_vanishes\",\n    \"fanoCompleteNat\",\n    \"fanoPatchNat\",\n    \"ag23TenNat\",\n    \"eq2NonLinearNat\",\n    \"mod2_blindness_countermodel\",\n    \"mod5_blindness_countermodel\",\n    \"ag23Ten_halfCount_one\",\n    \"hypertree_small_counts\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/ErasureCountingAndBarriers.lean at sha256 b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n      \"sha256\": \"b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ErasureCountingAndBarriers.lean"
+      ]
+    },
+    {
+      "sha256": "ad7bcb51356f0926808d0265e3536f721e1b198cbbce9dcf8954a70c8c2e7f3d",
+      "bytes": 1990,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+          "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:ErasureCountingAndBarriers",
+        "symbols": [
+          "flipVec",
+          "flipVec_invol",
+          "flipVec_length",
+          "flipVec_ne_self_of_nonempty",
+          "evalList_flipVec",
+          "mixedBit_flip",
+          "checkAllMixed_flipVec",
+          "allBitsHead",
+          "allBitsHead_length",
+          "nodup_map_cons",
+          "allBitsHead_nodup",
+          "flipVec_mem_allBitsHead",
+          "allBitsHead_map_flip",
+          "filter_reverse_length",
+          "filter_map_eq_length",
+          "halfCount",
+          "totalCountHead",
+          "totalCountHead_eq_two_mul_halfCount",
+          "totalCountHead_mod_two_zero",
+          "poleSignedWeight",
+          "signed_sum_vanishes",
+          "fanoCompleteNat",
+          "fanoPatchNat",
+          "ag23TenNat",
+          "eq2NonLinearNat",
+          "mod2_blindness_countermodel",
+          "mod5_blindness_countermodel",
+          "ag23Ten_halfCount_one",
+          "hypertree_small_counts",
+          "fanoBreached7Nat",
+          "fanoBreachedLinear14Nat",
+          "checkStrictlyLinearNat",
+          "fano_unsealed_interior_breaks_mod5"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/ErasureCountingAndBarriers.lean at sha256 993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+            "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n    \"sha256\": \"993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:ErasureCountingAndBarriers\",\n  \"symbols\": [\n    \"flipVec\",\n    \"flipVec_invol\",\n    \"flipVec_length\",\n    \"flipVec_ne_self_of_nonempty\",\n    \"evalList_flipVec\",\n    \"mixedBit_flip\",\n    \"checkAllMixed_flipVec\",\n    \"allBitsHead\",\n    \"allBitsHead_length\",\n    \"nodup_map_cons\",\n    \"allBitsHead_nodup\",\n    \"flipVec_mem_allBitsHead\",\n    \"allBitsHead_map_flip\",\n    \"filter_reverse_length\",\n    \"filter_map_eq_length\",\n    \"halfCount\",\n    \"totalCountHead\",\n    \"totalCountHead_eq_two_mul_halfCount\",\n    \"totalCountHead_mod_two_zero\",\n    \"poleSignedWeight\",\n    \"signed_sum_vanishes\",\n    \"fanoCompleteNat\",\n    \"fanoPatchNat\",\n    \"ag23TenNat\",\n    \"eq2NonLinearNat\",\n    \"mod2_blindness_countermodel\",\n    \"mod5_blindness_countermodel\",\n    \"ag23Ten_halfCount_one\",\n    \"hypertree_small_counts\",\n    \"fanoBreached7Nat\",\n    \"fanoBreachedLinear14Nat\",\n    \"checkStrictlyLinearNat\",\n    \"fano_unsealed_interior_breaks_mod5\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/ErasureCountingAndBarriers.lean at sha256 993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n      \"sha256\": \"993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ErasureCountingAndBarriers.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "939919223a38b15f52c64747d740deec733b839e8c76e86e9b89234e9f0c20df",
+      "bytes": 1183,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+          "sha256": "b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 300,
+          "size_bytes": 14113,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 29
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+            "sha256": "b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n    \"sha256\": \"b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 300,\n    \"size_bytes\": 14113,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 29\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n      \"sha256\": \"b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ErasureCountingAndBarriers.lean"
+      ]
+    },
+    {
+      "sha256": "0f3add7785b5efb9dd6a3289ac94f4be3c2177273ad8a747207ac90e85ce0be8",
+      "bytes": 1183,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+          "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 349,
+          "size_bytes": 16804,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 33
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/ErasureCountingAndBarriers.lean",
+            "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n    \"sha256\": \"993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 349,\n    \"size_bytes\": 16804,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 33\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/ErasureCountingAndBarriers.lean\",\n      \"sha256\": \"993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/ErasureCountingAndBarriers.lean"
+      ]
+    }
+  ]
+}

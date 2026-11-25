@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+      "sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/RoleQuotients.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+        "sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeOne/RoleQuotients.lean (41 lines, 1949 bytes): 5 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "payload_green_role_failure_red",
+      "role_failure_not_factor_through_payload_quotient_laws",
+      "collapse_without_reintroduction_hits_named_failure_laws",
+      "missing_obligation_not_ready_laws",
+      "failureToRole_roleToFailure_laws"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1266,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/RoleQuotients.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/RoleQuotients.lean\",\n    \"sha256\": \"2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/RoleQuotients.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/RoleQuotients.lean\",\n      \"sha256\": \"2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeOne/RoleQuotients.lean (41 lines, 1949 bytes): 5 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"payload_green_role_failure_red\",\n    \"role_failure_not_factor_through_payload_quotient_laws\",\n    \"collapse_without_reintroduction_hits_named_failure_laws\",\n    \"missing_obligation_not_ready_laws\",\n    \"failureToRole_roleToFailure_laws\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+          "sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/RoleQuotients.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+            "sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeOne/RoleQuotients.lean (41 lines, 1949 bytes): 5 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "payload_green_role_failure_red",
+          "role_failure_not_factor_through_payload_quotient_laws",
+          "collapse_without_reintroduction_hits_named_failure_laws",
+          "missing_obligation_not_ready_laws",
+          "failureToRole_roleToFailure_laws"
+        ]
+      },
+      "sha256": "74de0a438f9d3ef87aceff85c63f92d9119f75a5a25f1b1fb516cf0a22dd2ddb"
+    }
+  ],
+  "current_contract": "74de0a438f9d3ef87aceff85c63f92d9119f75a5a25f1b1fb516cf0a22dd2ddb",
+  "current_scoring": "179179cbb638d2ce16971d9e972d73666507e402b90f6e5fd47b289efc4ace8e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1022,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/RoleQuotients.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/RoleQuotients.lean\",\n    \"sha256\": \"2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/RoleQuotients.lean\",\n      \"sha256\": \"2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 41,\n    \"size_bytes\": 1949,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+          "sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+            "sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 41,
+          "size_bytes": 1949,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "179179cbb638d2ce16971d9e972d73666507e402b90f6e5fd47b289efc4ace8e"
+    }
+  ]
+}

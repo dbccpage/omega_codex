@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/functor/diagonal_functor.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/functor/diagonal_functor.rs",
+      "sha256": "0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:diagonal_functor.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/functor/diagonal_functor.rs and live SHA-256 0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "diagonal_functor shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. Diagonal functor Δ : C → C × C (or C^n) — shape only.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DiagonalFunctor",
+      "DiagonalImageWitness",
+      "DiagonalImageWitnessError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1243,
+      "original_paths": [
+        "code/rust/src/category_theory/src/functor/diagonal_functor.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/functor/diagonal_functor.rs\",\n    \"sha256\": \"0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:diagonal_functor.rs\",\n  \"purpose\": \"diagonal_functor shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. Diagonal functor Δ : C → C × C (or C^n) — shape only.\",\n  \"symbols\": [\n    \"DiagonalFunctor\",\n    \"DiagonalImageWitness\",\n    \"DiagonalImageWitnessError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/functor/diagonal_functor.rs and live SHA-256 0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/functor/diagonal_functor.rs",
+          "sha256": "0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:diagonal_functor.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/functor/diagonal_functor.rs and live SHA-256 0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "diagonal_functor shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. Diagonal functor Δ : C → C × C (or C^n) — shape only.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DiagonalFunctor",
+          "DiagonalImageWitness",
+          "DiagonalImageWitnessError"
+        ]
+      },
+      "sha256": "b292e139ff56eaf9ac0c30c668ea1905d9aac7b76db5a6db8b7f8cddc1d37c04"
+    }
+  ],
+  "current_contract": "b292e139ff56eaf9ac0c30c668ea1905d9aac7b76db5a6db8b7f8cddc1d37c04",
+  "current_scoring": "1d9bc31c8c1431d9d481df2c075e3935ff8d9ac995fc1c428c65db00e5c43466",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1881,
+      "original_paths": [
+        "code/rust/src/category_theory/src/functor/diagonal_functor.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/functor/diagonal_functor.rs\",\n    \"sha256\": \"0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:diagonal_functor.rs, AuthorityEffect=None, and 3 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=6, cognitive_upper_bound=7, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 111,\n    \"file_total_ccn\": 14,\n    \"file_max_ccn\": 6,\n    \"cognitive_upper_bound\": 7,\n    \"max_nesting\": 1,\n    \"method_count\": 11\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/functor/diagonal_functor.rs\",\n      \"sha256\": \"0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/functor/diagonal_functor.rs",
+          "sha256": "0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:functor:diagonal_functor.rs, AuthorityEffect=None, and 3 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=5, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=6, cognitive_upper_bound=7, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/functor/diagonal_functor.rs",
+            "sha256": "0c39616323d0a80105c0c703e8aa0daedd378840d04e03382b1f233bcf617076"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 6,
+          "file_nloc": 111,
+          "file_total_ccn": 14,
+          "max_nesting": 1,
+          "method_count": 11
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1d9bc31c8c1431d9d481df2c075e3935ff8d9ac995fc1c428c65db00e5c43466"
+    }
+  ]
+}

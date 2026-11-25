@@ -1,0 +1,211 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+      "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:CqftFinitePosetNetTarget",
+    "symbols": [
+      "contract.cqft_finite_poset_net_target."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean at sha256 e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+        "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "9bdd673093ea8e27a78040660cfd578922b656e2c0db028a77f38d125b95fb8c",
+      "bytes": 1580,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean",
+          "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/solution/cqft_finite_poset_net_target",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.isotony»",
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.disjoint_of_all_spacelike»",
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.locality_commute_of_spacelike»",
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.posetN_spacelike_0_1»",
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.posetN_spacelike_0_3»",
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.posetN_causal_1_3»",
+          "contract.cqft_finite_poset_net_target.«FrontierPosetNet.spacelike_not_transitive_on_posetN»",
+          "contract.cqft_finite_poset_net_target.«CausalOrder.spacelike_symm»",
+          "contract.cqft_finite_poset_net_target.«CausalOrder.spacelike_irrefl»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean\",\n    \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/solution/cqft_finite_poset_net_target\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.isotony»\",\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.disjoint_of_all_spacelike»\",\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.locality_commute_of_spacelike»\",\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.posetN_spacelike_0_1»\",\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.posetN_spacelike_0_3»\",\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.posetN_causal_1_3»\",\n    \"contract.cqft_finite_poset_net_target.«FrontierPosetNet.spacelike_not_transitive_on_posetN»\",\n    \"contract.cqft_finite_poset_net_target.«CausalOrder.spacelike_symm»\",\n    \"contract.cqft_finite_poset_net_target.«CausalOrder.spacelike_irrefl»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean"
+      ]
+    },
+    {
+      "sha256": "49557f7be35f5b872832752aa097bed0a01515a456b0b3c61f817dadbaf9a1de",
+      "bytes": 1189,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+          "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Solution:CqftFinitePosetNetTarget",
+        "symbols": [
+          "contract.cqft_finite_poset_net_target."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean at sha256 e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+            "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean\",\n    \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Solution:CqftFinitePosetNetTarget\",\n  \"symbols\": [\n    \"contract.cqft_finite_poset_net_target.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean at sha256 e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean\",\n      \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean"
+      ]
+    }
+  ],
+  "current_contract": "49557f7be35f5b872832752aa097bed0a01515a456b0b3c61f817dadbaf9a1de",
+  "current_scoring": "2c7e6ffb3da6c40221adaa4e04a58db40f7958cd4bc51cd874619244dac031de",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "016e9ed35ec234c3d9efedbb372e569265255b921285876c75a61a398639b672",
+      "bytes": 1042,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean",
+          "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean",
+            "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 54,
+          "size_bytes": 3201,
+          "sorry_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean\",\n    \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean\",\n      \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 54,\n    \"size_bytes\": 3201,\n    \"sorry_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/solution/cqft_finite_poset_net_target.lean"
+      ]
+    },
+    {
+      "sha256": "2c7e6ffb3da6c40221adaa4e04a58db40f7958cd4bc51cd874619244dac031de",
+      "bytes": 1197,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+          "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 54,
+          "size_bytes": 3201,
+          "theorem_count": 9,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean",
+            "sha256": "e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean\",\n    \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 54,\n    \"size_bytes\": 3201,\n    \"theorem_count\": 9,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean\",\n      \"sha256\": \"e98699b264b139de09ab2902fd275f62e7e6d74730c8db9fcc348c3ef618e32a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Solution/CqftFinitePosetNetTarget.lean"
+      ]
+    }
+  ]
+}

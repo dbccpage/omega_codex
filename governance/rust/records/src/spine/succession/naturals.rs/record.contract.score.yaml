@@ -1,0 +1,196 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/naturals.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/naturals.rs",
+      "sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-naturals.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-500. The naturals recovered from succession, with the composition law priced. Mirrors the Lean module `WitnessedDifference.SuccessionNaturals` (`lean4/WitnessedDifference/SuccessionNatural...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Pointed",
+      "bool_rho",
+      "cycle",
+      "loop_swap",
+      "TwoChain",
+      "two_chain_step",
+      "two_chain_step_n",
+      "two_chain_iter",
+      "cancels_right",
+      "commutes",
+      "associates",
+      "conical",
+      "count",
+      "histories",
+      "weighted",
+      "new",
+      "size",
+      "step_n",
+      "iter",
+      "step_injective",
+      "origin_fresh",
+      "reached",
+      "minimal",
+      "first_collision",
+      "plus_values",
+      "plus_total",
+      "plus_functional",
+      "plus_table",
+      "new_rejects_out_of_range",
+      "bool_rho_drops_injectivity_only",
+      "bool_rho_cancellation_fails",
+      "cycle_drops_origin_freshness_only",
+      "cycle_law_is_a_group_law_and_not_conical",
+      "two_chain_drops_minimality_only_on_a_window",
+      "two_chain_law_is_one_sided",
+      "loop_swap_law_is_not_single_valued",
+      "all_structures",
+      "no_finite_structure_has_all_three_clauses",
+      "prices_hold_over_all_small_structures",
+      "two_is_the_least_carrier_dropping_only_injectivity",
+      "count_is_length_and_is_additive",
+      "count_is_the_only_additive_map_with_unit_singletons",
+      "forgetting_occurrences_keeps_the_count"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2180,
+      "original_paths": [
+        "code/rust/src/spine/succession/naturals.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/naturals.rs\",\n    \"sha256\": \"da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-naturals.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-500. The naturals recovered from succession, with the composition law priced. Mirrors the Lean module `WitnessedDifference.SuccessionNaturals` (`lean4/WitnessedDifference/SuccessionNatural...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Pointed\",\n    \"bool_rho\",\n    \"cycle\",\n    \"loop_swap\",\n    \"TwoChain\",\n    \"two_chain_step\",\n    \"two_chain_step_n\",\n    \"two_chain_iter\",\n    \"cancels_right\",\n    \"commutes\",\n    \"associates\",\n    \"conical\",\n    \"count\",\n    \"histories\",\n    \"weighted\",\n    \"new\",\n    \"size\",\n    \"step_n\",\n    \"iter\",\n    \"step_injective\",\n    \"origin_fresh\",\n    \"reached\",\n    \"minimal\",\n    \"first_collision\",\n    \"plus_values\",\n    \"plus_total\",\n    \"plus_functional\",\n    \"plus_table\",\n    \"new_rejects_out_of_range\",\n    \"bool_rho_drops_injectivity_only\",\n    \"bool_rho_cancellation_fails\",\n    \"cycle_drops_origin_freshness_only\",\n    \"cycle_law_is_a_group_law_and_not_conical\",\n    \"two_chain_drops_minimality_only_on_a_window\",\n    \"two_chain_law_is_one_sided\",\n    \"loop_swap_law_is_not_single_valued\",\n    \"all_structures\",\n    \"no_finite_structure_has_all_three_clauses\",\n    \"prices_hold_over_all_small_structures\",\n    \"two_is_the_least_carrier_dropping_only_injectivity\",\n    \"count_is_length_and_is_additive\",\n    \"count_is_the_only_additive_map_with_unit_singletons\",\n    \"forgetting_occurrences_keeps_the_count\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/naturals.rs",
+          "sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-naturals.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-500. The naturals recovered from succession, with the composition law priced. Mirrors the Lean module `WitnessedDifference.SuccessionNaturals` (`lean4/WitnessedDifference/SuccessionNatural...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Pointed",
+          "bool_rho",
+          "cycle",
+          "loop_swap",
+          "TwoChain",
+          "two_chain_step",
+          "two_chain_step_n",
+          "two_chain_iter",
+          "cancels_right",
+          "commutes",
+          "associates",
+          "conical",
+          "count",
+          "histories",
+          "weighted",
+          "new",
+          "size",
+          "step_n",
+          "iter",
+          "step_injective",
+          "origin_fresh",
+          "reached",
+          "minimal",
+          "first_collision",
+          "plus_values",
+          "plus_total",
+          "plus_functional",
+          "plus_table",
+          "new_rejects_out_of_range",
+          "bool_rho_drops_injectivity_only",
+          "bool_rho_cancellation_fails",
+          "cycle_drops_origin_freshness_only",
+          "cycle_law_is_a_group_law_and_not_conical",
+          "two_chain_drops_minimality_only_on_a_window",
+          "two_chain_law_is_one_sided",
+          "loop_swap_law_is_not_single_valued",
+          "all_structures",
+          "no_finite_structure_has_all_three_clauses",
+          "prices_hold_over_all_small_structures",
+          "two_is_the_least_carrier_dropping_only_injectivity",
+          "count_is_length_and_is_additive",
+          "count_is_the_only_additive_map_with_unit_singletons",
+          "forgetting_occurrences_keeps_the_count"
+        ]
+      },
+      "sha256": "c632d4dfff222e7f7125f713d531ba557066622de36ef6a7941abc5c9c5e9707"
+    }
+  ],
+  "current_contract": "c632d4dfff222e7f7125f713d531ba557066622de36ef6a7941abc5c9c5e9707",
+  "current_scoring": "fdd8d5f140266a2422e73a8ddcdb3711d853aba566a8c2ea575413c2884c66c2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1485,
+      "original_paths": [
+        "code/rust/src/spine/succession/naturals.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/naturals.rs\",\n    \"sha256\": \"da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=14 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=37, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/naturals.rs\",\n      \"sha256\": \"da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/naturals.rs",
+          "sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=14 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=37, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/naturals.rs",
+            "sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fdd8d5f140266a2422e73a8ddcdb3711d853aba566a8c2ea575413c2884c66c2"
+    }
+  ]
+}

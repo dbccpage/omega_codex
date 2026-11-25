@@ -1,0 +1,200 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+      "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:ObserverCompletion",
+    "symbols": [
+      "transcript",
+      "panelCovers",
+      "listLookupDecoder",
+      "find_some_mem_and_true",
+      "find_some_of_mem_true",
+      "list_map_eq_iff",
+      "find_diff_in_list",
+      "panel_decodes_iff_covers_unresolved",
+      "OptVal",
+      "twoReport",
+      "twoTarget",
+      "probePartial",
+      "two_case_strict_vs_signedOff",
+      "threeTarget",
+      "probeInd1",
+      "probeInd2",
+      "pair_covered_locally_yet_jointly_banned",
+      "pair_covered_mutation_probe2_eq_target_solvable",
+      "planUsesOnly",
+      "adaptive_tree_factors_through_union_panel",
+      "Q4",
+      "W4",
+      "obs4",
+      "fourPlan",
+      "four_world_tree_cost_two",
+      "four_world_panel_requires_all_three",
+      "allowedSet0",
+      "allowedSet1",
+      "non_cartesian_joint_disjoint_same_marginals",
+      "pfReport",
+      "pfTarget",
+      "pfStrictProbe",
+      "per_fiber_panel_strictly_beats_global",
+      "usesProbe",
+      "planUsesOnly_weaken",
+      "planUsesOnly_usesProbe",
+      "usesProbe_sound",
+      "four_world_union_vs_path_billing",
+      "non_cartesian_joint_disjoint_same_full_marginals"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/CognitiveWarfare/ObserverCompletion.lean at sha256 3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+        "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374"
+      }
+    ]
+  },
+  "current_contract": "771c98a316d0bb248e047c2d66b93357b76a8aac6a004e0568b624dd0919f81e",
+  "current_scoring": "4da7db36b2478267fc1384c5e441b012b3e89700a3727fca4f12199fac1d502d",
+  "contract_history": [
+    {
+      "sha256": "771c98a316d0bb248e047c2d66b93357b76a8aac6a004e0568b624dd0919f81e",
+      "bytes": 2138,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+          "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:CognitiveWarfare:ObserverCompletion",
+        "symbols": [
+          "transcript",
+          "panelCovers",
+          "listLookupDecoder",
+          "find_some_mem_and_true",
+          "find_some_of_mem_true",
+          "list_map_eq_iff",
+          "find_diff_in_list",
+          "panel_decodes_iff_covers_unresolved",
+          "OptVal",
+          "twoReport",
+          "twoTarget",
+          "probePartial",
+          "two_case_strict_vs_signedOff",
+          "threeTarget",
+          "probeInd1",
+          "probeInd2",
+          "pair_covered_locally_yet_jointly_banned",
+          "pair_covered_mutation_probe2_eq_target_solvable",
+          "planUsesOnly",
+          "adaptive_tree_factors_through_union_panel",
+          "Q4",
+          "W4",
+          "obs4",
+          "fourPlan",
+          "four_world_tree_cost_two",
+          "four_world_panel_requires_all_three",
+          "allowedSet0",
+          "allowedSet1",
+          "non_cartesian_joint_disjoint_same_marginals",
+          "pfReport",
+          "pfTarget",
+          "pfStrictProbe",
+          "per_fiber_panel_strictly_beats_global",
+          "usesProbe",
+          "planUsesOnly_weaken",
+          "planUsesOnly_usesProbe",
+          "usesProbe_sound",
+          "four_world_union_vs_path_billing",
+          "non_cartesian_joint_disjoint_same_full_marginals"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/CognitiveWarfare/ObserverCompletion.lean at sha256 3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+            "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/ObserverCompletion.lean\",\n    \"sha256\": \"3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:CognitiveWarfare:ObserverCompletion\",\n  \"symbols\": [\n    \"transcript\",\n    \"panelCovers\",\n    \"listLookupDecoder\",\n    \"find_some_mem_and_true\",\n    \"find_some_of_mem_true\",\n    \"list_map_eq_iff\",\n    \"find_diff_in_list\",\n    \"panel_decodes_iff_covers_unresolved\",\n    \"OptVal\",\n    \"twoReport\",\n    \"twoTarget\",\n    \"probePartial\",\n    \"two_case_strict_vs_signedOff\",\n    \"threeTarget\",\n    \"probeInd1\",\n    \"probeInd2\",\n    \"pair_covered_locally_yet_jointly_banned\",\n    \"pair_covered_mutation_probe2_eq_target_solvable\",\n    \"planUsesOnly\",\n    \"adaptive_tree_factors_through_union_panel\",\n    \"Q4\",\n    \"W4\",\n    \"obs4\",\n    \"fourPlan\",\n    \"four_world_tree_cost_two\",\n    \"four_world_panel_requires_all_three\",\n    \"allowedSet0\",\n    \"allowedSet1\",\n    \"non_cartesian_joint_disjoint_same_marginals\",\n    \"pfReport\",\n    \"pfTarget\",\n    \"pfStrictProbe\",\n    \"per_fiber_panel_strictly_beats_global\",\n    \"usesProbe\",\n    \"planUsesOnly_weaken\",\n    \"planUsesOnly_usesProbe\",\n    \"usesProbe_sound\",\n    \"four_world_union_vs_path_billing\",\n    \"non_cartesian_joint_disjoint_same_full_marginals\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/CognitiveWarfare/ObserverCompletion.lean at sha256 3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/ObserverCompletion.lean\",\n      \"sha256\": \"3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "4da7db36b2478267fc1384c5e441b012b3e89700a3727fca4f12199fac1d502d",
+      "bytes": 1177,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+          "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 366,
+          "size_bytes": 15258,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "lean4/CognitiveWarfare/ObserverCompletion.lean",
+            "sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/CognitiveWarfare/ObserverCompletion.lean\",\n    \"sha256\": \"3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 366,\n    \"size_bytes\": 15258,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CognitiveWarfare/ObserverCompletion.lean\",\n      \"sha256\": \"3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/CognitiveWarfare/ObserverCompletion.lean"
+      ]
+    }
+  ]
+}

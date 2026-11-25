@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+      "sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-symmetric_repair_memory.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `lean4/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CENSUS_BITS_MAX",
+      "LISTED_BITS_MAX",
+      "ROUND_MAX",
+      "TRIANGLE_SITES",
+      "MARKS",
+      "word_count",
+      "to_bits",
+      "of_bits",
+      "first_collision",
+      "unused_values_run_out",
+      "every_listed_encoder_collides",
+      "base_two_separates",
+      "shift",
+      "rename",
+      "fixed_by_rotation",
+      "mark_at",
+      "rounds",
+      "commutes_with_rotation",
+      "each_commuting_update",
+      "commuting_update_count",
+      "indexed_landmark",
+      "distinct_length_k_pair",
+      "history_collision_for_lengths_zero_through_eight",
+      "base_two_separates_once_the_bound_is_two_to_the_k",
+      "commuting_rotation_keeps_a_fixed_state_fixed",
+      "triangle_sites_zero_and_one_agree_only_with_the_rotation_hypotheses"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1812,
+      "original_paths": [
+        "code/rust/src/spine/succession/symmetric_repair_memory.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/symmetric_repair_memory.rs\",\n    \"sha256\": \"f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-symmetric_repair_memory.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `lean4/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CENSUS_BITS_MAX\",\n    \"LISTED_BITS_MAX\",\n    \"ROUND_MAX\",\n    \"TRIANGLE_SITES\",\n    \"MARKS\",\n    \"word_count\",\n    \"to_bits\",\n    \"of_bits\",\n    \"first_collision\",\n    \"unused_values_run_out\",\n    \"every_listed_encoder_collides\",\n    \"base_two_separates\",\n    \"shift\",\n    \"rename\",\n    \"fixed_by_rotation\",\n    \"mark_at\",\n    \"rounds\",\n    \"commutes_with_rotation\",\n    \"each_commuting_update\",\n    \"commuting_update_count\",\n    \"indexed_landmark\",\n    \"distinct_length_k_pair\",\n    \"history_collision_for_lengths_zero_through_eight\",\n    \"base_two_separates_once_the_bound_is_two_to_the_k\",\n    \"commuting_rotation_keeps_a_fixed_state_fixed\",\n    \"triangle_sites_zero_and_one_agree_only_with_the_rotation_hypotheses\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+          "sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-symmetric_repair_memory.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16119 (`SYMMETRIC-REPAIR-MEMORY`). Finite census of `lean4/WitnessedDifference/SymmetricRepairMemory.lean`: `history_collision`, `faithful_memory_iff`, `indistinguishable_after_repairs`, a...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CENSUS_BITS_MAX",
+          "LISTED_BITS_MAX",
+          "ROUND_MAX",
+          "TRIANGLE_SITES",
+          "MARKS",
+          "word_count",
+          "to_bits",
+          "of_bits",
+          "first_collision",
+          "unused_values_run_out",
+          "every_listed_encoder_collides",
+          "base_two_separates",
+          "shift",
+          "rename",
+          "fixed_by_rotation",
+          "mark_at",
+          "rounds",
+          "commutes_with_rotation",
+          "each_commuting_update",
+          "commuting_update_count",
+          "indexed_landmark",
+          "distinct_length_k_pair",
+          "history_collision_for_lengths_zero_through_eight",
+          "base_two_separates_once_the_bound_is_two_to_the_k",
+          "commuting_rotation_keeps_a_fixed_state_fixed",
+          "triangle_sites_zero_and_one_agree_only_with_the_rotation_hypotheses"
+        ]
+      },
+      "sha256": "d3d0188baea162cbd53d7bd558fcfb465b1d4112ecb9c66b751a1b211e02ed58"
+    }
+  ],
+  "current_contract": "d3d0188baea162cbd53d7bd558fcfb465b1d4112ecb9c66b751a1b211e02ed58",
+  "current_scoring": "72bbdf6337e8dde75d9435483d072c9f42542aaf30587bb3beeab7302ac9989b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1515,
+      "original_paths": [
+        "code/rust/src/spine/succession/symmetric_repair_memory.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/symmetric_repair_memory.rs\",\n    \"sha256\": \"f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=64, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/symmetric_repair_memory.rs\",\n      \"sha256\": \"f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+          "sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=64, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/symmetric_repair_memory.rs",
+            "sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "72bbdf6337e8dde75d9435483d072c9f42542aaf30587bb3beeab7302ac9989b"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+      "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:DualWitness:LinearCertificates",
+    "symbols": [
+      "sum_sub",
+      "mul_sum",
+      "sum_nonneg",
+      "sum_eq_zero",
+      "dot",
+      "mulVec",
+      "vecMul",
+      "dot_add_right",
+      "dot_smul_right",
+      "dot_zero_left",
+      "dot_le_dot_left",
+      "dot_le_dot_right",
+      "dot_nonneg",
+      "dot_mulVec",
+      "mulVec_add_smul",
+      "PrimalFeasible",
+      "DualFeasible",
+      "weak_duality",
+      "weak_duality_scaled",
+      "zero_gap_primal_optimal",
+      "zero_gap_primal_optimal_scaled",
+      "zero_gap_dual_optimal",
+      "farkas_infeasible_scaled",
+      "farkas_infeasible",
+      "left_null_refutes_scaled",
+      "left_null_refutes",
+      "farkas_free_infeasible",
+      "ray_feasible",
+      "ray_value",
+      "ray_unbounded",
+      "mat",
+      "vec",
+      "fxA",
+      "fxB",
+      "fxC",
+      "fxX",
+      "fxY",
+      "fx_primal_feasible",
+      "fx_dual_feasible",
+      "fx_zero_gap",
+      "fx_optimal",
+      "fx_dual_optimal",
+      "fx_gap_needed",
+      "farkas_fixture_infeasible",
+      "left_null_fixture",
+      "left_null_fixture_rational",
+      "ray_fixture_unbounded",
+      "weak_duality_needs_x_nonneg",
+      "weak_duality_needs_primal",
+      "weak_duality_needs_y_nonneg",
+      "weak_duality_needs_dual",
+      "farkas_needs_y_nonneg",
+      "farkas_needs_x_nonneg",
+      "farkas_scaled_needs_pos",
+      "left_null_needs_annihilation",
+      "left_null_scaled_needs_nonzero",
+      "ray_feasible_needs_t_nonneg",
+      "ray_needs_d_nonneg",
+      "ray_needs_Ad_nonpos",
+      "ray_needs_positive_value",
+      "ray_needs_feasible_point",
+      "farkas_needs_dual_nonneg",
+      "farkas_needs_negative_value",
+      "farkas_free_needs_y_nonneg",
+      "left_null_needs_nonzero_value",
+      "ray_feasible_needs_x_nonneg",
+      "ray_feasible_needs_primal",
+      "ray_feasible_needs_d_nonneg",
+      "ray_feasible_needs_Ad_nonpos",
+      "ray_unbounded_needs_x_nonneg",
+      "ray_unbounded_needs_primal",
+      "farkas_free_needs_negative_value",
+      "farkas_free_needs_annihilation"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean at sha256 5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+        "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277"
+      }
+    ]
+  },
+  "current_contract": "6f180e026bf02bd99321d65956b2dcb7274e241ebf224ef16f2a7649b593e39a",
+  "current_scoring": "cb3ac3032d93088ff40483b5b4c56ae0cd1de8f564fe1b58f48dd9898922e010",
+  "contract_history": [
+    {
+      "sha256": "6f180e026bf02bd99321d65956b2dcb7274e241ebf224ef16f2a7649b593e39a",
+      "bytes": 3031,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+          "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:DualWitness:LinearCertificates",
+        "symbols": [
+          "sum_sub",
+          "mul_sum",
+          "sum_nonneg",
+          "sum_eq_zero",
+          "dot",
+          "mulVec",
+          "vecMul",
+          "dot_add_right",
+          "dot_smul_right",
+          "dot_zero_left",
+          "dot_le_dot_left",
+          "dot_le_dot_right",
+          "dot_nonneg",
+          "dot_mulVec",
+          "mulVec_add_smul",
+          "PrimalFeasible",
+          "DualFeasible",
+          "weak_duality",
+          "weak_duality_scaled",
+          "zero_gap_primal_optimal",
+          "zero_gap_primal_optimal_scaled",
+          "zero_gap_dual_optimal",
+          "farkas_infeasible_scaled",
+          "farkas_infeasible",
+          "left_null_refutes_scaled",
+          "left_null_refutes",
+          "farkas_free_infeasible",
+          "ray_feasible",
+          "ray_value",
+          "ray_unbounded",
+          "mat",
+          "vec",
+          "fxA",
+          "fxB",
+          "fxC",
+          "fxX",
+          "fxY",
+          "fx_primal_feasible",
+          "fx_dual_feasible",
+          "fx_zero_gap",
+          "fx_optimal",
+          "fx_dual_optimal",
+          "fx_gap_needed",
+          "farkas_fixture_infeasible",
+          "left_null_fixture",
+          "left_null_fixture_rational",
+          "ray_fixture_unbounded",
+          "weak_duality_needs_x_nonneg",
+          "weak_duality_needs_primal",
+          "weak_duality_needs_y_nonneg",
+          "weak_duality_needs_dual",
+          "farkas_needs_y_nonneg",
+          "farkas_needs_x_nonneg",
+          "farkas_scaled_needs_pos",
+          "left_null_needs_annihilation",
+          "left_null_scaled_needs_nonzero",
+          "ray_feasible_needs_t_nonneg",
+          "ray_needs_d_nonneg",
+          "ray_needs_Ad_nonpos",
+          "ray_needs_positive_value",
+          "ray_needs_feasible_point",
+          "farkas_needs_dual_nonneg",
+          "farkas_needs_negative_value",
+          "farkas_free_needs_y_nonneg",
+          "left_null_needs_nonzero_value",
+          "ray_feasible_needs_x_nonneg",
+          "ray_feasible_needs_primal",
+          "ray_feasible_needs_d_nonneg",
+          "ray_feasible_needs_Ad_nonpos",
+          "ray_unbounded_needs_x_nonneg",
+          "ray_unbounded_needs_primal",
+          "farkas_free_needs_negative_value",
+          "farkas_free_needs_annihilation"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean at sha256 5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+            "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean\",\n    \"sha256\": \"5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:DualWitness:LinearCertificates\",\n  \"symbols\": [\n    \"sum_sub\",\n    \"mul_sum\",\n    \"sum_nonneg\",\n    \"sum_eq_zero\",\n    \"dot\",\n    \"mulVec\",\n    \"vecMul\",\n    \"dot_add_right\",\n    \"dot_smul_right\",\n    \"dot_zero_left\",\n    \"dot_le_dot_left\",\n    \"dot_le_dot_right\",\n    \"dot_nonneg\",\n    \"dot_mulVec\",\n    \"mulVec_add_smul\",\n    \"PrimalFeasible\",\n    \"DualFeasible\",\n    \"weak_duality\",\n    \"weak_duality_scaled\",\n    \"zero_gap_primal_optimal\",\n    \"zero_gap_primal_optimal_scaled\",\n    \"zero_gap_dual_optimal\",\n    \"farkas_infeasible_scaled\",\n    \"farkas_infeasible\",\n    \"left_null_refutes_scaled\",\n    \"left_null_refutes\",\n    \"farkas_free_infeasible\",\n    \"ray_feasible\",\n    \"ray_value\",\n    \"ray_unbounded\",\n    \"mat\",\n    \"vec\",\n    \"fxA\",\n    \"fxB\",\n    \"fxC\",\n    \"fxX\",\n    \"fxY\",\n    \"fx_primal_feasible\",\n    \"fx_dual_feasible\",\n    \"fx_zero_gap\",\n    \"fx_optimal\",\n    \"fx_dual_optimal\",\n    \"fx_gap_needed\",\n    \"farkas_fixture_infeasible\",\n    \"left_null_fixture\",\n    \"left_null_fixture_rational\",\n    \"ray_fixture_unbounded\",\n    \"weak_duality_needs_x_nonneg\",\n    \"weak_duality_needs_primal\",\n    \"weak_duality_needs_y_nonneg\",\n    \"weak_duality_needs_dual\",\n    \"farkas_needs_y_nonneg\",\n    \"farkas_needs_x_nonneg\",\n    \"farkas_scaled_needs_pos\",\n    \"left_null_needs_annihilation\",\n    \"left_null_scaled_needs_nonzero\",\n    \"ray_feasible_needs_t_nonneg\",\n    \"ray_needs_d_nonneg\",\n    \"ray_needs_Ad_nonpos\",\n    \"ray_needs_positive_value\",\n    \"ray_needs_feasible_point\",\n    \"farkas_needs_dual_nonneg\",\n    \"farkas_needs_negative_value\",\n    \"farkas_free_needs_y_nonneg\",\n    \"left_null_needs_nonzero_value\",\n    \"ray_feasible_needs_x_nonneg\",\n    \"ray_feasible_needs_primal\",\n    \"ray_feasible_needs_d_nonneg\",\n    \"ray_feasible_needs_Ad_nonpos\",\n    \"ray_unbounded_needs_x_nonneg\",\n    \"ray_unbounded_needs_primal\",\n    \"farkas_free_needs_negative_value\",\n    \"farkas_free_needs_annihilation\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean at sha256 5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean\",\n      \"sha256\": \"5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "cb3ac3032d93088ff40483b5b4c56ae0cd1de8f564fe1b58f48dd9898922e010",
+      "bytes": 1211,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+          "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 590,
+          "size_bytes": 33928,
+          "theorem_count": 61,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 73
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+            "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean\",\n    \"sha256\": \"5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 590,\n    \"size_bytes\": 33928,\n    \"theorem_count\": 61,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 73\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean\",\n      \"sha256\": \"5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean"
+      ]
+    }
+  ]
+}

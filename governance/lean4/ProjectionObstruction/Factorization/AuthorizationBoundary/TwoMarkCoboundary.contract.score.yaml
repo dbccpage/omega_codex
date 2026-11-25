@@ -1,0 +1,170 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+      "sha256": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:AuthorizationBoundary:TwoMarkCoboundary",
+    "symbols": [
+      "Mark",
+      "coboundary",
+      "map00",
+      "map01",
+      "map10",
+      "map11",
+      "applyMap",
+      "image",
+      "Receipt",
+      "sealed",
+      "sealedNibbles",
+      "Pairing",
+      "pairing",
+      "sealed_nibble_count",
+      "sealed_nibbles_match",
+      "all_self_coboundaries_zero",
+      "edge_coboundaries",
+      "images_are_the_four",
+      "images_pairwise_distinct",
+      "every_value_pair_is_listed",
+      "pairing_keeps_sealed",
+      "pairing_indices",
+      "pairing_distinct",
+      "green_receipt_two_edge_values"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean at sha256 b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+        "sha256": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25"
+      }
+    ]
+  },
+  "current_contract": "73af8db4507098bf9d694c1bfa04c1587ee9cc3fa9e8001c49eaad26c02e71b1",
+  "current_scoring": "a7f19a1206c65a17875cbaf99c19e1127c5ccf71aff6e8ec46d0093a50ab4875",
+  "contract_history": [
+    {
+      "sha256": "73af8db4507098bf9d694c1bfa04c1587ee9cc3fa9e8001c49eaad26c02e71b1",
+      "bytes": 1765,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+          "sha256": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:AuthorizationBoundary:TwoMarkCoboundary",
+        "symbols": [
+          "Mark",
+          "coboundary",
+          "map00",
+          "map01",
+          "map10",
+          "map11",
+          "applyMap",
+          "image",
+          "Receipt",
+          "sealed",
+          "sealedNibbles",
+          "Pairing",
+          "pairing",
+          "sealed_nibble_count",
+          "sealed_nibbles_match",
+          "all_self_coboundaries_zero",
+          "edge_coboundaries",
+          "images_are_the_four",
+          "images_pairwise_distinct",
+          "every_value_pair_is_listed",
+          "pairing_keeps_sealed",
+          "pairing_indices",
+          "pairing_distinct",
+          "green_receipt_two_edge_values"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean at sha256 b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+            "sha256": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean\",\n    \"sha256\": \"b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:Factorization:AuthorizationBoundary:TwoMarkCoboundary\",\n  \"symbols\": [\n    \"Mark\",\n    \"coboundary\",\n    \"map00\",\n    \"map01\",\n    \"map10\",\n    \"map11\",\n    \"applyMap\",\n    \"image\",\n    \"Receipt\",\n    \"sealed\",\n    \"sealedNibbles\",\n    \"Pairing\",\n    \"pairing\",\n    \"sealed_nibble_count\",\n    \"sealed_nibbles_match\",\n    \"all_self_coboundaries_zero\",\n    \"edge_coboundaries\",\n    \"images_are_the_four\",\n    \"images_pairwise_distinct\",\n    \"every_value_pair_is_listed\",\n    \"pairing_keeps_sealed\",\n    \"pairing_indices\",\n    \"pairing_distinct\",\n    \"green_receipt_two_edge_values\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean at sha256 b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean\",\n      \"sha256\": \"b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "a7f19a1206c65a17875cbaf99c19e1127c5ccf71aff6e8ec46d0093a50ab4875",
+      "bytes": 1256,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+          "sha256": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 130,
+          "size_bytes": 4046,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 24
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean",
+            "sha256": "b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean\",\n    \"sha256\": \"b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 130,\n    \"size_bytes\": 4046,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 24\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean\",\n      \"sha256\": \"b18b6e3821c38e9aecf10da4c372c926bfad6b7bb43ef8cd11587220e966ec25\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+      "sha256": "e195808151d67019c250ed0e7e715bdf51a6c3c698270644a7d12516ec23cfb1"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Small Python-semantics helpers private to the composition port. Everything general (truthiness, `str()`, `repr()`, `float()`, `int()`, hashing keys) comes from [`crate::cochain::pyval`]; this file only adds the few renderings and conversion",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "from_domain",
+      "tuple_of_reprs",
+      "str_tuple_repr",
+      "value_tuple_repr",
+      "item",
+      "int_item",
+      "float_item",
+      "float_get_or_zero",
+      "get_or_null",
+      "py_round",
+      "py_max",
+      "float_value"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1397,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/composition/pyhelp.rs\",\n    \"sha256\": \"e195808151d67019c250ed0e7e715bdf51a6c3c698270644a7d12516ec23cfb1\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/pyhelp.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Small Python-semantics helpers private to the composition port. Everything general (truthiness, `str()`, `repr()`, `float()`, `int()`, hashing keys) comes from [`crate::cochain::pyval`]; this file only adds the few renderings and conversion\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"from_domain\",\n    \"tuple_of_reprs\",\n    \"str_tuple_repr\",\n    \"value_tuple_repr\",\n    \"item\",\n    \"int_item\",\n    \"float_item\",\n    \"float_get_or_zero\",\n    \"get_or_null\",\n    \"py_round\",\n    \"py_max\",\n    \"float_value\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+          "sha256": "e195808151d67019c250ed0e7e715bdf51a6c3c698270644a7d12516ec23cfb1"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Small Python-semantics helpers private to the composition port. Everything general (truthiness, `str()`, `repr()`, `float()`, `int()`, hashing keys) comes from [`crate::cochain::pyval`]; this file only adds the few renderings and conversion",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "from_domain",
+          "tuple_of_reprs",
+          "str_tuple_repr",
+          "value_tuple_repr",
+          "item",
+          "int_item",
+          "float_item",
+          "float_get_or_zero",
+          "get_or_null",
+          "py_round",
+          "py_max",
+          "float_value"
+        ]
+      },
+      "sha256": "d9d15dcfbdb8ada84a7a193c90ef7730904e424be1fa6ce57e4d910d0454c323"
+    }
+  ],
+  "current_contract": "d9d15dcfbdb8ada84a7a193c90ef7730904e424be1fa6ce57e4d910d0454c323",
+  "current_scoring": "a676bd6c472d2b8618b305fe5a50275322418bad1080b69a0a852b5e9ca24d47",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1254,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/composition/pyhelp.rs\",\n    \"sha256\": \"e195808151d67019c250ed0e7e715bdf51a6c3c698270644a7d12516ec23cfb1\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Numerical static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=5, cognitive_upper_bound=7, max_nesting=2\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 7,\n    \"file_max_ccn\": 5,\n    \"file_nloc\": 62,\n    \"max_nesting\": 2,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/composition/pyhelp.rs",
+          "sha256": "e195808151d67019c250ed0e7e715bdf51a6c3c698270644a7d12516ec23cfb1"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Numerical static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=5, cognitive_upper_bound=7, max_nesting=2"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "cognitive_upper_bound": 7,
+          "file_max_ccn": 5,
+          "file_nloc": 62,
+          "max_nesting": 2,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "a676bd6c472d2b8618b305fe5a50275322418bad1080b69a0a852b5e9ca24d47"
+    }
+  ]
+}

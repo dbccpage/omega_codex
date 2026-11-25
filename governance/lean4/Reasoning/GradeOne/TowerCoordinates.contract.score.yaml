@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+      "sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/TowerCoordinates.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+        "sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeOne/TowerCoordinates.lean (43 lines, 2724 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "positive_delta_tower_symbol_game_index_iff_first_coordinate_two_laws",
+      "rh_source_claim_alone_not_admissible_laws",
+      "positive_tower_family_bridge_index_collision_blocks_target_decode_laws",
+      "tower_step_law_laws"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1265,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/TowerCoordinates.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/TowerCoordinates.lean\",\n    \"sha256\": \"f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/TowerCoordinates.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/TowerCoordinates.lean\",\n      \"sha256\": \"f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeOne/TowerCoordinates.lean (43 lines, 2724 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"positive_delta_tower_symbol_game_index_iff_first_coordinate_two_laws\",\n    \"rh_source_claim_alone_not_admissible_laws\",\n    \"positive_tower_family_bridge_index_collision_blocks_target_decode_laws\",\n    \"tower_step_law_laws\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+          "sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/TowerCoordinates.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+            "sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeOne/TowerCoordinates.lean (43 lines, 2724 bytes): 4 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "positive_delta_tower_symbol_game_index_iff_first_coordinate_two_laws",
+          "rh_source_claim_alone_not_admissible_laws",
+          "positive_tower_family_bridge_index_collision_blocks_target_decode_laws",
+          "tower_step_law_laws"
+        ]
+      },
+      "sha256": "ceceb6909d3bc62d6d47c8b9d62ebc54fb7db9d94cc7876c859e431596eda4e2"
+    }
+  ],
+  "current_contract": "ceceb6909d3bc62d6d47c8b9d62ebc54fb7db9d94cc7876c859e431596eda4e2",
+  "current_scoring": "3ef24d5dcdb4ba0414343a17f087cc11f09426c0337d9f53c8804c1b76df5930",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1028,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/TowerCoordinates.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/TowerCoordinates.lean\",\n    \"sha256\": \"f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/TowerCoordinates.lean\",\n      \"sha256\": \"f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 43,\n    \"size_bytes\": 2724,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+          "sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/TowerCoordinates.lean",
+            "sha256": "f6cc2f509432b6c2b42bf176640b0230e5bf7b92260e72658c2afc9e9ee2b54a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 43,
+          "size_bytes": 2724,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3ef24d5dcdb4ba0414343a17f087cc11f09426c0337d9f53c8804c1b76df5930"
+    }
+  ]
+}

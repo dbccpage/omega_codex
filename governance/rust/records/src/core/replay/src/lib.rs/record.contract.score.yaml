@@ -1,0 +1,168 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/lib.rs",
+      "sha256": "baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-lib.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module lib.rs in crate engine_replay.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "append_log",
+      "dual_trace_memory",
+      "replay_harness",
+      "replay_hash",
+      "retention",
+      "secret_scrubber",
+      "t3_authority",
+      "run_folder",
+      "run_trace",
+      "trace",
+      "trace_config",
+      "trace_paths",
+      "trace_policy",
+      "trace_writer",
+      "otlp_projection",
+      "record_log",
+      "subtree_cache",
+      "ReplayRetentionEnvelope",
+      "ReplayRetentionError",
+      "fmt",
+      "try_classify",
+      "class",
+      "window_residual",
+      "authority",
+      "max_age_days",
+      "age_days",
+      "hash_len",
+      "step_trace_round_trip_serialization",
+      "void_trace_serializable"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1509,
+      "original_paths": [
+        "code/rust/src/core/replay/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/lib.rs\",\n    \"sha256\": \"baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module lib.rs in crate engine_replay.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"append_log\",\n    \"dual_trace_memory\",\n    \"replay_harness\",\n    \"replay_hash\",\n    \"retention\",\n    \"secret_scrubber\",\n    \"t3_authority\",\n    \"run_folder\",\n    \"run_trace\",\n    \"trace\",\n    \"trace_config\",\n    \"trace_paths\",\n    \"trace_policy\",\n    \"trace_writer\",\n    \"otlp_projection\",\n    \"record_log\",\n    \"subtree_cache\",\n    \"ReplayRetentionEnvelope\",\n    \"ReplayRetentionError\",\n    \"fmt\",\n    \"try_classify\",\n    \"class\",\n    \"window_residual\",\n    \"authority\",\n    \"max_age_days\",\n    \"age_days\",\n    \"hash_len\",\n    \"step_trace_round_trip_serialization\",\n    \"void_trace_serializable\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/lib.rs",
+          "sha256": "baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module lib.rs in crate engine_replay.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "append_log",
+          "dual_trace_memory",
+          "replay_harness",
+          "replay_hash",
+          "retention",
+          "secret_scrubber",
+          "t3_authority",
+          "run_folder",
+          "run_trace",
+          "trace",
+          "trace_config",
+          "trace_paths",
+          "trace_policy",
+          "trace_writer",
+          "otlp_projection",
+          "record_log",
+          "subtree_cache",
+          "ReplayRetentionEnvelope",
+          "ReplayRetentionError",
+          "fmt",
+          "try_classify",
+          "class",
+          "window_residual",
+          "authority",
+          "max_age_days",
+          "age_days",
+          "hash_len",
+          "step_trace_round_trip_serialization",
+          "void_trace_serializable"
+        ]
+      },
+      "sha256": "0dd0d6d3a12c2f0f3286c355ae42baabfc8309c7ee90a93bd6bbce68ac4423e1"
+    }
+  ],
+  "current_contract": "0dd0d6d3a12c2f0f3286c355ae42baabfc8309c7ee90a93bd6bbce68ac4423e1",
+  "current_scoring": "d81b4e30e8713b17ac7faf384cac6495a39f481df1bac1f8b9312c6c80549f15",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1434,
+      "original_paths": [
+        "code/rust/src/core/replay/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/lib.rs\",\n    \"sha256\": \"baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=9, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/replay/src/lib.rs\",\n      \"sha256\": \"baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/lib.rs",
+          "sha256": "baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=9, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/replay/src/lib.rs",
+            "sha256": "baac4406950fbfb6e6282355b163c4314cdb81ddb699ef7cae1fade3d258190d"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d81b4e30e8713b17ac7faf384cac6495a39f481df1bac1f8b9312c6c80549f15"
+    }
+  ]
+}

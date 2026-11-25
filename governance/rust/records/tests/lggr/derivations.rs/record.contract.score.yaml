@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/tests/lggr/derivations.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/tests/lggr/derivations.rs",
+      "sha256": "254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/tests/lggr/derivations.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "One test per ledger claim that Rust checks. Test names are cited verbatim in `dag/derivation_dag.json` (`rust_tests`) and in the claim ledger.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "rows",
+      "maps",
+      "c01_collision_refutes_every_decoder",
+      "c02_decoder_or_collision_exhaustive_census",
+      "c03_postprocessing_preserves_collision",
+      "c04_verdict_ceiling_on_collision",
+      "c05_evaluator_defect_partition",
+      "c06_telescoping_all_short_histories",
+      "c07_local_steps_do_not_imply_endpoint_bound",
+      "c08_every_prefix_strictly_stronger_than_endpoint",
+      "c09_unsigned_reports_collide_signed_reports_separate",
+      "c10_prefix_violation_latches",
+      "c11_online_collision_monotonicity",
+      "c14_l1_weak_duality_on_triangle",
+      "c17_incremental_cycle_closure_certificate",
+      "c18_open_chain_exactness",
+      "c21_two_point_fiber_minimax",
+      "c22_general_fiber_minimax_floor",
+      "c23_evidence_preserving_recursion_keeps_floor",
+      "c24_chsh_local_bound_and_pr_box",
+      "c25_odd_cycle_local_green_global_red",
+      "c26_mermin_peres_parity_obstruction",
+      "c27_contextual_fraction_packing_identity",
+      "c28_ghz_rnd2_cf_vs_neg_mass_arithmetic",
+      "c29_boundary_sufficient_gluing_zero_defect",
+      "c30_boundary_insufficiency_forces_ngd",
+      "c31_metadata_refinement_eliminates_collision",
+      "c32_host_rule_no_false_accept_in_model",
+      "c33_host_rule_false_accept_out_of_model",
+      "c34_zero_verdict_pairs_iff_resolved",
+      "c16_triangle_budget_differences_exact",
+      "c20_non_injective_projection_blocks_retraction"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2407,
+      "original_paths": [
+        "code/rust/tests/lggr/derivations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/lggr/derivations.rs\",\n    \"sha256\": \"254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/tests/lggr/derivations.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"One test per ledger claim that Rust checks. Test names are cited verbatim in `dag/derivation_dag.json` (`rust_tests`) and in the claim ledger.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rows\",\n    \"maps\",\n    \"c01_collision_refutes_every_decoder\",\n    \"c02_decoder_or_collision_exhaustive_census\",\n    \"c03_postprocessing_preserves_collision\",\n    \"c04_verdict_ceiling_on_collision\",\n    \"c05_evaluator_defect_partition\",\n    \"c06_telescoping_all_short_histories\",\n    \"c07_local_steps_do_not_imply_endpoint_bound\",\n    \"c08_every_prefix_strictly_stronger_than_endpoint\",\n    \"c09_unsigned_reports_collide_signed_reports_separate\",\n    \"c10_prefix_violation_latches\",\n    \"c11_online_collision_monotonicity\",\n    \"c14_l1_weak_duality_on_triangle\",\n    \"c17_incremental_cycle_closure_certificate\",\n    \"c18_open_chain_exactness\",\n    \"c21_two_point_fiber_minimax\",\n    \"c22_general_fiber_minimax_floor\",\n    \"c23_evidence_preserving_recursion_keeps_floor\",\n    \"c24_chsh_local_bound_and_pr_box\",\n    \"c25_odd_cycle_local_green_global_red\",\n    \"c26_mermin_peres_parity_obstruction\",\n    \"c27_contextual_fraction_packing_identity\",\n    \"c28_ghz_rnd2_cf_vs_neg_mass_arithmetic\",\n    \"c29_boundary_sufficient_gluing_zero_defect\",\n    \"c30_boundary_insufficiency_forces_ngd\",\n    \"c31_metadata_refinement_eliminates_collision\",\n    \"c32_host_rule_no_false_accept_in_model\",\n    \"c33_host_rule_false_accept_out_of_model\",\n    \"c34_zero_verdict_pairs_iff_resolved\",\n    \"c16_triangle_budget_differences_exact\",\n    \"c20_non_injective_projection_blocks_retraction\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/lggr/derivations.rs",
+          "sha256": "254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/tests/lggr/derivations.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "One test per ledger claim that Rust checks. Test names are cited verbatim in `dag/derivation_dag.json` (`rust_tests`) and in the claim ledger.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rows",
+          "maps",
+          "c01_collision_refutes_every_decoder",
+          "c02_decoder_or_collision_exhaustive_census",
+          "c03_postprocessing_preserves_collision",
+          "c04_verdict_ceiling_on_collision",
+          "c05_evaluator_defect_partition",
+          "c06_telescoping_all_short_histories",
+          "c07_local_steps_do_not_imply_endpoint_bound",
+          "c08_every_prefix_strictly_stronger_than_endpoint",
+          "c09_unsigned_reports_collide_signed_reports_separate",
+          "c10_prefix_violation_latches",
+          "c11_online_collision_monotonicity",
+          "c14_l1_weak_duality_on_triangle",
+          "c17_incremental_cycle_closure_certificate",
+          "c18_open_chain_exactness",
+          "c21_two_point_fiber_minimax",
+          "c22_general_fiber_minimax_floor",
+          "c23_evidence_preserving_recursion_keeps_floor",
+          "c24_chsh_local_bound_and_pr_box",
+          "c25_odd_cycle_local_green_global_red",
+          "c26_mermin_peres_parity_obstruction",
+          "c27_contextual_fraction_packing_identity",
+          "c28_ghz_rnd2_cf_vs_neg_mass_arithmetic",
+          "c29_boundary_sufficient_gluing_zero_defect",
+          "c30_boundary_insufficiency_forces_ngd",
+          "c31_metadata_refinement_eliminates_collision",
+          "c32_host_rule_no_false_accept_in_model",
+          "c33_host_rule_false_accept_out_of_model",
+          "c34_zero_verdict_pairs_iff_resolved",
+          "c16_triangle_budget_differences_exact",
+          "c20_non_injective_projection_blocks_retraction"
+        ]
+      },
+      "sha256": "2b0d2ae659c69130a2c714054e973ebd666701f6bb5f62bdd3a949e4c06d0c7d"
+    }
+  ],
+  "current_contract": "2b0d2ae659c69130a2c714054e973ebd666701f6bb5f62bdd3a949e4c06d0c7d",
+  "current_scoring": "4c5f856da25ac7223cf905dd8a61f5e4496122ceae54e9480956f466d5fa84af",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1429,
+      "original_paths": [
+        "code/rust/tests/lggr/derivations.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/lggr/derivations.rs\",\n    \"sha256\": \"254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=30, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=8, cognitive_upper_bound=6, max_nesting=3\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/lggr/derivations.rs\",\n      \"sha256\": \"254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 6,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 380,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 30,\n    \"tests_total\": 30\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/lggr/derivations.rs",
+          "sha256": "254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=30, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=8, cognitive_upper_bound=6, max_nesting=3"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/lggr/derivations.rs",
+            "sha256": "254d848d34b03e0077ce9b7034c1ad117b2d9fe863fe67747365cac2cc8b2390"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 8,
+          "file_nloc": 380,
+          "max_nesting": 3,
+          "tests_attributed_external": 0,
+          "tests_own": 30,
+          "tests_total": 30
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "4c5f856da25ac7223cf905dd8a61f5e4496122ceae54e9480956f466d5fa84af"
+    }
+  ]
+}

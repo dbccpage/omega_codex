@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+      "sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:c2123223d798c6f010f0",
     "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+        "sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc",
-    "subject": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+    "purpose": "Symmetry price of selecting a point on an n-point set: invariant points and the minimal-input frontier. Exact integer replay of `code/python/src/qm/pfp_wdp_protected_questions.py` for PFP batch 01, node PG-WDP-PROTECTED-QUESTIONS. Subsets of {0..n-1} are bit masks. Model: a declared set S is fixed p",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "invariant_mask",
       "line",
@@ -56,10 +63,48 @@
         ]
       },
       "sha256": "2e856f9eabc315410ccdf1d96f4b50dbd496db7b4e308f758c9eec3ed7d8247d"
+    },
+    {
+      "bytes": 1437,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_protected_questions.rs\",\n    \"sha256\": \"b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:c2123223d798c6f010f0\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_protected_questions.rs\",\n      \"sha256\": \"b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"Symmetry price of selecting a point on an n-point set: invariant points and the minimal-input frontier. Exact integer replay of `code/python/src/qm/pfp_wdp_protected_questions.py` for PFP batch 01, node PG-WDP-PROTECTED-QUESTIONS. Subsets of {0..n-1} are bit masks. Model: a declared set S is fixed p\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"invariant_mask\",\n    \"line\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+          "sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:c2123223d798c6f010f0",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+            "sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "Symmetry price of selecting a point on an n-point set: invariant points and the minimal-input frontier. Exact integer replay of `code/python/src/qm/pfp_wdp_protected_questions.py` for PFP batch 01, node PG-WDP-PROTECTED-QUESTIONS. Subsets of {0..n-1} are bit masks. Model: a declared set S is fixed p",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "invariant_mask",
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "84552c3369c1ed1a7bc19de14bd277e0476fd8ed756a64767d7b53ad9b806215"
     }
   ],
-  "current_contract": "2e856f9eabc315410ccdf1d96f4b50dbd496db7b4e308f758c9eec3ed7d8247d",
-  "current_scoring": "0471e855be6be5ac66a9fdcdcdf294435cbca3e21423384d4807f69c4e0adcdb",
+  "current_contract": "84552c3369c1ed1a7bc19de14bd277e0476fd8ed756a64767d7b53ad9b806215",
+  "current_scoring": "540e2377db3ebfb446282d25af67512cd108f8411124c40bb86892c1e6c98292",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs.contract.yaml": "2e856f9eabc315410ccdf1d96f4b50dbd496db7b4e308f758c9eec3ed7d8247d",
@@ -165,6 +210,63 @@
         "score_token": null
       },
       "sha256": "0471e855be6be5ac66a9fdcdcdf294435cbca3e21423384d4807f69c4e0adcdb"
+    },
+    {
+      "bytes": 1670,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_protected_questions.rs\",\n    \"sha256\": \"b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=7, eff_ccn=7, cognitive_upper_bound=6, max_nesting=4 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_protected_questions.rs\",\n      \"sha256\": \"b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=117, methods=10, public_symbols=3).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 6,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 117,\n    \"max_nesting\": 4,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+          "sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=7, eff_ccn=7, cognitive_upper_bound=6, max_nesting=4 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
+            "sha256": "b24782bf643134983564dd728ab08092db3e4d002b0b5b63139527a3a3128edc"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=117, methods=10, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 7,
+          "file_nloc": 117,
+          "max_nesting": 4,
+          "own_tests": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "540e2377db3ebfb446282d25af67512cd108f8411124c40bb86892c1e6c98292"
     }
   ]
 }

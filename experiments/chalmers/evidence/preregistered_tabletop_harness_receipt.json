@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.preregistered_tabletop_harness.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-23T04:52:33+00:00",
+  "checked_at_utc": "2026-11-25T05:25:39+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt experiments/chalmers/evidence/preregistered_tabletop_harness_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v",
   "python_version": "3.12.10",
@@ -11,9 +11,9 @@
   "live_human_trials_claimed": 0,
   "live_hardware_trials_claimed": 0,
   "source_path": "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
-  "source_sha256": "82ca6e02e33888e4a7d4e2cd221817ba613176954d8b754984e0c3237bb2f85d",
-  "generation_tests_run": 19,
-  "generation_tests_passed": 19,
+  "source_sha256": "dccfdc3ddd82e293d734c75d58f566b2437f65d5313bf52cd1761e65f8a07238",
+  "generation_tests_run": 20,
+  "generation_tests_passed": 20,
   "generation_test_names": [
     "test_01_rfc4231_hmac_sha256_and_salted_commitment_vectors",
     "test_02_deterministic_trial_block_generator_reproducibility",
@@ -33,6 +33,7 @@
     "test_17_regression_r5_single_condition_per_report_cell_rejected",
     "test_18_m_orb_pad_schedule_condition_cloning_rejected",
     "test_19_empty_schedule_rows_rejected_all_three_arms",
+    "test_20_m10_m13_adversarial_bypasses_rejected",
     "test_semantic_mutants_rejected"
   ],
   "post_write_binding_check": {
@@ -42,7 +43,7 @@
   "full_suite_replay": {
     "command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v",
     "executed_during_generation": false,
-    "total_test_count": 21,
+    "total_test_count": 22,
     "replay_only_test_count": 2,
     "replay_only_test_names": [
       "test_receipt_binding_when_present",
@@ -67,6 +68,7 @@
       "test_17_regression_r5_single_condition_per_report_cell_rejected",
       "test_18_m_orb_pad_schedule_condition_cloning_rejected",
       "test_19_empty_schedule_rows_rejected_all_three_arms",
+      "test_20_m10_m13_adversarial_bypasses_rejected",
       "test_receipt_binding_when_present",
       "test_semantic_mutants_rejected",
       "test_write_receipt_custom_path_with_stale_default"

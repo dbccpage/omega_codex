@@ -1,0 +1,330 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+      "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N026OperatorProposalLayerForFiniteL1ObstructionSystems:Lean4:Proposal",
+    "symbols": [
+      "sum3",
+      "phiCycle",
+      "gammaAllOnes",
+      "triangle_coboundary_sums_zero",
+      "gamma_independent_of_potential",
+      "phi_zero_implies_gamma_zero",
+      "exact_field_gamma_zero",
+      "chart1_is_coboundary",
+      "chart2_is_coboundary",
+      "global_cycle_obstructed",
+      "zero_cycle_exact",
+      "global_step_not_descent",
+      "cyclic_shift_preserves_cycle_sum",
+      "Step",
+      "stepOk",
+      "bridgeOk",
+      "pathOk",
+      "erase",
+      "stepOk_erase",
+      "bridgeOk_erase",
+      "all_stepOk_erase",
+      "map_isEmpty",
+      "pathOk_erase",
+      "demoAuth",
+      "demoErased",
+      "both_paths_accept",
+      "applyAll",
+      "wordOf",
+      "ContEq",
+      "contEq_refl",
+      "contEq_symm",
+      "contEq_trans",
+      "contEq_in_kernel",
+      "contEq_stable",
+      "contEq_maximal",
+      "Tri",
+      "phiTri",
+      "translate",
+      "transFam",
+      "same_phi_split_by_translation",
+      "translation_splits_kernel"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean at sha256 cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+        "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+      }
+    ]
+  },
+  "current_contract": "484446e9770ddea9510c27c12dd30b8cd432ed89d0b187a1b6c436e6161a7a34",
+  "current_scoring": "b893190e1d3b93173985125cf206326211e0f295993c8742160c5e56b8a3eda0",
+  "contract_history": [
+    {
+      "sha256": "8b27fb67c7e027c1189a2bd3f0166992048260abfaac45f5dcadc3ddbc038f3f",
+      "bytes": 2435,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+          "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:026_operator_proposal_layer_for_finite_l1_obstruction_systems:lean4:Proposal",
+        "symbols": [
+          "sum3",
+          "phiCycle",
+          "gammaAllOnes",
+          "triangle_coboundary_sums_zero",
+          "gamma_independent_of_potential",
+          "phi_zero_implies_gamma_zero",
+          "exact_field_gamma_zero",
+          "chart1_is_coboundary",
+          "chart2_is_coboundary",
+          "global_cycle_obstructed",
+          "zero_cycle_exact",
+          "global_step_not_descent",
+          "cyclic_shift_preserves_cycle_sum",
+          "Step",
+          "stepOk",
+          "bridgeOk",
+          "pathOk",
+          "erase",
+          "stepOk_erase",
+          "bridgeOk_erase",
+          "all_stepOk_erase",
+          "map_isEmpty",
+          "pathOk_erase",
+          "demoAuth",
+          "demoErased",
+          "both_paths_accept",
+          "applyAll",
+          "wordOf",
+          "ContEq",
+          "contEq_refl",
+          "contEq_symm",
+          "contEq_trans",
+          "contEq_in_kernel",
+          "contEq_stable",
+          "contEq_maximal",
+          "Tri",
+          "phiTri",
+          "translate",
+          "transFam",
+          "same_phi_split_by_translation",
+          "translation_splits_kernel"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean at sha256 cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+            "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean\",\n    \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:026_operator_proposal_layer_for_finite_l1_obstruction_systems:lean4:Proposal\",\n  \"symbols\": [\n    \"sum3\",\n    \"phiCycle\",\n    \"gammaAllOnes\",\n    \"triangle_coboundary_sums_zero\",\n    \"gamma_independent_of_potential\",\n    \"phi_zero_implies_gamma_zero\",\n    \"exact_field_gamma_zero\",\n    \"chart1_is_coboundary\",\n    \"chart2_is_coboundary\",\n    \"global_cycle_obstructed\",\n    \"zero_cycle_exact\",\n    \"global_step_not_descent\",\n    \"cyclic_shift_preserves_cycle_sum\",\n    \"Step\",\n    \"stepOk\",\n    \"bridgeOk\",\n    \"pathOk\",\n    \"erase\",\n    \"stepOk_erase\",\n    \"bridgeOk_erase\",\n    \"all_stepOk_erase\",\n    \"map_isEmpty\",\n    \"pathOk_erase\",\n    \"demoAuth\",\n    \"demoErased\",\n    \"both_paths_accept\",\n    \"applyAll\",\n    \"wordOf\",\n    \"ContEq\",\n    \"contEq_refl\",\n    \"contEq_symm\",\n    \"contEq_trans\",\n    \"contEq_in_kernel\",\n    \"contEq_stable\",\n    \"contEq_maximal\",\n    \"Tri\",\n    \"phiTri\",\n    \"translate\",\n    \"transFam\",\n    \"same_phi_split_by_translation\",\n    \"translation_splits_kernel\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean at sha256 cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean\",\n      \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean"
+      ]
+    },
+    {
+      "sha256": "484446e9770ddea9510c27c12dd30b8cd432ed89d0b187a1b6c436e6161a7a34",
+      "bytes": 2395,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+          "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N026OperatorProposalLayerForFiniteL1ObstructionSystems:Lean4:Proposal",
+        "symbols": [
+          "sum3",
+          "phiCycle",
+          "gammaAllOnes",
+          "triangle_coboundary_sums_zero",
+          "gamma_independent_of_potential",
+          "phi_zero_implies_gamma_zero",
+          "exact_field_gamma_zero",
+          "chart1_is_coboundary",
+          "chart2_is_coboundary",
+          "global_cycle_obstructed",
+          "zero_cycle_exact",
+          "global_step_not_descent",
+          "cyclic_shift_preserves_cycle_sum",
+          "Step",
+          "stepOk",
+          "bridgeOk",
+          "pathOk",
+          "erase",
+          "stepOk_erase",
+          "bridgeOk_erase",
+          "all_stepOk_erase",
+          "map_isEmpty",
+          "pathOk_erase",
+          "demoAuth",
+          "demoErased",
+          "both_paths_accept",
+          "applyAll",
+          "wordOf",
+          "ContEq",
+          "contEq_refl",
+          "contEq_symm",
+          "contEq_trans",
+          "contEq_in_kernel",
+          "contEq_stable",
+          "contEq_maximal",
+          "Tri",
+          "phiTri",
+          "translate",
+          "transFam",
+          "same_phi_split_by_translation",
+          "translation_splits_kernel"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean at sha256 cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+            "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean\",\n    \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N026OperatorProposalLayerForFiniteL1ObstructionSystems:Lean4:Proposal\",\n  \"symbols\": [\n    \"sum3\",\n    \"phiCycle\",\n    \"gammaAllOnes\",\n    \"triangle_coboundary_sums_zero\",\n    \"gamma_independent_of_potential\",\n    \"phi_zero_implies_gamma_zero\",\n    \"exact_field_gamma_zero\",\n    \"chart1_is_coboundary\",\n    \"chart2_is_coboundary\",\n    \"global_cycle_obstructed\",\n    \"zero_cycle_exact\",\n    \"global_step_not_descent\",\n    \"cyclic_shift_preserves_cycle_sum\",\n    \"Step\",\n    \"stepOk\",\n    \"bridgeOk\",\n    \"pathOk\",\n    \"erase\",\n    \"stepOk_erase\",\n    \"bridgeOk_erase\",\n    \"all_stepOk_erase\",\n    \"map_isEmpty\",\n    \"pathOk_erase\",\n    \"demoAuth\",\n    \"demoErased\",\n    \"both_paths_accept\",\n    \"applyAll\",\n    \"wordOf\",\n    \"ContEq\",\n    \"contEq_refl\",\n    \"contEq_symm\",\n    \"contEq_trans\",\n    \"contEq_in_kernel\",\n    \"contEq_stable\",\n    \"contEq_maximal\",\n    \"Tri\",\n    \"phiTri\",\n    \"translate\",\n    \"transFam\",\n    \"same_phi_split_by_translation\",\n    \"translation_splits_kernel\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean at sha256 cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean\",\n      \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "bcf75ff3d630d379ecd0b4a8528be040a391a6a3ea813586a5edd0c1ac2c1f7b",
+      "bytes": 1396,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+          "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 196,
+          "size_bytes": 6024,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 41
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+            "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean\",\n    \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 196,\n    \"size_bytes\": 6024,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 41\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean\",\n      \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean"
+      ]
+    },
+    {
+      "sha256": "b893190e1d3b93173985125cf206326211e0f295993c8742160c5e56b8a3eda0",
+      "bytes": 1376,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+          "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 196,
+          "size_bytes": 6024,
+          "theorem_count": 24,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 41
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean",
+            "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean\",\n    \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 196,\n    \"size_bytes\": 6024,\n    \"theorem_count\": 24,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 41\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean\",\n      \"sha256\": \"cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4/Proposal.lean"
+      ]
+    }
+  ]
+}

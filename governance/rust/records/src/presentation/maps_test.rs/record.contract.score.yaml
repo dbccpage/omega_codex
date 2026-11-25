@@ -1,0 +1,170 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/presentation/maps_test.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/presentation/maps_test.rs",
+      "sha256": "cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-maps_test.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-12200 (OmegaCodex.ReadoutDescent): the maps test of Milestone 2, as a checker for a typed packet of finite presentations, carrier maps, readouts, claims and terms. What the checker decides...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Pres",
+      "CarrierMap",
+      "Expect",
+      "ClaimKind",
+      "Claim",
+      "Packet",
+      "Witness",
+      "Outcome",
+      "ClaimReport",
+      "validate",
+      "run",
+      "cyc",
+      "reduction",
+      "params",
+      "ZMOD_MODULE",
+      "zmod_packet",
+      "zmod_exists_packet",
+      "HIST_MODULE",
+      "phi_mod",
+      "ev_mod",
+      "histograms",
+      "histogram_packet",
+      "tick",
+      "descent",
+      "compression",
+      "exists_compression",
+      "consistent",
+      "go",
+      "divides",
+      "is_prime",
+      "nf_table"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1565,
+      "original_paths": [
+        "code/rust/src/presentation/maps_test.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/maps_test.rs\",\n    \"sha256\": \"cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-maps_test.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-12200 (OmegaCodex.ReadoutDescent): the maps test of Milestone 2, as a checker for a typed packet of finite presentations, carrier maps, readouts, claims and terms. What the checker decides...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Pres\",\n    \"CarrierMap\",\n    \"Expect\",\n    \"ClaimKind\",\n    \"Claim\",\n    \"Packet\",\n    \"Witness\",\n    \"Outcome\",\n    \"ClaimReport\",\n    \"validate\",\n    \"run\",\n    \"cyc\",\n    \"reduction\",\n    \"params\",\n    \"ZMOD_MODULE\",\n    \"zmod_packet\",\n    \"zmod_exists_packet\",\n    \"HIST_MODULE\",\n    \"phi_mod\",\n    \"ev_mod\",\n    \"histograms\",\n    \"histogram_packet\",\n    \"tick\",\n    \"descent\",\n    \"compression\",\n    \"exists_compression\",\n    \"consistent\",\n    \"go\",\n    \"divides\",\n    \"is_prime\",\n    \"nf_table\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/maps_test.rs",
+          "sha256": "cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-maps_test.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-12200 (OmegaCodex.ReadoutDescent): the maps test of Milestone 2, as a checker for a typed packet of finite presentations, carrier maps, readouts, claims and terms. What the checker decides...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Pres",
+          "CarrierMap",
+          "Expect",
+          "ClaimKind",
+          "Claim",
+          "Packet",
+          "Witness",
+          "Outcome",
+          "ClaimReport",
+          "validate",
+          "run",
+          "cyc",
+          "reduction",
+          "params",
+          "ZMOD_MODULE",
+          "zmod_packet",
+          "zmod_exists_packet",
+          "HIST_MODULE",
+          "phi_mod",
+          "ev_mod",
+          "histograms",
+          "histogram_packet",
+          "tick",
+          "descent",
+          "compression",
+          "exists_compression",
+          "consistent",
+          "go",
+          "divides",
+          "is_prime",
+          "nf_table"
+        ]
+      },
+      "sha256": "d0f94eedeef5f756ff264e032ef5d3910527a35ff5c663448b6580ca122ac78f"
+    }
+  ],
+  "current_contract": "d0f94eedeef5f756ff264e032ef5d3910527a35ff5c663448b6580ca122ac78f",
+  "current_scoring": "f7d91b270787213f9ade3bc75e269d12c2c9eb1da72ce7c4eb6ff13588ac6ab6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1282,
+      "original_paths": [
+        "code/rust/src/presentation/maps_test.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/maps_test.rs\",\n    \"sha256\": \"cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=199, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 25\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/maps_test.rs",
+          "sha256": "cdfb4274f0d10e5345ffad694726898ecd084edf21d0795d284d76f66fcef32b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=199, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 25
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "f7d91b270787213f9ade3bc75e269d12c2c9eb1da72ce7c4eb6ff13588ac6ab6"
+    }
+  ]
+}

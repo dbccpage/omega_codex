@@ -1,0 +1,177 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/workshop.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/workshop.rs",
+      "sha256": "061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-workshop.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Tests of the repair bench on real files and real processes. AuthorityEffect: None. Contract: urn:pfp-operads:workshop:tests:v1 The checks here are the host binary itself: `pfp_operad judge FIL...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "hex",
+      "scratch",
+      "total",
+      "judge",
+      "request",
+      "ran",
+      "codes",
+      "bench",
+      "opened",
+      "check",
+      "code_of",
+      "a_stored_answer_is_repaired_on_disk_and_the_source_is_untouched",
+      "a_record_keeps_what_each_check_printed",
+      "the_paper_negative_cases_are_told_apart_on_disk",
+      "a_run_never_writes_into_a_folder_that_exists",
+      "the_run_folder_must_be_new_and_outside_the_source_tree",
+      "a_source_is_a_regular_file_of_bounded_size_under_the_root",
+      "a_link_on_the_way_to_a_source_is_refused",
+      "opening_makes_the_working_copy_and_keeps_the_named_files",
+      "opening_refuses_a_bad_name_and_a_second_run_in_the_same_folder",
+      "keeping_a_record_makes_the_run_folder_when_capture_never_opened_it",
+      "read",
+      "a_head_is_filled_across_short_reads",
+      "a_working_copy_that_cannot_be_laid_out_is_refused",
+      "a_regular_file_that_cannot_be_read_is_refused_as_a_source",
+      "a_check_past_its_deadline_is_no_longer_running",
+      "a_check_cannot_read_what_the_host_is_given_on_input",
+      "a_check_named_pfp_operad_runs_the_host_the_bench_was_given",
+      "with_checks",
+      "folder_text",
+      "cli",
+      "the_binary_runs_a_repair_and_exits_by_outcome"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2294,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/workshop.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/workshop.rs\",\n    \"sha256\": \"061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-workshop.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Tests of the repair bench on real files and real processes. AuthorityEffect: None. Contract: urn:pfp-operads:workshop:tests:v1 The checks here are the host binary itself: `pfp_operad judge FIL...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"hex\",\n    \"scratch\",\n    \"total\",\n    \"judge\",\n    \"request\",\n    \"ran\",\n    \"codes\",\n    \"bench\",\n    \"opened\",\n    \"check\",\n    \"code_of\",\n    \"a_stored_answer_is_repaired_on_disk_and_the_source_is_untouched\",\n    \"a_record_keeps_what_each_check_printed\",\n    \"the_paper_negative_cases_are_told_apart_on_disk\",\n    \"a_run_never_writes_into_a_folder_that_exists\",\n    \"the_run_folder_must_be_new_and_outside_the_source_tree\",\n    \"a_source_is_a_regular_file_of_bounded_size_under_the_root\",\n    \"a_link_on_the_way_to_a_source_is_refused\",\n    \"opening_makes_the_working_copy_and_keeps_the_named_files\",\n    \"opening_refuses_a_bad_name_and_a_second_run_in_the_same_folder\",\n    \"keeping_a_record_makes_the_run_folder_when_capture_never_opened_it\",\n    \"read\",\n    \"a_head_is_filled_across_short_reads\",\n    \"a_working_copy_that_cannot_be_laid_out_is_refused\",\n    \"a_regular_file_that_cannot_be_read_is_refused_as_a_source\",\n    \"a_check_past_its_deadline_is_no_longer_running\",\n    \"a_check_cannot_read_what_the_host_is_given_on_input\",\n    \"a_check_named_pfp_operad_runs_the_host_the_bench_was_given\",\n    \"with_checks\",\n    \"folder_text\",\n    \"cli\",\n    \"the_binary_runs_a_repair_and_exits_by_outcome\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/workshop.rs",
+          "sha256": "061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-workshop.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Tests of the repair bench on real files and real processes. AuthorityEffect: None. Contract: urn:pfp-operads:workshop:tests:v1 The checks here are the host binary itself: `pfp_operad judge FIL...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "hex",
+          "scratch",
+          "total",
+          "judge",
+          "request",
+          "ran",
+          "codes",
+          "bench",
+          "opened",
+          "check",
+          "code_of",
+          "a_stored_answer_is_repaired_on_disk_and_the_source_is_untouched",
+          "a_record_keeps_what_each_check_printed",
+          "the_paper_negative_cases_are_told_apart_on_disk",
+          "a_run_never_writes_into_a_folder_that_exists",
+          "the_run_folder_must_be_new_and_outside_the_source_tree",
+          "a_source_is_a_regular_file_of_bounded_size_under_the_root",
+          "a_link_on_the_way_to_a_source_is_refused",
+          "opening_makes_the_working_copy_and_keeps_the_named_files",
+          "opening_refuses_a_bad_name_and_a_second_run_in_the_same_folder",
+          "keeping_a_record_makes_the_run_folder_when_capture_never_opened_it",
+          "read",
+          "a_head_is_filled_across_short_reads",
+          "a_working_copy_that_cannot_be_laid_out_is_refused",
+          "a_regular_file_that_cannot_be_read_is_refused_as_a_source",
+          "a_check_past_its_deadline_is_no_longer_running",
+          "a_check_cannot_read_what_the_host_is_given_on_input",
+          "a_check_named_pfp_operad_runs_the_host_the_bench_was_given",
+          "with_checks",
+          "folder_text",
+          "cli",
+          "the_binary_runs_a_repair_and_exits_by_outcome"
+        ]
+      },
+      "sha256": "365e5648fb6b449a8047feef30607339187ad830e9272c51ed8bc7f485dea62c"
+    }
+  ],
+  "current_contract": "365e5648fb6b449a8047feef30607339187ad830e9272c51ed8bc7f485dea62c",
+  "current_scoring": "21b7f365f6ac53b195a64e9c1153bc33769bcd342280ce2eda442c0e96033891",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1528,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/workshop.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/workshop.rs\",\n    \"sha256\": \"061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=22 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/workshop.rs\",\n      \"sha256\": \"061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 4\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/workshop.rs",
+          "sha256": "061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=22 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/workshop.rs",
+            "sha256": "061cf7743a363569cca604c41988fe59a71eeb7afdb382ccbb3c89ea951cf530"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 4
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "21b7f365f6ac53b195a64e9c1153bc33769bcd342280ce2eda442c0e96033891"
+    }
+  ]
+}

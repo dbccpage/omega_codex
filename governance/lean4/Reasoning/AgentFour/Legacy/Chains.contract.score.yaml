@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+      "sha256": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Chains.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+        "sha256": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/Chains.lean (302 lines, 12743 bytes): 19 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "follow",
+      "follow_derivable",
+      "follow_unique",
+      "follow_lt",
+      "run",
+      "WordOk",
+      "wordOk_tail",
+      "wordOk_head",
+      "run_append",
+      "run_lt",
+      "liftOp",
+      "word_in_clos",
+      "clos_word",
+      "E_iff",
+      "code",
+      "code_lt",
+      "code_inj",
+      "state",
+      "wordOk_take",
+      "cut",
+      "shorten",
+      "bounded_shorten",
+      "words",
+      "mem_words",
+      "NoChain",
+      "noChain_iff",
+      "E_iff_noChain"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1474,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Chains.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chains.lean\",\n    \"sha256\": \"32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Chains.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chains.lean\",\n      \"sha256\": \"32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/Chains.lean (302 lines, 12743 bytes): 19 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"follow\",\n    \"follow_derivable\",\n    \"follow_unique\",\n    \"follow_lt\",\n    \"run\",\n    \"WordOk\",\n    \"wordOk_tail\",\n    \"wordOk_head\",\n    \"run_append\",\n    \"run_lt\",\n    \"liftOp\",\n    \"word_in_clos\",\n    \"clos_word\",\n    \"E_iff\",\n    \"code\",\n    \"code_lt\",\n    \"code_inj\",\n    \"state\",\n    \"wordOk_take\",\n    \"cut\",\n    \"shorten\",\n    \"bounded_shorten\",\n    \"words\",\n    \"mem_words\",\n    \"NoChain\",\n    \"noChain_iff\",\n    \"E_iff_noChain\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+          "sha256": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/Chains.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+            "sha256": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/Chains.lean (302 lines, 12743 bytes): 19 theorems/lemmas, 8 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "follow",
+          "follow_derivable",
+          "follow_unique",
+          "follow_lt",
+          "run",
+          "WordOk",
+          "wordOk_tail",
+          "wordOk_head",
+          "run_append",
+          "run_lt",
+          "liftOp",
+          "word_in_clos",
+          "clos_word",
+          "E_iff",
+          "code",
+          "code_lt",
+          "code_inj",
+          "state",
+          "wordOk_take",
+          "cut",
+          "shorten",
+          "bounded_shorten",
+          "words",
+          "mem_words",
+          "NoChain",
+          "noChain_iff",
+          "E_iff_noChain"
+        ]
+      },
+      "sha256": "fb3ee71ba0b01314e5723b48e5172d6fb580ea2f7f0a8ede425797614cadc6b3"
+    }
+  ],
+  "current_contract": "fb3ee71ba0b01314e5723b48e5172d6fb580ea2f7f0a8ede425797614cadc6b3",
+  "current_scoring": "20a0971d7436c07d975d246711f85448fe1944f6762a2fd766cdf65e2a636675",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1027,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/Chains.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chains.lean\",\n    \"sha256\": \"32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/Chains.lean\",\n      \"sha256\": \"32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 8,\n    \"line_count\": 302,\n    \"size_bytes\": 12743,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+          "sha256": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/Chains.lean",
+            "sha256": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 8,
+          "line_count": 302,
+          "size_bytes": 12743,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "20a0971d7436c07d975d246711f85448fe1944f6762a2fd766cdf65e2a636675"
+    }
+  ]
+}

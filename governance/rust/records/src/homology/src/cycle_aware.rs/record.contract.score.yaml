@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/homology/src/cycle_aware.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/homology/src/cycle_aware.rs",
+      "sha256": "4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:cycle_aware.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/homology/src/cycle_aware.rs and live SHA-256 4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/homology/src/cycle_aware.rs in crate engine_homology.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "XiWitnessError",
+      "XiWitness",
+      "try_compute_xi_witness",
+      "XiDiagnosticError",
+      "XiDiagnostic",
+      "XiDiagnosticFunctional",
+      "CorrectionStrategy",
+      "CycleAwareConfig",
+      "CycleCorrectableState",
+      "apply_correction"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1266,
+      "original_paths": [
+        "code/rust/src/homology/src/cycle_aware.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/cycle_aware.rs\",\n    \"sha256\": \"4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_homology:src:homology:src:cycle_aware.rs\",\n  \"purpose\": \"Rust source module code/rust/src/homology/src/cycle_aware.rs in crate engine_homology.\",\n  \"symbols\": [\n    \"XiWitnessError\",\n    \"XiWitness\",\n    \"try_compute_xi_witness\",\n    \"XiDiagnosticError\",\n    \"XiDiagnostic\",\n    \"XiDiagnosticFunctional\",\n    \"CorrectionStrategy\",\n    \"CycleAwareConfig\",\n    \"CycleCorrectableState\",\n    \"apply_correction\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/homology/src/cycle_aware.rs and live SHA-256 4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/cycle_aware.rs",
+          "sha256": "4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:cycle_aware.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/homology/src/cycle_aware.rs and live SHA-256 4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/homology/src/cycle_aware.rs in crate engine_homology.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "XiWitnessError",
+          "XiWitness",
+          "try_compute_xi_witness",
+          "XiDiagnosticError",
+          "XiDiagnostic",
+          "XiDiagnosticFunctional",
+          "CorrectionStrategy",
+          "CycleAwareConfig",
+          "CycleCorrectableState",
+          "apply_correction"
+        ]
+      },
+      "sha256": "559c79079f71a1d6a1c55977bc73a21888b5c89a92fdbfa46e2afc9a27dfb8d7"
+    }
+  ],
+  "current_contract": "559c79079f71a1d6a1c55977bc73a21888b5c89a92fdbfa46e2afc9a27dfb8d7",
+  "current_scoring": "0d20b87b7623f14c14a1a65104e3c74ab396beb63e50258132f7ff46d131dbf6",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1825,
+      "original_paths": [
+        "code/rust/src/homology/src/cycle_aware.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/cycle_aware.rs\",\n    \"sha256\": \"4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:cycle_aware.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=42, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 310,\n    \"file_total_ccn\": 57,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 42,\n    \"max_nesting\": 3,\n    \"method_count\": 25\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/homology/src/cycle_aware.rs\",\n      \"sha256\": \"4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/cycle_aware.rs",
+          "sha256": "4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:cycle_aware.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=8, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=42, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/homology/src/cycle_aware.rs",
+            "sha256": "4c3fbf3a54618bbb2771cf268e92ade83307ab2a68449add53dc9983a5f76e68"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 42,
+          "file_max_ccn": 7,
+          "file_nloc": 310,
+          "file_total_ccn": 57,
+          "max_nesting": 3,
+          "method_count": 25
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "0d20b87b7623f14c14a1a65104e3c74ab396beb63e50258132f7ff46d131dbf6"
+    }
+  ]
+}

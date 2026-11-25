@@ -3,40 +3,37 @@
   "artifact": "code/rust/src/finite_probability/marginal_compatibility.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
-      "sha256": "04d34a1fc003dfa7daaa450d376fa5290c2c8e47727863009446bb19d5e5784c"
+      "sha256": "eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/marginal_compatibility.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:marginal_compatibility",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
-        "sha256": "04d34a1fc003dfa7daaa450d376fa5290c2c8e47727863009446bb19d5e5784c"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        "sha256": "eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Finite rational marginal compatibility and minimax L1 repair formulation. Owns the probability model and LP reduction; generic solvers stay outside.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "04d34a1fc003dfa7daaa450d376fa5290c2c8e47727863009446bb19d5e5784c",
-    "subject": "code/rust/src/finite_probability/marginal_compatibility.rs"
+    "symbols": [
+      "MarginalError",
+      "MarginalScenario",
+      "RepairProgram",
+      "SamplingBound",
+      "iid_l1_sampling_bound",
+      "joint_sampling_failure"
+    ]
   },
   "contract_history": [
     {
@@ -114,10 +111,51 @@
         "subject": "code/rust/src/finite_probability/marginal_compatibility.rs"
       },
       "sha256": "63d28a455b3ebce9fa1769654912a425f20cfa6404afc7a714c5f5b8c6294f12"
+    },
+    {
+      "bytes": 1337,
+      "original_paths": [
+        "code/rust/src/finite_probability/marginal_compatibility.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/marginal_compatibility.rs\",\n    \"sha256\": \"eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/marginal_compatibility.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:marginal_compatibility\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Finite rational marginal compatibility and minimax L1 repair formulation. Owns the probability model and LP reduction; generic solvers stay outside.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MarginalError\",\n    \"MarginalScenario\",\n    \"RepairProgram\",\n    \"SamplingBound\",\n    \"iid_l1_sampling_bound\",\n    \"joint_sampling_failure\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/marginal_compatibility.rs\",\n      \"sha256\": \"eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
+          "sha256": "eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/marginal_compatibility.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:marginal_compatibility",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
+            "sha256": "eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Finite rational marginal compatibility and minimax L1 repair formulation. Owns the probability model and LP reduction; generic solvers stay outside.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MarginalError",
+          "MarginalScenario",
+          "RepairProgram",
+          "SamplingBound",
+          "iid_l1_sampling_bound",
+          "joint_sampling_failure"
+        ]
+      },
+      "sha256": "0e83815b082dbf3d844d3f63b56545a5e07fc40922ce685015c5df27af8114b1"
     }
   ],
-  "current_contract": "63d28a455b3ebce9fa1769654912a425f20cfa6404afc7a714c5f5b8c6294f12",
-  "current_scoring": "38d4614819b3cb42c01813356d1ab204d66be438c0fb9cb2eabf321747b13e3d",
+  "current_contract": "0e83815b082dbf3d844d3f63b56545a5e07fc40922ce685015c5df27af8114b1",
+  "current_scoring": "324052441425d8784c9ab4a0f4c86e98e0acf425eae08ea1b865e35de5ebf96f",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/marginal_compatibility.rs.contract.yaml": "b12af8a9a46dffd445d12b7dcd227906995856eae9eda720dfa0b139011c143a",
@@ -335,6 +373,63 @@
         "score_token": null
       },
       "sha256": "38d4614819b3cb42c01813356d1ab204d66be438c0fb9cb2eabf321747b13e3d"
+    },
+    {
+      "bytes": 1644,
+      "original_paths": [
+        "code/rust/src/finite_probability/marginal_compatibility.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/marginal_compatibility.rs\",\n    \"sha256\": \"eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=57, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/marginal_compatibility.rs\",\n      \"sha256\": \"eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=366, methods=26, public_symbols=6).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 57,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 366,\n    \"max_nesting\": 5,\n    \"own_tests\": 2,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
+          "sha256": "eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=2, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=57, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/marginal_compatibility.rs",
+            "sha256": "eda050e6c5793c1c53e49d1a8d7e6155e86dab3611d4c20ed3013a84e7ea6d16"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=366, methods=26, public_symbols=6).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 57,
+          "file_max_ccn": 9,
+          "file_nloc": 366,
+          "max_nesting": 5,
+          "own_tests": 2
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "324052441425d8784c9ab4a0f4c86e98e0acf425eae08ea1b865e35de5ebf96f"
     }
   ]
 }

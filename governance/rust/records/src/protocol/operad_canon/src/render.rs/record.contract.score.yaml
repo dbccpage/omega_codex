@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/operad_canon/src/render.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/operad_canon/src/render.rs",
+      "sha256": "80a958b5b55e5247cf11173c1bda4f2a08e7ec0dbe0efac0bc72d8725cdaf60d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_operad_canon:code-rust-src-protocol-operad_canon-src-render.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Render the operad table into deterministic JSON and Python consumer formats. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "JSON_PATH",
+      "SCHEMA_VERSION",
+      "to_json",
+      "member_name",
+      "to_python",
+      "quote",
+      "list",
+      "json_entry",
+      "constant_name",
+      "py_optional"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1161,
+      "original_paths": [
+        "code/rust/src/protocol/operad_canon/src/render.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operad_canon/src/render.rs\",\n    \"sha256\": \"80a958b5b55e5247cf11173c1bda4f2a08e7ec0dbe0efac0bc72d8725cdaf60d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_operad_canon:code-rust-src-protocol-operad_canon-src-render.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Render the operad table into deterministic JSON and Python consumer formats. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"JSON_PATH\",\n    \"SCHEMA_VERSION\",\n    \"to_json\",\n    \"member_name\",\n    \"to_python\",\n    \"quote\",\n    \"list\",\n    \"json_entry\",\n    \"constant_name\",\n    \"py_optional\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operad_canon/src/render.rs",
+          "sha256": "80a958b5b55e5247cf11173c1bda4f2a08e7ec0dbe0efac0bc72d8725cdaf60d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_operad_canon:code-rust-src-protocol-operad_canon-src-render.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Render the operad table into deterministic JSON and Python consumer formats. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "JSON_PATH",
+          "SCHEMA_VERSION",
+          "to_json",
+          "member_name",
+          "to_python",
+          "quote",
+          "list",
+          "json_entry",
+          "constant_name",
+          "py_optional"
+        ]
+      },
+      "sha256": "04353070cc7d1c56d4470bf80132927d228c40f18135c5182173baa098db68f0"
+    }
+  ],
+  "current_contract": "04353070cc7d1c56d4470bf80132927d228c40f18135c5182173baa098db68f0",
+  "current_scoring": "c7b501c23c377eebebb60106a7dc30962fa3727ec41fbed298b081ef18bcd4fa",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1474,
+      "original_paths": [
+        "code/rust/src/protocol/operad_canon/src/render.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operad_canon/src/render.rs\",\n    \"sha256\": \"80a958b5b55e5247cf11173c1bda4f2a08e7ec0dbe0efac0bc72d8725cdaf60d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=27, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/operad_canon/tests/canon.rs\",\n      \"sha256\": \"41033f0e6971c91a1953cd014b89c471217963057c3ffe313c0d65f46d431986\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operad_canon/src/render.rs",
+          "sha256": "80a958b5b55e5247cf11173c1bda4f2a08e7ec0dbe0efac0bc72d8725cdaf60d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=4; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=27, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/operad_canon/tests/canon.rs",
+            "sha256": "41033f0e6971c91a1953cd014b89c471217963057c3ffe313c0d65f46d431986"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c7b501c23c377eebebb60106a7dc30962fa3727ec41fbed298b081ef18bcd4fa"
+    }
+  ]
+}

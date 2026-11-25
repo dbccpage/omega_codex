@@ -1,0 +1,249 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+      "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:CurvedDerivationStandalone",
+    "symbols": [
+      "QuadRestrictionOpCore",
+      "Operator1CochainCore",
+      "curvatureDCB",
+      "curvatureDCA",
+      "curvatureDBA",
+      "curvatureCBA",
+      "delta2",
+      "delta1_CBA",
+      "delta1_DCB",
+      "delta1_DCA",
+      "delta1_DBA",
+      "commutatorKT",
+      "delta2_delta1",
+      "delta2_delta1_eq_commutator_core"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean at sha256 ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+        "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc"
+      }
+    ]
+  },
+  "current_contract": "9404040637e3e7f044196b9cc519279b52325794993e926904f08224acdc734b",
+  "current_scoring": "ec76b50781f618ab84c9c9c948ae06e5a5eaded9c3e15717ff45c805b34e9d7c",
+  "contract_history": [
+    {
+      "sha256": "83e22321ea541fb8f62b4d23be37eacd8c9e943eb2ecc766e9f22eecf15fd0ff",
+      "bytes": 2015,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean",
+          "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects:lean4:CurvedDerivationStandalone",
+        "symbols": [
+          "QuadRestrictionOpCore",
+          "Operator1CochainCore",
+          "curvatureDCB",
+          "curvatureDCA",
+          "curvatureDBA",
+          "curvatureCBA",
+          "delta2",
+          "delta1_CBA",
+          "delta1_DCB",
+          "delta1_DCA",
+          "delta1_DBA",
+          "commutatorKT",
+          "delta2_delta1",
+          "delta2_delta1_eq_commutator_core"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean at sha256 ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean",
+            "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean\",\n    \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects:lean4:CurvedDerivationStandalone\",\n  \"symbols\": [\n    \"QuadRestrictionOpCore\",\n    \"Operator1CochainCore\",\n    \"curvatureDCB\",\n    \"curvatureDCA\",\n    \"curvatureDBA\",\n    \"curvatureCBA\",\n    \"delta2\",\n    \"delta1_CBA\",\n    \"delta1_DCB\",\n    \"delta1_DCA\",\n    \"delta1_DBA\",\n    \"commutatorKT\",\n    \"delta2_delta1\",\n    \"delta2_delta1_eq_commutator_core\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean at sha256 ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean\",\n      \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean"
+      ]
+    },
+    {
+      "sha256": "9404040637e3e7f044196b9cc519279b52325794993e926904f08224acdc734b",
+      "bytes": 1963,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+          "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:CurvedDerivationStandalone",
+        "symbols": [
+          "QuadRestrictionOpCore",
+          "Operator1CochainCore",
+          "curvatureDCB",
+          "curvatureDCA",
+          "curvatureDBA",
+          "curvatureCBA",
+          "delta2",
+          "delta1_CBA",
+          "delta1_DCB",
+          "delta1_DCA",
+          "delta1_DBA",
+          "commutatorKT",
+          "delta2_delta1",
+          "delta2_delta1_eq_commutator_core"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean at sha256 ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+            "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean\",\n    \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects:Lean4:CurvedDerivationStandalone\",\n  \"symbols\": [\n    \"QuadRestrictionOpCore\",\n    \"Operator1CochainCore\",\n    \"curvatureDCB\",\n    \"curvatureDCA\",\n    \"curvatureDBA\",\n    \"curvatureCBA\",\n    \"delta2\",\n    \"delta1_CBA\",\n    \"delta1_DCB\",\n    \"delta1_DCA\",\n    \"delta1_DBA\",\n    \"commutatorKT\",\n    \"delta2_delta1\",\n    \"delta2_delta1_eq_commutator_core\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean at sha256 ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean\",\n      \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "0fe7ff67faefc9a38fc8e730ae5168d971195f46b0cc542ec775b15cba19f3e5",
+      "bytes": 1482,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean",
+          "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 91,
+          "size_bytes": 2890,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean",
+            "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean\",\n    \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 91,\n    \"size_bytes\": 2890,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean\",\n      \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivationStandalone.lean"
+      ]
+    },
+    {
+      "sha256": "ec76b50781f618ab84c9c9c948ae06e5a5eaded9c3e15717ff45c805b34e9d7c",
+      "bytes": 1456,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+          "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 91,
+          "size_bytes": 2890,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 14
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean",
+            "sha256": "ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean\",\n    \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 91,\n    \"size_bytes\": 2890,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 14\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean\",\n      \"sha256\": \"ad3105a9e1ad5fb1162f2b248c7628dff928f2945108dde0634ae6cdbc74bddc\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvedDerivationStandalone.lean"
+      ]
+    }
+  ]
+}

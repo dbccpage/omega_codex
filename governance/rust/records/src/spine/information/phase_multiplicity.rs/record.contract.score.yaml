@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/phase_multiplicity.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/phase_multiplicity.rs",
+      "sha256": "05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_multiplicity.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-111. Reversal-invariant readouts separate at most N/2 + 1 values: an involution orbit count. Lean module mirrored: `WitnessedDifference.PhaseMultiplicity` (`lean4/WitnessedDifference/Phase...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "neg",
+      "rep",
+      "invariant",
+      "orbit_count",
+      "realizable",
+      "max_separated_brute",
+      "mu4_readout",
+      "involution_and_orbits",
+      "multiplicity_bound_exhaustive",
+      "named_cases",
+      "hypotheses_needed",
+      "mu4_fixture"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1330,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_multiplicity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_multiplicity.rs\",\n    \"sha256\": \"05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_multiplicity.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-111. Reversal-invariant readouts separate at most N/2 + 1 values: an involution orbit count. Lean module mirrored: `WitnessedDifference.PhaseMultiplicity` (`lean4/WitnessedDifference/Phase...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"neg\",\n    \"rep\",\n    \"invariant\",\n    \"orbit_count\",\n    \"realizable\",\n    \"max_separated_brute\",\n    \"mu4_readout\",\n    \"involution_and_orbits\",\n    \"multiplicity_bound_exhaustive\",\n    \"named_cases\",\n    \"hypotheses_needed\",\n    \"mu4_fixture\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_multiplicity.rs",
+          "sha256": "05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_multiplicity.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-111. Reversal-invariant readouts separate at most N/2 + 1 values: an involution orbit count. Lean module mirrored: `WitnessedDifference.PhaseMultiplicity` (`lean4/WitnessedDifference/Phase...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "neg",
+          "rep",
+          "invariant",
+          "orbit_count",
+          "realizable",
+          "max_separated_brute",
+          "mu4_readout",
+          "involution_and_orbits",
+          "multiplicity_bound_exhaustive",
+          "named_cases",
+          "hypotheses_needed",
+          "mu4_fixture"
+        ]
+      },
+      "sha256": "4aacb2844c7bced9645200ce8a837170caddd90689feff13fc344209e5fc51c7"
+    }
+  ],
+  "current_contract": "4aacb2844c7bced9645200ce8a837170caddd90689feff13fc344209e5fc51c7",
+  "current_scoring": "a855f9353632a5a8c4cf662b53a75dba5ffb79ec06de109cd788455adb37be75",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1505,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_multiplicity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_multiplicity.rs\",\n    \"sha256\": \"05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/phase_multiplicity.rs\",\n      \"sha256\": \"05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_multiplicity.rs",
+          "sha256": "05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/phase_multiplicity.rs",
+            "sha256": "05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "a855f9353632a5a8c4cf662b53a75dba5ffb79ec06de109cd788455adb37be75"
+    }
+  ]
+}

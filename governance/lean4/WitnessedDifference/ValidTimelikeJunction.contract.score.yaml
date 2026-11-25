@@ -1,0 +1,278 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+  "assurance": "Generated canonical Lean 4 companion bound to live source SHA-256 and SCORING.md v2.0.0 metrics.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+      "sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac"
+    },
+    "boundaries": [
+      "Constructive Lean 4.33.0 module verified by dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json (0 sorry, 0 axiom declarations); propext/Quot.sound only.",
+      "AuthorityEffect is None; companion records verified static and receipt metrics without extending claim scope."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ValidTimelikeJunction.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+        "sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac"
+      },
+      {
+        "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",
+        "sha256": "5ad6d8154f8db11e94ae1e32bb5986e0c8e78ac1dff3b625140003f91cee2b45"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ValidTimelikeJunction.lean (787 lines, 33348 bytes): 25 theorems/lemmas, 48 defs/abbrevs, 14 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LorentzLeg",
+      "LegUV",
+      "junctionCrossUV",
+      "valid_timelike_sq_and_pos",
+      "leg_uv_product_eq_dtau_sq",
+      "junctionCrossUV_twice_eq_uv",
+      "arm_interval_eq_dtau_sq_plus_cross",
+      "Pt3",
+      "S3",
+      "evalS3",
+      "ofTripleS3",
+      "mulS3",
+      "invS3",
+      "commS3",
+      "signS3",
+      "e0OverlapS3",
+      "allS3",
+      "VertexGauge",
+      "PlaquetteConnection",
+      "PhaseMu4",
+      "phaseRealCos",
+      "mulS3_assoc",
+      "invS3_mul_cancel_left",
+      "cancelMidS3",
+      "cancelMid2S3",
+      "hol_regauge_raw",
+      "plaquette_holonomy_regauge_conjugation",
+      "conj_e_eq_e",
+      "conj_c021_props",
+      "TimelikeInterferometerPi",
+      "ValidTimelikePi",
+      "properTimeDiff",
+      "closedLoopPPlusNum4",
+      "ArmJunctionUV",
+      "armJunctionUV",
+      "BareLeg",
+      "bareLeg_leBool_total",
+      "bareLeg_leBool_antisymm",
+      "bareLeg_leBool_trans",
+      "insertLeg",
+      "insertLeg_comm",
+      "sortBareLegs",
+      "sortBareLegs_swap01",
+      "sortBareLegs_swap12",
+      "sortBareLegs_swap23",
+      "UnorderedLegBag",
+      "q_bag_bare",
+      "lorentzLeg_flipDx_toBare",
+      "q_bag_bare_invariances",
+      "PiShadowTerms",
+      "fullShadowTerms",
+      "srOnlyTerms",
+      "SRShadowView",
+      "projectSR",
+      "GRShadowView",
+      "projectGR",
+      "piFlatD",
+      "piFlatB",
+      "piTidalD",
+      "valid_timelike_junction_sep",
+      "sr_only_terms_loses_gr_readout",
+      "regauge_invariance_across_all_vertex_gauges",
+      "ecHomeLeg",
+      "ecTravelerOutLeg",
+      "ecTravelerBackLeg",
+      "armGraph",
+      "upperArmWalk",
+      "lowerArmWalk",
+      "piFlatBClockReading",
+      "unitClock",
+      "encounter_clocks_uv_calibration_bridge"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3081,
+      "original_paths": [
+        "lean4/WitnessedDifference/ValidTimelikeJunction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ValidTimelikeJunction.lean\",\n    \"sha256\": \"7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac\"\n  },\n  \"boundaries\": [\n    \"Constructive Lean 4.33.0 module verified by dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json (0 sorry, 0 axiom declarations); propext/Quot.sound only.\",\n    \"AuthorityEffect is None; companion records verified static and receipt metrics without extending claim scope.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ValidTimelikeJunction.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ValidTimelikeJunction.lean\",\n      \"sha256\": \"7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac\"\n    },\n    {\n      \"path\": \"dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json\",\n      \"sha256\": \"5ad6d8154f8db11e94ae1e32bb5986e0c8e78ac1dff3b625140003f91cee2b45\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ValidTimelikeJunction.lean (787 lines, 33348 bytes): 25 theorems/lemmas, 48 defs/abbrevs, 14 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LorentzLeg\",\n    \"LegUV\",\n    \"junctionCrossUV\",\n    \"valid_timelike_sq_and_pos\",\n    \"leg_uv_product_eq_dtau_sq\",\n    \"junctionCrossUV_twice_eq_uv\",\n    \"arm_interval_eq_dtau_sq_plus_cross\",\n    \"Pt3\",\n    \"S3\",\n    \"evalS3\",\n    \"ofTripleS3\",\n    \"mulS3\",\n    \"invS3\",\n    \"commS3\",\n    \"signS3\",\n    \"e0OverlapS3\",\n    \"allS3\",\n    \"VertexGauge\",\n    \"PlaquetteConnection\",\n    \"PhaseMu4\",\n    \"phaseRealCos\",\n    \"mulS3_assoc\",\n    \"invS3_mul_cancel_left\",\n    \"cancelMidS3\",\n    \"cancelMid2S3\",\n    \"hol_regauge_raw\",\n    \"plaquette_holonomy_regauge_conjugation\",\n    \"conj_e_eq_e\",\n    \"conj_c021_props\",\n    \"TimelikeInterferometerPi\",\n    \"ValidTimelikePi\",\n    \"properTimeDiff\",\n    \"closedLoopPPlusNum4\",\n    \"ArmJunctionUV\",\n    \"armJunctionUV\",\n    \"BareLeg\",\n    \"bareLeg_leBool_total\",\n    \"bareLeg_leBool_antisymm\",\n    \"bareLeg_leBool_trans\",\n    \"insertLeg\",\n    \"insertLeg_comm\",\n    \"sortBareLegs\",\n    \"sortBareLegs_swap01\",\n    \"sortBareLegs_swap12\",\n    \"sortBareLegs_swap23\",\n    \"UnorderedLegBag\",\n    \"q_bag_bare\",\n    \"lorentzLeg_flipDx_toBare\",\n    \"q_bag_bare_invariances\",\n    \"PiShadowTerms\",\n    \"fullShadowTerms\",\n    \"srOnlyTerms\",\n    \"SRShadowView\",\n    \"projectSR\",\n    \"GRShadowView\",\n    \"projectGR\",\n    \"piFlatD\",\n    \"piFlatB\",\n    \"piTidalD\",\n    \"valid_timelike_junction_sep\",\n    \"sr_only_terms_loses_gr_readout\",\n    \"regauge_invariance_across_all_vertex_gauges\",\n    \"ecHomeLeg\",\n    \"ecTravelerOutLeg\",\n    \"ecTravelerBackLeg\",\n    \"armGraph\",\n    \"upperArmWalk\",\n    \"lowerArmWalk\",\n    \"piFlatBClockReading\",\n    \"unitClock\",\n    \"encounter_clocks_uv_calibration_bridge\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+          "sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac"
+        },
+        "boundaries": [
+          "Constructive Lean 4.33.0 module verified by dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json (0 sorry, 0 axiom declarations); propext/Quot.sound only.",
+          "AuthorityEffect is None; companion records verified static and receipt metrics without extending claim scope."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ValidTimelikeJunction.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+            "sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac"
+          },
+          {
+            "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",
+            "sha256": "5ad6d8154f8db11e94ae1e32bb5986e0c8e78ac1dff3b625140003f91cee2b45"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ValidTimelikeJunction.lean (787 lines, 33348 bytes): 25 theorems/lemmas, 48 defs/abbrevs, 14 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LorentzLeg",
+          "LegUV",
+          "junctionCrossUV",
+          "valid_timelike_sq_and_pos",
+          "leg_uv_product_eq_dtau_sq",
+          "junctionCrossUV_twice_eq_uv",
+          "arm_interval_eq_dtau_sq_plus_cross",
+          "Pt3",
+          "S3",
+          "evalS3",
+          "ofTripleS3",
+          "mulS3",
+          "invS3",
+          "commS3",
+          "signS3",
+          "e0OverlapS3",
+          "allS3",
+          "VertexGauge",
+          "PlaquetteConnection",
+          "PhaseMu4",
+          "phaseRealCos",
+          "mulS3_assoc",
+          "invS3_mul_cancel_left",
+          "cancelMidS3",
+          "cancelMid2S3",
+          "hol_regauge_raw",
+          "plaquette_holonomy_regauge_conjugation",
+          "conj_e_eq_e",
+          "conj_c021_props",
+          "TimelikeInterferometerPi",
+          "ValidTimelikePi",
+          "properTimeDiff",
+          "closedLoopPPlusNum4",
+          "ArmJunctionUV",
+          "armJunctionUV",
+          "BareLeg",
+          "bareLeg_leBool_total",
+          "bareLeg_leBool_antisymm",
+          "bareLeg_leBool_trans",
+          "insertLeg",
+          "insertLeg_comm",
+          "sortBareLegs",
+          "sortBareLegs_swap01",
+          "sortBareLegs_swap12",
+          "sortBareLegs_swap23",
+          "UnorderedLegBag",
+          "q_bag_bare",
+          "lorentzLeg_flipDx_toBare",
+          "q_bag_bare_invariances",
+          "PiShadowTerms",
+          "fullShadowTerms",
+          "srOnlyTerms",
+          "SRShadowView",
+          "projectSR",
+          "GRShadowView",
+          "projectGR",
+          "piFlatD",
+          "piFlatB",
+          "piTidalD",
+          "valid_timelike_junction_sep",
+          "sr_only_terms_loses_gr_readout",
+          "regauge_invariance_across_all_vertex_gauges",
+          "ecHomeLeg",
+          "ecTravelerOutLeg",
+          "ecTravelerBackLeg",
+          "armGraph",
+          "upperArmWalk",
+          "lowerArmWalk",
+          "piFlatBClockReading",
+          "unitClock",
+          "encounter_clocks_uv_calibration_bridge"
+        ]
+      },
+      "sha256": "076dcd5a204bcc07d25ef784945bcd4596c95ff0b118b7e903317cfd2442273e"
+    }
+  ],
+  "current_contract": "076dcd5a204bcc07d25ef784945bcd4596c95ff0b118b7e903317cfd2442273e",
+  "current_scoring": "f9092227b4f42b06314822d121d8860fb39ba9ff319b31639f26abb6dcb515ce",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1245,
+      "original_paths": [
+        "lean4/WitnessedDifference/ValidTimelikeJunction.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ValidTimelikeJunction.lean\",\n    \"sha256\": \"7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac\"\n  },\n  \"composite_grade\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ValidTimelikeJunction.lean\",\n      \"sha256\": \"7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac\"\n    },\n    {\n      \"path\": \"dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json\",\n      \"sha256\": \"5ad6d8154f8db11e94ae1e32bb5986e0c8e78ac1dff3b625140003f91cee2b45\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 48,\n    \"line_count\": 787,\n    \"size_bytes\": 33348,\n    \"sorry_count\": 0,\n    \"struct_count\": 14,\n    \"theorem_count\": 25\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4C\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+          "sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac"
+        },
+        "composite_grade": "C",
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ValidTimelikeJunction.lean",
+            "sha256": "7806055a884259a1da57205ce9ba231fec6925ba8085ec017516ee848dfedeac"
+          },
+          {
+            "path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json",
+            "sha256": "5ad6d8154f8db11e94ae1e32bb5986e0c8e78ac1dff3b625140003f91cee2b45"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 48,
+          "line_count": 787,
+          "size_bytes": 33348,
+          "sorry_count": 0,
+          "struct_count": 14,
+          "theorem_count": 25
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4C"
+      },
+      "sha256": "f9092227b4f42b06314822d121d8860fb39ba9ff319b31639f26abb6dcb515ce"
+    }
+  ]
+}

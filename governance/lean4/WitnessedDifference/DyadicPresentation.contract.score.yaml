@@ -1,0 +1,154 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/DyadicPresentation.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+      "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicPresentation.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+        "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/DyadicPresentation.lean (86 lines, 2856 bytes): 15 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "order",
+      "order_positive",
+      "inclusion_bound",
+      "inclusion_injective",
+      "inclusion_addition",
+      "pairing_inclusion",
+      "pairing_restriction",
+      "restriction_bound",
+      "restriction_composition",
+      "lower_extension_restricts",
+      "upper_extension_restricts",
+      "extensions_in_carrier",
+      "extensions_distinct",
+      "restriction_fiber",
+      "tower_pairing",
+      "no_unique_adjacent_extension"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1471,
+      "original_paths": [
+        "lean4/WitnessedDifference/DyadicPresentation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DyadicPresentation.lean\",\n    \"sha256\": \"1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DyadicPresentation.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DyadicPresentation.lean\",\n      \"sha256\": \"1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/DyadicPresentation.lean (86 lines, 2856 bytes): 15 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"order\",\n    \"order_positive\",\n    \"inclusion_bound\",\n    \"inclusion_injective\",\n    \"inclusion_addition\",\n    \"pairing_inclusion\",\n    \"pairing_restriction\",\n    \"restriction_bound\",\n    \"restriction_composition\",\n    \"lower_extension_restricts\",\n    \"upper_extension_restricts\",\n    \"extensions_in_carrier\",\n    \"extensions_distinct\",\n    \"restriction_fiber\",\n    \"tower_pairing\",\n    \"no_unique_adjacent_extension\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+          "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicPresentation.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+            "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/DyadicPresentation.lean (86 lines, 2856 bytes): 15 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "order",
+          "order_positive",
+          "inclusion_bound",
+          "inclusion_injective",
+          "inclusion_addition",
+          "pairing_inclusion",
+          "pairing_restriction",
+          "restriction_bound",
+          "restriction_composition",
+          "lower_extension_restricts",
+          "upper_extension_restricts",
+          "extensions_in_carrier",
+          "extensions_distinct",
+          "restriction_fiber",
+          "tower_pairing",
+          "no_unique_adjacent_extension"
+        ]
+      },
+      "sha256": "aca54fb59b8861986813b068c455e7677c49bdeda823fe80cc489c1b457c66f5"
+    }
+  ],
+  "current_contract": "aca54fb59b8861986813b068c455e7677c49bdeda823fe80cc489c1b457c66f5",
+  "current_scoring": "e1c84fee81499869adcaae718caafe0b1e981b9287fe71d22d5ac02b02f88d85",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1035,
+      "original_paths": [
+        "lean4/WitnessedDifference/DyadicPresentation.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DyadicPresentation.lean\",\n    \"sha256\": \"1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DyadicPresentation.lean\",\n      \"sha256\": \"1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 1,\n    \"line_count\": 86,\n    \"size_bytes\": 2856,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 15\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+          "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DyadicPresentation.lean",
+            "sha256": "1aa5ba6becd7851246fc00274e845f7ed8fa13af96e43b92d19842efea29fc55"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 1,
+          "line_count": 86,
+          "size_bytes": 2856,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 15
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e1c84fee81499869adcaae718caafe0b1e981b9287fe71d22d5ac02b02f88d85"
+    }
+  ]
+}

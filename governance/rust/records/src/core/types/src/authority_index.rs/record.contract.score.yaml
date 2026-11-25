@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/authority_index.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/authority_index.rs",
+      "sha256": "1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-authority_index.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Authority index records. This module records the coordinates that an authority claim would have to bind to: terminal, evidence ceiling, verifier scope, replay hash, and role boundary. It is de...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AuthorityIndexError",
+      "AuthorityIndexRecord",
+      "try_from",
+      "new",
+      "terminal",
+      "evidence_ceiling",
+      "verifier_scope",
+      "replay_hash",
+      "role_boundary",
+      "check_witness_binding",
+      "complete_authority_index_record_constructs",
+      "missing_verifier_scope_is_refused",
+      "witness_binding_rejects_cross_replay_reuse",
+      "deserialization_rejects_invalid_records"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1475,
+      "original_paths": [
+        "code/rust/src/core/types/src/authority_index.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/authority_index.rs\",\n    \"sha256\": \"1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-authority_index.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Authority index records. This module records the coordinates that an authority claim would have to bind to: terminal, evidence ceiling, verifier scope, replay hash, and role boundary. It is de...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"AuthorityIndexError\",\n    \"AuthorityIndexRecord\",\n    \"try_from\",\n    \"new\",\n    \"terminal\",\n    \"evidence_ceiling\",\n    \"verifier_scope\",\n    \"replay_hash\",\n    \"role_boundary\",\n    \"check_witness_binding\",\n    \"complete_authority_index_record_constructs\",\n    \"missing_verifier_scope_is_refused\",\n    \"witness_binding_rejects_cross_replay_reuse\",\n    \"deserialization_rejects_invalid_records\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/authority_index.rs",
+          "sha256": "1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-authority_index.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Authority index records. This module records the coordinates that an authority claim would have to bind to: terminal, evidence ceiling, verifier scope, replay hash, and role boundary. It is de...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AuthorityIndexError",
+          "AuthorityIndexRecord",
+          "try_from",
+          "new",
+          "terminal",
+          "evidence_ceiling",
+          "verifier_scope",
+          "replay_hash",
+          "role_boundary",
+          "check_witness_binding",
+          "complete_authority_index_record_constructs",
+          "missing_verifier_scope_is_refused",
+          "witness_binding_rejects_cross_replay_reuse",
+          "deserialization_rejects_invalid_records"
+        ]
+      },
+      "sha256": "c328f38fd562b50641e8c2e1bea93480928c60dec7819b587ec6354fb155c849"
+    }
+  ],
+  "current_contract": "c328f38fd562b50641e8c2e1bea93480928c60dec7819b587ec6354fb155c849",
+  "current_scoring": "7f99fb825767075f64b498f7895f3d3d23d4e7802baad97250952752e76cee7d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1493,
+      "original_paths": [
+        "code/rust/src/core/types/src/authority_index.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/authority_index.rs\",\n    \"sha256\": \"1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=5, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/authority_index.rs\",\n      \"sha256\": \"1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/authority_index.rs",
+          "sha256": "1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=5, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/authority_index.rs",
+            "sha256": "1099bfd8ed17629a19929267c07f113f0dbbbe47b59ac2c7592ffec18f9d7486"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7f99fb825767075f64b498f7895f3d3d23d4e7802baad97250952752e76cee7d"
+    }
+  ]
+}

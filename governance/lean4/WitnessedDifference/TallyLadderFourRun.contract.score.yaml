@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+      "sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TallyLadderFourRun.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+        "sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/TallyLadderFourRun.lean (1206 lines, 64910 bytes): 39 theorems/lemmas, 27 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "vals4",
+      "grid4",
+      "grid4_length",
+      "C5",
+      "zeroC5",
+      "addC5",
+      "sumC5",
+      "ev5",
+      "ev5_addC5",
+      "ev5_sumC5",
+      "mul4C",
+      "mul_lin4",
+      "wt4C",
+      "tab4C",
+      "tab4",
+      "wt_seqs4_eq",
+      "tab4C_conv",
+      "tabN_four",
+      "sgn0",
+      "K4",
+      "F4",
+      "four_run_form",
+      "four_run_pointwise",
+      "scaleC5",
+      "ev5_scaleC5",
+      "K4_pairing_coeffs",
+      "pairing_K4_tab4",
+      "four_run_cap_atoms",
+      "four_run_cap",
+      "four_run_cap_tabN",
+      "rotWalk",
+      "iterRot",
+      "reflWalk",
+      "fromWalk",
+      "d8Images",
+      "walkSeeds23",
+      "w4TwoThirds",
+      "w4TwoThirds_nonneg",
+      "w4TwoThirds_tables",
+      "four_run_two_thirds_joint",
+      "four_run_two_thirds_glues_tabN",
+      "two_thirds_passes_four_run_cap",
+      "two_thirds_refused_at_two",
+      "two_thirds_refused_at_three",
+      "sixty_seven_hundredths_below_tsirelson_cap",
+      "sixty_seven_hundredths_refused_at_four",
+      "stepPlus",
+      "stepMinus",
+      "stepPlus_stepMinus_comm",
+      "ukern0",
+      "ukern",
+      "ukern_succ_right",
+      "ukern0_nonneg",
+      "ukern_nonneg",
+      "ukern0_range",
+      "ukern_range",
+      "tkern",
+      "tkern_nonneg",
+      "tkern_zero",
+      "tkern_step",
+      "tkern_row_sum",
+      "tabN_attenuate_bob",
+      "attenuateJoint",
+      "attenuateJoint_nonneg"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2348,
+      "original_paths": [
+        "lean4/WitnessedDifference/TallyLadderFourRun.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/TallyLadderFourRun.lean\",\n    \"sha256\": \"4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/TallyLadderFourRun.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/TallyLadderFourRun.lean\",\n      \"sha256\": \"4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/TallyLadderFourRun.lean (1206 lines, 64910 bytes): 39 theorems/lemmas, 27 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"vals4\",\n    \"grid4\",\n    \"grid4_length\",\n    \"C5\",\n    \"zeroC5\",\n    \"addC5\",\n    \"sumC5\",\n    \"ev5\",\n    \"ev5_addC5\",\n    \"ev5_sumC5\",\n    \"mul4C\",\n    \"mul_lin4\",\n    \"wt4C\",\n    \"tab4C\",\n    \"tab4\",\n    \"wt_seqs4_eq\",\n    \"tab4C_conv\",\n    \"tabN_four\",\n    \"sgn0\",\n    \"K4\",\n    \"F4\",\n    \"four_run_form\",\n    \"four_run_pointwise\",\n    \"scaleC5\",\n    \"ev5_scaleC5\",\n    \"K4_pairing_coeffs\",\n    \"pairing_K4_tab4\",\n    \"four_run_cap_atoms\",\n    \"four_run_cap\",\n    \"four_run_cap_tabN\",\n    \"rotWalk\",\n    \"iterRot\",\n    \"reflWalk\",\n    \"fromWalk\",\n    \"d8Images\",\n    \"walkSeeds23\",\n    \"w4TwoThirds\",\n    \"w4TwoThirds_nonneg\",\n    \"w4TwoThirds_tables\",\n    \"four_run_two_thirds_joint\",\n    \"four_run_two_thirds_glues_tabN\",\n    \"two_thirds_passes_four_run_cap\",\n    \"two_thirds_refused_at_two\",\n    \"two_thirds_refused_at_three\",\n    \"sixty_seven_hundredths_below_tsirelson_cap\",\n    \"sixty_seven_hundredths_refused_at_four\",\n    \"stepPlus\",\n    \"stepMinus\",\n    \"stepPlus_stepMinus_comm\",\n    \"ukern0\",\n    \"ukern\",\n    \"ukern_succ_right\",\n    \"ukern0_nonneg\",\n    \"ukern_nonneg\",\n    \"ukern0_range\",\n    \"ukern_range\",\n    \"tkern\",\n    \"tkern_nonneg\",\n    \"tkern_zero\",\n    \"tkern_step\",\n    \"tkern_row_sum\",\n    \"tabN_attenuate_bob\",\n    \"attenuateJoint\",\n    \"attenuateJoint_nonneg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+          "sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/TallyLadderFourRun.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+            "sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/TallyLadderFourRun.lean (1206 lines, 64910 bytes): 39 theorems/lemmas, 27 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "vals4",
+          "grid4",
+          "grid4_length",
+          "C5",
+          "zeroC5",
+          "addC5",
+          "sumC5",
+          "ev5",
+          "ev5_addC5",
+          "ev5_sumC5",
+          "mul4C",
+          "mul_lin4",
+          "wt4C",
+          "tab4C",
+          "tab4",
+          "wt_seqs4_eq",
+          "tab4C_conv",
+          "tabN_four",
+          "sgn0",
+          "K4",
+          "F4",
+          "four_run_form",
+          "four_run_pointwise",
+          "scaleC5",
+          "ev5_scaleC5",
+          "K4_pairing_coeffs",
+          "pairing_K4_tab4",
+          "four_run_cap_atoms",
+          "four_run_cap",
+          "four_run_cap_tabN",
+          "rotWalk",
+          "iterRot",
+          "reflWalk",
+          "fromWalk",
+          "d8Images",
+          "walkSeeds23",
+          "w4TwoThirds",
+          "w4TwoThirds_nonneg",
+          "w4TwoThirds_tables",
+          "four_run_two_thirds_joint",
+          "four_run_two_thirds_glues_tabN",
+          "two_thirds_passes_four_run_cap",
+          "two_thirds_refused_at_two",
+          "two_thirds_refused_at_three",
+          "sixty_seven_hundredths_below_tsirelson_cap",
+          "sixty_seven_hundredths_refused_at_four",
+          "stepPlus",
+          "stepMinus",
+          "stepPlus_stepMinus_comm",
+          "ukern0",
+          "ukern",
+          "ukern_succ_right",
+          "ukern0_nonneg",
+          "ukern_nonneg",
+          "ukern0_range",
+          "ukern_range",
+          "tkern",
+          "tkern_nonneg",
+          "tkern_zero",
+          "tkern_step",
+          "tkern_row_sum",
+          "tabN_attenuate_bob",
+          "attenuateJoint",
+          "attenuateJoint_nonneg"
+        ]
+      },
+      "sha256": "2f31c720a61bafb3a90019030a2b7a056ed0b39db8bfa7f099cd198be443b5c9"
+    }
+  ],
+  "current_contract": "2f31c720a61bafb3a90019030a2b7a056ed0b39db8bfa7f099cd198be443b5c9",
+  "current_scoring": "b2f60e532e4958a2a3f5f61e5d71aac1571a0435611ae8e6fa6b27b900fec20b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1039,
+      "original_paths": [
+        "lean4/WitnessedDifference/TallyLadderFourRun.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/TallyLadderFourRun.lean\",\n    \"sha256\": \"4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/TallyLadderFourRun.lean\",\n      \"sha256\": \"4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 27,\n    \"line_count\": 1206,\n    \"size_bytes\": 64910,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 39\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+          "sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/TallyLadderFourRun.lean",
+            "sha256": "4f4d7efdb8c2ac40fb9b469d2853252fa2a2aac3419986ef86fc748647b22c2e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 27,
+          "line_count": 1206,
+          "size_bytes": 64910,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 39
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b2f60e532e4958a2a3f5f61e5d71aac1571a0435611ae8e6fa6b27b900fec20b"
+    }
+  ]
+}

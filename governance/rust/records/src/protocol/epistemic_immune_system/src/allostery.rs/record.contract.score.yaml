@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs",
+      "sha256": "34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-allostery.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact keyed-sensor Hill consensus. A decision grants no authority.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "rational",
+      "MAX_EXACT_BITS",
+      "exact",
+      "canonical",
+      "HillParameters",
+      "AllostericConsensusGate",
+      "FORBIDDEN_SENSOR_OBSERVERS",
+      "is_forbidden_sensor_observer",
+      "SensorReceiptV1",
+      "EvidenceBoundAllostery",
+      "evaluate",
+      "BoundaryRecordfe140cb4",
+      "BoundaryErrorfe140cb4",
+      "refusal",
+      "new",
+      "response",
+      "reaches",
+      "evaluate_entries",
+      "is_valid_sha256",
+      "evaluate_receipts",
+      "refused",
+      "refusals_name_the_sensor_in_python_repr",
+      "pairs_keep_the_callers_order_and_bits_are_bounded",
+      "evidence_bound_allostery_accumulates_independent_receipts",
+      "evidence_bound_allostery_refuses_model_and_mismatch",
+      "evidence_bound_allostery_refuses_qualified_model_observers",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1926,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/allostery.rs\",\n    \"sha256\": \"34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-allostery.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact keyed-sensor Hill consensus. A decision grants no authority.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rational\",\n    \"MAX_EXACT_BITS\",\n    \"exact\",\n    \"canonical\",\n    \"HillParameters\",\n    \"AllostericConsensusGate\",\n    \"FORBIDDEN_SENSOR_OBSERVERS\",\n    \"is_forbidden_sensor_observer\",\n    \"SensorReceiptV1\",\n    \"EvidenceBoundAllostery\",\n    \"evaluate\",\n    \"BoundaryRecordfe140cb4\",\n    \"BoundaryErrorfe140cb4\",\n    \"refusal\",\n    \"new\",\n    \"response\",\n    \"reaches\",\n    \"evaluate_entries\",\n    \"is_valid_sha256\",\n    \"evaluate_receipts\",\n    \"refused\",\n    \"refusals_name_the_sensor_in_python_repr\",\n    \"pairs_keep_the_callers_order_and_bits_are_bounded\",\n    \"evidence_bound_allostery_accumulates_independent_receipts\",\n    \"evidence_bound_allostery_refuses_model_and_mismatch\",\n    \"evidence_bound_allostery_refuses_qualified_model_observers\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs",
+          "sha256": "34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_epistemic_immune_system:code-rust-src-protocol-epistemic_immune_system-src-allostery.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact keyed-sensor Hill consensus. A decision grants no authority.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rational",
+          "MAX_EXACT_BITS",
+          "exact",
+          "canonical",
+          "HillParameters",
+          "AllostericConsensusGate",
+          "FORBIDDEN_SENSOR_OBSERVERS",
+          "is_forbidden_sensor_observer",
+          "SensorReceiptV1",
+          "EvidenceBoundAllostery",
+          "evaluate",
+          "BoundaryRecordfe140cb4",
+          "BoundaryErrorfe140cb4",
+          "refusal",
+          "new",
+          "response",
+          "reaches",
+          "evaluate_entries",
+          "is_valid_sha256",
+          "evaluate_receipts",
+          "refused",
+          "refusals_name_the_sensor_in_python_repr",
+          "pairs_keep_the_callers_order_and_bits_are_bounded",
+          "evidence_bound_allostery_accumulates_independent_receipts",
+          "evidence_bound_allostery_refuses_model_and_mismatch",
+          "evidence_bound_allostery_refuses_qualified_model_observers",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "64af780e4cc58624142578f13ebfd6daae7aaa47361045c9cc56eb131824ef80"
+    }
+  ],
+  "current_contract": "64af780e4cc58624142578f13ebfd6daae7aaa47361045c9cc56eb131824ef80",
+  "current_scoring": "ed2bdb424fef387563fddc573c07e6fa5762df1972244a45299163ed43f27c38",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1501,
+      "original_paths": [
+        "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/allostery.rs\",\n    \"sha256\": \"34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=79, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/epistemic_immune_system/src/allostery.rs\",\n      \"sha256\": \"34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs",
+          "sha256": "34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=17, cognitive_upper_bound=79, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/epistemic_immune_system/src/allostery.rs",
+            "sha256": "34eeae3db32fae73c7226ca0c900c5e8bff982d7db54a3bca78e9c59aaba475f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ed2bdb424fef387563fddc573c07e6fa5762df1972244a45299163ed43f27c38"
+    }
+  ]
+}

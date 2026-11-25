@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/labelled.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/labelled.rs",
+      "sha256": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-labelled.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Task graphs with text vertex names: reading the edges, and reading a value on the vertices from an object keyed by name. AuthorityEffect: None. Contract: urn:pfp-operads:families-labelled-test...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "datum",
+      "graph",
+      "ratio",
+      "triangle",
+      "vertices_are_numbered_in_the_order_the_edges_first_name_them",
+      "loops_and_repeated_edges_are_kept_as_written",
+      "an_empty_list_is_the_graph_with_no_vertices",
+      "edges_that_are_not_pairs_of_text_are_not_a_graph",
+      "a_value_covers_the_graph_when_its_keys_are_exactly_the_vertex_names",
+      "a_potential_is_read_by_name_into_vertex_order",
+      "a_potential_with_a_missing_or_unreadable_entry_is_nothing",
+      "any_reading_of_the_entries_comes_back_in_vertex_order"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1619,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/labelled.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/labelled.rs\",\n    \"sha256\": \"82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-labelled.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Task graphs with text vertex names: reading the edges, and reading a value on the vertices from an object keyed by name. AuthorityEffect: None. Contract: urn:pfp-operads:families-labelled-test...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"datum\",\n    \"graph\",\n    \"ratio\",\n    \"triangle\",\n    \"vertices_are_numbered_in_the_order_the_edges_first_name_them\",\n    \"loops_and_repeated_edges_are_kept_as_written\",\n    \"an_empty_list_is_the_graph_with_no_vertices\",\n    \"edges_that_are_not_pairs_of_text_are_not_a_graph\",\n    \"a_value_covers_the_graph_when_its_keys_are_exactly_the_vertex_names\",\n    \"a_potential_is_read_by_name_into_vertex_order\",\n    \"a_potential_with_a_missing_or_unreadable_entry_is_nothing\",\n    \"any_reading_of_the_entries_comes_back_in_vertex_order\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/labelled.rs",
+          "sha256": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-labelled.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Task graphs with text vertex names: reading the edges, and reading a value on the vertices from an object keyed by name. AuthorityEffect: None. Contract: urn:pfp-operads:families-labelled-test...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "datum",
+          "graph",
+          "ratio",
+          "triangle",
+          "vertices_are_numbered_in_the_order_the_edges_first_name_them",
+          "loops_and_repeated_edges_are_kept_as_written",
+          "an_empty_list_is_the_graph_with_no_vertices",
+          "edges_that_are_not_pairs_of_text_are_not_a_graph",
+          "a_value_covers_the_graph_when_its_keys_are_exactly_the_vertex_names",
+          "a_potential_is_read_by_name_into_vertex_order",
+          "a_potential_with_a_missing_or_unreadable_entry_is_nothing",
+          "any_reading_of_the_entries_comes_back_in_vertex_order"
+        ]
+      },
+      "sha256": "3fcc0b40f6d0296ab464addab51ba233c430e2385ec8d971856eaade5b373fb3"
+    }
+  ],
+  "current_contract": "3fcc0b40f6d0296ab464addab51ba233c430e2385ec8d971856eaade5b373fb3",
+  "current_scoring": "3c3b466ecc2243e8dd5ed0983eda079432a6595dad68d6382cbde7398b9bf8d2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1527,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/labelled.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/labelled.rs\",\n    \"sha256\": \"82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/labelled.rs\",\n      \"sha256\": \"82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/labelled.rs",
+          "sha256": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/labelled.rs",
+            "sha256": "82eafa65c4a1c56edb6299cd23d60450bb89498887e60ecace9974943b2336e4"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "3c3b466ecc2243e8dd5ed0983eda079432a6595dad68d6382cbde7398b9bf8d2"
+    }
+  ]
+}

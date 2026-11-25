@@ -1,0 +1,182 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+      "sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ScalarWalkIdentification.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+        "sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ScalarWalkIdentification.lean (299 lines, 14380 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "run",
+      "run_embed",
+      "prepare",
+      "doubleAction",
+      "spectator_mass",
+      "rank_not_identifiable",
+      "hidden_preparation_unreachable",
+      "prefixSum",
+      "prefix_single",
+      "tap",
+      "shiftGram",
+      "extreme_entry",
+      "support_span_zero",
+      "gaussian_radius_span_zero",
+      "cyclicEntry",
+      "adjointProduct",
+      "prefix_congr",
+      "unitary_circulant_span_zero",
+      "quad",
+      "quadratic_quarter_turn",
+      "calibrated_quadratic",
+      "observed_extension",
+      "realEmbed",
+      "rationalWalk",
+      "extendedWalk",
+      "rational_walk_mass",
+      "imaginary_unit_outside_real_image",
+      "phase_site_statistic",
+      "fourth_power_calibration",
+      "double_distance"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1771,
+      "original_paths": [
+        "lean4/WitnessedDifference/ScalarWalkIdentification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ScalarWalkIdentification.lean\",\n    \"sha256\": \"fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ScalarWalkIdentification.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ScalarWalkIdentification.lean\",\n      \"sha256\": \"fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ScalarWalkIdentification.lean (299 lines, 14380 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"run\",\n    \"run_embed\",\n    \"prepare\",\n    \"doubleAction\",\n    \"spectator_mass\",\n    \"rank_not_identifiable\",\n    \"hidden_preparation_unreachable\",\n    \"prefixSum\",\n    \"prefix_single\",\n    \"tap\",\n    \"shiftGram\",\n    \"extreme_entry\",\n    \"support_span_zero\",\n    \"gaussian_radius_span_zero\",\n    \"cyclicEntry\",\n    \"adjointProduct\",\n    \"prefix_congr\",\n    \"unitary_circulant_span_zero\",\n    \"quad\",\n    \"quadratic_quarter_turn\",\n    \"calibrated_quadratic\",\n    \"observed_extension\",\n    \"realEmbed\",\n    \"rationalWalk\",\n    \"extendedWalk\",\n    \"rational_walk_mass\",\n    \"imaginary_unit_outside_real_image\",\n    \"phase_site_statistic\",\n    \"fourth_power_calibration\",\n    \"double_distance\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+          "sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ScalarWalkIdentification.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+            "sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ScalarWalkIdentification.lean (299 lines, 14380 bytes): 18 theorems/lemmas, 12 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "run",
+          "run_embed",
+          "prepare",
+          "doubleAction",
+          "spectator_mass",
+          "rank_not_identifiable",
+          "hidden_preparation_unreachable",
+          "prefixSum",
+          "prefix_single",
+          "tap",
+          "shiftGram",
+          "extreme_entry",
+          "support_span_zero",
+          "gaussian_radius_span_zero",
+          "cyclicEntry",
+          "adjointProduct",
+          "prefix_congr",
+          "unitary_circulant_span_zero",
+          "quad",
+          "quadratic_quarter_turn",
+          "calibrated_quadratic",
+          "observed_extension",
+          "realEmbed",
+          "rationalWalk",
+          "extendedWalk",
+          "rational_walk_mass",
+          "imaginary_unit_outside_real_image",
+          "phase_site_statistic",
+          "fourth_power_calibration",
+          "double_distance"
+        ]
+      },
+      "sha256": "6936345f77eb24f650215726fe359263f47406569fe52250005b888909bdd603"
+    }
+  ],
+  "current_contract": "6936345f77eb24f650215726fe359263f47406569fe52250005b888909bdd603",
+  "current_scoring": "3e83f9ac8ca0bb33314b39b92c48c6b1a9c70d5c79cbffdbc62c8aa88105459d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1050,
+      "original_paths": [
+        "lean4/WitnessedDifference/ScalarWalkIdentification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ScalarWalkIdentification.lean\",\n    \"sha256\": \"fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ScalarWalkIdentification.lean\",\n      \"sha256\": \"fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 12,\n    \"line_count\": 299,\n    \"size_bytes\": 14380,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+          "sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+            "sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 12,
+          "line_count": 299,
+          "size_bytes": 14380,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3e83f9ac8ca0bb33314b39b92c48c6b1a9c70d5c79cbffdbc62c8aa88105459d"
+    }
+  ]
+}

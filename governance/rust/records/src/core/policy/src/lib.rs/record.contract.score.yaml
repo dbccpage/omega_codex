@@ -1,0 +1,230 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/policy/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/policy/src/lib.rs",
+      "sha256": "97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-lib.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Layer 6 of the execution waist: admissibility evaluation and licensing. This crate decides whether a proposed transition may happen and, if so, mints the single token that authorizes it. It oc...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ValuationReceipt",
+      "ExactnessWitness",
+      "TransitionProposal",
+      "Inadmissible",
+      "AdmissibilityVerdict",
+      "LicensingError",
+      "StateDigest",
+      "DigestError",
+      "evaluate",
+      "ActionLicense",
+      "LicensingBoundary",
+      "local_ci_gates",
+      "pr_audit",
+      "evaluation_hierarchy",
+      "closure_regime",
+      "trichotomy",
+      "xi_gate",
+      "custody_manifest",
+      "checked_invariant_4419b3a0",
+      "parse",
+      "as_str",
+      "try_from",
+      "from",
+      "fmt",
+      "canonical_digest",
+      "is_digest",
+      "all_ascii_digits",
+      "parse_decimal",
+      "is_zero",
+      "magnitude_cmp",
+      "cmp_value",
+      "malformed_transition",
+      "check_state_change",
+      "check_phi_valuation",
+      "check_gamma2_valuation",
+      "check_exactness_witness",
+      "pre_state_digest",
+      "post_state_digest",
+      "binding",
+      "exactness_witness_digest",
+      "authority_effect",
+      "authorizes",
+      "compute_binding",
+      "mint",
+      "digest",
+      "witness",
+      "proposal",
+      "a_complete_proposal_is_admissible_and_mints",
+      "phi_zero_without_a_witness_is_refused",
+      "a_witness_with_an_empty_differential_does_not_count",
+      "a_witness_with_no_checking_adapter_is_refused",
+      "a_nonzero_residual_needs_no_witness",
+      "increasing_residual_is_refused",
+      "nonzero_curvature_is_refused",
+      "a_required_invariant_must_be_declared_preserved",
+      "a_transition_must_actually_change_the_state",
+      "malformed_digests_are_refused",
+      "a_license_authorizes_only_its_own_transition",
+      "the_binding_is_order_sensitive",
+      "minting_re_evaluates_rather_than_trusting_the_caller"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2659,
+      "original_paths": [
+        "code/rust/src/core/policy/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/lib.rs\",\n    \"sha256\": \"97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_policy:code-rust-src-core-policy-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Layer 6 of the execution waist: admissibility evaluation and licensing. This crate decides whether a proposed transition may happen and, if so, mints the single token that authorizes it. It oc...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ValuationReceipt\",\n    \"ExactnessWitness\",\n    \"TransitionProposal\",\n    \"Inadmissible\",\n    \"AdmissibilityVerdict\",\n    \"LicensingError\",\n    \"StateDigest\",\n    \"DigestError\",\n    \"evaluate\",\n    \"ActionLicense\",\n    \"LicensingBoundary\",\n    \"local_ci_gates\",\n    \"pr_audit\",\n    \"evaluation_hierarchy\",\n    \"closure_regime\",\n    \"trichotomy\",\n    \"xi_gate\",\n    \"custody_manifest\",\n    \"checked_invariant_4419b3a0\",\n    \"parse\",\n    \"as_str\",\n    \"try_from\",\n    \"from\",\n    \"fmt\",\n    \"canonical_digest\",\n    \"is_digest\",\n    \"all_ascii_digits\",\n    \"parse_decimal\",\n    \"is_zero\",\n    \"magnitude_cmp\",\n    \"cmp_value\",\n    \"malformed_transition\",\n    \"check_state_change\",\n    \"check_phi_valuation\",\n    \"check_gamma2_valuation\",\n    \"check_exactness_witness\",\n    \"pre_state_digest\",\n    \"post_state_digest\",\n    \"binding\",\n    \"exactness_witness_digest\",\n    \"authority_effect\",\n    \"authorizes\",\n    \"compute_binding\",\n    \"mint\",\n    \"digest\",\n    \"witness\",\n    \"proposal\",\n    \"a_complete_proposal_is_admissible_and_mints\",\n    \"phi_zero_without_a_witness_is_refused\",\n    \"a_witness_with_an_empty_differential_does_not_count\",\n    \"a_witness_with_no_checking_adapter_is_refused\",\n    \"a_nonzero_residual_needs_no_witness\",\n    \"increasing_residual_is_refused\",\n    \"nonzero_curvature_is_refused\",\n    \"a_required_invariant_must_be_declared_preserved\",\n    \"a_transition_must_actually_change_the_state\",\n    \"malformed_digests_are_refused\",\n    \"a_license_authorizes_only_its_own_transition\",\n    \"the_binding_is_order_sensitive\",\n    \"minting_re_evaluates_rather_than_trusting_the_caller\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/lib.rs",
+          "sha256": "97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Layer 6 of the execution waist: admissibility evaluation and licensing. This crate decides whether a proposed transition may happen and, if so, mints the single token that authorizes it. It oc...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ValuationReceipt",
+          "ExactnessWitness",
+          "TransitionProposal",
+          "Inadmissible",
+          "AdmissibilityVerdict",
+          "LicensingError",
+          "StateDigest",
+          "DigestError",
+          "evaluate",
+          "ActionLicense",
+          "LicensingBoundary",
+          "local_ci_gates",
+          "pr_audit",
+          "evaluation_hierarchy",
+          "closure_regime",
+          "trichotomy",
+          "xi_gate",
+          "custody_manifest",
+          "checked_invariant_4419b3a0",
+          "parse",
+          "as_str",
+          "try_from",
+          "from",
+          "fmt",
+          "canonical_digest",
+          "is_digest",
+          "all_ascii_digits",
+          "parse_decimal",
+          "is_zero",
+          "magnitude_cmp",
+          "cmp_value",
+          "malformed_transition",
+          "check_state_change",
+          "check_phi_valuation",
+          "check_gamma2_valuation",
+          "check_exactness_witness",
+          "pre_state_digest",
+          "post_state_digest",
+          "binding",
+          "exactness_witness_digest",
+          "authority_effect",
+          "authorizes",
+          "compute_binding",
+          "mint",
+          "digest",
+          "witness",
+          "proposal",
+          "a_complete_proposal_is_admissible_and_mints",
+          "phi_zero_without_a_witness_is_refused",
+          "a_witness_with_an_empty_differential_does_not_count",
+          "a_witness_with_no_checking_adapter_is_refused",
+          "a_nonzero_residual_needs_no_witness",
+          "increasing_residual_is_refused",
+          "nonzero_curvature_is_refused",
+          "a_required_invariant_must_be_declared_preserved",
+          "a_transition_must_actually_change_the_state",
+          "malformed_digests_are_refused",
+          "a_license_authorizes_only_its_own_transition",
+          "the_binding_is_order_sensitive",
+          "minting_re_evaluates_rather_than_trusting_the_caller"
+        ]
+      },
+      "sha256": "bf72632eb897a2110c59c59b1df336aeb0b609a4118801ce2daf38b4d9cc6894"
+    }
+  ],
+  "current_contract": "bf72632eb897a2110c59c59b1df336aeb0b609a4118801ce2daf38b4d9cc6894",
+  "current_scoring": "3928e1f48fac31d87f2a27ae3346d350236140a15314d9a35913e5c8749582ce",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1468,
+      "original_paths": [
+        "code/rust/src/core/policy/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/lib.rs\",\n    \"sha256\": \"97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=13 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=44, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/policy/src/lib.rs\",\n      \"sha256\": \"97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/lib.rs",
+          "sha256": "97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=13 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=44, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/policy/src/lib.rs",
+            "sha256": "97f5fe6cc152295994132ca22585838ba3504828241251629afa1a29507dcb91"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3928e1f48fac31d87f2a27ae3346d350236140a15314d9a35913e5c8749582ce"
+    }
+  ]
+}

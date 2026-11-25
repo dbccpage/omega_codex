@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/homology/src/smith_normal_form.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/homology/src/smith_normal_form.rs",
+      "sha256": "538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:smith_normal_form.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/homology/src/smith_normal_form.rs and live SHA-256 538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Integer Smith Normal Form and the torsion coefficients it exposes. The rest of `engine_homology` computes homology over `Q` (a field), where every homology group is free and Betti numbers are `dim ker − rank im`. That is correct for `Q`, bu",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "TorsionError",
+      "invariant_factors",
+      "torsion_coefficients"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1266,
+      "original_paths": [
+        "code/rust/src/homology/src/smith_normal_form.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/smith_normal_form.rs\",\n    \"sha256\": \"538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_homology:src:homology:src:smith_normal_form.rs\",\n  \"purpose\": \"Integer Smith Normal Form and the torsion coefficients it exposes. The rest of `engine_homology` computes homology over `Q` (a field), where every homology group is free and Betti numbers are `dim ker − rank im`. That is correct for `Q`, bu\",\n  \"symbols\": [\n    \"TorsionError\",\n    \"invariant_factors\",\n    \"torsion_coefficients\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/homology/src/smith_normal_form.rs and live SHA-256 538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/smith_normal_form.rs",
+          "sha256": "538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:smith_normal_form.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/homology/src/smith_normal_form.rs and live SHA-256 538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Integer Smith Normal Form and the torsion coefficients it exposes. The rest of `engine_homology` computes homology over `Q` (a field), where every homology group is free and Betti numbers are `dim ker − rank im`. That is correct for `Q`, bu",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TorsionError",
+          "invariant_factors",
+          "torsion_coefficients"
+        ]
+      },
+      "sha256": "68df9e4cead94e4de9cdd26fc1d0e33dc041c28cab00938acbb68906a8ea557f"
+    }
+  ],
+  "current_contract": "68df9e4cead94e4de9cdd26fc1d0e33dc041c28cab00938acbb68906a8ea557f",
+  "current_scoring": "04ccef7c73867ef99766a0b44f0307f21dbe2a826446a82d422a177d4bf3cfa5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1837,
+      "original_paths": [
+        "code/rust/src/homology/src/smith_normal_form.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/smith_normal_form.rs\",\n    \"sha256\": \"538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:smith_normal_form.rs, AuthorityEffect=None, and 3 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=12, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=13, cognitive_upper_bound=53, max_nesting=4 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 349,\n    \"file_total_ccn\": 66,\n    \"file_max_ccn\": 13,\n    \"cognitive_upper_bound\": 53,\n    \"max_nesting\": 4,\n    \"method_count\": 26\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/homology/src/smith_normal_form.rs\",\n      \"sha256\": \"538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/smith_normal_form.rs",
+          "sha256": "538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:smith_normal_form.rs, AuthorityEffect=None, and 3 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=12, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=13, cognitive_upper_bound=53, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/homology/src/smith_normal_form.rs",
+            "sha256": "538a28552bed96e38f86b7dfcc3e16c7180ef2337b64450f487d19dd4fb0b7ea"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 53,
+          "file_max_ccn": 13,
+          "file_nloc": 349,
+          "file_total_ccn": 66,
+          "max_nesting": 4,
+          "method_count": 26
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "04ccef7c73867ef99766a0b44f0307f21dbe2a826446a82d422a177d4bf3cfa5"
+    }
+  ]
+}

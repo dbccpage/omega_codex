@@ -1,0 +1,240 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/MixingClassification.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/MixingClassification.lean",
+      "sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MixingClassification.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/MixingClassification.lean",
+        "sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/MixingClassification.lean (558 lines, 23995 bytes): 43 theorems/lemmas, 16 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "P",
+      "padd",
+      "psub",
+      "pneg",
+      "rot",
+      "norm",
+      "KeepsAt",
+      "Keeps",
+      "Parallelogram",
+      "qf",
+      "two_mul_add",
+      "four_mul_add",
+      "padd_zero",
+      "psub_zero",
+      "zero_padd",
+      "zero_psub",
+      "pneg_pneg",
+      "axis_equations",
+      "four_axis_scale_two",
+      "sectors_equal",
+      "sector_even",
+      "keeping_gives_parallelogram",
+      "parallelogram_keeps",
+      "second_difference_zero",
+      "model_second_difference",
+      "second_difference_affine",
+      "quad_rearrange",
+      "parallelogram_quadratic",
+      "quadratic_parallelogram",
+      "quadratic_keeps",
+      "qf_zero",
+      "witness_value",
+      "complete_square",
+      "sq_nonneg_int",
+      "nonneg_iff_psd",
+      "sectors_equal_any_scale",
+      "parallelogram_any_scale",
+      "classification",
+      "zero_keeps",
+      "nonzero_forces_scale_two",
+      "anisotropic_keeps",
+      "anisotropic_not_norm",
+      "qf_norm",
+      "quarter_turn_iff",
+      "bound",
+      "bound_mem",
+      "zstar",
+      "zstar_ne",
+      "uPert",
+      "norm_keeps",
+      "no_finite_test_suffices",
+      "axial",
+      "S17",
+      "qloc",
+      "s17_length",
+      "s17_passes",
+      "s17_zero_extension_fails",
+      "s17_no_global_extension",
+      "s17_not_nonneg"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2267,
+      "original_paths": [
+        "lean4/WitnessedDifference/MixingClassification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/MixingClassification.lean\",\n    \"sha256\": \"a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/MixingClassification.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/MixingClassification.lean\",\n      \"sha256\": \"a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/MixingClassification.lean (558 lines, 23995 bytes): 43 theorems/lemmas, 16 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"P\",\n    \"padd\",\n    \"psub\",\n    \"pneg\",\n    \"rot\",\n    \"norm\",\n    \"KeepsAt\",\n    \"Keeps\",\n    \"Parallelogram\",\n    \"qf\",\n    \"two_mul_add\",\n    \"four_mul_add\",\n    \"padd_zero\",\n    \"psub_zero\",\n    \"zero_padd\",\n    \"zero_psub\",\n    \"pneg_pneg\",\n    \"axis_equations\",\n    \"four_axis_scale_two\",\n    \"sectors_equal\",\n    \"sector_even\",\n    \"keeping_gives_parallelogram\",\n    \"parallelogram_keeps\",\n    \"second_difference_zero\",\n    \"model_second_difference\",\n    \"second_difference_affine\",\n    \"quad_rearrange\",\n    \"parallelogram_quadratic\",\n    \"quadratic_parallelogram\",\n    \"quadratic_keeps\",\n    \"qf_zero\",\n    \"witness_value\",\n    \"complete_square\",\n    \"sq_nonneg_int\",\n    \"nonneg_iff_psd\",\n    \"sectors_equal_any_scale\",\n    \"parallelogram_any_scale\",\n    \"classification\",\n    \"zero_keeps\",\n    \"nonzero_forces_scale_two\",\n    \"anisotropic_keeps\",\n    \"anisotropic_not_norm\",\n    \"qf_norm\",\n    \"quarter_turn_iff\",\n    \"bound\",\n    \"bound_mem\",\n    \"zstar\",\n    \"zstar_ne\",\n    \"uPert\",\n    \"norm_keeps\",\n    \"no_finite_test_suffices\",\n    \"axial\",\n    \"S17\",\n    \"qloc\",\n    \"s17_length\",\n    \"s17_passes\",\n    \"s17_zero_extension_fails\",\n    \"s17_no_global_extension\",\n    \"s17_not_nonneg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/MixingClassification.lean",
+          "sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/MixingClassification.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/MixingClassification.lean",
+            "sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/MixingClassification.lean (558 lines, 23995 bytes): 43 theorems/lemmas, 16 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "P",
+          "padd",
+          "psub",
+          "pneg",
+          "rot",
+          "norm",
+          "KeepsAt",
+          "Keeps",
+          "Parallelogram",
+          "qf",
+          "two_mul_add",
+          "four_mul_add",
+          "padd_zero",
+          "psub_zero",
+          "zero_padd",
+          "zero_psub",
+          "pneg_pneg",
+          "axis_equations",
+          "four_axis_scale_two",
+          "sectors_equal",
+          "sector_even",
+          "keeping_gives_parallelogram",
+          "parallelogram_keeps",
+          "second_difference_zero",
+          "model_second_difference",
+          "second_difference_affine",
+          "quad_rearrange",
+          "parallelogram_quadratic",
+          "quadratic_parallelogram",
+          "quadratic_keeps",
+          "qf_zero",
+          "witness_value",
+          "complete_square",
+          "sq_nonneg_int",
+          "nonneg_iff_psd",
+          "sectors_equal_any_scale",
+          "parallelogram_any_scale",
+          "classification",
+          "zero_keeps",
+          "nonzero_forces_scale_two",
+          "anisotropic_keeps",
+          "anisotropic_not_norm",
+          "qf_norm",
+          "quarter_turn_iff",
+          "bound",
+          "bound_mem",
+          "zstar",
+          "zstar_ne",
+          "uPert",
+          "norm_keeps",
+          "no_finite_test_suffices",
+          "axial",
+          "S17",
+          "qloc",
+          "s17_length",
+          "s17_passes",
+          "s17_zero_extension_fails",
+          "s17_no_global_extension",
+          "s17_not_nonneg"
+        ]
+      },
+      "sha256": "88fa86aab857ffde579436e637c8972f59d0703fb1dbd44dc5c2d1601c1aca8f"
+    }
+  ],
+  "current_contract": "88fa86aab857ffde579436e637c8972f59d0703fb1dbd44dc5c2d1601c1aca8f",
+  "current_scoring": "89a1710c1a5ddd7ba9cf57d5d64aa4961f6c25b5cdcd237ae8090bcb023fddec",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1042,
+      "original_paths": [
+        "lean4/WitnessedDifference/MixingClassification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/MixingClassification.lean\",\n    \"sha256\": \"a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/MixingClassification.lean\",\n      \"sha256\": \"a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 16,\n    \"line_count\": 558,\n    \"size_bytes\": 23995,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 43\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/MixingClassification.lean",
+          "sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/MixingClassification.lean",
+            "sha256": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 16,
+          "line_count": 558,
+          "size_bytes": 23995,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 43
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "89a1710c1a5ddd7ba9cf57d5d64aa4961f6c25b5cdcd237ae8090bcb023fddec"
+    }
+  ]
+}

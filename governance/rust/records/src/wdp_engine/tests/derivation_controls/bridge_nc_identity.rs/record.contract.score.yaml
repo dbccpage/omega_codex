@@ -1,0 +1,135 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
+      "sha256": "7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-bridge_nc_identity.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact finite control witness for `BRIDGE-NC-IDENTITY` (`bridge_nc_identity`). Evaluates the declared finite carrier invariant and refuses out-of-scope promotion via `reject_totalized_zero_inve...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Witness",
+      "witness",
+      "reject_totalized_zero_inverse",
+      "bridge_nc_identity_witness_matches_derivation",
+      "bridge_nc_identity_refuses_totalized_zero_inverse",
+      "fmt",
+      "extended_gcd_bezout",
+      "normalize_nonnegative_residue",
+      "modular_inverse",
+      "three_mod_ten_inverts_to_seven",
+      "zero_and_a_shared_factor_are_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1479,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs\",\n    \"sha256\": \"7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-bridge_nc_identity.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact finite control witness for `BRIDGE-NC-IDENTITY` (`bridge_nc_identity`). Evaluates the declared finite carrier invariant and refuses out-of-scope promotion via `reject_totalized_zero_inve...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Witness\",\n    \"witness\",\n    \"reject_totalized_zero_inverse\",\n    \"bridge_nc_identity_witness_matches_derivation\",\n    \"bridge_nc_identity_refuses_totalized_zero_inverse\",\n    \"fmt\",\n    \"extended_gcd_bezout\",\n    \"normalize_nonnegative_residue\",\n    \"modular_inverse\",\n    \"three_mod_ten_inverts_to_seven\",\n    \"zero_and_a_shared_factor_are_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
+          "sha256": "7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-bridge_nc_identity.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact finite control witness for `BRIDGE-NC-IDENTITY` (`bridge_nc_identity`). Evaluates the declared finite carrier invariant and refuses out-of-scope promotion via `reject_totalized_zero_inve...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Witness",
+          "witness",
+          "reject_totalized_zero_inverse",
+          "bridge_nc_identity_witness_matches_derivation",
+          "bridge_nc_identity_refuses_totalized_zero_inverse",
+          "fmt",
+          "extended_gcd_bezout",
+          "normalize_nonnegative_residue",
+          "modular_inverse",
+          "three_mod_ten_inverts_to_seven",
+          "zero_and_a_shared_factor_are_refused"
+        ]
+      },
+      "sha256": "b1a7023b6c51fa92d13040c349ecf51daff2c71668b2eb40bfc8755aa4ed9643"
+    }
+  ],
+  "current_contract": "b1a7023b6c51fa92d13040c349ecf51daff2c71668b2eb40bfc8755aa4ed9643",
+  "current_scoring": "9216f147b2d2fa1674e433eb357d03ab5ec146a21ed4cc45206b9e2f1d357d06",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1568,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs\",\n    \"sha256\": \"7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=11, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs\",\n      \"sha256\": \"7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 9\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
+          "sha256": "7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=11, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
+            "sha256": "7ba5327c7798a1d0b90e2cb8bfe0f51febe10938ac7009721d889f9be72b68ca"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "9216f147b2d2fa1674e433eb357d03ab5ec146a21ed4cc45206b9e2f1d357d06"
+    }
+  ]
+}

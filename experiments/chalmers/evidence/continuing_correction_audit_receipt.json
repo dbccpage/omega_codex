@@ -2,13 +2,13 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.continuing_correction_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-23T02:31:56Z",
+  "checked_at_utc": "2026-11-24T12:43:51Z",
   "command": "py -3.12 experiments/chalmers/code/python/continuing_correction_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_non_exact_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/continuing_correction_audit.py",
-  "source_sha256": "0a327043546572eb96c7d3b738fb604ce286d6fc91489fdcce3b9caa93f2e955",
+  "source_sha256": "c54f8ce1bb664c2b68cc5e4bccfdafa7ff907439b8796793cd76a3b6fb8c6d25",
   "m1b_swarm_receipt_path": "experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json",
   "m1b_swarm_receipt_sha256": "803ba0b7362820524234b4fd1877994f2661ded2397bf101836de4ec65a2d692",
   "generation_tests_run": 8,
@@ -80,7 +80,8 @@
       "c_rim_fresh_factorial_cells": 16,
       "posture_recoil_zero_effect": true,
       "occluded_replay_zero_revision": true,
-      "live_haloed_revision_cells": 2
+      "live_haloed_revision_cells": 2,
+      "live_keep_first_cells": 4
     },
     "um02_vs_der16412_homeostat": {
       "policy_filter_16_4_2_1": [
@@ -101,7 +102,7 @@
       "der16412_absorbing_sims_commute_all_events": true
     },
     "dark_copy_product_parity": {
-      "rim_two_step_schedules_checked": 16,
+      "rim_two_step_schedules_checked": 48,
       "rim_all_dark_lit_traces_equal": true,
       "rim_bit_coupled_all_differ": true,
       "controller_state_sequence_pairs_checked": 1500,

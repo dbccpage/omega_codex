@@ -1,0 +1,135 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+      "sha256": "b9d39c9ed9dfa5a78bb7b2a31beba782f3f4784aea379c219b4cc90a69955945"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Advanced relational normal forms and decompositions. Ports `normal_forms/domain/relational_advanced.py`: EKNF, GYO reduction, Bernstein 3NF synthesis, FD projection, the Tsou-Fischer BCNF tree, partitioned normal form nest and unnest, and t",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "check_eknf",
+      "gyo_reduction",
+      "synthesize_3nf_bernstein",
+      "project_functional_dependencies",
+      "decompose_bcnf_tree",
+      "pnf_nest",
+      "pnf_unnest",
+      "temporal_6nf_decompose",
+      "temporal_interval_join"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1418,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs\",\n    \"sha256\": \"b9d39c9ed9dfa5a78bb7b2a31beba782f3f4784aea379c219b4cc90a69955945\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Advanced relational normal forms and decompositions. Ports `normal_forms/domain/relational_advanced.py`: EKNF, GYO reduction, Bernstein 3NF synthesis, FD projection, the Tsou-Fischer BCNF tree, partitioned normal form nest and unnest, and t\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"check_eknf\",\n    \"gyo_reduction\",\n    \"synthesize_3nf_bernstein\",\n    \"project_functional_dependencies\",\n    \"decompose_bcnf_tree\",\n    \"pnf_nest\",\n    \"pnf_unnest\",\n    \"temporal_6nf_decompose\",\n    \"temporal_interval_join\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+          "sha256": "b9d39c9ed9dfa5a78bb7b2a31beba782f3f4784aea379c219b4cc90a69955945"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Advanced relational normal forms and decompositions. Ports `normal_forms/domain/relational_advanced.py`: EKNF, GYO reduction, Bernstein 3NF synthesis, FD projection, the Tsou-Fischer BCNF tree, partitioned normal form nest and unnest, and t",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "check_eknf",
+          "gyo_reduction",
+          "synthesize_3nf_bernstein",
+          "project_functional_dependencies",
+          "decompose_bcnf_tree",
+          "pnf_nest",
+          "pnf_unnest",
+          "temporal_6nf_decompose",
+          "temporal_interval_join"
+        ]
+      },
+      "sha256": "f43a18fce43d065a66a28800c3093d5b022fa12e0e081f8e6f6e80b3fbd5c2f2"
+    }
+  ],
+  "current_contract": "f43a18fce43d065a66a28800c3093d5b022fa12e0e081f8e6f6e80b3fbd5c2f2",
+  "current_scoring": "3ea618b6d856ff8fb29ba72d0d6e298d52fcf9c2deb01fcf5aecca634194d4f7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1271,
+      "original_paths": [
+        "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs\",\n    \"sha256\": \"b9d39c9ed9dfa5a78bb7b2a31beba782f3f4784aea379c219b4cc90a69955945\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=12, cognitive_upper_bound=88, max_nesting=4\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 88,\n    \"file_max_ccn\": 12,\n    \"file_nloc\": 260,\n    \"max_nesting\": 4,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs",
+          "sha256": "b9d39c9ed9dfa5a78bb7b2a31beba782f3f4784aea379c219b4cc90a69955945"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=12, cognitive_upper_bound=88, max_nesting=4"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 88,
+          "file_max_ccn": 12,
+          "file_nloc": 260,
+          "max_nesting": 4,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "3ea618b6d856ff8fb29ba72d0d6e298d52fcf9c2deb01fcf5aecca634194d4f7"
+    }
+  ]
+}

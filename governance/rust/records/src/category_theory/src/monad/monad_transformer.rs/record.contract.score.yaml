@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/monad/monad_transformer.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/monad/monad_transformer.rs",
+      "sha256": "204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad_transformer.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/monad/monad_transformer.rs and live SHA-256 204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "monad_transformer shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. A monad transformer lifts an inner monad through an outer constructor. Shell holds label refs only; lift/law discharge is external.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_89ab1423",
+      "BoundaryResult_89ab1423",
+      "MonadTransformer",
+      "StateCardinalityWitness",
+      "StateCardinalityError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1374,
+      "original_paths": [
+        "code/rust/src/category_theory/src/monad/monad_transformer.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/monad/monad_transformer.rs\",\n    \"sha256\": \"204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad_transformer.rs\",\n  \"purpose\": \"monad_transformer shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. A monad transformer lifts an inner monad through an outer constructor. Shell holds label refs only; lift/law discharge is external.\",\n  \"symbols\": [\n    \"BoundaryError_89ab1423\",\n    \"BoundaryResult_89ab1423\",\n    \"MonadTransformer\",\n    \"StateCardinalityWitness\",\n    \"StateCardinalityError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/monad/monad_transformer.rs and live SHA-256 204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/monad/monad_transformer.rs",
+          "sha256": "204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad_transformer.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/monad/monad_transformer.rs and live SHA-256 204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "monad_transformer shell for engine_category_theory. AuthorityEffect: None. Not PROVED / GlobalGreen. A monad transformer lifts an inner monad through an outer constructor. Shell holds label refs only; lift/law discharge is external.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_89ab1423",
+          "BoundaryResult_89ab1423",
+          "MonadTransformer",
+          "StateCardinalityWitness",
+          "StateCardinalityError"
+        ]
+      },
+      "sha256": "312f1b21112991a7d5a84d9fbd46538b047b62c9f2c228efcd67d01e44303658"
+    }
+  ],
+  "current_contract": "312f1b21112991a7d5a84d9fbd46538b047b62c9f2c228efcd67d01e44303658",
+  "current_scoring": "d82c9775e670f08c19afe4a8e822db65386bcdbe8ac92cb4f17c2866b6b26847",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1879,
+      "original_paths": [
+        "code/rust/src/category_theory/src/monad/monad_transformer.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/monad/monad_transformer.rs\",\n    \"sha256\": \"204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad_transformer.rs, AuthorityEffect=None, and 5 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=10, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 111,\n    \"file_total_ccn\": 14,\n    \"file_max_ccn\": 5,\n    \"cognitive_upper_bound\": 10,\n    \"max_nesting\": 1,\n    \"method_count\": 9\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/monad/monad_transformer.rs\",\n      \"sha256\": \"204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/monad/monad_transformer.rs",
+          "sha256": "204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:monad:monad_transformer.rs, AuthorityEffect=None, and 5 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=10, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/monad/monad_transformer.rs",
+            "sha256": "204b663cc86f27f7ada7ca8ba91f280c9bc45da714cf4339f81a1ad52cf6f716"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 10,
+          "file_max_ccn": 5,
+          "file_nloc": 111,
+          "file_total_ccn": 14,
+          "max_nesting": 1,
+          "method_count": 9
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d82c9775e670f08c19afe4a8e822db65386bcdbe8ac92cb4f17c2866b6b26847"
+    }
+  ]
+}

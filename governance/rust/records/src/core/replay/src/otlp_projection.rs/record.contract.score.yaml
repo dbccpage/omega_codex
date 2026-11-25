@@ -1,0 +1,227 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/replay/src/otlp_projection.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/replay/src/otlp_projection.rs",
+      "sha256": "6f457a26e6e6e63038a232f0658f4d47fbf3d16a9c61f8698d89aba72341856a"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-otlp_projection.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "OTLP projection of a record log (ticket EXP-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/event_log.md`; idea OTEL-01; C6,...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EXPORT_SCHEMA",
+      "SCOPE_NAME",
+      "SERVICE_NAME",
+      "CONTENT_CAPTURE",
+      "CONTENT_REF_SCHEME",
+      "ORPHAN_INTENT",
+      "UNPAIRED_OUTCOME",
+      "EVENT_UNTIMED_ROW",
+      "AUTHORIZATION_CEILING",
+      "CLAIM_LIMITS",
+      "MAX_INLINE_STRING",
+      "ExportRefusal",
+      "SemconvPin",
+      "semconv_pin",
+      "AnyValue",
+      "ArrayValue",
+      "KeyValue",
+      "OtlpStatus",
+      "status_code",
+      "OtlpEvent",
+      "OtlpLink",
+      "OtlpSpan",
+      "Scope",
+      "ScopeSpans",
+      "Resource",
+      "ResourceSpans",
+      "ExportTraceServiceRequest",
+      "OtlpLogRecord",
+      "ScopeLogs",
+      "ResourceLogs",
+      "refuse",
+      "fmt",
+      "is_hex",
+      "put",
+      "str",
+      "int",
+      "bool",
+      "finish",
+      "int_value",
+      "sha256_hex",
+      "nonzero",
+      "trace_id",
+      "span_id",
+      "content_ref",
+      "nanos",
+      "interval",
+      "row_times",
+      "kind",
+      "typed",
+      "text",
+      "common",
+      "selection_attrs",
+      "verdict_attrs",
+      "untimed",
+      "maybe_timed",
+      "effect_span",
+      "note_times",
+      "project",
+      "encode",
+      "projection",
+      "export_run"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2157,
+      "original_paths": [
+        "code/rust/src/core/replay/src/otlp_projection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/otlp_projection.rs\",\n    \"sha256\": \"6f457a26e6e6e63038a232f0658f4d47fbf3d16a9c61f8698d89aba72341856a\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_replay:code-rust-src-core-replay-src-otlp_projection.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"OTLP projection of a record log (ticket EXP-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/event_log.md`; idea OTEL-01; C6,...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"EXPORT_SCHEMA\",\n    \"SCOPE_NAME\",\n    \"SERVICE_NAME\",\n    \"CONTENT_CAPTURE\",\n    \"CONTENT_REF_SCHEME\",\n    \"ORPHAN_INTENT\",\n    \"UNPAIRED_OUTCOME\",\n    \"EVENT_UNTIMED_ROW\",\n    \"AUTHORIZATION_CEILING\",\n    \"CLAIM_LIMITS\",\n    \"MAX_INLINE_STRING\",\n    \"ExportRefusal\",\n    \"SemconvPin\",\n    \"semconv_pin\",\n    \"AnyValue\",\n    \"ArrayValue\",\n    \"KeyValue\",\n    \"OtlpStatus\",\n    \"status_code\",\n    \"OtlpEvent\",\n    \"OtlpLink\",\n    \"OtlpSpan\",\n    \"Scope\",\n    \"ScopeSpans\",\n    \"Resource\",\n    \"ResourceSpans\",\n    \"ExportTraceServiceRequest\",\n    \"OtlpLogRecord\",\n    \"ScopeLogs\",\n    \"ResourceLogs\",\n    \"refuse\",\n    \"fmt\",\n    \"is_hex\",\n    \"put\",\n    \"str\",\n    \"int\",\n    \"bool\",\n    \"finish\",\n    \"int_value\",\n    \"sha256_hex\",\n    \"nonzero\",\n    \"trace_id\",\n    \"span_id\",\n    \"content_ref\",\n    \"nanos\",\n    \"interval\",\n    \"row_times\",\n    \"kind\",\n    \"typed\",\n    \"text\",\n    \"common\",\n    \"selection_attrs\",\n    \"verdict_attrs\",\n    \"untimed\",\n    \"maybe_timed\",\n    \"effect_span\",\n    \"note_times\",\n    \"project\",\n    \"encode\",\n    \"projection\",\n    \"export_run\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/otlp_projection.rs",
+          "sha256": "6f457a26e6e6e63038a232f0658f4d47fbf3d16a9c61f8698d89aba72341856a"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_replay:code-rust-src-core-replay-src-otlp_projection.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "OTLP projection of a record log (ticket EXP-02, plan `https://github.com/dbccpage/anomalon/blob/df5dacccb5290cf636686ef58484dcc72fbd69d1/omega_engine_ppo/plans/event_log.md`; idea OTEL-01; C6,...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EXPORT_SCHEMA",
+          "SCOPE_NAME",
+          "SERVICE_NAME",
+          "CONTENT_CAPTURE",
+          "CONTENT_REF_SCHEME",
+          "ORPHAN_INTENT",
+          "UNPAIRED_OUTCOME",
+          "EVENT_UNTIMED_ROW",
+          "AUTHORIZATION_CEILING",
+          "CLAIM_LIMITS",
+          "MAX_INLINE_STRING",
+          "ExportRefusal",
+          "SemconvPin",
+          "semconv_pin",
+          "AnyValue",
+          "ArrayValue",
+          "KeyValue",
+          "OtlpStatus",
+          "status_code",
+          "OtlpEvent",
+          "OtlpLink",
+          "OtlpSpan",
+          "Scope",
+          "ScopeSpans",
+          "Resource",
+          "ResourceSpans",
+          "ExportTraceServiceRequest",
+          "OtlpLogRecord",
+          "ScopeLogs",
+          "ResourceLogs",
+          "refuse",
+          "fmt",
+          "is_hex",
+          "put",
+          "str",
+          "int",
+          "bool",
+          "finish",
+          "int_value",
+          "sha256_hex",
+          "nonzero",
+          "trace_id",
+          "span_id",
+          "content_ref",
+          "nanos",
+          "interval",
+          "row_times",
+          "kind",
+          "typed",
+          "text",
+          "common",
+          "selection_attrs",
+          "verdict_attrs",
+          "untimed",
+          "maybe_timed",
+          "effect_span",
+          "note_times",
+          "project",
+          "encode",
+          "projection",
+          "export_run"
+        ]
+      },
+      "sha256": "d1b9b2a161043676cf7e909f4108bf5c7d4ebead8971059f6bb48831a9bb1e7d"
+    }
+  ],
+  "current_contract": "d1b9b2a161043676cf7e909f4108bf5c7d4ebead8971059f6bb48831a9bb1e7d",
+  "current_scoring": "e0b106e4269f1131b2640ea2ad8f45cc589a36e06c18e55d543ea13da16c6c30",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1249,
+      "original_paths": [
+        "code/rust/src/core/replay/src/otlp_projection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/replay/src/otlp_projection.rs\",\n    \"sha256\": \"6f457a26e6e6e63038a232f0658f4d47fbf3d16a9c61f8698d89aba72341856a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=101, cognitive_upper_bound=100, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/replay/src/otlp_projection.rs",
+          "sha256": "6f457a26e6e6e63038a232f0658f4d47fbf3d16a9c61f8698d89aba72341856a"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=101, cognitive_upper_bound=100, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e0b106e4269f1131b2640ea2ad8f45cc589a36e06c18e55d543ea13da16c6c30"
+    }
+  ]
+}

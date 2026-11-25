@@ -804,6 +804,7 @@
         },
         "assessment_id": "pr401-category-admission-hosted-unit-review-20261026",
         "assessment_status": "completed_current_source_scoped_hosted_unit_review",
+        "assessor": "Commit 3 verification (cargo test -p governance + clippy --all-targets)",
         "basis": {
           "G1": "Exact delta and direct human authorization mapped; prior histories retained, no broad claim promotion.",
           "G2": "Non-Numeric parser/verifier vocabulary and equality behavior; no arithmetic or scientific semantics changed.",
@@ -857,6 +858,7 @@
           "One documentation example was explicitly ignored.",
           "Subsequent enforcing CI for the appended assessments is required; bootstrap job overall failure is not rewritten as success."
         ],
+        "previous_assessment_sha256": "cc4c7644cbce8e5c70cac853684d141a03eeb2857da11da28e49df4e9b0e4612",
         "prior_current_score_digest": "596b2ca496eaeb12b4871499784f1b2ede484c951b211eb19bc79d6700ad4b0e",
         "prior_score_token": null,
         "profile": "Non-Numeric",
@@ -865,9 +867,7 @@
           "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "previous_assessment_sha256": "cc4c7644cbce8e5c70cac853684d141a03eeb2857da11da28e49df4e9b0e4612",
-        "assessor": "Commit 3 verification (cargo test -p governance + clippy --all-targets)"
+        "score_token": "L4D"
       },
       "sha256": "e92e29f69a54ee2a6c3631ea383062cf711d5d96abbddc962c87006582b4224d"
     }

@@ -26,7 +26,7 @@ Decided by Jeremy, 2026-11-17. This section is the same in all four repos (omega
 
 Begin each derivation or open-obligation prompt with a local atlas packet for the target claims. Use 3,000 estimated tokens by default, with a slice budget of 2,500–4,000. Read the packet’s terms, warnings, and recorded counterexamples before selecting a proof or check. Fetch further evidence at the packet’s Git revision and exact line span. Choose related claims by their shared `holds_on` terms in a dependency cone of depth one or two.
 
-When a slice touches active claim prose, use the five-field claim header and record any countermodel and the inference it obstructs in that claim’s section. Keep pinned historical copies frozen. Rebuild the local export and SQLite snapshot after committing. The commands for packets, work queues, card checks, and embedding deltas are in the [atlas guide](ops/atlas/README.md).
+When a slice touches active claim prose, use the five-field claim header and record any countermodel and the inference it obstructs in that claim’s section. Keep pinned historical copies frozen. Rebuild the local export and SQLite snapshot after committing. The commands for packets, work queues, card checks, and embedding deltas are in the [atlas guide](apps/codex_search/atlas/README.md).
 
 ## Preservation and reconstruction
 

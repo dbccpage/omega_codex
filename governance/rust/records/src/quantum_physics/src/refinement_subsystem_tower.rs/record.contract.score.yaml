@@ -1,0 +1,124 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs",
+      "sha256": "255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:refinement_subsystem_tower.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs and live SHA-256 255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Explicit unital star embeddings of finite observable algebras. A -> A tensor I_k preserves algebra and adjoints. It acts on observables; the state marginal is the adjoint normalized map, not this embedding. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SubsystemTowerError",
+      "ObservableEmbedding"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1289,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs\",\n    \"sha256\": \"255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:refinement_subsystem_tower.rs\",\n  \"purpose\": \"Explicit unital star embeddings of finite observable algebras. A -> A tensor I_k preserves algebra and adjoints. It acts on observables; the state marginal is the adjoint normalized map, not this embedding. AuthorityEffect: None.\",\n  \"symbols\": [\n    \"SubsystemTowerError\",\n    \"ObservableEmbedding\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs and live SHA-256 255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs",
+          "sha256": "255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:refinement_subsystem_tower.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs and live SHA-256 255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Explicit unital star embeddings of finite observable algebras. A -> A tensor I_k preserves algebra and adjoints. It acts on observables; the state marginal is the adjoint normalized map, not this embedding. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SubsystemTowerError",
+          "ObservableEmbedding"
+        ]
+      },
+      "sha256": "01ac74c2f67c2fed211a6c675edd16cb56f89696ff8d4ad321440d6d46fb2d1b"
+    }
+  ],
+  "current_contract": "01ac74c2f67c2fed211a6c675edd16cb56f89696ff8d4ad321440d6d46fb2d1b",
+  "current_scoring": "7fac55f4222d3023851442c1be743c08cf737a6fbf504ab613d67719770f9d95",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1885,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs\",\n    \"sha256\": \"255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:refinement_subsystem_tower.rs, AuthorityEffect=None, and 2 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=6, max_nesting=1 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 54,\n    \"file_total_ccn\": 13,\n    \"file_max_ccn\": 5,\n    \"cognitive_upper_bound\": 6,\n    \"max_nesting\": 1,\n    \"method_count\": 6\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs\",\n      \"sha256\": \"255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs",
+          "sha256": "255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:refinement_subsystem_tower.rs, AuthorityEffect=None, and 2 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=5, cognitive_upper_bound=6, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/refinement_subsystem_tower.rs",
+            "sha256": "255c9d335d735ba91066d147855ec8080ba7a5c47f8ca08f9e6ec6f499bb5d62"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 6,
+          "file_max_ccn": 5,
+          "file_nloc": 54,
+          "file_total_ccn": 13,
+          "max_nesting": 1,
+          "method_count": 6
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7fac55f4222d3023851442c1be743c08cf737a6fbf504ab613d67719770f9d95"
+    }
+  ]
+}

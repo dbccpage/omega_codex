@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/category_theory/src/finite_functional_classification.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/category_theory/src/finite_functional_classification.rs",
+      "sha256": "0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:finite_functional_classification.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/category_theory/src/finite_functional_classification.rs and live SHA-256 0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Complete constructive finite predicate classifications, without phenomenology. Component data are not predicates: these theorems classify explicitly chosen invariants of total finite maps. Every permitted signature has a concrete witness wi",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ClassificationError",
+      "RetentionSignature",
+      "FiniteRetentionModel",
+      "realize_retention",
+      "FunctionalSignature",
+      "FiniteFunctionalModel",
+      "realize_functional",
+      "PropertyLiteral",
+      "retention_implication_countermodel",
+      "functional_implication_countermodel"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1560,
+      "original_paths": [
+        "code/rust/src/category_theory/src/finite_functional_classification.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/finite_functional_classification.rs\",\n    \"sha256\": \"0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_category_theory:src:category_theory:src:finite_functional_classification.rs\",\n  \"purpose\": \"Complete constructive finite predicate classifications, without phenomenology. Component data are not predicates: these theorems classify explicitly chosen invariants of total finite maps. Every permitted signature has a concrete witness wi\",\n  \"symbols\": [\n    \"ClassificationError\",\n    \"RetentionSignature\",\n    \"FiniteRetentionModel\",\n    \"realize_retention\",\n    \"FunctionalSignature\",\n    \"FiniteFunctionalModel\",\n    \"realize_functional\",\n    \"PropertyLiteral\",\n    \"retention_implication_countermodel\",\n    \"functional_implication_countermodel\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/category_theory/src/finite_functional_classification.rs and live SHA-256 0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/finite_functional_classification.rs",
+          "sha256": "0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_category_theory:src:category_theory:src:finite_functional_classification.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/category_theory/src/finite_functional_classification.rs and live SHA-256 0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Complete constructive finite predicate classifications, without phenomenology. Component data are not predicates: these theorems classify explicitly chosen invariants of total finite maps. Every permitted signature has a concrete witness wi",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ClassificationError",
+          "RetentionSignature",
+          "FiniteRetentionModel",
+          "realize_retention",
+          "FunctionalSignature",
+          "FiniteFunctionalModel",
+          "realize_functional",
+          "PropertyLiteral",
+          "retention_implication_countermodel",
+          "functional_implication_countermodel"
+        ]
+      },
+      "sha256": "076761e99cf05b648261950cb610902690418825e0e6db5bdf697286f41ab4aa"
+    }
+  ],
+  "current_contract": "076761e99cf05b648261950cb610902690418825e0e6db5bdf697286f41ab4aa",
+  "current_scoring": "0ddfe69ade5ddd7f859df3c2b40f98947546a1a45d5d2d9b33b3dae6008d4f38",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1909,
+      "original_paths": [
+        "code/rust/src/category_theory/src/finite_functional_classification.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/category_theory/src/finite_functional_classification.rs\",\n    \"sha256\": \"0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:finite_functional_classification.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=82, max_nesting=3 -> E.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 382,\n    \"file_total_ccn\": 104,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 82,\n    \"max_nesting\": 3,\n    \"method_count\": 29\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/category_theory/src/finite_functional_classification.rs\",\n      \"sha256\": \"0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/category_theory/src/finite_functional_classification.rs",
+          "sha256": "0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_category_theory:src:category_theory:src:finite_functional_classification.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=1, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=82, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/category_theory/src/finite_functional_classification.rs",
+            "sha256": "0c9f259e99ac3416f4e3093bb6fc65a714207333d09fc428015dcc3ec2b34bc2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 82,
+          "file_max_ccn": 8,
+          "file_nloc": 382,
+          "file_total_ccn": 104,
+          "max_nesting": 3,
+          "method_count": 29
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "0ddfe69ade5ddd7f859df3c2b40f98947546a1a45d5d2d9b33b3dae6008d4f38"
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+      "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9104:Evidence:Source:LggrIEvaluatedPathKernels",
+    "symbols": [
+      "B1_local_green_global_red_witness",
+      "B1b_delta_range",
+      "B2_phone_identity",
+      "B2b_phone_local_passes",
+      "B2c_phone_global_passes",
+      "B2d_phone_delta_sum",
+      "B2e_phone_ngd_count",
+      "C1_kernel_composition_under_G1_G2_G3",
+      "C1b_kernel_pair_sum_reindexing_under_G1_G2_G3",
+      "C1c_g1_set_isomorphism",
+      "C1d_raw_kernel_composition_under_G1_G2_G3",
+      "D1_delta_trichotomy",
+      "D2_defect_corrected_kernel_identity",
+      "D3_fully_corrected_kernel_identity",
+      "D4_cancellation_not_pointwise_zero",
+      "E1_ngd_pgd_zdr_partition",
+      "E2_count_gap_eq_delta_sum",
+      "E3_local_pass_count_does_not_determine_global",
+      "E4_local_dashboard_does_not_carry_global_or_delta",
+      "E5_defect_class_semantic_normal_forms",
+      "E6_egd_zero_iff_all_zdr",
+      "E7_egd_decomposition",
+      "E8_signed_defect_balance",
+      "E9_pass_rates_do_not_determine_egd",
+      "E10_defect_moment_reconstruction",
+      "E11_ngd_bounded_by_local_pass_count",
+      "E12_diagnostic_dashboard_factors",
+      "E13_defect_packet_non_sufficiency",
+      "E14_defect_packet_plus_local_determines_global",
+      "E15_defect_packet_eq_iff_defect_kind_eq",
+      "E16_bool_dashboard_cannot_be_exact",
+      "E17_carrier_collision_induces_zero_relation",
+      "E17_carrier_cannot_separate_witness",
+      "E18_global_failure_decomposition",
+      "P5_proposal_weighted_composition_under_G1_G2_G3_G4",
+      "H2_structural_guard_implies_ngd_strictly_below_global_failure",
+      "H2b_one_minus_gpr_eq_ngd_add_lrgr",
+      "I1_verdict_ceiling",
+      "I3_local_product_invariant",
+      "I4_green_mixed_forces_negative_defect",
+      "I5_green_mixed_strict_pass_gap",
+      "I6_no_downstream_refinement",
+      "I7a_diagnostic_pair_factors_when_Eg_invariant",
+      "I7b_Eg_no_factor_through_packet_quotient_of_mixed"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean at sha256 ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+        "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac"
+      }
+    ]
+  },
+  "current_contract": "d83b5de2c1258165855def8cbc6ddc173b990e0cc307fab34d4e5eb12de42387",
+  "current_scoring": "caea0a04d68ab82407303162e4cc43745071b23f156b5f66888c5cccea4b8aa8",
+  "contract_history": [
+    {
+      "sha256": "5e115b96c89cb02b74d70a450544e0dd8f68f144b1a4578271bc3fdb236b92b5",
+      "bytes": 3087,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:09_information:der_9104:evidence:source:lggr_i_evaluated_path_kernels",
+        "symbols": [
+          "B1_local_green_global_red_witness",
+          "B1b_delta_range",
+          "B2_phone_identity",
+          "B2b_phone_local_passes",
+          "B2c_phone_global_passes",
+          "B2d_phone_delta_sum",
+          "B2e_phone_ngd_count",
+          "C1_kernel_composition_under_G1_G2_G3",
+          "C1b_kernel_pair_sum_reindexing_under_G1_G2_G3",
+          "C1c_g1_set_isomorphism",
+          "C1d_raw_kernel_composition_under_G1_G2_G3",
+          "D1_delta_trichotomy",
+          "D2_defect_corrected_kernel_identity",
+          "D3_fully_corrected_kernel_identity",
+          "D4_cancellation_not_pointwise_zero",
+          "E1_ngd_pgd_zdr_partition",
+          "E2_count_gap_eq_delta_sum",
+          "E3_local_pass_count_does_not_determine_global",
+          "E4_local_dashboard_does_not_carry_global_or_delta",
+          "E5_defect_class_semantic_normal_forms",
+          "E6_egd_zero_iff_all_zdr",
+          "E7_egd_decomposition",
+          "E8_signed_defect_balance",
+          "E9_pass_rates_do_not_determine_egd",
+          "E10_defect_moment_reconstruction",
+          "E11_ngd_bounded_by_local_pass_count",
+          "E12_diagnostic_dashboard_factors",
+          "E13_defect_packet_non_sufficiency",
+          "E14_defect_packet_plus_local_determines_global",
+          "E15_defect_packet_eq_iff_defect_kind_eq",
+          "E16_bool_dashboard_cannot_be_exact",
+          "E17_carrier_collision_induces_zero_relation",
+          "E17_carrier_cannot_separate_witness",
+          "E18_global_failure_decomposition",
+          "P5_proposal_weighted_composition_under_G1_G2_G3_G4",
+          "H2_structural_guard_implies_ngd_strictly_below_global_failure",
+          "H2b_one_minus_gpr_eq_ngd_add_lrgr",
+          "I1_verdict_ceiling",
+          "I3_local_product_invariant",
+          "I4_green_mixed_forces_negative_defect",
+          "I5_green_mixed_strict_pass_gap",
+          "I6_no_downstream_refinement",
+          "I7a_diagnostic_pair_factors_when_Eg_invariant",
+          "I7b_Eg_no_factor_through_packet_quotient_of_mixed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean at sha256 ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+            "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean\",\n    \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:09_information:der_9104:evidence:source:lggr_i_evaluated_path_kernels\",\n  \"symbols\": [\n    \"B1_local_green_global_red_witness\",\n    \"B1b_delta_range\",\n    \"B2_phone_identity\",\n    \"B2b_phone_local_passes\",\n    \"B2c_phone_global_passes\",\n    \"B2d_phone_delta_sum\",\n    \"B2e_phone_ngd_count\",\n    \"C1_kernel_composition_under_G1_G2_G3\",\n    \"C1b_kernel_pair_sum_reindexing_under_G1_G2_G3\",\n    \"C1c_g1_set_isomorphism\",\n    \"C1d_raw_kernel_composition_under_G1_G2_G3\",\n    \"D1_delta_trichotomy\",\n    \"D2_defect_corrected_kernel_identity\",\n    \"D3_fully_corrected_kernel_identity\",\n    \"D4_cancellation_not_pointwise_zero\",\n    \"E1_ngd_pgd_zdr_partition\",\n    \"E2_count_gap_eq_delta_sum\",\n    \"E3_local_pass_count_does_not_determine_global\",\n    \"E4_local_dashboard_does_not_carry_global_or_delta\",\n    \"E5_defect_class_semantic_normal_forms\",\n    \"E6_egd_zero_iff_all_zdr\",\n    \"E7_egd_decomposition\",\n    \"E8_signed_defect_balance\",\n    \"E9_pass_rates_do_not_determine_egd\",\n    \"E10_defect_moment_reconstruction\",\n    \"E11_ngd_bounded_by_local_pass_count\",\n    \"E12_diagnostic_dashboard_factors\",\n    \"E13_defect_packet_non_sufficiency\",\n    \"E14_defect_packet_plus_local_determines_global\",\n    \"E15_defect_packet_eq_iff_defect_kind_eq\",\n    \"E16_bool_dashboard_cannot_be_exact\",\n    \"E17_carrier_collision_induces_zero_relation\",\n    \"E17_carrier_cannot_separate_witness\",\n    \"E18_global_failure_decomposition\",\n    \"P5_proposal_weighted_composition_under_G1_G2_G3_G4\",\n    \"H2_structural_guard_implies_ngd_strictly_below_global_failure\",\n    \"H2b_one_minus_gpr_eq_ngd_add_lrgr\",\n    \"I1_verdict_ceiling\",\n    \"I3_local_product_invariant\",\n    \"I4_green_mixed_forces_negative_defect\",\n    \"I5_green_mixed_strict_pass_gap\",\n    \"I6_no_downstream_refinement\",\n    \"I7a_diagnostic_pair_factors_when_Eg_invariant\",\n    \"I7b_Eg_no_factor_through_packet_quotient_of_mixed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean at sha256 ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean\",\n      \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+      ]
+    },
+    {
+      "sha256": "d83b5de2c1258165855def8cbc6ddc173b990e0cc307fab34d4e5eb12de42387",
+      "bytes": 3067,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+          "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9104:Evidence:Source:LggrIEvaluatedPathKernels",
+        "symbols": [
+          "B1_local_green_global_red_witness",
+          "B1b_delta_range",
+          "B2_phone_identity",
+          "B2b_phone_local_passes",
+          "B2c_phone_global_passes",
+          "B2d_phone_delta_sum",
+          "B2e_phone_ngd_count",
+          "C1_kernel_composition_under_G1_G2_G3",
+          "C1b_kernel_pair_sum_reindexing_under_G1_G2_G3",
+          "C1c_g1_set_isomorphism",
+          "C1d_raw_kernel_composition_under_G1_G2_G3",
+          "D1_delta_trichotomy",
+          "D2_defect_corrected_kernel_identity",
+          "D3_fully_corrected_kernel_identity",
+          "D4_cancellation_not_pointwise_zero",
+          "E1_ngd_pgd_zdr_partition",
+          "E2_count_gap_eq_delta_sum",
+          "E3_local_pass_count_does_not_determine_global",
+          "E4_local_dashboard_does_not_carry_global_or_delta",
+          "E5_defect_class_semantic_normal_forms",
+          "E6_egd_zero_iff_all_zdr",
+          "E7_egd_decomposition",
+          "E8_signed_defect_balance",
+          "E9_pass_rates_do_not_determine_egd",
+          "E10_defect_moment_reconstruction",
+          "E11_ngd_bounded_by_local_pass_count",
+          "E12_diagnostic_dashboard_factors",
+          "E13_defect_packet_non_sufficiency",
+          "E14_defect_packet_plus_local_determines_global",
+          "E15_defect_packet_eq_iff_defect_kind_eq",
+          "E16_bool_dashboard_cannot_be_exact",
+          "E17_carrier_collision_induces_zero_relation",
+          "E17_carrier_cannot_separate_witness",
+          "E18_global_failure_decomposition",
+          "P5_proposal_weighted_composition_under_G1_G2_G3_G4",
+          "H2_structural_guard_implies_ngd_strictly_below_global_failure",
+          "H2b_one_minus_gpr_eq_ngd_add_lrgr",
+          "I1_verdict_ceiling",
+          "I3_local_product_invariant",
+          "I4_green_mixed_forces_negative_defect",
+          "I5_green_mixed_strict_pass_gap",
+          "I6_no_downstream_refinement",
+          "I7a_diagnostic_pair_factors_when_Eg_invariant",
+          "I7b_Eg_no_factor_through_packet_quotient_of_mixed"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean at sha256 ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+            "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean\",\n    \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:Der9104:Evidence:Source:LggrIEvaluatedPathKernels\",\n  \"symbols\": [\n    \"B1_local_green_global_red_witness\",\n    \"B1b_delta_range\",\n    \"B2_phone_identity\",\n    \"B2b_phone_local_passes\",\n    \"B2c_phone_global_passes\",\n    \"B2d_phone_delta_sum\",\n    \"B2e_phone_ngd_count\",\n    \"C1_kernel_composition_under_G1_G2_G3\",\n    \"C1b_kernel_pair_sum_reindexing_under_G1_G2_G3\",\n    \"C1c_g1_set_isomorphism\",\n    \"C1d_raw_kernel_composition_under_G1_G2_G3\",\n    \"D1_delta_trichotomy\",\n    \"D2_defect_corrected_kernel_identity\",\n    \"D3_fully_corrected_kernel_identity\",\n    \"D4_cancellation_not_pointwise_zero\",\n    \"E1_ngd_pgd_zdr_partition\",\n    \"E2_count_gap_eq_delta_sum\",\n    \"E3_local_pass_count_does_not_determine_global\",\n    \"E4_local_dashboard_does_not_carry_global_or_delta\",\n    \"E5_defect_class_semantic_normal_forms\",\n    \"E6_egd_zero_iff_all_zdr\",\n    \"E7_egd_decomposition\",\n    \"E8_signed_defect_balance\",\n    \"E9_pass_rates_do_not_determine_egd\",\n    \"E10_defect_moment_reconstruction\",\n    \"E11_ngd_bounded_by_local_pass_count\",\n    \"E12_diagnostic_dashboard_factors\",\n    \"E13_defect_packet_non_sufficiency\",\n    \"E14_defect_packet_plus_local_determines_global\",\n    \"E15_defect_packet_eq_iff_defect_kind_eq\",\n    \"E16_bool_dashboard_cannot_be_exact\",\n    \"E17_carrier_collision_induces_zero_relation\",\n    \"E17_carrier_cannot_separate_witness\",\n    \"E18_global_failure_decomposition\",\n    \"P5_proposal_weighted_composition_under_G1_G2_G3_G4\",\n    \"H2_structural_guard_implies_ngd_strictly_below_global_failure\",\n    \"H2b_one_minus_gpr_eq_ngd_add_lrgr\",\n    \"I1_verdict_ceiling\",\n    \"I3_local_product_invariant\",\n    \"I4_green_mixed_forces_negative_defect\",\n    \"I5_green_mixed_strict_pass_gap\",\n    \"I6_no_downstream_refinement\",\n    \"I7a_diagnostic_pair_factors_when_Eg_invariant\",\n    \"I7b_Eg_no_factor_through_packet_quotient_of_mixed\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean at sha256 ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean\",\n      \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "84c27ee2c14ecf76a69515acb776235f574c15bbac13729c27c7bc86386cb6e5",
+      "bytes": 1281,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 465,
+          "size_bytes": 24781,
+          "theorem_count": 43,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 44
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+            "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean\",\n    \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 465,\n    \"size_bytes\": 24781,\n    \"theorem_count\": 43,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 44\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean\",\n      \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+      ]
+    },
+    {
+      "sha256": "caea0a04d68ab82407303162e4cc43745071b23f156b5f66888c5cccea4b8aa8",
+      "bytes": 1271,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+          "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 465,
+          "size_bytes": 24781,
+          "theorem_count": 43,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 44
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+            "sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean\",\n    \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 465,\n    \"size_bytes\": 24781,\n    \"theorem_count\": 43,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 44\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean\",\n      \"sha256\": \"ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean"
+      ]
+    }
+  ]
+}

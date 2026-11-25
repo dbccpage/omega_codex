@@ -1,0 +1,238 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/ddc/mod.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/ddc/mod.rs",
+      "sha256": "6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-mod.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module mod.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "agent_contract",
+      "ddc_alphabet",
+      "ddc_trace",
+      "degree_tower",
+      "non_authority",
+      "episode",
+      "motif",
+      "move_network",
+      "mub_cochain",
+      "op_verification",
+      "parser",
+      "sprint_trajectory_gate",
+      "transition_effects",
+      "LambdaAlgebraError",
+      "FaceLambda",
+      "OrientedEdge",
+      "OrientedTriangle",
+      "FiniteWindow",
+      "FiniteWindowScan",
+      "Boundary1",
+      "Cochain1",
+      "Cochain0",
+      "FiniteDiagnosticProvenance",
+      "FiniteDiagnostic",
+      "NonDestructiveExtensionCertificate",
+      "FiniteLambdaStepCertificate",
+      "FiniteLambdaLedger",
+      "ObserverPassivityCertificate",
+      "CrossTermObstructionCertificate",
+      "CrossTermDiagnostic",
+      "checked_invariant_0e26b98f",
+      "fmt",
+      "new",
+      "checked_diagnostic_from_quotient",
+      "edges",
+      "faces",
+      "default",
+      "coefficients",
+      "checked_coefficient",
+      "coefficient",
+      "checked_add_term",
+      "checked_set_term",
+      "checked_merge",
+      "checked_reverse",
+      "checked_scale",
+      "checked_closure_defect",
+      "checked_gamma2",
+      "checked_face_values",
+      "checked_l1_tension",
+      "canonical_edge",
+      "checked_primitive_difference",
+      "checked_scan_c1",
+      "checked_scan",
+      "from_values",
+      "value",
+      "set",
+      "provenance",
+      "checked_from_quotient_certificate",
+      "checked_tension",
+      "is_resolved",
+      "is_obstructed",
+      "require_lambda_license",
+      "require_non_destructive",
+      "require_valid"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2380,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/mod.rs\",\n    \"sha256\": \"6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-mod.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module mod.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"agent_contract\",\n    \"ddc_alphabet\",\n    \"ddc_trace\",\n    \"degree_tower\",\n    \"non_authority\",\n    \"episode\",\n    \"motif\",\n    \"move_network\",\n    \"mub_cochain\",\n    \"op_verification\",\n    \"parser\",\n    \"sprint_trajectory_gate\",\n    \"transition_effects\",\n    \"LambdaAlgebraError\",\n    \"FaceLambda\",\n    \"OrientedEdge\",\n    \"OrientedTriangle\",\n    \"FiniteWindow\",\n    \"FiniteWindowScan\",\n    \"Boundary1\",\n    \"Cochain1\",\n    \"Cochain0\",\n    \"FiniteDiagnosticProvenance\",\n    \"FiniteDiagnostic\",\n    \"NonDestructiveExtensionCertificate\",\n    \"FiniteLambdaStepCertificate\",\n    \"FiniteLambdaLedger\",\n    \"ObserverPassivityCertificate\",\n    \"CrossTermObstructionCertificate\",\n    \"CrossTermDiagnostic\",\n    \"checked_invariant_0e26b98f\",\n    \"fmt\",\n    \"new\",\n    \"checked_diagnostic_from_quotient\",\n    \"edges\",\n    \"faces\",\n    \"default\",\n    \"coefficients\",\n    \"checked_coefficient\",\n    \"coefficient\",\n    \"checked_add_term\",\n    \"checked_set_term\",\n    \"checked_merge\",\n    \"checked_reverse\",\n    \"checked_scale\",\n    \"checked_closure_defect\",\n    \"checked_gamma2\",\n    \"checked_face_values\",\n    \"checked_l1_tension\",\n    \"canonical_edge\",\n    \"checked_primitive_difference\",\n    \"checked_scan_c1\",\n    \"checked_scan\",\n    \"from_values\",\n    \"value\",\n    \"set\",\n    \"provenance\",\n    \"checked_from_quotient_certificate\",\n    \"checked_tension\",\n    \"is_resolved\",\n    \"is_obstructed\",\n    \"require_lambda_license\",\n    \"require_non_destructive\",\n    \"require_valid\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/mod.rs",
+          "sha256": "6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-ddc-mod.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module mod.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "agent_contract",
+          "ddc_alphabet",
+          "ddc_trace",
+          "degree_tower",
+          "non_authority",
+          "episode",
+          "motif",
+          "move_network",
+          "mub_cochain",
+          "op_verification",
+          "parser",
+          "sprint_trajectory_gate",
+          "transition_effects",
+          "LambdaAlgebraError",
+          "FaceLambda",
+          "OrientedEdge",
+          "OrientedTriangle",
+          "FiniteWindow",
+          "FiniteWindowScan",
+          "Boundary1",
+          "Cochain1",
+          "Cochain0",
+          "FiniteDiagnosticProvenance",
+          "FiniteDiagnostic",
+          "NonDestructiveExtensionCertificate",
+          "FiniteLambdaStepCertificate",
+          "FiniteLambdaLedger",
+          "ObserverPassivityCertificate",
+          "CrossTermObstructionCertificate",
+          "CrossTermDiagnostic",
+          "checked_invariant_0e26b98f",
+          "fmt",
+          "new",
+          "checked_diagnostic_from_quotient",
+          "edges",
+          "faces",
+          "default",
+          "coefficients",
+          "checked_coefficient",
+          "coefficient",
+          "checked_add_term",
+          "checked_set_term",
+          "checked_merge",
+          "checked_reverse",
+          "checked_scale",
+          "checked_closure_defect",
+          "checked_gamma2",
+          "checked_face_values",
+          "checked_l1_tension",
+          "canonical_edge",
+          "checked_primitive_difference",
+          "checked_scan_c1",
+          "checked_scan",
+          "from_values",
+          "value",
+          "set",
+          "provenance",
+          "checked_from_quotient_certificate",
+          "checked_tension",
+          "is_resolved",
+          "is_obstructed",
+          "require_lambda_license",
+          "require_non_destructive",
+          "require_valid"
+        ]
+      },
+      "sha256": "089c1c5cd862fb70faaaf280ebffb75f6e650fc84a7c835ff211f429d496aa11"
+    }
+  ],
+  "current_contract": "089c1c5cd862fb70faaaf280ebffb75f6e650fc84a7c835ff211f429d496aa11",
+  "current_scoring": "ed272837adacbd220ed47e93c983f8491e1056954e57d0439ff4a72abda9358e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1467,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/ddc/mod.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/ddc/mod.rs\",\n    \"sha256\": \"6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=64 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=67, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/ddc/mod.rs\",\n      \"sha256\": \"6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/ddc/mod.rs",
+          "sha256": "6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=64 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=67, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/ddc/mod.rs",
+            "sha256": "6985749544c4027359e2286d3630406802a9b21e17b0fad3d98919a006f95b5b"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "ed272837adacbd220ed47e93c983f8491e1056954e57d0439ff4a72abda9358e"
+    }
+  ]
+}

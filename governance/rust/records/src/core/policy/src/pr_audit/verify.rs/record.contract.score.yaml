@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/policy/src/pr_audit/verify.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/policy/src/pr_audit/verify.rs",
+      "sha256": "7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-pr_audit-verify.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "VERIFY: replay a surviving subject under a bound preflight. AuthorityEffect: None. Port of `verification.py` and of the checks `ExecuteVerifyWorkflow` ran before calling its runtime. The prefl...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "VERIFY_SCHEMA",
+      "Expectation",
+      "Observation",
+      "Assessment",
+      "Request",
+      "Decision",
+      "parse_expectation",
+      "parse_observation",
+      "parse_request",
+      "parse_decision",
+      "preflight_digest",
+      "result_digest",
+      "assess",
+      "gate",
+      "preflight_wire_outcome",
+      "assess_wire_outcome",
+      "gate_wire_outcome",
+      "sha_field",
+      "int_field",
+      "str_field",
+      "mode_field",
+      "string_list",
+      "python_space",
+      "digest_of",
+      "observation_wire",
+      "refused",
+      "assessment_wire",
+      "bound_sha",
+      "optional",
+      "preflight_wire",
+      "assess_wire_inner",
+      "gate_wire_inner",
+      "envelope",
+      "request",
+      "decision",
+      "flipped_decision_breaks_the_bound_digest",
+      "timeout_is_checked_before_digest_equality"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1865,
+      "original_paths": [
+        "code/rust/src/core/policy/src/pr_audit/verify.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/pr_audit/verify.rs\",\n    \"sha256\": \"7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_policy:code-rust-src-core-policy-src-pr_audit-verify.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"VERIFY: replay a surviving subject under a bound preflight. AuthorityEffect: None. Port of `verification.py` and of the checks `ExecuteVerifyWorkflow` ran before calling its runtime. The prefl...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"VERIFY_SCHEMA\",\n    \"Expectation\",\n    \"Observation\",\n    \"Assessment\",\n    \"Request\",\n    \"Decision\",\n    \"parse_expectation\",\n    \"parse_observation\",\n    \"parse_request\",\n    \"parse_decision\",\n    \"preflight_digest\",\n    \"result_digest\",\n    \"assess\",\n    \"gate\",\n    \"preflight_wire_outcome\",\n    \"assess_wire_outcome\",\n    \"gate_wire_outcome\",\n    \"sha_field\",\n    \"int_field\",\n    \"str_field\",\n    \"mode_field\",\n    \"string_list\",\n    \"python_space\",\n    \"digest_of\",\n    \"observation_wire\",\n    \"refused\",\n    \"assessment_wire\",\n    \"bound_sha\",\n    \"optional\",\n    \"preflight_wire\",\n    \"assess_wire_inner\",\n    \"gate_wire_inner\",\n    \"envelope\",\n    \"request\",\n    \"decision\",\n    \"flipped_decision_breaks_the_bound_digest\",\n    \"timeout_is_checked_before_digest_equality\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/pr_audit/verify.rs",
+          "sha256": "7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_policy:code-rust-src-core-policy-src-pr_audit-verify.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "VERIFY: replay a surviving subject under a bound preflight. AuthorityEffect: None. Port of `verification.py` and of the checks `ExecuteVerifyWorkflow` ran before calling its runtime. The prefl...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "VERIFY_SCHEMA",
+          "Expectation",
+          "Observation",
+          "Assessment",
+          "Request",
+          "Decision",
+          "parse_expectation",
+          "parse_observation",
+          "parse_request",
+          "parse_decision",
+          "preflight_digest",
+          "result_digest",
+          "assess",
+          "gate",
+          "preflight_wire_outcome",
+          "assess_wire_outcome",
+          "gate_wire_outcome",
+          "sha_field",
+          "int_field",
+          "str_field",
+          "mode_field",
+          "string_list",
+          "python_space",
+          "digest_of",
+          "observation_wire",
+          "refused",
+          "assessment_wire",
+          "bound_sha",
+          "optional",
+          "preflight_wire",
+          "assess_wire_inner",
+          "gate_wire_inner",
+          "envelope",
+          "request",
+          "decision",
+          "flipped_decision_breaks_the_bound_digest",
+          "timeout_is_checked_before_digest_equality"
+        ]
+      },
+      "sha256": "c0150dcd59754251ceac0727a18ad8408e8a5675e22dac2385c7d2ec336ead13"
+    }
+  ],
+  "current_contract": "c0150dcd59754251ceac0727a18ad8408e8a5675e22dac2385c7d2ec336ead13",
+  "current_scoring": "da50033ce76d508807f1010a2bd0aaa1475acfa58eda1410215450a6a0623d4b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1471,
+      "original_paths": [
+        "code/rust/src/core/policy/src/pr_audit/verify.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/policy/src/pr_audit/verify.rs\",\n    \"sha256\": \"7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=29, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/policy/src/pr_audit/verify.rs\",\n      \"sha256\": \"7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/policy/src/pr_audit/verify.rs",
+          "sha256": "7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=29, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/policy/src/pr_audit/verify.rs",
+            "sha256": "7b263e6f340be83a07101aaf69f9e3d4df1385c1f0e8f23b2b7002264659c386"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "da50033ce76d508807f1010a2bd0aaa1475acfa58eda1410215450a6a0623d4b"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs",
+      "sha256": "032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_0_conformance.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Letter-law conformance for Prime Algorithm 0 receipts. A receipt records a *letter tape* and a terminal. The DDA alphabet attaches a law to each letter (`op_verification`). Some of those laws...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "REQUIRED_LETTERS",
+      "AGENT_ACTIVE_LETTERS",
+      "UNDECIDABLE_WITHOUT_PER_STEP_STATE",
+      "NEWLY_DECIDABLE_WITH_PER_STEP_STATE",
+      "ReceiptViolation",
+      "ConformanceVerdict",
+      "ReceiptConformance",
+      "check_receipt",
+      "check_builtin_roster",
+      "BoundaryRecord4b56e299",
+      "BoundaryError4b56e299",
+      "conforms",
+      "no_decidable_violation",
+      "violations",
+      "unchecked_laws",
+      "alphabet_chars",
+      "unchecked",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "clean_receipt_is_partial_not_conformant",
+      "receipt_with",
+      "tape_disagreeing_with_steps_is_a_violation",
+      "r_step_moving_phi1_is_a_violation",
+      "r_step_preserving_phi1_is_lawful",
+      "descent_without_loss_ledger_is_a_violation",
+      "descent_with_a_populated_loss_ledger_is_lawful",
+      "step_masses_contradicting_the_receipt_is_a_violation",
+      "undecidable_list_shrank_by_exactly_the_newly_decidable_laws",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2173,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs\",\n    \"sha256\": \"032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_0_conformance.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Letter-law conformance for Prime Algorithm 0 receipts. A receipt records a *letter tape* and a terminal. The DDA alphabet attaches a law to each letter (`op_verification`). Some of those laws...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"REQUIRED_LETTERS\",\n    \"AGENT_ACTIVE_LETTERS\",\n    \"UNDECIDABLE_WITHOUT_PER_STEP_STATE\",\n    \"NEWLY_DECIDABLE_WITH_PER_STEP_STATE\",\n    \"ReceiptViolation\",\n    \"ConformanceVerdict\",\n    \"ReceiptConformance\",\n    \"check_receipt\",\n    \"check_builtin_roster\",\n    \"BoundaryRecord4b56e299\",\n    \"BoundaryError4b56e299\",\n    \"conforms\",\n    \"no_decidable_violation\",\n    \"violations\",\n    \"unchecked_laws\",\n    \"alphabet_chars\",\n    \"unchecked\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"clean_receipt_is_partial_not_conformant\",\n    \"receipt_with\",\n    \"tape_disagreeing_with_steps_is_a_violation\",\n    \"r_step_moving_phi1_is_a_violation\",\n    \"r_step_preserving_phi1_is_lawful\",\n    \"descent_without_loss_ledger_is_a_violation\",\n    \"descent_with_a_populated_loss_ledger_is_lawful\",\n    \"step_masses_contradicting_the_receipt_is_a_violation\",\n    \"undecidable_list_shrank_by_exactly_the_newly_decidable_laws\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs",
+          "sha256": "032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-prime_algos-prime_algorithm_0_conformance.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Letter-law conformance for Prime Algorithm 0 receipts. A receipt records a *letter tape* and a terminal. The DDA alphabet attaches a law to each letter (`op_verification`). Some of those laws...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "REQUIRED_LETTERS",
+          "AGENT_ACTIVE_LETTERS",
+          "UNDECIDABLE_WITHOUT_PER_STEP_STATE",
+          "NEWLY_DECIDABLE_WITH_PER_STEP_STATE",
+          "ReceiptViolation",
+          "ConformanceVerdict",
+          "ReceiptConformance",
+          "check_receipt",
+          "check_builtin_roster",
+          "BoundaryRecord4b56e299",
+          "BoundaryError4b56e299",
+          "conforms",
+          "no_decidable_violation",
+          "violations",
+          "unchecked_laws",
+          "alphabet_chars",
+          "unchecked",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "clean_receipt_is_partial_not_conformant",
+          "receipt_with",
+          "tape_disagreeing_with_steps_is_a_violation",
+          "r_step_moving_phi1_is_a_violation",
+          "r_step_preserving_phi1_is_lawful",
+          "descent_without_loss_ledger_is_a_violation",
+          "descent_with_a_populated_loss_ledger_is_lawful",
+          "step_masses_contradicting_the_receipt_is_a_violation",
+          "undecidable_list_shrank_by_exactly_the_newly_decidable_laws",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "a668a0a7e7cc1b6d4e57687ee1f101287c57f6a17c75087346bd6f788bf37ad3"
+    }
+  ],
+  "current_contract": "a668a0a7e7cc1b6d4e57687ee1f101287c57f6a17c75087346bd6f788bf37ad3",
+  "current_scoring": "81f85bc559af823e8ebe973cdb505fd6e49528b098c77e98fbb2443822e8c22d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1548,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs\",\n    \"sha256\": \"032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=13 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=26, cognitive_upper_bound=44, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs\",\n      \"sha256\": \"032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs",
+          "sha256": "032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=13 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=26, cognitive_upper_bound=44, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_0_conformance.rs",
+            "sha256": "032fb58974dead8aa5c638e2bf7bf55be990d9760fcf34418396dc474287e9a2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "81f85bc559af823e8ebe973cdb505fd6e49528b098c77e98fbb2443822e8c22d"
+    }
+  ]
+}

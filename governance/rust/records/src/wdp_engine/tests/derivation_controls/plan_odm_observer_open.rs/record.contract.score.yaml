@@ -1,0 +1,131 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs",
+      "sha256": "3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-plan_odm_observer_open.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust test module plan_odm_observer_open.rs for crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ControlReceipt",
+      "evaluate_plan_odm_observer_open",
+      "OpenSlots",
+      "SlotError",
+      "test_plan_odm_observer_open_scoped_control",
+      "fmt",
+      "try_new",
+      "capacity",
+      "sealed_plus_open_is_capacity"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1222,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs\",\n    \"sha256\": \"3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-plan_odm_observer_open.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust test module plan_odm_observer_open.rs for crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ControlReceipt\",\n    \"evaluate_plan_odm_observer_open\",\n    \"OpenSlots\",\n    \"SlotError\",\n    \"test_plan_odm_observer_open_scoped_control\",\n    \"fmt\",\n    \"try_new\",\n    \"capacity\",\n    \"sealed_plus_open_is_capacity\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs",
+          "sha256": "3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-plan_odm_observer_open.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust test module plan_odm_observer_open.rs for crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ControlReceipt",
+          "evaluate_plan_odm_observer_open",
+          "OpenSlots",
+          "SlotError",
+          "test_plan_odm_observer_open_scoped_control",
+          "fmt",
+          "try_new",
+          "capacity",
+          "sealed_plus_open_is_capacity"
+        ]
+      },
+      "sha256": "e8e196181bcd9c028b7d437e925d746f613945a2f12ccc30d40821b2b27a0e0b"
+    }
+  ],
+  "current_contract": "e8e196181bcd9c028b7d437e925d746f613945a2f12ccc30d40821b2b27a0e0b",
+  "current_scoring": "fab83a91b5450930d2501ce19eb2698392e470fb4e9d7b8d580ff22b7960e047",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1563,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs\",\n    \"sha256\": \"3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=2, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs\",\n      \"sha256\": \"3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs",
+          "sha256": "3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=2, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_odm_observer_open.rs",
+            "sha256": "3e6361128caa4d47a4749abf0a905a31214bf8dc4f04bcd30d9d5b48ad2feeb6"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "fab83a91b5450930d2501ce19eb2698392e470fb4e9d7b8d580ff22b7960e047"
+    }
+  ]
+}

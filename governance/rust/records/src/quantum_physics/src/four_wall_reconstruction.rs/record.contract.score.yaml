@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs",
+      "sha256": "dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:four_wall_reconstruction.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/four_wall_reconstruction.rs and live SHA-256 dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/four_wall_reconstruction.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Wall1BuschIcPovmAudit",
+      "Wall2GaloisSosAudit",
+      "Wall3CocycleAndChoiAudit",
+      "Wall4CayleyAndEntropyAudit",
+      "FourWallReconstructionReport",
+      "evaluate_wall1_busch_ic_povm_vs_polyhedral_cone",
+      "evaluate_wall2_galois_sos_total_positivity",
+      "evaluate_wall3_cocycle_and_choi_separation",
+      "evaluate_wall4_cayley_and_entropy_enclosure",
+      "evaluate_four_wall_reconstruction",
+      "BoundaryRecord3ba526f9",
+      "BoundaryError3ba526f9"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1577,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/four_wall_reconstruction.rs\",\n    \"sha256\": \"dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:four_wall_reconstruction.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/four_wall_reconstruction.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"Wall1BuschIcPovmAudit\",\n    \"Wall2GaloisSosAudit\",\n    \"Wall3CocycleAndChoiAudit\",\n    \"Wall4CayleyAndEntropyAudit\",\n    \"FourWallReconstructionReport\",\n    \"evaluate_wall1_busch_ic_povm_vs_polyhedral_cone\",\n    \"evaluate_wall2_galois_sos_total_positivity\",\n    \"evaluate_wall3_cocycle_and_choi_separation\",\n    \"evaluate_wall4_cayley_and_entropy_enclosure\",\n    \"evaluate_four_wall_reconstruction\",\n    \"BoundaryRecord3ba526f9\",\n    \"BoundaryError3ba526f9\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/four_wall_reconstruction.rs and live SHA-256 dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs",
+          "sha256": "dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:four_wall_reconstruction.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/four_wall_reconstruction.rs and live SHA-256 dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/four_wall_reconstruction.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Wall1BuschIcPovmAudit",
+          "Wall2GaloisSosAudit",
+          "Wall3CocycleAndChoiAudit",
+          "Wall4CayleyAndEntropyAudit",
+          "FourWallReconstructionReport",
+          "evaluate_wall1_busch_ic_povm_vs_polyhedral_cone",
+          "evaluate_wall2_galois_sos_total_positivity",
+          "evaluate_wall3_cocycle_and_choi_separation",
+          "evaluate_wall4_cayley_and_entropy_enclosure",
+          "evaluate_four_wall_reconstruction",
+          "BoundaryRecord3ba526f9",
+          "BoundaryError3ba526f9"
+        ]
+      },
+      "sha256": "d8f6f95aeddc6e617ee6e3ddb2db23a1b1d85afc74d5e13d6445fc4a291f800c"
+    }
+  ],
+  "current_contract": "d8f6f95aeddc6e617ee6e3ddb2db23a1b1d85afc74d5e13d6445fc4a291f800c",
+  "current_scoring": "10f76014cad7cb74c1305d8af30621560dab136628ae37df368c57bb928fef00",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1884,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/four_wall_reconstruction.rs\",\n    \"sha256\": \"dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:four_wall_reconstruction.rs, AuthorityEffect=None, and 12 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=35, max_nesting=3 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 426,\n    \"file_total_ccn\": 44,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 35,\n    \"max_nesting\": 3,\n    \"method_count\": 16\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/four_wall_reconstruction.rs\",\n      \"sha256\": \"dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs",
+          "sha256": "dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:four_wall_reconstruction.rs, AuthorityEffect=None, and 12 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=35, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/four_wall_reconstruction.rs",
+            "sha256": "dc76637ab7fcabbb0d179d812dca664cbc0dc5fb5ea475fae94c6d4d303087c2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 35,
+          "file_max_ccn": 8,
+          "file_nloc": 426,
+          "file_total_ccn": 44,
+          "max_nesting": 3,
+          "method_count": 16
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "10f76014cad7cb74c1305d8af30621560dab136628ae37df368c57bb928fef00"
+    }
+  ]
+}

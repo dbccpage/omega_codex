@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+      "sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3DischargeFourth.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+        "sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/H3DischargeFourth.lean (277 lines, 8651 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "orderedCount",
+      "freeCount",
+      "freeBra",
+      "ordered_index",
+      "closed_form_sum",
+      "anchored",
+      "anchoredBra",
+      "bra_once_shift",
+      "bra_once_injective",
+      "bra_once_bijection",
+      "bra_once_inverse",
+      "sumSucc",
+      "sumSucc_double",
+      "ordered_sum_through_100",
+      "swapName",
+      "Four",
+      "size",
+      "legal",
+      "renameSwap",
+      "given4",
+      "given_state_size",
+      "addBra",
+      "addDiag",
+      "add_bra_raises_size",
+      "answers_diag_blocks",
+      "swap_preserves_size_and_legal",
+      "choose",
+      "choose_step",
+      "choose_zero",
+      "choose_gt",
+      "choose_self",
+      "paths",
+      "paths_eq_choose",
+      "pow2",
+      "sumPow",
+      "per_round",
+      "sumPow_closed",
+      "through_round_100",
+      "bra_commutes_index"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1811,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3DischargeFourth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3DischargeFourth.lean\",\n    \"sha256\": \"5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/H3DischargeFourth.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3DischargeFourth.lean\",\n      \"sha256\": \"5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/H3DischargeFourth.lean (277 lines, 8651 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"orderedCount\",\n    \"freeCount\",\n    \"freeBra\",\n    \"ordered_index\",\n    \"closed_form_sum\",\n    \"anchored\",\n    \"anchoredBra\",\n    \"bra_once_shift\",\n    \"bra_once_injective\",\n    \"bra_once_bijection\",\n    \"bra_once_inverse\",\n    \"sumSucc\",\n    \"sumSucc_double\",\n    \"ordered_sum_through_100\",\n    \"swapName\",\n    \"Four\",\n    \"size\",\n    \"legal\",\n    \"renameSwap\",\n    \"given4\",\n    \"given_state_size\",\n    \"addBra\",\n    \"addDiag\",\n    \"add_bra_raises_size\",\n    \"answers_diag_blocks\",\n    \"swap_preserves_size_and_legal\",\n    \"choose\",\n    \"choose_step\",\n    \"choose_zero\",\n    \"choose_gt\",\n    \"choose_self\",\n    \"paths\",\n    \"paths_eq_choose\",\n    \"pow2\",\n    \"sumPow\",\n    \"per_round\",\n    \"sumPow_closed\",\n    \"through_round_100\",\n    \"bra_commutes_index\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+          "sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3DischargeFourth.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+            "sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/H3DischargeFourth.lean (277 lines, 8651 bytes): 21 theorems/lemmas, 17 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "orderedCount",
+          "freeCount",
+          "freeBra",
+          "ordered_index",
+          "closed_form_sum",
+          "anchored",
+          "anchoredBra",
+          "bra_once_shift",
+          "bra_once_injective",
+          "bra_once_bijection",
+          "bra_once_inverse",
+          "sumSucc",
+          "sumSucc_double",
+          "ordered_sum_through_100",
+          "swapName",
+          "Four",
+          "size",
+          "legal",
+          "renameSwap",
+          "given4",
+          "given_state_size",
+          "addBra",
+          "addDiag",
+          "add_bra_raises_size",
+          "answers_diag_blocks",
+          "swap_preserves_size_and_legal",
+          "choose",
+          "choose_step",
+          "choose_zero",
+          "choose_gt",
+          "choose_self",
+          "paths",
+          "paths_eq_choose",
+          "pow2",
+          "sumPow",
+          "per_round",
+          "sumPow_closed",
+          "through_round_100",
+          "bra_commutes_index"
+        ]
+      },
+      "sha256": "87e5bc4222660a0e2c8f6c91b4019a8a0a811027d6bd0a47c5e6f7f92e98fec5"
+    }
+  ],
+  "current_contract": "87e5bc4222660a0e2c8f6c91b4019a8a0a811027d6bd0a47c5e6f7f92e98fec5",
+  "current_scoring": "0173f719cb6e916c9c10dd7fa39b9b3bf4a52ccbee052bbde67c6120e6932e8c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1035,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3DischargeFourth.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3DischargeFourth.lean\",\n    \"sha256\": \"5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3DischargeFourth.lean\",\n      \"sha256\": \"5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 17,\n    \"line_count\": 277,\n    \"size_bytes\": 8651,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+          "sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3DischargeFourth.lean",
+            "sha256": "5f500c435d666174bb4e0db251073439f56ff3fd5a4c3c244fceeb305adc1d4c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 17,
+          "line_count": 277,
+          "size_bytes": 8651,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0173f719cb6e916c9c10dd7fa39b9b3bf4a52ccbee052bbde67c6120e6932e8c"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+      "sha256": "625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_o10_signed_measure_positivity.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Charges on one L=4, M=1 all-horizontal checkerboard breakup. The two opposite staggered masks are negative, so this finite signed SQL charging is not a positive measure and not a probability m...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Ratio",
+      "Charge",
+      "Witness",
+      "try_scope",
+      "witness",
+      "admit_opposite_charge",
+      "BoundaryRecorde1df1f1f",
+      "BoundaryErrore1df1f1f",
+      "gcd",
+      "new",
+      "add",
+      "mul",
+      "scale",
+      "checkerboard",
+      "assert_labelled",
+      "link",
+      "horizontal_adjacency",
+      "find",
+      "unite",
+      "min_roots",
+      "clusters",
+      "component_nodes",
+      "is_four_cycle",
+      "occupation_bit",
+      "assert_staggered_bits",
+      "configuration",
+      "character_sign",
+      "horizontal_weight",
+      "graph_weight",
+      "charges_for",
+      "sum_charges",
+      "reduced_weight",
+      "nonnegative",
+      "verify_clusters_and_signs",
+      "check_excluded_charge_ratios",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "exact_opposite_mask_charges",
+      "l2_and_m2_partition_are_refused",
+      "l4_boundary_admits_and_refuses_e1df1f1f"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2088,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs\",\n    \"sha256\": \"625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_o10_signed_measure_positivity.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Charges on one L=4, M=1 all-horizontal checkerboard breakup. The two opposite staggered masks are negative, so this finite signed SQL charging is not a positive measure and not a probability m...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Ratio\",\n    \"Charge\",\n    \"Witness\",\n    \"try_scope\",\n    \"witness\",\n    \"admit_opposite_charge\",\n    \"BoundaryRecorde1df1f1f\",\n    \"BoundaryErrore1df1f1f\",\n    \"gcd\",\n    \"new\",\n    \"add\",\n    \"mul\",\n    \"scale\",\n    \"checkerboard\",\n    \"assert_labelled\",\n    \"link\",\n    \"horizontal_adjacency\",\n    \"find\",\n    \"unite\",\n    \"min_roots\",\n    \"clusters\",\n    \"component_nodes\",\n    \"is_four_cycle\",\n    \"occupation_bit\",\n    \"assert_staggered_bits\",\n    \"configuration\",\n    \"character_sign\",\n    \"horizontal_weight\",\n    \"graph_weight\",\n    \"charges_for\",\n    \"sum_charges\",\n    \"reduced_weight\",\n    \"nonnegative\",\n    \"verify_clusters_and_signs\",\n    \"check_excluded_charge_ratios\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"exact_opposite_mask_charges\",\n    \"l2_and_m2_partition_are_refused\",\n    \"l4_boundary_admits_and_refuses_e1df1f1f\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+          "sha256": "625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_o10_signed_measure_positivity.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Charges on one L=4, M=1 all-horizontal checkerboard breakup. The two opposite staggered masks are negative, so this finite signed SQL charging is not a positive measure and not a probability m...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Ratio",
+          "Charge",
+          "Witness",
+          "try_scope",
+          "witness",
+          "admit_opposite_charge",
+          "BoundaryRecorde1df1f1f",
+          "BoundaryErrore1df1f1f",
+          "gcd",
+          "new",
+          "add",
+          "mul",
+          "scale",
+          "checkerboard",
+          "assert_labelled",
+          "link",
+          "horizontal_adjacency",
+          "find",
+          "unite",
+          "min_roots",
+          "clusters",
+          "component_nodes",
+          "is_four_cycle",
+          "occupation_bit",
+          "assert_staggered_bits",
+          "configuration",
+          "character_sign",
+          "horizontal_weight",
+          "graph_weight",
+          "charges_for",
+          "sum_charges",
+          "reduced_weight",
+          "nonnegative",
+          "verify_clusters_and_signs",
+          "check_excluded_charge_ratios",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "exact_opposite_mask_charges",
+          "l2_and_m2_partition_are_refused",
+          "l4_boundary_admits_and_refuses_e1df1f1f"
+        ]
+      },
+      "sha256": "aac3761e96cac824968c1403957190540ccad52293d511e2c07f6057327469ff"
+    }
+  ],
+  "current_contract": "aac3761e96cac824968c1403957190540ccad52293d511e2c07f6057327469ff",
+  "current_scoring": "06952befdffb3df0ed20ddf0a0ec06b4405075bb8cee817eab20399810c46c18",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1599,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs\",\n    \"sha256\": \"625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=111, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs\",\n      \"sha256\": \"625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 9\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+          "sha256": "625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=111, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+            "sha256": "625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "06952befdffb3df0ed20ddf0a0ec06b4405075bb8cee817eab20399810c46c18"
+    }
+  ]
+}

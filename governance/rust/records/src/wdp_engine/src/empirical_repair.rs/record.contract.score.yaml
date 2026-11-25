@@ -1,0 +1,144 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/empirical_repair.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/empirical_repair.rs",
+      "sha256": "57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-empirical_repair.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact repair and protocol-dependent sampling for arbitrary finite covers. Probability geometry belongs to `engine_finite_probability`; simplex and independent primal/dual replay belong to `eng...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "EmpiricalRepairError",
+      "EmpiricalRepairReceipt",
+      "repair",
+      "verify_repair",
+      "SamplingTolerance",
+      "sampling_tolerance",
+      "table_model",
+      "validate_receipt_header",
+      "check_radius_consistency",
+      "validate_repair_inputs",
+      "verify_lp_optimality_and_radius",
+      "verify_repair_lp",
+      "q",
+      "three_context_exact_optimum_exceeds_half_pair_defect",
+      "two_context_and_adversarial_receipts",
+      "compatible_pr_is_zero_repair_without_classical_joint_claim",
+      "sampling_bound_uses_actual_protocol_counts"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1622,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/empirical_repair.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/empirical_repair.rs\",\n    \"sha256\": \"57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-empirical_repair.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact repair and protocol-dependent sampling for arbitrary finite covers. Probability geometry belongs to `engine_finite_probability`; simplex and independent primal/dual replay belong to `eng...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"EmpiricalRepairError\",\n    \"EmpiricalRepairReceipt\",\n    \"repair\",\n    \"verify_repair\",\n    \"SamplingTolerance\",\n    \"sampling_tolerance\",\n    \"table_model\",\n    \"validate_receipt_header\",\n    \"check_radius_consistency\",\n    \"validate_repair_inputs\",\n    \"verify_lp_optimality_and_radius\",\n    \"verify_repair_lp\",\n    \"q\",\n    \"three_context_exact_optimum_exceeds_half_pair_defect\",\n    \"two_context_and_adversarial_receipts\",\n    \"compatible_pr_is_zero_repair_without_classical_joint_claim\",\n    \"sampling_bound_uses_actual_protocol_counts\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/empirical_repair.rs",
+          "sha256": "57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-empirical_repair.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact repair and protocol-dependent sampling for arbitrary finite covers. Probability geometry belongs to `engine_finite_probability`; simplex and independent primal/dual replay belong to `eng...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "EmpiricalRepairError",
+          "EmpiricalRepairReceipt",
+          "repair",
+          "verify_repair",
+          "SamplingTolerance",
+          "sampling_tolerance",
+          "table_model",
+          "validate_receipt_header",
+          "check_radius_consistency",
+          "validate_repair_inputs",
+          "verify_lp_optimality_and_radius",
+          "verify_repair_lp",
+          "q",
+          "three_context_exact_optimum_exceeds_half_pair_defect",
+          "two_context_and_adversarial_receipts",
+          "compatible_pr_is_zero_repair_without_classical_joint_claim",
+          "sampling_bound_uses_actual_protocol_counts"
+        ]
+      },
+      "sha256": "4db9939da6abc948f011492ff44946bf907df465e61d2f5d30311a1828e97842"
+    }
+  ],
+  "current_contract": "4db9939da6abc948f011492ff44946bf907df465e61d2f5d30311a1828e97842",
+  "current_scoring": "23ea194bf879c214dea4aa41d795ab2d3cb2779b6164e2a383b84a3488629eb7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1497,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/empirical_repair.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/empirical_repair.rs\",\n    \"sha256\": \"57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=15, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/empirical_repair.rs\",\n      \"sha256\": \"57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/empirical_repair.rs",
+          "sha256": "57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=15, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/empirical_repair.rs",
+            "sha256": "57db94bb90b50e34b3b3ea151d5107a71ef432510af52db068594fdb620228ab"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "23ea194bf879c214dea4aa41d795ab2d3cb2779b6164e2a383b84a3488629eb7"
+    }
+  ]
+}

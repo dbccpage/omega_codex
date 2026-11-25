@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+      "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FqContextualityCechF2",
+    "symbols": [
+      "contract.fq_contextuality_cech_f2."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean at sha256 1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+        "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "6c915196f81cf32dfdf12a80f6ef9966836b6aab96a6bacd17fc266f8d3016cb",
+      "bytes": 1067,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fq_contextuality_cech_f2.lean",
+          "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/fq_contextuality_cech_f2",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.fq_contextuality_cech_f2.«ContextualityObstruction.differential_squares_to_zero»",
+          "contract.fq_contextuality_cech_f2.«ContextualityObstruction.x1_has_no_global_section»",
+          "contract.fq_contextuality_cech_f2.«DualWitness.mermin_peres_parity_obstruction»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fq_contextuality_cech_f2.lean\",\n    \"sha256\": \"1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/fq_contextuality_cech_f2\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.fq_contextuality_cech_f2.«ContextualityObstruction.differential_squares_to_zero»\",\n    \"contract.fq_contextuality_cech_f2.«ContextualityObstruction.x1_has_no_global_section»\",\n    \"contract.fq_contextuality_cech_f2.«DualWitness.mermin_peres_parity_obstruction»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fq_contextuality_cech_f2.lean"
+      ]
+    },
+    {
+      "sha256": "da495e811bb78218bf930faf8682555f4895a3da30272cbc82c28fc0fc25bd6c",
+      "bytes": 1177,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+          "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FqContextualityCechF2",
+        "symbols": [
+          "contract.fq_contextuality_cech_f2."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean at sha256 1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+            "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean\",\n    \"sha256\": \"1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:FqContextualityCechF2\",\n  \"symbols\": [\n    \"contract.fq_contextuality_cech_f2.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean at sha256 1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean\",\n      \"sha256\": \"1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean"
+      ]
+    }
+  ],
+  "current_contract": "da495e811bb78218bf930faf8682555f4895a3da30272cbc82c28fc0fc25bd6c",
+  "current_scoring": "c78249a55658ffa6a7b7ec7238c758754ee8314bdb50f15e133dc7c5b9793d50",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "465778f346a2c3d3268b2c3f1877c5a0d55c9929fb49972a632904f4f9a05eed",
+      "bytes": 859,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fq_contextuality_cech_f2.lean",
+          "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 28,
+          "size_bytes": 1462,
+          "sorry_count": 3,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fq_contextuality_cech_f2.lean\",\n    \"sha256\": \"1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 28,\n    \"size_bytes\": 1462,\n    \"sorry_count\": 3,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fq_contextuality_cech_f2.lean"
+      ]
+    },
+    {
+      "sha256": "c78249a55658ffa6a7b7ec7238c758754ee8314bdb50f15e133dc7c5b9793d50",
+      "bytes": 1227,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+          "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 28,
+          "size_bytes": 1462,
+          "theorem_count": 3,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean",
+            "sha256": "1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean\",\n    \"sha256\": \"1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 28,\n    \"size_bytes\": 1462,\n    \"theorem_count\": 3,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean\",\n      \"sha256\": \"1b249f07c1f17962c9c83a9ffc94fcc16e909b20b4654ab98006e8206c98265a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FqContextualityCechF2.lean"
+      ]
+    }
+  ]
+}

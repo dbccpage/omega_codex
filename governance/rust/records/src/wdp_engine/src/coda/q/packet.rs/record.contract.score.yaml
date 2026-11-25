@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/coda/q/packet.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/coda/q/packet.rs",
+      "sha256": "26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-packet.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module packet.rs in crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "QTerminal",
+      "TransportSpec",
+      "ResidualSpec",
+      "QPacket",
+      "ValidatedQPacket",
+      "has_text",
+      "option_has_text",
+      "BoundaryRecorda4e8733a",
+      "BoundaryErrora4e8733a",
+      "to_terminal_status",
+      "new",
+      "with_equivalence_scope",
+      "with_failure_mode",
+      "is_declared",
+      "with_next_probe_hint",
+      "with_carrier",
+      "with_composition",
+      "with_observer",
+      "with_finite_prediction",
+      "with_transport",
+      "with_residual",
+      "with_terminal_request",
+      "missing_mandatory_fields",
+      "validate_mandatory",
+      "packet",
+      "into_packet",
+      "try_from",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1705,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/packet.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/packet.rs\",\n    \"sha256\": \"26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-packet.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module packet.rs in crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"QTerminal\",\n    \"TransportSpec\",\n    \"ResidualSpec\",\n    \"QPacket\",\n    \"ValidatedQPacket\",\n    \"has_text\",\n    \"option_has_text\",\n    \"BoundaryRecorda4e8733a\",\n    \"BoundaryErrora4e8733a\",\n    \"to_terminal_status\",\n    \"new\",\n    \"with_equivalence_scope\",\n    \"with_failure_mode\",\n    \"is_declared\",\n    \"with_next_probe_hint\",\n    \"with_carrier\",\n    \"with_composition\",\n    \"with_observer\",\n    \"with_finite_prediction\",\n    \"with_transport\",\n    \"with_residual\",\n    \"with_terminal_request\",\n    \"missing_mandatory_fields\",\n    \"validate_mandatory\",\n    \"packet\",\n    \"into_packet\",\n    \"try_from\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/packet.rs",
+          "sha256": "26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-packet.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module packet.rs in crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "QTerminal",
+          "TransportSpec",
+          "ResidualSpec",
+          "QPacket",
+          "ValidatedQPacket",
+          "has_text",
+          "option_has_text",
+          "BoundaryRecorda4e8733a",
+          "BoundaryErrora4e8733a",
+          "to_terminal_status",
+          "new",
+          "with_equivalence_scope",
+          "with_failure_mode",
+          "is_declared",
+          "with_next_probe_hint",
+          "with_carrier",
+          "with_composition",
+          "with_observer",
+          "with_finite_prediction",
+          "with_transport",
+          "with_residual",
+          "with_terminal_request",
+          "missing_mandatory_fields",
+          "validate_mandatory",
+          "packet",
+          "into_packet",
+          "try_from",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "d55ec18b4631ffa5da52f1749fbc689e06bfa7c285511e4a392ff2b0a3a7363f"
+    }
+  ],
+  "current_contract": "d55ec18b4631ffa5da52f1749fbc689e06bfa7c285511e4a392ff2b0a3a7363f",
+  "current_scoring": "56e6349e9bc7bed8247438cca929b8faac2f9c1f97a33322b93b03648f136cc7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1478,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/packet.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/packet.rs\",\n    \"sha256\": \"26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=13, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/coda/q/packet.rs\",\n      \"sha256\": \"26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/packet.rs",
+          "sha256": "26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=13, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/coda/q/packet.rs",
+            "sha256": "26996154394eb915c69ee08cb7961fbadf23a8d8c0b5d4aff8a5dae5487900b7"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "56e6349e9bc7bed8247438cca929b8faac2f9c1f97a33322b93b03648f136cc7"
+    }
+  ]
+}

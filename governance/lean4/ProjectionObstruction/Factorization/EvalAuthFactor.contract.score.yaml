@@ -1,0 +1,168 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+      "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:EvalAuthFactor",
+    "symbols": [
+      "Exact",
+      "JointClose",
+      "no_joint_close_auth_split",
+      "no_joint_close_eval_split",
+      "pA",
+      "evalA",
+      "validA",
+      "modelA_eval_exact",
+      "modelA_auth_splits",
+      "modelA_no_joint_close",
+      "pB",
+      "evalB",
+      "validB",
+      "modelB_eval_splits",
+      "modelB_no_joint_close",
+      "pC",
+      "evalC",
+      "validC",
+      "closeC",
+      "modelC_joint_close",
+      "license_in_report_is_fiber_constant",
+      "extraA",
+      "extra_recovers_A"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean at sha256 8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+        "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf"
+      }
+    ]
+  },
+  "current_contract": "78b6cf15218e368352cd0c3a21ea90cc443a690754f3c8c339c37e64808cecb8",
+  "current_scoring": "f619cacf272819a07af4f6a72ab52720f844009a7f98c4b5e0b5df5b45c09c08",
+  "contract_history": [
+    {
+      "sha256": "78b6cf15218e368352cd0c3a21ea90cc443a690754f3c8c339c37e64808cecb8",
+      "bytes": 1619,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+          "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:EvalAuthFactor",
+        "symbols": [
+          "Exact",
+          "JointClose",
+          "no_joint_close_auth_split",
+          "no_joint_close_eval_split",
+          "pA",
+          "evalA",
+          "validA",
+          "modelA_eval_exact",
+          "modelA_auth_splits",
+          "modelA_no_joint_close",
+          "pB",
+          "evalB",
+          "validB",
+          "modelB_eval_splits",
+          "modelB_no_joint_close",
+          "pC",
+          "evalC",
+          "validC",
+          "closeC",
+          "modelC_joint_close",
+          "license_in_report_is_fiber_constant",
+          "extraA",
+          "extra_recovers_A"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean at sha256 8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+            "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean\",\n    \"sha256\": \"8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:Factorization:EvalAuthFactor\",\n  \"symbols\": [\n    \"Exact\",\n    \"JointClose\",\n    \"no_joint_close_auth_split\",\n    \"no_joint_close_eval_split\",\n    \"pA\",\n    \"evalA\",\n    \"validA\",\n    \"modelA_eval_exact\",\n    \"modelA_auth_splits\",\n    \"modelA_no_joint_close\",\n    \"pB\",\n    \"evalB\",\n    \"validB\",\n    \"modelB_eval_splits\",\n    \"modelB_no_joint_close\",\n    \"pC\",\n    \"evalC\",\n    \"validC\",\n    \"closeC\",\n    \"modelC_joint_close\",\n    \"license_in_report_is_fiber_constant\",\n    \"extraA\",\n    \"extra_recovers_A\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean at sha256 8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean\",\n      \"sha256\": \"8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "f619cacf272819a07af4f6a72ab52720f844009a7f98c4b5e0b5df5b45c09c08",
+      "bytes": 1206,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+          "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 109,
+          "size_bytes": 3703,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 23
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+            "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean\",\n    \"sha256\": \"8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 109,\n    \"size_bytes\": 3703,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 23\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean\",\n      \"sha256\": \"8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean"
+      ]
+    }
+  ]
+}

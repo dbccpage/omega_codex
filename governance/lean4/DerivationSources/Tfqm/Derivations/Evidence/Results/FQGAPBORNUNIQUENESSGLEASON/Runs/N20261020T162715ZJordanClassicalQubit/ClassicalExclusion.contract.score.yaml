@@ -1,0 +1,252 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+      "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:Results:FQGAPBORNUNIQUENESSGLEASON:Runs:N20261020T162715ZJordanClassicalQubit:ClassicalExclusion",
+    "symbols": [
+      "FinitePolytope",
+      "affine_image_finite_polytope",
+      "image_eq_of_section",
+      "finite_extremePoints",
+      "R3",
+      "ball3",
+      "circlePoint",
+      "circlePoint_norm",
+      "circlePoint_recover",
+      "circlePoint_injective",
+      "unit_support_unique",
+      "unit_isExposed",
+      "ball3_infinite_extremePoints",
+      "ball3_not_finite_polytope",
+      "no_polytope_with_ball_marginal"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean at sha256 dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+        "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a"
+      }
+    ]
+  },
+  "current_contract": "dcaa10893aca1d42b0fa6139b06a8e6983d8ed1bc52a6fa07987b5686a029893",
+  "current_scoring": "dec32fb4d826b176d3e444b72971fd06baac4bb3f787fa3c7660687f336f88f6",
+  "contract_history": [
+    {
+      "sha256": "aa885a98a098f8d089aceb8049e36afe74f707967d8576d149913a8119a4b7f7",
+      "bytes": 1930,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean",
+          "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:tfqm:derivations:evidence:results:FQ-GAP-BORN-UNIQUENESS-GLEASON:runs:20261020T162715Z_jordan_classical_qubit:ClassicalExclusion",
+        "symbols": [
+          "FinitePolytope",
+          "affine_image_finite_polytope",
+          "image_eq_of_section",
+          "finite_extremePoints",
+          "R3",
+          "ball3",
+          "circlePoint",
+          "circlePoint_norm",
+          "circlePoint_recover",
+          "circlePoint_injective",
+          "unit_support_unique",
+          "unit_isExposed",
+          "ball3_infinite_extremePoints",
+          "ball3_not_finite_polytope",
+          "no_polytope_with_ball_marginal"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean at sha256 dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean",
+            "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean\",\n    \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:tfqm:derivations:evidence:results:FQ-GAP-BORN-UNIQUENESS-GLEASON:runs:20261020T162715Z_jordan_classical_qubit:ClassicalExclusion\",\n  \"symbols\": [\n    \"FinitePolytope\",\n    \"affine_image_finite_polytope\",\n    \"image_eq_of_section\",\n    \"finite_extremePoints\",\n    \"R3\",\n    \"ball3\",\n    \"circlePoint\",\n    \"circlePoint_norm\",\n    \"circlePoint_recover\",\n    \"circlePoint_injective\",\n    \"unit_support_unique\",\n    \"unit_isExposed\",\n    \"ball3_infinite_extremePoints\",\n    \"ball3_not_finite_polytope\",\n    \"no_polytope_with_ball_marginal\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean at sha256 dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean\",\n      \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean"
+      ]
+    },
+    {
+      "sha256": "dcaa10893aca1d42b0fa6139b06a8e6983d8ed1bc52a6fa07987b5686a029893",
+      "bytes": 1906,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+          "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:Results:FQGAPBORNUNIQUENESSGLEASON:Runs:N20261020T162715ZJordanClassicalQubit:ClassicalExclusion",
+        "symbols": [
+          "FinitePolytope",
+          "affine_image_finite_polytope",
+          "image_eq_of_section",
+          "finite_extremePoints",
+          "R3",
+          "ball3",
+          "circlePoint",
+          "circlePoint_norm",
+          "circlePoint_recover",
+          "circlePoint_injective",
+          "unit_support_unique",
+          "unit_isExposed",
+          "ball3_infinite_extremePoints",
+          "ball3_not_finite_polytope",
+          "no_polytope_with_ball_marginal"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean at sha256 dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+            "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean\",\n    \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Tfqm:Derivations:Evidence:Results:FQGAPBORNUNIQUENESSGLEASON:Runs:N20261020T162715ZJordanClassicalQubit:ClassicalExclusion\",\n  \"symbols\": [\n    \"FinitePolytope\",\n    \"affine_image_finite_polytope\",\n    \"image_eq_of_section\",\n    \"finite_extremePoints\",\n    \"R3\",\n    \"ball3\",\n    \"circlePoint\",\n    \"circlePoint_norm\",\n    \"circlePoint_recover\",\n    \"circlePoint_injective\",\n    \"unit_support_unique\",\n    \"unit_isExposed\",\n    \"ball3_infinite_extremePoints\",\n    \"ball3_not_finite_polytope\",\n    \"no_polytope_with_ball_marginal\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean at sha256 dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean\",\n      \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "84f30cf2acc7140ed923c623769bf380c40418b4e982216302da58ccb01b1fd2",
+      "bytes": 1398,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean",
+          "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 141,
+          "size_bytes": 6165,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean",
+            "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean\",\n    \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 141,\n    \"size_bytes\": 6165,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean\",\n      \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/tfqm/derivations/evidence/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T162715Z_jordan_classical_qubit/ClassicalExclusion.lean"
+      ]
+    },
+    {
+      "sha256": "dec32fb4d826b176d3e444b72971fd06baac4bb3f787fa3c7660687f336f88f6",
+      "bytes": 1386,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+          "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 141,
+          "size_bytes": 6165,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean",
+            "sha256": "dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean\",\n    \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 141,\n    \"size_bytes\": 6165,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean\",\n      \"sha256\": \"dfc8d0e2e0e0bb49fb7df450a58dfd4d10a810c14da8e8532155bdc932724c5a\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Tfqm/Derivations/Evidence/Results/FQGAPBORNUNIQUENESSGLEASON/Runs/N20261020T162715ZJordanClassicalQubit/ClassicalExclusion.lean"
+      ]
+    }
+  ]
+}

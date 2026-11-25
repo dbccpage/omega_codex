@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/src/select_checks.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/src/select_checks.rs",
+      "sha256": "a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/select_checks.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Select the checks a change reaches, and say why each one was selected. Reads the repository and runs nothing except `git`. Selection rule (one rule, applied uniformly): A check is selected when its *watch set* meets the *reach* of the chang",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "REPO_DIRS",
+      "PROSE_SUFFIXES",
+      "BASE_DIRS",
+      "LEAN_ENV_MARKERS",
+      "LAKE_INPUTS",
+      "CHECK_CRATES_DIR",
+      "EXTRA_CHECK_BINS",
+      "ALWAYS_BIN",
+      "CHECKS_KEY",
+      "Piece",
+      "lex_rust",
+      "norm",
+      "Repo",
+      "closure",
+      "Watch",
+      "watch_set",
+      "lean_usage",
+      "Check",
+      "discover_checks",
+      "changed_files",
+      "fnmatchcase",
+      "PlanItem",
+      "Selection",
+      "select",
+      "main"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/select_checks.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/select_checks.rs\",\n    \"sha256\": \"a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/src/select_checks.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Select the checks a change reaches, and say why each one was selected. Reads the repository and runs nothing except `git`. Selection rule (one rule, applied uniformly): A check is selected when its *watch set* meets the *reach* of the chang\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"REPO_DIRS\",\n    \"PROSE_SUFFIXES\",\n    \"BASE_DIRS\",\n    \"LEAN_ENV_MARKERS\",\n    \"LAKE_INPUTS\",\n    \"CHECK_CRATES_DIR\",\n    \"EXTRA_CHECK_BINS\",\n    \"ALWAYS_BIN\",\n    \"CHECKS_KEY\",\n    \"Piece\",\n    \"lex_rust\",\n    \"norm\",\n    \"Repo\",\n    \"closure\",\n    \"Watch\",\n    \"watch_set\",\n    \"lean_usage\",\n    \"Check\",\n    \"discover_checks\",\n    \"changed_files\",\n    \"fnmatchcase\",\n    \"PlanItem\",\n    \"Selection\",\n    \"select\",\n    \"main\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/select_checks.rs",
+          "sha256": "a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/src/select_checks.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Select the checks a change reaches, and say why each one was selected. Reads the repository and runs nothing except `git`. Selection rule (one rule, applied uniformly): A check is selected when its *watch set* meets the *reach* of the chang",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "REPO_DIRS",
+          "PROSE_SUFFIXES",
+          "BASE_DIRS",
+          "LEAN_ENV_MARKERS",
+          "LAKE_INPUTS",
+          "CHECK_CRATES_DIR",
+          "EXTRA_CHECK_BINS",
+          "ALWAYS_BIN",
+          "CHECKS_KEY",
+          "Piece",
+          "lex_rust",
+          "norm",
+          "Repo",
+          "closure",
+          "Watch",
+          "watch_set",
+          "lean_usage",
+          "Check",
+          "discover_checks",
+          "changed_files",
+          "fnmatchcase",
+          "PlanItem",
+          "Selection",
+          "select",
+          "main"
+        ]
+      },
+      "sha256": "6542f41f40912814915d7c1b5dc90ca950145c9674878296555c75c2050eb356"
+    }
+  ],
+  "current_contract": "6542f41f40912814915d7c1b5dc90ca950145c9674878296555c75c2050eb356",
+  "current_scoring": "460d7a0d2add31989d07c54284b191d83eb6b051bca05281fde67d0a530461ba",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1467,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/src/select_checks.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/src/select_checks.rs\",\n    \"sha256\": \"a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=6, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=59, cognitive_upper_bound=489, max_nesting=6\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/src/select_checks.rs\",\n      \"sha256\": \"a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 489,\n    \"file_max_ccn\": 59,\n    \"file_nloc\": 1058,\n    \"max_nesting\": 6,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 6,\n    \"tests_total\": 6\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/src/select_checks.rs",
+          "sha256": "a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=6, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=59, cognitive_upper_bound=489, max_nesting=6"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/src/select_checks.rs",
+            "sha256": "a6bbb17f4b829432cf5fbbcb7da85147ab7a26f6b1da13147a7d8f2285968ffe"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 489,
+          "file_max_ccn": 59,
+          "file_nloc": 1058,
+          "max_nesting": 6,
+          "tests_attributed_external": 0,
+          "tests_own": 6,
+          "tests_total": 6
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "460d7a0d2add31989d07c54284b191d83eb6b051bca05281fde67d0a530461ba"
+    }
+  ]
+}

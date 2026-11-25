@@ -3,40 +3,55 @@
   "artifact": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
-      "sha256": "2ed1a60f930917225ef6ebdc53d8cf7f6f693bfc9234c9fc6311a5820b5d4607"
+      "sha256": "ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
-        "sha256": "2ed1a60f930917225ef6ebdc53d8cf7f6f693bfc9234c9fc6311a5820b5d4607"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_deltoid_cusp.rs",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path code/rust/src/mub/native/mub6_deltoid_cusp.rs and live SHA-256 ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Rust source module code/rust/src/mub/native/mub6_deltoid_cusp.rs in crate omega_mub.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "2ed1a60f930917225ef6ebdc53d8cf7f6f693bfc9234c9fc6311a5820b5d4607",
-    "subject": "code/rust/src/mub/native/mub6_deltoid_cusp.rs"
+    "symbols": [
+      "epsilon_cusp",
+      "lipschitz_proj",
+      "delta_canonical",
+      "erosion_cusp",
+      "margin_cusp",
+      "DeltoidCusp",
+      "SegrePoint",
+      "corner_determinant_rat",
+      "corner_determinant_cyc24",
+      "is_on_segre_variety_rat",
+      "is_on_segre_variety_cyc24",
+      "compute_nontrivial_segre_d_rat",
+      "compute_nontrivial_segre_d_cyc24",
+      "evaluate_unblown_lipschitz_gradient_rat",
+      "evaluate_blownup_gradient_bounds_rat",
+      "cusp_segre_point_cyc24",
+      "cusp0_segre_point_rat",
+      "ProjectiveBlowupCoords",
+      "QPolynomial",
+      "blowup_to_cartesian_rat",
+      "blowup_to_cartesian_cyc24",
+      "verify_exact_factorization_rat",
+      "verify_exact_factorization_cyc24",
+      "ExceptionalDivisorConditionReport",
+      "evaluate_condition_number_exceptional_divisor",
+      "BlownUpCuspCell",
+      "BisectionSolverConfig",
+      "DeltoidCuspError",
+      "DesingularizedBisectionReport",
+      "accelerate_blownup_cell_with_network_simplex"
+    ]
   },
   "contract_history": [
     {
@@ -470,10 +485,69 @@
         "subject": "code/rust/src/mub/native/mub6_deltoid_cusp.rs"
       },
       "sha256": "aa2d0d1ac801f7e779fb49cafd8f9d1a4b85cd692b145105e95d6e097a1eebba"
+    },
+    {
+      "bytes": 1968,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_deltoid_cusp.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_deltoid_cusp.rs\",\n    \"sha256\": \"ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_mub:src:mub:native:mub6_deltoid_cusp.rs\",\n  \"purpose\": \"Rust source module code/rust/src/mub/native/mub6_deltoid_cusp.rs in crate omega_mub.\",\n  \"symbols\": [\n    \"epsilon_cusp\",\n    \"lipschitz_proj\",\n    \"delta_canonical\",\n    \"erosion_cusp\",\n    \"margin_cusp\",\n    \"DeltoidCusp\",\n    \"SegrePoint\",\n    \"corner_determinant_rat\",\n    \"corner_determinant_cyc24\",\n    \"is_on_segre_variety_rat\",\n    \"is_on_segre_variety_cyc24\",\n    \"compute_nontrivial_segre_d_rat\",\n    \"compute_nontrivial_segre_d_cyc24\",\n    \"evaluate_unblown_lipschitz_gradient_rat\",\n    \"evaluate_blownup_gradient_bounds_rat\",\n    \"cusp_segre_point_cyc24\",\n    \"cusp0_segre_point_rat\",\n    \"ProjectiveBlowupCoords\",\n    \"QPolynomial\",\n    \"blowup_to_cartesian_rat\",\n    \"blowup_to_cartesian_cyc24\",\n    \"verify_exact_factorization_rat\",\n    \"verify_exact_factorization_cyc24\",\n    \"ExceptionalDivisorConditionReport\",\n    \"evaluate_condition_number_exceptional_divisor\",\n    \"BlownUpCuspCell\",\n    \"BisectionSolverConfig\",\n    \"DeltoidCuspError\",\n    \"DesingularizedBisectionReport\",\n    \"accelerate_blownup_cell_with_network_simplex\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/mub/native/mub6_deltoid_cusp.rs and live SHA-256 ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
+          "sha256": "ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_mub:src:mub:native:mub6_deltoid_cusp.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/mub/native/mub6_deltoid_cusp.rs and live SHA-256 ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/mub/native/mub6_deltoid_cusp.rs in crate omega_mub.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "epsilon_cusp",
+          "lipschitz_proj",
+          "delta_canonical",
+          "erosion_cusp",
+          "margin_cusp",
+          "DeltoidCusp",
+          "SegrePoint",
+          "corner_determinant_rat",
+          "corner_determinant_cyc24",
+          "is_on_segre_variety_rat",
+          "is_on_segre_variety_cyc24",
+          "compute_nontrivial_segre_d_rat",
+          "compute_nontrivial_segre_d_cyc24",
+          "evaluate_unblown_lipschitz_gradient_rat",
+          "evaluate_blownup_gradient_bounds_rat",
+          "cusp_segre_point_cyc24",
+          "cusp0_segre_point_rat",
+          "ProjectiveBlowupCoords",
+          "QPolynomial",
+          "blowup_to_cartesian_rat",
+          "blowup_to_cartesian_cyc24",
+          "verify_exact_factorization_rat",
+          "verify_exact_factorization_cyc24",
+          "ExceptionalDivisorConditionReport",
+          "evaluate_condition_number_exceptional_divisor",
+          "BlownUpCuspCell",
+          "BisectionSolverConfig",
+          "DeltoidCuspError",
+          "DesingularizedBisectionReport",
+          "accelerate_blownup_cell_with_network_simplex"
+        ]
+      },
+      "sha256": "dce9244a505a4f41fa03aa53363c73578765e81218e69f3d69f5f313668e20f5"
     }
   ],
-  "current_contract": "aa2d0d1ac801f7e779fb49cafd8f9d1a4b85cd692b145105e95d6e097a1eebba",
-  "current_scoring": "54d4ce23f5d73b9f1084bc7bc10a3e3350e35bf5122f67b2e0424505dcb6e884",
+  "current_contract": "dce9244a505a4f41fa03aa53363c73578765e81218e69f3d69f5f313668e20f5",
+  "current_scoring": "e5f0c508ecff43f1a30f9d6f0886970c15924a94b97af3f99c30e8f294f0f246",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/mub/omega_native/mub6_deltoid_cusp.rs.contract.yaml": "7d125077c5c60e5391ce3acc1c0b8f80db75c32e18acd2b23140beafaae3e07c",
@@ -1850,6 +1924,58 @@
         "score_token": null
       },
       "sha256": "54d4ce23f5d73b9f1084bc7bc10a3e3350e35bf5122f67b2e0424505dcb6e884"
+    },
+    {
+      "bytes": 1603,
+      "original_paths": [
+        "code/rust/src/mub/native/mub6_deltoid_cusp.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/native/mub6_deltoid_cusp.rs\",\n    \"sha256\": \"ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_deltoid_cusp.rs, AuthorityEffect=None, and 30 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=36, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 568,\n    \"file_total_ccn\": 69,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 36,\n    \"max_nesting\": 2,\n    \"method_count\": 36\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L3E\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
+          "sha256": "ae8cd8ffcce5f023773186021e76bc2547f80f33216fde4a850e6448f485aaca"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_mub:src:mub:native:mub6_deltoid_cusp.rs, AuthorityEffect=None, and 30 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "No own tests and no attributed external tests found in M1 deterministic test scan (total_tests=0).",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=36, max_nesting=2 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 36,
+          "file_max_ccn": 8,
+          "file_nloc": 568,
+          "file_total_ccn": 69,
+          "max_nesting": 2,
+          "method_count": 36
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e5f0c508ecff43f1a30f9d6f0886970c15924a94b97af3f99c30e8f294f0f246"
     }
   ]
 }

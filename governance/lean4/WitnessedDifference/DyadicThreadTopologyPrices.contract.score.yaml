@@ -1,0 +1,196 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+      "sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicThreadTopologyPrices.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+        "sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (382 lines, 16318 bytes): 27 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Thread.ext",
+      "zeroThread",
+      "addThread",
+      "negThread",
+      "addThread_assoc",
+      "addThread_comm",
+      "zeroThread_add",
+      "add_zeroThread",
+      "add_negThread",
+      "negThread_add",
+      "intThread_val_int",
+      "intThread_zero",
+      "intThread_add",
+      "intThread_neg",
+      "intThread_injective",
+      "IsIntegerThread",
+      "isIntegerThread_zero",
+      "isIntegerThread_add",
+      "isIntegerThread_neg",
+      "not_isIntegerThread_thirdThread",
+      "thirdThread_prefix_indistinguishable",
+      "ModChar",
+      "TwoAdicContinuous",
+      "DiscreteContinuous",
+      "modChar_zero",
+      "discreteContinuous_all",
+      "modChar_nat_mul",
+      "stdModGenerator",
+      "dyadicGenerator",
+      "dyadicModChar_twoAdicContinuous",
+      "two_pow_mod3_alt",
+      "four_pow_mod3_one",
+      "twoAdicContinuous_mod3_trivial",
+      "mod3Generator",
+      "mod3Generator_one",
+      "not_twoAdicContinuous_mod3Generator",
+      "owe47_two_terms_prices_summary"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2026,
+      "original_paths": [
+        "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean\",\n    \"sha256\": \"26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/DyadicThreadTopologyPrices.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean\",\n      \"sha256\": \"26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (382 lines, 16318 bytes): 27 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Thread.ext\",\n    \"zeroThread\",\n    \"addThread\",\n    \"negThread\",\n    \"addThread_assoc\",\n    \"addThread_comm\",\n    \"zeroThread_add\",\n    \"add_zeroThread\",\n    \"add_negThread\",\n    \"negThread_add\",\n    \"intThread_val_int\",\n    \"intThread_zero\",\n    \"intThread_add\",\n    \"intThread_neg\",\n    \"intThread_injective\",\n    \"IsIntegerThread\",\n    \"isIntegerThread_zero\",\n    \"isIntegerThread_add\",\n    \"isIntegerThread_neg\",\n    \"not_isIntegerThread_thirdThread\",\n    \"thirdThread_prefix_indistinguishable\",\n    \"ModChar\",\n    \"TwoAdicContinuous\",\n    \"DiscreteContinuous\",\n    \"modChar_zero\",\n    \"discreteContinuous_all\",\n    \"modChar_nat_mul\",\n    \"stdModGenerator\",\n    \"dyadicGenerator\",\n    \"dyadicModChar_twoAdicContinuous\",\n    \"two_pow_mod3_alt\",\n    \"four_pow_mod3_one\",\n    \"twoAdicContinuous_mod3_trivial\",\n    \"mod3Generator\",\n    \"mod3Generator_one\",\n    \"not_twoAdicContinuous_mod3Generator\",\n    \"owe47_two_terms_prices_summary\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+          "sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/DyadicThreadTopologyPrices.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+            "sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean (382 lines, 16318 bytes): 27 theorems/lemmas, 10 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Thread.ext",
+          "zeroThread",
+          "addThread",
+          "negThread",
+          "addThread_assoc",
+          "addThread_comm",
+          "zeroThread_add",
+          "add_zeroThread",
+          "add_negThread",
+          "negThread_add",
+          "intThread_val_int",
+          "intThread_zero",
+          "intThread_add",
+          "intThread_neg",
+          "intThread_injective",
+          "IsIntegerThread",
+          "isIntegerThread_zero",
+          "isIntegerThread_add",
+          "isIntegerThread_neg",
+          "not_isIntegerThread_thirdThread",
+          "thirdThread_prefix_indistinguishable",
+          "ModChar",
+          "TwoAdicContinuous",
+          "DiscreteContinuous",
+          "modChar_zero",
+          "discreteContinuous_all",
+          "modChar_nat_mul",
+          "stdModGenerator",
+          "dyadicGenerator",
+          "dyadicModChar_twoAdicContinuous",
+          "two_pow_mod3_alt",
+          "four_pow_mod3_one",
+          "twoAdicContinuous_mod3_trivial",
+          "mod3Generator",
+          "mod3Generator_one",
+          "not_twoAdicContinuous_mod3Generator",
+          "owe47_two_terms_prices_summary"
+        ]
+      },
+      "sha256": "092a94aab635a83d14c50b44e0bb050ed170b7c692765c55ec3c5ece62e09fcc"
+    }
+  ],
+  "current_contract": "092a94aab635a83d14c50b44e0bb050ed170b7c692765c55ec3c5ece62e09fcc",
+  "current_scoring": "2afad2799afddc69943c6179fe461254b5748b35ac39ab180439d03e6fb082ae",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean\",\n    \"sha256\": \"26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean\",\n      \"sha256\": \"26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 10,\n    \"line_count\": 382,\n    \"size_bytes\": 16318,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 27\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+          "sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean",
+            "sha256": "26b2bc2fe8954ec5927efae69f2cba1985ea7806fd261c779ef4bdd8112c0aa7"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 10,
+          "line_count": 382,
+          "size_bytes": 16318,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 27
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2afad2799afddc69943c6179fe461254b5748b35ac39ab180439d03e6fb082ae"
+    }
+  ]
+}

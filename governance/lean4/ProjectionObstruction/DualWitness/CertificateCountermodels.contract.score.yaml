@@ -1,0 +1,220 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+      "sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:DualWitness:CertificateCountermodels",
+    "symbols": [
+      "vec3",
+      "vec5",
+      "vec4",
+      "filledCoboundary",
+      "filledSystem",
+      "box_and_zero_gap_do_not_certify",
+      "zero_gap_without_balance",
+      "only_zero_gap_fails",
+      "zeroWeightZeroK",
+      "only_box_fails",
+      "intSys",
+      "intSys2",
+      "cocycle_forces_zero_witness",
+      "integrality_no_certificate",
+      "integrality_primal_ge_one",
+      "integrality_primal_at_zero",
+      "doubled_defect_exact",
+      "triSys",
+      "triSys_gap_at_zero",
+      "triCert",
+      "triSys_dual_value",
+      "triSys_lower_bound",
+      "triSys_value_at_zero",
+      "triSys_needs_nonneg",
+      "triangle_111_optimum",
+      "triangle_coboundary_0_1_2",
+      "triangle_exact_claims_zero",
+      "triangle_111_repair_attained",
+      "diamondCoboundary",
+      "diamondClaims",
+      "diamondSystem",
+      "diamondY",
+      "diamondGammaStar",
+      "diamondChordGauge",
+      "diamond_dual_is_cocycle",
+      "diamondCertificate",
+      "diamond_optimum",
+      "diamond_chord_only",
+      "triangle_211_optimum_not_divergence_free",
+      "triangle_300_same_witness",
+      "overlapCoboundary",
+      "overlapSystem",
+      "overlapC1",
+      "overlapC2",
+      "overlap_c1_is_cocycle",
+      "overlap_c2_is_cocycle",
+      "overlap_holonomies",
+      "overlap_optimum",
+      "overlap_normalised_bound"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean at sha256 ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+        "sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c"
+      }
+    ]
+  },
+  "current_contract": "fd0117a5c4b8ded518c2f6cfc0e081eb067168ac377544feb36932a1f2cd7bed",
+  "current_scoring": "0179d2acf9e02ad44a708e6b99def55d24889d2138a72f864fd1b79356972f15",
+  "contract_history": [
+    {
+      "sha256": "fd0117a5c4b8ded518c2f6cfc0e081eb067168ac377544feb36932a1f2cd7bed",
+      "bytes": 2433,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+          "sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:DualWitness:CertificateCountermodels",
+        "symbols": [
+          "vec3",
+          "vec5",
+          "vec4",
+          "filledCoboundary",
+          "filledSystem",
+          "box_and_zero_gap_do_not_certify",
+          "zero_gap_without_balance",
+          "only_zero_gap_fails",
+          "zeroWeightZeroK",
+          "only_box_fails",
+          "intSys",
+          "intSys2",
+          "cocycle_forces_zero_witness",
+          "integrality_no_certificate",
+          "integrality_primal_ge_one",
+          "integrality_primal_at_zero",
+          "doubled_defect_exact",
+          "triSys",
+          "triSys_gap_at_zero",
+          "triCert",
+          "triSys_dual_value",
+          "triSys_lower_bound",
+          "triSys_value_at_zero",
+          "triSys_needs_nonneg",
+          "triangle_111_optimum",
+          "triangle_coboundary_0_1_2",
+          "triangle_exact_claims_zero",
+          "triangle_111_repair_attained",
+          "diamondCoboundary",
+          "diamondClaims",
+          "diamondSystem",
+          "diamondY",
+          "diamondGammaStar",
+          "diamondChordGauge",
+          "diamond_dual_is_cocycle",
+          "diamondCertificate",
+          "diamond_optimum",
+          "diamond_chord_only",
+          "triangle_211_optimum_not_divergence_free",
+          "triangle_300_same_witness",
+          "overlapCoboundary",
+          "overlapSystem",
+          "overlapC1",
+          "overlapC2",
+          "overlap_c1_is_cocycle",
+          "overlap_c2_is_cocycle",
+          "overlap_holonomies",
+          "overlap_optimum",
+          "overlap_normalised_bound"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean at sha256 ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+            "sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean\",\n    \"sha256\": \"ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:DualWitness:CertificateCountermodels\",\n  \"symbols\": [\n    \"vec3\",\n    \"vec5\",\n    \"vec4\",\n    \"filledCoboundary\",\n    \"filledSystem\",\n    \"box_and_zero_gap_do_not_certify\",\n    \"zero_gap_without_balance\",\n    \"only_zero_gap_fails\",\n    \"zeroWeightZeroK\",\n    \"only_box_fails\",\n    \"intSys\",\n    \"intSys2\",\n    \"cocycle_forces_zero_witness\",\n    \"integrality_no_certificate\",\n    \"integrality_primal_ge_one\",\n    \"integrality_primal_at_zero\",\n    \"doubled_defect_exact\",\n    \"triSys\",\n    \"triSys_gap_at_zero\",\n    \"triCert\",\n    \"triSys_dual_value\",\n    \"triSys_lower_bound\",\n    \"triSys_value_at_zero\",\n    \"triSys_needs_nonneg\",\n    \"triangle_111_optimum\",\n    \"triangle_coboundary_0_1_2\",\n    \"triangle_exact_claims_zero\",\n    \"triangle_111_repair_attained\",\n    \"diamondCoboundary\",\n    \"diamondClaims\",\n    \"diamondSystem\",\n    \"diamondY\",\n    \"diamondGammaStar\",\n    \"diamondChordGauge\",\n    \"diamond_dual_is_cocycle\",\n    \"diamondCertificate\",\n    \"diamond_optimum\",\n    \"diamond_chord_only\",\n    \"triangle_211_optimum_not_divergence_free\",\n    \"triangle_300_same_witness\",\n    \"overlapCoboundary\",\n    \"overlapSystem\",\n    \"overlapC1\",\n    \"overlapC2\",\n    \"overlap_c1_is_cocycle\",\n    \"overlap_c2_is_cocycle\",\n    \"overlap_holonomies\",\n    \"overlap_optimum\",\n    \"overlap_normalised_bound\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean at sha256 ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean\",\n      \"sha256\": \"ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "0179d2acf9e02ad44a708e6b99def55d24889d2138a72f864fd1b79356972f15",
+      "bytes": 1223,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+          "sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 493,
+          "size_bytes": 28162,
+          "theorem_count": 28,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 49
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean",
+            "sha256": "ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean\",\n    \"sha256\": \"ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 493,\n    \"size_bytes\": 28162,\n    \"theorem_count\": 28,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 49\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean\",\n      \"sha256\": \"ef514b9f3e8598ddf67c406daab4eccdd1fb93bda3f95b7ce523ed6110c50d4c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/DualWitness/CertificateCountermodels.lean"
+      ]
+    }
+  ]
+}

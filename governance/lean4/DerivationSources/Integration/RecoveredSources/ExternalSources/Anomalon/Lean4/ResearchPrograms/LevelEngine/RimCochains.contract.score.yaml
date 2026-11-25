@@ -1,0 +1,430 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+      "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:RimCochains",
+    "symbols": [
+      "Edge",
+      "Face",
+      "sides",
+      "complexOk",
+      "dZero",
+      "dOne",
+      "entry",
+      "nilpotent",
+      "incidenceExact",
+      "rimEdges",
+      "rimVertices",
+      "rimExact",
+      "relativeExact",
+      "n_pos",
+      "edges_pos",
+      "faces_pos",
+      "d0_pos",
+      "d1_pos",
+      "rimE_pos",
+      "rimV_pos",
+      "innerV_pos",
+      "innerE_pos",
+      "innerF_pos",
+      "n_own_neg",
+      "edges_own_neg",
+      "faces_own_neg",
+      "d0_own_neg",
+      "d1_own_neg",
+      "rimE_own_neg",
+      "rimV_own_neg",
+      "innerV_own_neg",
+      "innerE_own_neg",
+      "innerF_own_neg",
+      "n_near_tables",
+      "edges_near_tables",
+      "faces_near_tables",
+      "d0_near_tables",
+      "d1_near_tables",
+      "rimE_near_tables",
+      "rimV_near_tables",
+      "innerV_near_tables",
+      "innerE_near_tables",
+      "innerF_near_tables",
+      "n_near_complex",
+      "edges_near_complex",
+      "faces_near_complex",
+      "d0_near_complex",
+      "d1_near_complex",
+      "rimE_near_complex",
+      "rimV_near_complex",
+      "innerV_near_complex",
+      "innerE_near_complex",
+      "innerF_near_complex",
+      "n_near_nil",
+      "edges_near_nil",
+      "faces_near_nil",
+      "d0_near_nil",
+      "d1_near_nil",
+      "rimE_near_nil",
+      "rimV_near_nil"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean at sha256 24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+        "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191"
+      }
+    ]
+  },
+  "current_contract": "142ca222145c484245d17268b2a4e60e07b33bb3d81f8fcf9a20b1aa83a74cd2",
+  "current_scoring": "e4d461f48f739addd8c1db7b635f41e30ed00630c944351f2df4a1f16227e4b3",
+  "contract_history": [
+    {
+      "sha256": "5a670c61e4bec93ede7b6648cf8e3c84edccc785b16ff968e564adf18cc3b7b7",
+      "bytes": 3704,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean",
+          "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:RimCochains",
+        "symbols": [
+          "Edge",
+          "Face",
+          "sides",
+          "complexOk",
+          "dZero",
+          "dOne",
+          "entry",
+          "nilpotent",
+          "incidenceExact",
+          "rimEdges",
+          "rimVertices",
+          "rimExact",
+          "relativeExact",
+          "n_pos",
+          "edges_pos",
+          "faces_pos",
+          "d0_pos",
+          "d1_pos",
+          "rimE_pos",
+          "rimV_pos",
+          "innerV_pos",
+          "innerE_pos",
+          "innerF_pos",
+          "n_own_neg",
+          "edges_own_neg",
+          "faces_own_neg",
+          "d0_own_neg",
+          "d1_own_neg",
+          "rimE_own_neg",
+          "rimV_own_neg",
+          "innerV_own_neg",
+          "innerE_own_neg",
+          "innerF_own_neg",
+          "n_near_tables",
+          "edges_near_tables",
+          "faces_near_tables",
+          "d0_near_tables",
+          "d1_near_tables",
+          "rimE_near_tables",
+          "rimV_near_tables",
+          "innerV_near_tables",
+          "innerE_near_tables",
+          "innerF_near_tables",
+          "n_near_complex",
+          "edges_near_complex",
+          "faces_near_complex",
+          "d0_near_complex",
+          "d1_near_complex",
+          "rimE_near_complex",
+          "rimV_near_complex",
+          "innerV_near_complex",
+          "innerE_near_complex",
+          "innerF_near_complex",
+          "n_near_nil",
+          "edges_near_nil",
+          "faces_near_nil",
+          "d0_near_nil",
+          "d1_near_nil",
+          "rimE_near_nil",
+          "rimV_near_nil",
+          "innerV_near_nil",
+          "innerE_near_nil",
+          "innerF_near_nil",
+          "n_mut",
+          "edges_mut",
+          "faces_mut",
+          "d0_mut",
+          "d1_mut",
+          "rimE_mut",
+          "rimV_mut",
+          "innerV_mut",
+          "innerE_mut",
+          "innerF_mut",
+          "pos_complex_ok",
+          "pos_nilpotent",
+          "pos_incidence_exact",
+          "pos_rim_exact",
+          "pos_relative_exact",
+          "own_neg_complex_ok",
+          "own_neg_nilpotent",
+          "own_neg_incidence_exact",
+          "own_neg_rim_exact",
+          "own_neg_relative_exact",
+          "near_tables_complex_ok",
+          "near_tables_nilpotent",
+          "near_tables_incidence_exact",
+          "near_tables_rim_exact",
+          "near_tables_relative_exact",
+          "near_complex_complex_ok",
+          "near_complex_nilpotent",
+          "near_complex_incidence_exact",
+          "near_complex_rim_exact",
+          "near_complex_relative_exact",
+          "near_nil_complex_ok",
+          "near_nil_nilpotent",
+          "near_nil_incidence_exact",
+          "near_nil_rim_exact",
+          "near_nil_relative_exact",
+          "mut_complex_ok",
+          "mut_nilpotent",
+          "mut_incidence_exact",
+          "mut_rim_exact",
+          "mut_relative_exact"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean at sha256 24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean",
+            "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean\",\n    \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:level_engine:RimCochains\",\n  \"symbols\": [\n    \"Edge\",\n    \"Face\",\n    \"sides\",\n    \"complexOk\",\n    \"dZero\",\n    \"dOne\",\n    \"entry\",\n    \"nilpotent\",\n    \"incidenceExact\",\n    \"rimEdges\",\n    \"rimVertices\",\n    \"rimExact\",\n    \"relativeExact\",\n    \"n_pos\",\n    \"edges_pos\",\n    \"faces_pos\",\n    \"d0_pos\",\n    \"d1_pos\",\n    \"rimE_pos\",\n    \"rimV_pos\",\n    \"innerV_pos\",\n    \"innerE_pos\",\n    \"innerF_pos\",\n    \"n_own_neg\",\n    \"edges_own_neg\",\n    \"faces_own_neg\",\n    \"d0_own_neg\",\n    \"d1_own_neg\",\n    \"rimE_own_neg\",\n    \"rimV_own_neg\",\n    \"innerV_own_neg\",\n    \"innerE_own_neg\",\n    \"innerF_own_neg\",\n    \"n_near_tables\",\n    \"edges_near_tables\",\n    \"faces_near_tables\",\n    \"d0_near_tables\",\n    \"d1_near_tables\",\n    \"rimE_near_tables\",\n    \"rimV_near_tables\",\n    \"innerV_near_tables\",\n    \"innerE_near_tables\",\n    \"innerF_near_tables\",\n    \"n_near_complex\",\n    \"edges_near_complex\",\n    \"faces_near_complex\",\n    \"d0_near_complex\",\n    \"d1_near_complex\",\n    \"rimE_near_complex\",\n    \"rimV_near_complex\",\n    \"innerV_near_complex\",\n    \"innerE_near_complex\",\n    \"innerF_near_complex\",\n    \"n_near_nil\",\n    \"edges_near_nil\",\n    \"faces_near_nil\",\n    \"d0_near_nil\",\n    \"d1_near_nil\",\n    \"rimE_near_nil\",\n    \"rimV_near_nil\",\n    \"innerV_near_nil\",\n    \"innerE_near_nil\",\n    \"innerF_near_nil\",\n    \"n_mut\",\n    \"edges_mut\",\n    \"faces_mut\",\n    \"d0_mut\",\n    \"d1_mut\",\n    \"rimE_mut\",\n    \"rimV_mut\",\n    \"innerV_mut\",\n    \"innerE_mut\",\n    \"innerF_mut\",\n    \"pos_complex_ok\",\n    \"pos_nilpotent\",\n    \"pos_incidence_exact\",\n    \"pos_rim_exact\",\n    \"pos_relative_exact\",\n    \"own_neg_complex_ok\",\n    \"own_neg_nilpotent\",\n    \"own_neg_incidence_exact\",\n    \"own_neg_rim_exact\",\n    \"own_neg_relative_exact\",\n    \"near_tables_complex_ok\",\n    \"near_tables_nilpotent\",\n    \"near_tables_incidence_exact\",\n    \"near_tables_rim_exact\",\n    \"near_tables_relative_exact\",\n    \"near_complex_complex_ok\",\n    \"near_complex_nilpotent\",\n    \"near_complex_incidence_exact\",\n    \"near_complex_rim_exact\",\n    \"near_complex_relative_exact\",\n    \"near_nil_complex_ok\",\n    \"near_nil_nilpotent\",\n    \"near_nil_incidence_exact\",\n    \"near_nil_rim_exact\",\n    \"near_nil_relative_exact\",\n    \"mut_complex_ok\",\n    \"mut_nilpotent\",\n    \"mut_incidence_exact\",\n    \"mut_rim_exact\",\n    \"mut_relative_exact\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean at sha256 24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean\",\n      \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean"
+      ]
+    },
+    {
+      "sha256": "142ca222145c484245d17268b2a4e60e07b33bb3d81f8fcf9a20b1aa83a74cd2",
+      "bytes": 2626,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+          "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:RimCochains",
+        "symbols": [
+          "Edge",
+          "Face",
+          "sides",
+          "complexOk",
+          "dZero",
+          "dOne",
+          "entry",
+          "nilpotent",
+          "incidenceExact",
+          "rimEdges",
+          "rimVertices",
+          "rimExact",
+          "relativeExact",
+          "n_pos",
+          "edges_pos",
+          "faces_pos",
+          "d0_pos",
+          "d1_pos",
+          "rimE_pos",
+          "rimV_pos",
+          "innerV_pos",
+          "innerE_pos",
+          "innerF_pos",
+          "n_own_neg",
+          "edges_own_neg",
+          "faces_own_neg",
+          "d0_own_neg",
+          "d1_own_neg",
+          "rimE_own_neg",
+          "rimV_own_neg",
+          "innerV_own_neg",
+          "innerE_own_neg",
+          "innerF_own_neg",
+          "n_near_tables",
+          "edges_near_tables",
+          "faces_near_tables",
+          "d0_near_tables",
+          "d1_near_tables",
+          "rimE_near_tables",
+          "rimV_near_tables",
+          "innerV_near_tables",
+          "innerE_near_tables",
+          "innerF_near_tables",
+          "n_near_complex",
+          "edges_near_complex",
+          "faces_near_complex",
+          "d0_near_complex",
+          "d1_near_complex",
+          "rimE_near_complex",
+          "rimV_near_complex",
+          "innerV_near_complex",
+          "innerE_near_complex",
+          "innerF_near_complex",
+          "n_near_nil",
+          "edges_near_nil",
+          "faces_near_nil",
+          "d0_near_nil",
+          "d1_near_nil",
+          "rimE_near_nil",
+          "rimV_near_nil"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean at sha256 24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+            "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean\",\n    \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:LevelEngine:RimCochains\",\n  \"symbols\": [\n    \"Edge\",\n    \"Face\",\n    \"sides\",\n    \"complexOk\",\n    \"dZero\",\n    \"dOne\",\n    \"entry\",\n    \"nilpotent\",\n    \"incidenceExact\",\n    \"rimEdges\",\n    \"rimVertices\",\n    \"rimExact\",\n    \"relativeExact\",\n    \"n_pos\",\n    \"edges_pos\",\n    \"faces_pos\",\n    \"d0_pos\",\n    \"d1_pos\",\n    \"rimE_pos\",\n    \"rimV_pos\",\n    \"innerV_pos\",\n    \"innerE_pos\",\n    \"innerF_pos\",\n    \"n_own_neg\",\n    \"edges_own_neg\",\n    \"faces_own_neg\",\n    \"d0_own_neg\",\n    \"d1_own_neg\",\n    \"rimE_own_neg\",\n    \"rimV_own_neg\",\n    \"innerV_own_neg\",\n    \"innerE_own_neg\",\n    \"innerF_own_neg\",\n    \"n_near_tables\",\n    \"edges_near_tables\",\n    \"faces_near_tables\",\n    \"d0_near_tables\",\n    \"d1_near_tables\",\n    \"rimE_near_tables\",\n    \"rimV_near_tables\",\n    \"innerV_near_tables\",\n    \"innerE_near_tables\",\n    \"innerF_near_tables\",\n    \"n_near_complex\",\n    \"edges_near_complex\",\n    \"faces_near_complex\",\n    \"d0_near_complex\",\n    \"d1_near_complex\",\n    \"rimE_near_complex\",\n    \"rimV_near_complex\",\n    \"innerV_near_complex\",\n    \"innerE_near_complex\",\n    \"innerF_near_complex\",\n    \"n_near_nil\",\n    \"edges_near_nil\",\n    \"faces_near_nil\",\n    \"d0_near_nil\",\n    \"d1_near_nil\",\n    \"rimE_near_nil\",\n    \"rimV_near_nil\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean at sha256 24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean\",\n      \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "81cbfb7e02743413d14911def0e56d7c0983ab0b26cba2ceaecbe2788991d2fd",
+      "bytes": 1351,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean",
+          "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 300,
+          "size_bytes": 9939,
+          "theorem_count": 30,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 103
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean",
+            "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean\",\n    \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 300,\n    \"size_bytes\": 9939,\n    \"theorem_count\": 30,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 103\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean\",\n      \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RimCochains.lean"
+      ]
+    },
+    {
+      "sha256": "e4d461f48f739addd8c1db7b635f41e30ed00630c944351f2df4a1f16227e4b3",
+      "bytes": 1343,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+          "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 300,
+          "size_bytes": 9939,
+          "theorem_count": 30,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 103
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean",
+            "sha256": "24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean\",\n    \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 300,\n    \"size_bytes\": 9939,\n    \"theorem_count\": 30,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 103\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean\",\n      \"sha256\": \"24bf614c09249391bbce67287019a6fa3e736a74c9cd3576938177d92689e191\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RimCochains.lean"
+      ]
+    }
+  ]
+}

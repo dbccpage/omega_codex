@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/stinespring_dilation.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/stinespring_dilation.rs",
+      "sha256": "d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stinespring_dilation.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/stinespring_dilation.rs and live SHA-256 d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Stinespring dilation and complementary channels for `engine_quantum_physics`. By Stinespring's dilation theorem, every CPTP quantum channel \\(\\Phi: \\mathcal{M}_{d_A} \\to \\mathcal{M}_{d_B}\\) can be represented as an isometric coupling to an ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "StinespringError",
+      "StinespringDilation"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1308,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/stinespring_dilation.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/stinespring_dilation.rs\",\n    \"sha256\": \"d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stinespring_dilation.rs\",\n  \"purpose\": \"Stinespring dilation and complementary channels for `engine_quantum_physics`. By Stinespring's dilation theorem, every CPTP quantum channel \\\\(\\\\Phi: \\\\mathcal{M}_{d_A} \\\\to \\\\mathcal{M}_{d_B}\\\\) can be represented as an isometric coupling to an \",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"StinespringError\",\n    \"StinespringDilation\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/stinespring_dilation.rs and live SHA-256 d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/stinespring_dilation.rs",
+          "sha256": "d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stinespring_dilation.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/stinespring_dilation.rs and live SHA-256 d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Stinespring dilation and complementary channels for `engine_quantum_physics`. By Stinespring's dilation theorem, every CPTP quantum channel \\(\\Phi: \\mathcal{M}_{d_A} \\to \\mathcal{M}_{d_B}\\) can be represented as an isometric coupling to an ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "StinespringError",
+          "StinespringDilation"
+        ]
+      },
+      "sha256": "b297b8266954c41e659a05f745e78662cb6471b080d44024e345b9aa7fb7d536"
+    }
+  ],
+  "current_contract": "b297b8266954c41e659a05f745e78662cb6471b080d44024e345b9aa7fb7d536",
+  "current_scoring": "d99825badcafb1697d0787b70f5d770cfcaa1ad23bc20cc0182c178500e397ca",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1879,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/stinespring_dilation.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/stinespring_dilation.rs\",\n    \"sha256\": \"d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stinespring_dilation.rs, AuthorityEffect=None, and 3 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=21, max_nesting=3 -> C.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 194,\n    \"file_total_ccn\": 41,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 21,\n    \"max_nesting\": 3,\n    \"method_count\": 13\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/stinespring_dilation.rs\",\n      \"sha256\": \"d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/stinespring_dilation.rs",
+          "sha256": "d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:stinespring_dilation.rs, AuthorityEffect=None, and 3 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=21, max_nesting=3 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/stinespring_dilation.rs",
+            "sha256": "d417ad18629dc0d74fe5f77812d31ef6330945652febc9f0f65fd4a21fb12913"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 21,
+          "file_max_ccn": 8,
+          "file_nloc": 194,
+          "file_total_ccn": 41,
+          "max_nesting": 3,
+          "method_count": 13
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d99825badcafb1697d0787b70f5d770cfcaa1ad23bc20cc0182c178500e397ca"
+    }
+  ]
+}

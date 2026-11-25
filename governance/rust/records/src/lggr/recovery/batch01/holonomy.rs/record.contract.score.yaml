@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/lggr/recovery/batch01/holonomy.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/lggr/recovery/batch01/holonomy.rs",
+      "sha256": "0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/lggr/recovery/batch01/holonomy.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:lggr:recovery:batch01:holonomy",
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Integer holonomy checks. These do not close a rational-typed claim.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "abs_i64",
+      "coboundary",
+      "sum",
+      "closed_walk_sums_to_zero",
+      "within_tolerances"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 986,
+      "original_paths": [
+        "code/rust/src/lggr/recovery/batch01/holonomy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/recovery/batch01/holonomy.rs\",\n    \"sha256\": \"0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/lggr/recovery/batch01/holonomy.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:lggr:recovery:batch01:holonomy\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Integer holonomy checks. These do not close a rational-typed claim.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"abs_i64\",\n    \"coboundary\",\n    \"sum\",\n    \"closed_walk_sums_to_zero\",\n    \"within_tolerances\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/recovery/batch01/holonomy.rs",
+          "sha256": "0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/lggr/recovery/batch01/holonomy.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:lggr:recovery:batch01:holonomy",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Integer holonomy checks. These do not close a rational-typed claim.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "abs_i64",
+          "coboundary",
+          "sum",
+          "closed_walk_sums_to_zero",
+          "within_tolerances"
+        ]
+      },
+      "sha256": "8abc3d0ad8077294a8fd66e3b8caa7e967d9d02bc6090a3db9f246db61e394d6"
+    }
+  ],
+  "current_contract": "8abc3d0ad8077294a8fd66e3b8caa7e967d9d02bc6090a3db9f246db61e394d6",
+  "current_scoring": "882d2cab2a0362a7560e016e59019e5fd8aa253b5ce4b4f5b6eff16f20365424",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1447,
+      "original_paths": [
+        "code/rust/src/lggr/recovery/batch01/holonomy.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/lggr/recovery/batch01/holonomy.rs\",\n    \"sha256\": \"0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=2, cognitive_upper_bound=5, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=16, methods=5, public_symbols=5).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 5,\n    \"file_max_ccn\": 2,\n    \"file_nloc\": 16,\n    \"max_nesting\": 1,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/lggr/recovery/batch01/holonomy.rs",
+          "sha256": "0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=2, cognitive_upper_bound=5, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=16, methods=5, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 5,
+          "file_max_ccn": 2,
+          "file_nloc": 16,
+          "max_nesting": 1,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "882d2cab2a0362a7560e016e59019e5fd8aa253b5ce4b4f5b6eff16f20365424"
+    }
+  ]
+}

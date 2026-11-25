@@ -42,11 +42,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+    "rebind_note": "Relocated package. Existing evidence and assessment retained.",
     "role": "library",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
-    "subject": "code/rust/src/chsh_norm_admission/lib.rs",
-    "rebind_note": "Relocated package. Existing evidence and assessment retained."
+    "subject": "code/rust/src/chsh_norm_admission/lib.rs"
   },
   "contract_history": [
     {
@@ -148,11 +148,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.",
         "role": "library",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
-        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs",
-        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained."
+        "subject": "code/rust/src/tfqm_import/chsh_norm_admission/lib.rs"
       },
       "sha256": "eb86f0e426e1b3f648404adba3eac3597ef5b3872f786b77a394dfb9b8e3e1e1"
     },
@@ -202,11 +202,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Exact Q(sqrt(2)) arithmetic, the l1/l2/linfty norm-dual CHSH witnesses, behavior tables with no-signalling checks, local mixtures and the JSON replay recorded in evidence/chsh_norm_admission/verification.json.",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "role": "library",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "3a6273f02fe6802882cdd25083c140eeacad2cc04234ebb32926d59b7a5f4337",
-        "subject": "code/rust/src/chsh_norm_admission/lib.rs",
-        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+        "subject": "code/rust/src/chsh_norm_admission/lib.rs"
       },
       "sha256": "bf37ce01c7b604cda211a2625a1c5e32c2b9c99e5a6d49897a0d08f9181eb0a3"
     }
@@ -343,15 +343,15 @@
           "Mutants are hand-made; no automated mutation tool was run.",
           "No property tests over random Q(sqrt(2)) values."
         ],
+        "previous_assessment_sha256": "892d1e7d7f0d419fe73723561f315a5bc7c9248fd4eb0d9ed08177b5b2cd406b",
         "profile": "Exact",
+        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "rebind_note": "Omega relocation of the source and its evidence. The historical assessment and mutation counts are retained.",
-        "previous_assessment_sha256": "892d1e7d7f0d419fe73723561f315a5bc7c9248fd4eb0d9ed08177b5b2cd406b"
+        "score_token": "L4D"
       },
       "sha256": "32b355699190ce2edfbf7552a7926d1058f0b9d613d4aadb146c8a61de5b2825"
     },
@@ -413,15 +413,15 @@
           "Mutants are hand-made; no automated mutation tool was run.",
           "No property tests over random Q(sqrt(2)) values."
         ],
+        "previous_assessment_sha256": "32b355699190ce2edfbf7552a7926d1058f0b9d613d4aadb146c8a61de5b2825",
         "profile": "Exact",
+        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "rebind_note": "Relocated package. Existing evidence and assessment retained.",
-        "previous_assessment_sha256": "32b355699190ce2edfbf7552a7926d1058f0b9d613d4aadb146c8a61de5b2825"
+        "score_token": "L4D"
       },
       "sha256": "b2c0856dd3f9d3129295e36465826636466cc54d6e44323d462b136e7e106265"
     }

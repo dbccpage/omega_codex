@@ -1,0 +1,407 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+      "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:TowerZeta",
+    "symbols": [
+      "TowerProfile",
+      "TowerProfile.coord",
+      "deltaTwoTower",
+      "deltaTower",
+      "positiveDeltaTower",
+      "delta_tower_first_coordinate",
+      "positive_delta_tower_first_coordinate",
+      "positive_delta_tower_has_positive_step",
+      "positive_delta_tower_family_injective_first_coordinate",
+      "distinct_positive_delta_towers_have_distinct_first_coordinates",
+      "positive_delta_tower_index_one_is_delta_two",
+      "positive_delta_tower_symbol_game_index_iff_first_coordinate_two",
+      "delta_tower_first_coordinate_injective",
+      "distinct_delta_towers_have_distinct_first_coordinates",
+      "delta_tower_is_delta_two_iff_first_coordinate_two",
+      "tower_step_law",
+      "positive_delta_tower_step_law",
+      "delta_two_tower_step",
+      "positive_delta_step_strict",
+      "positive_delta_no_terminal_coordinate",
+      "same_base_first_coordinate_equal_forces_delta_equal",
+      "TowerZetaFamily",
+      "evidenceOnlyZetaFamily",
+      "evidence_only_zeta_family_no_authority",
+      "deltaTowerZetaFamily",
+      "delta_tower_zeta_family_no_authority",
+      "every_delta_has_evidence_only_zeta_family",
+      "every_positive_delta_tower_has_evidence_only_zeta_family",
+      "delta_tower_zeta_family_carrier_first_coordinate",
+      "distinct_delta_zeta_family_carriers_have_distinct_first_coordinates",
+      "delta_tower_zeta_family_delta_two_iff_first_coordinate_two",
+      "PositiveTowerFamilyBridge",
+      "PositiveTowerFamilyBridge.tower",
+      "PositiveTowerFamilyBridge.zetaFamily",
+      "positive_tower_family_bridge_first_coordinate",
+      "positive_tower_family_bridge_zeta_no_authority",
+      "positive_tower_family_bridge_distinct_indices_have_distinct_first_coordinates",
+      "positive_tower_family_bridge_same_first_coordinate_forces_same_index",
+      "positive_tower_family_bridge_delta_two_iff_index_one",
+      "positive_tower_family_bridge_same_index_has_same_first_coordinate",
+      "positive_tower_family_bridge_index_collision_blocks_target_decode",
+      "PositiveTowerFiniteZetaBridge",
+      "PositiveTowerFiniteZetaBridge.tower",
+      "PositiveTowerFiniteZetaBridge.zetaFamily",
+      "PositiveTowerFiniteZetaBridge.packet",
+      "positive_tower_finite_zeta_bridge_first_coordinate",
+      "positive_tower_finite_zeta_bridge_zeta_no_authority",
+      "positive_tower_finite_zeta_bridge_packet_eq",
+      "positive_tower_finite_zeta_bridge_decode_implies_packet_invariant",
+      "positive_tower_finite_zeta_bridge_collision_blocks_target_decode",
+      "TowerFamilyBridge",
+      "TowerFamilyBridge.tower",
+      "TowerFamilyBridge.zetaFamily",
+      "tower_family_bridge_first_coordinate",
+      "tower_family_bridge_zeta_no_authority",
+      "tower_family_bridge_distinct_deltas_have_distinct_first_coordinates",
+      "tower_family_bridge_same_first_coordinate_forces_same_delta",
+      "tower_family_bridge_delta_two_iff_first_coordinate_two",
+      "tower_family_bridge_same_delta_has_same_first_coordinate",
+      "tower_family_bridge_delta_shadow_collision_blocks_target_decode"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean at sha256 ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+        "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1"
+      }
+    ]
+  },
+  "current_contract": "3d57c6ed366deb139d809a767cc292491040fd1616184f6f80c2145824bcd14d",
+  "current_scoring": "093b7c844523c5a45be1f1497b3d108f7ee41454ef80d96f85087a954ae7442e",
+  "contract_history": [
+    {
+      "sha256": "a75b0b1189d25c162a20cdf1bc45bedd95101a4f76a21024cf60e6a59b972091",
+      "bytes": 5052,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean",
+          "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:TowerZeta",
+        "symbols": [
+          "TowerProfile",
+          "TowerProfile.coord",
+          "deltaTwoTower",
+          "deltaTower",
+          "positiveDeltaTower",
+          "delta_tower_first_coordinate",
+          "positive_delta_tower_first_coordinate",
+          "positive_delta_tower_has_positive_step",
+          "positive_delta_tower_family_injective_first_coordinate",
+          "distinct_positive_delta_towers_have_distinct_first_coordinates",
+          "positive_delta_tower_index_one_is_delta_two",
+          "positive_delta_tower_symbol_game_index_iff_first_coordinate_two",
+          "delta_tower_first_coordinate_injective",
+          "distinct_delta_towers_have_distinct_first_coordinates",
+          "delta_tower_is_delta_two_iff_first_coordinate_two",
+          "tower_step_law",
+          "positive_delta_tower_step_law",
+          "delta_two_tower_step",
+          "positive_delta_step_strict",
+          "positive_delta_no_terminal_coordinate",
+          "same_base_first_coordinate_equal_forces_delta_equal",
+          "TowerZetaFamily",
+          "evidenceOnlyZetaFamily",
+          "evidence_only_zeta_family_no_authority",
+          "deltaTowerZetaFamily",
+          "delta_tower_zeta_family_no_authority",
+          "every_delta_has_evidence_only_zeta_family",
+          "every_positive_delta_tower_has_evidence_only_zeta_family",
+          "delta_tower_zeta_family_carrier_first_coordinate",
+          "distinct_delta_zeta_family_carriers_have_distinct_first_coordinates",
+          "delta_tower_zeta_family_delta_two_iff_first_coordinate_two",
+          "PositiveTowerFamilyBridge",
+          "PositiveTowerFamilyBridge.tower",
+          "PositiveTowerFamilyBridge.zetaFamily",
+          "positive_tower_family_bridge_first_coordinate",
+          "positive_tower_family_bridge_zeta_no_authority",
+          "positive_tower_family_bridge_distinct_indices_have_distinct_first_coordinates",
+          "positive_tower_family_bridge_same_first_coordinate_forces_same_index",
+          "positive_tower_family_bridge_delta_two_iff_index_one",
+          "positive_tower_family_bridge_same_index_has_same_first_coordinate",
+          "positive_tower_family_bridge_index_collision_blocks_target_decode",
+          "PositiveTowerFiniteZetaBridge",
+          "PositiveTowerFiniteZetaBridge.tower",
+          "PositiveTowerFiniteZetaBridge.zetaFamily",
+          "PositiveTowerFiniteZetaBridge.packet",
+          "positive_tower_finite_zeta_bridge_first_coordinate",
+          "positive_tower_finite_zeta_bridge_zeta_no_authority",
+          "positive_tower_finite_zeta_bridge_packet_eq",
+          "positive_tower_finite_zeta_bridge_decode_implies_packet_invariant",
+          "positive_tower_finite_zeta_bridge_collision_blocks_target_decode",
+          "TowerFamilyBridge",
+          "TowerFamilyBridge.tower",
+          "TowerFamilyBridge.zetaFamily",
+          "tower_family_bridge_first_coordinate",
+          "tower_family_bridge_zeta_no_authority",
+          "tower_family_bridge_distinct_deltas_have_distinct_first_coordinates",
+          "tower_family_bridge_same_first_coordinate_forces_same_delta",
+          "tower_family_bridge_delta_two_iff_first_coordinate_two",
+          "tower_family_bridge_same_delta_has_same_first_coordinate",
+          "tower_family_bridge_delta_shadow_collision_blocks_target_decode",
+          "tower_family_bridge_augmented_decode_implies_pair_invariant",
+          "tower_family_bridge_augmented_collision_blocks_target_decode",
+          "ContinuumSourceClaim",
+          "ContinuumSourceAdmissible",
+          "rhSourceClaimWithoutBridge",
+          "rh_source_claim_alone_not_admissible",
+          "continuum_source_admissible_requires_bridge_packet",
+          "continuum_source_admissible_requires_certified_terminal",
+          "ContinuumZetaWorld",
+          "finiteZetaShadow",
+          "namesRhContinuumSource",
+          "finite_zeta_shadow_forgets_continuum_source",
+          "TowerDeltaWorld",
+          "finiteTowerZetaShape",
+          "isDeltaTwoOutcome",
+          "finite_zeta_shadow_forgets_delta_two_status",
+          "RhNamedTowerWorld",
+          "namesRhSourceForTower",
+          "rhNamedTowerIsDeltaTwo",
+          "rh_source_name_forgets_delta_two_status"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean at sha256 ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean",
+            "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean\",\n    \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:TowerZeta\",\n  \"symbols\": [\n    \"TowerProfile\",\n    \"TowerProfile.coord\",\n    \"deltaTwoTower\",\n    \"deltaTower\",\n    \"positiveDeltaTower\",\n    \"delta_tower_first_coordinate\",\n    \"positive_delta_tower_first_coordinate\",\n    \"positive_delta_tower_has_positive_step\",\n    \"positive_delta_tower_family_injective_first_coordinate\",\n    \"distinct_positive_delta_towers_have_distinct_first_coordinates\",\n    \"positive_delta_tower_index_one_is_delta_two\",\n    \"positive_delta_tower_symbol_game_index_iff_first_coordinate_two\",\n    \"delta_tower_first_coordinate_injective\",\n    \"distinct_delta_towers_have_distinct_first_coordinates\",\n    \"delta_tower_is_delta_two_iff_first_coordinate_two\",\n    \"tower_step_law\",\n    \"positive_delta_tower_step_law\",\n    \"delta_two_tower_step\",\n    \"positive_delta_step_strict\",\n    \"positive_delta_no_terminal_coordinate\",\n    \"same_base_first_coordinate_equal_forces_delta_equal\",\n    \"TowerZetaFamily\",\n    \"evidenceOnlyZetaFamily\",\n    \"evidence_only_zeta_family_no_authority\",\n    \"deltaTowerZetaFamily\",\n    \"delta_tower_zeta_family_no_authority\",\n    \"every_delta_has_evidence_only_zeta_family\",\n    \"every_positive_delta_tower_has_evidence_only_zeta_family\",\n    \"delta_tower_zeta_family_carrier_first_coordinate\",\n    \"distinct_delta_zeta_family_carriers_have_distinct_first_coordinates\",\n    \"delta_tower_zeta_family_delta_two_iff_first_coordinate_two\",\n    \"PositiveTowerFamilyBridge\",\n    \"PositiveTowerFamilyBridge.tower\",\n    \"PositiveTowerFamilyBridge.zetaFamily\",\n    \"positive_tower_family_bridge_first_coordinate\",\n    \"positive_tower_family_bridge_zeta_no_authority\",\n    \"positive_tower_family_bridge_distinct_indices_have_distinct_first_coordinates\",\n    \"positive_tower_family_bridge_same_first_coordinate_forces_same_index\",\n    \"positive_tower_family_bridge_delta_two_iff_index_one\",\n    \"positive_tower_family_bridge_same_index_has_same_first_coordinate\",\n    \"positive_tower_family_bridge_index_collision_blocks_target_decode\",\n    \"PositiveTowerFiniteZetaBridge\",\n    \"PositiveTowerFiniteZetaBridge.tower\",\n    \"PositiveTowerFiniteZetaBridge.zetaFamily\",\n    \"PositiveTowerFiniteZetaBridge.packet\",\n    \"positive_tower_finite_zeta_bridge_first_coordinate\",\n    \"positive_tower_finite_zeta_bridge_zeta_no_authority\",\n    \"positive_tower_finite_zeta_bridge_packet_eq\",\n    \"positive_tower_finite_zeta_bridge_decode_implies_packet_invariant\",\n    \"positive_tower_finite_zeta_bridge_collision_blocks_target_decode\",\n    \"TowerFamilyBridge\",\n    \"TowerFamilyBridge.tower\",\n    \"TowerFamilyBridge.zetaFamily\",\n    \"tower_family_bridge_first_coordinate\",\n    \"tower_family_bridge_zeta_no_authority\",\n    \"tower_family_bridge_distinct_deltas_have_distinct_first_coordinates\",\n    \"tower_family_bridge_same_first_coordinate_forces_same_delta\",\n    \"tower_family_bridge_delta_two_iff_first_coordinate_two\",\n    \"tower_family_bridge_same_delta_has_same_first_coordinate\",\n    \"tower_family_bridge_delta_shadow_collision_blocks_target_decode\",\n    \"tower_family_bridge_augmented_decode_implies_pair_invariant\",\n    \"tower_family_bridge_augmented_collision_blocks_target_decode\",\n    \"ContinuumSourceClaim\",\n    \"ContinuumSourceAdmissible\",\n    \"rhSourceClaimWithoutBridge\",\n    \"rh_source_claim_alone_not_admissible\",\n    \"continuum_source_admissible_requires_bridge_packet\",\n    \"continuum_source_admissible_requires_certified_terminal\",\n    \"ContinuumZetaWorld\",\n    \"finiteZetaShadow\",\n    \"namesRhContinuumSource\",\n    \"finite_zeta_shadow_forgets_continuum_source\",\n    \"TowerDeltaWorld\",\n    \"finiteTowerZetaShape\",\n    \"isDeltaTwoOutcome\",\n    \"finite_zeta_shadow_forgets_delta_two_status\",\n    \"RhNamedTowerWorld\",\n    \"namesRhSourceForTower\",\n    \"rhNamedTowerIsDeltaTwo\",\n    \"rh_source_name_forgets_delta_two_status\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean at sha256 ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean\",\n      \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean"
+      ]
+    },
+    {
+      "sha256": "3d57c6ed366deb139d809a767cc292491040fd1616184f6f80c2145824bcd14d",
+      "bytes": 4260,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+          "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:TowerZeta",
+        "symbols": [
+          "TowerProfile",
+          "TowerProfile.coord",
+          "deltaTwoTower",
+          "deltaTower",
+          "positiveDeltaTower",
+          "delta_tower_first_coordinate",
+          "positive_delta_tower_first_coordinate",
+          "positive_delta_tower_has_positive_step",
+          "positive_delta_tower_family_injective_first_coordinate",
+          "distinct_positive_delta_towers_have_distinct_first_coordinates",
+          "positive_delta_tower_index_one_is_delta_two",
+          "positive_delta_tower_symbol_game_index_iff_first_coordinate_two",
+          "delta_tower_first_coordinate_injective",
+          "distinct_delta_towers_have_distinct_first_coordinates",
+          "delta_tower_is_delta_two_iff_first_coordinate_two",
+          "tower_step_law",
+          "positive_delta_tower_step_law",
+          "delta_two_tower_step",
+          "positive_delta_step_strict",
+          "positive_delta_no_terminal_coordinate",
+          "same_base_first_coordinate_equal_forces_delta_equal",
+          "TowerZetaFamily",
+          "evidenceOnlyZetaFamily",
+          "evidence_only_zeta_family_no_authority",
+          "deltaTowerZetaFamily",
+          "delta_tower_zeta_family_no_authority",
+          "every_delta_has_evidence_only_zeta_family",
+          "every_positive_delta_tower_has_evidence_only_zeta_family",
+          "delta_tower_zeta_family_carrier_first_coordinate",
+          "distinct_delta_zeta_family_carriers_have_distinct_first_coordinates",
+          "delta_tower_zeta_family_delta_two_iff_first_coordinate_two",
+          "PositiveTowerFamilyBridge",
+          "PositiveTowerFamilyBridge.tower",
+          "PositiveTowerFamilyBridge.zetaFamily",
+          "positive_tower_family_bridge_first_coordinate",
+          "positive_tower_family_bridge_zeta_no_authority",
+          "positive_tower_family_bridge_distinct_indices_have_distinct_first_coordinates",
+          "positive_tower_family_bridge_same_first_coordinate_forces_same_index",
+          "positive_tower_family_bridge_delta_two_iff_index_one",
+          "positive_tower_family_bridge_same_index_has_same_first_coordinate",
+          "positive_tower_family_bridge_index_collision_blocks_target_decode",
+          "PositiveTowerFiniteZetaBridge",
+          "PositiveTowerFiniteZetaBridge.tower",
+          "PositiveTowerFiniteZetaBridge.zetaFamily",
+          "PositiveTowerFiniteZetaBridge.packet",
+          "positive_tower_finite_zeta_bridge_first_coordinate",
+          "positive_tower_finite_zeta_bridge_zeta_no_authority",
+          "positive_tower_finite_zeta_bridge_packet_eq",
+          "positive_tower_finite_zeta_bridge_decode_implies_packet_invariant",
+          "positive_tower_finite_zeta_bridge_collision_blocks_target_decode",
+          "TowerFamilyBridge",
+          "TowerFamilyBridge.tower",
+          "TowerFamilyBridge.zetaFamily",
+          "tower_family_bridge_first_coordinate",
+          "tower_family_bridge_zeta_no_authority",
+          "tower_family_bridge_distinct_deltas_have_distinct_first_coordinates",
+          "tower_family_bridge_same_first_coordinate_forces_same_delta",
+          "tower_family_bridge_delta_two_iff_first_coordinate_two",
+          "tower_family_bridge_same_delta_has_same_first_coordinate",
+          "tower_family_bridge_delta_shadow_collision_blocks_target_decode"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean at sha256 ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+            "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean\",\n    \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:TowerZeta\",\n  \"symbols\": [\n    \"TowerProfile\",\n    \"TowerProfile.coord\",\n    \"deltaTwoTower\",\n    \"deltaTower\",\n    \"positiveDeltaTower\",\n    \"delta_tower_first_coordinate\",\n    \"positive_delta_tower_first_coordinate\",\n    \"positive_delta_tower_has_positive_step\",\n    \"positive_delta_tower_family_injective_first_coordinate\",\n    \"distinct_positive_delta_towers_have_distinct_first_coordinates\",\n    \"positive_delta_tower_index_one_is_delta_two\",\n    \"positive_delta_tower_symbol_game_index_iff_first_coordinate_two\",\n    \"delta_tower_first_coordinate_injective\",\n    \"distinct_delta_towers_have_distinct_first_coordinates\",\n    \"delta_tower_is_delta_two_iff_first_coordinate_two\",\n    \"tower_step_law\",\n    \"positive_delta_tower_step_law\",\n    \"delta_two_tower_step\",\n    \"positive_delta_step_strict\",\n    \"positive_delta_no_terminal_coordinate\",\n    \"same_base_first_coordinate_equal_forces_delta_equal\",\n    \"TowerZetaFamily\",\n    \"evidenceOnlyZetaFamily\",\n    \"evidence_only_zeta_family_no_authority\",\n    \"deltaTowerZetaFamily\",\n    \"delta_tower_zeta_family_no_authority\",\n    \"every_delta_has_evidence_only_zeta_family\",\n    \"every_positive_delta_tower_has_evidence_only_zeta_family\",\n    \"delta_tower_zeta_family_carrier_first_coordinate\",\n    \"distinct_delta_zeta_family_carriers_have_distinct_first_coordinates\",\n    \"delta_tower_zeta_family_delta_two_iff_first_coordinate_two\",\n    \"PositiveTowerFamilyBridge\",\n    \"PositiveTowerFamilyBridge.tower\",\n    \"PositiveTowerFamilyBridge.zetaFamily\",\n    \"positive_tower_family_bridge_first_coordinate\",\n    \"positive_tower_family_bridge_zeta_no_authority\",\n    \"positive_tower_family_bridge_distinct_indices_have_distinct_first_coordinates\",\n    \"positive_tower_family_bridge_same_first_coordinate_forces_same_index\",\n    \"positive_tower_family_bridge_delta_two_iff_index_one\",\n    \"positive_tower_family_bridge_same_index_has_same_first_coordinate\",\n    \"positive_tower_family_bridge_index_collision_blocks_target_decode\",\n    \"PositiveTowerFiniteZetaBridge\",\n    \"PositiveTowerFiniteZetaBridge.tower\",\n    \"PositiveTowerFiniteZetaBridge.zetaFamily\",\n    \"PositiveTowerFiniteZetaBridge.packet\",\n    \"positive_tower_finite_zeta_bridge_first_coordinate\",\n    \"positive_tower_finite_zeta_bridge_zeta_no_authority\",\n    \"positive_tower_finite_zeta_bridge_packet_eq\",\n    \"positive_tower_finite_zeta_bridge_decode_implies_packet_invariant\",\n    \"positive_tower_finite_zeta_bridge_collision_blocks_target_decode\",\n    \"TowerFamilyBridge\",\n    \"TowerFamilyBridge.tower\",\n    \"TowerFamilyBridge.zetaFamily\",\n    \"tower_family_bridge_first_coordinate\",\n    \"tower_family_bridge_zeta_no_authority\",\n    \"tower_family_bridge_distinct_deltas_have_distinct_first_coordinates\",\n    \"tower_family_bridge_same_first_coordinate_forces_same_delta\",\n    \"tower_family_bridge_delta_two_iff_first_coordinate_two\",\n    \"tower_family_bridge_same_delta_has_same_first_coordinate\",\n    \"tower_family_bridge_delta_shadow_collision_blocks_target_decode\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean at sha256 ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean\",\n      \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "54702e9e447166b16e76b5702b65f7d039248bea1d662dfb4be69f66f4325ffd",
+      "bytes": 1285,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean",
+          "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 633,
+          "size_bytes": 27156,
+          "theorem_count": 50,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 80
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean",
+            "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean\",\n    \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 633,\n    \"size_bytes\": 27156,\n    \"theorem_count\": 50,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 80\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean\",\n      \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/TowerZeta.lean"
+      ]
+    },
+    {
+      "sha256": "093b7c844523c5a45be1f1497b3d108f7ee41454ef80d96f85087a954ae7442e",
+      "bytes": 1281,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+          "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 633,
+          "size_bytes": 27156,
+          "theorem_count": 50,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 80
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean",
+            "sha256": "ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean\",\n    \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 633,\n    \"size_bytes\": 27156,\n    \"theorem_count\": 50,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 80\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean\",\n      \"sha256\": \"ee783fc1678d45ef5314575e039d95147721af5704586ffa6487c0b77a6c0bf1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+      ]
+    }
+  ]
+}

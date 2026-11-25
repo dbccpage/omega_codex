@@ -1,0 +1,255 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+      "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:SimplicialSet",
+    "symbols": [
+      "FaceIndex",
+      "DegenIndex",
+      "SimplicialSet",
+      "HornData",
+      "HornFiller",
+      "IsKanComplex",
+      "IsInnerHorn",
+      "IsQuasiCategory",
+      "kan_complex_is_quasi_category",
+      "Objects",
+      "Morphisms",
+      "Source",
+      "Target",
+      "Identity",
+      "source_identity",
+      "target_identity"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean at sha256 e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+        "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7"
+      }
+    ]
+  },
+  "current_contract": "30a3a4c9d419a5cba139796cd2e7fbe379cf3ad47e0c194b2df6405e0837dc37",
+  "current_scoring": "401b6c9314206938f0c25029a7abd3f927203fbce90696cfaa3fbadca19db19d",
+  "contract_history": [
+    {
+      "sha256": "f97a383999837f903b2c812a0882c8cb65133893643922ff9bdfc26cac702ab9",
+      "bytes": 1802,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean",
+          "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:higher_category_theory:SimplicialSet",
+        "symbols": [
+          "FaceIndex",
+          "DegenIndex",
+          "SimplicialSet",
+          "HornData",
+          "HornFiller",
+          "IsKanComplex",
+          "IsInnerHorn",
+          "IsQuasiCategory",
+          "kan_complex_is_quasi_category",
+          "Objects",
+          "Morphisms",
+          "Source",
+          "Target",
+          "Identity",
+          "source_identity",
+          "target_identity"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean at sha256 e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean",
+            "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean\",\n    \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:external_sources:anomalon:lean4:research_programs:higher_category_theory:SimplicialSet\",\n  \"symbols\": [\n    \"FaceIndex\",\n    \"DegenIndex\",\n    \"SimplicialSet\",\n    \"HornData\",\n    \"HornFiller\",\n    \"IsKanComplex\",\n    \"IsInnerHorn\",\n    \"IsQuasiCategory\",\n    \"kan_complex_is_quasi_category\",\n    \"Objects\",\n    \"Morphisms\",\n    \"Source\",\n    \"Target\",\n    \"Identity\",\n    \"source_identity\",\n    \"target_identity\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean at sha256 e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean\",\n      \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean"
+      ]
+    },
+    {
+      "sha256": "30a3a4c9d419a5cba139796cd2e7fbe379cf3ad47e0c194b2df6405e0837dc37",
+      "bytes": 1782,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+          "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:SimplicialSet",
+        "symbols": [
+          "FaceIndex",
+          "DegenIndex",
+          "SimplicialSet",
+          "HornData",
+          "HornFiller",
+          "IsKanComplex",
+          "IsInnerHorn",
+          "IsQuasiCategory",
+          "kan_complex_is_quasi_category",
+          "Objects",
+          "Morphisms",
+          "Source",
+          "Target",
+          "Identity",
+          "source_identity",
+          "target_identity"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean at sha256 e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+            "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean\",\n    \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:ExternalSources:Anomalon:Lean4:ResearchPrograms:HigherCategoryTheory:SimplicialSet\",\n  \"symbols\": [\n    \"FaceIndex\",\n    \"DegenIndex\",\n    \"SimplicialSet\",\n    \"HornData\",\n    \"HornFiller\",\n    \"IsKanComplex\",\n    \"IsInnerHorn\",\n    \"IsQuasiCategory\",\n    \"kan_complex_is_quasi_category\",\n    \"Objects\",\n    \"Morphisms\",\n    \"Source\",\n    \"Target\",\n    \"Identity\",\n    \"source_identity\",\n    \"target_identity\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean at sha256 e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean\",\n      \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "785d752a2fe0ed2450924a0200d9b642281cdf0196e79e34bda87ab8e2e29743",
+      "bytes": 1373,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean",
+          "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 118,
+          "size_bytes": 4758,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean",
+            "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean\",\n    \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 118,\n    \"size_bytes\": 4758,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean\",\n      \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean"
+      ]
+    },
+    {
+      "sha256": "401b6c9314206938f0c25029a7abd3f927203fbce90696cfaa3fbadca19db19d",
+      "bytes": 1363,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+          "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 118,
+          "size_bytes": 4758,
+          "theorem_count": 3,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 16
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean",
+            "sha256": "e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean\",\n    \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 118,\n    \"size_bytes\": 4758,\n    \"theorem_count\": 3,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 16\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean\",\n      \"sha256\": \"e0e5861993eac3f429981f08634379c76dd31b7f380fa689b8b88627321c98c7\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/SimplicialSet.lean"
+      ]
+    }
+  ]
+}

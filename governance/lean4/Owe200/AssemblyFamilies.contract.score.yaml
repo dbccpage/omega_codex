@@ -1,0 +1,176 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Owe200/AssemblyFamilies.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Owe200/AssemblyFamilies.lean",
+      "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Owe200:AssemblyFamilies",
+    "symbols": [
+      "Obj",
+      "Tracks",
+      "Section",
+      "Hom",
+      "idMap",
+      "reindex",
+      "extend",
+      "extendSub",
+      "product",
+      "Body",
+      "close_body",
+      "abstract",
+      "uncurry",
+      "product_beta",
+      "product_eta",
+      "abstraction_substitution",
+      "indiscrete",
+      "classify",
+      "universeObj",
+      "truthObj",
+      "proofs",
+      "proof_irrelevance",
+      "truth_ext",
+      "proof_section_iff",
+      "allCode",
+      "all_code_substitution",
+      "exists_elim"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Owe200/AssemblyFamilies.lean at sha256 9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Owe200/AssemblyFamilies.lean",
+        "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb"
+      }
+    ]
+  },
+  "current_contract": "d7d8a0c403559542ad5fcdd48c08aca929e06420e82087f9fc31a7dc2274cc80",
+  "current_scoring": "229190d7756a4df814be5ccaace8e83ccedba717ad994a060e8f3c9b61f9aa5c",
+  "contract_history": [
+    {
+      "sha256": "d7d8a0c403559542ad5fcdd48c08aca929e06420e82087f9fc31a7dc2274cc80",
+      "bytes": 1517,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/AssemblyFamilies.lean",
+          "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:AssemblyFamilies",
+        "symbols": [
+          "Obj",
+          "Tracks",
+          "Section",
+          "Hom",
+          "idMap",
+          "reindex",
+          "extend",
+          "extendSub",
+          "product",
+          "Body",
+          "close_body",
+          "abstract",
+          "uncurry",
+          "product_beta",
+          "product_eta",
+          "abstraction_substitution",
+          "indiscrete",
+          "classify",
+          "universeObj",
+          "truthObj",
+          "proofs",
+          "proof_irrelevance",
+          "truth_ext",
+          "proof_section_iff",
+          "allCode",
+          "all_code_substitution",
+          "exists_elim"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Owe200/AssemblyFamilies.lean at sha256 9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Owe200/AssemblyFamilies.lean",
+            "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/AssemblyFamilies.lean\",\n    \"sha256\": \"9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:AssemblyFamilies\",\n  \"symbols\": [\n    \"Obj\",\n    \"Tracks\",\n    \"Section\",\n    \"Hom\",\n    \"idMap\",\n    \"reindex\",\n    \"extend\",\n    \"extendSub\",\n    \"product\",\n    \"Body\",\n    \"close_body\",\n    \"abstract\",\n    \"uncurry\",\n    \"product_beta\",\n    \"product_eta\",\n    \"abstraction_substitution\",\n    \"indiscrete\",\n    \"classify\",\n    \"universeObj\",\n    \"truthObj\",\n    \"proofs\",\n    \"proof_irrelevance\",\n    \"truth_ext\",\n    \"proof_section_iff\",\n    \"allCode\",\n    \"all_code_substitution\",\n    \"exists_elim\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Owe200/AssemblyFamilies.lean at sha256 9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/AssemblyFamilies.lean\",\n      \"sha256\": \"9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/AssemblyFamilies.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "229190d7756a4df814be5ccaace8e83ccedba717ad994a060e8f3c9b61f9aa5c",
+      "bytes": 1152,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/AssemblyFamilies.lean",
+          "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 149,
+          "size_bytes": 6236,
+          "theorem_count": 10,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 27
+        },
+        "evidence": [
+          {
+            "path": "lean4/Owe200/AssemblyFamilies.lean",
+            "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/AssemblyFamilies.lean\",\n    \"sha256\": \"9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 149,\n    \"size_bytes\": 6236,\n    \"theorem_count\": 10,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 27\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/AssemblyFamilies.lean\",\n      \"sha256\": \"9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/AssemblyFamilies.lean"
+      ]
+    }
+  ]
+}

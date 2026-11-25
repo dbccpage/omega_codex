@@ -1,0 +1,222 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/lggr_normal_forms.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+      "sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_normal_forms.rs",
+    "evidence": [
+      {
+        "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+        "sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "E5: all three arithmetic defect classes and their Boolean normal forms.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "NormalForms",
+      "normal_forms",
+      "comparison_text"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1133,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_normal_forms.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n    \"sha256\": \"90aba5fe105c1c6be1b2e891fdfcc6f3cc7630193b6bc8c0b404e7be28212972\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_normal_forms.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E5: all three arithmetic defect classes and their Boolean normal forms.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"NormalForms\",\n    \"normal_forms\",\n    \"comparison_text\",\n    \"point\",\n    \"bit\",\n    \"e5_complete_truth_table\",\n    \"e5_semantic_boundaries\",\n    \"e5_actual_lean_comparison\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+          "sha256": "90aba5fe105c1c6be1b2e891fdfcc6f3cc7630193b6bc8c0b404e7be28212972"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_normal_forms.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E5: all three arithmetic defect classes and their Boolean normal forms.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "NormalForms",
+          "normal_forms",
+          "comparison_text",
+          "point",
+          "bit",
+          "e5_complete_truth_table",
+          "e5_semantic_boundaries",
+          "e5_actual_lean_comparison"
+        ]
+      },
+      "sha256": "bda9428c7feaa7dba542163928969ae1e7553ba3869e299078d7bd52cf13ffc9"
+    },
+    {
+      "bytes": 1201,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_normal_forms.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n    \"sha256\": \"4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-lggr_normal_forms.rs\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n      \"sha256\": \"4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"E5: all three arithmetic defect classes and their Boolean normal forms.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"NormalForms\",\n    \"normal_forms\",\n    \"comparison_text\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+          "sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-lggr_normal_forms.rs",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+            "sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "E5: all three arithmetic defect classes and their Boolean normal forms.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "NormalForms",
+          "normal_forms",
+          "comparison_text"
+        ]
+      },
+      "sha256": "00b744b1516b1938af95d4d904f8ab43b56ac771f1961a9629d83e0d4869ab7b"
+    }
+  ],
+  "current_contract": "00b744b1516b1938af95d4d904f8ab43b56ac771f1961a9629d83e0d4869ab7b",
+  "current_scoring": "233de91c003c6e28bdd9ee1a73deab266a5ac13c0e26466b1e912f4e425f3e93",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1503,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_normal_forms.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n    \"sha256\": \"90aba5fe105c1c6be1b2e891fdfcc6f3cc7630193b6bc8c0b404e7be28212972\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n      \"sha256\": \"90aba5fe105c1c6be1b2e891fdfcc6f3cc7630193b6bc8c0b404e7be28212972\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+          "sha256": "90aba5fe105c1c6be1b2e891fdfcc6f3cc7630193b6bc8c0b404e7be28212972"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+            "sha256": "90aba5fe105c1c6be1b2e891fdfcc6f3cc7630193b6bc8c0b404e7be28212972"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "b9af2941b7f9b2fd95973bf8b5db56a62e7c75a3d9448213c68a360d2d36a852"
+    },
+    {
+      "bytes": 1635,
+      "original_paths": [
+        "code/rust/src/spine/information/lggr_normal_forms.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n    \"sha256\": \"4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, eff_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/lggr_normal_forms.rs\",\n      \"sha256\": \"4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=189, methods=7, public_symbols=3).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 189,\n    \"max_nesting\": 2,\n    \"own_tests\": 3\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+          "sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, eff_ccn=4, cognitive_upper_bound=3, max_nesting=2 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+            "sha256": "4450f5bbf23cf82e72e00496d655b34118bc0768ace0c6f324f7ddf58cc6f50b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=189, methods=7, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 4,
+          "file_nloc": 189,
+          "max_nesting": 2,
+          "own_tests": 3
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "233de91c003c6e28bdd9ee1a73deab266a5ac13c0e26466b1e912f4e425f3e93"
+    }
+  ]
+}

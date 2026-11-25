@@ -1,0 +1,210 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/guarded_chain_transport.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/guarded_chain_transport.rs",
+      "sha256": "931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-guarded_chain_transport.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Constructive integral chain transport for paired count-guard schedules. This adapter owns the event presentation, supplied pair precedence, and bounded enumeration. Signed boundaries, contract...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sparse",
+      "MAX_PAIRS",
+      "MAX_CERTIFICATE_BYTES",
+      "SCHEMA",
+      "CellLevels",
+      "TransportError",
+      "MatrixProposal",
+      "WitnessProposal",
+      "TransportProposal",
+      "ConstructionTimings",
+      "VerificationReport",
+      "WitnessSummary",
+      "parameters",
+      "enumerate_event_cells",
+      "enumerate_task_cells",
+      "propose_transport",
+      "verify_transport",
+      "checked_invariant_b4b9e825",
+      "apply_event_mask_block",
+      "restore_event_states",
+      "visit",
+      "pack",
+      "indices",
+      "sparse_column",
+      "make_complex",
+      "event_task_order",
+      "task_order",
+      "event_order",
+      "carrier",
+      "map_chain",
+      "maps_from_images",
+      "wire_matrix",
+      "decode_matrices",
+      "build_projection_images",
+      "build_inclusion_images",
+      "compute_single_inclusion_image",
+      "build_source_homotopy_images",
+      "compute_single_homotopy_image",
+      "compute_homotopy_residual",
+      "build_witness_proposal",
+      "assemble_equivalence_certificate",
+      "enumerate_and_make_complexes",
+      "build_certificate_and_carriers",
+      "sphere_witness",
+      "decode_equivalence_certificate",
+      "verify_transport_witness",
+      "count_nonzero_support",
+      "verify_present_transport_witness",
+      "verify_proposal_envelope",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2384,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/guarded_chain_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/guarded_chain_transport.rs\",\n    \"sha256\": \"931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-guarded_chain_transport.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Constructive integral chain transport for paired count-guard schedules. This adapter owns the event presentation, supplied pair precedence, and bounded enumeration. Signed boundaries, contract...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sparse\",\n    \"MAX_PAIRS\",\n    \"MAX_CERTIFICATE_BYTES\",\n    \"SCHEMA\",\n    \"CellLevels\",\n    \"TransportError\",\n    \"MatrixProposal\",\n    \"WitnessProposal\",\n    \"TransportProposal\",\n    \"ConstructionTimings\",\n    \"VerificationReport\",\n    \"WitnessSummary\",\n    \"parameters\",\n    \"enumerate_event_cells\",\n    \"enumerate_task_cells\",\n    \"propose_transport\",\n    \"verify_transport\",\n    \"checked_invariant_b4b9e825\",\n    \"apply_event_mask_block\",\n    \"restore_event_states\",\n    \"visit\",\n    \"pack\",\n    \"indices\",\n    \"sparse_column\",\n    \"make_complex\",\n    \"event_task_order\",\n    \"task_order\",\n    \"event_order\",\n    \"carrier\",\n    \"map_chain\",\n    \"maps_from_images\",\n    \"wire_matrix\",\n    \"decode_matrices\",\n    \"build_projection_images\",\n    \"build_inclusion_images\",\n    \"compute_single_inclusion_image\",\n    \"build_source_homotopy_images\",\n    \"compute_single_homotopy_image\",\n    \"compute_homotopy_residual\",\n    \"build_witness_proposal\",\n    \"assemble_equivalence_certificate\",\n    \"enumerate_and_make_complexes\",\n    \"build_certificate_and_carriers\",\n    \"sphere_witness\",\n    \"decode_equivalence_certificate\",\n    \"verify_transport_witness\",\n    \"count_nonzero_support\",\n    \"verify_present_transport_witness\",\n    \"verify_proposal_envelope\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/guarded_chain_transport.rs",
+          "sha256": "931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-guarded_chain_transport.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Constructive integral chain transport for paired count-guard schedules. This adapter owns the event presentation, supplied pair precedence, and bounded enumeration. Signed boundaries, contract...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sparse",
+          "MAX_PAIRS",
+          "MAX_CERTIFICATE_BYTES",
+          "SCHEMA",
+          "CellLevels",
+          "TransportError",
+          "MatrixProposal",
+          "WitnessProposal",
+          "TransportProposal",
+          "ConstructionTimings",
+          "VerificationReport",
+          "WitnessSummary",
+          "parameters",
+          "enumerate_event_cells",
+          "enumerate_task_cells",
+          "propose_transport",
+          "verify_transport",
+          "checked_invariant_b4b9e825",
+          "apply_event_mask_block",
+          "restore_event_states",
+          "visit",
+          "pack",
+          "indices",
+          "sparse_column",
+          "make_complex",
+          "event_task_order",
+          "task_order",
+          "event_order",
+          "carrier",
+          "map_chain",
+          "maps_from_images",
+          "wire_matrix",
+          "decode_matrices",
+          "build_projection_images",
+          "build_inclusion_images",
+          "compute_single_inclusion_image",
+          "build_source_homotopy_images",
+          "compute_single_homotopy_image",
+          "compute_homotopy_residual",
+          "build_witness_proposal",
+          "assemble_equivalence_certificate",
+          "enumerate_and_make_complexes",
+          "build_certificate_and_carriers",
+          "sphere_witness",
+          "decode_equivalence_certificate",
+          "verify_transport_witness",
+          "count_nonzero_support",
+          "verify_present_transport_witness",
+          "verify_proposal_envelope",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "ba909041a174b9fa308377242b3e89e4e61f2f21afc83ed040729cf8deac9be8"
+    }
+  ],
+  "current_contract": "ba909041a174b9fa308377242b3e89e4e61f2f21afc83ed040729cf8deac9be8",
+  "current_scoring": "6107379beffa96bb1ae67d3f19423e68e74185cfce68f6132cb765f43e17ab0f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1511,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/guarded_chain_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/guarded_chain_transport.rs\",\n    \"sha256\": \"931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=91, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/guarded_chain_transport.rs\",\n      \"sha256\": \"931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/guarded_chain_transport.rs",
+          "sha256": "931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=91, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/guarded_chain_transport.rs",
+            "sha256": "931b585762dbd47756855823f79a32475216cec5699aec14fd678883de1991a9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "6107379beffa96bb1ae67d3f19423e68e74185cfce68f6132cb765f43e17ab0f"
+    }
+  ]
+}

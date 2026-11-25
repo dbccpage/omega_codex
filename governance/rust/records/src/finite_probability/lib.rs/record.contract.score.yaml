@@ -3,40 +3,61 @@
   "artifact": "code/rust/src/finite_probability/lib.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/lib.rs",
-      "sha256": "0459500d419c53d458905f810d0fae37b88e3260b01b5eba74a5297470105cb7"
+      "sha256": "a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/lib.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "code-quality-source-identity-repair-2026-10-26",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:lib",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/lib.rs",
-        "sha256": "0459500d419c53d458905f810d0fae37b88e3260b01b5eba74a5297470105cb7"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "sha256": "a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "package or module entrypoint",
+    "purpose": "Source module code/rust/src/finite_probability/lib.rs in crate engine_finite_probability.",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "0459500d419c53d458905f810d0fae37b88e3260b01b5eba74a5297470105cb7",
-    "subject": "code/rust/src/finite_probability/lib.rs"
+    "symbols": [
+      "bell_joint_extension",
+      "bell_separator_extension",
+      "pfp_exact",
+      "rational_bell",
+      "born_ray",
+      "frame_polytope",
+      "cabello_certificates",
+      "cabello_obstruction",
+      "carrier_contract",
+      "classical_instrument",
+      "error",
+      "finite_set",
+      "finite_mass",
+      "joint_table",
+      "log_form",
+      "majorization",
+      "markov_chain",
+      "paired_tests",
+      "simplex",
+      "stochastic_map",
+      "finite_valuation",
+      "local_deterministic",
+      "marginal_compatibility",
+      "signed_representation",
+      "verify_distribution_sum",
+      "cech_f2",
+      "declared_interface",
+      "entropy_exact",
+      "born_gap",
+      "c500_ledger"
+    ]
   },
   "contract_history": [
     {
@@ -191,10 +212,75 @@
         "subject": "code/rust/src/finite_probability/lib.rs"
       },
       "sha256": "7da5a5dbece29d3a702b1ea7280af035941def0b6e416ff7d1f7ff95e37881e6"
+    },
+    {
+      "bytes": 1719,
+      "original_paths": [
+        "code/rust/src/finite_probability/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/lib.rs\",\n    \"sha256\": \"a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/lib.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:lib\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/finite_probability/lib.rs in crate engine_finite_probability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bell_joint_extension\",\n    \"bell_separator_extension\",\n    \"pfp_exact\",\n    \"rational_bell\",\n    \"born_ray\",\n    \"frame_polytope\",\n    \"cabello_certificates\",\n    \"cabello_obstruction\",\n    \"carrier_contract\",\n    \"classical_instrument\",\n    \"error\",\n    \"finite_set\",\n    \"finite_mass\",\n    \"joint_table\",\n    \"log_form\",\n    \"majorization\",\n    \"markov_chain\",\n    \"paired_tests\",\n    \"simplex\",\n    \"stochastic_map\",\n    \"finite_valuation\",\n    \"local_deterministic\",\n    \"marginal_compatibility\",\n    \"signed_representation\",\n    \"verify_distribution_sum\",\n    \"cech_f2\",\n    \"declared_interface\",\n    \"entropy_exact\",\n    \"born_gap\",\n    \"c500_ledger\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/lib.rs\",\n      \"sha256\": \"a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/lib.rs",
+          "sha256": "a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/lib.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/lib.rs",
+            "sha256": "a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/finite_probability/lib.rs in crate engine_finite_probability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bell_joint_extension",
+          "bell_separator_extension",
+          "pfp_exact",
+          "rational_bell",
+          "born_ray",
+          "frame_polytope",
+          "cabello_certificates",
+          "cabello_obstruction",
+          "carrier_contract",
+          "classical_instrument",
+          "error",
+          "finite_set",
+          "finite_mass",
+          "joint_table",
+          "log_form",
+          "majorization",
+          "markov_chain",
+          "paired_tests",
+          "simplex",
+          "stochastic_map",
+          "finite_valuation",
+          "local_deterministic",
+          "marginal_compatibility",
+          "signed_representation",
+          "verify_distribution_sum",
+          "cech_f2",
+          "declared_interface",
+          "entropy_exact",
+          "born_gap",
+          "c500_ledger"
+        ]
+      },
+      "sha256": "8fc506fd4e8ab7dbff73e2f10eb92ddd7577d44d13798201f552ad0dd04f5fef"
     }
   ],
-  "current_contract": "7da5a5dbece29d3a702b1ea7280af035941def0b6e416ff7d1f7ff95e37881e6",
-  "current_scoring": "7c9b664d8fda4e889a3f2abfed02bba4696697e03c995b02c194e078ca32cac9",
+  "current_contract": "8fc506fd4e8ab7dbff73e2f10eb92ddd7577d44d13798201f552ad0dd04f5fef",
+  "current_scoring": "c2f4245dd0951bd7ccaa9f6bd1695008ffd7b2535a9d740c92cd10a613e976cf",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/lib.rs.contract.yaml": "37de006b00f0ad0aead77ac76889477d253afff618fbe98bd5c5e1a6299b0cc8",
@@ -722,6 +808,63 @@
         "score_token": null
       },
       "sha256": "7c9b664d8fda4e889a3f2abfed02bba4696697e03c995b02c194e078ca32cac9"
+    },
+    {
+      "bytes": 1609,
+      "original_paths": [
+        "code/rust/src/finite_probability/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/lib.rs\",\n    \"sha256\": \"a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/lib.rs\",\n      \"sha256\": \"a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=201, methods=10, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 201,\n    \"max_nesting\": 2,\n    \"own_tests\": 3,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/lib.rs",
+          "sha256": "a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=3, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/lib.rs",
+            "sha256": "a4724e7eb0212fd1aa5ad354a2d4e9e1cfbf5caccbd71e36addf15aef470f0ad"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=201, methods=10, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 3,
+          "file_nloc": 201,
+          "max_nesting": 2,
+          "own_tests": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "c2f4245dd0951bd7ccaa9f6bd1695008ffd7b2535a9d740c92cd10a613e976cf"
     }
   ]
 }

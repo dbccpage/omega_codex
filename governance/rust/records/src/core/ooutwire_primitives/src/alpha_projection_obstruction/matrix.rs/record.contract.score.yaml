@@ -1,0 +1,192 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs",
+      "sha256": "e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-alpha_projection_obstruction-matrix.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact rational matrices: the linear algebra PO-000's certificates need and nothing more — product, rank, nullspace, a solve, extraction, and the two norms (`ℓ¹` of a column, induced `ℓ¹` of a...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Matrix",
+      "combinations",
+      "BoundaryRecorda7ca5eb2",
+      "BoundaryErrora7ca5eb2",
+      "is_well_formed",
+      "from_i128",
+      "from_rows",
+      "column",
+      "column_i128",
+      "zeros",
+      "eye",
+      "shape",
+      "get",
+      "set",
+      "is_zero",
+      "transpose",
+      "mul",
+      "add",
+      "sub",
+      "scale",
+      "vstack",
+      "row_join",
+      "extract",
+      "columns",
+      "l1_norm",
+      "l1_operator_norm",
+      "rref",
+      "rank",
+      "nullspace",
+      "solve",
+      "inverse",
+      "fmt",
+      "violated_invariant",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "the_l1_operator_norm_is_the_maximum_column_sum",
+      "rank_nullspace_solve_and_inverse_are_exact",
+      "display_matches_the_python_receipt_text",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1975,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs\",\n    \"sha256\": \"e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-alpha_projection_obstruction-matrix.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact rational matrices: the linear algebra PO-000's certificates need and nothing more — product, rank, nullspace, a solve, extraction, and the two norms (`ℓ¹` of a column, induced `ℓ¹` of a...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Matrix\",\n    \"combinations\",\n    \"BoundaryRecorda7ca5eb2\",\n    \"BoundaryErrora7ca5eb2\",\n    \"is_well_formed\",\n    \"from_i128\",\n    \"from_rows\",\n    \"column\",\n    \"column_i128\",\n    \"zeros\",\n    \"eye\",\n    \"shape\",\n    \"get\",\n    \"set\",\n    \"is_zero\",\n    \"transpose\",\n    \"mul\",\n    \"add\",\n    \"sub\",\n    \"scale\",\n    \"vstack\",\n    \"row_join\",\n    \"extract\",\n    \"columns\",\n    \"l1_norm\",\n    \"l1_operator_norm\",\n    \"rref\",\n    \"rank\",\n    \"nullspace\",\n    \"solve\",\n    \"inverse\",\n    \"fmt\",\n    \"violated_invariant\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"the_l1_operator_norm_is_the_maximum_column_sum\",\n    \"rank_nullspace_solve_and_inverse_are_exact\",\n    \"display_matches_the_python_receipt_text\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs",
+          "sha256": "e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_ooutwire_primitives:code-rust-src-core-ooutwire_primitives-src-alpha_projection_obstruction-matrix.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact rational matrices: the linear algebra PO-000's certificates need and nothing more — product, rank, nullspace, a solve, extraction, and the two norms (`ℓ¹` of a column, induced `ℓ¹` of a...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Matrix",
+          "combinations",
+          "BoundaryRecorda7ca5eb2",
+          "BoundaryErrora7ca5eb2",
+          "is_well_formed",
+          "from_i128",
+          "from_rows",
+          "column",
+          "column_i128",
+          "zeros",
+          "eye",
+          "shape",
+          "get",
+          "set",
+          "is_zero",
+          "transpose",
+          "mul",
+          "add",
+          "sub",
+          "scale",
+          "vstack",
+          "row_join",
+          "extract",
+          "columns",
+          "l1_norm",
+          "l1_operator_norm",
+          "rref",
+          "rank",
+          "nullspace",
+          "solve",
+          "inverse",
+          "fmt",
+          "violated_invariant",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "the_l1_operator_norm_is_the_maximum_column_sum",
+          "rank_nullspace_solve_and_inverse_are_exact",
+          "display_matches_the_python_receipt_text",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "a4dd5f7c27e34bcbcd8ee8cbe2608c84233170b52df29a37c6027312dae1dc8a"
+    }
+  ],
+  "current_contract": "a4dd5f7c27e34bcbcd8ee8cbe2608c84233170b52df29a37c6027312dae1dc8a",
+  "current_scoring": "1850a90d441e354a1743757af47dad206d5df99b4253ceeefcfa3a4b8c60cd1c",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1563,
+      "original_paths": [
+        "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs\",\n    \"sha256\": \"e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=65, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs\",\n      \"sha256\": \"e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs",
+          "sha256": "e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=65, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/ooutwire_primitives/src/alpha_projection_obstruction/matrix.rs",
+            "sha256": "e76f23ae5a54aaccf317c55a8b3c26500b0c362c413c12adc205bbb29f2a1f28"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "1850a90d441e354a1743757af47dad206d5df99b4253ceeefcfa3a4b8c60cd1c"
+    }
+  ]
+}

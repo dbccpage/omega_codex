@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/laws.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/laws.rs",
+      "sha256": "feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-laws.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The term kernel and the law battery: laws hold on lawful operations, and every false claim is caught. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "number",
+      "witness",
+      "op",
+      "ints",
+      "panel",
+      "lawful",
+      "colours_come_from_the_canon_only",
+      "an_operation_must_fit_its_body",
+      "substitution_plugs_exactly_the_named_input",
+      "evaluation_is_exact_and_refuses_what_it_cannot_compute",
+      "cost_adds_over_the_tree_and_overflow_is_refused",
+      "both_bracketings_agree_on_a_worked_case",
+      "identities_vanish_in_the_normal_form",
+      "the_battery_holds_on_lawful_operations_and_counts_what_it_checked",
+      "a_false_symmetry_claim_is_a_violation",
+      "compare_sees_a_different_value_a_different_cost_and_a_different_tree",
+      "running_a_composite_is_running_its_parts_in_order",
+      "the_panel_must_cover_every_colour_and_rotates_its_samples",
+      "the_battery_refuses_to_run_past_its_bound",
+      "a_difference_needs_two_integers",
+      "the_longest_column_sets_the_number_of_rounds",
+      "two_refusals_agree_whatever_their_order"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1921,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/laws.rs\",\n    \"sha256\": \"feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-laws.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The term kernel and the law battery: laws hold on lawful operations, and every false claim is caught. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"number\",\n    \"witness\",\n    \"op\",\n    \"ints\",\n    \"panel\",\n    \"lawful\",\n    \"colours_come_from_the_canon_only\",\n    \"an_operation_must_fit_its_body\",\n    \"substitution_plugs_exactly_the_named_input\",\n    \"evaluation_is_exact_and_refuses_what_it_cannot_compute\",\n    \"cost_adds_over_the_tree_and_overflow_is_refused\",\n    \"both_bracketings_agree_on_a_worked_case\",\n    \"identities_vanish_in_the_normal_form\",\n    \"the_battery_holds_on_lawful_operations_and_counts_what_it_checked\",\n    \"a_false_symmetry_claim_is_a_violation\",\n    \"compare_sees_a_different_value_a_different_cost_and_a_different_tree\",\n    \"running_a_composite_is_running_its_parts_in_order\",\n    \"the_panel_must_cover_every_colour_and_rotates_its_samples\",\n    \"the_battery_refuses_to_run_past_its_bound\",\n    \"a_difference_needs_two_integers\",\n    \"the_longest_column_sets_the_number_of_rounds\",\n    \"two_refusals_agree_whatever_their_order\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/laws.rs",
+          "sha256": "feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-laws.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The term kernel and the law battery: laws hold on lawful operations, and every false claim is caught. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "number",
+          "witness",
+          "op",
+          "ints",
+          "panel",
+          "lawful",
+          "colours_come_from_the_canon_only",
+          "an_operation_must_fit_its_body",
+          "substitution_plugs_exactly_the_named_input",
+          "evaluation_is_exact_and_refuses_what_it_cannot_compute",
+          "cost_adds_over_the_tree_and_overflow_is_refused",
+          "both_bracketings_agree_on_a_worked_case",
+          "identities_vanish_in_the_normal_form",
+          "the_battery_holds_on_lawful_operations_and_counts_what_it_checked",
+          "a_false_symmetry_claim_is_a_violation",
+          "compare_sees_a_different_value_a_different_cost_and_a_different_tree",
+          "running_a_composite_is_running_its_parts_in_order",
+          "the_panel_must_cover_every_colour_and_rotates_its_samples",
+          "the_battery_refuses_to_run_past_its_bound",
+          "a_difference_needs_two_integers",
+          "the_longest_column_sets_the_number_of_rounds",
+          "two_refusals_agree_whatever_their_order"
+        ]
+      },
+      "sha256": "d31256baca2f3eaf191e58e672fd9e4e8147d891cf0d1319bd223784af406e53"
+    }
+  ],
+  "current_contract": "d31256baca2f3eaf191e58e672fd9e4e8147d891cf0d1319bd223784af406e53",
+  "current_scoring": "7606c68cf8939d163022dd16165eed1d088dbcd3cc4a14e81f2bdf9d2eba7702",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/laws.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/laws.rs\",\n    \"sha256\": \"feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/laws.rs\",\n      \"sha256\": \"feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/laws.rs",
+          "sha256": "feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=3, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/laws.rs",
+            "sha256": "feabdc56bcec125ddeb08cded962a15f26c5c4110594d0b5f4887d2bacf9d13c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 3
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "7606c68cf8939d163022dd16165eed1d088dbcd3cc4a14e81f2bdf9d2eba7702"
+    }
+  ]
+}

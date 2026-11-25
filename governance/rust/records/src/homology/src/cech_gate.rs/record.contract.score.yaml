@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/homology/src/cech_gate.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/homology/src/cech_gate.rs",
+      "sha256": "9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:cech_gate.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/homology/src/cech_gate.rs and live SHA-256 9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "--- Math Contract: CODA-FOC-CHECK-01 — Finite Čech Contextual-Obstruction Gate --- Mechanizes proof_obligations.md §18.5 (PO-D7a / CODA-FOC-CHECK-01): the finite Čech gate that separates *local invalidity* from *locally valid but non-glueab",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SectionReplay",
+      "LocalSection",
+      "CechInput",
+      "Phi1Claim",
+      "CechRefusalReason",
+      "CechTerminal",
+      "run_cech_gate",
+      "BoundaryRecordd2a1789b",
+      "BoundaryErrord2a1789b"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1372,
+      "original_paths": [
+        "code/rust/src/homology/src/cech_gate.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/cech_gate.rs\",\n    \"sha256\": \"9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_homology:src:homology:src:cech_gate.rs\",\n  \"purpose\": \"--- Math Contract: CODA-FOC-CHECK-01 — Finite Čech Contextual-Obstruction Gate --- Mechanizes proof_obligations.md §18.5 (PO-D7a / CODA-FOC-CHECK-01): the finite Čech gate that separates *local invalidity* from *locally valid but non-glueab\",\n  \"symbols\": [\n    \"SectionReplay\",\n    \"LocalSection\",\n    \"CechInput\",\n    \"Phi1Claim\",\n    \"CechRefusalReason\",\n    \"CechTerminal\",\n    \"run_cech_gate\",\n    \"BoundaryRecordd2a1789b\",\n    \"BoundaryErrord2a1789b\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/homology/src/cech_gate.rs and live SHA-256 9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/cech_gate.rs",
+          "sha256": "9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_homology:src:homology:src:cech_gate.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/homology/src/cech_gate.rs and live SHA-256 9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "--- Math Contract: CODA-FOC-CHECK-01 — Finite Čech Contextual-Obstruction Gate --- Mechanizes proof_obligations.md §18.5 (PO-D7a / CODA-FOC-CHECK-01): the finite Čech gate that separates *local invalidity* from *locally valid but non-glueab",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SectionReplay",
+          "LocalSection",
+          "CechInput",
+          "Phi1Claim",
+          "CechRefusalReason",
+          "CechTerminal",
+          "run_cech_gate",
+          "BoundaryRecordd2a1789b",
+          "BoundaryErrord2a1789b"
+        ]
+      },
+      "sha256": "c7496bfcd499aeb54bee4860672d1dd2bf92ad5bb7a6f3acf03b0afafd5a51f5"
+    }
+  ],
+  "current_contract": "c7496bfcd499aeb54bee4860672d1dd2bf92ad5bb7a6f3acf03b0afafd5a51f5",
+  "current_scoring": "0673ca80bf7ed26ec3bb1d0a9e69d4d3f7259988fc251905f40c25456b10b57e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1810,
+      "original_paths": [
+        "code/rust/src/homology/src/cech_gate.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/homology/src/cech_gate.rs\",\n    \"sha256\": \"9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:cech_gate.rs, AuthorityEffect=None, and 9 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=18, max_nesting=3 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 383,\n    \"file_total_ccn\": 30,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 18,\n    \"max_nesting\": 3,\n    \"method_count\": 23\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/homology/src/cech_gate.rs\",\n      \"sha256\": \"9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/homology/src/cech_gate.rs",
+          "sha256": "9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_homology:src:homology:src:cech_gate.rs, AuthorityEffect=None, and 9 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=9, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=18, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/homology/src/cech_gate.rs",
+            "sha256": "9b10a02d51e6d67c62d45be1a0297ed1cd56ba68b8e3630913c3445d6f9a450f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 18,
+          "file_max_ccn": 9,
+          "file_nloc": 383,
+          "file_total_ccn": 30,
+          "max_nesting": 3,
+          "method_count": 23
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0673ca80bf7ed26ec3bb1d0a9e69d4d3f7259988fc251905f40c25456b10b57e"
+    }
+  ]
+}

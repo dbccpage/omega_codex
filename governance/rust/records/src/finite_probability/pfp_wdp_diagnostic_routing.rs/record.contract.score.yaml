@@ -3,24 +3,33 @@
   "artifact": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+      "sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:bfc071b9502329d86460",
     "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+        "sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec",
-    "subject": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+    "purpose": "Diagnostic class, routing terminal, residual class and authority tag: exhaustive tables of the real source maps. Exact replay of `code/python/src/qm/pfp_wdp_diagnostic_routing.py` for PFP batch 01, node PG-WDP-DIAGNOSTIC-NOT-ROUTING. The enumerations and maps are transcribed from an external source ",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "Ts",
+      "ALL_TS",
+      "ROUTES",
       "fiber_status",
       "replay"
     ]
@@ -87,10 +96,50 @@
         ]
       },
       "sha256": "335aebb502a68f97f4f3462d496428a26dae5c6872464d1313de7ccb5d5ce815"
+    },
+    {
+      "bytes": 1459,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs\",\n    \"sha256\": \"940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:bfc071b9502329d86460\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs\",\n      \"sha256\": \"940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"Diagnostic class, routing terminal, residual class and authority tag: exhaustive tables of the real source maps. Exact replay of `code/python/src/qm/pfp_wdp_diagnostic_routing.py` for PFP batch 01, node PG-WDP-DIAGNOSTIC-NOT-ROUTING. The enumerations and maps are transcribed from an external source \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Ts\",\n    \"ALL_TS\",\n    \"ROUTES\",\n    \"fiber_status\",\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+          "sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:bfc071b9502329d86460",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+            "sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "Diagnostic class, routing terminal, residual class and authority tag: exhaustive tables of the real source maps. Exact replay of `code/python/src/qm/pfp_wdp_diagnostic_routing.py` for PFP batch 01, node PG-WDP-DIAGNOSTIC-NOT-ROUTING. The enumerations and maps are transcribed from an external source ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Ts",
+          "ALL_TS",
+          "ROUTES",
+          "fiber_status",
+          "replay"
+        ]
+      },
+      "sha256": "80b827da5c912f47594cdb7c9da27157cd6fc56b0e2ae49b60dc2b41145a6558"
     }
   ],
-  "current_contract": "335aebb502a68f97f4f3462d496428a26dae5c6872464d1313de7ccb5d5ce815",
-  "current_scoring": "ae5b609f5e81872db80e8353047364312c8bc1e274389b830f2e39f871429f09",
+  "current_contract": "80b827da5c912f47594cdb7c9da27157cd6fc56b0e2ae49b60dc2b41145a6558",
+  "current_scoring": "ca9dec858794b75b5fb50a23d501eee20e55a4a15c5ba2d517b84174cc624689",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs.contract.yaml": "6b8ac2ae10678960fa5ef1f5ce961e1108ae66685a50410f4140c0755fdeb80f",
@@ -256,6 +305,63 @@
         "score_token": null
       },
       "sha256": "ae5b609f5e81872db80e8353047364312c8bc1e274389b830f2e39f871429f09"
+    },
+    {
+      "bytes": 1671,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs\",\n    \"sha256\": \"940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=7, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=30, eff_ccn=30, cognitive_upper_bound=24, max_nesting=7 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs\",\n      \"sha256\": \"940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=331, methods=19, public_symbols=5).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 24,\n    \"file_max_ccn\": 30,\n    \"file_nloc\": 331,\n    \"max_nesting\": 7,\n    \"own_tests\": 7\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+          "sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=7, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=30, eff_ccn=30, cognitive_upper_bound=24, max_nesting=7 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
+            "sha256": "940249963235a2ada52d38a08bffc52ed6524dc2c00b4d99bc5fd8a5c2d569ec"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=331, methods=19, public_symbols=5).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 24,
+          "file_max_ccn": 30,
+          "file_nloc": 331,
+          "max_nesting": 7,
+          "own_tests": 7
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ca9dec858794b75b5fb50a23d501eee20e55a4a15c5ba2d517b84174cc624689"
     }
   ]
 }

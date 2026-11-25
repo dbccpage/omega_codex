@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+      "sha256": "5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Governed Rust test or verification harness at code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs.",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "coefficients",
+      "square",
+      "parseval_recovers_energy_and_identifies_collapse_under_half_turn",
+      "two_edge_paired_minimum",
+      "polarized",
+      "odd_pairing",
+      "reversing_a_return_conjugates_the_pairing_of_attained_minima"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1288,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs\",\n    \"sha256\": \"5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Governed Rust test or verification harness at code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"coefficients\",\n    \"square\",\n    \"parseval_recovers_energy_and_identifies_collapse_under_half_turn\",\n    \"two_edge_paired_minimum\",\n    \"polarized\",\n    \"odd_pairing\",\n    \"reversing_a_return_conjugates_the_pairing_of_attained_minima\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+          "sha256": "5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Governed Rust test or verification harness at code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "coefficients",
+          "square",
+          "parseval_recovers_energy_and_identifies_collapse_under_half_turn",
+          "two_edge_paired_minimum",
+          "polarized",
+          "odd_pairing",
+          "reversing_a_return_conjugates_the_pairing_of_attained_minima"
+        ]
+      },
+      "sha256": "c59daadda22841ac207bdf05e988494eb5701fb3a829a01d6868b3adb1e23d0a"
+    }
+  ],
+  "current_contract": "c59daadda22841ac207bdf05e988494eb5701fb3a829a01d6868b3adb1e23d0a",
+  "current_scoring": "1f98c246da43a3ab06d5a98e9706da20533570baf7335ba4a75676799ee806b0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1507,
+      "original_paths": [
+        "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs\",\n    \"sha256\": \"5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6\"\n  },\n  \"basis\": {\n    \"G1\": \"file path and SHA-256 bound; module_doc or symbols incomplete\",\n    \"G2\": \"declared profile Non-Numeric static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=2, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=7, cognitive_upper_bound=0, max_nesting=1\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs\",\n      \"sha256\": \"5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 7,\n    \"file_nloc\": 56,\n    \"max_nesting\": 1,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 2,\n    \"tests_total\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+          "sha256": "5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6"
+        },
+        "basis": {
+          "G1": "file path and SHA-256 bound; module_doc or symbols incomplete",
+          "G2": "declared profile Non-Numeric static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=2, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=7, cognitive_upper_bound=0, max_nesting=1"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g09/tests/test_four_return_repair.rs",
+            "sha256": "5d374d2c972c74c8903a303539d131f0b173466d42d25fc2b65fee0e7c6b99f6"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 7,
+          "file_nloc": 56,
+          "max_nesting": 1,
+          "tests_attributed_external": 0,
+          "tests_own": 2,
+          "tests_total": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "1f98c246da43a3ab06d5a98e9706da20533570baf7335ba4a75676799ee806b0"
+    }
+  ]
+}

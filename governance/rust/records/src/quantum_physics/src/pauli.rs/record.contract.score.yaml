@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/pauli.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/pauli.rs",
+      "sha256": "beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/pauli.rs and live SHA-256 beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "The Pauli group: single-qubit letters, phased `n`-qubit strings, the symplectic commutation form, and the exact matrices over `Q(i)`. The single-qubit Pauli letters `I, X, Y, Z` multiply as `XY = iZ, YZ = iX, ZX = iY` (and the reversed prod",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_PAULI_STRING_QUBITS",
+      "PauliError",
+      "PhaseZ4",
+      "Pauli",
+      "try_symplectic_inner_product",
+      "try_pauli_commutes",
+      "symplectic_inner_product",
+      "pauli_anticommutes",
+      "pauli_commutes",
+      "PauliString"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1421,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/pauli.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/pauli.rs\",\n    \"sha256\": \"beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli.rs\",\n  \"purpose\": \"The Pauli group: single-qubit letters, phased `n`-qubit strings, the symplectic commutation form, and the exact matrices over `Q(i)`. The single-qubit Pauli letters `I, X, Y, Z` multiply as `XY = iZ, YZ = iX, ZX = iY` (and the reversed prod\",\n  \"symbols\": [\n    \"MAX_PAULI_STRING_QUBITS\",\n    \"PauliError\",\n    \"PhaseZ4\",\n    \"Pauli\",\n    \"try_symplectic_inner_product\",\n    \"try_pauli_commutes\",\n    \"symplectic_inner_product\",\n    \"pauli_anticommutes\",\n    \"pauli_commutes\",\n    \"PauliString\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/pauli.rs and live SHA-256 beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/pauli.rs",
+          "sha256": "beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/pauli.rs and live SHA-256 beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "The Pauli group: single-qubit letters, phased `n`-qubit strings, the symplectic commutation form, and the exact matrices over `Q(i)`. The single-qubit Pauli letters `I, X, Y, Z` multiply as `XY = iZ, YZ = iX, ZX = iY` (and the reversed prod",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_PAULI_STRING_QUBITS",
+          "PauliError",
+          "PhaseZ4",
+          "Pauli",
+          "try_symplectic_inner_product",
+          "try_pauli_commutes",
+          "symplectic_inner_product",
+          "pauli_anticommutes",
+          "pauli_commutes",
+          "PauliString"
+        ]
+      },
+      "sha256": "3da300750a1071324dbf2ab5cb000b9e78cf70d2f0b754bd99dfd062145b03b3"
+    }
+  ],
+  "current_contract": "3da300750a1071324dbf2ab5cb000b9e78cf70d2f0b754bd99dfd062145b03b3",
+  "current_scoring": "ec06c8ae569bd86921a8fe912143debbf9f12f1dc15bc54ef1b98e1539892d03",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2177,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/pauli.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/pauli.rs\",\n    \"sha256\": \"beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Numerical\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli.rs, AuthorityEffect=None, and 10 extracted symbols.\",\n    \"G2\": \"Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=10, attributed_external_tests=7; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=12, cognitive_upper_bound=31, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 598,\n    \"file_total_ccn\": 114,\n    \"file_max_ccn\": 12,\n    \"cognitive_upper_bound\": 31,\n    \"max_nesting\": 2,\n    \"method_count\": 44\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/quantum_physics/src/pauli.rs\",\n      \"sha256\": \"beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/pfp_runtime/tests/stabilizer_phase_reconciliation.rs\",\n      \"sha256\": \"eeffe2a44f331ebd24b814f93c87c83141ea4f00535ece329602cf6da230158e\"\n    },\n    {\n      \"path\": \"code/rust/tests/toric_regression.rs\",\n      \"sha256\": \"a26c88100ebba78de43855e72ab916b099f84ce55fc94912ff014ff4d127147c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/pauli.rs",
+          "sha256": "beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:pauli.rs, AuthorityEffect=None, and 10 extracted symbols.",
+          "G2": "Static Numerical profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=10, attributed_external_tests=7; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=12, cognitive_upper_bound=31, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/quantum_physics/src/pauli.rs",
+            "sha256": "beb4c7d415001ac6144ebf86e07805d9c68b654b184e8732d5eedb8b642f9151"
+          },
+          {
+            "path": "code/rust/src/protocol/pfp_runtime/tests/stabilizer_phase_reconciliation.rs",
+            "sha256": "eeffe2a44f331ebd24b814f93c87c83141ea4f00535ece329602cf6da230158e"
+          },
+          {
+            "path": "code/rust/tests/toric_regression.rs",
+            "sha256": "a26c88100ebba78de43855e72ab916b099f84ce55fc94912ff014ff4d127147c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 31,
+          "file_max_ccn": 12,
+          "file_nloc": 598,
+          "file_total_ccn": 114,
+          "max_nesting": 2,
+          "method_count": 44
+        },
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "ec06c8ae569bd86921a8fe912143debbf9f12f1dc15bc54ef1b98e1539892d03"
+    }
+  ]
+}

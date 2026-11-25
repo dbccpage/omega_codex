@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/finite_gravity_obstructions.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/finite_gravity_obstructions.rs",
+      "sha256": "680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-finite_gravity_obstructions.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite gravity obstructions, Regge variation gap, discrete Bianchi contrast, and multi-plaquette holonomy (`DER-12710`). Mirrors `lean4/WitnessedDifference/FiniteGravityObstructions.lean`: 1....",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Vec3i",
+      "dot3",
+      "fold_turn_4",
+      "k5_bones",
+      "k5_hinges",
+      "k5_hinge_bone_matrix",
+      "k5_regge_bone_gradient",
+      "k5_abelian_bianchi_residual",
+      "s3_mul",
+      "count_zp3_closures_of_five_odd_holonomies",
+      "two_by_two_plaquette_loop",
+      "Vec4i",
+      "dot4",
+      "fold_turn_4_v4",
+      "open_block_slab_bulk_and_ghy",
+      "sourced_box_action_residual"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1480,
+      "original_paths": [
+        "code/rust/src/spine/information/finite_gravity_obstructions.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/finite_gravity_obstructions.rs\",\n    \"sha256\": \"680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-finite_gravity_obstructions.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite gravity obstructions, Regge variation gap, discrete Bianchi contrast, and multi-plaquette holonomy (`DER-12710`). Mirrors `lean4/WitnessedDifference/FiniteGravityObstructions.lean`: 1....\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Vec3i\",\n    \"dot3\",\n    \"fold_turn_4\",\n    \"k5_bones\",\n    \"k5_hinges\",\n    \"k5_hinge_bone_matrix\",\n    \"k5_regge_bone_gradient\",\n    \"k5_abelian_bianchi_residual\",\n    \"s3_mul\",\n    \"count_zp3_closures_of_five_odd_holonomies\",\n    \"two_by_two_plaquette_loop\",\n    \"Vec4i\",\n    \"dot4\",\n    \"fold_turn_4_v4\",\n    \"open_block_slab_bulk_and_ghy\",\n    \"sourced_box_action_residual\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/finite_gravity_obstructions.rs",
+          "sha256": "680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-finite_gravity_obstructions.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite gravity obstructions, Regge variation gap, discrete Bianchi contrast, and multi-plaquette holonomy (`DER-12710`). Mirrors `lean4/WitnessedDifference/FiniteGravityObstructions.lean`: 1....",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Vec3i",
+          "dot3",
+          "fold_turn_4",
+          "k5_bones",
+          "k5_hinges",
+          "k5_hinge_bone_matrix",
+          "k5_regge_bone_gradient",
+          "k5_abelian_bianchi_residual",
+          "s3_mul",
+          "count_zp3_closures_of_five_odd_holonomies",
+          "two_by_two_plaquette_loop",
+          "Vec4i",
+          "dot4",
+          "fold_turn_4_v4",
+          "open_block_slab_bulk_and_ghy",
+          "sourced_box_action_residual"
+        ]
+      },
+      "sha256": "80f6ea810c2ff334f39dd04ac752a43b6fcf9805f14bc2d1f1913553f1469878"
+    }
+  ],
+  "current_contract": "80f6ea810c2ff334f39dd04ac752a43b6fcf9805f14bc2d1f1913553f1469878",
+  "current_scoring": "4910ed5db9d2559d965c31e402793c871118137b09bef09f6f8d514b92a947f5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1288,
+      "original_paths": [
+        "code/rust/src/spine/information/finite_gravity_obstructions.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/finite_gravity_obstructions.rs\",\n    \"sha256\": \"680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=3, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=28, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/finite_gravity_obstructions.rs",
+          "sha256": "680bbd69e8416465814fec19297b8c4bd2f45b20d93bc833fef0403e26fb7ed1"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=3, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=28, max_nesting=3 -> D."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "E",
+          "G5": "D"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "4910ed5db9d2559d965c31e402793c871118137b09bef09f6f8d514b92a947f5"
+    }
+  ]
+}

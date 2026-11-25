@@ -1,0 +1,206 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/PowerChartSelector.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/PowerChartSelector.lean",
+      "sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PowerChartSelector.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/PowerChartSelector.lean",
+        "sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/PowerChartSelector.lean (351 lines, 14915 bytes): 27 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "absPow",
+      "G",
+      "KeepsWeightAt",
+      "KeepsWeight",
+      "Parallelogram",
+      "mix_twice",
+      "mix_not_onto",
+      "absPow_zero_left",
+      "absPow_one",
+      "absPow_neg_one",
+      "absPow_two",
+      "absPow_sq",
+      "absPow_exp_zero",
+      "square_identity",
+      "equal_squares_keep",
+      "keeping_forces_scale_two",
+      "two_pow_eq_four",
+      "keeping_forces_exponent_two",
+      "selector",
+      "l1_does_not_keep",
+      "unequal_squares_do_not_keep",
+      "zero_exponent_keeps",
+      "zero_weights_keep",
+      "swap_keeps",
+      "swap_selects_no_exponent",
+      "no_unit_scale",
+      "keeps_iff_parallelogram",
+      "squareComparison",
+      "squareComparison_N",
+      "square_capacity_conservation",
+      "square_reciprocity",
+      "GI",
+      "GI.add",
+      "GI.neg",
+      "GI.rot",
+      "GI.norm",
+      "F0",
+      "F1",
+      "F2",
+      "F3",
+      "c4_parseval",
+      "c4_l1_not_scaled"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1924,
+      "original_paths": [
+        "lean4/WitnessedDifference/PowerChartSelector.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PowerChartSelector.lean\",\n    \"sha256\": \"14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/PowerChartSelector.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PowerChartSelector.lean\",\n      \"sha256\": \"14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/PowerChartSelector.lean (351 lines, 14915 bytes): 27 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"absPow\",\n    \"G\",\n    \"KeepsWeightAt\",\n    \"KeepsWeight\",\n    \"Parallelogram\",\n    \"mix_twice\",\n    \"mix_not_onto\",\n    \"absPow_zero_left\",\n    \"absPow_one\",\n    \"absPow_neg_one\",\n    \"absPow_two\",\n    \"absPow_sq\",\n    \"absPow_exp_zero\",\n    \"square_identity\",\n    \"equal_squares_keep\",\n    \"keeping_forces_scale_two\",\n    \"two_pow_eq_four\",\n    \"keeping_forces_exponent_two\",\n    \"selector\",\n    \"l1_does_not_keep\",\n    \"unequal_squares_do_not_keep\",\n    \"zero_exponent_keeps\",\n    \"zero_weights_keep\",\n    \"swap_keeps\",\n    \"swap_selects_no_exponent\",\n    \"no_unit_scale\",\n    \"keeps_iff_parallelogram\",\n    \"squareComparison\",\n    \"squareComparison_N\",\n    \"square_capacity_conservation\",\n    \"square_reciprocity\",\n    \"GI\",\n    \"GI.add\",\n    \"GI.neg\",\n    \"GI.rot\",\n    \"GI.norm\",\n    \"F0\",\n    \"F1\",\n    \"F2\",\n    \"F3\",\n    \"c4_parseval\",\n    \"c4_l1_not_scaled\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PowerChartSelector.lean",
+          "sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/PowerChartSelector.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PowerChartSelector.lean",
+            "sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/PowerChartSelector.lean (351 lines, 14915 bytes): 27 theorems/lemmas, 14 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "absPow",
+          "G",
+          "KeepsWeightAt",
+          "KeepsWeight",
+          "Parallelogram",
+          "mix_twice",
+          "mix_not_onto",
+          "absPow_zero_left",
+          "absPow_one",
+          "absPow_neg_one",
+          "absPow_two",
+          "absPow_sq",
+          "absPow_exp_zero",
+          "square_identity",
+          "equal_squares_keep",
+          "keeping_forces_scale_two",
+          "two_pow_eq_four",
+          "keeping_forces_exponent_two",
+          "selector",
+          "l1_does_not_keep",
+          "unequal_squares_do_not_keep",
+          "zero_exponent_keeps",
+          "zero_weights_keep",
+          "swap_keeps",
+          "swap_selects_no_exponent",
+          "no_unit_scale",
+          "keeps_iff_parallelogram",
+          "squareComparison",
+          "squareComparison_N",
+          "square_capacity_conservation",
+          "square_reciprocity",
+          "GI",
+          "GI.add",
+          "GI.neg",
+          "GI.rot",
+          "GI.norm",
+          "F0",
+          "F1",
+          "F2",
+          "F3",
+          "c4_parseval",
+          "c4_l1_not_scaled"
+        ]
+      },
+      "sha256": "e9d80ee469a7620ec7147f37d69bcdf965b4c0357455ec01d7841d0267a91a99"
+    }
+  ],
+  "current_contract": "e9d80ee469a7620ec7147f37d69bcdf965b4c0357455ec01d7841d0267a91a99",
+  "current_scoring": "6532223bb3ab9e367ccb0a184e275eee582abf68fd4d1ffd832c74ddd71e6f22",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1038,
+      "original_paths": [
+        "lean4/WitnessedDifference/PowerChartSelector.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/PowerChartSelector.lean\",\n    \"sha256\": \"14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/PowerChartSelector.lean\",\n      \"sha256\": \"14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 351,\n    \"size_bytes\": 14915,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 27\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/PowerChartSelector.lean",
+          "sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/PowerChartSelector.lean",
+            "sha256": "14707941eeec6113fb9334bb362cde9da0a5fb4d607411173d927235cbd39fd5"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 351,
+          "size_bytes": 14915,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 27
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "6532223bb3ab9e367ccb0a184e275eee582abf68fd4d1ffd832c74ddd71e6f22"
+    }
+  ]
+}

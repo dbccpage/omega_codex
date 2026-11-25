@@ -3,22 +3,29 @@
   "artifact": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+      "sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436"
+    },
     "boundaries": [
       "No full refined-carrier operad or blanket original-target closure.",
       "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
     ],
     "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:d3fcf1b2379166e879f5",
     "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+      {
+        "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+        "sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436"
+      }
     ],
     "owned_invariants": [
       "Only the literal definitions and declared bounded replay contract of this source are claimed.",
       "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436",
-    "subject": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+    "purpose": "The root coproduct Real_0 = PrimitiveDifference + Structure: exhaustive counts on small finite channels. Exact integer replay of `code/python/src/qm/pfp_root_diff_structure.py` for PFP batch 01, node PG-ROOT-DIFF-STRUCTURE (an ADMITTED PRIMITIVE). Channels are {0..a-1} and {0..b-1}; the tables verif",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": [
       "replay"
     ]
@@ -52,10 +59,46 @@
         ]
       },
       "sha256": "f166c7d3b39b3508684ab71f837f587d5f55c98aa60abb6a29a8156982b8cfec"
+    },
+    {
+      "bytes": 1395,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_root_diff_structure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_root_diff_structure.rs\",\n    \"sha256\": \"a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436\"\n  },\n  \"boundaries\": [\n    \"No full refined-carrier operad or blanket original-target closure.\",\n    \"No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:d3fcf1b2379166e879f5\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_root_diff_structure.rs\",\n      \"sha256\": \"a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and declared bounded replay contract of this source are claimed.\",\n    \"Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target.\"\n  ],\n  \"purpose\": \"The root coproduct Real_0 = PrimitiveDifference + Structure: exhaustive counts on small finite channels. Exact integer replay of `code/python/src/qm/pfp_root_diff_structure.py` for PFP batch 01, node PG-ROOT-DIFF-STRUCTURE (an ADMITTED PRIMITIVE). Channels are {0..a-1} and {0..b-1}; the tables verif\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"replay\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+          "sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436"
+        },
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:d3fcf1b2379166e879f5",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+            "sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436"
+          }
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "purpose": "The root coproduct Real_0 = PrimitiveDifference + Structure: exhaustive counts on small finite channels. Exact integer replay of `code/python/src/qm/pfp_root_diff_structure.py` for PFP batch 01, node PG-ROOT-DIFF-STRUCTURE (an ADMITTED PRIMITIVE). Channels are {0..a-1} and {0..b-1}; the tables verif",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "replay"
+        ]
+      },
+      "sha256": "e5f911a71caaf9c7c5075dc0c2b98e4230efded2022c99d56b03b3f22f2ad997"
     }
   ],
-  "current_contract": "f166c7d3b39b3508684ab71f837f587d5f55c98aa60abb6a29a8156982b8cfec",
-  "current_scoring": "785569bf3dfc0c71d060cbfb788a1e89788dac73f10826133afbb0b1530de7d0",
+  "current_contract": "e5f911a71caaf9c7c5075dc0c2b98e4230efded2022c99d56b03b3f22f2ad997",
+  "current_scoring": "9133e20de5c1b5814bddc43690288a501f4dc5d0dc86e41d1399d8120fa8a186",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/pfp_root_diff_structure.rs.contract.yaml": "f166c7d3b39b3508684ab71f837f587d5f55c98aa60abb6a29a8156982b8cfec",
@@ -161,6 +204,63 @@
         "score_token": null
       },
       "sha256": "785569bf3dfc0c71d060cbfb788a1e89788dac73f10826133afbb0b1530de7d0"
+    },
+    {
+      "bytes": 1665,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_root_diff_structure.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_root_diff_structure.rs\",\n    \"sha256\": \"a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=15, eff_ccn=15, cognitive_upper_bound=12, max_nesting=4 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_root_diff_structure.rs\",\n      \"sha256\": \"a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=129, methods=10, public_symbols=1).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 12,\n    \"file_max_ccn\": 15,\n    \"file_nloc\": 129,\n    \"max_nesting\": 4,\n    \"own_tests\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+          "sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-Numeric Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=15, eff_ccn=15, cognitive_upper_bound=12, max_nesting=4 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
+            "sha256": "a882a339a7fea3352ff7361ed82064d6e1d35dd5f2c0b56355f30f2349d47436"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=129, methods=10, public_symbols=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 12,
+          "file_max_ccn": 15,
+          "file_nloc": 129,
+          "max_nesting": 4,
+          "own_tests": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9133e20de5c1b5814bddc43690288a501f4dc5d0dc86e41d1399d8120fa8a186"
     }
   ]
 }

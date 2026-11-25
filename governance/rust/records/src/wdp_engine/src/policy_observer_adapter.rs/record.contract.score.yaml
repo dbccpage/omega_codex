@@ -1,0 +1,182 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/policy_observer_adapter.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/policy_observer_adapter.rs",
+      "sha256": "a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-policy_observer_adapter.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Paper 031's compressed policy observer (C,D,G,R,T), not a Moore machine. Exact finite linear specialization; AuthorityEffect: None. Gauge actions, admissible repairs and the separately supplie...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PolicyAdapterError",
+      "PolicyCarrier",
+      "PolicyComparisonDomain",
+      "SignedPermutation",
+      "PolicyGaugeAction",
+      "PolicyRepairOperator",
+      "PolicyTerminalRules",
+      "PolicyObserverProblem",
+      "VerifiedPolicyObserver",
+      "PolicyEvaluationReceipt",
+      "verify_policy_evaluation",
+      "fmt",
+      "identity",
+      "valid",
+      "apply",
+      "then",
+      "names_valid",
+      "permutation",
+      "scalar_valid",
+      "matrix_valid",
+      "apply_matrix",
+      "digest",
+      "problem_digest",
+      "try_new",
+      "validate_source_and_domains",
+      "validate_comparison_and_repair",
+      "validate_norm_and_terminal",
+      "validate_gauge_actions",
+      "validate_gauge_comparison_preservation",
+      "validate_gauge_norm_and_repair_preservation",
+      "validate_gauge_group_closure",
+      "problem",
+      "defects",
+      "evaluate",
+      "refresh_digest",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1983,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/policy_observer_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/policy_observer_adapter.rs\",\n    \"sha256\": \"a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-policy_observer_adapter.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Paper 031's compressed policy observer (C,D,G,R,T), not a Moore machine. Exact finite linear specialization; AuthorityEffect: None. Gauge actions, admissible repairs and the separately supplie...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PolicyAdapterError\",\n    \"PolicyCarrier\",\n    \"PolicyComparisonDomain\",\n    \"SignedPermutation\",\n    \"PolicyGaugeAction\",\n    \"PolicyRepairOperator\",\n    \"PolicyTerminalRules\",\n    \"PolicyObserverProblem\",\n    \"VerifiedPolicyObserver\",\n    \"PolicyEvaluationReceipt\",\n    \"verify_policy_evaluation\",\n    \"fmt\",\n    \"identity\",\n    \"valid\",\n    \"apply\",\n    \"then\",\n    \"names_valid\",\n    \"permutation\",\n    \"scalar_valid\",\n    \"matrix_valid\",\n    \"apply_matrix\",\n    \"digest\",\n    \"problem_digest\",\n    \"try_new\",\n    \"validate_source_and_domains\",\n    \"validate_comparison_and_repair\",\n    \"validate_norm_and_terminal\",\n    \"validate_gauge_actions\",\n    \"validate_gauge_comparison_preservation\",\n    \"validate_gauge_norm_and_repair_preservation\",\n    \"validate_gauge_group_closure\",\n    \"problem\",\n    \"defects\",\n    \"evaluate\",\n    \"refresh_digest\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/policy_observer_adapter.rs",
+          "sha256": "a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-policy_observer_adapter.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Paper 031's compressed policy observer (C,D,G,R,T), not a Moore machine. Exact finite linear specialization; AuthorityEffect: None. Gauge actions, admissible repairs and the separately supplie...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PolicyAdapterError",
+          "PolicyCarrier",
+          "PolicyComparisonDomain",
+          "SignedPermutation",
+          "PolicyGaugeAction",
+          "PolicyRepairOperator",
+          "PolicyTerminalRules",
+          "PolicyObserverProblem",
+          "VerifiedPolicyObserver",
+          "PolicyEvaluationReceipt",
+          "verify_policy_evaluation",
+          "fmt",
+          "identity",
+          "valid",
+          "apply",
+          "then",
+          "names_valid",
+          "permutation",
+          "scalar_valid",
+          "matrix_valid",
+          "apply_matrix",
+          "digest",
+          "problem_digest",
+          "try_new",
+          "validate_source_and_domains",
+          "validate_comparison_and_repair",
+          "validate_norm_and_terminal",
+          "validate_gauge_actions",
+          "validate_gauge_comparison_preservation",
+          "validate_gauge_norm_and_repair_preservation",
+          "validate_gauge_group_closure",
+          "problem",
+          "defects",
+          "evaluate",
+          "refresh_digest",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "99996e2d17e7cd095aa0375869cbfcb1c60ba49adbfc3b36ca6d488211232f43"
+    }
+  ],
+  "current_contract": "99996e2d17e7cd095aa0375869cbfcb1c60ba49adbfc3b36ca6d488211232f43",
+  "current_scoring": "946d6a03a27acb6460b84a5222e896b5c5b340bab2d9dfd8207f4bd5d3feecda",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1511,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/policy_observer_adapter.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/policy_observer_adapter.rs\",\n    \"sha256\": \"a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=71, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/policy_observer_adapter.rs\",\n      \"sha256\": \"a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/policy_observer_adapter.rs",
+          "sha256": "a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=71, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/policy_observer_adapter.rs",
+            "sha256": "a5df08f0a53fff2d3c20e80a701352a11fdebe876f74da7e2b5ded045186b3a8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "946d6a03a27acb6460b84a5222e896b5c5b340bab2d9dfd8207f4bd5d3feecda"
+    }
+  ]
+}

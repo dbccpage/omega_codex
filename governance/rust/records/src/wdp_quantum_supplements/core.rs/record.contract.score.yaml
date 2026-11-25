@@ -1,0 +1,167 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_quantum_supplements/core.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_quantum_supplements/core.rs",
+      "sha256": "ad85e4f58413c3e0b89bdbd669cf98fce95985b79a704a2b2bc66b9d27d14ab7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-core.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Exact scalars, refusals and shape checks shared by the quantum supplements. Port of the parts of `code/python/src/wdp/core.py` that the quantum supplements use: `GaussianRational` (here [`Gq`]...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Q",
+      "q",
+      "qi",
+      "rational_sqrt",
+      "Gq",
+      "GMatrix",
+      "RefusalCode",
+      "Refusal",
+      "Outcome",
+      "refusal",
+      "refuse",
+      "shape",
+      "square",
+      "new",
+      "real",
+      "from_parts",
+      "int",
+      "zero",
+      "one",
+      "i",
+      "is_zero",
+      "is_real",
+      "norm_sq",
+      "conj",
+      "inverse",
+      "scale",
+      "fmt",
+      "add",
+      "sub",
+      "mul",
+      "neg"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1484,
+      "original_paths": [
+        "code/rust/src/wdp_quantum_supplements/core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_quantum_supplements/core.rs\",\n    \"sha256\": \"ad85e4f58413c3e0b89bdbd669cf98fce95985b79a704a2b2bc66b9d27d14ab7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-core.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Exact scalars, refusals and shape checks shared by the quantum supplements. Port of the parts of `code/python/src/wdp/core.py` that the quantum supplements use: `GaussianRational` (here [`Gq`]...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Q\",\n    \"q\",\n    \"qi\",\n    \"rational_sqrt\",\n    \"Gq\",\n    \"GMatrix\",\n    \"RefusalCode\",\n    \"Refusal\",\n    \"Outcome\",\n    \"refusal\",\n    \"refuse\",\n    \"shape\",\n    \"square\",\n    \"new\",\n    \"real\",\n    \"from_parts\",\n    \"int\",\n    \"zero\",\n    \"one\",\n    \"i\",\n    \"is_zero\",\n    \"is_real\",\n    \"norm_sq\",\n    \"conj\",\n    \"inverse\",\n    \"scale\",\n    \"fmt\",\n    \"add\",\n    \"sub\",\n    \"mul\",\n    \"neg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_quantum_supplements/core.rs",
+          "sha256": "ad85e4f58413c3e0b89bdbd669cf98fce95985b79a704a2b2bc66b9d27d14ab7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-core.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Exact scalars, refusals and shape checks shared by the quantum supplements. Port of the parts of `code/python/src/wdp/core.py` that the quantum supplements use: `GaussianRational` (here [`Gq`]...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Q",
+          "q",
+          "qi",
+          "rational_sqrt",
+          "Gq",
+          "GMatrix",
+          "RefusalCode",
+          "Refusal",
+          "Outcome",
+          "refusal",
+          "refuse",
+          "shape",
+          "square",
+          "new",
+          "real",
+          "from_parts",
+          "int",
+          "zero",
+          "one",
+          "i",
+          "is_zero",
+          "is_real",
+          "norm_sq",
+          "conj",
+          "inverse",
+          "scale",
+          "fmt",
+          "add",
+          "sub",
+          "mul",
+          "neg"
+        ]
+      },
+      "sha256": "d353adfb69c3519a89103a1c2bca79a556d13a69f1166bdeb1d0b6637d93ec4f"
+    }
+  ],
+  "current_contract": "d353adfb69c3519a89103a1c2bca79a556d13a69f1166bdeb1d0b6637d93ec4f",
+  "current_scoring": "d7fd4adae4dc5cbdc7a4c7f34d0d1ae2b73ba3142906a58d0e73052c15722750",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1263,
+      "original_paths": [
+        "code/rust/src/wdp_quantum_supplements/core.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_quantum_supplements/core.rs\",\n    \"sha256\": \"ad85e4f58413c3e0b89bdbd669cf98fce95985b79a704a2b2bc66b9d27d14ab7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=12, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_quantum_supplements/core.rs",
+          "sha256": "ad85e4f58413c3e0b89bdbd669cf98fce95985b79a704a2b2bc66b9d27d14ab7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=12, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "d7fd4adae4dc5cbdc7a4c7f34d0d1ae2b73ba3142906a58d0e73052c15722750"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/sciences/biology/src/cell.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/sciences/biology/src/cell.rs",
+      "sha256": "45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:omega_biology:src:sciences:biology:src:cell.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/sciences/biology/src/cell.rs and live SHA-256 45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "`cell` — finite dual-face object for `omega_biology`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "AUTHORITY_FENCE",
+      "Cell",
+      "CellMembraneWitness",
+      "CellMembraneError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1234,
+      "original_paths": [
+        "code/rust/src/sciences/biology/src/cell.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/biology/src/cell.rs\",\n    \"sha256\": \"45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:omega_biology:src:sciences:biology:src:cell.rs\",\n  \"purpose\": \"`cell` — finite dual-face object for `omega_biology`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.\",\n  \"symbols\": [\n    \"AUTHORITY_FENCE\",\n    \"Cell\",\n    \"CellMembraneWitness\",\n    \"CellMembraneError\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/sciences/biology/src/cell.rs and live SHA-256 45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/biology/src/cell.rs",
+          "sha256": "45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:omega_biology:src:sciences:biology:src:cell.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/sciences/biology/src/cell.rs and live SHA-256 45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "`cell` — finite dual-face object for `omega_biology`. AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen). **AuthorityEffect:** None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "AUTHORITY_FENCE",
+          "Cell",
+          "CellMembraneWitness",
+          "CellMembraneError"
+        ]
+      },
+      "sha256": "2115a778c1d22d916d7befe4f5a8dd00b859466ae13e4c1908f847960b8d2144"
+    }
+  ],
+  "current_contract": "2115a778c1d22d916d7befe4f5a8dd00b859466ae13e4c1908f847960b8d2144",
+  "current_scoring": "fc0253c2116d982a4651e170493e68701921b63455e106772ebc2ff427fff4a3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1989,
+      "original_paths": [
+        "code/rust/src/sciences/biology/src/cell.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/sciences/biology/src/cell.rs\",\n    \"sha256\": \"45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_biology:src:sciences:biology:src:cell.rs, AuthorityEffect=None, and 4 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=2, attributed_external_tests=3; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=2, max_nesting=2 -> A.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 92,\n    \"file_total_ccn\": 11,\n    \"file_max_ccn\": 7,\n    \"cognitive_upper_bound\": 2,\n    \"max_nesting\": 2,\n    \"method_count\": 7\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/sciences/biology/src/cell.rs\",\n      \"sha256\": \"45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e\"\n    },\n    {\n      \"path\": \"code/rust/src/sciences/biology/tests/scaffold_not_certified.rs\",\n      \"sha256\": \"df7c5d02195de8b465a3db4ea4b88df91db6271b17fe8dbb634a1ffb1e587c9a\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/sciences/biology/src/cell.rs",
+          "sha256": "45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:omega_biology:src:sciences:biology:src:cell.rs, AuthorityEffect=None, and 4 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=2, attributed_external_tests=3; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=7, cognitive_upper_bound=2, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/sciences/biology/src/cell.rs",
+            "sha256": "45f5826b2d326e8d45ed81bd3d473473a20ae6b2ead4c452c5e483b1159be93e"
+          },
+          {
+            "path": "code/rust/src/sciences/biology/tests/scaffold_not_certified.rs",
+            "sha256": "df7c5d02195de8b465a3db4ea4b88df91db6271b17fe8dbb634a1ffb1e587c9a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 2,
+          "file_max_ccn": 7,
+          "file_nloc": 92,
+          "file_total_ccn": 11,
+          "max_nesting": 2,
+          "method_count": 7
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "fc0253c2116d982a4651e170493e68701921b63455e106772ebc2ff427fff4a3"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+      "sha256": "19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/tests/biased_cycle.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:tests:biased_cycle",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+        "sha256": "19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/cognitive_warfare/tests/biased_cycle.rs in crate inquiry-boundary.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
+  },
+  "contract_history": [
+    {
+      "bytes": 1115,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/tests/biased_cycle.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/tests/biased_cycle.rs\",\n    \"sha256\": \"19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/tests/biased_cycle.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:tests:biased_cycle\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/cognitive_warfare/tests/biased_cycle.rs in crate inquiry-boundary.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/biased_cycle.rs\",\n      \"sha256\": \"19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+          "sha256": "19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/tests/biased_cycle.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:tests:biased_cycle",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+            "sha256": "19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/cognitive_warfare/tests/biased_cycle.rs in crate inquiry-boundary.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "847e51cea9d9f13d33f36e5c1903f11c93e6d03b1b6c1d50228e88d96766e0ad"
+    }
+  ],
+  "current_contract": "847e51cea9d9f13d33f36e5c1903f11c93e6d03b1b6c1d50228e88d96766e0ad",
+  "current_scoring": "f211d0a7b3334096b1104ab9afc7a81275fb8ac26dcdccfa7a41302e10984ca9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1641,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/tests/biased_cycle.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/tests/biased_cycle.rs\",\n    \"sha256\": \"19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Rust test module; test-scope panics/assertions do not violate production panic freedom.\",\n    \"G4\": \"Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 ceiling on file_max_ccn=13 (lizard max_ccn across test file, nloc=165) -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/biased_cycle.rs\",\n      \"sha256\": \"19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Substantial test/verification suite (nloc=165, proptests=0).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 13,\n    \"file_nloc\": 165,\n    \"max_nesting\": 2,\n    \"own_tests\": 4\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+          "sha256": "19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Rust test module; test-scope panics/assertions do not violate production panic freedom.",
+          "G4": "Attributed tests present (own=4, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 ceiling on file_max_ccn=13 (lizard max_ccn across test file, nloc=165) -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/biased_cycle.rs",
+            "sha256": "19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Substantial test/verification suite (nloc=165, proptests=0).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 13,
+          "file_nloc": 165,
+          "max_nesting": 2,
+          "own_tests": 4
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f211d0a7b3334096b1104ab9afc7a81275fb8ac26dcdccfa7a41302e10984ca9"
+    }
+  ]
+}

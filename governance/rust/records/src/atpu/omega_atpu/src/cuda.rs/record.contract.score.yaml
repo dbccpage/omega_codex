@@ -1,0 +1,137 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/atpu/omega_atpu/src/cuda.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/atpu/omega_atpu/src/cuda.rs",
+      "sha256": "cf7a9c74fefa6df684c38e8322fa25c1c3edc4e4dcb777459151701e246afc2e"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/cuda.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:atpu:omega_atpu:src:cuda",
+    "evidence": [
+      {
+        "path": "code/rust/src/atpu/omega_atpu/tests/atpu_cuda.rs",
+        "sha256": "5c0f56b57f080f954eafc2c940cf2745a11482ab5baef9781d4c1a214c7176be"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "CUDA proposer for mod-p rank certificates (feature `cuda`). **Experimental.** This path is compile-checked only; it has not yet run on hardware. Its certificates are host-checked like any other engine's, so a wrong kernel yields `CertificateRejected`, never a wrong `Certified`. The device runs the s",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "KERNEL_SOURCE",
+      "CudaEngine"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1321,
+      "original_paths": [
+        "code/rust/src/atpu/omega_atpu/src/cuda.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/omega_atpu/src/cuda.rs\",\n    \"sha256\": \"cf7a9c74fefa6df684c38e8322fa25c1c3edc4e4dcb777459151701e246afc2e\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/cuda.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:atpu:omega_atpu:src:cuda\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"CUDA proposer for mod-p rank certificates (feature `cuda`). **Experimental.** This path is compile-checked only; it has not yet run on hardware. Its certificates are host-checked like any other engine's, so a wrong kernel yields `CertificateRejected`, never a wrong `Certified`. The device runs the s\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"KERNEL_SOURCE\",\n    \"CudaEngine\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/atpu/omega_atpu/tests/atpu_cuda.rs\",\n      \"sha256\": \"5c0f56b57f080f954eafc2c940cf2745a11482ab5baef9781d4c1a214c7176be\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/omega_atpu/src/cuda.rs",
+          "sha256": "cf7a9c74fefa6df684c38e8322fa25c1c3edc4e4dcb777459151701e246afc2e"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/atpu/omega_atpu/src/cuda.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:atpu:omega_atpu:src:cuda",
+        "evidence": [
+          {
+            "path": "code/rust/src/atpu/omega_atpu/tests/atpu_cuda.rs",
+            "sha256": "5c0f56b57f080f954eafc2c940cf2745a11482ab5baef9781d4c1a214c7176be"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "CUDA proposer for mod-p rank certificates (feature `cuda`). **Experimental.** This path is compile-checked only; it has not yet run on hardware. Its certificates are host-checked like any other engine's, so a wrong kernel yields `CertificateRejected`, never a wrong `Certified`. The device runs the s",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "KERNEL_SOURCE",
+          "CudaEngine"
+        ]
+      },
+      "sha256": "2db6cc785fc14ff23ab07fd899223fb724b8f41f4a4e0364ec8a563842b18c67"
+    }
+  ],
+  "current_contract": "2db6cc785fc14ff23ab07fd899223fb724b8f41f4a4e0364ec8a563842b18c67",
+  "current_scoring": "f17eecaa62146e406d5e85bb06ef44c5495596fbcd9cfc93bd32c0265a288312",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1644,
+      "original_paths": [
+        "code/rust/src/atpu/omega_atpu/src/cuda.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/atpu/omega_atpu/src/cuda.rs\",\n    \"sha256\": \"cf7a9c74fefa6df684c38e8322fa25c1c3edc4e4dcb777459151701e246afc2e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Production code has prod_unsafe_count=6 with // SAFETY: comments; requires formal safety review.\",\n    \"G4\": \"Attributed tests present (own=0, external=3) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=27, cognitive_upper_bound=13, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/atpu/omega_atpu/tests/atpu_cuda.rs\",\n      \"sha256\": \"5c0f56b57f080f954eafc2c940cf2745a11482ab5baef9781d4c1a214c7176be\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=215, methods=7, public_symbols=2).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 13,\n    \"file_max_ccn\": 27,\n    \"file_nloc\": 215,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 3\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/atpu/omega_atpu/src/cuda.rs",
+          "sha256": "cf7a9c74fefa6df684c38e8322fa25c1c3edc4e4dcb777459151701e246afc2e"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Production code has prod_unsafe_count=6 with // SAFETY: comments; requires formal safety review.",
+          "G4": "Attributed tests present (own=0, external=3) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=27, cognitive_upper_bound=13, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/atpu/omega_atpu/tests/atpu_cuda.rs",
+            "sha256": "5c0f56b57f080f954eafc2c940cf2745a11482ab5baef9781d4c1a214c7176be"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=215, methods=7, public_symbols=2).",
+        "metrics": {
+          "attributed_external_tests": 3,
+          "cognitive_upper_bound": 13,
+          "file_max_ccn": 27,
+          "file_nloc": 215,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f17eecaa62146e406d5e85bb06ef44c5495596fbcd9cfc93bd32c0265a288312"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/sealed.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/sealed.rs",
+      "sha256": "fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-sealed.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust source module sealed.rs in crate engine_contracts.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Sealed",
+      "SealedPayload",
+      "SealedPayloadError",
+      "fmt",
+      "try_new",
+      "declared_len",
+      "payload",
+      "a_nonempty_payload_seals_only_at_its_own_length",
+      "assert_sealed",
+      "an_empty_or_misdeclared_payload_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1176,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/sealed.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/sealed.rs\",\n    \"sha256\": \"fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-sealed.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust source module sealed.rs in crate engine_contracts.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Sealed\",\n    \"SealedPayload\",\n    \"SealedPayloadError\",\n    \"fmt\",\n    \"try_new\",\n    \"declared_len\",\n    \"payload\",\n    \"a_nonempty_payload_seals_only_at_its_own_length\",\n    \"assert_sealed\",\n    \"an_empty_or_misdeclared_payload_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/sealed.rs",
+          "sha256": "fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-sealed.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust source module sealed.rs in crate engine_contracts.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Sealed",
+          "SealedPayload",
+          "SealedPayloadError",
+          "fmt",
+          "try_new",
+          "declared_len",
+          "payload",
+          "a_nonempty_payload_seals_only_at_its_own_length",
+          "assert_sealed",
+          "an_empty_or_misdeclared_payload_is_refused"
+        ]
+      },
+      "sha256": "bfcb898e74ed56d06b73c809900b7905c73d2272372f9432244eaa792ecf4d3e"
+    }
+  ],
+  "current_contract": "bfcb898e74ed56d06b73c809900b7905c73d2272372f9432244eaa792ecf4d3e",
+  "current_scoring": "e4b8deedb2da05e5c9d866412a7efd122f84b8f8f06bea7a59bac17a83397ef9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1445,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/sealed.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/sealed.rs\",\n    \"sha256\": \"fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/sealed.rs\",\n      \"sha256\": \"fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/sealed.rs",
+          "sha256": "fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/sealed.rs",
+            "sha256": "fdf72605ab2809c62f653eb3c766fc1eb9969fed8dff6e3ec4aba418f33ccbe0"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "e4b8deedb2da05e5c9d866412a7efd122f84b8f8f06bea7a59bac17a83397ef9"
+    }
+  ]
+}

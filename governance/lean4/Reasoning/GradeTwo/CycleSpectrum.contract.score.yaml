@@ -1,0 +1,160 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+      "sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/CycleSpectrum.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+        "sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/GradeTwo/CycleSpectrum.lean (167 lines, 6363 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "square_nonneg",
+      "add_nonneg",
+      "normSq",
+      "laplaceCycle",
+      "concentratedEnergy",
+      "uniform_load_ground_value",
+      "scaled_concentrated_energy",
+      "concentrated_load_ground_value",
+      "square_zero",
+      "triangle_harmonic_minimum",
+      "triangle_gap",
+      "named_cycle_residuals",
+      "absolute",
+      "le_absolute",
+      "residualMass4",
+      "loads4",
+      "c4_unit_minimisers_and_loads",
+      "triangle_harmonic_l1_minimum",
+      "triangle_gap_and_load_expression"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1512,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/CycleSpectrum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/CycleSpectrum.lean\",\n    \"sha256\": \"d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeTwo/CycleSpectrum.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/CycleSpectrum.lean\",\n      \"sha256\": \"d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeTwo/CycleSpectrum.lean (167 lines, 6363 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"square_nonneg\",\n    \"add_nonneg\",\n    \"normSq\",\n    \"laplaceCycle\",\n    \"concentratedEnergy\",\n    \"uniform_load_ground_value\",\n    \"scaled_concentrated_energy\",\n    \"concentrated_load_ground_value\",\n    \"square_zero\",\n    \"triangle_harmonic_minimum\",\n    \"triangle_gap\",\n    \"named_cycle_residuals\",\n    \"absolute\",\n    \"le_absolute\",\n    \"residualMass4\",\n    \"loads4\",\n    \"c4_unit_minimisers_and_loads\",\n    \"triangle_harmonic_l1_minimum\",\n    \"triangle_gap_and_load_expression\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+          "sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeTwo/CycleSpectrum.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+            "sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeTwo/CycleSpectrum.lean (167 lines, 6363 bytes): 13 theorems/lemmas, 6 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "square_nonneg",
+          "add_nonneg",
+          "normSq",
+          "laplaceCycle",
+          "concentratedEnergy",
+          "uniform_load_ground_value",
+          "scaled_concentrated_energy",
+          "concentrated_load_ground_value",
+          "square_zero",
+          "triangle_harmonic_minimum",
+          "triangle_gap",
+          "named_cycle_residuals",
+          "absolute",
+          "le_absolute",
+          "residualMass4",
+          "loads4",
+          "c4_unit_minimisers_and_loads",
+          "triangle_harmonic_l1_minimum",
+          "triangle_gap_and_load_expression"
+        ]
+      },
+      "sha256": "a78eaa9820d2c78b7d4dbf232a2da974a9d5ddfda933e7057277c0a3b3698b35"
+    }
+  ],
+  "current_contract": "a78eaa9820d2c78b7d4dbf232a2da974a9d5ddfda933e7057277c0a3b3698b35",
+  "current_scoring": "87f92383ad485f572b72787814f251c9d97c70c78886099628b2a8a63034b310",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1024,
+      "original_paths": [
+        "lean4/Reasoning/GradeTwo/CycleSpectrum.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeTwo/CycleSpectrum.lean\",\n    \"sha256\": \"d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeTwo/CycleSpectrum.lean\",\n      \"sha256\": \"d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 6,\n    \"line_count\": 167,\n    \"size_bytes\": 6363,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 13\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+          "sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+            "sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 6,
+          "line_count": 167,
+          "size_bytes": 6363,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 13
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "87f92383ad485f572b72787814f251c9d97c70c78886099628b2a8a63034b310"
+    }
+  ]
+}

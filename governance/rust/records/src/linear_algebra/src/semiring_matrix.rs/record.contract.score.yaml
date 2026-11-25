@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/linear_algebra/src/semiring_matrix.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/linear_algebra/src/semiring_matrix.rs",
+      "sha256": "e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:semiring_matrix.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/linear_algebra/src/semiring_matrix.rs and live SHA-256 e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Bounded semiring operations on the canonical BasicMatrix carrier. No subtraction, additive inverses, Numeric, or hidden field assumption. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_ENTRIES",
+      "MAX_SCALAR_OPERATIONS",
+      "from_rows",
+      "to_rows",
+      "identity",
+      "multiply",
+      "power",
+      "Boolean",
+      "boolean_square_roots",
+      "BoundaryRecord96c5d5c1",
+      "BoundaryError96c5d5c1"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1349,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/semiring_matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/semiring_matrix.rs\",\n    \"sha256\": \"e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:linear_algebra:src:linear_algebra:src:semiring_matrix.rs\",\n  \"purpose\": \"Bounded semiring operations on the canonical BasicMatrix carrier. No subtraction, additive inverses, Numeric, or hidden field assumption. AuthorityEffect: None.\",\n  \"symbols\": [\n    \"MAX_ENTRIES\",\n    \"MAX_SCALAR_OPERATIONS\",\n    \"from_rows\",\n    \"to_rows\",\n    \"identity\",\n    \"multiply\",\n    \"power\",\n    \"Boolean\",\n    \"boolean_square_roots\",\n    \"BoundaryRecord96c5d5c1\",\n    \"BoundaryError96c5d5c1\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/linear_algebra/src/semiring_matrix.rs and live SHA-256 e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/semiring_matrix.rs",
+          "sha256": "e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:linear_algebra:src:linear_algebra:src:semiring_matrix.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/linear_algebra/src/semiring_matrix.rs and live SHA-256 e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Bounded semiring operations on the canonical BasicMatrix carrier. No subtraction, additive inverses, Numeric, or hidden field assumption. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_ENTRIES",
+          "MAX_SCALAR_OPERATIONS",
+          "from_rows",
+          "to_rows",
+          "identity",
+          "multiply",
+          "power",
+          "Boolean",
+          "boolean_square_roots",
+          "BoundaryRecord96c5d5c1",
+          "BoundaryError96c5d5c1"
+        ]
+      },
+      "sha256": "d4ef82db57362bf8e3a56ffee47f91bad8d948192d6ddcd572e990e1d7a791f4"
+    }
+  ],
+  "current_contract": "d4ef82db57362bf8e3a56ffee47f91bad8d948192d6ddcd572e990e1d7a791f4",
+  "current_scoring": "5103cd95635edb9069a651aad0ff038f238e41226e7b22bcdd9be06c4a3769fe",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1846,
+      "original_paths": [
+        "code/rust/src/linear_algebra/src/semiring_matrix.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/linear_algebra/src/semiring_matrix.rs\",\n    \"sha256\": \"e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:semiring_matrix.rs, AuthorityEffect=None, and 11 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=26, max_nesting=2 -> D.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 265,\n    \"file_total_ccn\": 52,\n    \"file_max_ccn\": 8,\n    \"cognitive_upper_bound\": 26,\n    \"max_nesting\": 2,\n    \"method_count\": 21\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/linear_algebra/src/semiring_matrix.rs\",\n      \"sha256\": \"e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/linear_algebra/src/semiring_matrix.rs",
+          "sha256": "e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:linear_algebra:src:linear_algebra:src:semiring_matrix.rs, AuthorityEffect=None, and 11 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=3, attributed_external_tests=0; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=8, cognitive_upper_bound=26, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/linear_algebra/src/semiring_matrix.rs",
+            "sha256": "e945cc1b3da1883f7281611ce4785560eb199c0c710328dfe5762389a9106faa"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 26,
+          "file_max_ccn": 8,
+          "file_nloc": 265,
+          "file_total_ccn": 52,
+          "max_nesting": 2,
+          "method_count": 21
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5103cd95635edb9069a651aad0ff038f238e41226e7b22bcdd9be06c4a3769fe"
+    }
+  ]
+}

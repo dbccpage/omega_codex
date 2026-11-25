@@ -1,0 +1,172 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/OmegaCodex/ReadoutDescent.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:OmegaCodex:ReadoutDescent",
+    "symbols": [
+      "Descends",
+      "descends_of_factor",
+      "not_descends_of_pair",
+      "factor_of_descends",
+      "descends_iff_factor",
+      "Compression.observe_descends",
+      "compression_of_descends",
+      "modRead",
+      "mod_descends_of_dvd",
+      "lt_of_dvd_of_not_dvd",
+      "mod_not_descends",
+      "mod_descends_iff",
+      "mod_descends_iff_general",
+      "mod_descends_without_dvd_N",
+      "cyc",
+      "run_replicate",
+      "reduction",
+      "no_compression",
+      "compression_exists_iff",
+      "fixture_twelve_four_two",
+      "fixture_twelve_four_three",
+      "dvd_of_compression",
+      "compression_exists_iff_general",
+      "fixture_six_four_none",
+      "fixture_four_four_three"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/OmegaCodex/ReadoutDescent.lean at sha256 78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+        "sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be"
+      }
+    ]
+  },
+  "current_contract": "1fae04b55d99e091dd5b6ff4f73d1aad76c4e11e672591c9c0af5e1df48f77f7",
+  "current_scoring": "8edafdca272d4cd10de9d933994bcc49a69c443615a948039e4127e4120c9b9a",
+  "contract_history": [
+    {
+      "sha256": "1fae04b55d99e091dd5b6ff4f73d1aad76c4e11e672591c9c0af5e1df48f77f7",
+      "bytes": 1718,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+          "sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:OmegaCodex:ReadoutDescent",
+        "symbols": [
+          "Descends",
+          "descends_of_factor",
+          "not_descends_of_pair",
+          "factor_of_descends",
+          "descends_iff_factor",
+          "Compression.observe_descends",
+          "compression_of_descends",
+          "modRead",
+          "mod_descends_of_dvd",
+          "lt_of_dvd_of_not_dvd",
+          "mod_not_descends",
+          "mod_descends_iff",
+          "mod_descends_iff_general",
+          "mod_descends_without_dvd_N",
+          "cyc",
+          "run_replicate",
+          "reduction",
+          "no_compression",
+          "compression_exists_iff",
+          "fixture_twelve_four_two",
+          "fixture_twelve_four_three",
+          "dvd_of_compression",
+          "compression_exists_iff_general",
+          "fixture_six_four_none",
+          "fixture_four_four_three"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/OmegaCodex/ReadoutDescent.lean at sha256 78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+            "sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodex/ReadoutDescent.lean\",\n    \"sha256\": \"78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:OmegaCodex:ReadoutDescent\",\n  \"symbols\": [\n    \"Descends\",\n    \"descends_of_factor\",\n    \"not_descends_of_pair\",\n    \"factor_of_descends\",\n    \"descends_iff_factor\",\n    \"Compression.observe_descends\",\n    \"compression_of_descends\",\n    \"modRead\",\n    \"mod_descends_of_dvd\",\n    \"lt_of_dvd_of_not_dvd\",\n    \"mod_not_descends\",\n    \"mod_descends_iff\",\n    \"mod_descends_iff_general\",\n    \"mod_descends_without_dvd_N\",\n    \"cyc\",\n    \"run_replicate\",\n    \"reduction\",\n    \"no_compression\",\n    \"compression_exists_iff\",\n    \"fixture_twelve_four_two\",\n    \"fixture_twelve_four_three\",\n    \"dvd_of_compression\",\n    \"compression_exists_iff_general\",\n    \"fixture_six_four_none\",\n    \"fixture_four_four_three\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/OmegaCodex/ReadoutDescent.lean at sha256 78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodex/ReadoutDescent.lean\",\n      \"sha256\": \"78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/OmegaCodex/ReadoutDescent.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "8edafdca272d4cd10de9d933994bcc49a69c443615a948039e4127e4120c9b9a",
+      "bytes": 1157,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+          "sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 319,
+          "size_bytes": 13664,
+          "theorem_count": 20,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 25
+        },
+        "evidence": [
+          {
+            "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+            "sha256": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/OmegaCodex/ReadoutDescent.lean\",\n    \"sha256\": \"78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 319,\n    \"size_bytes\": 13664,\n    \"theorem_count\": 20,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 25\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/OmegaCodex/ReadoutDescent.lean\",\n      \"sha256\": \"78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/OmegaCodex/ReadoutDescent.lean"
+      ]
+    }
+  ]
+}

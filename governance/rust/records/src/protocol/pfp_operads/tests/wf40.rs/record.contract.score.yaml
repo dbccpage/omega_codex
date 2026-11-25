@@ -1,0 +1,213 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/wf40.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/wf40.rs",
+      "sha256": "c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf40.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "WF40, restart boundary: the repair loop on potentials, the receipts of its failed attempts, and the one boundary action each kind of measured value admits. AuthorityEffect: None. Contract: urn...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha",
+      "parsed",
+      "task",
+      "spec",
+      "prompt",
+      "all_off",
+      "receipt",
+      "receipts",
+      "zeros",
+      "solved",
+      "after_two",
+      "seed",
+      "restart",
+      "request",
+      "all",
+      "run",
+      "ask",
+      "bad_task",
+      "malformed",
+      "row",
+      "names",
+      "list",
+      "the_family_is_registered_under_its_names",
+      "the_first_question_is_the_task_as_written",
+      "potentials_whose_coboundary_is_the_measured_values_are_a_repair",
+      "potentials_are_listed_by_vertex_name_whatever_order_the_edges_name_them_in",
+      "a_rejected_attempt_is_told_the_size_of_the_misfit_and_the_edges_that_are_off",
+      "an_attempt_that_does_not_improve_is_granted_the_cycles_of_the_graph",
+      "potentials_the_host_cannot_read_are_an_attempt_with_a_reason",
+      "a_repair_that_asks_for_a_grant_outside_the_structure_is_refused",
+      "exhausted_repair_is_shown_its_receipts_and_asked_for_a_boundary_action",
+      "a_missing_reply_ends_repair_and_the_boundary_is_asked_with_the_receipts_so_far",
+      "a_boundary_reply_takes_exactly_one_action",
+      "values_that_do_not_close_round_a_face_admit_a_refusal_naming_that_face",
+      "a_refusal_must_name_a_face_the_values_do_not_close_round",
+      "a_refusal_on_values_that_close_is_refused",
+      "closed_values_that_are_no_coboundary_admit_a_lift",
+      "a_lift_needs_a_closed_witness_that_reproduces_the_values",
+      "a_lift_on_exact_or_unclosed_values_is_refused",
+      "a_lift_the_host_cannot_read_is_malformed_by_its_reason",
+      "exact_values_admit_a_restart_seeded_with_the_spec_and_shown_receipts",
+      "a_restart_keeps_only_the_receipts_it_names_and_runs_under_the_task_limit",
+      "a_restart_that_does_not_repair_is_refused",
+      "a_seed_that_carries_anything_else_is_refused",
+      "a_seed_with_other_measured_values_is_a_new_problem",
+      "a_seed_with_another_graph_or_other_faces_is_refused",
+      "a_seed_must_keep_at_least_one_receipt_and_only_receipts_that_were_shown",
+      "a_restart_on_values_that_are_no_coboundary_is_refused",
+      "a_restart_without_a_seed_is_malformed",
+      "a_task_the_host_cannot_read_is_refused_before_anything_is_asked"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3190,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf40.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf40.rs\",\n    \"sha256\": \"c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf40.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"WF40, restart boundary: the repair loop on potentials, the receipts of its failed attempts, and the one boundary action each kind of measured value admits. AuthorityEffect: None. Contract: urn...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha\",\n    \"parsed\",\n    \"task\",\n    \"spec\",\n    \"prompt\",\n    \"all_off\",\n    \"receipt\",\n    \"receipts\",\n    \"zeros\",\n    \"solved\",\n    \"after_two\",\n    \"seed\",\n    \"restart\",\n    \"request\",\n    \"all\",\n    \"run\",\n    \"ask\",\n    \"bad_task\",\n    \"malformed\",\n    \"row\",\n    \"names\",\n    \"list\",\n    \"the_family_is_registered_under_its_names\",\n    \"the_first_question_is_the_task_as_written\",\n    \"potentials_whose_coboundary_is_the_measured_values_are_a_repair\",\n    \"potentials_are_listed_by_vertex_name_whatever_order_the_edges_name_them_in\",\n    \"a_rejected_attempt_is_told_the_size_of_the_misfit_and_the_edges_that_are_off\",\n    \"an_attempt_that_does_not_improve_is_granted_the_cycles_of_the_graph\",\n    \"potentials_the_host_cannot_read_are_an_attempt_with_a_reason\",\n    \"a_repair_that_asks_for_a_grant_outside_the_structure_is_refused\",\n    \"exhausted_repair_is_shown_its_receipts_and_asked_for_a_boundary_action\",\n    \"a_missing_reply_ends_repair_and_the_boundary_is_asked_with_the_receipts_so_far\",\n    \"a_boundary_reply_takes_exactly_one_action\",\n    \"values_that_do_not_close_round_a_face_admit_a_refusal_naming_that_face\",\n    \"a_refusal_must_name_a_face_the_values_do_not_close_round\",\n    \"a_refusal_on_values_that_close_is_refused\",\n    \"closed_values_that_are_no_coboundary_admit_a_lift\",\n    \"a_lift_needs_a_closed_witness_that_reproduces_the_values\",\n    \"a_lift_on_exact_or_unclosed_values_is_refused\",\n    \"a_lift_the_host_cannot_read_is_malformed_by_its_reason\",\n    \"exact_values_admit_a_restart_seeded_with_the_spec_and_shown_receipts\",\n    \"a_restart_keeps_only_the_receipts_it_names_and_runs_under_the_task_limit\",\n    \"a_restart_that_does_not_repair_is_refused\",\n    \"a_seed_that_carries_anything_else_is_refused\",\n    \"a_seed_with_other_measured_values_is_a_new_problem\",\n    \"a_seed_with_another_graph_or_other_faces_is_refused\",\n    \"a_seed_must_keep_at_least_one_receipt_and_only_receipts_that_were_shown\",\n    \"a_restart_on_values_that_are_no_coboundary_is_refused\",\n    \"a_restart_without_a_seed_is_malformed\",\n    \"a_task_the_host_cannot_read_is_refused_before_anything_is_asked\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf40.rs",
+          "sha256": "c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-wf40.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "WF40, restart boundary: the repair loop on potentials, the receipts of its failed attempts, and the one boundary action each kind of measured value admits. AuthorityEffect: None. Contract: urn...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha",
+          "parsed",
+          "task",
+          "spec",
+          "prompt",
+          "all_off",
+          "receipt",
+          "receipts",
+          "zeros",
+          "solved",
+          "after_two",
+          "seed",
+          "restart",
+          "request",
+          "all",
+          "run",
+          "ask",
+          "bad_task",
+          "malformed",
+          "row",
+          "names",
+          "list",
+          "the_family_is_registered_under_its_names",
+          "the_first_question_is_the_task_as_written",
+          "potentials_whose_coboundary_is_the_measured_values_are_a_repair",
+          "potentials_are_listed_by_vertex_name_whatever_order_the_edges_name_them_in",
+          "a_rejected_attempt_is_told_the_size_of_the_misfit_and_the_edges_that_are_off",
+          "an_attempt_that_does_not_improve_is_granted_the_cycles_of_the_graph",
+          "potentials_the_host_cannot_read_are_an_attempt_with_a_reason",
+          "a_repair_that_asks_for_a_grant_outside_the_structure_is_refused",
+          "exhausted_repair_is_shown_its_receipts_and_asked_for_a_boundary_action",
+          "a_missing_reply_ends_repair_and_the_boundary_is_asked_with_the_receipts_so_far",
+          "a_boundary_reply_takes_exactly_one_action",
+          "values_that_do_not_close_round_a_face_admit_a_refusal_naming_that_face",
+          "a_refusal_must_name_a_face_the_values_do_not_close_round",
+          "a_refusal_on_values_that_close_is_refused",
+          "closed_values_that_are_no_coboundary_admit_a_lift",
+          "a_lift_needs_a_closed_witness_that_reproduces_the_values",
+          "a_lift_on_exact_or_unclosed_values_is_refused",
+          "a_lift_the_host_cannot_read_is_malformed_by_its_reason",
+          "exact_values_admit_a_restart_seeded_with_the_spec_and_shown_receipts",
+          "a_restart_keeps_only_the_receipts_it_names_and_runs_under_the_task_limit",
+          "a_restart_that_does_not_repair_is_refused",
+          "a_seed_that_carries_anything_else_is_refused",
+          "a_seed_with_other_measured_values_is_a_new_problem",
+          "a_seed_with_another_graph_or_other_faces_is_refused",
+          "a_seed_must_keep_at_least_one_receipt_and_only_receipts_that_were_shown",
+          "a_restart_on_values_that_are_no_coboundary_is_refused",
+          "a_restart_without_a_seed_is_malformed",
+          "a_task_the_host_cannot_read_is_refused_before_anything_is_asked"
+        ]
+      },
+      "sha256": "735a78dfd962f0575d4ba477eae9d00c24c70849a9f235c76236f575c91fd16b"
+    }
+  ],
+  "current_contract": "735a78dfd962f0575d4ba477eae9d00c24c70849a9f235c76236f575c91fd16b",
+  "current_scoring": "460417e40530d0384c525a9510a4029f21dc0f9eb19fd18e25fe349f267dc017",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/wf40.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf40.rs\",\n    \"sha256\": \"c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=28 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/wf40.rs\",\n      \"sha256\": \"c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 5\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/wf40.rs",
+          "sha256": "c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=28 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/wf40.rs",
+            "sha256": "c22f736bf1c69e59d39e95803c53ddd3ffa5dd26b51a2b297ec113ec6a8f0982"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 5
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "460417e40530d0384c525a9510a4029f21dc0f9eb19fd18e25fe349f267dc017"
+    }
+  ]
+}

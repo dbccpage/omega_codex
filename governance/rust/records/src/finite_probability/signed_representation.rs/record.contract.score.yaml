@@ -3,40 +3,35 @@
   "artifact": "code/rust/src/finite_probability/signed_representation.rs",
   "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/finite_probability/signed_representation.rs",
-      "sha256": "215c00d6d0a8e625442712752638f65a972aa6dbbac6cc52aacd0e239720e413"
+      "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/signed_representation.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
+    "contract_urn": "urn:tfqm:source:src:finite_probability:signed_representation",
     "evidence": [
       {
         "path": "code/rust/src/finite_probability/signed_representation.rs",
-        "sha256": "215c00d6d0a8e625442712752638f65a972aa6dbbac6cc52aacd0e239720e413"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
       }
     ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Exact operational classification of normalized signed finite valuations. AuthorityEffect: None. Signed mass is not a probability state. A partition restricts accessible effects; it yields a classical report state exactly when every block mass is nonnegative. Signed instruments descend exactly when t",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "215c00d6d0a8e625442712752638f65a972aa6dbbac6cc52aacd0e239720e413",
-    "subject": "code/rust/src/finite_probability/signed_representation.rs"
+    "symbols": [
+      "SignedRepresentationError",
+      "SignedValuation",
+      "SignedExpectationBound",
+      "SignedInstrumentQuotient"
+    ]
   },
   "contract_history": [
     {
@@ -202,10 +197,49 @@
         "subject": "code/rust/src/finite_probability/signed_representation.rs"
       },
       "sha256": "f6218971e6549b386a7592ded97beb4166da2879f58290cd6621d9e98d9d657c"
+    },
+    {
+      "bytes": 1457,
+      "original_paths": [
+        "code/rust/src/finite_probability/signed_representation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/signed_representation.rs\",\n    \"sha256\": \"5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/signed_representation.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:signed_representation\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact operational classification of normalized signed finite valuations. AuthorityEffect: None. Signed mass is not a probability state. A partition restricts accessible effects; it yields a classical report state exactly when every block mass is nonnegative. Signed instruments descend exactly when t\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SignedRepresentationError\",\n    \"SignedValuation\",\n    \"SignedExpectationBound\",\n    \"SignedInstrumentQuotient\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/signed_representation.rs\",\n      \"sha256\": \"5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/signed_representation.rs",
+          "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/signed_representation.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:signed_representation",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/signed_representation.rs",
+            "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact operational classification of normalized signed finite valuations. AuthorityEffect: None. Signed mass is not a probability state. A partition restricts accessible effects; it yields a classical report state exactly when every block mass is nonnegative. Signed instruments descend exactly when t",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SignedRepresentationError",
+          "SignedValuation",
+          "SignedExpectationBound",
+          "SignedInstrumentQuotient"
+        ]
+      },
+      "sha256": "dd7f5c319fec36bf05de8f43f27ce7cc5cc02ae68c3f16d5c335344d11286400"
     }
   ],
-  "current_contract": "f6218971e6549b386a7592ded97beb4166da2879f58290cd6621d9e98d9d657c",
-  "current_scoring": "0d2512b454a502f7f50ff5f7f1e7af8deb03d115ee5e6dfa2f5cd0b0708d5dff",
+  "current_contract": "dd7f5c319fec36bf05de8f43f27ce7cc5cc02ae68c3f16d5c335344d11286400",
+  "current_scoring": "a255a2e09b48b637d7d63bc752bb2894ad415bfe0387e3dcb850f629d510617c",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/signed_representation.rs.contract.yaml": "b6e64665260b0ba7c0c939869d3c9ac82a1d51c7e12bd7ac0df0f22e8da25697",
@@ -541,6 +575,63 @@
         "score_token": null
       },
       "sha256": "0d2512b454a502f7f50ff5f7f1e7af8deb03d115ee5e6dfa2f5cd0b0708d5dff"
+    },
+    {
+      "bytes": 1648,
+      "original_paths": [
+        "code/rust/src/finite_probability/signed_representation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/signed_representation.rs\",\n    \"sha256\": \"5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=43, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/signed_representation.rs\",\n      \"sha256\": \"5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=297, methods=20, public_symbols=4).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 43,\n    \"file_max_ccn\": 6,\n    \"file_nloc\": 297,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/signed_representation.rs",
+          "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=6, cognitive_upper_bound=43, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/signed_representation.rs",
+            "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=297, methods=20, public_symbols=4).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 43,
+          "file_max_ccn": 6,
+          "file_nloc": 297,
+          "max_nesting": 3,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a255a2e09b48b637d7d63bc752bb2894ad415bfe0387e3dcb850f629d510617c"
     }
   ]
 }

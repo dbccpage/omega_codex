@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/marked_graph_bounds.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/marked_graph_bounds.rs",
+      "sha256": "56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-marked_graph_bounds.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16041 (`MARKED-GRAPH-BOUNDS`). Finite census of `lean4/WitnessedDifference/MarkedGraphBounds.lean`. The Lean file is not changed. `within_bound`, `variety_envelope`, `asymmetric_iff_told_a...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Graph",
+      "TAIL_RADII",
+      "TAIL_ROOT",
+      "TAIL_TIP",
+      "TAIL_INDUCED",
+      "TAIL_INDUCED_EDGES",
+      "TAIL_TRAVERSED",
+      "INDUCED_FIRST_SPLIT",
+      "TRAVERSED_FIRST_SPLIT",
+      "PATH_TERMS",
+      "PATH_RETURN",
+      "SIX_ORDER",
+      "SIX_SCORE",
+      "SIX_RADIUS",
+      "SIX_PAIRS",
+      "triangle_tail",
+      "path3",
+      "six",
+      "within",
+      "ball",
+      "reaches_match_bound",
+      "edge_table",
+      "marked_decision",
+      "edge_policy_decision",
+      "TailCensus",
+      "tail_census",
+      "first_split",
+      "view",
+      "squared_distance",
+      "first_variety_terms",
+      "from_edges",
+      "inverse_on",
+      "assignment_count",
+      "any_map",
+      "marked_match",
+      "policy_match",
+      "search_charts",
+      "harm",
+      "score_le",
+      "envelope_holds",
+      "signature",
+      "six_census",
+      "marked_graph_triangle_tail_readings",
+      "marked_graph_path_first_variety",
+      "marked_graph_six_maximum_score"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2000,
+      "original_paths": [
+        "code/rust/src/spine/succession/marked_graph_bounds.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/marked_graph_bounds.rs\",\n    \"sha256\": \"56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-marked_graph_bounds.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16041 (`MARKED-GRAPH-BOUNDS`). Finite census of `lean4/WitnessedDifference/MarkedGraphBounds.lean`. The Lean file is not changed. `within_bound`, `variety_envelope`, `asymmetric_iff_told_a...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Graph\",\n    \"TAIL_RADII\",\n    \"TAIL_ROOT\",\n    \"TAIL_TIP\",\n    \"TAIL_INDUCED\",\n    \"TAIL_INDUCED_EDGES\",\n    \"TAIL_TRAVERSED\",\n    \"INDUCED_FIRST_SPLIT\",\n    \"TRAVERSED_FIRST_SPLIT\",\n    \"PATH_TERMS\",\n    \"PATH_RETURN\",\n    \"SIX_ORDER\",\n    \"SIX_SCORE\",\n    \"SIX_RADIUS\",\n    \"SIX_PAIRS\",\n    \"triangle_tail\",\n    \"path3\",\n    \"six\",\n    \"within\",\n    \"ball\",\n    \"reaches_match_bound\",\n    \"edge_table\",\n    \"marked_decision\",\n    \"edge_policy_decision\",\n    \"TailCensus\",\n    \"tail_census\",\n    \"first_split\",\n    \"view\",\n    \"squared_distance\",\n    \"first_variety_terms\",\n    \"from_edges\",\n    \"inverse_on\",\n    \"assignment_count\",\n    \"any_map\",\n    \"marked_match\",\n    \"policy_match\",\n    \"search_charts\",\n    \"harm\",\n    \"score_le\",\n    \"envelope_holds\",\n    \"signature\",\n    \"six_census\",\n    \"marked_graph_triangle_tail_readings\",\n    \"marked_graph_path_first_variety\",\n    \"marked_graph_six_maximum_score\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/marked_graph_bounds.rs",
+          "sha256": "56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-marked_graph_bounds.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16041 (`MARKED-GRAPH-BOUNDS`). Finite census of `lean4/WitnessedDifference/MarkedGraphBounds.lean`. The Lean file is not changed. `within_bound`, `variety_envelope`, `asymmetric_iff_told_a...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Graph",
+          "TAIL_RADII",
+          "TAIL_ROOT",
+          "TAIL_TIP",
+          "TAIL_INDUCED",
+          "TAIL_INDUCED_EDGES",
+          "TAIL_TRAVERSED",
+          "INDUCED_FIRST_SPLIT",
+          "TRAVERSED_FIRST_SPLIT",
+          "PATH_TERMS",
+          "PATH_RETURN",
+          "SIX_ORDER",
+          "SIX_SCORE",
+          "SIX_RADIUS",
+          "SIX_PAIRS",
+          "triangle_tail",
+          "path3",
+          "six",
+          "within",
+          "ball",
+          "reaches_match_bound",
+          "edge_table",
+          "marked_decision",
+          "edge_policy_decision",
+          "TailCensus",
+          "tail_census",
+          "first_split",
+          "view",
+          "squared_distance",
+          "first_variety_terms",
+          "from_edges",
+          "inverse_on",
+          "assignment_count",
+          "any_map",
+          "marked_match",
+          "policy_match",
+          "search_charts",
+          "harm",
+          "score_le",
+          "envelope_holds",
+          "signature",
+          "six_census",
+          "marked_graph_triangle_tail_readings",
+          "marked_graph_path_first_variety",
+          "marked_graph_six_maximum_score"
+        ]
+      },
+      "sha256": "9923ca322afde2d9fd13dfd23cc782bf27470b545368ee608ed43c4f407bf013"
+    }
+  ],
+  "current_contract": "9923ca322afde2d9fd13dfd23cc782bf27470b545368ee608ed43c4f407bf013",
+  "current_scoring": "d9d396395bacf99cd31778d92f7aab8325e4997998c97cfd58c4c3a657280490",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1507,
+      "original_paths": [
+        "code/rust/src/spine/succession/marked_graph_bounds.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/marked_graph_bounds.rs\",\n    \"sha256\": \"56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=88, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/marked_graph_bounds.rs\",\n      \"sha256\": \"56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/marked_graph_bounds.rs",
+          "sha256": "56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=10, cognitive_upper_bound=88, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/marked_graph_bounds.rs",
+            "sha256": "56c7f9cad74ca7b679ecfc74a0875fdbf886552ebc30df0bbc8002899d2eccc6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "d9d396395bacf99cd31778d92f7aab8325e4997998c97cfd58c4c3a657280490"
+    }
+  ]
+}

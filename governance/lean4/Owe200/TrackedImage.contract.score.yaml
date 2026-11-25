@@ -1,0 +1,132 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Owe200/TrackedImage.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Owe200/TrackedImage.lean",
+      "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Owe200:TrackedImage",
+    "symbols": [
+      "Graph",
+      "Descends",
+      "diagonal_image_obstruction",
+      "Fiber",
+      "no_tracked_truncation_eliminator"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Owe200/TrackedImage.lean at sha256 2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Owe200/TrackedImage.lean",
+        "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81"
+      }
+    ]
+  },
+  "current_contract": "ffaf76a7a3d643477eab2d6d729d72ef8c9fe953f54e2026fb1ab09928230efc",
+  "current_scoring": "b99336b96d1a3d16fed9a82f5a1f3e54b21d6596966f82e986cb9be3c434aca5",
+  "contract_history": [
+    {
+      "sha256": "ffaf76a7a3d643477eab2d6d729d72ef8c9fe953f54e2026fb1ab09928230efc",
+      "bytes": 1147,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/TrackedImage.lean",
+          "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Owe200:TrackedImage",
+        "symbols": [
+          "Graph",
+          "Descends",
+          "diagonal_image_obstruction",
+          "Fiber",
+          "no_tracked_truncation_eliminator"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Owe200/TrackedImage.lean at sha256 2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Owe200/TrackedImage.lean",
+            "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/TrackedImage.lean\",\n    \"sha256\": \"2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Owe200:TrackedImage\",\n  \"symbols\": [\n    \"Graph\",\n    \"Descends\",\n    \"diagonal_image_obstruction\",\n    \"Fiber\",\n    \"no_tracked_truncation_eliminator\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Owe200/TrackedImage.lean at sha256 2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/TrackedImage.lean\",\n      \"sha256\": \"2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/TrackedImage.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "b99336b96d1a3d16fed9a82f5a1f3e54b21d6596966f82e986cb9be3c434aca5",
+      "bytes": 1141,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Owe200/TrackedImage.lean",
+          "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 59,
+          "size_bytes": 2455,
+          "theorem_count": 2,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 5
+        },
+        "evidence": [
+          {
+            "path": "lean4/Owe200/TrackedImage.lean",
+            "sha256": "2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Owe200/TrackedImage.lean\",\n    \"sha256\": \"2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 59,\n    \"size_bytes\": 2455,\n    \"theorem_count\": 2,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 5\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Owe200/TrackedImage.lean\",\n      \"sha256\": \"2663c504fbe09d1523fdc1c39e835f7503a16886c722ebfbbd39f0c745d30f81\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Owe200/TrackedImage.lean"
+      ]
+    }
+  ]
+}

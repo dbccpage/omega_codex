@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/quantum_physics/src/causal_prices.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/quantum_physics/src/causal_prices.rs",
+      "sha256": "b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44"
+    },
+    "boundaries": [
+      "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+      "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+    ],
+    "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:causal_prices.rs",
+    "owned_invariants": [
+      "Companion binds exact source path code/rust/src/quantum_physics/src/causal_prices.rs and live SHA-256 b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44.",
+      "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+    ],
+    "purpose": "Rust source module code/rust/src/quantum_physics/src/causal_prices.rs in crate engine_quantum_physics.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "FieldExtension",
+      "build_field_extension_census",
+      "PriceListRow",
+      "TotalityReport",
+      "build_full_price_list",
+      "verify_price_list_totality",
+      "FQMR1Clause",
+      "adjudicate_fqmr1_clauses",
+      "check_structural_sentence"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1316,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/causal_prices.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/causal_prices.rs\",\n    \"sha256\": \"b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44\",\n    \"language\": \"Rust\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:causal_prices.rs\",\n  \"purpose\": \"Rust source module code/rust/src/quantum_physics/src/causal_prices.rs in crate engine_quantum_physics.\",\n  \"symbols\": [\n    \"FieldExtension\",\n    \"build_field_extension_census\",\n    \"PriceListRow\",\n    \"TotalityReport\",\n    \"build_full_price_list\",\n    \"verify_price_list_totality\",\n    \"FQMR1Clause\",\n    \"adjudicate_fqmr1_clauses\",\n    \"check_structural_sentence\"\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path code/rust/src/quantum_physics/src/causal_prices.rs and live SHA-256 b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44.\",\n    \"AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority.\"\n  ],\n  \"boundaries\": [\n    \"Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.\",\n    \"No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed.\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/causal_prices.rs",
+          "sha256": "b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44"
+        },
+        "boundaries": [
+          "Evaluated deterministically from M1 source scan and static complexity metrics under SCORING.md v2.0.0.",
+          "No independent mutation campaign or dynamic execution receipt beyond cited test sources is claimed."
+        ],
+        "contract_urn": "urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:causal_prices.rs",
+        "owned_invariants": [
+          "Companion binds exact source path code/rust/src/quantum_physics/src/causal_prices.rs and live SHA-256 b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44.",
+          "AuthorityEffect is None; static complexity and test inventory assessment confers no formal or release authority."
+        ],
+        "purpose": "Rust source module code/rust/src/quantum_physics/src/causal_prices.rs in crate engine_quantum_physics.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "FieldExtension",
+          "build_field_extension_census",
+          "PriceListRow",
+          "TotalityReport",
+          "build_full_price_list",
+          "verify_price_list_totality",
+          "FQMR1Clause",
+          "adjudicate_fqmr1_clauses",
+          "check_structural_sentence"
+        ]
+      },
+      "sha256": "cf29207dc18c89fd9e9cd185a19f09e6d2729eb986edca97fef026259df85e1f"
+    }
+  ],
+  "current_contract": "cf29207dc18c89fd9e9cd185a19f09e6d2729eb986edca97fef026259df85e1f",
+  "current_scoring": "91d569abe0ebb9bff2e202cc7b8a890a59eb65940c59659ded2f066dcba98aa9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1841,
+      "original_paths": [
+        "code/rust/src/quantum_physics/src/causal_prices.rs"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/quantum_physics/src/causal_prices.rs\",\n    \"sha256\": \"b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:causal_prices.rs, AuthorityEffect=None, and 9 extracted symbols.\",\n    \"G2\": \"Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.\",\n    \"G3\": \"Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.\",\n    \"G4\": \"Static test inventory counts own_tests=0, attributed_external_tests=4; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.\",\n    \"G5\": \"SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=16, max_nesting=2 -> B.\"\n  },\n  \"metrics\": {\n    \"file_nloc\": 612,\n    \"file_total_ccn\": 19,\n    \"file_max_ccn\": 9,\n    \"cognitive_upper_bound\": 16,\n    \"max_nesting\": 2,\n    \"method_count\": 5\n  },\n  \"composite_grade\": \"D\",\n  \"score_token\": \"L3D\",\n  \"is_complete\": true,\n  \"grade_ceiling\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:34:03+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/causal_price_list_tests.rs\",\n      \"sha256\": \"06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/quantum_physics/src/causal_prices.rs",
+          "sha256": "b8fb61ac18786092d44fe4a179515d9f8d4b406ff75e94cb814fecc72adcdf44"
+        },
+        "basis": {
+          "G1": "Contract binds live SHA-256, unique URN urn:tfqm:contract:engine_quantum_physics:src:quantum_physics:src:causal_prices.rs, AuthorityEffect=None, and 9 extracted symbols.",
+          "G2": "Static Exact profile inspection completed; full domain-admission and edge-case semantic review remains open.",
+          "G3": "Static scan found 0 production .unwrap(), 0 production panic!(), and 0 production unsafe blocks.",
+          "G4": "Static test inventory counts own_tests=0, attributed_external_tests=4; no live test replay receipt or mutation kill ratio campaign for this SHA, capped at D.",
+          "G5": "SCORING.md §3.5 metric ceilings: file_max_ccn=9, cognitive_upper_bound=16, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:34:03+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/causal_price_list_tests.rs",
+            "sha256": "06bf239e1383f2b454269a07191d7d26ab46240fc92b30a8887f5575587ea33f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain implementation module; L4 requires independent full-boundary and mutation verification.",
+        "metrics": {
+          "cognitive_upper_bound": 16,
+          "file_max_ccn": 9,
+          "file_nloc": 612,
+          "file_total_ccn": 19,
+          "max_nesting": 2,
+          "method_count": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "91d569abe0ebb9bff2e202cc7b8a890a59eb65940c59659ded2f066dcba98aa9"
+    }
+  ]
+}

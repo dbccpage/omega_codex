@@ -1,0 +1,193 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs",
+      "sha256": "517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/institutional_dark_age.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:institutional_dark_age",
+    "evidence": [
+      {
+        "path": "code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs",
+        "sha256": "83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Exact integer/discrete institutional-correction and observer-completion derivations (institutional_dark_age experiment). Zero external crates, zero floating-point arithmetic, zero reliance on self-reported `success` flags. Every property is reconstructed directly from states, maps, custody stores, p",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "fiber_constant_checked",
+      "factors_checked",
+      "find_210_chain_size",
+      "Band",
+      "Lane",
+      "TabVal",
+      "WorkPayload",
+      "QuestionId",
+      "PortKind",
+      "ReviewDisposition",
+      "RevisionRow",
+      "ArchiveEntry",
+      "ArchiveRoot",
+      "InstitutionalState",
+      "docket_digest",
+      "initial_desk",
+      "execute_review",
+      "execute_review_with_root",
+      "advance_to_cut3",
+      "Cell",
+      "AvailMode",
+      "ProbeSpec",
+      "PanelVerdict",
+      "PartialLoadOutcome",
+      "ObserverInstance",
+      "panel_decodes_rows",
+      "solve_global_panel",
+      "solve_per_fiber_panel",
+      "solve_per_fiber_min_cost",
+      "AdaptiveBudgetResult"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2012,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/institutional_dark_age.rs\",\n    \"sha256\": \"517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/institutional_dark_age.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:cognitive_warfare:src:institutional_dark_age\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact integer/discrete institutional-correction and observer-completion derivations (institutional_dark_age experiment). Zero external crates, zero floating-point arithmetic, zero reliance on self-reported `success` flags. Every property is reconstructed directly from states, maps, custody stores, p\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"fiber_constant_checked\",\n    \"factors_checked\",\n    \"find_210_chain_size\",\n    \"Band\",\n    \"Lane\",\n    \"TabVal\",\n    \"WorkPayload\",\n    \"QuestionId\",\n    \"PortKind\",\n    \"ReviewDisposition\",\n    \"RevisionRow\",\n    \"ArchiveEntry\",\n    \"ArchiveRoot\",\n    \"InstitutionalState\",\n    \"docket_digest\",\n    \"initial_desk\",\n    \"execute_review\",\n    \"execute_review_with_root\",\n    \"advance_to_cut3\",\n    \"Cell\",\n    \"AvailMode\",\n    \"ProbeSpec\",\n    \"PanelVerdict\",\n    \"PartialLoadOutcome\",\n    \"ObserverInstance\",\n    \"panel_decodes_rows\",\n    \"solve_global_panel\",\n    \"solve_per_fiber_panel\",\n    \"solve_per_fiber_min_cost\",\n    \"AdaptiveBudgetResult\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs\",\n      \"sha256\": \"83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs",
+          "sha256": "517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/cognitive_warfare/src/institutional_dark_age.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:cognitive_warfare:src:institutional_dark_age",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs",
+            "sha256": "83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact integer/discrete institutional-correction and observer-completion derivations (institutional_dark_age experiment). Zero external crates, zero floating-point arithmetic, zero reliance on self-reported `success` flags. Every property is reconstructed directly from states, maps, custody stores, p",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "fiber_constant_checked",
+          "factors_checked",
+          "find_210_chain_size",
+          "Band",
+          "Lane",
+          "TabVal",
+          "WorkPayload",
+          "QuestionId",
+          "PortKind",
+          "ReviewDisposition",
+          "RevisionRow",
+          "ArchiveEntry",
+          "ArchiveRoot",
+          "InstitutionalState",
+          "docket_digest",
+          "initial_desk",
+          "execute_review",
+          "execute_review_with_root",
+          "advance_to_cut3",
+          "Cell",
+          "AvailMode",
+          "ProbeSpec",
+          "PanelVerdict",
+          "PartialLoadOutcome",
+          "ObserverInstance",
+          "panel_decodes_rows",
+          "solve_global_panel",
+          "solve_per_fiber_panel",
+          "solve_per_fiber_min_cost",
+          "AdaptiveBudgetResult"
+        ]
+      },
+      "sha256": "5b62de9578be12e1b8f4dfd286079235b2aafc8f70c4b768c01277727bb0828b"
+    }
+  ],
+  "current_contract": "5b62de9578be12e1b8f4dfd286079235b2aafc8f70c4b768c01277727bb0828b",
+  "current_scoring": "05c63672f395ad14c619085ca09017aa52c210d90b73e037c37285cea5c9b105",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1685,
+      "original_paths": [
+        "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/cognitive_warfare/src/institutional_dark_age.rs\",\n    \"sha256\": \"517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=4, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"Attributed tests present (own=0, external=12) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=35, cognitive_upper_bound=338, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs\",\n      \"sha256\": \"83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1015, methods=36, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 338,\n    \"file_max_ccn\": 35,\n    \"file_nloc\": 1015,\n    \"max_nesting\": 6,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 12\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/cognitive_warfare/src/institutional_dark_age.rs",
+          "sha256": "517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=4, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "Attributed tests present (own=0, external=12) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=35, cognitive_upper_bound=338, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs",
+            "sha256": "83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1015, methods=36, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 12,
+          "cognitive_upper_bound": 338,
+          "file_max_ccn": 35,
+          "file_nloc": 1015,
+          "max_nesting": 6,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "05c63672f395ad14c619085ca09017aa52c210d90b73e037c37285cea5c9b105"
+    }
+  ]
+}

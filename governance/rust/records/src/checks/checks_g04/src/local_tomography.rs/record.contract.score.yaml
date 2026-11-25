@@ -1,0 +1,177 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g04/src/local_tomography.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g04/src/local_tomography.rs",
+      "sha256": "2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g04/src/local_tomography.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exact checks for local tomography and tensor composition (the census and count results that accompany lean4/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP",
+    "role": "workspace check or tooling source",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "G",
+      "H",
+      "Scalar",
+      "GM",
+      "gvec",
+      "basis_vec",
+      "mmul",
+      "adj",
+      "kron",
+      "outer",
+      "scale",
+      "madd",
+      "ident",
+      "trace",
+      "pairing",
+      "conjugate_by",
+      "quad",
+      "herm_coords",
+      "pt_a",
+      "controlled_shift",
+      "verify_unitary",
+      "k_dim",
+      "verify_count_claim",
+      "case_counts",
+      "herm_basis",
+      "SpanTuple",
+      "span_report",
+      "SPAN_EXPECT",
+      "verify_span_claim",
+      "case_spans"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1631,
+      "original_paths": [
+        "code/rust/src/checks/checks_g04/src/local_tomography.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g04/src/local_tomography.rs\",\n    \"sha256\": \"2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g04/src/local_tomography.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact checks for local tomography and tensor composition (the census and count results that accompany lean4/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP\",\n  \"role\": \"workspace check or tooling source\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"G\",\n    \"H\",\n    \"Scalar\",\n    \"GM\",\n    \"gvec\",\n    \"basis_vec\",\n    \"mmul\",\n    \"adj\",\n    \"kron\",\n    \"outer\",\n    \"scale\",\n    \"madd\",\n    \"ident\",\n    \"trace\",\n    \"pairing\",\n    \"conjugate_by\",\n    \"quad\",\n    \"herm_coords\",\n    \"pt_a\",\n    \"controlled_shift\",\n    \"verify_unitary\",\n    \"k_dim\",\n    \"verify_count_claim\",\n    \"case_counts\",\n    \"herm_basis\",\n    \"SpanTuple\",\n    \"span_report\",\n    \"SPAN_EXPECT\",\n    \"verify_span_claim\",\n    \"case_spans\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g04/src/local_tomography.rs",
+          "sha256": "2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g04/src/local_tomography.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact checks for local tomography and tensor composition (the census and count results that accompany lean4/WitnessedDifference/LocalTomographyTensor.lean). Port of the former `scripts/check_local_tomography.py`. Every figure is FINITE_COMP",
+        "role": "workspace check or tooling source",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "G",
+          "H",
+          "Scalar",
+          "GM",
+          "gvec",
+          "basis_vec",
+          "mmul",
+          "adj",
+          "kron",
+          "outer",
+          "scale",
+          "madd",
+          "ident",
+          "trace",
+          "pairing",
+          "conjugate_by",
+          "quad",
+          "herm_coords",
+          "pt_a",
+          "controlled_shift",
+          "verify_unitary",
+          "k_dim",
+          "verify_count_claim",
+          "case_counts",
+          "herm_basis",
+          "SpanTuple",
+          "span_report",
+          "SPAN_EXPECT",
+          "verify_span_claim",
+          "case_spans"
+        ]
+      },
+      "sha256": "77ecd34fb071ddeb2e570a1b4b9d7f8d81c8e137dc6e979bcb651c3a11b13171"
+    }
+  ],
+  "current_contract": "77ecd34fb071ddeb2e570a1b4b9d7f8d81c8e137dc6e979bcb651c3a11b13171",
+  "current_scoring": "8bbf438021de6664c45eea1519c26f27535ebaea515252b1620e725eae5552e8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1249,
+      "original_paths": [
+        "code/rust/src/checks/checks_g04/src/local_tomography.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g04/src/local_tomography.rs\",\n    \"sha256\": \"2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"zero own and attributed external tests in M1 extraction\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=23, cognitive_upper_bound=175, max_nesting=6\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 175,\n    \"file_max_ccn\": 23,\n    \"file_nloc\": 851,\n    \"max_nesting\": 6,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 0,\n    \"tests_total\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g04/src/local_tomography.rs",
+          "sha256": "2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "zero own and attributed external tests in M1 extraction",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=23, cognitive_upper_bound=175, max_nesting=6"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 175,
+          "file_max_ccn": 23,
+          "file_nloc": 851,
+          "max_nesting": 6,
+          "tests_attributed_external": 0,
+          "tests_own": 0,
+          "tests_total": 0
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "8bbf438021de6664c45eea1519c26f27535ebaea515252b1620e725eae5552e8"
+    }
+  ]
+}

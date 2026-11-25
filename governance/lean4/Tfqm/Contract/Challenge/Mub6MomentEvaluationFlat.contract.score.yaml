@@ -1,0 +1,198 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+      "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6MomentEvaluationFlat",
+    "symbols": [
+      "contract.mub6_moment_evaluation_flat."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean at sha256 aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+        "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "7ea3daefda2132aba326e72978cee4fddc14638e2100c0f86e2f94c7152d691b",
+      "bytes": 897,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/mub6_moment_evaluation_flat.lean",
+          "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/mub6_moment_evaluation_flat",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.mub6_moment_evaluation_flat.«MUB.CommutativeFlatMoments.evaluation_moment_positive_flat»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/mub6_moment_evaluation_flat.lean\",\n    \"sha256\": \"aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/mub6_moment_evaluation_flat\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.mub6_moment_evaluation_flat.«MUB.CommutativeFlatMoments.evaluation_moment_positive_flat»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/mub6_moment_evaluation_flat.lean"
+      ]
+    },
+    {
+      "sha256": "4dc768d2bd3a1d531cd358ce5feb97aa563f6edbc9df5905dc357421c050bcb0",
+      "bytes": 1192,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+          "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6MomentEvaluationFlat",
+        "symbols": [
+          "contract.mub6_moment_evaluation_flat."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean at sha256 aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+            "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean\",\n    \"sha256\": \"aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:Mub6MomentEvaluationFlat\",\n  \"symbols\": [\n    \"contract.mub6_moment_evaluation_flat.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean at sha256 aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean\",\n      \"sha256\": \"aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean"
+      ]
+    }
+  ],
+  "current_contract": "4dc768d2bd3a1d531cd358ce5feb97aa563f6edbc9df5905dc357421c050bcb0",
+  "current_scoring": "d1bd403de47864315ba3fd776ae3a112e65d2527a7472b5a3dbf024a43cafc6f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "a204cce5a3b1417576fb270fd6668ca999d46fd61fd3770504810733cbcb739d",
+      "bytes": 861,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/mub6_moment_evaluation_flat.lean",
+          "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 17,
+          "size_bytes": 979,
+          "sorry_count": 1,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/mub6_moment_evaluation_flat.lean\",\n    \"sha256\": \"aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 17,\n    \"size_bytes\": 979,\n    \"sorry_count\": 1,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/mub6_moment_evaluation_flat.lean"
+      ]
+    },
+    {
+      "sha256": "d1bd403de47864315ba3fd776ae3a112e65d2527a7472b5a3dbf024a43cafc6f",
+      "bytes": 1235,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+          "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 17,
+          "size_bytes": 979,
+          "theorem_count": 1,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean",
+            "sha256": "aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean\",\n    \"sha256\": \"aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 17,\n    \"size_bytes\": 979,\n    \"theorem_count\": 1,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean\",\n      \"sha256\": \"aaa69a4cf610acd7055026efbc29d00564c6a43803094795a1fa9204abd80f21\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/Mub6MomentEvaluationFlat.lean"
+      ]
+    }
+  ]
+}

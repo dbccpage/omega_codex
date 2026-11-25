@@ -1,0 +1,146 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/measurement/src/lib.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/measurement/src/lib.rs",
+      "sha256": "abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-lib.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Measurement Kernel Provides exact, symbolic, interval, or certified numerical value evidence. Implements the Measurement Kernel Contract and Measurement Access Control Contract.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "measurement_access",
+      "measurement_envelope",
+      "measurement_kernel",
+      "affine_calibration",
+      "finite_response",
+      "finite_chain_clock",
+      "documentary_traceability",
+      "QuantityError",
+      "QuantityRatio",
+      "fmt",
+      "gcd_u128",
+      "check_exponents",
+      "normalize_and_reduce",
+      "try_divide",
+      "numer",
+      "denom",
+      "matching_exponents_reduce",
+      "a_different_exponent_is_refused"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "code/rust/src/core/measurement/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/measurement/src/lib.rs\",\n    \"sha256\": \"abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-lib.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Measurement Kernel Provides exact, symbolic, interval, or certified numerical value evidence. Implements the Measurement Kernel Contract and Measurement Access Control Contract.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"measurement_access\",\n    \"measurement_envelope\",\n    \"measurement_kernel\",\n    \"affine_calibration\",\n    \"finite_response\",\n    \"finite_chain_clock\",\n    \"documentary_traceability\",\n    \"QuantityError\",\n    \"QuantityRatio\",\n    \"fmt\",\n    \"gcd_u128\",\n    \"check_exponents\",\n    \"normalize_and_reduce\",\n    \"try_divide\",\n    \"numer\",\n    \"denom\",\n    \"matching_exponents_reduce\",\n    \"a_different_exponent_is_refused\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/measurement/src/lib.rs",
+          "sha256": "abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_measurement:code-rust-src-core-measurement-src-lib.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Measurement Kernel Provides exact, symbolic, interval, or certified numerical value evidence. Implements the Measurement Kernel Contract and Measurement Access Control Contract.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "measurement_access",
+          "measurement_envelope",
+          "measurement_kernel",
+          "affine_calibration",
+          "finite_response",
+          "finite_chain_clock",
+          "documentary_traceability",
+          "QuantityError",
+          "QuantityRatio",
+          "fmt",
+          "gcd_u128",
+          "check_exponents",
+          "normalize_and_reduce",
+          "try_divide",
+          "numer",
+          "denom",
+          "matching_exponents_reduce",
+          "a_different_exponent_is_refused"
+        ]
+      },
+      "sha256": "0e5d41374fcb075657b65a1dc6072ba68b6e6c838368515ceaffcc110b279468"
+    }
+  ],
+  "current_contract": "0e5d41374fcb075657b65a1dc6072ba68b6e6c838368515ceaffcc110b279468",
+  "current_scoring": "579a11a775880dea6ca670e3acef82d62b7c99d2dfbfa1e496d66a16dd42f713",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1481,
+      "original_paths": [
+        "code/rust/src/core/measurement/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/measurement/src/lib.rs\",\n    \"sha256\": \"abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=7, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/measurement/src/lib.rs\",\n      \"sha256\": \"abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/measurement/src/lib.rs",
+          "sha256": "abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=7, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/measurement/src/lib.rs",
+            "sha256": "abc970aa9409e9925c6e8e561e4e609af6269e54df414010ec956c86688b71d8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "579a11a775880dea6ca670e3acef82d62b7c99d2dfbfa1e496d66a16dd42f713"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/algebraic_fields/src/scalars.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/algebraic_fields/src/scalars.rs",
+      "sha256": "c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/algebraic_fields/src/scalars.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:algebraic_fields:src:scalars",
+    "evidence": [
+      {
+        "path": "code/rust/src/algebraic_fields/src/scalars.rs",
+        "sha256": "c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Source module code/rust/src/algebraic_fields/src/scalars.rs in crate algebraic_fields.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Q",
+      "q",
+      "qr",
+      "RationalConstructionError",
+      "validate_rational",
+      "GaussianRational",
+      "Operation",
+      "ScalarError",
+      "ScalarResult",
+      "Semiring",
+      "Ring",
+      "Field",
+      "ExactRing",
+      "CheckedExactField",
+      "Involution",
+      "hash_bigint",
+      "hash_rational"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1384,
+      "original_paths": [
+        "code/rust/src/algebraic_fields/src/scalars.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/algebraic_fields/src/scalars.rs\",\n    \"sha256\": \"c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/algebraic_fields/src/scalars.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:algebraic_fields:src:scalars\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/algebraic_fields/src/scalars.rs in crate algebraic_fields.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Q\",\n    \"q\",\n    \"qr\",\n    \"RationalConstructionError\",\n    \"validate_rational\",\n    \"GaussianRational\",\n    \"Operation\",\n    \"ScalarError\",\n    \"ScalarResult\",\n    \"Semiring\",\n    \"Ring\",\n    \"Field\",\n    \"ExactRing\",\n    \"CheckedExactField\",\n    \"Involution\",\n    \"hash_bigint\",\n    \"hash_rational\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/algebraic_fields/src/scalars.rs\",\n      \"sha256\": \"c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/algebraic_fields/src/scalars.rs",
+          "sha256": "c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/algebraic_fields/src/scalars.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:algebraic_fields:src:scalars",
+        "evidence": [
+          {
+            "path": "code/rust/src/algebraic_fields/src/scalars.rs",
+            "sha256": "c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/algebraic_fields/src/scalars.rs in crate algebraic_fields.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Q",
+          "q",
+          "qr",
+          "RationalConstructionError",
+          "validate_rational",
+          "GaussianRational",
+          "Operation",
+          "ScalarError",
+          "ScalarResult",
+          "Semiring",
+          "Ring",
+          "Field",
+          "ExactRing",
+          "CheckedExactField",
+          "Involution",
+          "hash_bigint",
+          "hash_rational"
+        ]
+      },
+      "sha256": "f2999b9597e5a178eb1da6df3780dedc12d0bd13d9d5d1bf34513c8c469298e5"
+    }
+  ],
+  "current_contract": "f2999b9597e5a178eb1da6df3780dedc12d0bd13d9d5d1bf34513c8c469298e5",
+  "current_scoring": "1125fed98a5a24d5956d96ff0981b49af3bbe40f9bf0991c0aa325135f5a30f4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1619,
+      "original_paths": [
+        "code/rust/src/algebraic_fields/src/scalars.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/algebraic_fields/src/scalars.rs\",\n    \"sha256\": \"c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=15, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=26, max_nesting=2 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/algebraic_fields/src/scalars.rs\",\n      \"sha256\": \"c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=853, methods=98, public_symbols=17).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 26,\n    \"file_max_ccn\": 4,\n    \"file_nloc\": 853,\n    \"max_nesting\": 2,\n    \"own_tests\": 15,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/algebraic_fields/src/scalars.rs",
+          "sha256": "c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=15, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=4, cognitive_upper_bound=26, max_nesting=2 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/algebraic_fields/src/scalars.rs",
+            "sha256": "c16bbbbd829e567cf9435eff4b9f343851d31a40d9e37dd31700ed5c1befe9a2"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=853, methods=98, public_symbols=17).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 26,
+          "file_max_ccn": 4,
+          "file_nloc": 853,
+          "max_nesting": 2,
+          "own_tests": 15
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1125fed98a5a24d5956d96ff0981b49af3bbe40f9bf0991c0aa325135f5a30f4"
+    }
+  ]
+}

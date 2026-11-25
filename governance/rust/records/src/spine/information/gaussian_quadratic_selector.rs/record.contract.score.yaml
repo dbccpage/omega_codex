@@ -1,0 +1,149 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+      "sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-gaussian_quadratic_selector.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Separable and non-separable weight-keeping readouts on `Z[i]` (`DER-12310`, `DER-12311`, `DER-12312`). Mirrors `lean4/WitnessedDifference/GaussianQuadraticSelector.lean`: - Sylvester Hadamard...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Gi",
+      "gi_add",
+      "gi_sub",
+      "gi_neg",
+      "gi_turn",
+      "gi_energy",
+      "rat_i128",
+      "rat_frac",
+      "eval_q",
+      "is_psd",
+      "is_quarter_turn_invariant",
+      "sylvester_mix",
+      "keeps_sylvester_weight",
+      "finite_test_adversary_params",
+      "c4_mix",
+      "in_h2_image",
+      "h2_mix",
+      "h2_parent",
+      "orbit_decomp",
+      "seed_readout",
+      "quad_non_sep",
+      "sym_non_sep"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1503,
+      "original_paths": [
+        "code/rust/src/spine/information/gaussian_quadratic_selector.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/gaussian_quadratic_selector.rs\",\n    \"sha256\": \"19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-gaussian_quadratic_selector.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Separable and non-separable weight-keeping readouts on `Z[i]` (`DER-12310`, `DER-12311`, `DER-12312`). Mirrors `lean4/WitnessedDifference/GaussianQuadraticSelector.lean`: - Sylvester Hadamard...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Gi\",\n    \"gi_add\",\n    \"gi_sub\",\n    \"gi_neg\",\n    \"gi_turn\",\n    \"gi_energy\",\n    \"rat_i128\",\n    \"rat_frac\",\n    \"eval_q\",\n    \"is_psd\",\n    \"is_quarter_turn_invariant\",\n    \"sylvester_mix\",\n    \"keeps_sylvester_weight\",\n    \"finite_test_adversary_params\",\n    \"c4_mix\",\n    \"in_h2_image\",\n    \"h2_mix\",\n    \"h2_parent\",\n    \"orbit_decomp\",\n    \"seed_readout\",\n    \"quad_non_sep\",\n    \"sym_non_sep\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+          "sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-gaussian_quadratic_selector.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Separable and non-separable weight-keeping readouts on `Z[i]` (`DER-12310`, `DER-12311`, `DER-12312`). Mirrors `lean4/WitnessedDifference/GaussianQuadraticSelector.lean`: - Sylvester Hadamard...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Gi",
+          "gi_add",
+          "gi_sub",
+          "gi_neg",
+          "gi_turn",
+          "gi_energy",
+          "rat_i128",
+          "rat_frac",
+          "eval_q",
+          "is_psd",
+          "is_quarter_turn_invariant",
+          "sylvester_mix",
+          "keeps_sylvester_weight",
+          "finite_test_adversary_params",
+          "c4_mix",
+          "in_h2_image",
+          "h2_mix",
+          "h2_parent",
+          "orbit_decomp",
+          "seed_readout",
+          "quad_non_sep",
+          "sym_non_sep"
+        ]
+      },
+      "sha256": "87579efa97b5021dc32e85165c1ccf95d917fb3c00084a261a4723bb84b64621"
+    }
+  ],
+  "current_contract": "87579efa97b5021dc32e85165c1ccf95d917fb3c00084a261a4723bb84b64621",
+  "current_scoring": "90d915f63a50ba1feeb22e20ca562744c57b9a52e6a263bec0531619fc822895",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1286,
+      "original_paths": [
+        "code/rust/src/spine/information/gaussian_quadratic_selector.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/gaussian_quadratic_selector.rs\",\n    \"sha256\": \"19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=19, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/gaussian_quadratic_selector.rs",
+          "sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=4, cognitive_upper_bound=19, max_nesting=2 -> B."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "B"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "90d915f63a50ba1feeb22e20ca562744c57b9a52e6a263bec0531619fc822895"
+    }
+  ]
+}

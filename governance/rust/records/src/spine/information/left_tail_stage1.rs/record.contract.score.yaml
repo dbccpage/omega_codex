@@ -1,0 +1,220 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/left_tail_stage1.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+      "sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-left_tail_stage1.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-14100, DER-14101, and DER-14102. Stage 1 finite censuses for the R1 floor comparison class `C_left_tail`, one-point carrier-former closure (`OWE-201`), and `Z/2`-equivariant fibre selector...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Refused",
+      "ck_add",
+      "ck_sub",
+      "ck_mul",
+      "ck_div",
+      "ck_rem",
+      "ck_pow",
+      "ck_u32",
+      "ck_usize_from_u32",
+      "ck_add_i64",
+      "ck_neg_i64",
+      "ck_i64_from_usize",
+      "ck_shl_u32",
+      "ck_shr_u32",
+      "all_maps",
+      "all_symm_irrefl_tables",
+      "ApartCensusRow",
+      "is_ends_swap",
+      "is_cotransitive",
+      "is_tight",
+      "is_symm_irrefl",
+      "count_same_fibres",
+      "is_w0_prop",
+      "count_w0_type_pointed",
+      "w0_type_bool_readout",
+      "apart_census_at",
+      "apart_census_all",
+      "PartnerCensusRow",
+      "partner_census_at",
+      "partner_census_all",
+      "slice_ref",
+      "slice_mut",
+      "matrix_entry",
+      "set_matrix_entry",
+      "validate_square_table",
+      "partner_degrees",
+      "cycle_global_sections",
+      "cycle_descent_census",
+      "classify_unary_rewrite",
+      "rewrite_census",
+      "bill_lean_constructor",
+      "bill_field_size",
+      "bill_cost",
+      "bill_verdict",
+      "bill_interprets_u0_in_core",
+      "fixture_satisfies_bill",
+      "audit_left_tail_yardstick",
+      "is_one_closed_ast",
+      "eval_former_card",
+      "former_ast_depth",
+      "former_ast_census",
+      "all_z2_sets",
+      "validate_z2_set",
+      "count_equivariant_selectors",
+      "equivariant_choice_census"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2314,
+      "original_paths": [
+        "code/rust/src/spine/information/left_tail_stage1.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/left_tail_stage1.rs\",\n    \"sha256\": \"4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-left_tail_stage1.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-14100, DER-14101, and DER-14102. Stage 1 finite censuses for the R1 floor comparison class `C_left_tail`, one-point carrier-former closure (`OWE-201`), and `Z/2`-equivariant fibre selector...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Refused\",\n    \"ck_add\",\n    \"ck_sub\",\n    \"ck_mul\",\n    \"ck_div\",\n    \"ck_rem\",\n    \"ck_pow\",\n    \"ck_u32\",\n    \"ck_usize_from_u32\",\n    \"ck_add_i64\",\n    \"ck_neg_i64\",\n    \"ck_i64_from_usize\",\n    \"ck_shl_u32\",\n    \"ck_shr_u32\",\n    \"all_maps\",\n    \"all_symm_irrefl_tables\",\n    \"ApartCensusRow\",\n    \"is_ends_swap\",\n    \"is_cotransitive\",\n    \"is_tight\",\n    \"is_symm_irrefl\",\n    \"count_same_fibres\",\n    \"is_w0_prop\",\n    \"count_w0_type_pointed\",\n    \"w0_type_bool_readout\",\n    \"apart_census_at\",\n    \"apart_census_all\",\n    \"PartnerCensusRow\",\n    \"partner_census_at\",\n    \"partner_census_all\",\n    \"slice_ref\",\n    \"slice_mut\",\n    \"matrix_entry\",\n    \"set_matrix_entry\",\n    \"validate_square_table\",\n    \"partner_degrees\",\n    \"cycle_global_sections\",\n    \"cycle_descent_census\",\n    \"classify_unary_rewrite\",\n    \"rewrite_census\",\n    \"bill_lean_constructor\",\n    \"bill_field_size\",\n    \"bill_cost\",\n    \"bill_verdict\",\n    \"bill_interprets_u0_in_core\",\n    \"fixture_satisfies_bill\",\n    \"audit_left_tail_yardstick\",\n    \"is_one_closed_ast\",\n    \"eval_former_card\",\n    \"former_ast_depth\",\n    \"former_ast_census\",\n    \"all_z2_sets\",\n    \"validate_z2_set\",\n    \"count_equivariant_selectors\",\n    \"equivariant_choice_census\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+          "sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-left_tail_stage1.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-14100, DER-14101, and DER-14102. Stage 1 finite censuses for the R1 floor comparison class `C_left_tail`, one-point carrier-former closure (`OWE-201`), and `Z/2`-equivariant fibre selector...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Refused",
+          "ck_add",
+          "ck_sub",
+          "ck_mul",
+          "ck_div",
+          "ck_rem",
+          "ck_pow",
+          "ck_u32",
+          "ck_usize_from_u32",
+          "ck_add_i64",
+          "ck_neg_i64",
+          "ck_i64_from_usize",
+          "ck_shl_u32",
+          "ck_shr_u32",
+          "all_maps",
+          "all_symm_irrefl_tables",
+          "ApartCensusRow",
+          "is_ends_swap",
+          "is_cotransitive",
+          "is_tight",
+          "is_symm_irrefl",
+          "count_same_fibres",
+          "is_w0_prop",
+          "count_w0_type_pointed",
+          "w0_type_bool_readout",
+          "apart_census_at",
+          "apart_census_all",
+          "PartnerCensusRow",
+          "partner_census_at",
+          "partner_census_all",
+          "slice_ref",
+          "slice_mut",
+          "matrix_entry",
+          "set_matrix_entry",
+          "validate_square_table",
+          "partner_degrees",
+          "cycle_global_sections",
+          "cycle_descent_census",
+          "classify_unary_rewrite",
+          "rewrite_census",
+          "bill_lean_constructor",
+          "bill_field_size",
+          "bill_cost",
+          "bill_verdict",
+          "bill_interprets_u0_in_core",
+          "fixture_satisfies_bill",
+          "audit_left_tail_yardstick",
+          "is_one_closed_ast",
+          "eval_former_card",
+          "former_ast_depth",
+          "former_ast_census",
+          "all_z2_sets",
+          "validate_z2_set",
+          "count_equivariant_selectors",
+          "equivariant_choice_census"
+        ]
+      },
+      "sha256": "056a8e0d386b0c8a09e3718ed13a12ac010335047448b59b1a208c9cba40c3ca"
+    }
+  ],
+  "current_contract": "056a8e0d386b0c8a09e3718ed13a12ac010335047448b59b1a208c9cba40c3ca",
+  "current_scoring": "d929db0f0aedee87ff5e2e7cbb062ca1f5ba3caf9cbcb5f3d264b5c7a1742941",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1515,
+      "original_paths": [
+        "code/rust/src/spine/information/left_tail_stage1.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/left_tail_stage1.rs\",\n    \"sha256\": \"4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=7; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=65, cognitive_upper_bound=774, max_nesting=7 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs\",\n      \"sha256\": \"459b0ac6e3282d7115a529d107c11da65d955ee9b7df4bfddac8ca01168f1b34\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/left_tail_stage1.rs",
+          "sha256": "4b106bbfdf4aa8d508fc85eb4cdae9dde2f6e86d955c18e6205a638f64dc6926"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=7; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=65, cognitive_upper_bound=774, max_nesting=7 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs",
+            "sha256": "459b0ac6e3282d7115a529d107c11da65d955ee9b7df4bfddac8ca01168f1b34"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "d929db0f0aedee87ff5e2e7cbb062ca1f5ba3caf9cbcb5f3d264b5c7a1742941"
+    }
+  ]
+}

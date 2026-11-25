@@ -1,0 +1,513 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+      "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Mub4GaloisFieldContextuality",
+    "symbols": [
+      "scaled_overlap_d4",
+      "mub4_orthonormal_diag",
+      "mub4_orthogonal_01",
+      "mub4_orthogonal_02",
+      "mub4_orthogonal_03",
+      "mub4_orthogonal_12",
+      "mub4_orthogonal_23",
+      "mub4_cross_overlap",
+      "num_bases_d4",
+      "dim_d4",
+      "total_projectors_d4",
+      "reconstructed_trace_is_one",
+      "valuation_purity_d4",
+      "valuation_purity_eval",
+      "max_physical_purity",
+      "mub4_non_psd_reconstruction_obstruction",
+      "clifton_kent_d4_purity_obstruction",
+      "mub4_purity_deficit",
+      "clifton_kent_d4_purity_deficit",
+      "Pauli2",
+      "spInner",
+      "line0",
+      "line1",
+      "line2",
+      "line3",
+      "line4",
+      "line_lengths",
+      "line0_is_isotropic",
+      "line1_is_isotropic",
+      "line2_is_isotropic",
+      "line3_is_isotropic",
+      "line4_is_isotropic",
+      "all15Paulis",
+      "all15_paulis_length",
+      "all15_paulis_nodup",
+      "five_mub_isotropic_lines_partition",
+      "l5aProvenance"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+        "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1624,
+      "original_paths": [
+        "lean4/H051Mub4GaloisFieldContextuality.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\",\n  \"subject\": \"lean4/H051Mub4GaloisFieldContextuality.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+          "sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+            "sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3",
+        "subject": "lean4/H051Mub4GaloisFieldContextuality.lean"
+      },
+      "sha256": "1bfcb5cea450169fb2095bb56b5f13521fdc0a518e1bcc6ac9d0fde3700d5ed0"
+    },
+    {
+      "bytes": 1616,
+      "original_paths": [
+        "lean4/Mub4GaloisFieldContextuality.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\",\n  \"subject\": \"lean4/Mub4GaloisFieldContextuality.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+            "sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3",
+        "subject": "lean4/Mub4GaloisFieldContextuality.lean"
+      },
+      "sha256": "8d399f2a99e6a2fdac5037ecc343ffef8b9368071021df9a1e4af6612edf3eca"
+    },
+    {
+      "sha256": "93cdecc40cb4d28f12220a62e766db868ab23d59c7cc1a54b6bffbb12074464f",
+      "bytes": 1690,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Mub4GaloisFieldContextuality",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "scaled_overlap_d4",
+          "mub4_orthonormal_diag",
+          "mub4_orthogonal_01",
+          "mub4_orthogonal_02",
+          "mub4_orthogonal_03",
+          "mub4_orthogonal_12",
+          "mub4_orthogonal_23",
+          "mub4_cross_overlap",
+          "num_bases_d4",
+          "dim_d4",
+          "total_projectors_d4",
+          "reconstructed_trace_is_one",
+          "valuation_purity_d4",
+          "valuation_purity_eval",
+          "max_physical_purity",
+          "mub4_non_psd_reconstruction_obstruction",
+          "clifton_kent_d4_purity_obstruction",
+          "mub4_purity_deficit",
+          "clifton_kent_d4_purity_deficit",
+          "Pauli2",
+          "spInner",
+          "line0",
+          "line1",
+          "line2",
+          "line3",
+          "line4",
+          "line_lengths",
+          "line0_is_isotropic",
+          "line1_is_isotropic",
+          "line2_is_isotropic",
+          "line3_is_isotropic",
+          "line4_is_isotropic",
+          "all15Paulis",
+          "all15_paulis_length",
+          "all15_paulis_nodup",
+          "five_mub_isotropic_lines_partition",
+          "l5aProvenance"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Mub4GaloisFieldContextuality\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"scaled_overlap_d4\",\n    \"mub4_orthonormal_diag\",\n    \"mub4_orthogonal_01\",\n    \"mub4_orthogonal_02\",\n    \"mub4_orthogonal_03\",\n    \"mub4_orthogonal_12\",\n    \"mub4_orthogonal_23\",\n    \"mub4_cross_overlap\",\n    \"num_bases_d4\",\n    \"dim_d4\",\n    \"total_projectors_d4\",\n    \"reconstructed_trace_is_one\",\n    \"valuation_purity_d4\",\n    \"valuation_purity_eval\",\n    \"max_physical_purity\",\n    \"mub4_non_psd_reconstruction_obstruction\",\n    \"clifton_kent_d4_purity_obstruction\",\n    \"mub4_purity_deficit\",\n    \"clifton_kent_d4_purity_deficit\",\n    \"Pauli2\",\n    \"spInner\",\n    \"line0\",\n    \"line1\",\n    \"line2\",\n    \"line3\",\n    \"line4\",\n    \"line_lengths\",\n    \"line0_is_isotropic\",\n    \"line1_is_isotropic\",\n    \"line2_is_isotropic\",\n    \"line3_is_isotropic\",\n    \"line4_is_isotropic\",\n    \"all15Paulis\",\n    \"all15_paulis_length\",\n    \"all15_paulis_nodup\",\n    \"five_mub_isotropic_lines_partition\",\n    \"l5aProvenance\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/Mub4GaloisFieldContextuality.lean"
+      ]
+    },
+    {
+      "sha256": "2c8bc2853a1601040ef05c52af3bed57e5a6dcb7658bdedef75ce8fe0cf63866",
+      "bytes": 2008,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Mub4GaloisFieldContextuality",
+        "symbols": [
+          "scaled_overlap_d4",
+          "mub4_orthonormal_diag",
+          "mub4_orthogonal_01",
+          "mub4_orthogonal_02",
+          "mub4_orthogonal_03",
+          "mub4_orthogonal_12",
+          "mub4_orthogonal_23",
+          "mub4_cross_overlap",
+          "num_bases_d4",
+          "dim_d4",
+          "total_projectors_d4",
+          "reconstructed_trace_is_one",
+          "valuation_purity_d4",
+          "valuation_purity_eval",
+          "max_physical_purity",
+          "mub4_non_psd_reconstruction_obstruction",
+          "clifton_kent_d4_purity_obstruction",
+          "mub4_purity_deficit",
+          "clifton_kent_d4_purity_deficit",
+          "Pauli2",
+          "spInner",
+          "line0",
+          "line1",
+          "line2",
+          "line3",
+          "line4",
+          "line_lengths",
+          "line0_is_isotropic",
+          "line1_is_isotropic",
+          "line2_is_isotropic",
+          "line3_is_isotropic",
+          "line4_is_isotropic",
+          "all15Paulis",
+          "all15_paulis_length",
+          "all15_paulis_nodup",
+          "five_mub_isotropic_lines_partition",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+            "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Mub4GaloisFieldContextuality\",\n  \"symbols\": [\n    \"scaled_overlap_d4\",\n    \"mub4_orthonormal_diag\",\n    \"mub4_orthogonal_01\",\n    \"mub4_orthogonal_02\",\n    \"mub4_orthogonal_03\",\n    \"mub4_orthogonal_12\",\n    \"mub4_orthogonal_23\",\n    \"mub4_cross_overlap\",\n    \"num_bases_d4\",\n    \"dim_d4\",\n    \"total_projectors_d4\",\n    \"reconstructed_trace_is_one\",\n    \"valuation_purity_d4\",\n    \"valuation_purity_eval\",\n    \"max_physical_purity\",\n    \"mub4_non_psd_reconstruction_obstruction\",\n    \"clifton_kent_d4_purity_obstruction\",\n    \"mub4_purity_deficit\",\n    \"clifton_kent_d4_purity_deficit\",\n    \"Pauli2\",\n    \"spInner\",\n    \"line0\",\n    \"line1\",\n    \"line2\",\n    \"line3\",\n    \"line4\",\n    \"line_lengths\",\n    \"line0_is_isotropic\",\n    \"line1_is_isotropic\",\n    \"line2_is_isotropic\",\n    \"line3_is_isotropic\",\n    \"line4_is_isotropic\",\n    \"all15Paulis\",\n    \"all15_paulis_length\",\n    \"all15_paulis_nodup\",\n    \"five_mub_isotropic_lines_partition\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Mub4GaloisFieldContextuality.lean at sha256 c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Mub4GaloisFieldContextuality.lean"
+      ]
+    }
+  ],
+  "current_contract": "2c8bc2853a1601040ef05c52af3bed57e5a6dcb7658bdedef75ce8fe0cf63866",
+  "current_scoring": "6ba8b9bb427e6c0dbf318ba24d5422751ea097b507347cd3f5da306c879a35bb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1606,
+      "original_paths": [
+        "lean4/H051Mub4GaloisFieldContextuality.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+          "sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+            "sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "069e1cbb1c7fe7b6d8f2945958cba041beeb7d32a097389c80249dab865a6815"
+    },
+    {
+      "bytes": 2047,
+      "original_paths": [
+        "lean4/Mub4GaloisFieldContextuality.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/H051Mub4GaloisFieldContextuality.lean\",\n    \"from_sha256\": \"e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+            "sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/H051Mub4GaloisFieldContextuality.lean",
+          "from_sha256": "e3f43ae3ffac8f80bccb841389c9794bf7c3de707f60b4df4e6cde7564e78cf3",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "3b6ec8128823c0a7b0ba4560828bdef67720800a7d5bf5a82195cd51b6cadb2b"
+    },
+    {
+      "sha256": "b7c7642d67869ba81ae3fe85c2b8c4544cf5c4657d1ada19b90e37ff8e9039d0",
+      "bytes": 1008,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Mub4GaloisFieldContextuality.lean",
+            "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 173,
+          "size_bytes": 5861,
+          "sorry_count": 0,
+          "theorem_count": 23
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 173,\n    \"size_bytes\": 5861,\n    \"sorry_count\": 0,\n    \"theorem_count\": 23\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/Mub4GaloisFieldContextuality.lean"
+      ]
+    },
+    {
+      "sha256": "6ba8b9bb427e6c0dbf318ba24d5422751ea097b507347cd3f5da306c879a35bb",
+      "bytes": 1172,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+          "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 173,
+          "size_bytes": 5861,
+          "theorem_count": 23,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 37
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Mub4GaloisFieldContextuality.lean",
+            "sha256": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Mub4GaloisFieldContextuality.lean\",\n    \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 173,\n    \"size_bytes\": 5861,\n    \"theorem_count\": 23,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 37\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Mub4GaloisFieldContextuality.lean\",\n      \"sha256\": \"c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Mub4GaloisFieldContextuality.lean"
+      ]
+    }
+  ]
+}

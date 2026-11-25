@@ -1,0 +1,148 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/happy_mincut.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/happy_mincut.rs",
+      "sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-happy_mincut.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`lean4/BlackHoles/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "P",
+      "word",
+      "mul",
+      "commute",
+      "rank_on",
+      "pentagon_group",
+      "local_block",
+      "push_x",
+      "push_z",
+      "central_gens",
+      "boundary_gens",
+      "in_interval",
+      "entropies",
+      "mincut_by_search",
+      "single_qubit_is_maximally_mixed_and_whole_patch_is_pure"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1362,
+      "original_paths": [
+        "code/rust/src/spine/information/happy_mincut.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/happy_mincut.rs\",\n    \"sha256\": \"d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-happy_mincut.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`lean4/BlackHoles/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"P\",\n    \"word\",\n    \"mul\",\n    \"commute\",\n    \"rank_on\",\n    \"pentagon_group\",\n    \"local_block\",\n    \"push_x\",\n    \"push_z\",\n    \"central_gens\",\n    \"boundary_gens\",\n    \"in_interval\",\n    \"entropies\",\n    \"mincut_by_search\",\n    \"single_qubit_is_maximally_mixed_and_whole_patch_is_pure\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/happy_mincut.rs",
+          "sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-happy_mincut.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-12801. Entropy versus minimal cut on one finite HaPPY patch. Lean module mirrored: `BlackHoles.HappyMincut` (`lean4/BlackHoles/HappyMincut.lean`, moved from TFQM `lean4/FrontierHappyMincut...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "P",
+          "word",
+          "mul",
+          "commute",
+          "rank_on",
+          "pentagon_group",
+          "local_block",
+          "push_x",
+          "push_z",
+          "central_gens",
+          "boundary_gens",
+          "in_interval",
+          "entropies",
+          "mincut_by_search",
+          "single_qubit_is_maximally_mixed_and_whole_patch_is_pure"
+        ]
+      },
+      "sha256": "93c9a411b67d163ce56777c3571355f32d31cdadc661196e7986964874a6b380"
+    }
+  ],
+  "current_contract": "93c9a411b67d163ce56777c3571355f32d31cdadc661196e7986964874a6b380",
+  "current_scoring": "b169afa8b8ef558c12045d0bae228c335d21c6bb0723c34060026d65b74691eb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1848,
+      "original_paths": [
+        "code/rust/src/spine/information/happy_mincut.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/happy_mincut.rs\",\n    \"sha256\": \"d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=0, prod_panic_count=1 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=7; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=51, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/happy_mincut.rs\",\n      \"sha256\": \"d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_happy_mincut.rs\",\n      \"sha256\": \"02aa052eba31fabcc893e0908d55ff6933a3e277a83e6fbd811fed743d1118b1\"\n    },\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_happy_three_readings.rs\",\n      \"sha256\": \"cf305d6603eb81036931b3c6fc2ec26a0a72aa9fbb13901886b26d49af09e218\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/happy_mincut.rs",
+          "sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=0, prod_panic_count=1 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=1 and attributed_external=7; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=51, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/happy_mincut.rs",
+            "sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_happy_mincut.rs",
+            "sha256": "02aa052eba31fabcc893e0908d55ff6933a3e277a83e6fbd811fed743d1118b1"
+          },
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_happy_three_readings.rs",
+            "sha256": "cf305d6603eb81036931b3c6fc2ec26a0a72aa9fbb13901886b26d49af09e218"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "b169afa8b8ef558c12045d0bae228c335d21c6bb0723c34060026d65b74691eb"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/stake_menu_transport.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/stake_menu_transport.rs",
+      "sha256": "c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-stake_menu_transport.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-16039 (`STAKE-MENU-TRANSPORT`). Finite census of `lean4/WitnessedDifference/StakeMenuTransport.lean`. The Lean file is not changed. `unique_spec`, `mem_profile`, `profile_le`, `profile_car...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Rule",
+      "RULES",
+      "Observable",
+      "Label",
+      "Observation",
+      "EMPTY_CELL",
+      "ORBIT_READS",
+      "ENGINE_COUNT",
+      "REFINED_FLOOR",
+      "Cont",
+      "CONTS",
+      "Engine",
+      "MIN_ENGINE_E1",
+      "NAMED_PAIRS",
+      "OrbitRead",
+      "RefinedCensus",
+      "rule_observables",
+      "verdict",
+      "empty_cell_orbit",
+      "reads_label",
+      "reads_agrees",
+      "separated_by_label_map",
+      "engine_cap_count1",
+      "refined_count",
+      "engine_at",
+      "refined_census",
+      "directional_stake",
+      "uniform_on_named_pairs",
+      "stake_menu_empty_cell_readings_agree",
+      "stake_menu_label_maps_separate_two_pairs",
+      "stake_menu_refined_count_floor_on_144",
+      "stake_menu_directional_stake_not_uniform_on_named_pairs"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1823,
+      "original_paths": [
+        "code/rust/src/spine/succession/stake_menu_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/stake_menu_transport.rs\",\n    \"sha256\": \"c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-stake_menu_transport.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-16039 (`STAKE-MENU-TRANSPORT`). Finite census of `lean4/WitnessedDifference/StakeMenuTransport.lean`. The Lean file is not changed. `unique_spec`, `mem_profile`, `profile_le`, `profile_car...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Rule\",\n    \"RULES\",\n    \"Observable\",\n    \"Label\",\n    \"Observation\",\n    \"EMPTY_CELL\",\n    \"ORBIT_READS\",\n    \"ENGINE_COUNT\",\n    \"REFINED_FLOOR\",\n    \"Cont\",\n    \"CONTS\",\n    \"Engine\",\n    \"MIN_ENGINE_E1\",\n    \"NAMED_PAIRS\",\n    \"OrbitRead\",\n    \"RefinedCensus\",\n    \"rule_observables\",\n    \"verdict\",\n    \"empty_cell_orbit\",\n    \"reads_label\",\n    \"reads_agrees\",\n    \"separated_by_label_map\",\n    \"engine_cap_count1\",\n    \"refined_count\",\n    \"engine_at\",\n    \"refined_census\",\n    \"directional_stake\",\n    \"uniform_on_named_pairs\",\n    \"stake_menu_empty_cell_readings_agree\",\n    \"stake_menu_label_maps_separate_two_pairs\",\n    \"stake_menu_refined_count_floor_on_144\",\n    \"stake_menu_directional_stake_not_uniform_on_named_pairs\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/stake_menu_transport.rs",
+          "sha256": "c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-stake_menu_transport.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-16039 (`STAKE-MENU-TRANSPORT`). Finite census of `lean4/WitnessedDifference/StakeMenuTransport.lean`. The Lean file is not changed. `unique_spec`, `mem_profile`, `profile_le`, `profile_car...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Rule",
+          "RULES",
+          "Observable",
+          "Label",
+          "Observation",
+          "EMPTY_CELL",
+          "ORBIT_READS",
+          "ENGINE_COUNT",
+          "REFINED_FLOOR",
+          "Cont",
+          "CONTS",
+          "Engine",
+          "MIN_ENGINE_E1",
+          "NAMED_PAIRS",
+          "OrbitRead",
+          "RefinedCensus",
+          "rule_observables",
+          "verdict",
+          "empty_cell_orbit",
+          "reads_label",
+          "reads_agrees",
+          "separated_by_label_map",
+          "engine_cap_count1",
+          "refined_count",
+          "engine_at",
+          "refined_census",
+          "directional_stake",
+          "uniform_on_named_pairs",
+          "stake_menu_empty_cell_readings_agree",
+          "stake_menu_label_maps_separate_two_pairs",
+          "stake_menu_refined_count_floor_on_144",
+          "stake_menu_directional_stake_not_uniform_on_named_pairs"
+        ]
+      },
+      "sha256": "83498086f8c2f6109791eaa8341230534502fe146f46fa6b6d5ee06b97d452f0"
+    }
+  ],
+  "current_contract": "83498086f8c2f6109791eaa8341230534502fe146f46fa6b6d5ee06b97d452f0",
+  "current_scoring": "54e2346b8d420d070ed9793293631ad25f9c20f379f7530aac56244bc0fb7412",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1509,
+      "original_paths": [
+        "code/rust/src/spine/succession/stake_menu_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/stake_menu_transport.rs\",\n    \"sha256\": \"c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=21, cognitive_upper_bound=52, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/stake_menu_transport.rs\",\n      \"sha256\": \"c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/stake_menu_transport.rs",
+          "sha256": "c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=21, cognitive_upper_bound=52, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/stake_menu_transport.rs",
+            "sha256": "c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "54e2346b8d420d070ed9793293631ad25f9c20f379f7530aac56244bc0fb7412"
+    }
+  ]
+}

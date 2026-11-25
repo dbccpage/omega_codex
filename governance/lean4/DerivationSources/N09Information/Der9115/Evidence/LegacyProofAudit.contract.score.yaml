@@ -1,0 +1,231 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+      "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9115:Evidence:LegacyProofAudit",
+    "symbols": [
+      "isLocalAndGlobalGreenTriple",
+      "localAndGlobalGreenCount",
+      "pointwise_local_green_iff_lgg_or_ngd",
+      "local_pass_count_eq_lgg_count_plus_ngd_count",
+      "ngd_count_le_local_pass_count",
+      "local_pass_count_zero_implies_ngd_count_zero",
+      "ngd_count_positive_implies_local_pass_count_positive",
+      "E11_ngd_bounded_by_local_pass_count"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean at sha256 7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+        "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e"
+      }
+    ]
+  },
+  "current_contract": "907d6d73d256272011e838435d7a70de66bc773418ce317d4b6d60fc3192f9f7",
+  "current_scoring": "a5a7f3d835df19ed226a28820879adc7c3beba8161828c930e45c88e9a6e248b",
+  "contract_history": [
+    {
+      "sha256": "b34c573b0fcdeac139013c5930ed2cabddd9fa285edec93f0835f202421a7f89",
+      "bytes": 1578,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean",
+          "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:09_information:der_9115:evidence:LegacyProofAudit",
+        "symbols": [
+          "isLocalAndGlobalGreenTriple",
+          "localAndGlobalGreenCount",
+          "pointwise_local_green_iff_lgg_or_ngd",
+          "local_pass_count_eq_lgg_count_plus_ngd_count",
+          "ngd_count_le_local_pass_count",
+          "local_pass_count_zero_implies_ngd_count_zero",
+          "ngd_count_positive_implies_local_pass_count_positive",
+          "E11_ngd_bounded_by_local_pass_count"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean at sha256 7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean",
+            "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:09_information:der_9115:evidence:LegacyProofAudit\",\n  \"symbols\": [\n    \"isLocalAndGlobalGreenTriple\",\n    \"localAndGlobalGreenCount\",\n    \"pointwise_local_green_iff_lgg_or_ngd\",\n    \"local_pass_count_eq_lgg_count_plus_ngd_count\",\n    \"ngd_count_le_local_pass_count\",\n    \"local_pass_count_zero_implies_ngd_count_zero\",\n    \"ngd_count_positive_implies_local_pass_count_positive\",\n    \"E11_ngd_bounded_by_local_pass_count\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean at sha256 7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean"
+      ]
+    },
+    {
+      "sha256": "907d6d73d256272011e838435d7a70de66bc773418ce317d4b6d60fc3192f9f7",
+      "bytes": 1574,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+          "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:N09Information:Der9115:Evidence:LegacyProofAudit",
+        "symbols": [
+          "isLocalAndGlobalGreenTriple",
+          "localAndGlobalGreenCount",
+          "pointwise_local_green_iff_lgg_or_ngd",
+          "local_pass_count_eq_lgg_count_plus_ngd_count",
+          "ngd_count_le_local_pass_count",
+          "local_pass_count_zero_implies_ngd_count_zero",
+          "ngd_count_positive_implies_local_pass_count_positive",
+          "E11_ngd_bounded_by_local_pass_count"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean at sha256 7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+            "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:N09Information:Der9115:Evidence:LegacyProofAudit\",\n  \"symbols\": [\n    \"isLocalAndGlobalGreenTriple\",\n    \"localAndGlobalGreenCount\",\n    \"pointwise_local_green_iff_lgg_or_ngd\",\n    \"local_pass_count_eq_lgg_count_plus_ngd_count\",\n    \"ngd_count_le_local_pass_count\",\n    \"local_pass_count_zero_implies_ngd_count_zero\",\n    \"ngd_count_positive_implies_local_pass_count_positive\",\n    \"E11_ngd_bounded_by_local_pass_count\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean at sha256 7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "fadd3651be27a08eef44fe766a5a806612ac2480e85eab5048c435be8e9615c6",
+      "bytes": 1237,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean",
+          "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 73,
+          "size_bytes": 2870,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean",
+            "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 73,\n    \"size_bytes\": 2870,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/09_information/der_9115/evidence/LegacyProofAudit.lean"
+      ]
+    },
+    {
+      "sha256": "a5a7f3d835df19ed226a28820879adc7c3beba8161828c930e45c88e9a6e248b",
+      "bytes": 1235,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+          "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 73,
+          "size_bytes": 2870,
+          "theorem_count": 6,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 8
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean",
+            "sha256": "7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean\",\n    \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 73,\n    \"size_bytes\": 2870,\n    \"theorem_count\": 6,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 8\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean\",\n      \"sha256\": \"7bb3b25e6168d3324101b3d5f0de6f4d68623fd46b7eeaef9f594030153ef33e\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/N09Information/Der9115/Evidence/LegacyProofAudit.lean"
+      ]
+    }
+  ]
+}

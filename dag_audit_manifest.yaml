@@ -1,0 +1,2177 @@
+schema_version: omega_codex.dag_audit_manifest.v1
+generated_at_utc: '2026-11-25T07:44:33Z'
+git_head: 835c7d2c4e58903c33e70ae1f4286d9631b033dc
+preservation_policy: NO_FILES_DELETED; read-only audit per AGENTS.md preservation rules
+scope: dag/ outside dag/derivations/ (15 tracked files) + lean4/**/*.lean.doc.yaml (123 files)
+summary:
+  dag_outside_derivations_total: 40
+  classification_counts:
+    DUPLICATE_DERIVED: 2
+    PROTECTED_LIVE: 29
+    STALE_REFERENCED: 7
+    ZERO_CONSUMER_CANDIDATE: 2
+  lean4_doc_yaml_total: 123
+  lean4_doc_yaml_orphans: 7
+dag_files:
+- path: dag/README.md
+  size_bytes: 69594
+  sha256: 58d2fef0dff0c2918dddec41beb4e8c5bb0a5cf4547dda2032f467a1203ee28c
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: Human & machine-checked summary of derivation_dag.json counts, conditional nodes, and bridge nodes
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 67
+    rust_crates_and_tests_sample:
+    - code/rust/src/algebraic_fields/build.rs
+    - code/rust/src/atpu/atpu_c5_firmware/README.md
+    - code/rust/src/atpu/omega_atpu/README.md
+    - code/rust/src/auth_incompleteness/Cargo.toml
+    - code/rust/src/auth_incompleteness/build.rs
+    - code/rust/src/autop/autop_s2/README.md
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m12.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs
+    - code/rust/src/checks/checks_g03/tests/test_terms_ledger.rs
+    - code/rust/src/checks/checks_g04/data/tripartite_md_template.txt
+    - code/rust/src/checks/checks_g06/src/ci_entry.rs
+    - code/rust/src/checks/checks_g06/src/dossier_homology.rs
+    python_apps_and_ci:
+    - .github/workflows/verify-genesis.yml
+    - apps/codex_papers/ANOMALON_IMPORT.tsv
+    - apps/codex_papers/README.md
+    - apps/codex_papers/docs/codex_migration_verification.md
+    - apps/codex_papers/docs/republication_gate_evidence_2026-10-16.json
+    - apps/codex_papers/domain/models/republication_checklist.py
+    - apps/codex_papers/domain/models/republication_checklist.yaml
+    - apps/codex_papers/infrastructure/workbench/paper_inventory.py
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/MANIFEST.sha256
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/README.md
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/SHA256SUMS
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/discrete_deformation_calculus_2026-10-03.zip
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/docs/quick_start.md
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/pyproject.toml
+    - apps/codex_papers/infrastructure/workbench/reference_sources/discrete_deformation_calculus_package/verify_deposit.py
+    - apps/codex_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/MANIFEST.sha256
+    - apps/codex_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/SHA256SUMS
+    - apps/codex_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/code/test_deposit_tools.py
+    - apps/codex_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/oe_prime_algorithms_1.0.0_deposit.zip
+    - apps/codex_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/pyproject.toml
+    - apps/codex_papers/infrastructure/workbench/reference_sources/prime_algorithm_package/verify_deposit.py
+    - apps/codex_papers/kits/paper_frontmatter_specification.md
+    - apps/codex_papers/kits/paper_template/pyproject.toml
+    - apps/codex_papers/kits/paper_template/verify_deposit.py
+    - apps/codex_papers/tests/paper_iteration/test_rebuild.py
+    - apps/codex_papers/tests/paper_iteration/test_research_iteration_facade.py
+    - apps/codex_papers/tests/paper_review/test_checklist_yaml_catalog.py
+    - apps/codex_papers/tests/paper_review/test_republication_gate.py
+    - apps/codex_papers/tests/rules/test_base_rule_and_context.py
+    - apps/codex_papers/tests/rules/test_deposit_consistency_rules.py
+    - apps/codex_papers/tests/rules/test_deposit_preflight_rules.py
+    - apps/codex_papers/tests/rules/test_gate_engine.py
+    - apps/codex_papers/tests/rules/test_packaging_rules.py
+    - apps/codex_papers/tests/rules/test_rust_paper_rules_adapter.py
+    - apps/codex_papers/tests/test_infrastructure_serialization.py
+    - apps/codex_papers/tests/test_modular_refactoring_suite.py
+    - apps/codex_papers/tools/sync_coda_release_date.py
+    - apps/codex_papers/use_cases/atlas_reconciliation.py
+    - apps/codex_papers/use_cases/gate_52/evaluator.py
+    - apps/codex_papers/use_cases/gate_52/package_auditor.py
+    - apps/codex_papers/use_cases/paper_generation_pipeline.py
+    - apps/codex_papers/use_cases/paper_review/checklist.py
+    - apps/codex_papers/use_cases/paper_review/republication_checklist.yaml
+    - apps/codex_reader/docs/architecture.md
+    - apps/codex_reader/ingest/infrastructure/snapshot_parser_adapter.py
+    - apps/codex_reader/sql/migrations/0001_codex_reader_schema.sql
+    - apps/codex_reader/web/src/presentation/pages/TfqmPage.tsx
+    - apps/codex_search/atlas/test_omega_memory.py
+    - apps/codex_search/atlas/use_cases/atlas_editions.py
+    - apps/codex_search/state/upload_ledger.jsonl
+    - education/0_start_here/README.md
+    - education/0_start_here/how_we_know/integration_waves.md
+    - education/0_start_here/how_we_know/reading_the_map.md
+    - education/0_start_here/how_we_know/status_words.md
+    - education/0_start_here/toys/01_the_first_mark.md
+    - education/0_start_here/toys/03_what_is_primitive.md
+    - education/0_start_here/toys/03b_the_flip_and_the_ladder.md
+    - education/0_start_here/toys/06_locally_fine_globally_stuck.md
+    - education/0_start_here/toys/07_witnessed_difference.md
+    - education/0_start_here/toys/07b_one_way_of_seeing.md
+    - education/0_start_here/toys/08_what_a_shadow_eats.md
+    - education/0_start_here/toys/10_what_a_rule_follower_can_do.md
+    - education/0_start_here/toys/11_stages_and_the_ledger.md
+    - education/0_start_here/toys/11b_smallest_alphabets.md
+    - education/0_start_here/toys/12_the_genesis_ladder.md
+    - education/0_start_here/toys/12b_a_language_for_saying_only_what_you_have.md
+    - education/0_start_here/toys/13_finite_quantum_next_door.md
+    - education/1_pregenesis_empty_mark/02_trial_record.md
+    - education/1_pregenesis_empty_mark/04_named_failure_modes.md
+    - education/1_pregenesis_empty_mark/README.md
+    - education/1_pregenesis_empty_mark/curriculum/README.md
+    - education/1_pregenesis_empty_mark/grammar/README.md
+    - education/1_pregenesis_empty_mark/rewriting/rewriting_strategies_pregen_wire.md
+    - education/2_symmetric_group_presentations/README.md
+    - education/2_symmetric_group_presentations/curriculum.md
+    - education/2_symmetric_group_presentations/levels/README.md
+    - education/2_symmetric_group_presentations/normal_forms/nf.derivation.obnf.yaml
+    - education/2_symmetric_group_presentations/normal_forms/nf.derivation.pdnf.yaml
+    - education/2_symmetric_group_presentations/normal_forms/nf.derivation.rpnf.yaml
+    - education/2_symmetric_group_presentations/normal_forms/nf.derivation.scnf.yaml
+    - education/2_symmetric_group_presentations/prompts/sn_prompt.md
+    - education/2_symmetric_group_presentations/sn.md
+    - education/2_symmetric_group_presentations/video/script.yaml
+    - education/3_minimal_symbol_systems/README.md
+    - education/3_minimal_symbol_systems/code/README.md
+    - education/3_minimal_symbol_systems/curriculum.md
+    - education/3_minimal_symbol_systems/domains/README.md
+    - education/3_minimal_symbol_systems/grammar/mssn.ebnf
+    - education/3_minimal_symbol_systems/levels/level_insert_38_symbol_ladder_and_transfinite_forms.md
+    - education/3_minimal_symbol_systems/normal_forms/nf.derivation.obnf.yaml
+    - education/3_minimal_symbol_systems/normal_forms/nf.derivation.scnf.yaml
+    - education/3_minimal_symbol_systems/normal_forms/nf.mssn.bqnf.yaml
+    - education/3_minimal_symbol_systems/normal_forms/nf.mssn.yaml
+    - education/3_minimal_symbol_systems/reading_guide.md
+    - education/4_genesis_primitives/README.md
+    - education/4_genesis_primitives/_docs/genesis_research_and_level_engine_synthesis.md
+    - education/4_genesis_primitives/_images/README.md
+    - education/4_genesis_primitives/archive/README.md
+    - education/4_genesis_primitives/archive/genesis_pre_2026-10-09.md
+    - education/4_genesis_primitives/code/README.md
+    - education/4_genesis_primitives/curriculum.md
+    - education/4_genesis_primitives/demos/README.md
+    - education/4_genesis_primitives/education_audit_2026-10-09.json
+    - education/4_genesis_primitives/genesis.md
+    - education/4_genesis_primitives/levels/level_00_presentation_void.md
+    - education/4_genesis_primitives/levels/level_01_external_admission_datum.md
+    - education/4_genesis_primitives/levels/level_02_primitive_difference_separation.md
+    - education/4_genesis_primitives/levels/level_03_judgment_form_arities.md
+    - education/4_genesis_primitives/levels/level_04_instance_admission.md
+    - education/4_genesis_primitives/levels/level_05_metatheoretic_regime_state.md
+    - education/4_genesis_primitives/levels/level_06_minimal_candidate_response.md
+    - education/4_genesis_primitives/levels/level_07_observational_context_profiles.md
+    - education/4_genesis_primitives/levels/level_08_structural_isomorphism_quotient.md
+    - education/4_genesis_primitives/levels/level_09_readings_branch_closure.md
+    - education/4_genesis_primitives/levels/level_100_open_horizon_claim_ledger.md
+    - education/4_genesis_primitives/levels/level_10_epistemic_quarantine.md
+    - education/4_genesis_primitives/levels/level_11_trace_algebra_confluence.md
+    - education/4_genesis_primitives/levels/level_12_deterministic_replay_export.md
+    - education/4_genesis_primitives/levels/level_13_primitive_passage_routing.md
+    - education/4_genesis_primitives/levels/level_14_search_exhaustion_gate.md
+    - education/4_genesis_primitives/levels/level_15_progress_licensing_contract.md
+    - education/4_genesis_primitives/levels/level_16_presentation_descent_coherence.md
+    - education/4_genesis_primitives/levels/level_17_digest_identity_compression.md
+    - education/4_genesis_primitives/levels/level_18_discrete_cochain_fencing.md
+    - education/4_genesis_primitives/levels/level_19_spectral_zeta_fencing.md
+    - education/4_genesis_primitives/levels/level_20_autopoietic_reflection_symmetry.md
+    - education/4_genesis_primitives/levels/level_21_combinatorial_simplex_ceiling.md
+    - education/4_genesis_primitives/levels/level_22_conservative_family_embedding.md
+    - education/4_genesis_primitives/levels/level_23_observer_descent_gluing.md
+    - education/4_genesis_primitives/levels/level_29_native_structure_separations.md
+    - education/4_genesis_primitives/levels/level_32_local_class_visibility_bounds.md
+    - education/4_genesis_primitives/levels/level_47_complex_pairs_no_signalling.md
+    - education/4_genesis_primitives/levels/level_55_no_signaling_marginal_bounds.md
+    - education/4_genesis_primitives/levels/level_65_quantum_gravity_bridge_commuting.md
+    - education/4_genesis_primitives/levels/level_66_signed_sum_character_refusal.md
+    - education/4_genesis_primitives/levels/level_80_scoped_authorization_invariants.md
+    - education/4_genesis_primitives/levels/level_93_compiler_preservation_translation.md
+    - education/4_genesis_primitives/normal_forms/nf.derivation.aonf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.apnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.ignf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.irnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.lsnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.obnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.pdnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.derivation.rpnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.epistemic.authority.yaml
+    - education/4_genesis_primitives/normal_forms/nf.epistemic.efnf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.epistemic.enf.yaml
+    - education/4_genesis_primitives/normal_forms/nf.evidence.provenance.yaml
+    - education/4_genesis_primitives/normal_forms/nf.runtime.mtnf.yaml
+    - education/4_genesis_primitives/primitives/README.md
+    - education/4_genesis_primitives/primitives/meta_theory_deep_research_report.md
+    - education/4_genesis_primitives/primitives/primitives_monograph.md
+    - education/4_genesis_primitives/reading_guide.md
+    - education/4_genesis_primitives/rewriting/rewriting_strategies_gen_wire.md
+    - education/4_genesis_primitives/source_crosswalk.md
+    - education/4_genesis_primitives/wdp_integration.md
+    - education/5_genesis_reading_notes/README.md
+    - education/5_genesis_reading_notes/code/h3_origin_main_5d948832.lstree
+    - education/5_genesis_reading_notes/genesis_ongoing.md
+    - education/5_genesis_reading_notes/normal_forms/nf.derivation.aonf.yaml
+    - education/5_genesis_reading_notes/normal_forms/nf.derivation.rpnf.yaml
+    - education/6_genesis_foundations/genesis_19L57G1.md
+    - education/6_genesis_foundations/genesis_ongoing.md
+    - education/6_genesis_foundations/this_repo.md
+    - education/8_witnessed_difference_programme/README.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_04_boundary_separation_contraction.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_05_retention_discrete_succession.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_06_finite_event_valuations.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_07_finite_probability_multiplicity.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_08_discrete_observer_layer.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_09_behavioral_quotients_finite_states.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_100_terminal_claim_ledger.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_10_observation_measurement_calibration.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_11_linear_sensing_projection.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_12_context_interference_state_spaces.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_13_self_reference_gaps_fixed_points.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_14_traceability_provenance_receipts.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_15_simplicial_branch.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_16_discrete_deformation_dynamics.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_17_semiring_coarse_graining.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_18_exact_rational_bounds.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_19_quantum_reconstruction_audit.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_20_finite_adequacy_continuum_limits.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_21_open_horizon_claim_ledger.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_22_genesis_to_wdp_bridges.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_23_sovereign_difference_grounding.md
+    - education/8_witnessed_difference_programme/curriculum/720_wdp_levels/scripts/lesson_720_24_balance_preserving_edits.md
+    - education/8_witnessed_difference_programme/domains/coda/README.md
+    - education/8_witnessed_difference_programme/domains/ddc/README.md
+    - education/8_witnessed_difference_programme/domains/prime/README.md
+    - education/8_witnessed_difference_programme/levels/README.md
+    - education/8_witnessed_difference_programme/levels/level_00_admitted_cut.md
+    - education/8_witnessed_difference_programme/levels/level_01_witness_function.md
+    - education/8_witnessed_difference_programme/levels/level_02_residuals_obstructions.md
+    - education/8_witnessed_difference_programme/levels/level_03_discrete_complex_cochains.md
+    - education/8_witnessed_difference_programme/levels/level_04_boundary_separation_contraction.md
+    - education/8_witnessed_difference_programme/levels/level_05_retention_discrete_succession.md
+    - education/8_witnessed_difference_programme/levels/level_06_finite_event_valuations.md
+    - education/8_witnessed_difference_programme/levels/level_07_finite_probability_multiplicity.md
+    - education/8_witnessed_difference_programme/levels/level_08_discrete_observer_layer.md
+    - education/8_witnessed_difference_programme/levels/level_09_behavioral_quotients_finite_states.md
+    - education/8_witnessed_difference_programme/levels/level_10_observation_measurement_calibration.md
+    - education/8_witnessed_difference_programme/levels/level_11_linear_sensing_projection.md
+    - education/8_witnessed_difference_programme/levels/level_12_context_interference_state_spaces.md
+    - education/8_witnessed_difference_programme/levels/level_13_self_reference_gaps_fixed_points.md
+    - education/8_witnessed_difference_programme/levels/level_14_traceability_provenance_receipts.md
+    - education/8_witnessed_difference_programme/levels/level_15_simplicial_branch.md
+    - education/8_witnessed_difference_programme/levels/level_16_discrete_deformation_dynamics.md
+    - education/8_witnessed_difference_programme/levels/level_17_semiring_coarse_graining.md
+    - education/8_witnessed_difference_programme/levels/level_18_exact_rational_bounds.md
+    - education/8_witnessed_difference_programme/levels/level_19_quantum_reconstruction_audit.md
+    - education/8_witnessed_difference_programme/levels/level_20_finite_adequacy_continuum_limits.md
+    - education/8_witnessed_difference_programme/levels/level_21_open_horizon_claim_ledger.md
+    - education/8_witnessed_difference_programme/levels/level_22_genesis_to_wdp_bridges.md
+    - education/8_witnessed_difference_programme/levels/level_23_sovereign_difference_grounding.md
+    - education/8_witnessed_difference_programme/normal_forms/README.md
+    - education/8_witnessed_difference_programme/normal_forms/nf.derivation.obnf.yaml
+    - education/8_witnessed_difference_programme/normal_forms/nf.derivation.pdnf.yaml
+    - education/8_witnessed_difference_programme/normal_forms/nf.derivation.scnf.yaml
+    - education/8_witnessed_difference_programme/reading_guide.md
+    - education/9_omega_engine_documentation/004_oepfp/00_current_source_map.md
+    - education/9_omega_engine_documentation/004_oepfp/README.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/00_quickstart_how_to_play.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/06_ten_useful_ways_to_play.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/07_all_ways_to_play_the_symbol_game.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/README.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/v2_modern_packet_iteration/sources.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/v3_l1_oracle_governor/how_to_play.md
+    - education/9_omega_engine_documentation/004_oepfp/_how_to_play/v3_l1_oracle_governor/sources.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/000_beginners/verified_route.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/100_novices/notebooks/lesson_100_07_lossless_wire_codecs.ipynb
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/100_novices/notebooks/lesson_100_16_the_token_frontier_concept.ipynb
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/100_novices/notebooks/lesson_100_21_building_a_model_adapter.ipynb
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/100_novices/notebooks/lesson_100_23_multi_turn_retraction_loop.ipynb
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/100_novices/verified_route.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/200_intermediates/verified_route.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/300_advanced/verified_route.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/400_researchers/verified_route.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/700_math/README.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/800_grammar/README.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/900_packets/README.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/900_packets/concepts/lesson_900_01_1_4_field_packet_envelope.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/900_packets/concepts/lesson_900_02_2_interactive_packet_fuzzer.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/900_packets/concepts/lesson_900_03_3_sealed_packets_tamper_evident_communication.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/README.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_01_section_4_local_green_global_red_lggr_boundary.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_03_2_why_layer_2_logit_masking_is_leaky.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_04_hott_identity_paths.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_05_1_what_happens_inside_transformer.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_06_topology50_proof_search.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_07_1_read_evidence_card_before_result.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_08_2_keep_datum_distinct_from_its_display.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_09_3_compute_finite_cycle_with_exact_fractions.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_10_4_submit_proposal_toy_host.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_11_5_declare_different_board.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/concepts/lesson_950_12_6_your_turn_change_one_declared_input.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/950_theory/curriculum_25_950.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/970_interactive_foundations/README.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/README.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/curriculum_125_master.md
+    - education/9_omega_engine_documentation/004_oepfp/curriculum/research_inventory.json
+    - education/9_omega_engine_documentation/004_oepfp/docs/00_master_synthesis_and_cartography.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/01_digest_and_canonical_serialization.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/02_surviving_ideas_ledger.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/06_prompt_packet_stage_synthesis.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/12_pr_review_and_verification_loop.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/14_release_checklist.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/16_numbered_prompt_roles_and_po035_play.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/17_runtime_ownership_and_replay.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/23_finite_qm_workflow_walkthrough.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/README.md
+    - education/9_omega_engine_documentation/004_oepfp/docs/pfp_pciv_eis_llms_deep_research_prompt.md
+    - education/9_omega_engine_documentation/004_oepfp/index.md
+    - education/9_omega_engine_documentation/004_oepfp/levels/curriculum_lesson_crosswalk.md
+    - education/9_omega_engine_documentation/004_oepfp/levels/meta_00_symbol_game_foundations.md
+    - education/9_omega_engine_documentation/004_oepfp/llms.txt
+    - education/9_omega_engine_documentation/004_oepfp/math/README.md
+    - education/9_omega_engine_documentation/004_oepfp/math/oesos_layers_index.md
+    - education/9_omega_engine_documentation/004_oepfp/rewriting/pfp_master_rewriting.md
+    - education/9_omega_engine_documentation/007_oelggr/00_current_source_map.md
+    - education/9_omega_engine_documentation/007_oelggr/README.md
+    - education/9_omega_engine_documentation/007_oelggr/curriculum/1010_cochain_obstructions_and_gaps/scripts/lesson_1010_01_cochain_obstructions.md
+    - education/9_omega_engine_documentation/007_oelggr/levels/level_05_finite_no_recovery_theorem.md
+    - education/9_omega_engine_documentation/007_oelggr/levels/level_06_nonlinear_aggregation_adjoint_probing.md
+    - education/9_omega_engine_documentation/008_oeop/00_current_source_map.md
+    - education/9_omega_engine_documentation/008_oeop/00_index.md
+    - education/9_omega_engine_documentation/008_oeop/README.md
+    - education/9_omega_engine_documentation/008_oeop/atlas/11_file_by_file_audit_ledger.md
+    - education/9_omega_engine_documentation/008_oeop/curriculum/900_was_operad_foundations/scripts/lesson_900_01_was_operadic_foundations.md
+    - education/9_omega_engine_documentation/008_oeop/curriculum/910_skill_multicategories/scripts/lesson_910_01_multicategories_and_skills.md
+    - education/9_omega_engine_documentation/008_oeop/mssn_learning_route.md
+    - education/9_omega_engine_documentation/008_oeop/normal_forms/nf.derivation.aonf.yaml
+    - education/9_omega_engine_documentation/009_oeeis/00_current_source_map.md
+    - education/9_omega_engine_documentation/009_oeeis/00_index.md
+    - education/9_omega_engine_documentation/009_oeeis/README.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/500_eis_overview/scripts/lesson_500_01_eis_architecture_overview.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/510_eis_anti_skills/scripts/lesson_510_01_anti_skills_and_mutation_gaps.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_00_innate_pharmacy_barriers.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_01_component_role_partitioning.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_02_fixture_polarity_and_near_misses.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_03_central_tolerance_and_thymus_gate.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_04_learned_guard_two_signal_activation.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_05_independent_observation_support_policy.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_06_provisional_custody_and_review_queue.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_07_clonal_selection_and_affinity.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_08_regulatory_supervision_and_anergy.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_09_external_admission_boundary.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/520_eis_levels/scripts/lesson_520_10_antimorphism_polarity_and_bounded_telemetry.md
+    - education/9_omega_engine_documentation/009_oeeis/curriculum/README.md
+    - education/9_omega_engine_documentation/010_oepciv/00_current_source_map.md
+    - education/9_omega_engine_documentation/010_oepciv/00_index.md
+    - education/9_omega_engine_documentation/010_oepciv/01_v10rc_system_design_and_integration.md
+    - education/9_omega_engine_documentation/010_oepciv/README.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/400_prompt_civ_foundations/scripts/lesson_400_00_substrate_and_packaging.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/400_prompt_civ_foundations/scripts/lesson_400_01_lineage_dag_and_causal_descent.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/400_prompt_civ_foundations/scripts/lesson_400_02_mutation_operators_and_forge.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/400_prompt_civ_foundations/scripts/lesson_400_03_lamarckian_retro_inheritance.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/410_selection_ranking_retrieval/scripts/lesson_410_04_pareto_selection_and_fitness.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/410_selection_ranking_retrieval/scripts/lesson_410_05_inverse_lineage_pagerank.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/410_selection_ranking_retrieval/scripts/lesson_410_06_precedent_retrieval_and_evaporation.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/420_population_reserves_persistence/scripts/lesson_420_07_ecological_reserves_and_population.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/420_population_reserves_persistence/scripts/lesson_420_08_lineage_taint_and_custody_invalidation.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/420_population_reserves_persistence/scripts/lesson_420_09_durable_event_log_and_persistence.md
+    - education/9_omega_engine_documentation/010_oepciv/curriculum/420_population_reserves_persistence/scripts/lesson_420_10_open_horizons_and_multi_island_ecology.md
+    - education/9_omega_engine_documentation/010_oepciv/normal_forms/nf.derivation.pdnf.yaml
+    - education/9_omega_engine_documentation/010_oepciv/normal_forms/nf.derivation.rpnf.yaml
+    - education/9_omega_engine_documentation/010_oepciv/normal_forms/nf.derivation.scnf.yaml
+    - education/9_omega_engine_documentation/011_oewoland/00_current_source_map.md
+    - education/9_omega_engine_documentation/011_oewoland/README.md
+    - education/9_omega_engine_documentation/011_oewoland/curriculum/1200_woland_retinue_swarm_foundations/scripts/lesson_1200_01_woland_dialectic_architecture.md
+    - education/9_omega_engine_documentation/011_oewoland/curriculum/1210_gauge_break_and_prosecution/scripts/lesson_1210_01_gauge_break_and_prosecution.md
+    - education/9_omega_engine_documentation/011_oewoland/curriculum/1250_woland_swarm_runtime/README.md
+    - education/9_omega_engine_documentation/011_oewoland/documentation/README.md
+    - education/9_omega_engine_documentation/011_oewoland/documentation/woland_swarm_runtime.md
+    - education/9_omega_engine_documentation/011_oewoland/documentation/woland_swarm_runtime_syllabus.md
+    - education/9_omega_engine_documentation/011_oewoland/llms.txt
+    - education/9_omega_engine_documentation/011_oewoland/omega_engine_woland_subsystem_hub.md
+    - education/9_omega_engine_documentation/012_oecogops/00_current_source_map.md
+    - education/9_omega_engine_documentation/012_oecogops/README.md
+    - education/9_omega_engine_documentation/012_oecogops/levels/README.md
+    - education/9_omega_engine_documentation/013_oegov/00_current_source_map.md
+    - education/9_omega_engine_documentation/013_oegov/00_index.md
+    - education/9_omega_engine_documentation/013_oegov/23_relational_contracts_and_governance.md
+    - education/9_omega_engine_documentation/013_oegov/README.md
+    - education/9_omega_engine_documentation/013_oegov/curriculum/1100_government_councils_foundations/concepts/lesson_1100_01_councils_and_lexicon.md
+    - education/9_omega_engine_documentation/013_oegov/curriculum/1100_government_councils_foundations/scripts/lesson_1100_01_councils_and_lexicon.md
+    - education/9_omega_engine_documentation/013_oegov/curriculum/1110_oeags_swarm_architecture/concepts/lesson_1110_01_oeags_swarm_architecture.md
+    - education/9_omega_engine_documentation/013_oegov/curriculum/1110_oeags_swarm_architecture/scripts/lesson_1110_01_oeags_swarm_architecture.md
+    - education/9_omega_engine_documentation/018_oeos/00_current_source_map.md
+    - education/9_omega_engine_documentation/018_oeos/00_index.md
+    - education/9_omega_engine_documentation/018_oeos/README.md
+    - education/9_omega_engine_documentation/018_oeos/_design_docs/04_oeos_ownership_and_reconciliation_audit.md
+    - education/9_omega_engine_documentation/018_oeos/_design_docs/README.md
+    - education/9_omega_engine_documentation/018_oeos/_design_docs/audits/audit_receipt.json
+    - education/9_omega_engine_documentation/018_oeos/_design_docs/audits/ownership_report.json
+    - education/9_omega_engine_documentation/018_oeos/_design_docs/audits/source_freeze.json
+    - education/9_omega_engine_documentation/018_oeos/omega_engine_operating_system_subsystem_hub.md
+    - education/9_omega_engine_documentation/019_oeops/00_current_source_map.md
+    - education/9_omega_engine_documentation/019_oeops/00_index.md
+    - education/9_omega_engine_documentation/019_oeops/README.md
+    - education/9_omega_engine_documentation/019_oeops/_design_docs/omega_engine_components.md
+    - education/IMPORT_PROVENANCE.json
+    - education/README.md
+    - experiments/README.md
+    - experiments/chalmers/README.md
+    - experiments/chalmers/code/python/check_unified_package.py
+    - experiments/chalmers/code/rust/README.md
+    - experiments/chalmers/docs/monograph_completion_plan.md
+    - experiments/chalmers/evidence/unified_lean4_receipt.json
+    - experiments/chalmers/evidence/unified_package_receipt.json
+    - experiments/chalmers/lean4/README.md
+    - experiments/chalmers/paper.md
+    - experiments/chalmers/paper_change_log.md
+    - experiments/chalmers/paper_claim_ledger.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/README.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/code/rust/tests/README.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/README.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/encounter_register.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/encounter_specification.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/evidence/README.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/review_findings.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/lean4/README.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/paper.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/paper_change_log.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/scripts/README.md
+    - experiments/classical_action_waves/code/rust/Cargo.toml.tfqm
+    - experiments/classical_action_waves/code/rust/build.rs
+    - experiments/classical_action_waves/docs/proof_artifacts/classical_action_review_checks.zip
+    - experiments/classical_action_waves/paper.md
+    - experiments/classical_action_waves/references.md
+    - experiments/classical_action_waves/source_map.yaml
+    - experiments/computation/from_u0_to_computation/README.md
+    - experiments/computation/from_u0_to_computation/paper_change_log.md
+    - experiments/computation/witnessed_difference_erasure/README.md
+    - experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json
+    - experiments/computation/witnessed_difference_erasure/paper_change_log.md
+    - experiments/finite_to_continuum/check_monograph.py
+    - experiments/finite_to_continuum/derivation_review_inventory.md
+    - experiments/finite_to_continuum/paper.md
+    - experiments/finite_to_continuum/paper_change_log.md
+    - experiments/finite_to_continuum/paper_claim_ledger.md
+    - experiments/finite_to_continuum/source_review.tsv
+    - experiments/finite_to_continuum/test_monograph.py
+    - experiments/general_relativity/002_constraint_closure_and_the_l1structure_of_physical_law/REGGE_WALK.md
+    - experiments/grade5_campaign/README.md
+    - experiments/grade5_campaign/next_15_targets.md
+    - experiments/hamilton_noether_sources/README.md
+    - experiments/hamilton_noether_sources/everett/double_slit_research_receipt.md
+    - experiments/hamilton_noether_sources/everett/review.md
+    - experiments/institutional_dark_age/README.md
+    - experiments/institutional_dark_age/derivations/CAND-03_constrained_observer_completion_hierarchy.md
+    - experiments/institutional_dark_age/derivations/WORKFLOW_VS_MATH_DEPENDENCIES.md
+    - experiments/institutional_dark_age/derivations/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md
+    - experiments/institutional_dark_age/derivations/cand-05_scoring_examples.md
+    - experiments/institutional_dark_age/harness/build_round1_substantive.ps1
+    - experiments/institutional_dark_age/harness/verify_all.ps1
+    - experiments/institutional_dark_age/paper_change_log.md
+    - experiments/institutional_dark_age/paper_claim_ledger.md
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-01_manifest.json
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-01_prompt.md
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-02_manifest.json
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-02_prompt.md
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-08_manifest.json
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-08_prompt.md
+    - experiments/institutional_dark_age/prompts_and_outputs/model_extracted_code_verbatim.md
+    - experiments/institutional_dark_age/receipts/SOURCE_MANIFEST.json
+    - experiments/institutional_knowledge_transfer/README.md
+    - experiments/institutional_knowledge_transfer/audit/adversary/claims.json
+    - experiments/institutional_knowledge_transfer/audit/adversary/js/replay.mjs
+    - experiments/institutional_knowledge_transfer/audit/applications/claims.json
+    - experiments/institutional_knowledge_transfer/audit/applications/inventory.json
+    - experiments/institutional_knowledge_transfer/audit/formal/claims.json
+    - experiments/institutional_knowledge_transfer/audit/lggr/sources.json
+    - experiments/institutional_knowledge_transfer/claims.yaml
+    - experiments/institutional_knowledge_transfer/knowledge_graph.json
+    - experiments/institutional_knowledge_transfer/python/validate.py
+    - experiments/institutional_knowledge_transfer/receipts/adversary.json
+    - experiments/institutional_knowledge_transfer/research_report.md
+    - experiments/institutional_knowledge_transfer/source_manifest.json
+    - experiments/institutional_knowledge_transfer/validation_report.json
+    - experiments/institutional_knowledge_transfer/visualization/map.html
+    - experiments/institutional_knowledge_transfer/visualization/viewer.html.in
+    - experiments/product_paper_ripper/aaronson_ambainis_proof_claim/1_README.md
+    - experiments/product_paper_ripper/aaronson_ambainis_proof_claim/2_dag.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/README.md
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/START_HERE.md
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/action_foundation_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/action_foundation_mapping_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/action_foundation_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/action_interaction_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/action_interaction_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/action_source_restoration_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/bibliography_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/bibliography_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/calibration_appendix_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/calibration_source_build_inputs.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/calibration_source_build_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/calibration_source_build_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/calibration_source_build_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/checkpoint_docs_revision.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/checkpoint_replay_recipes.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/connection_metric_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/connection_metric_verification_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/contact_citation_verification_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/contact_semantic_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/contact_semantic_verification_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/formal_bayes_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/formal_bayes_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/foundation_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/foundation_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/group_gravity_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/group_gravity_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/holonomy_evidence_refresh_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/holonomy_evidence_refresh_revision.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/holonomy_source_restoration_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/introduction_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/introduction_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/inventory_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/operator_source_restoration_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/paper_composition_verification_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/paper_intake.md
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/paper_intake_verification_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/reader_assembly_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/reader_assembly_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/regularization_anomaly_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/regularization_anomaly_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/renormalization_predictions_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/review_design_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/review_process_and_application_design.md
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/source_edition_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/source_edition_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/source_glyph_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/source_page_restoration_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/spectral_foundation_mapping_repository_check_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/spectral_foundation_mapping_revision_receipt.json
+    - experiments/product_paper_ripper/complete_and_unified_gauge_theory_with_gravity/spectral_foundation_repository_check_receipt.json
+    - experiments/product_paper_ripper/threads_simulation_and_consciousness/1_README.md
+    - experiments/product_paper_ripper/threads_simulation_and_consciousness/2_dag.json
+    - operations/cicd/gates.toml
+    - operations/cicd/local_ci/Dockerfile
+    atlas_refs:
+    - atlas/PROVENANCE.json
+    - atlas/README.md
+    - atlas/archive/010_pregenesis_to_minimal_symbol_systems/code/grammar/mssn.ebnf
+    - atlas/archive/010_pregenesis_to_minimal_symbol_systems/code/tests/test_release.py
+    - atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/code/grammar/mssn.ebnf
+    - atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/source_archive/000_mssn/paper_claim_ledger.md
+    - atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/source_archive/000_sn/paper.md
+    - atlas/archive/020_symmetric_groups_and_minimal_symbol_systems/source_archive/001_pregenesis_through_mssn/pregenesis_through_mssn.md
+    - atlas/archive/030_genesis/MANIFEST.sha256
+    - atlas/archive/030_genesis/code/tests/test_release.py
+    - atlas/archive/030_genesis/code/tests/test_source_audit.py
+    - atlas/archive/030_genesis/code/tests/test_sources.py
+    - atlas/archive/030_genesis/docs/sources/genesis_education.txt
+    - atlas/archive/030_genesis/docs/sources/genesis_readme.txt
+    - atlas/archive/030_genesis/docs/sources/pre_genesis/02_trial_record.txt
+    - atlas/archive/030_genesis/docs/sources/pre_genesis/04_named_failure_modes.txt
+    - atlas/archive/030_genesis/docs/sources/pre_genesis/readme.txt
+    - atlas/archive/030_genesis/paper.md
+    - atlas/archive/040_genesis_ongoing/ci/prose_watchlist.json
+    - atlas/archive/040_genesis_ongoing/meta/climbing/blindness.md
+    - atlas/archive/040_genesis_ongoing/meta/climbing/h1_cancellation/packet.md
+    - atlas/archive/040_genesis_ongoing/meta/climbing/rulings.md
+    - atlas/archive/040_genesis_ongoing/meta/review_log.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/PIN_DELTA.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/README.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/SHA256SUMS.txt
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/ci/prose_watchlist.json
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/meta/climbing/blindness.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/meta/climbing/h1_cancellation/packet.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/meta/climbing/rulings.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/meta/review/README.md
+    - atlas/archive/040_genesis_ongoing/pins/e38945d/meta/review_log.md
+    - atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/MANIFEST.sha256
+    - atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/SHA256SUMS
+    - atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/code/tests/test_release_integrity.py
+    - atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/verify_deposit.py
+    - atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/MANIFEST.sha256
+    - atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/SHA256SUMS
+    - atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/role_non_impersonation_and_authority_preservation_change_log.md
+    - atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/verify_deposit.py
+    - atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/docs/descriptions.md
+    - atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/pyproject.toml
+    - atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/tools/validate_release.py
+    - atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/013_operator_lifts_trace_metrics_and_representation_limits_2026-10-23.zip
+    - atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/MANIFEST.sha256
+    - atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/SHA256SUMS
+    - atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/pyproject.toml
+    - atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/verify_deposit.py
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/MANIFEST.sha256
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/SHA256SUMS
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/_support/history/previous_release.zip
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/_support/verification_results.json
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/constraint_regulation.zip
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/docs/descriptions.md
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/pyproject.toml
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/tools/validate_release.py
+    - atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/verify_deposit.py
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/MANIFEST.sha256
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/SHA256SUMS
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/MANIFEST.sha256
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/SHA256SUMS
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/before/tools/validate_release.py
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/doi_assignment_2026_10_23_23604797/published_bytes/observer_control.zip
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/history/previous_change_log.md
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/history/previous_release.zip
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/_support/verification_results.json
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/observer_control.zip
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/pyproject.toml
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/tools/validate_release.py
+    - atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/verify_deposit.py
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/MANIFEST.sha256
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/SHA256SUMS
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/MANIFEST.sha256
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/SHA256SUMS
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/before/tools/validate_release.py
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/doi_assignment_2026_10_23_23604900/published_bytes/operator_proposals.zip
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/history/previous_change_log.md
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/history/previous_release.zip
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/_support/verification_results.json
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.zip
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/pyproject.toml
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/tools/validate_release.py
+    - atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/verify_deposit.py
+    - atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems_2026-10-23.zip
+    - atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/MANIFEST.sha256
+    - atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md
+    - atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/SHA256SUMS
+    - atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/verify_deposit.py
+    - atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/MANIFEST.sha256
+    - atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/README.md
+    - atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/SHA256SUMS
+    - atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/g_finite_authority_and_non_terminal_computation_2026-10-23.zip
+    - atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/verify_deposit.py
+    - atlas/archive/070_pea/190_authority_firewall_and_verification_limits/authority_firewall_and_verification_limits_change_log.md
+    - atlas/archive/070_witnessed_difference_programme/CONTENTS.md
+    - atlas/archive/070_witnessed_difference_programme/QUADRANT_INDEX.md
+    - atlas/archive/070_witnessed_difference_programme/code/coda_application/README.md
+    - atlas/archive/070_witnessed_difference_programme/code/coda_application/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/code/coda_application/tests/adversarial/test_adv_arch_cli_packaging.py
+    - atlas/archive/070_witnessed_difference_programme/code/coda_application/tests/adversarial/test_adv_docs_claims.py
+    - atlas/archive/070_witnessed_difference_programme/code/derivation_controls/plan_qp_c2/derivation.md
+    - atlas/archive/070_witnessed_difference_programme/code/derivation_controls/plan_qp_c7/derivation.md
+    - atlas/archive/070_witnessed_difference_programme/code/joint_recovery/README.md
+    - atlas/archive/070_witnessed_difference_programme/code/observer_completion/delivered_sha256sums.txt
+    - atlas/archive/070_witnessed_difference_programme/code/observer_completion/repository_review.json
+    - atlas/archive/070_witnessed_difference_programme/code/tests/python/e2e_tests/test_manifests_and_artifacts.py
+    - atlas/archive/070_witnessed_difference_programme/contents.yaml
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/coda_prime_integration.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/current_claim_evidence.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/ddc_integration.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/descriptions.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology_verification.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/legacy_observer_inventory.json
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/question_preserving_encoding.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/wd2_quick_start.md
+    - atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/witnessed_reasoning_execution.md
+    - atlas/archive/070_witnessed_difference_programme/docs/02_requiring_derivation/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/coda.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/coda.tex
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/coda_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/code/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/coda_gtla_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/coda_cs_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/coda_fda_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/coda_foc_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/coda_or_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/coda_q_change_log.md.txt
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/docs/quick_start.md
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/test_deposit_tools.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone/MANIFEST.sha256
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone/SHA256SUMS
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone/pyproject.toml
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone/verify_deposit.py
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/MANIFEST.json
+    - atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_errata_20261008.md
+    - atlas/archive/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md
+    - atlas/archive/070_witnessed_difference_programme/docs/README.md
+    - atlas/archive/070_witnessed_difference_programme/evidence/genesis_owner_receipt.json
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/000_primitive_difference.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/010_cochains_and_vector_obstruction.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/020_retention_and_reaccess.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/030_observer_representations.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/040_observation_to_measurement.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/050_duration_and_finite_probability.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/060_bounded_history_sums.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/070_declared_u1_holonomy.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/080_claim_status_and_receipts.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/090_mutation_recovery_and_scope.ipynb
+    - atlas/archive/070_witnessed_difference_programme/jupyter_notebooks/supplements/100_trotter_cochain_extinction.ipynb
+    - atlas/archive/070_witnessed_difference_programme/lean4/VERIFICATION.md
+    - atlas/archive/070_witnessed_difference_programme/scripts/export_reading_sections.py
+    - atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme.md
+    - atlas/archive/070_witnessed_difference_programme/witnessed_difference_programme_change_log.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/LICENSE
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/README.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/TEST_READY.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/code/README.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/code/replay.py
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/code/tests/test_fault_injection_guards.py
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/code/tests/test_republication_review_regressions.py
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/code/verify_certificate.py
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/dist/projection_obstruction_v6.9.26.zip
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.tex
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/publication_revision.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/quick_start.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/release_review.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/jupyter_notebooks/00_enter_po000.ipynb
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/jupyter_notebooks/reviewer_projection_obstruction.ipynb
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.tex
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction_change_log.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.md
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/pyproject.toml
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/scripts/build_enter_notebook.py
+    - atlas/archive/080_projection_obstruction/010_projection_obstruction/verify_deposit.py
+    - atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/code/tests/test_release_routes.py
+    - atlas/archive/080_projection_obstruction/020_coordinate_wise_additivity/pyproject.toml
+    - atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/030_m_compatible_gauge_classification/pyproject.toml
+    - atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/docs/validation_receipt.json
+    - atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/pyproject.toml
+    - atlas/archive/080_projection_obstruction/040_so_k_invariant_gauge_classification/so_k_invariant_gauge_classification_change_log.md
+    - atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/050_vector_and_quantum_observer_geometries/pyproject.toml
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/LICENSE
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/README.md
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_pr_review.json
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent.tex
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent_change_log.md
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/covering_edge_descent_to_functorial_presheaves.md
+    - atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/pyproject.toml
+    - atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/README.md
+    - atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/code/tests/test_release_contract.py
+    - atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/docs/release_receipt_2026-10-10.json
+    - atlas/archive/080_projection_obstruction/070_higher_cell_cochain_projection_and_retraction_dynamics/docs/residual_error_budget/verification.txt
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/LICENSE
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/MANIFEST.sha256
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/README.md
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.tex
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/jupyter_notebooks/001_reviewer_adaptive_quantum.ipynb
+    - atlas/archive/080_projection_obstruction/080_certified_adaptive_quantum_dynamics/verify_deposit.py
+    - atlas/archive/080_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/SHA256SUMS
+    - atlas/archive/080_projection_obstruction/090_zero_container_relational_spacetime_and_witness_holonomy/pyproject.toml
+    - atlas/archive/080_simplex_normal_forms_source/atlas/archive/01-claim-discipline-and-five-regimes.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/archive/02-classical-relational-normal-forms.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/archive/03-change-boundary-quotient-and-evidence.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/archive/04-observation-authority-and-refusal.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/archive/05-representation-compilation-and-derivation.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/archive/07-studio-ir-and-recorded-evidence.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/atlas.md
+    - atlas/archive/080_simplex_normal_forms_source/code/python/normal_forms/catalog_inventory.py
+    - atlas/archive/080_simplex_normal_forms_source/code/python/normal_forms/domain/nf_domain_index.py
+    - atlas/archive/080_simplex_normal_forms_source/code/python/pyproject.toml
+    - atlas/archive/080_simplex_normal_forms_source/code/tests/test_normal_forms.py
+    - atlas/archive/080_simplex_normal_forms_source/dag/derivations/corpus/02-change/nodes.json
+    - atlas/archive/080_simplex_normal_forms_source/dag/derivations/corpus/03-observation/nodes.json
+    - atlas/archive/080_simplex_normal_forms_source/dag/derivations/corpus/09-docs/nodes.json
+    - atlas/archive/090_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/docs/descriptions.md
+    - atlas/archive/090_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/tools/validate_release.py
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/MANIFEST.sha256
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/README.md
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/SHA256SUMS
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/code/relational_reasoning_and_rsi_impossibility.egg-info/SOURCES.txt
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/baseline_inventory.json
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/verification.json
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/verify.py
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/reading_guide.md
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_change_log.md
+    - atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/verify_deposit.py
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/MANIFEST.sha256
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/README.md
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/SHA256SUMS
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/precursor_change_log.md
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_consolidation.json
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_consolidation.md
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/projection/033_certified_adaptive_quantum_dynamics.md
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_inputs/correction_review/projection/projection_obstruction.md
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/SHA256SUMS
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_8_review/source_inventory.json
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/source_lineage.json
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/v1_5_review_sources.json
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/pyproject.toml
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/reading_guide.md
+    - atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/verify_deposit.py
+    - atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/002_institutions_that_can_know_2026-10-23.zip
+    - atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/MANIFEST.sha256
+    - atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/SHA256SUMS
+    - atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/docs/000_quick_start.md
+    - atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/docs/source_custody.json
+    - atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/reading_guide.md
+    - atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/LICENSE
+    - atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/MANIFEST.sha256
+    - atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/SHA256SUMS
+    - atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/reading_guide.md
+    - atlas/archive/100_cognitive_warfare/050_institutional_knowledge_and_witnessed_difference/README.md
+    - atlas/archive/100_cognitive_warfare/050_institutional_knowledge_and_witnessed_difference/sources/proof_knowledge_obligations_mvp_implemented.md
+    - atlas/archive/100_cognitive_warfare/060_cognitive_warfare_and_optimization/README.md
+    - atlas/archive/100_cognitive_warfare/060_cognitive_warfare_and_optimization/dag.json
+    - atlas/archive/100_cognitive_warfare/060_cognitive_warfare_and_optimization/dag.md
+    - atlas/archive/100_cognitive_warfare/070_uncertainty_abstraction_and_observer_limits/README.md
+    - atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/README.md
+    - atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/README.md
+    - atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/README.md
+    - atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/editions/0.2/README.md
+    - atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/paper.md
+    - atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/sources/README.md
+    - atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity/v0.2/process_witness_separation.md
+    - atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/README.md
+    - atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/anomalon_pedagogy_strategy.md
+    - atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/paper.md
+    - atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md
+    - atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/README.md
+    - atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/v0.2/suppression_detection.md
+    - atlas/archive/100_cognitive_warfare/130_witnessed_constraint_guided_repair/readme.md
+    - atlas/archive/100_cognitive_warfare/130_witnessed_constraint_guided_repair/sources/levin-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md
+    - atlas/archive/100_cognitive_warfare/140_same_assertion_benchmark/README.md
+    - atlas/archive/100_cognitive_warfare/150_evaluation_authority_separation/README.md
+    - atlas/archive/100_cognitive_warfare/170_documents/README.md
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_22_embedded_limits/README.md
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_contextual_review/supplied_packet/source_inventory.json
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_contextual_review/verification_logs/cold_original_seal.json
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_institutions/source_custody.json
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_institutions/supplied_packet/manifest.sha256
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/before_hashes.json
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/historical_release/v1.2.2_000_relational_reasoning_and_rsi_impossibility_2026-10-23.zip
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/pasted_review.txt
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/supplied_packet/source_receipt.json
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/supplied_packet/verify_deposit.log
+    - atlas/archive/100_cognitive_warfare/180_research/2026_10_23_rsi_review/verification_logs/update_documents.py
+    - atlas/archive/100_cognitive_warfare/180_research/2026_11_12_container_review/README.md
+    - atlas/archive/100_cognitive_warfare/180_research/2026_11_12_container_review/return_to_chatgpt.md
+    - atlas/archive/100_cognitive_warfare/180_research/2026_11_12_container_review/sources/remote_snapshot.json
+    - atlas/archive/100_cognitive_warfare/180_research/2026_11_12_container_review/sources/source_manifest.json
+    - atlas/archive/100_cognitive_warfare/README.md
+    - atlas/archive/100_cognitive_warfare/checking_a_chain_of_assertions.md
+    - atlas/archive/100_cognitive_warfare/locating_a_stalled_correction.md
+    - atlas/archive/100_cognitive_warfare/papers_009_011.md
+    - atlas/archive/100_cognitive_warfare/papers_013_014.md
+    - atlas/archive/100_cognitive_warfare/proposal_sources.md
+    - atlas/archive/100_cognitive_warfare/reading_guide.md
+    - atlas/archive/100_cognitive_warfare/rsi_and_bell_packages.md
+    - atlas/archive/100_cognitive_warfare/rsi_and_bell_reading.md
+    - atlas/archive/100_cognitive_warfare/rsi_large_archives.md
+    - atlas/archive/100_cognitive_warfare/synthesis/handoff.md
+    - atlas/archive/100_cognitive_warfare/synthesis/handoff.pdf
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/MANIFEST.sha256
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/SHA256SUMS
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/docs/claim_code_map.yaml
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_change_log.md
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/pyproject.toml
+    - atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/verify_deposit.py
+    - atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/MANIFEST.sha256
+    - atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/SHA256SUMS
+    - atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/pyproject.toml
+    - atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/verify_deposit.py
+    - atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/MANIFEST.sha256
+    - atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/SHA256SUMS
+    - atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/code/tests/test_notebooks.py
+    - atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/code/tests/test_release_contracts.py
+    - atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/pyproject.toml
+    - atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/verify_deposit.py
+    - atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/MANIFEST.sha256
+    - atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/SHA256SUMS
+    - atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/pyproject.toml
+    - atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/verify_deposit.py
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/MANIFEST.sha256
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/SHA256SUMS
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/code/test_release_verification.py
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lean4/PROVENANCE.md
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.tex
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_change_log.md
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/tools/sync_metadata.py
+    - atlas/archive/100_lggr/050_lggr_v_local_green_global_red/verify_deposit.py
+    - atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/MANIFEST.sha256
+    - atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/SHA256SUMS
+    - atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/code/tests/test_release_surface.py
+    - atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_change_log.md
+    - atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/pyproject.toml
+    - atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/verify_deposit.py
+    - atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/pyproject.toml
+    - atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/pyproject.toml
+    - atlas/archive/100_lggr/local_green_global_red_monograph_index.md
+    - atlas/archive/quantum_like_files/finite_quantum_mechanics.md
+    - atlas/archive/quantum_like_files/finite_quantum_mechanics_claim_ledger.md
+    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/README.md
+    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/RECOVERY_NOTES.md
+    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/original/computability_carrier_candidates.json
+    - atlas/archive/quantum_like_files/fsp/docs/hamiltonian_origin.md
+    - atlas/archive/quantum_like_files/fsp/the_problem_of_the_fermion_sign_claim_ledger.md
+    - atlas/archive/quantum_like_files/majorana/docs/majorana_problem_overview.md
+    - atlas/archive/quantum_like_files/mub6/artifacts/mub6_finite_corner_20261011_receipt.json
+    - atlas/archive/quantum_like_files/mub6/completion_supplement.md
+    - atlas/archive/quantum_like_files/mub6/research/finite_corner_and_minor_20261011.md
+    - atlas/archive/quantum_like_files/mub6/research/mub6_review_and_next_derivation.md
+    - atlas/archive/quantum_like_files/mub6/research/next_five_derivations_20261015.md
+    - atlas/archive/quantum_like_files/mub6/scripts/verify_publication.py
+    - atlas/atlas.md
+    - atlas/atlas_change_log.md
+    - atlas/atlas_claim_ledger.md
+    - atlas/atlas_claim_map.yaml
+    - atlas/derivation_files.tsv
+    - atlas/reconstruction_map.html
+    - atlas/reconstruction_open.tsv
+    - atlas/reconstruction_steps.tsv
+    - atlas/reconstruction_tfqm.tsv
+    - atlas/tfqm_migration.md
+    governance_refs:
+    - governance/lean4/AuthIncompleteness.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/Core.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/DirectTM.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/Externality.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/GlobalLift.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/MathlibBridge.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/PDBridge.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/PDModels.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/Replay.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/TapeControl.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/TapeTransition.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/Terminal.contract.score.yaml
+    - governance/lean4/AuthIncompleteness/TokenCode.contract.score.yaml
+    - governance/lean4/BornEffectValuation.contract.score.yaml
+    - governance/lean4/BornGaussRat.contract.score.yaml
+    - governance/lean4/BornHermitianCarrier.contract.score.yaml
+    - governance/lean4/BornHermitianPsdDecomposition.contract.score.yaml
+    - governance/lean4/BornHermitianTraceRepresentation.contract.score.yaml
+    - governance/lean4/BornLinearExtension.contract.score.yaml
+    - governance/lean4/CHSHNormAdmission.contract.score.yaml
+    - governance/lean4/FiniteWignerKernel.contract.score.yaml
+    - governance/lean4/FiniteWignerSimilarity.contract.score.yaml
+    - governance/lean4/FiniteWignerTheorem.contract.score.yaml
+    - governance/lean4/PhaseBlindFiber.contract.score.yaml
+    - governance/lean4/SectorFormHermitian.contract.score.yaml
+    - governance/lean4/tfqm/AdmissionFloor.contract.score.yaml
+    - governance/lean4/tfqm/BornMatrixCarrier.contract.score.yaml
+    - governance/lean4/tfqm/BornPsdDecomposition.contract.score.yaml
+    - governance/lean4/tfqm/BornRationalSphereObstruction.contract.score.yaml
+    - governance/lean4/tfqm/BornTraceRepresentation.contract.score.yaml
+    - governance/lean4/tfqm/ChainRetraction.contract.score.yaml
+    - governance/lean4/tfqm/CollapseBarrier.contract.score.yaml
+    - governance/lean4/tfqm/ComplexFieldSelection.contract.score.yaml
+    - governance/lean4/tfqm/DemandAccounting.contract.score.yaml
+    - governance/lean4/tfqm/DiscreteTimeStoneSpec.contract.score.yaml
+    - governance/lean4/tfqm/FreeMonoidNoniso.contract.score.yaml
+    - governance/lean4/tfqm/GaussRatAutomorphisms.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftCompletion.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftComplexCarrier.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftFiniteTower.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftIntrinsicUniformity.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftL2Model.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftOperators.contract.score.yaml
+    - governance/lean4/tfqm/HilbertLiftRationalUniformity.contract.score.yaml
+    - governance/lean4/tfqm/HistoryReport.contract.score.yaml
+    - governance/lean4/tfqm/InertDiamond.contract.score.yaml
+    - governance/lean4/tfqm/ObligationMonoid.contract.score.yaml
+    - governance/lean4/tfqm/OldImageInjective.contract.score.yaml
+    - governance/lean4/tfqm/PregenConstructive.contract.score.yaml
+    - governance/lean4/tfqm/PrimdiffAxioms.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaries.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope01.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope02.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope03.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope04.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope05.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope06.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope07.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope08.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope09.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope10.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope11.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope12.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope13.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope14.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope15.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope16.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope17.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope18.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope19.contract.score.yaml
+    - governance/lean4/tfqm/PromptBornBoundaryScope20.contract.score.yaml
+    - governance/lean4/tfqm/PromptGenesisImplementation.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope01.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope02.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope03.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope04.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope05.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope06.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope07.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope08.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope09.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope10.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope11.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope12.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope13.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope14.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope15.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope16.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope17.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope18.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope19.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1ImportScope20.contract.score.yaml
+    - governance/lean4/tfqm/PromptL1Imports.contract.score.yaml
+    - governance/lean4/tfqm/RealificationJ.contract.score.yaml
+    - governance/lean4/tfqm/RefineSeparates.contract.score.yaml
+    - governance/lean4/tfqm/ResidualSectorWeights.contract.score.yaml
+    - governance/lean4/tfqm/RootDiffStructure.contract.score.yaml
+    - governance/lean4/tfqm/SectorFormUniqueness.contract.score.yaml
+    - governance/lean4/tfqm/SixOperations.contract.score.yaml
+    - governance/lean4/tfqm/SnCarrierPfp.contract.score.yaml
+    - governance/lean4/tfqm/SnOffImageRefusal.contract.score.yaml
+    - governance/lean4/tfqm/U1CauchyCircleCompletion.contract.score.yaml
+    - governance/lean4/tfqm/U1CayleyProjectiveCircle.contract.score.yaml
+    - governance/lean4/tfqm/U1ChebyshevCauchyBridge.contract.score.yaml
+    - governance/lean4/tfqm/U1CyclotomicTorsionTower.contract.score.yaml
+    - governance/lean4/tfqm/U1PhaseSynthesis.contract.score.yaml
+    - governance/lean4/tfqm/U1PowerMapInjectivity.contract.score.yaml
+    - governance/lean4/tfqm/U1PythagoreanObstruction.contract.score.yaml
+    - governance/lean4/tfqm/U1QuadraticTowerAndCayleyStone.contract.score.yaml
+    - governance/lean4/tfqm/U1SelectorSegment.contract.score.yaml
+    - governance/lean4/tfqm/VarietyFisher.contract.score.yaml
+    - governance/lean4/tfqm/WdpBridgeObligations.contract.score.yaml
+    - governance/lean4/tfqm/WdpDegree1Window.contract.score.yaml
+    - governance/lean4/tfqm/WdpDiagnosticRouting.contract.score.yaml
+    - governance/lean4/tfqm/WdpGrowthNoRepair.contract.score.yaml
+    - governance/lean4/tfqm/WdpProtectedQuestions.contract.score.yaml
+    - governance/lean4/tfqm/WdpQuotientSequence.contract.score.yaml
+    - governance/lean4/tfqm/lakefile.contract.score.yaml
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+    - governance/rust/records/src/auth_incompleteness/carrier_candidates.rs/record.contract.score.yaml
+    - governance/rust/records/src/auth_incompleteness/lib.rs/record.contract.score.yaml
+    - governance/rust/records/src/auth_incompleteness/main.rs/record.contract.score.yaml
+    - governance/rust/records/src/auth_incompleteness/replay_packet.rs/record.contract.score.yaml
+    - governance/rust/records/src/auth_incompleteness/strict_json.rs/record.contract.score.yaml
+    - governance/rust/records/src/auth_incompleteness/tests/carrier_candidates.rs/record.contract.score.yaml
+    - governance/rust/records/src/auth_incompleteness/tests/replay_packet.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/born_boundary_exact.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/born_boundary_exact.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/complex_selection.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/born_boundary_exact_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/born_boundary_exact_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/genesis_impl_exact_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/genesis_impl_exact_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/l1_import_exact_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/l1_import_exact_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_admission_floor_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_admission_floor_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_chain_retraction_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_chain_retraction_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_collapse_barrier_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_collapse_barrier_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_demand_accounting_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_demand_accounting_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_free_monoid_noniso_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_free_monoid_noniso_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_history_report_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_history_report_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_inert_diamond_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_inert_diamond_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_obligation_monoid_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_obligation_monoid_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_old_image_injective_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_old_image_injective_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_phase_blind_fiber_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_phase_blind_fiber_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_pregen_constructive_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_pregen_constructive_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_primdiff_axioms_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_primdiff_axioms_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_realification_j_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_realification_j_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_refine_separates_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_refine_separates_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_residual_sector_weights_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_residual_sector_weights_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_root_diff_structure_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_root_diff_structure_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_six_operations_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_six_operations_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_sn_carrier_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_sn_carrier_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_sn_off_image_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_sn_off_image_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_u1_selector_segment_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_u1_selector_segment_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_degree1_window_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_degree1_window_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_protected_questions_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_protected_questions_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/genesis_impl_exact.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/genesis_impl_exact.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/l1_import_exact.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/l1_import_exact.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/lib.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/lib.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/operational_filters.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/operational_filters.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/operational_independence.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/operational_independence.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/operational_tomography.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/operational_tomography.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_admission_floor.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_admission_floor.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_chain_retraction.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_chain_retraction.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_collapse_barrier.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_collapse_barrier.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_demand_accounting.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_demand_accounting.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_free_monoid_noniso.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_free_monoid_noniso.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_history_report.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_history_report.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_inert_diamond.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_inert_diamond.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_obligation_monoid.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_obligation_monoid.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_old_image_injective.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_old_image_injective.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_phase_blind_fiber.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_phase_blind_fiber.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_pregen_constructive.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_pregen_constructive.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_primdiff_axioms.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_primdiff_axioms.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_realification_j.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_realification_j.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_refine_separates.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_refine_separates.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_residual_sector_weights.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_residual_sector_weights.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_root_diff_structure.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_root_diff_structure.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_six_operations.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_six_operations.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_sn_carrier.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_sn_carrier.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_sn_off_image.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_sn_off_image.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_u1_selector_segment.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_u1_selector_segment.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_bridge_obligations.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_bridge_obligations.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_degree1_window.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_degree1_window.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_diagnostic_routing.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_diagnostic_routing.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_growth_no_repair.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_growth_no_repair.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_protected_questions.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_protected_questions.rs/record.doc.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_quotient_sequence.rs/record.contract.score.yaml
+    - governance/rust/records/src/finite_probability/pfp_wdp_quotient_sequence.rs/record.doc.yaml
+    - governance/rust/records/src/governance/src/bin/governance-check.rs/record.contract.score.yaml
+    - governance/rust/records/src/least_action_replay/bin.rs/record.contract.score.yaml
+    - governance/rust/records/src/least_action_replay/lib.rs/record.contract.score.yaml
+    - governance/rust/records/src/quantum_physics/src/born_effect_valuation.rs/record.doc.yaml
+    - governance/rust/records/src/quantum_physics/src/born_hermitian_valuation.rs/record.doc.yaml
+    - governance/rust/records/src/quantum_physics/src/discrete_time_stone.rs/record.doc.yaml
+    - governance/rust/records/src/quantum_physics/src/finite_wigner.rs/record.doc.yaml
+    - governance/rust/records/src/quantum_physics/src/hilbert_lift_completion.rs/record.doc.yaml
+    - governance/rust/records/src/quantum_physics/src/inner_product_uniqueness.rs/record.doc.yaml
+    - governance/rust/records/src/quantum_physics/src/u1_phase_completion.rs/record.doc.yaml
+    - governance/rust/records/src/variety_fisher/lib.rs/record.contract.score.yaml
+    - governance/rust/records/src/variety_fisher/tests/fisher_q_identities.rs/record.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/born_effect_valuation.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/born_hermitian_valuation.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/discrete_time_stone.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/finite_wigner.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/hilbert_lift_completion.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/inner_product_uniqueness.contract.score.yaml
+    - governance/rust/retired/absent_subjects/src/quantum_physics/src/u1_phase_completion.contract.score.yaml
+  staleness_diffs: []
+  targeted_test_status:
+  - test: checks_g09::test_dag_scope_counts
+    status: PASSING_EXACT_PARITY
+  deletion_safety_note: DO NOT DELETE. Strictly asserted by checks_g09::test_dag_scope_counts.
+- path: dag/build_dag_inputs.json
+  size_bytes: 174855
+  sha256: 9a24a9db8e4a3d1428f2d59af21c341236e91468791744dffc898e9d05b9ac49
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: 'Legacy partial-rebuild inputs for checks_g03::build_dag (CONTRIBUTING.md warns: use --check only)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 2
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g03/src/bin/build_dag.rs
+    - code/rust/src/checks/checks_g03/src/build_dag.rs
+    python_apps_and_ci: []
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - Partial rebuild snapshot; CONTRIBUTING.md forbids running build_dag without --check
+  targeted_test_status:
+  - test: checks_g03::test_build_dag
+    status: READ_BY_TEST
+  deletion_safety_note: DO NOT DELETE. Read by checks_g03::build_dag and test_build_dag.
+- path: dag/codex_spine.json
+  size_bytes: 111256
+  sha256: f412e0415c8de13246664fec9006a1df03a0d2ea921918abe6dfc14ded450a09
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: Codex spine rung/band taxonomy (7 rungs R1..R7, 7 bands B-*, 3,401 node assignments)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 16
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g03/src/bin/next_owed.rs
+    - code/rust/src/checks/checks_g03/src/bin/terms_ledger.rs
+    - code/rust/src/checks/checks_g03/src/next_owed.rs
+    - code/rust/src/checks/checks_g03/src/terms_ledger.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m10.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m2.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m4.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs
+    - code/rust/src/checks/checks_g03/tests/test_snf_retirement_m7.rs
+    python_apps_and_ci:
+    - apps/codex_reader/ingest/infrastructure/dag_acl_parser.py
+    - apps/codex_reader/ingest/infrastructure/snapshot_parser_adapter.py
+    - apps/codex_reader/sql/migrations/0001_codex_reader_schema.sql
+    - apps/codex_search/atlas/domain/services/edition_rules.py
+    - apps/codex_search/atlas/use_cases/atlas_editions.py
+    atlas_refs:
+    - atlas/archive/GENESIS.md
+    - atlas/derivation_files.tsv
+    - atlas/reconstruction_map.html
+    governance_refs: []
+  staleness_diffs: []
+  targeted_test_status:
+  - test: checks_g03::test_terms_ledger
+    status: CONSUMED_LIVE (test hardcodes older ledger snapshot)
+  - test: checks_g08::codex_spine
+    status: CONSUMED_LIVE
+  deletion_safety_note: DO NOT DELETE. Active spine map consumed by checks_g03, checks_g08, apps/codex_reader, apps/codex_search.
+- path: dag/derivation_dag.json
+  size_bytes: 16915881
+  sha256: 30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: Master derivation DAG (4,787 nodes, 11,166 edges, 958 Lean modules, 22,977 theorems, 116 terms_catalog entries)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 80
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs
+    - code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs
+    - code/rust/src/checks/checks_g02/tests/test_lean_receipts.rs
+    - code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs
+    - code/rust/src/checks/checks_g03/src/bin/build_dag.rs
+    - code/rust/src/checks/checks_g03/src/bin/migrate_dag_to_rust_checks.rs
+    - code/rust/src/checks/checks_g03/src/bin/next_owed.rs
+    - code/rust/src/checks/checks_g03/src/bin/terms_ledger.rs
+    - code/rust/src/checks/checks_g03/src/bin/validate_derivation_dag.rs
+    - code/rust/src/checks/checks_g03/src/build_dag.rs
+    - code/rust/src/checks/checks_g03/src/claim_terms.rs
+    - code/rust/src/checks/checks_g03/src/migrate_rust_checks.rs
+    python_apps_and_ci:
+    - apps/codex_reader/README.md
+    - apps/codex_reader/ingest/infrastructure/dag_acl_parser.py
+    - apps/codex_reader/ingest/infrastructure/snapshot_parser_adapter.py
+    - apps/codex_reader/ingest/tests/unit/test_domain_and_acl.py
+    - apps/codex_reader/web/src/presentation/layout/AppShell.tsx
+    - apps/codex_search/atlas/domain/services/edition_rules.py
+    - apps/codex_search/atlas/domain/services/markdown_parser.py
+    - apps/codex_search/atlas/test_omega_memory.py
+    - apps/codex_search/atlas/test_packet_first.py
+    - apps/codex_search/atlas/use_cases/atlas_editions.py
+    - apps/codex_search/atlas/use_cases/export_snapshot.py
+    - education/0_start_here/how_we_know/integration_waves.md
+    - education/0_start_here/how_we_know/reading_the_map.md
+    - education/0_start_here/toys/01_the_first_mark.md
+    - education/0_start_here/toys/02_two_things_no_names.md
+    - education/0_start_here/toys/02b_the_mirror.md
+    - education/0_start_here/toys/03_what_is_primitive.md
+    - education/0_start_here/toys/03b_the_flip_and_the_ladder.md
+    - education/0_start_here/toys/04_the_sign_character.md
+    - education/0_start_here/toys/05_what_you_may_forget.md
+    - education/0_start_here/toys/05b_keeping_and_refusing.md
+    - education/0_start_here/toys/06_locally_fine_globally_stuck.md
+    - education/0_start_here/toys/07b_one_way_of_seeing.md
+    - education/0_start_here/toys/08_what_a_shadow_eats.md
+    - education/0_start_here/toys/13_finite_quantum_next_door.md
+    - experiments/README.md
+    - experiments/chalmers/README.md
+    - experiments/chalmers/docs/monograph_completion_plan.md
+    - experiments/chalmers/paper_change_log.md
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md
+    - experiments/classical_action_waves/references.md
+    - experiments/classical_action_waves/source_map.yaml
+    - experiments/computation/computation_proofs.md
+    - experiments/computation/from_u0_to_computation/README.md
+    - experiments/computation/from_u0_to_computation/code/dag_computation_census.py
+    - experiments/computation/from_u0_to_computation/evidence/dag_computation_census.json
+    - experiments/computation/from_u0_to_computation/packets/from_u0_to_computation_packet.json
+    - experiments/computation/from_u0_to_computation/packets/owe_51_packet.json
+    - experiments/computation/from_u0_to_computation/paper.md
+    - experiments/computation/from_u0_to_computation/paper_change_log.md
+    - experiments/computation/from_u0_to_computation/paper_claim_ledger.md
+    - experiments/computation/from_u0_to_computation/sources/computation_proofs.md
+    - experiments/computation/from_u0_to_computation/sources/p_vs_np_and_eth_from_genesis.md
+    - experiments/computation/from_u0_to_computation/sources/perplexity_p_np_2026_11_23_receipt.md
+    - experiments/computation/p_vs_np_and_eth_from_genesis.md
+    - experiments/computation/witnessed_difference_erasure/README.md
+    - experiments/computation/witnessed_difference_erasure/packets/owe_4264_auth_packet.json
+    - experiments/computation/witnessed_difference_erasure/packets/owe_51_packet.json
+    - experiments/computation/witnessed_difference_erasure/paper_change_log.md
+    - experiments/finite_to_continuum/check_monograph.py
+    - experiments/finite_to_continuum/derivation_review_inventory.md
+    - experiments/finite_to_continuum/paper.md
+    - experiments/finite_to_continuum/paper_claim_ledger.md
+    - experiments/finite_to_continuum/test_monograph.py
+    - experiments/grade5_campaign/__main__.py
+    - experiments/grade5_campaign/test_authority.py
+    - experiments/grade5_campaign/test_versions.py
+    - experiments/hamilton_noether_sources/everett/review_2026-11-02.md
+    - experiments/institutional_dark_age/RETURN_REPORT.md
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-01_prompt.md
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-02_prompt.md
+    - experiments/institutional_dark_age/prompts_and_outputs/AST-08_prompt.md
+    - experiments/institutional_dark_age/receipts/promotion/execution.json
+    - experiments/institutional_knowledge_transfer/audit/lggr/python/audit_sources.py
+    - experiments/institutional_knowledge_transfer/audit/lggr/raw_dependencies.json
+    - experiments/institutional_knowledge_transfer/audit/lggr/sources.json
+    - experiments/institutional_knowledge_transfer/knowledge_graph.json
+    - experiments/institutional_knowledge_transfer/python/build_graph.py
+    - experiments/institutional_knowledge_transfer/python/editions.py
+    - experiments/institutional_knowledge_transfer/python/provenance.py
+    - experiments/institutional_knowledge_transfer/python/validate.py
+    - experiments/institutional_knowledge_transfer/receipts/editions.json
+    - experiments/institutional_knowledge_transfer/source_manifest.json
+    - experiments/institutional_knowledge_transfer/visualization/map.html
+    - operations/cicd/local_ci/README.md
+    atlas_refs:
+    - atlas/README.md
+    - atlas/archive/070_witnessed_difference_programme/QUADRANT_INDEX.md
+    - atlas/archive/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/README.md
+    - atlas/archive/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/WDP_DERIVATION_DAG.md
+    - atlas/archive/070_witnessed_difference_programme/docs/README.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/atlas.md
+    - atlas/archive/080_simplex_normal_forms_source/atlas/atlas_claim_ledger.md
+    - atlas/archive/090_finite_obstruction_calculus/genesis_seed_audit.md
+    - atlas/archive/100_cognitive_warfare/080_mathematics_without_a_human_container/README.md
+    - atlas/archive/100_cognitive_warfare/papers_009_011.md
+    - atlas/archive/GENESIS.md
+    - atlas/archive/quantum_like_files/finite_quantum_mechanics.md
+    - atlas/archive/quantum_like_files/fsp/authorization_incompleteness/RECOVERY_NOTES.md
+    - atlas/archive/quantum_like_files/lean4/DerivationDagQMClosure.lean
+    - atlas/archive/quantum_like_files/references.md
+    - atlas/atlas.md
+    - atlas/atlas_change_log.md
+    - atlas/atlas_claim_ledger.md
+    - atlas/atlas_claim_map.yaml
+    - atlas/derivation_files.tsv
+    - atlas/reconstruction_map.html
+    - atlas/reconstruction_tfqm.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+    - governance/rust/records/tests/finite_frame_and_quotient.rs/record.contract.score.yaml
+    - governance/rust/records/tests/fsp_euler_paths.rs/record.contract.score.yaml
+    - governance/rust/records/tests/genesis_tm_census.rs/record.contract.score.yaml
+    - governance/rust/retired/duplicate_siblings/tests/tfqm_fsp/fsp_euler_paths.contract.score.yaml
+  staleness_diffs: []
+  targeted_test_status:
+  - test: checks_g09::test_dag_scope_counts
+    status: ALIGNED_AT_SOURCE_LEVEL
+  - test: checks_g03::test_e2e_wdp_suite:1708
+    status: DRIFTED_HARDCODED_COUNT (expects 956 modules / 22,874 theorems vs 958 / 22,977)
+  deletion_safety_note: DO NOT DELETE. Authoritative root DAG; active code/app/CI consumers.
+- path: dag/derivation_layout.tsv
+  size_bytes: 497106
+  sha256: c9eef4ac134cc1f8122cef7a4d1c0b9022e4907f23b927d9d50c93915dbe4233
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: Relocation/provenance ledger (2,045 rows mapping dag/ and lean4/ historical paths)
+  consumers:
+    compile_time:
+    - code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs:38 (include_str!)
+    - code/rust/src/checks/common/src/lib.rs:142 (include_str!)
+    rust_crates_and_tests_count: 3
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g08/tests/support/recorded_inputs.rs
+    - code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs
+    - code/rust/src/checks/common/src/lib.rs
+    python_apps_and_ci:
+    - apps/codex_reader/ingest/infrastructure/snapshot_parser_adapter.py
+    - apps/codex_reader/sql/migrations/0001_codex_reader_schema.sql
+    - apps/codex_search/atlas/dag_file_index.html
+    - apps/codex_search/atlas/domain/services/edition_rules.py
+    - apps/codex_search/atlas/use_cases/atlas_editions.py
+    - experiments/finite_to_continuum/README.md
+    - experiments/finite_to_continuum/check_monograph.py
+    atlas_refs:
+    - atlas/derivation_files.html
+    - atlas/derivation_files.tsv
+    governance_refs: []
+  staleness_diffs: []
+  targeted_test_status:
+  - test: checks_g09::lggr_custody
+    status: COMPILE_TIME_EMBEDDED
+  deletion_safety_note: DO NOT DELETE. Compile-time include_str! dependency in checks_g09 and checks/common.
+- path: dag/derivations_ir.yaml
+  size_bytes: 2028151
+  sha256: 6d9607a653b22c58c71773c69fbe917c2bf334efd04a07e79bbff8865c0bd718
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: Generated derivations intermediate representation mapping dag/derivations/ folders and files to 4787 DAG node IDs (#558)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Generated in PR #558 (schema dag.derivations.ir.v1; 12993 entries across 4787 DAG nodes).'
+- path: dag/evidence_relocation.md
+  size_bytes: 11526
+  sha256: 0baaf2cf5bbda8254b463d8d147263760782ce2c4aa75d418c06cd5f73bc4a02
+  classification: ZERO_CONSUMER_CANDIDATE
+  git_worktree_status: clean
+  role: Historical narrative describing relocation of audit/, docs/, research/ into dag/derivations/ (has uncommitted worktree diff)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    atlas_refs:
+    - atlas/atlas_change_log.md
+    - atlas/derivation_files.tsv
+    governance_refs: []
+  staleness_diffs:
+  - Uncommitted worktree edit (ops/atlas/ -> apps/codex_search/atlas/)
+  targeted_test_status: []
+  deletion_safety_note: DO NOT DELETE in M1 per AGENTS.md preservation rules. Zero code/test/CI consumers; candidate for archive review only after explicit owner sign-off.
+- path: dag/evidence_relocation_inventory.tsv
+  size_bytes: 640934
+  sha256: 0f7f1169248b4f31d22ca0fc89daab0e464230ae3f00c160cad82d63aedbcac5
+  classification: ZERO_CONSUMER_CANDIDATE
+  git_worktree_status: clean
+  role: 1,929-row inventory of relocated files from retired root audit/, docs/, research/ folders
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs: []
+  targeted_test_status: []
+  deletion_safety_note: DO NOT DELETE in M1 per AGENTS.md preservation rules & golden_rust_audit.json historical manifest references. Zero code/test/CI consumers.
+- path: dag/next_owed.md
+  size_bytes: 7690
+  sha256: 5a3ae55bc8248b20ad0bb549f84a695d6a9939cfb6e314ec6991f1fc7a912a6e
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: 'Generated open/ready/blocked obligation frontier report (snapshot: 1,350 open / 1,067 ready vs live 1,348 / 1,065)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 3
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g03/src/bin/next_owed.rs
+    - code/rust/src/checks/checks_g03/src/next_owed.rs
+    - code/rust/src/solvers/src/router_swarm_learning_client.rs
+    python_apps_and_ci:
+    - experiments/chalmers/sources/gerunds_reunion_astra/docs/derivations.md
+    atlas_refs:
+    - atlas/atlas_change_log.md
+    - atlas/atlas_claim_ledger.md
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - open=1350 vs live 1348; ready=1067 vs live 1065; blocked=283 vs live 283
+  targeted_test_status:
+  - test: checks_g03::bin::next_owed
+    status: STALE_VS_LIVE_DAG
+  deletion_safety_note: DO NOT DELETE. Managed by checks_g03::bin::next_owed (--check/--write) and cited in solvers & atlas.
+- path: dag/taxonomy/.gitattributes
+  size_bytes: 78
+  sha256: 91be4f2e944e496a376516420a8d4d3988850f580b96ee691b3e76c17a1d903a
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/.gitattributes, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/README.md
+  size_bytes: 79795
+  sha256: 3e2b09fb53f35e06699596a931fbb8abf5ba3bee9226e8f5744f1e37c66e9770
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/README.md, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/artifact_references.tsv
+  size_bytes: 921047
+  sha256: 5cc01016364baf703b2501865e42551fd1a9038fef2b0b0b53e4417b32fe2e57
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/artifact_references.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/atlas_relocations.tsv
+  size_bytes: 6397
+  sha256: d631cc0258a7f6d906ebce8249706aff2bd5f93fd74a891b20302d6dd25a0e94
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/atlas_relocations.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/catalogue.py
+  size_bytes: 46918
+  sha256: 9ee78b9802535f8da188918a057bca994a04cb65d00a0c2cac87d65448d1745d
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/catalogue.py, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/compare_inventory.py
+  size_bytes: 7099
+  sha256: 3641d7d9850d78e053322c61f74e2e747a12475c69d29c0587d3531890c2dc73
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/compare_inventory.py, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/dag_subjects.tsv
+  size_bytes: 2092575
+  sha256: ad8117dd5690a80db494e35f08993435ebcb8f58c388a21488dcd5128ed6f0c1
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/dag_subjects.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/derivation_folders.tsv
+  size_bytes: 302000
+  sha256: dc30e91838f4e1d97901710dc8b512a3b5cba730499703e950438f39da7960c7
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/derivation_folders.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/estate_folders.tsv
+  size_bytes: 959883
+  sha256: 76764f5181682da6a276a5874981c0fac11997b2164936639bd29f46f6c9fcdb
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/estate_folders.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/file_estate.tsv
+  size_bytes: 4525609
+  sha256: 7e7bcc5e81588317a92ccacb7d826b178d575b90e1a3c466fff1283b08735bc1
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/file_estate.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/inherited_discharges.json
+  size_bytes: 116248
+  sha256: b720acb8176f4645c30cfa0d4a29e468d37e7db1fe836e66f672a248b9f52467
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/inherited_discharges.json, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/inventory_comparison.json
+  size_bytes: 2040
+  sha256: 9f231509478000401c0ab84bcb8cb8610ee38b358a5d301e59eb26674146345c
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/inventory_comparison.json, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/inventory_path_differences.tsv
+  size_bytes: 588205
+  sha256: b00fdb9107e172f52f70cd75ba03e4b990481b8bfa18bd80c9e26d86d3499e96
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/inventory_path_differences.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/lean_migration_binding_audit.tsv
+  size_bytes: 11028
+  sha256: 5d68786f8726caf4f6cf9fbcf76c04f13ea740b2843bab9f82ae2c2095de708d
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/lean_migration_binding_audit.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/lean_source_bindings.tsv
+  size_bytes: 384666
+  sha256: 42c27c682b6dda16e0ba9cb686e8797d52ddc37fc28692ba5f0ad4d38b6dda74
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/lean_source_bindings.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/normal_form_sources.tsv
+  size_bytes: 22494
+  sha256: 1c85167a70572d2f6c1ec6d7bfcb0959d13b9f72e8907aad72714c64afb45639
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/normal_form_sources.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/reviews.json
+  size_bytes: 2463661
+  sha256: f479b512ae6a56cd10b8d518c4ef1ae46149aee068d25ef31e3c13cd5b8c2e12
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/reviews.json, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/source_ids.tsv
+  size_bytes: 415716
+  sha256: 0169bf75fadb22c4496fe85ea859fc47fd489aa0948bc65c53be1a2df7cfb149
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/source_ids.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/source_stage_topics.json
+  size_bytes: 4433
+  sha256: 07b2157b0b8e4e1ff35795781c9c9783179730547d91561d7a1e67de16191a7e
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/source_stage_topics.json, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/subject_claims.tsv
+  size_bytes: 5707625
+  sha256: 2a4575552ed6d9d2165d83f69155744f358d3343a99274b61148313d0d1cba56
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/subject_claims.tsv, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/summary.json
+  size_bytes: 1249
+  sha256: a2d7b911a7daef91a5dbf786ee32dd279be24b00398ade7d74dc946b4c84fed9
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/summary.json, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/test_catalogue.py
+  size_bytes: 33426
+  sha256: daff8cdf5652545e03e5f2169d6cba6e94f5d1e4cfd4a27d969d15a9f435b419
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/test_catalogue.py, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/test_compare_inventory.py
+  size_bytes: 4084
+  sha256: a1fe4b3ea20ee37f0597363f1edbe29f092d6ad1dd8a9815c41ebeefbdadfef7
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/test_compare_inventory.py, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/taxonomy/vocabulary.json
+  size_bytes: 31082
+  sha256: fb7563cdf97b2b5cc42edae1b35ee1d11e50cd9ae29c91422880419c0b2f936b
+  classification: PROTECTED_LIVE
+  git_worktree_status: clean
+  role: 'DAG subject catalogue and discharge-link taxonomy artifact (dag/taxonomy/vocabulary.json, added in PRs #560/#563)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 0
+    rust_crates_and_tests_sample: []
+    python_apps_and_ci: []
+    note: 'Added in PRs #560/#563 under dag/taxonomy/.'
+- path: dag/terms_ledger.md
+  size_bytes: 12654
+  sha256: 661d866a945e1869beaf26ccdd44a9448238d15fc79d51310f6a7443513015e4
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: 'Generated terms ledger report (snapshot: 475 main-line / 2,197 S0 / 1,353 open vs live 476 / 2,216 / 1,348)'
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 3
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g03/src/bin/terms_ledger.rs
+    - code/rust/src/checks/checks_g03/src/terms_ledger.rs
+    - code/rust/src/checks/checks_g03/tests/test_terms_ledger.rs
+    python_apps_and_ci:
+    - experiments/chalmers/docs/witnessed_second_end_computation_shadow.md
+    - experiments/computation/witnessed_difference_erasure/paper.md
+    - experiments/computation/witnessed_difference_erasure/paper_claim_ledger.md
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+  staleness_diffs:
+  - snapshot(475/2197/1353/1069) vs live(476/2216/1348/1065)
+  targeted_test_status:
+  - test: checks_g03::test_terms_ledger
+    status: DRIFTED_BYTE_EQUALITY_CHECK
+  deletion_safety_note: DO NOT DELETE. Strictly byte-compared by checks_g03::test_terms_ledger.
+- path: dag/test_gap_catalog.json
+  size_bytes: 10050342
+  sha256: acd901c9bd7179486dd0bc93bbf65981f9260a77daa205e22c36b6cd789340a8
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: Adversarial test gap catalog snapshot (4,768 nodes, missing 19 live DAG nodes)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 5
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g02/tests/test_gated_execution.rs
+    - code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs
+    - code/rust/src/checks/checks_g05/src/test_gap_catalog.rs
+    - code/rust/src/checks/checks_g05/tests/test_audit_and_gap_catalog.rs
+    - code/rust/src/checks/checks_g07/tests/test_test_gap_catalog.rs
+    python_apps_and_ci: []
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - nodes=4768 vs live derivation_dag=4787; missing 19 DAG nodes
+  targeted_test_status:
+  - test: checks_g07::test_test_gap_catalog
+    status: DRIFTED (expects 4,769 == catalog_ids)
+  deletion_safety_note: DO NOT DELETE. Actively read by checks_g02, checks_g03, checks_g05, checks_g07.
+- path: dag/test_gap_catalog.md
+  size_bytes: 5561214
+  sha256: b41cbe35943426d2e534248384cc0f0be20e04d624381d06cd232e3e92a91dd0
+  classification: DUPLICATE_DERIVED
+  git_worktree_status: clean
+  role: Markdown rendering of dag/test_gap_catalog.json (same stale 4,768-node snapshot)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 2
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g05/src/test_gap_catalog.rs
+    - code/rust/src/checks/checks_g07/tests/test_test_gap_catalog.rs
+    python_apps_and_ci:
+    - education/0_start_here/how_we_know/reading_the_map.md
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - Derived Markdown of stale test_gap_catalog.json (4,768 nodes vs 4,787)
+  targeted_test_status:
+  - test: checks_g07::test_test_gap_catalog
+    status: OPENED_AND_PARSED
+  deletion_safety_note: DO NOT DELETE. Opened by checks_g07::test_test_gap_catalog.
+- path: dag/test_gap_catalog_static.json
+  size_bytes: 12077
+  sha256: 0c95540fc1f6b5abf054a8a7e51e691c5ad4efe3c49d5a18ec4000e5fee7dcb3
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: Static systemic vulnerability intro/summaries embedded into test_gap_catalog (contains obsolete Milestone 4 prose)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 1
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g05/src/test_gap_catalog.rs
+    python_apps_and_ci: []
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+  staleness_diffs:
+  - Retains obsolete Milestone 4 prose ('77 unconditionally perfected', 'code/ directory is completely absent')
+  targeted_test_status:
+  - test: checks_g05::test_test_gap_catalog
+    status: EMBEDDED_AT_GENERATION
+  deletion_safety_note: DO NOT DELETE. Read by checks_g05/src/test_gap_catalog.rs and listed in golden_rust_audit.json.
+- path: dag/tripartite_correspondence_audit.json
+  size_bytes: 12222219
+  sha256: cc7a6013c1734e2010c9c1ebb290a1d333ae54e6e88ce51096957336207f26d7
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: Tri-partite Lean/Rust/prose audit snapshot (4,769 nodes array, 4,768 summary total; missing 18 live DAG nodes)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 9
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g02/tests/test_gated_execution.rs
+    - code/rust/src/checks/checks_g03/tests/test_e2e_wdp_suite.rs
+    - code/rust/src/checks/checks_g04/data/tripartite_md_template.txt
+    - code/rust/src/checks/checks_g04/src/bin/generate_tripartite_correspondence_audit.rs
+    - code/rust/src/checks/checks_g04/src/tripartite.rs
+    - code/rust/src/checks/checks_g04/tests/tripartite.rs
+    - code/rust/src/checks/checks_g05/src/test_gap_catalog.rs
+    - code/rust/src/checks/checks_g07/tests/test_test_gap_catalog.rs
+    - code/rust/src/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs
+    python_apps_and_ci:
+    - apps/codex_search/atlas/test_omega_memory.py
+    - apps/codex_search/atlas/use_cases/export_snapshot.py
+    - experiments/institutional_dark_age/receipts/promotion/execution.json
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - nodes_array=4769, summary_total=4768 vs live derivation_dag=4787; missing 18 DAG nodes; DER-36410 omitted from classification lists
+  targeted_test_status:
+  - test: checks_g09::test_tripartite_correspondence_audit
+    status: DRIFTED (expects 4,768 == dag_ids)
+  deletion_safety_note: DO NOT DELETE. Actively read by checks_g02, checks_g03, checks_g04, checks_g05, checks_g07, checks_g09, and atlas.
+- path: dag/tripartite_correspondence_audit.md
+  size_bytes: 1773570
+  sha256: b1fd6cb4cbd40fcec3613fef3f99a03a66a62c09fb700b051a3d55e2cd3f939b
+  classification: DUPLICATE_DERIVED
+  git_worktree_status: clean
+  role: Markdown rendering of dag/tripartite_correspondence_audit.json (same stale 4,768-node snapshot)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 4
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g02/tests/test_gated_execution.rs
+    - code/rust/src/checks/checks_g04/data/tripartite_md_template.txt
+    - code/rust/src/checks/checks_g04/src/tripartite.rs
+    - code/rust/src/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs
+    python_apps_and_ci:
+    - education/0_start_here/how_we_know/reading_the_map.md
+    - experiments/institutional_dark_age/receipts/promotion/execution.json
+    atlas_refs:
+    - atlas/atlas.md
+    - atlas/atlas_claim_map.yaml
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - Derived Markdown of stale tripartite_correspondence_audit.json (4,768 nodes vs 4,787)
+  targeted_test_status:
+  - test: checks_g09::test_tripartite_correspondence_audit
+    status: OPENED_AND_PARSED
+  deletion_safety_note: DO NOT DELETE. Opened by checks_g09::test_tripartite_correspondence_audit and checks_g02::test_gated_execution.
+- path: dag/wdp_adversarial_critiques.json
+  size_bytes: 1770446
+  sha256: 789f803fb897a3dc300c6b6a23ed5d15087056a5ac3d3ff7a193a221764c2a15
+  classification: STALE_REFERENCED
+  git_worktree_status: clean
+  role: 517 WDP adversarial critique records (409 drifting nodes / 423 copied-field diffs vs live derivation_dag.json; 439 legacy python schema)
+  consumers:
+    compile_time: []
+    rust_crates_and_tests_count: 4
+    rust_crates_and_tests_sample:
+    - code/rust/src/checks/checks_g01/Cargo.toml
+    - code/rust/src/checks/checks_g01/src/bin/wdp_adversarial_critiques.rs
+    - code/rust/src/checks/checks_g01/src/lib.rs
+    - code/rust/src/checks/checks_g05/src/test_gap_catalog.rs
+    python_apps_and_ci: []
+    atlas_refs:
+    - atlas/derivation_files.tsv
+    governance_refs:
+    - governance/rust/manifests/golden_rust_audit.json
+    - governance/rust/manifests/golden_rust_audit.md
+  staleness_diffs:
+  - 409 of 517 ADV2_WDP_NODES differ across 423 copied fields from live derivation_dag.json; 439 legacy python_only, 71 rust_only, 7 both
+  targeted_test_status:
+  - test: checks_g01::wdp_adversarial_critiques
+    status: VALIDATED_BY_CHECKS_G01
+  deletion_safety_note: DO NOT DELETE. Read by checks_g01 and embedded by checks_g05::test_gap_catalog.
+staleness_reconciliation:
+  node_counts:
+    derivation_dag: 4790
+    tripartite_correspondence_audit_nodes_array: 4769
+    tripartite_correspondence_audit_summary_total: 4768
+    test_gap_catalog: 4768
+    missing_from_tca:
+    - DER-11515
+    - DER-11516
+    - DER-11517
+    - DER-11518
+    - DER-44977
+    - DER-44978
+    - DER-44979
+    - DER-44980
+    - DER-44981
+    - DER-44982
+    - DER-44983
+    - DER-44984
+    - DER-44985
+    - DER-44986
+    - DER-44987
+    - DER-44988
+    - DER-44989
+    - DER-9167
+    missing_from_tgc:
+    - DER-11515
+    - DER-11516
+    - DER-11517
+    - DER-11518
+    - DER-36410
+    - DER-44977
+    - DER-44978
+    - DER-44979
+    - DER-44980
+    - DER-44981
+    - DER-44982
+    - DER-44983
+    - DER-44984
+    - DER-44985
+    - DER-44986
+    - DER-44987
+    - DER-44988
+    - DER-44989
+    - DER-9167
+    omitted_from_tca_classification_lists:
+    - DER-36410
+  frontier_and_ledger_counts:
+    live_dag_plus_spine:
+      main_line_nodes: 476
+      s0_lean_core_host_holders: 2216
+      open_obligations: 1348
+      ready_obligations: 1065
+      blocked_obligations: 283
+    dag_next_owed_md:
+      open_obligations: 1350
+      ready_obligations: 1067
+      blocked_obligations: 283
+    dag_terms_ledger_md:
+      main_line_nodes: 475
+      s0_lean_core_host_holders: 2197
+      open_obligations: 1353
+      ready_obligations: 1069
+    test_terms_ledger_rs_expected:
+      main_line_nodes: 476
+      s0_lean_core_host_holders: 2214
+      open_obligations: 1350
+      ready_obligations: 1067
+  wdp_critiques_drift:
+    total_nodes: 517
+    adv1_critiques_count: 517
+    review_provenance_count: 55
+    drifting_nodes_vs_dag: 409
+    copied_field_diffs_vs_dag: 423
+    copied_field_diffs_by_field:
+      code: 2
+      layer: 1
+      status_detail: 409
+      title: 11
+    legacy_python_schema_only: 439
+    rust_schema_only: 71
+    both_schemas: 7
+lean4_doc_yaml_audit:
+  total_files: 123
+  schema_ids:
+    finite-qm.code-companion.v1: 123
+  subdirs:
+    AuthIncompleteness: 12
+    Tfqm: 98
+    lean4_root: 13
+  orphaned_without_lean_source:
+  - lean4/Tfqm/BornHermitianTraceRepresentation.lean.doc.yaml
+  - lean4/Tfqm/BornLinearExtension.lean.doc.yaml
+  - lean4/Tfqm/QcConcatenation.lean.doc.yaml
+  - lean4/Tfqm/QcEntropySink.lean.doc.yaml
+  - lean4/Tfqm/QcRepairQueue.lean.doc.yaml
+  - lean4/Tfqm/QcSelfObstruction.lean.doc.yaml
+  - lean4/Tfqm/lakefile.lean.doc.yaml
+  references:
+    code: 0
+    apps_operations_github: 0
+    governance: 0
+    lean4:
+    - lean4/AuthIncompleteness/.gitattributes:2:PDBridge.lean.doc.yaml whitespace=trailing-space,space-before-tab,cr-at-eol
+    dag_derivations_count: 20
+    dag_derivations_hits:
+    - dag/derivations/integration/tfqm/authorization_formal.md:43:All fourteen contract records bind the current source hashes. Twelve of thirteen documentation companions also match. The remaining companion describes the earlier ten-import root and binds its exact bytes at `01033518fe26f83c8298be8b1d4b353186d600c3`. The recovered root now imports eleven modules, including `PDBridge`. The receipt records the historical and current SHA-256 values and the eleven actual imports. [Original companion](../../../../lean4/AuthIncompleteness.lean.doc.yaml) · [Current root](../../../../lean4/AuthIncompleteness.lean)
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:21:    "lean4/AuthIncompleteness.lean.doc.yaml": "c9cef63120490ffe2d93e67d18ceada80c4b9aa9",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:24:    "lean4/AuthIncompleteness/Core.lean.doc.yaml": "32a396fa5a65c552abd8328069dbe2844dd4c16f",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:27:    "lean4/AuthIncompleteness/DirectTM.lean.doc.yaml": "8e0fdf31623cea7e124dd2c0a5a857e7c2e230e7",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:30:    "lean4/AuthIncompleteness/Externality.lean.doc.yaml": "c90fca8415b9f3e927cc82ac8770eee3fdf2f074",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:33:    "lean4/AuthIncompleteness/GlobalLift.lean.doc.yaml": "a7bc9923b973fbb4d4a47b3d74fb79af395e04d1",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:36:    "lean4/AuthIncompleteness/MathlibBridge.lean.doc.yaml": "86473aacf8a215cbe71304bf2743e61be7ca0bc9",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:39:    "lean4/AuthIncompleteness/PDBridge.lean.doc.yaml": "96fcd1c4f3bee3924aa9635e70bdc469c75ca94f",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:42:    "lean4/AuthIncompleteness/PDModels.lean.doc.yaml": "3f47ca2d15bcd2c0a851d287b72ae1810a26baed",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:45:    "lean4/AuthIncompleteness/Replay.lean.doc.yaml": "1d994ff6a2fc8d2054ad44a586c85396a5eeda4c",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:48:    "lean4/AuthIncompleteness/TapeControl.lean.doc.yaml": "18ba18093bdd70ab318f67916517d7017cf037c5",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:51:    "lean4/AuthIncompleteness/TapeTransition.lean.doc.yaml": "4e0080bb72e5f7df74400df61befb0e965f08190",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:54:    "lean4/AuthIncompleteness/Terminal.lean.doc.yaml": "3c5172075b15625591dfdb68726c0f6ab7af93fa",'
+    - 'dag/derivations/integration/tfqm/authorization_formal_verification.json:57:    "lean4/AuthIncompleteness/TokenCode.lean.doc.yaml": "d7e628b00db28cd7acdc434ff8e47e7885ca8347",'
+    - 'dag/derivations/integration/tfqm/computation.json:3567:    "lean4/GenesisCompTM.lean.doc.yaml": {'
+    - 'dag/derivations/integration/tfqm/computation.json:3568:      "destination": "lean4/GenesisCompTM.lean.doc.yaml",'
+    - 'dag/derivations/integration/tfqm/computation.json:3579:    "lean4/GenesisCompUniv.lean.doc.yaml": {'
+    - 'dag/derivations/integration/tfqm/computation.json:3580:      "destination": "lean4/GenesisCompUniv.lean.doc.yaml",'
+    - 'dag/derivations/integration/tfqm/computation.json:3591:    "lean4/GenesisComputation.lean.doc.yaml": {'
+    - 'dag/derivations/integration/tfqm/computation.json:3592:      "destination": "lean4/GenesisComputation.lean.doc.yaml",'
+  recommendation: KEEP IN PLACE during M1-M3; policy.rs has no governance/lean4 .doc.yaml handler and tfqm receipts pin 16 paths.

@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+      "sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedBaseSecond.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+        "sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/H3SeedBaseSecond.lean (3133 lines, 127035 bytes): 162 theorems/lemmas, 29 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "given_distinct",
+      "bra_not_refuted",
+      "bra_not_derived",
+      "two_states_on_given_terms",
+      "two_states_differ",
+      "passing_on_refutes_bra",
+      "merge_of_ne",
+      "SameContent",
+      "not_mem_remove_self",
+      "not_mem_remove_absent",
+      "mem_remove_of_ne",
+      "remove_answer_one_way",
+      "remove_answer_two_way",
+      "filter_drop_head",
+      "filter_skip_absent",
+      "map_id_of",
+      "merge_fixes_pair",
+      "ends_ne_of_wf",
+      "name_ne_of_wf",
+      "dedup_cons_fresh",
+      "merge_lands_on",
+      "pair_to_uu",
+      "remove_obstruction_first_or_last",
+      "build_answer",
+      "build_answer_reverse",
+      "fixed_map",
+      "build_gives_back",
+      "build_gives_back_listed",
+      "build_reverse_gives_back",
+      "build_reverse_gives_back_listed",
+      "build_needs_term_and_assertion",
+      "offB",
+      "c1B",
+      "c2B",
+      "c3B",
+      "imgB",
+      "identifyB",
+      "removeA",
+      "Named",
+      "NamesIn",
+      "lostA",
+      "lostB",
+      "costA",
+      "costB",
+      "BStep",
+      "SStep",
+      "IdStep",
+      "BReach",
+      "SReach",
+      "IdReach",
+      "bGivenA",
+      "bGivenB",
+      "bOnlyBa",
+      "bCleared",
+      "bOne",
+      "Carries",
+      "InjectiveOn",
+      "push",
+      "collides",
+      "Pres",
+      "swap",
+      "place",
+      "unplace",
+      "renameN"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2298,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3SeedBaseSecond.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3SeedBaseSecond.lean\",\n    \"sha256\": \"9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/H3SeedBaseSecond.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3SeedBaseSecond.lean\",\n      \"sha256\": \"9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/H3SeedBaseSecond.lean (3133 lines, 127035 bytes): 162 theorems/lemmas, 29 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"given_distinct\",\n    \"bra_not_refuted\",\n    \"bra_not_derived\",\n    \"two_states_on_given_terms\",\n    \"two_states_differ\",\n    \"passing_on_refutes_bra\",\n    \"merge_of_ne\",\n    \"SameContent\",\n    \"not_mem_remove_self\",\n    \"not_mem_remove_absent\",\n    \"mem_remove_of_ne\",\n    \"remove_answer_one_way\",\n    \"remove_answer_two_way\",\n    \"filter_drop_head\",\n    \"filter_skip_absent\",\n    \"map_id_of\",\n    \"merge_fixes_pair\",\n    \"ends_ne_of_wf\",\n    \"name_ne_of_wf\",\n    \"dedup_cons_fresh\",\n    \"merge_lands_on\",\n    \"pair_to_uu\",\n    \"remove_obstruction_first_or_last\",\n    \"build_answer\",\n    \"build_answer_reverse\",\n    \"fixed_map\",\n    \"build_gives_back\",\n    \"build_gives_back_listed\",\n    \"build_reverse_gives_back\",\n    \"build_reverse_gives_back_listed\",\n    \"build_needs_term_and_assertion\",\n    \"offB\",\n    \"c1B\",\n    \"c2B\",\n    \"c3B\",\n    \"imgB\",\n    \"identifyB\",\n    \"removeA\",\n    \"Named\",\n    \"NamesIn\",\n    \"lostA\",\n    \"lostB\",\n    \"costA\",\n    \"costB\",\n    \"BStep\",\n    \"SStep\",\n    \"IdStep\",\n    \"BReach\",\n    \"SReach\",\n    \"IdReach\",\n    \"bGivenA\",\n    \"bGivenB\",\n    \"bOnlyBa\",\n    \"bCleared\",\n    \"bOne\",\n    \"Carries\",\n    \"InjectiveOn\",\n    \"push\",\n    \"collides\",\n    \"Pres\",\n    \"swap\",\n    \"place\",\n    \"unplace\",\n    \"renameN\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+          "sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/H3SeedBaseSecond.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+            "sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/H3SeedBaseSecond.lean (3133 lines, 127035 bytes): 162 theorems/lemmas, 29 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "given_distinct",
+          "bra_not_refuted",
+          "bra_not_derived",
+          "two_states_on_given_terms",
+          "two_states_differ",
+          "passing_on_refutes_bra",
+          "merge_of_ne",
+          "SameContent",
+          "not_mem_remove_self",
+          "not_mem_remove_absent",
+          "mem_remove_of_ne",
+          "remove_answer_one_way",
+          "remove_answer_two_way",
+          "filter_drop_head",
+          "filter_skip_absent",
+          "map_id_of",
+          "merge_fixes_pair",
+          "ends_ne_of_wf",
+          "name_ne_of_wf",
+          "dedup_cons_fresh",
+          "merge_lands_on",
+          "pair_to_uu",
+          "remove_obstruction_first_or_last",
+          "build_answer",
+          "build_answer_reverse",
+          "fixed_map",
+          "build_gives_back",
+          "build_gives_back_listed",
+          "build_reverse_gives_back",
+          "build_reverse_gives_back_listed",
+          "build_needs_term_and_assertion",
+          "offB",
+          "c1B",
+          "c2B",
+          "c3B",
+          "imgB",
+          "identifyB",
+          "removeA",
+          "Named",
+          "NamesIn",
+          "lostA",
+          "lostB",
+          "costA",
+          "costB",
+          "BStep",
+          "SStep",
+          "IdStep",
+          "BReach",
+          "SReach",
+          "IdReach",
+          "bGivenA",
+          "bGivenB",
+          "bOnlyBa",
+          "bCleared",
+          "bOne",
+          "Carries",
+          "InjectiveOn",
+          "push",
+          "collides",
+          "Pres",
+          "swap",
+          "place",
+          "unplace",
+          "renameN"
+        ]
+      },
+      "sha256": "c8d11f4b9408982b59cc66bbfb8554fa414fdccc642699a48b64d67c8e874f23"
+    }
+  ],
+  "current_contract": "c8d11f4b9408982b59cc66bbfb8554fa414fdccc642699a48b64d67c8e874f23",
+  "current_scoring": "76b61662d5657e6a1f4739829d4a60273bce5dba7e821d7b4f65274cd941181d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1037,
+      "original_paths": [
+        "lean4/WitnessedDifference/H3SeedBaseSecond.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/H3SeedBaseSecond.lean\",\n    \"sha256\": \"9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/H3SeedBaseSecond.lean\",\n      \"sha256\": \"9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 29,\n    \"line_count\": 3133,\n    \"size_bytes\": 127035,\n    \"sorry_count\": 0,\n    \"struct_count\": 5,\n    \"theorem_count\": 162\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+          "sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/H3SeedBaseSecond.lean",
+            "sha256": "9965fa8244d082d4f4e9e0f371f58fa4298654c81c495529dafd3dd698bed066"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 29,
+          "line_count": 3133,
+          "size_bytes": 127035,
+          "sorry_count": 0,
+          "struct_count": 5,
+          "theorem_count": 162
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "76b61662d5657e6a1f4739829d4a60273bce5dba7e821d7b4f65274cd941181d"
+    }
+  ]
+}

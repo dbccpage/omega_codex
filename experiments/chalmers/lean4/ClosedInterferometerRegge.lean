@@ -254,6 +254,7 @@ structure SchwarzschildStaticHoldSpec where
 def canonicalSchwarzschildHold : SchwarzschildStaticHoldSpec := ⟨4, 3, 16, 7, 1, 2, 3, 4⟩
 
 def SchwarzschildStaticHoldSpec.lapsesCertified (h : SchwarzschildStaticHoldSpec) : Bool :=
+  (0 < h.r1Den) && (0 < h.r2Den) && (0 < h.n1Den) && (0 < h.n2Den) &&
   (h.r1Den < h.r1Num) && (h.r2Den < h.r2Num) &&
   (h.n1Num * h.n1Num * h.r1Num == (h.r1Num - h.r1Den) * h.n1Den * h.n1Den) &&
   (h.n2Num * h.n2Num * h.r2Num == (h.r2Num - h.r2Den) * h.n2Den * h.n2Den)
@@ -1550,6 +1551,20 @@ theorem refinements_diverge_on_quadratic_curvature_energy :
         _ = 18 := Int.add_sub_cancel 18 _
     exact (by decide : (16 : Int) ≠ 18) hShift
 
+/-- `LA2-07b` regression: zero denominators in `SchwarzschildStaticHoldSpec` are rejected by
+`lapsesCertified` and `quarterTurns`, even when the cross-multiplied lapse identity holds.
+Scope note (`LA2-05`, `LA2-06`, `LA2-07`): `MultiHingeReggeComplex` (`d0`) specializes dynamics
+to `H = V = 3` (`triangleReggeComplex`), `RefinementBianchi` is a telescoping identity on
+`spoke`, and `closedLoopPPlusNum4` evaluates the assigned connection (`SD-08D` open bridge). -/
+theorem schwarzschild_zero_denominator_rejected :
+    (SchwarzschildStaticHoldSpec.mk 1 0 1 0 1 1 1 1).lapsesCertified = false ∧
+    (SchwarzschildStaticHoldSpec.mk 1 0 1 0 1 1 1 1).quarterTurns = none ∧
+    (∀ r1n r2n n1n n2n : Nat,
+      (SchwarzschildStaticHoldSpec.mk r1n 0 r2n 1 n1n 1 n2n 1).lapsesCertified = false) := by
+  refine ⟨by decide, by decide, ?_⟩
+  intro r1n r2n n1n n2n
+  rfl
+
 end Chalmers.ClosedInterferometerRegge
 
 #print axioms Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws
@@ -1568,3 +1583,4 @@ end Chalmers.ClosedInterferometerRegge
 #print axioms Chalmers.ClosedInterferometerRegge.multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy
 #print axioms Chalmers.ClosedInterferometerRegge.refinements_share_coarse_holonomy_and_bianchi
 #print axioms Chalmers.ClosedInterferometerRegge.refinements_diverge_on_quadratic_curvature_energy
+#print axioms Chalmers.ClosedInterferometerRegge.schwarzschild_zero_denominator_rejected

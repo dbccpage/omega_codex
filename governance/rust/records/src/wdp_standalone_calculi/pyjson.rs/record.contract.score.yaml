@@ -1,0 +1,151 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_standalone_calculi/pyjson.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_standalone_calculi/pyjson.rs",
+      "sha256": "020d9f0b577a60f483b683c32619cbc3ddb014060a02594e297744058de25721"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-pyjson.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "A JSON value with Python `json.loads` parsing and `json.dumps(sort_keys=True)` bytes, for the receipt digests. Reuse: the string escaping in [`dumps_sorted`] is adapted from `anomalon/omega_en...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Json",
+      "parse",
+      "dumps_sorted",
+      "eq",
+      "get",
+      "contains_key",
+      "as_str",
+      "as_object",
+      "as_array",
+      "is_truthy",
+      "object",
+      "str",
+      "int",
+      "insert",
+      "ws",
+      "eat",
+      "value",
+      "number",
+      "hex4",
+      "string",
+      "array",
+      "push_string",
+      "push_value"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1406,
+      "original_paths": [
+        "code/rust/src/wdp_standalone_calculi/pyjson.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_standalone_calculi/pyjson.rs\",\n    \"sha256\": \"020d9f0b577a60f483b683c32619cbc3ddb014060a02594e297744058de25721\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-pyjson.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"A JSON value with Python `json.loads` parsing and `json.dumps(sort_keys=True)` bytes, for the receipt digests. Reuse: the string escaping in [`dumps_sorted`] is adapted from `anomalon/omega_en...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Json\",\n    \"parse\",\n    \"dumps_sorted\",\n    \"eq\",\n    \"get\",\n    \"contains_key\",\n    \"as_str\",\n    \"as_object\",\n    \"as_array\",\n    \"is_truthy\",\n    \"object\",\n    \"str\",\n    \"int\",\n    \"insert\",\n    \"ws\",\n    \"eat\",\n    \"value\",\n    \"number\",\n    \"hex4\",\n    \"string\",\n    \"array\",\n    \"push_string\",\n    \"push_value\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_standalone_calculi/pyjson.rs",
+          "sha256": "020d9f0b577a60f483b683c32619cbc3ddb014060a02594e297744058de25721"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_standalone_calculi:code-rust-src-wdp_standalone_calculi-pyjson.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "A JSON value with Python `json.loads` parsing and `json.dumps(sort_keys=True)` bytes, for the receipt digests. Reuse: the string escaping in [`dumps_sorted`] is adapted from `anomalon/omega_en...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Json",
+          "parse",
+          "dumps_sorted",
+          "eq",
+          "get",
+          "contains_key",
+          "as_str",
+          "as_object",
+          "as_array",
+          "is_truthy",
+          "object",
+          "str",
+          "int",
+          "insert",
+          "ws",
+          "eat",
+          "value",
+          "number",
+          "hex4",
+          "string",
+          "array",
+          "push_string",
+          "push_value"
+        ]
+      },
+      "sha256": "fbed756683c35aa1402352ffa28ff56ab9e7aabb36eef8e7345a8303af5dfcec"
+    }
+  ],
+  "current_contract": "fbed756683c35aa1402352ffa28ff56ab9e7aabb36eef8e7345a8303af5dfcec",
+  "current_scoring": "bbaa18e36546f284efabd229611adfc22f77c331d054c3ed25de6b8e2e8c5782",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1266,
+      "original_paths": [
+        "code/rust/src/wdp_standalone_calculi/pyjson.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_standalone_calculi/pyjson.rs\",\n    \"sha256\": \"020d9f0b577a60f483b683c32619cbc3ddb014060a02594e297744058de25721\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=118, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_standalone_calculi/pyjson.rs",
+          "sha256": "020d9f0b577a60f483b683c32619cbc3ddb014060a02594e297744058de25721"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=25, cognitive_upper_bound=118, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "bbaa18e36546f284efabd229611adfc22f77c331d054c3ed25de6b8e2e8c5782"
+    }
+  ]
+}

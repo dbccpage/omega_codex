@@ -1,0 +1,188 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/counting_account.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/counting_account.rs",
+      "sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-counting_account.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-83, DER-77, DER-78, DER-79, DER-81. The counting cost on declared sectors, the two-sector counting account reaching 4, one-way independence, the capacity violation, and the order-8 symmetr...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "S2",
+      "iabs",
+      "E1",
+      "E2",
+      "FPLUS",
+      "FMINUS",
+      "vadd",
+      "vsub",
+      "vneg",
+      "vsmul",
+      "count_cost",
+      "count_capacity",
+      "pairing",
+      "probe_bound",
+      "chsh",
+      "prob4",
+      "weighted_count",
+      "pairing_on",
+      "independent2_bounded",
+      "nl_swap",
+      "tbl",
+      "corr",
+      "sector_sums",
+      "ceiling",
+      "cost_preserving_matrices",
+      "grid",
+      "counting_cost_forced_on_three_sectors",
+      "pairing_le_count_cost",
+      "account_reaches_four",
+      "prob4_tables",
+      "doubling",
+      "one_way_independence",
+      "certificates",
+      "nonneg_cone",
+      "signed_permutations_only",
+      "nl_swap_fixtures",
+      "third_order_sum",
+      "ceiling_four_table",
+      "capacity_violation_and_bound"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1822,
+      "original_paths": [
+        "code/rust/src/spine/information/counting_account.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/counting_account.rs\",\n    \"sha256\": \"ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-counting_account.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-83, DER-77, DER-78, DER-79, DER-81. The counting cost on declared sectors, the two-sector counting account reaching 4, one-way independence, the capacity violation, and the order-8 symmetr...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"S2\",\n    \"iabs\",\n    \"E1\",\n    \"E2\",\n    \"FPLUS\",\n    \"FMINUS\",\n    \"vadd\",\n    \"vsub\",\n    \"vneg\",\n    \"vsmul\",\n    \"count_cost\",\n    \"count_capacity\",\n    \"pairing\",\n    \"probe_bound\",\n    \"chsh\",\n    \"prob4\",\n    \"weighted_count\",\n    \"pairing_on\",\n    \"independent2_bounded\",\n    \"nl_swap\",\n    \"tbl\",\n    \"corr\",\n    \"sector_sums\",\n    \"ceiling\",\n    \"cost_preserving_matrices\",\n    \"grid\",\n    \"counting_cost_forced_on_three_sectors\",\n    \"pairing_le_count_cost\",\n    \"account_reaches_four\",\n    \"prob4_tables\",\n    \"doubling\",\n    \"one_way_independence\",\n    \"certificates\",\n    \"nonneg_cone\",\n    \"signed_permutations_only\",\n    \"nl_swap_fixtures\",\n    \"third_order_sum\",\n    \"ceiling_four_table\",\n    \"capacity_violation_and_bound\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/counting_account.rs",
+          "sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-counting_account.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-83, DER-77, DER-78, DER-79, DER-81. The counting cost on declared sectors, the two-sector counting account reaching 4, one-way independence, the capacity violation, and the order-8 symmetr...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "S2",
+          "iabs",
+          "E1",
+          "E2",
+          "FPLUS",
+          "FMINUS",
+          "vadd",
+          "vsub",
+          "vneg",
+          "vsmul",
+          "count_cost",
+          "count_capacity",
+          "pairing",
+          "probe_bound",
+          "chsh",
+          "prob4",
+          "weighted_count",
+          "pairing_on",
+          "independent2_bounded",
+          "nl_swap",
+          "tbl",
+          "corr",
+          "sector_sums",
+          "ceiling",
+          "cost_preserving_matrices",
+          "grid",
+          "counting_cost_forced_on_three_sectors",
+          "pairing_le_count_cost",
+          "account_reaches_four",
+          "prob4_tables",
+          "doubling",
+          "one_way_independence",
+          "certificates",
+          "nonneg_cone",
+          "signed_permutations_only",
+          "nl_swap_fixtures",
+          "third_order_sum",
+          "ceiling_four_table",
+          "capacity_violation_and_bound"
+        ]
+      },
+      "sha256": "4fbb0c608b2cdc004f8e4f0a0cf5c2ef51a050d279aaf14367c6e805de9ad662"
+    }
+  ],
+  "current_contract": "4fbb0c608b2cdc004f8e4f0a0cf5c2ef51a050d279aaf14367c6e805de9ad662",
+  "current_scoring": "dbbd8e548dae32f24b610e17c4ccd1abaeeb394db1ddb0059a59f660de590ad2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1503,
+      "original_paths": [
+        "code/rust/src/spine/information/counting_account.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/counting_account.rs\",\n    \"sha256\": \"ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=13 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=25, max_nesting=6 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/information/counting_account.rs\",\n      \"sha256\": \"ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/counting_account.rs",
+          "sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=13 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=6, cognitive_upper_bound=25, max_nesting=6 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/information/counting_account.rs",
+            "sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "dbbd8e548dae32f24b610e17c4ccd1abaeeb394db1ddb0059a59f660de590ad2"
+    }
+  ]
+}

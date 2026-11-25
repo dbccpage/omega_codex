@@ -1,0 +1,120 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+      "sha256": "6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+        "sha256": "6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean (25 lines, 855 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": []
+  },
+  "contract_history": [
+    {
+      "bytes": 1084,
+      "original_paths": [
+        "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean\",\n    \"sha256\": \"6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/FiniteDistinctionAxiomReport.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean\",\n      \"sha256\": \"6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean (25 lines, 855 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+          "sha256": "6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+            "sha256": "6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean (25 lines, 855 bytes): 0 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "a7cd54a60504cbe5c3b0917ada77dd48b8eac5c6efe871dd0d852df4a9bca0dd"
+    }
+  ],
+  "current_contract": "a7cd54a60504cbe5c3b0917ada77dd48b8eac5c6efe871dd0d852df4a9bca0dd",
+  "current_scoring": "ffda94741da45b0fc25875389713fe5aa8687cf19395e71bc2595eafb2d8f3e2",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1053,
+      "original_paths": [
+        "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean\",\n    \"sha256\": \"6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean\",\n      \"sha256\": \"6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 25,\n    \"size_bytes\": 855,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+          "sha256": "6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean",
+            "sha256": "6750b93415f24695c6393003759637826cf3b759b54f9ab0714064a12fd0fec3"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 25,
+          "size_bytes": 855,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ffda94741da45b0fc25875389713fe5aa8687cf19395e71bc2595eafb2d8f3e2"
+    }
+  ]
+}

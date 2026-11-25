@@ -1,0 +1,135 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs",
+      "sha256": "d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appm_field_theory_route.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Rust test module wdp_appm_field_theory_route.rs for crate engine_wdp.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ControlReceipt",
+      "evaluate_wdp_appm_field_theory_route",
+      "test_wdp_appm_field_theory_route_scoped_control",
+      "fmt",
+      "tally",
+      "stage_count",
+      "route",
+      "schedule_rows",
+      "census",
+      "field_theory_census_matches_the_stage_route",
+      "field_theory_refuses_a_repeated_stage_row"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1326,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs\",\n    \"sha256\": \"d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appm_field_theory_route.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Rust test module wdp_appm_field_theory_route.rs for crate engine_wdp.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ControlReceipt\",\n    \"evaluate_wdp_appm_field_theory_route\",\n    \"test_wdp_appm_field_theory_route_scoped_control\",\n    \"fmt\",\n    \"tally\",\n    \"stage_count\",\n    \"route\",\n    \"schedule_rows\",\n    \"census\",\n    \"field_theory_census_matches_the_stage_route\",\n    \"field_theory_refuses_a_repeated_stage_row\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs",
+          "sha256": "d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-tests-derivation_controls-wdp_appm_field_theory_route.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Rust test module wdp_appm_field_theory_route.rs for crate engine_wdp.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ControlReceipt",
+          "evaluate_wdp_appm_field_theory_route",
+          "test_wdp_appm_field_theory_route_scoped_control",
+          "fmt",
+          "tally",
+          "stage_count",
+          "route",
+          "schedule_rows",
+          "census",
+          "field_theory_census_matches_the_stage_route",
+          "field_theory_refuses_a_repeated_stage_row"
+        ]
+      },
+      "sha256": "49fd7e86c5c80c6ef61ab8ed471e98ff951b457c64516e598ab094e2629b29c3"
+    }
+  ],
+  "current_contract": "49fd7e86c5c80c6ef61ab8ed471e98ff951b457c64516e598ab094e2629b29c3",
+  "current_scoring": "d6ea1706d896cbc778dba8aa7049fa9c905361fc4aa51808e03d9e42b476909a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1574,
+      "original_paths": [
+        "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs\",\n    \"sha256\": \"d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=22, max_nesting=3 -> C.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs\",\n      \"sha256\": \"d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 8\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs",
+          "sha256": "d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=22, max_nesting=3 -> C."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_field_theory_route.rs",
+            "sha256": "d111c399c089f168a0af7cf54de7976cf790a317ed995236a5d234f34bba0800"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "d6ea1706d896cbc778dba8aa7049fa9c905361fc4aa51808e03d9e42b476909a"
+    }
+  ]
+}

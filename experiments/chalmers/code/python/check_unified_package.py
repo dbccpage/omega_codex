@@ -57,7 +57,11 @@ def _load_sibling_module(mod_name: str) -> ModuleType:
 
 
 verify_ghz_receipt_file = _load_sibling_module("unified_ghz_bell_probe").verify_receipt_file
+_sa_audit_mod = _load_sibling_module("self_awareness_revision_audit")
+verify_sa_receipt_file = _sa_audit_mod.verify_receipt_file
 verify_sd_receipt_file = _load_sibling_module("sustained_difference_calculus").verify_receipt_file
+_prop2_audit_mod = _load_sibling_module("prop2_dark_copy_audit")
+verify_prop2_receipt_file = _prop2_audit_mod.verify_receipt_file
 _m1b_audit_mod = _load_sibling_module("continuing_correction_audit")
 verify_m1b_receipt_file = _m1b_audit_mod.verify_receipt_file
 verify_m1b_swarm_receipt_offline = _m1b_audit_mod.verify_m1b_swarm_receipt_offline
@@ -134,7 +138,7 @@ CORE_DEPENDENT_LEAN_MODULES: frozenset[str] = frozenset(
     }
 )
 
-QM_PATH_INTEGRAL_HISTORY_COMMIT = "cb6c5f298154d7af588a67f7db94a15546ff66a8"
+QM_PATH_INTEGRAL_HISTORY_COMMIT = "7dcd6b35655eba68f4b7332f0f12a4c103dade60"
 
 QM_PATH_INTEGRAL_HISTORY_BLOBS = {
     "experiments/chalmers/sources/qm_path_integral_projection/code/finite_projection.py": "c98d20da6b44103d0c6bc93fafaddf9a6383f883",
@@ -147,6 +151,9 @@ QM_PATH_INTEGRAL_HISTORY_BLOBS = {
 }
 
 ZERO_FLOAT_PYTHON_FILES = (
+    "experiments/chalmers/code/python/verify_paper.py",
+    "experiments/chalmers/code/python/correction_carriers.py",
+    "experiments/chalmers/code/python/classical_control.py",
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
@@ -180,6 +187,10 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+    "experiments/chalmers/docs/antibody_catalog.md",
+    "experiments/chalmers/docs/correction_carriers.md",
+    "experiments/chalmers/docs/Chalmers_condensed.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
     "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
@@ -203,6 +214,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -236,6 +248,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/docs/many_shadows_one_primitive_model.md",
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
+    "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
@@ -384,7 +397,17 @@ def run_checked_command(
 
 
 def check_zero_float_ast() -> dict[str, object]:
-    forbidden_type_names = ("fl" + "oat", "complex")
+    forbidden_type_names = ("fl" + "oat", "comp" + "lex")
+    forbidden_ids = frozenset(
+        {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+    )
     checked_files: list[str] = []
     for rel in ZERO_FLOAT_PYTHON_FILES:
         path = REPO_ROOT / rel
@@ -393,44 +416,48 @@ def check_zero_float_ast() -> dict[str, object]:
         source = path.read_text(encoding="utf-8")
         tree = ast.parse(source, filename=rel)
         for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else "?"
             if isinstance(node, ast.Constant) and (
                 type(node.value).__name__ in forbidden_type_names
             ):
                 raise PackageGateError(
-                    f"Forbidden non-exact constant in {rel}:{getattr(node, 'lineno', '?')}: {node.value!r}"
+                    f"Forbidden non-exact constant in {rel}:{lineno}: {node.value!r}"
                 )
-            if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
-                if node.func.id in forbidden_type_names:
+            if isinstance(node, ast.Name) and node.id in forbidden_ids:
+                raise PackageGateError(
+                    f"Forbidden non-exact/dynamic identifier {node.id!r} in {rel}:{lineno}"
+                )
+            if isinstance(node, ast.Attribute) and node.attr in forbidden_ids:
+                raise PackageGateError(
+                    f"Forbidden non-exact/dynamic attribute {node.attr!r} in {rel}:{lineno}"
+                )
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant)
+                    and type(rhs.value) is int
+                    and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                if is_neg_int:
                     raise PackageGateError(
-                        f"Forbidden non-exact constructor call in {rel}:{getattr(node, 'lineno', '?')}"
+                        f"Forbidden negative integer exponent in {rel}:{lineno}"
                     )
-
-        if rel.endswith("unified_ghz_bell_probe.py"):
-            for top in tree.body:
-                if isinstance(top, ast.ClassDef) and top.name == "UnifiedGhzBellProbeTests":
-                    for method in top.body:
-                        if (
-                            isinstance(method, ast.FunctionDef)
-                            and method.name == "test_zero_float_ast_gate"
-                        ):
-                            continue
-                        for sub in ast.walk(method):
-                            if isinstance(sub, ast.Name) and sub.id in forbidden_type_names:
-                                raise PackageGateError(
-                                    f"Forbidden non-exact identifier in {rel}:{getattr(sub, 'lineno', '?')}"
-                                )
-                elif isinstance(top, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
-                    for sub in ast.walk(top):
-                        if isinstance(sub, ast.Name) and sub.id in forbidden_type_names:
-                            raise PackageGateError(
-                                f"Forbidden non-exact identifier in {rel}:{getattr(sub, 'lineno', '?')}"
-                            )
-        else:
-            for node in ast.walk(tree):
-                if isinstance(node, ast.Name) and node.id in forbidden_type_names:
-                    raise PackageGateError(
-                        f"Forbidden non-exact identifier in {rel}:{getattr(node, 'lineno', '?')}"
-                    )
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(
+                        cur.op, (ast.UAdd, ast.USub)
+                    ):
+                        cur = cur.operand
+                    if isinstance(cur, ast.Constant) and type(cur.value) is int:
+                        raise PackageGateError(
+                            f"Forbidden true division with integer literal in {rel}:{lineno}"
+                        )
 
         checked_files.append(rel)
 
@@ -443,6 +470,7 @@ def check_zero_float_ast() -> dict[str, object]:
 def verify_wave2_python_receipts(
     sa_replay_tests_ran: int,
     sd_replay_tests_ran: int,
+    prop2_replay_tests_ran: int,
     m1b_replay_tests_ran: int,
     m2_replay_tests_ran: int,
     m5_replay_tests_ran: int,
@@ -463,13 +491,15 @@ def verify_wave2_python_receipts(
         raise PackageGateError(f"Missing Wave 2B receipt: {sa_receipt_path}")
     if not sd_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 7 receipt: {sd_receipt_path}")
+    if b"\r" in sa_receipt_path.read_bytes():
+        raise PackageGateError(f"CR/CRLF byte detected in {sa_receipt_path}")
 
     try:
         verify_ghz_receipt_file(ghz_receipt_path)
+        verify_sa_receipt_file(sa_receipt_path)
         verify_sd_receipt_file(sd_receipt_path)
     except ValueError as exc:
         raise PackageGateError(str(exc)) from exc
-
     sa_payload = json.loads(sa_receipt_path.read_text(encoding="utf-8"))
     if sa_payload.get("status") != "PASS":
         raise PackageGateError(
@@ -527,21 +557,35 @@ def verify_wave2_python_receipts(
     prop2_receipt_path = CHALMERS_ROOT / "evidence" / "prop2_dark_copy_audit_receipt.json"
     if not prop2_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 9 Prop. 2 audit receipt: {prop2_receipt_path}")
+    if b"\r" in prop2_receipt_path.read_bytes():
+        raise PackageGateError(f"CR/CRLF byte detected in {prop2_receipt_path}")
+    try:
+        verify_prop2_receipt_file(prop2_receipt_path)
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
     prop2_payload = json.loads(prop2_receipt_path.read_text(encoding="utf-8"))
-    if prop2_payload.get("status") != "PASS":
-        raise PackageGateError("prop2_dark_copy_audit_receipt.json status != PASS")
-    prop2_source_path = "experiments/chalmers/code/python/prop2_dark_copy_audit.py"
-    prop2_src = REPO_ROOT / prop2_source_path
+    for legacy_key in ("tests_run", "tests_passed", "test_names"):
+        if legacy_key in prop2_payload:
+            raise PackageGateError(
+                f"Ambiguous legacy key {legacy_key!r} in prop2_dark_copy_audit_receipt.json"
+            )
+    prop2_gen_run = prop2_payload.get("generation_tests_run")
+    prop2_gen_passed = prop2_payload.get("generation_tests_passed")
+    prop2_post_chk = prop2_payload.get("post_write_binding_check")
+    prop2_replay_meta = prop2_payload.get("full_suite_replay")
     if (
-        prop2_payload.get("source_path") != prop2_source_path
-        or sha256_file(prop2_src) != prop2_payload.get("source_sha256")
+        prop2_gen_run != 9
+        or prop2_gen_passed != 9
+        or not isinstance(prop2_post_chk, dict)
+        or prop2_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(prop2_replay_meta, dict)
+        or prop2_replay_meta.get("executed_during_generation") is not False
+        or prop2_replay_meta.get("total_test_count") != 11
+        or prop2_replay_meta.get("replay_only_test_count") != 2
+        or prop2_replay_tests_ran != prop2_replay_meta.get("total_test_count")
     ):
         raise PackageGateError(
-            "SHA-256 mismatch in prop2_dark_copy_audit_receipt.json"
-        )
-    if prop2_payload.get("tests_passed") != 9 or prop2_payload.get("tests_run") != 9:
-        raise PackageGateError(
-            "Unexpected test count in prop2_dark_copy_audit_receipt.json"
+            "Invalid generation vs full-replay test accounting in prop2_dark_copy_audit_receipt.json"
         )
 
     m1b_receipt_path = (
@@ -651,15 +695,15 @@ def verify_wave2_python_receipts(
     m5_post_chk = m5_payload.get("post_write_binding_check")
     m5_replay_meta = m5_payload.get("full_suite_replay")
     if (
-        m5_gen_run != 19
-        or m5_gen_passed != 19
+        m5_gen_run != 20
+        or m5_gen_passed != 20
         or m5_payload.get("live_human_trials_claimed") != 0
         or m5_payload.get("live_hardware_trials_claimed") != 0
         or not isinstance(m5_post_chk, dict)
         or m5_post_chk.get("verified_target_after_write") is not True
         or not isinstance(m5_replay_meta, dict)
         or m5_replay_meta.get("executed_during_generation") is not False
-        or m5_replay_meta.get("total_test_count") != 21
+        or m5_replay_meta.get("total_test_count") != 22
         or m5_replay_meta.get("replay_only_test_count") != 2
         or m5_replay_tests_ran != m5_replay_meta.get("total_test_count")
     ):
@@ -685,13 +729,13 @@ def verify_wave2_python_receipts(
     wse_post_chk = wse_payload.get("post_write_binding_check")
     wse_replay_meta = wse_payload.get("full_suite_replay")
     if (
-        wse_gen_run != 6
-        or wse_gen_passed != 6
+        wse_gen_run != 7
+        or wse_gen_passed != 7
         or not isinstance(wse_post_chk, dict)
         or wse_post_chk.get("verified_target_after_write") is not True
         or not isinstance(wse_replay_meta, dict)
         or wse_replay_meta.get("executed_during_generation") is not False
-        or wse_replay_meta.get("total_test_count") != 8
+        or wse_replay_meta.get("total_test_count") != 9
         or wse_replay_meta.get("replay_only_test_count") != 2
         or wse_replay_tests_ran != wse_replay_meta.get("total_test_count")
     ):
@@ -734,13 +778,13 @@ def verify_wave2_python_receipts(
     m3_post_chk = m3_payload.get("post_write_binding_check")
     m3_replay_meta = m3_payload.get("full_suite_replay")
     if (
-        m3_gen_run != 7
-        or m3_gen_passed != 7
+        m3_gen_run != 8
+        or m3_gen_passed != 8
         or not isinstance(m3_post_chk, dict)
         or m3_post_chk.get("verified_target_after_write") is not True
         or not isinstance(m3_replay_meta, dict)
         or m3_replay_meta.get("executed_during_generation") is not False
-        or m3_replay_meta.get("total_test_count") != 9
+        or m3_replay_meta.get("total_test_count") != 10
         or m3_replay_meta.get("replay_only_test_count") != 2
         or m3_replay_tests_ran != m3_replay_meta.get("total_test_count")
     ):
@@ -783,13 +827,13 @@ def verify_wave2_python_receipts(
     m4_post_chk = m4_payload.get("post_write_binding_check")
     m4_replay_meta = m4_payload.get("full_suite_replay")
     if (
-        m4_gen_run != 7
-        or m4_gen_passed != 7
+        m4_gen_run != 8
+        or m4_gen_passed != 8
         or not isinstance(m4_post_chk, dict)
         or m4_post_chk.get("verified_target_after_write") is not True
         or not isinstance(m4_replay_meta, dict)
         or m4_replay_meta.get("executed_during_generation") is not False
-        or m4_replay_meta.get("total_test_count") != 9
+        or m4_replay_meta.get("total_test_count") != 10
         or m4_replay_meta.get("replay_only_test_count") != 2
         or m4_replay_tests_ran != m4_replay_meta.get("total_test_count")
     ):
@@ -808,7 +852,9 @@ def verify_wave2_python_receipts(
         "sustained_difference_post_write_binding_verified": True,
         "sustained_difference_full_replay_tests_passed": int(sd_replay_tests_ran),
         "prop2_audit_receipt_sha256": sha256_file(prop2_receipt_path),
-        "prop2_audit_tests_passed": int(prop2_payload["tests_passed"]),
+        "prop2_audit_generation_tests_passed": int(prop2_gen_passed),
+        "prop2_audit_post_write_binding_verified": True,
+        "prop2_audit_full_replay_tests_passed": int(prop2_replay_tests_ran),
         "continuing_correction_receipt_sha256": sha256_file(m1b_receipt_path),
         "continuing_correction_generation_tests_passed": int(m1b_gen_passed),
         "continuing_correction_post_write_binding_verified": True,
@@ -905,34 +951,64 @@ def strip_lean_comments(text: str) -> str:
 
 
 
-def _extract_top_level_lean_decl_tokens(cleaned_text: str) -> dict[str, list[str]]:
-    """Extract normalized whitespace-separated token lists per top-level structure/inductive/def/abbrev."""
+def _extract_top_level_lean_decl_tokens(
+    cleaned_text: str, strip_root_prefix: str = ""
+) -> dict[str, list[str]]:
+    """Extract normalized whitespace-separated token lists keyed by Namespace.name, rejecting duplicates."""
+    ns_re = re.compile(r"^\s*namespace\s+([A-Za-z0-9_.']+)\b")
+    end_re = re.compile(r"^\s*end(?:\s+([A-Za-z0-9_.']+))?\b")
     decl_head_re = re.compile(
-        r"^\s*(?:structure|inductive|def|abbrev)\s+([A-Za-z0-9_.']+)"
+        r"^\s*(?:private\s+|protected\s+)?(?:structure|inductive|def|abbrev)\s+([A-Za-z0-9_.']+)"
     )
     stop_re = re.compile(
-        r"^\s*(?:private\s+|protected\s+)?(?:theorem|structure|inductive|def|abbrev|namespace|end|#print)\b"
+        r"^\s*(?:private\s+|protected\s+)?(?:theorem|structure|inductive|def|abbrev|namespace|section|end|#print)\b"
     )
+    root_parts = strip_root_prefix.split(".") if strip_root_prefix else []
     lines = cleaned_text.splitlines()
     blocks: dict[str, list[str]] = {}
+    ns_stack: list[str] = []
     idx = 0
     while idx < len(lines):
-        m = decl_head_re.match(lines[idx])
+        ln = lines[idx]
+        mn = ns_re.match(ln)
+        if mn:
+            ns_stack.extend(mn.group(1).split("."))
+            idx += 1
+            continue
+        me = end_re.match(ln)
+        if me:
+            target = me.group(1)
+            if target:
+                parts = target.split(".")
+                if len(ns_stack) >= len(parts) and ns_stack[-len(parts) :] == parts:
+                    del ns_stack[-len(parts) :]
+            elif ns_stack:
+                ns_stack.pop()
+            idx += 1
+            continue
+        m = decl_head_re.match(ln)
         if not m:
             idx += 1
             continue
-        name = m.group(1)
-        collected = [lines[idx]]
+        raw_name = m.group(1)
+        rel_ns = list(ns_stack)
+        if root_parts and rel_ns[: len(root_parts)] == root_parts:
+            rel_ns = rel_ns[len(root_parts) :]
+        fq_name = ".".join([*rel_ns, raw_name]) if rel_ns else raw_name
+        collected = [ln]
         idx += 1
         while idx < len(lines):
-            ln = lines[idx]
-            if stop_re.match(ln):
+            nxt = lines[idx]
+            if stop_re.match(nxt):
                 break
-            collected.append(ln)
+            collected.append(nxt)
             idx += 1
         tokens = " ".join(collected).split()
-        if name not in blocks:
-            blocks[name] = tokens
+        if fq_name in blocks:
+            raise PackageGateError(
+                f"Duplicate/shadowed Lean declaration {fq_name!r} detected during parity extraction"
+            )
+        blocks[fq_name] = tokens
     return blocks
 
 
@@ -942,12 +1018,14 @@ def check_core_definitional_parity() -> dict[str, object]:
     if not core_path.is_file():
         raise PackageGateError(f"Missing {CHALMERS_CORE_MODULE}")
     core_decls = _extract_top_level_lean_decl_tokens(
-        strip_lean_comments(core_path.read_text(encoding="utf-8"))
+        strip_lean_comments(core_path.read_text(encoding="utf-8")),
+        strip_root_prefix="Chalmers.Core",
     )
 
-    parity_specs: tuple[tuple[str, tuple[str, ...]], ...] = (
+    parity_specs: tuple[tuple[str, str, tuple[str, ...]], ...] = (
         (
             "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+            "Chalmers.UnifiedPullbackObstruction",
             (
                 "Pullback",
                 "InImage",
@@ -965,12 +1043,39 @@ def check_core_definitional_parity() -> dict[str, object]:
         ),
         (
             "experiments/chalmers/lean4/GhzBellSeparation.lean",
-            ("QSqrt2",),
+            "Chalmers.GhzBellSeparation",
+            (
+                "QSqrt2",
+                "QSqrt2.zero",
+                "QSqrt2.one",
+                "QSqrt2.sqrt2",
+                "QSqrt2.ofInt",
+                "QSqrt2.add",
+                "QSqrt2.neg",
+                "QSqrt2.sub",
+                "QSqrt2.mul",
+                "QSqrt2.isNonNeg",
+                "QSqrt2.isPos",
+                "QSqrt2.leBool",
+                "QSqrt2.ltBool",
+                "QSqrt2.IsNonNeg",
+                "QSqrt2.IsPos",
+            ),
         ),
         (
             "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+            "Chalmers.EnactedProcessCalculus",
             (
                 "GaussInt",
+                "GaussInt.zero",
+                "GaussInt.one",
+                "GaussInt.imag",
+                "GaussInt.add",
+                "GaussInt.sub",
+                "GaussInt.neg",
+                "GaussInt.mul",
+                "GaussInt.conj",
+                "GaussInt.normSq",
                 "GVec4",
                 "GMat4",
                 "Matrix",
@@ -994,6 +1099,7 @@ def check_core_definitional_parity() -> dict[str, object]:
         ),
         (
             "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+            "Chalmers.Prop2DarkCopyResolution",
             (
                 "Mealy",
                 "runMealy",
@@ -1005,20 +1111,37 @@ def check_core_definitional_parity() -> dict[str, object]:
                 "ReflOutput",
                 "classifyMode",
                 "mRefl",
+                "Pullback",
+                "InImage",
+                "CompatibleNullLift",
                 "FactorsThrough",
+                "AdaptiveProtocol",
             ),
         ),
         (
             "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
-            ("ErasedConnectionLoopRecord",),
+            "Chalmers.ClosedInterferometerRegge",
+            (
+                "invS3",
+                "signS3",
+                "VertexGauge",
+                "VertexGauge.one",
+                "PlaquetteConnection",
+                "PlaquetteConnection.regauge",
+                "PlaquetteConnection.holonomy",
+                "LorentzLeg",
+                "LorentzLeg.validTimelike",
+                "ErasedConnectionLoopRecord",
+            ),
         ),
     )
 
     verified_count = 0
-    for peer_rel, decl_names in parity_specs:
+    for peer_rel, peer_root_ns, decl_names in parity_specs:
         peer_path = REPO_ROOT / peer_rel
         peer_decls = _extract_top_level_lean_decl_tokens(
-            strip_lean_comments(peer_path.read_text(encoding="utf-8"))
+            strip_lean_comments(peer_path.read_text(encoding="utf-8")),
+            strip_root_prefix=peer_root_ns,
         )
         for dname in decl_names:
             if dname not in core_decls:
@@ -1351,9 +1474,35 @@ def check_standalone_lean_modules(
         raise PackageGateError(
             "lean4/README.md SHA-256 mismatch vs unified_lean4_receipt.json"
         )
-    if int(lean_receipt.get("totals", {}).get("theorem_count", -1)) != total_theorems:
-        raise PackageGateError("Theorem count mismatch vs unified_lean4_receipt.json")
-    for mod_entry in lean_receipt.get("modules", []):
+    totals = lean_receipt.get("totals")
+    modules_list = lean_receipt.get("modules")
+    receipt_allowed = lean_receipt.get("allowed_axioms")
+    if (
+        not isinstance(totals, dict)
+        or not isinstance(modules_list, list)
+        or not isinstance(receipt_allowed, list)
+        or len(modules_list) != len(module_summaries)
+        or len(receipt_allowed) != len(ALLOWED_LEAN_AXIOMS)
+        or set(receipt_allowed) != ALLOWED_LEAN_AXIOMS
+        or totals.get("all_exit_zero") is not True
+        or totals.get("module_count") != len(module_summaries)
+        or totals.get("theorem_count") != total_theorems
+        or totals.get("axiom_free_theorem_count") != axiom_free_count
+        or totals.get("propext_only_theorem_count") != propext_only_count
+        or totals.get("propext_and_quot_sound_theorem_count") != propext_quot_count
+        or totals.get("disallowed_axiom_theorem_count") != 0
+    ):
+        raise PackageGateError("Totals/axiom summary mismatch vs unified_lean4_receipt.json")
+    for mod_entry in modules_list:
+        if (
+            not isinstance(mod_entry, dict)
+            or mod_entry.get("exit_code") != 0
+            or mod_entry.get("disallowed_axioms") != []
+            or mod_entry.get("missing_axiom_prints") != []
+        ):
+            raise PackageGateError(
+                f"Invalid module status/axiom field in unified_lean4_receipt.json for {mod_entry.get('source_path')!r}"
+            )
         mod_src = REPO_ROOT / str(mod_entry["source_path"])
         if sha256_file(mod_src) != mod_entry["sha256"]:
             raise PackageGateError(
@@ -1448,9 +1597,22 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
                 f"paper_claim_ledger.md missing claim family {prefix}*"
             )
 
+    paper_path = CHALMERS_ROOT / "paper.md"
+    if not paper_path.exists():
+        raise PackageGateError("Missing experiments/chalmers/paper.md")
+    paper_text = paper_path.read_text(encoding="utf-8")
+    missing_in_paper = [
+        claim["id"] for claim in claims if f"#{claim['anchor']}" not in paper_text
+    ]
+    if missing_in_paper:
+        raise PackageGateError(
+            f"paper.md missing ledger anchor citations for: {missing_in_paper}"
+        )
+
     return claims, {
         "claim_count": len(claims),
         "status_counts": status_counts,
+        "paper_cited_ledger_anchors": len(claims),
     }
 
 
@@ -1772,116 +1934,85 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
 
     if verify_history:
         for rel, expected_blob in sorted(QM_PATH_INTEGRAL_HISTORY_BLOBS.items()):
+            hist_res = run_checked_command(
+                f"git-cat-file {QM_PATH_INTEGRAL_HISTORY_COMMIT[:9]}:{rel}",
+                ["git", "rev-parse", f"{QM_PATH_INTEGRAL_HISTORY_COMMIT}:{rel}"],
+                REPO_ROOT,
+            )
+            hist_blob = str(hist_res["stdout"]).strip()
+            if hist_blob != expected_blob:
+                raise PackageGateError(
+                    f"Historical {QM_PATH_INTEGRAL_HISTORY_COMMIT[:9]} blob mismatch for {rel}: got {hist_blob}, expected {expected_blob}"
+                )
             blob_res = run_checked_command(
                 f"git-hash-object {rel}", ["git", "hash-object", rel], REPO_ROOT
             )
             actual_blob = str(blob_res["stdout"]).strip()
             if actual_blob != expected_blob:
                 raise PackageGateError(
-                    f"Historical cb6c5f298 blob mismatch for {rel}: got {actual_blob}, expected {expected_blob}"
+                    f"Working-tree blob mismatch vs historical {QM_PATH_INTEGRAL_HISTORY_COMMIT[:9]} for {rel}: got {actual_blob}, expected {expected_blob}"
                 )
 
     executed: list[dict[str, object]] = []
     reunion_claim_rows_verified = 0
     self_awareness_replay_tests_ran = 0
     sustained_difference_replay_tests_ran = 0
+    prop2_audit_replay_tests_ran = 0
     continuing_correction_replay_tests_ran = 0
     closed_interferometer_replay_tests_ran = 0
     m5_harness_replay_tests_ran = 0
     wse_audit_replay_tests_ran = 0
     m3_carrier_replay_tests_ran = 0
     m4_verdict_replay_tests_ran = 0
+    expected_unittest_counts = {
+        "verify_paper.py": 8,
+        "reunion_unittest_suite": 19,
+        "qm_path_integral_projection_tests": 8,
+        "unified_ghz_bell_probe.py": 9,
+        "self_awareness_revision_audit.py": 10,
+        "sustained_difference_calculus.py": 9,
+        "prop2_dark_copy_audit.py": 11,
+        "continuing_correction_audit.py": 10,
+        "closed_interferometer_regge_audit.py": 7,
+        "preregistered_tabletop_harness.py": 22,
+        "witnessed_second_end_audit.py": 9,
+        "many_shadows_unified_carrier.py": 10,
+        "qualia_three_way_verdict_audit.py": 10,
+        "test_review_524_preflight.py": 5,
+    }
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
             m = re.search(r"Verified\s+(\d+)\s+claim rows", str(res["stdout"]))
             if m:
                 reunion_claim_rows_verified = int(m.group(1))
-        if label == "qm_path_integral_projection_tests":
+        if label in expected_unittest_counts:
+            exp_n = expected_unittest_counts[label]
             combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 8 or "skipped" in combined_out.lower():
+            ran_matches = re.findall(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not ran_matches or int(ran_matches[-1]) != exp_n or "skipped" in combined_out.lower():
                 raise PackageGateError(
-                    f"Expected 8 non-skipped tests in qm_path_integral_projection tests, got:\n{combined_out[-300:]}"
+                    f"Expected {exp_n} non-skipped tests in {label} replay, got:\n{combined_out[-300:]}"
                 )
-        if label == "self_awareness_revision_audit.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 10 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 10 non-skipped tests in self_awareness_revision_audit.py replay, got:\n{combined_out[-300:]}"
-                )
-            self_awareness_replay_tests_ran = int(m_ran.group(1))
-        if label == "sustained_difference_calculus.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 9 non-skipped tests in sustained_difference_calculus.py replay, got:\n{combined_out[-300:]}"
-                )
-            sustained_difference_replay_tests_ran = int(m_ran.group(1))
-        if label == "prop2_dark_copy_audit.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 9 non-skipped tests in prop2_dark_copy_audit.py replay, got:\n{combined_out[-300:]}"
-                )
-        if label == "continuing_correction_audit.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 10 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 10 non-skipped tests in continuing_correction_audit.py replay, got:\n{combined_out[-300:]}"
-                )
-            continuing_correction_replay_tests_ran = int(m_ran.group(1))
-        if label == "closed_interferometer_regge_audit.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 7 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 7 non-skipped tests in closed_interferometer_regge_audit.py replay, got:\n{combined_out[-300:]}"
-                )
-            closed_interferometer_replay_tests_ran = int(m_ran.group(1))
-        if label == "preregistered_tabletop_harness.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 21 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 21 non-skipped tests in preregistered_tabletop_harness.py replay, got:\n{combined_out[-300:]}"
-                )
-            m5_harness_replay_tests_ran = int(m_ran.group(1))
-        if label == "witnessed_second_end_audit.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 8 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 8 non-skipped tests in witnessed_second_end_audit.py replay, got:\n{combined_out[-300:]}"
-                )
-            wse_audit_replay_tests_ran = int(m_ran.group(1))
-        if label == "many_shadows_unified_carrier.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 9 non-skipped tests in many_shadows_unified_carrier.py replay, got:\n{combined_out[-300:]}"
-                )
-            m3_carrier_replay_tests_ran = int(m_ran.group(1))
-        if label == "qualia_three_way_verdict_audit.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 9 non-skipped tests in qualia_three_way_verdict_audit.py replay, got:\n{combined_out[-300:]}"
-                )
-            m4_verdict_replay_tests_ran = int(m_ran.group(1))
-        if label == "test_review_524_preflight.py":
-            combined_out = f"{res['stdout']}\n{res['stderr']}"
-            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 5 or "skipped" in combined_out.lower():
-                raise PackageGateError(
-                    f"Expected 5 non-skipped tests in test_review_524_preflight.py replay, got:\n{combined_out[-300:]}"
-                )
+            ran_n = int(ran_matches[-1])
+            if label == "self_awareness_revision_audit.py":
+                self_awareness_replay_tests_ran = ran_n
+            elif label == "sustained_difference_calculus.py":
+                sustained_difference_replay_tests_ran = ran_n
+            elif label == "prop2_dark_copy_audit.py":
+                prop2_audit_replay_tests_ran = ran_n
+            elif label == "continuing_correction_audit.py":
+                continuing_correction_replay_tests_ran = ran_n
+            elif label == "closed_interferometer_regge_audit.py":
+                closed_interferometer_replay_tests_ran = ran_n
+            elif label == "preregistered_tabletop_harness.py":
+                m5_harness_replay_tests_ran = ran_n
+            elif label == "witnessed_second_end_audit.py":
+                wse_audit_replay_tests_ran = ran_n
+            elif label == "many_shadows_unified_carrier.py":
+                m3_carrier_replay_tests_ran = ran_n
+            elif label == "qualia_three_way_verdict_audit.py":
+                m4_verdict_replay_tests_ran = ran_n
         executed.append(
             {
                 "label": label,
@@ -1898,6 +2029,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
         "self_awareness_replay_tests_ran": self_awareness_replay_tests_ran,
         "sustained_difference_replay_tests_ran": sustained_difference_replay_tests_ran,
+        "prop2_audit_replay_tests_ran": prop2_audit_replay_tests_ran,
         "continuing_correction_replay_tests_ran": continuing_correction_replay_tests_ran,
         "closed_interferometer_replay_tests_ran": closed_interferometer_replay_tests_ran,
         "m5_harness_replay_tests_ran": m5_harness_replay_tests_ran,
@@ -2077,6 +2209,7 @@ def main(argv: list[str] | None = None) -> int:
         wave2_receipts = verify_wave2_python_receipts(
             sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"]),
             sd_replay_tests_ran=int(python_suites["sustained_difference_replay_tests_ran"]),
+            prop2_replay_tests_ran=int(python_suites["prop2_audit_replay_tests_ran"]),
             m1b_replay_tests_ran=int(python_suites["continuing_correction_replay_tests_ran"]),
             m2_replay_tests_ran=int(python_suites["closed_interferometer_replay_tests_ran"]),
             m5_replay_tests_ran=int(python_suites["m5_harness_replay_tests_ran"]),

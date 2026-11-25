@@ -1,0 +1,154 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs",
+      "sha256": "1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-bin-obl04_correspondence.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "OBL-04: Rust-to-Lean correspondence for the observation-cost pilot. AuthorityEffect: None. A pass says the Rust solver and verifier agree with the proved Lean model on every member of the decl...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sha256_hex",
+      "join",
+      "header",
+      "instance",
+      "rgs",
+      "tuples",
+      "family",
+      "witnesses",
+      "scaled",
+      "rust_fields",
+      "lean_value",
+      "certificate_from_lean",
+      "compare",
+      "parse_args",
+      "check_pin",
+      "evaluator_sources",
+      "run_lean",
+      "decode_stream",
+      "main",
+      "executed_model_must_match_the_pin",
+      "complete_stream_retains_every_line",
+      "malformed_trailing_bytes_are_not_silently_discarded"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1552,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs\",\n    \"sha256\": \"1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-bin-obl04_correspondence.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"OBL-04: Rust-to-Lean correspondence for the observation-cost pilot. AuthorityEffect: None. A pass says the Rust solver and verifier agree with the proved Lean model on every member of the decl...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sha256_hex\",\n    \"join\",\n    \"header\",\n    \"instance\",\n    \"rgs\",\n    \"tuples\",\n    \"family\",\n    \"witnesses\",\n    \"scaled\",\n    \"rust_fields\",\n    \"lean_value\",\n    \"certificate_from_lean\",\n    \"compare\",\n    \"parse_args\",\n    \"check_pin\",\n    \"evaluator_sources\",\n    \"run_lean\",\n    \"decode_stream\",\n    \"main\",\n    \"executed_model_must_match_the_pin\",\n    \"complete_stream_retains_every_line\",\n    \"malformed_trailing_bytes_are_not_silently_discarded\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs",
+          "sha256": "1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-bin-obl04_correspondence.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "OBL-04: Rust-to-Lean correspondence for the observation-cost pilot. AuthorityEffect: None. A pass says the Rust solver and verifier agree with the proved Lean model on every member of the decl...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sha256_hex",
+          "join",
+          "header",
+          "instance",
+          "rgs",
+          "tuples",
+          "family",
+          "witnesses",
+          "scaled",
+          "rust_fields",
+          "lean_value",
+          "certificate_from_lean",
+          "compare",
+          "parse_args",
+          "check_pin",
+          "evaluator_sources",
+          "run_lean",
+          "decode_stream",
+          "main",
+          "executed_model_must_match_the_pin",
+          "complete_stream_retains_every_line",
+          "malformed_trailing_bytes_are_not_silently_discarded"
+        ]
+      },
+      "sha256": "65eec4ef4fc38fee06f03bf328c59c219991d5107bf4e6576f321b415161c8a4"
+    }
+  ],
+  "current_contract": "65eec4ef4fc38fee06f03bf328c59c219991d5107bf4e6576f321b415161c8a4",
+  "current_scoring": "6695dcb6f4c25a04d4950f1906e6a7fc62de3cbd69308813a2f3df9430a2a777",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1501,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs\",\n    \"sha256\": \"1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83\"\n  },\n  \"basis\": {\n    \"G1\": \"File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=98, max_nesting=8 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs\",\n      \"sha256\": \"1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs",
+          "sha256": "1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83"
+        },
+        "basis": {
+          "G1": "File identity and SHA-256 bound; module header documentation or symbol-to-claim binding is partial.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=15, cognitive_upper_bound=98, max_nesting=8 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/bin/obl04_correspondence.rs",
+            "sha256": "1093c88718c76c725d2566108e51980c51a298a1051ba29a6635cb32709b0c83"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "6695dcb6f4c25a04d4950f1906e6a7fc62de3cbd69308813a2f3df9430a2a777"
+    }
+  ]
+}

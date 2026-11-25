@@ -1,0 +1,134 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+      "sha256": "e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/TwoLoci.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+        "sha256": "e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean (109 lines, 5013 bytes): 5 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "prod_op_one_locus",
+      "nextOf_one_locus",
+      "OneLocus",
+      "chain_one_locus",
+      "obs_one_locus",
+      "pair_obs"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1157,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean\",\n    \"sha256\": \"e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Legacy/TwoLoci.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean\",\n      \"sha256\": \"e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean (109 lines, 5013 bytes): 5 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"prod_op_one_locus\",\n    \"nextOf_one_locus\",\n    \"OneLocus\",\n    \"chain_one_locus\",\n    \"obs_one_locus\",\n    \"pair_obs\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+          "sha256": "e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Legacy/TwoLoci.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+            "sha256": "e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean (109 lines, 5013 bytes): 5 theorems/lemmas, 1 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "prod_op_one_locus",
+          "nextOf_one_locus",
+          "OneLocus",
+          "chain_one_locus",
+          "obs_one_locus",
+          "pair_obs"
+        ]
+      },
+      "sha256": "6fd71e3560711c4baec4de8791ea6013d1dbd7237a6dd3c3504f7ad2e156912b"
+    }
+  ],
+  "current_contract": "6fd71e3560711c4baec4de8791ea6013d1dbd7237a6dd3c3504f7ad2e156912b",
+  "current_scoring": "b9d93b0676be026d5139d63cf7083f2e25ce40012e55d0ec0f356d86a5d30aab",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1027,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean\",\n    \"sha256\": \"e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean\",\n      \"sha256\": \"e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 1,\n    \"line_count\": 109,\n    \"size_bytes\": 5013,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 5\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+          "sha256": "e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Legacy/TwoLoci.lean",
+            "sha256": "e109d829133d85037e067fdbcd22c510812a622886b0babb27b46c667d8c4de9"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 1,
+          "line_count": 109,
+          "size_bytes": 5013,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 5
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b9d93b0676be026d5139d63cf7083f2e25ce40012e55d0ec0f356d86a5d30aab"
+    }
+  ]
+}

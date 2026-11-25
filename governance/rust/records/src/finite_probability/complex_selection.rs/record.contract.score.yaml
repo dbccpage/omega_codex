@@ -3,23 +3,35 @@
   "artifact": "code/rust/src/finite_probability/complex_selection.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/complex_selection.rs",
+      "sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0"
+    },
     "boundaries": [
       "no classification/completeness derivation",
       "finite census is not universal evidence"
     ],
+    "contract_urn": "urn:tfqm:source:src:finite_probability:complex_selection",
     "evidence": [
-      "dag/results/L1-IMP-COMPLEX-FIELD/reviews/20261021T171132Z_pr138/review.json",
-      "dag/results/L1-IMP-COMPLEX-FIELD/reviews/20261021T171132Z_pr138/verified/commands.json"
+      {
+        "path": "code/rust/src/finite_probability/complex_selection.rs",
+        "sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0"
+      }
     ],
     "owned_invariants": [
       "exact finite arithmetic",
       "carrier restriction and local tomography supplied",
       "general theorem evidence restricted to Lean kernel receipts"
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0",
-    "subject": "code/rust/src/finite_probability/complex_selection.rs"
+    "purpose": "Exact finite census and product spans. AuthorityEffect: None. Classification, independence and tomography are supplied premises.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "dimension",
+      "SpanReport",
+      "span_report"
+    ]
   },
   "contract_history": [
     {
@@ -102,10 +114,49 @@
         "subject": "code/rust/src/finite_probability/complex_selection.rs"
       },
       "sha256": "13b4a1b82988746a18b6b3eadb71c8c4e26191c1f268af0e3faff33167f03483"
+    },
+    {
+      "bytes": 1053,
+      "original_paths": [
+        "code/rust/src/finite_probability/complex_selection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/complex_selection.rs\",\n    \"sha256\": \"74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0\"\n  },\n  \"boundaries\": [\n    \"no classification/completeness derivation\",\n    \"finite census is not universal evidence\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:complex_selection\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/complex_selection.rs\",\n      \"sha256\": \"74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"exact finite arithmetic\",\n    \"carrier restriction and local tomography supplied\",\n    \"general theorem evidence restricted to Lean kernel receipts\"\n  ],\n  \"purpose\": \"Exact finite census and product spans. AuthorityEffect: None. Classification, independence and tomography are supplied premises.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"dimension\",\n    \"SpanReport\",\n    \"span_report\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/complex_selection.rs",
+          "sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0"
+        },
+        "boundaries": [
+          "no classification/completeness derivation",
+          "finite census is not universal evidence"
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:complex_selection",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/complex_selection.rs",
+            "sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0"
+          }
+        ],
+        "owned_invariants": [
+          "exact finite arithmetic",
+          "carrier restriction and local tomography supplied",
+          "general theorem evidence restricted to Lean kernel receipts"
+        ],
+        "purpose": "Exact finite census and product spans. AuthorityEffect: None. Classification, independence and tomography are supplied premises.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "dimension",
+          "SpanReport",
+          "span_report"
+        ]
+      },
+      "sha256": "a487035d3afa05bdcd6ac1c38b57d047125f8963f6ffb52c1da246a96c373d85"
     }
   ],
-  "current_contract": "13b4a1b82988746a18b6b3eadb71c8c4e26191c1f268af0e3faff33167f03483",
-  "current_scoring": "b77100fa2de7b5cd250082583d5128ec33bf5422847487d5388c30ad18eb39e3",
+  "current_contract": "a487035d3afa05bdcd6ac1c38b57d047125f8963f6ffb52c1da246a96c373d85",
+  "current_scoring": "e8e7e3f5f9c15536ceccff49ed00e313e1292c2b5798a1594e360278fee9e370",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/complex_selection.contract.yaml": "13b4a1b82988746a18b6b3eadb71c8c4e26191c1f268af0e3faff33167f03483",
@@ -217,6 +268,63 @@
         "score_token": null
       },
       "sha256": "b77100fa2de7b5cd250082583d5128ec33bf5422847487d5388c30ad18eb39e3"
+    },
+    {
+      "bytes": 1638,
+      "original_paths": [
+        "code/rust/src/finite_probability/complex_selection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/complex_selection.rs\",\n    \"sha256\": \"74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=7, external=0) without formal mutation-kill receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, eff_ccn=9, cognitive_upper_bound=8, max_nesting=6 -> A+.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T02:04:37+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/complex_selection.rs\",\n      \"sha256\": \"74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A+\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Static Rust inspection (nloc=316, methods=27, public_symbols=3).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 8,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 316,\n    \"max_nesting\": 6,\n    \"own_tests\": 7\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/complex_selection.rs",
+          "sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact Rust module using typed structs/enums and exact discrete operations (0 f32/f64).",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=7, external=0) without formal mutation-kill receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, eff_ccn=9, cognitive_upper_bound=8, max_nesting=6 -> A+."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T02:04:37+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/complex_selection.rs",
+            "sha256": "74ce34be9337b687fd0a604bdd8bf8083b4619a80b058dfb5c3afe5bb629dfd0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A+"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Static Rust inspection (nloc=316, methods=27, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 8,
+          "file_max_ccn": 9,
+          "file_nloc": 316,
+          "max_nesting": 6,
+          "own_tests": 7
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "e8e7e3f5f9c15536ceccff49ed00e313e1292c2b5798a1594e360278fee9e370"
     }
   ]
 }

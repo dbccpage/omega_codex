@@ -59,6 +59,7 @@ FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("#eval", re.compile(r"(?m)^\s*#eval\b")),
     ("@[extern", re.compile(r"@\[[^\]]*\bextern\b")),
     ("@[implemented_by", re.compile(r"@\[[^\]]*\bimplemented_by\b")),
+    ("opaque", re.compile(r"(?m)^\s*(?:(?:private|protected|noncomputable)\s+)*opaque\b")),
 )
 SECRET_PREFIX_PATTERNS: tuple[re.Pattern[str], ...] = (
     re.compile(r"\bsk-[A-Za-z0-9_-]{12,}\b"),
@@ -777,6 +778,22 @@ def validate_proposal_schema(raw_output_text: str) -> tuple[JsonObject | None, s
     return obj, ""
 
 
+def _is_int_literal_expr(expr: ast.AST) -> bool:
+    if isinstance(expr, ast.Constant):
+        return type(expr.value) is int
+    if isinstance(expr, ast.UnaryOp) and isinstance(expr.op, (ast.UAdd, ast.USub)):
+        return _is_int_literal_expr(expr.operand)
+    return False
+
+
+def _is_negative_int_literal_expr(expr: ast.AST) -> bool:
+    if isinstance(expr, ast.Constant):
+        return type(expr.value) is int and expr.value < 0
+    if isinstance(expr, ast.UnaryOp) and isinstance(expr.op, ast.USub):
+        return isinstance(expr.operand, ast.Constant) and type(expr.operand.value) is int and expr.operand.value > 0
+    return False
+
+
 def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
     if not py_source.strip():
         return True, ""
@@ -785,17 +802,34 @@ def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
     except SyntaxError as exc:
         return False, f"python_exact_witness SyntaxError: {exc}"
 
+    forbidden_names = {"float", "complex", "eval", "exec", "getattr", "__import__"}
     for node in ast.walk(tree):
-        if isinstance(node, ast.Constant) and isinstance(node.value, float):
+        if isinstance(node, ast.Constant) and isinstance(node.value, (float, complex)):
             return (
                 False,
-                f"Forbidden float literal {node.value!r} at line {node.lineno}",
+                f"Forbidden float/complex literal {node.value!r} at line {node.lineno}",
             )
-        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
-            if node.func.id == "float":
+        if isinstance(node, ast.Name) and node.id in forbidden_names:
+            return (
+                False,
+                f"Forbidden identifier '{node.id}' at line {node.lineno}",
+            )
+        if isinstance(node, ast.Attribute) and node.attr in forbidden_names:
+            return (
+                False,
+                f"Forbidden attribute '.{node.attr}' at line {node.lineno}",
+            )
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+            if _is_negative_int_literal_expr(node.right):
                 return (
                     False,
-                    f"Forbidden float() constructor at line {node.lineno}",
+                    f"Forbidden negative-exponent power at line {node.lineno}",
+                )
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+            if _is_int_literal_expr(node.left) or _is_int_literal_expr(node.right):
+                return (
+                    False,
+                    f"Forbidden true-division with int literal at line {node.lineno}",
                 )
     return True, ""
 
@@ -916,6 +950,72 @@ def resolve_swarm_artifact_bytes(
     return None, "missing"
 
 
+def _strip_lean_block_comments(text: str) -> str:
+    out: list[str] = []
+    depth = 0
+    i = 0
+    n = len(text)
+    while i < n:
+        if text[i : i + 2] == "/-":
+            depth += 1
+            out.append("  ")
+            i += 2
+        elif text[i : i + 2] == "-/" and depth > 0:
+            depth -= 1
+            out.append("  ")
+            i += 2
+        elif depth > 0:
+            out.append("\n" if text[i] == "\n" else " ")
+            i += 1
+        else:
+            out.append(text[i])
+            i += 1
+    return "".join(out)
+
+
+def _extract_declared_lean_theorems(normalized: str) -> tuple[str, ...]:
+    cleaned = _strip_lean_block_comments(normalized)
+    blocks: list[tuple[str, list[str]]] = []
+    found: list[str] = []
+    for raw_line in cleaned.splitlines():
+        s = raw_line.strip()
+        if not s or s.startswith("--"):
+            continue
+        m_ns = re.match(r"^namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)\b", s)
+        if m_ns is not None:
+            blocks.append(("ns", m_ns.group(1).split(".")))
+            continue
+        m_sec = re.match(r"^section(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\b", s)
+        if m_sec is not None:
+            parts = m_sec.group(1).split(".") if m_sec.group(1) else []
+            blocks.append(("sec", parts))
+            continue
+        m_end = re.match(r"^end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\b", s)
+        if m_end is not None:
+            end_name = m_end.group(1)
+            if end_name is None:
+                if blocks:
+                    blocks.pop()
+            else:
+                parts = end_name.split(".")
+                for idx in range(len(blocks) - 1, -1, -1):
+                    if blocks[idx][1] == parts:
+                        del blocks[idx:]
+                        break
+            continue
+        m_thm = re.match(
+            r"^(?:(?:private|protected|noncomputable|unsafe|partial)\s+)*(?:theorem|lemma)\s+([A-Za-z_][A-Za-z0-9_'.]*)\b",
+            s,
+        )
+        if m_thm is not None:
+            ns_parts = [p for kind, parts in blocks if kind == "ns" for p in parts]
+            raw_name = m_thm.group(1)
+            fq = ".".join([*ns_parts, raw_name]) if ns_parts else raw_name
+            if fq not in found:
+                found.append(fq)
+    return tuple(found)
+
+
 def check_lean4_module(
     lean_source: str,
     theorem_names: Sequence[str],
@@ -933,10 +1033,10 @@ def check_lean4_module(
             )
 
     allowed_set = set(allowed_imports) | {"Init"}
-    for line in normalized.splitlines():
-        stripped = line.strip()
-        if stripped.startswith("import "):
-            imported = stripped.removeprefix("import ").strip().split()
+    for line in _strip_lean_block_comments(normalized).splitlines():
+        m_imp = re.match(r"^\s*import\s+(.+)$", line)
+        if m_imp is not None:
+            imported = m_imp.group(1).split("--", 1)[0].strip().split()
             for mod in imported:
                 if mod not in allowed_set:
                     return (
@@ -948,7 +1048,9 @@ def check_lean4_module(
     if not theorem_names:
         return False, {}, "Proposal declared zero theorem_names to verify."
 
-    probe_lines = [f"#print axioms {thm}" for thm in theorem_names]
+    declared_theorems = _extract_declared_lean_theorems(normalized)
+    all_theorems = tuple(dict.fromkeys([*theorem_names, *declared_theorems]))
+    probe_lines = [f"#print axioms {thm}" for thm in all_theorems]
     probe_source = normalized + "\n\n" + "\n".join(probe_lines) + "\n"
 
     effective_lean_path = lean_path_env
@@ -986,7 +1088,8 @@ def check_lean4_module(
         return False, {}, combined_out[:3800]
 
     census: dict[str, tuple[str, ...]] = {}
-    for line in combined_out.splitlines():
+    joined_out = re.sub(r",\n\s+", ", ", combined_out)
+    for line in joined_out.splitlines():
         s = line.strip()
         m_none = AXIOM_NONE_RE.match(s)
         if m_none is not None:
@@ -999,12 +1102,12 @@ def check_lean4_module(
             )
             census[m_ax.group(1)] = ax_list
 
-    for thm in theorem_names:
+    for thm in all_theorems:
         if thm not in census:
             return (
                 False,
                 census,
-                f"Missing '#print axioms' output for declared theorem '{thm}'.",
+                f"Missing '#print axioms' output for theorem '{thm}'.",
             )
         illegal = [a for a in census[thm] if a not in ALLOWED_LEAN_AXIOMS]
         if illegal:
@@ -1280,6 +1383,31 @@ def execute_packet_with_repair_loop(
     )
 
 
+HISTORICAL_PROPOSAL_PACKET_ID_MAP: dict[tuple[str, str, str], str] = {
+    ("m1b_twolook_junction", "01_proposer_fugu_ultra", "8a14f81887b5b25430f7e6385d29451155bb78b9e3e1ef85e4f790520d777910"): "M1b_split_report_involution_parity",
+    ("m1b_twolook_junction", "02_opponent_openai_frontier", "5c4d603a0d60cd9564a7fc1f21469e4a16c4de7a3c557617d467622c1a71fa12"): "M1b-UM02-DER16412-dark-copy",
+    ("m1b_twolook_junction", "03_hygiene_gpt54_mini", "1e2473ab675be566268604d533577db8c434f62e8d5652dc4848d1346d5e8edc"): "M1b-UM02-SD07-CH01-audit-01",
+    ("m2_sr_gr_holonomy", "01_closed_interferometer_legs_fugu_ultra", "bddd8ace002e0da173294ff38af755c89b1275335892740f521d1d80fd0f2696"): "SD-02A_SD-05A_SD-05B_SD-08B_closed_interferometer_S3_plaquette_v3",
+    ("m2_sr_gr_holonomy", "02_rindler_regauging_opponent_astra", "38de65eae448ab7fb20b01ed27a9bc13e145a76d109f5d0bb621731cd282a95d"): "M2-Black-Rod-based-transport",
+    ("m2_sr_gr_holonomy", "03_multihinge_regge_bianchi_fugu_max", "f916a7336bf42280722d8c500c0c239c4bf83fd619dcea0c4fb6aad8f16ca76b"): "multi_hinge_regge_sd06_owe10704_10705",
+    ("m2_sr_gr_holonomy", "04_continuum_regulator_fence_sol", "bbd810faad0e351a142885e1d3b38e8e84b91205350c9623b14485a408c8a010"): "OWE-10706_SD-08C_continuum_fence",
+    ("m2_sr_gr_holonomy", "05_m2_claim_hygiene_luna", "50db6f43b12c657f21a479efba9e6b273417d94c6f08c601a4d527973f899222"): "SD-GR-OWE-audit-closed-loop",
+    ("m3_unified_carrier_pi", "01_carrier_pi_core_and_descent_fugu_ultra", "05be8f915320893298bd1e3520fb3b9fe719a96e3b151b1acaea9cdb4382ca90"): "UM-06A-operational-four-shadow-descent",
+    ("m3_unified_carrier_pi", "02_cross_shadow_noninterference_astra", "f844bdfc2a6964152d206f661391431d5305b74a87353e2e7f3b3b11c7d8d289"): "enacted-pi-cross-shadow-orthogonality",
+    ("m3_unified_carrier_pi", "03_n2_terms_drop_obstructions_fugu_max", "ceadb3331caeae1443d70ee014d895ed8429df8ffaf8ae49c8e1f255f79efd52"): "CHALMERS-MAINLINE-N2-FINITE-CORRESPONDENCE-GATE-V1",
+    ("m3_unified_carrier_pi", "04_kraus_stochastic_dark_copy_lift_sol", "a05d192ca6d0ffeee016bffd6e4a76b857787bc795e00cd119b1726ea695e55f"): "PR517-GAP3-PI-KRAUS-01",
+    ("m3_unified_carrier_pi", "05_m3_hygiene_and_sync_luna", "fe1c5e418eadd24fef97fae10735b4058a07600c54dd9f3c59a7167483ff55ac"): "M3-UM-06A-AUDIT",
+    ("m4_dark_copy_fork", "01_fork_a_constitutive_gates_fugu_ultra", "a7adf5f60139a4363fb7f5f706e996401565f520d305c34565874d317bd42c44"): "fork-a-incomplete-signature-audit-01",
+    ("m4_dark_copy_fork", "02_fork_b_russellian_bundle_astra", "de8e67314d25f7c4bca33d2fad6ced9dca3fc9b1c44a1004007dcd28aef7a5d5"): "fork-b-quotient-image-rigidity-01",
+    ("m4_dark_copy_fork", "03_adversarial_fork_breaker_fugu_max", "71cfa2430ddf479346646eaa7bc8d929fd8691854db1a22612587c5127a1173d"): "AB-PHEN-18-FORK-A-B-ATTACK",
+    ("m4_dark_copy_fork", "04_fork_c_independence_closure_sol", "2d3568feb00ec0ed0c1fd5fff144a7808225b8c3ae5d126f5e3de218dca0b4c2"): "CHALMERS-PI-FORK-C-DER-16571",
+    ("m4_dark_copy_fork", "05_m4_antibodies_and_monograph_verdict_luna", "abee841f5c8d5b9e062e6c02a29b4a325456b8b9343713a44170b4c679a10905"): "PKT-W9-M4-CLAIM-HYGIENE-01",
+    ("m5_tabletop_seal_harness", "01_proposer_fugu_ultra", "f48c888dbc3d5ec83fd5029156bac84aabbfee1127ee23ebe53134a5947323d6"): "M5Proposer-DER-16571-EncounterTestimony-strike1-repair",
+    ("m5_tabletop_seal_harness", "02_opponent_openai_frontier", "ab2f96d8fad9b2198a039342def05d4df9bd9b689f4104d3873ecd71a4d99366"): "M5Opponent-QP03-CH01-SD04B",
+    ("m5_tabletop_seal_harness", "03_hygiene_gpt54_mini", "90888c1b30cd2e5f1ae63678afa6b449fb97e8f3b00897279ef09a9f8312c7c8"): "packet-20261122-001",
+}
+
+
 def verify_swarm_receipt(
     receipt_path: Path,
     repo_root: Path,
@@ -1330,14 +1458,18 @@ def verify_swarm_receipt(
 
     if data.get("AuthorityEffect") != "None":
         errors.append("Receipt must declare AuthorityEffect == 'None'")
+    if data.get("overall_status") != "COMPLETED":
+        errors.append(
+            f"Receipt overall_status must be 'COMPLETED', got {data.get('overall_status')!r}"
+        )
 
     manifest_rel = data.get("manifest_relpath")
     manifest_sha = data.get("manifest_sha256")
-    if isinstance(manifest_rel, str) and isinstance(manifest_sha, str):
+    if not isinstance(manifest_rel, str) or not manifest_rel.strip() or not isinstance(manifest_sha, str) or not manifest_sha.strip():
+        errors.append("Receipt missing required non-empty manifest_relpath/manifest_sha256")
+    else:
         manifest_disk = repo_root / manifest_rel
         if manifest_disk.is_file():
-            # Note: manifest_rel may advance in subsequent waves (e.g. Wave-1 manifest vs M3);
-            # enforce exact manifest SHA match only when manifest_rel has not been updated or matches.
             actual_manifest_sha = sha256_lf_str(
                 manifest_disk.read_text(encoding="utf-8")
             )
@@ -1353,24 +1485,70 @@ def verify_swarm_receipt(
     if not isinstance(packets, list) or not packets:
         return False, ["Receipt contains zero packet records"]
 
+    packet_count = data.get("packet_count")
+    verified_count = data.get("verified_count")
+    if (
+        type(packet_count) is not int
+        or type(verified_count) is not int
+        or verified_count != packet_count
+        or packet_count != len(packets)
+    ):
+        errors.append(
+            f"Receipt packet_count/verified_count mismatch "
+            f"(verified={verified_count!r}, packet_count={packet_count!r}, len={len(packets)})"
+        )
+
+    campaign_name = str(data.get("campaign", ""))
     for pkt in packets:
         pkt_dict = as_dict(pkt)
         if pkt_dict is None:
             errors.append("Malformed packet entry in receipt")
             continue
         pid = str(pkt_dict.get("packet_id", "UNKNOWN"))
+        if pkt_dict.get("status") != "VERIFIED":
+            errors.append(f"{pid}: packet status must be 'VERIFIED', got {pkt_dict.get('status')!r}")
         attempts = pkt_dict.get("attempts")
         if not isinstance(attempts, list) or not attempts:
             errors.append(f"{pid}: missing attempts list")
             continue
+        final_idx = pkt_dict.get("final_attempt_index")
+        if type(final_idx) is not int:
+            errors.append(f"{pid}: final_attempt_index must be int, got {final_idx!r}")
 
-        for att in attempts:
+        terminal_checked = False
+        for att_pos, att in enumerate(attempts):
             att_dict = as_dict(att)
             if att_dict is None:
+                errors.append(f"{pid}: malformed attempt entry at {att_pos}")
                 continue
             idx = att_dict.get("attempt_index")
             verif_dict = as_dict(att_dict.get("verification")) or {}
             attempt_passed = verif_dict.get("passed") is True
+            is_terminal = att_pos == len(attempts) - 1
+            if is_terminal:
+                terminal_checked = True
+                if type(final_idx) is int and idx != final_idx:
+                    errors.append(
+                        f"{pid}: final_attempt_index {final_idx} != last attempt_index {idx!r}"
+                    )
+                if not attempt_passed:
+                    errors.append(f"{pid}[{idx}]: terminal attempt verification.passed must be True")
+                if pkt_dict.get("raw_output_sha256") != att_dict.get("raw_output_sha256"):
+                    errors.append(f"{pid}[{idx}]: packet raw_output_sha256 != terminal attempt raw_output_sha256")
+                if pkt_dict.get("response_id") != att_dict.get("response_id"):
+                    errors.append(f"{pid}[{idx}]: packet response_id != terminal attempt response_id")
+                ax_census = as_dict(verif_dict.get("axiom_census"))
+                if pkt_dict.get("role") in ("proposer", "opponent"):
+                    if not ax_census:
+                        errors.append(f"{pid}[{idx}]: missing non-empty axiom_census on terminal attempt")
+                    else:
+                        for thm_k, axs_v in ax_census.items():
+                            if not isinstance(axs_v, list) or any(
+                                not isinstance(a, str) or a not in ALLOWED_LEAN_AXIOMS for a in axs_v
+                            ):
+                                errors.append(
+                                    f"{pid}[{idx}]: disallowed axioms in census for {thm_k}: {axs_v!r}"
+                                )
 
             resolved_texts: dict[str, str] = {}
             for field_path, field_sha in (
@@ -1413,20 +1591,21 @@ def verify_swarm_receipt(
                 except RuntimeError as exc:
                     errors.append(str(exc))
 
-            # Verify response.json id parity
+            # Verify response.json id parity and disallow ERROR_NO_RESPONSE_ID
             expected_id = att_dict.get("response_id")
-            if "response_relpath" in resolved_texts:
+            if not isinstance(expected_id, str) or not expected_id.strip() or expected_id == "ERROR_NO_RESPONSE_ID":
+                errors.append(f"{pid}[{idx}]: invalid or ERROR_NO_RESPONSE_ID response_id ({expected_id!r})")
+            elif "response_relpath" in resolved_texts:
                 try:
                     resp_json = as_dict(json.loads(resolved_texts["response_relpath"]))
                 except json.JSONDecodeError as exc:
                     errors.append(f"{pid}[{idx}]: response.json invalid JSON ({exc})")
                     resp_json = None
-                if resp_json is not None and expected_id != "ERROR_NO_RESPONSE_ID":
-                    if resp_json.get("id") != expected_id:
-                        errors.append(
-                            f"{pid}[{idx}]: response_id mismatch "
-                            f"({resp_json.get('id')} != {expected_id})"
-                        )
+                if resp_json is not None and resp_json.get("id") != expected_id:
+                    errors.append(
+                        f"{pid}[{idx}]: response_id mismatch "
+                        f"({resp_json.get('id')} != {expected_id})"
+                    )
 
             # Enforce JSON-object and proposal schema on verified raw_output.txt
             if attempt_passed and "raw_output_relpath" in resolved_texts:
@@ -1437,6 +1616,19 @@ def verify_swarm_receipt(
                     errors.append(
                         f"{pid}[{idx}]: verified raw_output.txt schema failure ({schema_err})"
                     )
+                else:
+                    att_raw_sha = str(att_dict.get("raw_output_sha256", ""))
+                    expected_prop_pid = HISTORICAL_PROPOSAL_PACKET_ID_MAP.get(
+                        (campaign_name, pid, att_raw_sha),
+                        pid,
+                    )
+                    if out_prop.get("packet_id") != expected_prop_pid:
+                        errors.append(
+                            f"{pid}[{idx}]: proposal packet_id mismatch "
+                            f"(expected {expected_prop_pid!r}, got {out_prop.get('packet_id')!r})"
+                        )
+        if not terminal_checked:
+            errors.append(f"{pid}: missing terminal attempt verification")
 
     return len(errors) == 0, errors
 

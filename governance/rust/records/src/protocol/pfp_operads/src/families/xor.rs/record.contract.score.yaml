@@ -1,0 +1,123 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/families/xor.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/families/xor.rs",
+      "sha256": "d0cbdf75b8f2458ca2759ec7b4b519ff80a2690c3db3dd99d9c7f9fbb2137c4d"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-xor.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The XOR repair domain: flip the fewest edge labels so every cycle of a graph has an even sum. AuthorityEffect: None. Contract: urn:pfp-operads:families-xor:v1 Each edge carries a label, 0 or 1...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_EDGES",
+      "Labelled",
+      "read",
+      "flips",
+      "label",
+      "odd",
+      "odd_cycles",
+      "least_repair",
+      "assess"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1221,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/xor.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/xor.rs\",\n    \"sha256\": \"d0cbdf75b8f2458ca2759ec7b4b519ff80a2690c3db3dd99d9c7f9fbb2137c4d\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-xor.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The XOR repair domain: flip the fewest edge labels so every cycle of a graph has an even sum. AuthorityEffect: None. Contract: urn:pfp-operads:families-xor:v1 Each edge carries a label, 0 or 1...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_EDGES\",\n    \"Labelled\",\n    \"read\",\n    \"flips\",\n    \"label\",\n    \"odd\",\n    \"odd_cycles\",\n    \"least_repair\",\n    \"assess\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/xor.rs",
+          "sha256": "d0cbdf75b8f2458ca2759ec7b4b519ff80a2690c3db3dd99d9c7f9fbb2137c4d"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-families-xor.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The XOR repair domain: flip the fewest edge labels so every cycle of a graph has an even sum. AuthorityEffect: None. Contract: urn:pfp-operads:families-xor:v1 Each edge carries a label, 0 or 1...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_EDGES",
+          "Labelled",
+          "read",
+          "flips",
+          "label",
+          "odd",
+          "odd_cycles",
+          "least_repair",
+          "assess"
+        ]
+      },
+      "sha256": "3a347fac8a695033260b498b27e005ed972e28835b62d24c278c1f4635bb9b2f"
+    }
+  ],
+  "current_contract": "3a347fac8a695033260b498b27e005ed972e28835b62d24c278c1f4635bb9b2f",
+  "current_scoring": "8ccd03d17a97f46b94df8c439596992c6d3e0b32194155d518eab3750e261944",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1252,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/families/xor.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/families/xor.rs\",\n    \"sha256\": \"d0cbdf75b8f2458ca2759ec7b4b519ff80a2690c3db3dd99d9c7f9fbb2137c4d\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=15, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/families/xor.rs",
+          "sha256": "d0cbdf75b8f2458ca2759ec7b4b519ff80a2690c3db3dd99d9c7f9fbb2137c4d"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=15, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "8ccd03d17a97f46b94df8c439596992c6d3e0b32194155d518eab3750e261944"
+    }
+  ]
+}

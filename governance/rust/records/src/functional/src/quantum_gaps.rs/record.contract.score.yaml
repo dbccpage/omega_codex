@@ -1,0 +1,157 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/functional/src/quantum_gaps.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/functional/src/quantum_gaps.rs",
+      "sha256": "bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/functional/src/quantum_gaps.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:functional:src:quantum_gaps",
+    "evidence": [
+      {
+        "path": "code/rust/src/functional/src/quantum_gaps.rs",
+        "sha256": "bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Adjacent energy-spacing diagnostics from an exact Hermitian spectrum. The matrix has Gaussian-rational entries. Its characteristic polynomial is computed exactly (Berkowitz, on the real symmetric embedding `[[A, -B], [B, A]]` of `H = A + iB`, whose characteristic polynomial is the square of that of ",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "MAX_EXACT_SPECTRUM_DIMENSION",
+      "SpectrumAuthorityEffect",
+      "SpectrumError",
+      "ExactSpectrumPolicy",
+      "EigenLevel",
+      "ExactHermitianSpectrum",
+      "exact_hermitian_spectrum",
+      "AdjacentSpacing",
+      "QuantumGapFunctional",
+      "QuantumGaps",
+      "BoundaryRecordc8adcb95",
+      "BoundaryErrorc8adcb95"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1611,
+      "original_paths": [
+        "code/rust/src/functional/src/quantum_gaps.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/quantum_gaps.rs\",\n    \"sha256\": \"bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/functional/src/quantum_gaps.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:functional:src:quantum_gaps\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Adjacent energy-spacing diagnostics from an exact Hermitian spectrum. The matrix has Gaussian-rational entries. Its characteristic polynomial is computed exactly (Berkowitz, on the real symmetric embedding `[[A, -B], [B, A]]` of `H = A + iB`, whose characteristic polynomial is the square of that of \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_EXACT_SPECTRUM_DIMENSION\",\n    \"SpectrumAuthorityEffect\",\n    \"SpectrumError\",\n    \"ExactSpectrumPolicy\",\n    \"EigenLevel\",\n    \"ExactHermitianSpectrum\",\n    \"exact_hermitian_spectrum\",\n    \"AdjacentSpacing\",\n    \"QuantumGapFunctional\",\n    \"QuantumGaps\",\n    \"BoundaryRecordc8adcb95\",\n    \"BoundaryErrorc8adcb95\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/quantum_gaps.rs\",\n      \"sha256\": \"bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/quantum_gaps.rs",
+          "sha256": "bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/functional/src/quantum_gaps.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:functional:src:quantum_gaps",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/quantum_gaps.rs",
+            "sha256": "bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Adjacent energy-spacing diagnostics from an exact Hermitian spectrum. The matrix has Gaussian-rational entries. Its characteristic polynomial is computed exactly (Berkowitz, on the real symmetric embedding `[[A, -B], [B, A]]` of `H = A + iB`, whose characteristic polynomial is the square of that of ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_EXACT_SPECTRUM_DIMENSION",
+          "SpectrumAuthorityEffect",
+          "SpectrumError",
+          "ExactSpectrumPolicy",
+          "EigenLevel",
+          "ExactHermitianSpectrum",
+          "exact_hermitian_spectrum",
+          "AdjacentSpacing",
+          "QuantumGapFunctional",
+          "QuantumGaps",
+          "BoundaryRecordc8adcb95",
+          "BoundaryErrorc8adcb95"
+        ]
+      },
+      "sha256": "62992efb9187bfe15bd1545cf2cf9b46472a806ff921a683fdee5a77d563c9cc"
+    }
+  ],
+  "current_contract": "62992efb9187bfe15bd1545cf2cf9b46472a806ff921a683fdee5a77d563c9cc",
+  "current_scoring": "dd6e81f444567aad778fbd9b4940ed42154fad5016c5bc3c1d60642390016150",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1625,
+      "original_paths": [
+        "code/rust/src/functional/src/quantum_gaps.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/functional/src/quantum_gaps.rs\",\n    \"sha256\": \"bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=9, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=23, cognitive_upper_bound=53, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/functional/src/quantum_gaps.rs\",\n      \"sha256\": \"bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=625, methods=48, public_symbols=12).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 53,\n    \"file_max_ccn\": 23,\n    \"file_nloc\": 625,\n    \"max_nesting\": 3,\n    \"own_tests\": 9,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/functional/src/quantum_gaps.rs",
+          "sha256": "bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=9, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=23, cognitive_upper_bound=53, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/functional/src/quantum_gaps.rs",
+            "sha256": "bb8728d175462317a5f33f50070491c4d4f60e7e6af0de1ac13660a22eafde99"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=625, methods=48, public_symbols=12).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 53,
+          "file_max_ccn": 23,
+          "file_nloc": 625,
+          "max_nesting": 3,
+          "own_tests": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "dd6e81f444567aad778fbd9b4940ed42154fad5016c5bc3c1d60642390016150"
+    }
+  ]
+}

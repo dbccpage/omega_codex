@@ -1,0 +1,150 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CompositionalAssurance/Basic.lean",
+  "assurance": "Generated canonical Lean 4 companion bound to live source SHA-256 and SCORING.md v2.0.0 metrics.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/CompositionalAssurance/Basic.lean",
+      "sha256": "e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/Basic.lean",
+    "evidence": [
+      {
+        "path": "lean4/CompositionalAssurance/Basic.lean",
+        "sha256": "e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/CompositionalAssurance/Basic.lean (76 lines, 2919 bytes): 9 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "gluingDefect",
+      "gluingDefect_values",
+      "ngd_iff_localGreen_globalRed",
+      "zdr_iff_agreement",
+      "pgd_iff_localRed_globalGreen",
+      "sumGlobal",
+      "sumLocal",
+      "sumDefects",
+      "sample_identity_step",
+      "sample_identity",
+      "cancellationWitness",
+      "cancellation_witness_net_zero",
+      "cancellation_witness_has_ngd",
+      "cancellation_witness_has_pgd"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1396,
+      "original_paths": [
+        "lean4/CompositionalAssurance/Basic.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CompositionalAssurance/Basic.lean\",\n    \"sha256\": \"e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:CompositionalAssurance/Basic.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CompositionalAssurance/Basic.lean\",\n      \"sha256\": \"e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/CompositionalAssurance/Basic.lean (76 lines, 2919 bytes): 9 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"gluingDefect\",\n    \"gluingDefect_values\",\n    \"ngd_iff_localGreen_globalRed\",\n    \"zdr_iff_agreement\",\n    \"pgd_iff_localRed_globalGreen\",\n    \"sumGlobal\",\n    \"sumLocal\",\n    \"sumDefects\",\n    \"sample_identity_step\",\n    \"sample_identity\",\n    \"cancellationWitness\",\n    \"cancellation_witness_net_zero\",\n    \"cancellation_witness_has_ngd\",\n    \"cancellation_witness_has_pgd\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CompositionalAssurance/Basic.lean",
+          "sha256": "e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/Basic.lean",
+        "evidence": [
+          {
+            "path": "lean4/CompositionalAssurance/Basic.lean",
+            "sha256": "e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/CompositionalAssurance/Basic.lean (76 lines, 2919 bytes): 9 theorems/lemmas, 5 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "gluingDefect",
+          "gluingDefect_values",
+          "ngd_iff_localGreen_globalRed",
+          "zdr_iff_agreement",
+          "pgd_iff_localRed_globalGreen",
+          "sumGlobal",
+          "sumLocal",
+          "sumDefects",
+          "sample_identity_step",
+          "sample_identity",
+          "cancellationWitness",
+          "cancellation_witness_net_zero",
+          "cancellation_witness_has_ngd",
+          "cancellation_witness_has_pgd"
+        ]
+      },
+      "sha256": "f9e1f163186c401bb61d9016bcacd0e003a487936eb25729ab587091e9d01a71"
+    }
+  ],
+  "current_contract": "f9e1f163186c401bb61d9016bcacd0e003a487936eb25729ab587091e9d01a71",
+  "current_scoring": "9083c9c67904bae30778f0caf16d4324ca57a129f7353073a34a369c6f0bc7cc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1009,
+      "original_paths": [
+        "lean4/CompositionalAssurance/Basic.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CompositionalAssurance/Basic.lean\",\n    \"sha256\": \"e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CompositionalAssurance/Basic.lean\",\n      \"sha256\": \"e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 76,\n    \"size_bytes\": 2919,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 9\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CompositionalAssurance/Basic.lean",
+          "sha256": "e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "lean4/CompositionalAssurance/Basic.lean",
+            "sha256": "e7a7c0441d1ddce8d7aca74c02bde349a659cfbdd041b48882e62955be3e4380"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 76,
+          "size_bytes": 2919,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 9
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9083c9c67904bae30778f0caf16d4324ca57a129f7353073a34a369c6f0bc7cc"
+    }
+  ]
+}

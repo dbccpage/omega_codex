@@ -1,0 +1,211 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/presentation/observers/histories.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/presentation/observers/histories.rs",
+      "sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-histories.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Typed histories, clipped count reports, layered continuation signatures, and the three named batch statements on completion and future observation.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Signature",
+      "Path",
+      "replay",
+      "transition_signature",
+      "sum_int",
+      "signed_sum",
+      "nat_sum",
+      "clipped_at",
+      "removal_answers",
+      "count_report",
+      "decode_clipped",
+      "Price",
+      "price_add",
+      "Offer",
+      "Sig",
+      "Layered",
+      "layer_path",
+      "CompletionDimensionPackage",
+      "observer_completion_rows",
+      "native_preimage",
+      "EightState",
+      "future_class",
+      "flip_read_step",
+      "restore_step",
+      "read_a",
+      "read_b",
+      "COST_FLIP_READ",
+      "COST_READ_BRANCH",
+      "COST_READ_COND",
+      "COST_READ_ALL",
+      "new",
+      "nil",
+      "path",
+      "comp",
+      "paths",
+      "fold",
+      "vertex_boundary",
+      "context_profile",
+      "context_eq",
+      "signature",
+      "fine_path",
+      "apply_rows",
+      "dim_in_kernel",
+      "from_matrices",
+      "raw_minimum",
+      "quotient_minimum",
+      "joint_minimum",
+      "gap",
+      "raw_bound_holds",
+      "quotient_bound_holds",
+      "joint_bound_holds",
+      "disturb_read_restore",
+      "handoff_class"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2034,
+      "original_paths": [
+        "code/rust/src/presentation/observers/histories.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/histories.rs\",\n    \"sha256\": \"301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-observers-histories.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Typed histories, clipped count reports, layered continuation signatures, and the three named batch statements on completion and future observation.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Signature\",\n    \"Path\",\n    \"replay\",\n    \"transition_signature\",\n    \"sum_int\",\n    \"signed_sum\",\n    \"nat_sum\",\n    \"clipped_at\",\n    \"removal_answers\",\n    \"count_report\",\n    \"decode_clipped\",\n    \"Price\",\n    \"price_add\",\n    \"Offer\",\n    \"Sig\",\n    \"Layered\",\n    \"layer_path\",\n    \"CompletionDimensionPackage\",\n    \"observer_completion_rows\",\n    \"native_preimage\",\n    \"EightState\",\n    \"future_class\",\n    \"flip_read_step\",\n    \"restore_step\",\n    \"read_a\",\n    \"read_b\",\n    \"COST_FLIP_READ\",\n    \"COST_READ_BRANCH\",\n    \"COST_READ_COND\",\n    \"COST_READ_ALL\",\n    \"new\",\n    \"nil\",\n    \"path\",\n    \"comp\",\n    \"paths\",\n    \"fold\",\n    \"vertex_boundary\",\n    \"context_profile\",\n    \"context_eq\",\n    \"signature\",\n    \"fine_path\",\n    \"apply_rows\",\n    \"dim_in_kernel\",\n    \"from_matrices\",\n    \"raw_minimum\",\n    \"quotient_minimum\",\n    \"joint_minimum\",\n    \"gap\",\n    \"raw_bound_holds\",\n    \"quotient_bound_holds\",\n    \"joint_bound_holds\",\n    \"disturb_read_restore\",\n    \"handoff_class\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/histories.rs",
+          "sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-observers-histories.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Typed histories, clipped count reports, layered continuation signatures, and the three named batch statements on completion and future observation.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Signature",
+          "Path",
+          "replay",
+          "transition_signature",
+          "sum_int",
+          "signed_sum",
+          "nat_sum",
+          "clipped_at",
+          "removal_answers",
+          "count_report",
+          "decode_clipped",
+          "Price",
+          "price_add",
+          "Offer",
+          "Sig",
+          "Layered",
+          "layer_path",
+          "CompletionDimensionPackage",
+          "observer_completion_rows",
+          "native_preimage",
+          "EightState",
+          "future_class",
+          "flip_read_step",
+          "restore_step",
+          "read_a",
+          "read_b",
+          "COST_FLIP_READ",
+          "COST_READ_BRANCH",
+          "COST_READ_COND",
+          "COST_READ_ALL",
+          "new",
+          "nil",
+          "path",
+          "comp",
+          "paths",
+          "fold",
+          "vertex_boundary",
+          "context_profile",
+          "context_eq",
+          "signature",
+          "fine_path",
+          "apply_rows",
+          "dim_in_kernel",
+          "from_matrices",
+          "raw_minimum",
+          "quotient_minimum",
+          "joint_minimum",
+          "gap",
+          "raw_bound_holds",
+          "quotient_bound_holds",
+          "joint_bound_holds",
+          "disturb_read_restore",
+          "handoff_class"
+        ]
+      },
+      "sha256": "5474c134cfc8dd331da70add88ae475fc37313674cb80b58d9f5270639a20005"
+    }
+  ],
+  "current_contract": "5474c134cfc8dd331da70add88ae475fc37313674cb80b58d9f5270639a20005",
+  "current_scoring": "e58b3e50dd94a915bc67301015d05d0ecbf8b40d7475ac6c1cf64dd86fbfc5d1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1249,
+      "original_paths": [
+        "code/rust/src/presentation/observers/histories.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/observers/histories.rs\",\n    \"sha256\": \"301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=103, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/observers/histories.rs",
+          "sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=103, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "e58b3e50dd94a915bc67301015d05d0ecbf8b40d7475ac6c1cf64dd86fbfc5d1"
+    }
+  ]
+}

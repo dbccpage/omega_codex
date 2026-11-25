@@ -1,0 +1,126 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/src/grounding.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/src/grounding.rs",
+      "sha256": "1d9f489e07c09c5e29514f6070febd3c32f67b893380d14749d3c1689a1574ef"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-grounding.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The grounded slots of a solver reply, rechecked against the task's public input. AuthorityEffect: None. Contract: urn:pfp-operads:grounding:v1 For a checker with grounded slots, four slot valu...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "SUM_SLOTS",
+      "grounded_slots",
+      "GroundingReport",
+      "grounding",
+      "present",
+      "integers",
+      "read",
+      "slot_holds"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1221,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/grounding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/grounding.rs\",\n    \"sha256\": \"1d9f489e07c09c5e29514f6070febd3c32f67b893380d14749d3c1689a1574ef\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-grounding.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The grounded slots of a solver reply, rechecked against the task's public input. AuthorityEffect: None. Contract: urn:pfp-operads:grounding:v1 For a checker with grounded slots, four slot valu...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"SUM_SLOTS\",\n    \"grounded_slots\",\n    \"GroundingReport\",\n    \"grounding\",\n    \"present\",\n    \"integers\",\n    \"read\",\n    \"slot_holds\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/grounding.rs",
+          "sha256": "1d9f489e07c09c5e29514f6070febd3c32f67b893380d14749d3c1689a1574ef"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-src-grounding.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The grounded slots of a solver reply, rechecked against the task's public input. AuthorityEffect: None. Contract: urn:pfp-operads:grounding:v1 For a checker with grounded slots, four slot valu...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "SUM_SLOTS",
+          "grounded_slots",
+          "GroundingReport",
+          "grounding",
+          "present",
+          "integers",
+          "read",
+          "slot_holds"
+        ]
+      },
+      "sha256": "68411fd980fa65dd88501aa9014e22931f7917e4a54e353640b454f956e91a4e"
+    }
+  ],
+  "current_contract": "68411fd980fa65dd88501aa9014e22931f7917e4a54e353640b454f956e91a4e",
+  "current_scoring": "9c96b800ea6c3cc7074a0a753b0bf8c3af40cee4da0cdd20f6739a12587d41c8",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1477,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/src/grounding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/src/grounding.rs\",\n    \"sha256\": \"1d9f489e07c09c5e29514f6070febd3c32f67b893380d14749d3c1689a1574ef\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=13; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=17, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/mining.rs\",\n      \"sha256\": \"c1e73375e78d6d0acadddf8d9d56e2f6931a7cee7944acaab2f6bab958755a69\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/src/grounding.rs",
+          "sha256": "1d9f489e07c09c5e29514f6070febd3c32f67b893380d14749d3c1689a1574ef"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=13; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=17, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/mining.rs",
+            "sha256": "c1e73375e78d6d0acadddf8d9d56e2f6931a7cee7944acaab2f6bab958755a69"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9c96b800ea6c3cc7074a0a753b0bf8c3af40cee4da0cdd20f6739a12587d41c8"
+    }
+  ]
+}

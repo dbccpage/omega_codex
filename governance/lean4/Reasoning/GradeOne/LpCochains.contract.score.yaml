@@ -1,0 +1,211 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/GradeOne/LpCochains.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+      "sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Reasoning:GradeOne:LpCochains",
+    "symbols": [
+      "lp_pow_norm_nonneg"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Reasoning/GradeOne/LpCochains.lean at sha256 f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+        "sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1036,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/LpCochains.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n    \"sha256\": \"86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/GradeOne/LpCochains.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n      \"sha256\": \"86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/GradeOne/LpCochains.lean (10 lines, 211 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"lp_pow_norm_nonneg\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+          "sha256": "86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/GradeOne/LpCochains.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+            "sha256": "86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/GradeOne/LpCochains.lean (10 lines, 211 bytes): 1 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "lp_pow_norm_nonneg"
+        ]
+      },
+      "sha256": "53364e1058d310519c9ea8b3b3043e74a616262156846c9884057e5f3b089f23"
+    },
+    {
+      "sha256": "12f07088cac332361c73fa8e888ca31737060383d24cc9979acf8e389bf6ec4d",
+      "bytes": 1097,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+          "sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Reasoning:GradeOne:LpCochains",
+        "symbols": [
+          "lp_pow_norm_nonneg"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Reasoning/GradeOne/LpCochains.lean at sha256 f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+            "sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n    \"sha256\": \"f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning:GradeOne:LpCochains\",\n  \"symbols\": [\n    \"lp_pow_norm_nonneg\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Reasoning/GradeOne/LpCochains.lean at sha256 f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n      \"sha256\": \"f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/LpCochains.lean"
+      ]
+    }
+  ],
+  "current_contract": "12f07088cac332361c73fa8e888ca31737060383d24cc9979acf8e389bf6ec4d",
+  "current_scoring": "2ce33ab48aab4a495f06cfedc377775309db371875e0a3464591b0345e4eb96f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1015,
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/LpCochains.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n    \"sha256\": \"86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n      \"sha256\": \"86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 10,\n    \"size_bytes\": 211,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 1\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+          "sha256": "86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+            "sha256": "86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L1",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 10,
+          "size_bytes": 211,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 1
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "61cc05a7889a54e8ec8a06b51fee178974927cdfdf8b3d5763a4db4955c74e48"
+    },
+    {
+      "sha256": "2ce33ab48aab4a495f06cfedc377775309db371875e0a3464591b0345e4eb96f",
+      "bytes": 1160,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+          "sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L1",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 10,
+          "size_bytes": 210,
+          "theorem_count": 1,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/GradeOne/LpCochains.lean",
+            "sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n    \"sha256\": \"f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 10,\n    \"size_bytes\": 210,\n    \"theorem_count\": 1,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/GradeOne/LpCochains.lean\",\n      \"sha256\": \"f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Reasoning/GradeOne/LpCochains.lean"
+      ]
+    }
+  ]
+}

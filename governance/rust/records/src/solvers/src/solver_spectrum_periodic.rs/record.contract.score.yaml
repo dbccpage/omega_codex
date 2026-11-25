@@ -1,0 +1,175 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+      "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/solvers/src/solver_spectrum_periodic.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:solvers:src:solver_spectrum_periodic",
+    "evidence": [
+      {
+        "path": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+        "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "Numerical falsifier for periodic nonuniform refinement spectra. --- Math Contract: - Purpose: assemble and solve the periodic lumped finite-volume generalized eigenproblem used by One Regime D2. - Inputs: positive exact rational gaps summing exactly to one, a requested complete-doublet cutoff, and a",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PERIODIC_SPECTRUM_EVIDENCE_SCHEMA",
+      "HARD_MAX_DIMENSION",
+      "HARD_MAX_ITERATIONS",
+      "HARD_MAX_RATIONAL_BITS",
+      "HARD_MAX_ACCUMULATOR_BITS",
+      "HARD_MAX_CONDITION_RATIO",
+      "PeriodicSpectrumPolicy",
+      "ExactRatioReceipt",
+      "GeneralizedModeResidual",
+      "IntervalLocation",
+      "AnalyticTransferStatus",
+      "OrderedAnalyticScope",
+      "OrderedScopeReason",
+      "OrderedNumericalReason",
+      "OrderedModeComparison",
+      "DoubletSplitEvidence",
+      "SpectrumSanityReceipt",
+      "NumericalResolutionReceipt",
+      "PeriodicSpectrumEvidence",
+      "periodic_lumped_fv_spectrum",
+      "PeriodicSpectrumError"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1952,
+      "original_paths": [
+        "code/rust/src/solvers/src/solver_spectrum_periodic.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/solver_spectrum_periodic.rs\",\n    \"sha256\": \"25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/solvers/src/solver_spectrum_periodic.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:solvers:src:solver_spectrum_periodic\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Numerical falsifier for periodic nonuniform refinement spectra. --- Math Contract: - Purpose: assemble and solve the periodic lumped finite-volume generalized eigenproblem used by One Regime D2. - Inputs: positive exact rational gaps summing exactly to one, a requested complete-doublet cutoff, and a\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PERIODIC_SPECTRUM_EVIDENCE_SCHEMA\",\n    \"HARD_MAX_DIMENSION\",\n    \"HARD_MAX_ITERATIONS\",\n    \"HARD_MAX_RATIONAL_BITS\",\n    \"HARD_MAX_ACCUMULATOR_BITS\",\n    \"HARD_MAX_CONDITION_RATIO\",\n    \"PeriodicSpectrumPolicy\",\n    \"ExactRatioReceipt\",\n    \"GeneralizedModeResidual\",\n    \"IntervalLocation\",\n    \"AnalyticTransferStatus\",\n    \"OrderedAnalyticScope\",\n    \"OrderedScopeReason\",\n    \"OrderedNumericalReason\",\n    \"OrderedModeComparison\",\n    \"DoubletSplitEvidence\",\n    \"SpectrumSanityReceipt\",\n    \"NumericalResolutionReceipt\",\n    \"PeriodicSpectrumEvidence\",\n    \"periodic_lumped_fv_spectrum\",\n    \"PeriodicSpectrumError\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/solver_spectrum_periodic.rs\",\n      \"sha256\": \"25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+          "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/solvers/src/solver_spectrum_periodic.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:solvers:src:solver_spectrum_periodic",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+            "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Numerical falsifier for periodic nonuniform refinement spectra. --- Math Contract: - Purpose: assemble and solve the periodic lumped finite-volume generalized eigenproblem used by One Regime D2. - Inputs: positive exact rational gaps summing exactly to one, a requested complete-doublet cutoff, and a",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PERIODIC_SPECTRUM_EVIDENCE_SCHEMA",
+          "HARD_MAX_DIMENSION",
+          "HARD_MAX_ITERATIONS",
+          "HARD_MAX_RATIONAL_BITS",
+          "HARD_MAX_ACCUMULATOR_BITS",
+          "HARD_MAX_CONDITION_RATIO",
+          "PeriodicSpectrumPolicy",
+          "ExactRatioReceipt",
+          "GeneralizedModeResidual",
+          "IntervalLocation",
+          "AnalyticTransferStatus",
+          "OrderedAnalyticScope",
+          "OrderedScopeReason",
+          "OrderedNumericalReason",
+          "OrderedModeComparison",
+          "DoubletSplitEvidence",
+          "SpectrumSanityReceipt",
+          "NumericalResolutionReceipt",
+          "PeriodicSpectrumEvidence",
+          "periodic_lumped_fv_spectrum",
+          "PeriodicSpectrumError"
+        ]
+      },
+      "sha256": "45b6a7687296635969231d51b8150ad68a1fdd0a7fd06d7ea86d8244459a766b"
+    }
+  ],
+  "current_contract": "45b6a7687296635969231d51b8150ad68a1fdd0a7fd06d7ea86d8244459a766b",
+  "current_scoring": "9fd552222e366e7b3d1b33e9d52bbd641b95e27f708e2d4a5e200d4e1fa795b5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1651,
+      "original_paths": [
+        "code/rust/src/solvers/src/solver_spectrum_periodic.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/solvers/src/solver_spectrum_periodic.rs\",\n    \"sha256\": \"25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact rational types present alongside f32/f64 conversions; boundary needs semantic review.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=108, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/solvers/src/solver_spectrum_periodic.rs\",\n      \"sha256\": \"25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=1743, methods=118, public_symbols=21).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 108,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 1743,\n    \"max_nesting\": 3,\n    \"own_tests\": 5,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+          "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact rational types present alongside f32/f64 conversions; boundary needs semantic review.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=5, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=108, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/solvers/src/solver_spectrum_periodic.rs",
+            "sha256": "25622308fef48f5b26401fc90ea5517c5106b9a3832d7c7c9cabfceeef9885b0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=1743, methods=118, public_symbols=21).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 108,
+          "file_max_ccn": 9,
+          "file_nloc": 1743,
+          "max_nesting": 3,
+          "own_tests": 5
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "9fd552222e366e7b3d1b33e9d52bbd641b95e27f708e2d4a5e200d4e1fa795b5"
+    }
+  ]
+}

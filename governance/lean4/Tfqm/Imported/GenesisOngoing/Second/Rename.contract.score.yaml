@@ -1,0 +1,422 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+      "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:GenesisOngoing:Second:Rename",
+    "symbols": [
+      "rename",
+      "rename_addTerm",
+      "rename_addAssertion",
+      "merge_rename",
+      "rename_identify",
+      "mem_rename_T",
+      "mem_rename_A",
+      "Step3.rename",
+      "Reach3.rename",
+      "size_rename",
+      "rename_rename",
+      "rename_id",
+      "rename_symm_apply",
+      "legal_rename",
+      "wf_rename",
+      "rename_a",
+      "rename_b",
+      "exists_perm_of_ne",
+      "rename_givenA_arb",
+      "rename_givenB_arb",
+      "rename_givenB_bra",
+      "result_iff_A",
+      "result_iff_B",
+      "fewest_changes3_every_writing_A",
+      "fewest_changes3_every_writing_B",
+      "rename_remove",
+      "Step.rename",
+      "Reach.rename",
+      "miss_rename",
+      "lostA_rename",
+      "lostB_rename",
+      "costA_rename",
+      "costB_rename",
+      "fewest_changes_every_writing_A",
+      "fewest_changes_every_writing_B",
+      "ReachNoRemove",
+      "ReachNoRemove.toReach",
+      "ReachNoRemove.obstruction_persists",
+      "obstruction_persists_reach"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean at sha256 15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+        "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1639,
+      "original_paths": [
+        "lean4/Imported/GenesisOngoing/Second/Rename.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/GenesisOngoing/Second/Rename.lean\",\n    \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/GenesisOngoing/Second/Rename.lean\",\n      \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\",\n  \"subject\": \"lean4/Imported/GenesisOngoing/Second/Rename.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+          "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+            "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71",
+        "subject": "lean4/Imported/GenesisOngoing/Second/Rename.lean"
+      },
+      "sha256": "f2039617b7d4b71c8657e19a975a411a58208e3a18292a17511742c1e2aca7f1"
+    },
+    {
+      "bytes": 1983,
+      "original_paths": [
+        "lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n    \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n      \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean (535 lines, 26270 bytes): 37 theorems/lemmas, 1 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"rename\",\n    \"rename_addTerm\",\n    \"rename_addAssertion\",\n    \"merge_rename\",\n    \"rename_identify\",\n    \"mem_rename_T\",\n    \"mem_rename_A\",\n    \"Step3.rename\",\n    \"Reach3.rename\",\n    \"size_rename\",\n    \"rename_rename\",\n    \"rename_id\",\n    \"rename_symm_apply\",\n    \"legal_rename\",\n    \"wf_rename\",\n    \"rename_a\",\n    \"rename_b\",\n    \"exists_perm_of_ne\",\n    \"rename_givenA_arb\",\n    \"rename_givenB_arb\",\n    \"rename_givenB_bra\",\n    \"result_iff_A\",\n    \"result_iff_B\",\n    \"fewest_changes3_every_writing_A\",\n    \"fewest_changes3_every_writing_B\",\n    \"rename_remove\",\n    \"Step.rename\",\n    \"Reach.rename\",\n    \"miss_rename\",\n    \"lostA_rename\",\n    \"lostB_rename\",\n    \"costA_rename\",\n    \"costB_rename\",\n    \"fewest_changes_every_writing_A\",\n    \"fewest_changes_every_writing_B\",\n    \"ReachNoRemove\",\n    \"ReachNoRemove.toReach\",\n    \"ReachNoRemove.obstruction_persists\",\n    \"obstruction_persists_reach\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+          "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+            "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean (535 lines, 26270 bytes): 37 theorems/lemmas, 1 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "rename",
+          "rename_addTerm",
+          "rename_addAssertion",
+          "merge_rename",
+          "rename_identify",
+          "mem_rename_T",
+          "mem_rename_A",
+          "Step3.rename",
+          "Reach3.rename",
+          "size_rename",
+          "rename_rename",
+          "rename_id",
+          "rename_symm_apply",
+          "legal_rename",
+          "wf_rename",
+          "rename_a",
+          "rename_b",
+          "exists_perm_of_ne",
+          "rename_givenA_arb",
+          "rename_givenB_arb",
+          "rename_givenB_bra",
+          "result_iff_A",
+          "result_iff_B",
+          "fewest_changes3_every_writing_A",
+          "fewest_changes3_every_writing_B",
+          "rename_remove",
+          "Step.rename",
+          "Reach.rename",
+          "miss_rename",
+          "lostA_rename",
+          "lostB_rename",
+          "costA_rename",
+          "costB_rename",
+          "fewest_changes_every_writing_A",
+          "fewest_changes_every_writing_B",
+          "ReachNoRemove",
+          "ReachNoRemove.toReach",
+          "ReachNoRemove.obstruction_persists",
+          "obstruction_persists_reach"
+        ]
+      },
+      "sha256": "bdec05fa48487fa4ca1d90343b4751f9704812d70d02790381d487fca8832148"
+    },
+    {
+      "sha256": "de5f269c75529ee35d60386c2f196cf67803fe59edca39960d6b231842eeecbe",
+      "bytes": 2040,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+          "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Imported:GenesisOngoing:Second:Rename",
+        "symbols": [
+          "rename",
+          "rename_addTerm",
+          "rename_addAssertion",
+          "merge_rename",
+          "rename_identify",
+          "mem_rename_T",
+          "mem_rename_A",
+          "Step3.rename",
+          "Reach3.rename",
+          "size_rename",
+          "rename_rename",
+          "rename_id",
+          "rename_symm_apply",
+          "legal_rename",
+          "wf_rename",
+          "rename_a",
+          "rename_b",
+          "exists_perm_of_ne",
+          "rename_givenA_arb",
+          "rename_givenB_arb",
+          "rename_givenB_bra",
+          "result_iff_A",
+          "result_iff_B",
+          "fewest_changes3_every_writing_A",
+          "fewest_changes3_every_writing_B",
+          "rename_remove",
+          "Step.rename",
+          "Reach.rename",
+          "miss_rename",
+          "lostA_rename",
+          "lostB_rename",
+          "costA_rename",
+          "costB_rename",
+          "fewest_changes_every_writing_A",
+          "fewest_changes_every_writing_B",
+          "ReachNoRemove",
+          "ReachNoRemove.toReach",
+          "ReachNoRemove.obstruction_persists",
+          "obstruction_persists_reach"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean at sha256 15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+            "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n    \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Imported:GenesisOngoing:Second:Rename\",\n  \"symbols\": [\n    \"rename\",\n    \"rename_addTerm\",\n    \"rename_addAssertion\",\n    \"merge_rename\",\n    \"rename_identify\",\n    \"mem_rename_T\",\n    \"mem_rename_A\",\n    \"Step3.rename\",\n    \"Reach3.rename\",\n    \"size_rename\",\n    \"rename_rename\",\n    \"rename_id\",\n    \"rename_symm_apply\",\n    \"legal_rename\",\n    \"wf_rename\",\n    \"rename_a\",\n    \"rename_b\",\n    \"exists_perm_of_ne\",\n    \"rename_givenA_arb\",\n    \"rename_givenB_arb\",\n    \"rename_givenB_bra\",\n    \"result_iff_A\",\n    \"result_iff_B\",\n    \"fewest_changes3_every_writing_A\",\n    \"fewest_changes3_every_writing_B\",\n    \"rename_remove\",\n    \"Step.rename\",\n    \"Reach.rename\",\n    \"miss_rename\",\n    \"lostA_rename\",\n    \"lostB_rename\",\n    \"costA_rename\",\n    \"costB_rename\",\n    \"fewest_changes_every_writing_A\",\n    \"fewest_changes_every_writing_B\",\n    \"ReachNoRemove\",\n    \"ReachNoRemove.toReach\",\n    \"ReachNoRemove.obstruction_persists\",\n    \"obstruction_persists_reach\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean at sha256 15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n      \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean"
+      ]
+    }
+  ],
+  "current_contract": "de5f269c75529ee35d60386c2f196cf67803fe59edca39960d6b231842eeecbe",
+  "current_scoring": "293bc704c4478a6969eb326ce85d89554d259417d3d709e2e874d9888b7e98f0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1616,
+      "original_paths": [
+        "lean4/Imported/GenesisOngoing/Second/Rename.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/GenesisOngoing/Second/Rename.lean\",\n    \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/GenesisOngoing/Second/Rename.lean\",\n      \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+          "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/GenesisOngoing/Second/Rename.lean",
+            "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e8c1951eb01201595c8d76694e04fbd52f7f3ba333c414661220aded288c3800"
+    },
+    {
+      "bytes": 1045,
+      "original_paths": [
+        "lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n    \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n      \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 1,\n    \"line_count\": 535,\n    \"size_bytes\": 26270,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 37\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+          "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+            "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 1,
+          "line_count": 535,
+          "size_bytes": 26270,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 37
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "afd68b77d541bdd620ace56ea0c4009aefb8d353a1180630f146da1b2f0c246f"
+    },
+    {
+      "sha256": "293bc704c4478a6969eb326ce85d89554d259417d3d709e2e874d9888b7e98f0",
+      "bytes": 1191,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+          "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L4",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 535,
+          "size_bytes": 26270,
+          "theorem_count": 37,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean",
+            "sha256": "15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n    \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L4\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 535,\n    \"size_bytes\": 26270,\n    \"theorem_count\": 37,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean\",\n      \"sha256\": \"15b9ee2f013c435d04165316f095ebc34a1aa71dfacd502a27452415ceb06b71\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Imported/GenesisOngoing/Second/Rename.lean"
+      ]
+    }
+  ]
+}

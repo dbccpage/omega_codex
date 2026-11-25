@@ -1,0 +1,223 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs",
+      "sha256": "8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-rational_solvers_falsification.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Integration and falsification test suite for Prompt Civilization Rational Solvers. Enforces: - Exact PageRank over Rational64 via Gaussian elimination with exact damping factors. - Exact multi...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "bound_witness",
+      "test_exact_pagerank_two_node_mathematical_expectation",
+      "test_exact_pagerank_three_node_cycle_uniformity",
+      "test_exact_pagerank_dangling_star_graph",
+      "test_exact_pagerank_falsify_invalid_damping_and_empty",
+      "test_exact_pagerank_zero_float_drift_impossible",
+      "test_pareto_exact_domination_partition",
+      "test_pareto_tradeoff_non_dominated_front",
+      "test_pareto_cost_inversion_lower_cost_strictly_dominates",
+      "test_pareto_lexicographic_tiebreak_by_id",
+      "test_lineage_single_parent_descent_chain",
+      "test_lineage_multi_parent_crossover",
+      "test_lineage_strict_max_depth_five_refusal",
+      "test_lineage_cycle_refusal",
+      "test_lineage_generation_number_derivation",
+      "test_lamarckian_monotonic_residual_reduction_pass",
+      "test_lamarckian_falsify_residual_increase_refusal",
+      "test_lamarckian_falsify_protected_core_tampering_refusal",
+      "test_lamarckian_attenuation_weight_bounds",
+      "test_lamarckian_multi_generation_history_tracker",
+      "test_adversarial_pagerank_cyclic_graphs_and_fixed_point",
+      "test_adversarial_pagerank_disconnected_nodes_and_isolated_components",
+      "test_adversarial_pagerank_extreme_damping_and_refusal_boundaries",
+      "test_adversarial_pareto_duplicate_candidates_and_tiebreak_sorting",
+      "test_adversarial_pareto_cost_inversion_and_tradeoffs",
+      "test_adversarial_genealogy_cyclical_graphs_rejection",
+      "test_adversarial_genealogy_depth_bounds_exceeded_refusal",
+      "test_adversarial_lamarckian_cochain_residual_increase_and_tampered_core",
+      "test_scale_free_graph_deterministic_generation",
+      "test_rank_types_and_aliases_parity",
+      "assert_small_scale_rational64_success",
+      "count_transition_regime_trials",
+      "count_large_regime_overflows",
+      "test_falsify_rational64_overflow_characterization",
+      "test_sparse_banach_bigrational_solver_convergence_and_certification",
+      "test_common_denominator_rational_compaction_hamilton_hare",
+      "test_scale_free_citation_graphs_comprehensive_benchmark_suite",
+      "verify_r64_matches_bigrational",
+      "run_challenger2_n40_trials",
+      "check_dense_topologies_n40",
+      "check_dense_random_n40",
+      "test_challenger2_dense_rational64_overflow_characterization",
+      "check_inward_star_compaction",
+      "check_uniform_cycle_compaction",
+      "test_challenger2_compaction_extreme_node_distributions",
+      "test_challenger2_denominator_bit_lengths_and_power_of_two_bounds",
+      "build_disconnected_hetero_graph",
+      "check_topology1_heterogeneous",
+      "check_topology2_dangling_extremes",
+      "check_topology3_loops_and_multiedges",
+      "check_topology4_bipartite",
+      "test_challenger1_empirical_adversarial_topologies_and_stochastic_closure",
+      "compute_independent_oracle_residual",
+      "verify_stress_compaction",
+      "test_challenger1_scale_free_stress_n_50_to_1500_multi_seed"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 4024,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs\",\n    \"sha256\": \"8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-rational_solvers_falsification.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Integration and falsification test suite for Prompt Civilization Rational Solvers. Enforces: - Exact PageRank over Rational64 via Gaussian elimination with exact damping factors. - Exact multi...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"bound_witness\",\n    \"test_exact_pagerank_two_node_mathematical_expectation\",\n    \"test_exact_pagerank_three_node_cycle_uniformity\",\n    \"test_exact_pagerank_dangling_star_graph\",\n    \"test_exact_pagerank_falsify_invalid_damping_and_empty\",\n    \"test_exact_pagerank_zero_float_drift_impossible\",\n    \"test_pareto_exact_domination_partition\",\n    \"test_pareto_tradeoff_non_dominated_front\",\n    \"test_pareto_cost_inversion_lower_cost_strictly_dominates\",\n    \"test_pareto_lexicographic_tiebreak_by_id\",\n    \"test_lineage_single_parent_descent_chain\",\n    \"test_lineage_multi_parent_crossover\",\n    \"test_lineage_strict_max_depth_five_refusal\",\n    \"test_lineage_cycle_refusal\",\n    \"test_lineage_generation_number_derivation\",\n    \"test_lamarckian_monotonic_residual_reduction_pass\",\n    \"test_lamarckian_falsify_residual_increase_refusal\",\n    \"test_lamarckian_falsify_protected_core_tampering_refusal\",\n    \"test_lamarckian_attenuation_weight_bounds\",\n    \"test_lamarckian_multi_generation_history_tracker\",\n    \"test_adversarial_pagerank_cyclic_graphs_and_fixed_point\",\n    \"test_adversarial_pagerank_disconnected_nodes_and_isolated_components\",\n    \"test_adversarial_pagerank_extreme_damping_and_refusal_boundaries\",\n    \"test_adversarial_pareto_duplicate_candidates_and_tiebreak_sorting\",\n    \"test_adversarial_pareto_cost_inversion_and_tradeoffs\",\n    \"test_adversarial_genealogy_cyclical_graphs_rejection\",\n    \"test_adversarial_genealogy_depth_bounds_exceeded_refusal\",\n    \"test_adversarial_lamarckian_cochain_residual_increase_and_tampered_core\",\n    \"test_scale_free_graph_deterministic_generation\",\n    \"test_rank_types_and_aliases_parity\",\n    \"assert_small_scale_rational64_success\",\n    \"count_transition_regime_trials\",\n    \"count_large_regime_overflows\",\n    \"test_falsify_rational64_overflow_characterization\",\n    \"test_sparse_banach_bigrational_solver_convergence_and_certification\",\n    \"test_common_denominator_rational_compaction_hamilton_hare\",\n    \"test_scale_free_citation_graphs_comprehensive_benchmark_suite\",\n    \"verify_r64_matches_bigrational\",\n    \"run_challenger2_n40_trials\",\n    \"check_dense_topologies_n40\",\n    \"check_dense_random_n40\",\n    \"test_challenger2_dense_rational64_overflow_characterization\",\n    \"check_inward_star_compaction\",\n    \"check_uniform_cycle_compaction\",\n    \"test_challenger2_compaction_extreme_node_distributions\",\n    \"test_challenger2_denominator_bit_lengths_and_power_of_two_bounds\",\n    \"build_disconnected_hetero_graph\",\n    \"check_topology1_heterogeneous\",\n    \"check_topology2_dangling_extremes\",\n    \"check_topology3_loops_and_multiedges\",\n    \"check_topology4_bipartite\",\n    \"test_challenger1_empirical_adversarial_topologies_and_stochastic_closure\",\n    \"compute_independent_oracle_residual\",\n    \"verify_stress_compaction\",\n    \"test_challenger1_scale_free_stress_n_50_to_1500_multi_seed\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs",
+          "sha256": "8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_prompt_civilization:code-rust-src-protocol-prompt_civilization-tests-rational_solvers_falsification.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Integration and falsification test suite for Prompt Civilization Rational Solvers. Enforces: - Exact PageRank over Rational64 via Gaussian elimination with exact damping factors. - Exact multi...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "bound_witness",
+          "test_exact_pagerank_two_node_mathematical_expectation",
+          "test_exact_pagerank_three_node_cycle_uniformity",
+          "test_exact_pagerank_dangling_star_graph",
+          "test_exact_pagerank_falsify_invalid_damping_and_empty",
+          "test_exact_pagerank_zero_float_drift_impossible",
+          "test_pareto_exact_domination_partition",
+          "test_pareto_tradeoff_non_dominated_front",
+          "test_pareto_cost_inversion_lower_cost_strictly_dominates",
+          "test_pareto_lexicographic_tiebreak_by_id",
+          "test_lineage_single_parent_descent_chain",
+          "test_lineage_multi_parent_crossover",
+          "test_lineage_strict_max_depth_five_refusal",
+          "test_lineage_cycle_refusal",
+          "test_lineage_generation_number_derivation",
+          "test_lamarckian_monotonic_residual_reduction_pass",
+          "test_lamarckian_falsify_residual_increase_refusal",
+          "test_lamarckian_falsify_protected_core_tampering_refusal",
+          "test_lamarckian_attenuation_weight_bounds",
+          "test_lamarckian_multi_generation_history_tracker",
+          "test_adversarial_pagerank_cyclic_graphs_and_fixed_point",
+          "test_adversarial_pagerank_disconnected_nodes_and_isolated_components",
+          "test_adversarial_pagerank_extreme_damping_and_refusal_boundaries",
+          "test_adversarial_pareto_duplicate_candidates_and_tiebreak_sorting",
+          "test_adversarial_pareto_cost_inversion_and_tradeoffs",
+          "test_adversarial_genealogy_cyclical_graphs_rejection",
+          "test_adversarial_genealogy_depth_bounds_exceeded_refusal",
+          "test_adversarial_lamarckian_cochain_residual_increase_and_tampered_core",
+          "test_scale_free_graph_deterministic_generation",
+          "test_rank_types_and_aliases_parity",
+          "assert_small_scale_rational64_success",
+          "count_transition_regime_trials",
+          "count_large_regime_overflows",
+          "test_falsify_rational64_overflow_characterization",
+          "test_sparse_banach_bigrational_solver_convergence_and_certification",
+          "test_common_denominator_rational_compaction_hamilton_hare",
+          "test_scale_free_citation_graphs_comprehensive_benchmark_suite",
+          "verify_r64_matches_bigrational",
+          "run_challenger2_n40_trials",
+          "check_dense_topologies_n40",
+          "check_dense_random_n40",
+          "test_challenger2_dense_rational64_overflow_characterization",
+          "check_inward_star_compaction",
+          "check_uniform_cycle_compaction",
+          "test_challenger2_compaction_extreme_node_distributions",
+          "test_challenger2_denominator_bit_lengths_and_power_of_two_bounds",
+          "build_disconnected_hetero_graph",
+          "check_topology1_heterogeneous",
+          "check_topology2_dangling_extremes",
+          "check_topology3_loops_and_multiedges",
+          "check_topology4_bipartite",
+          "test_challenger1_empirical_adversarial_topologies_and_stochastic_closure",
+          "compute_independent_oracle_residual",
+          "verify_stress_compaction",
+          "test_challenger1_scale_free_stress_n_50_to_1500_multi_seed"
+        ]
+      },
+      "sha256": "18c14e7ff10f4fbebefdeb15c082e94f738aa0981e4ec436b94f14a26300ca4e"
+    }
+  ],
+  "current_contract": "18c14e7ff10f4fbebefdeb15c082e94f738aa0981e4ec436b94f14a26300ca4e",
+  "current_scoring": "4368fdb7e4118d9e1a1db2cd6e53c98f923a81fe7028b8c6488b7f191b52709a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs\",\n    \"sha256\": \"8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=38 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=82, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs\",\n      \"sha256\": \"8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"file_max_ccn\": 12\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs",
+          "sha256": "8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=38 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=12, cognitive_upper_bound=82, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/prompt_civilization/tests/rational_solvers_falsification.rs",
+            "sha256": "8a40c7072e9b6dfa24086a051ea2ebb9cb668422d2b575966f8ab757a655a017"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "file_max_ccn": 12
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "4368fdb7e4118d9e1a1db2cd6e53c98f923a81fe7028b8c6488b7f191b52709a"
+    }
+  ]
+}

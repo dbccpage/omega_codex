@@ -1,0 +1,519 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+      "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:SpinfoamBoundaryUnitarity",
+    "symbols": [
+      "BoundaryTetrahedronSpins",
+      "vacuumBoundary",
+      "boundaryAdmissible",
+      "boundary_vacuum_admissible",
+      "badBoundary",
+      "boundary_inadmissible_witness",
+      "BoundaryState",
+      "vacuumState",
+      "innerProduct",
+      "normSquared",
+      "boundary_inner_product_vacuum_norm",
+      "badState",
+      "boundary_inadmissible_zero_norm",
+      "normSquared_admissible",
+      "CobordismData",
+      "vacuumCobordism",
+      "transitionAmplitude",
+      "vacuum_transition_is_one",
+      "inadmissible_boundary_annihilated",
+      "cobordismAdjoint",
+      "vacuum_cobordism_self_adjoint",
+      "cobordism_orientation_adjoint",
+      "composeVacuumSector",
+      "cobordism_composition_law",
+      "unitarySandwichVacuum",
+      "discrete_unitarity_vacuum_sandwich",
+      "evolveState",
+      "discrete_unitarity_norm_preservation",
+      "admissibleBasis8",
+      "admissible_basis8_all_admissible",
+      "admissible_basis8_nodup",
+      "composeIntermediateSum",
+      "unitarySandwichIntermediate",
+      "evolveWavepacket",
+      "discrete_unitarity_intermediate_sandwich_vacuum",
+      "discrete_unitarity_intermediate_sandwich_orthogonal",
+      "evolve_wavepacket_vacuum_identity",
+      "quantum_dimension_truncation_bound",
+      "l5aProvenance"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/SpinfoamBoundaryUnitarity.lean at sha256 e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+        "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "lean4/H025SpinfoamBoundaryUnitarity.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\",\n  \"subject\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+          "sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+            "sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c",
+        "subject": "lean4/H025SpinfoamBoundaryUnitarity.lean"
+      },
+      "sha256": "894d6f230d3c23175339a1f07fead01db157e84034bf77a57fa2141326b2e410"
+    },
+    {
+      "bytes": 1607,
+      "original_paths": [
+        "lean4/SpinfoamBoundaryUnitarity.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\",\n  \"subject\": \"lean4/SpinfoamBoundaryUnitarity.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SpinfoamBoundaryUnitarity.lean",
+          "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+            "sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c",
+        "subject": "lean4/SpinfoamBoundaryUnitarity.lean"
+      },
+      "sha256": "b337fcdd1e27f412ce44b1ba26ed4235ce40875c72877b76aa58c641f3a96018"
+    },
+    {
+      "sha256": "bb672a611a3ad6d4de67f0851bc9bf35a19d8e09dfce298d21eb114d1d634c1f",
+      "bytes": 1977,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/SpinfoamBoundaryUnitarity.lean",
+          "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/SpinfoamBoundaryUnitarity",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryTetrahedronSpins",
+          "vacuumBoundary",
+          "boundaryAdmissible",
+          "boundary_vacuum_admissible",
+          "badBoundary",
+          "boundary_inadmissible_witness",
+          "BoundaryState",
+          "vacuumState",
+          "innerProduct",
+          "normSquared",
+          "boundary_inner_product_vacuum_norm",
+          "badState",
+          "boundary_inadmissible_zero_norm",
+          "normSquared_admissible",
+          "CobordismData",
+          "vacuumCobordism",
+          "transitionAmplitude",
+          "vacuum_transition_is_one",
+          "inadmissible_boundary_annihilated",
+          "cobordismAdjoint",
+          "vacuum_cobordism_self_adjoint",
+          "cobordism_orientation_adjoint",
+          "composeVacuumSector",
+          "cobordism_composition_law",
+          "unitarySandwichVacuum",
+          "discrete_unitarity_vacuum_sandwich",
+          "evolveState",
+          "discrete_unitarity_norm_preservation",
+          "admissibleBasis8",
+          "admissible_basis8_all_admissible",
+          "admissible_basis8_nodup",
+          "composeIntermediateSum",
+          "unitarySandwichIntermediate",
+          "evolveWavepacket",
+          "discrete_unitarity_intermediate_sandwich_vacuum",
+          "discrete_unitarity_intermediate_sandwich_orthogonal",
+          "evolve_wavepacket_vacuum_identity",
+          "quantum_dimension_truncation_bound",
+          "l5aProvenance"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"No current-SHA lake build execution receipt is recorded; G4 remains unassessed (null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/SpinfoamBoundaryUnitarity\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryTetrahedronSpins\",\n    \"vacuumBoundary\",\n    \"boundaryAdmissible\",\n    \"boundary_vacuum_admissible\",\n    \"badBoundary\",\n    \"boundary_inadmissible_witness\",\n    \"BoundaryState\",\n    \"vacuumState\",\n    \"innerProduct\",\n    \"normSquared\",\n    \"boundary_inner_product_vacuum_norm\",\n    \"badState\",\n    \"boundary_inadmissible_zero_norm\",\n    \"normSquared_admissible\",\n    \"CobordismData\",\n    \"vacuumCobordism\",\n    \"transitionAmplitude\",\n    \"vacuum_transition_is_one\",\n    \"inadmissible_boundary_annihilated\",\n    \"cobordismAdjoint\",\n    \"vacuum_cobordism_self_adjoint\",\n    \"cobordism_orientation_adjoint\",\n    \"composeVacuumSector\",\n    \"cobordism_composition_law\",\n    \"unitarySandwichVacuum\",\n    \"discrete_unitarity_vacuum_sandwich\",\n    \"evolveState\",\n    \"discrete_unitarity_norm_preservation\",\n    \"admissibleBasis8\",\n    \"admissible_basis8_all_admissible\",\n    \"admissible_basis8_nodup\",\n    \"composeIntermediateSum\",\n    \"unitarySandwichIntermediate\",\n    \"evolveWavepacket\",\n    \"discrete_unitarity_intermediate_sandwich_vacuum\",\n    \"discrete_unitarity_intermediate_sandwich_orthogonal\",\n    \"evolve_wavepacket_vacuum_identity\",\n    \"quantum_dimension_truncation_bound\",\n    \"l5aProvenance\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/SpinfoamBoundaryUnitarity.lean"
+      ]
+    },
+    {
+      "sha256": "03451773f82eb2560fd5e294a8bef141d4767aa025e1ad1f7129dd16d8d370ed",
+      "bytes": 2289,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+          "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:SpinfoamBoundaryUnitarity",
+        "symbols": [
+          "BoundaryTetrahedronSpins",
+          "vacuumBoundary",
+          "boundaryAdmissible",
+          "boundary_vacuum_admissible",
+          "badBoundary",
+          "boundary_inadmissible_witness",
+          "BoundaryState",
+          "vacuumState",
+          "innerProduct",
+          "normSquared",
+          "boundary_inner_product_vacuum_norm",
+          "badState",
+          "boundary_inadmissible_zero_norm",
+          "normSquared_admissible",
+          "CobordismData",
+          "vacuumCobordism",
+          "transitionAmplitude",
+          "vacuum_transition_is_one",
+          "inadmissible_boundary_annihilated",
+          "cobordismAdjoint",
+          "vacuum_cobordism_self_adjoint",
+          "cobordism_orientation_adjoint",
+          "composeVacuumSector",
+          "cobordism_composition_law",
+          "unitarySandwichVacuum",
+          "discrete_unitarity_vacuum_sandwich",
+          "evolveState",
+          "discrete_unitarity_norm_preservation",
+          "admissibleBasis8",
+          "admissible_basis8_all_admissible",
+          "admissible_basis8_nodup",
+          "composeIntermediateSum",
+          "unitarySandwichIntermediate",
+          "evolveWavepacket",
+          "discrete_unitarity_intermediate_sandwich_vacuum",
+          "discrete_unitarity_intermediate_sandwich_orthogonal",
+          "evolve_wavepacket_vacuum_identity",
+          "quantum_dimension_truncation_bound",
+          "l5aProvenance"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/SpinfoamBoundaryUnitarity.lean at sha256 e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+            "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:SpinfoamBoundaryUnitarity\",\n  \"symbols\": [\n    \"BoundaryTetrahedronSpins\",\n    \"vacuumBoundary\",\n    \"boundaryAdmissible\",\n    \"boundary_vacuum_admissible\",\n    \"badBoundary\",\n    \"boundary_inadmissible_witness\",\n    \"BoundaryState\",\n    \"vacuumState\",\n    \"innerProduct\",\n    \"normSquared\",\n    \"boundary_inner_product_vacuum_norm\",\n    \"badState\",\n    \"boundary_inadmissible_zero_norm\",\n    \"normSquared_admissible\",\n    \"CobordismData\",\n    \"vacuumCobordism\",\n    \"transitionAmplitude\",\n    \"vacuum_transition_is_one\",\n    \"inadmissible_boundary_annihilated\",\n    \"cobordismAdjoint\",\n    \"vacuum_cobordism_self_adjoint\",\n    \"cobordism_orientation_adjoint\",\n    \"composeVacuumSector\",\n    \"cobordism_composition_law\",\n    \"unitarySandwichVacuum\",\n    \"discrete_unitarity_vacuum_sandwich\",\n    \"evolveState\",\n    \"discrete_unitarity_norm_preservation\",\n    \"admissibleBasis8\",\n    \"admissible_basis8_all_admissible\",\n    \"admissible_basis8_nodup\",\n    \"composeIntermediateSum\",\n    \"unitarySandwichIntermediate\",\n    \"evolveWavepacket\",\n    \"discrete_unitarity_intermediate_sandwich_vacuum\",\n    \"discrete_unitarity_intermediate_sandwich_orthogonal\",\n    \"evolve_wavepacket_vacuum_identity\",\n    \"quantum_dimension_truncation_bound\",\n    \"l5aProvenance\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/SpinfoamBoundaryUnitarity.lean at sha256 e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean"
+      ]
+    }
+  ],
+  "current_contract": "03451773f82eb2560fd5e294a8bef141d4767aa025e1ad1f7129dd16d8d370ed",
+  "current_scoring": "0116cdf93e7225eec7605cd1902a4fd7146cbe7049f72e404764511117a23aa1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1600,
+      "original_paths": [
+        "lean4/H025SpinfoamBoundaryUnitarity.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+          "sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+            "sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "c177788a75ebcb08c6a9a11030865d6344a662fcad8d7b5777c0a926482eedb0"
+    },
+    {
+      "bytes": 2038,
+      "original_paths": [
+        "lean4/SpinfoamBoundaryUnitarity.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/H025SpinfoamBoundaryUnitarity.lean\",\n    \"from_sha256\": \"9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/SpinfoamBoundaryUnitarity.lean",
+          "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+            "sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/H025SpinfoamBoundaryUnitarity.lean",
+          "from_sha256": "9faeb084a82d11aa839078ae7ee510fa1b07c4126e537aac66b8015b686bfb1c",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "505c3bf184862261207fc20c5e2f317c111f8fa53847c10c834ac99cd30d6221"
+    },
+    {
+      "sha256": "a5b5fcc9db07713e29eaf17087b1203f8bf2f3d06108cb6e3c1c6ee2174ac3ef",
+      "bytes": 1002,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/SpinfoamBoundaryUnitarity.lean",
+          "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/tfqm/SpinfoamBoundaryUnitarity.lean",
+            "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 233,
+          "size_bytes": 7672,
+          "sorry_count": 0,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/tfqm/SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 233,\n    \"size_bytes\": 7672,\n    \"sorry_count\": 0,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "original_paths": [
+        "lean4/tfqm/SpinfoamBoundaryUnitarity.lean"
+      ]
+    },
+    {
+      "sha256": "0116cdf93e7225eec7605cd1902a4fd7146cbe7049f72e404764511117a23aa1",
+      "bytes": 1166,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+          "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 233,
+          "size_bytes": 7672,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 39
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean",
+            "sha256": "e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/SpinfoamBoundaryUnitarity.lean\",\n    \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 233,\n    \"size_bytes\": 7672,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 39\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/SpinfoamBoundaryUnitarity.lean\",\n      \"sha256\": \"e3c6682a8877a12bc12f3f6243157d61c3b60aff63a6b319b9cf8666c4d6dfaa\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/SpinfoamBoundaryUnitarity.lean"
+      ]
+    }
+  ]
+}

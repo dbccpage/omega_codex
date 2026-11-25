@@ -1,0 +1,166 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/observer.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/observer.rs",
+      "sha256": "15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-observer.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Primitive — **observer**: a bit-vector extractor **plus** a reading of the vector. Kept apart, or the second observer cannot exist. Crate boundary: coda-observe. Source: `research/limit_and_ob...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BitPair",
+      "Bits",
+      "Reader",
+      "Observer",
+      "PairBits",
+      "Table",
+      "Behaviour",
+      "BoundaryRecord6ad003ea",
+      "BoundaryError6ad003ea",
+      "read",
+      "extract",
+      "nth",
+      "all",
+      "at",
+      "behaviour",
+      "sealed",
+      "separates",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "sixteen_readings_collapse_to_four_behaviours",
+      "the_sealed_observer_is_r_minus",
+      "r_minus_reproduces_sealed_separability_on_a_population",
+      "r_plus_is_the_complement_on_the_covered_half",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1740,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/observer.rs\",\n    \"sha256\": \"15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-observer.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Primitive — **observer**: a bit-vector extractor **plus** a reading of the vector. Kept apart, or the second observer cannot exist. Crate boundary: coda-observe. Source: `research/limit_and_ob...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BitPair\",\n    \"Bits\",\n    \"Reader\",\n    \"Observer\",\n    \"PairBits\",\n    \"Table\",\n    \"Behaviour\",\n    \"BoundaryRecord6ad003ea\",\n    \"BoundaryError6ad003ea\",\n    \"read\",\n    \"extract\",\n    \"nth\",\n    \"all\",\n    \"at\",\n    \"behaviour\",\n    \"sealed\",\n    \"separates\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"sixteen_readings_collapse_to_four_behaviours\",\n    \"the_sealed_observer_is_r_minus\",\n    \"r_minus_reproduces_sealed_separability_on_a_population\",\n    \"r_plus_is_the_complement_on_the_covered_half\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/observer.rs",
+          "sha256": "15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-observer.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Primitive — **observer**: a bit-vector extractor **plus** a reading of the vector. Kept apart, or the second observer cannot exist. Crate boundary: coda-observe. Source: `research/limit_and_ob...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BitPair",
+          "Bits",
+          "Reader",
+          "Observer",
+          "PairBits",
+          "Table",
+          "Behaviour",
+          "BoundaryRecord6ad003ea",
+          "BoundaryError6ad003ea",
+          "read",
+          "extract",
+          "nth",
+          "all",
+          "at",
+          "behaviour",
+          "sealed",
+          "separates",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "sixteen_readings_collapse_to_four_behaviours",
+          "the_sealed_observer_is_r_minus",
+          "r_minus_reproduces_sealed_separability_on_a_population",
+          "r_plus_is_the_complement_on_the_covered_half",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "80278702959efe04d995f7f66c0179df7d29f15c703783811879e884342f7d09"
+    }
+  ],
+  "current_contract": "80278702959efe04d995f7f66c0179df7d29f15c703783811879e884342f7d09",
+  "current_scoring": "8f67a2cb7f45498313a596785ae1ed20150af685ae7510c0b76934c887262ab0",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1473,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/observer.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/observer.rs\",\n    \"sha256\": \"15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=6, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/observer.rs\",\n      \"sha256\": \"15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/observer.rs",
+          "sha256": "15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=5 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=5, cognitive_upper_bound=6, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/observer.rs",
+            "sha256": "15374760ccbb9cae4ddf3f7c9723245a9ee50f90dc4828f7f19ea80f5bc1cd68"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "8f67a2cb7f45498313a596785ae1ed20150af685ae7510c0b76934c887262ab0"
+    }
+  ]
+}

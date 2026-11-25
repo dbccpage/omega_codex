@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ChordSquareRepairPrice.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+        "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ChordSquareRepairPrice.lean (804 lines, 35179 bytes): 53 theorems/lemmas, 28 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Grp",
+      "inv_e",
+      "inv_inv",
+      "cancel_left",
+      "eq_of_op_inv_eq_e",
+      "eq_inv_of_op_eq_e",
+      "op_inv_cancel",
+      "eq_inv_of_op_eq_e_right",
+      "inv_op_rev",
+      "assoc3",
+      "tele",
+      "V4",
+      "E5",
+      "PhaseData",
+      "labelObs",
+      "tr",
+      "tr_back",
+      "hopIso",
+      "family",
+      "hop",
+      "pairAt",
+      "section_of_potential",
+      "flux_of_fixed",
+      "chord",
+      "flux1",
+      "flux2",
+      "fluxOuter",
+      "outer_flux_eq_sum",
+      "wT1",
+      "wT2",
+      "compT1",
+      "compT2",
+      "compT1_true",
+      "compT2_true",
+      "section_fluxes_flat",
+      "thetaOf",
+      "potential_steps",
+      "section_iff_faces_flat",
+      "wCtr",
+      "ctr_flux1",
+      "ctr_fluxOuter",
+      "outer_zero_but_obstructed",
+      "ctr_identity_has_section",
+      "square",
+      "wSq",
+      "compSq",
+      "compSq_true",
+      "square_section_iff_flux_zero",
+      "pot",
+      "d0",
+      "residual",
+      "flux1_d0",
+      "flux2_d0",
+      "coboundary_of_flat",
+      "ind",
+      "ind_zero_iff",
+      "ind_le_one",
+      "ind_one_of_ne",
+      "suppMass",
+      "mass_zero_iff",
+      "mass_congr",
+      "repair_mass_zero_iff_faces_flat",
+      "repair_mass_zero_iff_section",
+      "treeA"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2232,
+      "original_paths": [
+        "lean4/WitnessedDifference/ChordSquareRepairPrice.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ChordSquareRepairPrice.lean\",\n    \"sha256\": \"a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ChordSquareRepairPrice.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ChordSquareRepairPrice.lean\",\n      \"sha256\": \"a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ChordSquareRepairPrice.lean (804 lines, 35179 bytes): 53 theorems/lemmas, 28 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Grp\",\n    \"inv_e\",\n    \"inv_inv\",\n    \"cancel_left\",\n    \"eq_of_op_inv_eq_e\",\n    \"eq_inv_of_op_eq_e\",\n    \"op_inv_cancel\",\n    \"eq_inv_of_op_eq_e_right\",\n    \"inv_op_rev\",\n    \"assoc3\",\n    \"tele\",\n    \"V4\",\n    \"E5\",\n    \"PhaseData\",\n    \"labelObs\",\n    \"tr\",\n    \"tr_back\",\n    \"hopIso\",\n    \"family\",\n    \"hop\",\n    \"pairAt\",\n    \"section_of_potential\",\n    \"flux_of_fixed\",\n    \"chord\",\n    \"flux1\",\n    \"flux2\",\n    \"fluxOuter\",\n    \"outer_flux_eq_sum\",\n    \"wT1\",\n    \"wT2\",\n    \"compT1\",\n    \"compT2\",\n    \"compT1_true\",\n    \"compT2_true\",\n    \"section_fluxes_flat\",\n    \"thetaOf\",\n    \"potential_steps\",\n    \"section_iff_faces_flat\",\n    \"wCtr\",\n    \"ctr_flux1\",\n    \"ctr_fluxOuter\",\n    \"outer_zero_but_obstructed\",\n    \"ctr_identity_has_section\",\n    \"square\",\n    \"wSq\",\n    \"compSq\",\n    \"compSq_true\",\n    \"square_section_iff_flux_zero\",\n    \"pot\",\n    \"d0\",\n    \"residual\",\n    \"flux1_d0\",\n    \"flux2_d0\",\n    \"coboundary_of_flat\",\n    \"ind\",\n    \"ind_zero_iff\",\n    \"ind_le_one\",\n    \"ind_one_of_ne\",\n    \"suppMass\",\n    \"mass_zero_iff\",\n    \"mass_congr\",\n    \"repair_mass_zero_iff_faces_flat\",\n    \"repair_mass_zero_iff_section\",\n    \"treeA\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+          "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ChordSquareRepairPrice.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+            "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ChordSquareRepairPrice.lean (804 lines, 35179 bytes): 53 theorems/lemmas, 28 defs/abbrevs, 4 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Grp",
+          "inv_e",
+          "inv_inv",
+          "cancel_left",
+          "eq_of_op_inv_eq_e",
+          "eq_inv_of_op_eq_e",
+          "op_inv_cancel",
+          "eq_inv_of_op_eq_e_right",
+          "inv_op_rev",
+          "assoc3",
+          "tele",
+          "V4",
+          "E5",
+          "PhaseData",
+          "labelObs",
+          "tr",
+          "tr_back",
+          "hopIso",
+          "family",
+          "hop",
+          "pairAt",
+          "section_of_potential",
+          "flux_of_fixed",
+          "chord",
+          "flux1",
+          "flux2",
+          "fluxOuter",
+          "outer_flux_eq_sum",
+          "wT1",
+          "wT2",
+          "compT1",
+          "compT2",
+          "compT1_true",
+          "compT2_true",
+          "section_fluxes_flat",
+          "thetaOf",
+          "potential_steps",
+          "section_iff_faces_flat",
+          "wCtr",
+          "ctr_flux1",
+          "ctr_fluxOuter",
+          "outer_zero_but_obstructed",
+          "ctr_identity_has_section",
+          "square",
+          "wSq",
+          "compSq",
+          "compSq_true",
+          "square_section_iff_flux_zero",
+          "pot",
+          "d0",
+          "residual",
+          "flux1_d0",
+          "flux2_d0",
+          "coboundary_of_flat",
+          "ind",
+          "ind_zero_iff",
+          "ind_le_one",
+          "ind_one_of_ne",
+          "suppMass",
+          "mass_zero_iff",
+          "mass_congr",
+          "repair_mass_zero_iff_faces_flat",
+          "repair_mass_zero_iff_section",
+          "treeA"
+        ]
+      },
+      "sha256": "915d4cb2f83db9969c9d3b5d7e4f1482e6cccb5f88a5315cfdd24d92a983f627"
+    }
+  ],
+  "current_contract": "915d4cb2f83db9969c9d3b5d7e4f1482e6cccb5f88a5315cfdd24d92a983f627",
+  "current_scoring": "389ec697888bf61a9e5fbe558090c1788f95ad1820381e2a6d0b73d22536bb83",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1046,
+      "original_paths": [
+        "lean4/WitnessedDifference/ChordSquareRepairPrice.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ChordSquareRepairPrice.lean\",\n    \"sha256\": \"a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ChordSquareRepairPrice.lean\",\n      \"sha256\": \"a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 28,\n    \"line_count\": 804,\n    \"size_bytes\": 35179,\n    \"sorry_count\": 0,\n    \"struct_count\": 4,\n    \"theorem_count\": 53\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+          "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+            "sha256": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 28,
+          "line_count": 804,
+          "size_bytes": 35179,
+          "sorry_count": 0,
+          "struct_count": 4,
+          "theorem_count": 53
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "389ec697888bf61a9e5fbe558090c1788f95ad1820381e2a6d0b73d22536bb83"
+    }
+  ]
+}

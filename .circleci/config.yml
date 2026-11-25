@@ -1,0 +1,89 @@
+version: 2.1
+
+functions:
+  setup-python: github.com/circleci-functions/setup-python@v0.5.0
+
+jobs:
+  governance-audit:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - checkout
+      - setup-python:
+          with:
+            python-version: "3.12"
+      - run:
+          name: Install audit dependencies
+          command: python -m pip install pytest pyyaml lizard mccabe ruff
+      - run:
+          name: Lint governance audit Python suite
+          command: python -m ruff check --no-cache governance/e2e_yaml_audit
+      - run:
+          name: Run governance audit selftests
+          command: circleci testsuite run "governance audit selftests"
+      - store_test_results:
+          path: test-results/governance-audit
+
+  rust:
+    docker:
+      - image: cimg/rust:1.99
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - cargo-v1-{{ checksum "code/rust/Cargo.lock" }}
+            - cargo-v1-
+      - run:
+          name: Build default Rust members and governance-check
+          command: |
+            cargo build --locked --manifest-path code/rust/Cargo.toml
+            cargo build --locked --manifest-path code/rust/Cargo.toml -p governance --bin governance-check
+      - save_cache:
+          key: cargo-v1-{{ checksum "code/rust/Cargo.lock" }}
+          paths:
+            - ~/.cargo/registry
+            - ~/.cargo/git
+      - run:
+          name: Run rust core tests
+          command: circleci testsuite run "rust core tests"
+      - store_test_results:
+          path: test-results/rust
+
+  lean:
+    docker:
+      - image: cimg/base:stable
+    steps:
+      - checkout
+      - restore_cache:
+          keys:
+            - lean-toolchain-v1-{{ checksum "lean-toolchain" }}
+      - run:
+          name: Install pinned Lean 4.33.0 toolchain
+          command: |
+            set -euo pipefail
+            LEAN_VERSION="4.33.0"
+            LEAN_SHA256="4b3fb03c29a1e0a253fb1d11f9bae3725f19a0dc6fc09b3ea16d2c9df3349e2c"
+            LEAN_DIR="$HOME/.local/lean-${LEAN_VERSION}"
+            if [ ! -x "$LEAN_DIR/bin/lake" ]; then
+              curl --retry 5 --retry-all-errors -fsSL -o /tmp/lean.tar.zst \
+                "https://github.com/leanprover/lean4/releases/download/v${LEAN_VERSION}/lean-${LEAN_VERSION}-linux.tar.zst"
+              echo "${LEAN_SHA256}  /tmp/lean.tar.zst" | sha256sum -c -
+              mkdir -p "$LEAN_DIR"
+              tar --zstd -xf /tmp/lean.tar.zst --strip-components=1 -C "$LEAN_DIR"
+              rm -f /tmp/lean.tar.zst
+            fi
+            echo "export PATH=\"$LEAN_DIR/bin:\$PATH\"" >> "$BASH_ENV"
+      - save_cache:
+          key: lean-toolchain-v1-{{ checksum "lean-toolchain" }}
+          paths:
+            - ~/.local/lean-4.33.0
+      - run:
+          name: Build core Lean modules
+          command: lake build PrimitiveDifference MirrorNonIdentification ZeroEquivalence
+
+workflows:
+  main:
+    jobs:
+      - governance-audit
+      - rust
+      - lean

@@ -1926,14 +1926,14 @@
         "open_higher_grade_findings": [
           "Windows standalone crate scope; full optional workspace not rebuilt. Score-record integrity is not evidence that the assessed subject deserves its grade."
         ],
+        "previous_assessment_sha256": "140de168dad48a5cf7bcb11404b5a2c1d98a31f4f26919f6403e71e6a3dc4308",
         "profile": "Non-Numeric",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "previous_assessment_sha256": "140de168dad48a5cf7bcb11404b5a2c1d98a31f4f26919f6403e71e6a3dc4308"
+        "score_token": "L4D"
       },
       "sha256": "be1fce3f89e235eed9876f693cc4bb45a0b69a9cdb27862b39e2e22851abdb30"
     }

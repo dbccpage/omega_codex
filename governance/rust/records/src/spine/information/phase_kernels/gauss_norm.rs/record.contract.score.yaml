@@ -1,0 +1,111 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+      "sha256": "9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-gauss_norm.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-11501. Gauss-sum norm at every odd prime. Lean module mirrored: `PhaseKernels.GaussNorm` (`gauss_norm`): with `G = sum_{x<p} z^(a x^2 + b x)` and `G- = sum_{x<p} z^(-(a x^2 + b x))`, `G G-...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "ODD_PRIMES_TO_31",
+      "gauss",
+      "norm"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1140,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/gauss_norm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/gauss_norm.rs\",\n    \"sha256\": \"9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-gauss_norm.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-11501. Gauss-sum norm at every odd prime. Lean module mirrored: `PhaseKernels.GaussNorm` (`gauss_norm`): with `G = sum_{x<p} z^(a x^2 + b x)` and `G- = sum_{x<p} z^(-(a x^2 + b x))`, `G G-...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"ODD_PRIMES_TO_31\",\n    \"gauss\",\n    \"norm\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+          "sha256": "9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-phase_kernels-gauss_norm.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-11501. Gauss-sum norm at every odd prime. Lean module mirrored: `PhaseKernels.GaussNorm` (`gauss_norm`): with `G = sum_{x<p} z^(a x^2 + b x)` and `G- = sum_{x<p} z^(-(a x^2 + b x))`, `G G-...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "ODD_PRIMES_TO_31",
+          "gauss",
+          "norm"
+        ]
+      },
+      "sha256": "bcb1badb3ba8066fb71155cbebd3bee5f661aacf5d01c0e5a277d14788210879"
+    }
+  ],
+  "current_contract": "bcb1badb3ba8066fb71155cbebd3bee5f661aacf5d01c0e5a277d14788210879",
+  "current_scoring": "2dd3cc683539a3550f2393e638f26e224c781006b782e318504fecfd365ef9fe",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1282,
+      "original_paths": [
+        "code/rust/src/spine/information/phase_kernels/gauss_norm.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/phase_kernels/gauss_norm.rs\",\n    \"sha256\": \"9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/phase_kernels/gauss_norm.rs",
+          "sha256": "9da04cca4c0aba16c3c8bb04500c4797b45e5b2e72d6824e9469f6d5aa7b4025"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=1, max_nesting=1 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "sha256": "2dd3cc683539a3550f2393e638f26e224c781006b782e318504fecfd365ef9fe"
+    }
+  ]
+}

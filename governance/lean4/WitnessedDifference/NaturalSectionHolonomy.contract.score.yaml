@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/NaturalSectionHolonomy.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+        "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/NaturalSectionHolonomy.lean (816 lines, 41025 bytes): 49 theorems/lemmas, 45 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Walk",
+      "Walk.transport",
+      "Walk.append",
+      "Walk.reverse",
+      "transport_append",
+      "transport_reverse_transport",
+      "reverse_transport_transport",
+      "Walk.bij",
+      "symm_of_natural",
+      "transport_of_natural",
+      "Forest",
+      "Forest.gen",
+      "Forest.spread",
+      "Forest.gen_transport",
+      "section_iff_generators",
+      "LoopFixed",
+      "transport_of_loopFixed",
+      "section_iff_loops_fixed",
+      "oneObject",
+      "trivialForest",
+      "trivialForest_gen",
+      "section_iff_fixed_pair",
+      "oneObject_walk_fixed",
+      "section_iff_one_object_loops",
+      "one_object_holonomy_recovered",
+      "Repres",
+      "Repres.family",
+      "Repres.iso_mapPair",
+      "section_iff_represent",
+      "obstruction_survives_represent",
+      "Pair4",
+      "Pair4.sites",
+      "sortSites",
+      "edgesAdj",
+      "chainAdj",
+      "squareAdj",
+      "starAdj",
+      "hopsFrom",
+      "hopB",
+      "flipB",
+      "flipFamily",
+      "hop",
+      "flipFamily_const_natural",
+      "chain_hops_keep_order",
+      "chainFlip_const_natural",
+      "squareWalk",
+      "starWalk",
+      "squareWalk_transport",
+      "starWalk_transport",
+      "squareFlip_no_natural_section",
+      "starFlip_no_natural_section",
+      "squareFlip_section_without_free",
+      "chain2_has_section",
+      "square2_no_section",
+      "star2_no_section",
+      "adjacency_separation_two_labels",
+      "square2_obstruction_survives",
+      "eqObs",
+      "mkPair",
+      "permIso",
+      "swapLow",
+      "swapLow_invol",
+      "swapLowIso",
+      "fourFamily"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2551,
+      "original_paths": [
+        "lean4/WitnessedDifference/NaturalSectionHolonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/NaturalSectionHolonomy.lean\",\n    \"sha256\": \"0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/NaturalSectionHolonomy.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/NaturalSectionHolonomy.lean\",\n      \"sha256\": \"0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/NaturalSectionHolonomy.lean (816 lines, 41025 bytes): 49 theorems/lemmas, 45 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Walk\",\n    \"Walk.transport\",\n    \"Walk.append\",\n    \"Walk.reverse\",\n    \"transport_append\",\n    \"transport_reverse_transport\",\n    \"reverse_transport_transport\",\n    \"Walk.bij\",\n    \"symm_of_natural\",\n    \"transport_of_natural\",\n    \"Forest\",\n    \"Forest.gen\",\n    \"Forest.spread\",\n    \"Forest.gen_transport\",\n    \"section_iff_generators\",\n    \"LoopFixed\",\n    \"transport_of_loopFixed\",\n    \"section_iff_loops_fixed\",\n    \"oneObject\",\n    \"trivialForest\",\n    \"trivialForest_gen\",\n    \"section_iff_fixed_pair\",\n    \"oneObject_walk_fixed\",\n    \"section_iff_one_object_loops\",\n    \"one_object_holonomy_recovered\",\n    \"Repres\",\n    \"Repres.family\",\n    \"Repres.iso_mapPair\",\n    \"section_iff_represent\",\n    \"obstruction_survives_represent\",\n    \"Pair4\",\n    \"Pair4.sites\",\n    \"sortSites\",\n    \"edgesAdj\",\n    \"chainAdj\",\n    \"squareAdj\",\n    \"starAdj\",\n    \"hopsFrom\",\n    \"hopB\",\n    \"flipB\",\n    \"flipFamily\",\n    \"hop\",\n    \"flipFamily_const_natural\",\n    \"chain_hops_keep_order\",\n    \"chainFlip_const_natural\",\n    \"squareWalk\",\n    \"starWalk\",\n    \"squareWalk_transport\",\n    \"starWalk_transport\",\n    \"squareFlip_no_natural_section\",\n    \"starFlip_no_natural_section\",\n    \"squareFlip_section_without_free\",\n    \"chain2_has_section\",\n    \"square2_no_section\",\n    \"star2_no_section\",\n    \"adjacency_separation_two_labels\",\n    \"square2_obstruction_survives\",\n    \"eqObs\",\n    \"mkPair\",\n    \"permIso\",\n    \"swapLow\",\n    \"swapLow_invol\",\n    \"swapLowIso\",\n    \"fourFamily\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+          "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/NaturalSectionHolonomy.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+            "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/NaturalSectionHolonomy.lean (816 lines, 41025 bytes): 49 theorems/lemmas, 45 defs/abbrevs, 5 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Walk",
+          "Walk.transport",
+          "Walk.append",
+          "Walk.reverse",
+          "transport_append",
+          "transport_reverse_transport",
+          "reverse_transport_transport",
+          "Walk.bij",
+          "symm_of_natural",
+          "transport_of_natural",
+          "Forest",
+          "Forest.gen",
+          "Forest.spread",
+          "Forest.gen_transport",
+          "section_iff_generators",
+          "LoopFixed",
+          "transport_of_loopFixed",
+          "section_iff_loops_fixed",
+          "oneObject",
+          "trivialForest",
+          "trivialForest_gen",
+          "section_iff_fixed_pair",
+          "oneObject_walk_fixed",
+          "section_iff_one_object_loops",
+          "one_object_holonomy_recovered",
+          "Repres",
+          "Repres.family",
+          "Repres.iso_mapPair",
+          "section_iff_represent",
+          "obstruction_survives_represent",
+          "Pair4",
+          "Pair4.sites",
+          "sortSites",
+          "edgesAdj",
+          "chainAdj",
+          "squareAdj",
+          "starAdj",
+          "hopsFrom",
+          "hopB",
+          "flipB",
+          "flipFamily",
+          "hop",
+          "flipFamily_const_natural",
+          "chain_hops_keep_order",
+          "chainFlip_const_natural",
+          "squareWalk",
+          "starWalk",
+          "squareWalk_transport",
+          "starWalk_transport",
+          "squareFlip_no_natural_section",
+          "starFlip_no_natural_section",
+          "squareFlip_section_without_free",
+          "chain2_has_section",
+          "square2_no_section",
+          "star2_no_section",
+          "adjacency_separation_two_labels",
+          "square2_obstruction_survives",
+          "eqObs",
+          "mkPair",
+          "permIso",
+          "swapLow",
+          "swapLow_invol",
+          "swapLowIso",
+          "fourFamily"
+        ]
+      },
+      "sha256": "e0fdfe5dc849ae042cdfb47bc4520b90e2771e5a648eda559d844d8c40c54edb"
+    }
+  ],
+  "current_contract": "e0fdfe5dc849ae042cdfb47bc4520b90e2771e5a648eda559d844d8c40c54edb",
+  "current_scoring": "5d2f11a1d117a2adc911d4d4fbe6a41eed56f930f80b58c24791f402d827ab22",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1046,
+      "original_paths": [
+        "lean4/WitnessedDifference/NaturalSectionHolonomy.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/NaturalSectionHolonomy.lean\",\n    \"sha256\": \"0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/NaturalSectionHolonomy.lean\",\n      \"sha256\": \"0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L4\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 45,\n    \"line_count\": 816,\n    \"size_bytes\": 41025,\n    \"sorry_count\": 0,\n    \"struct_count\": 5,\n    \"theorem_count\": 49\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+          "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+            "sha256": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L4",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 45,
+          "line_count": 816,
+          "size_bytes": 41025,
+          "sorry_count": 0,
+          "struct_count": 5,
+          "theorem_count": 49
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5d2f11a1d117a2adc911d4d4fbe6a41eed56f930f80b58c24791f402d827ab22"
+    }
+  ]
+}

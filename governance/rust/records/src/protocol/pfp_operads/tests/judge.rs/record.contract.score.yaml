@@ -1,0 +1,133 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/pfp_operads/tests/judge.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/pfp_operads/tests/judge.rs",
+      "sha256": "74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-judge.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The integer sum judge: the host's exact sum against the total a reply states.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "request",
+      "accepted",
+      "the_exact_sum_is_accepted_and_any_other_total_is_not",
+      "only_an_object_holding_one_integer_total_can_be_accepted",
+      "integers_are_unbounded_and_exact",
+      "a_case_may_carry_more_than_its_values",
+      "a_case_the_judge_cannot_sum_is_refused_not_judged",
+      "an_unknown_checker_or_an_open_request_is_refused",
+      "respond_and_the_command_report_pass_fail_and_refused",
+      "the_shipped_example_is_accepted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1411,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/judge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/judge.rs\",\n    \"sha256\": \"74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-judge.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The integer sum judge: the host's exact sum against the total a reply states.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"request\",\n    \"accepted\",\n    \"the_exact_sum_is_accepted_and_any_other_total_is_not\",\n    \"only_an_object_holding_one_integer_total_can_be_accepted\",\n    \"integers_are_unbounded_and_exact\",\n    \"a_case_may_carry_more_than_its_values\",\n    \"a_case_the_judge_cannot_sum_is_refused_not_judged\",\n    \"an_unknown_checker_or_an_open_request_is_refused\",\n    \"respond_and_the_command_report_pass_fail_and_refused\",\n    \"the_shipped_example_is_accepted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/judge.rs",
+          "sha256": "74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:pfp_operads:code-rust-src-protocol-pfp_operads-tests-judge.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The integer sum judge: the host's exact sum against the total a reply states.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "request",
+          "accepted",
+          "the_exact_sum_is_accepted_and_any_other_total_is_not",
+          "only_an_object_holding_one_integer_total_can_be_accepted",
+          "integers_are_unbounded_and_exact",
+          "a_case_may_carry_more_than_its_values",
+          "a_case_the_judge_cannot_sum_is_refused_not_judged",
+          "an_unknown_checker_or_an_open_request_is_refused",
+          "respond_and_the_command_report_pass_fail_and_refused",
+          "the_shipped_example_is_accepted"
+        ]
+      },
+      "sha256": "e699bd372132ae058d04f86999eb3e665287d2bee2c130bda1384b05ea510d94"
+    }
+  ],
+  "current_contract": "e699bd372132ae058d04f86999eb3e665287d2bee2c130bda1384b05ea510d94",
+  "current_scoring": "34e8aa91b852d28558c5b3a4cd95511bc97793296a69e80270d477faddc91954",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1521,
+      "original_paths": [
+        "code/rust/src/protocol/pfp_operads/tests/judge.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/pfp_operads/tests/judge.rs\",\n    \"sha256\": \"74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.\",\n    \"G4\": \"M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=0 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/pfp_operads/tests/judge.rs\",\n      \"sha256\": \"74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"file_max_ccn\": 2\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/pfp_operads/tests/judge.rs",
+          "sha256": "74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Test module; panic/unwrap assertions inside test cases do not constitute production panic paths.",
+          "G4": "M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=2, cognitive_upper_bound=0, max_nesting=0 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/pfp_operads/tests/judge.rs",
+            "sha256": "74d8c134e208c9e7cd7b4acd3bb844fd6b39c0b220b002b3132722b05910a070"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "file_max_ccn": 2
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "34e8aa91b852d28558c5b3a4cd95511bc97793296a69e80270d477faddc91954"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+      "sha256": "7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-trotter_poly.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "The Trotter response matrix `G^{(2)}_{4,M}` on the four-site CAR Fock space, its zero modes, staggered Rayleigh quotient, inertia and characteristic polynomial. Ported from two Python sources:...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "QMatrix",
+      "MAX_TROTTER_M",
+      "FOCK_DIM",
+      "mat_zeros",
+      "mat_eye",
+      "mat_mul",
+      "mat_trace",
+      "matrix_rank",
+      "matrix_nullity",
+      "matrix_nullity_shift",
+      "symmetric_inertia",
+      "characteristic_polynomial",
+      "evaluate_polynomial",
+      "fock_car_operators",
+      "TrotterResponse",
+      "compute_exact_response_matrix",
+      "trotter_characteristic_polynomial",
+      "evaluate_trotter_m1_dimension",
+      "closed_form_lambda_stag_m1",
+      "closed_form_lambda_stag_m2",
+      "mat_add_scaled",
+      "inertia"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1636,
+      "original_paths": [
+        "code/rust/src/wdp_quantum_supplements/trotter_poly.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_quantum_supplements/trotter_poly.rs\",\n    \"sha256\": \"7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-trotter_poly.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"The Trotter response matrix `G^{(2)}_{4,M}` on the four-site CAR Fock space, its zero modes, staggered Rayleigh quotient, inertia and characteristic polynomial. Ported from two Python sources:...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"QMatrix\",\n    \"MAX_TROTTER_M\",\n    \"FOCK_DIM\",\n    \"mat_zeros\",\n    \"mat_eye\",\n    \"mat_mul\",\n    \"mat_trace\",\n    \"matrix_rank\",\n    \"matrix_nullity\",\n    \"matrix_nullity_shift\",\n    \"symmetric_inertia\",\n    \"characteristic_polynomial\",\n    \"evaluate_polynomial\",\n    \"fock_car_operators\",\n    \"TrotterResponse\",\n    \"compute_exact_response_matrix\",\n    \"trotter_characteristic_polynomial\",\n    \"evaluate_trotter_m1_dimension\",\n    \"closed_form_lambda_stag_m1\",\n    \"closed_form_lambda_stag_m2\",\n    \"mat_add_scaled\",\n    \"inertia\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+          "sha256": "7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:wdp_quantum_supplements:code-rust-src-wdp_quantum_supplements-trotter_poly.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "The Trotter response matrix `G^{(2)}_{4,M}` on the four-site CAR Fock space, its zero modes, staggered Rayleigh quotient, inertia and characteristic polynomial. Ported from two Python sources:...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "QMatrix",
+          "MAX_TROTTER_M",
+          "FOCK_DIM",
+          "mat_zeros",
+          "mat_eye",
+          "mat_mul",
+          "mat_trace",
+          "matrix_rank",
+          "matrix_nullity",
+          "matrix_nullity_shift",
+          "symmetric_inertia",
+          "characteristic_polynomial",
+          "evaluate_polynomial",
+          "fock_car_operators",
+          "TrotterResponse",
+          "compute_exact_response_matrix",
+          "trotter_characteristic_polynomial",
+          "evaluate_trotter_m1_dimension",
+          "closed_form_lambda_stag_m1",
+          "closed_form_lambda_stag_m2",
+          "mat_add_scaled",
+          "inertia"
+        ]
+      },
+      "sha256": "1c11e2bdee53da312e2feb8b3f224efb3de42a10002b816d092f7b657a120959"
+    }
+  ],
+  "current_contract": "1c11e2bdee53da312e2feb8b3f224efb3de42a10002b816d092f7b657a120959",
+  "current_scoring": "4dd8cf5a851d1051b6658442286609c4885408a9d1d692ebb80beca800de4bb4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1279,
+      "original_paths": [
+        "code/rust/src/wdp_quantum_supplements/trotter_poly.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_quantum_supplements/trotter_poly.rs\",\n    \"sha256\": \"7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=138, max_nesting=6 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+          "sha256": "7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=20, cognitive_upper_bound=138, max_nesting=6 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "4dd8cf5a851d1051b6658442286609c4885408a9d1d692ebb80beca800de4bb4"
+    }
+  ]
+}

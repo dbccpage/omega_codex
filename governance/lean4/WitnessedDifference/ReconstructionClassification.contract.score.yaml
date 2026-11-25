@@ -1,0 +1,136 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+      "sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ReconstructionClassification.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+        "sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ReconstructionClassification.lean (56 lines, 2648 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "negative_indicator_no_classical_realization",
+      "signed_countermodel_positive_total",
+      "pr_violates_quantum_squared_bound",
+      "rational_quantum_witness_bound",
+      "rational_quantum_witness_nonclassical",
+      "factors_of_fibre_invariance",
+      "fibre_invariance_of_factorization"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1380,
+      "original_paths": [
+        "lean4/WitnessedDifference/ReconstructionClassification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ReconstructionClassification.lean\",\n    \"sha256\": \"1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ReconstructionClassification.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ReconstructionClassification.lean\",\n      \"sha256\": \"1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ReconstructionClassification.lean (56 lines, 2648 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"negative_indicator_no_classical_realization\",\n    \"signed_countermodel_positive_total\",\n    \"pr_violates_quantum_squared_bound\",\n    \"rational_quantum_witness_bound\",\n    \"rational_quantum_witness_nonclassical\",\n    \"factors_of_fibre_invariance\",\n    \"fibre_invariance_of_factorization\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+          "sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ReconstructionClassification.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+            "sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ReconstructionClassification.lean (56 lines, 2648 bytes): 7 theorems/lemmas, 0 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "negative_indicator_no_classical_realization",
+          "signed_countermodel_positive_total",
+          "pr_violates_quantum_squared_bound",
+          "rational_quantum_witness_bound",
+          "rational_quantum_witness_nonclassical",
+          "factors_of_fibre_invariance",
+          "fibre_invariance_of_factorization"
+        ]
+      },
+      "sha256": "fdfe77c825b22ceeaa9adfce9e0ba64a18c480a972e17d03afb2bfa3a2814b22"
+    }
+  ],
+  "current_contract": "fdfe77c825b22ceeaa9adfce9e0ba64a18c480a972e17d03afb2bfa3a2814b22",
+  "current_scoring": "ffe689ca94bdda65650f90d3dc6dd60a6e4bac97918dc9307442637b2635d6d1",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "lean4/WitnessedDifference/ReconstructionClassification.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ReconstructionClassification.lean\",\n    \"sha256\": \"1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ReconstructionClassification.lean\",\n      \"sha256\": \"1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 0,\n    \"line_count\": 56,\n    \"size_bytes\": 2648,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 7\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+          "sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ReconstructionClassification.lean",
+            "sha256": "1053f9de40dee8c493f89f68b3cffa2d8b25d7e99e37b5ddfdc410b61335bb8f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 0,
+          "line_count": 56,
+          "size_bytes": 2648,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 7
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ffe689ca94bdda65650f90d3dc6dd60a6e4bac97918dc9307442637b2635d6d1"
+    }
+  ]
+}

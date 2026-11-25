@@ -1,0 +1,199 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+      "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FqWeylFiniteSchrodingerIrreducibility",
+    "symbols": [
+      "contract.fq_weyl_finite_schrodinger_irreducibility."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean at sha256 a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+        "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "fa5dd6d2bd75475f732ed7323e35a6678e0523f82e9112784855a17c3966ae48",
+      "bytes": 1092,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility.lean",
+          "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.fq_weyl_finite_schrodinger_irreducibility.«FiniteQm.WeylCommutant.clock_shift_commutant_scalar»",
+          "contract.fq_weyl_finite_schrodinger_irreducibility.«QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility.lean\",\n    \"sha256\": \"a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.fq_weyl_finite_schrodinger_irreducibility.«FiniteQm.WeylCommutant.clock_shift_commutant_scalar»\",\n    \"contract.fq_weyl_finite_schrodinger_irreducibility.«QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility.lean"
+      ]
+    },
+    {
+      "sha256": "8049211f11cf33a4eb315c5efdbaafac7865aa56557d8f75bef8002c59ce7a2c",
+      "bytes": 1258,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+          "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FqWeylFiniteSchrodingerIrreducibility",
+        "symbols": [
+          "contract.fq_weyl_finite_schrodinger_irreducibility."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean at sha256 a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+            "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean\",\n    \"sha256\": \"a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:FqWeylFiniteSchrodingerIrreducibility\",\n  \"symbols\": [\n    \"contract.fq_weyl_finite_schrodinger_irreducibility.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean at sha256 a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean\",\n      \"sha256\": \"a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean"
+      ]
+    }
+  ],
+  "current_contract": "8049211f11cf33a4eb315c5efdbaafac7865aa56557d8f75bef8002c59ce7a2c",
+  "current_scoring": "4fcb4807bacf4f7e796d67cd130b39a87422382810652475563e9d216c7ccdfc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "00f97e7fce71565f813df26c74a65e8c3e87d116c5757913aaf1dec7d3ce6464",
+      "bytes": 876,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility.lean",
+          "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 30,
+          "size_bytes": 2015,
+          "sorry_count": 2,
+          "theorem_count": 2
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility.lean\",\n    \"sha256\": \"a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 30,\n    \"size_bytes\": 2015,\n    \"sorry_count\": 2,\n    \"theorem_count\": 2\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fq_weyl_finite_schrodinger_irreducibility.lean"
+      ]
+    },
+    {
+      "sha256": "4fcb4807bacf4f7e796d67cd130b39a87422382810652475563e9d216c7ccdfc",
+      "bytes": 1275,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+          "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 30,
+          "size_bytes": 2015,
+          "theorem_count": 2,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean",
+            "sha256": "a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean\",\n    \"sha256\": \"a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 30,\n    \"size_bytes\": 2015,\n    \"theorem_count\": 2,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean\",\n      \"sha256\": \"a612a19d1f9f22c4ce22fa2a9d6c3c0aee18205e5877ed03aa191ce2f0c71363\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FqWeylFiniteSchrodingerIrreducibility.lean"
+      ]
+    }
+  ]
+}

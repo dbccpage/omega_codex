@@ -1,0 +1,264 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+      "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N019ObserverRobustControlOfObstructionDiagnostics:Lean4:JointDetectorAdequacy",
+    "symbols": [
+      "JointlyAdequate",
+      "bundle_relative_non_tearing",
+      "bundle_non_tearing_unit_bound",
+      "transfer_detected_and_rejected",
+      "O1",
+      "O2",
+      "O3",
+      "blindBundle",
+      "adequateBundle",
+      "blindBundle_unmonitored_coord2",
+      "blind_transfer_admitted",
+      "adequate_bundle_rejects_transfer",
+      "adequateBundle_is_jointly_adequate",
+      "worstPhi",
+      "CeilingAdmitted",
+      "worstPhi_ge_mem",
+      "ceiling_bounds_each",
+      "excess_not_ceiling",
+      "empty_not_jointly_adequate"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean at sha256 a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+        "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab"
+      }
+    ]
+  },
+  "current_contract": "a57280afe0e4318f8f9f75fd423fbae2d954010a8bee3cad85dfdaf64aa67bea",
+  "current_scoring": "ebef5cf1a78d1a4a782081558ad7f01fdccacc66b8b9c9c7a97b8473a0a0647a",
+  "contract_history": [
+    {
+      "sha256": "c0d9f3e74af3498a72059c6e37974c5945956ed201209352d46a69643c6eb10c",
+      "bytes": 2063,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+          "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:019_observer_robust_control_of_obstruction_diagnostics:lean4:JointDetectorAdequacy",
+        "symbols": [
+          "JointlyAdequate",
+          "bundle_relative_non_tearing",
+          "bundle_non_tearing_unit_bound",
+          "transfer_detected_and_rejected",
+          "O1",
+          "O2",
+          "O3",
+          "blindBundle",
+          "adequateBundle",
+          "blindBundle_unmonitored_coord2",
+          "blind_transfer_admitted",
+          "adequate_bundle_rejects_transfer",
+          "adequateBundle_is_jointly_adequate",
+          "worstPhi",
+          "CeilingAdmitted",
+          "worstPhi_ge_mem",
+          "ceiling_bounds_each",
+          "excess_not_ceiling",
+          "empty_not_jointly_adequate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean at sha256 a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+            "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean\",\n    \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:papers_lean_recovery:019_observer_robust_control_of_obstruction_diagnostics:lean4:JointDetectorAdequacy\",\n  \"symbols\": [\n    \"JointlyAdequate\",\n    \"bundle_relative_non_tearing\",\n    \"bundle_non_tearing_unit_bound\",\n    \"transfer_detected_and_rejected\",\n    \"O1\",\n    \"O2\",\n    \"O3\",\n    \"blindBundle\",\n    \"adequateBundle\",\n    \"blindBundle_unmonitored_coord2\",\n    \"blind_transfer_admitted\",\n    \"adequate_bundle_rejects_transfer\",\n    \"adequateBundle_is_jointly_adequate\",\n    \"worstPhi\",\n    \"CeilingAdmitted\",\n    \"worstPhi_ge_mem\",\n    \"ceiling_bounds_each\",\n    \"excess_not_ceiling\",\n    \"empty_not_jointly_adequate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean at sha256 a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean\",\n      \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean"
+      ]
+    },
+    {
+      "sha256": "a57280afe0e4318f8f9f75fd423fbae2d954010a8bee3cad85dfdaf64aa67bea",
+      "bytes": 2031,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+          "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N019ObserverRobustControlOfObstructionDiagnostics:Lean4:JointDetectorAdequacy",
+        "symbols": [
+          "JointlyAdequate",
+          "bundle_relative_non_tearing",
+          "bundle_non_tearing_unit_bound",
+          "transfer_detected_and_rejected",
+          "O1",
+          "O2",
+          "O3",
+          "blindBundle",
+          "adequateBundle",
+          "blindBundle_unmonitored_coord2",
+          "blind_transfer_admitted",
+          "adequate_bundle_rejects_transfer",
+          "adequateBundle_is_jointly_adequate",
+          "worstPhi",
+          "CeilingAdmitted",
+          "worstPhi_ge_mem",
+          "ceiling_bounds_each",
+          "excess_not_ceiling",
+          "empty_not_jointly_adequate"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean at sha256 a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+            "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean\",\n    \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:PapersLeanRecovery:N019ObserverRobustControlOfObstructionDiagnostics:Lean4:JointDetectorAdequacy\",\n  \"symbols\": [\n    \"JointlyAdequate\",\n    \"bundle_relative_non_tearing\",\n    \"bundle_non_tearing_unit_bound\",\n    \"transfer_detected_and_rejected\",\n    \"O1\",\n    \"O2\",\n    \"O3\",\n    \"blindBundle\",\n    \"adequateBundle\",\n    \"blindBundle_unmonitored_coord2\",\n    \"blind_transfer_admitted\",\n    \"adequate_bundle_rejects_transfer\",\n    \"adequateBundle_is_jointly_adequate\",\n    \"worstPhi\",\n    \"CeilingAdmitted\",\n    \"worstPhi_ge_mem\",\n    \"ceiling_bounds_each\",\n    \"excess_not_ceiling\",\n    \"empty_not_jointly_adequate\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean at sha256 a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean\",\n      \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "aa179e4545acfd867cb25fae261128c724ed201a1c0da452a2d6377a97b8deeb",
+      "bytes": 1408,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+          "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 185,
+          "size_bytes": 8033,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean",
+            "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean\",\n    \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 185,\n    \"size_bytes\": 8033,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean\",\n      \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/019_observer_robust_control_of_obstruction_diagnostics/lean4/JointDetectorAdequacy.lean"
+      ]
+    },
+    {
+      "sha256": "ebef5cf1a78d1a4a782081558ad7f01fdccacc66b8b9c9c7a97b8473a0a0647a",
+      "bytes": 1392,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+          "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 185,
+          "size_bytes": 8033,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 19
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean",
+            "sha256": "a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean\",\n    \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 185,\n    \"size_bytes\": 8033,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 19\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean\",\n      \"sha256\": \"a5b53fbb99a2a1d8f9d143c5c911961660d8e90b7577cde56a6191c697f48dab\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N019ObserverRobustControlOfObstructionDiagnostics/Lean4/JointDetectorAdequacy.lean"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/number_theory/src/binary_field.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/number_theory/src/binary_field.rs",
+      "sha256": "8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/number_theory/src/binary_field.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:number_theory:src:binary_field",
+    "evidence": [
+      {
+        "path": "code/rust/src/number_theory/src/binary_field.rs",
+        "sha256": "8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "`GF(2^k)` with elements packed as bit masks: bit `i` of an element is its coefficient of `x^i`, and arithmetic is carry-less modulo an irreducible polynomial. The symplectic trace form on `GF(2^k)^2` is included for the Weyl-board spread checks. AuthorityEffect: None.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BinaryField",
+      "find_irreducible_binary_polynomial",
+      "binary_polynomial_coefficients",
+      "BinaryPauli",
+      "build_line_group",
+      "BoundaryRecord5482bc20",
+      "BoundaryError5482bc20"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1468,
+      "original_paths": [
+        "code/rust/src/number_theory/src/binary_field.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/binary_field.rs\",\n    \"sha256\": \"8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/number_theory/src/binary_field.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:number_theory:src:binary_field\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`GF(2^k)` with elements packed as bit masks: bit `i` of an element is its coefficient of `x^i`, and arithmetic is carry-less modulo an irreducible polynomial. The symplectic trace form on `GF(2^k)^2` is included for the Weyl-board spread checks. AuthorityEffect: None.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BinaryField\",\n    \"find_irreducible_binary_polynomial\",\n    \"binary_polynomial_coefficients\",\n    \"BinaryPauli\",\n    \"build_line_group\",\n    \"BoundaryRecord5482bc20\",\n    \"BoundaryError5482bc20\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/binary_field.rs\",\n      \"sha256\": \"8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/binary_field.rs",
+          "sha256": "8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/number_theory/src/binary_field.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:number_theory:src:binary_field",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/binary_field.rs",
+            "sha256": "8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`GF(2^k)` with elements packed as bit masks: bit `i` of an element is its coefficient of `x^i`, and arithmetic is carry-less modulo an irreducible polynomial. The symplectic trace form on `GF(2^k)^2` is included for the Weyl-board spread checks. AuthorityEffect: None.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BinaryField",
+          "find_irreducible_binary_polynomial",
+          "binary_polynomial_coefficients",
+          "BinaryPauli",
+          "build_line_group",
+          "BoundaryRecord5482bc20",
+          "BoundaryError5482bc20"
+        ]
+      },
+      "sha256": "9c522fb645ef69d88a446557b09f3e0d4adadf5a330fb45a46d25af8d5457fe6"
+    }
+  ],
+  "current_contract": "9c522fb645ef69d88a446557b09f3e0d4adadf5a330fb45a46d25af8d5457fe6",
+  "current_scoring": "d8dae8ae2e78d0dc4eb280922585b8a5b8796d7c3c0f8a80563e32886e165d19",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1628,
+      "original_paths": [
+        "code/rust/src/number_theory/src/binary_field.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/number_theory/src/binary_field.rs\",\n    \"sha256\": \"8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=5, cognitive_upper_bound=34, max_nesting=3 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/number_theory/src/binary_field.rs\",\n      \"sha256\": \"8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=342, methods=38, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 34,\n    \"file_max_ccn\": 5,\n    \"file_nloc\": 342,\n    \"max_nesting\": 3,\n    \"own_tests\": 8,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/number_theory/src/binary_field.rs",
+          "sha256": "8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=8, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=5, cognitive_upper_bound=34, max_nesting=3 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/number_theory/src/binary_field.rs",
+            "sha256": "8e798a3c17384123ee67fabd10682e3c06ba110c0e7de97338f9038c935b998c"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=342, methods=38, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 34,
+          "file_max_ccn": 5,
+          "file_nloc": 342,
+          "max_nesting": 3,
+          "own_tests": 8
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "d8dae8ae2e78d0dc4eb280922585b8a5b8796d7c3c0f8a80563e32886e165d19"
+    }
+  ]
+}

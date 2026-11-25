@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/protocol/operads/src/op_inventory.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/protocol/operads/src/op_inventory.rs",
+      "sha256": "3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-op_inventory.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Op inventory checks OI2 to OI7 over a decoded inventory. AuthorityEffect: None. Moved from `skill_compiler/op_inventory_support.py::check_inventory`. Python still loads the YAML (OI1), reads t...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "check_request",
+      "finding",
+      "admitted",
+      "port_error",
+      "leaves",
+      "wired_ops",
+      "stripped",
+      "term",
+      "python_text",
+      "base_colour",
+      "skill_findings",
+      "request",
+      "findings_keep_python_codes_and_text",
+      "undeclared_op_and_refinement_messages"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1373,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/op_inventory.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/op_inventory.rs\",\n    \"sha256\": \"3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-op_inventory.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Op inventory checks OI2 to OI7 over a decoded inventory. AuthorityEffect: None. Moved from `skill_compiler/op_inventory_support.py::check_inventory`. Python still loads the YAML (OI1), reads t...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"check_request\",\n    \"finding\",\n    \"admitted\",\n    \"port_error\",\n    \"leaves\",\n    \"wired_ops\",\n    \"stripped\",\n    \"term\",\n    \"python_text\",\n    \"base_colour\",\n    \"skill_findings\",\n    \"request\",\n    \"findings_keep_python_codes_and_text\",\n    \"undeclared_op_and_refinement_messages\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/op_inventory.rs",
+          "sha256": "3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:omega_operads:code-rust-src-protocol-operads-src-op_inventory.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Op inventory checks OI2 to OI7 over a decoded inventory. AuthorityEffect: None. Moved from `skill_compiler/op_inventory_support.py::check_inventory`. Python still loads the YAML (OI1), reads t...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "check_request",
+          "finding",
+          "admitted",
+          "port_error",
+          "leaves",
+          "wired_ops",
+          "stripped",
+          "term",
+          "python_text",
+          "base_colour",
+          "skill_findings",
+          "request",
+          "findings_keep_python_codes_and_text",
+          "undeclared_op_and_refinement_messages"
+        ]
+      },
+      "sha256": "7c90e8214a3bec1cdda7e7f35a74bd109b94f4f149931ff9bb74c8971c979e34"
+    }
+  ],
+  "current_contract": "7c90e8214a3bec1cdda7e7f35a74bd109b94f4f149931ff9bb74c8971c979e34",
+  "current_scoring": "37c4e2fdbc1df4a2d7899c88fc6ca43f38128cdfee2b09b1a6ebf30bdb513826",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1649,
+      "original_paths": [
+        "code/rust/src/protocol/operads/src/op_inventory.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/protocol/operads/src/op_inventory.rs\",\n    \"sha256\": \"3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=2 and attributed_external=1; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=21, cognitive_upper_bound=56, max_nesting=4 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/protocol/operads/src/op_inventory.rs\",\n      \"sha256\": \"3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298\"\n    },\n    {\n      \"path\": \"code/rust/src/protocol/operads/tests/op_inventory_goldens.rs\",\n      \"sha256\": \"33fae20c7f1331d4bb7e1bd6728d454508ea639bf4cd5f09130ed47c7ad66c4b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/protocol/operads/src/op_inventory.rs",
+          "sha256": "3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=2 and attributed_external=1; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=21, cognitive_upper_bound=56, max_nesting=4 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/protocol/operads/src/op_inventory.rs",
+            "sha256": "3ec847ef3df2ffe2e713aa843fa51cea7ef08fcac5ae181d53677e1e3ff1b298"
+          },
+          {
+            "path": "code/rust/src/protocol/operads/tests/op_inventory_goldens.rs",
+            "sha256": "33fae20c7f1331d4bb7e1bd6728d454508ea639bf4cd5f09130ed47c7ad66c4b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "37c4e2fdbc1df4a2d7899c88fc6ca43f38128cdfee2b09b1a6ebf30bdb513826"
+    }
+  ]
+}

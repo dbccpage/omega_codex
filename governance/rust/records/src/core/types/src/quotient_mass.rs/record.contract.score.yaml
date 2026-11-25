@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/types/src/quotient_mass.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/types/src/quotient_mass.rs",
+      "sha256": "c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-quotient_mass.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§ 3 Definition 16.2: Quotient Obstruction Mass The **quotient obstruction Mass** is $Q^1 := C^1 / B^1$. Elements of $Q^1$ are *residual distinctions modulo admissible repair*. No claim of intr...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "QuotientBindings",
+      "QuotientMassError",
+      "QuotientMass",
+      "induced_from_verified_phi1",
+      "try_new",
+      "try_induced",
+      "admit_nonnegative_exact",
+      "test_quotient_mass_rejects_nan",
+      "test_quotient_mass_rejects_negative",
+      "test_quotient_mass_induced_requires_quotient_hash",
+      "exact_mass_outside_f64_range_is_finite_and_admitted"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1436,
+      "original_paths": [
+        "code/rust/src/core/types/src/quotient_mass.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/quotient_mass.rs\",\n    \"sha256\": \"c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_types:code-rust-src-core-types-src-quotient_mass.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§ 3 Definition 16.2: Quotient Obstruction Mass The **quotient obstruction Mass** is $Q^1 := C^1 / B^1$. Elements of $Q^1$ are *residual distinctions modulo admissible repair*. No claim of intr...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"QuotientBindings\",\n    \"QuotientMassError\",\n    \"QuotientMass\",\n    \"induced_from_verified_phi1\",\n    \"try_new\",\n    \"try_induced\",\n    \"admit_nonnegative_exact\",\n    \"test_quotient_mass_rejects_nan\",\n    \"test_quotient_mass_rejects_negative\",\n    \"test_quotient_mass_induced_requires_quotient_hash\",\n    \"exact_mass_outside_f64_range_is_finite_and_admitted\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/quotient_mass.rs",
+          "sha256": "c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_types:code-rust-src-core-types-src-quotient_mass.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§ 3 Definition 16.2: Quotient Obstruction Mass The **quotient obstruction Mass** is $Q^1 := C^1 / B^1$. Elements of $Q^1$ are *residual distinctions modulo admissible repair*. No claim of intr...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "QuotientBindings",
+          "QuotientMassError",
+          "QuotientMass",
+          "induced_from_verified_phi1",
+          "try_new",
+          "try_induced",
+          "admit_nonnegative_exact",
+          "test_quotient_mass_rejects_nan",
+          "test_quotient_mass_rejects_negative",
+          "test_quotient_mass_induced_requires_quotient_hash",
+          "exact_mass_outside_f64_range_is_finite_and_admitted"
+        ]
+      },
+      "sha256": "967b11e4ff1276bc6b878c44927548da75e093ce6d5d386a861807e411d4b9d6"
+    }
+  ],
+  "current_contract": "967b11e4ff1276bc6b878c44927548da75e093ce6d5d386a861807e411d4b9d6",
+  "current_scoring": "dc38169ccfa92acfcea7afbfdc3ac1c15c5bfbf6557c8efadd27d7601b8b3832",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1439,
+      "original_paths": [
+        "code/rust/src/core/types/src/quotient_mass.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/types/src/quotient_mass.rs\",\n    \"sha256\": \"c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point calculations include finiteness/range guards.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=10, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/types/src/quotient_mass.rs\",\n      \"sha256\": \"c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/types/src/quotient_mass.rs",
+          "sha256": "c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point calculations include finiteness/range guards.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=4 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=10, max_nesting=2 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/types/src/quotient_mass.rs",
+            "sha256": "c36a6990229b4f8281aad6069693778e1a10e36ad889f7435613d5815a87702f"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "dc38169ccfa92acfcea7afbfdc3ac1c15c5bfbf6557c8efadd27d7601b8b3832"
+    }
+  ]
+}

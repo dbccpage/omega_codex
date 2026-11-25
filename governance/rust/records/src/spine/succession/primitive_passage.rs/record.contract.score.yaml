@@ -1,0 +1,176 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/succession/primitive_passage.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/succession/primitive_passage.rs",
+      "sha256": "392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-primitive_passage.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-250 (PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrimitivePassage.lean` (`zeroP_cons`, `obstP_factors`, `obst_of...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "PState",
+      "PEvent",
+      "genesis",
+      "sep_col",
+      "sep",
+      "zero",
+      "refine_cols",
+      "replay",
+      "retained",
+      "protected",
+      "declared",
+      "zero_decl",
+      "zero_strict",
+      "obst",
+      "obst_empty_obs",
+      "wf_pair",
+      "refine_ok",
+      "col_ok",
+      "enabled",
+      "step",
+      "repair_family",
+      "extension_proposals",
+      "next_family",
+      "fixture",
+      "hist_all",
+      "four_gates_are_independent_and_reachable",
+      "retention_fixtures",
+      "refine_and_unlicensed_fixtures",
+      "separation_is_an_equivalence_complement",
+      "alphabet",
+      "reachable",
+      "invariants_and_step_laws_on_reachable_states",
+      "replay_append"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1744,
+      "original_paths": [
+        "code/rust/src/spine/succession/primitive_passage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/primitive_passage.rs\",\n    \"sha256\": \"392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-succession-primitive_passage.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-250 (PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrimitivePassage.lean` (`zeroP_cons`, `obstP_factors`, `obst_of...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"PState\",\n    \"PEvent\",\n    \"genesis\",\n    \"sep_col\",\n    \"sep\",\n    \"zero\",\n    \"refine_cols\",\n    \"replay\",\n    \"retained\",\n    \"protected\",\n    \"declared\",\n    \"zero_decl\",\n    \"zero_strict\",\n    \"obst\",\n    \"obst_empty_obs\",\n    \"wf_pair\",\n    \"refine_ok\",\n    \"col_ok\",\n    \"enabled\",\n    \"step\",\n    \"repair_family\",\n    \"extension_proposals\",\n    \"next_family\",\n    \"fixture\",\n    \"hist_all\",\n    \"four_gates_are_independent_and_reachable\",\n    \"retention_fixtures\",\n    \"refine_and_unlicensed_fixtures\",\n    \"separation_is_an_equivalence_complement\",\n    \"alphabet\",\n    \"reachable\",\n    \"invariants_and_step_laws_on_reachable_states\",\n    \"replay_append\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/primitive_passage.rs",
+          "sha256": "392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-succession-primitive_passage.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-250 (PRIMITIVE-PASSAGE-FOUR-GATE-OBSTRUCTION-AND-STEP). Lean module mirrored on finite instances: `lean4/WitnessedDifference/PrimitivePassage.lean` (`zeroP_cons`, `obstP_factors`, `obst_of...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "PState",
+          "PEvent",
+          "genesis",
+          "sep_col",
+          "sep",
+          "zero",
+          "refine_cols",
+          "replay",
+          "retained",
+          "protected",
+          "declared",
+          "zero_decl",
+          "zero_strict",
+          "obst",
+          "obst_empty_obs",
+          "wf_pair",
+          "refine_ok",
+          "col_ok",
+          "enabled",
+          "step",
+          "repair_family",
+          "extension_proposals",
+          "next_family",
+          "fixture",
+          "hist_all",
+          "four_gates_are_independent_and_reachable",
+          "retention_fixtures",
+          "refine_and_unlicensed_fixtures",
+          "separation_is_an_equivalence_complement",
+          "alphabet",
+          "reachable",
+          "invariants_and_step_laws_on_reachable_states",
+          "replay_append"
+        ]
+      },
+      "sha256": "502fceb9a2ab8c3496eb955da925fc897c01e609f24fe1e490d5ae1472ad33b1"
+    }
+  ],
+  "current_contract": "502fceb9a2ab8c3496eb955da925fc897c01e609f24fe1e490d5ae1472ad33b1",
+  "current_scoring": "442c389f39335a4d4b115716bff882716cb3f74505aea44c14f5ce5747d32806",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1505,
+      "original_paths": [
+        "code/rust/src/spine/succession/primitive_passage.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/succession/primitive_passage.rs\",\n    \"sha256\": \"392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).\",\n    \"G4\": \"M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=30, cognitive_upper_bound=62, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/spine/succession/primitive_passage.rs\",\n      \"sha256\": \"392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"E\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/succession/primitive_passage.rs",
+          "sha256": "392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Non-test Rust source contains prod_unwrap_count=2, prod_panic_count=0 (SCORING.md s3.3 E).",
+          "G4": "M1 static test inventory records own=6 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=30, cognitive_upper_bound=62, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/spine/succession/primitive_passage.rs",
+            "sha256": "392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "E",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "442c389f39335a4d4b115716bff882716cb3f74505aea44c14f5ce5747d32806"
+    }
+  ]
+}

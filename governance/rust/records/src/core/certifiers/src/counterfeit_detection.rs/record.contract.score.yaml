@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/certifiers/src/counterfeit_detection.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/certifiers/src/counterfeit_detection.rs",
+      "sha256": "6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-counterfeit_detection.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Counterfeit Packet Detection Implements the **Exactness Fraud Criterion** from Paper 029 (AI Control): a `CheckedPacket` claiming `ExactRepair` status must have obstruction mass and closure de...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "CounterfeitReason",
+      "CounterfeitVerdict",
+      "detect_exact",
+      "detect_approx",
+      "BoundaryRecorda0d4c84b",
+      "BoundaryErrora0d4c84b",
+      "no_counterfeit_detected",
+      "counterfeit",
+      "check_packet_headers",
+      "check_exact_zero_claims",
+      "finalize_verdict",
+      "check_approx_zero_claims",
+      "violated_invariant",
+      "fmt",
+      "try_admit",
+      "admitted_items",
+      "capacity_bound",
+      "remaining_capacity",
+      "r",
+      "make_packet",
+      "test_counterfeit_rejects_zero_closure_replay_hash_in_production_mode",
+      "test_counterfeit_rejects_negative_closure_defect",
+      "test_counterfeit_reports_multiple_reasons",
+      "test_counterfeit_exact_gamma2_fraud",
+      "test_counterfeit_closure_status_inconsistency",
+      "cert_with_subfloor_gamma2",
+      "detect_approx_catches_subfloor_gamma2_fraud_via_exact_zero_test",
+      "detect_approx_passes_genuinely_zero_gamma2",
+      "interval",
+      "detect_approx_refuses_straddling_interval_as_nonnegative",
+      "detect_approx_closed_with_nonzero_interval_is_inconsistent",
+      "detect_approx_exact_zero_interval_passes",
+      "detect_approx_zero_denominator_is_non_finite_without_panic",
+      "admits_within_capacity_and_refuses_overflow"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2311,
+      "original_paths": [
+        "code/rust/src/core/certifiers/src/counterfeit_detection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/certifiers/src/counterfeit_detection.rs\",\n    \"sha256\": \"6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-counterfeit_detection.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Counterfeit Packet Detection Implements the **Exactness Fraud Criterion** from Paper 029 (AI Control): a `CheckedPacket` claiming `ExactRepair` status must have obstruction mass and closure de...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"CounterfeitReason\",\n    \"CounterfeitVerdict\",\n    \"detect_exact\",\n    \"detect_approx\",\n    \"BoundaryRecorda0d4c84b\",\n    \"BoundaryErrora0d4c84b\",\n    \"no_counterfeit_detected\",\n    \"counterfeit\",\n    \"check_packet_headers\",\n    \"check_exact_zero_claims\",\n    \"finalize_verdict\",\n    \"check_approx_zero_claims\",\n    \"violated_invariant\",\n    \"fmt\",\n    \"try_admit\",\n    \"admitted_items\",\n    \"capacity_bound\",\n    \"remaining_capacity\",\n    \"r\",\n    \"make_packet\",\n    \"test_counterfeit_rejects_zero_closure_replay_hash_in_production_mode\",\n    \"test_counterfeit_rejects_negative_closure_defect\",\n    \"test_counterfeit_reports_multiple_reasons\",\n    \"test_counterfeit_exact_gamma2_fraud\",\n    \"test_counterfeit_closure_status_inconsistency\",\n    \"cert_with_subfloor_gamma2\",\n    \"detect_approx_catches_subfloor_gamma2_fraud_via_exact_zero_test\",\n    \"detect_approx_passes_genuinely_zero_gamma2\",\n    \"interval\",\n    \"detect_approx_refuses_straddling_interval_as_nonnegative\",\n    \"detect_approx_closed_with_nonzero_interval_is_inconsistent\",\n    \"detect_approx_exact_zero_interval_passes\",\n    \"detect_approx_zero_denominator_is_non_finite_without_panic\",\n    \"admits_within_capacity_and_refuses_overflow\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/certifiers/src/counterfeit_detection.rs",
+          "sha256": "6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_certifiers:code-rust-src-core-certifiers-src-counterfeit_detection.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Counterfeit Packet Detection Implements the **Exactness Fraud Criterion** from Paper 029 (AI Control): a `CheckedPacket` claiming `ExactRepair` status must have obstruction mass and closure de...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "CounterfeitReason",
+          "CounterfeitVerdict",
+          "detect_exact",
+          "detect_approx",
+          "BoundaryRecorda0d4c84b",
+          "BoundaryErrora0d4c84b",
+          "no_counterfeit_detected",
+          "counterfeit",
+          "check_packet_headers",
+          "check_exact_zero_claims",
+          "finalize_verdict",
+          "check_approx_zero_claims",
+          "violated_invariant",
+          "fmt",
+          "try_admit",
+          "admitted_items",
+          "capacity_bound",
+          "remaining_capacity",
+          "r",
+          "make_packet",
+          "test_counterfeit_rejects_zero_closure_replay_hash_in_production_mode",
+          "test_counterfeit_rejects_negative_closure_defect",
+          "test_counterfeit_reports_multiple_reasons",
+          "test_counterfeit_exact_gamma2_fraud",
+          "test_counterfeit_closure_status_inconsistency",
+          "cert_with_subfloor_gamma2",
+          "detect_approx_catches_subfloor_gamma2_fraud_via_exact_zero_test",
+          "detect_approx_passes_genuinely_zero_gamma2",
+          "interval",
+          "detect_approx_refuses_straddling_interval_as_nonnegative",
+          "detect_approx_closed_with_nonzero_interval_is_inconsistent",
+          "detect_approx_exact_zero_interval_passes",
+          "detect_approx_zero_denominator_is_non_finite_without_panic",
+          "admits_within_capacity_and_refuses_overflow"
+        ]
+      },
+      "sha256": "fcbf8a32592578385a778bbed3c8bc9e0bce38e53df0c0706349454e49531b2e"
+    }
+  ],
+  "current_contract": "fcbf8a32592578385a778bbed3c8bc9e0bce38e53df0c0706349454e49531b2e",
+  "current_scoring": "6b9185984726f96e3e757a3d9299df6a1ca2524eb84f8805094ac6c7ee239da5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1511,
+      "original_paths": [
+        "code/rust/src/core/certifiers/src/counterfeit_detection.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/certifiers/src/counterfeit_detection.rs\",\n    \"sha256\": \"6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=12 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=45, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/certifiers/src/counterfeit_detection.rs\",\n      \"sha256\": \"6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Numerical\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/certifiers/src/counterfeit_detection.rs",
+          "sha256": "6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Floating-point numerical calculations present; explicit error bounds/finiteness checks partially present.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=12 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=45, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/certifiers/src/counterfeit_detection.rs",
+            "sha256": "6c500680b7d5477c0b631714ff867230afa74c3077a9e7e080fa7831dadb1d30"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Numerical",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "6b9185984726f96e3e757a3d9299df6a1ca2524eb84f8805094ac6c7ee239da5"
+    }
+  ]
+}

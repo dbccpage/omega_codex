@@ -1,0 +1,147 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+      "sha256": "e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:autop:auto_p:src:compiler:lifetime_check",
+    "evidence": [
+      {
+        "path": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+        "sha256": "e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "--- yaml title: lifetime_check file_name: lifetime_check.rs file_location: ~/anomalon/anomalon_kernel/omega_core/src/compiler/lifetime_check.rs status: Liquid invariance_level: Tier 1 logic_system: Self-Repair Cohomology substrate: Rust description: > Phase 4 of the AutoP compiler (Lambda X-008). To",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LifetimeCheckResult",
+      "ScopeAnalysis",
+      "DropDirective",
+      "ResourceEscape",
+      "check_lifetimes",
+      "BoundaryRecordc8223bdd",
+      "BoundaryErrorc8223bdd"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1512,
+      "original_paths": [
+        "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs\",\n    \"sha256\": \"e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:autop:auto_p:src:compiler:lifetime_check\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"--- yaml title: lifetime_check file_name: lifetime_check.rs file_location: ~/anomalon/anomalon_kernel/omega_core/src/compiler/lifetime_check.rs status: Liquid invariance_level: Tier 1 logic_system: Self-Repair Cohomology substrate: Rust description: > Phase 4 of the AutoP compiler (Lambda X-008). To\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LifetimeCheckResult\",\n    \"ScopeAnalysis\",\n    \"DropDirective\",\n    \"ResourceEscape\",\n    \"check_lifetimes\",\n    \"BoundaryRecordc8223bdd\",\n    \"BoundaryErrorc8223bdd\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs\",\n      \"sha256\": \"e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+          "sha256": "e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:autop:auto_p:src:compiler:lifetime_check",
+        "evidence": [
+          {
+            "path": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+            "sha256": "e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "--- yaml title: lifetime_check file_name: lifetime_check.rs file_location: ~/anomalon/anomalon_kernel/omega_core/src/compiler/lifetime_check.rs status: Liquid invariance_level: Tier 1 logic_system: Self-Repair Cohomology substrate: Rust description: > Phase 4 of the AutoP compiler (Lambda X-008). To",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LifetimeCheckResult",
+          "ScopeAnalysis",
+          "DropDirective",
+          "ResourceEscape",
+          "check_lifetimes",
+          "BoundaryRecordc8223bdd",
+          "BoundaryErrorc8223bdd"
+        ]
+      },
+      "sha256": "f24493c8d1228231ea28852972afa126ab02ddbf97e52c077e2864680a467dc7"
+    }
+  ],
+  "current_contract": "f24493c8d1228231ea28852972afa126ab02ddbf97e52c077e2864680a467dc7",
+  "current_scoring": "02903c5d5705393b9ea6378588113ff6b1c9c1872fd204b90a30edd7775c48ed",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1650,
+      "original_paths": [
+        "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs\",\n    \"sha256\": \"e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=9, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=128, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs\",\n      \"sha256\": \"e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=923, methods=43, public_symbols=7).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 128,\n    \"file_max_ccn\": 8,\n    \"file_nloc\": 923,\n    \"max_nesting\": 5,\n    \"own_tests\": 9,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+          "sha256": "e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=9, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=8, cognitive_upper_bound=128, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/autop/auto_p/src/compiler/lifetime_check.rs",
+            "sha256": "e7007b9ae474af5d2e6c3f8e8b201a5112a45baf980c68fa3f5b2fe9d85ef832"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=923, methods=43, public_symbols=7).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 128,
+          "file_max_ccn": 8,
+          "file_nloc": 923,
+          "max_nesting": 5,
+          "own_tests": 9
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "02903c5d5705393b9ea6378588113ff6b1c9c1872fd204b90a30edd7775c48ed"
+    }
+  ]
+}

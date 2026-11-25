@@ -1,0 +1,250 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/GenesisResults.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/GenesisResults.lean (273 lines, 12702 bytes): 83 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "orientations_same_apartness",
+      "orientations_differ",
+      "clos_oriented_iff",
+      "oriented_family_trivial",
+      "single_token_carrier_bound",
+      "no_admitForm_no_forms",
+      "no_forms_no_witness",
+      "order_visible_to_metatheory",
+      "order_erased_at_object_level",
+      "composition_may_fail",
+      "composite_may_be_nonunique",
+      "skew_not_relAssoc",
+      "driver_reproduces_tower",
+      "allDescs_length",
+      "allDescs_complete",
+      "worldAt_spec",
+      "interp_budget_bound",
+      "kernel_from_obs_iff_pair",
+      "pair_choice_not_unique",
+      "kernel_no_terminal_collector",
+      "fidelity_equivalence",
+      "admitted_step_has_fidelity_path",
+      "fidelity_is_least_equivalence_containing_admitted_steps",
+      "no_coherent_path_retains_multiplicity",
+      "family_missed",
+      "i5_boundary_is_A",
+      "i5_boundary_is_F",
+      "uniform_guarded_filler",
+      "shell_refuses_general",
+      "wf_nreplay",
+      "certNeg_iff_panelEquiv",
+      "certC_ceiling",
+      "card4_natural_section",
+      "no_natural_section_of_endo",
+      "nonreify_carrier_bound",
+      "reifyUntagged_replay_eq_occurrence",
+      "markers_invisible",
+      "silent_repetition_inert",
+      "trace_erasure",
+      "judgment_carrier_bound",
+      "comp_id",
+      "id_comp",
+      "comp_assoc",
+      "inv_comp",
+      "comp_inv",
+      "act_id",
+      "act_comp",
+      "act_up_comm_comp",
+      "up_iff_legal",
+      "act_up_comm",
+      "path4_star4_not_isomorphic",
+      "equal_cost_non_isomorphic_extensions",
+      "equal_cost_supplies_no_law",
+      "const_not_strict",
+      "strict_not_unique",
+      "strict_agree_on_reachable",
+      "allKinds_length",
+      "allKinds_complete",
+      "obst5_certified",
+      "live_census",
+      "tworule_executable_of_live",
+      "dead_without_addcol",
+      "dead_without_budget",
+      "dead_without_refine"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2810,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/GenesisResults.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/GenesisResults.lean\",\n    \"sha256\": \"34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/GenesisResults.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/GenesisResults.lean\",\n      \"sha256\": \"34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/GenesisResults.lean (273 lines, 12702 bytes): 83 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"orientations_same_apartness\",\n    \"orientations_differ\",\n    \"clos_oriented_iff\",\n    \"oriented_family_trivial\",\n    \"single_token_carrier_bound\",\n    \"no_admitForm_no_forms\",\n    \"no_forms_no_witness\",\n    \"order_visible_to_metatheory\",\n    \"order_erased_at_object_level\",\n    \"composition_may_fail\",\n    \"composite_may_be_nonunique\",\n    \"skew_not_relAssoc\",\n    \"driver_reproduces_tower\",\n    \"allDescs_length\",\n    \"allDescs_complete\",\n    \"worldAt_spec\",\n    \"interp_budget_bound\",\n    \"kernel_from_obs_iff_pair\",\n    \"pair_choice_not_unique\",\n    \"kernel_no_terminal_collector\",\n    \"fidelity_equivalence\",\n    \"admitted_step_has_fidelity_path\",\n    \"fidelity_is_least_equivalence_containing_admitted_steps\",\n    \"no_coherent_path_retains_multiplicity\",\n    \"family_missed\",\n    \"i5_boundary_is_A\",\n    \"i5_boundary_is_F\",\n    \"uniform_guarded_filler\",\n    \"shell_refuses_general\",\n    \"wf_nreplay\",\n    \"certNeg_iff_panelEquiv\",\n    \"certC_ceiling\",\n    \"card4_natural_section\",\n    \"no_natural_section_of_endo\",\n    \"nonreify_carrier_bound\",\n    \"reifyUntagged_replay_eq_occurrence\",\n    \"markers_invisible\",\n    \"silent_repetition_inert\",\n    \"trace_erasure\",\n    \"judgment_carrier_bound\",\n    \"comp_id\",\n    \"id_comp\",\n    \"comp_assoc\",\n    \"inv_comp\",\n    \"comp_inv\",\n    \"act_id\",\n    \"act_comp\",\n    \"act_up_comm_comp\",\n    \"up_iff_legal\",\n    \"act_up_comm\",\n    \"path4_star4_not_isomorphic\",\n    \"equal_cost_non_isomorphic_extensions\",\n    \"equal_cost_supplies_no_law\",\n    \"const_not_strict\",\n    \"strict_not_unique\",\n    \"strict_agree_on_reachable\",\n    \"allKinds_length\",\n    \"allKinds_complete\",\n    \"obst5_certified\",\n    \"live_census\",\n    \"tworule_executable_of_live\",\n    \"dead_without_addcol\",\n    \"dead_without_budget\",\n    \"dead_without_refine\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/GenesisResults.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+            "sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/GenesisResults.lean (273 lines, 12702 bytes): 83 theorems/lemmas, 2 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "orientations_same_apartness",
+          "orientations_differ",
+          "clos_oriented_iff",
+          "oriented_family_trivial",
+          "single_token_carrier_bound",
+          "no_admitForm_no_forms",
+          "no_forms_no_witness",
+          "order_visible_to_metatheory",
+          "order_erased_at_object_level",
+          "composition_may_fail",
+          "composite_may_be_nonunique",
+          "skew_not_relAssoc",
+          "driver_reproduces_tower",
+          "allDescs_length",
+          "allDescs_complete",
+          "worldAt_spec",
+          "interp_budget_bound",
+          "kernel_from_obs_iff_pair",
+          "pair_choice_not_unique",
+          "kernel_no_terminal_collector",
+          "fidelity_equivalence",
+          "admitted_step_has_fidelity_path",
+          "fidelity_is_least_equivalence_containing_admitted_steps",
+          "no_coherent_path_retains_multiplicity",
+          "family_missed",
+          "i5_boundary_is_A",
+          "i5_boundary_is_F",
+          "uniform_guarded_filler",
+          "shell_refuses_general",
+          "wf_nreplay",
+          "certNeg_iff_panelEquiv",
+          "certC_ceiling",
+          "card4_natural_section",
+          "no_natural_section_of_endo",
+          "nonreify_carrier_bound",
+          "reifyUntagged_replay_eq_occurrence",
+          "markers_invisible",
+          "silent_repetition_inert",
+          "trace_erasure",
+          "judgment_carrier_bound",
+          "comp_id",
+          "id_comp",
+          "comp_assoc",
+          "inv_comp",
+          "comp_inv",
+          "act_id",
+          "act_comp",
+          "act_up_comm_comp",
+          "up_iff_legal",
+          "act_up_comm",
+          "path4_star4_not_isomorphic",
+          "equal_cost_non_isomorphic_extensions",
+          "equal_cost_supplies_no_law",
+          "const_not_strict",
+          "strict_not_unique",
+          "strict_agree_on_reachable",
+          "allKinds_length",
+          "allKinds_complete",
+          "obst5_certified",
+          "live_census",
+          "tworule_executable_of_live",
+          "dead_without_addcol",
+          "dead_without_budget",
+          "dead_without_refine"
+        ]
+      },
+      "sha256": "4eb1b99f3f1a07391bba7bfde06828ff6bc570bf881ed7f705e1de27f166d953"
+    }
+  ],
+  "current_contract": "4eb1b99f3f1a07391bba7bfde06828ff6bc570bf881ed7f705e1de27f166d953",
+  "current_scoring": "393bc0d761b3891d38fa7e6383bff8b392e98a530b6e2de3f1636fb643977019",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/GenesisResults.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/GenesisResults.lean\",\n    \"sha256\": \"34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/GenesisResults.lean\",\n      \"sha256\": \"34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 273,\n    \"size_bytes\": 12702,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 83\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+            "sha256": "34bd8b9b9769bb54725cc56424203f16a0483f996412117255d503317ca3843a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 273,
+          "size_bytes": 12702,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 83
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "393bc0d761b3891d38fa7e6383bff8b392e98a530b6e2de3f1636fb643977019"
+    }
+  ]
+}

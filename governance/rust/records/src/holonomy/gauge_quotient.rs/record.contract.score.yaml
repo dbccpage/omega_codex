@@ -3,40 +3,36 @@
   "artifact": "code/rust/src/holonomy/gauge_quotient.rs",
   "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
   "contract": {
+    "AuthorityEffect": "None",
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/holonomy/gauge_quotient.rs",
-      "sha256": "e31a4692de8f414ca08cb0665cd68f83afd87ea2d0be0a32e18a7a45a6e4f000"
+      "sha256": "305a962e73cfe4778fe6272ac6ad7a63bd2042ad1d9b798d37beef32f3788357"
     },
-    "authority_effect": "None",
     "boundaries": [
-      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
-      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+      "Static extraction and complexity binding for code/rust/src/holonomy/gauge_quotient.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_id": "source-coverage-baseline-v1",
-    "evidence": [
-      {
-        "path": "code/rust/src/holonomy/gauge_quotient.rs",
-        "sha256": "e31a4692de8f414ca08cb0665cd68f83afd87ea2d0be0a32e18a7a45a6e4f000"
-      },
-      {
-        "path": "SCORING.md",
-        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
-      }
-    ],
-    "operations": {
-      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
-      "source_identity": "The exact source bytes identified by subject and source_sha256."
-    },
+    "contract_urn": "urn:tfqm:source:src:holonomy:gauge_quotient",
     "owned_invariants": [
-      "The companion identifies one source path and its exact current SHA-256 digest.",
-      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
-    "role": "source module",
+    "purpose": "Exact finite `C¹ / im(d₀)` and the descended map `dbar₁` to `C²`. The kernel is `H¹ = ker(d₁) / im(d₀)`, rather than the whole quotient. Shape, canonical rational coefficients and `d₁ d₀ = 0` are replayed. Elimination and quotient bases belong to the sovereign linear-algebra and homology owners. No ",
     "schema_id": "tfqm.source-contract.v1",
-    "source_sha256": "e31a4692de8f414ca08cb0665cd68f83afd87ea2d0be0a32e18a7a45a6e4f000",
-    "subject": "code/rust/src/holonomy/gauge_quotient.rs"
+    "symbols": [
+      "MAX_GAUGE_DIMENSION",
+      "GaugeDiagnosticAuthority",
+      "GaugeQuotientRefusal",
+      "GaugeSource",
+      "RationalGaugeQuotient",
+      "RationalGaugeClass",
+      "GaugeClassification",
+      "GaugeShiftReceipt",
+      "GaugeDiagnosisReceipt",
+      "CommutingGaugeMap",
+      "GaugeTransportReceipt"
+    ]
   },
   "contract_history": [
     {
@@ -2350,10 +2346,50 @@
         "subject": "code/rust/src/holonomy/gauge_quotient.rs"
       },
       "sha256": "51d519b3e1338853c23ffafd5ce2a1b6474df0f6a7ea00d85813921c69c3ff15"
+    },
+    {
+      "bytes": 1408,
+      "original_paths": [
+        "code/rust/src/holonomy/gauge_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/gauge_quotient.rs\",\n    \"sha256\": \"305a962e73cfe4778fe6272ac6ad7a63bd2042ad1d9b798d37beef32f3788357\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/holonomy/gauge_quotient.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:holonomy:gauge_quotient\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Exact finite `C¹ / im(d₀)` and the descended map `dbar₁` to `C²`. The kernel is `H¹ = ker(d₁) / im(d₀)`, rather than the whole quotient. Shape, canonical rational coefficients and `d₁ d₀ = 0` are replayed. Elimination and quotient bases belong to the sovereign linear-algebra and homology owners. No \",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"MAX_GAUGE_DIMENSION\",\n    \"GaugeDiagnosticAuthority\",\n    \"GaugeQuotientRefusal\",\n    \"GaugeSource\",\n    \"RationalGaugeQuotient\",\n    \"RationalGaugeClass\",\n    \"GaugeClassification\",\n    \"GaugeShiftReceipt\",\n    \"GaugeDiagnosisReceipt\",\n    \"CommutingGaugeMap\",\n    \"GaugeTransportReceipt\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/gauge_quotient.rs",
+          "sha256": "305a962e73cfe4778fe6272ac6ad7a63bd2042ad1d9b798d37beef32f3788357"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/holonomy/gauge_quotient.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:holonomy:gauge_quotient",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Exact finite `C¹ / im(d₀)` and the descended map `dbar₁` to `C²`. The kernel is `H¹ = ker(d₁) / im(d₀)`, rather than the whole quotient. Shape, canonical rational coefficients and `d₁ d₀ = 0` are replayed. Elimination and quotient bases belong to the sovereign linear-algebra and homology owners. No ",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "MAX_GAUGE_DIMENSION",
+          "GaugeDiagnosticAuthority",
+          "GaugeQuotientRefusal",
+          "GaugeSource",
+          "RationalGaugeQuotient",
+          "RationalGaugeClass",
+          "GaugeClassification",
+          "GaugeShiftReceipt",
+          "GaugeDiagnosisReceipt",
+          "CommutingGaugeMap",
+          "GaugeTransportReceipt"
+        ]
+      },
+      "sha256": "bbc3ca536186ecb57fed2e2c4d01cec4b334836a9099fb9f4e4688124a5d160e"
     }
   ],
-  "current_contract": "51d519b3e1338853c23ffafd5ce2a1b6474df0f6a7ea00d85813921c69c3ff15",
-  "current_scoring": "710909485e39c8b56211d1ef9300be906ba3c0717fbb56dc170a0a9ad54e5faa",
+  "current_contract": "bbc3ca536186ecb57fed2e2c4d01cec4b334836a9099fb9f4e4688124a5d160e",
+  "current_scoring": "a7e33be9a3e40837ef52410f472863ce8c24acba15381dd61ddb3c5937126068",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/holonomy/gauge_quotient.rs.contract.yaml": "f19f19c9222b3b9fbde937b460f6cc76aea2279133e2b3609dbf1d0b881dae47",
@@ -6202,6 +6238,58 @@
         "score_token": null
       },
       "sha256": "710909485e39c8b56211d1ef9300be906ba3c0717fbb56dc170a0a9ad54e5faa"
+    },
+    {
+      "bytes": 1448,
+      "original_paths": [
+        "code/rust/src/holonomy/gauge_quotient.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/holonomy/gauge_quotient.rs\",\n    \"sha256\": \"305a962e73cfe4778fe6272ac6ad7a63bd2042ad1d9b798d37beef32f3788357\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=45, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=614, methods=55, public_symbols=11).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 45,\n    \"file_max_ccn\": 14,\n    \"file_nloc\": 614,\n    \"max_nesting\": 3,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/holonomy/gauge_quotient.rs",
+          "sha256": "305a962e73cfe4778fe6272ac6ad7a63bd2042ad1d9b798d37beef32f3788357"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=14, cognitive_upper_bound=45, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=614, methods=55, public_symbols=11).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 45,
+          "file_max_ccn": 14,
+          "file_nloc": 614,
+          "max_nesting": 3,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a7e33be9a3e40837ef52410f472863ce8c24acba15381dd61ddb3c5937126068"
     }
   ]
 }

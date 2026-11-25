@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ConeIntervalCalibration.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+        "sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ConeIntervalCalibration.lean (633 lines, 28206 bytes): 24 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "sq_eq_sq_iff",
+      "eq_of_two_mul_eq",
+      "lt_iff_sub_pos",
+      "neg_pos_of_not_nonneg",
+      "le_trans_q",
+      "lt_of_lt_of_le_q",
+      "nonneg_of_sum_nonneg_mul_nonneg",
+      "lin2",
+      "NullCone",
+      "nullCone_one_one",
+      "nullCone_one_neg_one",
+      "not_nullCone_one_zero",
+      "null_image_four_branch_iff",
+      "null_ray_pair_linear_iff",
+      "interval_lin2_null_keeping",
+      "null_keeping_linear_iff",
+      "future_cone_keeping_of_lorentz_dilate",
+      "quad11",
+      "quad11_null_iff",
+      "quad11_unique_calibrated",
+      "quad11_calibrated_eq_squaredInterval",
+      "dilate_two_cone_countermodel",
+      "quarticConeReadout",
+      "quarticConeReadout_factor",
+      "quarticConeReadout_null_iff",
+      "quarticConeReadout_same_future_cone",
+      "quarticConeReadout_not_boost_invariant",
+      "owe10600_interval_calibration_summary"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1908,
+      "original_paths": [
+        "lean4/WitnessedDifference/ConeIntervalCalibration.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ConeIntervalCalibration.lean\",\n    \"sha256\": \"9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ConeIntervalCalibration.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ConeIntervalCalibration.lean\",\n      \"sha256\": \"9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ConeIntervalCalibration.lean (633 lines, 28206 bytes): 24 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"sq_eq_sq_iff\",\n    \"eq_of_two_mul_eq\",\n    \"lt_iff_sub_pos\",\n    \"neg_pos_of_not_nonneg\",\n    \"le_trans_q\",\n    \"lt_of_lt_of_le_q\",\n    \"nonneg_of_sum_nonneg_mul_nonneg\",\n    \"lin2\",\n    \"NullCone\",\n    \"nullCone_one_one\",\n    \"nullCone_one_neg_one\",\n    \"not_nullCone_one_zero\",\n    \"null_image_four_branch_iff\",\n    \"null_ray_pair_linear_iff\",\n    \"interval_lin2_null_keeping\",\n    \"null_keeping_linear_iff\",\n    \"future_cone_keeping_of_lorentz_dilate\",\n    \"quad11\",\n    \"quad11_null_iff\",\n    \"quad11_unique_calibrated\",\n    \"quad11_calibrated_eq_squaredInterval\",\n    \"dilate_two_cone_countermodel\",\n    \"quarticConeReadout\",\n    \"quarticConeReadout_factor\",\n    \"quarticConeReadout_null_iff\",\n    \"quarticConeReadout_same_future_cone\",\n    \"quarticConeReadout_not_boost_invariant\",\n    \"owe10600_interval_calibration_summary\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+          "sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ConeIntervalCalibration.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+            "sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ConeIntervalCalibration.lean (633 lines, 28206 bytes): 24 theorems/lemmas, 4 defs/abbrevs, 0 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "sq_eq_sq_iff",
+          "eq_of_two_mul_eq",
+          "lt_iff_sub_pos",
+          "neg_pos_of_not_nonneg",
+          "le_trans_q",
+          "lt_of_lt_of_le_q",
+          "nonneg_of_sum_nonneg_mul_nonneg",
+          "lin2",
+          "NullCone",
+          "nullCone_one_one",
+          "nullCone_one_neg_one",
+          "not_nullCone_one_zero",
+          "null_image_four_branch_iff",
+          "null_ray_pair_linear_iff",
+          "interval_lin2_null_keeping",
+          "null_keeping_linear_iff",
+          "future_cone_keeping_of_lorentz_dilate",
+          "quad11",
+          "quad11_null_iff",
+          "quad11_unique_calibrated",
+          "quad11_calibrated_eq_squaredInterval",
+          "dilate_two_cone_countermodel",
+          "quarticConeReadout",
+          "quarticConeReadout_factor",
+          "quarticConeReadout_null_iff",
+          "quarticConeReadout_same_future_cone",
+          "quarticConeReadout_not_boost_invariant",
+          "owe10600_interval_calibration_summary"
+        ]
+      },
+      "sha256": "7fa2c501ee3e9e48a9f4db1d9665d2cd33b7d4be39b5f380d716ff27e1cd87a9"
+    }
+  ],
+  "current_contract": "7fa2c501ee3e9e48a9f4db1d9665d2cd33b7d4be39b5f380d716ff27e1cd87a9",
+  "current_scoring": "92d45236a43ec674cb0e88a21e0ae992b54e882e90e3796c742d694c970c6fcc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1047,
+      "original_paths": [
+        "lean4/WitnessedDifference/ConeIntervalCalibration.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ConeIntervalCalibration.lean\",\n    \"sha256\": \"9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ConeIntervalCalibration.lean\",\n      \"sha256\": \"9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 633,\n    \"size_bytes\": 28206,\n    \"sorry_count\": 0,\n    \"struct_count\": 0,\n    \"theorem_count\": 24\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+          "sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+            "sha256": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 633,
+          "size_bytes": 28206,
+          "sorry_count": 0,
+          "struct_count": 0,
+          "theorem_count": 24
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "92d45236a43ec674cb0e88a21e0ae992b54e882e90e3796c742d694c970c6fcc"
+    }
+  ]
+}

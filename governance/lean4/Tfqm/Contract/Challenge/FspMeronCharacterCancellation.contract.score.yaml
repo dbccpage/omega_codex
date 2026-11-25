@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+      "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FspMeronCharacterCancellation",
+    "symbols": [
+      "contract.fsp_meron_character_cancellation."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean at sha256 ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+        "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "92c55b27248f7f451e3765a5fc8a5efeca32bf82f6afb207e291fc4d79bc60ca",
+      "bytes": 1082,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fsp_meron_character_cancellation.lean",
+          "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/fsp_meron_character_cancellation",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.fsp_meron_character_cancellation.«MeronCharacter.meron_orbit_cancels»",
+          "contract.fsp_meron_character_cancellation.«MeronCharacter.zero_meron_orbit_positive»",
+          "contract.fsp_meron_character_cancellation.«MeronCharacter.compression_preserves_partition»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fsp_meron_character_cancellation.lean\",\n    \"sha256\": \"ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/fsp_meron_character_cancellation\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.fsp_meron_character_cancellation.«MeronCharacter.meron_orbit_cancels»\",\n    \"contract.fsp_meron_character_cancellation.«MeronCharacter.zero_meron_orbit_positive»\",\n    \"contract.fsp_meron_character_cancellation.«MeronCharacter.compression_preserves_partition»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fsp_meron_character_cancellation.lean"
+      ]
+    },
+    {
+      "sha256": "a6b610d8b60fe5ccecbdcecd7a70819096f615238346b961d8d5c0553d921a61",
+      "bytes": 1217,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+          "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:FspMeronCharacterCancellation",
+        "symbols": [
+          "contract.fsp_meron_character_cancellation."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean at sha256 ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+            "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean\",\n    \"sha256\": \"ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:FspMeronCharacterCancellation\",\n  \"symbols\": [\n    \"contract.fsp_meron_character_cancellation.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean at sha256 ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean\",\n      \"sha256\": \"ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean"
+      ]
+    }
+  ],
+  "current_contract": "a6b610d8b60fe5ccecbdcecd7a70819096f615238346b961d8d5c0553d921a61",
+  "current_scoring": "c39b7ae764ddb2e7fa58fe1fb3e5e136886854a893a43e58dd8399ba0600d2d5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "5738eae2d276b38abdbc416d5490411fb2d1c8ecf6590690c8d9e2336dbc436c",
+      "bytes": 866,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/fsp_meron_character_cancellation.lean",
+          "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 19,
+          "size_bytes": 972,
+          "sorry_count": 3,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/fsp_meron_character_cancellation.lean\",\n    \"sha256\": \"ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 19,\n    \"size_bytes\": 972,\n    \"sorry_count\": 3,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/fsp_meron_character_cancellation.lean"
+      ]
+    },
+    {
+      "sha256": "c39b7ae764ddb2e7fa58fe1fb3e5e136886854a893a43e58dd8399ba0600d2d5",
+      "bytes": 1250,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+          "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 19,
+          "size_bytes": 972,
+          "theorem_count": 3,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean",
+            "sha256": "ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean\",\n    \"sha256\": \"ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 19,\n    \"size_bytes\": 972,\n    \"theorem_count\": 3,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean\",\n      \"sha256\": \"ed23a7588d3829fcaea442dc283c9ba7e4c418668ebab93dad3da6d23683eb4c\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/FspMeronCharacterCancellation.lean"
+      ]
+    }
+  ]
+}

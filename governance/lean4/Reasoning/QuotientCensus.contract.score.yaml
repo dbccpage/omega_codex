@@ -1,0 +1,178 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/QuotientCensus.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/QuotientCensus.lean",
+      "sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/QuotientCensus.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/QuotientCensus.lean",
+        "sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/QuotientCensus.lean (113 lines, 4701 bytes): 11 theorems/lemmas, 14 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Point",
+      "Triple",
+      "Triple.atPoint",
+      "points",
+      "bits",
+      "triples",
+      "triples_complete",
+      "tables_represent_all_maps",
+      "Report",
+      "Update",
+      "SectionChoice",
+      "SectionChoice.pick",
+      "sections",
+      "factors",
+      "decoderCount",
+      "closed",
+      "sectionCriterion",
+      "commutes",
+      "cases3to2",
+      "points_complete",
+      "bits_complete",
+      "cases_complete",
+      "cases_without_duplicates",
+      "exhaustive_counts",
+      "all_closure_criteria",
+      "reconstruction_commutation_counts",
+      "permutation_can_fail_closure",
+      "idempotence_without_section"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1601,
+      "original_paths": [
+        "lean4/Reasoning/QuotientCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/QuotientCensus.lean\",\n    \"sha256\": \"7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/QuotientCensus.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/QuotientCensus.lean\",\n      \"sha256\": \"7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/QuotientCensus.lean (113 lines, 4701 bytes): 11 theorems/lemmas, 14 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Point\",\n    \"Triple\",\n    \"Triple.atPoint\",\n    \"points\",\n    \"bits\",\n    \"triples\",\n    \"triples_complete\",\n    \"tables_represent_all_maps\",\n    \"Report\",\n    \"Update\",\n    \"SectionChoice\",\n    \"SectionChoice.pick\",\n    \"sections\",\n    \"factors\",\n    \"decoderCount\",\n    \"closed\",\n    \"sectionCriterion\",\n    \"commutes\",\n    \"cases3to2\",\n    \"points_complete\",\n    \"bits_complete\",\n    \"cases_complete\",\n    \"cases_without_duplicates\",\n    \"exhaustive_counts\",\n    \"all_closure_criteria\",\n    \"reconstruction_commutation_counts\",\n    \"permutation_can_fail_closure\",\n    \"idempotence_without_section\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/QuotientCensus.lean",
+          "sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/QuotientCensus.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/QuotientCensus.lean",
+            "sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/QuotientCensus.lean (113 lines, 4701 bytes): 11 theorems/lemmas, 14 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Point",
+          "Triple",
+          "Triple.atPoint",
+          "points",
+          "bits",
+          "triples",
+          "triples_complete",
+          "tables_represent_all_maps",
+          "Report",
+          "Update",
+          "SectionChoice",
+          "SectionChoice.pick",
+          "sections",
+          "factors",
+          "decoderCount",
+          "closed",
+          "sectionCriterion",
+          "commutes",
+          "cases3to2",
+          "points_complete",
+          "bits_complete",
+          "cases_complete",
+          "cases_without_duplicates",
+          "exhaustive_counts",
+          "all_closure_criteria",
+          "reconstruction_commutation_counts",
+          "permutation_can_fail_closure",
+          "idempotence_without_section"
+        ]
+      },
+      "sha256": "95d498e373e063f3fdcbe1a706e5554e59389a1bfcb28001d58f96df8ae7bd85"
+    }
+  ],
+  "current_contract": "95d498e373e063f3fdcbe1a706e5554e59389a1bfcb28001d58f96df8ae7bd85",
+  "current_scoring": "5ff422f55ce72e8b7a6519751a97ce0c3cb8eb03f876369ca3d00ffce78a791d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1009,
+      "original_paths": [
+        "lean4/Reasoning/QuotientCensus.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/QuotientCensus.lean\",\n    \"sha256\": \"7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/QuotientCensus.lean\",\n      \"sha256\": \"7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 14,\n    \"line_count\": 113,\n    \"size_bytes\": 4701,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 11\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/QuotientCensus.lean",
+          "sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/QuotientCensus.lean",
+            "sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L2",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 14,
+          "line_count": 113,
+          "size_bytes": 4701,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 11
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5ff422f55ce72e8b7a6519751a97ce0c3cb8eb03f876369ca3d00ffce78a791d"
+    }
+  ]
+}

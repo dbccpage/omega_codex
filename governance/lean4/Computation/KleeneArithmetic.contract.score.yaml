@@ -1,0 +1,176 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Computation/KleeneArithmetic.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Computation/KleeneArithmetic.lean",
+      "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Computation:KleeneArithmetic",
+    "symbols": [
+      "next",
+      "next_pair",
+      "unpair",
+      "pair_unpair",
+      "unpair_pair",
+      "Correct",
+      "Recursive",
+      "replace",
+      "zeroR",
+      "succR",
+      "compose",
+      "pairR",
+      "leftR",
+      "rightR",
+      "idR",
+      "constR",
+      "recur",
+      "precGraph",
+      "precR",
+      "loop",
+      "addR",
+      "mulR",
+      "branch",
+      "halfStep",
+      "halfRec",
+      "halfR",
+      "parityR"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Computation/KleeneArithmetic.lean at sha256 31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Computation/KleeneArithmetic.lean",
+        "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592"
+      }
+    ]
+  },
+  "current_contract": "2bbcb4dad080c31da530f30b18cf098c4a738aad880f58f10f4f85a4f092b356",
+  "current_scoring": "fccccaec99b4bbd67559f8aae24dce535d844f92b077ed4c361b1f6673b0e438",
+  "contract_history": [
+    {
+      "sha256": "2bbcb4dad080c31da530f30b18cf098c4a738aad880f58f10f4f85a4f092b356",
+      "bytes": 1453,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/KleeneArithmetic.lean",
+          "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Computation:KleeneArithmetic",
+        "symbols": [
+          "next",
+          "next_pair",
+          "unpair",
+          "pair_unpair",
+          "unpair_pair",
+          "Correct",
+          "Recursive",
+          "replace",
+          "zeroR",
+          "succR",
+          "compose",
+          "pairR",
+          "leftR",
+          "rightR",
+          "idR",
+          "constR",
+          "recur",
+          "precGraph",
+          "precR",
+          "loop",
+          "addR",
+          "mulR",
+          "branch",
+          "halfStep",
+          "halfRec",
+          "halfR",
+          "parityR"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Computation/KleeneArithmetic.lean at sha256 31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Computation/KleeneArithmetic.lean",
+            "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/KleeneArithmetic.lean\",\n    \"sha256\": \"31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Computation:KleeneArithmetic\",\n  \"symbols\": [\n    \"next\",\n    \"next_pair\",\n    \"unpair\",\n    \"pair_unpair\",\n    \"unpair_pair\",\n    \"Correct\",\n    \"Recursive\",\n    \"replace\",\n    \"zeroR\",\n    \"succR\",\n    \"compose\",\n    \"pairR\",\n    \"leftR\",\n    \"rightR\",\n    \"idR\",\n    \"constR\",\n    \"recur\",\n    \"precGraph\",\n    \"precR\",\n    \"loop\",\n    \"addR\",\n    \"mulR\",\n    \"branch\",\n    \"halfStep\",\n    \"halfRec\",\n    \"halfR\",\n    \"parityR\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Computation/KleeneArithmetic.lean at sha256 31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/KleeneArithmetic.lean\",\n      \"sha256\": \"31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/KleeneArithmetic.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "fccccaec99b4bbd67559f8aae24dce535d844f92b077ed4c361b1f6673b0e438",
+      "bytes": 1162,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Computation/KleeneArithmetic.lean",
+          "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 171,
+          "size_bytes": 7024,
+          "theorem_count": 21,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 27
+        },
+        "evidence": [
+          {
+            "path": "lean4/Computation/KleeneArithmetic.lean",
+            "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Computation/KleeneArithmetic.lean\",\n    \"sha256\": \"31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 171,\n    \"size_bytes\": 7024,\n    \"theorem_count\": 21,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 27\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Computation/KleeneArithmetic.lean\",\n      \"sha256\": \"31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Computation/KleeneArithmetic.lean"
+      ]
+    }
+  ]
+}

@@ -2,17 +2,18 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.qualia_three_way_verdict.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-24T08:52:14+00:00",
+  "checked_at_utc": "2026-11-24T12:49:04+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py --write-receipt experiments/chalmers/evidence/qualia_three_way_verdict_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
-  "source_sha256": "67053ae151e37f76b2a6261e385990d6ac908d4fedfed2262de431aa114b87bc",
-  "generation_tests_run": 7,
-  "generation_tests_passed": 7,
+  "source_sha256": "0229b0114af00bc41aa1f8faf933c315aa8413b33747df1c58ab7c78e87f07d1",
+  "generation_tests_run": 8,
+  "generation_tests_passed": 8,
   "generation_test_names": [
+    "test_00_zero_float_ast_hygiene",
     "test_01_fork_a_n4_256_trajectories_and_four_gates",
     "test_02_fork_b_surjective_fin4_to_fin2_and_twisted_bundle",
     "test_03_ab_phen_08_acquaintance_vs_external_terms",
@@ -28,13 +29,14 @@
   "full_suite_replay": {
     "command": "py -3.12 experiments/chalmers/code/python/qualia_three_way_verdict_audit.py -v",
     "executed_during_generation": false,
-    "total_test_count": 9,
+    "total_test_count": 10,
     "replay_only_test_count": 2,
     "replay_only_test_names": [
       "test_receipt_binding_when_present",
       "test_write_receipt_custom_path_with_stale_default"
     ],
     "all_test_names": [
+      "test_00_zero_float_ast_hygiene",
       "test_01_fork_a_n4_256_trajectories_and_four_gates",
       "test_02_fork_b_surjective_fin4_to_fin2_and_twisted_bundle",
       "test_03_ab_phen_08_acquaintance_vs_external_terms",
@@ -56,6 +58,14 @@
           "non_circular": true,
           "excludes_comparator": true,
           "survives_nt": true,
+          "all_null_quantified": true,
+          "lit_null_lift": false,
+          "dark_null_lift": true
+        },
+        "deceptive_red_green": {
+          "non_circular": true,
+          "excludes_comparator": true,
+          "survives_nt": false,
           "all_null_quantified": true,
           "lit_null_lift": false,
           "dark_null_lift": true

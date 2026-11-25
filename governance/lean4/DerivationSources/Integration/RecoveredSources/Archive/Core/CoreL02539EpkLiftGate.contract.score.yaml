@@ -1,0 +1,252 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+      "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:Core:CoreL02539EpkLiftGate",
+    "symbols": [
+      "EpkLiftCandidate",
+      "IsLicensedEpkLiftCandidate",
+      "fullEpkLiftCandidate",
+      "carrierOnlyEpkLiftCandidate",
+      "licensed_epk_lift_requires_all_lift_fields",
+      "licensed_epk_lift_requires_source_obstruction",
+      "licensed_epk_lift_requires_new_carrier",
+      "licensed_epk_lift_requires_replay_reduction_closure",
+      "missing_source_obstruction_refuses_epk_lift",
+      "missing_new_carrier_refuses_epk_lift",
+      "missing_replay_refuses_epk_lift",
+      "carrier_change_alone_does_not_license_epk_lift",
+      "full_epk_lift_candidate_is_licensed",
+      "licensed_epk_lift_compatible_with_lggr",
+      "licensed_epk_lift_does_not_force_global_green"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean at sha256 02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+        "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1"
+      }
+    ]
+  },
+  "current_contract": "572c2fdb254d4a7e7be8033591cd984cff4b5cdbe6a6167c0cee1797e9dd3a53",
+  "current_scoring": "3ee1ab183479caa79039ebca597706657feae67e238de1375481e4bfe1585b93",
+  "contract_history": [
+    {
+      "sha256": "90fc0283c3477b5156b1742c39cc9d84fba4db2528609128ad90aa200938a351",
+      "bytes": 1962,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+          "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:integration:recovered_sources:archive:core:core_l025_39_epk_lift_gate",
+        "symbols": [
+          "EpkLiftCandidate",
+          "IsLicensedEpkLiftCandidate",
+          "fullEpkLiftCandidate",
+          "carrierOnlyEpkLiftCandidate",
+          "licensed_epk_lift_requires_all_lift_fields",
+          "licensed_epk_lift_requires_source_obstruction",
+          "licensed_epk_lift_requires_new_carrier",
+          "licensed_epk_lift_requires_replay_reduction_closure",
+          "missing_source_obstruction_refuses_epk_lift",
+          "missing_new_carrier_refuses_epk_lift",
+          "missing_replay_refuses_epk_lift",
+          "carrier_change_alone_does_not_license_epk_lift",
+          "full_epk_lift_candidate_is_licensed",
+          "licensed_epk_lift_compatible_with_lggr",
+          "licensed_epk_lift_does_not_force_global_green"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean at sha256 02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+            "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean\",\n    \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:integration:recovered_sources:archive:core:core_l025_39_epk_lift_gate\",\n  \"symbols\": [\n    \"EpkLiftCandidate\",\n    \"IsLicensedEpkLiftCandidate\",\n    \"fullEpkLiftCandidate\",\n    \"carrierOnlyEpkLiftCandidate\",\n    \"licensed_epk_lift_requires_all_lift_fields\",\n    \"licensed_epk_lift_requires_source_obstruction\",\n    \"licensed_epk_lift_requires_new_carrier\",\n    \"licensed_epk_lift_requires_replay_reduction_closure\",\n    \"missing_source_obstruction_refuses_epk_lift\",\n    \"missing_new_carrier_refuses_epk_lift\",\n    \"missing_replay_refuses_epk_lift\",\n    \"carrier_change_alone_does_not_license_epk_lift\",\n    \"full_epk_lift_candidate_is_licensed\",\n    \"licensed_epk_lift_compatible_with_lggr\",\n    \"licensed_epk_lift_does_not_force_global_green\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean at sha256 02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean\",\n      \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+      ]
+    },
+    {
+      "sha256": "572c2fdb254d4a7e7be8033591cd984cff4b5cdbe6a6167c0cee1797e9dd3a53",
+      "bytes": 1938,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+          "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:Core:CoreL02539EpkLiftGate",
+        "symbols": [
+          "EpkLiftCandidate",
+          "IsLicensedEpkLiftCandidate",
+          "fullEpkLiftCandidate",
+          "carrierOnlyEpkLiftCandidate",
+          "licensed_epk_lift_requires_all_lift_fields",
+          "licensed_epk_lift_requires_source_obstruction",
+          "licensed_epk_lift_requires_new_carrier",
+          "licensed_epk_lift_requires_replay_reduction_closure",
+          "missing_source_obstruction_refuses_epk_lift",
+          "missing_new_carrier_refuses_epk_lift",
+          "missing_replay_refuses_epk_lift",
+          "carrier_change_alone_does_not_license_epk_lift",
+          "full_epk_lift_candidate_is_licensed",
+          "licensed_epk_lift_compatible_with_lggr",
+          "licensed_epk_lift_does_not_force_global_green"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean at sha256 02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+            "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean\",\n    \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:DerivationSources:Integration:RecoveredSources:Archive:Core:CoreL02539EpkLiftGate\",\n  \"symbols\": [\n    \"EpkLiftCandidate\",\n    \"IsLicensedEpkLiftCandidate\",\n    \"fullEpkLiftCandidate\",\n    \"carrierOnlyEpkLiftCandidate\",\n    \"licensed_epk_lift_requires_all_lift_fields\",\n    \"licensed_epk_lift_requires_source_obstruction\",\n    \"licensed_epk_lift_requires_new_carrier\",\n    \"licensed_epk_lift_requires_replay_reduction_closure\",\n    \"missing_source_obstruction_refuses_epk_lift\",\n    \"missing_new_carrier_refuses_epk_lift\",\n    \"missing_replay_refuses_epk_lift\",\n    \"carrier_change_alone_does_not_license_epk_lift\",\n    \"full_epk_lift_candidate_is_licensed\",\n    \"licensed_epk_lift_compatible_with_lggr\",\n    \"licensed_epk_lift_does_not_force_global_green\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean at sha256 02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean\",\n      \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "c8642550ccea8a195acdc2b16af08c4f23a89af9ef23f150b28928e975ff773b",
+      "bytes": 1280,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+          "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 134,
+          "size_bytes": 5024,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+            "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean\",\n    \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 134,\n    \"size_bytes\": 5024,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean\",\n      \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+      ]
+    },
+    {
+      "sha256": "3ee1ab183479caa79039ebca597706657feae67e238de1375481e4bfe1585b93",
+      "bytes": 1268,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+          "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 134,
+          "size_bytes": 5024,
+          "theorem_count": 11,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 15
+        },
+        "evidence": [
+          {
+            "path": "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+            "sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean\",\n    \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 134,\n    \"size_bytes\": 5024,\n    \"theorem_count\": 11,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 15\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean\",\n      \"sha256\": \"02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/DerivationSources/Integration/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean"
+      ]
+    }
+  ]
+}

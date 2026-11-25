@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/Composition.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/Composition.lean",
+      "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Composition.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/Composition.lean",
+        "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/Composition.lean (176 lines, 7711 bytes): 16 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "LocallyRecoverable",
+      "injective_of_locallyRecoverable",
+      "locallyRecoverable_of_injective",
+      "locallyRecoverable_iff_injective",
+      "dumpRight",
+      "dumpRight_not_recoverable",
+      "JointDist",
+      "marginalLeft",
+      "marginalRight",
+      "localRight_mulVec",
+      "localLeft_mulVec",
+      "noSignalling_right",
+      "noSignalling_left",
+      "marginal_independent_of_choice",
+      "presentation_commutes_with_marginal",
+      "ofJoint",
+      "jointOf",
+      "ofJoint_apply",
+      "jointOf_ofJoint",
+      "bil_eq_ofJoint",
+      "IsEffect",
+      "isEffect_single",
+      "composite_state_iff_joint_distribution",
+      "joint_unique",
+      "no_signalling_does_not_force_the_local_composite"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1711,
+      "original_paths": [
+        "lean4/WitnessedDifference/Composition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/Composition.lean\",\n    \"sha256\": \"fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/Composition.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/Composition.lean\",\n      \"sha256\": \"fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/Composition.lean (176 lines, 7711 bytes): 16 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"LocallyRecoverable\",\n    \"injective_of_locallyRecoverable\",\n    \"locallyRecoverable_of_injective\",\n    \"locallyRecoverable_iff_injective\",\n    \"dumpRight\",\n    \"dumpRight_not_recoverable\",\n    \"JointDist\",\n    \"marginalLeft\",\n    \"marginalRight\",\n    \"localRight_mulVec\",\n    \"localLeft_mulVec\",\n    \"noSignalling_right\",\n    \"noSignalling_left\",\n    \"marginal_independent_of_choice\",\n    \"presentation_commutes_with_marginal\",\n    \"ofJoint\",\n    \"jointOf\",\n    \"ofJoint_apply\",\n    \"jointOf_ofJoint\",\n    \"bil_eq_ofJoint\",\n    \"IsEffect\",\n    \"isEffect_single\",\n    \"composite_state_iff_joint_distribution\",\n    \"joint_unique\",\n    \"no_signalling_does_not_force_the_local_composite\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/Composition.lean",
+          "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/Composition.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/Composition.lean",
+            "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/Composition.lean (176 lines, 7711 bytes): 16 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "LocallyRecoverable",
+          "injective_of_locallyRecoverable",
+          "locallyRecoverable_of_injective",
+          "locallyRecoverable_iff_injective",
+          "dumpRight",
+          "dumpRight_not_recoverable",
+          "JointDist",
+          "marginalLeft",
+          "marginalRight",
+          "localRight_mulVec",
+          "localLeft_mulVec",
+          "noSignalling_right",
+          "noSignalling_left",
+          "marginal_independent_of_choice",
+          "presentation_commutes_with_marginal",
+          "ofJoint",
+          "jointOf",
+          "ofJoint_apply",
+          "jointOf_ofJoint",
+          "bil_eq_ofJoint",
+          "IsEffect",
+          "isEffect_single",
+          "composite_state_iff_joint_distribution",
+          "joint_unique",
+          "no_signalling_does_not_force_the_local_composite"
+        ]
+      },
+      "sha256": "50dbec9a3ae0f90c5a2fd7b13fcf3c3739770eb960f0b3627aa8f1c09919fc04"
+    }
+  ],
+  "current_contract": "50dbec9a3ae0f90c5a2fd7b13fcf3c3739770eb960f0b3627aa8f1c09919fc04",
+  "current_scoring": "830e6f340097835f991e2e77fdd344c301b2e0b50c9a2f5b3ea7ccbe01c34088",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1022,
+      "original_paths": [
+        "lean4/WitnessedDifference/Composition.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/Composition.lean\",\n    \"sha256\": \"fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/Composition.lean\",\n      \"sha256\": \"fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 176,\n    \"size_bytes\": 7711,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 16\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/Composition.lean",
+          "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/Composition.lean",
+            "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 176,
+          "size_bytes": 7711,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 16
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "830e6f340097835f991e2e77fdd344c301b2e0b50c9a2f5b3ea7ccbe01c34088"
+    }
+  ]
+}

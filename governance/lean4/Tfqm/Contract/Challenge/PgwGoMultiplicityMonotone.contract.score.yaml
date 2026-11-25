@@ -1,0 +1,200 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+      "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwGoMultiplicityMonotone",
+    "symbols": [
+      "contract.pgw_go_multiplicity_monotone."
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean at sha256 96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+        "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79"
+      }
+    ]
+  },
+  "contract_history": [
+    {
+      "sha256": "9203b6da6dd63be1807480c2231c90a85a12e956dcc6543ad2b294ec9da4672c",
+      "bytes": 1025,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_go_multiplicity_monotone.lean",
+          "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79"
+        },
+        "boundaries": [
+          "Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.",
+          "Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E."
+        ],
+        "contract_urn": "urn:tfqm:lean4:tfqm/contract/challenge/pgw_go_multiplicity_monotone",
+        "owned_invariants": [
+          "Binds only the exact source bytes identified by artifact.path and artifact.sha256.",
+          "AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "contract.pgw_go_multiplicity_monotone.«Seed.Fourth.Reach4.mult_le»",
+          "contract.pgw_go_multiplicity_monotone.«Seed.Fourth.Reach4.arb_mult_le»",
+          "contract.pgw_go_multiplicity_monotone.«Seed.Fourth.Reach4.contains»"
+        ]
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_go_multiplicity_monotone.lean\",\n    \"sha256\": \"96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79\"\n  },\n  \"boundaries\": [\n    \"Static scan covers Lean 4 theorem, sorry, axiom, and line counts only.\",\n    \"Contains unfinished sorry obligations; G2, G3, and G4 are bounded to E.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:tfqm/contract/challenge/pgw_go_multiplicity_monotone\",\n  \"owned_invariants\": [\n    \"Binds only the exact source bytes identified by artifact.path and artifact.sha256.\",\n    \"AuthorityEffect is None; static scan metadata does not certify runtime or lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"contract.pgw_go_multiplicity_monotone.«Seed.Fourth.Reach4.mult_le»\",\n    \"contract.pgw_go_multiplicity_monotone.«Seed.Fourth.Reach4.arb_mult_le»\",\n    \"contract.pgw_go_multiplicity_monotone.«Seed.Fourth.Reach4.contains»\"\n  ]\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_go_multiplicity_monotone.lean"
+      ]
+    },
+    {
+      "sha256": "2cc35a8b702effcfdeaf4a630c0ec02333bae6f9339c83bd2788c7196b81331c",
+      "bytes": 1197,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+          "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwGoMultiplicityMonotone",
+        "symbols": [
+          "contract.pgw_go_multiplicity_monotone."
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean at sha256 96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+            "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean\",\n    \"sha256\": \"96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Tfqm:Contract:Challenge:PgwGoMultiplicityMonotone\",\n  \"symbols\": [\n    \"contract.pgw_go_multiplicity_monotone.\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean at sha256 96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean\",\n      \"sha256\": \"96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean"
+      ]
+    }
+  ],
+  "current_contract": "2cc35a8b702effcfdeaf4a630c0ec02333bae6f9339c83bd2788c7196b81331c",
+  "current_scoring": "d824c00aef6ababd58f288c373177d5bad328b55b93531bb2631ab9f282c4208",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "sha256": "3d74b0b8b023383dacfc3f8338bbe075a9df3bc0d120079242d1b43cf68b2eb4",
+      "bytes": 862,
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/tfqm/contract/challenge/pgw_go_multiplicity_monotone.lean",
+          "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79"
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L2",
+        "metrics": {
+          "admitted_count": 0,
+          "axiom_count": 0,
+          "line_count": 18,
+          "size_bytes": 926,
+          "sorry_count": 3,
+          "theorem_count": 3
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2E"
+      },
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/tfqm/contract/challenge/pgw_go_multiplicity_monotone.lean\",\n    \"sha256\": \"96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"metrics\": {\n    \"admitted_count\": 0,\n    \"axiom_count\": 0,\n    \"line_count\": 18,\n    \"size_bytes\": 926,\n    \"sorry_count\": 3,\n    \"theorem_count\": 3\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2E\"\n}\n",
+      "original_paths": [
+        "lean4/tfqm/contract/challenge/pgw_go_multiplicity_monotone.lean"
+      ]
+    },
+    {
+      "sha256": "d824c00aef6ababd58f288c373177d5bad328b55b93531bb2631ab9f282c4208",
+      "bytes": 1238,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+          "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "E",
+          "G3": "E",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": "E",
+        "score_token": "L2E",
+        "is_complete": false,
+        "grade_ceiling": "E",
+        "evaluation_timestamp": "2026-11-25T02:05:31+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_sorry_present",
+        "basis": "Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean; Gate G3 capped at E and Gate G4 unassessed.",
+        "metrics": {
+          "line_count": 18,
+          "size_bytes": 926,
+          "theorem_count": 3,
+          "sorry_count": 1,
+          "axiom_count": 0,
+          "symbol_count": 1
+        },
+        "evidence": [
+          {
+            "path": "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean",
+            "sha256": "96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean\",\n    \"sha256\": \"96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"E\",\n    \"G3\": \"E\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": \"E\",\n  \"score_token\": \"L2E\",\n  \"is_complete\": false,\n  \"grade_ceiling\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-25T02:05:31+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_sorry_present\",\n  \"basis\": \"Static scan detected `sorry` in lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean; Gate G3 capped at E and Gate G4 unassessed.\",\n  \"metrics\": {\n    \"line_count\": 18,\n    \"size_bytes\": 926,\n    \"theorem_count\": 3,\n    \"sorry_count\": 1,\n    \"axiom_count\": 0,\n    \"symbol_count\": 1\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean\",\n      \"sha256\": \"96fc71e9e78f6891643e198950b062ba67be96bb406ba686a23fdb1ace16aa79\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Tfqm/Contract/Challenge/PgwGoMultiplicityMonotone.lean"
+      ]
+    }
+  ]
+}

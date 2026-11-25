@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/contracts/src/improvement_canonical_json.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/contracts/src/improvement_canonical_json.rs",
+      "sha256": "445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-improvement_canonical_json.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "`omega.canonical_json.v1` — compact, recursively key-sorted, raw-Unicode JSON. Matches the existing conductor/assurance compact form with `ensure_ascii=False` (raw UTF-8 in strings) and recurs...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "OMEGA_CANONICAL_JSON_V1",
+      "CanonicalJsonError",
+      "dumps_canonical_v1",
+      "hash_canonical_v1",
+      "hash_raw_bytes",
+      "normalize_number",
+      "normalize_value",
+      "key_order_is_stable_across_map_construction_order",
+      "canonical_bytes_sort_nested_maps_independent_of_serde_features",
+      "nested",
+      "raw_unicode_is_not_escaped",
+      "floats_are_forbidden",
+      "raw_byte_hash_is_independent_of_json",
+      "bom_and_missing_newline_change_raw_hash",
+      "crlf_vs_lf_change_raw_hash",
+      "invalid_utf8_is_hashable_as_raw_bytes"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1660,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/improvement_canonical_json.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/improvement_canonical_json.rs\",\n    \"sha256\": \"445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-improvement_canonical_json.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"`omega.canonical_json.v1` — compact, recursively key-sorted, raw-Unicode JSON. Matches the existing conductor/assurance compact form with `ensure_ascii=False` (raw UTF-8 in strings) and recurs...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"OMEGA_CANONICAL_JSON_V1\",\n    \"CanonicalJsonError\",\n    \"dumps_canonical_v1\",\n    \"hash_canonical_v1\",\n    \"hash_raw_bytes\",\n    \"normalize_number\",\n    \"normalize_value\",\n    \"key_order_is_stable_across_map_construction_order\",\n    \"canonical_bytes_sort_nested_maps_independent_of_serde_features\",\n    \"nested\",\n    \"raw_unicode_is_not_escaped\",\n    \"floats_are_forbidden\",\n    \"raw_byte_hash_is_independent_of_json\",\n    \"bom_and_missing_newline_change_raw_hash\",\n    \"crlf_vs_lf_change_raw_hash\",\n    \"invalid_utf8_is_hashable_as_raw_bytes\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/improvement_canonical_json.rs",
+          "sha256": "445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_contracts:code-rust-src-core-contracts-src-improvement_canonical_json.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "`omega.canonical_json.v1` — compact, recursively key-sorted, raw-Unicode JSON. Matches the existing conductor/assurance compact form with `ensure_ascii=False` (raw UTF-8 in strings) and recurs...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "OMEGA_CANONICAL_JSON_V1",
+          "CanonicalJsonError",
+          "dumps_canonical_v1",
+          "hash_canonical_v1",
+          "hash_raw_bytes",
+          "normalize_number",
+          "normalize_value",
+          "key_order_is_stable_across_map_construction_order",
+          "canonical_bytes_sort_nested_maps_independent_of_serde_features",
+          "nested",
+          "raw_unicode_is_not_escaped",
+          "floats_are_forbidden",
+          "raw_byte_hash_is_independent_of_json",
+          "bom_and_missing_newline_change_raw_hash",
+          "crlf_vs_lf_change_raw_hash",
+          "invalid_utf8_is_hashable_as_raw_bytes"
+        ]
+      },
+      "sha256": "bd72f0ccca502ee59c33eda47c0bb2ef8f06e7f605ac97f504ed15bf91ceeda8"
+    }
+  ],
+  "current_contract": "bd72f0ccca502ee59c33eda47c0bb2ef8f06e7f605ac97f504ed15bf91ceeda8",
+  "current_scoring": "53a2b211e1a5b85369b6c0e4e63a4bbeaf3ef9c74a5ddf1ab7e66e69c939ad96",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1499,
+      "original_paths": [
+        "code/rust/src/core/contracts/src/improvement_canonical_json.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/contracts/src/improvement_canonical_json.rs\",\n    \"sha256\": \"445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=15, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/contracts/src/improvement_canonical_json.rs\",\n      \"sha256\": \"445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/contracts/src/improvement_canonical_json.rs",
+          "sha256": "445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=8 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=15, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/contracts/src/improvement_canonical_json.rs",
+            "sha256": "445cbf51abf796e5d100bf084014e41d22240caa4ed52e342dae30171117d2cb"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "53a2b211e1a5b85369b6c0e4e63a4bbeaf3ef9c74a5ddf1ab7e66e69c939ad96"
+    }
+  ]
+}

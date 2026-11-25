@@ -1,0 +1,162 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/genesis_construction.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/genesis_construction.rs",
+      "sha256": "4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-genesis_construction.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "A literal `<>` history executed by the canonical Genesis primitives. Every accepted prefix is compared with WDP's existing deduplicating source model. A separately requested incidence interpre...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "GENESIS_INSCRIPTION",
+      "ConstructionLimits",
+      "ConstructionError",
+      "interpret_regime",
+      "interpret_event",
+      "GenesisConstruction",
+      "verify_history_report",
+      "cycle_construction",
+      "default",
+      "pre_genesis",
+      "pre_genesis_with_limits",
+      "from_literal_seed",
+      "replay",
+      "replay_with_limits",
+      "history",
+      "regime",
+      "interpreted",
+      "limits",
+      "advance",
+      "extend",
+      "incidence_cells",
+      "encoded_incidence",
+      "simplicial_incidence",
+      "homology",
+      "admit_triangle_skeleton",
+      "rejects_invalid_boundary_mutant"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1672,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/genesis_construction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/genesis_construction.rs\",\n    \"sha256\": \"4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-genesis_construction.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"A literal `<>` history executed by the canonical Genesis primitives. Every accepted prefix is compared with WDP's existing deduplicating source model. A separately requested incidence interpre...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"GENESIS_INSCRIPTION\",\n    \"ConstructionLimits\",\n    \"ConstructionError\",\n    \"interpret_regime\",\n    \"interpret_event\",\n    \"GenesisConstruction\",\n    \"verify_history_report\",\n    \"cycle_construction\",\n    \"default\",\n    \"pre_genesis\",\n    \"pre_genesis_with_limits\",\n    \"from_literal_seed\",\n    \"replay\",\n    \"replay_with_limits\",\n    \"history\",\n    \"regime\",\n    \"interpreted\",\n    \"limits\",\n    \"advance\",\n    \"extend\",\n    \"incidence_cells\",\n    \"encoded_incidence\",\n    \"simplicial_incidence\",\n    \"homology\",\n    \"admit_triangle_skeleton\",\n    \"rejects_invalid_boundary_mutant\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/genesis_construction.rs",
+          "sha256": "4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-genesis_construction.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "A literal `<>` history executed by the canonical Genesis primitives. Every accepted prefix is compared with WDP's existing deduplicating source model. A separately requested incidence interpre...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "GENESIS_INSCRIPTION",
+          "ConstructionLimits",
+          "ConstructionError",
+          "interpret_regime",
+          "interpret_event",
+          "GenesisConstruction",
+          "verify_history_report",
+          "cycle_construction",
+          "default",
+          "pre_genesis",
+          "pre_genesis_with_limits",
+          "from_literal_seed",
+          "replay",
+          "replay_with_limits",
+          "history",
+          "regime",
+          "interpreted",
+          "limits",
+          "advance",
+          "extend",
+          "incidence_cells",
+          "encoded_incidence",
+          "simplicial_incidence",
+          "homology",
+          "admit_triangle_skeleton",
+          "rejects_invalid_boundary_mutant"
+        ]
+      },
+      "sha256": "746518810399db341924100ffa17459e459562068f76d76965bf60d0c0749eed"
+    }
+  ],
+  "current_contract": "746518810399db341924100ffa17459e459562068f76d76965bf60d0c0749eed",
+  "current_scoring": "0fa4ed20761826d55fac635ccabd0e2413642ae43f9466419a85dfbc5e5e2ab9",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1504,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/genesis_construction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/genesis_construction.rs\",\n    \"sha256\": \"4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=20, max_nesting=2 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/genesis_construction.rs\",\n      \"sha256\": \"4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/genesis_construction.rs",
+          "sha256": "4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=1 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=20, max_nesting=2 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/genesis_construction.rs",
+            "sha256": "4acdea5d2e5d3c343dca849eb7a3b904a3739964f8f6b759da4912e67c4c9fe8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0fa4ed20761826d55fac635ccabd0e2413642ae43f9466419a85dfbc5e5e2ab9"
+    }
+  ]
+}

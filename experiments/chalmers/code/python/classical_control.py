@@ -57,6 +57,28 @@ def probe_distribution(ensemble, reset, ports, basis, fresh):
     return tuple(Fraction(counts[outcome], total) for outcome in BITS)
 
 
+def verify_ghz_local_ceiling_3_quarters() -> Fraction:
+    """Standalone exact check: all 32 local deterministic (a, b, c) strategies cap at 3/4 on cut=3."""
+    ensemble_cut3 = classical_ensemble(0)[3]
+    if len(ensemble_cut3) != 8:
+        raise ValueError("Expected 8 trajectories at cut=3")
+    max_avg = Fraction(0, 1)
+    for strat_bits in product(BITS, repeat=5):
+        a0, a1, b0, b1, c = strat_bits
+        a_map, b_map = (a0, a1), (b0, b1)
+        wins = sum(
+            1
+            for x, y in product(BITS, repeat=2)
+            if ((a_map[x] ^ b_map[y] ^ c) if y else (a_map[x] ^ b_map[y])) == (x & y)
+        )
+        avg = Fraction(wins, 4)
+        if avg > max_avg:
+            max_avg = avg
+    if max_avg != Fraction(3, 4):
+        raise ValueError(f"Expected local deterministic ceiling 3/4, got {max_avg}")
+    return max_avg
+
+
 def main():
     comparisons = 0
     for sign in BITS:
@@ -73,7 +95,10 @@ def main():
                     if actual != expected:
                         raise ValueError((sign, cut, reset, ports, basis, fresh, actual, expected))
                     comparisons += 1
-    print(f"{comparisons} exact classical and quantum probe distributions agree.")
+    if comparisons != 3584:
+        raise ValueError(f"Expected 3584 comparisons, got {comparisons}")
+    ceiling = verify_ghz_local_ceiling_3_quarters()
+    print(f"{comparisons} exact classical and quantum probe distributions agree (local ceiling={ceiling}).")
 
 
 if __name__ == "__main__":

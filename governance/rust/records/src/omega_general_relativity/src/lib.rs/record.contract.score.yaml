@@ -1,0 +1,193 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/omega_general_relativity/src/lib.rs",
+  "assurance": "Deterministic SCORING.md v2.0.0 assessment from M1 complexity/safety/test extraction.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/omega_general_relativity/src/lib.rs",
+      "sha256": "9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443"
+    },
+    "boundaries": [
+      "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/lib.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+    ],
+    "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:lib",
+    "evidence": [
+      {
+        "path": "code/rust/src/omega_general_relativity/src/lib.rs",
+        "sha256": "9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443"
+      }
+    ],
+    "owned_invariants": [
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+    ],
+    "purpose": "`omega_general_relativity` — domain dual-face GR crate. **Deepened (finite Regge / simplicial):** - [`discrete_spacetime`] — face-closed complex via `engine_homology::simplicial` - [`regge_calculus`] — edge lengths, vertex deficits, 2D Regge action - [`scalar_curvature`] — deficit carriers - [`einst",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_c462cb37",
+      "BoundaryResult_c462cb37",
+      "bi_crossed_product",
+      "causal_dynamical_triangulation",
+      "causal_set",
+      "certified_dihedral",
+      "cayley_menger",
+      "connection",
+      "cosmological_constant",
+      "curvature_tensor",
+      "dec_laplacian",
+      "dihedral_angles",
+      "dirac_operator_discrete",
+      "discrete_spacetime",
+      "einstein_hilbert_action",
+      "exact_regge",
+      "field_equation",
+      "gauge_transformation",
+      "hamiltonian_constraint",
+      "hinge",
+      "holonomy",
+      "initial_value_formulation",
+      "loop_quantum_gravity",
+      "metric_hinge_transport",
+      "quantum_group_symmetry",
+      "quantum_regge",
+      "regge_4d",
+      "regge_action",
+      "regge_calculus",
+      "regge_deficit_holonomy"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2066,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/lib.rs\",\n    \"sha256\": \"9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/lib.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:omega_general_relativity:src:lib\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"`omega_general_relativity` — domain dual-face GR crate. **Deepened (finite Regge / simplicial):** - [`discrete_spacetime`] — face-closed complex via `engine_homology::simplicial` - [`regge_calculus`] — edge lengths, vertex deficits, 2D Regge action - [`scalar_curvature`] — deficit carriers - [`einst\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_c462cb37\",\n    \"BoundaryResult_c462cb37\",\n    \"bi_crossed_product\",\n    \"causal_dynamical_triangulation\",\n    \"causal_set\",\n    \"certified_dihedral\",\n    \"cayley_menger\",\n    \"connection\",\n    \"cosmological_constant\",\n    \"curvature_tensor\",\n    \"dec_laplacian\",\n    \"dihedral_angles\",\n    \"dirac_operator_discrete\",\n    \"discrete_spacetime\",\n    \"einstein_hilbert_action\",\n    \"exact_regge\",\n    \"field_equation\",\n    \"gauge_transformation\",\n    \"hamiltonian_constraint\",\n    \"hinge\",\n    \"holonomy\",\n    \"initial_value_formulation\",\n    \"loop_quantum_gravity\",\n    \"metric_hinge_transport\",\n    \"quantum_group_symmetry\",\n    \"quantum_regge\",\n    \"regge_4d\",\n    \"regge_action\",\n    \"regge_calculus\",\n    \"regge_deficit_holonomy\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/lib.rs\",\n      \"sha256\": \"9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443\"\n    }\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/lib.rs",
+          "sha256": "9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/lib.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:lib",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/lib.rs",
+            "sha256": "9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "`omega_general_relativity` — domain dual-face GR crate. **Deepened (finite Regge / simplicial):** - [`discrete_spacetime`] — face-closed complex via `engine_homology::simplicial` - [`regge_calculus`] — edge lengths, vertex deficits, 2D Regge action - [`scalar_curvature`] — deficit carriers - [`einst",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_c462cb37",
+          "BoundaryResult_c462cb37",
+          "bi_crossed_product",
+          "causal_dynamical_triangulation",
+          "causal_set",
+          "certified_dihedral",
+          "cayley_menger",
+          "connection",
+          "cosmological_constant",
+          "curvature_tensor",
+          "dec_laplacian",
+          "dihedral_angles",
+          "dirac_operator_discrete",
+          "discrete_spacetime",
+          "einstein_hilbert_action",
+          "exact_regge",
+          "field_equation",
+          "gauge_transformation",
+          "hamiltonian_constraint",
+          "hinge",
+          "holonomy",
+          "initial_value_formulation",
+          "loop_quantum_gravity",
+          "metric_hinge_transport",
+          "quantum_group_symmetry",
+          "quantum_regge",
+          "regge_4d",
+          "regge_action",
+          "regge_calculus",
+          "regge_deficit_holonomy"
+        ]
+      },
+      "sha256": "6aa3ae342228c8da4fb0f2023cb9b781ac59bdd044ffeaf5455dc3ce62d6a2ed"
+    }
+  ],
+  "current_contract": "6aa3ae342228c8da4fb0f2023cb9b781ac59bdd044ffeaf5455dc3ce62d6a2ed",
+  "current_scoring": "f3cf0278b7198f6b6f6b9627df666556377efdf0930942bb2c3fa71f5aea5865",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1630,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/lib.rs\",\n    \"sha256\": \"9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=4, max_nesting=1 -> A.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/lib.rs\",\n      \"sha256\": \"9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=100, methods=5, public_symbols=30).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 4,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 100,\n    \"max_nesting\": 1,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/lib.rs",
+          "sha256": "9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=4, max_nesting=1 -> A."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/lib.rs",
+            "sha256": "9e92f6814dcc704b38dff9614374afed6f0b12f3c41656872e1040aa9c0b8443"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=100, methods=5, public_symbols=30).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 4,
+          "file_max_ccn": 9,
+          "file_nloc": 100,
+          "max_nesting": 1,
+          "own_tests": 1
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "f3cf0278b7198f6b6f6b9627df666556377efdf0930942bb2c3fa71f5aea5865"
+    }
+  ]
+}

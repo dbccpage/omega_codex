@@ -38,11 +38,11 @@
       "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
     ],
     "purpose": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
+    "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
     "role": "source module",
     "schema_id": "tfqm.source-contract.v1",
     "source_sha256": "1379e905d2156b6fe71601ab80ce37481b97d8a0daaf888b2763bfffba3231e3",
-    "subject": "code/rust/src/gleason_checks/src/lean_audit.rs",
-    "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment."
+    "subject": "code/rust/src/gleason_checks/src/lean_audit.rs"
   },
   "contract_history": [
     {
@@ -185,11 +185,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
+        "rebind_note": "Omega stores the three historical TFQM build inputs with the audit evidence. The recorded mutation counts refer to the original run.",
         "role": "source module",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "2947bfe3acd0d3c32be88cd66681903c443c8cb8c3d8e6c8f90a272c86eb1c4a",
-        "subject": "code/rust/src/gleason_checks/src/lean_audit.rs",
-        "rebind_note": "Omega stores the three historical TFQM build inputs with the audit evidence. The recorded mutation counts refer to the original run."
+        "subject": "code/rust/src/gleason_checks/src/lean_audit.rs"
       },
       "sha256": "3e93a9ba5f7118242c54cc3fb52ae9598cc8a41cb496a576e9e50ffe5d06bcf5"
     },
@@ -235,11 +235,11 @@
           "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
         ],
         "purpose": "Fail-closed audit of the Gleason Lean modules (FQ-GLEASON-QI3-* and FQ-BORN-QI3-*).",
+        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
         "role": "source module",
         "schema_id": "tfqm.source-contract.v1",
         "source_sha256": "1379e905d2156b6fe71601ab80ce37481b97d8a0daaf888b2763bfffba3231e3",
-        "subject": "code/rust/src/gleason_checks/src/lean_audit.rs",
-        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment."
+        "subject": "code/rust/src/gleason_checks/src/lean_audit.rs"
       },
       "sha256": "ba751498e022b88b7344cb96f363093e3c167e9cda0fd8c11931cc5d05043d37"
     }
@@ -438,15 +438,15 @@
           "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
           "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
         ],
+        "previous_assessment_sha256": "010fcbf0987db24f0ec39dd47171dd2de734aeba0aaa515f89cd3d08cadd396c",
         "profile": "Exact",
+        "rebind_note": "Omega stores the three historical TFQM build inputs with the audit evidence. The recorded mutation counts refer to the original run.",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "rebind_note": "Omega stores the three historical TFQM build inputs with the audit evidence. The recorded mutation counts refer to the original run.",
-        "previous_assessment_sha256": "010fcbf0987db24f0ec39dd47171dd2de734aeba0aaa515f89cd3d08cadd396c"
+        "score_token": "L4D"
       },
       "sha256": "1d92a0eb72df8d46719e99a7f03494c024dfc32b41e9383eb47e081f68d1d963"
     },
@@ -506,15 +506,15 @@
           "Lean text checks are string checks on source files; they do not replay the Lean kernel.",
           "The Lean audit was checked against synthetic Lean output; this change ran no real lake build or #print axioms pass."
         ],
+        "previous_assessment_sha256": "1d92a0eb72df8d46719e99a7f03494c024dfc32b41e9383eb47e081f68d1d963",
         "profile": "Exact",
+        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
         "rubric": {
           "path": "governance/tfqm/SCORING.md",
           "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
         },
         "schema_version": "2.0.0",
-        "score_token": "L4D",
-        "rebind_note": "Live audits bind the active Lake project. The historical comparison reconstructs the archived TFQM layout. Prior scores and mutation counts describe the recorded assessment.",
-        "previous_assessment_sha256": "1d92a0eb72df8d46719e99a7f03494c024dfc32b41e9383eb47e081f68d1d963"
+        "score_token": "L4D"
       },
       "sha256": "7bef3794036423fc2d0a17e0511fc6d820d55d381341338e109bfa7aa7c3cdbd"
     }

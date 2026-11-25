@@ -1,0 +1,234 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs",
+      "sha256": "1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-bridge_admission.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Eight typed admission conditions for the CODA-CS–Q bridge (Lean `BridgeAdmissible8`). Each conjunct is a **named** witness structure, projectable independently. Admission is fail-closed: missi...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BRIDGE_ADMISSIBLE_8_STEP_COUNT",
+      "BRIDGE_ADMISSIBLE_8_STEP_NAMES",
+      "ObligationState",
+      "FinitePacketValidity",
+      "TowerCoherence",
+      "CompletionWitness",
+      "QHeldDebts",
+      "FactorizationEvidence",
+      "RouteIndependence",
+      "ReflectionDescent",
+      "NamedTerminalizers",
+      "TerminalMismatch",
+      "terminalizers_agree",
+      "terminalizers_agree_from_factorization",
+      "TerminalAgreement",
+      "BridgeAdmissible8",
+      "BridgeAdmissionError",
+      "BridgeAdmissionDecision",
+      "BridgeAdmissionStatus",
+      "build_admissible8_demo",
+      "admit_bridge",
+      "step8_from_step5_and_step2",
+      "verified",
+      "failed",
+      "declared_unverified",
+      "holds",
+      "witness_or_residual",
+      "all_verified_demo",
+      "paid",
+      "all_paid_demo",
+      "from_packet",
+      "query_via_qbar_prof",
+      "from_factorization",
+      "project_finite_packet_validity",
+      "project_tower_coherence",
+      "project_completion_witness",
+      "project_qheld_debts",
+      "project_factorization_evidence",
+      "project_route_independence",
+      "project_reflection_descent",
+      "project_terminal_agreement",
+      "project_all_eight",
+      "failing_steps",
+      "fmt",
+      "factoring_packet",
+      "non_factoring_packet",
+      "step_count_is_eight",
+      "factorization_implies_named_terminalizers_agree",
+      "terminalizers_disagree_without_factorization",
+      "terminalizers_not_automatic_from_tower_flags",
+      "full_admission_succeeds_when_all_eight_hold",
+      "mutation_missing_finite_packet_validity_fails",
+      "mutation_missing_tower_coherence_fails",
+      "mutation_missing_completion_witness_fails",
+      "mutation_missing_qheld_debts_fails",
+      "mutation_missing_factorization_fails",
+      "mutation_missing_route_independence_fails",
+      "mutation_missing_reflection_descent_fails",
+      "mutation_missing_terminal_agreement_fails",
+      "terminal_agreement_consumes_factorization_not_flags_alone",
+      "authority_effect_none_on_all_paths",
+      "declared_unverified_blocks_full_admission"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3086,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs\",\n    \"sha256\": \"1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-bridge_admission.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Eight typed admission conditions for the CODA-CS–Q bridge (Lean `BridgeAdmissible8`). Each conjunct is a **named** witness structure, projectable independently. Admission is fail-closed: missi...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BRIDGE_ADMISSIBLE_8_STEP_COUNT\",\n    \"BRIDGE_ADMISSIBLE_8_STEP_NAMES\",\n    \"ObligationState\",\n    \"FinitePacketValidity\",\n    \"TowerCoherence\",\n    \"CompletionWitness\",\n    \"QHeldDebts\",\n    \"FactorizationEvidence\",\n    \"RouteIndependence\",\n    \"ReflectionDescent\",\n    \"NamedTerminalizers\",\n    \"TerminalMismatch\",\n    \"terminalizers_agree\",\n    \"terminalizers_agree_from_factorization\",\n    \"TerminalAgreement\",\n    \"BridgeAdmissible8\",\n    \"BridgeAdmissionError\",\n    \"BridgeAdmissionDecision\",\n    \"BridgeAdmissionStatus\",\n    \"build_admissible8_demo\",\n    \"admit_bridge\",\n    \"step8_from_step5_and_step2\",\n    \"verified\",\n    \"failed\",\n    \"declared_unverified\",\n    \"holds\",\n    \"witness_or_residual\",\n    \"all_verified_demo\",\n    \"paid\",\n    \"all_paid_demo\",\n    \"from_packet\",\n    \"query_via_qbar_prof\",\n    \"from_factorization\",\n    \"project_finite_packet_validity\",\n    \"project_tower_coherence\",\n    \"project_completion_witness\",\n    \"project_qheld_debts\",\n    \"project_factorization_evidence\",\n    \"project_route_independence\",\n    \"project_reflection_descent\",\n    \"project_terminal_agreement\",\n    \"project_all_eight\",\n    \"failing_steps\",\n    \"fmt\",\n    \"factoring_packet\",\n    \"non_factoring_packet\",\n    \"step_count_is_eight\",\n    \"factorization_implies_named_terminalizers_agree\",\n    \"terminalizers_disagree_without_factorization\",\n    \"terminalizers_not_automatic_from_tower_flags\",\n    \"full_admission_succeeds_when_all_eight_hold\",\n    \"mutation_missing_finite_packet_validity_fails\",\n    \"mutation_missing_tower_coherence_fails\",\n    \"mutation_missing_completion_witness_fails\",\n    \"mutation_missing_qheld_debts_fails\",\n    \"mutation_missing_factorization_fails\",\n    \"mutation_missing_route_independence_fails\",\n    \"mutation_missing_reflection_descent_fails\",\n    \"mutation_missing_terminal_agreement_fails\",\n    \"terminal_agreement_consumes_factorization_not_flags_alone\",\n    \"authority_effect_none_on_all_paths\",\n    \"declared_unverified_blocks_full_admission\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs",
+          "sha256": "1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wdp:code-rust-src-wdp_engine-src-coda-q-bridge_admission.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Eight typed admission conditions for the CODA-CS–Q bridge (Lean `BridgeAdmissible8`). Each conjunct is a **named** witness structure, projectable independently. Admission is fail-closed: missi...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BRIDGE_ADMISSIBLE_8_STEP_COUNT",
+          "BRIDGE_ADMISSIBLE_8_STEP_NAMES",
+          "ObligationState",
+          "FinitePacketValidity",
+          "TowerCoherence",
+          "CompletionWitness",
+          "QHeldDebts",
+          "FactorizationEvidence",
+          "RouteIndependence",
+          "ReflectionDescent",
+          "NamedTerminalizers",
+          "TerminalMismatch",
+          "terminalizers_agree",
+          "terminalizers_agree_from_factorization",
+          "TerminalAgreement",
+          "BridgeAdmissible8",
+          "BridgeAdmissionError",
+          "BridgeAdmissionDecision",
+          "BridgeAdmissionStatus",
+          "build_admissible8_demo",
+          "admit_bridge",
+          "step8_from_step5_and_step2",
+          "verified",
+          "failed",
+          "declared_unverified",
+          "holds",
+          "witness_or_residual",
+          "all_verified_demo",
+          "paid",
+          "all_paid_demo",
+          "from_packet",
+          "query_via_qbar_prof",
+          "from_factorization",
+          "project_finite_packet_validity",
+          "project_tower_coherence",
+          "project_completion_witness",
+          "project_qheld_debts",
+          "project_factorization_evidence",
+          "project_route_independence",
+          "project_reflection_descent",
+          "project_terminal_agreement",
+          "project_all_eight",
+          "failing_steps",
+          "fmt",
+          "factoring_packet",
+          "non_factoring_packet",
+          "step_count_is_eight",
+          "factorization_implies_named_terminalizers_agree",
+          "terminalizers_disagree_without_factorization",
+          "terminalizers_not_automatic_from_tower_flags",
+          "full_admission_succeeds_when_all_eight_hold",
+          "mutation_missing_finite_packet_validity_fails",
+          "mutation_missing_tower_coherence_fails",
+          "mutation_missing_completion_witness_fails",
+          "mutation_missing_qheld_debts_fails",
+          "mutation_missing_factorization_fails",
+          "mutation_missing_route_independence_fails",
+          "mutation_missing_reflection_descent_fails",
+          "mutation_missing_terminal_agreement_fails",
+          "terminal_agreement_consumes_factorization_not_flags_alone",
+          "authority_effect_none_on_all_paths",
+          "declared_unverified_blocks_full_admission"
+        ]
+      },
+      "sha256": "0db6926852bad380bc3f9115199a9993bb7daa4a33b96dde01f7dd6c4de3ca2f"
+    }
+  ],
+  "current_contract": "0db6926852bad380bc3f9115199a9993bb7daa4a33b96dde01f7dd6c4de3ca2f",
+  "current_scoring": "a080e5f59b9ff842b0371795552c68852c491d1541a5b803f3eda1cf687da279",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1511,
+      "original_paths": [
+        "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs\",\n    \"sha256\": \"1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=57, max_nesting=2 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs\",\n      \"sha256\": \"1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs",
+          "sha256": "1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=16 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=8, cognitive_upper_bound=57, max_nesting=2 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp_engine/src/coda/q/bridge_admission.rs",
+            "sha256": "1a6271d4b2b15df78fd75d5f92abdd630c2a2b3664fd5df347af4782f0715a9b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "a080e5f59b9ff842b0371795552c68852c491d1541a5b803f3eda1cf687da279"
+    }
+  ]
+}

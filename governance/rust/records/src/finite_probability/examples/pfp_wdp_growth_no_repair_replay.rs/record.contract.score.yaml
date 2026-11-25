@@ -3,22 +3,23 @@
   "artifact": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
   "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
   "contract": {
-    "authority_effect": "None",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
+      "sha256": "7d6a227344483b6b18b88e490807375306b52322cbc6211e890bacec98cd008e"
+    },
     "boundaries": [
-      "No full refined-carrier operad or blanket original-target closure.",
-      "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+      "Static extraction and complexity binding for code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs at live SHA-256.",
+      "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
     ],
-    "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:d94d23dfa10a6aed5342",
-    "evidence": [
-      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
-    ],
+    "contract_urn": "urn:tfqm:source:src:finite_probability:examples:pfp_wdp_growth_no_repair_replay",
     "owned_invariants": [
-      "Only the literal definitions and declared bounded replay contract of this source are claimed.",
-      "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+      "Companion binds exact source path and live SHA-256 digest.",
+      "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
     ],
-    "schema_id": "finite-qm.code-companion.v1",
-    "source_sha256": "b7117da7670e5e8c4d14b2e32a3440baa435358ea69df9200f747b61160f662f",
-    "subject": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
+    "purpose": "Source module code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs in crate engine_finite_probability.",
+    "schema_id": "tfqm.source-contract.v1",
     "symbols": []
   },
   "contract_history": [
@@ -48,10 +49,38 @@
         "symbols": []
       },
       "sha256": "c7f5ea7a4b8a85e057c7149de1ac2e8c0d4e20569c761857e453566882be3eef"
+    },
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs\",\n    \"sha256\": \"7d6a227344483b6b18b88e490807375306b52322cbc6211e890bacec98cd008e\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:finite_probability:examples:pfp_wdp_growth_no_repair_replay\",\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Source module code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs in crate engine_finite_probability.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": []\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
+          "sha256": "7d6a227344483b6b18b88e490807375306b52322cbc6211e890bacec98cd008e"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:finite_probability:examples:pfp_wdp_growth_no_repair_replay",
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Source module code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs in crate engine_finite_probability.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": []
+      },
+      "sha256": "5e4cb32702970e57125491301d2a484680bd1ade41eadf9a160be265e7e79a2a"
     }
   ],
-  "current_contract": "c7f5ea7a4b8a85e057c7149de1ac2e8c0d4e20569c761857e453566882be3eef",
-  "current_scoring": "1bdb8af8abdd7c06a120ce6d29d8fdf28ff0ed464314d33191c3ae94c1199d74",
+  "current_contract": "5e4cb32702970e57125491301d2a484680bd1ade41eadf9a160be265e7e79a2a",
+  "current_scoring": "2f4c1c5eec904c2191037f8b12302e424b01dc62f0afccb00304ce5fe539d0c6",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {
     "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs.contract.yaml": "c7f5ea7a4b8a85e057c7149de1ac2e8c0d4e20569c761857e453566882be3eef",
@@ -157,6 +186,58 @@
         "score_token": null
       },
       "sha256": "1bdb8af8abdd7c06a120ce6d29d8fdf28ff0ed464314d33191c3ae94c1199d74"
+    },
+    {
+      "bytes": 1480,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs\",\n    \"sha256\": \"7d6a227344483b6b18b88e490807375306b52322cbc6211e890bacec98cd008e\"\n  },\n  \"basis\": {\n    \"G1\": \"Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.\",\n    \"G2\": \"Non-numeric Rust module using typed structs/enums and exact discrete operations.\",\n    \"G3\": \"Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).\",\n    \"G4\": \"No own tests or attributed external tests recorded in M1 extraction (tests=0).\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=3, max_nesting=2 -> A.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"C\",\n    \"G3\": \"E\",\n    \"G4\": \"E\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Minimal module/re-export utility (nloc=11, methods=1).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 3,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 11,\n    \"max_nesting\": 2,\n    \"own_tests\": 0,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
+          "sha256": "7d6a227344483b6b18b88e490807375306b52322cbc6211e890bacec98cd008e"
+        },
+        "basis": {
+          "G1": "Origin path and SHA-256 bound with AuthorityEffect: None; lacks full module doc/symbol binding.",
+          "G2": "Non-numeric Rust module using typed structs/enums and exact discrete operations.",
+          "G3": "Reachable production path contains prod_unwrap_count=1, prod_panic_count=0 (SCORING.md §3.3).",
+          "G4": "No own tests or attributed external tests recorded in M1 extraction (tests=0).",
+          "G5": "SCORING.md §3.5 metrics: file_max_ccn=3, cognitive_upper_bound=3, max_nesting=2 -> A."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "D",
+          "G2": "C",
+          "G3": "E",
+          "G4": "E",
+          "G5": "A"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Minimal module/re-export utility (nloc=11, methods=1).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 3,
+          "file_max_ccn": 3,
+          "file_nloc": 11,
+          "max_nesting": 2,
+          "own_tests": 0
+        },
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1E"
+      },
+      "sha256": "2f4c1c5eec904c2191037f8b12302e424b01dc62f0afccb00304ce5fe539d0c6"
     }
   ]
 }

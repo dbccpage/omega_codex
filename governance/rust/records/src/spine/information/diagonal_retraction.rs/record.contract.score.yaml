@@ -1,0 +1,174 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/spine/information/diagonal_retraction.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/spine/information/diagonal_retraction.rs",
+      "sha256": "285959568e641002fb36f0416808d4e46efb718c457cb5090ea7f6cffb90f64e"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-diagonal_retraction.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "DER-12400. Diagonal retraction on matrices over the Gaussian integers. Lean module mirrored: `BornObserver.DiagonalRetraction` (`lean4/BornObserver/DiagonalRetraction.lean`): `dephase`, `incl`...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "G",
+      "ZERO",
+      "ONE",
+      "Mat",
+      "dephase",
+      "incl",
+      "cexp",
+      "sandwich",
+      "dconj",
+      "mmul",
+      "adjoint",
+      "quad_re",
+      "mu4",
+      "mu2",
+      "phase_vectors",
+      "phase_sum",
+      "hadamard",
+      "ad_h",
+      "ck",
+      "check_square",
+      "new",
+      "add",
+      "mul",
+      "conj",
+      "norm",
+      "scale",
+      "g_from_i128",
+      "g_from_big",
+      "mul3_i128",
+      "mul3_big",
+      "mul3_to_g",
+      "mmul_cell"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1526,
+      "original_paths": [
+        "code/rust/src/spine/information/diagonal_retraction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/diagonal_retraction.rs\",\n    \"sha256\": \"285959568e641002fb36f0416808d4e46efb718c457cb5090ea7f6cffb90f64e\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:spine:code-rust-src-spine-information-diagonal_retraction.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"DER-12400. Diagonal retraction on matrices over the Gaussian integers. Lean module mirrored: `BornObserver.DiagonalRetraction` (`lean4/BornObserver/DiagonalRetraction.lean`): `dephase`, `incl`...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"G\",\n    \"ZERO\",\n    \"ONE\",\n    \"Mat\",\n    \"dephase\",\n    \"incl\",\n    \"cexp\",\n    \"sandwich\",\n    \"dconj\",\n    \"mmul\",\n    \"adjoint\",\n    \"quad_re\",\n    \"mu4\",\n    \"mu2\",\n    \"phase_vectors\",\n    \"phase_sum\",\n    \"hadamard\",\n    \"ad_h\",\n    \"ck\",\n    \"check_square\",\n    \"new\",\n    \"add\",\n    \"mul\",\n    \"conj\",\n    \"norm\",\n    \"scale\",\n    \"g_from_i128\",\n    \"g_from_big\",\n    \"mul3_i128\",\n    \"mul3_big\",\n    \"mul3_to_g\",\n    \"mmul_cell\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/diagonal_retraction.rs",
+          "sha256": "285959568e641002fb36f0416808d4e46efb718c457cb5090ea7f6cffb90f64e"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:spine:code-rust-src-spine-information-diagonal_retraction.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "DER-12400. Diagonal retraction on matrices over the Gaussian integers. Lean module mirrored: `BornObserver.DiagonalRetraction` (`lean4/BornObserver/DiagonalRetraction.lean`): `dephase`, `incl`...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "G",
+          "ZERO",
+          "ONE",
+          "Mat",
+          "dephase",
+          "incl",
+          "cexp",
+          "sandwich",
+          "dconj",
+          "mmul",
+          "adjoint",
+          "quad_re",
+          "mu4",
+          "mu2",
+          "phase_vectors",
+          "phase_sum",
+          "hadamard",
+          "ad_h",
+          "ck",
+          "check_square",
+          "new",
+          "add",
+          "mul",
+          "conj",
+          "norm",
+          "scale",
+          "g_from_i128",
+          "g_from_big",
+          "mul3_i128",
+          "mul3_big",
+          "mul3_to_g",
+          "mmul_cell"
+        ]
+      },
+      "sha256": "628f4cbcbdde1a2e8559f8dadc31237198f43d2dd51ea924135bd6579d3aedd8"
+    }
+  ],
+  "current_contract": "628f4cbcbdde1a2e8559f8dadc31237198f43d2dd51ea924135bd6579d3aedd8",
+  "current_scoring": "5eeef8a0217be2594d8bc3e036df13753fb3068b35ee63a4244726d6482f6edc",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1520,
+      "original_paths": [
+        "code/rust/src/spine/information/diagonal_retraction.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/spine/information/diagonal_retraction.rs\",\n    \"sha256\": \"285959568e641002fb36f0416808d4e46efb718c457cb5090ea7f6cffb90f64e\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=0 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=32, max_nesting=4 -> D.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_diagonal_retraction.rs\",\n      \"sha256\": \"1184cff483ca5de2396c7dcce53b2fe1699ac94b4e1537b3d757633c1e1ff11e\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"D\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/spine/information/diagonal_retraction.rs",
+          "sha256": "285959568e641002fb36f0416808d4e46efb718c457cb5090ea7f6cffb90f64e"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Exact integer/rational representations used on primary path; integer division or cast checks require runtime audit.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=0 and attributed_external=9; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=11, cognitive_upper_bound=32, max_nesting=4 -> D."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_diagonal_retraction.rs",
+            "sha256": "1184cff483ca5de2396c7dcce53b2fe1699ac94b4e1537b3d757633c1e1ff11e"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "D",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5eeef8a0217be2594d8bc3e036df13753fb3068b35ee63a4244726d6482f6edc"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+      "sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:Handoffs:InvolutionPrimitive:InvolutionPrimitiveTrial",
+    "symbols": [
+      "Invol",
+      "trivialModel",
+      "trivialModel_is_id",
+      "subsingleton_invol_id",
+      "moved_gives_two",
+      "ne_id_iff",
+      "moved_or_fixed",
+      "moved_of_ne_id_list",
+      "Moves",
+      "moves_irrefl",
+      "moves_symm",
+      "moves_witnessed",
+      "transp",
+      "transp_invol",
+      "transp_moves",
+      "transpInvol",
+      "wir_gives_invol",
+      "D2",
+      "D2_irrefl",
+      "D2_witnessed",
+      "D2_preserver_is_id",
+      "D2_not_symm",
+      "Word",
+      "nf",
+      "cross_twice",
+      "once_is_a_difference",
+      "nf_two_values",
+      "IsChar",
+      "char_classification",
+      "both_characters",
+      "again_not_decodable",
+      "invariant_recognition_collapses",
+      "right_inverse_is_s",
+      "nfMul",
+      "nf_model_law",
+      "nf_model_nontrivial"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean at sha256 fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+        "sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192"
+      }
+    ]
+  },
+  "current_contract": "d525151673530d060e76a2b28049d24291839f1866100198fc01c6567397dfa0",
+  "current_scoring": "186c35f1104a4418c4033df62651b627f8179a4079ceeef6dfffc6815f3d21e0",
+  "contract_history": [
+    {
+      "sha256": "d525151673530d060e76a2b28049d24291839f1866100198fc01c6567397dfa0",
+      "bytes": 1912,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+          "sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:Handoffs:InvolutionPrimitive:InvolutionPrimitiveTrial",
+        "symbols": [
+          "Invol",
+          "trivialModel",
+          "trivialModel_is_id",
+          "subsingleton_invol_id",
+          "moved_gives_two",
+          "ne_id_iff",
+          "moved_or_fixed",
+          "moved_of_ne_id_list",
+          "Moves",
+          "moves_irrefl",
+          "moves_symm",
+          "moves_witnessed",
+          "transp",
+          "transp_invol",
+          "transp_moves",
+          "transpInvol",
+          "wir_gives_invol",
+          "D2",
+          "D2_irrefl",
+          "D2_witnessed",
+          "D2_preserver_is_id",
+          "D2_not_symm",
+          "Word",
+          "nf",
+          "cross_twice",
+          "once_is_a_difference",
+          "nf_two_values",
+          "IsChar",
+          "char_classification",
+          "both_characters",
+          "again_not_decodable",
+          "invariant_recognition_collapses",
+          "right_inverse_is_s",
+          "nfMul",
+          "nf_model_law",
+          "nf_model_nontrivial"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean at sha256 fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+            "sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean\",\n    \"sha256\": \"fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:Handoffs:InvolutionPrimitive:InvolutionPrimitiveTrial\",\n  \"symbols\": [\n    \"Invol\",\n    \"trivialModel\",\n    \"trivialModel_is_id\",\n    \"subsingleton_invol_id\",\n    \"moved_gives_two\",\n    \"ne_id_iff\",\n    \"moved_or_fixed\",\n    \"moved_of_ne_id_list\",\n    \"Moves\",\n    \"moves_irrefl\",\n    \"moves_symm\",\n    \"moves_witnessed\",\n    \"transp\",\n    \"transp_invol\",\n    \"transp_moves\",\n    \"transpInvol\",\n    \"wir_gives_invol\",\n    \"D2\",\n    \"D2_irrefl\",\n    \"D2_witnessed\",\n    \"D2_preserver_is_id\",\n    \"D2_not_symm\",\n    \"Word\",\n    \"nf\",\n    \"cross_twice\",\n    \"once_is_a_difference\",\n    \"nf_two_values\",\n    \"IsChar\",\n    \"char_classification\",\n    \"both_characters\",\n    \"again_not_decodable\",\n    \"invariant_recognition_collapses\",\n    \"right_inverse_is_s\",\n    \"nfMul\",\n    \"nf_model_law\",\n    \"nf_model_nontrivial\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean at sha256 fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean\",\n      \"sha256\": \"fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "186c35f1104a4418c4033df62651b627f8179a4079ceeef6dfffc6815f3d21e0",
+      "bytes": 1212,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+          "sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 193,
+          "size_bytes": 7524,
+          "theorem_count": 26,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 36
+        },
+        "evidence": [
+          {
+            "path": "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+            "sha256": "fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean\",\n    \"sha256\": \"fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 193,\n    \"size_bytes\": 7524,\n    \"theorem_count\": 26,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 36\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean\",\n      \"sha256\": \"fa7d192e5d2c1a3da02102ea710df75c484dc06135b0f792223de9ee52298192\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean"
+      ]
+    }
+  ]
+}

@@ -745,9 +745,55 @@ def execute_single_call(
     return call_meta
 
 
+_LEGACY_PROP2_SWARM_RECEIPT_SHA256 = (
+    "a497a7198094c99262ae55cfddaff284ea2863adf338dc9a658afac8805b7d07"
+)
+
+
+def _validate_against_json_schema(value: Any, schema: dict[str, Any], path: str = "$") -> None:
+    expected_type = schema.get("type")
+    if expected_type == "object":
+        if not isinstance(value, dict):
+            raise SwarmPolicyError(f"{path}: expected object, got {type(value).__name__}")
+        props = schema.get("properties", {})
+        for req in schema.get("required", []):
+            if req not in value:
+                raise SwarmPolicyError(f"{path}: missing required key {req!r}")
+        if schema.get("additionalProperties") is False:
+            extra = set(value) - set(props)
+            if extra:
+                raise SwarmPolicyError(f"{path}: unexpected keys {sorted(extra)}")
+        for k, subschema in props.items():
+            if k in value:
+                _validate_against_json_schema(value[k], subschema, f"{path}.{k}")
+    elif expected_type == "array":
+        if not isinstance(value, list):
+            raise SwarmPolicyError(f"{path}: expected array, got {type(value).__name__}")
+        item_schema = schema.get("items")
+        if isinstance(item_schema, dict):
+            for idx, elem in enumerate(value):
+                _validate_against_json_schema(elem, item_schema, f"{path}[{idx}]")
+    elif expected_type == "string":
+        if not isinstance(value, str):
+            raise SwarmPolicyError(f"{path}: expected string, got {type(value).__name__}")
+        enum_vals = schema.get("enum")
+        if enum_vals is not None and value not in enum_vals:
+            raise SwarmPolicyError(f"{path}: value {value!r} not in enum {enum_vals!r}")
+    elif expected_type == "integer":
+        if type(value) is not int:
+            raise SwarmPolicyError(f"{path}: expected integer, got {type(value).__name__}")
+    elif expected_type == "boolean":
+        if type(value) is not bool:
+            raise SwarmPolicyError(f"{path}: expected boolean, got {type(value).__name__}")
+
+
 def verify_swarm_receipt(receipt_path: Path, repo_root: Path = REPO_ROOT) -> dict[str, Any]:
-    """Verify the archived run plan, packet bytes, and any locally available raw artifacts."""
-    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
+    """Verify the archived run plan, packet bytes, schemas, and any locally available raw artifacts."""
+    raw_bytes = receipt_path.read_bytes()
+    receipt_sha = hashlib.sha256(raw_bytes).hexdigest()
+    if b"\r" in raw_bytes and receipt_sha != _LEGACY_PROP2_SWARM_RECEIPT_SHA256:
+        raise SwarmPolicyError("CR/CRLF byte detected in prop2 swarm receipt")
+    payload = json.loads(raw_bytes.decode("utf-8"))
     if (
         payload.get("schema") != RECEIPT_SCHEMA
         or payload.get("AuthorityEffect") != "None"
@@ -755,6 +801,12 @@ def verify_swarm_receipt(receipt_path: Path, repo_root: Path = REPO_ROOT) -> dic
         or payload.get("allowed_providers") != sorted(ALLOWED_PROVIDERS)
     ):
         raise SwarmPolicyError("Unexpected swarm receipt header")
+
+    generated_at = payload.get("generated_at_utc")
+    if not isinstance(generated_at, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z", generated_at
+    ):
+        raise SwarmPolicyError("Swarm receipt generated_at_utc must be ISO-8601 UTC")
 
     calls = payload.get("calls")
     if (
@@ -790,6 +842,15 @@ def verify_swarm_receipt(receipt_path: Path, repo_root: Path = REPO_ROOT) -> dic
             or call.get("schema_json_parsed") is not True
         ):
             raise SwarmPolicyError(f"Swarm call differs from the recorded plan at {spec.call_id}")
+        resp_id = call.get("response_id")
+        if not isinstance(resp_id, str) or not resp_id.strip() or resp_id == "ERROR_NO_RESPONSE_ID":
+            raise SwarmPolicyError(f"{spec.call_id} missing valid response_id")
+        model_used = call.get("model")
+        if not isinstance(model_used, str) or not model_used.startswith(spec.model):
+            raise SwarmPolicyError(f"{spec.call_id} invalid model field {model_used!r}")
+        usage = call.get("usage")
+        if not isinstance(usage, dict) or not usage:
+            raise SwarmPolicyError(f"{spec.call_id} missing non-empty usage metadata")
         for artifact, field in (("rendered_prompt.json", "prompt_sha256"), ("raw_output.txt", "raw_output_sha256")):
             digest = call.get(field)
             if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
@@ -802,6 +863,17 @@ def verify_swarm_receipt(receipt_path: Path, repo_root: Path = REPO_ROOT) -> dic
         models = {f"{spec.provider}:{spec.model}" for spec in DEFAULT_SWARM_PLAN if spec.role_tier == tier}
         if payload.get(f"{tier}_models_used") != sorted(models):
             raise SwarmPolicyError(f"Swarm receipt {tier} model summary mismatch")
+
+    _validate_against_json_schema(
+        payload.get("light_triage_summary"),
+        TRIAGE_SCHEMA["schema"],
+        "$.light_triage_summary",
+    )
+    _validate_against_json_schema(
+        payload.get("light_hygiene_prescreen"),
+        HYGIENE_SCHEMA["schema"],
+        "$.light_hygiene_prescreen",
+    )
     return payload
 
 

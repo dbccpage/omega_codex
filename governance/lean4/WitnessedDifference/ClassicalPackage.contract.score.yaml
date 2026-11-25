@@ -1,0 +1,184 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/ClassicalPackage.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/ClassicalPackage.lean",
+      "sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClassicalPackage.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/ClassicalPackage.lean",
+        "sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/ClassicalPackage.lean (225 lines, 9368 bytes): 21 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "IsKernel",
+      "isKernel_iff_isStochastic",
+      "isKernel_one",
+      "isKernel_mul",
+      "funMatrix",
+      "funMatrix_isKernel",
+      "funMatrix_mul",
+      "funMatrix_id",
+      "funMatrix_mulVec",
+      "funMatrix_preserves_mass",
+      "deterministic_iff",
+      "funWeight",
+      "funWeight_nonneg",
+      "sum_funWeight",
+      "scaleMat",
+      "addMat",
+      "mixture_of_functions",
+      "stochastic_updates_are_mixtures_of_functions",
+      "IsNonnegMat",
+      "Instrument",
+      "Instrument.step",
+      "Instrument.run",
+      "Instrument.law",
+      "Instrument_step_nonneg",
+      "mulVec_nonneg",
+      "Instrument_run_nonneg",
+      "Instrument_law_nonneg",
+      "Instrument_sum_step",
+      "Instrument_run_append",
+      "signed_cancellation_fixture_rejected",
+      "classical_package_and_sharpness"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1819,
+      "original_paths": [
+        "lean4/WitnessedDifference/ClassicalPackage.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ClassicalPackage.lean\",\n    \"sha256\": \"8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/ClassicalPackage.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ClassicalPackage.lean\",\n      \"sha256\": \"8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/ClassicalPackage.lean (225 lines, 9368 bytes): 21 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"IsKernel\",\n    \"isKernel_iff_isStochastic\",\n    \"isKernel_one\",\n    \"isKernel_mul\",\n    \"funMatrix\",\n    \"funMatrix_isKernel\",\n    \"funMatrix_mul\",\n    \"funMatrix_id\",\n    \"funMatrix_mulVec\",\n    \"funMatrix_preserves_mass\",\n    \"deterministic_iff\",\n    \"funWeight\",\n    \"funWeight_nonneg\",\n    \"sum_funWeight\",\n    \"scaleMat\",\n    \"addMat\",\n    \"mixture_of_functions\",\n    \"stochastic_updates_are_mixtures_of_functions\",\n    \"IsNonnegMat\",\n    \"Instrument\",\n    \"Instrument.step\",\n    \"Instrument.run\",\n    \"Instrument.law\",\n    \"Instrument_step_nonneg\",\n    \"mulVec_nonneg\",\n    \"Instrument_run_nonneg\",\n    \"Instrument_law_nonneg\",\n    \"Instrument_sum_step\",\n    \"Instrument_run_append\",\n    \"signed_cancellation_fixture_rejected\",\n    \"classical_package_and_sharpness\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ClassicalPackage.lean",
+          "sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/ClassicalPackage.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ClassicalPackage.lean",
+            "sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/ClassicalPackage.lean (225 lines, 9368 bytes): 21 theorems/lemmas, 9 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "IsKernel",
+          "isKernel_iff_isStochastic",
+          "isKernel_one",
+          "isKernel_mul",
+          "funMatrix",
+          "funMatrix_isKernel",
+          "funMatrix_mul",
+          "funMatrix_id",
+          "funMatrix_mulVec",
+          "funMatrix_preserves_mass",
+          "deterministic_iff",
+          "funWeight",
+          "funWeight_nonneg",
+          "sum_funWeight",
+          "scaleMat",
+          "addMat",
+          "mixture_of_functions",
+          "stochastic_updates_are_mixtures_of_functions",
+          "IsNonnegMat",
+          "Instrument",
+          "Instrument.step",
+          "Instrument.run",
+          "Instrument.law",
+          "Instrument_step_nonneg",
+          "mulVec_nonneg",
+          "Instrument_run_nonneg",
+          "Instrument_law_nonneg",
+          "Instrument_sum_step",
+          "Instrument_run_append",
+          "signed_cancellation_fixture_rejected",
+          "classical_package_and_sharpness"
+        ]
+      },
+      "sha256": "c68840309eb5753d0d752ede04cd2fbdeba88fcdfce464d793b93a780714e15d"
+    }
+  ],
+  "current_contract": "c68840309eb5753d0d752ede04cd2fbdeba88fcdfce464d793b93a780714e15d",
+  "current_scoring": "52ab7b345b2d20efcc7e8cd50686be95f466f07a55495d2717d7a1392b737270",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1032,
+      "original_paths": [
+        "lean4/WitnessedDifference/ClassicalPackage.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/ClassicalPackage.lean\",\n    \"sha256\": \"8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/ClassicalPackage.lean\",\n      \"sha256\": \"8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 9,\n    \"line_count\": 225,\n    \"size_bytes\": 9368,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 21\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/ClassicalPackage.lean",
+          "sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/ClassicalPackage.lean",
+            "sha256": "8753f4f6cee44cec4e82821a13133e8fadcfa914cb0b5283d6dcc2535aebb8c0"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 9,
+          "line_count": 225,
+          "size_bytes": 9368,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 21
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "52ab7b345b2d20efcc7e8cd50686be95f466f07a55495d2717d7a1392b737270"
+    }
+  ]
+}

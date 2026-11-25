@@ -1,0 +1,192 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs",
+      "sha256": "4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-retraction_geometry.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "§§2.3, 3 — the graph retraction `Π(x, y, z) = (x, y, x²)` with one skew generator: the projected generator in the `(x, y)` chart is `(x², 0)`, its derivative `[[2x, 0], [0, 0]]` is not constan...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "BoundaryError_42ac153e",
+      "BoundaryResult_42ac153e",
+      "Poly2",
+      "PMatrix",
+      "GraphRetraction",
+      "contraction_generator",
+      "rotation",
+      "projected_generator_symbolic",
+      "projected_generator_chart",
+      "AffineNonlinearityInstance",
+      "affine_nonlinearity_instance",
+      "projected_family",
+      "SemigroupDefectInstance",
+      "semigroup_defect_instance",
+      "checked_invariant_42ac153e",
+      "zero",
+      "constant",
+      "x",
+      "y",
+      "is_zero",
+      "add",
+      "sub",
+      "scale",
+      "mul",
+      "diff",
+      "eval",
+      "fmt",
+      "join_poly2_terms",
+      "column",
+      "from_matrix",
+      "get",
+      "lift",
+      "retract",
+      "chart",
+      "is_on_manifold",
+      "jacobian",
+      "jacobian_symbolic",
+      "require_ambient",
+      "the_chart_derivative_is_nonconstant",
+      "the_projected_family_is_not_a_semigroup",
+      "bivariate_polynomials_print_like_the_python_engine"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2079,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs\",\n    \"sha256\": \"4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-retraction_geometry.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"§§2.3, 3 — the graph retraction `Π(x, y, z) = (x, y, x²)` with one skew generator: the projected generator in the `(x, y)` chart is `(x², 0)`, its derivative `[[2x, 0], [0, 0]]` is not constan...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"BoundaryError_42ac153e\",\n    \"BoundaryResult_42ac153e\",\n    \"Poly2\",\n    \"PMatrix\",\n    \"GraphRetraction\",\n    \"contraction_generator\",\n    \"rotation\",\n    \"projected_generator_symbolic\",\n    \"projected_generator_chart\",\n    \"AffineNonlinearityInstance\",\n    \"affine_nonlinearity_instance\",\n    \"projected_family\",\n    \"SemigroupDefectInstance\",\n    \"semigroup_defect_instance\",\n    \"checked_invariant_42ac153e\",\n    \"zero\",\n    \"constant\",\n    \"x\",\n    \"y\",\n    \"is_zero\",\n    \"add\",\n    \"sub\",\n    \"scale\",\n    \"mul\",\n    \"diff\",\n    \"eval\",\n    \"fmt\",\n    \"join_poly2_terms\",\n    \"column\",\n    \"from_matrix\",\n    \"get\",\n    \"lift\",\n    \"retract\",\n    \"chart\",\n    \"is_on_manifold\",\n    \"jacobian\",\n    \"jacobian_symbolic\",\n    \"require_ambient\",\n    \"the_chart_derivative_is_nonconstant\",\n    \"the_projected_family_is_not_a_semigroup\",\n    \"bivariate_polynomials_print_like_the_python_engine\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs",
+          "sha256": "4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:engine_wire_primitives:code-rust-src-core-wire_primitives-src-alpha_projection_obstruction-retraction_geometry.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "§§2.3, 3 — the graph retraction `Π(x, y, z) = (x, y, x²)` with one skew generator: the projected generator in the `(x, y)` chart is `(x², 0)`, its derivative `[[2x, 0], [0, 0]]` is not constan...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "BoundaryError_42ac153e",
+          "BoundaryResult_42ac153e",
+          "Poly2",
+          "PMatrix",
+          "GraphRetraction",
+          "contraction_generator",
+          "rotation",
+          "projected_generator_symbolic",
+          "projected_generator_chart",
+          "AffineNonlinearityInstance",
+          "affine_nonlinearity_instance",
+          "projected_family",
+          "SemigroupDefectInstance",
+          "semigroup_defect_instance",
+          "checked_invariant_42ac153e",
+          "zero",
+          "constant",
+          "x",
+          "y",
+          "is_zero",
+          "add",
+          "sub",
+          "scale",
+          "mul",
+          "diff",
+          "eval",
+          "fmt",
+          "join_poly2_terms",
+          "column",
+          "from_matrix",
+          "get",
+          "lift",
+          "retract",
+          "chart",
+          "is_on_manifold",
+          "jacobian",
+          "jacobian_symbolic",
+          "require_ambient",
+          "the_chart_derivative_is_nonconstant",
+          "the_projected_family_is_not_a_semigroup",
+          "bivariate_polynomials_print_like_the_python_engine"
+        ]
+      },
+      "sha256": "a989d6e0222448cea9c97fa2413ed55c21b0823aaeddac9f0c8602885dd0943e"
+    }
+  ],
+  "current_contract": "a989d6e0222448cea9c97fa2413ed55c21b0823aaeddac9f0c8602885dd0943e",
+  "current_scoring": "44ee80018f1cea5cfab340a4c751a1334603f64bed580702fec485a0ed5297de",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs\",\n    \"sha256\": \"4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=53, max_nesting=3 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs\",\n      \"sha256\": \"4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs",
+          "sha256": "4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 static test inventory records own=3 and attributed_external=0; no independent mutation kill campaign (R >= 0.70) was executed in M3, capping G4 at D.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=9, cognitive_upper_bound=53, max_nesting=3 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/retraction_geometry.rs",
+            "sha256": "4ca008432c0fe4a4371da3eb9b9202938d483936fa3bd8ade43df0c9a4a56165"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "44ee80018f1cea5cfab340a4c751a1334603f64bed580702fec485a0ed5297de"
+    }
+  ]
+}

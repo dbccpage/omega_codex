@@ -1,0 +1,202 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+      "sha256": "c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Tests for the source-coding check (DER-501, DER-502; Lean lean4/Computation/SourceCoding.lean). Ported from tests/test_check_source_coding.py, which tested scripts/check_source_coding.py at c4247148381623c7006717dd558b4b81ae74f9e1, plus tes",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "res",
+      "int_of",
+      "int",
+      "verdict",
+      "has_failure",
+      "by_level",
+      "ints",
+      "fixture",
+      "big",
+      "w",
+      "antichains",
+      "antichain_at",
+      "test_verdict",
+      "test_counts",
+      "test_counts_match_the_python_output",
+      "test_negative_cases_refused",
+      "test_fixture_numbers",
+      "test_prefix_free_sets_against_first_bit_split",
+      "test_kraft_at_level_four_by_first_bit_split",
+      "test_canonical_code_is_big_endian_blocks",
+      "test_canonical_code_on_infeasible_lengths_is_not_prefix_free",
+      "test_floor_in_fraction_form",
+      "test_shannon_length_small_table",
+      "run_with",
+      "allows_a_word_twice",
+      "test_mutant_prefix_free_allows_a_word_twice",
+      "ignores_the_empty_word",
+      "test_mutant_prefix_free_ignores_the_empty_word",
+      "never_compares_the_word_0",
+      "test_mutant_prefix_free_never_compares_the_word_0",
+      "test_mutant_kraft_strict",
+      "test_mutant_kraft_one_too_many",
+      "rounded_down",
+      "test_mutant_shannon_length_rounded_down",
+      "test_mutant_shannon_length_one_more",
+      "test_wrong_fixture_numbers_are_noticed",
+      "test_empty_word_code_is_prefix_free_with_kraft_and_floor_equality",
+      "test_empty_word_code_is_ambiguous_on_streams",
+      "test_no_ambiguity_without_the_empty_word",
+      "test_collision_detector_is_not_vacuous"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2501,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs\",\n    \"sha256\": \"c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Tests for the source-coding check (DER-501, DER-502; Lean lean4/Computation/SourceCoding.lean). Ported from tests/test_check_source_coding.py, which tested scripts/check_source_coding.py at c4247148381623c7006717dd558b4b81ae74f9e1, plus tes\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"res\",\n    \"int_of\",\n    \"int\",\n    \"verdict\",\n    \"has_failure\",\n    \"by_level\",\n    \"ints\",\n    \"fixture\",\n    \"big\",\n    \"w\",\n    \"antichains\",\n    \"antichain_at\",\n    \"test_verdict\",\n    \"test_counts\",\n    \"test_counts_match_the_python_output\",\n    \"test_negative_cases_refused\",\n    \"test_fixture_numbers\",\n    \"test_prefix_free_sets_against_first_bit_split\",\n    \"test_kraft_at_level_four_by_first_bit_split\",\n    \"test_canonical_code_is_big_endian_blocks\",\n    \"test_canonical_code_on_infeasible_lengths_is_not_prefix_free\",\n    \"test_floor_in_fraction_form\",\n    \"test_shannon_length_small_table\",\n    \"run_with\",\n    \"allows_a_word_twice\",\n    \"test_mutant_prefix_free_allows_a_word_twice\",\n    \"ignores_the_empty_word\",\n    \"test_mutant_prefix_free_ignores_the_empty_word\",\n    \"never_compares_the_word_0\",\n    \"test_mutant_prefix_free_never_compares_the_word_0\",\n    \"test_mutant_kraft_strict\",\n    \"test_mutant_kraft_one_too_many\",\n    \"rounded_down\",\n    \"test_mutant_shannon_length_rounded_down\",\n    \"test_mutant_shannon_length_one_more\",\n    \"test_wrong_fixture_numbers_are_noticed\",\n    \"test_empty_word_code_is_prefix_free_with_kraft_and_floor_equality\",\n    \"test_empty_word_code_is_ambiguous_on_streams\",\n    \"test_no_ambiguity_without_the_empty_word\",\n    \"test_collision_detector_is_not_vacuous\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+          "sha256": "c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_1_checks); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Tests for the source-coding check (DER-501, DER-502; Lean lean4/Computation/SourceCoding.lean). Ported from tests/test_check_source_coding.py, which tested scripts/check_source_coding.py at c4247148381623c7006717dd558b4b81ae74f9e1, plus tes",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "res",
+          "int_of",
+          "int",
+          "verdict",
+          "has_failure",
+          "by_level",
+          "ints",
+          "fixture",
+          "big",
+          "w",
+          "antichains",
+          "antichain_at",
+          "test_verdict",
+          "test_counts",
+          "test_counts_match_the_python_output",
+          "test_negative_cases_refused",
+          "test_fixture_numbers",
+          "test_prefix_free_sets_against_first_bit_split",
+          "test_kraft_at_level_four_by_first_bit_split",
+          "test_canonical_code_is_big_endian_blocks",
+          "test_canonical_code_on_infeasible_lengths_is_not_prefix_free",
+          "test_floor_in_fraction_form",
+          "test_shannon_length_small_table",
+          "run_with",
+          "allows_a_word_twice",
+          "test_mutant_prefix_free_allows_a_word_twice",
+          "ignores_the_empty_word",
+          "test_mutant_prefix_free_ignores_the_empty_word",
+          "never_compares_the_word_0",
+          "test_mutant_prefix_free_never_compares_the_word_0",
+          "test_mutant_kraft_strict",
+          "test_mutant_kraft_one_too_many",
+          "rounded_down",
+          "test_mutant_shannon_length_rounded_down",
+          "test_mutant_shannon_length_one_more",
+          "test_wrong_fixture_numbers_are_noticed",
+          "test_empty_word_code_is_prefix_free_with_kraft_and_floor_equality",
+          "test_empty_word_code_is_ambiguous_on_streams",
+          "test_no_ambiguity_without_the_empty_word",
+          "test_collision_detector_is_not_vacuous"
+        ]
+      },
+      "sha256": "0e935ff7af663c67d7321a9abf08d52981b5eec3c648ce55afba6960c1f69204"
+    }
+  ],
+  "current_contract": "0e935ff7af663c67d7321a9abf08d52981b5eec3c648ce55afba6960c1f69204",
+  "current_scoring": "5d6d8e7d5a3fa142243d07929c592c442b97bcdaceae5ff6235a8b0ac833391e",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1481,
+      "original_paths": [
+        "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs\",\n    \"sha256\": \"c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=23, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=10, cognitive_upper_bound=15, max_nesting=3\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs\",\n      \"sha256\": \"c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 15,\n    \"file_max_ccn\": 10,\n    \"file_nloc\": 353,\n    \"max_nesting\": 3,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 23,\n    \"tests_total\": 23\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+          "sha256": "c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=23, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=10, cognitive_upper_bound=15, max_nesting=3"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs",
+            "sha256": "c004c11b5d5c8b72f5b97fb7a768e947f497b5e944fcf523f7d1861117f1d9e1"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 15,
+          "file_max_ccn": 10,
+          "file_nloc": 353,
+          "max_nesting": 3,
+          "tests_attributed_external": 0,
+          "tests_own": 23,
+          "tests_total": 23
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "5d6d8e7d5a3fa142243d07929c592c442b97bcdaceae5ff6235a8b0ac833391e"
+    }
+  ]
+}

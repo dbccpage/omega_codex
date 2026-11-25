@@ -1,0 +1,134 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+      "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:GaugeRigidity:CycleQuotient",
+    "symbols": [
+      "sumDiff",
+      "sumDiff_telescope",
+      "PeriodicPotential",
+      "closed_cycle_coboundary_zero",
+      "cycle_circulation_gauge_invariance",
+      "cycle_quotient_uniqueness"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean at sha256 c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+        "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991"
+      }
+    ]
+  },
+  "current_contract": "fad6310f8e568806f23aa354e1f16640b3d94d89836376424062dd339a93f9a7",
+  "current_scoring": "cebca65c66eb6cf25e264a46a32c1fdbb95b4462de3f4e3f894a8a136d5da521",
+  "contract_history": [
+    {
+      "sha256": "fad6310f8e568806f23aa354e1f16640b3d94d89836376424062dd339a93f9a7",
+      "bytes": 1327,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+          "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:GaugeRigidity:CycleQuotient",
+        "symbols": [
+          "sumDiff",
+          "sumDiff_telescope",
+          "PeriodicPotential",
+          "closed_cycle_coboundary_zero",
+          "cycle_circulation_gauge_invariance",
+          "cycle_quotient_uniqueness"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean at sha256 c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+            "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean\",\n    \"sha256\": \"c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:GaugeRigidity:CycleQuotient\",\n  \"symbols\": [\n    \"sumDiff\",\n    \"sumDiff_telescope\",\n    \"PeriodicPotential\",\n    \"closed_cycle_coboundary_zero\",\n    \"cycle_circulation_gauge_invariance\",\n    \"cycle_quotient_uniqueness\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean at sha256 c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean\",\n      \"sha256\": \"c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "cebca65c66eb6cf25e264a46a32c1fdbb95b4462de3f4e3f894a8a136d5da521",
+      "bytes": 1201,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+          "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L2",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 56,
+          "size_bytes": 1696,
+          "theorem_count": 4,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 6
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+            "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean\",\n    \"sha256\": \"c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L2\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 56,\n    \"size_bytes\": 1696,\n    \"theorem_count\": 4,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 6\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean\",\n      \"sha256\": \"c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean"
+      ]
+    }
+  ]
+}

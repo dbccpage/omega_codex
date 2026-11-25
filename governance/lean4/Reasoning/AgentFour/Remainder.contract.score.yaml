@@ -1,0 +1,186 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Reasoning/AgentFour/Remainder.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Reasoning/AgentFour/Remainder.lean",
+      "sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Remainder.lean",
+    "evidence": [
+      {
+        "path": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/Reasoning/AgentFour/Remainder.lean (197 lines, 8625 bytes): 18 theorems/lemmas, 11 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "singleton_fails_c0",
+      "total",
+      "sameProfile",
+      "total_matches_source",
+      "zero_scale_unconditional",
+      "duplicate_presentation",
+      "zero_middle",
+      "nat_beq_without_choice",
+      "left_projection_counterexample",
+      "Letter",
+      "rules",
+      "steps",
+      "Reach",
+      "normal_count_lost",
+      "patchOf",
+      "sectionValue",
+      "boundary",
+      "sameClass",
+      "pilot_exact_and_hidden",
+      "identifying_collision",
+      "support_size_floor",
+      "Prefix",
+      "readPrefix",
+      "maximal_op_prefix",
+      "severity_join",
+      "stable_key_tie",
+      "passesAt",
+      "scanned_bound",
+      "mertens_endpoints",
+      "excerpt",
+      "assignment_heading",
+      "literal_scorer_calls"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1711,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Remainder.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Remainder.lean\",\n    \"sha256\": \"84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:Reasoning/AgentFour/Remainder.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Remainder.lean\",\n      \"sha256\": \"84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/Reasoning/AgentFour/Remainder.lean (197 lines, 8625 bytes): 18 theorems/lemmas, 11 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"singleton_fails_c0\",\n    \"total\",\n    \"sameProfile\",\n    \"total_matches_source\",\n    \"zero_scale_unconditional\",\n    \"duplicate_presentation\",\n    \"zero_middle\",\n    \"nat_beq_without_choice\",\n    \"left_projection_counterexample\",\n    \"Letter\",\n    \"rules\",\n    \"steps\",\n    \"Reach\",\n    \"normal_count_lost\",\n    \"patchOf\",\n    \"sectionValue\",\n    \"boundary\",\n    \"sameClass\",\n    \"pilot_exact_and_hidden\",\n    \"identifying_collision\",\n    \"support_size_floor\",\n    \"Prefix\",\n    \"readPrefix\",\n    \"maximal_op_prefix\",\n    \"severity_join\",\n    \"stable_key_tie\",\n    \"passesAt\",\n    \"scanned_bound\",\n    \"mertens_endpoints\",\n    \"excerpt\",\n    \"assignment_heading\",\n    \"literal_scorer_calls\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Remainder.lean",
+          "sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:Reasoning/AgentFour/Remainder.lean",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Remainder.lean",
+            "sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/Reasoning/AgentFour/Remainder.lean (197 lines, 8625 bytes): 18 theorems/lemmas, 11 defs/abbrevs, 3 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "singleton_fails_c0",
+          "total",
+          "sameProfile",
+          "total_matches_source",
+          "zero_scale_unconditional",
+          "duplicate_presentation",
+          "zero_middle",
+          "nat_beq_without_choice",
+          "left_projection_counterexample",
+          "Letter",
+          "rules",
+          "steps",
+          "Reach",
+          "normal_count_lost",
+          "patchOf",
+          "sectionValue",
+          "boundary",
+          "sameClass",
+          "pilot_exact_and_hidden",
+          "identifying_collision",
+          "support_size_floor",
+          "Prefix",
+          "readPrefix",
+          "maximal_op_prefix",
+          "severity_join",
+          "stable_key_tie",
+          "passesAt",
+          "scanned_bound",
+          "mertens_endpoints",
+          "excerpt",
+          "assignment_heading",
+          "literal_scorer_calls"
+        ]
+      },
+      "sha256": "637bb9716ee7c3811b4d2e369cec626c220f25ed85c927a5e6ae5f984ef854c0"
+    }
+  ],
+  "current_contract": "637bb9716ee7c3811b4d2e369cec626c220f25ed85c927a5e6ae5f984ef854c0",
+  "current_scoring": "0e7426d13016e018dcee1c8710161e658c029d0f6a5edda88d9341a3063031bb",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1019,
+      "original_paths": [
+        "lean4/Reasoning/AgentFour/Remainder.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Reasoning/AgentFour/Remainder.lean\",\n    \"sha256\": \"84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Reasoning/AgentFour/Remainder.lean\",\n      \"sha256\": \"84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 11,\n    \"line_count\": 197,\n    \"size_bytes\": 8625,\n    \"sorry_count\": 0,\n    \"struct_count\": 3,\n    \"theorem_count\": 18\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Reasoning/AgentFour/Remainder.lean",
+          "sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Reasoning/AgentFour/Remainder.lean",
+            "sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 11,
+          "line_count": 197,
+          "size_bytes": 8625,
+          "sorry_count": 0,
+          "struct_count": 3,
+          "theorem_count": 18
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0e7426d13016e018dcee1c8710161e658c029d0f6a5edda88d9341a3063031bb"
+    }
+  ]
+}

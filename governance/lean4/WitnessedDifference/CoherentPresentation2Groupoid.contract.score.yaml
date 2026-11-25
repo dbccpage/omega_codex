@@ -1,0 +1,172 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+  "assurance": "Append-only assessment; historical records remain historical and are not promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+      "sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CoherentPresentation2Groupoid.lean",
+    "evidence": [
+      {
+        "path": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+        "sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean (475 lines, 23629 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Coherent2Groupoid",
+      "whiskerL",
+      "whiskerR",
+      "hloop",
+      "whiskerL_id2",
+      "whiskerR_id2",
+      "whiskerL_vcomp",
+      "whiskerR_vcomp",
+      "hcomp_eq_whiskerR_whiskerL",
+      "hcomp_eq_whiskerL_whiskerR",
+      "whisker_exchange",
+      "whiskerL_id1_conj",
+      "whiskerR_id1_conj",
+      "whiskerL_id1_eq_whiskerR_id1",
+      "hcomp_id1_eq_conj_vcomp",
+      "eckmann_hilton_hcomp_eq_vcomp",
+      "eckmann_hilton_hcomp_comm",
+      "eckmann_hilton_vcomp_comm",
+      "int2Groupoid",
+      "int2Groupoid_non_subsingleton_loops",
+      "common_unit_interchange_forces_comm",
+      "nonAbelianInterchange_refuted",
+      "pres2Groupoid",
+      "pres2Groupoid_strict_1cells_and_nontrivial_1loops",
+      "pres2Groupoid_eckmann_hilton"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1817,
+      "original_paths": [
+        "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean\",\n    \"sha256\": \"6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:WitnessedDifference/CoherentPresentation2Groupoid.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean\",\n      \"sha256\": \"6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean (475 lines, 23629 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Coherent2Groupoid\",\n    \"whiskerL\",\n    \"whiskerR\",\n    \"hloop\",\n    \"whiskerL_id2\",\n    \"whiskerR_id2\",\n    \"whiskerL_vcomp\",\n    \"whiskerR_vcomp\",\n    \"hcomp_eq_whiskerR_whiskerL\",\n    \"hcomp_eq_whiskerL_whiskerR\",\n    \"whisker_exchange\",\n    \"whiskerL_id1_conj\",\n    \"whiskerR_id1_conj\",\n    \"whiskerL_id1_eq_whiskerR_id1\",\n    \"hcomp_id1_eq_conj_vcomp\",\n    \"eckmann_hilton_hcomp_eq_vcomp\",\n    \"eckmann_hilton_hcomp_comm\",\n    \"eckmann_hilton_vcomp_comm\",\n    \"int2Groupoid\",\n    \"int2Groupoid_non_subsingleton_loops\",\n    \"common_unit_interchange_forces_comm\",\n    \"nonAbelianInterchange_refuted\",\n    \"pres2Groupoid\",\n    \"pres2Groupoid_strict_1cells_and_nontrivial_1loops\",\n    \"pres2Groupoid_eckmann_hilton\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+          "sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is present; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:WitnessedDifference/CoherentPresentation2Groupoid.lean",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+            "sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean (475 lines, 23629 bytes): 19 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming lake build verification."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Coherent2Groupoid",
+          "whiskerL",
+          "whiskerR",
+          "hloop",
+          "whiskerL_id2",
+          "whiskerR_id2",
+          "whiskerL_vcomp",
+          "whiskerR_vcomp",
+          "hcomp_eq_whiskerR_whiskerL",
+          "hcomp_eq_whiskerL_whiskerR",
+          "whisker_exchange",
+          "whiskerL_id1_conj",
+          "whiskerR_id1_conj",
+          "whiskerL_id1_eq_whiskerR_id1",
+          "hcomp_id1_eq_conj_vcomp",
+          "eckmann_hilton_hcomp_eq_vcomp",
+          "eckmann_hilton_hcomp_comm",
+          "eckmann_hilton_vcomp_comm",
+          "int2Groupoid",
+          "int2Groupoid_non_subsingleton_loops",
+          "common_unit_interchange_forces_comm",
+          "nonAbelianInterchange_refuted",
+          "pres2Groupoid",
+          "pres2Groupoid_strict_1cells_and_nontrivial_1loops",
+          "pres2Groupoid_eckmann_hilton"
+        ]
+      },
+      "sha256": "520e9a36c4ebd59bca5a245babaf1953515d915f24fa122399709b069fa08f52"
+    }
+  ],
+  "current_contract": "520e9a36c4ebd59bca5a245babaf1953515d915f24fa122399709b069fa08f52",
+  "current_scoring": "622705b0a3dd2216410efcfc8f3c55b96b536a9b9a29e2ebdf4c8e16df72754d",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1059,
+      "original_paths": [
+        "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean\",\n    \"sha256\": \"6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean\",\n      \"sha256\": \"6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 475,\n    \"size_bytes\": 23629,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 19\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+          "sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/WitnessedDifference/CoherentPresentation2Groupoid.lean",
+            "sha256": "6d5bc6e1ca1029a06663aee65b8dd20bd8cbf303d19da5d6f462f59f9748db27"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 475,
+          "size_bytes": 23629,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 19
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "622705b0a3dd2216410efcfc8f3c55b96b536a9b9a29e2ebdf4c8e16df72754d"
+    }
+  ]
+}

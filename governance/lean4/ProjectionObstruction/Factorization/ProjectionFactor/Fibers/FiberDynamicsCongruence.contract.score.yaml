@@ -1,0 +1,184 @@
+{
+  "schema_version": "tfqm.contract-score.v1",
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+  "contract": {
+    "schema_id": "tfqm.source-contract.v1",
+    "AuthorityEffect": "None",
+    "artifact": {
+      "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+      "sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f",
+      "language": "Lean 4"
+    },
+    "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:ProjectionFactor:Fibers:FiberDynamicsCongruence",
+    "symbols": [
+      "InvariantCongruent",
+      "FiberDynamicsCongruent",
+      "fiber_dynamics_congruent_iff",
+      "fiberSetoid",
+      "projectedFactor",
+      "projectedFactor_classOf",
+      "projectedFactor_requires_congruence",
+      "projectedFactor_exists_iff",
+      "section_points_separate",
+      "section_restriction_always",
+      "DynProv",
+      "fstBool",
+      "sectionFalse",
+      "boolSplit",
+      "toggleHidden",
+      "toggleDyn",
+      "toggle_preserves_p",
+      "toggle_hidden_congruent",
+      "toggle_hidden_descends",
+      "idDyn",
+      "id_congruent",
+      "toggle_leaves_false_section",
+      "id_stays_false_section",
+      "cong_independent_of_section_image",
+      "leakHidden",
+      "leakDyn",
+      "same_fiber_ff_ft",
+      "leak_splits_fiber",
+      "leak_not_congruent",
+      "leak_no_factor",
+      "section_check_insufficient"
+    ],
+    "owned_invariants": [
+      "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean at sha256 263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f.",
+      "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+    ],
+    "boundaries": [
+      "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+      "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+    ],
+    "evidence": [
+      {
+        "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+        "sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f"
+      }
+    ]
+  },
+  "current_contract": "93e46df25dd434907fb7d1f5642f81c2ae7f88164cf888fd57e909e08791d031",
+  "current_scoring": "bb38692c347ef266aa74c1f21c0252c6ba9ce9c245494a9bcea3e7bb4fe13fe5",
+  "contract_history": [
+    {
+      "sha256": "93e46df25dd434907fb7d1f5642f81c2ae7f88164cf888fd57e909e08791d031",
+      "bytes": 2088,
+      "record": {
+        "schema_id": "tfqm.source-contract.v1",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+          "sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f",
+          "language": "Lean 4"
+        },
+        "contract_urn": "urn:tfqm:lean4:ProjectionObstruction:Factorization:ProjectionFactor:Fibers:FiberDynamicsCongruence",
+        "symbols": [
+          "InvariantCongruent",
+          "FiberDynamicsCongruent",
+          "fiber_dynamics_congruent_iff",
+          "fiberSetoid",
+          "projectedFactor",
+          "projectedFactor_classOf",
+          "projectedFactor_requires_congruence",
+          "projectedFactor_exists_iff",
+          "section_points_separate",
+          "section_restriction_always",
+          "DynProv",
+          "fstBool",
+          "sectionFalse",
+          "boolSplit",
+          "toggleHidden",
+          "toggleDyn",
+          "toggle_preserves_p",
+          "toggle_hidden_congruent",
+          "toggle_hidden_descends",
+          "idDyn",
+          "id_congruent",
+          "toggle_leaves_false_section",
+          "id_stays_false_section",
+          "cong_independent_of_section_image",
+          "leakHidden",
+          "leakDyn",
+          "same_fiber_ff_ft",
+          "leak_splits_fiber",
+          "leak_not_congruent",
+          "leak_no_factor",
+          "section_check_insufficient"
+        ],
+        "owned_invariants": [
+          "Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean at sha256 263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f.",
+          "AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed."
+        ],
+        "boundaries": [
+          "Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.",
+          "No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts."
+        ],
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+            "sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean\",\n    \"sha256\": \"263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f\",\n    \"language\": \"Lean 4\"\n  },\n  \"contract_urn\": \"urn:tfqm:lean4:ProjectionObstruction:Factorization:ProjectionFactor:Fibers:FiberDynamicsCongruence\",\n  \"symbols\": [\n    \"InvariantCongruent\",\n    \"FiberDynamicsCongruent\",\n    \"fiber_dynamics_congruent_iff\",\n    \"fiberSetoid\",\n    \"projectedFactor\",\n    \"projectedFactor_classOf\",\n    \"projectedFactor_requires_congruence\",\n    \"projectedFactor_exists_iff\",\n    \"section_points_separate\",\n    \"section_restriction_always\",\n    \"DynProv\",\n    \"fstBool\",\n    \"sectionFalse\",\n    \"boolSplit\",\n    \"toggleHidden\",\n    \"toggleDyn\",\n    \"toggle_preserves_p\",\n    \"toggle_hidden_congruent\",\n    \"toggle_hidden_descends\",\n    \"idDyn\",\n    \"id_congruent\",\n    \"toggle_leaves_false_section\",\n    \"id_stays_false_section\",\n    \"cong_independent_of_section_image\",\n    \"leakHidden\",\n    \"leakDyn\",\n    \"same_fiber_ff_ft\",\n    \"leak_splits_fiber\",\n    \"leak_not_congruent\",\n    \"leak_no_factor\",\n    \"section_check_insufficient\"\n  ],\n  \"owned_invariants\": [\n    \"Source identity and static declaration census bound to lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean at sha256 263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f.\",\n    \"AuthorityEffect is None; only literal Lean 4 declarations observed in the source file are listed.\"\n  ],\n  \"boundaries\": [\n    \"Static scan only (theorem/sorry/axiom/line census); no current-SHA lake build execution receipt is claimed.\",\n    \"No mathematical, physical, or DAG-status promotion is inferred from syntax or declaration counts.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean\",\n      \"sha256\": \"263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean"
+      ]
+    }
+  ],
+  "scoring_history": [
+    {
+      "sha256": "bb38692c347ef266aa74c1f21c0252c6ba9ce9c245494a9bcea3e7bb4fe13fe5",
+      "bytes": 1272,
+      "record": {
+        "schema_version": "2.0.0",
+        "AuthorityEffect": "None",
+        "artifact": {
+          "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+          "sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f",
+          "language": "Lean 4"
+        },
+        "profile": "Symbolic/Formal",
+        "level": "L3",
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "B"
+        },
+        "composite_grade": null,
+        "score_token": null,
+        "is_complete": false,
+        "grade_ceiling": "C",
+        "evaluation_timestamp": "2026-11-24T14:33:38+00:00",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "assessment_status": "incomplete_unassessed_g4",
+        "basis": "No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.",
+        "metrics": {
+          "line_count": 263,
+          "size_bytes": 8888,
+          "theorem_count": 18,
+          "sorry_count": 0,
+          "axiom_count": 0,
+          "symbol_count": 31
+        },
+        "evidence": [
+          {
+            "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean",
+            "sha256": "263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f"
+          }
+        ]
+      },
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean\",\n    \"sha256\": \"263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f\",\n    \"language\": \"Lean 4\"\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"level\": \"L3\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"B\"\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-11-24T14:33:38+00:00\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"assessment_status\": \"incomplete_unassessed_g4\",\n  \"basis\": \"No current-SHA lake build execution receipt; Gate G4 remains unassessed per SCORING.md section 1.4.\",\n  \"metrics\": {\n    \"line_count\": 263,\n    \"size_bytes\": 8888,\n    \"theorem_count\": 18,\n    \"sorry_count\": 0,\n    \"axiom_count\": 0,\n    \"symbol_count\": 31\n  },\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean\",\n      \"sha256\": \"263c27bcbaaa1c5816c0f80315e6296804e048b1562e46731e2196fb3765a79f\"\n    }\n  ]\n}\n",
+      "original_paths": [
+        "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/FiberDynamicsCongruence.lean"
+      ]
+    }
+  ]
+}

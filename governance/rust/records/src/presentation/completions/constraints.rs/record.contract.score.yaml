@@ -1,0 +1,167 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/presentation/completions/constraints.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/presentation/completions/constraints.rs",
+      "sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96"
+    },
+    "boundaries": [
+      "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+      "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+    ],
+    "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-completions-constraints.rs",
+    "owned_invariants": [
+      "Companion binds exact repository-relative source path and live SHA-256 digest.",
+      "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+    ],
+    "purpose": "Finite constraint networks: restriction, gluing, augmentation and exact enumeration (DER-66, TFQ-0656). DER-66 / TFQ-0656 WitnessedDifference.FiniteConstraintRepresentation Lean: `Network`, `F...",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Value",
+      "Family",
+      "Network",
+      "indicator",
+      "cartesian",
+      "choices",
+      "projected",
+      "joined_projections",
+      "spurious_rows",
+      "auxiliary",
+      "rename_preserves",
+      "new",
+      "n_vars",
+      "n_constraints",
+      "domain",
+      "relations",
+      "check_assignment",
+      "check_family",
+      "restrict",
+      "global",
+      "local",
+      "compatible",
+      "first_cover",
+      "check_cover",
+      "glue",
+      "zero_defect",
+      "augment",
+      "augmented_cover",
+      "find_global",
+      "find_certificate",
+      "project_row"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1633,
+      "original_paths": [
+        "code/rust/src/presentation/completions/constraints.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/completions/constraints.rs\",\n    \"sha256\": \"f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96\"\n  },\n  \"boundaries\": [\n    \"Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.\",\n    \"AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority.\"\n  ],\n  \"contract_urn\": \"urn:omega:source:presentation:code-rust-src-presentation-completions-constraints.rs\",\n  \"owned_invariants\": [\n    \"Companion binds exact repository-relative source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; no unverified runtime or formal proof claims are asserted.\"\n  ],\n  \"purpose\": \"Finite constraint networks: restriction, gluing, augmentation and exact enumeration (DER-66, TFQ-0656). DER-66 / TFQ-0656 WitnessedDifference.FiniteConstraintRepresentation Lean: `Network`, `F...\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Value\",\n    \"Family\",\n    \"Network\",\n    \"indicator\",\n    \"cartesian\",\n    \"choices\",\n    \"projected\",\n    \"joined_projections\",\n    \"spurious_rows\",\n    \"auxiliary\",\n    \"rename_preserves\",\n    \"new\",\n    \"n_vars\",\n    \"n_constraints\",\n    \"domain\",\n    \"relations\",\n    \"check_assignment\",\n    \"check_family\",\n    \"restrict\",\n    \"global\",\n    \"local\",\n    \"compatible\",\n    \"first_cover\",\n    \"check_cover\",\n    \"glue\",\n    \"zero_defect\",\n    \"augment\",\n    \"augmented_cover\",\n    \"find_global\",\n    \"find_certificate\",\n    \"project_row\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/completions/constraints.rs",
+          "sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96"
+        },
+        "boundaries": [
+          "Static source contract and M1 metric binding only; no cargo test or mutation campaign executed by M3 scorer.",
+          "AuthorityEffect is None; companion records structural and metric observations without promoting release or mathematical authority."
+        ],
+        "contract_urn": "urn:omega:source:presentation:code-rust-src-presentation-completions-constraints.rs",
+        "owned_invariants": [
+          "Companion binds exact repository-relative source path and live SHA-256 digest.",
+          "AuthorityEffect is None; no unverified runtime or formal proof claims are asserted."
+        ],
+        "purpose": "Finite constraint networks: restriction, gluing, augmentation and exact enumeration (DER-66, TFQ-0656). DER-66 / TFQ-0656 WitnessedDifference.FiniteConstraintRepresentation Lean: `Network`, `F...",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Value",
+          "Family",
+          "Network",
+          "indicator",
+          "cartesian",
+          "choices",
+          "projected",
+          "joined_projections",
+          "spurious_rows",
+          "auxiliary",
+          "rename_preserves",
+          "new",
+          "n_vars",
+          "n_constraints",
+          "domain",
+          "relations",
+          "check_assignment",
+          "check_family",
+          "restrict",
+          "global",
+          "local",
+          "compatible",
+          "first_cover",
+          "check_cover",
+          "glue",
+          "zero_defect",
+          "augment",
+          "augmented_cover",
+          "find_global",
+          "find_certificate",
+          "project_row"
+        ]
+      },
+      "sha256": "b67e1a9261f9d43a1152887f5718a9ec9795d63363e5055cab7e9ddcbd4f70d7"
+    }
+  ],
+  "current_contract": "b67e1a9261f9d43a1152887f5718a9ec9795d63363e5055cab7e9ddcbd4f70d7",
+  "current_scoring": "49089322ef1fda25fc1d3346277e39776e8b8d894615be27e85992cacfea3239",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1251,
+      "original_paths": [
+        "code/rust/src/presentation/completions/constraints.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/presentation/completions/constraints.rs\",\n    \"sha256\": \"f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96\"\n  },\n  \"basis\": {\n    \"G1\": \"Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.\",\n    \"G2\": \"Non-numeric structural/protocol logic using typed Rust/Python data representations.\",\n    \"G3\": \"Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.\",\n    \"G4\": \"M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.\",\n    \"G5\": \"SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=79, max_nesting=5 -> E.\"\n  },\n  \"composite_grade\": \"E\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"E\",\n    \"G5\": \"E\"\n  },\n  \"grade_ceiling\": \"E\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3E\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/presentation/completions/constraints.rs",
+          "sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96"
+        },
+        "basis": {
+          "G1": "Module header documentation and declared symbol/test surface align with file identity and AuthorityEffect None.",
+          "G2": "Non-numeric structural/protocol logic using typed Rust/Python data representations.",
+          "G3": "Static safety scan reports prod_unwrap_count=0, prod_panic_count=0, prod_unsafe_count=0.",
+          "G4": "M1 test count sum (own + attributed external) is 0 and no runtime/mutation receipt is bound.",
+          "G5": "SCORING.md s3.5 ceilings on M1 metrics: file_max_ccn=7, cognitive_upper_bound=79, max_nesting=5 -> E."
+        },
+        "composite_grade": "E",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "E",
+          "G5": "E"
+        },
+        "grade_ceiling": "E",
+        "is_complete": true,
+        "level": "L3",
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3E"
+      },
+      "sha256": "49089322ef1fda25fc1d3346277e39776e8b8d894615be27e85992cacfea3239"
+    }
+  ]
+}

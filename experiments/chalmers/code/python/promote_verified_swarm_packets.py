@@ -29,7 +29,8 @@ from typing import Sequence
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from run_chalmers_derivation_swarm import (  # noqa: E402
-    DEFAULT_WAVE1_BUNDLE_RELPATH,
+    DEFAULT_SWARM_BUNDLE_RELPATHS,
+    HISTORICAL_PROPOSAL_PACKET_ID_MAP,
     JsonObject,
     SecretGuard,
     as_dict,
@@ -399,15 +400,22 @@ def load_verified_payloads(
     packet_filter: frozenset[str] | None,
     bundle_path: Path | None = None,
 ) -> tuple[str, tuple[VerifiedPacketPayload, ...]]:
-    effective_bundle = bundle_path
-    if effective_bundle is None:
-        default_bundle = repo_root / DEFAULT_WAVE1_BUNDLE_RELPATH
-        if default_bundle.is_file():
-            effective_bundle = default_bundle
-    ok, errs = verify_swarm_receipt(
-        receipt_path, repo_root, guard, bundle_path=effective_bundle
+    bundles = (
+        [bundle_path]
+        if bundle_path is not None
+        else [
+            repo_root / rel
+            for rel in DEFAULT_SWARM_BUNDLE_RELPATHS
+            if (repo_root / rel).is_file()
+        ]
     )
-    bundle_members = load_tar_gz_bundle(effective_bundle)
+    ok, errs = verify_swarm_receipt(
+        receipt_path, repo_root, guard, bundle_path=bundle_path
+    )
+    bundle_members: dict[str, bytes] = {}
+    for bundle in bundles:
+        members = load_tar_gz_bundle(bundle)
+        bundle_members.update(members)
     if not ok:
         joined = "\n  ".join(errs)
         raise RuntimeError(
@@ -446,7 +454,7 @@ def load_verified_payloads(
 
         final_idx = pkt.get("final_attempt_index")
         attempts = pkt.get("attempts")
-        if not isinstance(final_idx, int) or not isinstance(attempts, list):
+        if type(final_idx) is not int or not isinstance(attempts, list):
             raise RuntimeError(f"{pid}: malformed final_attempt_index or attempts")
 
         chosen_attempt: dict[str, object] | None = None
@@ -480,6 +488,15 @@ def load_verified_payloads(
         proposal, schema_err = validate_proposal_schema(raw_text)
         if proposal is None:
             raise RuntimeError(f"{pid}: proposal schema invalid: {schema_err}")
+        expected_prop_pid = HISTORICAL_PROPOSAL_PACKET_ID_MAP.get(
+            (campaign, pid, expected_sha),
+            pid,
+        )
+        if proposal.get("packet_id") != expected_prop_pid:
+            raise RuntimeError(
+                f"{pid}: proposal packet_id mismatch "
+                f"(expected {expected_prop_pid!r}, got {proposal.get('packet_id')!r})"
+            )
 
         raw_claims = proposal.get("claim_ids")
         claims = (
@@ -684,10 +701,7 @@ def verify_planned_artifacts(
     for art in planned:
         label = art.dest_path.name
         if art.kind == "lean" and not skip_lean_recheck:
-            declared_imports, _body = split_lean_imports_and_body(art.content_lf)
-            merged_allowed = tuple(
-                dict.fromkeys([*allowed_imports, *(m for m in declared_imports if m == "ChalmersCore")])
-            )
+            merged_allowed = tuple(dict.fromkeys(allowed_imports))
             ok, _census, diag = check_lean4_module(
                 lean_source=art.content_lf,
                 theorem_names=art.lean_theorems_to_check,
@@ -786,6 +800,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         help="Optional comma-separated subset of packet_ids to promote.",
     )
     parser.add_argument(
+        "--bundle",
+        type=Path,
+        default=None,
+        help="Optional explicit tar.gz swarm runs bundle path.",
+    )
+    parser.add_argument(
         "--allowed-imports",
         type=str,
         default="Init",
@@ -865,6 +885,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     )
 
     try:
+        bundle_path = (
+            None
+            if args.bundle is None
+            else (args.bundle if args.bundle.is_absolute() else repo_root / args.bundle).resolve()
+        )
         campaign, payloads = load_verified_payloads(
             receipt_path=receipt_path,
             repo_root=repo_root,
@@ -872,6 +897,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             allow_replay=args.allow_replay,
             require_all_verified=args.require_all_verified,
             packet_filter=packet_filter,
+            bundle_path=bundle_path,
         )
         planned = build_promotion_plan(
             campaign=campaign,

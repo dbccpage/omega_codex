@@ -1,0 +1,190 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/tests/port/po/mutation.rs",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/tests/port/po/mutation.rs",
+      "sha256": "3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424"
+    },
+    "boundaries": [
+      "Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.",
+      "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+    ],
+    "contract_urn": "urn:omega-codex:source:code/rust/tests/port/po/mutation.rs",
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Ports of tests/mutation/test_adversarial_caqd_budget_and_refusal.py, test_adversarial_certificate_tampering.py, test_adversarial_simplicial_mutations.py, test_gauge_selection_mutation.py, the non-float parts of test_adversarial_float_firewa",
+    "role": "test or verification harness",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "adversarial_caqd_mutations",
+      "caqd_cluster_validation_and_adapt",
+      "tamper_cases",
+      "adversarial_certificate_tampering",
+      "projection_obstruction_unfilled_triangle_values",
+      "solver_refusals",
+      "adversarial_simplicial_mutations",
+      "laplacian_symmetry_tetrahedron",
+      "finite_poset_adversarial_validation",
+      "prime002_self_authorization_and_budget",
+      "higher_cell_projector_invariants",
+      "relational_spacetime_tetrahedron_bones_and_friction",
+      "rational_matrix_shape_refusals",
+      "gs000_quadratic_fails_homogeneity",
+      "gs000_linf_fails_disjoint_additivity",
+      "gs000_cross_coupling_fails_disjoint_additivity",
+      "gs000_asymmetric_weights_fail_permutation_symmetry",
+      "gs000_signed_form_fails_positivity",
+      "gs000_refusals",
+      "gs000_l1_passes_all_probes",
+      "mat",
+      "gs001_perturbed_weights_on_cycle_generator_fail",
+      "gs001_dilation_and_shear_fail",
+      "gs001_column_condition_is_not_isometry",
+      "gs001_order_reversal_refusals_and_contraction",
+      "gs001_shape_and_weight_refusals",
+      "rotate",
+      "gs002_pythagorean_rotation_invariance",
+      "gs002_shear_and_dilation_change_value",
+      "gs002_reversal_closed_loop_and_weight_scaling",
+      "gs002_refusals",
+      "gs003_l1_l2_separation_gap",
+      "gs003_trace_distance_metric_checks",
+      "gs003_refusals"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2459,
+      "original_paths": [
+        "code/rust/tests/port/po/mutation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/port/po/mutation.rs\",\n    \"sha256\": \"3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424\"\n  },\n  \"boundaries\": [\n    \"Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.\",\n    \"AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority.\"\n  ],\n  \"contract_urn\": \"urn:omega-codex:source:code/rust/tests/port/po/mutation.rs\",\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Ports of tests/mutation/test_adversarial_caqd_budget_and_refusal.py, test_adversarial_certificate_tampering.py, test_adversarial_simplicial_mutations.py, test_gauge_selection_mutation.py, the non-float parts of test_adversarial_float_firewa\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"adversarial_caqd_mutations\",\n    \"caqd_cluster_validation_and_adapt\",\n    \"tamper_cases\",\n    \"adversarial_certificate_tampering\",\n    \"projection_obstruction_unfilled_triangle_values\",\n    \"solver_refusals\",\n    \"adversarial_simplicial_mutations\",\n    \"laplacian_symmetry_tetrahedron\",\n    \"finite_poset_adversarial_validation\",\n    \"prime002_self_authorization_and_budget\",\n    \"higher_cell_projector_invariants\",\n    \"relational_spacetime_tetrahedron_bones_and_friction\",\n    \"rational_matrix_shape_refusals\",\n    \"gs000_quadratic_fails_homogeneity\",\n    \"gs000_linf_fails_disjoint_additivity\",\n    \"gs000_cross_coupling_fails_disjoint_additivity\",\n    \"gs000_asymmetric_weights_fail_permutation_symmetry\",\n    \"gs000_signed_form_fails_positivity\",\n    \"gs000_refusals\",\n    \"gs000_l1_passes_all_probes\",\n    \"mat\",\n    \"gs001_perturbed_weights_on_cycle_generator_fail\",\n    \"gs001_dilation_and_shear_fail\",\n    \"gs001_column_condition_is_not_isometry\",\n    \"gs001_order_reversal_refusals_and_contraction\",\n    \"gs001_shape_and_weight_refusals\",\n    \"rotate\",\n    \"gs002_pythagorean_rotation_invariance\",\n    \"gs002_shear_and_dilation_change_value\",\n    \"gs002_reversal_closed_loop_and_weight_scaling\",\n    \"gs002_refusals\",\n    \"gs003_l1_l2_separation_gap\",\n    \"gs003_trace_distance_metric_checks\",\n    \"gs003_refusals\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/port/po/mutation.rs",
+          "sha256": "3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424"
+        },
+        "boundaries": [
+          "Static M1 complexity/safety/test extraction only (shard=shard_7_tests_tools_root); no live mutation campaign receipt.",
+          "AuthorityEffect is None; companion records source identity and gate assessment without promoting runtime authority."
+        ],
+        "contract_urn": "urn:omega-codex:source:code/rust/tests/port/po/mutation.rs",
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Ports of tests/mutation/test_adversarial_caqd_budget_and_refusal.py, test_adversarial_certificate_tampering.py, test_adversarial_simplicial_mutations.py, test_gauge_selection_mutation.py, the non-float parts of test_adversarial_float_firewa",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "adversarial_caqd_mutations",
+          "caqd_cluster_validation_and_adapt",
+          "tamper_cases",
+          "adversarial_certificate_tampering",
+          "projection_obstruction_unfilled_triangle_values",
+          "solver_refusals",
+          "adversarial_simplicial_mutations",
+          "laplacian_symmetry_tetrahedron",
+          "finite_poset_adversarial_validation",
+          "prime002_self_authorization_and_budget",
+          "higher_cell_projector_invariants",
+          "relational_spacetime_tetrahedron_bones_and_friction",
+          "rational_matrix_shape_refusals",
+          "gs000_quadratic_fails_homogeneity",
+          "gs000_linf_fails_disjoint_additivity",
+          "gs000_cross_coupling_fails_disjoint_additivity",
+          "gs000_asymmetric_weights_fail_permutation_symmetry",
+          "gs000_signed_form_fails_positivity",
+          "gs000_refusals",
+          "gs000_l1_passes_all_probes",
+          "mat",
+          "gs001_perturbed_weights_on_cycle_generator_fail",
+          "gs001_dilation_and_shear_fail",
+          "gs001_column_condition_is_not_isometry",
+          "gs001_order_reversal_refusals_and_contraction",
+          "gs001_shape_and_weight_refusals",
+          "rotate",
+          "gs002_pythagorean_rotation_invariance",
+          "gs002_shear_and_dilation_change_value",
+          "gs002_reversal_closed_loop_and_weight_scaling",
+          "gs002_refusals",
+          "gs003_l1_l2_separation_gap",
+          "gs003_trace_distance_metric_checks",
+          "gs003_refusals"
+        ]
+      },
+      "sha256": "b78a28dd7ee79bd49339bc3a8f82f2dcc44370e5db4339202181f9e46a7aec54"
+    }
+  ],
+  "current_contract": "b78a28dd7ee79bd49339bc3a8f82f2dcc44370e5db4339202181f9e46a7aec54",
+  "current_scoring": "0b94220313f9125a67fc9c88e767e053e1ed5c01162d740cc3d22d5dec51313b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1417,
+      "original_paths": [
+        "code/rust/tests/port/po/mutation.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/tests/port/po/mutation.rs\",\n    \"sha256\": \"3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424\"\n  },\n  \"basis\": {\n    \"G1\": \"module_doc present and symbols mapped\",\n    \"G2\": \"declared profile Exact static inspection\",\n    \"G3\": \"zero production unwrap/panic/unsafe/todo hits in static scan\",\n    \"G4\": \"own_tests=31, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)\",\n    \"G5\": \"SCORING.md §3.5 ceilings on file_max_ccn=3, cognitive_upper_bound=0, max_nesting=1\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T14:35:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/tests/port/po/mutation.rs\",\n      \"sha256\": \"3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 0,\n    \"file_max_ccn\": 3,\n    \"file_nloc\": 353,\n    \"max_nesting\": 1,\n    \"tests_attributed_external\": 0,\n    \"tests_own\": 31,\n    \"tests_total\": 31\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/tests/port/po/mutation.rs",
+          "sha256": "3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424"
+        },
+        "basis": {
+          "G1": "module_doc present and symbols mapped",
+          "G2": "declared profile Exact static inspection",
+          "G3": "zero production unwrap/panic/unsafe/todo hits in static scan",
+          "G4": "own_tests=31, attributed_external_tests=0; no file-bound mutation campaign receipt (capped at D)",
+          "G5": "SCORING.md §3.5 ceilings on file_max_ccn=3, cognitive_upper_bound=0, max_nesting=1"
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-24T14:35:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/tests/port/po/mutation.rs",
+            "sha256": "3e1c3e1d2e8321329fb77367e7dc2ffbf7ea715650c2298b19a28d6f573c6424"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "A"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "metrics": {
+          "cognitive_upper_bound": 0,
+          "file_max_ccn": 3,
+          "file_nloc": 353,
+          "max_nesting": 1,
+          "tests_attributed_external": 0,
+          "tests_own": 31,
+          "tests_total": 31
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "0b94220313f9125a67fc9c88e767e053e1ed5c01162d740cc3d22d5dec51313b"
+    }
+  ]
+}
