@@ -5,17 +5,20 @@ from __future__ import annotations
 import ast
 import importlib.util
 import json
-from pathlib import Path
 import re
 import subprocess
 import sys
+from pathlib import Path
 from typing import Any
 
 import lizard
 import mccabe
 import pytest
-
-from audit_lib.dag_validators import EXPECTED_DAG_COUNTS, validate_dag_audit_manifest, validate_dag_master_extract
+from audit_lib.dag_validators import (
+    EXPECTED_DAG_COUNTS,
+    validate_dag_audit_manifest,
+    validate_dag_master_extract,
+)
 from audit_lib.governance_validators import (
     validate_companion_document,
     verify_domain_yamls_in_code,
@@ -27,7 +30,11 @@ from audit_lib.inventory_validators import (
     validate_inventory_enumeration,
 )
 from audit_lib.yaml_fastload import sha256_file
-from tests_e2e.conftest import expected_lean_record_rel, expected_rust_record_rel, require_deliverable
+from tests_e2e.conftest import (
+    expected_lean_record_rel,
+    expected_rust_record_rel,
+    require_deliverable,
+)
 
 
 @pytest.mark.tier4
@@ -248,17 +255,22 @@ def test_t4_06_test_isolation_and_silent_skip_meta_audit(repo_root: Path) -> Non
 
         # Check zero sys.path mutations
         for node in ast.walk(tree):
-            if isinstance(node, ast.Attribute) and isinstance(node.value, ast.Attribute):
-                if (
-                    isinstance(node.value.value, ast.Name)
-                    and node.value.value.id == "sys"
-                    and node.value.attr == "path"
-                ):
-                    raise AssertionError(f"sys.path hack found in {py_file}:L{node.lineno}")
-            if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute):
-                if isinstance(node.func.value, ast.Name) and node.func.value.id == "pytest":
-                    if node.func.attr in ("skip", "xfail"):
-                        raise AssertionError(f"Silent skip/xfail call in {py_file}:L{node.lineno}")
+            if (
+                isinstance(node, ast.Attribute)
+                and isinstance(node.value, ast.Attribute)
+                and isinstance(node.value.value, ast.Name)
+                and node.value.value.id == "sys"
+                and node.value.attr == "path"
+            ):
+                raise AssertionError(f"sys.path hack found in {py_file}:L{node.lineno}")
+            if (
+                isinstance(node, ast.Call)
+                and isinstance(node.func, ast.Attribute)
+                and isinstance(node.func.value, ast.Name)
+                and node.func.value.id == "pytest"
+                and node.func.attr in ("skip", "xfail")
+            ):
+                raise AssertionError(f"Silent skip/xfail call in {py_file}:L{node.lineno}")
 
         # Zero bare early `return` in test functions (including nested and async test functions)
         if py_file.parent.name in ("tests_e2e", "selftests") and py_file.name.startswith("test_"):
@@ -271,8 +283,9 @@ def test_t4_06_test_isolation_and_silent_skip_meta_audit(repo_root: Path) -> Non
         # Zero `assert` statements in audit_lib runtime validators
         if py_file.parent.name == "audit_lib":
             for node in ast.walk(tree):
-                if isinstance(node, ast.Assert):
-                    raise AssertionError(f"Forbidden runtime assert in {py_file}:L{node.lineno}")
+                assert not isinstance(node, ast.Assert), (
+                    f"Forbidden runtime assert in {py_file}:L{node.lineno}"
+                )
 
     # Load and run applicable checks from check_test_isolation.py without sys.path hacks
     iso_script = repo_root / ".agents/skills/governance-test-isolation/scripts/check_test_isolation.py"

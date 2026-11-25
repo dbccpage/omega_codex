@@ -6,7 +6,6 @@ from pathlib import Path
 from typing import Any
 
 import pytest
-
 from audit_lib.governance_validators import (
     find_stray_score_yamls,
     verify_domain_yamls_in_code,

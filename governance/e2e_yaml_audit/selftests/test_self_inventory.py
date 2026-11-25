@@ -6,7 +6,6 @@ import copy
 from pathlib import Path
 
 import pytest
-
 from audit_lib.claim_hygiene import validate_role_summary
 from audit_lib.inventory_validators import (
     validate_code_inventory_envelope,
@@ -15,7 +14,11 @@ from audit_lib.inventory_validators import (
     validate_inventory_summaries,
     validate_inventory_test_counts,
 )
-from audit_lib.repo_discovery import count_python_test_defs, count_rust_test_attrs, walk_non_build_files
+from audit_lib.repo_discovery import (
+    count_python_test_defs,
+    count_rust_test_attrs,
+    walk_non_build_files,
+)
 from audit_lib.yaml_fastload import load_structured_file
 
 

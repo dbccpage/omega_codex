@@ -9,8 +9,15 @@ from typing import Any
 
 import yaml
 
-from audit_lib.dag_validators import EXPECTED_DAG_COUNTS, EXPECTED_DAG_NON_DERIVATION_FILES
-from audit_lib.governance_validators import PINNED_BOILERPLATE_SHA256, canonical_lean_record_path, canonical_rust_record_path
+from audit_lib.dag_validators import (
+    EXPECTED_DAG_COUNTS,
+    EXPECTED_DAG_NON_DERIVATION_FILES,
+)
+from audit_lib.governance_validators import (
+    PINNED_BOILERPLATE_SHA256,
+    canonical_lean_record_path,
+    canonical_rust_record_path,
+)
 from audit_lib.yaml_fastload import sha256_bytes
 
 

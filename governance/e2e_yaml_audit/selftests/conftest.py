@@ -5,7 +5,6 @@ from __future__ import annotations
 from pathlib import Path
 
 import pytest
-
 from audit_lib.fixtures_factory import create_synthetic_mini_repo
 
 
