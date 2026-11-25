@@ -1,6 +1,6 @@
 ---
 paths:
-  - "ops/research_papers/**"
+  - "apps/codex_papers/**"
   - "**/papers/**"
   - "**/*.tex"
 ---

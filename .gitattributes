@@ -502,7 +502,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 # Keep the TFQM CHSH evidence and its rubric at the digests in the Rust contracts.
 /dag/derivations/evidence/chsh_norm_admission/verification.json -text
 /dag/derivations/evidence/chsh_norm_admission_rust/mutation_receipt.json -text
-/governance/tfqm/SCORING.md -text
 
 # Preserve the exact bytes audited by the ready-queue receipt checks.
 /dag/derivations/36_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md -text
@@ -535,10 +534,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Keep the imported TFQM DAG edition byte-identical on every checkout.
 /dag/derivations/tfqm/** -text -whitespace
-
-# The firmware manifest hashes the identity file and image bytes.
-/operations/cicd/receipts/tfqm_workspace/firmware/** -text
-/operations/cicd/receipts/lggr_probability_workspace/firmware/** -text
 
 # Preserve the raw SHA-256 of the superseded workspace receipts.
 /dag/derivations/integration/ready_intake_25/verified_results.tfqm-workspace.json -text

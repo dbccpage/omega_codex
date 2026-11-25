@@ -232,7 +232,6 @@ __marimo__/
 !/.agents/hooks/
 !/.agents/locks/
 !/.agents/patterns/
-!/.agents/quarantine/
 !/.agents/registry/
 !/.agents/rules/
 !/.agents/skill_operads/
