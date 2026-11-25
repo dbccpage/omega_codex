@@ -275,11 +275,23 @@ theorem fork_a_four_gate_characterization :
         rfl
       exact ⟨⟨(comp, true), .bot0, hfalse⟩, rfl, trivial⟩
   · refine ⟨⟨.red, .green, (fun h => h), (fun h => h), by decide⟩, ?_, ?_⟩
-    · intro σ σInv hbij hnull ub ⟨v, hnv, hreq⟩
-      refine ⟨σ v, fun h => hnv ((hnull v).mp h), ?_⟩
-      have hleft : σInv (σ v) = v := hbij.1 v
-      rw [hleft]
-      exact hreq
+    · intro σ _σInv _hbij hnull v hnv
+      have hnsigma : ¬ forkAPassingCandidate.nullSet (σ v) := fun h => hnv ((hnull v).mp h)
+      cases v with
+      | bot0 => exact False.elim (hnv trivial)
+      | bot1 => exact False.elim (hnv trivial)
+      | red =>
+          cases hsv : σ .red with
+          | bot0 => exact False.elim (hnsigma (by rw [hsv]; trivial))
+          | bot1 => exact False.elim (hnsigma (by rw [hsv]; trivial))
+          | red => rfl
+          | green => rfl
+      | green =>
+          cases hsv : σ .green with
+          | bot0 => exact False.elim (hnsigma (by rw [hsv]; trivial))
+          | bot1 => exact False.elim (hnsigma (by rw [hsv]; trivial))
+          | red => rfl
+          | green => rfl
     · intro τ τInv hbij hen hcomp pi b
       have he_eq : isEnactedReflectivePi (τ pi) = isEnactedReflectivePi pi := by
         cases h1 : isEnactedReflectivePi pi <;> cases h2 : isEnactedReflectivePi (τ pi)
@@ -341,6 +353,73 @@ theorem fork_a_four_gate_characterization :
       ⟨show isEnactedReflectivePi piStarFlat = true by decide, rfl⟩ .bot1 trivial
     exact hneq rfl
 
+-- Negative witness (`F-01`): deceptive asymmetric readout `s .red = true, s .green = false`
+-- passes the other three gates while failing `SurvivesNTBijection`.
+def sDeceptiveRedGreen : Qualia4 → Bool
+  | .bot0 => false
+  | .bot1 => false
+  | .red => true
+  | .green => false
+
+def deceptiveRedGreenCandidate : ConstitutiveBridgeCandidate EnactedCarrierPi Qualia4 Bool where
+  r ub := isEnactedReflectivePi ub.1 && ub.2
+  s := sDeceptiveRedGreen
+  nullSet := isNullQualia4
+  isComparator pi := isEnactedReflectivePi pi = false
+  isEnacted pi := isEnactedReflectivePi pi = true
+  antecedent ub := isEnactedReflectivePi ub.1 = true ∧ ub.2 = true
+  bridgePremiseSupplied := true
+
+def swapRedGreen : Qualia4 → Qualia4
+  | .bot0 => .bot0
+  | .bot1 => .bot1
+  | .red => .green
+  | .green => .red
+
+theorem deceptive_red_green_candidate_rejected_by_survives_nt :
+    NonCircularTerms deceptiveRedGreenCandidate ∧
+    ExcludesTwoStateComparator deceptiveRedGreenCandidate ∧
+    AllNullQuantified deceptiveRedGreenCandidate ∧
+    ¬ SurvivesNTBijection deceptiveRedGreenCandidate := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro h; cases h
+  · constructor
+    · intro comp hcomp b hante
+      have hc : isEnactedReflectivePi comp = false := hcomp
+      have he : isEnactedReflectivePi comp = true := hante.1
+      rw [hc] at he
+      cases he
+    · intro comp hcomp
+      have hfalse : deceptiveRedGreenCandidate.r (comp, true) = false := by
+        dsimp [deceptiveRedGreenCandidate]
+        have hc : isEnactedReflectivePi comp = false := hcomp
+        rw [hc]
+        rfl
+      exact ⟨⟨(comp, true), .bot0, hfalse⟩, rfl, trivial⟩
+  · refine ⟨⟨.bot0, .bot1, trivial, trivial, by decide⟩, ?_⟩
+    intro pi _ hante v0 hv0
+    have hr : deceptiveRedGreenCandidate.r (pi, true) = true := by
+      dsimp [deceptiveRedGreenCandidate]
+      rw [hante.1]
+      rfl
+    have hs : deceptiveRedGreenCandidate.s v0 = false := by
+      cases v0 with
+      | bot0 => rfl
+      | bot1 => rfl
+      | red => exact False.elim hv0
+      | green => exact False.elim hv0
+    rw [hr, hs]
+    decide
+  · intro hnt
+    have hbij : IsBijection swapRedGreen swapRedGreen := by
+      constructor <;> intro x <;> cases x <;> rfl
+    have hnull : ∀ v : Qualia4,
+        deceptiveRedGreenCandidate.nullSet (swapRedGreen v) ↔
+          deceptiveRedGreenCandidate.nullSet v := by
+      intro v; cases v <;> exact Iff.rfl
+    have hsym := hnt.2.1 swapRedGreen swapRedGreen hbij hnull .red (fun h => h)
+    cases hsym
+
 -- ============================================================================
 -- 2. Fork B: Russellian Non-Product Bundle Horn & Rigid Section Restriction
 -- ============================================================================
@@ -390,11 +469,21 @@ theorem bundle_trace_descends {E U I O : Type} (b : IntrinsicBundleLift E U I O)
 def TwinLaw {E U I O : Type} (b : IntrinsicBundleLift E U I O) (t : E → E) : Prop :=
   ∀ x, t x ≠ x ∧ ∀ w, bundleTrace b (t x) w = bundleTrace b x w
 
+/-- Minimal hypothesis form (`LA-06`): once `StepProjectable` and `OutProjectable` hold,
+any fiber-preserving fixed-point-free endomap `t : E → E` yields `TwinLaw b t` without needing
+an inverse `s` or `VerticalAuto` equivariance. -/
+theorem fiber_preserving_fixed_point_free_admits_inverted_twin
+    {E U I O : Type} (b : IntrinsicBundleLift E U I O) (t : E → E)
+    (hs : b.StepProjectable) (ho : b.OutProjectable)
+    (hproj : ∀ e : E, b.proj (t e) = b.proj e)
+    (hm : ∀ x, t x ≠ x) : TwinLaw b t :=
+  fun x => ⟨hm x, bundle_trace_descends b hs ho (t x) x (hproj x)⟩
+
 theorem projectable_bundle_with_fiber_involution_admits_inverted_twin
     {E U I O : Type} (b : IntrinsicBundleLift E U I O) (t s : E → E)
     (hs : b.StepProjectable) (ho : b.OutProjectable) (hv : b.VerticalAuto t s)
     (hm : ∀ x, t x ≠ x) : TwinLaw b t :=
-  fun x => ⟨hm x, bundle_trace_descends b hs ho (t x) x (hv.2.1 x)⟩
+  fiber_preserving_fixed_point_free_admits_inverted_twin b t hs ho hv.2.1 hm
 
 inductive TwistedSite where
   | a | b | c | d | e | f
@@ -706,10 +795,12 @@ private theorem finiteRigidLift_vertical_trivial : TrivialVertical finiteRigidLi
   · exact h22
   · exact h33
 
+/-- Scope note (`LA-05`): on `sectionSubtype sec`, `hsec` and `hstep` alone force step
+compatibility with `L.stepU`, without requiring `L.StepProjectable` on off-section states. -/
 theorem rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states :
     (∀ {E U I O : Type} (L : IntrinsicBundleLift E U I O) (sec : U → E),
       L.HasSection sec → (hstep : ∀ u i, L.stepE (sec u) i = sec (L.stepU u i)) →
-      L.StepProjectable → L.OutProjectable →
+      L.OutProjectable →
       Nonempty (Iso (sectionSubtype sec) U) ∧
       (∀ (e : sectionSubtype sec) (i : I),
         sectionToU L sec (sectionStepE L sec hstep e i) = L.stepU (sectionToU L sec e) i) ∧
@@ -723,7 +814,7 @@ theorem rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states :
       (finiteRigidLift.stepE 2 1 = finiteSec4 0 ∧ finiteRigidLift.stepE 3 1 = finiteSec4 1 ∧
         (¬ ∃ u : Fin 2, finiteSec4 u = 2) ∧ (¬ ∃ u : Fin 2, finiteSec4 u = 3))) := by
   constructor
-  · intro E U I O L sec hsec hstep _hSp hOut
+  · intro E U I O L sec hsec hstep hOut
     refine ⟨⟨⟨sectionToU L sec, sectionFromU sec, ?_, ?_⟩⟩, ?_, ?_⟩
     · intro e
       rcases e with ⟨e, ⟨u, hu⟩⟩
@@ -767,6 +858,16 @@ private def encFromBool (b : Bool) : FirstPersonEncounterTerms where
   sealedAccountConfirmed := b
   excludesTwoStateComparator := b
   allNullExcluded := b
+
+/-- Scope note (`LA-07`, `LA-10`): `SeparatingPredicate P` already forces `P (u, b) ↔ b = true`
+(so it entails `RelabelInvariantPredicate P`), and `FirstPersonEncounterTerms` is an
+external 3-bit witness carrier where `T u` tracks `sealedAccountConfirmed`. -/
+theorem separating_predicate_implies_relabel_invariant {U : Type} (P : U × Bool → Prop)
+    (hsep : SeparatingPredicate P) : RelabelInvariantPredicate P := by
+  intro σ _σInv _hbij u b
+  cases b with
+  | false => exact ⟨fun h => False.elim ((hsep (σ u)).2 h), fun h => False.elim ((hsep u).2 h)⟩
+  | true => exact ⟨fun _ => (hsep u).1, fun _ => (hsep (σ u)).1⟩
 
 theorem disguised_acquaintance_index_is_equivalent_to_external_terms_row
     {U : Type} (P : U × Bool → Prop) :
@@ -821,8 +922,11 @@ private theorem qualia_view_eq {x y : QualiaShadowView}
     (hb : x.enactedStalkPresent = y.enactedStalkPresent) : x = y := by
   cases x; cases y; cases ht; cases hb; rfl
 
-theorem phenomenal_presence_independent_of_public_operational_theory
-    (pi : EnactedCarrierPi) (_h : PublicOperationalTheoryPi pi) :
+/-- Scope note (`LA-04`): the trace-splitting witnesses `piQualiaModel pi true` /
+`piQualiaModel pi false` do not depend on `PublicOperationalTheoryPi pi` (shown directly
+by `phenomenal_presence_independent_unrestricted`), while `PublicOperationalTheoryPi pi`
+restricts the enacted theorem statement away from `comparatorPiFlat`. -/
+theorem phenomenal_presence_independent_unrestricted (pi : EnactedCarrierPi) :
     ∃ M_pos M_zero : QualiaShadowView,
       M_pos.publicTrace = fullPublicTrace pi ∧
       M_zero.publicTrace = fullPublicTrace pi ∧
@@ -836,6 +940,21 @@ theorem phenomenal_presence_independent_of_public_operational_theory
   rintro ⟨readout, hPos, hZero⟩
   have bad : true = false := hPos.symm.trans hZero
   cases bad
+
+theorem phenomenal_presence_independent_of_public_operational_theory
+    (pi : EnactedCarrierPi) (h : PublicOperationalTheoryPi pi) :
+    isEnactedReflectivePi pi = true ∧
+    (∃ t : PublicOperationalTracePi, PublicTraceFit pi t) ∧
+    ∃ M_pos M_zero : QualiaShadowView,
+      M_pos.publicTrace = fullPublicTrace pi ∧
+      M_zero.publicTrace = fullPublicTrace pi ∧
+      M_pos.publicTrace = M_zero.publicTrace ∧
+      M_pos.enactedStalkPresent = true ∧
+      M_zero.enactedStalkPresent = false ∧
+      (¬ ∃ readout : PublicOperationalTracePi → Bool,
+        readout M_pos.publicTrace = M_pos.enactedStalkPresent ∧
+        readout M_zero.publicTrace = M_zero.enactedStalkPresent) :=
+  ⟨h.1, h.2, phenomenal_presence_independent_unrestricted pi⟩
 
 def ClosedSelectionFlat (m : QualiaShadowView) : Prop :=
   m.publicTrace = fullPublicTrace piStarFlat ∧
@@ -983,6 +1102,9 @@ private theorem hasForkA_excludes_bivalence (E : ExtensionPi) :
   rw [hzp] at htrue
   cases htrue
 
+/-- Scope note (`LA-08`): pairwise exclusivity rests on `E.present` parity (`Fork A`) vs.
+non-constant fibers (`Fork B`) vs. `¬ ReflectiveBivalence E` carried directly in `HasForkBOnPi E`,
+and three-way exhaustion ranges over supplied `QualiaVerdictCertificate E` witnesses. -/
 theorem qualia_three_way_pairwise_exclusive (E : ExtensionPi) :
     ¬ (HasForkAOnPi E ∧ HasForkBOnPi E) ∧
     ¬ (HasForkAOnPi E ∧ ReflectiveBivalence E) ∧
@@ -1307,6 +1429,66 @@ theorem um06_four_pillar_qualia_stalk_and_local_global_obstruction :
   exact ⟨core_qualia_stalk_schema_and_encounter_terms.1,
     core_qualia_stalk_schema_and_encounter_terms.2.1⟩
 
+/-- Row 5 (`FirstPersonEncounterTerms`) and all 5 rows of the `N2` anti-collapse matrix
+(`qmPhaseTerms`, `srCausalTerms`, `grHolonomyTerms`, `mindLocusTerms`, `FirstPersonEncounterTerms`)
+certified directly over `Chalmers.Core` in `QualiaThreeWayVerdict` (`F-18`). -/
+theorem qualia_n2_five_row_anti_collapse_matrix :
+    (¬ ∃ f : QMShadowView → QSqrt2,
+        f (projectQM { fullShadowTerms with qmPhaseTerms := false } piStarFlat) =
+          piStarFlat.qmGhzQuantumNum8 ∧
+        f (projectQM { fullShadowTerms with qmPhaseTerms := false }
+            { piStarFlat with qmGhzQuantumNum8 := ⟨6, 0⟩ }) = ⟨6, 0⟩) ∧
+    (¬ ∃ f : SRShadowView → Int,
+        f (projectSR { fullShadowTerms with srCausalTerms := false } piStarFlat) =
+          piStarFlat.properTimeDiff ∧
+        f (projectSR { fullShadowTerms with srCausalTerms := false }
+            { piStarFlat with holdLeg := ⟨65, -25, 52⟩ }) =
+          ({ piStarFlat with holdLeg := ⟨65, -25, 52⟩ } : EnactedCarrierPi).properTimeDiff) ∧
+    (¬ ∃ f : GRShadowView → S3,
+        f (projectGR { fullShadowTerms with grHolonomyTerms := false } piStarFlat) =
+          piStarFlat.conn.holonomy ∧
+        f (projectGR { fullShadowTerms with grHolonomyTerms := false } piStarTidal) =
+          piStarTidal.conn.holonomy) ∧
+    (¬ ∃ f : MindShadowView → ReflMode,
+        f (projectMind { fullShadowTerms with mindLocusTerms := false } piStarFlat) =
+          piStarFlat.reflState.rho ∧
+        f (projectMind { fullShadowTerms with mindLocusTerms := false }
+            { piStarFlat with reflState := ⟨.inverted, .direct⟩ }) = ReflMode.inverted) ∧
+    (¬ ∃ f : PublicOperationalTracePi → Bool,
+        f (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).publicTrace =
+          (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).enactedStalkPresent ∧
+        f (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).publicTrace =
+          (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).enactedStalkPresent) := by
+  refine ⟨?_, ?_, ?_, ?_, ?_⟩
+  · rintro ⟨f, h1, h2⟩
+    have hs : projectQM { fullShadowTerms with qmPhaseTerms := false } piStarFlat =
+        projectQM { fullShadowTerms with qmPhaseTerms := false }
+          { piStarFlat with qmGhzQuantumNum8 := ⟨6, 0⟩ } := rfl
+    have hq := h1.symm.trans ((congrArg f hs).trans h2)
+    exact absurd (congrArg QSqrt2.b hq) (by decide)
+  · rintro ⟨f, h1, h2⟩
+    have hs : projectSR { fullShadowTerms with srCausalTerms := false } piStarFlat =
+        projectSR { fullShadowTerms with srCausalTerms := false }
+          { piStarFlat with holdLeg := ⟨65, -25, 52⟩ } := rfl
+    have hp := h1.symm.trans ((congrArg f hs).trans h2)
+    exact absurd hp (by decide)
+  · rintro ⟨f, h1, h2⟩
+    have hs : projectGR { fullShadowTerms with grHolonomyTerms := false } piStarFlat =
+        projectGR { fullShadowTerms with grHolonomyTerms := false } piStarTidal := rfl
+    have hh := h1.symm.trans ((congrArg f hs).trans h2)
+    exact absurd hh (by decide)
+  · rintro ⟨f, h1, h2⟩
+    have hs : projectMind { fullShadowTerms with mindLocusTerms := false } piStarFlat =
+        projectMind { fullShadowTerms with mindLocusTerms := false }
+          { piStarFlat with reflState := ⟨.inverted, .direct⟩ } := rfl
+    have hr := h1.symm.trans ((congrArg f hs).trans h2)
+    exact absurd hr (by decide)
+  · rintro ⟨f, h1, h2⟩
+    have hs : (projectQualia fullShadowTerms closedEncounterTerms piStarFlat).publicTrace =
+        (projectQualia fullShadowTerms publicOnlyEncounterTerms piStarFlat).publicTrace := rfl
+    have hb : (true : Bool) = false := h1.symm.trans ((congrArg f hs).trans h2)
+    cases hb
+
 end Chalmers.QualiaThreeWayVerdict
 
 #print axioms Chalmers.QualiaThreeWayVerdict.publicly_grounded_bridge_cannot_separate_dark_twin
@@ -1315,15 +1497,19 @@ end Chalmers.QualiaThreeWayVerdict
 #print axioms Chalmers.QualiaThreeWayVerdict.noticing_sync_iff_cross_fiber_term
 #print axioms Chalmers.QualiaThreeWayVerdict.gradual_replacement_fading_qualia_requires_noticing_bridge_term
 #print axioms Chalmers.QualiaThreeWayVerdict.fork_a_four_gate_characterization
+#print axioms Chalmers.QualiaThreeWayVerdict.deceptive_red_green_candidate_rejected_by_survives_nt
 #print axioms Chalmers.QualiaThreeWayVerdict.non_projectable_intrinsic_step_breaks_physical_determinism_or_signals
 #print axioms Chalmers.QualiaThreeWayVerdict.bundle_trace_descends
+#print axioms Chalmers.QualiaThreeWayVerdict.fiber_preserving_fixed_point_free_admits_inverted_twin
 #print axioms Chalmers.QualiaThreeWayVerdict.projectable_bundle_with_fiber_involution_admits_inverted_twin
 #print axioms Chalmers.QualiaThreeWayVerdict.twisted_non_product_bundle_admits_deck_inversion
 #print axioms Chalmers.QualiaThreeWayVerdict.carrier_factors_iff_stable
 #print axioms Chalmers.QualiaThreeWayVerdict.russellian_intrinsic_monism_blocks_product_typing_iff_quiddity_coupled
 #print axioms Chalmers.QualiaThreeWayVerdict.rigid_intrinsic_bundle_criterion_and_comparator_separation
 #print axioms Chalmers.QualiaThreeWayVerdict.rigid_deterministic_lift_isomorphic_to_quotient_or_has_dead_states
+#print axioms Chalmers.QualiaThreeWayVerdict.separating_predicate_implies_relabel_invariant
 #print axioms Chalmers.QualiaThreeWayVerdict.disguised_acquaintance_index_is_equivalent_to_external_terms_row
+#print axioms Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_unrestricted
 #print axioms Chalmers.QualiaThreeWayVerdict.phenomenal_presence_independent_of_public_operational_theory
 #print axioms Chalmers.QualiaThreeWayVerdict.first_person_encounter_terms_uniquely_close_stalk
 #print axioms Chalmers.QualiaThreeWayVerdict.qualia_three_way_pairwise_exclusive
@@ -1335,3 +1521,4 @@ end Chalmers.QualiaThreeWayVerdict
 #print axioms Chalmers.QualiaThreeWayVerdict.rigid_reset_bundle_satisfies_strong_block_with_product_section
 #print axioms Chalmers.QualiaThreeWayVerdict.wrong_supplied_stepU_breaks_stepProjectable_without_nondeterminism
 #print axioms Chalmers.QualiaThreeWayVerdict.um06_four_pillar_qualia_stalk_and_local_global_obstruction
+#print axioms Chalmers.QualiaThreeWayVerdict.qualia_n2_five_row_anti_collapse_matrix

@@ -110,4 +110,13 @@ mod lggr_global_failure;
 #[path = "../../src/spine/information/ordered_field_calculus.rs"]
 mod ordered_field_calculus;
 
+#[path = "../../src/spine/information/cech_to_holonomy_bridge.rs"]
+mod cech_to_holonomy_bridge;
+
+#[path = "../../src/spine/information/dyadic_encounter_handover.rs"]
+mod dyadic_encounter_handover;
+
+#[path = "../../src/spine/information/regge_renormalization_gate.rs"]
+mod regge_renormalization_gate;
+
 mod universal_retention;

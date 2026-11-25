@@ -8741,7 +8741,7 @@ code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs	rust	s
 code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs	rust	snake-case	direct-reference	DER-26098,DER-26104,DER-26128,DER-26139,DER-26140,DER-26141,DER-26142,DER-26145,DER-26146,DER-26147,DER-26148,DER-26152,DER-26157,DER-26344,DER-26345,DER-26346,DER-26348,DER-26356,DER-26357,DER-26358,DER-26360,DER-26361,DER-26362,DER-26364,OWE-6098,OWE-6104,OWE-6128,OWE-6139,OWE-6140,OWE-6141,OWE-6142,OWE-6145,OWE-6146,OWE-6147,OWE-6148,OWE-6152,OWE-6157,OWE-6344,OWE-6345,OWE-6346,OWE-6348,OWE-6356,OWE-6357,OWE-6358,OWE-6360,OWE-6361,OWE-6362,OWE-6364	chain-complexes,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,game-theory,gauge-field-theory,graph-theory,group-theory,linear-algebra,mechanized-proof,number-theory,numerical-analysis,sets-and-relations,universal-algebra
 code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs	rust	snake-case	direct-reference	DER-24849	information-theory,numerical-analysis,real-analysis
 code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs	rust	snake-case	direct-reference	DER-24890,DER-24891	group-theory,number-theory
-code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs	rust	snake-case	direct-reference	DER-01,DER-02,DER-04,DER-05,DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-31,DER-32,DER-33,DER-34,DER-35,DER-36,DER-37,DER-38,DER-39,DER-40,DER-41,DER-42,DER-43,DER-44,DER-45,DER-46,DER-47,DER-48,DER-49,DER-50,DER-51,DER-52,DER-53,DER-54,DER-55,DER-56,DER-57,DER-58,DER-59,DER-60,DER-61,DER-62,DER-63,DER-64,DER-65,DER-66,DER-67,DER-68,DER-69,DER-70,DER-71,DER-72,DER-73,DER-74,DER-75,DER-76,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-83,DER-84,DER-85,DER-86,DER-87,DER-88,DER-89,DER-90,DER-91,DER-92,DER-93,DER-94,DER-95,DER-96,DER-97,DER-98,DER-99,DER-100,DER-101,DER-102,DER-103,DER-104,DER-105,DER-106,DER-107,DER-108,DER-109,DER-110,DER-111,DER-112,DER-113,DER-114,DER-115,DER-116,DER-117,DER-118,DER-119,DER-120,DER-121,DER-122,DER-123,DER-124,DER-125,DER-126,DER-127,DER-128,DER-129,DER-130,DER-131,DER-132,DER-133,DER-134,DER-135,DER-136,DER-137,DER-138,DER-139,DER-140,DER-141,DER-142,DER-143,DER-144,DER-145,DER-146,DER-147,DER-148,DER-149,DER-150,DER-151,DER-152,DER-153,DER-154,DER-155,DER-156,DER-157,DER-158,DER-159,DER-160,DER-161,DER-162,DER-163,DER-164,DER-173,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-182,DER-183,DER-184,DER-185,DER-186,DER-187,DER-188,DER-189,DER-190,DER-191,DER-192,DER-193,DER-194,DER-195,DER-197,DER-198,DER-199,DER-200,DER-201,DER-202,DER-203,DER-204,DER-205,DER-206,DER-207,DER-208,DER-209,DER-210,DER-211,DER-212,DER-213,DER-214,DER-215,DER-216,DER-217,DER-218,DER-219,DER-250,DER-251,DER-252,DER-253,DER-254,DER-255,DER-256,DER-257,DER-258,DER-259,DER-260,DER-261,DER-262,DER-263,DER-330,DER-331,DER-332,DER-333,DER-335,DER-336,DER-337,DER-343,DER-344,DER-347,DER-348,DER-349,DER-364,DER-365,DER-366,DER-367,DER-368,DER-369,DER-370,DER-371,DER-372,DER-373,DER-374,DER-375,DER-376,DER-377,DER-378,DER-379,DER-380,DER-381,DER-382,DER-383,DER-400,DER-401,DER-402,DER-403,DER-500,DER-501,DER-502,DER-503,DER-600,DER-700,DER-701,DER-702,DER-703,DER-704,DER-705,DER-706,DER-707,DER-708,DER-709,DER-9101,DER-9102,DER-9103,DER-9104,DER-9105,DER-9106,DER-9107,DER-9108,DER-9109,DER-9110,DER-9111,DER-9112,DER-9113,DER-9114,DER-9115,DER-9116,DER-9117,DER-9118,DER-9119,DER-9120,DER-9121,DER-9122,DER-9123,DER-9124,DER-9125,DER-9126,DER-9128,DER-9129,DER-9132,DER-11101,DER-11300,DER-11301,DER-11510,DER-11511,DER-11512,DER-11513,DER-11514,DER-12101,DER-12102,DER-12310,DER-12311,DER-12312,DER-12410,DER-12610,DER-12611,DER-12612,DER-12700,DER-12701,DER-12703,DER-12710,DER-12802,DER-12910,DER-13010,DER-13011,DER-13012,DER-13013,OWE-01,TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0520,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,clifford-algebra,codes,combinatorial-geometry,computability,computational-complexity,contextuality,differential-equations,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,higher-categories,inequalities,information-theory,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,order-theory,ordered-fields,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-formalism,quantum-gravity,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,schrodinger-equation,sets-and-relations,special-relativity,statistics,topology,type-theory,universal-algebra,variational-calculus
+code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs	rust	snake-case	direct-reference	DER-01,DER-02,DER-04,DER-05,DER-06,DER-09,DER-15,DER-16,DER-17,DER-18,DER-31,DER-32,DER-33,DER-34,DER-35,DER-36,DER-37,DER-38,DER-39,DER-40,DER-41,DER-42,DER-43,DER-44,DER-45,DER-46,DER-47,DER-48,DER-49,DER-50,DER-51,DER-52,DER-53,DER-54,DER-55,DER-56,DER-57,DER-58,DER-59,DER-60,DER-61,DER-62,DER-63,DER-64,DER-65,DER-66,DER-67,DER-68,DER-69,DER-70,DER-71,DER-72,DER-73,DER-74,DER-75,DER-76,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-83,DER-84,DER-85,DER-86,DER-87,DER-88,DER-89,DER-90,DER-91,DER-92,DER-93,DER-94,DER-95,DER-96,DER-97,DER-98,DER-99,DER-100,DER-101,DER-102,DER-103,DER-104,DER-105,DER-106,DER-107,DER-108,DER-109,DER-110,DER-111,DER-112,DER-113,DER-114,DER-115,DER-116,DER-117,DER-118,DER-119,DER-120,DER-121,DER-122,DER-123,DER-124,DER-125,DER-126,DER-127,DER-128,DER-129,DER-130,DER-131,DER-132,DER-133,DER-134,DER-135,DER-136,DER-137,DER-138,DER-139,DER-140,DER-141,DER-142,DER-143,DER-144,DER-145,DER-146,DER-147,DER-148,DER-149,DER-150,DER-151,DER-152,DER-153,DER-154,DER-155,DER-156,DER-157,DER-158,DER-159,DER-160,DER-161,DER-162,DER-163,DER-164,DER-173,DER-174,DER-175,DER-176,DER-177,DER-178,DER-179,DER-180,DER-181,DER-182,DER-183,DER-184,DER-185,DER-186,DER-187,DER-188,DER-189,DER-190,DER-191,DER-192,DER-193,DER-194,DER-195,DER-197,DER-198,DER-199,DER-200,DER-201,DER-202,DER-203,DER-204,DER-205,DER-206,DER-207,DER-208,DER-209,DER-210,DER-211,DER-212,DER-213,DER-214,DER-215,DER-216,DER-217,DER-218,DER-219,DER-250,DER-251,DER-252,DER-253,DER-254,DER-255,DER-256,DER-257,DER-258,DER-259,DER-260,DER-261,DER-262,DER-263,DER-330,DER-331,DER-332,DER-333,DER-335,DER-336,DER-337,DER-343,DER-344,DER-347,DER-348,DER-349,DER-364,DER-365,DER-366,DER-367,DER-368,DER-369,DER-370,DER-371,DER-372,DER-373,DER-374,DER-375,DER-376,DER-377,DER-378,DER-379,DER-380,DER-381,DER-382,DER-383,DER-400,DER-401,DER-402,DER-403,DER-500,DER-501,DER-502,DER-503,DER-600,DER-700,DER-701,DER-702,DER-703,DER-704,DER-705,DER-706,DER-707,DER-708,DER-709,DER-9101,DER-9102,DER-9103,DER-9104,DER-9105,DER-9106,DER-9107,DER-9108,DER-9109,DER-9110,DER-9111,DER-9112,DER-9113,DER-9114,DER-9115,DER-9116,DER-9117,DER-9118,DER-9119,DER-9120,DER-9121,DER-9122,DER-9123,DER-9124,DER-9125,DER-9126,DER-9128,DER-9129,DER-9132,DER-11101,DER-11300,DER-11301,DER-11510,DER-11511,DER-11512,DER-11513,DER-11514,DER-12101,DER-12102,DER-12310,DER-12311,DER-12312,DER-12410,DER-12610,DER-12611,DER-12612,DER-12700,DER-12701,DER-12703,DER-12710,DER-12802,DER-12910,DER-13010,DER-13011,DER-13012,DER-13013,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578,OWE-01,TFQ-0003,TFQ-0293,TFQ-0319,TFQ-0320,TFQ-0321,TFQ-0322,TFQ-0323,TFQ-0324,TFQ-0325,TFQ-0326,TFQ-0353,TFQ-0357,TFQ-0381,TFQ-0391,TFQ-0449,TFQ-0451,TFQ-0452,TFQ-0453,TFQ-0454,TFQ-0516,TFQ-0520,TFQ-0536,TFQ-0537,TFQ-0538,TFQ-0539,TFQ-0540,TFQ-0541,TFQ-0542,TFQ-0543,TFQ-0544,TFQ-0545,TFQ-0546,TFQ-0547,TFQ-0548,TFQ-0549,TFQ-0550,TFQ-0551,TFQ-0552,TFQ-0553,TFQ-0554,TFQ-0555,TFQ-0556,TFQ-0557,TFQ-0558,TFQ-0566,TFQ-0567,TFQ-0568,TFQ-0570,TFQ-0571,TFQ-0572,TFQ-0573,TFQ-0574,TFQ-0575,TFQ-0579,TFQ-0580,TFQ-0581,TFQ-0585,TFQ-0586,TFQ-0588,TFQ-0589,TFQ-0590,TFQ-0591,TFQ-0592,TFQ-0593,TFQ-0594,TFQ-0595,TFQ-0596,TFQ-0597,TFQ-0600,TFQ-0601,TFQ-0602,TFQ-0603,TFQ-0604,TFQ-0605,TFQ-0606,TFQ-0607,TFQ-0608,TFQ-0609,TFQ-0610,TFQ-0611,TFQ-0612,TFQ-0613,TFQ-0614,TFQ-0615,TFQ-0616,TFQ-0617,TFQ-0618,TFQ-0619,TFQ-0620,TFQ-0621,TFQ-0622,TFQ-0623,TFQ-0624,TFQ-0625,TFQ-0626,TFQ-0627,TFQ-0628,TFQ-0629,TFQ-0630,TFQ-0631,TFQ-0632,TFQ-0633,TFQ-0634,TFQ-0635,TFQ-0636,TFQ-0637,TFQ-0638,TFQ-0639,TFQ-0640,TFQ-0641,TFQ-0642,TFQ-0643,TFQ-0644,TFQ-0645,TFQ-0646,TFQ-0647,TFQ-0648,TFQ-0649,TFQ-0650,TFQ-0651,TFQ-0652,TFQ-0653,TFQ-0654,TFQ-0655,TFQ-0656,TFQ-0657,TFQ-0658,TFQ-0659,TFQ-0660,TFQ-0661,TFQ-0662,TFQ-0663,TFQ-0664,TFQ-0665,TFQ-0666,TFQ-0667,TFQ-0668,TFQ-0669,TFQ-0670,TFQ-0671,TFQ-0672,TFQ-0673,TFQ-0674,TFQ-0675,TFQ-0676,TFQ-0677,TFQ-0678,TFQ-0679,TFQ-0680,TFQ-0681,TFQ-0682,TFQ-0683,TFQ-0684,TFQ-0685,TFQ-0686,TFQ-0687,TFQ-0688,TFQ-0689,TFQ-0690,TFQ-0691,TFQ-0692,TFQ-0693,TFQ-0694,TFQ-0695,TFQ-0696,TFQ-0697,TFQ-0698,TFQ-0699,TFQ-0700,TFQ-0701,TFQ-0702,TFQ-1026,TFQ-1027	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,clifford-algebra,codes,combinatorial-geometry,computability,computational-complexity,contextuality,differential-equations,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,epistemology,finite-state-behavior,formal-verification,functional-analysis,game-theory,gauge-field-theory,general-relativity,graph-theory,graph-trees,group-theory,harmonic-analysis,higher-categories,inequalities,information-theory,linear-algebra,logic,mechanized-proof,metric-completion,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,order-theory,ordered-fields,philosophy-of-mind,probability,proof-theory,quantum-bases,quantum-channels,quantum-circuits,quantum-entanglement,quantum-formalism,quantum-gravity,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,schrodinger-equation,sets-and-relations,special-relativity,statistics,topology,type-theory,universal-algebra,variational-calculus
 code/rust/src/checks/checks_g02/src/bin/trotter_characteristic_polynomials.rs	rust	snake-case	direct-reference	DER-49	elementary-number-theory,linear-algebra
 code/rust/src/checks/checks_g02/src/box_regge_action.rs	rust	snake-case	direct-reference	DER-12700	combinatorial-geometry,general-relativity
 code/rust/src/checks/checks_g02/src/cone_dilation.rs	rust	snake-case	direct-reference	DER-12601	geometry,inequalities,special-relativity
@@ -9076,6 +9076,8 @@ code/rust/src/checks/checks_g07/tests/test_boundary_receipt.rs	rust	snake-case	d
 code/rust/src/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs	rust	snake-case	direct-reference	DER-261	clifford-algebra,linear-algebra,quantum-formalism
 code/rust/src/checks/checks_g07/tests/test_cayley_menger_schlafli.rs	rust	snake-case	direct-reference	DER-15010,DER-15011,DER-15012	combinatorial-geometry,differential-geometry,linear-algebra,number-theory,numerical-analysis,ordered-fields,variational-calculus
 code/rust/src/checks/checks_g07/tests/test_cayley_step.rs	rust	snake-case	direct-reference	DER-11507	linear-algebra,quantum-channels,rings-and-algebras
+code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs	rust	snake-case	direct-reference	DER-16573,DER-16574	combinatorial-geometry,formal-verification,general-relativity,group-theory,special-relativity
+code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs	rust	snake-case	direct-reference	DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations
 code/rust/src/checks/checks_g07/tests/test_cheap_phases.rs	rust	snake-case	direct-reference	DER-9820,DER-9821,DER-9822,DER-9823,DER-9824	clifford-algebra,enumeration,group-theory,linear-algebra,number-theory,quantum-circuits,quantum-formalism
 code/rust/src/checks/checks_g07/tests/test_check_cayley_menger_volume.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g07/tests/test_check_certificate_refusal.rs	rust	snake-case	direct-reference	DER-129,DER-16807	elementary-number-theory,enumeration,formal-verification
@@ -9295,6 +9297,7 @@ code/rust/src/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs	r
 code/rust/src/checks/checks_g09/tests/test_cayley_step_mutations.rs	rust	snake-case	direct-reference	DER-11507	linear-algebra,quantum-channels,rings-and-algebras
 code/rust/src/checks/checks_g09/tests/test_certificate_verifier_mutations.rs	rust	snake-case	direct-reference	DER-12902	computational-complexity,formal-verification,rewriting
 code/rust/src/checks/checks_g09/tests/test_cf_negative_mass_fixtures_mutations.rs	rust	snake-case	direct-reference	DER-164	contextuality,optimization,probability
+code/rust/src/checks/checks_g09/tests/test_chalmers_mainline_mutations.rs	rust	snake-case	no-direct-reference		
 code/rust/src/checks/checks_g09/tests/test_cheap_phases_mutations.rs	rust	snake-case	direct-reference	DER-9820,DER-9821,DER-9822,DER-9823,DER-9824	clifford-algebra,enumeration,group-theory,linear-algebra,number-theory,quantum-circuits,quantum-formalism
 code/rust/src/checks/checks_g09/tests/test_check_search_cost_mutations.rs	rust	snake-case	direct-reference	DER-12900	computational-complexity,formal-verification,rewriting
 code/rust/src/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs	rust	snake-case	direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
@@ -11851,7 +11854,7 @@ code/rust/src/omega_general_relativity/src/causal_dynamical_triangulation.rs	rus
 code/rust/src/omega_general_relativity/src/causal_set.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/cayley_menger.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/certified_authority_fence.rs	rust	snake-case	no-direct-reference		
-code/rust/src/omega_general_relativity/src/certified_dihedral.rs	rust	snake-case	no-direct-reference		
+code/rust/src/omega_general_relativity/src/certified_dihedral.rs	rust	snake-case	direct-reference	DER-16574	combinatorial-geometry,general-relativity,group-theory
 code/rust/src/omega_general_relativity/src/connection.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/cosmological_constant.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/curvature_tensor.rs	rust	snake-case	no-direct-reference		
@@ -11867,7 +11870,7 @@ code/rust/src/omega_general_relativity/src/exact_regge/manifold.rs	rust	snake-ca
 code/rust/src/omega_general_relativity/src/exact_regge/mod.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/exact_regge/orientation.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/exact_regge/permute.rs	rust	snake-case	no-direct-reference		
-code/rust/src/omega_general_relativity/src/exact_regge/refinement.rs	rust	snake-case	no-direct-reference		
+code/rust/src/omega_general_relativity/src/exact_regge/refinement.rs	rust	snake-case	direct-reference	DER-16578	combinatorial-geometry,numerical-analysis,quantum-gravity
 code/rust/src/omega_general_relativity/src/exact_regge/simplicity.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/exact_regge/sphere.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/field_equation.rs	rust	snake-case	no-direct-reference		
@@ -11877,7 +11880,7 @@ code/rust/src/omega_general_relativity/src/holonomy.rs	rust	snake-case	no-direct
 code/rust/src/omega_general_relativity/src/initial_value_formulation.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/lib.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/loop_quantum_gravity.rs	rust	snake-case	no-direct-reference		
-code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs	rust	snake-case	no-direct-reference		
+code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs	rust	snake-case	direct-reference	DER-16574	combinatorial-geometry,general-relativity,group-theory
 code/rust/src/omega_general_relativity/src/quantum_group_symmetry.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/quantum_regge.rs	rust	snake-case	no-direct-reference		
 code/rust/src/omega_general_relativity/src/regge_4d.rs	rust	snake-case	no-direct-reference		
@@ -13219,6 +13222,7 @@ code/rust/src/spine/information/binary_coding.rs	rust	snake-case	direct-referenc
 code/rust/src/spine/information/born_presentation_bridge.rs	rust	snake-case	direct-reference	DER-12410	contextuality,linear-algebra,quantum-measurement
 code/rust/src/spine/information/causal_order.rs	rust	snake-case	direct-reference	DER-12610	graph-theory,order-theory,special-relativity
 code/rust/src/spine/information/cayley_menger_schlafli.rs	rust	snake-case	direct-reference	DER-15010,DER-15011,DER-15012	combinatorial-geometry,differential-geometry,linear-algebra,number-theory,numerical-analysis,ordered-fields,variational-calculus
+code/rust/src/spine/information/cech_to_holonomy_bridge.rs	rust	snake-case	direct-reference	DER-16576	algebraic-topology,general-relativity,quantum-entanglement
 code/rust/src/spine/information/change_cost.rs	rust	snake-case	direct-reference	DER-88,DER-97,DER-99	chain-complexes,discrete-optimization,finite-state-behavior,relational-structures
 code/rust/src/spine/information/circuit_counting.rs	rust	snake-case	direct-reference	DER-185	circuit-complexity,enumeration
 code/rust/src/spine/information/code_universe_stage2.rs	rust	snake-case	direct-reference	DER-14200,DER-14201,DER-14202	elementary-number-theory,finite-state-behavior,proof-theory,relational-structures,rewriting,type-theory
@@ -13231,6 +13235,7 @@ code/rust/src/spine/information/diagonal_retraction.rs	rust	snake-case	direct-re
 code/rust/src/spine/information/discrete_fisher.rs	rust	snake-case	direct-reference	DER-336	elementary-number-theory,inequalities,variational-calculus
 code/rust/src/spine/information/discrete_schrodinger_refinement.rs	rust	snake-case	direct-reference	DER-15000,DER-15001,DER-15002	harmonic-analysis,inequalities,linear-algebra,numerical-analysis,quantum-theory,schrodinger-equation
 code/rust/src/spine/information/disjoint_additive_gauge.rs	rust	snake-case	direct-reference	DER-11040	functional-analysis,linear-algebra
+code/rust/src/spine/information/dyadic_encounter_handover.rs	rust	snake-case	direct-reference	DER-16577	codes,epistemology,information-theory
 code/rust/src/spine/information/engine_obstruction_gate.rs	rust	snake-case	direct-reference	DER-15050,DER-15051	automata-and-languages,formal-verification,information-theory,mechanized-proof,relational-structures
 code/rust/src/spine/information/f2_score_bounds.rs	rust	snake-case	no-direct-reference		
 code/rust/src/spine/information/family_knowledge.rs	rust	snake-case	direct-reference	DER-101,DER-109,DER-167	enumeration,information-theory,relational-structures,sets-and-relations
@@ -13312,6 +13317,7 @@ code/rust/src/spine/information/rational_circuit.rs	rust	snake-case	direct-refer
 code/rust/src/spine/information/reasoning_gates_stage8.rs	rust	snake-case	direct-reference	DER-14800,DER-14801,DER-14802	chain-complexes,finite-state-behavior,formal-verification,information-theory,logic,relational-structures,rewriting
 code/rust/src/spine/information/record_and_fill_cost.rs	rust	snake-case	direct-reference	DER-144,DER-148	discrete-optimization,finite-state-behavior,relational-structures
 code/rust/src/spine/information/recovery_two_moves.rs	rust	snake-case	direct-reference	DER-82,DER-84	inequalities,linear-algebra,quantum-formalism
+code/rust/src/spine/information/regge_renormalization_gate.rs	rust	snake-case	direct-reference	DER-16578	combinatorial-geometry,numerical-analysis,quantum-gravity
 code/rust/src/spine/information/relativity_stage7.rs	rust	snake-case	direct-reference	DER-14700,DER-14701,DER-14702,DER-14703	chain-complexes,gauge-field-theory,geometry,graph-theory,group-theory,linear-algebra,pontryagin-duality,quantum-theory,special-relativity,topology
 code/rust/src/spine/information/repair_pieces.rs	rust	snake-case	direct-reference	DER-11030	discrete-optimization,enumeration,linear-algebra
 code/rust/src/spine/information/report_closure.rs	rust	snake-case	direct-reference	DER-13004	information-theory,philosophy-of-mind,relational-structures
@@ -14012,7 +14018,7 @@ code/rust/tests/rust_metrics.rs	rust	snake-case	no-direct-reference
 code/rust/tests/show_the_packet_protocol.rs	rust	snake-case	no-direct-reference		
 code/rust/tests/spine/distinction.rs	rust	snake-case	direct-reference	DER-02,DER-04,DER-05,DER-21,DER-46,DER-90,DER-103,DER-104,DER-112,DER-124,DER-138,DER-140,DER-166,DER-183,DER-330,DER-346,DER-362,DER-9140,TFQ-0452,TFQ-0536,TFQ-0538,TFQ-0627,TFQ-0631,TFQ-0691,TFQ-0700,TFQ-0702	chain-complexes,circuit-complexity,discrete-optimization,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,inequalities,logic,mechanized-proof,model-theory,order-theory,probability,proof-theory,quantum-theory,relational-structures,sets-and-relations,type-theory,universal-algebra
 code/rust/tests/spine/floor.rs	rust	snake-case	direct-reference	DER-03,DER-45,DER-86,DER-87,DER-102,DER-331,DER-333,DER-335,TFQ-0453,TFQ-0537,TFQ-0630	category-theory,enumeration,finite-state-behavior,graph-theory,group-theory,logic,order-theory,relational-structures,sets-and-relations,type-theory
-code/rust/tests/spine/information.rs	rust	snake-case	direct-reference	DER-26,DER-52,DER-69,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-83,DER-84,DER-85,DER-88,DER-97,DER-98,DER-99,DER-100,DER-101,DER-109,DER-110,DER-111,DER-117,DER-119,DER-122,DER-125,DER-144,DER-148,DER-151,DER-152,DER-153,DER-154,DER-157,DER-160,DER-167,DER-171,DER-184,DER-185,DER-209,DER-213,DER-219,DER-252,DER-336,DER-349,DER-364,DER-501,DER-502,DER-9101,DER-9102,DER-9103,DER-9104,DER-9105,DER-9106,DER-9107,DER-9108,DER-9109,DER-9110,DER-9111,DER-9112,DER-9113,DER-9114,DER-9115,DER-9116,DER-9117,DER-9118,DER-9119,DER-9120,DER-9121,DER-9122,DER-16107,TFQ-0381,TFQ-0552,TFQ-0553,TFQ-0646	automata-and-languages,category-theory,chain-complexes,circuit-complexity,codes,computational-complexity,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,optimization,order-theory,probability,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,statistics,variational-calculus
+code/rust/tests/spine/information.rs	rust	snake-case	direct-reference	DER-26,DER-52,DER-69,DER-77,DER-78,DER-79,DER-80,DER-81,DER-82,DER-83,DER-84,DER-85,DER-88,DER-97,DER-98,DER-99,DER-100,DER-101,DER-109,DER-110,DER-111,DER-117,DER-119,DER-122,DER-125,DER-144,DER-148,DER-151,DER-152,DER-153,DER-154,DER-157,DER-160,DER-167,DER-171,DER-184,DER-185,DER-209,DER-213,DER-219,DER-252,DER-336,DER-349,DER-364,DER-501,DER-502,DER-9101,DER-9102,DER-9103,DER-9104,DER-9105,DER-9106,DER-9107,DER-9108,DER-9109,DER-9110,DER-9111,DER-9112,DER-9113,DER-9114,DER-9115,DER-9116,DER-9117,DER-9118,DER-9119,DER-9120,DER-9121,DER-9122,DER-16107,DER-16576,DER-16577,DER-16578,TFQ-0381,TFQ-0552,TFQ-0553,TFQ-0646	algebraic-topology,automata-and-languages,category-theory,chain-complexes,circuit-complexity,codes,combinatorial-geometry,computational-complexity,discrete-optimization,elementary-number-theory,enumeration,epistemology,finite-state-behavior,formal-verification,functional-analysis,general-relativity,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,numerical-analysis,optimization,order-theory,probability,quantum-entanglement,quantum-formalism,quantum-gravity,relational-structures,rings-and-algebras,sets-and-relations,statistics,variational-calculus
 code/rust/tests/spine/succession.rs	rust	snake-case	direct-reference	DER-18,DER-23,DER-29,DER-31,DER-34,DER-35,DER-36,DER-60,DER-93,DER-126,DER-127,DER-129,DER-134,DER-137,DER-139,DER-147,DER-149,DER-156,DER-168,DER-208,DER-250,DER-251,DER-343,DER-344,DER-345,DER-347,DER-348,DER-500,DER-16039,DER-16040,DER-16041,DER-16117,DER-16118,DER-16119,DER-16120,DER-16200,DER-16201,DER-16202,DER-16203,DER-16204,DER-16205,DER-16206,DER-16207,DER-16208,DER-16209,DER-16210,DER-16212,DER-16213,DER-16214,DER-16215,DER-16216,DER-16218,DER-16219,DER-16220,DER-16221,DER-16222,DER-16224,DER-16225,DER-16226,DER-16227,DER-16228,TFQ-0449,TFQ-0451,TFQ-0541,TFQ-0550,TFQ-0551,TFQ-0574,TFQ-0594,TFQ-0648,TFQ-0650,TFQ-0652,TFQ-0654,TFQ-0668,TFQ-0669,TFQ-0689,TFQ-0693,TFQ-0696,TFQ-0697	algebraic-topology,automata-and-languages,category-theory,chain-complexes,codes,combinatorial-geometry,computability,computational-complexity,databases,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,game-theory,graph-theory,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,number-theory,numerical-analysis,optimization,order-theory,pontryagin-duality,proof-theory,quantum-channels,quantum-formalism,relational-structures,rewriting,rings-and-algebras,sets-and-relations,type-theory,universal-algebra,variational-calculus
 code/rust/tests/spine/supply.rs	rust	snake-case	direct-reference	DER-400,DER-401,DER-402,DER-403	logic,model-theory,proof-theory,relational-structures,type-theory
 code/rust/tests/spine/universal_retention.rs	rust	snake-case	no-direct-reference		
@@ -15712,6 +15718,7 @@ dag/derivations/08_spine/der_16225_orbit_edit_clock.md	derivations		direct-refer
 dag/derivations/08_spine/der_16226_kleene_deciders.md	derivations		direct-reference	DER-16226	automata-and-languages,computability,logic
 dag/derivations/08_spine/der_16227_kleene_arithmetic.md	derivations		direct-reference	DER-16227	computability,elementary-number-theory
 dag/derivations/08_spine/der_16228_canonical_start_word.md	derivations		direct-reference	DER-16228	automata-and-languages,codes,computability
+dag/derivations/08_spine/der_16573_chalmers_unification_paths.md	derivations		direct-reference	DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations,special-relativity
 dag/derivations/08_spine/der_360_heterogeneous_family_closure_and_relations.md	derivations		direct-reference	DER-360,OWE-29,OWE-31,OWE-32,OWE-33	category-theory,group-theory,higher-categories,relational-structures
 dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md	derivations		direct-reference	DER-361,OWE-28	category-theory,group-theory,logic,proof-theory,type-theory
 dag/derivations/08_spine/der_362_graph_colouring_and_incidence_budgets.md	derivations		direct-reference	DER-362	discrete-optimization,graph-theory,relational-structures
@@ -15745,6 +15752,8 @@ dag/derivations/08_spine/evidence/lean_receipts/incidence_graph_budgets_verifica
 dag/derivations/08_spine/evidence/lean_receipts/wdp_born_readout_characterization_verification.json	derivations		direct-reference	DER-14601	linear-algebra,quantum-measurement,sets-and-relations
 dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json	derivations		direct-reference	DER-15010,DER-15011	combinatorial-geometry,differential-geometry,linear-algebra,number-theory,ordered-fields,variational-calculus
 dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_context_cohomology_verification.json	derivations		direct-reference	DER-14501	chain-complexes,contextuality,linear-algebra
+dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_to_holonomy_bridge_verification.json	derivations		direct-reference	DER-16576	algebraic-topology,general-relativity,quantum-entanglement
+dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json	derivations		direct-reference	DER-16575	formal-verification,philosophy-of-mind,sets-and-relations
 dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.json	derivations		no-direct-reference		
 dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.replay-2026-11-24.json	derivations		direct-reference	DER-14102	logic,proof-theory,type-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_classical_zero_class_retract_verification.json	derivations		direct-reference	DER-14603	chain-complexes,contextuality,linear-algebra
@@ -15755,6 +15764,7 @@ dag/derivations/08_spine/evidence/lean_receipts/wdp_component_holonomy_verificat
 dag/derivations/08_spine/evidence/lean_receipts/wdp_cone_interval_calibration_verification.json	derivations		direct-reference	DER-14700	geometry,linear-algebra,special-relativity
 dag/derivations/08_spine/evidence/lean_receipts/wdp_curvature_refinement_verification.json	derivations		direct-reference	DER-15012	combinatorial-geometry,differential-geometry,numerical-analysis
 dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json	derivations		direct-reference	DER-15000,DER-15001,DER-15002	harmonic-analysis,inequalities,linear-algebra,numerical-analysis,quantum-theory,schrodinger-equation
+dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json	derivations		direct-reference	DER-16577	codes,epistemology,information-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json	derivations		direct-reference	DER-14703	group-theory,pontryagin-duality,topology
 dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_certificate_boundary_verification.json	derivations		direct-reference	DER-15051	automata-and-languages,formal-verification,mechanized-proof
 dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_obstruction_gate_verification.json	derivations		direct-reference	DER-15050	formal-verification,information-theory,relational-structures
@@ -15768,16 +15778,19 @@ dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verific
 dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json	derivations		direct-reference	DER-14100	order-theory,proof-theory,type-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_local_global_obstruction_schema_verification.json	derivations		direct-reference	DER-14502	chain-complexes,contextuality,proof-theory,relational-structures
 dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json	derivations		direct-reference	DER-15030,DER-15031,DER-15032,DER-15033	dynamical-systems,elementary-number-theory,geometry,order-theory,probability,special-relativity,statistics
+dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json	derivations		direct-reference	DER-16574	combinatorial-geometry,general-relativity,group-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_monoidal_associator_obstruction_verification.json	derivations		direct-reference	DER-14402	group-theory,higher-categories,monoidal-categories
 dag/derivations/08_spine/evidence/lean_receipts/wdp_nonabelian_curvature_shadow_verification.json	derivations		direct-reference	DER-14701	chain-complexes,gauge-field-theory,group-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json	derivations		direct-reference	DER-700,DER-701	category-theory,higher-categories,sets-and-relations,type-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_quadratic_path_holonomy_verification.json	derivations		direct-reference	DER-14602	chain-complexes,graph-theory,quantum-formalism
 dag/derivations/08_spine/evidence/lean_receipts/wdp_readout_path_descent_verification.json	derivations		direct-reference	DER-14301	higher-categories,relational-structures,type-theory
+dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json	derivations		direct-reference	DER-16578	combinatorial-geometry,numerical-analysis,quantum-gravity
 dag/derivations/08_spine/evidence/lean_receipts/wdp_related_family_2groupoid_verification.json	derivations		direct-reference	DER-14401	category-theory,group-theory,higher-categories
 dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json	derivations		direct-reference	DER-15020,DER-15021,DER-15022	discrete-optimization,information-theory,probability,relational-structures,statistics
 dag/derivations/08_spine/evidence/lean_receipts/wdp_scalar_walk_step_cohomology_verification.json	derivations		direct-reference	DER-14702	chain-complexes,graph-theory,quantum-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json	derivations		direct-reference	DER-14503	algebraic-topology,chain-complexes
 dag/derivations/08_spine/evidence/lean_receipts/wdp_succession_translation_totals_verification.json	derivations		direct-reference	DER-14202	finite-state-behavior,relational-structures,rewriting
+dag/derivations/08_spine/evidence/lean_receipts/wdp_valid_timelike_junction_verification.json	derivations		direct-reference	DER-16573	formal-verification,general-relativity,special-relativity
 dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.json	derivations		no-direct-reference		
 dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json	derivations		direct-reference	DER-14201	elementary-number-theory,proof-theory,type-theory
 dag/derivations/08_spine/evidence/lean_receipts/wdp_witnessed_identity_groupoid_verification.json	derivations		direct-reference	DER-14300	higher-categories,type-theory
@@ -27884,6 +27897,7 @@ experiments/chalmers/docs/antibody_catalog.md	experiments		no-direct-reference
 experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md	experiments		no-direct-reference		
 experiments/chalmers/docs/continuing_correction_and_junction.md	experiments		no-direct-reference		
 experiments/chalmers/docs/correction_carriers.md	experiments		no-direct-reference		
+experiments/chalmers/docs/five_omega_codex_unification_paths.md	experiments		direct-reference	DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,philosophy-of-mind,quantum-entanglement,quantum-gravity,sets-and-relations,special-relativity
 experiments/chalmers/docs/many_shadows_one_primitive_model.md	experiments		no-direct-reference		
 experiments/chalmers/docs/monograph_completion_plan.md	experiments		no-direct-reference		
 experiments/chalmers/docs/preregistered_tabletop_execution_guide.md	experiments		no-direct-reference		
@@ -28827,39 +28841,95 @@ experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/simplex_topological_ar
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/smplrepo.py	experiments		no-direct-reference		
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/sql_server_vs_smpl_cache.md	experiments		no-direct-reference		
 experiments/omega_simplex_cosmos/smplx_000_simplex_cosmos/test_smplrepo.py	experiments		no-direct-reference		
-experiments/pfp_data/chalmers_stalk_miner_minimax.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_miner_glm53_flash.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_miner_gpt54_mini.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_miner_minimax.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s1_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_s2_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/owe200_seed_01_fork_defeq_soundness.yaml	experiments		no-direct-reference		
-experiments/pfp_data/owe200_seed_02_diaconescu_fork_soundness.yaml	experiments		no-direct-reference		
-experiments/pfp_data/owe_200.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_1.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_1a.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_2.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_3.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_3a.md	experiments		no-direct-reference		
-experiments/pfp_data/prompt_4.md	experiments		no-direct-reference		
-experiments/pfp_data/retry_1.md	experiments		no-direct-reference		
-experiments/pfp_data/retry_3.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_fugu_ultra.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_local_n2_marginals.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_local_n2_marginals.yaml	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_cerebras_qwen27b.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_gpt4o_mini.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_groq_20b.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_miner_nvidia_minimax_flash.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_01_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_02_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_02_operad_n2_three_sector_pinch.yaml	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_fugu_ultra.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_miner_nvidia_nemotron30b.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_openai_gpt62_sol.md	experiments		no-direct-reference		
-experiments/pfp_data/seed_03_operad_all_seven_sectors.yaml	experiments		no-direct-reference		
-experiments/pfp_data/ultimate_mystery_miner_minimax.md	experiments		no-direct-reference		
-experiments/pfp_data/ultimate_mystery_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/README.md	experiments		no-direct-reference		
+experiments/pfp/actors/README.md	experiments		no-direct-reference		
+experiments/pfp/eis/README.md	experiments		no-direct-reference		
+experiments/pfp/institutions/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/code/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/__init__.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/__main__.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/cli.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/colours.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/inventory.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/planar.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/polarized.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/receipts.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/resolver.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/slices.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/pfp_operads/treg_residual.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/Cargo.lock	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/Cargo.toml	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/colours.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/json.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/lib.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/planar.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/polarized.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/ratio.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/receipt.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/resolver.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/sha256.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/slices.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/src/treg.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/hostile_refusals.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/operad_laws.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/parity_vectors.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/rust/tests/sha256_and_receipts.rs	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/parity_vectors.json	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_hygiene_and_parity.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_planar_laws.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_polarized_resolver_slices.py	experiments		no-direct-reference		
+experiments/pfp/operads/code/tests/test_treg_residual_receipts_inventory.py	experiments		no-direct-reference		
+experiments/pfp/operads/docs/00_source_map_and_reconciliation.md	experiments		no-direct-reference		
+experiments/pfp/operads/docs/01_architecture_v0.md	experiments		no-direct-reference		
+experiments/pfp/operads/docs/02_roadmap_v0_to_v1rc.md	experiments		no-direct-reference		
+experiments/pfp/operads/lean4/PfpOperads.lean	experiments		no-direct-reference		
+experiments/pfp/operads/lean4/README.md	experiments		no-direct-reference		
+experiments/pfp/operads/paper.md	experiments		no-direct-reference		
+experiments/pfp/operads/paper_claim_ledger.md	experiments		no-direct-reference		
+experiments/pfp/pciv/README.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/chalmers_stalk_miner_minimax.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_miner_glm53_flash.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_miner_gpt54_mini.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_miner_minimax.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s1_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_s2_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_seed_01_fork_defeq_soundness.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe200_seed_02_diaconescu_fork_soundness.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/owe_200.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_1.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_1a.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_2.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_3.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_3a.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/prompt_4.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/retry_1.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/retry_3.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_fugu_ultra.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_local_n2_marginals.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_local_n2_marginals.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_cerebras_qwen27b.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_gpt4o_mini.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_groq_20b.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_miner_nvidia_minimax_flash.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_01_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_02_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_02_operad_n2_three_sector_pinch.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_fugu_ultra.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_miner_nvidia_nemotron30b.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/seed_03_operad_all_seven_sectors.yaml	experiments		no-direct-reference		
+experiments/pfp/pfp_data/ultimate_mystery_miner_minimax.md	experiments		no-direct-reference		
+experiments/pfp/pfp_data/ultimate_mystery_openai_gpt62_sol.md	experiments		no-direct-reference		
+experiments/pfp/plans/00_master_pfp_migration_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/01_operads_v0_to_v1rc_7day_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/02_sibling_pillars_migration_plans.md	experiments		no-direct-reference		
+experiments/pfp/plans/03_eis_v0_migration_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/04_eis_v0_to_v1rc_7day_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/05_pciv_v0_migration_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/06_pciv_v0_to_v1rc_7day_plan.md	experiments		no-direct-reference		
+experiments/pfp/plans/07_oepfp_protocol_core_review_and_plan.md	experiments		no-direct-reference		
+experiments/pfp/workflows/README.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim/1_README.md	experiments		no-direct-reference		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim/2_dag.json	experiments		no-direct-reference		
 experiments/product_paper_ripper/aaronson_ambainis_proof_claim/3_paper.md	experiments		no-direct-reference		
@@ -33697,9 +33767,11 @@ lean4/WitnessedDifference/CarryingMapObstruction.lean	lean	pascal-case	direct-re
 lean4/WitnessedDifference/CausalOrder.lean	lean	pascal-case	direct-reference	DER-12610	graph-theory,order-theory,special-relativity
 lean4/WitnessedDifference/CayleyMengerSchlafli.lean	lean	pascal-case	direct-reference	DER-15010,DER-15011	combinatorial-geometry,differential-geometry,linear-algebra,number-theory,ordered-fields,variational-calculus
 lean4/WitnessedDifference/CechContextCohomology.lean	lean	pascal-case	direct-reference	DER-14501	chain-complexes,contextuality,linear-algebra
+lean4/WitnessedDifference/CechToHolonomyBridge.lean	lean	pascal-case	direct-reference	DER-16576	algebraic-topology,general-relativity,quantum-entanglement
 lean4/WitnessedDifference/CertifiedPreservers.lean	lean	pascal-case	direct-reference	TFQ-0651	linear-algebra,quantum-formalism
 lean4/WitnessedDifference/CertifiedProgress.lean	lean	pascal-case	direct-reference	TFQ-0652	finite-state-behavior,formal-verification,game-theory
 lean4/WitnessedDifference/CfNegativeMassFixtures.lean	lean	pascal-case	direct-reference	DER-164	contextuality,optimization,probability
+lean4/WitnessedDifference/ChalmersCoreBridge.lean	lean	pascal-case	direct-reference	DER-16575	formal-verification,philosophy-of-mind,sets-and-relations
 lean4/WitnessedDifference/ChoicePrinciplePrices.lean	lean	pascal-case	direct-reference	DER-14102	logic,proof-theory,type-theory
 lean4/WitnessedDifference/ChordSquareRepairPrice.lean	lean	pascal-case	direct-reference	DER-133,DER-170	chain-complexes,discrete-optimization,enumeration,graph-theory,group-theory
 lean4/WitnessedDifference/ChshRepairFloor.lean	lean	pascal-case	direct-reference	DER-200	contextuality,optimization,probability
@@ -33762,6 +33834,7 @@ lean4/WitnessedDifference/DropOneImports.lean	lean	pascal-case	direct-reference	
 lean4/WitnessedDifference/DyadicCircleCharacters.lean	lean	pascal-case	direct-reference	DER-16110	harmonic-analysis,pontryagin-duality,topology
 lean4/WitnessedDifference/DyadicCompactOpen.lean	lean	pascal-case	direct-reference	TFQ-0663	elementary-number-theory,inequalities
 lean4/WitnessedDifference/DyadicCompactOpenAxiomReport.lean	lean	pascal-case	no-direct-reference		
+lean4/WitnessedDifference/DyadicEncounterHandover.lean	lean	pascal-case	direct-reference	DER-16577	codes,epistemology,information-theory
 lean4/WitnessedDifference/DyadicPresentation.lean	lean	pascal-case	direct-reference	DER-67,TFQ-0662	algebraic-topology,elementary-number-theory,topology
 lean4/WitnessedDifference/DyadicThreadTopologyPrices.lean	lean	pascal-case	direct-reference	DER-14703	group-theory,pontryagin-duality,topology
 lean4/WitnessedDifference/EdgeWithoutNodes.lean	lean	pascal-case	direct-reference	DER-9167	graph-theory,relational-structures
@@ -33974,6 +34047,7 @@ lean4/WitnessedDifference/MarkedGraphBounds.lean	lean	pascal-case	direct-referen
 lean4/WitnessedDifference/McMillanBound.lean	lean	pascal-case	direct-reference	DER-16111	information-theory,probability,real-analysis
 lean4/WitnessedDifference/Measurement.lean	lean	pascal-case	direct-reference	TFQ-0590	finite-state-behavior,formal-verification
 lean4/WitnessedDifference/MeronThermoLimitConstants.lean	lean	pascal-case	direct-reference	DER-65,TFQ-0676	elementary-number-theory,inequalities
+lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean	lean	pascal-case	direct-reference	DER-16574	combinatorial-geometry,general-relativity,group-theory
 lean4/WitnessedDifference/MinkowskiRepair.lean	lean	pascal-case	direct-reference	DER-212	discrete-optimization,inequalities,linear-algebra
 lean4/WitnessedDifference/MixingClassification.lean	lean	pascal-case	direct-reference	DER-12301	linear-algebra,number-theory
 lean4/WitnessedDifference/MonoidalAssociatorObstruction.lean	lean	pascal-case	direct-reference	DER-14402	group-theory,higher-categories,monoidal-categories
@@ -34069,6 +34143,7 @@ lean4/WitnessedDifference/ReconstructionClassification.lean	lean	pascal-case	dir
 lean4/WitnessedDifference/RecordDetermination.lean	lean	pascal-case	direct-reference	DER-160	logic,relational-structures
 lean4/WitnessedDifference/RefinedMarkPairs.lean	lean	pascal-case	direct-reference	DER-16221	enumeration,linear-algebra,relational-structures
 lean4/WitnessedDifference/RefinementFactorization.lean	lean	pascal-case	direct-reference	TFQ-0645	category-theory,sets-and-relations
+lean4/WitnessedDifference/ReggeRenormalizationGate.lean	lean	pascal-case	direct-reference	DER-16578	combinatorial-geometry,numerical-analysis,quantum-gravity
 lean4/WitnessedDifference/Regime4Uncollapse.lean	lean	pascal-case	direct-reference	DER-124	finite-state-behavior,relational-structures
 lean4/WitnessedDifference/RejectionReuse.lean	lean	pascal-case	direct-reference	TFQ-0696	formal-verification,sets-and-relations
 lean4/WitnessedDifference/RelabelNoether.lean	lean	pascal-case	direct-reference	DER-348	universal-algebra,variational-calculus
@@ -34162,6 +34237,7 @@ lean4/WitnessedDifference/UnitCalibration.lean	lean	pascal-case	direct-reference
 lean4/WitnessedDifference/UniversalImageDescent.lean	lean	pascal-case	direct-reference	DER-118	category-theory,order-theory,sets-and-relations
 lean4/WitnessedDifference/UniversalRetention.lean	lean	pascal-case	direct-reference	DER-16107	graph-theory,information-theory,relational-structures
 lean4/WitnessedDifference/UnorderedPointing.lean	lean	pascal-case	direct-reference	DER-704	category-theory,group-theory,relational-structures
+lean4/WitnessedDifference/ValidTimelikeJunction.lean	lean	pascal-case	direct-reference	DER-16573	formal-verification,general-relativity,special-relativity
 lean4/WitnessedDifference/WCodeSuccession.lean	lean	pascal-case	direct-reference	DER-14201	elementary-number-theory,proof-theory,type-theory
 lean4/WitnessedDifference/WalkReachableObservations.lean	lean	pascal-case	no-direct-reference		
 lean4/WitnessedDifference/WalkSiteControl.lean	lean	pascal-case	no-direct-reference		

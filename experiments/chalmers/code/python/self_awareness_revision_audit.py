@@ -766,6 +766,7 @@ def audit_occurrence_freshness_vs_reread() -> dict[str, object]:
     # and 3-state (3^3 * 3^3 = 729) deterministic token-only machines receiving ['a', 'a']:
     two_state_total = 0
     two_state_separating = 0
+    two_state_distinct_len_separating = 0
     for next_table in product((0, 1), repeat=2):
         for out_table in product((0, 1, 2, 3), repeat=2):
             two_state_total += 1
@@ -775,9 +776,12 @@ def audit_occurrence_freshness_vs_reread() -> dict[str, object]:
             s_fresh = next_table[next_table[0]]
             if out_table[s_reread] == 1 and out_table[s_fresh] == 2:
                 two_state_separating += 1
+            if out_table[next_table[0]] == 1 and out_table[s_fresh] == 2:
+                two_state_distinct_len_separating += 1
 
     three_state_total = 0
     three_state_separating = 0
+    three_state_distinct_len_separating = 0
     for next_table in product((0, 1, 2), repeat=3):
         for out_table in product((0, 1, 2), repeat=3):
             three_state_total += 1
@@ -785,6 +789,8 @@ def audit_occurrence_freshness_vs_reread() -> dict[str, object]:
             s_fresh = next_table[next_table[0]]
             if out_table[s_reread] == 1 and out_table[s_fresh] == 2:
                 three_state_separating += 1
+            if out_table[next_table[0]] == 1 and out_table[s_fresh] == 2:
+                three_state_distinct_len_separating += 1
 
     # Reading counter vs mark-seen deduplicator on ['a', 'a']
     reading_counter_pair = (len(("a", "a")), len(("a", "a")))  # (2, 2)
@@ -837,8 +843,10 @@ def audit_occurrence_freshness_vs_reread() -> dict[str, object]:
     return {
         "two_state_token_machines_checked": two_state_total,
         "two_state_separating_count": two_state_separating,
+        "two_state_distinct_len_separating_count": two_state_distinct_len_separating,
         "three_state_token_machines_checked": three_state_total,
         "three_state_separating_count": three_state_separating,
+        "three_state_distinct_len_separating_count": three_state_distinct_len_separating,
         "reading_counter_reread_vs_fresh": reading_counter_pair,
         "mark_dedup_reread_vs_fresh": mark_dedup_pair,
         "write_on_read_locus_stamp_reread_vs_fresh": stamp_pair,
@@ -972,6 +980,17 @@ def audit_chalmers_sm_prop2_and_nt() -> dict[str, object]:
 
     nt_bijections_checked = 0
     nt_all_invariant = True
+    nt_multistep_invariant = True
+    step_transition: dict[tuple[int, int], int] = {
+        (0, 0): 1,
+        (1, 0): 2,
+        (2, 0): 3,
+        (3, 0): 0,
+        (0, 1): 2,
+        (1, 1): 3,
+        (2, 1): 0,
+        (3, 1): 1,
+    }
     for perm in permutations(episodes):
         nt_bijections_checked += 1
         inv = [0, 0, 0, 0]
@@ -979,14 +998,37 @@ def audit_chalmers_sm_prop2_and_nt() -> dict[str, object]:
             inv[img] = idx
         for s in settings:
             orig_p_r1 = sum(episode_prior[s][e] * report_kernel[(e, s)] for e in episodes)
-            # Push distribution forward by perm: P'(e'|s) = P(inv[e']|s)
-            # Pull report kernel back by inv: K'(r=1|e',s) = K(r=1|inv[e'],s)
             pushed_p_r1 = sum(
                 episode_prior[s][inv[e_prime]] * report_kernel[(inv[e_prime], s)]
                 for e_prime in episodes
             )
             if orig_p_r1 != pushed_p_r1:
                 nt_all_invariant = False
+
+        # Multi-step (len = 2) NT bijection invariance with conjugated step transition
+        for inp0, inp1 in product(settings, repeat=2):
+            orig_joint = {}
+            pushed_joint = {}
+            for e0 in episodes:
+                p0 = episode_prior[inp0][e0]
+                e1 = step_transition[(e0, inp0)]
+                for r0 in (0, 1):
+                    pr0 = report_kernel[(e0, inp0)] if r0 == 1 else (ONE - report_kernel[(e0, inp0)])
+                    for r1 in (0, 1):
+                        pr1 = report_kernel[(e1, inp1)] if r1 == 1 else (ONE - report_kernel[(e1, inp1)])
+                        orig_joint[(r0, r1)] = orig_joint.get((r0, r1), ZERO) + p0 * pr0 * pr1
+            for ep0 in episodes:
+                p0_p = episode_prior[inp0][inv[ep0]]
+                ep1 = perm[step_transition[(inv[ep0], inp0)]]
+                for r0 in (0, 1):
+                    k0_p = report_kernel[(inv[ep0], inp0)]
+                    pr0 = k0_p if r0 == 1 else (ONE - k0_p)
+                    for r1 in (0, 1):
+                        k1_p = report_kernel[(inv[ep1], inp1)]
+                        pr1 = k1_p if r1 == 1 else (ONE - k1_p)
+                        pushed_joint[(r0, r1)] = pushed_joint.get((r0, r1), ZERO) + p0_p * pr0 * pr1
+            if orig_joint != pushed_joint or sum(orig_joint.values(), ZERO) != ONE:
+                nt_multistep_invariant = False
 
     # Contrast with non-bijective reductions (task2_answer.md / GR-LAB-PAD-CONTRAST & GR-BIND):
     # Episode e encodes (h, b) in {(-1,-1), (-1,+1), (+1,-1), (+1,+1)}; pad type z = h * b.
@@ -1030,6 +1072,7 @@ def audit_chalmers_sm_prop2_and_nt() -> dict[str, object]:
         "nt_and_binding": {
             "bijections_checked": nt_bijections_checked,
             "all_bijections_preserve_public_law": nt_all_invariant,
+            "multi_step_bijections_preserve_public_law": nt_multistep_invariant,
             "crossover_p_full": str(p_full),
             "crossover_p_quality_only": str(p_quality_only),
             "crossover_p_manner_only": str(p_manner_only),
@@ -1047,7 +1090,7 @@ def audit_chalmers_sm_prop2_and_nt() -> dict[str, object]:
 
 def heron_area_sq_exact(s1: Fraction, s2: Fraction, s3: Fraction) -> Fraction:
     num16 = 2 * (s1 * s2 + s2 * s3 + s3 * s1) - (s1 * s1 + s2 * s2 + s3 * s3)
-    return num16 / 16
+    return num16 * Fraction(1, 16)
 
 
 def compose_perm(p: tuple[int, ...], q: tuple[int, ...]) -> tuple[int, ...]:
@@ -1081,6 +1124,9 @@ def audit_n2_non_collapse_gate() -> dict[str, object]:
         return inv_cnt % 2
 
     abelian_mod2_collides = perm_parity(comm) == perm_parity(id5) == 0
+    swap01_parity = perm_parity(swap01)
+    if swap01_parity != 1:
+        raise ValueError(f"Expected odd parity 1 for transposition swap01, got {swap01_parity}")
 
     # Collision Family 2 (DER-15009): 4D orthogonal pentatope vs regular pentatope on identical K_5
     area_right = heron_area_sq_exact(ONE, ONE, Fraction(2, 1))
@@ -1096,6 +1142,7 @@ def audit_n2_non_collapse_gate() -> dict[str, object]:
     return {
         "fin5_commutator_image_of_0": comm[0],
         "fin5_flat_image_of_0": id5[0],
+        "swap01_perm_parity": swap01_parity,
         "fin5_nonflat_commutator_collides_in_abelian_shadow": (
             nonflat_commutator and abelian_mod2_collides
         ),
@@ -1127,20 +1174,62 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
     def test_zero_float_ast_hygiene(self) -> None:
         src = Path(__file__).read_text(encoding="utf-8")
         tree = ast.parse(src, filename=__file__)
+        forbidden_ids = {
+            "fl" + "oat",
+            "comp" + "lex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
+        gate_spans = [
+            (m.lineno, m.end_lineno or m.lineno)
+            for m in ast.walk(tree)
+            if isinstance(m, ast.FunctionDef) and m.name == "test_zero_float_ast_hygiene"
+        ]
         for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else -1
+            if any(lo <= lineno <= hi for lo, hi in gate_spans):
+                continue
             if isinstance(node, ast.Constant):
                 cls_name = node.value.__class__.__name__
                 self.assertNotIn(
                     cls_name,
-                    ("float", "complex"),
-                    f"Non-exact literal {node.value!r} at line {getattr(node, 'lineno', '?')}",
+                    ("fl" + "oat", "comp" + "lex"),
+                    f"Non-exact literal {node.value!r} at line {node.lineno}",
                 )
             if isinstance(node, ast.Name):
-                self.assertNotEqual(
+                self.assertNotIn(
                     node.id,
-                    "float",
-                    f"Forbidden float identifier at line {getattr(node, 'lineno', '?')}",
+                    forbidden_ids,
+                    f"Forbidden identifier '{node.id}' at line {node.lineno}",
                 )
+            if isinstance(node, ast.Attribute):
+                self.assertNotIn(
+                    node.attr,
+                    forbidden_ids,
+                    f"Forbidden attribute '.{node.attr}' at line {node.lineno}",
+                )
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                self.assertFalse(is_neg_int, f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    self.assertFalse(
+                        isinstance(cur, ast.Constant) and type(cur.value) is int,
+                        f"Forbidden true-division with int literal at line {node.lineno}",
+                    )
         for top in tree.body:
             if isinstance(top, ast.ClassDef) and top.name == "SelfAwarenessRevisionAuditTests":
                 for item in top.body:
@@ -1278,6 +1367,7 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         self.assertEqual(sm["weak_lifts_count"], 20)
         self.assertTrue(sm["sm_forces_phi_O_ne_bot"])
         self.assertTrue(sm["wm_admits_all_bot_collapse"])
+        self.assertEqual(sm["presence_qualified_me_lit_count"], 4)
         self.assertTrue(sm["presence_qualified_duplicate_admits_bot"])
 
         p2 = res["prop2_dark_copy"]
@@ -1289,6 +1379,7 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         assert isinstance(nt, dict)
         self.assertEqual(nt["bijections_checked"], 24)
         self.assertTrue(nt["all_bijections_preserve_public_law"])
+        self.assertTrue(nt["multi_step_bijections_preserve_public_law"])
         self.assertEqual(nt["crossover_p_full"], "47/50")
         self.assertEqual(nt["crossover_p_quality_only"], "0")
         self.assertEqual(nt["crossover_p_manner_only"], "0")
@@ -1298,6 +1389,7 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         res = audit_n2_non_collapse_gate()
         self.assertEqual(res["fin5_commutator_image_of_0"], 1)
         self.assertEqual(res["fin5_flat_image_of_0"], 0)
+        self.assertEqual(res["swap01_perm_parity"], 1)
         self.assertTrue(res["fin5_nonflat_commutator_collides_in_abelian_shadow"])
         self.assertEqual(res["orthogonal_pentatope_hinge_areas_sq"], ("1/4", "3/4"))
         self.assertEqual(res["orthogonal_vs_regular_k5_total_area_sq"], ("9/2", "15/8"))
@@ -1322,8 +1414,10 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         fresh = audit_occurrence_freshness_vs_reread()
         self.assertEqual(fresh["two_state_token_machines_checked"], 64)
         self.assertEqual(fresh["two_state_separating_count"], 0)
+        self.assertGreater(fresh["two_state_distinct_len_separating_count"], 0)
         self.assertEqual(fresh["three_state_token_machines_checked"], 729)
         self.assertEqual(fresh["three_state_separating_count"], 0)
+        self.assertGreater(fresh["three_state_distinct_len_separating_count"], 0)
         self.assertEqual(fresh["reading_counter_reread_vs_fresh"], (2, 2))
         self.assertEqual(fresh["mark_dedup_reread_vs_fresh"], (1, 1))
         self.assertEqual(fresh["write_on_read_locus_stamp_reread_vs_fresh"], (1, 2))
@@ -1467,9 +1561,28 @@ def _discover_test_partition() -> tuple[list[str], list[str], list[str]]:
 
 
 def verify_receipt_file(receipt_path: Path) -> None:
-    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
-    if payload.get("status") != "PASS":
-        raise ValueError(f"Receipt {receipt_path} status != PASS")
+    raw_bytes = receipt_path.read_bytes()
+    if b"\r" in raw_bytes:
+        raise ValueError(f"Receipt {receipt_path} contains forbidden CR/CRLF bytes")
+    payload = json.loads(raw_bytes.decode("utf-8"))
+    if (
+        payload.get("AuthorityEffect") != "None"
+        or payload.get("schema") != "omega_codex.chalmers.self_awareness_revision_audit.v1"
+        or payload.get("status") != "PASS"
+        or payload.get("arithmetic_domain") != "exact_int_bool_fraction_only"
+        or payload.get("zero_float_ast_verified") is not True
+    ):
+        raise ValueError(f"Receipt {receipt_path} header/status invalid")
+    checked_at = payload.get("checked_at_utc")
+    if not isinstance(checked_at, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
+    ):
+        raise ValueError(f"Receipt {receipt_path} checked_at_utc invalid")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(
+        r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
+    ):
+        raise ValueError(f"Receipt {receipt_path} python_version invalid")
     for legacy_key in ("tests_run", "tests_passed", "test_names"):
         if legacy_key in payload:
             raise ValueError(
@@ -1478,14 +1591,18 @@ def verify_receipt_file(receipt_path: Path) -> None:
     src_path = Path(__file__).resolve()
     repo_root = src_path.parents[4]
     rel_src = src_path.relative_to(repo_root).as_posix()
-    for cmd_key in ("generation_command", "command"):
-        cmd_val = payload.get(cmd_key)
-        if not isinstance(cmd_val, str) or not cmd_val.strip():
-            raise ValueError(f"Receipt {receipt_path} missing non-empty {cmd_key!r}")
-        if _has_raw_host_path(cmd_val, repo_root):
-            raise ValueError(
-                f"Receipt {receipt_path} {cmd_key!r} leaks raw host path: {cmd_val!r}"
-            )
+    expected_replay_cmd = f"py -3.12 {rel_src} -v"
+    expected_gen_prefix = f"py -3.12 {rel_src} --write-receipt "
+    if payload.get("command") != expected_replay_cmd:
+        raise ValueError(f"Receipt {receipt_path} command mismatch")
+    gen_cmd = payload.get("generation_command")
+    if (
+        not isinstance(gen_cmd, str)
+        or not gen_cmd.startswith(expected_gen_prefix)
+        or not gen_cmd[len(expected_gen_prefix) :].strip()
+        or _has_raw_host_path(gen_cmd, repo_root)
+    ):
+        raise ValueError(f"Receipt {receipt_path} generation_command invalid")
     if payload.get("source_path") != rel_src:
         raise ValueError(
             f"Receipt {receipt_path} source_path mismatch: {payload.get('source_path')!r} != {rel_src!r}"
@@ -1496,16 +1613,16 @@ def verify_receipt_file(receipt_path: Path) -> None:
             f"Receipt {receipt_path} source_sha256 mismatch: {payload.get('source_sha256')} != {self_sha}"
         )
     all_names, gen_names, replay_only_names = _discover_test_partition()
-    if payload.get("generation_tests_run") != len(gen_names):
-        raise ValueError(
-            f"Receipt {receipt_path} generation_tests_run != {len(gen_names)}"
-        )
-    if payload.get("generation_tests_passed") != len(gen_names):
-        raise ValueError(
-            f"Receipt {receipt_path} generation_tests_passed != {len(gen_names)}"
-        )
-    if payload.get("generation_test_names") != gen_names:
-        raise ValueError(f"Receipt {receipt_path} generation_test_names mismatch")
+    gen_run = payload.get("generation_tests_run")
+    gen_passed = payload.get("generation_tests_passed")
+    if (
+        type(gen_run) is not int
+        or type(gen_passed) is not int
+        or gen_run != len(gen_names)
+        or gen_passed != len(gen_names)
+        or payload.get("generation_test_names") != gen_names
+    ):
+        raise ValueError(f"Receipt {receipt_path} generation test metadata mismatch")
     post_check = payload.get("post_write_binding_check")
     if (
         not isinstance(post_check, dict)
@@ -1516,8 +1633,11 @@ def verify_receipt_file(receipt_path: Path) -> None:
     replay_info = payload.get("full_suite_replay")
     if (
         not isinstance(replay_info, dict)
+        or replay_info.get("command") != expected_replay_cmd
         or replay_info.get("executed_during_generation") is not False
+        or type(replay_info.get("total_test_count")) is not int
         or replay_info.get("total_test_count") != len(all_names)
+        or type(replay_info.get("replay_only_test_count")) is not int
         or replay_info.get("replay_only_test_count") != len(replay_only_names)
         or replay_info.get("replay_only_test_names") != replay_only_names
         or replay_info.get("all_test_names") != all_names
@@ -1585,6 +1705,7 @@ def write_receipt(out_path: Path, *, verbosity: int = 0) -> dict[str, object]:
     with tempfile.NamedTemporaryFile(
         mode="w",
         encoding="utf-8",
+        newline="\n",
         dir=out_path.parent,
         prefix=f".{out_path.name}.",
         suffix=".tmp",

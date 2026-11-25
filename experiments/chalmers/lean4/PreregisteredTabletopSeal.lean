@@ -1055,14 +1055,16 @@ def extractSd04bScheduleRows : List IssuedScheduleRow → Option (List (Nat × N
         none
   | _ :: _ => none
 
-def deriveSd04bShiftPlan (rows : List IssuedScheduleRow) : Option (List (Nat × Nat)) :=
-  match extractSd04bScheduleRows rows with
-  | some srows => some (srows.map (fun r => (r.1, r.2.2.1)))
-  | none => none
-
 def sd04bScheduleRowsComplete (srows : List (Nat × Nat × Nat × Int)) : Bool :=
   decide (2 ≤ srows.length) &&
     decide (2 ≤ (distinctNats (srows.map (fun r => r.2.2.1))).length)
+
+def deriveSd04bShiftPlan (rows : List IssuedScheduleRow) :
+    Option (List (Nat × Nat × Nat × Int)) :=
+  match extractSd04bScheduleRows rows with
+  | some srows =>
+      if sd04bScheduleRowsComplete srows then some srows else none
+  | none => none
 
 def armScheduleRowsComplete (sched : IssuedSchedule) : Bool :=
   match sched.arm with
@@ -1134,7 +1136,11 @@ def armSpecificGate (sched : IssuedSchedule) (payload : ArmSpecificPayload) : Bo
           decide (payload.rimWordRows = trace)
   | .sd04bShift =>
       match deriveSd04bShiftPlan sched.issuedRows, payload.sd04bReplayRows with
-      | some plan, some rows => Opponent.replayGateForPlan plan rows
+      | some srows, some rows =>
+          Opponent.replayGateForPlan (srows.map (fun r => (r.1, r.2.2.1))) rows &&
+          decide (rows.map (fun r => (r.id, r.forecastTick, r.shiftTick)) =
+            srows.map (fun r => (r.1, r.2.1, r.2.2.1))) &&
+          srows.all (fun r => isValidSign r.2.2.2)
       | _, _ => false
 
 /-- Common combined structural gate bound to `IssuedSchedule` across all three prospective arms. -/
@@ -1511,6 +1517,33 @@ theorem regression_r7_empty_schedule_rows_rejected_all_three_arms :
     rfl
   exact ⟨hv, ht, hdr⟩
 
+/-- Regression LA-03: mutating `forecastTick` in replay rows (`9 ≠ 5`, even while `9 < 10`)
+or injecting an invalid `postShiftSign` (`0`) into schedule rows is rejected across
+`deriveSd04bShiftPlan`, `verifyIssuedSchedule`, `TrialArmGate`, and `dryRunTrialArmGate`. -/
+def la03MutatedForecastTickRows : List Opponent.ReplayRow :=
+  Opponent.blindRows.map (fun r => { r with forecastTick := 9 })
+
+def la03MutatedForecastSubmission : TrialArmRecord :=
+  { cleanSd04bSubmission with armPayload := ⟨[], 0, [], some la03MutatedForecastTickRows⟩ }
+
+def la03InvalidSignSchedule : IssuedSchedule :=
+  sealIssuedSchedule
+    { issuedSd04bSchedule with
+        issuedRows :=
+          [ .sd04bShiftRow 0 5 10 0,
+            .sd04bShiftRow 1 5 20 (-1),
+            .sd04bShiftRow 2 5 20 (-1),
+            .sd04bShiftRow 3 5 10 (-1) ] }
+
+theorem regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected :
+    Opponent.replayGate la03MutatedForecastTickRows = true ∧
+    TrialArmGate issuedSd04bSchedule la03MutatedForecastSubmission = false ∧
+    dryRunTrialArmGate issuedSd04bSchedule la03MutatedForecastSubmission = false ∧
+    deriveSd04bShiftPlan la03InvalidSignSchedule.issuedRows = none ∧
+    verifyIssuedSchedule la03InvalidSignSchedule = false ∧
+    armSpecificGate la03InvalidSignSchedule cleanSd04bSubmission.armPayload = false := by
+  decide
+
 end Chalmers.PreregisteredTabletopSeal
 
 #print axioms Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata
@@ -1550,3 +1583,4 @@ end Chalmers.PreregisteredTabletopSeal
 #print axioms Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected
 #print axioms Chalmers.PreregisteredTabletopSeal.regression_r6_m_orb_pad_schedule_condition_cloning_rejected
 #print axioms Chalmers.PreregisteredTabletopSeal.regression_r7_empty_schedule_rows_rejected_all_three_arms
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected

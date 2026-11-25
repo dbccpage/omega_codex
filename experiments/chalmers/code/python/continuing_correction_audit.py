@@ -298,6 +298,7 @@ def audit_two_look_rim_junction_and_c_rim_fresh() -> dict[str, object]:
     posture_invariant = True
     occluded_never_revises = True
     live_haloed_revised_cells = 0
+    live_keep_first_cells = 0
     for rim_out in BOOLS:
         for caption in ("haloed", "glowed"):
             for access_live in BOOLS:
@@ -314,6 +315,8 @@ def audit_two_look_rim_junction_and_c_rim_fresh() -> dict[str, object]:
                     occluded_never_revises = False
                 if s_p0[1] == "haloed":
                     live_haloed_revised_cells += 2
+                if s_p0[1] == "keepFirst":
+                    live_keep_first_cells += 2
 
     return {
         "path_and_fresh_locally_distinct": (
@@ -327,6 +330,7 @@ def audit_two_look_rim_junction_and_c_rim_fresh() -> dict[str, object]:
         "posture_recoil_zero_effect": posture_invariant,
         "occluded_replay_zero_revision": occluded_never_revises,
         "live_haloed_revision_cells": live_haloed_revised_cells,
+        "live_keep_first_cells": live_keep_first_cells,
     }
 
 
@@ -533,7 +537,7 @@ def audit_um02_vs_der16412_homeostat() -> dict[str, object]:
     const_sims_commute = all(
         const_halt_sim(tag, step_continuing_controller(ev, st))
         == step_continuing_controller(ev, const_halt_sim(tag, st))
-        for tag in (MODE_DIRECT, MODE_INVERTED)
+        for tag in GATE_MODES
         for st in states
         for ev in events
     )
@@ -599,37 +603,42 @@ def audit_dark_copy_product_parity() -> dict[str, object]:
     rim_schedules_checked = 0
     rim_all_dark_lit_equal = True
     rim_coupled_all_differ = True
-    for seq in product(rim_cues, repeat=2):
-        rim_schedules_checked += 1
-        base = run_trace(rim_step_simple, rim_readout_simple, seq, init_rim)
-        dark = run_trace(
-            lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
-            lambda ub: rim_readout_simple(ub[0]),
-            seq,
-            (init_rim, False),
-        )
-        lit = run_trace(
-            lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
-            lambda ub: rim_readout_simple(ub[0]),
-            seq,
-            (init_rim, True),
-        )
-        coupled_dark = run_trace(
-            lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
-            lambda ub: (rim_readout_simple(ub[0]), ub[1]),
-            seq,
-            (init_rim, False),
-        )
-        coupled_lit = run_trace(
-            lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
-            lambda ub: (rim_readout_simple(ub[0]), ub[1]),
-            seq,
-            (init_rim, True),
-        )
-        if not (dark == base and lit == base):
-            rim_all_dark_lit_equal = False
-        if coupled_dark == coupled_lit:
-            rim_coupled_all_differ = False
+    for init_rim_st in (
+        init_rim,
+        ("haloed", "haloed", False),
+        ("glowed", "keepFirst", False),
+    ):
+        for seq in product(rim_cues, repeat=2):
+            rim_schedules_checked += 1
+            base = run_trace(rim_step_simple, rim_readout_simple, seq, init_rim_st)
+            dark = run_trace(
+                lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
+                lambda ub: rim_readout_simple(ub[0]),
+                seq,
+                (init_rim_st, False),
+            )
+            lit = run_trace(
+                lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
+                lambda ub: rim_readout_simple(ub[0]),
+                seq,
+                (init_rim_st, True),
+            )
+            coupled_dark = run_trace(
+                lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
+                lambda ub: (rim_readout_simple(ub[0]), ub[1]),
+                seq,
+                (init_rim_st, False),
+            )
+            coupled_lit = run_trace(
+                lambda c, ub: (rim_step_simple(c, ub[0]), ub[1]),
+                lambda ub: (rim_readout_simple(ub[0]), ub[1]),
+                seq,
+                (init_rim_st, True),
+            )
+            if not (dark == base and lit == base):
+                rim_all_dark_lit_equal = False
+            if coupled_dark == coupled_lit:
+                rim_coupled_all_differ = False
 
     events: tuple[tuple[str, str | None], ...] = (
         ("perturb", MODE_DIRECT),
@@ -675,6 +684,8 @@ def audit_dark_copy_product_parity() -> dict[str, object]:
 def verify_m1b_swarm_receipt_offline(
     receipt_path: Path = M1B_SWARM_RECEIPT_PATH,
     repo_root: Path = REPO_ROOT,
+    *,
+    require_local_artifacts: bool = False,
 ) -> dict[str, object]:
     """Verify M1b off-context swarm receipt (LF bytes, digests, providers, zero secrets)."""
     if not receipt_path.is_file():
@@ -762,6 +773,8 @@ def verify_m1b_swarm_receipt_offline(
                         raise ValueError(f"CRLF detected in local run artifact {rel_val}")
                     if hashlib.sha256(disk_raw).hexdigest() != sha_val:
                         raise ValueError(f"SHA-256 mismatch on local run artifact {rel_val}")
+                elif require_local_artifacts:
+                    raise FileNotFoundError(f"Required local run artifact missing on disk: {rel_val}")
 
     return {
         "campaign": data["campaign"],
@@ -787,14 +800,51 @@ class ContinuingCorrectionAuditTests(unittest.TestCase):
     """Deterministic functional, AST, mutant, and receipt-custody tests for Slice M1b."""
 
     def test_zero_non_exact_ast_gate(self) -> None:
-        forbidden = ("fl" + "oat", "com" + "plex")
+        forbidden_ids = {
+            "fl" + "oat",
+            "com" + "plex",
+            "ev" + "al",
+            "ex" + "ec",
+            "get" + "attr",
+            "__imp" + "ort__",
+        }
         source = SCRIPT_PATH.read_text(encoding="utf-8")
         tree = ast.parse(source, filename=str(SCRIPT_PATH))
+        gate_spans = [
+            (m.lineno, m.end_lineno or m.lineno)
+            for m in ast.walk(tree)
+            if isinstance(m, ast.FunctionDef) and m.name == "test_zero_non_exact_ast_gate"
+        ]
         for node in ast.walk(tree):
+            lineno = node.lineno if hasattr(node, "lineno") else -1
+            if any(lo <= lineno <= hi for lo, hi in gate_spans):
+                continue
             if isinstance(node, ast.Constant):
-                self.assertNotIn(type(node.value).__name__, forbidden)
+                self.assertNotIn(type(node.value).__name__, ("fl" + "oat", "com" + "plex"))
             if isinstance(node, ast.Name):
-                self.assertNotIn(node.id, forbidden)
+                self.assertNotIn(node.id, forbidden_ids)
+            if isinstance(node, ast.Attribute):
+                self.assertNotIn(node.attr, forbidden_ids)
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Pow):
+                rhs = node.right
+                is_neg_int = (
+                    isinstance(rhs, ast.Constant) and type(rhs.value) is int and rhs.value < 0
+                ) or (
+                    isinstance(rhs, ast.UnaryOp)
+                    and isinstance(rhs.op, ast.USub)
+                    and isinstance(rhs.operand, ast.Constant)
+                    and type(rhs.operand.value) is int
+                )
+                self.assertFalse(is_neg_int, f"Forbidden negative-int power at line {node.lineno}")
+            if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+                for side in (node.left, node.right):
+                    cur = side
+                    while isinstance(cur, ast.UnaryOp) and isinstance(cur.op, (ast.UAdd, ast.USub)):
+                        cur = cur.operand
+                    self.assertFalse(
+                        isinstance(cur, ast.Constant) and type(cur.value) is int,
+                        f"Forbidden true-division with int literal at line {node.lineno}",
+                    )
 
     def test_fin3_obstruction_and_bool_pair_four_to_two_split(self) -> None:
         res = audit_fin3_and_bool_pair_splits()
@@ -832,6 +882,7 @@ class ContinuingCorrectionAuditTests(unittest.TestCase):
         self.assertTrue(res["posture_recoil_zero_effect"])
         self.assertTrue(res["occluded_replay_zero_revision"])
         self.assertEqual(res["live_haloed_revision_cells"], 2)
+        self.assertEqual(res["live_keep_first_cells"], 4)
 
     def test_um02_continuing_correction_vs_der16412_homeostat(self) -> None:
         res = audit_um02_vs_der16412_homeostat()
@@ -887,7 +938,7 @@ class ContinuingCorrectionAuditTests(unittest.TestCase):
 
     def test_dark_copy_product_trace_parity(self) -> None:
         res = audit_dark_copy_product_parity()
-        self.assertEqual(res["rim_two_step_schedules_checked"], 16)
+        self.assertEqual(res["rim_two_step_schedules_checked"], 48)
         self.assertTrue(res["rim_all_dark_lit_traces_equal"])
         self.assertTrue(res["rim_bit_coupled_all_differ"])
         self.assertEqual(res["controller_state_sequence_pairs_checked"], 1500)
@@ -1020,14 +1071,32 @@ def verify_receipt_file(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, 
         payload.get("AuthorityEffect") != "None"
         or payload.get("schema") != "omega_codex.chalmers.continuing_correction_audit.v1"
         or payload.get("status") != "PASS"
+        or payload.get("arithmetic_domain") != "exact_int_bool_fraction_only"
+        or payload.get("zero_non_exact_ast_verified") is not True
     ):
         raise ValueError(f"Invalid header/status in {receipt_path}")
+    checked_at = payload.get("checked_at_utc")
+    if not isinstance(checked_at, str) or not re.fullmatch(
+        r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|\+00:00)", checked_at
+    ):
+        raise ValueError(f"Invalid checked_at_utc in {receipt_path}")
+    py_ver = payload.get("python_version")
+    if not isinstance(py_ver, str) or not re.fullmatch(
+        r"\d+\.\d+\.\d+(?:[a-z0-9.+-]*)", py_ver
+    ):
+        raise ValueError(f"Invalid python_version in {receipt_path}")
     expected_src_rel = SCRIPT_PATH.relative_to(REPO_ROOT).as_posix()
+    expected_cmd = f"py -3.12 {expected_src_rel} -v"
+    if payload.get("command") != expected_cmd:
+        raise ValueError(f"Command mismatch in {receipt_path}")
     if (
         payload.get("source_path") != expected_src_rel
         or payload.get("source_sha256") != sha256_file(SCRIPT_PATH)
     ):
         raise ValueError(f"Source SHA-256 mismatch in {receipt_path}")
+    expected_swarm_rel = M1B_SWARM_RECEIPT_PATH.relative_to(REPO_ROOT).as_posix()
+    if payload.get("m1b_swarm_receipt_path") != expected_swarm_rel:
+        raise ValueError(f"m1b_swarm_receipt_path mismatch in {receipt_path}")
     swarm_meta = verify_m1b_swarm_receipt_offline(M1B_SWARM_RECEIPT_PATH, REPO_ROOT)
     if payload.get("m1b_swarm_receipt_sha256") != swarm_meta["receipt_sha256"]:
         raise ValueError(f"Swarm receipt SHA-256 mismatch in {receipt_path}")
@@ -1038,9 +1107,13 @@ def verify_receipt_file(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, 
     replay_names = sorted(
         n for n in dir(ContinuingCorrectionReplayReceiptTests) if n.startswith("test_")
     )
+    gen_run = payload.get("generation_tests_run")
+    gen_passed = payload.get("generation_tests_passed")
     if (
-        payload.get("generation_tests_run") != len(gen_names)
-        or payload.get("generation_tests_passed") != len(gen_names)
+        type(gen_run) is not int
+        or type(gen_passed) is not int
+        or gen_run != len(gen_names)
+        or gen_passed != len(gen_names)
         or payload.get("generation_test_names") != gen_names
     ):
         raise ValueError(f"Generation test count mismatch in {receipt_path}")
@@ -1048,7 +1121,10 @@ def verify_receipt_file(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, 
     if (
         not isinstance(replay_meta, dict)
         or replay_meta.get("executed_during_generation") is not False
+        or type(replay_meta.get("replay_only_test_count")) is not int
         or replay_meta.get("replay_only_test_count") != len(replay_names)
+        or replay_meta.get("replay_only_test_names") != replay_names
+        or type(replay_meta.get("total_test_count")) is not int
         or replay_meta.get("total_test_count") != len(gen_names) + len(replay_names)
     ):
         raise ValueError(f"Invalid full_suite_replay accounting in {receipt_path}")

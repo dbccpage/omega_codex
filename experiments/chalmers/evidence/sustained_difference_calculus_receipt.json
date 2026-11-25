@@ -2,14 +2,18 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.sustained_difference_calculus.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-22T07:41:29+00:00",
+  "checked_at_utc": "2026-11-24T12:34:54+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py --write-receipt experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_qsqrt2_qsqrt2i_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/sustained_difference_calculus.py",
-  "source_sha256": "08251c3031f6c3bef4d2105863c551e6963fc4299f1e75d9998f3232bb33538f",
+  "source_sha256": "649971bec3952db3d47fdc54bbe02c4de295030ac1e77195bda65ee8b0c850f0",
+  "local_dependency_sha256": {
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "6b7d9bbfcc4f744162f6416dbb20f9f827ed6813d651d25d59c7da4a80931db3",
+    "experiments/chalmers/sources/qm_path_integral_projection/code/finite_projection.py": "f48cc5550317da3e3338df26b9e848e07cbedb2c1ad1b71d5599cf353bac09e8"
+  },
   "generation_tests_run": 7,
   "generation_tests_passed": 7,
   "generation_test_names": [
@@ -250,6 +254,7 @@
       "token_2state_machines_enumerated_total": 32,
       "token_2state_machines_fixed_s0": 16,
       "token_2state_reread_separations": 0,
+      "token_2state_distinct_length_separations": 4,
       "enacted_locus_reread_vs_fresh": [
         1,
         2
