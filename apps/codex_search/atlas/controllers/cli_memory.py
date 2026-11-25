@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import argparse
 import os
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Sequence
 
 from .container import AtlasContainer
 from .presenters import emit_json_result, unwrap_or_value_error
@@ -91,6 +91,27 @@ def build_memory_parser(default_db: Path | None = None) -> argparse.ArgumentPars
     p_oai_s.add_argument("--stores", nargs="*", default=DEFAULT_OPENAI_STORES)
     p_oai_s.add_argument("--limit", type=int, default=5, help="Max results per vector store")
     p_oai_s.add_argument("--allow-openai", action="store_true", help="Explicitly permit external OpenAI API call")
+
+    p_pg = sub.add_parser("sync-postgres", help="Sync validated export bundle and 384-d embeddings to PostgreSQL")
+    p_pg.add_argument(
+        "--export-dir",
+        default=str(default_export),
+        help="Directory containing export_summary.json and JSONL files (defaults to <repo_root>/apps/codex_search)",
+    )
+    p_pg.add_argument(
+        "--postgres-uri",
+        default=None,
+        help="PostgreSQL connection URI (defaults to OMEGA_POSTGRES_URI or DATABASE_URL env var)",
+    )
+    p_pg.add_argument(
+        "--embedding-provider",
+        choices=("fastembed", "openai", "none"),
+        default="fastembed",
+        help="384-d embedding provider (default: fastembed)",
+    )
+    p_pg.add_argument("--embedding-model", default=None, help="Override embedding model identifier")
+    p_pg.add_argument("--include-chunks", action="store_true", help="Also upload retrieval_chunks rows")
+    p_pg.add_argument("--no-apply-schema", action="store_true", help="Skip applying supabase_research_memory_schema.sql")
     return parser
 
 
@@ -159,6 +180,28 @@ def run_memory_cli(argv: Sequence[str] | None = None, repo_root: Path | None = N
         api_key = os.environ.get("OPENAI_API_KEY", "")
         res = unwrap_or_value_error(
             container.openai_search().execute(args.query, args.stores, args.limit, args.allow_openai, api_key)
+        )
+    elif args.cmd == "sync-postgres":
+        pg_uri = (
+            (args.postgres_uri or "").strip()
+            or os.environ.get("OMEGA_POSTGRES_URI", "").strip()
+            or os.environ.get("DATABASE_URL", "").strip()
+        )
+        if not pg_uri:
+            raise ValueError("PostgreSQL URI is required via --postgres-uri, OMEGA_POSTGRES_URI, or DATABASE_URL")
+        api_key = os.environ.get("OPENAI_API_KEY", "")
+        uc = container.sync_postgres(
+            pg_uri,
+            embedding_provider=args.embedding_provider,
+            embedding_model=args.embedding_model,
+            openai_api_key=api_key,
+        )
+        res = unwrap_or_value_error(
+            uc.execute(
+                Path(args.export_dir).resolve(),
+                apply_schema=not args.no_apply_schema,
+                include_chunks=args.include_chunks,
+            )
         )
     else:
         raise ValueError(f"Unknown command: {args.cmd}")

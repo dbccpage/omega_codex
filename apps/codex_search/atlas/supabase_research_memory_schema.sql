@@ -206,6 +206,7 @@ CREATE INDEX IF NOT EXISTS idx_claim_versions_fts ON omega_memory.claim_versions
 CREATE INDEX IF NOT EXISTS idx_claim_versions_status ON omega_memory.claim_versions (effective_status);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_ver_types ON omega_memory.claim_versions USING GIN (verification_types);
 CREATE INDEX IF NOT EXISTS idx_claim_versions_subj_code ON omega_memory.claim_versions (primary_subject_code);
+CREATE INDEX IF NOT EXISTS idx_claim_versions_emb_hnsw ON omega_memory.claim_versions USING hnsw (embedding vector_cosine_ops);
 
 -- 4a. Controlled Subject Classifications (MSC2020, APS PhySH, PhilPapers)
 CREATE TABLE IF NOT EXISTS omega_memory.claim_subjects (
