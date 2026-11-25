@@ -1,0 +1,239 @@
+{
+  "schema_id": "omega.pfp.wave3-frontier-receipt.v1",
+  "authority_effect": "None",
+  "frontier_synthesis": [
+    {
+      "run_name": "w3_nv_nemotron120b",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "provider_status": "length",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 47338,
+      "usage": {
+        "completion_tokens": 4096,
+        "prompt_tokens": 3767,
+        "total_tokens": 7863,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 4096,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w3_nv_mistral1t",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "nvidia",
+      "model": "mistralai/mistral-large-4-1t-a52b",
+      "provider_status": "ERROR_APITimeoutError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 180060,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w3_nv_kimi_k3pro",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "nvidia",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "provider_status": "ERROR_APITimeoutError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 180050,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w3_sakana_fugu_max",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "sakana",
+      "model": "fugu-max",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "rank_25_owe350 mismatch (got {'canon_of_101_01_101_11_01': ['01', '11', '101'], 'escape_word_for_max_len_3': '0000', 'everywhere_flip_finite_wire': False})",
+        "rank_22_owe10 mismatch"
+      ],
+      "actual_microusd": 1157540,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 266815,
+      "usage": {
+        "input_tokens": 9052,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 0,
+          "orchestration_input_tokens": 0
+        },
+        "output_tokens": 37076,
+        "output_tokens_details": {
+          "reasoning_tokens": 35239,
+          "orchestration_output_tokens": 0
+        },
+        "total_tokens": 46128
+      },
+      "raw_sha256": "sha256:44b3e8c39070d761657df88b1d200d17402adf5b6cef43a30baf13b39ed4071b",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"Evaluated carrier licensing via orbit coverage over finite car"
+    },
+    {
+      "run_name": "w3_sakana_fugu_ultrav2",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "sakana",
+      "model": "fugu-ultra-v2.0",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "rank_24_owe05 mismatch",
+        "rank_22_owe10 mismatch"
+      ],
+      "actual_microusd": 949035,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 266252,
+      "usage": {
+        "input_tokens": 1701,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 1618,
+          "orchestration_input_tokens": 28986
+        },
+        "output_tokens": 5912,
+        "output_tokens_details": {
+          "reasoning_tokens": 2789,
+          "orchestration_output_tokens": 20608
+        },
+        "total_tokens": 7613
+      },
+      "raw_sha256": "sha256:bc5d5b97887701ffa97693616be9ccf284cbbdc10e00b58964dfae7c721ae651",
+      "raw_preview": "{\n  \"authority_effect\": \"None\",\n  \"bridge_to_quantum\": \"Relax T3 by permitting nonzero additive coefficients to cancel, retain the finite-support coefficients during pushforward, and extract Boolean support only through "
+    },
+    {
+      "run_name": "w3_openai_sol62",
+      "task_id": "FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "rank_22_owe10 mismatch"
+      ],
+      "actual_microusd": 95410,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 197959,
+      "usage": {
+        "input_tokens": 2810,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 2807,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 2807
+          }
+        },
+        "output_tokens": 8979,
+        "output_tokens_details": {
+          "reasoning_tokens": 4749
+        },
+        "total_tokens": 11789
+      },
+      "raw_sha256": "sha256:254a5d0829f390a74291b8d70237d41dbad580ffad75422ed344049f96e1745f",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION\",\n  \"derivation_witness\": [\n    \"T1 license check: given a carrier X, a named anchor a, and a t"
+    }
+  ],
+  "astra_challenge": {
+    "run_name": "w3_openai_astra62_challenge",
+    "task_id": "CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES",
+    "provider": "openai",
+    "model": "gpt-6.2-astra",
+    "provider_status": "completed",
+    "accepted": true,
+    "errors": [],
+    "actual_microusd": 326120,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 178319,
+    "usage": {
+      "input_tokens": 1875,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1872,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1872
+        }
+      },
+      "output_tokens": 7778,
+      "output_tokens_details": {
+        "reasoning_tokens": 4522
+      },
+      "total_tokens": 9653
+    },
+    "raw_sha256": "sha256:7356bf46be366ddd9a306973792eb69c9d5c1fb001fdaa286947a99407041f46",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"CHALLENGE_ASTRA_FOUR_SLOT_AND_RATES\",\n  \"verdict\": \"residual\",\n  \"zero_sum_free_iff_attack\": {\n    \"counterexample_found\": false,\n    \"fo"
+  },
+  "lean_synthesis": {
+    "run_name": "w3_lean_sol62",
+    "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+    "provider": "openai",
+    "model": "gpt-6.2-sol",
+    "provider_status": "completed",
+    "accepted": false,
+    "errors": [
+      "UNREGISTERED_CHECKER_ID: LEAN_PROB_WEIGHT_ZERO_SUM_FREE"
+    ],
+    "actual_microusd": 65444,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 117788,
+    "usage": {
+      "input_tokens": 1637,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 1634,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 1634
+        }
+      },
+      "output_tokens": 6217,
+      "output_tokens_details": {
+        "reasoning_tokens": 4461
+      },
+      "total_tokens": 7854
+    },
+    "raw_sha256": "sha256:d2728bb6d4105cfe598a94fbb4fe42da266cb9dc5958ac808864cca0604bcbd7",
+    "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"prompt_family_id\": \"pf_cc_g2_immunized_operad_scratchpad\",\n  \"generation_id\": 0,\n  \"status\": \"OBSTRUCTED\",\n  \"operators_used\": [\n    \"OP_SUPPORT_HOM"
+  },
+  "prompt_family_receipt": {
+    "schema_id": "omega.pfp.prompt-family-receipt.v1",
+    "authority_effect": "None",
+    "valid": true,
+    "errors": [],
+    "terminal_kind": "TypedResidual",
+    "node_ids": [
+      "sha256:5c057f1c157be26fede8ff56d4d7bba4290537aebe0553ce59a1345c0b7789d4",
+      "sha256:d4a0a255f2273b78af0d2e3a96cf5e831deb16a0f8564e276c756549d45c1747",
+      "sha256:e61d563973fab60de0c4adf0c3bb92ed78f87edaa94e42f66b7a83b65fc36692"
+    ]
+  }
+}

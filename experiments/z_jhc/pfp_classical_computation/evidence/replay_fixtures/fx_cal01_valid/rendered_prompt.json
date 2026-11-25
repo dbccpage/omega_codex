@@ -1,0 +1,99 @@
+{
+  "run_name": "fx_cal01_valid",
+  "task_id": "CAL_01_SEMIRING_PAIR",
+  "task_kind": "semiring_zero_sum_free_eval",
+  "prompt_family_id": "pf_cc_g0_baseline",
+  "generation_id": 0,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g0_baseline\nYou are a mathematical and computer-science reasoning engine operating under policy SPK-001. AuthorityEffect is None: your reply is an unverified candidate until an independent host oracle checks it.\n\nCore Rules:\n1. Return ONLY a single valid JSON object matching the exact schema requested in the task packet.\n2. Do not invent fields or embed prose outside JSON.\n3. Use strict JSON booleans (true/false) and integers; never encode numbers as floats or strings.\n4. Avoid unhedged hype words: proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely.",
+  "user_prompt": "Task ID: CAL_01_SEMIRING_PAIR\n\nInput Data (exact JSON):\n{\n  \"monoids\": [\n    {\n      \"id\": \"Bool_OR\",\n      \"domain\": \"Bool\",\n      \"zero\": false,\n      \"op\": \"OR\"\n    },\n    {\n      \"id\": \"F2_XOR\",\n      \"domain\": \"Bool\",\n      \"zero\": false,\n      \"op\": \"XOR\"\n    }\n  ]\n}\n\n\nTask Specification:\nGiven candidate additive monoid pairs over a 2-event fibre pushforward:\nM1 = (\"Bool_OR\", false, OR)\nM2 = (\"F2_XOR\", false, XOR)\nFor each monoid M_i:\n(a) Set zero_sum_free = true iff for ALL x, y, add(x, y) == zero entails x == zero AND y == zero; else false.\n(b) Set faithful_support_exists = true iff a Boolean support map supp: M -> Bool satisfies supp(zero)==false, supp(x)==true for x!=zero, and supp(add(x,y)) == (supp(x) || supp(y)); else false.\n(c) If zero_sum_free is false, supply exact witnessing counterexample elements cex_x, cex_y (serialized as JSON booleans/ints matching M) with add(cex_x, cex_y) == zero and at least one nonzero; else null.\nCheck all cases step by step in derivation_witness first.",
+  "response_schema": {
+    "name": "cal_01_semiring_pair",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "task_id",
+        "derivation_witness",
+        "results"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "task_id": {
+          "type": "string",
+          "enum": [
+            "CAL_01_SEMIRING_PAIR"
+          ]
+        },
+        "derivation_witness": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "zero_sum_free",
+              "faithful_support_exists",
+              "cex_x",
+              "cex_y"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "enum": [
+                  "Bool_OR",
+                  "F2_XOR"
+                ]
+              },
+              "zero_sum_free": {
+                "type": "boolean"
+              },
+              "faithful_support_exists": {
+                "type": "boolean"
+              },
+              "cex_x": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              },
+              "cex_y": {
+                "type": [
+                  "boolean",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

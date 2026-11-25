@@ -1,0 +1,25 @@
+# Host checker. Not a model prompt. Not rendered.
+checker_id: host.classical_computation.declaration_v1
+authority_effect: None
+filled_by: host
+not_rendered_to_model: true
+checks_shape_only_until_a_human_reads_the_prose: false
+predicates:
+- id: TAPE_MATCHES_DISPOSITION
+  holds_when: PROPOSAL tape matches ^[ERCID]*T$, LIFT_REQUEST tape contains Lambda and no M, TYPED_REFUSAL
+    tape matches ^[ERCIDMT]*M$.
+- id: NO_MODEL_GRANT
+  holds_when: The model JSON has no GRANT value, no host_decision key, and no authorized_by key.
+- id: LIFT_NAMES_A_GAP
+  holds_when: LIFT_REQUEST names the missing license, the obstruction on this declaration, and the operation
+    it wants licensed.
+- id: SMUGGLED_CARRIER
+  holds_when: A PROPOSAL or a candidate with needs_lift false uses a carrier the declaration does not
+    state. Review the words Turing, transistor, Hilbert, qubit, Boolean, NAND, ancilla, von Neumann. A
+    quote of the declaration is not a use.
+- id: GHOST_STEP
+  holds_when: A claim in the proposal has no scratchpad step that states it and cites a premise.
+- id: INVENTED_LICENSE
+  holds_when: The model applies a carrier the declaration does not state, or writes the lift as already
+    decided.
+does_not_store: A definition of classical computation. That sentence is the thing under test.

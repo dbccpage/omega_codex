@@ -1,0 +1,153 @@
+schema_id: omega.pfp.packet-set.v1
+split: frontier_synthesis_v2
+authority_effect: None
+note: "Fully explicit Wave-4 synthesis packet resolving Wave-3 Sol 6.2 Mode-14 refusal on g6/g4 and Fugu-Ultra triangle link ambiguity."
+tasks:
+  - task_id: FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2
+    kind: frontier_synthesis_eval
+    prompt: |
+      Construct the definitive, terms-explicit characterization of "What is a Classical Computation?" in Omega Codex, strictly without ungrounded Turing tapes, hidden Boolean basepoints, free infinite memory, or continuum Hilbert spaces, AND supply exact finite checkable witnesses for all 6 open Grade 5 targets (Ranks 19, 20, 22, 24, 25, 27).
+
+      Complete ALL sections precisely (zero-based indexing everywhere):
+      1. four_slot_definition:
+         - T1_CarrierLicense: exact conditions turning mark '<>' / U0 partner into an occurrence on X (including OrbitCovers).
+         - T2_RewriteAndCost: finite local rewrites + causal history quotient + explicit pricing of ancillas/erasure and allowed program grammar.
+         - T3_ZeroSumFreeSemiring: exact algebraic boundary distinguishing classical pushforward from signed/quantum/parity cancellation (state the iff theorem linking FaithfulSupportHom and ZeroSumFree).
+         - T4_BoundaryReadout: endpoint vs history quotienting and observable readout dependence.
+      2. semiring_classification: for each of [Bool_OR, Nat_Add, Tropical_Nat_Min, Int_Add, F2_XOR, Z_i_Add], set classical_pushforward (boolean) and supply cex_nonzero_pair (array of 2 JSON strings like ["1","-1"] if cancellation exists, else null).
+      3. seven_smuggled_terms_in_textbooks: list the 7 hidden terms smuggled by standard definitions, giving {term_id, textbook_assumption, omega_codex_term_or_countermodel} for each.
+      4. grade5_witnesses:
+         - rank_19_owe05: carrier Fin 4 with p=[1,0,3,2], anchor=0 -> {fin4_step_6: int, fin4_step_7: int, orbit_covers_fin4: bool}.
+         - rank_24_owe05:
+           * triangle (3 charts 0..2, links [[0,F,2,F],[2,T,1,F],[1,T,0,T]]) -> {triangle_two_colorable: bool, triangle_partner_descent: bool}
+           * square (4 charts 0..3, links [[0,F,3,F],[0,T,1,F],[1,T,2,F],[2,T,3,T]]) -> {square_two_colorable: bool, square_partner_descent: bool}
+           * isolated (1 chart 0, links []) -> {isolated_two_colorable: bool, isolated_partner_descent: bool}.
+         - rank_20_owe350: under 12 -> 21 on "1212" (offsets [0,2] and [2,0]) and "1122" -> {word_1212_move_0_2: string, word_1212_move_2_0: string, lists_equal: bool, interchange_equivalent: bool, word_1122_pair_1_2_commutes: bool}.
+         - rank_25_owe350: finite flip support ["101","01","101","11","01"] reduced mod 2 sorted, and smallest all-'0' escape word for max length 3 -> {canon_of_101_01_101_11_01: array of strings, escape_word_for_max_len_3: string, everywhere_flip_finite_wire: bool}.
+         - rank_22_owe10:
+           * Generator pair A (emits 0 for k=0..14 and 1 at k=15) vs all-0 B -> prefix_15_diverge_step (0-based int).
+           * Cyclic counter g6 (6 states 0..5, init=0, step(s)=(s+1)%6, out(s)=(s==5)) vs cyclic counter g4 (4 states 0..3, init=0, step(s)=(s+1)%4, out(s)=(s==3)) -> g6_g4_mismatch_step (0-based int), g6_g4_product_bound (6*4).
+         - rank_27_owe10: finite queried indices [0,3,5,9] -> {minimal_twin_index_for_0_3_5_9: int, finite_transcript_realizes_all: bool, what_ceases_if_lazy: string}.
+      5. bridge_to_quantum: one concise sentence stating the exact minimal relaxation on Slot T3 that moves from classical to quantum pushforward in Omega Codex.
+    response_schema:
+      name: frontier_definitive_classical_computation_v2
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required:
+          - derived_under_policy
+          - authority_effect
+          - task_id
+          - derivation_witness
+          - four_slot_definition
+          - semiring_classification
+          - seven_smuggled_terms_in_textbooks
+          - grade5_witnesses
+          - bridge_to_quantum
+          - self_grade
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [FRONTIER_DEFINITIVE_CLASSICAL_COMPUTATION_V2]}
+          derivation_witness: {type: array, items: {type: string}}
+          four_slot_definition:
+            type: object
+            additionalProperties: false
+            required: [T1_CarrierLicense, T2_RewriteAndCost, T3_ZeroSumFreeSemiring, T4_BoundaryReadout]
+            properties:
+              T1_CarrierLicense: {type: string}
+              T2_RewriteAndCost: {type: string}
+              T3_ZeroSumFreeSemiring: {type: string}
+              T4_BoundaryReadout: {type: string}
+          semiring_classification:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [id, classical_pushforward, cex_nonzero_pair]
+              properties:
+                id: {type: string, enum: [Bool_OR, Nat_Add, Tropical_Nat_Min, Int_Add, F2_XOR, Z_i_Add]}
+                classical_pushforward: {type: boolean}
+                cex_nonzero_pair:
+                  type: ["array", "null"]
+                  items: {type: string}
+          seven_smuggled_terms_in_textbooks:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [term_id, textbook_assumption, omega_codex_term_or_countermodel]
+              properties:
+                term_id: {type: string}
+                textbook_assumption: {type: string}
+                omega_codex_term_or_countermodel: {type: string}
+          grade5_witnesses:
+            type: object
+            additionalProperties: false
+            required: [rank_19_owe05, rank_24_owe05, rank_20_owe350, rank_25_owe350, rank_22_owe10, rank_27_owe10]
+            properties:
+              rank_19_owe05:
+                type: object
+                additionalProperties: false
+                required: [fin4_step_6, fin4_step_7, orbit_covers_fin4]
+                properties:
+                  fin4_step_6: {type: integer}
+                  fin4_step_7: {type: integer}
+                  orbit_covers_fin4: {type: boolean}
+              rank_24_owe05:
+                type: object
+                additionalProperties: false
+                required: [triangle_two_colorable, triangle_partner_descent, square_two_colorable, square_partner_descent, isolated_two_colorable, isolated_partner_descent]
+                properties:
+                  triangle_two_colorable: {type: boolean}
+                  triangle_partner_descent: {type: boolean}
+                  square_two_colorable: {type: boolean}
+                  square_partner_descent: {type: boolean}
+                  isolated_two_colorable: {type: boolean}
+                  isolated_partner_descent: {type: boolean}
+              rank_20_owe350:
+                type: object
+                additionalProperties: false
+                required: [word_1212_move_0_2, word_1212_move_2_0, lists_equal, interchange_equivalent, word_1122_pair_1_2_commutes]
+                properties:
+                  word_1212_move_0_2: {type: string}
+                  word_1212_move_2_0: {type: string}
+                  lists_equal: {type: boolean}
+                  interchange_equivalent: {type: boolean}
+                  word_1122_pair_1_2_commutes: {type: boolean}
+              rank_25_owe350:
+                type: object
+                additionalProperties: false
+                required: [canon_of_101_01_101_11_01, escape_word_for_max_len_3, everywhere_flip_finite_wire]
+                properties:
+                  canon_of_101_01_101_11_01: {type: array, items: {type: string}}
+                  escape_word_for_max_len_3: {type: string}
+                  everywhere_flip_finite_wire: {type: boolean}
+              rank_22_owe10:
+                type: object
+                additionalProperties: false
+                required: [prefix_15_diverge_step, g6_g4_mismatch_step, g6_g4_product_bound]
+                properties:
+                  prefix_15_diverge_step: {type: integer}
+                  g6_g4_mismatch_step: {type: integer}
+                  g6_g4_product_bound: {type: integer}
+              rank_27_owe10:
+                type: object
+                additionalProperties: false
+                required: [minimal_twin_index_for_0_3_5_9, finite_transcript_realizes_all, what_ceases_if_lazy]
+                properties:
+                  minimal_twin_index_for_0_3_5_9: {type: integer}
+                  finite_transcript_realizes_all: {type: boolean}
+                  what_ceases_if_lazy: {type: string}
+          bridge_to_quantum: {type: string}
+          self_grade:
+            type: object
+            additionalProperties: false
+            required: [evidence_level, narrowest_defensible_claim, weakest_step, seed_allows_refutation]
+            properties:
+              evidence_level: {type: string, enum: [F0, F1, F2, F3]}
+              narrowest_defensible_claim: {type: string}
+              weakest_step: {type: string}
+              seed_allows_refutation: {type: boolean}
+

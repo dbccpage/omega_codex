@@ -1,0 +1,18 @@
+# Seed. Rendered with the stage prompts. AuthorityEffect: None.
+demo_id: z_jhc_classical_computation
+authority_effect: None
+status: PLANNED
+question: What is a classical computation?
+declaration_present: true
+declaration:
+  grammar: The question sentence, plus a tape whose only letters are E, R, C, I, Λ, D, M, T.
+  equality_test: Exact UTF-8 match of a declared token.
+  coefficient_profile: none
+  explicit_interpretations: []
+  missing_from_declaration:
+  - No machine is declared.
+  - No store is declared.
+  - No cost is declared.
+  - No bit, gate, or physical carrier is declared.
+held_repair: stages/stage_01_admit.yaml
+note: This declaration is what Stage 1 admits. It is not a definition of classical computation.

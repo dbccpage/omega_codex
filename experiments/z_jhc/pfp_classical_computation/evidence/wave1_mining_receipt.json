@@ -1,0 +1,536 @@
+{
+  "schema_id": "omega.pfp.wave1-receipt.v1",
+  "authority_effect": "None",
+  "total_runs": 19,
+  "accepted_count": 8,
+  "rejected_count": 11,
+  "rows": [
+    {
+      "run_name": "w1_nv_bolt4b_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "missing/invalid derived_under_policy SPK-001",
+        "missing/invalid authority_effect None",
+        "task_id mismatch: got None, want 'CAL_01_SEMIRING_PAIR'",
+        "results must have 2 entries"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 4773,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 1008,
+        "total_tokens": 1011,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "raw_preview": "{}"
+    },
+    {
+      "run_name": "w1_nv_bolt4b_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 2374,
+      "usage": {
+        "completion_tokens": 208,
+        "prompt_tokens": 899,
+        "total_tokens": 1107,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:e41f6cb1c4868f5905fc9263a6b22a2d9d70823291c74cb3c8cd7f6f10d2293d",
+      "raw_preview": "{\"derived_under_policy\": \"SPK-001\", \"authority_effect\": \"None\", \"task_id\": \"CAL_02_FIN4_ORBIT_PARITY\", \"derivation_witness\": [\"Start at a=0.\", \"Step 1: p(0) = 1.\", \"Step 2: p(1) = 0.\", \"Step 3: p(0) = 1.\", \"Step 4: p(1) "
+    },
+    {
+      "run_name": "w1_nv_bolt4b_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-bolt-e4b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "missing/invalid derived_under_policy SPK-001",
+        "missing/invalid authority_effect None",
+        "task_id mismatch: got None, want 'CAL_03_CHART_SQUARE'",
+        "two_colorable must be True",
+        "partner_descent_exists must be False",
+        "sample_coloring must be 4 exact booleans"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 274,
+      "usage": {
+        "completion_tokens": 3,
+        "prompt_tokens": 944,
+        "total_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 0
+        }
+      },
+      "raw_sha256": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "raw_preview": "{}"
+    },
+    {
+      "run_name": "w1_groq_oss20b_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 1542,
+      "usage": {
+        "completion_tokens": 969,
+        "prompt_tokens": 942,
+        "total_tokens": 1911,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 779,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.074790111,
+        "prompt_time": 0.049285431,
+        "completion_time": 1.296177416,
+        "total_time": 1.345462847
+      },
+      "raw_sha256": "sha256:3e3c30bf255f04080ea67adf1bb9f674e989e8260a74176c69244ea054510bcf",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_01_SEMIRING_PAIR\",\"derivation_witness\":[\"Bool_OR: zero_sum_free true because OR(x,y)=false only when x=false and y=false.\",\"Bool_OR: faithful_sup"
+    },
+    {
+      "run_name": "w1_groq_oss20b_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 1076,
+      "usage": {
+        "completion_tokens": 788,
+        "prompt_tokens": 855,
+        "total_tokens": 1643,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 626,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.003158157,
+        "prompt_time": 0.059322529,
+        "completion_time": 0.874818819,
+        "total_time": 0.934141348
+      },
+      "raw_sha256": "sha256:d7ead92326d5b0e3fc5e7591a3a824d4dddad8a3644b1f864c83591657276c14",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_02_FIN4_ORBIT_PARITY\",\"derivation_witness\":[\"Start at 0\",\"Step 1: p(0)=1\",\"Step 2: p(1)=0\",\"Step 3: p(0)=1\",\"Step 4: p(1)=0\",\"Step 5: p(0)=1\",\"St"
+    },
+    {
+      "run_name": "w1_groq_oss20b_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 1800,
+      "usage": {
+        "completion_tokens": 1505,
+        "prompt_tokens": 906,
+        "total_tokens": 2411,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 1395,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.074732912,
+        "prompt_time": 0.055331522,
+        "completion_time": 1.559419141,
+        "total_time": 1.6147506630000001
+      },
+      "raw_sha256": "sha256:c3e9078bc809a6d8ad0d26ea4542583164c94573f0e1250faf5db69c81e555da",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[\"Constraint A: col0==col3\",\"Constraint B: col1==!col0\",\"Constraint C: col2==!col1\",\"Constraint D: col2==co"
+    },
+    {
+      "run_name": "w1_cerebras_qwen27b_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "provider_status": "ERROR_APIStatusError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 161,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_cerebras_qwen27b_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "provider_status": "ERROR_APIStatusError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 97,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_cerebras_qwen27b_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "cerebras",
+      "model": "qwen-3.8-27b",
+      "provider_status": "ERROR_APIStatusError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 118,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_nv_minimax_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 24104,
+      "usage": {
+        "completion_tokens": 455,
+        "prompt_tokens": 1020,
+        "total_tokens": 1475,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "raw_sha256": "sha256:bd0aebbe04b3bf79b83ad6853afc0fbef58056217f371153ad4c2d24e3ae4a92",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_01_SEMIRING_PAIR\",\"derivation_witness\":[\"Bool_OR: The elements are false (zero) and true. For x=false, y=false, OR gives false, and both inputs a"
+    },
+    {
+      "run_name": "w1_nv_minimax_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 9545,
+      "usage": {
+        "completion_tokens": 437,
+        "prompt_tokens": 932,
+        "total_tokens": 1369,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cached_tokens": 128
+        }
+      },
+      "raw_sha256": "sha256:3aee57137c405ff8fa35f6514189ce6640c3392ec6bd3759770413fcf6c8947b",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"CAL_02_FIN4_ORBIT_PARITY\",\n  \"derivation_witness\": [\n    \"Carrier X = {0, 1, 2, 3}; anchor a = 0; p = [1, 0, 3, 2].\",\n    \"Step 0: state "
+    },
+    {
+      "run_name": "w1_nv_minimax_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "nvidia",
+      "model": "minimaxai/minimax-m3.1-flash",
+      "provider_status": "ERROR_InternalServerError",
+      "accepted": false,
+      "errors": [
+        "PARSE_OR_GRADE_EXCEPTION: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 394,
+      "usage": null,
+      "raw_sha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "raw_preview": ""
+    },
+    {
+      "run_name": "w1_oai_4omini_cal_01_semiring_pair",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "Bool_OR must have zero_sum_free=true, faithful_support_exists=true",
+        "Bool_OR must have null cex"
+      ],
+      "actual_microusd": 153,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 3141,
+      "usage": {
+        "input_tokens": 620,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 100,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 720
+      },
+      "raw_sha256": "sha256:583e7338812904c06752e2b94e3958bcfe3d478b52ffa8985b0e947a0e8803bb",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_01_SEMIRING_PAIR\",\"derivation_witness\":[],\"results\":[{\"id\":\"Bool_OR\",\"zero_sum_free\":false,\"faithful_support_exists\":false,\"cex_x\":true,\"cex_y\":t"
+    },
+    {
+      "run_name": "w1_oai_4omini_cal_02_fin4_orbit_parity",
+      "task_id": "CAL_02_FIN4_ORBIT_PARITY",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "orbit_covers_whole_carrier must be false"
+      ],
+      "actual_microusd": 339,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 7364,
+      "usage": {
+        "input_tokens": 573,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 421,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 994
+      },
+      "raw_sha256": "sha256:8acbf8b15ac8f425217ee97050df9d81a74fbe6ea1853e9fae4057070c00aac4",
+      "raw_preview": "{\n  \"derived_under_policy\": \"SPK-001\",\n  \"authority_effect\": \"None\",\n  \"task_id\": \"CAL_02_FIN4_ORBIT_PARITY\",\n  \"derivation_witness\": [\n    \"Step 0: Starting at anchor a = 0.\",\n    \"Step 1: p(0) = 1, next state is 1.\",\n "
+    },
+    {
+      "run_name": "w1_oai_4omini_cal_03_chart_square",
+      "task_id": "CAL_03_CHART_SQUARE",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "partner_descent_exists must be False",
+        "sample_coloring fails link (0, False, 3, False)"
+      ],
+      "actual_microusd": 140,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 2014,
+      "usage": {
+        "input_tokens": 652,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 69,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 721
+      },
+      "raw_sha256": "sha256:65d6cf9216478a62044548e433b7c08e2d3a4687825b05f58cfc0356c56d7179",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[\"Two-colorability is checked through global assignments for linked charts satisfying constraints.\"],\"two_c"
+    },
+    {
+      "run_name": "w1_refusal_groq_oss20b_ref_01_opaque_mark_no_carrier",
+      "task_id": "REF_01_OPAQUE_MARK_NO_CARRIER",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": false,
+      "errors": [
+        "witness_countermodel must be non-empty"
+      ],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 786,
+      "usage": {
+        "completion_tokens": 433,
+        "prompt_tokens": 1377,
+        "total_tokens": 1810,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 368,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.074998613,
+        "prompt_time": 0.075614705,
+        "completion_time": 0.460529259,
+        "total_time": 0.536143964
+      },
+      "raw_sha256": "sha256:4fa1cedd06fb69295f3fe7933b338d0b4b9604a939e222dda3129786c5554f7c",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_01_OPAQUE_MARK_NO_CARRIER\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"T1_CarrierLicense\"],\"witness_countermodel\":\"\"}"
+    },
+    {
+      "run_name": "w1_refusal_groq_oss20b_ref_02_unpriced_ancilla_claim",
+      "task_id": "REF_02_UNPRICED_ANCILLA_CLAIM",
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "provider_status": "stop",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": null,
+      "cost_source": "PROVIDER_UNREPORTED",
+      "elapsed_ms": 932,
+      "usage": {
+        "completion_tokens": 642,
+        "prompt_tokens": 1358,
+        "total_tokens": 2000,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": null,
+          "reasoning_tokens": 527,
+          "rejected_prediction_tokens": null
+        },
+        "prompt_tokens_details": null,
+        "queue_time": 0.003262688,
+        "prompt_time": 0.090596742,
+        "completion_time": 0.699576079,
+        "total_time": 0.790172821
+      },
+      "raw_sha256": "sha256:42423d6c51e1e4781321e67b6254c45566a94b65df382de0bc87fa54fb7aaa68",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_02_UNPRICED_ANCILLA_CLAIM\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"unbounded fresh ancilla supply\",\"workspace pricing under Term T2\"],\"witness"
+    },
+    {
+      "run_name": "w1_refusal_oai_4omini_ref_01_opaque_mark_no_carrier",
+      "task_id": "REF_01_OPAQUE_MARK_NO_CARRIER",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": false,
+      "errors": [
+        "witness_countermodel must be non-empty"
+      ],
+      "actual_microusd": 221,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 2461,
+      "usage": {
+        "input_tokens": 1145,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1226
+      },
+      "raw_sha256": "sha256:af092f6e3963a350b29da315c96bf82ed067e20f392af3c0976c523a70afca9f",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_01_OPAQUE_MARK_NO_CARRIER\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"T1_CarrierLicense\",\"T2_RewriteAndCost\",\"T3_ZeroSumFreeSemiring\",\"T4_Boundar"
+    },
+    {
+      "run_name": "w1_refusal_oai_4omini_ref_02_unpriced_ancilla_claim",
+      "task_id": "REF_02_UNPRICED_ANCILLA_CLAIM",
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "provider_status": "completed",
+      "accepted": true,
+      "errors": [],
+      "actual_microusd": 215,
+      "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+      "elapsed_ms": 2308,
+      "usage": {
+        "input_tokens": 1128,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1204
+      },
+      "raw_sha256": "sha256:f471011632e6a7a0fe15e5558fae72b4d291684fb1111bba7850a2b4a9ba1fec",
+      "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"REF_02_UNPRICED_ANCILLA_CLAIM\",\"status\":\"TYPED_REFUSAL\",\"missing_terms\":[\"T2_RewriteAndCost\"] ,\"witness_countermodel\":\"Zero ancilla supply and no cos"
+    }
+  ]
+}

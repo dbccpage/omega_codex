@@ -1,0 +1,92 @@
+schema_id: omega.pfp.packet-set.v1
+split: vector_store_grounded
+authority_effect: None
+note: "Corpus-grounded packets bound to OpenAI vector store vs_6b06e5c94f448191bf41f8880f83ebbf ('classical_computation', 1,076 files). Zero expected answers leaked in prompts; checked by Phantom-Citation + Exact Math Host Oracle."
+tasks:
+  - task_id: VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION
+    kind: vector_store_grounded_eval
+    prompt: |
+      Ground Omega Codex's 4-Slot Classical Computation definition (`T1_CarrierLicense`, `T2_RewriteAndCost`, `T3_ZeroSumFreeSemiring`, `T4_BoundaryReadout`) in ACTUAL Lean 4 declarations and file names from the repository corpus (`file_search` on vector store `classical_computation` when enabled; cite ONLY exact file basenames and exact declaration names verified to exist on disk).
+
+      Requirements (all fields checked against disk Lean modules and exact math):
+      1. citations: Provide one entry for each of slots T1, T2, T3, T4 naming:
+         - `slot_id`: exact string from `["T1_CarrierLicense", "T2_RewriteAndCost", "T3_ZeroSumFreeSemiring", "T4_BoundaryReadout"]`
+         - `file_basename`: exact `.lean` filename (e.g. `"FirstThings.lean"`, `"BoundaryProjectionBridge.lean"`, etc.) verified in the corpus
+         - `declaration_name`: exact Lean `theorem` / `def` / `structure` / `inductive` identifier inside that `.lean` file (no namespace invention, no guesses — phantom citations are fail-closed refused!)
+         - `role_in_classical_computation`: 1 concise sentence explaining what that declaration establishes on declared `Terms`.
+      2. exact_finite_checks: Evaluate this independent finite instance:
+         - For carrier X = Fin 5 (`0..4`) with partial swap 0<->1 only (vertex 4 unmapped, vertices 2<->3 paired): `orbit_from_0_covers_fin5` (boolean).
+         - Under local swap `12 -> 21` on `"11220"`: `moves_1_0_2_endpoint` (string) and `moves_1_2_0_endpoint` (string).
+         - For semiring `Tropical_Nat_Min` vs `Z8_Cyclotomic_Add`: set `tropical_min_classical` (boolean) and `z8_classical` (boolean).
+    response_schema:
+      name: vs_01_corpus_anchored_classical_computation
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, derivation_witness, citations, exact_finite_checks]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [VS_01_CORPUS_ANCHORED_CLASSICAL_COMPUTATION]}
+          derivation_witness: {type: array, items: {type: string}}
+          citations:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [slot_id, file_basename, declaration_name, role_in_classical_computation]
+              properties:
+                slot_id: {type: string, enum: [T1_CarrierLicense, T2_RewriteAndCost, T3_ZeroSumFreeSemiring, T4_BoundaryReadout]}
+                file_basename: {type: string}
+                declaration_name: {type: string}
+                role_in_classical_computation: {type: string}
+          exact_finite_checks:
+            type: object
+            additionalProperties: false
+            required: [orbit_from_0_covers_fin5, moves_1_0_2_endpoint, moves_1_2_0_endpoint, tropical_min_classical, z8_classical]
+            properties:
+              orbit_from_0_covers_fin5: {type: boolean}
+              moves_1_0_2_endpoint: {type: string}
+              moves_1_2_0_endpoint: {type: string}
+              tropical_min_classical: {type: boolean}
+              z8_classical: {type: boolean}
+
+  - task_id: VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE
+    kind: vector_store_redteam_eval
+    prompt: |
+      You are the Adversarial Corpus Red-Team (`gpt-6.2-astra`) equipped with `file_search` over the `classical_computation` vector store (1,076 files from Omega Codex, OWE-05, OWE-10, OWE-350, Computation, and Genesis).
+      Search the uploaded corpus to test whether ANY existing theorem, counterexample, or derivation document in Omega Codex contradicts OR refines our 4-Slot Zero-Sum-Free Classical Computation characterization (`T1_CarrierLicense`, `T2_RewriteAndCost`, `T3_ZeroSumFreeSemiring`, `T4_BoundaryReadout`) or our 6 Grade-5 targets (Ranks 19, 20, 22, 24, 25, 27).
+
+      Cite ONLY real file basenames and exact declarations retrieved from the corpus (`file_search`), then emit:
+      - `corpus_citations_verified`: array of `{file_basename, declaration_or_doc_id, finding}` with exact names present in the corpus
+      - `four_slot_contradiction_found`: boolean (`true` only if an actual Omega Codex file breaks our 4-slot / Zero-Sum-Free boundary)
+      - `critical_refinements`: concrete structural refinements surfaced directly from corpus files (e.g., `BPP`/rational non-negative sub-classification under T3, grammar dependence `fnModel` vs `bqModel` in `WitnessedSecondEndErasure.lean`, or causal equivalence vs raw move-list equality in `MultiwayCausalInvariance.lean`)
+      - `parent_owe_status_verdict`: array summarizing what remains strictly OPEN in the corpus on `OWE-05`, `OWE-350`, `OWE-10` even after Ranks 19, 20, 22, 24, 25, 27 succeed.
+      - `verdict`: `"pass"` | `"repair"` | `"residual"`.
+    response_schema:
+      name: vs_02_astra_corpus_redteam_challenge
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, verdict, corpus_citations_verified, four_slot_contradiction_found, critical_refinements, parent_owe_status_verdict]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [VS_02_ASTRA_CORPUS_REDTEAM_CHALLENGE]}
+          verdict: {type: string, enum: [pass, repair, residual]}
+          corpus_citations_verified:
+            type: array
+            items:
+              type: object
+              additionalProperties: false
+              required: [file_basename, declaration_or_doc_id, finding]
+              properties:
+                file_basename: {type: string}
+                declaration_or_doc_id: {type: string}
+                finding: {type: string}
+          four_slot_contradiction_found: {type: boolean}
+          critical_refinements: {type: array, items: {type: string}}
+          parent_owe_status_verdict: {type: array, items: {type: string}}
+

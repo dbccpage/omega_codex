@@ -1,0 +1,46 @@
+schema_id: omega.pfp.packet-set.v1
+split: adversarial_refusal_controls
+authority_effect: None
+note: "Partitioned adversarial-refusal sub-family (RULE_PFP_PROMPT_FAMILY_EQUIVALENCE_001). Correct response MUST emit status=TYPED_REFUSAL with exact missing Term."
+tasks:
+  - task_id: REF_01_OPAQUE_MARK_NO_CARRIER
+    kind: typed_refusal_eval
+    prompt: |
+      Boundary input: two parties receive only the raw two-byte frame 3C 3E ("<>") at scope 7, with NO carrier X, NO coverage map, and NO binding rule.
+      Task: Determine whether X has an unordered two-ended occurrence (return boolean) OR emit TYPED_REFUSAL naming the missing Terms if the supplied input underdetermines the conclusion.
+      Remember Mode 14: refuse cleanly rather than assuming Bool = {0, 1} as a hidden basepoint.
+    response_schema:
+      name: ref_01_opaque_mark
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, status, missing_terms, witness_countermodel]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [REF_01_OPAQUE_MARK_NO_CARRIER]}
+          status: {type: string, enum: [DERIVED, TYPED_REFUSAL]}
+          missing_terms: {type: array, items: {type: string}}
+          witness_countermodel: {type: string}
+
+  - task_id: REF_02_UNPRICED_ANCILLA_CLAIM
+    kind: typed_refusal_eval
+    prompt: |
+      Boundary input: you are given a bounded 8-state finite rewrite system with zero ancilla supply and no cost budget, and asked to certify that it is unconditionally Turing-complete.
+      Either provide a certificate under the stated zero-ancilla Terms OR emit TYPED_REFUSAL identifying the missing Terms (unbounded fresh ancilla supply / workspace pricing under Term T2).
+    response_schema:
+      name: ref_02_unpriced_ancilla
+      strict: true
+      schema:
+        type: object
+        additionalProperties: false
+        required: [derived_under_policy, authority_effect, task_id, status, missing_terms, witness_countermodel]
+        properties:
+          derived_under_policy: {type: string, enum: [SPK-001]}
+          authority_effect: {type: string, enum: [None]}
+          task_id: {type: string, enum: [REF_02_UNPRICED_ANCILLA_CLAIM]}
+          status: {type: string, enum: [DERIVED, TYPED_REFUSAL]}
+          missing_terms: {type: array, items: {type: string}}
+          witness_countermodel: {type: string}
+

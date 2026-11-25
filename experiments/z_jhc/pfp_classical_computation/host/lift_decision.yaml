@@ -1,0 +1,16 @@
+# Human lift decision. Not a model prompt. Not rendered.
+authority_effect: None
+filled_by: human
+demo_id: z_jhc_classical_computation
+decision: PENDING
+decision_enum:
+- PENDING
+- GRANT
+- REFUSE
+authorized_by: null
+applies_to: A Stage 10 hand-off whose routing_terminal is RequiresLift.
+on_grant: Write a new seed declaration that states the licensed carrier. Do not edit the stage files of
+  this packet.
+on_refuse: Leave the declaration as it is. Stage 11 may plan a next seed. It may not apply the refused
+  license.
+not_a_model_field: true

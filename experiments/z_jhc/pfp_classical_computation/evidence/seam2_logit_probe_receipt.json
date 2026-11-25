@@ -1,0 +1,76 @@
+{
+  "schema_id": "omega.pfp.seam2-logit-probe.v1",
+  "authority_effect": "None",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "logit_bias_applied": {
+    "56555": -100,
+    "49460": -100,
+    "29983": -100
+  },
+  "baseline": {
+    "run_name": "w2_seam2_oai_4omini_base",
+    "task_id": "CAL_03_CHART_SQUARE",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "provider_status": "stop",
+    "accepted": false,
+    "errors": [
+      "partner_descent_exists must be False",
+      "sample_coloring fails link (0, False, 3, False)"
+    ],
+    "actual_microusd": 174,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 3116,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 939,
+      "total_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    "raw_sha256": "sha256:0493c8202afe72460f3390d1e4c8e299bbeb038ac613dc58505416b40e1ae624",
+    "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[],\"two_colorable\":true,\"sample_coloring\":[false,true,false,true],\"partner_descent_exists\":true}"
+  },
+  "steered": {
+    "run_name": "w2_seam2_oai_4omini_logit_steered",
+    "task_id": "CAL_03_CHART_SQUARE",
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "provider_status": "stop",
+    "accepted": false,
+    "errors": [
+      "partner_descent_exists must be False",
+      "sample_coloring fails link (0, False, 3, False)"
+    ],
+    "actual_microusd": 174,
+    "cost_source": "PUBLISHED_RATE_UPPER_BOUND",
+    "elapsed_ms": 1335,
+    "usage": {
+      "completion_tokens": 54,
+      "prompt_tokens": 939,
+      "total_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    },
+    "raw_sha256": "sha256:0493c8202afe72460f3390d1e4c8e299bbeb038ac613dc58505416b40e1ae624",
+    "raw_preview": "{\"derived_under_policy\":\"SPK-001\",\"authority_effect\":\"None\",\"task_id\":\"CAL_03_CHART_SQUARE\",\"derivation_witness\":[],\"two_colorable\":true,\"sample_coloring\":[false,true,false,true],\"partner_descent_exists\":true}"
+  },
+  "layer2_vs_layer3_note": "Strict json_schema + logit_bias enforces Layer-2 token discipline while Layer-3 Host Oracle remains mandatory to certify partner_descent_exists."
+}

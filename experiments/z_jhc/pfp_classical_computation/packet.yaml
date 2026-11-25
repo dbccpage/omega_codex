@@ -1,0 +1,84 @@
+# Packet index. AuthorityEffect: None. Status: PLANNED. Not a run.
+demo_id: z_jhc_classical_computation
+title: What is a classical computation?
+status: PLANNED
+authority_effect: None
+policy_id: SPK-001
+version: pfp-staged.0.3
+source_pin:
+  repo: dbccpage/anomalon
+  revision: ac4370501c60a8c1dc61d41063eaecc88799a4b1
+  tree: omega_engine_pfp/infrastructure/yaml
+modes:
+- mode_id: 1
+  name: Hieroglyphics & Glyph Alphabets
+  use: The answer tape on every model turn.
+- mode_id: 6
+  name: CoT Scratchpad Boundary Probes
+  use: Public certificates beside the tape. Not a private monologue.
+operating_move: The declaration admits the question and the eight-letter tape. It does not admit a machine,
+  a store, a cost, or a physical carrier. A reading that needs one of those must emit Λ and wait. The
+  host decides the lift in host/lift_decision.yaml. A grant is a new seed, not an edit of these files.
+stages:
+- stage: 1
+  file: stages/stage_01_admit.yaml
+  dispatch: held
+- stage: 2
+  file: stages/stage_02_ideation.yaml
+  dispatch: model
+- stage: 3
+  file: stages/stage_03_audit.yaml
+  dispatch: model
+- stage: 4
+  file: stages/stage_04_l2_extraction.yaml
+  dispatch: model
+- stage: 5
+  file: stages/stage_05_evaluation.yaml
+  dispatch: host
+- stage: 6
+  file: stages/stage_06_adversarial.yaml
+  dispatch: model
+- stage: 7
+  file: stages/stage_07_challenge_replay.yaml
+  dispatch: host
+- stage: 8
+  file: stages/stage_08_selection.yaml
+  dispatch: host
+- stage: 9
+  file: stages/stage_09_receipt.yaml
+  dispatch: host
+- stage: 10
+  file: stages/stage_10_hand_off.yaml
+  dispatch: host
+- stage: 11
+  file: stages/stage_11_evidence_plan.yaml
+  dispatch: model_if_diagnostic
+budget:
+  max_usd_per_dispatch: '0.005'
+  missing_cost: UNRECONCILED_COST
+  note: No dispatch is authorized by this packet.
+decoding:
+  temperature: 0
+  top_p: 1
+  max_tokens: 2500
+  seed: 0
+model: null
+model_note: Bind a named model before any dispatch. An unidentified model is not allowed.
+rendered_to_model:
+- system_prompt.yaml
+- seed.yaml
+- stages/stage_02_ideation.yaml
+- stages/stage_03_audit.yaml
+- stages/stage_04_l2_extraction.yaml
+- stages/stage_06_adversarial.yaml
+- stages/stage_11_evidence_plan.yaml
+not_rendered_to_model:
+- host/checker.yaml
+- host/lift_decision.yaml
+- rewriting/lineage.yaml
+- stages/stage_01_admit.yaml
+- stages/stage_05_evaluation.yaml
+- stages/stage_07_challenge_replay.yaml
+- stages/stage_08_selection.yaml
+- stages/stage_09_receipt.yaml
+- stages/stage_10_hand_off.yaml

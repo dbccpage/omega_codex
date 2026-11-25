@@ -1,0 +1,15 @@
+{
+  "run_name": "fx_lean_sorry_rejected",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "model_returned": "stub-offline",
+  "response_id": "stub_fx_lean_sorry_rejected",
+  "status": "completed",
+  "http_error": null,
+  "elapsed_ms": 1,
+  "usage": null,
+  "file_search_call_count": 0,
+  "file_search_citations": [],
+  "actual_microusd": null,
+  "cost_source": "PROVIDER_UNREPORTED"
+}
