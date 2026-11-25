@@ -1,0 +1,138 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/AlphaEngine/Phases.lean",
+  "assurance": "Generated canonical Lean 4 companion bound to live source SHA-256 and SCORING.md v2.0.0 metrics.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/AlphaEngine/Phases.lean",
+      "sha256": "5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:AlphaEngine/Phases.lean",
+    "evidence": [
+      {
+        "path": "lean4/AlphaEngine/Phases.lean",
+        "sha256": "5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/AlphaEngine/Phases.lean (39 lines, 1315 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "Proposal",
+      "License",
+      "recordProposal",
+      "proposal_record_leaves_regime",
+      "applyAuthorized",
+      "unauthorized_apply_eq_none",
+      "authorized_supply_still_noop",
+      "granted_applyAuthorized_eq_step"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1196,
+      "original_paths": [
+        "lean4/AlphaEngine/Phases.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/AlphaEngine/Phases.lean\",\n    \"sha256\": \"5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:AlphaEngine/Phases.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AlphaEngine/Phases.lean\",\n      \"sha256\": \"5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/AlphaEngine/Phases.lean (39 lines, 1315 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"Proposal\",\n    \"License\",\n    \"recordProposal\",\n    \"proposal_record_leaves_regime\",\n    \"applyAuthorized\",\n    \"unauthorized_apply_eq_none\",\n    \"authorized_supply_still_noop\",\n    \"granted_applyAuthorized_eq_step\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/AlphaEngine/Phases.lean",
+          "sha256": "5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:AlphaEngine/Phases.lean",
+        "evidence": [
+          {
+            "path": "lean4/AlphaEngine/Phases.lean",
+            "sha256": "5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/AlphaEngine/Phases.lean (39 lines, 1315 bytes): 4 theorems/lemmas, 2 defs/abbrevs, 2 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "Proposal",
+          "License",
+          "recordProposal",
+          "proposal_record_leaves_regime",
+          "applyAuthorized",
+          "unauthorized_apply_eq_none",
+          "authorized_supply_still_noop",
+          "granted_applyAuthorized_eq_step"
+        ]
+      },
+      "sha256": "40971d5bc7ae0b81013cf6e509e9130dd16a020488bdd8043a5d5089ec564c30"
+    }
+  ],
+  "current_contract": "40971d5bc7ae0b81013cf6e509e9130dd16a020488bdd8043a5d5089ec564c30",
+  "current_scoring": "0f2d194c6839e22608d6f706b543960803e7afdd9b6a19619f78577590194449",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 989,
+      "original_paths": [
+        "lean4/AlphaEngine/Phases.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/AlphaEngine/Phases.lean\",\n    \"sha256\": \"5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/AlphaEngine/Phases.lean\",\n      \"sha256\": \"5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 2,\n    \"line_count\": 39,\n    \"size_bytes\": 1315,\n    \"sorry_count\": 0,\n    \"struct_count\": 2,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/AlphaEngine/Phases.lean",
+          "sha256": "5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "lean4/AlphaEngine/Phases.lean",
+            "sha256": "5fc542e29a6f2b92589d7be58d1e7c357aab976c0d88a0826a285f81edd55bf8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 2,
+          "line_count": 39,
+          "size_bytes": 1315,
+          "sorry_count": 0,
+          "struct_count": 2,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "0f2d194c6839e22608d6f706b543960803e7afdd9b6a19619f78577590194449"
+    }
+  ]
+}

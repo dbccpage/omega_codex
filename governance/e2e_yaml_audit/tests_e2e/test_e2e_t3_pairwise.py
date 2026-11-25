@@ -34,7 +34,7 @@ def test_t3_01_f1_x_f6_inventory_rust_py_match_governance_records(
         for rel, entry in code_inventory_index.items()
         if entry.get("extension") in CODE_EXTENSIONS
     }
-    assert len(inv_code) == 4696
+    assert len(inv_code) == 4702
     gov_code = {
         src for src in rust_records_loaded["by_source"] if src.endswith((".rs", ".py"))
     }
@@ -136,7 +136,7 @@ def test_t3_06_f3_x_f6_governance_g4_aligns_with_inventory_or_evidence(
 ) -> None:
     require_deliverable(code_inventory_loaded, "code_inventory.yaml", repo_root / "code_inventory.yaml")
     by_source = rust_records_loaded["by_source"]
-    assert len(by_source) >= 4696
+    assert len(by_source) >= 4702
     unbacked: list[str] = []
     for src, (_, doc) in by_source.items():
         if not src.endswith((".rs", ".py")):
@@ -215,7 +215,7 @@ def test_t3_09_f5_x_f7_dag_lean_modules_resolve_to_lean4_and_governance(
 ) -> None:
     require_deliverable(dag_master_extract_loaded, "dag_master_extract.yaml", repo_root / "dag_master_extract.yaml")
     lean_inv = dag_sources["dag_json"].get("lean_inventory", [])
-    assert len(lean_inv) == 961
+    assert len(lean_inv) == 967
     lean_set = set(lean_corpus["lean_files"])
     sibling_set = set(lean_corpus["git_lean_all"])
     by_rel = lean_records_loaded["by_rel"]
@@ -233,7 +233,7 @@ def test_t3_09_f5_x_f7_dag_lean_modules_resolve_to_lean4_and_governance(
         rec_rel = expected_lean_record_rel(p, sibling_set)
         if rec_rel not in by_rel:
             missing_gov.append(f"{p} -> {rec_rel}")
-    assert checked == 961
+    assert checked == 967
     assert missing_lean == [], f"DAG lean_inventory modules missing from lean4/: {missing_lean[:10]}"
     assert missing_gov == [], f"DAG lean_inventory modules missing governance contracts: {missing_gov[:10]}"
 

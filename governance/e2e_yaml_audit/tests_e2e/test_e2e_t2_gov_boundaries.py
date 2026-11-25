@@ -146,7 +146,7 @@ def test_t2_f6_no_unpaired_empty_history_or_mismatched_current_pointers(
     rust_records_loaded: dict[str, Any],
 ) -> None:
     by_source = rust_records_loaded["by_source"]
-    assert len(by_source) >= 4696
+    assert len(by_source) >= 4702
     bad: list[str] = []
     for rec_rel, doc in by_source.values():
         ch = doc.get("contract_history") or []
@@ -185,7 +185,7 @@ def test_t2_f7_lake_dirs_excluded_from_3651_lean_count(
     repo_root: Path,
     lean_corpus: dict[str, Any],
 ) -> None:
-    assert len(lean_corpus["lean_files"]) == 3651
+    assert len(lean_corpus["lean_files"]) == 3668
     assert not any("/.lake/" in p for p in lean_corpus["lean_files"])
     assert (repo_root / "lean4/TfqmAuthorization").is_dir()
 

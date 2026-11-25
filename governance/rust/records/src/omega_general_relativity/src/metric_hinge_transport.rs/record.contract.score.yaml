@@ -7,7 +7,7 @@
     "artifact": {
       "language": "Rust",
       "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
-      "sha256": "fa66a9eef0fbaf02e98bce34ed433df742bd30001cb960c02c2a544dd33a66a7"
+      "sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a"
     },
     "boundaries": [
       "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs at live SHA-256.",
@@ -17,7 +17,7 @@
     "evidence": [
       {
         "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
-        "sha256": "fa66a9eef0fbaf02e98bce34ed433df742bd30001cb960c02c2a544dd33a66a7"
+        "sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a"
       }
     ],
     "owned_invariants": [
@@ -29,7 +29,39 @@
     "symbols": [
       "TransportError",
       "Orientation",
-      "MetricHingeTransport"
+      "MetricHingeTransport",
+      "new",
+      "deficit",
+      "normal_rotations",
+      "links",
+      "holonomy",
+      "gauged_links",
+      "gauged_holonomy",
+      "observed_defect",
+      "HingePlane",
+      "fn",
+      "plane_rotation_so4",
+      "so4_trace",
+      "so4_commutator",
+      "MetricPlaneHingeTransport",
+      "plane",
+      "sector_cycle_residual",
+      "TimelikeArmLeg",
+      "try_new",
+      "valid_timelike",
+      "PhaseMu4",
+      "from_quarter_turns",
+      "real_cos_q",
+      "CoarseMetricArmView",
+      "MetricSimplexArmLoop",
+      "proper_time_diff",
+      "recomb_phase",
+      "star_holonomy",
+      "induced_holonomy",
+      "gauged_holonomy_from_star_frames",
+      "induced_p_plus_num4",
+      "bianchi_residual",
+      "erase_metric_hinges"
     ]
   },
   "contract_history": [
@@ -70,10 +102,80 @@
         ]
       },
       "sha256": "a4f4e2938a1f5589ff0ec4bd95b0ddc0d8691ff41e579cde236f01405ac0b228"
+    },
+    {
+      "bytes": 2146,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n    \"sha256\": \"af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a\"\n  },\n  \"boundaries\": [\n    \"Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs at live SHA-256.\",\n    \"AuthorityEffect is None; no unverified theorem or release promotion is claimed.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:source:src:omega_general_relativity:src:metric_hinge_transport\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n      \"sha256\": \"af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Companion binds exact source path and live SHA-256 digest.\",\n    \"AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts.\"\n  ],\n  \"purpose\": \"Metric-derived transport in oriented orthonormal hinge-adapted frames. The exact class has rational normal-plane cosines and sines; algebraic rotations outside that class are refused rather than rounded. The metric supplies the angle; orientation, closed link, frame gluing and observation are explic\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"TransportError\",\n    \"Orientation\",\n    \"MetricHingeTransport\",\n    \"new\",\n    \"deficit\",\n    \"normal_rotations\",\n    \"links\",\n    \"holonomy\",\n    \"gauged_links\",\n    \"gauged_holonomy\",\n    \"observed_defect\",\n    \"HingePlane\",\n    \"fn\",\n    \"plane_rotation_so4\",\n    \"so4_trace\",\n    \"so4_commutator\",\n    \"MetricPlaneHingeTransport\",\n    \"plane\",\n    \"sector_cycle_residual\",\n    \"TimelikeArmLeg\",\n    \"try_new\",\n    \"valid_timelike\",\n    \"PhaseMu4\",\n    \"from_quarter_turns\",\n    \"real_cos_q\",\n    \"CoarseMetricArmView\",\n    \"MetricSimplexArmLoop\",\n    \"proper_time_diff\",\n    \"recomb_phase\",\n    \"star_holonomy\",\n    \"induced_holonomy\",\n    \"gauged_holonomy_from_star_frames\",\n    \"induced_p_plus_num4\",\n    \"bianchi_residual\",\n    \"erase_metric_hinges\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
+          "sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a"
+        },
+        "boundaries": [
+          "Static extraction and complexity binding for code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs at live SHA-256.",
+          "AuthorityEffect is None; no unverified theorem or release promotion is claimed."
+        ],
+        "contract_urn": "urn:tfqm:source:src:omega_general_relativity:src:metric_hinge_transport",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
+            "sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a"
+          }
+        ],
+        "owned_invariants": [
+          "Companion binds exact source path and live SHA-256 digest.",
+          "AuthorityEffect is None; scores derive strictly from static inspection, complexity metrics, and attributed test counts."
+        ],
+        "purpose": "Metric-derived transport in oriented orthonormal hinge-adapted frames. The exact class has rational normal-plane cosines and sines; algebraic rotations outside that class are refused rather than rounded. The metric supplies the angle; orientation, closed link, frame gluing and observation are explic",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "TransportError",
+          "Orientation",
+          "MetricHingeTransport",
+          "new",
+          "deficit",
+          "normal_rotations",
+          "links",
+          "holonomy",
+          "gauged_links",
+          "gauged_holonomy",
+          "observed_defect",
+          "HingePlane",
+          "fn",
+          "plane_rotation_so4",
+          "so4_trace",
+          "so4_commutator",
+          "MetricPlaneHingeTransport",
+          "plane",
+          "sector_cycle_residual",
+          "TimelikeArmLeg",
+          "try_new",
+          "valid_timelike",
+          "PhaseMu4",
+          "from_quarter_turns",
+          "real_cos_q",
+          "CoarseMetricArmView",
+          "MetricSimplexArmLoop",
+          "proper_time_diff",
+          "recomb_phase",
+          "star_holonomy",
+          "induced_holonomy",
+          "gauged_holonomy_from_star_frames",
+          "induced_p_plus_num4",
+          "bianchi_residual",
+          "erase_metric_hinges"
+        ]
+      },
+      "sha256": "02cb6ee5def1d71a8a132bacc26a12aae8400babeff683134c04c9f6c25f359e"
     }
   ],
-  "current_contract": "a4f4e2938a1f5589ff0ec4bd95b0ddc0d8691ff41e579cde236f01405ac0b228",
-  "current_scoring": "ece64fc9c1037f42356fa3e7d49644749455eb6267ffabcfc38a1ba13a3c37a8",
+  "current_contract": "02cb6ee5def1d71a8a132bacc26a12aae8400babeff683134c04c9f6c25f359e",
+  "current_scoring": "1222f45288f00a3fcf8a800bbafab7d588387d9818460bd68e7f57d068c4febc",
   "history_order": "Import/append order; no missing assessment dates are invented.",
   "legacy_paths": {},
   "schema_version": "tfqm.contract-score.v1",
@@ -83,7 +185,7 @@
       "original_paths": [
         "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs"
       ],
-      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n    \"sha256\": \"fa66a9eef0fbaf02e98bce34ed433df742bd30001cb960c02c2a544dd33a66a7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n      \"sha256\": \"fa66a9eef0fbaf02e98bce34ed433df742bd30001cb960c02c2a544dd33a66a7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=136, methods=11, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 19,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 136,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n    \"sha256\": \"fa66a9eef0fbaf02e98bce34ed433df742bd30001cb960c02c2a544dd33a66a7\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md \u00a73.5 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-24T15:04:43+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n      \"sha256\": \"fa66a9eef0fbaf02e98bce34ed433df742bd30001cb960c02c2a544dd33a66a7\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=136, methods=11, public_symbols=3).\",\n  \"metrics\": {\n    \"cognitive_upper_bound\": 19,\n    \"file_max_ccn\": 9,\n    \"file_nloc\": 136,\n    \"max_nesting\": 3,\n    \"own_tests\": 1,\n    \"attributed_external_tests\": 0\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
       "record": {
         "AuthorityEffect": "None",
         "artifact": {
@@ -96,7 +198,7 @@
           "G2": "Exact integer/rational representations on primary path without float arithmetic.",
           "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
           "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
-          "G5": "SCORING.md §3.5 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B."
+          "G5": "SCORING.md \u00a73.5 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B."
         },
         "composite_grade": "D",
         "evaluation_timestamp": "2026-11-24T15:04:43+00:00",
@@ -134,6 +236,63 @@
         "score_token": "L3D"
       },
       "sha256": "ece64fc9c1037f42356fa3e7d49644749455eb6267ffabcfc38a1ba13a3c37a8"
+    },
+    {
+      "bytes": 1665,
+      "original_paths": [
+        "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n    \"sha256\": \"af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a\"\n  },\n  \"basis\": {\n    \"G1\": \"Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.\",\n    \"G2\": \"Exact integer/rational representations on primary path without float arithmetic.\",\n    \"G3\": \"Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.\",\n    \"G4\": \"Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.\",\n    \"G5\": \"SCORING.md \\u00a73.5 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs\",\n      \"sha256\": \"af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"B\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded domain Rust module (nloc=136, methods=11, public_symbols=3).\",\n  \"metrics\": {\n    \"attributed_external_tests\": 0,\n    \"cognitive_upper_bound\": 111,\n    \"file_max_ccn\": 12,\n    \"file_nloc\": 667,\n    \"max_nesting\": 0,\n    \"own_tests\": 2\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
+          "sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a"
+        },
+        "basis": {
+          "G1": "Module doc, unique contract_urn, AuthorityEffect: None, and public symbols bound to live SHA-256.",
+          "G2": "Exact integer/rational representations on primary path without float arithmetic.",
+          "G3": "Static scan found 0 production unwrap/expect, 0 panic!, and 0 unsafe blocks.",
+          "G4": "Attributed tests present (own=1, external=0) without formal mutation-kill campaign receipt.",
+          "G5": "SCORING.md \u00a73.5 metrics: file_max_ccn=9, cognitive_upper_bound=19, max_nesting=3 -> B."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "code/rust/src/omega_general_relativity/src/metric_hinge_transport.rs",
+            "sha256": "af70139cd3a01d4abfb2975a87233075754ddfe00f35f86bb9e931682bb2737a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "B"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded domain Rust module (nloc=136, methods=11, public_symbols=3).",
+        "metrics": {
+          "attributed_external_tests": 0,
+          "cognitive_upper_bound": 111,
+          "file_max_ccn": 12,
+          "file_nloc": 667,
+          "max_nesting": 0,
+          "own_tests": 2
+        },
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "1222f45288f00a3fcf8a800bbafab7d588387d9818460bd68e7f57d068c4febc"
     }
   ]
 }

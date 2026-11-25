@@ -1,0 +1,140 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CompositionalAssurance/MasterSoundness.lean",
+  "assurance": "Generated canonical Lean 4 companion bound to live source SHA-256 and SCORING.md v2.0.0 metrics.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/CompositionalAssurance/MasterSoundness.lean",
+      "sha256": "46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/MasterSoundness.lean",
+    "evidence": [
+      {
+        "path": "lean4/CompositionalAssurance/MasterSoundness.lean",
+        "sha256": "46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/CompositionalAssurance/MasterSoundness.lean (78 lines, 3485 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "here",
+      "inImageD",
+      "inKernelQ",
+      "hasBlindSpot",
+      "isMasterSound",
+      "soundness_of_trivial_intersection",
+      "trivial_intersection_of_soundness",
+      "master_soundness_criterion",
+      "blind_spot_witnesses_false_green"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1296,
+      "original_paths": [
+        "lean4/CompositionalAssurance/MasterSoundness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CompositionalAssurance/MasterSoundness.lean\",\n    \"sha256\": \"46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:CompositionalAssurance/MasterSoundness.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CompositionalAssurance/MasterSoundness.lean\",\n      \"sha256\": \"46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/CompositionalAssurance/MasterSoundness.lean (78 lines, 3485 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"here\",\n    \"inImageD\",\n    \"inKernelQ\",\n    \"hasBlindSpot\",\n    \"isMasterSound\",\n    \"soundness_of_trivial_intersection\",\n    \"trivial_intersection_of_soundness\",\n    \"master_soundness_criterion\",\n    \"blind_spot_witnesses_false_green\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CompositionalAssurance/MasterSoundness.lean",
+          "sha256": "46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/MasterSoundness.lean",
+        "evidence": [
+          {
+            "path": "lean4/CompositionalAssurance/MasterSoundness.lean",
+            "sha256": "46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/CompositionalAssurance/MasterSoundness.lean (78 lines, 3485 bytes): 4 theorems/lemmas, 4 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "here",
+          "inImageD",
+          "inKernelQ",
+          "hasBlindSpot",
+          "isMasterSound",
+          "soundness_of_trivial_intersection",
+          "trivial_intersection_of_soundness",
+          "master_soundness_criterion",
+          "blind_spot_witnesses_false_green"
+        ]
+      },
+      "sha256": "295b4a692e5fb96b862b55b3a9ad73b1cc1b1f264b3a8c95f12996c9d82c8d71"
+    }
+  ],
+  "current_contract": "295b4a692e5fb96b862b55b3a9ad73b1cc1b1f264b3a8c95f12996c9d82c8d71",
+  "current_scoring": "14f3ce4d25daca8e3074e12c287300969031d3992072f984fe94091658688fa7",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1029,
+      "original_paths": [
+        "lean4/CompositionalAssurance/MasterSoundness.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CompositionalAssurance/MasterSoundness.lean\",\n    \"sha256\": \"46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CompositionalAssurance/MasterSoundness.lean\",\n      \"sha256\": \"46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 4,\n    \"line_count\": 78,\n    \"size_bytes\": 3485,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CompositionalAssurance/MasterSoundness.lean",
+          "sha256": "46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "lean4/CompositionalAssurance/MasterSoundness.lean",
+            "sha256": "46cf78b76b1cd5963679001e0c88e6ff8f2b94028aed68541b191840c73bc3c2"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 4,
+          "line_count": 78,
+          "size_bytes": 3485,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "14f3ce4d25daca8e3074e12c287300969031d3992072f984fe94091658688fa7"
+    }
+  ]
+}

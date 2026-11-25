@@ -97,7 +97,7 @@ def test_t2_f5_dag_master_extract_exact_bucket_counts_2089_2691_10(
         k: (v["count"] if isinstance(v, dict) else v)
         for k, v in raw_buckets.items()
     }
-    assert source_counts == {"DERIVED": 2089, "OWED": 2691, "IMAGINED": 10}
+    assert source_counts == {"DERIVED": 2095, "OWED": 2691, "IMAGINED": 10}
     assert sum(source_counts.values()) == EXPECTED_DAG_COUNTS["nodes"]
 
     ext_buckets = (doc.get("derivation_dag_summary") or doc).get("buckets", {})
@@ -105,4 +105,4 @@ def test_t2_f5_dag_master_extract_exact_bucket_counts_2089_2691_10(
         k: (v["count"] if isinstance(v, dict) else v)
         for k, v in ext_buckets.items()
     }
-    assert ext_counts == {"DERIVED": 2089, "OWED": 2691, "IMAGINED": 10}
+    assert ext_counts == {"DERIVED": 2095, "OWED": 2691, "IMAGINED": 10}

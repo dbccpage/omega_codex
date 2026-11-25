@@ -16,7 +16,7 @@ from tests_e2e.conftest import expected_lean_record_rel
 @pytest.mark.tier1
 def test_f7_exact_3651_lean_files_enumerated_excl_lake(lean_corpus: dict[str, Any]) -> None:
     lean_files = lean_corpus["lean_files"]
-    assert len(lean_files) == 3651, f"Expected 3651 .lean files, got {len(lean_files)}"
+    assert len(lean_files) == 3668, f"Expected 3668 .lean files, got {len(lean_files)}"
     assert not any("/.lake/" in p for p in lean_files), "Excluded .lake/ leaked into lean_files"
 
 

@@ -82,7 +82,7 @@ def test_t4_02_rust_governance_cli_verify_scores_and_isolated_index_db(
     payload = json.loads(verify_proc.stdout)
     assert verify_proc.returncode == 0, f"make_contract.py verify-scores --strict failed: {payload}"
     assert payload["status"] == "PASS"
-    assert payload["checked_records"] >= 4696
+    assert payload["checked_records"] >= 4702
     assert payload["conflicts"] == 0
     assert payload["schema_or_integrity_errors"] == 0
     assert payload["stale_binding_or_path_warnings"] == 0
@@ -97,8 +97,8 @@ def test_t4_02_rust_governance_cli_verify_scores_and_isolated_index_db(
         check=True,
     )
     build_res = json.loads(build_proc.stdout)
-    assert build_res["indexed_records"] >= 4696 + 573
-    assert build_res["indexed_sources"] == 4688
+    assert build_res["indexed_records"] >= 4702 + 573
+    assert build_res["indexed_sources"] == 4694
 
     gaps_proc = subprocess.run(
         [sys.executable, idx_script, "--root", str(repo_root), "--db", str(db_path), "gaps", "--only-stale"],
@@ -121,7 +121,7 @@ def test_t4_03_lean4_history_preservation_and_case_parity_replay(
     sibling_set = set(lean_corpus["git_lean_all"])
     sha_by_rel = lean_corpus["sha_by_rel"]
     by_rel = lean_records_loaded["by_rel"]
-    assert len(sha_by_rel) == 3651
+    assert len(sha_by_rel) == 3668
 
     # Confirm StrongCouplingAreaLaw Git-cased record keeps full multi-entry history and passes
     fqcd_src = "lean4/FQCD/StrongCouplingAreaLaw.lean"
@@ -194,8 +194,8 @@ def test_t4_04_dag_step_minus2_and_checks_g09_invariants_replay(
     assert sum(int(m.get("theorems_checked", 0)) for m in lean_inv) == EXPECTED_DAG_COUNTS["lean_theorems"]
 
     readme_text = (repo_root / "dag/README.md").read_text(encoding="utf-8")
-    m = re.search(r"(?<!\d)4,?790(?!\d)", readme_text)
-    assert m is not None, "dag/README.md missing 4790 node figure"
+    m = re.search(r"(?<!\d)4,?796(?!\d)", readme_text)
+    assert m is not None, "dag/README.md missing 4796 node figure"
 
     # Verify checks_g09/tests/support/lggr_custody.rs include_str! target exists on disk
     custody_rs = (repo_root / "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs").read_text(

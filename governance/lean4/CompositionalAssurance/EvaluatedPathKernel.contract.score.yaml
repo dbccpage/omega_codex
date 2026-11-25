@@ -1,0 +1,142 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+  "assurance": "Generated canonical Lean 4 companion bound to live source SHA-256 and SCORING.md v2.0.0 metrics.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+      "sha256": "a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22"
+    },
+    "boundaries": [
+      "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+    ],
+    "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/EvaluatedPathKernel.lean",
+    "evidence": [
+      {
+        "path": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+        "sha256": "a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22"
+      }
+    ],
+    "owned_invariants": [
+      "Static scan of lean4/CompositionalAssurance/EvaluatedPathKernel.lean (81 lines, 2857 bytes): 4 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+      "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "DiscretePath",
+      "pathConcat",
+      "pathWeight",
+      "epkPair",
+      "epkLocal",
+      "epkResidual",
+      "epkLocal_factors",
+      "epk_factorization_under_G3",
+      "epk_residual_decomposition",
+      "epk_residual_zero_iff_defect_zero"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1309,
+      "original_paths": [
+        "lean4/CompositionalAssurance/EvaluatedPathKernel.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CompositionalAssurance/EvaluatedPathKernel.lean\",\n    \"sha256\": \"a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22\"\n  },\n  \"boundaries\": [\n    \"No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null).\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean4:CompositionalAssurance/EvaluatedPathKernel.lean\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CompositionalAssurance/EvaluatedPathKernel.lean\",\n      \"sha256\": \"a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Static scan of lean4/CompositionalAssurance/EvaluatedPathKernel.lean (81 lines, 2857 bytes): 4 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.\",\n    \"AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results.\"\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"DiscretePath\",\n    \"pathConcat\",\n    \"pathWeight\",\n    \"epkPair\",\n    \"epkLocal\",\n    \"epkResidual\",\n    \"epkLocal_factors\",\n    \"epk_factorization_under_G3\",\n    \"epk_residual_decomposition\",\n    \"epk_residual_zero_iff_defect_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+          "sha256": "a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22"
+        },
+        "boundaries": [
+          "No current-SHA lake build execution receipt is attached; kernel elaboration and transitive axiom closure remain unassessed (G4 = null)."
+        ],
+        "contract_urn": "urn:tfqm:lean4:CompositionalAssurance/EvaluatedPathKernel.lean",
+        "evidence": [
+          {
+            "path": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+            "sha256": "a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22"
+          }
+        ],
+        "owned_invariants": [
+          "Static scan of lean4/CompositionalAssurance/EvaluatedPathKernel.lean (81 lines, 2857 bytes): 4 theorems/lemmas, 5 defs/abbrevs, 1 structures/inductives/classes, 0 sorry, 0 axiom declarations.",
+          "AuthorityEffect is None; static scan binds exact source bytes without claiming unrecorded lake build results."
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "DiscretePath",
+          "pathConcat",
+          "pathWeight",
+          "epkPair",
+          "epkLocal",
+          "epkResidual",
+          "epkLocal_factors",
+          "epk_factorization_under_G3",
+          "epk_residual_decomposition",
+          "epk_residual_zero_iff_defect_zero"
+        ]
+      },
+      "sha256": "a61c939082270c516ef261e2a049dcf0a4a1aa1176cdd2c2c9fd9fca338fdb7f"
+    }
+  ],
+  "current_contract": "a61c939082270c516ef261e2a049dcf0a4a1aa1176cdd2c2c9fd9fca338fdb7f",
+  "current_scoring": "488c8f5e382c8a59f6af8fe765b2c72c2f99c4bfcbd6a14cc0838d2b6526cc42",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1037,
+      "original_paths": [
+        "lean4/CompositionalAssurance/EvaluatedPathKernel.lean"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CompositionalAssurance/EvaluatedPathKernel.lean\",\n    \"sha256\": \"a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22\"\n  },\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-25T07:29:11Z\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CompositionalAssurance/EvaluatedPathKernel.lean\",\n      \"sha256\": \"a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": null,\n    \"G5\": \"A\"\n  },\n  \"grade_ceiling\": \"C\",\n  \"is_complete\": false,\n  \"level\": \"L3\",\n  \"metrics\": {\n    \"axiom_count\": 0,\n    \"def_count\": 5,\n    \"line_count\": 81,\n    \"size_bytes\": 2857,\n    \"sorry_count\": 0,\n    \"struct_count\": 1,\n    \"theorem_count\": 4\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+          "sha256": "a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22"
+        },
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-25T07:29:11Z",
+        "evidence": [
+          {
+            "path": "lean4/CompositionalAssurance/EvaluatedPathKernel.lean",
+            "sha256": "a28cd15b5fbbea13f650613f1f208b325fd8cd8d7aa5aa2bd2c12101021d8a22"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": null,
+          "G5": "A"
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "metrics": {
+          "axiom_count": 0,
+          "def_count": 5,
+          "line_count": 81,
+          "size_bytes": 2857,
+          "sorry_count": 0,
+          "struct_count": 1,
+          "theorem_count": 4
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "aec49a6d0df3be76f80fd6fd317bcfe61fc4b40bee069181aacbb318804cc967"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "488c8f5e382c8a59f6af8fe765b2c72c2f99c4bfcbd6a14cc0838d2b6526cc42"
+    }
+  ]
+}

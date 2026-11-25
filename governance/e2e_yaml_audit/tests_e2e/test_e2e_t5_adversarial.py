@@ -316,7 +316,7 @@ def test_t5_f5_sha256_and_dag_bindings_parity(
         (k[len("code/") :] if k.startswith("code/") else k): v
         for k, v in ext_raw.items()
     }
-    assert len(inv_bindings) == 1222
+    assert len(inv_bindings) == 1224
     assert inv_bindings == ext_bindings
 
 
@@ -620,7 +620,7 @@ def test_t5_f6_f7_06_governance_check_binary_parity(
         check=True,
     )
     listed = [ln for ln in list_proc.stdout.splitlines() if ln.strip()]
-    assert len(listed) == 8347
+    assert len(listed) == 8370
 
     check_proc = subprocess.run(
         [str(binary), "--root", str(repo_root), "check"],
@@ -635,7 +635,7 @@ def test_t5_f6_f7_06_governance_check_binary_parity(
     m = _GOVERNANCE_SUMMARY_RE.match(lines[0].strip())
     assert m is not None, f"Unexpected governance-check summary line: {lines[0]!r}"
     bin_checked, bin_pass, bin_gf, bin_bp, bin_fail = (int(x) for x in m.groups())
-    assert bin_checked == 8347
+    assert bin_checked == 8370
 
     # Ensure zero non-floor/non-completeness structural errors in binary output
     bad_tags = ("[IO]", "[MISSING_COMPANION]", "[MALFORMED_JSON]", "[SCHEMA]", "[BINDING]", "[CONFLICT]")

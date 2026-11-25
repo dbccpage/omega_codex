@@ -21,7 +21,7 @@ def test_f4_all_4756_rs_and_8_py_have_complexity(
     errs = validate_inventory_complexity(doc)
     assert errs == [], f"Complexity validation errors ({len(errs)}): {errs[:10]}"
     scored = [rel for rel, e in code_inventory_index.items() if e.get("extension") in CODE_EXTENSIONS]
-    assert len(scored) == 4696, f"Expected 4696 (.rs + .py) scored files, got {len(scored)}"
+    assert len(scored) == 4702, f"Expected 4702 (.rs + .py) scored files, got {len(scored)}"
 
 
 @pytest.mark.tier1
@@ -73,7 +73,7 @@ def test_f4_non_code_extensions_no_fake_methods(
 ) -> None:
     require_deliverable(code_inventory_loaded, "code_inventory.yaml", repo_root / "code_inventory.yaml")
     non_code = [e for e in code_inventory_index.values() if e.get("extension") not in CODE_EXTENSIONS]
-    assert len(non_code) == 5714 - 4696
+    assert len(non_code) == 5720 - 4702
     for entry in non_code:
         comp = entry.get("complexity")
         assert comp is None, (

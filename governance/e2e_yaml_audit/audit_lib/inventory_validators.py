@@ -9,7 +9,7 @@ from typing import Any, Sequence
 from audit_lib.claim_hygiene import validate_role_summary
 from audit_lib.repo_discovery import BUILD_SKIP_DIRS
 
-EXPECTED_CODE_FILE_COUNT = 5714
+EXPECTED_CODE_FILE_COUNT = 5720
 EXPECTED_CODE_DIR_COUNT = 517
 CODE_EXTENSIONS = frozenset({".rs", ".py"})
 TEST_TIER_KEYS: tuple[str, ...] = ("unit", "integration", "e2e", "mutation")
