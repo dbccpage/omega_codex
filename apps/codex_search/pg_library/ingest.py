@@ -13,26 +13,51 @@ from typing import Any
 
 DEFAULT_SCHEMA_PATH = Path(__file__).resolve().parent / "postgres_literature_schema.sql"
 SUPPORTED_EXTS = frozenset({".md", ".txt", ".pdf"})
+DEFAULT_FASTEMBED_MODEL = "BAAI/bge-small-en-v1.5"
+DEFAULT_OPENAI_MODEL = "text-embedding-3-small"
+DEFAULT_NVIDIA_MODEL = "nvidia/llama-3.2-nv-embedqa-1b-v2"
+DEFAULT_NVIDIA_BASE_URL = "https://integrate.api.nvidia.com/v1"
+API_BATCH_MAX_EST_TOKENS = 150_000
+API_ITEM_MAX_EST_TOKENS = 7_500
 _B64_IMAGE_RE = re.compile(r"data:image/[a-zA-Z0-9.+-]+;base64,[A-Za-z0-9+/=\r\n]+")
 _HEADING_RE = re.compile(r"^#\s+(.+)$", re.MULTILINE)
 
 
+def _quote_userinfo(userinfo: str) -> str:
+    if ":" not in userinfo:
+        return urllib.parse.quote(urllib.parse.unquote(userinfo), safe="")
+    user, pwd = userinfo.split(":", 1)
+    if "%" not in pwd or any(ch in pwd for ch in "?/#@: "):
+        pwd = urllib.parse.quote(urllib.parse.unquote(pwd), safe="")
+    user = urllib.parse.quote(urllib.parse.unquote(user), safe="")
+    return f"{user}:{pwd}"
+
+
 def normalize_pg_uri(raw: str) -> str:
-    """Percent-encode unescaped password/user characters in postgresql:// URIs safely."""
+    """Percent-encode unescaped password/user characters in the postgresql:// authority component only."""
     text = raw.strip()
     if "://" not in text:
         return text
     scheme, rest = text.split("://", 1)
     if "@" not in rest:
         return text
+
+    parsed = urllib.parse.urlsplit(text)
+    has_query_param_with_at = "@" in parsed.query and "=" in parsed.query.split("@", 1)[0]
+    authority_looks_delimited = (
+        "@" in parsed.netloc
+        and "@" not in parsed.fragment
+        and ("@" not in parsed.query or has_query_param_with_at)
+        and "/" not in parsed.netloc
+    )
+    if authority_looks_delimited:
+        userinfo, hostpart = parsed.netloc.rsplit("@", 1)
+        return urllib.parse.urlunsplit(
+            (parsed.scheme, f"{_quote_userinfo(userinfo)}@{hostpart}", parsed.path, parsed.query, parsed.fragment)
+        )
+
     userinfo, hostpart = rest.rsplit("@", 1)
-    if ":" in userinfo:
-        user, pwd = userinfo.split(":", 1)
-        if "%" not in pwd or any(ch in pwd for ch in "?/#@: "):
-            pwd = urllib.parse.quote(urllib.parse.unquote(pwd), safe="")
-        user = urllib.parse.quote(urllib.parse.unquote(user), safe="")
-        userinfo = f"{user}:{pwd}"
-    return f"{scheme}://{userinfo}@{hostpart}"
+    return f"{scheme}://{_quote_userinfo(userinfo)}@{hostpart}"
 
 
 def classify_source_bytes(ext: str, raw: bytes) -> tuple[str, str | None]:
@@ -52,6 +77,10 @@ def classify_source_bytes(ext: str, raw: bytes) -> tuple[str, str | None]:
     return "quarantined_empty", f"Unsupported extension: {ext_low}"
 
 
+class DocumentExtractionError(RuntimeError):
+    """Raised when extracting text from a source document fails."""
+
+
 def extract_clean_text(path: Path, ext: str, raw: bytes) -> str:
     """Extract UTF-8 text from Markdown/TXT or PDF while stripping NUL bytes and base64 blobs."""
     ext_low = ext.lower()
@@ -63,22 +92,45 @@ def extract_clean_text(path: Path, ext: str, raw: bytes) -> str:
             except ImportError:
                 import fitz as fitz_mod
 
-            doc = fitz_mod.open(stream=raw, filetype="pdf")
+            fitz_err_types = tuple(
+                err_cls
+                for err_cls in (
+                    getattr(fitz_mod, "FileDataError", None),
+                    getattr(fitz_mod, "EmptyFileError", None),
+                    getattr(getattr(fitz_mod, "mupdf", None), "FzErrorBase", None),
+                    RuntimeError,
+                    ValueError,
+                    OSError,
+                    TypeError,
+                )
+                if isinstance(err_cls, type) and issubclass(err_cls, BaseException)
+            )
             try:
-                for page in doc:
-                    txt = page.get_text("text") or ""
+                doc = fitz_mod.open(stream=raw, filetype="pdf")
+                try:
+                    for page in doc:
+                        txt = page.get_text("text") or ""
+                        if txt:
+                            pages_text.append(txt)
+                finally:
+                    doc.close()
+            except fitz_err_types as exc:
+                raise DocumentExtractionError(f"{type(exc).__name__}: {exc}") from exc
+        except ImportError as imp_exc:
+            try:
+                from pypdf import PdfReader
+                from pypdf.errors import PyPdfError
+            except ImportError:
+                raise DocumentExtractionError(f"No PDF backend installed: {imp_exc}") from imp_exc
+
+            try:
+                reader = PdfReader(str(path))
+                for page in reader.pages:
+                    txt = page.extract_text() or ""
                     if txt:
                         pages_text.append(txt)
-            finally:
-                doc.close()
-        except ImportError:
-            from pypdf import PdfReader
-
-            reader = PdfReader(str(path))
-            for page in reader.pages:
-                txt = page.extract_text() or ""
-                if txt:
-                    pages_text.append(txt)
+            except (PyPdfError, OSError, RuntimeError, ValueError, TypeError) as exc:
+                raise DocumentExtractionError(f"{type(exc).__name__}: {exc}") from exc
         cleaned = "\n\n".join(pages_text)
     else:
         cleaned = raw.decode("utf-8", errors="replace")
@@ -204,7 +256,20 @@ def _flush_ingest_batch(
                         doc_sha256, corpus, section, source_dir, rel_path, orig_ext, title,
                         byte_size, word_count, chunk_count, status, quarantine_reason
                     ) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
-                    ON CONFLICT (doc_sha256) DO NOTHING
+                    ON CONFLICT (doc_sha256) DO UPDATE SET
+                        corpus = EXCLUDED.corpus,
+                        section = EXCLUDED.section,
+                        source_dir = EXCLUDED.source_dir,
+                        rel_path = EXCLUDED.rel_path,
+                        orig_ext = EXCLUDED.orig_ext,
+                        title = EXCLUDED.title,
+                        byte_size = EXCLUDED.byte_size,
+                        word_count = EXCLUDED.word_count,
+                        chunk_count = EXCLUDED.chunk_count,
+                        status = EXCLUDED.status,
+                        quarantine_reason = EXCLUDED.quarantine_reason,
+                        ingested_at = NOW()
+                    WHERE omega_library.documents.status <> 'indexed'
                     """,
                     doc_rows,
                 )
@@ -245,9 +310,11 @@ def ingest_directory(
 
     t0 = time.perf_counter()
     with _connect(uri, autocommit=True) as conn:
-        existing_shas = {
-            str(r[0]) for r in conn.execute("SELECT doc_sha256 FROM omega_library.documents").fetchall()
+        existing_indexed_shas = {
+            str(r[0])
+            for r in conn.execute("SELECT doc_sha256 FROM omega_library.documents WHERE status = 'indexed'").fetchall()
         }
+        seen_in_run_shas: set[str] = set()
 
         scanned = 0
         skipped_existing = 0
@@ -269,10 +336,10 @@ def ingest_directory(
 
             raw = path.read_bytes()
             doc_sha = hashlib.sha256(raw).hexdigest()
-            if doc_sha in existing_shas:
+            if doc_sha in existing_indexed_shas or doc_sha in seen_in_run_shas:
                 skipped_existing += 1
                 continue
-            existing_shas.add(doc_sha)
+            seen_in_run_shas.add(doc_sha)
 
             rel_path = path.relative_to(root).as_posix()
             status, reason = classify_source_bytes(ext, raw)
@@ -282,9 +349,32 @@ def ingest_directory(
                     (doc_sha, corpus, sec_name, str(root), rel_path, ext, path.stem[:240], len(raw), 0, 0, status, reason)
                 )
             else:
-                text = extract_clean_text(path, ext, raw)
-                windows = chunk_text_words(text, chunk_words=chunk_words, overlap_words=overlap_words)
-                if not windows:
+                try:
+                    text = extract_clean_text(path, ext, raw)
+                except (DocumentExtractionError, OSError, RuntimeError, ValueError, TypeError) as exc:
+                    err_reason = f"{type(exc).__name__}: {exc}"[:300]
+                    quarantined_counts["quarantined_extraction_error"] = (
+                        quarantined_counts.get("quarantined_extraction_error", 0) + 1
+                    )
+                    pending_docs.append(
+                        (
+                            doc_sha,
+                            corpus,
+                            sec_name,
+                            str(root),
+                            rel_path,
+                            ext,
+                            path.stem[:240],
+                            len(raw),
+                            0,
+                            0,
+                            "quarantined_extraction_error",
+                            err_reason,
+                        )
+                    )
+                    text = ""
+                windows = chunk_text_words(text, chunk_words=chunk_words, overlap_words=overlap_words) if text else []
+                if text and not windows:
                     quarantined_counts["quarantined_empty"] = quarantined_counts.get("quarantined_empty", 0) + 1
                     pending_docs.append(
                         (
@@ -302,7 +392,7 @@ def ingest_directory(
                             "Extracted text contained 0 words",
                         )
                     )
-                else:
+                elif windows:
                     word_cnt = len(text.split())
                     title = _infer_title(path, ext, text)
                     indexed_docs += 1
@@ -368,6 +458,71 @@ def ingest_directory(
     }
 
 
+def resolve_embedding_model_name(provider: str, model_name: str | None = None) -> str:
+    """Resolve and validate the default or explicit model name for an embedding provider."""
+    explicit = model_name.strip() if model_name else ""
+    if provider in {"fastembed-dml", "fastembed-cpu"}:
+        return explicit or DEFAULT_FASTEMBED_MODEL
+    if provider == "openai":
+        resolved = explicit or DEFAULT_OPENAI_MODEL
+        if resolved.startswith("nvidia/"):
+            raise ValueError(
+                f"NVIDIA model {resolved!r} is incompatible with provider='openai'; use {DEFAULT_OPENAI_MODEL!r}"
+            )
+        return resolved
+    if provider == "nvidia":
+        resolved = explicit or DEFAULT_NVIDIA_MODEL
+        if resolved.startswith("text-embedding-"):
+            raise ValueError(
+                f"OpenAI model {resolved!r} is incompatible with provider='nvidia'; use {DEFAULT_NVIDIA_MODEL!r}"
+            )
+        return resolved
+    raise ValueError(f"Unsupported embedding provider: {provider}")
+
+
+def _iter_api_batches(texts: list[str], batch_size: int) -> list[list[str]]:
+    if batch_size <= 0:
+        raise ValueError("batch_size must be positive")
+    batches: list[list[str]] = []
+    current: list[str] = []
+    current_tokens = 0
+    for text in texts:
+        est_tokens = max(1, len(text) // 3)
+        if est_tokens > API_ITEM_MAX_EST_TOKENS:
+            raise ValueError(
+                f"Input text exceeds per-item token cap ({est_tokens} est tokens > {API_ITEM_MAX_EST_TOKENS})"
+            )
+        if current and (len(current) >= batch_size or current_tokens + est_tokens > API_BATCH_MAX_EST_TOKENS):
+            batches.append(current)
+            current = []
+            current_tokens = 0
+        current.append(text)
+        current_tokens += est_tokens
+    if current:
+        batches.append(current)
+    return batches
+
+
+def get_embedding_config(uri: str) -> dict[str, Any] | None:
+    """Fetch the persisted `omega_library.embedding_config` row, if configured."""
+    with _connect(uri, autocommit=True) as conn:
+        row = conn.execute(
+            """
+            SELECT provider, model_name, dimensions, updated_at::text
+              FROM omega_library.embedding_config
+             WHERE singleton_id = 1
+            """
+        ).fetchone()
+    if row is None:
+        return None
+    return {
+        "provider": str(row[0]),
+        "model_name": str(row[1]),
+        "dimensions": int(row[2]),
+        "updated_at": str(row[3]),
+    }
+
+
 def embed_texts_with_provider(
     texts: list[str],
     *,
@@ -376,15 +531,17 @@ def embed_texts_with_provider(
     batch_size: int = 64,
     api_key: str = "",
     base_url: str = "",
+    input_type: str = "passage",
     _cached_model: Any = None,
 ) -> tuple[list[list[float]], Any]:
     """Compute 384-d embeddings via DirectML/CPU FastEmbed, OpenAI, or NVIDIA OpenAI-compatible API."""
     if not texts:
         return [], _cached_model
+    model_id = resolve_embedding_model_name(provider, model_name)
+
     if provider in {"fastembed-dml", "fastembed-cpu"}:
         from fastembed import TextEmbedding
 
-        model_id = model_name or "BAAI/bge-small-en-v1.5"
         if _cached_model is None:
             providers = (
                 ["DmlExecutionProvider", "CPUExecutionProvider"]
@@ -406,14 +563,32 @@ def embed_texts_with_provider(
         key = api_key.strip()
         if not key:
             raise ValueError(f"API key is required for provider={provider}")
+        if input_type not in {"passage", "query"}:
+            raise ValueError(f"input_type must be 'passage' or 'query', got {input_type!r}")
+        endpoint = base_url.strip() or (DEFAULT_NVIDIA_BASE_URL if provider == "nvidia" else "")
         client_kwargs: dict[str, Any] = {"api_key": key, "max_retries": 5, "timeout": 120.0}
-        if base_url.strip():
-            client_kwargs["base_url"] = base_url.strip()
+        if endpoint:
+            client_kwargs["base_url"] = endpoint
         client = OpenAI(**client_kwargs)
-        model_id = model_name or "text-embedding-3-small"
-        resp = client.embeddings.create(model=model_id, input=texts, dimensions=384)
-        ordered = sorted(resp.data, key=lambda item: int(item.index))
-        return [[float(x) for x in item.embedding] for item in ordered], _cached_model
+
+        out_vecs: list[list[float]] = []
+        for batch in _iter_api_batches(texts, batch_size=batch_size):
+            req_kwargs: dict[str, Any] = {"model": model_id, "input": batch, "dimensions": 384}
+            if provider == "nvidia":
+                req_kwargs["encoding_format"] = "float"
+                req_kwargs["extra_body"] = {"input_type": input_type, "truncate": "END"}
+            resp = client.embeddings.create(**req_kwargs)
+            ordered = sorted(resp.data, key=lambda item: int(item.index))
+            if len(ordered) != len(batch):
+                raise ValueError(
+                    f"Embedding API ({provider}/{model_id}) returned {len(ordered)} vectors for {len(batch)} inputs"
+                )
+            for item in ordered:
+                vec = [float(x) for x in item.embedding]
+                if len(vec) != 384:
+                    raise ValueError(f"Expected 384-d vector from {provider}/{model_id}, got {len(vec)}")
+                out_vecs.append(vec)
+        return out_vecs, _cached_model
 
     raise ValueError(f"Unsupported embedding provider: {provider}")
 
@@ -429,14 +604,60 @@ def backfill_embeddings(
     api_key: str = "",
     base_url: str = "",
     build_hnsw: bool = False,
+    reset_embeddings: bool = False,
 ) -> dict[str, Any]:
     """Compute and store missing 384-d `halfvec` embeddings on `omega_library.chunks`."""
+    target_model = resolve_embedding_model_name(provider, model_name)
     t0 = time.perf_counter()
     embedded_unique = 0
     rows_updated = 0
     cached_model: Any = None
 
     with _connect(uri, autocommit=True) as conn:
+        cfg_row = conn.execute(
+            "SELECT provider, model_name FROM omega_library.embedding_config WHERE singleton_id = 1"
+        ).fetchone()
+        chunk_models = [
+            str(r[0])
+            for r in conn.execute(
+                """
+                SELECT DISTINCT COALESCE(NULLIF(BTRIM(embedding_model), ''), '<unspecified>')
+                  FROM omega_library.chunks
+                 WHERE embedding IS NOT NULL
+                 ORDER BY 1
+                """
+            ).fetchall()
+        ]
+        mismatched = [m for m in chunk_models if m != target_model]
+        cfg_mismatch = cfg_row is not None and str(cfg_row[1]) != target_model
+
+        if (cfg_mismatch or mismatched) and not reset_embeddings:
+            existing_desc = str(cfg_row[1]) if cfg_row is not None else ", ".join(mismatched)
+            raise ValueError(
+                f"Existing omega_library embeddings use model {existing_desc!r} (stored chunk models: {chunk_models!r}), "
+                f"cannot backfill with {target_model!r} without reset_embeddings=True (--reset-embeddings)"
+            )
+
+        with conn.transaction():
+            conn.execute("SET LOCAL statement_timeout = '0'")
+            if reset_embeddings:
+                conn.execute(
+                    "UPDATE omega_library.chunks SET embedding = NULL, embedding_model = NULL WHERE embedding IS NOT NULL"
+                )
+                conn.execute("DROP INDEX IF EXISTS omega_library.idx_lib_chunks_bq_hnsw")
+            conn.execute(
+                """
+                INSERT INTO omega_library.embedding_config (singleton_id, provider, model_name, dimensions, updated_at)
+                VALUES (1, %s, %s, 384, NOW())
+                ON CONFLICT (singleton_id) DO UPDATE SET
+                    provider = EXCLUDED.provider,
+                    model_name = EXCLUDED.model_name,
+                    dimensions = EXCLUDED.dimensions,
+                    updated_at = NOW()
+                """,
+                (provider, target_model),
+            )
+
         while True:
             remaining = None if max_chunks is None else max(0, max_chunks - embedded_unique)
             if remaining == 0:
@@ -460,20 +681,22 @@ def backfill_embeddings(
             vecs, cached_model = embed_texts_with_provider(
                 texts,
                 provider=provider,
-                model_name=model_name,
+                model_name=target_model,
                 batch_size=batch_size,
                 api_key=api_key,
                 base_url=base_url,
+                input_type="passage",
                 _cached_model=cached_model,
             )
-            update_params = [(_format_halfvec(v), h) for h, v in zip(hashes, vecs)]
+            update_params = [(_format_halfvec(v), target_model, h) for h, v in zip(hashes, vecs)]
             with conn.transaction():
                 conn.execute("SET LOCAL statement_timeout = '0'")
                 with conn.cursor() as cur:
                     cur.executemany(
                         """
                         UPDATE omega_library.chunks
-                           SET embedding = %s::halfvec(384)
+                           SET embedding = %s::halfvec(384),
+                               embedding_model = %s
                          WHERE embedding_text_sha256 = %s
                            AND embedding IS NULL
                         """,
@@ -497,6 +720,8 @@ def backfill_embeddings(
     return {
         "status": "OK",
         "provider": provider,
+        "model_name": target_model,
+        "reset_embeddings": reset_embeddings,
         "unique_hashes_embedded": embedded_unique,
         "chunk_rows_updated": rows_updated,
         "elapsed_sec": elapsed_total,
@@ -510,6 +735,7 @@ def search_chunks(
     query_text: str,
     *,
     query_embedding: list[float] | None = None,
+    expected_model: str | None = None,
     corpus: str | None = None,
     section: str | None = None,
     limit: int = 8,
@@ -518,6 +744,11 @@ def search_chunks(
     """Run two-stage Pattern-2 Hamming ANN + exact halfvec re-rank + GIN FTS RRF search."""
     ef_search = max(candidate_pool, limit * 6, 40)
     qvec_lit = _format_halfvec(query_embedding) if query_embedding is not None else None
+    resolved_expected = expected_model
+    if qvec_lit is not None and resolved_expected is None:
+        cfg = get_embedding_config(uri)
+        if cfg is not None:
+            resolved_expected = cfg["model_name"]
     with _connect(uri, autocommit=False) as conn, conn.transaction():
         conn.execute("SELECT set_config('hnsw.ef_search', %s, true)", (str(ef_search),))
         conn.execute("SET LOCAL hnsw.iterative_scan = relaxed_order")
@@ -528,10 +759,10 @@ def search_chunks(
             SELECT chunk_id, doc_sha256, corpus, section, rel_path, title,
                    chunk_ordinal, word_count, rrf_score, cosine_dist, text_preview
               FROM omega_library.hybrid_search_chunks(
-                  %s, %s::halfvec(384), %s, %s, %s, %s, 60
+                  %s, %s::halfvec(384), %s, %s, %s, %s, 60, %s
               )
             """,
-            (query_text, qvec_lit, corpus, section, limit, candidate_pool),
+            (query_text, qvec_lit, corpus, section, limit, candidate_pool, resolved_expected),
         ).fetchall()
     return [
         {

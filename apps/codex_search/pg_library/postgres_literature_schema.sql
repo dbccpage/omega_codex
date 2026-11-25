@@ -4,7 +4,7 @@
 -- Pattern-2 storage & indexing strategy for large literature/archive corpora:
 --   - `embedding halfvec(384)` on heap (16-bit half precision, 50% smaller heap)
 --   - Expression HNSW index on `binary_quantize(embedding)::bit(384)` (`bit_hamming_ops`)
---     keeping the ANN graph ~32x smaller than float32 HNSW so it fits inside a 32MB buffer cap
+--     for 1-bit quantized ANN candidate selection before exact `halfvec(384)` re-rank
 --   - Two-stage search CTE: binary Hamming ANN candidate pool -> exact `halfvec(384)` re-rank
 --     fused with GIN `tsvector` BM25/ts_rank via Reciprocal Rank Fusion (RRF)
 -- =============================================================================
@@ -25,9 +25,17 @@ CREATE TABLE IF NOT EXISTS omega_library.documents (
     byte_size BIGINT NOT NULL,
     word_count INTEGER NOT NULL DEFAULT 0,
     chunk_count INTEGER NOT NULL DEFAULT 0,
-    status TEXT NOT NULL, -- 'indexed', 'quarantined_html_signin', 'quarantined_invalid_pdf', 'quarantined_empty'
+    status TEXT NOT NULL, -- 'indexed', 'quarantined_html_signin', 'quarantined_invalid_pdf', 'quarantined_empty', 'quarantined_extraction_error'
     quarantine_reason TEXT,
     ingested_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS omega_library.embedding_config (
+    singleton_id SMALLINT PRIMARY KEY DEFAULT 1 CHECK (singleton_id = 1),
+    provider TEXT NOT NULL,
+    model_name TEXT NOT NULL,
+    dimensions INTEGER NOT NULL DEFAULT 384 CHECK (dimensions = 384),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 
 CREATE TABLE IF NOT EXISTS omega_library.chunks (
@@ -43,8 +51,11 @@ CREATE TABLE IF NOT EXISTS omega_library.chunks (
     fts_doc TSVECTOR GENERATED ALWAYS AS (
         to_tsvector('english', coalesce(text, ''))
     ) STORED,
+    embedding_model TEXT,
     embedding halfvec(384)
 );
+
+ALTER TABLE omega_library.chunks ADD COLUMN IF NOT EXISTS embedding_model TEXT;
 
 CREATE INDEX IF NOT EXISTS idx_lib_docs_status ON omega_library.documents (status, corpus, section);
 CREATE INDEX IF NOT EXISTS idx_lib_chunks_fts ON omega_library.chunks USING GIN (fts_doc);
@@ -53,6 +64,8 @@ CREATE INDEX IF NOT EXISTS idx_lib_chunks_doc ON omega_library.chunks (doc_sha25
 CREATE INDEX IF NOT EXISTS idx_lib_chunks_emb_sha ON omega_library.chunks (embedding_text_sha256);
 
 -- Two-stage Pattern-2 Hybrid RRF Search (Binary Hamming ANN -> Exact halfvec Re-rank + GIN FTS)
+DROP FUNCTION IF EXISTS omega_library.hybrid_search_chunks(TEXT, halfvec(384), TEXT, TEXT, INT, INT, INT);
+
 CREATE OR REPLACE FUNCTION omega_library.hybrid_search_chunks(
     query_text TEXT,
     query_embedding halfvec(384) DEFAULT NULL,
@@ -60,7 +73,8 @@ CREATE OR REPLACE FUNCTION omega_library.hybrid_search_chunks(
     section_filter TEXT DEFAULT NULL,
     match_count INT DEFAULT 10,
     candidate_pool INT DEFAULT 80,
-    rrf_k INT DEFAULT 60
+    rrf_k INT DEFAULT 60,
+    expected_model TEXT DEFAULT NULL
 )
 RETURNS TABLE (
     chunk_id TEXT,
@@ -86,6 +100,7 @@ WITH ann_candidates AS (
     FROM omega_library.chunks c
     WHERE query_embedding IS NOT NULL
       AND c.embedding IS NOT NULL
+      AND (expected_model IS NULL OR c.embedding_model = expected_model)
       AND (corpus_filter IS NULL OR c.corpus = corpus_filter)
       AND (section_filter IS NULL OR c.section = section_filter)
     ORDER BY binary_quantize(c.embedding)::bit(384) <~> binary_quantize(query_embedding)

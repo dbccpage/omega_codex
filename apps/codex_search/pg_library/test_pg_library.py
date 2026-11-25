@@ -9,10 +9,12 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
+from types import SimpleNamespace
+from unittest.mock import MagicMock, patch
 
 from dotenv import load_dotenv
 
+from apps.codex_search.pg_library import cli as pg_cli
 from apps.codex_search.pg_library import ingest as pg_lib
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -35,6 +37,93 @@ class PgLibraryUnitTests(unittest.TestCase):
         enc = pg_lib.normalize_pg_uri(raw)
         self.assertEqual(enc, "postgresql://postgres:p%40ss%3Fw%2Ford%231@127.0.0.1:5432/omega_codex")
         self.assertEqual(pg_lib.normalize_pg_uri(enc), enc)
+
+        with_query_at = "postgresql://postgres:pw123@127.0.0.1:5432/omega_codex?application_name=agent@example.com"
+        self.assertEqual(pg_lib.normalize_pg_uri(with_query_at), with_query_at)
+        try:
+            from psycopg.conninfo import conninfo_to_dict
+
+            parsed = conninfo_to_dict(pg_lib.normalize_pg_uri(with_query_at))
+            self.assertEqual(parsed["host"], "127.0.0.1")
+            self.assertEqual(parsed["dbname"], "omega_codex")
+            self.assertEqual(parsed["application_name"], "agent@example.com")
+        except ImportError:
+            pass
+
+    def test_nvidia_and_openai_adapters_batch_size_token_cap_and_payload(self) -> None:
+        seen_calls: list[dict[str, object]] = []
+
+        class _FakeClient:
+            def __init__(self, **kwargs: object) -> None:
+                self.init_kwargs = kwargs
+                self.embeddings = self
+
+            def create(self, **kwargs: object) -> SimpleNamespace:
+                seen_calls.append({"init": self.init_kwargs, "req": kwargs})
+                items = kwargs["input"]
+                return SimpleNamespace(
+                    data=[SimpleNamespace(index=i, embedding=[0.01] * 384) for i in range(len(items))]  # type: ignore[arg-type]
+                )
+
+        fake_openai_mod = SimpleNamespace(OpenAI=_FakeClient)
+        with patch.dict("sys.modules", {"openai": fake_openai_mod}):
+            with self.assertRaisesRegex(ValueError, "incompatible"):
+                pg_lib.embed_texts_with_provider(
+                    ["hello"],
+                    provider="nvidia",
+                    model_name="text-embedding-3-small",
+                    api_key="nvapi-test",
+                )
+
+            # Batch by count (batch_size=2 over 5 texts -> 3 API calls: 2, 2, 1)
+            vecs, _ = pg_lib.embed_texts_with_provider(
+                ["a", "b", "c", "d", "e"],
+                provider="nvidia",
+                batch_size=2,
+                api_key="nvapi-test",
+                input_type="query",
+            )
+            self.assertEqual(len(vecs), 5)
+            self.assertEqual(len(seen_calls), 3)
+            first_init = seen_calls[0]["init"]
+            first_req = seen_calls[0]["req"]
+            self.assertEqual(first_init["base_url"], pg_lib.DEFAULT_NVIDIA_BASE_URL)  # type: ignore[index]
+            self.assertEqual(first_req["model"], pg_lib.DEFAULT_NVIDIA_MODEL)  # type: ignore[index]
+            self.assertEqual(first_req["input"], ["a", "b"])  # type: ignore[index]
+            self.assertEqual(first_req["extra_body"], {"input_type": "query", "truncate": "END"})  # type: ignore[index]
+
+            # Batch by aggregate token cap even when batch_size is huge
+            seen_calls.clear()
+            with patch.object(pg_lib, "API_BATCH_MAX_EST_TOKENS", 10), patch.object(
+                pg_lib, "API_ITEM_MAX_EST_TOKENS", 100
+            ):
+                vecs2, _ = pg_lib.embed_texts_with_provider(
+                    ["x" * 21, "y" * 21, "z" * 21],
+                    provider="openai",
+                    batch_size=100,
+                    api_key="sk-test",
+                )
+            self.assertEqual(len(vecs2), 3)
+            self.assertEqual(len(seen_calls), 3)
+
+    def test_cli_search_parser_accepts_model_and_reset_embeddings(self) -> None:
+        parser = pg_cli.build_parser()
+        emb_args = parser.parse_args(["embed-backfill", "--provider", "nvidia", "--reset-embeddings"])
+        self.assertEqual(emb_args.provider, "nvidia")
+        self.assertTrue(emb_args.reset_embeddings)
+
+        src_args = parser.parse_args(["search", "quotient", "--model", "BAAI/bge-small-en-v1.5"])
+        self.assertEqual(src_args.model, "BAAI/bge-small-en-v1.5")
+        self.assertIsNone(src_args.provider)
+
+        mock_embed = MagicMock(return_value=([[0.1] * 384], None))
+        with (
+            patch.object(pg_cli, "get_embedding_config", return_value={"provider": "nvidia", "model_name": pg_lib.DEFAULT_NVIDIA_MODEL}),
+            patch.object(pg_cli, "embed_texts_with_provider", mock_embed),
+        ):
+            with self.assertRaisesRegex(ValueError, "Configured omega_library model"):
+                pg_cli.main(["--postgres-uri", "postgresql://u:p@localhost/db", "search", "q", "--provider", "openai"])
+            mock_embed.assert_not_called()
 
     def test_classify_source_bytes_quarantines_html_signin_and_invalid_pdf(self) -> None:
         self.assertEqual(
@@ -116,6 +205,7 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                     encoding="utf-8",
                 )
                 (src / "bad_pdf.pdf").write_bytes(b"<html>403 forbidden</html>")
+                (src / "corrupt_header_pdf.pdf").write_bytes(b"%PDF-1.7\n%corrupt_truncated_body_without_xref")
 
                 ing = pg_lib.ingest_directory(
                     test_uri,
@@ -128,9 +218,43 @@ class PgLibraryIntegrationTests(unittest.TestCase):
                 self.assertEqual(ing["indexed_docs"], 2)
                 self.assertEqual(
                     ing["quarantined_counts"],
-                    {"quarantined_html_signin": 1, "quarantined_invalid_pdf": 1},
+                    {
+                        "quarantined_html_signin": 1,
+                        "quarantined_invalid_pdf": 1,
+                        "quarantined_extraction_error": 1,
+                    },
                 )
                 self.assertEqual(ing["chunks_inserted"], 2)
+
+                # Quarantine record can be superseded by a valid indexed doc with the same doc_sha256
+                sup_bytes = b"# Recovered Valid Document\nTheorem body recovered cleanly."
+                sup_sha = pg_lib._sha256_text.__globals__["hashlib"].sha256(sup_bytes).hexdigest()
+                with psycopg.connect(test_uri, autocommit=True) as conn:
+                    conn.execute(
+                        """
+                        INSERT INTO omega_library.documents (
+                            doc_sha256, corpus, section, source_dir, rel_path, orig_ext, title,
+                            byte_size, word_count, chunk_count, status, quarantine_reason
+                        ) VALUES (%s, 'literature', 'unit_test', %s, 'recovered.md', '.md', 'recovered', %s, 0, 0, 'quarantined_empty', 'stale')
+                        """,
+                        (sup_sha, str(src), len(sup_bytes)),
+                    )
+                (src / "recovered.md").write_bytes(sup_bytes)
+                ing2 = pg_lib.ingest_directory(
+                    test_uri,
+                    src,
+                    corpus="literature",
+                    section="unit_test",
+                    commit_every_docs=1,
+                    apply_schema_first=False,
+                )
+                self.assertEqual(ing2["indexed_docs"], 1)
+                with psycopg.connect(test_uri, autocommit=True) as conn:
+                    sup_row = conn.execute(
+                        "SELECT status, chunk_count FROM omega_library.documents WHERE doc_sha256 = %s",
+                        (sup_sha,),
+                    ).fetchone()
+                    self.assertEqual(sup_row, ("indexed", 1))
 
                 # Mock embed_texts_with_provider so we test SQL/halfvec/binary HNSW end-to-end offline
                 def fake_embed(texts: list[str], **kwargs: object) -> tuple[list[list[float]], object]:
@@ -149,12 +273,33 @@ class PgLibraryIntegrationTests(unittest.TestCase):
 
                 with patch.object(pg_lib, "embed_texts_with_provider", side_effect=fake_embed):
                     emb_res = pg_lib.backfill_embeddings(test_uri, provider="fastembed-dml", build_hnsw=True)
-                self.assertEqual(emb_res["unique_hashes_embedded"], 2)
+                self.assertEqual(emb_res["unique_hashes_embedded"], 3)
+                self.assertEqual(emb_res["model_name"], "BAAI/bge-small-en-v1.5")
                 self.assertIsNotNone(emb_res["hnsw_index"])
 
+                # Switching models without reset_embeddings is refused
+                with self.assertRaisesRegex(ValueError, "reset_embeddings"):
+                    pg_lib.backfill_embeddings(test_uri, provider="openai", api_key="sk-test")
+
+                # Switching with reset_embeddings=True clears old vectors and updates config
+                with patch.object(pg_lib, "embed_texts_with_provider", side_effect=fake_embed):
+                    reset_res = pg_lib.backfill_embeddings(
+                        test_uri,
+                        provider="openai",
+                        model_name="text-embedding-3-small",
+                        api_key="sk-test",
+                        build_hnsw=True,
+                        reset_embeddings=True,
+                    )
+                self.assertTrue(reset_res["reset_embeddings"])
+                self.assertEqual(reset_res["model_name"], "text-embedding-3-small")
+                cfg = pg_lib.get_embedding_config(test_uri)
+                self.assertIsNotNone(cfg)
+                self.assertEqual(cfg["model_name"], "text-embedding-3-small")  # type: ignore[index]
+
                 stats = pg_lib.get_library_stats(test_uri)
-                self.assertEqual(stats["chunks_total"], 2)
-                self.assertEqual(stats["chunks_embedded"], 2)
+                self.assertEqual(stats["chunks_total"], 3)
+                self.assertEqual(stats["chunks_embedded"], 3)
 
                 # Confirm EXPLAIN uses idx_lib_chunks_bq_hnsw on PG19 + pgvector 0.8.7
                 qvec = [-0.1] * 384

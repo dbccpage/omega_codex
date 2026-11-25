@@ -15,8 +15,10 @@ from .ingest import (
     backfill_embeddings,
     build_binary_hnsw_index,
     embed_texts_with_provider,
+    get_embedding_config,
     get_library_stats,
     ingest_directory,
+    resolve_embedding_model_name,
     search_chunks,
 )
 
@@ -64,6 +66,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_emb.add_argument("--commit-every", type=int, default=1024)
     p_emb.add_argument("--max-chunks", type=int, default=None)
     p_emb.add_argument("--build-hnsw", action="store_true", help="Build Pattern-2 binary HNSW index after backfill")
+    p_emb.add_argument(
+        "--reset-embeddings",
+        action="store_true",
+        help="Clear existing embeddings and HNSW index before switching embedding models",
+    )
 
     p_hnsw = sub.add_parser("build-hnsw", help="Create binary_quantize(embedding)::bit(384) HNSW index")
     p_hnsw.add_argument("--maintenance-work-mem", default="64MB")
@@ -80,8 +87,9 @@ def build_parser() -> argparse.ArgumentParser:
     p_src.add_argument(
         "--provider",
         choices=("fastembed-dml", "fastembed-cpu", "openai", "nvidia"),
-        default="fastembed-dml",
+        default=None,
     )
+    p_src.add_argument("--model", default=None, help="Embedding model identifier (defaults to persisted embedding_config)")
 
     sub.add_parser("stats", help="Print omega_library document/chunk/index counts and sizes")
     return parser
@@ -125,6 +133,7 @@ def main(argv: list[str] | None = None) -> int:
             api_key=api_key,
             base_url=base_url,
             build_hnsw=args.build_hnsw,
+            reset_embeddings=args.reset_embeddings,
         )
     elif args.cmd == "build-hnsw":
         out = build_binary_hnsw_index(
@@ -135,20 +144,40 @@ def main(argv: list[str] | None = None) -> int:
         )
     elif args.cmd == "search":
         qvec: list[float] | None = None
+        expected_model: str | None = None
         if not args.lexical_only:
-            api_key = os.environ.get("OPENAI_API_KEY", "") if args.provider == "openai" else os.environ.get("NVIDIA_API_KEY", "")
-            base_url = os.environ.get("NVIDIA_BASE_URL", "") if args.provider == "nvidia" else ""
+            cfg = get_embedding_config(uri)
+            if args.provider is None and args.model is None:
+                search_provider = cfg["provider"] if cfg else "fastembed-dml"
+                search_model = cfg["model_name"] if cfg else resolve_embedding_model_name(search_provider, None)
+            else:
+                search_provider = args.provider or (cfg["provider"] if cfg else "fastembed-dml")
+                search_model = resolve_embedding_model_name(search_provider, args.model)
+                if cfg is not None and search_model != cfg["model_name"]:
+                    raise ValueError(
+                        f"Configured omega_library model is {cfg['model_name']!r}, cannot query with {search_model!r}"
+                    )
+            expected_model = search_model
+            api_key = (
+                os.environ.get("OPENAI_API_KEY", "")
+                if search_provider == "openai"
+                else (os.environ.get("NVIDIA_API_KEY", "") if search_provider == "nvidia" else "")
+            )
+            base_url = os.environ.get("NVIDIA_BASE_URL", "") if search_provider == "nvidia" else ""
             vecs, _ = embed_texts_with_provider(
                 [args.query],
-                provider=args.provider,
+                provider=search_provider,
+                model_name=search_model,
                 api_key=api_key,
                 base_url=base_url,
+                input_type="query",
             )
             qvec = vecs[0]
         hits = search_chunks(
             uri,
             args.query,
             query_embedding=qvec,
+            expected_model=expected_model,
             corpus=args.corpus,
             section=args.section,
             limit=args.limit,
