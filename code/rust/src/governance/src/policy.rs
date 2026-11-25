@@ -614,7 +614,7 @@ pub(crate) mod tests {
       "level_order": ["L1","L2","L3","L4","L5"],
       "grade_order": ["E","D","C","B","A","A+"],
       "floor": {"min_level": "L4", "min_grade": "D"},
-      "companion": {"suffix": ".contract.score.yaml", "document_schema": "Tfqm.Contract-score.v1",
+      "companion": {"suffix": ".contract.score.yaml", "document_schema": "tfqm.contract-score.v1",
                     "score_schema": "2.0.0", "collision_suffixes": [".py", ".rs", ".lean"]},
       "populations": [
         {"kind": "rust", "language": "Rust", "globs": ["code/**/*.rs"]},

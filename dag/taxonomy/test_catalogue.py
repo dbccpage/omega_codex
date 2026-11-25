@@ -347,28 +347,60 @@ class TestCatalogue(unittest.TestCase):
         self.assertEqual(by_key["trace"]["status_detail"], "OPEN_PROOF_OBLIGATION")
 
     def test_recorded_discharge_comparison_requires_both_status_and_edge(self):
-        source = dict(self.node, id="DER-42", statement="A bundled reconstruction.", bucket="DERIVED")
-        target = dict(self.node, status_detail="DISCHARGED_PROOF_OBLIGATION")
-        edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
+        source = dict(self.node, id="DER-14801", statement="A bundled reconstruction.", bucket="DERIVED")
+        target = dict(self.node, id="OWE-18", status_detail="DISCHARGED_PROOF_OBLIGATION")
+        edge = {"from": "DER-14801", "to": "OWE-18", "kind": "extends_to",
                 "note": "Discharges the original obligation."}
-        compared = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
-                    "basis": "recorded-discharge"}
-        nodes = {"DER-42": source, "OWE-08": target}
-        reviews = {"OWE-08": dict(self.review, comparison=compared)}
+        compared = {
+            "dag_id": "DER-14801",
+            "statement_sha256": catalogue.sha256(source["statement"]),
+            "edge_note_sha256": catalogue.sha256(edge["note"]),
+            "basis": "recorded-discharge",
+        }
+        nodes = {"DER-14801": source, "OWE-18": target}
+        reviews = {"OWE-18": dict(self.review, comparison=compared)}
         result = catalogue.check_review_comparisons(nodes, [edge], reviews)
         self.assertEqual(result["recorded-discharge"], 1)
         table, counts = catalogue.render_topics(nodes, self.vocabulary, reviews)
-        row = next(row for row in rows(table) if row["dag_id"] == "OWE-08")
-        self.assertEqual(row["reviewed_against"], "DER-42")
+        row = next(row for row in rows(table) if row["dag_id"] == "OWE-18")
+        self.assertEqual(row["reviewed_against"], "DER-14801")
         self.assertEqual(row["review_comparison"], "recorded-discharge")
         self.assertEqual(row["matching_subject_source"], "")
         self.assertEqual(counts["statement-reviewed"], 1)
         with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
             catalogue.check_review_comparisons(nodes, [dict(edge, kind="motivates_bridge")], reviews)
-        terminal_edge = dict(edge, note="A scoped check. Discharged by DER-42.")
-        self.assertEqual(catalogue.check_review_comparisons(nodes, [terminal_edge], reviews)["recorded-discharge"], 1)
+        # Changing the edge note without renewing edge_note_sha256 must fail even when still affirmative.
+        terminal_edge = dict(edge, note="A scoped check. Discharged by DER-14801.")
         with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
-            catalogue.check_review_comparisons(nodes, [dict(terminal_edge, note="Discharged by DER-43.")], reviews)
+            catalogue.check_review_comparisons(nodes, [terminal_edge], reviews)
+        terminal_reviews = {"OWE-18": dict(self.review, comparison=dict(
+            compared, edge_note_sha256=catalogue.sha256(terminal_edge["note"])
+        ))}
+        self.assertEqual(
+            catalogue.check_review_comparisons(nodes, [terminal_edge], terminal_reviews)["recorded-discharge"], 1
+        )
+        # Denials, conditional promises, mismatched IDs, and non-discharge prose must fail both
+        # recorded_discharge_pairs and check_review_comparisons (even if edge_note_sha256 matches).
+        for bad_note in (
+            "Neither result discharges the other.",
+            "DER-14801 never discharges OWE-18.",
+            "If an additional theorem is proved, DER-14801 discharges OWE-18.",
+            "See also.",
+            "Discharged by DER-43.",
+            "Discharges OWE-99.",
+            (
+                "the box-and-cocycle weak duality for the L1 gauge objective sits beside "
+                "this LP inequality-form weak duality; cited, not imported, and neither discharges the other."
+            ),
+        ):
+            with self.subTest(bad_note=bad_note):
+                bad_edge = dict(edge, note=bad_note)
+                self.assertEqual(catalogue.recorded_discharge_pairs(nodes, [bad_edge]), set())
+                bad_reviews = {"OWE-18": dict(self.review, comparison=dict(
+                    compared, edge_note_sha256=catalogue.sha256(bad_note)
+                ))}
+                with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
+                    catalogue.check_review_comparisons(nodes, [bad_edge], bad_reviews)
         source["statement"] = "A different reconstruction."
         with self.assertRaisesRegex(ValueError, "Compared statement changed"):
             catalogue.check_review_comparisons(nodes, [edge], reviews)
@@ -383,12 +415,17 @@ class TestCatalogue(unittest.TestCase):
         edge = {"from": "DER-42", "to": "OWE-08", "kind": "extends_to",
                 "note": "DER-42 supplies first, second."}
         comparison = {"dag_id": "DER-42", "statement_sha256": catalogue.sha256(source["statement"]),
+                      "edge_note_sha256": catalogue.sha256(edge["note"]),
                       "basis": "recorded-discharge"}
         nodes = {"DER-42": source, "OWE-08": target}
         reviews = {"OWE-08": dict(self.review, comparison=comparison)}
         self.assertEqual(catalogue.check_review_comparisons(nodes, [edge], reviews)["recorded-discharge"], 1)
+        absent_edge = dict(edge, note="DER-42 supplies first, absent.")
+        absent_reviews = {"OWE-08": dict(self.review, comparison=dict(
+            comparison, edge_note_sha256=catalogue.sha256(absent_edge["note"])
+        ))}
         with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
-            catalogue.check_review_comparisons(nodes, [dict(edge, note="DER-42 supplies first, absent.")], reviews)
+            catalogue.check_review_comparisons(nodes, [absent_edge], absent_reviews)
         target["statement"] = "Original obligation. Discharged by DER-43."
         with self.assertRaisesRegex(ValueError, "Recorded discharge changed"):
             catalogue.check_review_comparisons(nodes, [edge], reviews)

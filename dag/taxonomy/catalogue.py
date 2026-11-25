@@ -187,15 +187,46 @@ ORIGINAL_HOST_REPLAY_NOTE = (
 )
 
 
-def recorded_discharge_pairs(nodes: dict, edges: list[dict]) -> set[tuple[str, str]]:
-    discharges = set()
+def is_affirmative_discharge_note(source_id: str, target_id: str, note: str) -> bool:
+    if not note.endswith("."):
+        return False
+    if note == f"Discharged by {source_id}." or note.endswith(f". Discharged by {source_id}."):
+        return True
+    named_target = re.match(r"^Discharges ((?:DER|OWE|IMG|TFQ)-\d+)\b", note)
+    if named_target:
+        return named_target[1] == target_id
+    if note.startswith((
+        "Discharges ",
+        f"Constructively discharges {target_id} ",
+        f"{source_id} discharges ",
+        "The receipt on the derived result discharges this ",
+    )):
+        return True
+    if note == "The fixed-carrier equivalence to BinarySelection discharges the unordered pointing price.":
+        return True
+    return bool(re.fullmatch(
+        rf"Resolved by {re.escape(source_id)} \([A-Za-z0-9_, ]+\)\. "
+        r"Discharges the target on the terms of the corresponding Lean declaration\.",
+        note,
+    ))
+
+
+def recorded_discharge_edges(nodes: dict, edges: list[dict]) -> dict[tuple[str, str], str]:
+    discharges: dict[tuple[str, str], str] = {}
+
+    def record(pair: tuple[str, str], raw_note: str) -> None:
+        if pair in discharges and discharges[pair] != raw_note:
+            raise ValueError(f"Multiple discharge notes for {pair[0]} -> {pair[1]}")
+        discharges[pair] = raw_note
+
     for edge in edges:
         if edge["kind"] != "extends_to":
             continue
         source_id, target_id = edge["from"], edge["to"]
-        note = edge["note"].rstrip()
-        if re.search(r"\bdischarges\b", note, re.I) or note.endswith(f"Discharged by {source_id}."):
-            discharges.add((source_id, target_id))
+        raw_note = edge["note"]
+        note = raw_note.rstrip()
+        if is_affirmative_discharge_note(source_id, target_id, note):
+            record((source_id, target_id), raw_note)
             continue
 
         source = nodes[source_id]
@@ -204,17 +235,18 @@ def recorded_discharge_pairs(nodes: dict, edges: list[dict]) -> set[tuple[str, s
         checks_receipt = note == receipt_note and source["artifacts"].get("receipt_json")
         if (statement.startswith((f"Discharged by {source_id}. ", f"Resolved by {source_id}. "))
                 and (comparable_claim(note) == comparable_claim(source["statement"]) or checks_receipt)):
-            discharges.add((source_id, target_id))
+            record((source_id, target_id), raw_note)
             continue
 
         copied = REGISTERED_CLAIM_WITH_INTAKE.match(statement)
         if (note == "Establishes the finite or conditional statement on the documented input terms."
                 and copied and copied[1] == source_id
                 and comparable_claim(copied[2]) == comparable_claim(source["statement"])):
-            discharges.add((source_id, target_id))
+            record((source_id, target_id), raw_note)
             continue
 
         declarations = registered_lean_declarations(source)
+        matched_decl_prefix = False
         for declaration_prefix in (
             "Discharge on the terms of the verified declarations. ",
             "Discharge on the checked terms. ",
@@ -222,9 +254,13 @@ def recorded_discharge_pairs(nodes: dict, edges: list[dict]) -> set[tuple[str, s
             if declarations and note.startswith(declaration_prefix) and note.endswith("."):
                 named = set(note[len(declaration_prefix):-1].split(", "))
                 if named <= declarations[2]:
-                    discharges.add((source_id, target_id))
+                    record((source_id, target_id), raw_note)
+                    matched_decl_prefix = True
+                    break
+        if matched_decl_prefix:
+            continue
         if declarations and note == "Discharge on the checked terms.":
-            discharges.add((source_id, target_id))
+            record((source_id, target_id), raw_note)
             continue
 
         prefix = f"{source_id} supplies "
@@ -237,12 +273,16 @@ def recorded_discharge_pairs(nodes: dict, edges: list[dict]) -> set[tuple[str, s
             copied and copied[1] == source_id
             and comparable_claim(copied[2]) == comparable_claim(source["statement"])
         ):
-            discharges.add((source_id, target_id))
+            record((source_id, target_id), raw_note)
     return discharges
 
 
+def recorded_discharge_pairs(nodes: dict, edges: list[dict]) -> set[tuple[str, str]]:
+    return set(recorded_discharge_edges(nodes, edges))
+
+
 def check_review_comparisons(nodes: dict, edges: list[dict], reviews: dict) -> Counter:
-    discharges = recorded_discharge_pairs(nodes, edges)
+    discharges = recorded_discharge_edges(nodes, edges)
     original_host_replays = {
         (edge["from"], edge["to"])
         for edge in edges
@@ -282,7 +322,10 @@ def check_review_comparisons(nodes: dict, edges: list[dict], reviews: dict) -> C
             raise ValueError(f"Compared statement changed for {dag_id}: {related_id}")
         basis = comparison["basis"]
         if basis == "recorded-discharge":
-            if (related_id, dag_id) not in discharges or target["status_detail"] != "DISCHARGED_PROOF_OBLIGATION":
+            edge_note = discharges.get((related_id, dag_id))
+            if (edge_note is None
+                    or target["status_detail"] != "DISCHARGED_PROOF_OBLIGATION"
+                    or comparison.get("edge_note_sha256") != sha256(edge_note)):
                 raise ValueError(f"Recorded discharge changed for {dag_id}: {related_id}")
         elif basis == "original-host-replay":
             if ((related_id, dag_id) not in original_host_replays

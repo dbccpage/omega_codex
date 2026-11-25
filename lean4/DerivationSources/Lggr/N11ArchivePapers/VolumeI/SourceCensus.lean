@@ -1,4 +1,4 @@
-import LggrIEvaluatedPathKernels
+import lggr_i_evaluated_path_kernels
 set_option pp.universes false
 #eval IO.println "V1_BEGIN n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness"
 #check @n_001_finite_obstruction_calculus_012_lggr_i_evaluated_path_kernels.B1_local_green_global_red_witness

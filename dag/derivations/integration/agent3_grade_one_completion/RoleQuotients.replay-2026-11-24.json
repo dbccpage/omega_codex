@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
+  "source_sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398",
+  "direct_imports": {
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/QuotientBoundary.lean": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/RoleFailure.lean": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/QuotientBoundary.lean": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/RoleFailure.lean": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "payload_green_role_failure_red": [],
+    "role_failure_not_factor_through_payload_quotient_laws": [
+      "Quot.sound"
+    ],
+    "collapse_without_reintroduction_hits_named_failure_laws": [],
+    "missing_obligation_not_ready_laws": [],
+    "failureToRole_roleToFailure_laws": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "71a17e63b16a1acb718e5e35a1569760e7df7eec159784b20a8e89417c6880b9"
+}

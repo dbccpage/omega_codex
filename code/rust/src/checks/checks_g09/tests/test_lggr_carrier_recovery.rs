@@ -23,7 +23,7 @@ const PINNED_RAW_SOURCES: &[(&str, &str)] = &[
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean", "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69"),
     ("atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean", "0869eecc6941a14259b0718537ef7650bfbd90f175e83bf6ce02f5c9c0c9001e"),
 ];
-const SOURCE_ORDER: &[&str] = &["01_local_green_counterexample", "PrimitiveDifference", "21_carrier_kernel_quotient"];
+const SOURCE_ORDER: &[&str] = &["01_local_green_counterexample", "primitive_difference", "21_carrier_kernel_quotient"];
 fn raw_pins_match_archive() {
     assert_eq!(PINNED_RAW_SOURCES.len(), SOURCE_ORDER.len());
     for ((path, _), name) in PINNED_RAW_SOURCES.iter().zip(SOURCE_ORDER) {
