@@ -6,7 +6,9 @@ import copy
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
+import sys
 
 import pytest
 import yaml
@@ -754,7 +756,9 @@ def test_self_gov_binary_discovery_cross_platform_and_override(tmp_path: Path) -
         found, cands = find_governance_check_binary(
             repo, env={}, platform_name=plat, require_executable=False
         )
-        assert found == unix_bin
+        assert found is not None
+        assert found.is_absolute()
+        assert found == unix_bin.resolve()
         assert all(not str(c).endswith(".exe") for c in cands)
 
     # An .exe-only tree must NOT satisfy Linux/macOS discovery
@@ -769,7 +773,9 @@ def test_self_gov_binary_discovery_cross_platform_and_override(tmp_path: Path) -
     found_win, cands_win = find_governance_check_binary(
         repo, env={}, platform_name="win32", require_executable=False
     )
-    assert found_win == win_bin
+    assert found_win is not None
+    assert found_win.is_absolute()
+    assert found_win == win_bin.resolve()
     assert all(str(c).endswith(".exe") for c in cands_win)
 
     custom = tmp_path / "custom-gov"
@@ -780,4 +786,114 @@ def test_self_gov_binary_discovery_cross_platform_and_override(tmp_path: Path) -
         platform_name="darwin",
         require_executable=False,
     )
-    assert found_override == custom
+    assert found_override is not None
+    assert found_override.is_absolute()
+    assert found_override == custom.resolve()
+
+
+@pytest.mark.selftest
+def test_self_gov_binary_discovery_resolves_and_launches_relative_overrides(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    """Regression: relative overrides resolve to absolute paths and launch cleanly from any cwd."""
+    repo = tmp_path / "repo"
+    repo.mkdir()
+
+    # 1. POSIX-normalized ./governance-check check (runs across all platforms)
+    posix_placeholder = repo / "governance-check"
+    posix_placeholder.write_bytes(b"#!/bin/sh\necho launched-ok\n")
+    monkeypatch.chdir(repo)
+    found_posix, _ = find_governance_check_binary(
+        repo,
+        env={"GOVERNANCE_CHECK_BIN": "./governance-check"},
+        platform_name="linux",
+        require_executable=False,
+    )
+    assert found_posix is not None
+    assert found_posix.is_absolute()
+    assert found_posix == posix_placeholder.resolve()
+
+    # 2. Live launch of GOVERNANCE_CHECK_BIN=./<name> from cwd == repo
+    if sys.platform.startswith("win"):
+        repo_script = repo / "governance-check.cmd"
+        repo_script.write_text("@echo off\r\necho launched-ok\r\n", encoding="utf-8")
+        override = "./governance-check.cmd"
+    else:
+        repo_script = posix_placeholder
+        os.chmod(repo_script, 0o755)
+        override = "./governance-check"
+
+    found_repo, _ = find_governance_check_binary(
+        repo,
+        env={"GOVERNANCE_CHECK_BIN": override},
+    )
+    assert found_repo is not None
+    assert found_repo.is_absolute()
+    assert found_repo == repo_script.resolve()
+    proc_repo = subprocess.run(
+        [str(found_repo)],
+        cwd=str(repo),
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert proc_repo.stdout.strip() == "launched-ok"
+
+    # 3. Relative GOVERNANCE_CHECK_BIN and CARGO_TARGET_DIR discovered outside repo, launched at cwd=repo
+    caller_dir = tmp_path / "caller"
+    caller_dir.mkdir()
+    monkeypatch.chdir(caller_dir)
+
+    if sys.platform.startswith("win"):
+        caller_script = caller_dir / "governance-check.cmd"
+        caller_script.write_text("@echo off\r\necho launched-ok\r\n", encoding="utf-8")
+    else:
+        caller_script = caller_dir / "governance-check"
+        caller_script.write_bytes(b"#!/bin/sh\necho launched-ok\n")
+        os.chmod(caller_script, 0o755)
+
+    found_outside, _ = find_governance_check_binary(
+        repo,
+        env={"GOVERNANCE_CHECK_BIN": override},
+    )
+    assert found_outside is not None
+    assert found_outside.is_absolute()
+    assert found_outside == caller_script.resolve()
+    proc_outside = subprocess.run(
+        [str(found_outside)],
+        cwd=str(repo),
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert proc_outside.stdout.strip() == "launched-ok"
+
+    debug_dir = caller_dir / "rel_target" / "debug"
+    debug_dir.mkdir(parents=True)
+    if sys.platform.startswith("win"):
+        rel_target_bin = debug_dir / "governance-check.exe"
+        hostname_exe = shutil.which("hostname.exe")
+        assert hostname_exe is not None
+        shutil.copy2(hostname_exe, rel_target_bin)
+    else:
+        rel_target_bin = debug_dir / "governance-check"
+        rel_target_bin.write_bytes(b"#!/bin/sh\necho launched-ok\n")
+        os.chmod(rel_target_bin, 0o755)
+
+    found_cargo, _ = find_governance_check_binary(
+        repo,
+        env={"CARGO_TARGET_DIR": "./rel_target"},
+    )
+    assert found_cargo is not None
+    assert found_cargo.is_absolute()
+    assert found_cargo == rel_target_bin.resolve()
+    proc_cargo = subprocess.run(
+        [str(found_cargo)],
+        cwd=str(repo),
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    assert proc_cargo.returncode == 0
+    assert proc_cargo.stdout.strip()

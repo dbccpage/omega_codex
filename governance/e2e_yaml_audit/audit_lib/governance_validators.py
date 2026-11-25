@@ -891,7 +891,7 @@ def find_governance_check_binary(
 
     for cand in candidates:
         if cand.is_file() and (is_win or not require_executable or os.access(cand, os.X_OK)):
-            return cand, candidates
+            return cand.resolve(), candidates
     return None, candidates
 
 
