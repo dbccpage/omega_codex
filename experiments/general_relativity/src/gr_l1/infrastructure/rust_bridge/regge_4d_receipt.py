@@ -99,6 +99,89 @@ def _parse_rational(value: Any, field_name: str) -> Fraction:
     return Fraction(value)
 
 
+def _require_exact_bool(value: Any, field_name: str) -> bool:
+    if type(value) is not bool:
+        raise ValueError(f"{field_name} must be an exact boolean")
+    return value
+
+
+def _require_exact_int(value: Any, field_name: str) -> int:
+    if type(value) is not int:
+        raise ValueError(f"{field_name} must be an exact integer")
+    return value
+
+
+def _require_exact_str(value: Any, field_name: str) -> str:
+    if type(value) is not str:
+        raise ValueError(f"{field_name} must be an exact string")
+    return value
+
+
+def _require_mapping(value: Any, field_name: str) -> dict[str, Any]:
+    if not isinstance(value, dict):
+        raise ValueError(f"{field_name} must be a JSON object")
+    return value
+
+
+def _verify_receipt_invariants(receipt: Regge4DReceipt) -> Result[Regge4DReceipt, DomainError]:
+    if receipt.flat_einstein_hilbert != 0:
+        return Err(
+            DomainError(
+                "FLAT_ACTION_NONZERO",
+                f"flat_einstein_hilbert={receipt.flat_einstein_hilbert} != 0",
+            ),
+            refusal=True,
+        )
+    ortho = receipt.orthogonal_pentatope
+    if ortho.signed_volume <= 0:
+        return Err(
+            DomainError("NONPOSITIVE_VOLUME", f"signed_volume={ortho.signed_volume} <= 0"),
+            refusal=True,
+        )
+    if ortho.signed_volume * ortho.signed_volume != ortho.volume_squared:
+        return Err(
+            DomainError(
+                "VOLUME_SQUARE_MISMATCH",
+                f"{ortho.signed_volume}^2 != {ortho.volume_squared}",
+            ),
+            refusal=True,
+        )
+    if (
+        ortho.euler_characteristic != 1
+        or not ortho.closure
+        or not ortho.nondegenerate
+        or not ortho.simple
+    ):
+        return Err(
+            DomainError(
+                "PENTATOPE_INVARIANT_VIOLATION",
+                "orthogonal_pentatope failed euler_characteristic==1 or topology checks",
+            ),
+            refusal=True,
+        )
+    if (
+        receipt.closed_s4_euler_characteristic != 2
+        or receipt.closed_s4_pentatopes <= 0
+        or receipt.closed_s4_vertices <= 0
+    ):
+        return Err(
+            DomainError(
+                "CLOSED_S4_INVARIANT_VIOLATION",
+                "closed_s4 failed chi==2 or positive simplex/vertex count checks",
+            ),
+            refusal=True,
+        )
+    if receipt.refinement_children <= 0 or not receipt.refinement_volume_conserved:
+        return Err(
+            DomainError(
+                "REFINEMENT_INVARIANT_VIOLATION",
+                "refinement failed positive child count or volume_conserved==True",
+            ),
+            refusal=True,
+        )
+    return Ok(receipt)
+
+
 def default_regge_4d_receipt_path() -> Path:
     """Locate code/rust/src/omega_general_relativity/fixtures/regge_4d_receipt.json."""
     rel_fixture = (
@@ -129,53 +212,56 @@ def load_and_verify_regge_4d_receipt(
         )
 
     try:
-        raw = json.loads(target.read_text(encoding="utf-8"))
-        if not isinstance(raw, dict):
-            raise ValueError("Receipt root must be a JSON object")
-        if raw.get("authority_effect") != "None":
+        raw = _require_mapping(json.loads(target.read_text(encoding="utf-8")), "root")
+        authority_effect = _require_exact_str(raw["authority_effect"], "authority_effect")
+        scalar = _require_exact_str(raw["scalar"], "scalar")
+        float_arithmetic = _require_exact_bool(raw["float_arithmetic"], "float_arithmetic")
+        if authority_effect != "None":
             return Err(
                 DomainError("AUTHORITY_EFFECT_VIOLATION", "authority_effect must be 'None'"),
                 refusal=True,
             )
-        if raw.get("float_arithmetic") is not False or raw.get("scalar") != "BigRational":
+        if float_arithmetic is not False or scalar != "BigRational":
             return Err(
                 DomainError("EXACTNESS_VIOLATION", "Receipt must use BigRational without floats"),
                 refusal=True,
             )
 
-        flat_eh = _parse_rational(raw.get("flat_einstein_hilbert"), "flat_einstein_hilbert")
-        ortho = raw["orthogonal_pentatope"]
-        signed_vol = _parse_rational(ortho.get("signed_volume"), "signed_volume")
-        vol_sq = _parse_rational(ortho.get("volume_squared"), "volume_squared")
-        if signed_vol * signed_vol != vol_sq:
-            return Err(
-                DomainError(
-                    "VOLUME_SQUARE_MISMATCH",
-                    f"{signed_vol}^2 != {vol_sq}",
-                ),
-                refusal=True,
-            )
+        flat_eh = _parse_rational(raw["flat_einstein_hilbert"], "flat_einstein_hilbert")
+        ortho = _require_mapping(raw["orthogonal_pentatope"], "orthogonal_pentatope")
         ortho_check = OrthogonalPentatopeCheck(
-            signed_volume=signed_vol,
-            volume_squared=vol_sq,
-            euler_characteristic=int(ortho["euler_characteristic"]),
-            closure=bool(ortho["closure"]),
-            nondegenerate=bool(ortho["nondegenerate"]),
-            simple=bool(ortho["simple"]),
+            signed_volume=_parse_rational(ortho["signed_volume"], "signed_volume"),
+            volume_squared=_parse_rational(ortho["volume_squared"], "volume_squared"),
+            euler_characteristic=_require_exact_int(
+                ortho["euler_characteristic"], "orthogonal_pentatope.euler_characteristic"
+            ),
+            closure=_require_exact_bool(ortho["closure"], "orthogonal_pentatope.closure"),
+            nondegenerate=_require_exact_bool(
+                ortho["nondegenerate"], "orthogonal_pentatope.nondegenerate"
+            ),
+            simple=_require_exact_bool(ortho["simple"], "orthogonal_pentatope.simple"),
         )
-        closed_s4 = raw["closed_s4"]
-        refinement = raw["refinement"]
+        closed_s4 = _require_mapping(raw["closed_s4"], "closed_s4")
+        refinement = _require_mapping(raw["refinement"], "refinement")
         receipt = Regge4DReceipt(
-            authority_effect=str(raw["authority_effect"]),
-            scalar=str(raw["scalar"]),
-            float_arithmetic=bool(raw["float_arithmetic"]),
+            authority_effect=authority_effect,
+            scalar=scalar,
+            float_arithmetic=float_arithmetic,
             flat_einstein_hilbert=flat_eh,
             orthogonal_pentatope=ortho_check,
-            closed_s4_euler_characteristic=int(closed_s4["euler_characteristic"]),
-            closed_s4_pentatopes=int(closed_s4["pentatopes"]),
-            closed_s4_vertices=int(closed_s4["vertices"]),
-            refinement_children=int(refinement["children"]),
-            refinement_volume_conserved=bool(refinement["volume_conserved"]),
+            closed_s4_euler_characteristic=_require_exact_int(
+                closed_s4["euler_characteristic"], "closed_s4.euler_characteristic"
+            ),
+            closed_s4_pentatopes=_require_exact_int(
+                closed_s4["pentatopes"], "closed_s4.pentatopes"
+            ),
+            closed_s4_vertices=_require_exact_int(closed_s4["vertices"], "closed_s4.vertices"),
+            refinement_children=_require_exact_int(
+                refinement["children"], "refinement.children"
+            ),
+            refinement_volume_conserved=_require_exact_bool(
+                refinement["volume_conserved"], "refinement.volume_conserved"
+            ),
         )
     except (KeyError, TypeError, ValueError, json.JSONDecodeError) as exc:
         return Err(
@@ -183,7 +269,7 @@ def load_and_verify_regge_4d_receipt(
             refusal=True,
         )
 
-    return Ok(receipt)
+    return _verify_receipt_invariants(receipt)
 
 
 def verify_orthogonal_pentatope_parity(

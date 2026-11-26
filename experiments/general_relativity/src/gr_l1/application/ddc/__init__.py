@@ -1,34 +1,34 @@
-"""Application-layer DDA, cascade solver, and growth iterator package.
+"""Application-layer DDC (Discrete Deformation Calculus), cascade solver, and growth iterator.
 
 AuthorityEffect: None.
 """
 
 from __future__ import annotations
 
-from gr_l1.application.dda.cascade_solver import CascadeSolver, SolverCascadeReceipt
-from gr_l1.application.dda.engine import (
-    DDAEngine,
-    DDAStepCert,
+from gr_l1.application.ddc.cascade_solver import CascadeSolver, SolverCascadeReceipt
+from gr_l1.application.ddc.engine import (
+    DDCEngine,
+    DDCStepCert,
     DiscreteDescentEngine,
     FoundationCert,
     TerminationCert,
     TerminationStatus,
     WindowLiftCert,
 )
-from gr_l1.application.dda.growth_iterator import (
+from gr_l1.application.ddc.growth_iterator import (
     AutopoeticIterator,
     CellGrowthIterator,
     IteratorResult,
 )
-from gr_l1.application.dda.router import DdaCascadeRouter, QuotientDescentRouter
+from gr_l1.application.ddc.router import DdcCascadeRouter, QuotientDescentRouter
 
 __all__ = [
     "AutopoeticIterator",
     "CascadeSolver",
     "CellGrowthIterator",
-    "DDAEngine",
-    "DDAStepCert",
-    "DdaCascadeRouter",
+    "DDCEngine",
+    "DDCStepCert",
+    "DdcCascadeRouter",
     "DiscreteDescentEngine",
     "FoundationCert",
     "IteratorResult",

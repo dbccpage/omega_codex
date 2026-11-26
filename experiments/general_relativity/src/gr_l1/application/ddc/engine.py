@@ -1,4 +1,4 @@
-"""3-Algorithm Execution Engine (Foundation, DDA Step, Window Lift & Termination).
+"""3-Algorithm Execution Engine (Foundation, DDC Step, Window Lift & Termination).
 
 AuthorityEffect: None.
 """
@@ -70,8 +70,8 @@ class FoundationCert:
 
 
 @dataclass
-class DDAStepCert:
-    """Algorithm 2: DDA Step Certificate tracking single licensed repair moves."""
+class DDCStepCert:
+    """Algorithm 2: DDC (Discrete Deformation Calculus) Step Certificate for repair moves."""
 
     before_hash: str
     after_hash: str
@@ -82,7 +82,7 @@ class DDAStepCert:
     authority_effect: str = "None"
 
     def __eq__(self, other: object) -> bool:
-        if type(self) is not type(other) or not isinstance(other, DDAStepCert):
+        if type(self) is not type(other) or not isinstance(other, DDCStepCert):
             return False
         return (
             self.before_hash,
@@ -183,8 +183,8 @@ class TerminationCert:
         )
 
 
-class DDAEngine:
-    """3-Algorithm Execution Engine for finite cochain complexes."""
+class DDCEngine:
+    """3-Algorithm Execution Engine for finite cochain complexes under DDC."""
 
     def __init__(
         self, network: Network, observer_name: str = "L1_coordinate_wise"
@@ -196,7 +196,7 @@ class DDAEngine:
         self.current_cochains: Dict[int, Dict[Tuple[Any, ...], float]] = {}
         self.degree_window: int = 1
         self.prior_degree_obligations: Dict[int, Tuple[float, float, float]] = {}
-        self.step_history: List[DDAStepCert] = []
+        self.step_history: List[DDCStepCert] = []
         self.lift_history: List[WindowLiftCert] = []
         self.current_bag: Optional[FingerprintedBag] = None
 
@@ -273,12 +273,12 @@ class DDAEngine:
         loss_ledger["delta_gamma2"] = float(cand_gamma2 - gamma2_before)
         return loss_ledger
 
-    def step_dda(
+    def step_ddc(
         self, move_type: str = "exact_d0"
-    ) -> Tuple[DDAStepCert, Tuple[float, float, float]]:
-        """Algorithm 2: Single DDA repair step (exact d0 gauge fix or coexact curl)."""
+    ) -> Tuple[DDCStepCert, Tuple[float, float, float]]:
+        """Algorithm 2: Single DDC repair step (exact d0 gauge fix or coexact curl)."""
         if self.current_bag is None:
-            raise RuntimeError("Must call run_foundation before step_dda")
+            raise RuntimeError("Must call run_foundation before step_ddc")
 
         before_hash = self.current_bag.fingerprint()
         res_before = residual_after_gauge_fix(
@@ -326,7 +326,7 @@ class DDAEngine:
             name=f"state_deg_{self.degree_window}_step_{len(self.step_history) + 1}",
             data=bag_data,
         )
-        cert = DDAStepCert(
+        cert = DDCStepCert(
             before_hash=before_hash,
             after_hash=self.current_bag.fingerprint(),
             move_type=move_type,
@@ -338,7 +338,7 @@ class DDAEngine:
         self.step_history.append(cert)
         return cert, (phi1_after, gamma2_after, chi_after)
 
-    step = step_dda
+    step = step_ddc
 
     def _lift_window(
         self,
@@ -504,11 +504,11 @@ class DDAEngine:
         )
 
 
-DiscreteDescentEngine = DDAEngine
+DiscreteDescentEngine = DDCEngine
 
 __all__ = [
-    "DDAEngine",
-    "DDAStepCert",
+    "DDCEngine",
+    "DDCStepCert",
     "DiscreteDescentEngine",
     "FoundationCert",
     "TerminationCert",

@@ -11,7 +11,7 @@ from typing import Any, Protocol
 
 
 class TraceSink(Protocol):
-    """Output port for emitting structured DDA trace records."""
+    """Output port for emitting structured DDC trace records."""
 
     def emit(self, record: Mapping[str, object]) -> None: ...
 

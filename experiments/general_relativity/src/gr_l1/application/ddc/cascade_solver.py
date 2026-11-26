@@ -11,7 +11,7 @@ from typing import Any, Dict, List, Optional, Tuple
 import numpy as np
 from sympy import Matrix
 
-from gr_l1.application.dda.engine import DDAEngine, TerminationStatus
+from gr_l1.application.ddc.engine import DDCEngine, TerminationStatus
 from gr_l1.application.solvers.dual_witness import DualCertifiedL1Solver
 from gr_l1.application.solvers.network_lp import multi_cycle_l1_joint
 from gr_l1.domain.cochain.network import Network
@@ -91,7 +91,11 @@ class SolverCascadeReceipt:
                 if isinstance(obl, (tuple, list)):
                     if any(abs(x) > 1e-8 for x in obl):
                         return False
-                elif isinstance(obl, (int, float)) and abs(obl) > 1e-8:
+                elif (
+                    not isinstance(obl, bool)
+                    and isinstance(obl, (int, float))
+                    and abs(obl) > 1e-8
+                ):
                     return False
         return True
 
@@ -104,7 +108,12 @@ class CascadeSolver:
     ) -> None:
         self.network = network
         self.observer_name = observer_name
-        self.dda_engine = DDAEngine(network, observer_name=observer_name)
+        self.ddc_engine = DDCEngine(network, observer_name=observer_name)
+
+    def _sync_network(self, network: Network) -> None:
+        """Keep the cascade and its inner DDC engine bound to the same immutable Network."""
+        self.network = network
+        self.ddc_engine.network = network
 
     def build_admitted_complex(self) -> Optional[Tuple[Matrix, Matrix]]:
         """Build exact SymPy d0 and d1 matrices and verify d1 * d0 = 0."""
@@ -164,46 +173,44 @@ class CascadeSolver:
             return False, None
 
         active_edges.sort(key=lambda item: abs(item[1]), reverse=True)
-        existing_faces = set(self.network.faces) if self.network.faces else set()
-        res_before = multi_cycle_l1_joint(self.network, residual_edges)
+        original_network = self.network
+        existing_faces = set(original_network.faces) if original_network.faces else set()
+        res_before = multi_cycle_l1_joint(original_network, residual_edges)
         phi_before = float(res_before["residual_size"])
-        current_faces = list(self.network.faces) if self.network.faces else []
+        current_faces = list(original_network.faces) if original_network.faces else []
 
         for face_candidate in self._candidate_faces(active_edges):
             flipped = (face_candidate[1], face_candidate[0], face_candidate[2])
             if face_candidate in existing_faces or flipped in existing_faces:
                 continue
 
-            self.network = Network(
-                nodes=self.network.nodes,
-                edges=self.network.edges,
+            candidate_network = Network(
+                nodes=original_network.nodes,
+                edges=original_network.edges,
                 faces=tuple([*current_faces, face_candidate]),
-                tetrahedra=self.network.tetrahedra,
+                tetrahedra=original_network.tetrahedra,
             )
+            self._sync_network(candidate_network)
             try:
                 if self.build_admitted_complex() is None:
                     raise ValueError("Empty carrier")
-                res_after = multi_cycle_l1_joint(self.network, residual_edges)
+                res_after = multi_cycle_l1_joint(candidate_network, residual_edges)
                 if float(res_after["residual_size"]) >= phi_before and phi_before > 1e-6:
                     raise ValueError("Non-decreasing residual")
             except (ValueError, RuntimeError):
-                self.network = Network(
-                    nodes=self.network.nodes,
-                    edges=self.network.edges,
-                    faces=tuple(current_faces),
-                    tetrahedra=self.network.tetrahedra,
-                )
+                self._sync_network(original_network)
                 continue
 
             return True, face_candidate
 
+        self._sync_network(original_network)
         return False, None
 
     def _get_dual_witness_cert(
         self, cochain: Dict[Tuple[Any, Any], float]
     ) -> Tuple[bool, Optional[float]]:
         """Resolve primal-dual L1 gauge certificate when degree_window == 1."""
-        if self.dda_engine.degree_window != 1 or not self.network.edges:
+        if self.ddc_engine.degree_window != 1 or not self.network.edges:
             return False, None
         nodes = sorted(list(self.network.nodes))
         edges = list(self.network.edges)
@@ -234,7 +241,7 @@ class CascadeSolver:
         algebraic_class_id: Optional[str],
         admitted_ok: bool,
     ) -> SolverCascadeReceipt:
-        is_cert, gap = self._get_dual_witness_cert(self.dda_engine.current_edge_values)
+        is_cert, gap = self._get_dual_witness_cert(self.ddc_engine.current_edge_values)
         return SolverCascadeReceipt(
             carrier_nodes=len(self.network.nodes),
             carrier_edges=len(self.network.edges),
@@ -266,7 +273,7 @@ class CascadeSolver:
         attached_cells: List[Tuple[Any, ...]] = []
         lift_history: List[Dict[str, Any]] = []
 
-        foundation = self.dda_engine.run_foundation(edge_values)
+        foundation = self.ddc_engine.run_foundation(edge_values)
         stages.append("Foundation")
         initial_size = foundation.phi1
 
@@ -290,7 +297,7 @@ class CascadeSolver:
                 admitted_ok=admitted_ok,
             )
 
-        _, (phi1_g, gamma2_g, chi_g) = self.dda_engine.step_dda(move_type="exact_d0")
+        _, (phi1_g, gamma2_g, chi_g) = self.ddc_engine.step_ddc(move_type="exact_d0")
         stages.append("ExactLocalGaugeFix")
         if phi1_g < tol and gamma2_g < tol:
             return self._make_receipt(
@@ -307,7 +314,7 @@ class CascadeSolver:
                 admitted_ok=admitted_ok,
             )
 
-        _, (phi1_m, gamma2_m, chi_m) = self.dda_engine.step_dda(
+        _, (phi1_m, gamma2_m, chi_m) = self.ddc_engine.step_ddc(
             move_type="multi_cycle_l1"
         )
         stages.append("MultiCycleL1Descent")
@@ -328,12 +335,12 @@ class CascadeSolver:
 
         if enable_cell_attachment and (phi1_m > tol or gamma2_m > tol):
             attached, cell_added = self.attach_normal_cell(
-                self.dda_engine.current_edge_values
+                self.ddc_engine.current_edge_values
             )
             if attached and cell_added:
                 stages.append("HomologicalCellAttachment")
                 attached_cells.append(cell_added)
-                _, (phi1_p, gamma2_p, chi_p) = self.dda_engine.step_dda(
+                _, (phi1_p, gamma2_p, chi_p) = self.ddc_engine.step_ddc(
                     move_type="multi_cycle_l1"
                 )
                 if phi1_p < tol and gamma2_p < tol:
@@ -341,7 +348,7 @@ class CascadeSolver:
                         initial_size=initial_size,
                         final_size=phi1_p,
                         stages=stages,
-                        degree_window=self.dda_engine.degree_window,
+                        degree_window=self.ddc_engine.degree_window,
                         status="ExactCellAttached",
                         triple=(phi1_p, gamma2_p, chi_p),
                         attached_cells=attached_cells,
@@ -353,10 +360,11 @@ class CascadeSolver:
                 phi1_m, gamma2_m, chi_m = phi1_p, gamma2_p, chi_p
 
         stages.append("WindowLiftEvaluation")
-        term_cert = self.dda_engine.lift_or_terminate(
+        term_cert = self.ddc_engine.lift_or_terminate(
             (phi1_m, gamma2_m, chi_m), tol=tol, max_lifts=max_lifts
         )
-        for lift_cert in self.dda_engine.lift_history:
+        self._sync_network(self.ddc_engine.network)
+        for lift_cert in self.ddc_engine.lift_history:
             lift_history.append(
                 {
                     "from_degree": lift_cert.from_degree,
@@ -380,12 +388,12 @@ class CascadeSolver:
             initial_size=initial_size,
             final_size=phi1_m,
             stages=stages,
-            degree_window=self.dda_engine.degree_window,
+            degree_window=self.ddc_engine.degree_window,
             status=status_str,
             triple=(phi1_m, gamma2_m, chi_m),
             attached_cells=attached_cells,
             lift_history=lift_history,
-            prior_obligations=dict(self.dda_engine.prior_degree_obligations),
+            prior_obligations=dict(self.ddc_engine.prior_degree_obligations),
             algebraic_class_id=term_cert.algebraic_class_id,
             admitted_ok=admitted_ok,
         )

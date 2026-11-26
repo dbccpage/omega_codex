@@ -150,8 +150,8 @@ class CechCohomology:
                     edges.append((a, b))
         return edges
 
-    def coboundary_norm(self) -> float:
-        """Return sum of Schatten-1 trace distances across assigned covering edges."""
+    def try_coboundary_norm(self) -> Result[float, DomainError]:
+        """Return sum of Schatten-1 trace distances across covering edges, or Err on refusal."""
         total = 0.0
         for a, b in self._edges():
             rho_a = self.quantum_presheaf.get_state(a)
@@ -159,23 +159,68 @@ class CechCohomology:
             if rho_a is None or rho_b is None:
                 continue
             res = self.quantum_presheaf.restriction(b, a)
-            if isinstance(res, Err) or res.value.dim != rho_a.dim:
-                continue
+            if isinstance(res, Err):
+                return res
+            if res.value.dim != rho_a.dim:
+                return Err(
+                    DomainError(
+                        "INCOMPATIBLE_DIMENSION",
+                        f"Restricted dimension {res.value.dim} != assigned {rho_a.dim}",
+                    ),
+                    refusal=True,
+                )
             total += schatten1_distance(res.value, rho_a)
-        return float(total)
+        return Ok(float(total))
+
+    def try_h1_obstruction(self) -> Result[float, DomainError]:
+        """Return normalized obstruction in [0, 1], propagating restriction refusals."""
+        norm_res = self.try_coboundary_norm()
+        if isinstance(norm_res, Err):
+            return norm_res
+        edges = self._edges()
+        if not edges:
+            return Ok(0.0)
+        return Ok(min(1.0, norm_res.value / float(len(edges))))
+
+    def try_is_classical(self, threshold: float = 0.05) -> Result[bool, DomainError]:
+        """Check whether normalized obstruction is strictly below threshold."""
+        h1_res = self.try_h1_obstruction()
+        if isinstance(h1_res, Err):
+            return h1_res
+        return Ok(h1_res.value < threshold)
+
+    def try_decoherence_parameter(self) -> Result[float, DomainError]:
+        """Return 1 - h1_obstruction, propagating any restriction refusal."""
+        h1_res = self.try_h1_obstruction()
+        if isinstance(h1_res, Err):
+            return h1_res
+        return Ok(1.0 - h1_res.value)
+
+    def coboundary_norm(self) -> float:
+        """Return sum of Schatten-1 trace distances across assigned covering edges."""
+        res = self.try_coboundary_norm()
+        if isinstance(res, Err):
+            raise ValueError(f"{res.error.code}: {res.error.message}")
+        return res.value
 
     def h1_obstruction(self) -> float:
         """Return normalized obstruction in [0, 1] using trace-distance ceiling 1.0 per edge."""
-        edges = self._edges()
-        if not edges:
-            return 0.0
-        return min(1.0, self.coboundary_norm() / float(len(edges)))
+        res = self.try_h1_obstruction()
+        if isinstance(res, Err):
+            raise ValueError(f"{res.error.code}: {res.error.message}")
+        return res.value
 
     def is_classical(self, threshold: float = 0.05) -> bool:
-        return self.h1_obstruction() < threshold
+        res = self.try_is_classical(threshold=threshold)
+        if isinstance(res, Err):
+            raise ValueError(f"{res.error.code}: {res.error.message}")
+        return res.value
 
     def decoherence_parameter(self) -> float:
-        return 1.0 - self.h1_obstruction()
+        res = self.try_decoherence_parameter()
+        if isinstance(res, Err):
+            raise ValueError(f"{res.error.code}: {res.error.message}")
+        return res.value
 
 
 __all__ = ["CechCohomology", "QuantumPresheaf"]

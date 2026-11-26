@@ -92,6 +92,7 @@ def solve_phi(
         B=B,
         tol=1e-6,
         weights=None if weights is None else w,
+        omega=EdgeCochain(omega),
     )
 
     return f_star, h1, cert

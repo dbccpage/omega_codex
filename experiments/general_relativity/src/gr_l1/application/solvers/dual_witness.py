@@ -12,6 +12,8 @@ import numpy as np
 from numpy.typing import NDArray
 from scipy.optimize import linprog
 
+from gr_l1.domain.cochain.l1_seminorm import canonical_float_array_hash_key
+
 
 def _freeze_f64(arr: NDArray[np.float64]) -> NDArray[np.float64]:
     frozen = np.array(arr, dtype=np.float64, copy=True)
@@ -19,8 +21,8 @@ def _freeze_f64(arr: NDArray[np.float64]) -> NDArray[np.float64]:
     return frozen
 
 
-def _arr_key(arr: NDArray[np.float64]) -> tuple[object, ...]:
-    return (arr.shape, arr.dtype.str, arr.tobytes())
+def _arr_key(arr: NDArray[np.float64]) -> tuple[object, ...] | None:
+    return canonical_float_array_hash_key(arr)
 
 
 @dataclass(frozen=True)

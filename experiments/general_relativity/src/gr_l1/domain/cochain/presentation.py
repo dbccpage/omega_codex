@@ -274,6 +274,59 @@ def _to_fraction(val: Any) -> Fraction:
     return Fraction(val)
 
 
+def _parse_rational_matrix(
+    raw: Sequence[Sequence[int | str | Fraction]],
+    name: str,
+) -> Result[tuple[tuple[Fraction, ...], ...], DomainError]:
+    try:
+        rows = tuple(tuple(_to_fraction(v) for v in row) for row in raw)
+    except (TypeError, ValueError, OverflowError, ZeroDivisionError) as exc:
+        return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
+
+    if not rows:
+        return Ok(())
+    width = len(rows[0])
+    if width == 0:
+        return Err(
+            DomainError("EMPTY_DIMENSION", f"{name} must have nonzero column count"),
+            refusal=True,
+        )
+    if any(len(row) != width for row in rows):
+        return Err(
+            DomainError("RAGGED_MATRIX", f"{name} rows must have uniform length"),
+            refusal=True,
+        )
+    return Ok(rows)
+
+
+def _verify_nilpotency(
+    d0_q: tuple[tuple[Fraction, ...], ...],
+    d1_q: tuple[tuple[Fraction, ...], ...],
+) -> Result[None, DomainError]:
+    n_mid = len(d0_q)
+    if len(d1_q[0]) != n_mid:
+        return Err(
+            DomainError("SHAPE_MISMATCH", "d1 columns must equal d0 rows"),
+            refusal=True,
+        )
+    n_cols = len(d0_q[0])
+    for r_idx, d1_row in enumerate(d1_q):
+        for c_idx in range(n_cols):
+            entry = sum(
+                (d1_row[k] * d0_q[k][c_idx] for k in range(n_mid)),
+                Fraction(0),
+            )
+            if entry != 0:
+                return Err(
+                    DomainError(
+                        "NON_NILPOTENT_COMPLEX",
+                        f"d1 * d0 nonzero at ({r_idx}, {c_idx}): {entry}",
+                    ),
+                    refusal=True,
+                )
+    return Ok(None)
+
+
 @dataclass(frozen=True)
 class AdmittedComplexV1:
     """Exact-rational cochain complex C^0 -> C^1 -> C^2 enforcing d1 * d0 = 0."""
@@ -292,34 +345,23 @@ class AdmittedComplexV1:
         d0: Sequence[Sequence[int | str | Fraction]],
         d1: Sequence[Sequence[int | str | Fraction]],
     ) -> Result[AdmittedComplexV1, DomainError]:
-        try:
-            d0_q = tuple(tuple(_to_fraction(v) for v in row) for row in d0)
-            d1_q = tuple(tuple(_to_fraction(v) for v in row) for row in d1)
-        except (TypeError, ValueError) as exc:
-            return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
+        d0_res = _parse_rational_matrix(d0, "d0")
+        if isinstance(d0_res, Err):
+            return d0_res
+        d1_res = _parse_rational_matrix(d1, "d1")
+        if isinstance(d1_res, Err):
+            return d1_res
 
-        if d1_q and d0_q:
-            n_mid = len(d0_q)
-            if any(len(row) != n_mid for row in d1_q):
-                return Err(
-                    DomainError("SHAPE_MISMATCH", "d1 columns must equal d0 rows"),
-                    refusal=True,
-                )
-            n_cols = len(d0_q[0])
-            for r_idx, d1_row in enumerate(d1_q):
-                for c_idx in range(n_cols):
-                    entry = sum(
-                        (d1_row[k] * d0_q[k][c_idx] for k in range(n_mid)),
-                        Fraction(0),
-                    )
-                    if entry != 0:
-                        return Err(
-                            DomainError(
-                                "NON_NILPOTENT_COMPLEX",
-                                f"d1 * d0 nonzero at ({r_idx}, {c_idx}): {entry}",
-                            ),
-                            refusal=True,
-                        )
+        d0_q = d0_res.value
+        d1_q = d1_res.value
+        if not d0_q:
+            code = "SHAPE_MISMATCH" if d1_q else "EMPTY_COMPLEX"
+            return Err(DomainError(code, "d0 must contain at least one row"), refusal=True)
+
+        if d1_q:
+            nil_res = _verify_nilpotency(d0_q, d1_q)
+            if isinstance(nil_res, Err):
+                return nil_res
         return Ok(cls(d0=d0_q, d1=d1_q))
 
 

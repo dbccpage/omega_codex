@@ -9,7 +9,7 @@ import numpy as np
 import pytest
 
 from gr_l1.domain.geometry.poset import Poset
-from gr_l1.application.dda.growth_iterator import CellGrowthIterator
+from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.application.pipelines.pure_diagnostics import (
     main as main_diagnostics,
     run_ewsb_pure_diagnostic,

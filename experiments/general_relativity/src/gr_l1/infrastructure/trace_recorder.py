@@ -1,4 +1,4 @@
-"""DDA Operation & Trace Tape Recorder.
+"""DDC (Discrete Deformation Calculus) Operation & Trace Tape Recorder.
 
 AuthorityEffect: None.
 """
@@ -15,8 +15,8 @@ from typing import Any, Dict, List, Optional
 
 
 @dataclass
-class DDAOperationRecord:
-    """Single logged DDA step record."""
+class DDCOperationRecord:
+    """Single logged DDC (Discrete Deformation Calculus) step record."""
 
     operation_id: str
     operation_type: str
@@ -29,7 +29,7 @@ class DDAOperationRecord:
     metadata: Dict[str, Any] = field(default_factory=dict)
 
     def __eq__(self, other: object) -> bool:
-        if type(self) is not type(other) or not isinstance(other, DDAOperationRecord):
+        if type(self) is not type(other) or not isinstance(other, DDCOperationRecord):
             return False
         return (
             self.operation_id,
@@ -54,18 +54,18 @@ class DDAOperationRecord:
         )
 
 
-class DDATraceRecorder:
-    """Recorder for logging DDA operations and emitting DAG trace receipts."""
+class DDCTraceRecorder:
+    """Recorder for logging DDC operations and emitting DAG trace receipts."""
 
     def __init__(self, trace_dir: Optional[str] = None) -> None:
         if trace_dir is None:
-            self.trace_dir = Path(tempfile.gettempdir()) / "gr_l1_dda_trace"
+            self.trace_dir = Path(tempfile.gettempdir()) / "gr_l1_ddc_trace"
         else:
             self.trace_dir = Path(trace_dir)
 
         self.trace_dir.mkdir(parents=True, exist_ok=True)
         self.agents_dir: Optional[Path] = None
-        mirror_dir = os.environ.get("CODA_DDA_TRACE_MIRROR_DIR")
+        mirror_dir = os.environ.get("CODA_DDC_TRACE_MIRROR_DIR")
         if mirror_dir:
             try:
                 workspace_dir = Path(mirror_dir)
@@ -77,7 +77,7 @@ class DDATraceRecorder:
             except OSError:
                 self.agents_dir = None
 
-        self.records: List[DDAOperationRecord] = []
+        self.records: List[DDCOperationRecord] = []
         self.tape: List[str] = []
 
     def record_step(
@@ -87,10 +87,10 @@ class DDATraceRecorder:
         res_before: float,
         res_after: float,
         metadata: Optional[Dict[str, Any]] = None,
-    ) -> DDAOperationRecord:
-        """Record an individual DDA step."""
-        op_id = f"dda_op_{len(self.records):04d}_{int(time.time() * 1000)}"
-        rec = DDAOperationRecord(
+    ) -> DDCOperationRecord:
+        """Record an individual DDC step."""
+        op_id = f"ddc_op_{len(self.records):04d}_{int(time.time() * 1000)}"
+        rec = DDCOperationRecord(
             operation_id=op_id,
             operation_type=op_type,
             tape_token=tape_token,
@@ -112,31 +112,31 @@ class DDATraceRecorder:
             "total_steps": len(self.records),
             "operations": [asdict(r) for r in self.records],
         }
-        trace_file = self.trace_dir / "latest_dda_trace.json"
+        trace_file = self.trace_dir / "latest_ddc_trace.json"
         trace_file.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
         if self.agents_dir is not None:
-            agents_file = self.agents_dir / "latest_dda_trace.json"
+            agents_file = self.agents_dir / "latest_ddc_trace.json"
             agents_file.write_text(json.dumps(data, indent=2), encoding="utf-8")
 
 
-_global_recorder: Optional[DDATraceRecorder] = None
+_global_recorder: Optional[DDCTraceRecorder] = None
 
 
-def get_global_trace_recorder() -> DDATraceRecorder:
+def get_global_trace_recorder() -> DDCTraceRecorder:
     """Retrieve or initialize the global descent trace recorder."""
     global _global_recorder
     if _global_recorder is None:
-        _global_recorder = DDATraceRecorder()
+        _global_recorder = DDCTraceRecorder()
     return _global_recorder
 
 
-DescentTraceRecorder = DDATraceRecorder
-DescentOperationRecord = DDAOperationRecord
+DescentTraceRecorder = DDCTraceRecorder
+DescentOperationRecord = DDCOperationRecord
 
 __all__ = [
-    "DDAOperationRecord",
-    "DDATraceRecorder",
+    "DDCOperationRecord",
+    "DDCTraceRecorder",
     "DescentOperationRecord",
     "DescentTraceRecorder",
     "get_global_trace_recorder",

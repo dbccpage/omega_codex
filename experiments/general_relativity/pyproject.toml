@@ -7,7 +7,11 @@ name = "gr-l1"
 version = "0.1.0"
 description = "Clean Architecture research package for discrete GR and L1 constraint closure (AuthorityEffect: None)"
 requires-python = ">=3.12"
-dependencies = ["numpy"]
+dependencies = ["numpy", "scipy", "sympy"]
+
+[project.optional-dependencies]
+plots = ["matplotlib"]
+dev = ["pytest", "hypothesis", "ruff", "mypy"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

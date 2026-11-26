@@ -19,12 +19,12 @@ import numpy as np
 import pytest
 
 from gr_l1.domain.cochain.network import Network
-from gr_l1.application.dda.router import QuotientDescentRouter, DdaCascadeRouter
+from gr_l1.application.ddc.router import QuotientDescentRouter, DdcCascadeRouter
 from gr_l1.infrastructure.trace_recorder import (
     DescentTraceRecorder,
-    DDATraceRecorder,
+    DDCTraceRecorder,
 )
-from gr_l1.application.dda.cascade_solver import CascadeSolver, SolverCascadeReceipt
+from gr_l1.application.ddc.cascade_solver import CascadeSolver, SolverCascadeReceipt
 
 
 def test_quotient_descent_router_tape():
@@ -56,7 +56,7 @@ def test_descent_trace_recorder(tmp_path):
     assert rec.tape_token == "E"
     assert rec.delta_residual == 0.5
     assert len(recorder.tape) >= 1
-    assert os.path.exists(recorder.trace_dir / "latest_dda_trace.json")
+    assert os.path.exists(recorder.trace_dir / "latest_ddc_trace.json")
 
 
 def test_cascade_solver_execution():
@@ -97,18 +97,18 @@ def test_cascade_solver_lift_preserves_prior_degree_obligations():
 
 
 def test_backward_compatibility_facades():
-    """Verify that legacy DDA names import and behave identically to domain names."""
+    """Verify that legacy DDC names import and behave identically to domain names."""
     d0 = np.array([[-1.0, 1.0, 0.0], [0.0, -1.0, 1.0], [1.0, 0.0, -1.0]])
     d1 = np.array([[1.0, 1.0, 1.0]])
 
     r_new = QuotientDescentRouter(d0=d0, d1=d1)
-    r_old = DdaCascadeRouter(d0=d0, d1=d1)
+    r_old = DdcCascadeRouter(d0=d0, d1=d1)
     assert isinstance(r_new, QuotientDescentRouter)
     assert isinstance(r_old, QuotientDescentRouter)
     assert r_new.__class__ is r_old.__class__
 
     rec_new = DescentTraceRecorder()
-    rec_old = DDATraceRecorder()
+    rec_old = DDCTraceRecorder()
     assert isinstance(rec_new, DescentTraceRecorder)
     assert isinstance(rec_old, DescentTraceRecorder)
     assert rec_new.__class__ is rec_old.__class__

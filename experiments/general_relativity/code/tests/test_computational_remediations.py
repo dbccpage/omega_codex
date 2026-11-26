@@ -528,7 +528,7 @@ class TestItem12DegreeLiftingAndCoexactUpdate:
         Executing coexact_curl records that curl increases from 5 to 20/3,
         and records curl_mass_canceled = 0.0 rather than claiming 5 was canceled.
         """
-        from gr_l1.application.dda.engine import DDAEngine, Network
+        from gr_l1.application.ddc.engine import DDCEngine, Network
 
         nodes = list(range(7))
         edges = [(0, 1)] + [(0, i) for i in range(2, 7)] + [(1, i) for i in range(2, 7)]
@@ -536,7 +536,7 @@ class TestItem12DegreeLiftingAndCoexactUpdate:
         net = Network(nodes=nodes, edges=edges, faces=faces)
 
         edge_values = {e: (1.0 if e == (0, 1) else 0.0) for e in edges}
-        engine = DDAEngine(network=net)
+        engine = DDCEngine(network=net)
         found_cert = engine.run_foundation(edge_values)
         step_cert, residuals = engine.step(move_type="coexact_curl")
 
@@ -570,7 +570,7 @@ class TestItem12DegreeLiftingAndCoexactUpdate:
         - admitted_complex_verified=False
         - unfulfilled prior_degree_obligations
         """
-        from gr_l1.application.dda.cascade_solver import SolverCascadeReceipt
+        from gr_l1.application.ddc.cascade_solver import SolverCascadeReceipt
 
         r_auth = SolverCascadeReceipt(
             carrier_nodes=4,
@@ -656,9 +656,9 @@ class TestItem13ReceiptsAndTracePortability:
 
     def test_trace_recorder_shallow_path_portability(self, tmp_path):
         """Trace recorders must not raise IndexError on shallow directory depths."""
-        from gr_l1.infrastructure.trace_recorder import DDATraceRecorder, DescentTraceRecorder
+        from gr_l1.infrastructure.trace_recorder import DDCTraceRecorder, DescentTraceRecorder
 
-        rec1 = DDATraceRecorder(trace_dir=str(tmp_path / "t1"))
+        rec1 = DDCTraceRecorder(trace_dir=str(tmp_path / "t1"))
         assert rec1.trace_dir.is_dir()
 
         rec2 = DescentTraceRecorder(trace_dir=str(tmp_path / "t2"))

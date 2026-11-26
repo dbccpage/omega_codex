@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from gr_l1.application.dda.growth_iterator import CellGrowthIterator
+from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.domain.geometry.poset import Poset
 
 

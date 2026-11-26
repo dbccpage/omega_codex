@@ -11,6 +11,17 @@ import numpy as np
 from numpy.typing import NDArray
 
 
+def canonical_float_array_hash_key(
+    arr: NDArray[np.float64] | None,
+) -> tuple[object, ...] | None:
+    """Build canonical hash key normalizing signed zeros (-0.0 -> +0.0)."""
+    if arr is None:
+        return None
+    contiguous = np.ascontiguousarray(arr, dtype=np.float64)
+    normalized = np.where(contiguous == 0.0, 0.0, contiguous)
+    return (normalized.shape, normalized.dtype.str, normalized.tobytes())
+
+
 @dataclass(frozen=True, slots=True)
 class EdgeCochain:
     """1-cochain representation on graph edges with read-only array storage."""
@@ -28,7 +39,7 @@ class EdgeCochain:
         return bool(np.array_equal(self.values, other.values))
 
     def __hash__(self) -> int:
-        return hash((self.values.shape, self.values.dtype.str, self.values.tobytes()))
+        return hash(canonical_float_array_hash_key(self.values))
 
     def l1_norm(self, weights: NDArray[np.float64] | None = None) -> float:
         """Compute weighted or unweighted L1 seminorm."""
@@ -36,5 +47,5 @@ class EdgeCochain:
         return float(np.sum(w * np.abs(self.values)))
 
 
-__all__ = ["EdgeCochain"]
+__all__ = ["EdgeCochain", "canonical_float_array_hash_key"]
 

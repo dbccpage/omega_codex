@@ -7,18 +7,30 @@ from __future__ import annotations
 
 from fractions import Fraction
 import json
+import math
 from pathlib import Path
+import tomllib
 
 import numpy as np
 import pytest
 
-from gr_l1.application.dda.router import QuotientDescentRouter
-from gr_l1.domain.cochain.dual_certificate import DivergenceFreeDual
+from gr_l1.application.ddc.cascade_solver import CascadeSolver
+from gr_l1.application.ddc.router import QuotientDescentRouter
+from gr_l1.domain.cochain.dual_certificate import (
+    DivergenceFreeDual,
+    PhiCertificate,
+)
 from gr_l1.domain.cochain.holonomy import (
     evaluate_su2_triangle_holonomy,
     verify_u3_gauge_d_invariance,
 )
+from gr_l1.domain.cochain.l1_seminorm import EdgeCochain
+from gr_l1.domain.cochain.network import Network
 from gr_l1.domain.cochain.presentation import AdmittedComplexV1
+from gr_l1.domain.geometry.simplex import (
+    regular_simplex_dihedral_angle,
+    tetrahedron_dihedral_angle,
+)
 from gr_l1.domain.presheaf import (
     CausalEvent,
     CausalSet,
@@ -29,6 +41,7 @@ from gr_l1.domain.presheaf import (
     entrywise_l1_distance,
     schatten1_distance,
 )
+from gr_l1.domain.regge.cauchy_sandwich import CauchySandwich4Complex
 from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
     load_and_verify_regge_4d_receipt,
     verify_orthogonal_pentatope_parity,
@@ -184,3 +197,185 @@ def test_code_directory_contains_zero_non_test_python_files() -> None:
     code_dir = Path(__file__).resolve().parents[1]
     remaining = sorted(p.name for p in code_dir.glob("*.py"))
     assert remaining == []
+
+
+def test_pr591_finding1_cell_attachment_syncs_ddc_engine_network() -> None:
+    """Finding 1: CascadeSolver and DDCEngine must stay synced on accepted cell attachment."""
+    net = Network(
+        nodes=[0, 1, 2],
+        edges=[(0, 1), (1, 2), (0, 2)],
+        faces=(),
+    )
+    cascade = CascadeSolver(net)
+    receipt = cascade.solve(
+        edge_values={(0, 1): 1.0, (1, 2): 1.0, (0, 2): -1.0},
+        enable_cell_attachment=True,
+    )
+    assert receipt.attached_cells == [(0, 1, 2)]
+    assert cascade.network.faces == ((0, 1, 2),)
+    assert cascade.ddc_engine.network.faces == ((0, 1, 2),)
+    assert receipt.terminal_status == "ExactCellAttached"
+    assert receipt.final_residual_size == pytest.approx(0.0)
+    assert receipt.is_solved() is True
+
+    rejected_net = Network(nodes=[0, 1, 2], edges=[(0, 1), (1, 2)], faces=())
+    rejected_cascade = CascadeSolver(rejected_net)
+    attached, added = rejected_cascade.attach_normal_cell({(0, 1): 1.0, (1, 2): 1.0})
+    assert attached is False and added is None
+    assert rejected_cascade.network.faces == ()
+    assert rejected_cascade.ddc_engine.network.faces == ()
+
+
+def test_pr591_finding2_pyproject_declares_mandatory_runtime_dependencies() -> None:
+    """Finding 2: Core runtime imports numpy, scipy, sympy are declared in pyproject.toml."""
+    pyproject_path = Path(__file__).resolve().parents[2] / "pyproject.toml"
+    data = tomllib.loads(pyproject_path.read_text(encoding="utf-8"))
+    deps = set(data["project"]["dependencies"])
+    assert {"numpy", "scipy", "sympy"}.issubset(deps)
+
+
+def test_pr591_finding3_cech_cohomology_propagates_restriction_refusal() -> None:
+    """Finding 3: CechCohomology must not turn refused restrictions into zero obstruction."""
+    e0, e1 = CausalEvent(0), CausalEvent(1)
+    cs = CausalSet.from_relations((e0, e1), ((0, 1),))
+    qp = (
+        QuantumPresheaf(cs)
+        .assign_state(e0, DensityMatrix.maximally_mixed(2))
+        .assign_state(e1, DensityMatrix.maximally_mixed(3))
+    )
+    coh = CechCohomology(qp)
+    assert coh.try_coboundary_norm().is_err()
+    h1_res = coh.try_h1_obstruction()
+    assert h1_res.is_err() and h1_res.is_refusal()
+    assert h1_res.error.code == "INCOMPATIBLE_DIMENSION"
+    assert coh.try_is_classical().is_err()
+    assert coh.try_decoherence_parameter().is_err()
+    with pytest.raises(ValueError, match="INCOMPATIBLE_DIMENSION"):
+        coh.h1_obstruction()
+
+
+def test_pr591_finding4_admitted_complex_rejects_ragged_and_empty_matrices() -> None:
+    """Finding 4: AdmittedComplexV1.try_create refuses ragged and empty matrices cleanly."""
+    ragged_growing = AdmittedComplexV1.try_create([[0], [0, 1]], [[1, 1]])
+    assert ragged_growing.is_err() and ragged_growing.is_refusal()
+
+    ragged_shrinking = AdmittedComplexV1.try_create([[0, 0], [0]], [[1, 1]])
+    assert ragged_shrinking.is_err() and ragged_shrinking.is_refusal()
+
+    empty_d0_nonempty_d1 = AdmittedComplexV1.try_create([], [[1]])
+    assert empty_d0_nonempty_d1.is_err() and empty_d0_nonempty_d1.is_refusal()
+
+    both_empty = AdmittedComplexV1.try_create([], [])
+    assert both_empty.is_err() and both_empty.is_refusal()
+
+    faceless = AdmittedComplexV1.try_create([[-1, 1]], [])
+    assert faceless.is_ok()
+
+
+def test_pr591_finding5_receipt_rejects_coercions_and_violated_invariants(tmp_path: Path) -> None:
+    """Finding 5: Rust receipt verifier enforces exact types and all advertised invariants."""
+    valid_payload: dict[str, object] = {
+        "authority_effect": "None",
+        "scalar": "BigRational",
+        "float_arithmetic": False,
+        "flat_einstein_hilbert": "0",
+        "orthogonal_pentatope": {
+            "signed_volume": "1/24",
+            "volume_squared": "1/576",
+            "euler_characteristic": 1,
+            "closure": True,
+            "nondegenerate": True,
+            "simple": True,
+        },
+        "closed_s4": {"euler_characteristic": 2, "pentatopes": 240, "vertices": 32},
+        "refinement": {"children": 16, "volume_conserved": True},
+    }
+
+    bad_cases = [
+        ("str_bool.json", {**valid_payload, "refinement": {"children": 16, "volume_conserved": "false"}}),
+        ("float_euler.json", {**valid_payload, "closed_s4": {"euler_characteristic": 2.9, "pentatopes": 240, "vertices": 32}}),
+        ("nonzero_flat.json", {**valid_payload, "flat_einstein_hilbert": "1/5"}),
+        ("negative_counts.json", {**valid_payload, "closed_s4": {"euler_characteristic": 2, "pentatopes": -5, "vertices": 32}}),
+        (
+            "false_closure.json",
+            {
+                **valid_payload,
+                "orthogonal_pentatope": {
+                    "signed_volume": "1/24",
+                    "volume_squared": "1/576",
+                    "euler_characteristic": 1,
+                    "closure": False,
+                    "nondegenerate": True,
+                    "simple": True,
+                },
+            },
+        ),
+    ]
+    for name, payload in bad_cases:
+        p = tmp_path / name
+        p.write_text(json.dumps(payload), encoding="utf-8")
+        res = load_and_verify_regge_4d_receipt(p)
+        assert res.is_err() and res.is_refusal(), f"Expected refusal for {name}"
+
+
+def test_pr591_finding6_signed_zero_hashing_and_equality_contract() -> None:
+    """Finding 6: Positive and negative zero arrays must compare equal and hash identically."""
+    x = EdgeCochain(np.array([0.0]))
+    y = EdgeCochain(np.array([-0.0]))
+    assert x == y
+    assert hash(x) == hash(y)
+    assert len({x, y}) == 1
+
+    b_mat = np.array([[1.0, -1.0], [-1.0, 1.0]])
+    d_pos = DivergenceFreeDual.create(b_mat, np.array([0.0, -0.0]))
+    d_neg = DivergenceFreeDual.create(b_mat, np.array([-0.0, 0.0]))
+    assert d_pos == d_neg
+    assert hash(d_pos) == hash(d_neg)
+
+
+def test_carried_defect1_phi_certificate_rejects_fabricated_objectives() -> None:
+    """Carried defect 1: PhiCertificate.verify() must reject fabricated objective values."""
+    b_mat = np.array([[-1.0, 1.0, 0.0], [0.0, -1.0, 1.0], [1.0, 0.0, -1.0]])
+    residual = EdgeCochain(np.array([1.0, 1.0, 1.0]))
+    dual = DivergenceFreeDual.create(b_mat, np.array([1.0, 1.0, 1.0]))
+    fabricated = PhiCertificate(phi1=0.0, residual=residual, dual=dual, dual_value=0.0, B=b_mat)
+    assert fabricated.verify() is False
+
+
+def test_carried_defect2_cauchy_slice_rejects_timelike_plane_with_spacelike_edges() -> None:
+    """Carried defect 2: Induced tetrahedron Gram check catches timelike slice directions."""
+    spatial_coords = {
+        0: np.array([0.0, 0.0, 0.0]),
+        1: np.array([1.0, 0.0, 0.0]),
+        2: np.array([0.5, math.sqrt(3.0) / 2.0, 0.0]),
+        3: np.array([0.5, math.sqrt(3.0) / 6.0, math.sqrt(2.0 / 3.0)]),
+    }
+    sandwich = CauchySandwich4Complex(
+        spatial_vertices=spatial_coords,
+        spatial_tetrahedra=[(0, 1, 2, 3)],
+        dt=1.0,
+        lapse={0: 1.0, 1: 1.0, 2: 1.0, 3: 1.0},
+    )
+    for v_top in sandwich.top_vertex_map.values():
+        sandwich.lorentzian_complex.vertices[v_top] = np.array([10.0, 0.0, 0.0, 0.0])
+    v0, v1, v2, v3 = (sandwich.top_vertex_map[k] for k in (0, 1, 2, 3))
+    sandwich.lorentzian_complex.vertices[v0] = np.array([1.0, 0.0, 0.0, 0.0])
+    sandwich.lorentzian_complex.vertices[v1] = np.array([1.0, 2.0, 0.0, 0.0])
+    sandwich.lorentzian_complex.vertices[v2] = np.array([1.0, 1.0, 1.8, 0.0])
+    # All 6 edges in slice 1 are spacelike, while internal direction slopes heavily into time
+    sandwich.lorentzian_complex.vertices[v3] = np.array([2.5, 1.0, 0.6, 1.2])
+
+    for i, j in ((v0, v1), (v0, v2), (v0, v3), (v1, v2), (v1, v3), (v2, v3)):
+        assert sandwich.lorentzian_complex.is_spacelike((min(i, j), max(i, j))) is True
+    assert sandwich.is_spacelike_slice(1) is False
+    assert sandwich.is_cauchy_foliation() is False
+
+
+def test_carried_defect3_tetrahedron_dihedral_angle_is_scale_invariant() -> None:
+    """Carried defect 3: Regular tetrahedron dihedral angle is independent of length scale."""
+    expected = regular_simplex_dihedral_angle(3)
+    for scale in (1e-8, 1e-4, 1.0, 1e6):
+        sq_len = scale * scale
+        edges_sq = {(i, j): sq_len for i in range(4) for j in range(i + 1, 4)}
+        theta = tetrahedron_dihedral_angle(edges_sq, (0, 1))
+        assert abs(theta - expected) < 1e-12

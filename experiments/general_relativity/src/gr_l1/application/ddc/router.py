@@ -1,4 +1,4 @@
-"""Categorical DDA Cascade Router with exact Level-0/Level-2 LP evaluation.
+"""Categorical DDC (Discrete Deformation Calculus) Cascade Router with LP evaluation.
 
 AuthorityEffect: None.
 """
@@ -37,8 +37,8 @@ def _phi1_exact_matrix(d0_mat: np.ndarray, w: np.ndarray) -> float:
     return float(res.fun)
 
 
-class DdaCascadeRouter:
-    """Categorical DDA Cascade Router & Trace Tape Generator."""
+class DdcCascadeRouter:
+    """Categorical DDC (Discrete Deformation Calculus) Cascade Router & Tape Generator."""
 
     def __init__(self, d0: np.ndarray, d1: np.ndarray) -> None:
         self.d0 = np.asarray(d0, dtype=float)
@@ -120,6 +120,6 @@ class DdaCascadeRouter:
         return "HALTED_OBSTRUCTION", list(tape), phi1
 
 
-QuotientDescentRouter = DdaCascadeRouter
+QuotientDescentRouter = DdcCascadeRouter
 
-__all__ = ["DdaCascadeRouter", "QuotientDescentRouter"]
+__all__ = ["DdcCascadeRouter", "QuotientDescentRouter"]

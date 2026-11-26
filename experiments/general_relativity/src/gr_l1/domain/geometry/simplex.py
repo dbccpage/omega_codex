@@ -127,6 +127,20 @@ def _dihedral_from_coords(
     return float(math.acos(cos_theta))
 
 
+def _normalize_tetrahedron_sq_lengths(
+    s: Dict[Tuple[int, int], float],
+) -> tuple[float, Dict[Tuple[int, int], float]]:
+    if not s:
+        raise ValueError("Squared edge lengths must be non-empty, finite, and non-negative")
+    vals = [float(val) for val in s.values()]
+    if any(not math.isfinite(val) or val < 0.0 for val in vals):
+        raise ValueError("Squared edge lengths must be non-empty, finite, and non-negative")
+    max_s = max(vals)
+    if max_s <= 0.0:
+        return 0.0, {}
+    return max_s, {k: float(val) / max_s for k, val in s.items()}
+
+
 def tetrahedron_dihedral_angle(
     s: Dict[Tuple[int, int], float],
     hinge_edge: Tuple[int, int],
@@ -138,11 +152,14 @@ def tetrahedron_dihedral_angle(
         raise ValueError(
             f"Hinge edge {hinge_edge} must leave exactly 2 vertices in tetrahedron"
         )
+    max_s, s_norm = _normalize_tetrahedron_sq_lengths(s)
+    if max_s == 0.0:
+        return 0.0
     w1, w2 = remaining
 
     try:
-        a1_sq = _face_area_sq(s, u, v, w1)
-        a2_sq = _face_area_sq(s, u, v, w2)
+        a1_sq = _face_area_sq(s_norm, u, v, w1)
+        a2_sq = _face_area_sq(s_norm, u, v, w2)
     except ValueError as err:
         raise ValueError(
             "Cannot compute tetrahedron dihedral angle: geometry is degenerate, "
@@ -153,7 +170,7 @@ def tetrahedron_dihedral_angle(
         return 0.0
 
     try:
-        full_mat = _tetrahedron_squared_matrix(s)
+        full_mat = _tetrahedron_squared_matrix(s_norm)
     except ValueError as err:
         raise ValueError(
             "Cannot compute tetrahedron dihedral angle: geometry is degenerate, "
@@ -164,7 +181,7 @@ def tetrahedron_dihedral_angle(
     if coords is not None:
         return _dihedral_from_coords(coords, u, v, w1, w2)
 
-    edge_vals = list(s.values())
+    edge_vals = list(s_norm.values())
     if (
         len(edge_vals) == 6
         and np.allclose(edge_vals, edge_vals[0], atol=1e-12)

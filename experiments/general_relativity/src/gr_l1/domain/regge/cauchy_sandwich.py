@@ -142,14 +142,30 @@ class CauchySandwich4Complex:
                 return False
         return True
 
+    def _tetrahedron_metric_is_spacelike(self, verts: List[int]) -> bool:
+        """Check positive-definiteness of the induced 3D Minkowski Gram matrix on a tetrahedron."""
+        coords = self.lorentzian_complex.vertices
+        p0 = coords[verts[0]]
+        eta = np.array([-1.0, 1.0, 1.0, 1.0], dtype=float)
+        edge_vecs = [coords[v] - p0 for v in verts[1:]]
+        gram = np.zeros((3, 3), dtype=float)
+        for i in range(3):
+            for j in range(i, 3):
+                val = float(np.sum(eta * edge_vecs[i] * edge_vecs[j]))
+                gram[i, j] = val
+                gram[j, i] = val
+        return float(np.min(np.linalg.eigvalsh(gram))) > self.tol
+
     def is_spacelike_slice(self, slice_idx: int = 1) -> bool:
-        """Check whether all edges in the specified Cauchy slice are spacelike."""
+        """Check spacelike edges and positive-definite induced 3-metric on slice tetrahedra."""
         for tau in self.spatial_tetrahedra:
             verts = [v if slice_idx == 0 else self.top_vertex_map[v] for v in tau]
             for u, w in itertools.combinations(verts, 2):
                 edge = (min(u, w), max(u, w))
                 if not self.lorentzian_complex.is_spacelike(edge):
                     return False
+            if not self._tetrahedron_metric_is_spacelike(verts):
+                return False
         return True
 
     def is_cauchy_foliation(self) -> bool:

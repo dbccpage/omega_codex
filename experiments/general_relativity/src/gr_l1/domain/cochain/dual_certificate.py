@@ -5,6 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
 from collections.abc import Sequence
 from dataclasses import dataclass
 from fractions import Fraction
@@ -12,7 +13,7 @@ from fractions import Fraction
 import numpy as np
 from numpy.typing import NDArray
 
-from gr_l1.domain.cochain.l1_seminorm import EdgeCochain
+from gr_l1.domain.cochain.l1_seminorm import EdgeCochain, canonical_float_array_hash_key
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
@@ -23,9 +24,7 @@ def _freeze_array(arr: NDArray[np.float64]) -> NDArray[np.float64]:
 
 
 def _array_hash_key(arr: NDArray[np.float64] | None) -> tuple[object, ...] | None:
-    if arr is None:
-        return None
-    return (arr.shape, arr.dtype.str, arr.tobytes())
+    return canonical_float_array_hash_key(arr)
 
 
 def _arrays_equal(left: NDArray[np.float64] | None, right: NDArray[np.float64] | None) -> bool:
@@ -140,6 +139,7 @@ class PhiCertificate:
     B: NDArray[np.float64] | None = None
     tol: float = 1e-6
     weights: NDArray[np.float64] | None = None
+    omega: EdgeCochain | None = None
 
     def __post_init__(self) -> None:
         if self.B is not None:
@@ -158,6 +158,7 @@ class PhiCertificate:
             and self.tol == other.tol
             and _arrays_equal(self.B, other.B)
             and _arrays_equal(self.weights, other.weights)
+            and self.omega == other.omega
         )
 
     def __hash__(self) -> int:
@@ -170,15 +171,34 @@ class PhiCertificate:
                 self.tol,
                 _array_hash_key(self.B),
                 _array_hash_key(self.weights),
+                self.omega,
             )
         )
 
+    def _objectives_match_witnesses(self, tol: float) -> bool:
+        if not (math.isfinite(self.phi1) and math.isfinite(self.dual_value)):
+            return False
+        recomputed_phi1 = self.residual.l1_norm(self.weights)
+        recomputed_dual = self.dual.pairing(self.residual)
+        if abs(self.phi1 - recomputed_phi1) > tol or abs(self.dual_value - recomputed_dual) > tol:
+            return False
+        if self.omega is not None:
+            if self.omega.values.shape != self.residual.values.shape:
+                return False
+            if abs(self.dual.pairing(self.omega) - self.dual_value) > tol:
+                return False
+        return True
+
     def verify(self, tol: float | None = None) -> bool:
-        """Verify dual feasibility, weak-duality direction, and gap tightness."""
+        """Verify dual feasibility, recomputed objectives, weak-duality direction, and gap."""
         t = self.tol if tol is None else tol
-        if self.B is None:
+        if self.B is None or not math.isfinite(t) or t <= 0.0:
+            return False
+        if not _arrays_equal(self.dual.weights, self.weights):
             return False
         if not self.dual.is_feasible(self.B, tol=max(t, 1e-7)):
+            return False
+        if not self._objectives_match_witnesses(t):
             return False
         gap = self.phi1 - self.dual_value
         if self.dual_value > self.phi1 + t:

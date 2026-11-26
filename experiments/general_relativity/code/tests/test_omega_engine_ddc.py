@@ -1,4 +1,4 @@
-"""Tests for universe_anomalonica.omega_engine.dda subsystem.
+"""Tests for gr_l1 DDC (Discrete Deformation Calculus) & cascade subsystem.
 
 AuthorityEffect: None.
 """
@@ -7,18 +7,18 @@ import os
 
 import numpy as np
 
-from gr_l1.infrastructure.trace_recorder import DDATraceRecorder
+from gr_l1.application.ddc.cascade_solver import CascadeSolver, SolverCascadeReceipt
+from gr_l1.application.ddc.router import DdcCascadeRouter
 from gr_l1.domain.cochain.network import Network
-from gr_l1.application.dda.router import DdaCascadeRouter
-from gr_l1.application.dda.cascade_solver import CascadeSolver, SolverCascadeReceipt
+from gr_l1.infrastructure.trace_recorder import DDCTraceRecorder
 
 
-def test_dda_cascade_router_tape():
-    """Test DdaCascadeRouter Hodge split and tape generation."""
+def test_ddc_cascade_router_tape():
+    """Test DdcCascadeRouter Hodge split and tape generation."""
     d0 = np.array([[-1.0, 1.0, 0.0], [0.0, -1.0, 1.0], [1.0, 0.0, -1.0]])
     d1 = np.array([[1.0, 1.0, 1.0]])
 
-    router = DdaCascadeRouter(d0=d0, d1=d1)
+    router = DdcCascadeRouter(d0=d0, d1=d1)
     w = np.array([0.5, -0.5, 0.2])
 
     exact, coexact, harmonic = router.compute_hodge_components(w)
@@ -28,9 +28,9 @@ def test_dda_cascade_router_tape():
     assert "C" in router.tape
 
 
-def test_dda_trace_recorder(tmp_path):
-    """Test DDATraceRecorder step logging and trace file emission."""
-    recorder = DDATraceRecorder(trace_dir=str(tmp_path / "dda_trace"))
+def test_ddc_trace_recorder(tmp_path):
+    """Test DDCTraceRecorder step logging and trace file emission."""
+    recorder = DDCTraceRecorder(trace_dir=str(tmp_path / "ddc_trace"))
     rec = recorder.record_step(
         op_type="FOUNDATION",
         tape_token="E",
@@ -42,7 +42,7 @@ def test_dda_trace_recorder(tmp_path):
     assert rec.tape_token == "E"
     assert rec.delta_residual == 0.5
     assert len(recorder.tape) >= 1
-    assert os.path.exists(recorder.trace_dir / "latest_dda_trace.json")
+    assert os.path.exists(recorder.trace_dir / "latest_ddc_trace.json")
 
 
 def test_cascade_solver_execution():
@@ -59,4 +59,3 @@ def test_cascade_solver_execution():
     assert isinstance(receipt, SolverCascadeReceipt)
     assert receipt.initial_residual_size >= 0.0
     assert receipt.authority_effect == "None"
-
