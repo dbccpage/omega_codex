@@ -1173,7 +1173,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
                 ledger.read_entries()
 
     def test_witnessed_internal_transition_lean_and_bridge_zero_choice(self) -> None:
-        """WitnessedInternalTransition.lean and WitnessedTransitionSupportBridge.lean compile cleanly with zero Choice/sorry."""
+        """Compile the standalone transition and both bridges, including the canonical C2 import."""
         import os
         import subprocess
 
@@ -1229,6 +1229,38 @@ class TestPfpClassicalComputation(unittest.TestCase):
             self.assertIn("wordSymSwap_invariant_cannot_separate_1212_2121", p_br.stdout)
             self.assertIn("invCount_wordRevSwap", p_br.stdout)
             self.assertIn("diamond_1212_revSwap_witness", p_br.stdout)
+
+            # Use Lake's pinned C2 module and the standalone object just compiled in this test.
+            repo_root = PKG_ROOT.parents[2]
+            lake = Path(lean_bin).with_name("lake" + Path(lean_bin).suffix)
+            c2 = subprocess.run(
+                [str(lake), "build", "+Research.UnnamedStructure.C2.UnnamedStructure:olean"],
+                cwd=repo_root, capture_output=True, encoding="utf-8", timeout=180,
+            )
+            self.assertEqual(c2.returncode, 0, c2.stdout + c2.stderr)
+            bridge_env = {**iso_env, "LEAN_PATH": os.pathsep.join(
+                (str(tmp_p), str(repo_root / ".lake" / "build" / "lib" / "lean"))
+            )}
+            canonical = subprocess.run(
+                [lean_bin, "-DwarningAsError=true", str(lean_dir / "CanonicalU0Bridge.lean")],
+                cwd=tmp_p, env=bridge_env, capture_output=True, encoding="utf-8", timeout=60,
+            )
+            self.assertEqual(canonical.returncode, 0, canonical.stdout + canonical.stderr)
+            audit = " ".join(canonical.stdout.split())
+            namespace = "ZjhcWitnessedTransition.CanonicalBridge"
+            for report, names in {
+                "does not depend on any axioms": (
+                    "ofCanonical_toCanonical", "toCanonical_ofCanonical", "toCanonical_boolU0",
+                    "orbit_eq", "map_injective",
+                ),
+                "depends on axioms: [Quot.sound]": (
+                    "ofCanonicalOccurrence_toCanonicalOccurrence", "toCanonicalOccurrence_ofCanonicalOccurrence",
+                    "occurrence_inhabited", "occurrence_subsingleton", "step_eq_occurrence",
+                ),
+                "depends on axioms: [propext, Quot.sound]": ("unique_noninjective_step", "witnessed_transition"),
+            }.items():
+                for name in names:
+                    self.assertIn(f"'{namespace}.{name}' {report}", audit)
 
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
