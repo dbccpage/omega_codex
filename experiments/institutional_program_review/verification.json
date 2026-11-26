@@ -1,0 +1,156 @@
+{
+  "review_revision": "db0f5598c25d9c3c8a2de415561e9441a1fe4cbf",
+  "recorded_at_utc": "2026-11-26T22:23:48.075577+00:00",
+  "checks": [
+    {
+      "name": "encounters_python",
+      "command": "python3 -B experiments/institutional_knowledge_transfer/python/encounters.py --verify",
+      "exit_code": 0,
+      "outcome": "10 experiments; 128 matched group protocols over 4 cases; 32 controls; stored receipt matched"
+    },
+    {
+      "name": "encounters_python_optimized",
+      "command": "python3 -B -O experiments/institutional_knowledge_transfer/python/encounters.py --verify",
+      "exit_code": 0,
+      "outcome": "Same meaningful checks passed with assert optimization enabled"
+    },
+    {
+      "name": "independent_javascript",
+      "command": "node experiments/institutional_knowledge_transfer/audit/adversary/js/replay.mjs",
+      "exit_code": 0,
+      "outcome": "128 baseline rows; 64 individually capped rows; 4 optimal routes; 70 four-prompt schedules; triangle and attribution controls"
+    },
+    {
+      "name": "rust_decoder_crosscheck",
+      "command": "python3 -B experiments/institutional_knowledge_transfer/python/check_bound.py",
+      "exit_code": 0,
+      "outcome": {
+        "relations": 256,
+        "decoder_coloring_comparisons": 768,
+        "triangle_alphabet": 3,
+        "full_view_alphabet": 2,
+        "radius_one_binary_triple_centres": 2
+      }
+    },
+    {
+      "name": "historical_current_validator",
+      "command": "python3 -B experiments/institutional_knowledge_transfer/python/validate.py",
+      "exit_code": 1,
+      "outcome": "source_custody fails on AGENTS.md digest drift before overall validation; run before review edits"
+    },
+    {
+      "name": "historical_current_formal_driver",
+      "command": "python3 -B experiments/institutional_knowledge_transfer/audit/formal/python/replay.py --lean /workspace/.toolchains/lean-4.33.0/bin/lean",
+      "exit_code": 1,
+      "outcome": "Historical commit 245a3c538d1235f2f9640addec3c96afbcb653d3 lacks migrated path dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json. Named commits fetched and issue reproduced. Separate fresh current-source build passed."
+    },
+    {
+      "name": "lggr_current_inventory",
+      "command": "python3 -B experiments/institutional_knowledge_transfer/audit/lggr/python/audit_sources.py --check",
+      "exit_code": 1,
+      "outcome": "sources.json differs from independently reconstructed content; no overall audit success claimed"
+    },
+    {
+      "name": "darkening_submitted_rust_wrapper",
+      "command": "cargo test --offline --locked --manifest-path /tmp/ida_review_replay/experiments/institutional_dark_age/code/Cargo.toml --test institutional_dark_age",
+      "exit_code": 0,
+      "outcome": {
+        "passed": 20,
+        "failed": 0,
+        "ignored": 0,
+        "included_canonical_tests": 19,
+        "additional_smoke_tests": 1
+      },
+      "preparation": "git archive of code/cognitive_warfare at 1e0b5a037f4ed38a1f7d59fb698a487315956c6f; overlay receipts/promotion/rust_inputs.zip. Filled missing locked crate versions with cargo fetch --locked, then reran offline."
+    },
+    {
+      "name": "darkening_submitted_single",
+      "command": "cargo run --quiet --offline --locked --manifest-path /tmp/ida_review_replay/experiments/institutional_dark_age/code/Cargo.toml --example promotion_evidence -- single",
+      "exit_code": 0,
+      "outcome": "JSON equals stored receipt result field",
+      "stdout_sha256": "17a73fa0f8a780bae09749d4763b60e3b7e0cc6a35d281239772a5663a410437"
+    },
+    {
+      "name": "darkening_submitted_multi",
+      "command": "cargo run --quiet --offline --locked --manifest-path /tmp/ida_review_replay/experiments/institutional_dark_age/code/Cargo.toml --example promotion_evidence -- multi",
+      "exit_code": 0,
+      "outcome": "JSON equals stored receipt result field",
+      "stdout_sha256": "aadc3133a4e90ee8238baab356f02fe30d2e7bb6be0b56bd58b8d5ca47255c8e"
+    },
+    {
+      "name": "darkening_protocol",
+      "command": "cargo run --quiet --offline --locked --manifest-path /tmp/ida_review_replay/experiments/institutional_dark_age/code/Cargo.toml --example promotion_evidence -- protocol",
+      "exit_code": 0,
+      "outcome": "AST-07-PREREG-V1 0 100 2",
+      "comparison": "Matches stored stdout; zero collected articles"
+    },
+    {
+      "name": "fresh_current_and_submitted_lean",
+      "command": "python3 -B experiments/institutional_program_review/verify_lean.py --lean /workspace/.toolchains/lean-4.33.0/bin/lean",
+      "exit_code": 0,
+      "record": "lean_verification.json",
+      "record_sha256": "68ba703dd45fd1d683f2f45d2881c5ae8c3940782f4500a7c1829cc867e1d803",
+      "outcome": {
+        "compiled_sources": 24,
+        "canonical_kernel_signatures_and_axiom_reports": 46,
+        "fixtures": 5,
+        "promoted_axiom_reports": 17,
+        "boundary_controls": 6
+      },
+      "note": "Current-source core declarations and two core-only archive dependencies for SourceAudit; not full archive package rebuilds or Lean-Rust refinement."
+    },
+    {
+      "name": "claim_mapping_and_links",
+      "command": "python3 -B experiments/institutional_program_review/verify_claim_links.py",
+      "exit_code": 0,
+      "outcome": {
+        "darkening_ids": 57,
+        "transfer_ids": 110,
+        "local_links_checked": 644,
+        "scope": "Structural coverage and path checks; scientific interpretation is manually reviewed."
+      }
+    }
+  ],
+  "inputs_sha256": {
+    "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
+    "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+    "experiments/institutional_dark_age/lean4/SourceAudit.lean": "f9f1236c8386d33c241ca0507d7620bb3171dd2f8eb7aa778c9155d5641dc91a",
+    "experiments/institutional_dark_age/receipts/promotion/rust_inputs.zip": "a18057f2f4f0a54b8a6fcb227805211d434434ad5b9a8230f1258f42486751f4",
+    "experiments/institutional_dark_age/receipts/promotion/submitted_sources.zip": "964239191a7d3c581b12e6ac28137812fb3fbea60077558c7dc2635c060d2a3f",
+    "experiments/institutional_knowledge_transfer/audit/adversary/js/network.mjs": "57df66c0d269c762bc16dcb6fff11b0bc8d8754764f05e15c3ed0c40800bb11b",
+    "experiments/institutional_knowledge_transfer/audit/adversary/js/replay.mjs": "66731444d2923e4af77d1091b9bd6745af6d2ab0b415bf211cc44133612fcf4d",
+    "experiments/institutional_knowledge_transfer/claims.yaml": "75c82fd35d25ef21d6be327537b559e7a0e25d0259d0a9763aba4b0f921375d0",
+    "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+    "experiments/institutional_knowledge_transfer/python/application_receipts.py": "1d892b81a70813e10e2d1000dda01a22b177b59da13afa6d38ac088663f96563",
+    "experiments/institutional_knowledge_transfer/python/archive_index.py": "b825ab42dae0fac4c1fb41abe083a9f5c21e63529e739859df0063adcacc956b",
+    "experiments/institutional_knowledge_transfer/python/build_graph.py": "0913b294470a77a8384df855a3d93f0619ef6af15855c28706b67d7a5dc36e32",
+    "experiments/institutional_knowledge_transfer/python/check_bound.py": "e921d010e773b13c3b78063fe8164257a14b530a13efb38586b001cd3a28c3b6",
+    "experiments/institutional_knowledge_transfer/python/corpus.py": "ead8737dc493ca2a38545a74189cf845492064bc68c64530bd62002f16a0c83b",
+    "experiments/institutional_knowledge_transfer/python/editions.py": "6674e965f363f7e6595ba61383fc8395ea3a59ecd7241af16d90b21299be62f0",
+    "experiments/institutional_knowledge_transfer/python/encounter_learner.py": "f7dbdbed275b46e3be1c33799520a65a6e558d044525a5727d3995ecc2a80cdd",
+    "experiments/institutional_knowledge_transfer/python/encounter_networks.py": "7c45d3f0cc4a37da21c79250ee9017de2e9a689208730396c626fbf94e568c81",
+    "experiments/institutional_knowledge_transfer/python/encounters.py": "24d702d76086dd354302b14f7261b779fdf335ab0fb769af3042d77723fcba86",
+    "experiments/institutional_knowledge_transfer/python/provenance.py": "49f6b21aee7d13e7a5d044acd21b243634ac49d230ac299af21b3eb49e6ae993",
+    "experiments/institutional_knowledge_transfer/python/render_map.py": "c433ee10dc3f4fcf7c37e64bc2c0fd04265b8aba527cb2642984bab8d1c4b5c3",
+    "experiments/institutional_knowledge_transfer/python/replay_receipts.py": "e04e80a72bc71749dfeb72a8f2704eaa0ff5153f8fd107b6f17dd32dfc90159f",
+    "experiments/institutional_knowledge_transfer/python/theses.py": "a02886f0076e7063db19994825a3d1de7023ec9360417e7898a3384fa094fda6",
+    "experiments/institutional_knowledge_transfer/python/validate.py": "ce50274fbe55261cfabdf6dca44fabb8f4d8ce0129b6504cbe78615dfa6a1f6d",
+    "experiments/institutional_knowledge_transfer/rust/conflict_check.rs": "e6ca0a6c369e0c692e8e67231d5da487176f7249f15cbabec0d231ebf8e94c1f",
+    "experiments/institutional_knowledge_transfer/source_manifest.json": "8cc80621b6098063370d55ffd4d73ad3df4b839c0f09fdad6c5ce9306c631a92",
+    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+    "lean4/CognitiveWarfare/ObserverCompletion.lean": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374"
+  },
+  "historical_standing": "Original receipts and manifests retained. Complete archived Bell/Mathlib/4.35 and every unrelated CW package were not rebuilt. Current-source and submitted-edition checks do not imply Lean-Rust refinement, security or human/institutional empirical validation.",
+  "review_edition_files_sha256": {
+    "experiments/institutional_dark_age/paper.md": "887f56fe5174756c59b9f852687d23534bbf59e61bd0ee73ffd4c74344a8ab21",
+    "experiments/institutional_dark_age/paper_change_log.md": "76827a7aa8874fe1a8bde5c11ee48b3a7be1bd285e086f58bee44efe2f2b156c",
+    "experiments/institutional_dark_age/paper_claim_ledger.md": "f7f69b1697d0cbe497815d5c686312fdd5b331346c083c0a4863f4bd7dcf2e87",
+    "experiments/institutional_knowledge_transfer/README.md": "3e6ddb5baf364597291cf4a1953f0514b45c935d9f1f160f10d526d4dab50378",
+    "experiments/institutional_knowledge_transfer/research_report.md": "a787c358484f0031f2c42b628aee611c6827598f3dd375e13fa512ff24f045c0",
+    "experiments/institutional_knowledge_transfer/paper.md": "5046158fd20ca58ab51386d8e07eeae03d294b99645799536b6ab6b2e7a75e02",
+    "experiments/institutional_knowledge_transfer/paper_claim_ledger.md": "f2f375ae024c9b4a25bdf203448ff7b76fc3c847aab633fadcd19247f4ef7026",
+    "experiments/institutional_program_review/REVIEW.md": "f81bb4134a6312739f6574b878d03974a4918ea1f395297c46bd292f6229474e",
+    "experiments/institutional_program_review/verify_lean.py": "6c1dd06b9a092ef200a9aadfe954c85599e765da0e7757ce1349f4fbfaadd5c6",
+    "experiments/institutional_program_review/verify_claim_links.py": "6a5ff3c126d54d5cfe07cf7eb2bee215d93ebd9dceac567841274798b25b876b"
+  }
+}

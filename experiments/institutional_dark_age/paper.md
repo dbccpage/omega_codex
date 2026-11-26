@@ -2,6 +2,8 @@
 
 The first promotion covers observer completion and conditional transfer of warrant. A result has force on the terms stated for it. The [claim ledger](paper_claim_ledger.md) gives the declaration or evidence for each claim, and the [change log](paper_change_log.md) reconciles prior identifiers.
 
+**Evidence editions.** The repaired institutional machine and solver described below are the submitted sources in [submitted_sources.zip](receipts/promotion/submitted_sources.zip) and [rust_inputs.zip](receipts/promotion/rust_inputs.zip). The checked-in [earlier Lean machine](lean4/InstitutionalCorrectionModel.lean) has different declarations and behavior. The ledger identifies which edition supports each claim; passing a submitted fixture does not establish implementation equivalence with the maintained source.
+
 ## 1. Central Thesis and Evolution of the Question
 
 The core thesis surviving audit and formalization is:
@@ -75,9 +77,9 @@ On the 288-case combinatorial grid (`3 bands × 2 questions × 3 cuts × 2 credi
 
 The wider Rust `ReviewDisposition` enum holds **10** variants after repairing **`IDA-D03`**:
 `NotReviewed`, `Agrees`, `Append`, `WriteDenied`, `BudgetExhausted`, `MissingArchiveRow`, `BrokenCorrespondence`, `AccessDenied`, `Mixed`, `Conflict`.
-Previously, when `ticket_delivered == false`, both Rust (`execute_review_with_root`) and Lean (`runReview`) returned `Agrees` even when the incumbent `[0]` contradicted the true state (`h* = M, q_B`). Both now return `NotReviewed` so unreviewed skipping cannot masquerade as verified agreement (`test_ida_d03_d04_d05_not_reviewed_panel_prereq_and_typed_errors`).
+Previously, when `ticket_delivered == false`, both Rust (`execute_review_with_root`) and Lean (`runReview`) returned `Agrees` even when the incumbent `[0]` contradicted the true state (`h* = M, q_B`). The submitted Rust and Lean versions return `NotReviewed` so unreviewed skipping cannot masquerade as verified agreement (`test_ida_d03_d04_d05_not_reviewed_panel_prereq_and_typed_errors`). The checked-in earlier `runReview` still returns `.agrees` for this input.
 
-At the single mistaken incumbent `[0]` on $(h^* = M, q_B, \text{Cut } 2)$, `hStar_M_cut2_separation_of_statuses` separates `append`, `writeDenied`, `budget`, `missing`, `notReviewed`, `mixed` (Cut 3 `tabPort`), and Cut 3 `bandPort` `append`.
+In the submitted Lean machine, at the single mistaken incumbent `[0]` on $(h^* = M, q_B, \text{Cut } 2)$, `hStar_M_cut2_separation_of_statuses` separates `append`, `writeDenied`, `budget`, `missing`, `notReviewed`, `mixed` (Cut 3 `tabPort`), and Cut 3 `bandPort` `append`.
 
 ## 5. Carried-Evidence Retry, Note Isolation, and Trust Boundary Repair
 
