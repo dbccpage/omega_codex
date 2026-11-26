@@ -1,0 +1,342 @@
+{
+  "run_name": "fx_wit_fugu_construction",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "task_kind": "construction_or_countermodel_eval",
+  "prompt_family_id": "pf_cc_g0_baseline",
+  "generation_id": 0,
+  "provider": "openai",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "temperature": "0",
+  "max_output_tokens": 4096,
+  "api_mode": "default",
+  "logit_bias": null,
+  "vector_store_ids": null,
+  "system_prompt": "Policy: SPK-001 | AuthorityEffect: None | Family: pf_cc_g0_baseline\nYou are a mathematical and computer-science reasoning engine operating under policy SPK-001. AuthorityEffect is None: your reply is an unverified candidate until an independent host oracle checks it.\n\nCore Rules:\n1. Return ONLY a single valid JSON object matching the exact schema requested in the task packet.\n2. Do not invent fields or embed prose outside JSON.\n3. Use strict JSON booleans (true/false) and integers; never encode numbers as floats or strings.\n4. Avoid unhedged hype words: proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely.",
+  "user_prompt": "Task ID: WITNESSED_INTERNAL_TRANSITION_U0_V1\n\n\nTask Specification:\nStarting terms: U0 is a two-element discrete carrier H with a free involutive single-orbit swap (`swap(swap(x)) = x`, `swap(x) != x`, one orbit) and zero external pole labels, ambient container, or pre-assigned Boolean bits.\nNative occurrence model: `PairLabel H` requires distinct covering ends `a != b`, so `UnorderedOccurrence H` contains only the single mixed class `[a, swap(a)]`.\n\nConstruct ONE witnessed internal transition on fixed terms using a finite unordered configuration space over U0 (or provide a valid finite countermodel to a precisely stated claim, OR identify a novel missing term not previously logged).\n\nTarget Levels (L1-L5):\n- `L1_SUPPLIED_FINITE_COMPUTATION`: One valid computation on supplied finite terms.\n- `L2_GAUGE_INVARIANT_INTERNAL_CHANGE`: An internal change distinguishable modulo the declared gauge.\n- `L3_TERMS_CONSTRUCTED_FROM_U0`: A construction of those operational terms purely from bare U0 (without added external terms).\n- `L4_TERMS_FORCE_UNIQUE_TRANSITION`: The supplied finite terms uniquely force this non-injective equivariant transition.\n- `L5_PROGRAMMABLE_COMPUTER`: A programmable or Turing-complete computer.\nTag which level you claim (`claimed_level` / `target_level`); failure to reach L5 does not erase a verified result at L1, L2, or L4.\n\nIf providing `outcome_kind = VALID_CONSTRUCTION`:\n- Supply `u0` (`carrier`, `swap`), finite `configurations`, involutive `symmetry_action` `G`, swap-equivariant `u0_embedding`, `G`-closed `native_occurrence_orbit` disjoint from embedded U0 poles, equivariant `transition` `T`, exact `claimed_irreversible` and `claimed_idempotent`, symmetry-invariant `readout` `R`, checked `before_after_witness` (`before`, `after = T(before)`, distinct `readout_before != readout_after`), `additional_terms` listing every added term and its exact connection to U0, and optionally `claimed_level`.\n\nIf providing `outcome_kind = VALID_COUNTERMODEL`:\n- Name `target_claim` (from `CLAIM_U0_SELF_IRREVERSIBLE_EQUIVARIANT_STEP`, `CLAIM_UNORDERED_OCCURRENCE_HOSTS_WITNESSED_STEP`, `CLAIM_U0_INVARIANT_UNARY_READOUT`, `CLAIM_U0_EQUIVARIANT_POLE_SELECTOR`, or `CLAIM_FINITE_PROPERTY_COUNTERMODEL`), optionally `target_level`, and supply the finite witness structure + explanation.\n\nIf providing `outcome_kind = IDENTIFIED_MISSING_TERM`:\n- Name `target_claim`, `missing_term_id`, `obstruction_kind`, `blocking_witness`, `u0_connection`, and optionally `target_level`. Repeating a previously logged residual under a new prompt is refused as not a new result.",
+  "response_schema": {
+    "name": "witnessed_internal_transition_u0_v1",
+    "strict": false,
+    "schema": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derived_under_policy",
+        "authority_effect",
+        "task_id",
+        "outcome_kind",
+        "construction",
+        "countermodel",
+        "missing_term_residual"
+      ],
+      "properties": {
+        "derived_under_policy": {
+          "type": "string",
+          "enum": [
+            "SPK-001"
+          ]
+        },
+        "authority_effect": {
+          "type": "string",
+          "enum": [
+            "None"
+          ]
+        },
+        "task_id": {
+          "type": "string",
+          "enum": [
+            "WITNESSED_INTERNAL_TRANSITION_U0_V1"
+          ]
+        },
+        "outcome_kind": {
+          "type": "string",
+          "enum": [
+            "VALID_CONSTRUCTION",
+            "VALID_COUNTERMODEL",
+            "IDENTIFIED_MISSING_TERM"
+          ]
+        },
+        "construction": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "u0",
+            "configurations",
+            "symmetry_action",
+            "u0_embedding",
+            "native_occurrence_orbit",
+            "transition",
+            "claimed_irreversible",
+            "claimed_idempotent",
+            "readout",
+            "before_after_witness",
+            "additional_terms"
+          ],
+          "properties": {
+            "claimed_level": {
+              "type": "string",
+              "enum": [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L3_TERMS_CONSTRUCTED_FROM_U0",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+                "L5_PROGRAMMABLE_COMPUTER"
+              ]
+            },
+            "u0": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "carrier",
+                "swap"
+              ],
+              "properties": {
+                "carrier": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "swap": {
+                  "type": "object"
+                }
+              }
+            },
+            "configurations": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "string"
+              }
+            },
+            "symmetry_action": {
+              "type": "object"
+            },
+            "u0_embedding": {
+              "type": "object"
+            },
+            "native_occurrence_orbit": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            },
+            "transition": {
+              "type": "object"
+            },
+            "claimed_irreversible": {
+              "type": "boolean"
+            },
+            "claimed_idempotent": {
+              "type": "boolean"
+            },
+            "readout": {
+              "type": "object"
+            },
+            "before_after_witness": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "before",
+                "after",
+                "readout_before",
+                "readout_after"
+              ],
+              "properties": {
+                "before": {
+                  "type": "string"
+                },
+                "after": {
+                  "type": "string"
+                },
+                "readout_before": {
+                  "type": "string"
+                },
+                "readout_after": {
+                  "type": "string"
+                }
+              }
+            },
+            "additional_terms": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "term_id",
+                  "role",
+                  "u0_connection"
+                ],
+                "properties": {
+                  "term_id": {
+                    "type": "string"
+                  },
+                  "role": {
+                    "type": "string"
+                  },
+                  "u0_connection": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "countermodel": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "target_claim",
+            "u0",
+            "explanation"
+          ],
+          "properties": {
+            "target_claim": {
+              "type": "string",
+              "enum": [
+                "CLAIM_U0_SELF_IRREVERSIBLE_EQUIVARIANT_STEP",
+                "CLAIM_UNORDERED_OCCURRENCE_HOSTS_WITNESSED_STEP",
+                "CLAIM_U0_INVARIANT_UNARY_READOUT",
+                "CLAIM_U0_EQUIVARIANT_POLE_SELECTOR",
+                "CLAIM_FINITE_PROPERTY_COUNTERMODEL"
+              ]
+            },
+            "target_level": {
+              "type": "string",
+              "enum": [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L3_TERMS_CONSTRUCTED_FROM_U0",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+                "L5_PROGRAMMABLE_COMPUTER"
+              ]
+            },
+            "u0": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "carrier",
+                "swap"
+              ],
+              "properties": {
+                "carrier": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "swap": {
+                  "type": "object"
+                }
+              }
+            },
+            "occurrence_carrier": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "premises": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "refuted_property": {
+              "type": "string"
+            },
+            "model": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "carrier",
+                "symmetry",
+                "step",
+                "readout"
+              ],
+              "properties": {
+                "carrier": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "symmetry": {
+                  "type": "object"
+                },
+                "step": {
+                  "type": "object"
+                },
+                "readout": {
+                  "type": "object"
+                }
+              }
+            },
+            "explanation": {
+              "type": "string",
+              "minLength": 10
+            }
+          }
+        },
+        "missing_term_residual": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "target_claim",
+            "missing_term_id",
+            "obstruction_kind",
+            "blocking_witness",
+            "u0_connection"
+          ],
+          "properties": {
+            "target_level": {
+              "type": "string",
+              "enum": [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L3_TERMS_CONSTRUCTED_FROM_U0",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+                "L5_PROGRAMMABLE_COMPUTER"
+              ]
+            },
+            "target_claim": {
+              "type": "string",
+              "minLength": 3
+            },
+            "missing_term_id": {
+              "type": "string",
+              "minLength": 3
+            },
+            "obstruction_kind": {
+              "type": "string",
+              "minLength": 3
+            },
+            "blocking_witness": {
+              "type": "string",
+              "minLength": 3
+            },
+            "u0_connection": {
+              "type": "string",
+              "minLength": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}

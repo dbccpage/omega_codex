@@ -1,0 +1,78 @@
+{
+  "derived_under_policy": "SPK-001",
+  "authority_effect": "None",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "outcome_kind": "VALID_CONSTRUCTION",
+  "construction": {
+    "u0": {
+      "carrier": [
+        "a",
+        "b"
+      ],
+      "swap": {
+        "a": "b",
+        "b": "a"
+      }
+    },
+    "configurations": [
+      "aa",
+      "bb",
+      "mu"
+    ],
+    "symmetry_action": {
+      "aa": "bb",
+      "bb": "aa",
+      "mu": "mu"
+    },
+    "u0_embedding": {
+      "a": "aa",
+      "b": "bb"
+    },
+    "native_occurrence_orbit": [
+      "mu"
+    ],
+    "transition": {
+      "aa": "mu",
+      "bb": "mu",
+      "mu": "mu"
+    },
+    "claimed_irreversible": true,
+    "claimed_idempotent": true,
+    "readout": {
+      "aa": "equal",
+      "bb": "equal",
+      "mu": "different"
+    },
+    "before_after_witness": {
+      "before": "aa",
+      "after": "mu",
+      "readout_before": "equal",
+      "readout_after": "different"
+    },
+    "additional_terms": [
+      {
+        "term_id": "TERM_UNORDERED_PAIR_WITH_REPETITION",
+        "role": "Adjoins diagonal configurations aa=[a,a] and bb=[b,b] omitted by native PairLabel.",
+        "u0_connection": "Quotient of H*H by swap relation; embeds U0 diagonally and UnorderedOccurrence onto mu."
+      },
+      {
+        "term_id": "TERM_DECIDABLE_EQUALITY_ON_H",
+        "role": "Supplies total equality test distinguishing equal vs different.",
+        "u0_connection": "Equivalent by data_readout_iff_decidableEq to computable RelState readout."
+      },
+      {
+        "term_id": "TERM_DIRECTED_NONINJECTIVE_STEP",
+        "role": "Admits irreversible step T([x,y])=[x,swap(x)] without pole selection.",
+        "u0_connection": "Defined purely from u0.swap and equivariant under inherited exchange action."
+      },
+      {
+        "term_id": "TERM_EQUAL_INITIAL_CONDITION",
+        "role": "Initializes state in exchange-invariant equal class {aa,bb} before update.",
+        "u0_connection": "Exchanged internally by swap while preserving equal readout before transition."
+      }
+    ],
+    "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+  },
+  "countermodel": null,
+  "missing_term_residual": null
+}

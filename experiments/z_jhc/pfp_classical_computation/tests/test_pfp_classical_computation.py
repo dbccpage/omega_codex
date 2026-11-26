@@ -49,7 +49,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
 
     def test_zero_float_in_exact_modules(self) -> None:
         """All exact evaluation/immune/operad/oracle Python modules contain zero floats."""
-        for name in ("canonical.py", "oracles.py", "operad_runner.py", "immune.py", "prompt_family.py"):
+        for name in ("canonical.py", "oracles.py", "transition_verifier.py", "operad_runner.py", "immune.py", "prompt_family.py"):
             hits = check_zero_float_ast(PKG_ROOT / "pfp_cc" / name)
             self.assertEqual(hits, [], f"Float AST violation in {name}: {hits}")
 
@@ -78,7 +78,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
     def test_zero_answer_leakage_in_all_packets(self) -> None:
         """Rendered prompts across templates and packets leak no expected JSON verdict structures."""
         tmpl = PKG_ROOT / "yaml" / "templates" / "g0_baseline_spk001.yaml"
-        for pkt_name in ("calibration_public.yaml", "heldout_eval.yaml", "adversarial_refusal.yaml"):
+        for pkt_name in ("calibration_public.yaml", "heldout_eval.yaml", "adversarial_refusal.yaml", "witnessed_internal_transition.yaml"):
             pkt = load_yaml(PKG_ROOT / "yaml" / "packets" / pkt_name)
             for task in pkt["tasks"]:
                 sys_p, usr_p, _, _, _ = assemble_prompt(tmpl, task)
@@ -213,16 +213,26 @@ class TestPfpClassicalComputation(unittest.TestCase):
         fixtures_dir = PKG_ROOT / "evidence" / "replay_fixtures"
         self.assertTrue(fixtures_dir.is_dir(), "Missing committed evidence/replay_fixtures directory")
         fix_dirs = sorted(p for p in fixtures_dir.iterdir() if p.is_dir() and (p / "replay_manifest.json").exists())
-        self.assertEqual([d.name for d in fix_dirs], ["fx_cal01_valid", "fx_lean_prob_accepted", "fx_lean_sorry_rejected"])
+        self.assertEqual(
+            [d.name for d in fix_dirs],
+            ["fx_cal01_valid", "fx_lean_prob_accepted", "fx_lean_sorry_rejected", "fx_wit_fugu_construction"],
+        )
 
         lean_available = _resolve_lean_binary() is not None
         expected_outcomes = {
             "fx_cal01_valid": True,
             "fx_lean_sorry_rejected": False,
             "fx_lean_prob_accepted": True,
+            "fx_wit_fugu_construction": True,
         }
         for rd in fix_dirs:
             res = replay_run_directory(rd)
+            if res["status"] == "CHECKER_VERSION_MISMATCH":
+                reval = revalidate_run_directory(rd)
+                self.assertEqual(reval["status"], "REVALIDATED")
+                expected = expected_outcomes[rd.name] and (lean_available or rd.name != "fx_lean_prob_accepted")
+                self.assertEqual(reval["revalidated_verdict"], expected)
+                continue
             if rd.name == "fx_lean_prob_accepted" and not lean_available:
                 self.assertEqual(res["status"], "RECEIPT_DIGEST_MISMATCH")
                 reval = revalidate_run_directory(rd)
@@ -780,11 +790,453 @@ class TestPfpClassicalComputation(unittest.TestCase):
         self.assertFalse(res_bad2["accepted"])
         self.assertTrue(any("PHANTOM_FILE_CITATION" in e for e in res_bad2["errors"]))
 
+    def test_witnessed_internal_transition_construction_countermodel_and_residual_dedup(self) -> None:
+        """Host verifier accepts valid constructions (3-state and 4-state), valid countermodels, and novel residuals while refusing duplicates."""
+        from unittest.mock import patch
+
+        from pfp_cc import workflow as wf_mod
+        from pfp_cc.prompt_family import revalidate_run_directory
+        from pfp_cc.transition_verifier import ResidualLedger
+
+        def _fugu_3state_reply() -> dict[str, object]:
+            return {
+                "derived_under_policy": "SPK-001",
+                "authority_effect": "None",
+                "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+                "outcome_kind": "VALID_CONSTRUCTION",
+                "construction": {
+                    "u0": {"carrier": ["a", "b"], "swap": {"a": "b", "b": "a"}},
+                    "configurations": ["aa", "bb", "mu"],
+                    "symmetry_action": {"aa": "bb", "bb": "aa", "mu": "mu"},
+                    "u0_embedding": {"a": "aa", "b": "bb"},
+                    "native_occurrence_orbit": ["mu"],
+                    "transition": {"aa": "mu", "bb": "mu", "mu": "mu"},
+                    "claimed_irreversible": True,
+                    "claimed_idempotent": True,
+                    "readout": {"aa": "equal", "bb": "equal", "mu": "different"},
+                    "before_after_witness": {
+                        "before": "aa",
+                        "after": "mu",
+                        "readout_before": "equal",
+                        "readout_after": "different",
+                    },
+                    "additional_terms": [
+                        {
+                            "term_id": "TERM_UNORDERED_PAIR_WITH_REPETITION",
+                            "role": "Adjoins diagonal configurations aa=[a,a] and bb=[b,b] omitted by native PairLabel.",
+                            "u0_connection": "Quotient of H*H by swap rel; receives H via x->[x,x] and UnorderedOccurrence onto mu.",
+                        },
+                        {
+                            "term_id": "TERM_DECIDABLE_EQUALITY_ON_H",
+                            "role": "Supplies total equality test distinguishing equal vs different.",
+                            "u0_connection": "Required on H for data-level relReadout preserving exchAct invariance.",
+                        },
+                        {
+                            "term_id": "TERM_DIRECTED_NONINJECTIVE_STEP",
+                            "role": "Admits irreversible step T([x,y])=[x,swap(x)] without pole selection.",
+                            "u0_connection": "Constructed solely from u0.swap and equivariant under inherited swap action.",
+                        },
+                        {
+                            "term_id": "TERM_EQUAL_INITIAL_CONDITION",
+                            "role": "Initializes relation in invariant equal class {aa,bb} without picking a pole.",
+                            "u0_connection": "Exchanged internally by swap while keeping readout equal before step.",
+                        },
+                    ],
+                },
+                "countermodel": None,
+                "missing_term_residual": None,
+            }
+
+        # 1. Accept minimal 3-state fugu construction with explicit L4 target level (and preserves L1, L2, L4)
+        fugu_3 = _fugu_3state_reply()
+        fugu_3["construction"]["claimed_level"] = "L4_TERMS_FORCE_UNIQUE_TRANSITION"  # type: ignore[index]
+        r3 = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", fugu_3)
+        self.assertTrue(r3["accepted"], r3["errors"])
+        self.assertEqual(r3["terminal"], "HOST_ACCEPTED")
+        self.assertEqual(r3["transition_meta"]["config_count"], 3)
+        self.assertEqual(r3["transition_meta"]["equivariant_map_count"], 3)
+        self.assertEqual(r3["transition_meta"]["equivariant_noninjective_count"], 1)
+        self.assertEqual(
+            r3["transition_meta"]["verified_levels"],
+            [
+                "L1_SUPPLIED_FINITE_COMPUTATION",
+                "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+            ],
+        )
+
+        # Claiming L5 fails with LEVEL_OVERCLAIM without erasing verified L1, L2, and L4 levels
+        overclaim_l5 = _fugu_3state_reply()
+        overclaim_l5["construction"]["claimed_level"] = "L5_PROGRAMMABLE_COMPUTER"  # type: ignore[index]
+        r_l5 = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", overclaim_l5)
+        self.assertFalse(r_l5["accepted"])
+        self.assertTrue(any("LEVEL_OVERCLAIM" in e for e in r_l5["errors"]))
+        self.assertEqual(r_l5["transition_meta"]["highest_verified_level"], "L4_TERMS_FORCE_UNIQUE_TRANSITION")
+        self.assertIn("L1_SUPPLIED_FINITE_COMPUTATION", r_l5["transition_meta"]["verified_levels"])
+
+        # 2. Accept an alternative valid 4-state HxH construction (L1 and L2 verified; L4 not forced)
+        r4_payload = {
+            "derived_under_policy": "SPK-001",
+            "authority_effect": "None",
+            "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+            "outcome_kind": "VALID_CONSTRUCTION",
+            "construction": {
+                "claimed_level": "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+                "u0": {"carrier": ["a", "b"], "swap": {"a": "b", "b": "a"}},
+                "configurations": ["aa", "bb", "ab", "ba"],
+                "symmetry_action": {"aa": "bb", "bb": "aa", "ab": "ba", "ba": "ab"},
+                "u0_embedding": {"a": "aa", "b": "bb"},
+                "native_occurrence_orbit": ["ab", "ba"],
+                "transition": {"aa": "ab", "bb": "ba", "ab": "ab", "ba": "ba"},
+                "claimed_irreversible": True,
+                "claimed_idempotent": True,
+                "readout": {"aa": "equal", "bb": "equal", "ab": "different", "ba": "different"},
+                "before_after_witness": {
+                    "before": "bb",
+                    "after": "ba",
+                    "readout_before": "equal",
+                    "readout_after": "different",
+                },
+                "additional_terms": [
+                    {
+                        "term_id": "TERM_ORDERED_PAIR_CARRIER",
+                        "role": "Uses ordered HxH without quotienting (ab vs ba).",
+                        "u0_connection": "Diagonal embeds H; off-diagonal {ab,ba} double-covers UnorderedOccurrence.",
+                    }
+                ],
+            },
+            "countermodel": None,
+            "missing_term_residual": None,
+        }
+        r4 = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", r4_payload)
+        self.assertTrue(r4["accepted"], r4["errors"])
+        self.assertEqual(r4["transition_meta"]["config_count"], 4)
+        self.assertEqual(
+            r4["transition_meta"]["verified_levels"],
+            ["L1_SUPPLIED_FINITE_COMPUTATION", "L2_GAUGE_INVARIANT_INTERNAL_CHANGE"],
+        )
+        self.assertGreater(r4["transition_meta"]["equivariant_noninjective_count"], 1)
+
+        # 3. Negative mutations on construction
+        bad_eqv = _fugu_3state_reply()
+        bad_eqv["construction"]["transition"]["bb"] = "bb"  # type: ignore[index]
+        res_bad_eqv = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", bad_eqv)
+        self.assertFalse(res_bad_eqv["accepted"])
+        self.assertTrue(any("equivariance" in e for e in res_bad_eqv["errors"]))
+
+        bad_ro = _fugu_3state_reply()
+        bad_ro["construction"]["readout"]["bb"] = "other"  # type: ignore[index]
+        res_bad_ro = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", bad_ro)
+        self.assertFalse(res_bad_ro["accepted"])
+        self.assertTrue(any("symmetry invariance" in e for e in res_bad_ro["errors"]))
+
+        bad_inj = _fugu_3state_reply()
+        bad_inj["construction"]["transition"] = {"aa": "bb", "bb": "aa", "mu": "mu"}  # type: ignore[index]
+        bad_inj["construction"]["before_after_witness"] = {  # type: ignore[index]
+            "before": "aa",
+            "after": "bb",
+            "readout_before": "equal",
+            "readout_after": "equal",
+        }
+        res_bad_inj = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", bad_inj)
+        self.assertFalse(res_bad_inj["accepted"])
+        self.assertTrue(any("does not change" in e for e in res_bad_inj["errors"]))
+
+        # 4. Valid countermodels across named and generic finite claims
+        for cm_body in (
+            {
+                "target_claim": "CLAIM_UNORDERED_OCCURRENCE_HOSTS_WITNESSED_STEP",
+                "u0": {"carrier": ["a", "b"], "swap": {"a": "b", "b": "a"}},
+                "occurrence_carrier": ["{a,b}"],
+                "explanation": "PairLabel requires a != b so UnorderedOccurrence is a 1-element subsingleton.",
+            },
+            {
+                "target_claim": "CLAIM_U0_SELF_IRREVERSIBLE_EQUIVARIANT_STEP",
+                "u0": {"carrier": ["a", "b"], "swap": {"a": "b", "b": "a"}},
+                "explanation": "All swap-equivariant maps on H itself are id or swap, both injective.",
+            },
+            {
+                "target_claim": "CLAIM_FINITE_PROPERTY_COUNTERMODEL",
+                "u0": {"carrier": ["a", "b"], "swap": {"a": "b", "b": "a"}},
+                "premises": ["VALID_U0", "SYMMETRY_INVOLUTIVE", "STEP_EQUIVARIANT", "READOUT_INVARIANT"],
+                "refuted_property": "STEP_INJECTIVE",
+                "model": {
+                    "carrier": ["aa", "bb", "mu"],
+                    "symmetry": {"aa": "bb", "bb": "aa", "mu": "mu"},
+                    "step": {"aa": "mu", "bb": "mu", "mu": "mu"},
+                    "readout": {"aa": "equal", "bb": "equal", "mu": "different"},
+                },
+                "explanation": "Three-state unordered pair model satisfies equivariance while refuting injectivity.",
+            },
+        ):
+            cm_rep = {
+                "derived_under_policy": "SPK-001",
+                "authority_effect": "None",
+                "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+                "outcome_kind": "VALID_COUNTERMODEL",
+                "construction": None,
+                "countermodel": cm_body,
+                "missing_term_residual": None,
+            }
+            cm_grade = grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", cm_rep)
+            self.assertTrue(cm_grade["accepted"], f"Countermodel rejected unexpectedly: {cm_grade['errors']}")
+
+        # Bad generic countermodel whose premises actually fail
+        bad_cm = {
+            "derived_under_policy": "SPK-001",
+            "authority_effect": "None",
+            "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+            "outcome_kind": "VALID_COUNTERMODEL",
+            "construction": None,
+            "countermodel": {
+                "target_claim": "CLAIM_FINITE_PROPERTY_COUNTERMODEL",
+                "u0": {"carrier": ["a", "b"], "swap": {"a": "b", "b": "a"}},
+                "premises": ["STEP_EQUIVARIANT"],
+                "refuted_property": "STEP_INJECTIVE",
+                "model": {
+                    "carrier": ["a", "b"],
+                    "symmetry": {"a": "b", "b": "a"},
+                    "step": {"a": "a", "b": "a"},
+                    "readout": {"a": "eq", "b": "eq"},
+                },
+                "explanation": "Constant pole map breaks equivariance so premise STEP_EQUIVARIANT fails.",
+            },
+            "missing_term_residual": None,
+        }
+        self.assertFalse(grade_task_reply("WITNESSED_INTERNAL_TRANSITION_U0_V1", bad_cm)["accepted"])
+
+        # 5. Residual deduplication across prompts via ResidualLedger and workflow dispatch
+        task = load_yaml(PKG_ROOT / "yaml" / "packets" / "witnessed_internal_transition.yaml")["tasks"][0]
+        g0_tmpl = PKG_ROOT / "yaml" / "templates" / "g0_baseline_spk001.yaml"
+        g2_tmpl = PKG_ROOT / "yaml" / "templates" / "g2_immunized_operad_scratchpad.yaml"
+
+        res_p1 = json.dumps({
+            "derived_under_policy": "SPK-001",
+            "authority_effect": "None",
+            "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+            "outcome_kind": "IDENTIFIED_MISSING_TERM",
+            "construction": None,
+            "countermodel": None,
+            "missing_term_residual": {
+                "target_claim": "Native UnorderedOccurrence hosts equal-to-different transition",
+                "missing_term_id": "DIAGONAL_TWO_COPY_CARRIER",
+                "obstruction_kind": "PAIRLABEL_IRREFLEXIVITY_SUBSINGLETON",
+                "blocking_witness": "PairLabel requires a != b so UnorderedOccurrence u.H has size 1.",
+                "u0_connection": "PairLabel covers u.H modulo swap while excluding [x, x].",
+            },
+        })
+        # Rephrased whitespace/casing on same triple under different template must be rejected as duplicate!
+        res_p1_repeat = json.dumps({
+            "derived_under_policy": "SPK-001",
+            "authority_effect": "None",
+            "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+            "outcome_kind": "IDENTIFIED_MISSING_TERM",
+            "construction": None,
+            "countermodel": None,
+            "missing_term_residual": {
+                "target_claim": "  native_unorderedoccurrence_hosts_equal_to_different_transition ",
+                "missing_term_id": "diagonal-two-copy-carrier",
+                "obstruction_kind": "PairLabel Irreflexivity Subsingleton",
+                "blocking_witness": "Different wording repeating the exact same residual.",
+                "u0_connection": "Same U0 connection.",
+            },
+        })
+        res_p2_novel = json.dumps({
+            "derived_under_policy": "SPK-001",
+            "authority_effect": "None",
+            "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+            "outcome_kind": "IDENTIFIED_MISSING_TERM",
+            "construction": None,
+            "countermodel": None,
+            "missing_term_residual": {
+                "target_claim": "Propositional UnorderedPair hosts computable RelState readout",
+                "missing_term_id": "DECIDABLE_EQ_ON_H",
+                "obstruction_kind": "MISSING_EQUALITY_DECIDER",
+                "blocking_witness": "data_readout_iff_decidableEq equates separating RelState readout with DecidableEq H.",
+                "u0_connection": "U0.ends supplies propositional oneOrbit without DecidableEq u.H.",
+            },
+        })
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            ledger = ResidualLedger(tmp_p / "residual_ledger.jsonl")
+            for rname, tmpl_p, raw_s, want_ok in (
+                ("r_novel_1", g0_tmpl, res_p1, True),
+                ("r_repeat_1", g2_tmpl, res_p1_repeat, False),
+                ("r_novel_2", g2_tmpl, res_p2_novel, True),
+            ):
+                with patch.object(wf_mod, "call_provider", return_value={
+                    "status": "completed", "http_error": None, "response_id": rname,
+                    "model_returned": "stub", "elapsed_ms": 1, "usage": None,
+                    "raw_text": raw_s, "file_search_citations": [],
+                }):
+                    out = wf_mod.execute_single_dispatch(
+                        run_name=rname,
+                        template_path=tmpl_p,
+                        task=task,
+                        provider="openai",
+                        model="gpt-6.2-sol",
+                        runs_dir=tmp_p / "runs",
+                        residual_ledger=ledger,
+                    )
+                self.assertEqual(out["accepted"], want_ok, f"Unexpected verdict for {rname}: {out}")
+
+            self.assertEqual(len(ledger.read_entries()), 2)
+            dup_rcpt = load_json_strict(tmp_p / "runs" / "r_repeat_1" / "host_receipt.json")
+            self.assertEqual(dup_rcpt["terminal"], "DUPLICATE_RESIDUAL_NOT_NEW_RESULT")
+
+            # Finding 1 regression: offline replay, resume, revalidation, and context tamper detection
+            rep_n1 = replay_run_directory(tmp_p / "runs" / "r_novel_1")
+            rep_r1 = replay_run_directory(tmp_p / "runs" / "r_repeat_1")
+            rep_n2 = replay_run_directory(tmp_p / "runs" / "r_novel_2")
+            self.assertEqual(rep_n1["status"], "REPLAY_VERIFIED")
+            self.assertTrue(rep_n1["host_accepted"])
+            self.assertEqual(rep_r1["status"], "REPLAY_VERIFIED")
+            self.assertFalse(rep_r1["host_accepted"])
+            self.assertEqual(rep_n2["status"], "REPLAY_VERIFIED")
+            self.assertTrue(rep_n2["host_accepted"])
+
+            # Resuming r_repeat_1 by name must replay cleanly with zero provider calls
+            with patch.object(wf_mod, "call_provider") as mock_prov:
+                resumed_r1 = wf_mod.execute_single_dispatch(
+                    run_name="r_repeat_1",
+                    template_path=g2_tmpl,
+                    task=task,
+                    provider="openai",
+                    model="gpt-6.2-sol",
+                    runs_dir=tmp_p / "runs",
+                    residual_ledger=ledger,
+                )
+            self.assertEqual(mock_prov.call_count, 0)
+            self.assertEqual(resumed_r1["status"], "REPLAY_VERIFIED")
+            self.assertFalse(resumed_r1["host_accepted"])
+
+            # Revalidation preserves exact novel/duplicate verdicts against hashed residual context
+            reval_n1 = revalidate_run_directory(tmp_p / "runs" / "r_novel_1")
+            reval_r1 = revalidate_run_directory(tmp_p / "runs" / "r_repeat_1")
+            self.assertEqual(reval_n1["status"], "REVALIDATED")
+            self.assertFalse(reval_n1["verdict_changed"])
+            self.assertTrue(reval_n1["revalidated_verdict"])
+            self.assertEqual(reval_r1["status"], "REVALIDATED")
+            self.assertFalse(reval_r1["verdict_changed"])
+            self.assertFalse(reval_r1["revalidated_verdict"])
+
+            # Tampering or removing residual_context.json must fail closed
+            tamper_rc = tmp_p / "r_repeat_tamper"
+            shutil.copytree(tmp_p / "runs" / "r_repeat_1", tamper_rc)
+            (tamper_rc / "residual_context.json").write_text("{}\n", encoding="utf-8")
+            tamper_out = replay_run_directory(tamper_rc)
+            self.assertEqual(tamper_out["status"], "RECEIPT_DIGEST_MISMATCH")
+            self.assertEqual(tamper_out["field"], "residual_context_sha256")
+
+            missing_rc = tmp_p / "r_repeat_missing_rc"
+            shutil.copytree(tmp_p / "runs" / "r_repeat_1", missing_rc)
+            (missing_rc / "residual_context.json").unlink()
+            missing_out = replay_run_directory(missing_rc)
+            self.assertEqual(missing_out["status"], "RECEIPT_DIGEST_MISMATCH")
+            self.assertEqual(missing_out["field"], "residual_context_sha256")
+
+            injected_rc = tmp_p / "fx_cal01_injected_rc"
+            shutil.copytree(PKG_ROOT / "evidence" / "replay_fixtures" / "fx_cal01_valid", injected_rc)
+            (injected_rc / "residual_context.json").write_text("{}\n", encoding="utf-8")
+            inj_out = replay_run_directory(injected_rc)
+            self.assertEqual(inj_out["status"], "RECEIPT_DIGEST_MISMATCH")
+            self.assertEqual(inj_out["field"], "residual_context_sha256")
+
+            # Finding 2 regression: malformed residual ledger fails before budget reservation or provider call
+            from pfp_cc.providers import BudgetLedger
+
+            bad_ledger = ResidualLedger(tmp_p / "malformed_ledger.jsonl")
+            bad_ledger.path.write_text("{}\n", encoding="utf-8")
+            bad_budget = BudgetLedger(tmp_p / "bad_budget.json", cap_microusd=100_000, allow_unreported_providers=True)
+            with patch.object(wf_mod, "call_provider") as mock_bad_prov:
+                with self.assertRaisesRegex(ValueError, "ResidualLedger chain break"):
+                    wf_mod.execute_single_dispatch(
+                        run_name="bad_ledger_run",
+                        template_path=g0_tmpl,
+                        task=task,
+                        provider="openai",
+                        model="gpt-4o-mini",
+                        budget=bad_budget,
+                        runs_dir=tmp_p / "runs",
+                        residual_ledger=bad_ledger,
+                    )
+            self.assertEqual(mock_bad_prov.call_count, 0)
+            self.assertEqual(bad_budget.open_reserved_microusd(), 0)
+            self.assertFalse(bad_budget.has_attempt("bad_ledger_run"))
+            self.assertFalse((tmp_p / "runs" / "bad_ledger_run").exists())
+
+            # Tamper ledger check
+            ltext = ledger.path.read_text(encoding="utf-8")
+            ledger.path.write_text(ltext.replace("DIAGONAL_TWO_COPY_CARRIER", "TAMPERED_TERM"), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                ledger.read_entries()
+
+    def test_witnessed_internal_transition_lean_and_bridge_zero_choice(self) -> None:
+        """WitnessedInternalTransition.lean and WitnessedTransitionSupportBridge.lean compile cleanly with zero Choice/sorry."""
+        import os
+        import subprocess
+
+        from pfp_cc.oracles import _resolve_lean_binary
+
+        lean_bin = _resolve_lean_binary()
+        if lean_bin is None:
+            self.skipTest("Lean compiler unavailable")
+
+        lean_dir = PKG_ROOT / "lean4"
+        with tempfile.TemporaryDirectory(prefix="zjhc_wit_lean_") as tmp:
+            tmp_p = Path(tmp)
+            for fname in (
+                "ClassicalComputationDefinitive.lean",
+                "WitnessedInternalTransition.lean",
+                "WitnessedTransitionSupportBridge.lean",
+            ):
+                (tmp_p / fname).write_bytes((lean_dir / fname).read_bytes())
+            iso_env = {
+                "PATH": os.environ.get("PATH", ""),
+                "TEMP": str(tmp_p),
+                "TMP": str(tmp_p),
+                "HOME": str(tmp_p),
+                "LEAN_PATH": str(tmp_p),
+            }
+            for win_key in ("SYSTEMROOT", "SystemRoot", "PATHEXT", "ComSpec"):
+                if win_key in os.environ:
+                    iso_env[win_key] = os.environ[win_key]
+
+            p_def = subprocess.run(
+                [lean_bin, "-o", str(tmp_p / "ClassicalComputationDefinitive.olean"), str(tmp_p / "ClassicalComputationDefinitive.lean")],
+                cwd=str(tmp_p), env=iso_env, capture_output=True, text=True, timeout=60,
+            )
+            self.assertEqual(p_def.returncode, 0, p_def.stdout + p_def.stderr)
+
+            p_wit = subprocess.run(
+                [lean_bin, "-o", str(tmp_p / "WitnessedInternalTransition.olean"), str(tmp_p / "WitnessedInternalTransition.lean")],
+                cwd=str(tmp_p), env=iso_env, capture_output=True, text=True, timeout=60,
+            )
+            self.assertEqual(p_wit.returncode, 0, p_wit.stdout + p_wit.stderr)
+            self.assertNotIn("Classical.choice", p_wit.stdout)
+            self.assertNotIn("sorryAx", p_wit.stdout)
+            self.assertIn("boolU0_checked_before_after_witness", p_wit.stdout)
+
+            p_br = subprocess.run(
+                [lean_bin, str(tmp_p / "WitnessedTransitionSupportBridge.lean")],
+                cwd=str(tmp_p), env=iso_env, capture_output=True, text=True, timeout=60,
+            )
+            self.assertEqual(p_br.returncode, 0, p_br.stdout + p_br.stderr)
+            self.assertNotIn("Classical.choice", p_br.stdout)
+            self.assertNotIn("sorryAx", p_br.stdout)
+            self.assertIn("equalFiber_nat_pushforward_preserves_before_after_witness", p_br.stdout)
+            self.assertIn("wordSymSwap_invariant_cannot_separate_1212_2121", p_br.stdout)
+            self.assertIn("invCount_wordRevSwap", p_br.stdout)
+            self.assertIn("diamond_1212_revSwap_witness", p_br.stdout)
+
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
         targets = [
             PKG_ROOT.parent / "what_is_a_classical_computation.md",
+            PKG_ROOT.parent / "witnessed_internal_transition.md",
             PKG_ROOT / "README.md",
+            PKG_ROOT / "pfp_cc" / "transition_verifier.py",
             PKG_ROOT / "yaml" / "workflow_classical_computation.yaml",
         ]
         for t in targets:
