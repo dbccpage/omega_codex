@@ -1128,6 +1128,46 @@ class TestPfpClassicalComputation(unittest.TestCase):
                 self.assertEqual(rc_mod.main(["--campaign-id", "blocked", "--wave1"]), 1)
                 self.assertEqual(m_w1.call_count, 0)
 
+    def test_reader_e_source_pin_manifest_digests_and_counts(self) -> None:
+        """All supplemental Reader E pins in source_pin_manifest.json match on-disk bytes, SHA-256, and counts."""
+        import hashlib
+
+        manifest_path = PKG_ROOT.parent / "_encyclopedia_intake" / "source_pin_manifest.json"
+        data = load_json_strict(manifest_path)
+        entries = data["entries"]
+        counts = data["counts"]
+        self.assertEqual(counts["intake_paths"], len(entries))
+        self.assertEqual(counts["absent"], 0)
+        self.assertEqual(counts["pull_request"], 0)
+        self.assertEqual(
+            counts["pin"],
+            sum(1 for e in entries if e.get("located") == "pin"),
+        )
+        supp = [e for e in entries if e.get("located") == "supplemental_pin"]
+        self.assertEqual(counts["supplemental_pin"], len(supp))
+        self.assertEqual(
+            {e["intake_name"] for e in supp},
+            {
+                "chatgpt_vs_jeremy_what_is_a_computation.md",
+                "classical_computation_definitions.md",
+                "deepseek.md",
+                "fugu.md",
+                "gemini_carbon_high.md",
+            },
+        )
+        repo_root = PKG_ROOT.parents[2]
+        pin_sha = data["reader_e_supplemental_pin_commit"]
+        for entry in supp:
+            self.assertEqual(entry["pin_commit"], pin_sha)
+            rel = entry["canonical_path"]
+            self.assertIn(f"/blob/{pin_sha}/{rel}", entry["blob"])
+            p = repo_root / rel
+            self.assertTrue(p.is_file(), f"Missing pinned file {rel}")
+            raw = p.read_bytes()
+            self.assertEqual(entry["byte_length"], len(raw))
+            self.assertEqual(entry["line_count"], len(raw.splitlines()))
+            self.assertEqual(entry["sha256"], "sha256:" + hashlib.sha256(raw).hexdigest())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-The notes were read from the snapshots mapped by [`source_pin_manifest.json`](_encyclopedia_intake/source_pin_manifest.json) at commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`. The names `dag_derivations` and `owe_05_bundle` are intake names. Those trees are not directories in this pull request. `classical_computation_definitions.md` is in this tree, and its bytes match the textbook-audit receipt. This collation is not a certified definition and not a Lean proof.
+The notes were read from the snapshots mapped by [`source_pin_manifest.json`](_encyclopedia_intake/source_pin_manifest.json) at commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e` (with the five `experiments/z_jhc/*.md` Reader E intake files pinned at `fa12cfefa81d5aaa00d358686b4e203f7fdab9dc`). The names `dag_derivations` and `owe_05_bundle` are intake names. Those trees are not directories in this pull request. `classical_computation_definitions.md` is in this tree, and its bytes match the textbook-audit receipt. This collation is not a certified definition and not a Lean proof.
 
 The files do not contain a derivation from the inscription `<>` to a bit. Each block states what one file contains and stops there. The breaks are listed at the end. They are not filled.
 

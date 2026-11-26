@@ -2,13 +2,15 @@
   "schema_id": "omega.z_jhc.encyclopedia_source_pin.v1",
   "authority_effect": "None",
   "pin_commit": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+  "reader_e_supplemental_pin_commit": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
   "pin_repo": "https://github.com/dbccpage/omega_codex",
-  "note": "Intake paths are the names used while reading. canonical_path is a blob at pin_commit when located is pin. located pull_request means the file is tracked in this pull request and is not assumed to exist at pin_commit. located absent means the name is not in that tree and not in this pull request. This pull request does not contain the dag_derivations or owe_05_bundle trees.",
+  "note": "Intake paths are the names used while reading. canonical_path is a blob at pin_commit when located is pin, or at reader_e_supplemental_pin_commit (fa12cfefa81d5aaa00d358686b4e203f7fdab9dc) when located is supplemental_pin (used for the five Reader E experiments/z_jhc/*.md intake files committed post-9a4cf3ec0). All 273 intake paths resolve to immutable repository blobs (0 absent). This repository tree does not contain the intake alias directories dag_derivations or owe_05_bundle.",
   "counts": {
     "intake_paths": 273,
     "pin": 268,
-    "pull_request": 1,
-    "absent": 4
+    "supplemental_pin": 5,
+    "pull_request": 0,
+    "absent": 0
   },
   "entries": [
     {
@@ -1498,16 +1500,26 @@
     {
       "intake_name": "chatgpt_vs_jeremy_what_is_a_computation.md",
       "intake_path": "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
-      "canonical_path": null,
-      "blob": null,
-      "located": "absent"
+      "canonical_path": "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
+      "pin_commit": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/fa12cfefa81d5aaa00d358686b4e203f7fdab9dc/experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
+      "git_blob_sha1": "c55ccccdfbb69686bf7ef9ea6f8eab3e14b6a592",
+      "sha256": "sha256:d0c2789f368a0a58171ad3414a6fb77c12fa0a788c2541f518eea6bf75302815",
+      "byte_length": 7574,
+      "line_count": 314,
+      "located": "supplemental_pin"
     },
     {
       "intake_name": "classical_computation_definitions.md",
       "intake_path": "experiments/z_jhc/classical_computation_definitions.md",
       "canonical_path": "experiments/z_jhc/classical_computation_definitions.md",
-      "blob": null,
-      "located": "pull_request"
+      "pin_commit": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/fa12cfefa81d5aaa00d358686b4e203f7fdab9dc/experiments/z_jhc/classical_computation_definitions.md",
+      "git_blob_sha1": "e14a62797671206f60f43f4e68536ec9fb158880",
+      "sha256": "sha256:f627d9509f8decffe254c16a5d6a2e34cc5f63e215b67328bfe443a7dd1403cb",
+      "byte_length": 11126,
+      "line_count": 201,
+      "located": "supplemental_pin"
     },
     {
       "intake_name": "tfq_1017_fq_busch_effect_frame.md",
@@ -1820,23 +1832,38 @@
     {
       "intake_name": "deepseek.md",
       "intake_path": "experiments/z_jhc/deepseek.md",
-      "canonical_path": null,
-      "blob": null,
-      "located": "absent"
+      "canonical_path": "experiments/z_jhc/deepseek.md",
+      "pin_commit": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/fa12cfefa81d5aaa00d358686b4e203f7fdab9dc/experiments/z_jhc/deepseek.md",
+      "git_blob_sha1": "11933032067a4de52776b82bdff981f4d3ad9d71",
+      "sha256": "sha256:b13fe7bf968e80606a1e36175b40430c0f259a50fb3ac3fa300c708b3a371d39",
+      "byte_length": 38783,
+      "line_count": 339,
+      "located": "supplemental_pin"
     },
     {
       "intake_name": "fugu.md",
       "intake_path": "experiments/z_jhc/fugu.md",
-      "canonical_path": null,
-      "blob": null,
-      "located": "absent"
+      "canonical_path": "experiments/z_jhc/fugu.md",
+      "pin_commit": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/fa12cfefa81d5aaa00d358686b4e203f7fdab9dc/experiments/z_jhc/fugu.md",
+      "git_blob_sha1": "ea1e148aaa4fecb5fad286913bddc1f98b4572c0",
+      "sha256": "sha256:7bd1db4e6f26e3f4149e13cb4bbdcc5b0018dd6bfeee13c226f75beec3a95f04",
+      "byte_length": 11818,
+      "line_count": 253,
+      "located": "supplemental_pin"
     },
     {
       "intake_name": "gemini_carbon_high.md",
       "intake_path": "experiments/z_jhc/gemini_carbon_high.md",
-      "canonical_path": null,
-      "blob": null,
-      "located": "absent"
+      "canonical_path": "experiments/z_jhc/gemini_carbon_high.md",
+      "pin_commit": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "blob": "https://github.com/dbccpage/omega_codex/blob/fa12cfefa81d5aaa00d358686b4e203f7fdab9dc/experiments/z_jhc/gemini_carbon_high.md",
+      "git_blob_sha1": "1ac22ab8ba7252df58bfccdb82514c0f8111688f",
+      "sha256": "sha256:657368fbb0a01d7ff2615193b70b1e4823ed2d78507eec28b8a88681b0d3081d",
+      "byte_length": 7003,
+      "line_count": 223,
+      "located": "supplemental_pin"
     },
     {
       "intake_name": "OmegaOne.agda",
