@@ -9748,7 +9748,7 @@
     "module": "WitnessedDifference.MetricInducedReggeHolonomy",
     "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
     "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
-    "theorems_checked": 71
+    "theorems_checked": 80
   },
   {
     "allowed_axioms": [

@@ -251,6 +251,70 @@ theorem So4Q.e22_conj_of_stabilizesE2 (G R : So4Q) (hG : stabilizesE2 G) :
   simp only [sumFin4_expand, h20, h21, h22, h23]
   rat_ring
 
+abbrev Vec4 := Fin 4 → Q
+
+def dot4 (u v : Vec4) : Q :=
+  sumFin 4 (fun i => u i * v i)
+
+def matVec4 (M : Mat 4) (v : Vec4) : Vec4 :=
+  fun i => dot4 (M i) v
+
+def e2Vec4 : Vec4 :=
+  fun i => if i = 2 then 1 else 0
+
+theorem matVec4_e2_entry (M : Mat 4) :
+    dot4 e2Vec4 (matVec4 M e2Vec4) = M 2 2 := by
+  simp only [dot4, matVec4, e2Vec4, sumFin4_expand, Fin.isValue, Fin.reduceEq, ↓reduceIte]
+  rat_ring
+
+theorem dot4_matVec4_transpose (M : Mat 4) (u v : Vec4) :
+    dot4 u (matVec4 (matTrans M) v) = dot4 (matVec4 M u) v := by
+  dsimp [dot4, matVec4, matTrans]
+  calc sumFin 4 (fun i => u i * sumFin 4 (fun j => M j i * v j))
+    _ = sumFin 4 (fun i => sumFin 4 (fun j => u i * (M j i * v j))) :=
+      sumFin_congr (fun i => (sumFin_mul_left (u i) _).symm)
+    _ = sumFin 4 (fun j => sumFin 4 (fun i => u i * (M j i * v j))) := sumFin_comm _
+    _ = sumFin 4 (fun j => sumFin 4 (fun i => (M j i * u i) * v j)) :=
+      sumFin_congr (fun j => sumFin_congr (fun i => by rat_ring))
+    _ = sumFin 4 (fun j => sumFin 4 (fun i => M j i * u i) * v j) :=
+      sumFin_congr (fun j => sumFin_mul_right _ (v j))
+
+theorem matVec4_matMul (A B : Mat 4) (v : Vec4) :
+    matVec4 (matMul A B) v = matVec4 A (matVec4 B v) := by
+  funext i
+  dsimp [matVec4, matMul, dot4]
+  calc sumFin 4 (fun j => sumFin 4 (fun k => A i k * B k j) * v j)
+    _ = sumFin 4 (fun j => sumFin 4 (fun k => (A i k * B k j) * v j)) :=
+      sumFin_congr (fun j => (sumFin_mul_right _ (v j)).symm)
+    _ = sumFin 4 (fun k => sumFin 4 (fun j => (A i k * B k j) * v j)) := sumFin_comm _
+    _ = sumFin 4 (fun k => sumFin 4 (fun j => A i k * (B k j * v j))) :=
+      sumFin_congr (fun k => sumFin_congr (fun j => Q.mul_assoc _ _ _))
+    _ = sumFin 4 (fun k => A i k * sumFin 4 (fun j => B k j * v j)) :=
+      sumFin_congr (fun k => sumFin_mul_left (A i k) _)
+
+theorem matVec4_matId4 (v : Vec4) :
+    matVec4 (matId 4) v = v := by
+  funext i
+  revert i
+  refine fin4_all ?_ ?_ ?_ ?_ <;>
+    (simp only [matVec4, matId, dot4, sumFin4_expand, Fin.isValue, Fin.reduceEq, ↓reduceIte]; rat_ring)
+
+theorem So4Q.detector_invariance (G R : So4Q) (v : Vec4) :
+    dot4 (matVec4 G.m v) (matVec4 (So4Q.conj G R).m (matVec4 G.m v)) =
+      dot4 v (matVec4 R.m v) := by
+  have cancel (w : Vec4) : matVec4 (matTrans G.m) (matVec4 G.m w) = w := by
+    calc matVec4 (matTrans G.m) (matVec4 G.m w)
+      _ = matVec4 (matMul (matTrans G.m) G.m) w := (matVec4_matMul (matTrans G.m) G.m w).symm
+      _ = matVec4 (matId 4) w := by rw [G.orthogLeft]
+      _ = w := matVec4_matId4 w
+  change dot4 (matVec4 G.m v) (matVec4 (matMul (matMul G.m R.m) (matTrans G.m)) (matVec4 G.m v)) =
+    dot4 v (matVec4 R.m v)
+  rw [matVec4_matMul (matMul G.m R.m) (matTrans G.m) (matVec4 G.m v),
+      cancel v,
+      matVec4_matMul G.m R.m v,
+      ← dot4_matVec4_transpose G.m v (matVec4 G.m (matVec4 R.m v)),
+      cancel (matVec4 R.m v)]
+
 def planeRotMat (p : HingePlane) (c s : Q) : Mat 4 :=
   match p with
   | .plane01 => mat4OfRows c (-s) 0 0   s c 0 0   0 0 1 0   0 0 0 1
@@ -1002,6 +1066,65 @@ def MetricSimplexArmLoop.regauge (M : MetricSimplexArmLoop) (g : VertexFrameGaug
     MetricSimplexArmLoop :=
   { M with assignedOverride := some (regaugeHolonomy M g) }
 
+theorem MetricSimplexArmLoop.legacy_regauge_escapes_validPyth
+    (M : MetricSimplexArmLoop) (g : VertexFrameGauge) :
+    ¬ (M.regauge g).validPyth := by
+  intro hv
+  have hNone : (M.regauge g).assignedOverride = none := hv.2.2.2.2
+  change some (regaugeHolonomy M g) = none at hNone
+  cases hNone
+
+def developFrameGauges : List VertexFrameGauge → So4Q → So4Q
+  | [], R => R
+  | g :: gs, R => So4Q.conj g.baseFrame (developFrameGauges gs R)
+
+structure CovariantMetricLoop where
+  baseLoop : MetricSimplexArmLoop
+  frameStack : List VertexFrameGauge := []
+  detAxis : Vec4 := e2Vec4
+
+def CovariantMetricLoop.validPyth (C : CovariantMetricLoop) : Prop :=
+  C.baseLoop.validPyth ∧ dot4 C.detAxis C.detAxis = 1
+
+def CovariantMetricLoop.inducedHolonomy (C : CovariantMetricLoop) : So4Q :=
+  developFrameGauges C.frameStack (WitnessedDifference.MetricInducedReggeHolonomy.inducedHolonomy C.baseLoop)
+
+def CovariantMetricLoop.inducedPPlusNum4 (C : CovariantMetricLoop) : Q :=
+  2 + 2 * C.baseLoop.recombPhase.reQ * dot4 C.detAxis (matVec4 C.inducedHolonomy.m C.detAxis)
+
+def CovariantMetricLoop.regaugeCovariant (C : CovariantMetricLoop) (g : VertexFrameGauge) :
+    CovariantMetricLoop where
+  baseLoop := C.baseLoop
+  frameStack := g :: C.frameStack
+  detAxis := matVec4 g.baseFrame.m C.detAxis
+
+theorem CovariantMetricLoop.validPyth_regaugeCovariant
+    (C : CovariantMetricLoop) (g : VertexFrameGauge) (hV : C.validPyth) :
+    (C.regaugeCovariant g).validPyth := by
+  refine ⟨hV.1, ?_⟩
+  dsimp [CovariantMetricLoop.regaugeCovariant]
+  rw [← dot4_matVec4_transpose g.baseFrame.m C.detAxis (matVec4 g.baseFrame.m C.detAxis),
+      ← matVec4_matMul (matTrans g.baseFrame.m) g.baseFrame.m C.detAxis,
+      g.baseFrame.orthogLeft, matVec4_matId4]
+  exact hV.2
+
+theorem CovariantMetricLoop.inducedPPlus_regaugeCovariant
+    (C : CovariantMetricLoop) (g : VertexFrameGauge) :
+    (C.regaugeCovariant g).inducedPPlusNum4 = C.inducedPPlusNum4 := by
+  unfold CovariantMetricLoop.inducedPPlusNum4 CovariantMetricLoop.regaugeCovariant
+    CovariantMetricLoop.inducedHolonomy
+  dsimp [developFrameGauges]
+  rw [So4Q.detector_invariance g.baseFrame (developFrameGauges C.frameStack (WitnessedDifference.MetricInducedReggeHolonomy.inducedHolonomy C.baseLoop)) C.detAxis]
+
+theorem CovariantMetricLoop.ofBase_pPlus_eq (M : MetricSimplexArmLoop) :
+    (CovariantMetricLoop.mk M [] e2Vec4).inducedPPlusNum4 =
+      WitnessedDifference.MetricInducedReggeHolonomy.inducedPPlusNum4 M := by
+  unfold CovariantMetricLoop.inducedPPlusNum4
+    WitnessedDifference.MetricInducedReggeHolonomy.inducedPPlusNum4
+    CovariantMetricLoop.inducedHolonomy
+  dsimp [developFrameGauges]
+  rw [matVec4_e2_entry]
+
 def MetricSimplexArmLoop.bianchiResidual (M : MetricSimplexArmLoop) : Int :=
   let outerWord := M.outerEdgeWords.foldl (fun acc (u, v, sgn) => acc + sgn * (v - u)) 0
   let starWord := M.stars.foldl (fun acc st => acc + st.sectorCycleResidual) 0
@@ -1267,5 +1390,10 @@ theorem hostile_drop_hinge_orientation_gluing :
 #print axioms hostile_drop_pythagorean_normal_rotation
 #print axioms hostile_drop_clock_phase_calibration
 #print axioms hostile_drop_hinge_orientation_gluing
+#print axioms So4Q.detector_invariance
+#print axioms MetricSimplexArmLoop.legacy_regauge_escapes_validPyth
+#print axioms CovariantMetricLoop.validPyth_regaugeCovariant
+#print axioms CovariantMetricLoop.inducedPPlus_regaugeCovariant
+#print axioms CovariantMetricLoop.ofBase_pPlus_eq
 
 end WitnessedDifference.MetricInducedReggeHolonomy
