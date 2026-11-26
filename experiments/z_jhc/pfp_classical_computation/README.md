@@ -38,8 +38,9 @@ py -3.12 -m unittest discover -s experiments/z_jhc/pfp_classical_computation/tes
 # 5. Shared planar operad library tests
 py -3.12 -m unittest discover -s experiments/pfp/operads/code/tests -v
 
-# 6. Optional: offline replay of locally captured runs (exits non-zero if local `runs/` is absent/empty)
+# 6. Optional: offline replay of locally captured runs (discovers runs/ and runs/campaigns/<id>/runs/; fails if empty)
 py -3.12 -m experiments.z_jhc.pfp_classical_computation.pfp_cc.workflow --replay-all
+py -3.12 -m experiments.z_jhc.pfp_classical_computation.pfp_cc.workflow --replay-all --campaign-id live_run_01
 ```
 
 ## Isolated Live Campaign Runner (Requires `.env` API Keys)

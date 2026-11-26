@@ -1,6 +1,6 @@
 # Editor collation
 
-Only claims checked against a source, or stated the same way by more than one digest, are collected here. A tape, a bit, a Boolean gate, and a von Neumann organ stay descriptions when that is all the file does. Breaks are left empty. Intake paths are mapped in [source_pin_manifest.json](source_pin_manifest.json) at commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`. A name absent from that tree stays unlinked.
+Only claims checked against a source, or stated the same way by more than one digest, are collected here. A tape, a bit, a Boolean gate, and a von Neumann organ stay descriptions when that is all the file does. Breaks are left empty. Intake paths are mapped in [source_pin_manifest.json](source_pin_manifest.json) at commit `9a4cf3ec08b886775fef538e391a5ba0bdb8350e`, with a supplemental Reader E pin at `fa12cfefa81d5aaa00d358686b4e203f7fdab9dc` for the five `experiments/z_jhc/*.md` intake files (`0` absent).
 
 ## What is Classical Computation
 

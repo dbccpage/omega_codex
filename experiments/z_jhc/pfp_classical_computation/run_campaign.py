@@ -21,7 +21,6 @@ if str(PKG_ROOT) not in sys.path:
 
 from pfp_cc.canonical import sha256_bytes
 from pfp_cc.immune import FailureAndRuleLedger, THYMUS_CANDIDATE_RULES, screen_all_candidates
-from pfp_cc.oracles import grade_task_reply
 from pfp_cc.prompt_family import (
     CallRecordV1,
     FitnessV1,
@@ -109,6 +108,47 @@ def _read_run_summary(run_name: str, runs_dir: Path | None = None) -> dict[str, 
     }
 
 
+def _verify_resume_dispatch_identity(
+    *,
+    run_dir: Path,
+    run_name: str,
+    template_path: Path,
+    task: dict[str, Any],
+    provider: str,
+    model: str,
+    effort: str,
+    max_output_tokens: int,
+    api_mode_override: str | None,
+    logit_bias: dict[str, int] | None,
+    antibody_override: list[dict[str, str]] | None,
+    vector_store_ids: list[str] | None,
+) -> None:
+    """Ensure a resumed run directory matches the exact requested dispatch identity and prompt bytes."""
+    rendered_path = run_dir / "rendered_prompt.json"
+    saved = json.loads(rendered_path.read_text(encoding="utf-8"))
+    sys_p, usr_p, schema_cfg, gen_id, fam_id = assemble_prompt(template_path, task, antibody_override)
+    expected = {
+        "task_id": task["task_id"],
+        "prompt_family_id": fam_id,
+        "generation_id": gen_id,
+        "provider": provider,
+        "model": model,
+        "effort": effort,
+        "max_output_tokens": max_output_tokens,
+        "api_mode": api_mode_override or "default",
+        "logit_bias": logit_bias,
+        "vector_store_ids": vector_store_ids,
+        "system_prompt": sys_p,
+        "user_prompt": usr_p,
+        "response_schema": schema_cfg,
+    }
+    mismatches = [k for k, v in expected.items() if saved.get(k) != v]
+    if mismatches:
+        raise RuntimeError(
+            f"CAMPAIGN_RESUME_IDENTITY_MISMATCH for {run_name!r}: mismatched fields {mismatches}"
+        )
+
+
 def _dispatch_if_needed(
     *,
     run_name: str,
@@ -133,6 +173,20 @@ def _dispatch_if_needed(
         rep = replay_run_directory(rd)
         if rep.get("status") != "REPLAY_VERIFIED":
             raise RuntimeError(f"Existing run {run_name!r} failed replay verification: {rep}")
+        _verify_resume_dispatch_identity(
+            run_dir=rd,
+            run_name=run_name,
+            template_path=template_path,
+            task=task,
+            provider=provider,
+            model=model,
+            effort=effort,
+            max_output_tokens=max_output_tokens,
+            api_mode_override=api_mode_override,
+            logit_bias=logit_bias,
+            antibody_override=antibody_override,
+            vector_store_ids=vector_store_ids,
+        )
         return _read_run_summary(run_name, runs_dir=base_runs)
     execute_single_dispatch(
         run_name=run_name,
@@ -609,7 +663,20 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     _rdir, rcpt_dir, budget_path, ledger_path = _configure_campaign_dirs(args.campaign_id)
-    run_static_gates(receipts_dir=rcpt_dir)
+    gate_out = run_static_gates(receipts_dir=rcpt_dir)
+    if not gate_out.get("all_static_gates_passed", False):
+        print(
+            json.dumps(
+                {
+                    "status": "STATIC_GATES_FAILED",
+                    "campaign_id": args.campaign_id,
+                    "operad_ok": gate_out.get("operad_catalog", {}).get("all_checks_passed"),
+                    "thymus_retired": gate_out.get("thymus", {}).get("retired_ids"),
+                },
+                indent=2,
+            )
+        )
+        return 1
     budget = BudgetLedger(
         budget_path,
         cap_microusd=4_000_000,

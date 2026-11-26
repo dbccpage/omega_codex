@@ -268,6 +268,19 @@ OP_SIGNATURE_CONTRACT_BY_ID: dict[str, tuple[tuple[str, ...], str]] = {
     "OP_GRAMMAR_COST_SEPARATION": (("Contract", "Receipt"), "Ledger"),
 }
 
+OP_TERM_SLOT_CONTRACT_BY_ID: dict[str, str] = {
+    "OP_MARK_TO_LICENSE": "T1_CarrierLicense",
+    "OP_ORBIT_PARITY_CLASSIFY": "T1_CarrierLicense",
+    "OP_CHART_GLUING": "T1_CarrierLicense",
+    "OP_DISJOINT_SWAP_NORMALIZE": "T2_RewriteAndCost",
+    "OP_FINITE_WIRE_CANON": "T2_RewriteAndCost",
+    "OP_FS_GENERATOR_BISIM": "T2_RewriteAndCost",
+    "OP_TRANSCRIPT_PREFIX_SPLIT": "T2_RewriteAndCost",
+    "OP_FIBRE_PUSHFORWARD": "T3_ZeroSumFreeSemiring",
+    "OP_SUPPORT_HOMOMORPHISM_TEST": "T3_ZeroSumFreeSemiring",
+    "OP_GRAMMAR_COST_SEPARATION": "T4_BoundaryReadout",
+}
+
 
 def verify_operad_body_with_probes(
     body_name: str,
@@ -349,6 +362,12 @@ def audit_operad_catalog(catalog_path: Path) -> dict[str, Any]:
             colour_errors.append(f"{oid}: missing signature contract")
         elif actual_sig != expected_sig:
             colour_errors.append(f"{oid}: signature mismatch {actual_sig!r} != expected {expected_sig!r}")
+        expected_term = OP_TERM_SLOT_CONTRACT_BY_ID.get(oid)
+        actual_term = str(op.get("term_slot", ""))
+        if expected_term is None:
+            colour_errors.append(f"{oid}: missing term_slot contract")
+        elif actual_term != expected_term:
+            colour_errors.append(f"{oid}: term_slot mismatch {actual_term!r} != expected {expected_term!r}")
         if str(op["target"]) in colour_by_name and all(str(s) in colour_by_name for s in op["sources"]):
             catalog_ops[oid] = pfp_op.OperadOp(
                 op_id=oid,

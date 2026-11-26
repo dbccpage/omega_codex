@@ -63,6 +63,17 @@ def _resolve_lean_binary() -> str | None:
     _LEAN_BIN_CACHE = lean_bin or ""
     return lean_bin
 
+
+def _expected_lean_version() -> str | None:
+    """Return pinned Lean version string from repository `lean-toolchain` (e.g. '4.33.0'), if present."""
+    tc_path = REPO_ROOT / "lean-toolchain"
+    if not tc_path.is_file():
+        return None
+    raw = tc_path.read_text(encoding="utf-8").strip()
+    m = re.search(r"v(\d+\.\d+\.\d+(?:-[A-Za-z0-9._-]+)?)", raw)
+    return m.group(1) if m else None
+
+
 HOST_LEAN_WRAPPERS: dict[str, dict[str, Any]] = {
     "LEAN_PROB_WEIGHT_ZERO_SUM_FREE": {
         "required_theorems": [
@@ -137,16 +148,25 @@ _FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("#reduce", re.compile(r"#reduce\b")),
     ("#check", re.compile(r"#check\b")),
     ("#print", re.compile(r"#print\b")),
+    ("#guard", re.compile(r"#guard(?:_msgs)?\b")),
     ("IO", re.compile(r"\bIO\b")),
     ("System", re.compile(r"\bSystem\b")),
     ("Lean metaprogramming", re.compile(r"\bLean\.")),
+    ("prelude", re.compile(r"\bprelude\b")),
     ("run_cmd", re.compile(r"\brun_cmd\b")),
-    ("elab", re.compile(r"\belab\b")),
+    ("run_elab", re.compile(r"\brun_elab\b")),
+    ("run_meta", re.compile(r"\brun_meta\b")),
+    ("elab", re.compile(r"\belab(?:_rules)?\b")),
     ("macro", re.compile(r"\bmacro(?:_rules)?\b")),
     ("syntax", re.compile(r"\b(?:syntax|declare_syntax_cat)\b")),
     ("notation", re.compile(r"\b(?:notation|infix[lr]?|prefix|postfix)\b")),
     ("initialize", re.compile(r"\b(?:builtin_)?initialize\b")),
+    ("register_option", re.compile(r"\bregister_option\b")),
     ("set_option", re.compile(r"\bset_option\b")),
+)
+
+_FORBIDDEN_VISIBLE_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("Lean namespace", re.compile(r"\bLean\b")),
 )
 
 
@@ -455,16 +475,27 @@ def fs_cycle_mismatch(n1: int, n2: int) -> dict[str, Any]:
 
 
 def _strip_lean_comments_and_strings(lean_code: str, *, mask_strings: bool = True) -> tuple[str, bool]:
-    """Replace Lean line/nested-block comments (and optionally strings) with spaces preserving line numbers."""
+    """Replace Lean line/nested-block comments (and optionally normal & raw strings) preserving line numbers."""
     out: list[str] = []
     n = len(lean_code)
     i = 0
     depth = 0
     in_string = False
+    in_raw_string = False
+    raw_hashes = 0
     escaped = False
     while i < n:
         ch = lean_code[i]
-        if in_string:
+        if in_raw_string:
+            if ch == '"' and lean_code[i + 1 : i + 1 + raw_hashes] == "#" * raw_hashes:
+                close_len = 1 + raw_hashes
+                out.append(" " * close_len if mask_strings else lean_code[i : i + close_len])
+                in_raw_string = False
+                i += close_len
+            else:
+                out.append("\n" if ch == "\n" else (" " if mask_strings else ch))
+                i += 1
+        elif in_string:
             out.append("\n" if ch == "\n" else (" " if mask_strings else ch))
             if escaped:
                 escaped = False
@@ -499,6 +530,19 @@ def _strip_lean_comments_and_strings(lean_code: str, *, mask_strings: bool = Tru
         elif ch == "'" and i + 3 < n and lean_code[i + 1] == "\\" and lean_code[i + 3] == "'":
             out.append(lean_code[i : i + 4])
             i += 4
+        elif ch == "r" and (i == 0 or not (lean_code[i - 1].isalnum() or lean_code[i - 1] in "_'")):
+            j = i + 1
+            while j < n and lean_code[j] == "#":
+                j += 1
+            if j < n and lean_code[j] == '"':
+                open_len = j - i + 1
+                raw_hashes = j - (i + 1)
+                in_raw_string = True
+                out.append(" " * open_len if mask_strings else lean_code[i : i + open_len])
+                i = j + 1
+            else:
+                out.append(ch)
+                i += 1
         elif ch == '"':
             in_string = True
             out.append(" " if mask_strings else ch)
@@ -506,7 +550,7 @@ def _strip_lean_comments_and_strings(lean_code: str, *, mask_strings: bool = Tru
         else:
             out.append(ch)
             i += 1
-    return "".join(out), depth > 0
+    return "".join(out), (depth > 0 or in_string or in_raw_string)
 
 
 def _pop_lean_scope(scope_stack: list[tuple[str, list[str]]], target: list[str]) -> None:
@@ -526,17 +570,49 @@ def _pop_lean_scope(scope_stack: list[tuple[str, list[str]]], target: list[str])
             return
 
 
-def scan_repo_lean_index() -> dict[str, dict[str, set[str]]]:
-    """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> exact short & qualified names."""
-    global _LEAN_INDEX_CACHE
-    if _LEAN_INDEX_CACHE is not None:
-        return _LEAN_INDEX_CACHE
+def _extract_lean_declarations(src: str) -> dict[str, set[str]]:
+    """Extract declared short and namespace-qualified Lean names after stripping comments and strings."""
     ns_pat = re.compile(r"^\s*namespace\s+([A-Za-z_][A-Za-z0-9_'.]*)\s*$")
     sec_pat = re.compile(r"^\s*section(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
     end_pat = re.compile(r"^\s*end(?:\s+([A-Za-z_][A-Za-z0-9_'.]*))?\s*$")
     decl_pat = re.compile(
         r"^\s*(?:(?:private|protected|noncomputable|partial)\s+)*(?:theorem|lemma|def|abbrev|structure|inductive|class)\s+([A-Za-z_][A-Za-z0-9_'.]*)"
     )
+    stripped, _ = _strip_lean_comments_and_strings(src, mask_strings=True)
+    decls: dict[str, set[str]] = {"short": set(), "qualified": set()}
+    scope_stack: list[tuple[str, list[str]]] = []
+    for line in stripped.splitlines():
+        if not line.strip():
+            continue
+        if m_ns := ns_pat.match(line):
+            scope_stack.append(("namespace", m_ns.group(1).split(".")))
+            continue
+        if m_sec := sec_pat.match(line):
+            sec_name = m_sec.group(1)
+            scope_stack.append(("section", sec_name.split(".") if sec_name else []))
+            continue
+        if m_end := end_pat.match(line):
+            end_name = m_end.group(1)
+            _pop_lean_scope(scope_stack, end_name.split(".") if end_name else [])
+            continue
+        if m_decl := decl_pat.match(line):
+            raw_name = m_decl.group(1)
+            ns_parts = [seg for kind, parts in scope_stack if kind == "namespace" for seg in parts]
+            full_name = ".".join(ns_parts + raw_name.split("."))
+            if "." not in raw_name:
+                decls["short"].add(raw_name)
+            if "." in full_name:
+                decls["qualified"].add(full_name)
+            if "." in raw_name:
+                decls["qualified"].add(raw_name)
+    return decls
+
+
+def scan_repo_lean_index() -> dict[str, dict[str, set[str]]]:
+    """Scan all `.lean` files in `omega_codex` (excluding `.lake`) mapping basename -> exact short & qualified names."""
+    global _LEAN_INDEX_CACHE
+    if _LEAN_INDEX_CACHE is not None:
+        return _LEAN_INDEX_CACHE
     index: dict[str, dict[str, set[str]]] = {}
     for sub in ("lean4", "experiments/computation", "experiments/z_jhc/pfp_classical_computation"):
         base = REPO_ROOT / sub
@@ -546,33 +622,10 @@ def scan_repo_lean_index() -> dict[str, dict[str, set[str]]]:
             if ".lake" in p.parts:
                 continue
             txt = p.read_text(encoding="utf-8", errors="replace")
-            stripped, _ = _strip_lean_comments_and_strings(txt, mask_strings=True)
+            extracted = _extract_lean_declarations(txt)
             entry = index.setdefault(p.name, {"short": set(), "qualified": set()})
-            scope_stack: list[tuple[str, list[str]]] = []
-            for line in stripped.splitlines():
-                if not line.strip():
-                    continue
-                if m_ns := ns_pat.match(line):
-                    scope_stack.append(("namespace", m_ns.group(1).split(".")))
-                    continue
-                if m_sec := sec_pat.match(line):
-                    sec_name = m_sec.group(1)
-                    scope_stack.append(("section", sec_name.split(".") if sec_name else []))
-                    continue
-                if m_end := end_pat.match(line):
-                    end_name = m_end.group(1)
-                    _pop_lean_scope(scope_stack, end_name.split(".") if end_name else [])
-                    continue
-                if m_decl := decl_pat.match(line):
-                    raw_name = m_decl.group(1)
-                    ns_parts = [seg for kind, parts in scope_stack if kind == "namespace" for seg in parts]
-                    full_name = ".".join(ns_parts + raw_name.split("."))
-                    if "." not in raw_name:
-                        entry["short"].add(raw_name)
-                    if "." in full_name:
-                        entry["qualified"].add(full_name)
-                    if "." in raw_name:
-                        entry["qualified"].add(raw_name)
+            entry["short"].update(extracted["short"])
+            entry["qualified"].update(extracted["qualified"])
     _LEAN_INDEX_CACHE = index
     return index
 
@@ -1051,13 +1104,18 @@ def _check_lean_candidate_safety(lean_code: str) -> list[str]:
         return ["empty lean_code"]
     masked_code, unterminated = _strip_lean_comments_and_strings(lean_code, mask_strings=True)
     if unterminated:
-        errs.append("unterminated block comment in lean_code")
+        errs.append("unterminated block comment or string literal in lean_code")
     seen_non_import = False
     raw_lines = lean_code.splitlines()
     masked_lines = masked_code.splitlines()
     for idx, masked_line in enumerate(masked_lines, start=1):
         tokens = re.findall(r"[A-Za-z_][A-Za-z0-9_'.]*|[^\sA-Za-z0-9_']", masked_line)
         if not tokens:
+            continue
+        if tokens[0] in ("prelude", "module"):
+            raw_line = raw_lines[idx - 1].strip() if idx - 1 < len(raw_lines) else masked_line.strip()
+            errs.append(f"line {idx}: disallowed header command {raw_line!r}")
+            seen_non_import = True
             continue
         if "import" in tokens:
             if seen_non_import or tokens != ["import", "Init"]:
@@ -1067,6 +1125,9 @@ def _check_lean_candidate_safety(lean_code: str) -> list[str]:
             seen_non_import = True
     for label, pat in _FORBIDDEN_LEAN_PATTERNS:
         if pat.search(lean_code) or pat.search(masked_code):
+            errs.append(f"forbidden token/command: {label}")
+    for label, pat in _FORBIDDEN_VISIBLE_LEAN_PATTERNS:
+        if pat.search(masked_code):
             errs.append(f"forbidden token/command: {label}")
     return errs
 
@@ -1151,6 +1212,34 @@ def verify_lean_snippet(
             timeout=30,
         )
         lean_version = (ver_proc.stdout.strip() or ver_proc.stderr.strip() or "unknown").splitlines()[0]
+        expected_ver = _expected_lean_version()
+        m_ver = re.search(r"version\s+(\d+\.\d+\.\d+(?:-[A-Za-z0-9._-]+)?)", lean_version)
+        if ver_proc.returncode != 0:
+            return {
+                "schema_id": "omega.pfp.lean-snippet-receipt.v1",
+                "authority_effect": "None",
+                "accepted": False,
+                "errors": [f"LEAN_VERSION_CHECK_FAILED (exit={ver_proc.returncode})"],
+                "lean_version": lean_version,
+                "exit_code": ver_proc.returncode,
+                "candidate_sha256": cand_sha,
+                "wrapper_sha256": wrapper_sha,
+                "combined_sha256": combined_sha,
+                "code_sha256": cand_sha,
+            }
+        if expected_ver is not None and (m_ver is None or m_ver.group(1) != expected_ver):
+            return {
+                "schema_id": "omega.pfp.lean-snippet-receipt.v1",
+                "authority_effect": "None",
+                "accepted": False,
+                "errors": [f"LEAN_VERSION_MISMATCH: expected {expected_ver}, got {lean_version!r}"],
+                "lean_version": lean_version,
+                "exit_code": ver_proc.returncode,
+                "candidate_sha256": cand_sha,
+                "wrapper_sha256": wrapper_sha,
+                "combined_sha256": combined_sha,
+                "code_sha256": cand_sha,
+            }
 
         cand_proc = subprocess.run(
             [lean_bin, "-o", str(cand_olean), str(cand_path)],

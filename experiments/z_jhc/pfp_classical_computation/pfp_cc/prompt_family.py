@@ -162,6 +162,7 @@ class ReplayManifestV1:
     checker_digest: str
     host_accepted: bool
     receipt_digest: str
+    residual_context_sha256: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -179,6 +180,8 @@ def build_replay_manifest(
     """Create ReplayManifestV1 from saved raw files on disk."""
     prompt_bytes = (run_dir / "rendered_prompt.json").read_bytes()
     raw_bytes = (run_dir / "raw_output.txt").read_bytes()
+    rc_path = run_dir / "residual_context.json"
+    rc_sha = sha256_bytes(rc_path.read_bytes()) if rc_path.is_file() else None
     prompt_sha = sha256_bytes(prompt_bytes)
     raw_sha = sha256_bytes(raw_bytes)
     checker_sha = host_receipt["checker_sha256"]
@@ -194,10 +197,13 @@ def build_replay_manifest(
         checker_digest=checker_sha,
         host_accepted=bool(host_receipt["accepted"]),
         receipt_digest=receipt_sha,
+        residual_context_sha256=rc_sha,
     )
 
 
-def _check_bundle_hashes(run_dir: Path) -> tuple[dict[str, Any], dict[str, Any], bytes, dict[str, Any]] | dict[str, Any]:
+def _check_bundle_hashes(
+    run_dir: Path,
+) -> tuple[dict[str, Any], dict[str, Any], bytes, dict[str, Any], dict[str, dict[str, Any]] | None] | dict[str, Any]:
     manifest = load_json_strict(run_dir / "replay_manifest.json")
     prompt_bytes = (run_dir / "rendered_prompt.json").read_bytes()
     raw_bytes = (run_dir / "raw_output.txt").read_bytes()
@@ -211,22 +217,37 @@ def _check_bundle_hashes(run_dir: Path) -> tuple[dict[str, Any], dict[str, Any],
     if actual_raw_sha != manifest.get("raw_reply_sha256"):
         return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "raw_reply_sha256"}
 
+    expected_rc_sha = manifest.get("residual_context_sha256")
+    rc_path = run_dir / "residual_context.json"
+    known_residuals: dict[str, dict[str, Any]] | None = None
+    if expected_rc_sha is not None:
+        if not isinstance(expected_rc_sha, str) or not rc_path.is_file():
+            return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "residual_context_sha256"}
+        if sha256_bytes(rc_path.read_bytes()) != expected_rc_sha:
+            return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "residual_context_sha256"}
+        loaded_rc = load_json_strict(rc_path)
+        if not isinstance(loaded_rc, dict):
+            return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "residual_context_sha256"}
+        known_residuals = loaded_rc
+    elif rc_path.is_file():
+        return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "residual_context_sha256"}
+
     saved_receipt_sha = sha256_bytes(canonical_json_bytes(saved_receipt))
     if saved_receipt_sha != manifest.get("receipt_digest"):
         return {"run_name": run_dir.name, "status": "RECEIPT_DIGEST_MISMATCH", "field": "receipt_digest"}
-    return manifest, rendered, raw_bytes, saved_receipt
+    return manifest, rendered, raw_bytes, saved_receipt, known_residuals
 
 
 def replay_run_directory(run_dir: Path) -> dict[str, Any]:
     """Hermetically replay a saved bundle offline through the exact same verification pipeline as dispatch.
 
-    Enforces prompt/raw/receipt digests, exact verifier version (`checker_digest`), and identical
-    host verdict (including isolated Lean compilation for Lean soundness tasks).
+    Enforces prompt/raw/receipt/residual-context digests, exact verifier version (`checker_digest`),
+    and identical host verdict (including isolated Lean compilation for Lean soundness tasks).
     """
     loaded = _check_bundle_hashes(run_dir)
     if isinstance(loaded, dict):
         return loaded
-    manifest, rendered, raw_bytes, _saved_receipt = loaded
+    manifest, rendered, raw_bytes, _saved_receipt, known_residuals = loaded
 
     current_verifier_sha = compute_verifier_digest()
     if manifest.get("checker_digest") != current_verifier_sha:
@@ -246,6 +267,7 @@ def replay_run_directory(run_dir: Path) -> dict[str, Any]:
         response_schema=schema_obj,
         task_kind=rendered.get("task_kind"),
         write_artifacts_dir=None,
+        known_residuals=known_residuals,
     )
     rechecked_accepted = bool(rechecked.get("accepted"))
     if rechecked_accepted != bool(manifest.get("host_accepted")):
@@ -278,7 +300,7 @@ def revalidate_run_directory(run_dir: Path) -> dict[str, Any]:
     loaded = _check_bundle_hashes(run_dir)
     if isinstance(loaded, dict):
         return loaded
-    manifest, rendered, raw_bytes, _saved_receipt = loaded
+    manifest, rendered, raw_bytes, _saved_receipt, known_residuals = loaded
 
     rs_cfg = rendered.get("response_schema")
     schema_obj = rs_cfg.get("schema") if isinstance(rs_cfg, dict) else None
@@ -288,6 +310,7 @@ def revalidate_run_directory(run_dir: Path) -> dict[str, Any]:
         response_schema=schema_obj,
         task_kind=rendered.get("task_kind"),
         write_artifacts_dir=None,
+        known_residuals=known_residuals,
     )
     orig_accepted = bool(manifest.get("host_accepted"))
     new_accepted = bool(rechecked.get("accepted"))

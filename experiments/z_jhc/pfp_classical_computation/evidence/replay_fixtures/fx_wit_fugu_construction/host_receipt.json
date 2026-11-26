@@ -5,7 +5,7 @@
   "accepted": true,
   "terminal": "HOST_ACCEPTED",
   "errors": [],
-  "checker_sha256": "sha256:7e75655bb0ff87ed44f7acf558a09a093bd75bcc87f3f9cb2bd4f9367a251beb",
+  "checker_sha256": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
   "transition_meta": {
     "outcome_kind": "VALID_CONSTRUCTION",
     "u0_carrier_size": 2,

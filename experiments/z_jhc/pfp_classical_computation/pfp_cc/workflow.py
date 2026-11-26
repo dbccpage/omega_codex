@@ -109,6 +109,10 @@ def execute_single_dispatch(
                 f"Incomplete dispatched run directory {out_dir}; cannot retry automatically while prior dispatch liability/output exists"
             )
 
+    # Validate residual ledger integrity before reserving budget, creating run dir, or calling provider.
+    if residual_ledger is not None:
+        residual_ledger.known_fingerprints()
+
     sys_p, usr_p, schema_cfg, gen_id, fam_id = assemble_prompt(template_path, task, antibody_override)
     rendered = {
         "run_name": run_name,
@@ -134,22 +138,23 @@ def execute_single_dispatch(
         est_in = len(sys_p) + len(usr_p)
         if vector_store_ids:
             # Conservative multi-call retrieval estimate: up to 20 file_search calls & retrieved chunks.
-            est_cost, _ = estimate_usage_microusd(
+            est_cost, est_source = estimate_usage_microusd(
                 model,
                 {"input_tokens": max(est_in, 100_000), "output_tokens": max_output_tokens},
                 file_search_calls=20,
             )
         else:
-            est_cost, _ = estimate_usage_microusd(
+            est_cost, est_source = estimate_usage_microusd(
                 model,
                 {"input_tokens": est_in, "output_tokens": max_output_tokens},
                 file_search_calls=0,
             )
+        preflight_est = est_cost if est_source == "PUBLISHED_RATE_UPPER_BOUND" else None
         attempt_id = budget.reserve(
             run_name=run_name,
             provider=provider,
             model=model,
-            est_microusd=est_cost,
+            est_microusd=preflight_est,
             reservation_is_bound=(not bool(vector_store_ids)),
         )
 
@@ -203,6 +208,8 @@ def execute_single_dispatch(
 
     schema_obj = schema_cfg.get("schema") if isinstance(schema_cfg, dict) else None
     known_res = residual_ledger.known_fingerprints() if residual_ledger is not None else None
+    if known_res is not None:
+        (out_dir / "residual_context.json").write_bytes(canonical_json_bytes(known_res) + b"\n")
     host_receipt = evaluate_raw_reply(
         task["task_id"],
         raw_text,
@@ -258,9 +265,14 @@ def execute_single_dispatch(
     }
 
 
-def run_static_gates(receipts_dir: Path | None = None) -> dict[str, Any]:
+def run_static_gates(
+    receipts_dir: Path | None = None,
+    *,
+    evidence_dir: Path | None = None,
+    catalog_path: Path | None = None,
+) -> dict[str, Any]:
     """Run P0/P1 deterministic host gates: lexical gap audit, Thymus selection, WF56 operad catalog."""
-    out_dir = receipts_dir if receipts_dir is not None else EVIDENCE_DIR
+    out_dir = receipts_dir if receipts_dir is not None else (evidence_dir if evidence_dir is not None else EVIDENCE_DIR)
     out_dir.mkdir(parents=True, exist_ok=True)
     tb_audit = audit_textbook_definitions(PKG_ROOT.parent / "classical_computation_definitions.md")
     (out_dir / "textbook_definition_audit.json").write_text(json.dumps(tb_audit, indent=2) + "\n", encoding="utf-8")
@@ -268,13 +280,24 @@ def run_static_gates(receipts_dir: Path | None = None) -> dict[str, Any]:
     thymus_batch = screen_all_candidates()
     (out_dir / "thymus_screening_receipt.json").write_text(json.dumps(thymus_batch, indent=2) + "\n", encoding="utf-8")
 
-    op_audit = audit_operad_catalog(YAML_DIR / "operad_catalog.yaml")
+    cat_path = catalog_path if catalog_path is not None else (YAML_DIR / "operad_catalog.yaml")
+    op_audit = audit_operad_catalog(cat_path)
     (out_dir / "operad_catalog_audit.json").write_text(json.dumps(op_audit, indent=2) + "\n", encoding="utf-8")
-    return {"textbook_audit": tb_audit, "thymus": thymus_batch, "operad_catalog": op_audit}
+    thymus_ok = (
+        "AB_OVERBROAD_TRUE_BAN_AUTOIMMUNE" in thymus_batch.get("retired_ids", [])
+        and bool(thymus_batch.get("tolerated_ids"))
+    )
+    all_ok = bool(op_audit.get("all_checks_passed")) and thymus_ok
+    return {
+        "textbook_audit": tb_audit,
+        "thymus": thymus_batch,
+        "operad_catalog": op_audit,
+        "all_static_gates_passed": all_ok,
+    }
 
 
 def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
-    """Replay every captured run directory in `target_dir` with zero network calls; never passes vacuously."""
+    """Replay every captured run directory under `target_dir` recursively with zero network calls; never passes vacuously."""
     base = target_dir if target_dir is not None else RUNS_DIR
     if not base.exists():
         return {
@@ -285,7 +308,9 @@ def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
             "results": [],
         }
     manifests = sorted(
-        sub for sub in base.iterdir() if sub.is_dir() and (sub / "replay_manifest.json").exists()
+        p.parent
+        for p in base.rglob("replay_manifest.json")
+        if not any(part.startswith(".") for part in p.relative_to(base).parts)
     )
     if not manifests:
         return {
@@ -297,22 +322,54 @@ def run_offline_replay_all(target_dir: Path | None = None) -> dict[str, Any]:
         }
     results = [replay_run_directory(sub) for sub in manifests]
     all_ok = all(r.get("status") == "REPLAY_VERIFIED" for r in results)
-    return {"replayed": len(results), "all_verified": all_ok, "status": "OK" if all_ok else "FAILED", "results": results}
+    return {
+        "replayed": len(results),
+        "all_verified": all_ok,
+        "status": "OK" if all_ok else "FAILED",
+        "target_dir": str(base),
+        "results": results,
+    }
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="WF_ZJHC_CLASSICAL_COMPUTATION CLI")
     parser.add_argument("--static-gates", action="store_true", help="Run lexical audit, Thymus selection, and WF56 operad gate.")
+    parser.add_argument("--catalog-path", type=str, default=None, help="Optional operad catalog YAML path for --static-gates.")
+    parser.add_argument("--receipts-dir", type=str, default=None, help="Optional output directory for --static-gates receipts.")
+    parser.add_argument("--evidence-dir", type=str, default=None, help="Alias for --receipts-dir.")
     parser.add_argument("--replay-all", action="store_true", help="Offline cryptographic replay of all runs in runs/ (fails if empty).")
+    parser.add_argument("--campaign-id", type=str, default=None, help="Restrict --replay-all to runs/campaigns/<campaign-id>/runs.")
+    parser.add_argument("--runs-dir", type=str, default=None, help="Explicit directory for --replay-all.")
     parser.add_argument("--replay-fixtures", action="store_true", help="Offline replay of committed sanitized fixtures in evidence/replay_fixtures/.")
     args = parser.parse_args(argv)
 
     if args.static_gates:
-        out = run_static_gates()
-        print(json.dumps({"textbook_gaps": out["textbook_audit"]["smuggled_terms_detected"], "thymus_tolerated": out["thymus"]["tolerated_ids"], "thymus_retired": out["thymus"]["retired_ids"], "operad_ok": out["operad_catalog"]["all_checks_passed"]}, indent=2))
-        return 0
+        out = run_static_gates(
+            receipts_dir=Path(args.receipts_dir) if args.receipts_dir else None,
+            evidence_dir=Path(args.evidence_dir) if args.evidence_dir else None,
+            catalog_path=Path(args.catalog_path) if args.catalog_path else None,
+        )
+        print(
+            json.dumps(
+                {
+                    "textbook_gaps": out["textbook_audit"]["smuggled_terms_detected"],
+                    "thymus_tolerated": out["thymus"]["tolerated_ids"],
+                    "thymus_retired": out["thymus"]["retired_ids"],
+                    "operad_ok": out["operad_catalog"]["all_checks_passed"],
+                    "all_static_gates_passed": out["all_static_gates_passed"],
+                },
+                indent=2,
+            )
+        )
+        return 0 if out["all_static_gates_passed"] else 1
     if args.replay_all:
-        rep = run_offline_replay_all()
+        if args.runs_dir:
+            target = Path(args.runs_dir)
+        elif args.campaign_id:
+            target = RUNS_DIR / "campaigns" / args.campaign_id / "runs"
+        else:
+            target = RUNS_DIR
+        rep = run_offline_replay_all(target)
         print(json.dumps(rep, indent=2))
         return 0 if (rep["replayed"] > 0 and rep["all_verified"]) else 1
     if args.replay_fixtures:
