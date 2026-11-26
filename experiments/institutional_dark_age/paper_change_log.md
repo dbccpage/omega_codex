@@ -1,5 +1,9 @@
 # Institutional Darkening change log
 
+## 2026-11-26 · Claim/evidence review and edition clarification
+
+Added a manuscript/evidence crosswalk for all 57 current ledger entries and distinguished current Lean, promoted Lean, submitted ZIP sources, executable fixtures and open claims. Corrected the paper's ticket-repair wording to identify the submitted edition: the earlier checked-in `runReview` still returns `.agrees` without a delivered ticket. The submitted machine and 20-test Rust wrapper were replayed; the [joint review](../institutional_program_review/REVIEW.md) records exact checks, required implementation/reproduction work, further research and overlap with the cognitive warfare papers. No new result was registered in the DAG and no historical receipt was rewritten.
+
 ## 2026-11-20 · Observer completion and benchmark warrant
 
 Restored all 41 identities in the consolidated review of 2026-11-19. The source-qualified CL crosswalk remains in the [ledger](paper_claim_ledger.md). The table below translates the intermediate revised edition. Only its left column uses that edition’s ID meanings. Claims that previously shared a row now have separate evidence and status.

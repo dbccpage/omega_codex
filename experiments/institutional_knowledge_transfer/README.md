@@ -6,7 +6,7 @@ Can an institution use an answer that its source can always retrieve? This inves
 
 | Find | Files |
 |---|---|
-| Sourced claims and exact terms | [Claim ledger](claims.yaml) · [CSV crosswalk](claim_map.csv) · [Terms](terms_ledger.yaml) · [Open obligations](obligations.yaml) |
+| Sourced claims and exact terms | [Markdown claim ledger](paper_claim_ledger.md) · [Machine claim ledger](claims.yaml) · [CSV crosswalk](claim_map.csv) · [Terms](terms_ledger.yaml) · [Open obligations](obligations.yaml) |
 | Map and underlying data | [Offline map](visualization/map.html) · [Overview SVG](visualization/map.svg) · [PNG](visualization/map.png) · [Complete SVG](visualization/all.svg) · [Graph data](knowledge_graph.json) · [Schema](graph.schema.json) |
 | Foundation and scope | [Five candidate claims](audit/protocol/Attribution.md) · [Formal audit](audit/formal/README.md) · [Eight-paper source audit](audit/lggr/sources.json) · [Companion manuscripts](audit/applications/inventory.json) |
 | Performed checks | [Encounter models](audit/encounters/Model.md) · [Independent adversarial audit](audit/adversary/README.md) · [Formal proof receipt](receipts/formal_new.json) · [Validation report](validation_report.json) |

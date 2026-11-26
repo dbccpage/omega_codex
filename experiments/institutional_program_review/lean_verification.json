@@ -1,0 +1,530 @@
+{
+  "revision": "db0f5598c25d9c3c8a2de415561e9441a1fe4cbf",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "driver_sha256": "6c1dd06b9a092ef200a9aadfe954c85599e765da0e7757ce1349f4fbfaadd5c6",
+  "compiled_sources": {
+    "lean4/PrimitiveDifference.lean": {
+      "source_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "olean_sha256": "8e0015b78cba1b20e69cc13b4d42915a92684ed98cf5928a4829dce3ee5a12b0",
+      "imports": []
+    },
+    "lean4/MirrorNonIdentification.lean": {
+      "source_sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "olean_sha256": "578cc8fb8a235dc75940317ae122885777ff76531a26c7879fe2a7cb47298988",
+      "imports": [
+        "lean4/PrimitiveDifference.lean"
+      ]
+    },
+    "lean4/TorsorAndOperations.lean": {
+      "source_sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "olean_sha256": "3790163a0ce60267804a5acab55f3b5b8a3fa79c90727733745b252b4bb36f35",
+      "imports": [
+        "lean4/PrimitiveDifference.lean",
+        "lean4/MirrorNonIdentification.lean"
+      ]
+    },
+    "lean4/ZeroEquivalence.lean": {
+      "source_sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "olean_sha256": "3d11f2d36fc6cc741a4ac752ab1b85f6130d05effb3716a83cfa6f706ae15836",
+      "imports": [
+        "lean4/PrimitiveDifference.lean"
+      ]
+    },
+    "lean4/RetentionAndRefusal.lean": {
+      "source_sha256": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "olean_sha256": "e9ee99a1db19e5cc0096ba7dd243298be6151e4d1984c0652ba1365993493137",
+      "imports": [
+        "lean4/TorsorAndOperations.lean",
+        "lean4/ZeroEquivalence.lean"
+      ]
+    },
+    "lean4/WitnessedDifference/SequentialRetention.lean": {
+      "source_sha256": "cdb8da3509d392a71400637c97bd0a39019f39214aaebb3c79c70d262ecd4122",
+      "olean_sha256": "ac414e7d28f7516fc9141fd78f0191c6af42f249d1639ccfe6ab3c7b10a94a75",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean": {
+      "source_sha256": "5305b64509047321bb8830e3dc954e67c4dd3e5bda229b29cfe5f8691fd1b930",
+      "olean_sha256": "6f2607a70e3d0205428f9c18481eabee50eeec5afa99d5680d48ea125fafc499",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/ObserverCompletion.lean": {
+      "source_sha256": "3eee47a1f83f484353121a08ec95487d8cbbdf5d65f2a66802ff9046a2dd4374",
+      "olean_sha256": "23deda04d93e444a494b7cffa3619e08e2919b53aafdff154f5feae520e7acd1",
+      "imports": [
+        "lean4/CognitiveWarfare/Source/AdaptiveQueries.lean"
+      ]
+    },
+    "lean4/CognitiveWarfare/BenchmarkWarrant.lean": {
+      "source_sha256": "c29fbf44fe8e474944588d52177f73bcc3906466c0d70ce1d0f726015b012771",
+      "olean_sha256": "1795bf15ce6df0afaf66ad7766debe2ee2fa34504b7da43f79d23fe9877bc7e1",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/Source/InstitutionsCore.lean": {
+      "source_sha256": "5246eef3b326606f220c9eb105496bb5650f68014db38ce33d11720f662b83cf",
+      "olean_sha256": "bfc1e47bc6f90910d18fc31009d379f6a7ea0ed1c26e1e80562bfec6500be779",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/Source/CheckedArchive.lean": {
+      "source_sha256": "cf8805c689efa6a03e279cb78839f415512ddd420779bff1415a9ff8af06deab",
+      "olean_sha256": "df5b2827f7c93d85070b532dc2e22c280c4ed48a2333b02220be59b15c3c0a17",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/Papers009to014.lean": {
+      "source_sha256": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1",
+      "olean_sha256": "b252e39b3495d3d0768319ba76055a94d5e88a4edb477e01ee045ef6d305a305",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/SuppressionCorrection.lean": {
+      "source_sha256": "b6601b7ff47f926cf92f996608c334a17e85e40634d5a25ada984784e139940f",
+      "olean_sha256": "16de34129cd5ec9ca83fd6801331740f166821b1eae6044c6e3ff35179618cbb",
+      "imports": [
+        "lean4/CognitiveWarfare/Papers009to014.lean"
+      ]
+    },
+    "lean4/Reasoning/ReportDescent.lean": {
+      "source_sha256": "caf5f2220bade7199aa8260745efb5639c73d6f76f689ae83a75e89aeecc3d2e",
+      "olean_sha256": "3398b2e53a90ea51497097f2aaee05c8d63f68511739c7c9506cbc438d2f6bf5",
+      "imports": []
+    },
+    "lean4/ProfilePreorderAndGenerator.lean": {
+      "source_sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "olean_sha256": "6456cca8b76ef971fe4a8053f0dc8c906506e9a75d4ad9c4f32e538c6006e91c",
+      "imports": [
+        "lean4/TorsorAndOperations.lean",
+        "lean4/ZeroEquivalence.lean"
+      ]
+    },
+    "lean4/Computation/BinaryCoding.lean": {
+      "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "olean_sha256": "72a7707318d7e50646df704d8e9320ae65fcd93bc9da6af731a253853ae81fa2",
+      "imports": [
+        "lean4/ProfilePreorderAndGenerator.lean"
+      ]
+    },
+    "lean4/SideRecordMinimum.lean": {
+      "source_sha256": "6b37fd8c874d10822b3e01d2fa320ffb819ba2054a7985dadeda65431f7a44fd",
+      "olean_sha256": "7d4d2aeddd545050e43b41f78edb15004dd59ec2bb19310c3ffe7d90298fc5e2",
+      "imports": [
+        "lean4/ProfilePreorderAndGenerator.lean",
+        "lean4/Computation/BinaryCoding.lean",
+        "lean4/RetentionAndRefusal.lean"
+      ]
+    },
+    "lean4/CognitiveWarfare/Source/MinimumRSI.lean": {
+      "source_sha256": "7d4ea30bfcb6769e9e15951e9fdcdf39da74923ff836856d9f75170c6d878bef",
+      "olean_sha256": "0c3a860f7775605ffee5bff43b28cd6527eebea0a3effaf232dbbd1570ee5e12",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/Source/PairwiseGlobalObstruction.lean": {
+      "source_sha256": "908bf032c5628be4a5f909830ffce33c42731991706c55eb195d5a726b2c6350",
+      "olean_sha256": "f62f7a2b3ccd7c1f2b28b5cca3b99f19e487318c8089879959094bdb08b4cece",
+      "imports": []
+    },
+    "lean4/CognitiveWarfare/Paper003Bell.lean": {
+      "source_sha256": "05f8bdfb53d647101a1deb4bfdcc732315fd7bfb4418af7123aa173d11af1bd4",
+      "olean_sha256": "4943152310c4eb3c522e6e05e2df969db8af528f38d9721c5943dbce27a3bbb1",
+      "imports": []
+    },
+    "lean4/Reasoning/WalkHolonomy.lean": {
+      "source_sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9",
+      "olean_sha256": "0e2f473f4d11244e0b6f43caef7799904e5e41d7e0242aef23a581ba2f6ca10e",
+      "imports": []
+    },
+    "lean4/Reasoning/ReportClosure.lean": {
+      "source_sha256": "7f843ecf052e20658546cb22a19a32821b1be0bd372b33d00c01f9cc3349fc8d",
+      "olean_sha256": "53b78810f78118ff179969e5c376057142e7713ae57f0436c4455ba6f2722314",
+      "imports": [
+        "lean4/Reasoning/WalkHolonomy.lean"
+      ]
+    },
+    "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean": {
+      "source_sha256": "7299bd41e1ad52275c11385d0b8415593186761c102c2331d324fcc179972a9a"
+    },
+    "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean": {
+      "source_sha256": "8b48c62d371aafe332ab5efe0502dac9e0c2ca37e95c150d950e8a7474f6ea8f"
+    }
+  },
+  "fixtures": [
+    {
+      "source": "experiments/institutional_knowledge_transfer/lean4/PartialSender.lean",
+      "source_sha256": "de32ec18fb4bfa9ba7e91c2e0b34e2f54a8f848b2e805bdb177c5974b263f7dd",
+      "exit_code": 0,
+      "axioms": {
+        "InstitutionalKnowledgeTransfer.PartialSender.encoder_decodes_iff_proper": [],
+        "InstitutionalKnowledgeTransfer.PartialSender.fixed_bits_iff_coloring": [],
+        "InstitutionalKnowledgeTransfer.PartialSender.conflict_loop_forbids_every_encoder": [],
+        "InstitutionalKnowledgeTransfer.PartialSender.two_unseen_cases": [
+          "propext"
+        ],
+        "InstitutionalKnowledgeTransfer.PartialSender.decodes_before_postprocessing": []
+      },
+      "stdout": "'InstitutionalKnowledgeTransfer.PartialSender.encoder_decodes_iff_proper' does not depend on any axioms\n'InstitutionalKnowledgeTransfer.PartialSender.fixed_bits_iff_coloring' does not depend on any axioms\n'InstitutionalKnowledgeTransfer.PartialSender.conflict_loop_forbids_every_encoder' does not depend on any axioms\n'InstitutionalKnowledgeTransfer.PartialSender.two_unseen_cases' depends on axioms: [propext]\n'InstitutionalKnowledgeTransfer.PartialSender.decodes_before_postprocessing' does not depend on any axioms\n"
+    },
+    {
+      "source": "experiments/institutional_dark_age/lean4/ObserverCompletionModel.lean",
+      "source_sha256": "93fbd7c7847b88ff5d017a2d6a90ddad4443bdfd75b4b701d35f8c34662dfb98",
+      "exit_code": 0,
+      "axioms": {
+        "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved": [
+          "Quot.sound",
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff": [],
+        "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two": [],
+        "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global": [
+          "propext"
+        ],
+        "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing": [
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.usesProbe_mono": [],
+        "Experiment.ObserverCompletionModel.precommitment_blocks_cherry_picking": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.precommitted_benchmark_inadequate_for_external_capability": [
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades": [
+          "propext"
+        ],
+        "Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update": [
+          "propext"
+        ]
+      },
+      "stdout": "'CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved' depends on axioms: [propext, Quot.sound]\n'CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two' does not depend on any axioms\n'CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global' depends on axioms: [propext]\n'CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing' depends on axioms: [propext]\n'Experiment.ObserverCompletionModel.usesProbe_mono' does not depend on any axioms\n'Experiment.ObserverCompletionModel.precommitment_blocks_cherry_picking' depends on axioms: [propext, Quot.sound]\n'Experiment.ObserverCompletionModel.precommitted_benchmark_inadequate_for_external_capability' depends on axioms: [propext]\n'Experiment.ObserverCompletionModel.rsi_unanchored_self_score_improves_while_adequacy_degrades' depends on axioms: [propext]\n'Experiment.ObserverCompletionModel.rsi_self_trace_indistinguishable_from_adequate_update' depends on axioms: [propext]\n"
+    },
+    {
+      "source": "experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+      "source_sha256": "ef7ba617900de6f016950df2db01c869491e4bc0722fc07beb7c8c482af3dbdf",
+      "exit_code": 0,
+      "axioms": {
+        "Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut1_recovers_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut3_splits_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.archive_three_way_separation": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "stdout": "'Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut1_recovers_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_splits_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.archive_three_way_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery' depends on axioms: [propext,\n Quot.sound]\n"
+    },
+    {
+      "source": "experiments/institutional_dark_age/lean4/SourceAudit.lean",
+      "source_sha256": "f9f1236c8386d33c241ca0507d7620bb3171dd2f8eb7aa778c9155d5641dc91a",
+      "exit_code": 0,
+      "axioms": {
+        "InstitutionalDarkAge.SourceAudit.archived_self_block_exposes_payload": [],
+        "InstitutionalDarkAge.SourceAudit.invert_colluding_report": []
+      },
+      "stdout": "'InstitutionalDarkAge.SourceAudit.archived_self_block_exposes_payload' does not depend on any axioms\n'InstitutionalDarkAge.SourceAudit.invert_colluding_report' does not depend on any axioms\n"
+    },
+    {
+      "source": "experiments/institutional_dark_age/receipts/promotion/submitted_sources.zip!experiments/institutional_dark_age/lean4/InstitutionalCorrectionModel.lean",
+      "source_sha256": "0ff53000cac5ab21d2c6410603b9f32d78254f8cd84b1a36f64ae1d323994b91",
+      "exit_code": 0,
+      "axioms": {
+        "Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut2_to_cut3": [],
+        "Experiment.InstitutionalCorrectionModel.cut1_recovers_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut3_splits_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.grant_fixed_credit_splits_capability": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.archive_three_way_separation": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.blind_retry_operational_theorem": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.fabricated_carried_packet_rejected_by_root": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.blind_append_receipt_sound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.longitudinal_auditor_transcript_indistinguishable": [
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.minted_sealed_token_verifies_and_recovers_qB": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.forged_sealed_token_rejected_by_mac_or_root": [
+          "Quot.sound",
+          "propext"
+        ],
+        "Experiment.InstitutionalCorrectionModel.self_block_accepted_by_classifyLegacy_rejected_by_distinctVoice": [],
+        "Experiment.InstitutionalCorrectionModel.distinct_voices_preserve_suppression_classes": [],
+        "Experiment.InstitutionalCorrectionModel.colludingReport_invertible_yet_disagrees_literally": [
+          "propext"
+        ]
+      },
+      "stdout": "'Experiment.InstitutionalCorrectionModel.witness_band_M_falsifies_unticked_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut1_to_cut2' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.desk_coarsening_factors_cut2_to_cut3' does not depend on any axioms\n'Experiment.InstitutionalCorrectionModel.cut1_recovers_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_recovers_A_splits_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_splits_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut2_plus_tab_recovers_B' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.cut3_plus_tab_still_obstructs_both' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.hStar_M_cut2_separation_of_statuses' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.capability_diagnosis_indistinguishable_from_public_sort' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.grant_fixed_credit_splits_capability' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.credit_zero_defeats_grant_only_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.stale_keep_refutes_schema_diagnosis' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.retry_carries_tab_across_denial_and_erased_fails' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.archive_three_way_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.pre_retry_handoff_branch_and_leaked_note_separation' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.protected_root_catches_coherent_store_forgery' depends on axioms: [propext,\n Quot.sound]\n'Experiment.InstitutionalCorrectionModel.blind_retry_operational_theorem' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.fabricated_carried_packet_rejected_by_root' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.blind_append_receipt_sound' depends on axioms: [propext, Quot.sound]\n'Experiment.InstitutionalCorrectionModel.longitudinal_auditor_transcript_indistinguishable' depends on axioms: [propext]\n'Experiment.InstitutionalCorrectionModel.minted_sealed_token_verifies_and_recovers_qB' depends on axioms: [propext,\n Quot.sound]\n'Experiment.InstitutionalCorrectionModel.forged_sealed_token_rejected_by_mac_or_root' depends on axioms: [propext,\n Quot.sound]\n'Experiment.InstitutionalCorrectionModel.self_block_accepted_by_classifyLegacy_rejected_by_distinctVoice' does not depend on any axioms\n'Experiment.InstitutionalCorrectionModel.distinct_voices_preserve_suppression_classes' does not depend on any axioms\n'Experiment.InstitutionalCorrectionModel.colludingReport_invertible_yet_disagrees_literally' depends on axioms: [propext]\n"
+    }
+  ],
+  "promoted_axioms": {
+    "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.two_case_strict_vs_signedOff": [],
+    "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two": [],
+    "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_marginals": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.per_fiber_panel_strictly_beats_global": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.planUsesOnly_weaken": [],
+    "CognitiveWarfare.ObserverCompletion.planUsesOnly_usesProbe": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.usesProbe_sound": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.non_cartesian_joint_disjoint_same_full_marginals": [
+      "propext"
+    ],
+    "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff": [],
+    "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy": [],
+    "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy": []
+  },
+  "canonical_axioms": {
+    "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin": [],
+    "OmegaCodex.PrimitiveDifference.irrefl_witness_ne": [],
+    "OmegaCodex.PrimitiveDifference.irrefl_iff_soundness": [],
+    "OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl": [],
+    "OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaCodex.Reasoning.ReportDescent.two_records_one_report": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaCodex.Reasoning.ReportDescent.memory_separates": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SideRecordMinimum.side_record_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SideRecordMinimum.side_bits_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SideRecordMinimum.side_record_min": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SideRecordMinimum.code_count_le_of_decoder": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SideRecordMinimum.code_count_minimum": [
+      "Quot.sound",
+      "propext"
+    ],
+    "InstitutionalReasoning.recoverable_iff_fiber_constant": [
+      "Quot.sound"
+    ],
+    "InstitutionalReasoning.profile_fiber_constant_iff": [
+      "Quot.sound"
+    ],
+    "InstitutionalReasoning.profile_recoverable_iff": [
+      "Quot.sound"
+    ],
+    "CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two": [],
+    "CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three": [
+      "propext"
+    ],
+    "CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing": [
+      "propext"
+    ],
+    "CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff": [],
+    "CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy": [],
+    "CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy": [],
+    "MinimumRSI.program_result_and_cost": [
+      "propext"
+    ],
+    "MinimumRSI.all_programs_same_output": [
+      "propext"
+    ],
+    "MinimumRSI.successor_removes_one_tap": [
+      "propext"
+    ],
+    "MinimumRSI.strict_step_cost": [
+      "propext"
+    ],
+    "MinimumRSI.delete_card_fixed": [],
+    "PairwiseGlobalObstruction.pairs_satisfiable": [],
+    "PairwiseGlobalObstruction.singleton_projections_full": [],
+    "PairwiseGlobalObstruction.no_global_assignment": [],
+    "Paper003Bell.quad_xor_clears": [],
+    "Paper003Bell.ghz_pattern_refused": [],
+    "Paper003Bell.ghz_hits_le_three": [],
+    "Paper003Bell.all_plus_hits_three": [],
+    "OmegaCodex.Reasoning.ReportClosure.closure_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaCodex.Reasoning.ReportClosure.combined_reports": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AdaptiveQueries.permitted_plan_equal_on_indistinguishable": [
+      "propext"
+    ],
+    "WitnessedDifference.SequentialRetention.adequate_iff_proper": [],
+    "WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop": [],
+    "WitnessedDifference.SequentialRetention.lookup_decodes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "WitnessedDifference.SequentialRetention.adequate_iff_decoder": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "canonical_kernel_signatures": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin {Hist V S : Type} [DecidableEq V] (H : List Hist)\n  (report : Hist \u2192 V) (state : Hist \u2192 S) (defaultS : S) :\n  (\u2203 decode, \u2200 (h : Hist), h \u2208 H \u2192 decode (report h) = state h) \u2194\n    \u2200 (h1 : Hist), h1 \u2208 H \u2192 \u2200 (h2 : Hist), h2 \u2208 H \u2192 report h1 = report h2 \u2192 state h1 = state h2\n'OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin' does not depend on any axioms\nOmegaCodex.PrimitiveDifference.irrefl_witness_ne.{u} {\u03b1 : Type u} {r : \u03b1 \u2192 \u03b1 \u2192 Prop}\n  (hi : OmegaCodex.PrimitiveDifference.Irrefl r) {a b : \u03b1} (h : r a b) : a \u2260 b\n'OmegaCodex.PrimitiveDifference.irrefl_witness_ne' does not depend on any axioms\nOmegaCodex.PrimitiveDifference.irrefl_iff_soundness.{u} {\u03b1 : Type u} (r : \u03b1 \u2192 \u03b1 \u2192 Prop) :\n  OmegaCodex.PrimitiveDifference.Irrefl r \u2194 \u2200 (a b : \u03b1), r a b \u2192 a \u2260 b\n'OmegaCodex.PrimitiveDifference.irrefl_iff_soundness' does not depend on any axioms\nOmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl :\n  \u2203 r, r false true \u2227 false \u2260 true \u2227 \u00acOmegaCodex.PrimitiveDifference.Irrefl r\n'OmegaCodex.PrimitiveDifference.local_pair_does_not_force_irrefl' does not depend on any axioms\nOmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant {n : Nat} {K : Type} [DecidableEq K] (q : Fin n \u2192 K)\n  (a : Fin n \u2192 Int) :\n  OmegaCodex.Reasoning.ReportDescent.Descends q a \u2194 OmegaCodex.Reasoning.ReportDescent.FibreConstant q a\n'OmegaCodex.Reasoning.ReportDescent.descends_iff_fibre_constant' depends on axioms: [propext, Quot.sound]\nOmegaCodex.Reasoning.ReportDescent.two_records_one_report :\n  \u00acOmegaCodex.Reasoning.ReportDescent.Descends (fun x => 0) fun x => \u2191\u2191x\n'OmegaCodex.Reasoning.ReportDescent.two_records_one_report' depends on axioms: [propext, Quot.sound]\nOmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent {n : Nat} {K : Type} [DecidableEq K] {k : Nat}\n  (q : Fin n \u2192 K) (m : Fin n \u2192 Fin k) (a : Fin n \u2192 Int) :\n  OmegaCodex.Reasoning.ReportDescent.Answers q m a \u2194 \u2200 (x y : Fin n), q x = q y \u2192 m x = m y \u2192 a x = a y\n'OmegaCodex.Reasoning.ReportDescent.answers_iff_joint_descent' depends on axioms: [propext, Quot.sound]\nOmegaCodex.Reasoning.ReportDescent.memory_separates {n : Nat} {K : Type} [DecidableEq K] {k : Nat} (q : Fin n \u2192 K)\n  (m : Fin n \u2192 Fin k) (a : Fin n \u2192 Int) (h : OmegaCodex.Reasoning.ReportDescent.Answers q m a) (x y : Fin n)\n  (hq : q x = q y) (ha : a x \u2260 a y) : m x \u2260 m y\n'OmegaCodex.Reasoning.ReportDescent.memory_separates' depends on axioms: [propext, Quot.sound]\nOmegaCodex.Reasoning.ReportDescent.fibre_memory_bound {n : Nat} {K : Type} [DecidableEq K] {k j : Nat} (q : Fin n \u2192 K)\n  (m : Fin n \u2192 Fin k) (a : Fin n \u2192 Int) (h : OmegaCodex.Reasoning.ReportDescent.Answers q m a) (\u03c1 : K)\n  (e : Fin j \u2192 Fin n) (he : \u2200 (i : Fin j), q (e i) = \u03c1) (hd : \u2200 (i i' : Fin j), a (e i) = a (e i') \u2192 i = i') : j \u2264 k\n'OmegaCodex.Reasoning.ReportDescent.fibre_memory_bound' depends on axioms: [propext, Quot.sound]\nSideRecordMinimum.side_record_iff {\u03b1 \u03b2 \u03b3 : Type} [DecidableEq \u03b2] [DecidableEq \u03b3] (X : List \u03b1) (C : \u03b1 \u2192 \u03b2) (s : \u03b1 \u2192 \u03b3)\n  (b : Nat) : (\u2203 side, SideRecordMinimum.SideRecovers X C s b side) \u2194 SideRecordMinimum.maxMult X C s \u2264 2 ^ b\n'SideRecordMinimum.side_record_iff' depends on axioms: [propext, Quot.sound]\nSideRecordMinimum.side_bits_iff {\u03b1 \u03b2 \u03b3 : Type} [DecidableEq \u03b2] [DecidableEq \u03b3] (X : List \u03b1) (C : \u03b1 \u2192 \u03b2) (s : \u03b1 \u2192 \u03b3)\n  (b : Nat) : (\u2203 side, SideRecordMinimum.SideBitsRecover X C s b side) \u2194 SideRecordMinimum.maxMult X C s \u2264 2 ^ b\n'SideRecordMinimum.side_bits_iff' depends on axioms: [propext, Quot.sound]\nSideRecordMinimum.side_record_min {\u03b1 \u03b2 \u03b3 : Type} [DecidableEq \u03b2] [DecidableEq \u03b3] (X : List \u03b1) (C : \u03b1 \u2192 \u03b2) (s : \u03b1 \u2192 \u03b3)\n  (b : Nat) : (\u2203 side, SideRecordMinimum.SideRecovers X C s b side) \u2194 SideRecordMinimum.minSideBits X C s \u2264 b\n'SideRecordMinimum.side_record_min' depends on axioms: [propext, Quot.sound]\nSideRecordMinimum.code_count_le_of_decoder {\u03b1 \u03b3 : Type} [DecidableEq \u03b3] {\u03b6 : Type} [DecidableEq \u03b6] (X : List \u03b1)\n  (Q : \u03b1 \u2192 \u03b3) (e : \u03b1 \u2192 \u03b6) (dec : \u03b6 \u2192 \u03b3) (hdec : \u2200 (x : \u03b1), x \u2208 X \u2192 dec (e x) = Q x) :\n  SideRecordMinimum.codeCount X Q \u2264 SideRecordMinimum.codeCount X e\n'SideRecordMinimum.code_count_le_of_decoder' depends on axioms: [propext, Quot.sound]\nSideRecordMinimum.code_count_minimum {\u03b1 \u03b3 : Type} [DecidableEq \u03b3] (X : List \u03b1) (Q : \u03b1 \u2192 \u03b3) :\n  (\u2203 e,\n      (\u2203 dec, \u2200 (x : \u03b1), x \u2208 X \u2192 dec (e x) = Q x) \u2227 SideRecordMinimum.codeCount X e = SideRecordMinimum.codeCount X Q) \u2227\n    \u2200 {\u03b6 : Type} [inst : DecidableEq \u03b6] (e : \u03b1 \u2192 \u03b6),\n      (\u2203 dec, \u2200 (x : \u03b1), x \u2208 X \u2192 dec (e x) = Q x) \u2192 SideRecordMinimum.codeCount X Q \u2264 SideRecordMinimum.codeCount X e\n'SideRecordMinimum.code_count_minimum' depends on axioms: [propext, Quot.sound]\nInstitutionalReasoning.recoverable_iff_fiber_constant.{u, v, w} {X : Type u} {Y : Type v} {Z : Type w} (C : X \u2192 Y)\n  (q : X \u2192 Z) : InstitutionalReasoning.Recoverable C q \u2194 InstitutionalReasoning.FiberConstant C q\n'InstitutionalReasoning.recoverable_iff_fiber_constant' depends on axioms: [Quot.sound]\nInstitutionalReasoning.profile_fiber_constant_iff.{u, v, w, t} {X : Type u} {Y : Type v} {Z : Type w} {I : Type t}\n  (C : X \u2192 Y) (q : I \u2192 X \u2192 Z) :\n  (InstitutionalReasoning.FiberConstant C fun x i => q i x) \u2194 \u2200 (i : I), InstitutionalReasoning.FiberConstant C (q i)\n'InstitutionalReasoning.profile_fiber_constant_iff' depends on axioms: [Quot.sound]\nInstitutionalReasoning.profile_recoverable_iff.{u, v, w, t} {X : Type u} {Y : Type v} {Z : Type w} {I : Type t}\n  (C : X \u2192 Y) (q : I \u2192 X \u2192 Z) :\n  (InstitutionalReasoning.Recoverable C fun x i => q i x) \u2194 \u2200 (i : I), InstitutionalReasoning.FiberConstant C (q i)\n'InstitutionalReasoning.profile_recoverable_iff' depends on axioms: [Quot.sound]\nCognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved {K Q R A P : Type} [DecidableEq Q]\n  [DecidableEq R] [DecidableEq A] [DecidableEq P] (ks : List K) (dflt : A) (p : K \u2192 R) (ans : K \u2192 A) (obs : Q \u2192 K \u2192 P)\n  (panel : List Q) :\n  (\u2203 dec, \u2200 (x : K), x \u2208 ks \u2192 dec (CognitiveWarfare.ObserverCompletion.transcript p obs panel x) = ans x) \u2194\n    CognitiveWarfare.ObserverCompletion.panelCovers ks p ans obs panel\n'CognitiveWarfare.ObserverCompletion.panel_decodes_iff_covers_unresolved' depends on axioms: [propext, Quot.sound]\nCognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned :\n  CognitiveWarfare.ObserverCompletion.probeInd1 \u27e80, \u22ef\u27e9 \u2260 CognitiveWarfare.ObserverCompletion.probeInd1 \u27e81, \u22ef\u27e9 \u2227\n    CognitiveWarfare.ObserverCompletion.probeInd2 \u27e80, \u22ef\u27e9 \u2260 CognitiveWarfare.ObserverCompletion.probeInd2 \u27e82, \u22ef\u27e9 \u2227\n      \u2200 (use1 use2 : Bool),\n        \u00ac(use1 = true \u2227 use2 = true) \u2192\n          \u2203 x y,\n            CognitiveWarfare.ObserverCompletion.threeTarget x \u2260 CognitiveWarfare.ObserverCompletion.threeTarget y \u2227\n              (use1 = true \u2192\n                  CognitiveWarfare.ObserverCompletion.probeInd1 x = CognitiveWarfare.ObserverCompletion.probeInd1 y) \u2227\n                (use2 = true \u2192\n                  CognitiveWarfare.ObserverCompletion.probeInd2 x = CognitiveWarfare.ObserverCompletion.probeInd2 y)\n'CognitiveWarfare.ObserverCompletion.pair_covered_locally_yet_jointly_banned' depends on axioms: [propext]\nCognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable :\n  \u00ac\u2200 (use1 use2 : Bool),\n      \u00ac(use1 = true \u2227 use2 = true) \u2192\n        \u2203 x y,\n          CognitiveWarfare.ObserverCompletion.threeTarget x \u2260 CognitiveWarfare.ObserverCompletion.threeTarget y \u2227\n            (use1 = true \u2192\n                CognitiveWarfare.ObserverCompletion.probeInd1 x = CognitiveWarfare.ObserverCompletion.probeInd1 y) \u2227\n              (use2 = true \u2192\n                CognitiveWarfare.ObserverCompletion.threeTarget x = CognitiveWarfare.ObserverCompletion.threeTarget y)\n'CognitiveWarfare.ObserverCompletion.pair_covered_mutation_probe2_eq_target_solvable' depends on axioms: [propext]\nCognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel {S Q V : Type} (observe : Q \u2192 S \u2192 Bool)\n  (panelPred : Q \u2192 Prop) (p : AdaptiveQueries.Plan Q V)\n  (hp : CognitiveWarfare.ObserverCompletion.planUsesOnly panelPred p) (x y : S)\n  (hSame : \u2200 (q : Q), panelPred q \u2192 observe q x = observe q y) :\n  AdaptiveQueries.Plan.eval observe x p = AdaptiveQueries.Plan.eval observe y p\n'CognitiveWarfare.ObserverCompletion.adaptive_tree_factors_through_union_panel' depends on axioms: [propext]\nCognitiveWarfare.ObserverCompletion.four_world_tree_cost_two :\n  AdaptiveQueries.Plan.elapsed (fun x => 1) CognitiveWarfare.ObserverCompletion.fourPlan = 2 \u2227\n    \u2200 (s : CognitiveWarfare.ObserverCompletion.W4),\n      AdaptiveQueries.Plan.eval CognitiveWarfare.ObserverCompletion.obs4 s\n          CognitiveWarfare.ObserverCompletion.fourPlan =\n        s\n'CognitiveWarfare.ObserverCompletion.four_world_tree_cost_two' does not depend on any axioms\nCognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three\n  (panel : List CognitiveWarfare.ObserverCompletion.Q4) :\n  CognitiveWarfare.ObserverCompletion.panelCovers [(false, false), (false, true), (true, false), (true, true)]\n      (fun x => 0) id CognitiveWarfare.ObserverCompletion.obs4 panel \u2192\n    CognitiveWarfare.ObserverCompletion.Q4.group \u2208 panel \u2227\n      CognitiveWarfare.ObserverCompletion.Q4.low \u2208 panel \u2227 CognitiveWarfare.ObserverCompletion.Q4.high \u2208 panel\n'CognitiveWarfare.ObserverCompletion.four_world_panel_requires_all_three' depends on axioms: [propext]\nCognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing :\n  AdaptiveQueries.Plan.elapsed (fun x => 1) CognitiveWarfare.ObserverCompletion.fourPlan = 2 \u2227\n    \u2200 (U : CognitiveWarfare.ObserverCompletion.Q4 \u2192 Prop)\n      (p : AdaptiveQueries.Plan CognitiveWarfare.ObserverCompletion.Q4 CognitiveWarfare.ObserverCompletion.W4),\n      CognitiveWarfare.ObserverCompletion.planUsesOnly U p \u2192\n        (\u2200 (s : CognitiveWarfare.ObserverCompletion.W4),\n            AdaptiveQueries.Plan.eval CognitiveWarfare.ObserverCompletion.obs4 s p = s) \u2192\n          U CognitiveWarfare.ObserverCompletion.Q4.group \u2227\n            U CognitiveWarfare.ObserverCompletion.Q4.low \u2227 U CognitiveWarfare.ObserverCompletion.Q4.high\n'CognitiveWarfare.ObserverCompletion.four_world_union_vs_path_billing' depends on axioms: [propext]\nCognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff {\u03b1 \u03b3\u2081 \u03b3\u2082 : Type} [DecidableEq \u03b1]\n  [DecidableEq \u03b3\u2081] [DecidableEq \u03b3\u2082] (K_bench : \u03b1 \u2192 Prop) [DecidablePred K_bench] (q_bench : \u03b1 \u2192 \u03b3\u2081) (K_ext : \u03b1 \u2192 Prop)\n  (q_ext : \u03b1 \u2192 \u03b3\u2082) :\n  CognitiveWarfare.BenchmarkWarrant.BenchmarkAdequateFor (fun x => True) K_bench q_bench K_ext q_ext \u2194\n    CognitiveWarfare.BenchmarkWarrant.PairSubsumed K_bench q_bench K_ext q_ext\n'CognitiveWarfare.BenchmarkWarrant.benchmark_adequate_for_all_reports_iff' does not depend on any axioms\nCognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy {\u03b1 \u03b2 \u03b3\u2081 \u03b3\u2082 : Type} [DecidableEq \u03b3\u2082]\n  (K_anchor : \u03b1 \u2192 Prop) (q_anchor : \u03b1 \u2192 \u03b3\u2081) (K_ext : \u03b1 \u2192 Prop) (q_ext : \u03b1 \u2192 \u03b3\u2082)\n  (hSub : CognitiveWarfare.BenchmarkWarrant.PairSubsumed K_anchor q_anchor K_ext q_ext) (steps : List (\u03b1 \u2192 \u03b2))\n  (hChain : CognitiveWarfare.BenchmarkWarrant.AnchoredChainAdmissible K_anchor q_anchor steps) (r : \u03b1 \u2192 \u03b2) :\n  r \u2208 steps \u2192 CognitiveWarfare.BenchmarkWarrant.ScopedWarrant K_ext r q_ext\n'CognitiveWarfare.BenchmarkWarrant.rsi_anchored_chain_preserves_adequacy' does not depend on any axioms\nCognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy {\u03b1 \u03b2\u2081 \u03b2\u2082 \u03b3\u2081 \u03b3\u2082 : Type} [DecidableEq \u03b3\u2082]\n  (K_anchor : \u03b1 \u2192 Prop) (q_anchor : \u03b1 \u2192 \u03b3\u2081) (K_ext : \u03b1 \u2192 Prop) (q_ext : \u03b1 \u2192 \u03b3\u2082)\n  (hSub : CognitiveWarfare.BenchmarkWarrant.PairSubsumed K_anchor q_anchor K_ext q_ext) (r_prev : \u03b1 \u2192 \u03b2\u2081)\n  (r_next : \u03b1 \u2192 \u03b2\u2082) (hPrev : CognitiveWarfare.BenchmarkWarrant.ScopedWarrant K_anchor r_prev q_anchor)\n  (hRef : CognitiveWarfare.BenchmarkWarrant.RefinesOn K_anchor r_prev r_next) :\n  CognitiveWarfare.BenchmarkWarrant.ScopedWarrant K_ext r_next q_ext\n'CognitiveWarfare.BenchmarkWarrant.rsi_kernel_refining_step_preserves_adequacy' does not depend on any axioms\nMinimumRSI.program_result_and_cost (taps : Nat) (input : MinimumRSI.Card) :\n  MinimumRSI.run (MinimumRSI.program taps) input = (MinimumRSI.deleteTap input, taps + 1)\n'MinimumRSI.program_result_and_cost' depends on axioms: [propext]\nMinimumRSI.all_programs_same_output (left right : Nat) (input : MinimumRSI.Card) :\n  (MinimumRSI.run (MinimumRSI.program left) input).fst = (MinimumRSI.run (MinimumRSI.program right) input).fst\n'MinimumRSI.all_programs_same_output' depends on axioms: [propext]\nMinimumRSI.successor_removes_one_tap (taps : Nat) :\n  MinimumRSI.step (MinimumRSI.program (taps + 1)) = MinimumRSI.program taps\n'MinimumRSI.successor_removes_one_tap' depends on axioms: [propext]\nMinimumRSI.strict_step_cost (taps : Nat) (input : MinimumRSI.Card) :\n  (MinimumRSI.run (MinimumRSI.step (MinimumRSI.program (taps + 1))) input).snd <\n    (MinimumRSI.run (MinimumRSI.program (taps + 1)) input).snd\n'MinimumRSI.strict_step_cost' depends on axioms: [propext]\nMinimumRSI.delete_card_fixed : MinimumRSI.step (MinimumRSI.program 0) = MinimumRSI.program 0\n'MinimumRSI.delete_card_fixed' does not depend on any axioms\nPairwiseGlobalObstruction.pairs_satisfiable :\n  (\u2203 x, PairwiseGlobalObstruction.ab x \u2227 PairwiseGlobalObstruction.bc x) \u2227\n    (\u2203 x, PairwiseGlobalObstruction.bc x \u2227 PairwiseGlobalObstruction.ca x) \u2227\n      \u2203 x, PairwiseGlobalObstruction.ca x \u2227 PairwiseGlobalObstruction.ab x\n'PairwiseGlobalObstruction.pairs_satisfiable' does not depend on any axioms\nPairwiseGlobalObstruction.singleton_projections_full (v : Bool) :\n  (\u2203 x, PairwiseGlobalObstruction.ab x \u2227 x.a = v \u2227 x.b = v) \u2227\n    (\u2203 x, PairwiseGlobalObstruction.bc x \u2227 x.b = v \u2227 x.c = v) \u2227\n      (\u2203 x, PairwiseGlobalObstruction.ca x \u2227 x.a = v) \u2227 \u2203 x, PairwiseGlobalObstruction.ca x \u2227 x.c = v\n'PairwiseGlobalObstruction.singleton_projections_full' does not depend on any axioms\nPairwiseGlobalObstruction.no_global_assignment :\n  \u00ac\u2203 x, PairwiseGlobalObstruction.ab x \u2227 PairwiseGlobalObstruction.bc x \u2227 PairwiseGlobalObstruction.ca x\n'PairwiseGlobalObstruction.no_global_assignment' does not depend on any axioms\nPaper003Bell.quad_xor_clears (x1 y1 x2 y2 x3 y3 : Bool) : Paper003Bell.quadXor x1 y1 x2 y2 x3 y3 = false\n'Paper003Bell.quad_xor_clears' does not depend on any axioms\nPaper003Bell.ghz_pattern_refused (x1 y1 x2 y2 x3 y3 : Bool) (h1 : Paper003Bell.xor3 x1 y2 y3 = false)\n  (h2 : Paper003Bell.xor3 y1 x2 y3 = false) (h3 : Paper003Bell.xor3 y1 y2 x3 = false) :\n  Paper003Bell.xor3 x1 x2 x3 = false\n'Paper003Bell.ghz_pattern_refused' does not depend on any axioms\nPaper003Bell.ghz_hits_le_three (x1 y1 x2 y2 x3 y3 : Bool) : Paper003Bell.ghzHits x1 y1 x2 y2 x3 y3 \u2264 3\n'Paper003Bell.ghz_hits_le_three' does not depend on any axioms\nPaper003Bell.all_plus_hits_three : Paper003Bell.ghzHits false false false false false false = 3\n'Paper003Bell.all_plus_hits_three' does not depend on any axioms\nOmegaCodex.Reasoning.ReportClosure.closure_iff {n f r : Nat} (F : Fin f \u2192 Fin n \u2192 Fin r) (a : Fin n \u2192 Int) :\n  OmegaCodex.Reasoning.ReportClosure.Recoverable F a \u2194\n    \u2200 (x y : Fin n), OmegaCodex.Reasoning.ReportClosure.Same F x y \u2192 a x = a y\n'OmegaCodex.Reasoning.ReportClosure.closure_iff' depends on axioms: [propext, Quot.sound]\nOmegaCodex.Reasoning.ReportClosure.combined_reports :\n  \u00acOmegaCodex.Reasoning.ReportClosure.Recoverable (fun x => OmegaCodex.Reasoning.ReportClosure.r12 0)\n        OmegaCodex.Reasoning.ReportClosure.a3 \u2227\n    \u00acOmegaCodex.Reasoning.ReportClosure.Recoverable (fun x => OmegaCodex.Reasoning.ReportClosure.r12 1)\n          OmegaCodex.Reasoning.ReportClosure.a3 \u2227\n      OmegaCodex.Reasoning.ReportClosure.Recoverable OmegaCodex.Reasoning.ReportClosure.r12\n        OmegaCodex.Reasoning.ReportClosure.a3\n'OmegaCodex.Reasoning.ReportClosure.combined_reports' depends on axioms: [propext, Quot.sound]\nAdaptiveQueries.permitted_plan_equal_on_indistinguishable {S Q V : Type} (observe : Q \u2192 S \u2192 Bool) (allowed : Q \u2192 Prop)\n  (x y : S) (p : AdaptiveQueries.Plan Q V) (permitted : AdaptiveQueries.Plan.permitted allowed p)\n  (same : \u2200 (q : Q), allowed q \u2192 observe q x = observe q y) :\n  AdaptiveQueries.Plan.eval observe x p = AdaptiveQueries.Plan.eval observe y p\n'AdaptiveQueries.permitted_plan_equal_on_indistinguishable' depends on axioms: [propext]\nWitnessedDifference.SequentialRetention.adequate_iff_proper {\u03b1 \u03b2 \u03b3 \u03b4 \u03b6 : Type} [DecidableEq \u03b4] (X : List \u03b1) (O\u2081 : \u03b1 \u2192 \u03b2)\n  (O\u2082 : \u03b1 \u2192 \u03b3) (q : \u03b1 \u2192 \u03b4) (\u03c4 : \u03b2 \u2192 \u03b6) :\n  WitnessedDifference.SequentialRetention.Adequate X O\u2081 O\u2082 q \u03c4 \u2194\n    WitnessedDifference.SequentialRetention.Proper X O\u2081 O\u2082 q \u03c4\n'WitnessedDifference.SequentialRetention.adequate_iff_proper' does not depend on any axioms\nWitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop {\u03b1 \u03b2 \u03b3 \u03b4 : Type} [DecidableEq \u03b4] (X : List \u03b1)\n  (O\u2081 : \u03b1 \u2192 \u03b2) (O\u2082 : \u03b1 \u2192 \u03b3) (q : \u03b1 \u2192 \u03b4) :\n  WitnessedDifference.SequentialRetention.JointlyDetermined X O\u2081 O\u2082 q \u2194\n    \u2200 (b : \u03b2), \u00acWitnessedDifference.SequentialRetention.Conflict X O\u2081 O\u2082 q b b\n'WitnessedDifference.SequentialRetention.jointlyDetermined_iff_no_loop' does not depend on any axioms\nWitnessedDifference.SequentialRetention.lookup_decodes {\u03b1 \u03b2 \u03b3 \u03b4 \u03b6 : Type} [DecidableEq \u03b6] [DecidableEq \u03b3] (X : List \u03b1)\n  (O\u2081 : \u03b1 \u2192 \u03b2) (O\u2082 : \u03b1 \u2192 \u03b3) (q : \u03b1 \u2192 \u03b4) (\u03c4 : \u03b2 \u2192 \u03b6) (h : WitnessedDifference.SequentialRetention.Adequate X O\u2081 O\u2082 q \u03c4)\n  (x : \u03b1) : x \u2208 X \u2192 WitnessedDifference.SequentialRetention.lookup X O\u2081 O\u2082 q \u03c4 (\u03c4 (O\u2081 x)) (O\u2082 x) = some (q x)\n'WitnessedDifference.SequentialRetention.lookup_decodes' depends on axioms: [propext, Quot.sound]\nWitnessedDifference.SequentialRetention.adequate_iff_decoder {\u03b1 \u03b2 \u03b3 \u03b4 \u03b6 : Type} [DecidableEq \u03b6] [DecidableEq \u03b3]\n  (X : List \u03b1) (O\u2081 : \u03b1 \u2192 \u03b2) (O\u2082 : \u03b1 \u2192 \u03b3) (q : \u03b1 \u2192 \u03b4) (\u03c4 : \u03b2 \u2192 \u03b6) :\n  WitnessedDifference.SequentialRetention.Adequate X O\u2081 O\u2082 q \u03c4 \u2194\n    \u2203 dec, \u2200 (x : \u03b1), x \u2208 X \u2192 dec (\u03c4 (O\u2081 x)) (O\u2082 x) = some (q x)\n'WitnessedDifference.SequentialRetention.adequate_iff_decoder' depends on axioms: [propext, Quot.sound]\n",
+  "boundary_controls": {
+    "count": 6,
+    "exit_code": 0,
+    "stdin_sha256": "eed850061ebe9b3375e880295c9a14db8141e9530694ade71d05a47d39da3a61"
+  },
+  "scope": "Current source closure and named submitted machine; no full historical package rebuild or implementation refinement."
+}
