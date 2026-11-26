@@ -2,13 +2,13 @@
 
 **Statement:** On the supplied three-state `UnorderedPair` configuration space, an equal configuration changes to a different configuration under the unique non-injective equivariant update.
 
-**Holds On (Terms):** Lean 4.33.0 core, the standalone `ZjhcWitnessedTransition.U0`, unordered pairs with repetition, computable equality for the data readout, the supplied update, and equal initialization.
+**Holds On (Terms):** Lean 4.33.0 core, a canonical `Unnamed.U0` with its free partner and propositional single-orbit coverage, unordered pairs with repetition, computable equality for the data readout, the supplied update, and equal initialization.
 
-**Discharges / Extends:** Extends the standalone classical-computation experiment with a one-step witness and support bridge. A formal transport to the repository's `Unnamed.U0` remains open.
+**Discharges / Extends:** Extends the standalone classical-computation experiment with a one-step witness and support bridge. The carrier, swap, orbit and unordered occurrence now transport to the repository’s `Unnamed.U0`. The witnessed update acts on two-copy configurations over that carrier.
 
-**Counterexamples / Excluded Scope:** Bare reconstructed `U0` admits no non-injective equivariant self-map; its unordered occurrence quotient is a subsingleton. L3 and L5 remain open. No performed execution or general programmable-computer claim follows from these static theorems.
+**Counterexamples / Excluded Scope:** Bare canonical `U0` admits no non-injective equivariant self-map; its unordered occurrence quotient is a subsingleton. L3 and L5 remain open. No performed execution or general programmable-computer claim follows from these static theorems.
 
-**Lean / Rust / Receipt Pointers:** The Lean modules and host verifier are linked below. [Review regressions](pfp_classical_computation/tests/test_pr587_review_regressions.py) check the witness and replay boundaries; [fixture revalidation](pfp_classical_computation/evidence/pr587_fixture_revalidation.json) preserves the earlier fixture records. No new Rust theorem check is registered.
+**Lean / Rust / Receipt Pointers:** The [canonical bridge](pfp_classical_computation/lean4/CanonicalU0Bridge.lean) contains the transport theorems and prints their axiom dependencies. [Review regressions](pfp_classical_computation/tests/test_pr587_review_regressions.py) check the witness and replay boundaries; [fixture revalidation](pfp_classical_computation/evidence/pr587_fixture_revalidation.json) preserves the earlier fixture records. No new Rust theorem check is registered.
 
 countermodel: An embedded two-pole orbit and a fixed occurrence state can coexist with an unrelated fixed-state transition `c -> d`; the earlier verifier accepted its readout change.
 
@@ -21,7 +21,9 @@ obstructs: Existence of a `U0` embedding alone does not connect an arbitrary fin
 
 ## 1. Reconstructed Occurrence Obstruction and Why Bare `U0` Cannot Host This Transition
 
-`WitnessedInternalTransition.lean` imports only `Init` and redeclares the source fields under `ZjhcWitnessedTransition`. It does not import `UnnamedStructure.lean`. Source reference: `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`, `lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean:12-31`. The following results concern that standalone reconstruction; no equivalence or transport theorem to the canonical `Unnamed` types has been checked.
+[CanonicalU0Bridge.lean](pfp_classical_computation/lean4/CanonicalU0Bridge.lean) imports the standalone module and the canonical C2 module from DER-800. The source for this bridge is revision `db0f5598c25d9c3c8a2de415561e9441a1fe4cbf`. The two carrier records round-trip by reflexivity and have definitionally equal orbit quotients. On unordered occurrences the maps preserve the two entries of each representative and descend through the swap relation. Both round trips follow by quotient induction for any carrier, without choosing a label.
+
+For every canonical `u`, `map_injective` transports the bare-carrier obstruction. The canonical occurrence is inhabited and unique. On unordered pairs with repetition, `step_eq_occurrence` identifies the output of the supplied update with that occurrence's image. With `[DecidableEq u.H]`, `witnessed_transition` transports the equal-to-different witness, including its exchanged twin and persistence after the step. Lean reports no axioms for the carrier round trips, `Quot.sound` for the occurrence round trips, and `propext` and `Quot.sound` for the transition and step uniqueness.
 
 On bare reconstructed `U0` (`U0Ends H`: a carrier `H` with fixed-point-free involution `swap` and single-orbit coverage):
 
