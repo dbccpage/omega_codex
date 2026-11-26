@@ -1,0 +1,177 @@
+{
+  "workflow": "WF-CHALMERS-SURVIVAL-AUDIT",
+  "timestamp_utc": "2026-11-25T22:45:00Z",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "status": "PASS",
+  "lean_constraints": {
+    "autoImplicit": false,
+    "zero_mathlib": true,
+    "zero_classical_choice": true,
+    "zero_sorry": true,
+    "allowed_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "verified_lean_modules": [
+    {
+      "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "sha256": "0adc8758e8cc259b58635fab0572b899558db7da2061df7d83be424b8c70d3b1",
+      "command": "lake build WitnessedDifference.MetricInducedReggeHolonomy",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
+      "receipt_verified_command": "cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.MetricInducedReggeHolonomy --verify-receipt",
+      "theorems_checked": 80,
+      "exit_code": 0,
+      "new_theorems": [
+        "So4Q.detector_invariance",
+        "MetricSimplexArmLoop.legacy_regauge_escapes_validPyth",
+        "CovariantMetricLoop.validPyth_regaugeCovariant",
+        "CovariantMetricLoop.inducedPPlus_regaugeCovariant",
+        "CovariantMetricLoop.ofBase_pPlus_eq"
+      ],
+      "max_axioms_observed": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointLorentzianCausalSpinor.lean",
+      "sha256": "e18e98f92b99dd47a4d4ea9e7e1044a83142b5e4c8358d05b915ca5e8f6b9ee4",
+      "command": "lake env lean experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointLorentzianCausalSpinor.lean",
+      "exit_code": 0,
+      "theorems": [
+        "mmV",
+        "spin_obstruction",
+        "lift_receipt",
+        "tilt_receipt",
+        "finite_certificates",
+        "tampered_2_2_witness_minors",
+        "tampered_2_2_rejected",
+        "sector_receipt",
+        "legacy_regauge_always_invalid",
+        "validPyth_regauge",
+        "covariant_readout",
+        "leg_receipt",
+        "recombiner_receipt",
+        "proper_image",
+        "stepLift_covers_turn",
+        "cover_spinAmp",
+        "spinAmp_traverseSpin",
+        "traverseSpin_order4",
+        "traverseSpin_twice_not_id",
+        "spin_traversal_readouts",
+        "one_bit_lower_bound",
+        "one_bit_upper_bound"
+      ],
+      "max_axioms_observed": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointConstraintResidual.lean",
+      "sha256": "b0ed3e0be7d89d020354d531149a7ff6d6ce11d3f4923263dfbed89d6c2ee49b",
+      "command": "lake env lean experiments/chalmers_gr_sr_qm_qualia_review/lean4/JointConstraintResidual.lean",
+      "exit_code": 0,
+      "theorems": [
+        "joint_residual",
+        "naive_wdw_hamiltonian_blind_spot",
+        "naive_phi",
+        "joint_phi",
+        "l1_nn",
+        "dot_sub",
+        "scalar_cap",
+        "box_dot",
+        "direct_sum_wdw_dual_cert",
+        "sharp_receipt",
+        "f01",
+        "first_variation",
+        "curved_equilibrium",
+        "hostile_inputs"
+      ],
+      "max_axioms_observed": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/CausalPresheafReadout.lean",
+      "sha256": "5ddccd07431520c0e2aebed6c7335d33816925b3696d95b36ca08bdade574de7",
+      "command": "lake env lean experiments/chalmers_gr_sr_qm_qualia_review/lean4/CausalPresheafReadout.lean",
+      "exit_code": 0,
+      "theorems": [
+        "same",
+        "b_sq_zero",
+        "cup_assoc",
+        "b_leibniz",
+        "covariant_sq_eq_comm_curvature",
+        "bianchi_identity",
+        "triangle_defect",
+        "ex_closed",
+        "ex_receipt",
+        "ex_nonflat",
+        "geq",
+        "ker_left",
+        "ker_right",
+        "mass_join",
+        "interference_two",
+        "sorkin",
+        "bit_assoc",
+        "read_cat",
+        "hol_tensor",
+        "hol_boundary_zero",
+        "hol_gauge",
+        "normal_form",
+        "arm_apart",
+        "class_controls_cross_term",
+        "cross_nonzero"
+      ],
+      "max_axioms_observed": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "path": "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean",
+      "sha256": "bb0484d6b59aea75ac8b9d4d7feaf1331ee803753ab166d38961980e110b7d4b",
+      "command": "lake env lean experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean",
+      "exit_code": 0,
+      "theorems": [
+        "copies_share_report",
+        "no_grounded_separator",
+        "contrasting_verdict_not_grounded",
+        "no_premise_factors",
+        "separator_requires_terms",
+        "forkC"
+      ],
+      "max_axioms_observed": [
+        "propext"
+      ]
+    }
+  ],
+  "verified_rust_tests": [
+    {
+      "package": "checks_g07",
+      "test_binary": "test_chalmers_path1_path2_mainline",
+      "path": "code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
+      "sha256": "fbcc9eb6f910921e626840aaa1ec0e64e3ebef1d81f9f8921bc7e2c03fa22559",
+      "command": "cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_chalmers_path1_path2_mainline",
+      "exit_code": 0,
+      "passed": 3,
+      "failed": 0
+    }
+  ],
+  "multi_provider_blast_receipts": {
+    "untracked_local_only": true,
+    "macro_packets_status_file": "experiments/chalmers_gr_sr_qm_qualia_review/survival_blast_runs/blast_status.json",
+    "macro_packets_nonempty_outputs": 28,
+    "macro_packets_total": 44,
+    "micro_shards_status_file": "experiments/chalmers_gr_sr_qm_qualia_review/micro_shard_runs/micro_shard_status.json",
+    "micro_shards_nonempty_outputs": 48,
+    "micro_shards_total": 88,
+    "openai_budget_ledger": "experiments/chalmers_gr_sr_qm_qualia_review/micro_shard_runs/openai_budget_ledger.json",
+    "openai_micro_shard_spend_usd": 4.29558,
+    "openai_cap_usd": 50.0
+  }
+}
+

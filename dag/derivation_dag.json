@@ -10182,7 +10182,7 @@
       "module": "WitnessedDifference.MetricInducedReggeHolonomy",
       "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
-      "theorems_checked": 71,
+      "theorems_checked": 80,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -175668,6 +175668,11 @@
           "So4Q.trace_conj",
           "So4Q.conj_ne_id_of_ne_id",
           "So4Q.e22_conj_of_stabilizesE2",
+          "matVec4_e2_entry",
+          "dot4_matVec4_transpose",
+          "matVec4_matMul",
+          "matVec4_matId4",
+          "So4Q.detector_invariance",
           "q_zero_add",
           "q_add_zero",
           "q_zero_mul",
@@ -175714,6 +175719,10 @@
           "planeRot_ne_id_of_c_ne_one",
           "curved_comm_13_entry",
           "star_holonomy_examples",
+          "MetricSimplexArmLoop.legacy_regauge_escapes_validPyth",
+          "CovariantMetricLoop.validPyth_regaugeCovariant",
+          "CovariantMetricLoop.inducedPPlus_regaugeCovariant",
+          "CovariantMetricLoop.ofBase_pPlus_eq",
           "flatMetricLoop_holonomy",
           "curvedMetricLoop_holonomy_eq",
           "curvedMetricLoop_m22",
@@ -243342,9 +243351,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23520 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23529 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4796-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2691), or IMAGINED (10), all 23520 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4796-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2691), or IMAGINED (10), all 23529 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
