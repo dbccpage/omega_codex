@@ -1,0 +1,95 @@
+schema_id: omega.pfp.classical-computation.operad-catalog.v1
+authority_effect: None
+colour_universe:
+  - State
+  - Proof
+  - Paper
+  - Code
+  - Contract
+  - Receipt
+  - Ledger
+  - Diagram
+  - Audit
+  - Post
+
+operations:
+  - id: OP_MARK_TO_LICENSE
+    sources: [State, Contract]
+    target: Proof
+    arity: 2
+    host_body: mark_license_check
+    term_slot: T1_CarrierLicense
+    congruence_ideal: "frame == '3c3e' AND scope_match AND unique_indexed_fibers AND surjective_cover AND binding_eq"
+
+  - id: OP_ORBIT_PARITY_CLASSIFY
+    sources: [State, Code]
+    target: Proof
+    arity: 2
+    host_body: orbit_parity_classify
+    term_slot: T1_CarrierLicense
+    congruence_ideal: "p(p(x)) == x AND p(x) != x -> even_k == a, odd_k == p(a), full_coverage iff OrbitCovers"
+
+  - id: OP_CHART_GLUING
+    sources: [State, Contract]
+    target: Audit
+    arity: 2
+    host_body: chart_gluing_decide
+    term_slot: T1_CarrierLicense
+    congruence_ideal: "ValidChartColoring <-> no odd parity cycle; DescendedPartner <-> linked opposites share quotient class"
+
+  - id: OP_DISJOINT_SWAP_NORMALIZE
+    sources: [Code, Contract]
+    target: State
+    arity: 2
+    host_body: disjoint_swap_normalize
+    term_slot: T2_RewriteAndCost
+    congruence_ideal: "|i - j| >= 2 -> replay [i, j] == replay [j, i] AND invCount drops by 1 per step"
+
+  - id: OP_FINITE_WIRE_CANON
+    sources: [Code, State]
+    target: Proof
+    arity: 2
+    host_body: finite_wire_canon
+    term_slot: T2_RewriteAndCost
+    congruence_ideal: "canonSupport cancels duplicate flips while witness length maxWordLen(L)+1 refutes everywhereFlip"
+
+  - id: OP_FS_GENERATOR_BISIM
+    sources: [Code, Contract]
+    target: Receipt
+    arity: 2
+    host_body: fs_generator_mismatch
+    term_slot: T2_RewriteAndCost
+    congruence_ideal: "bounded scan up to n*m steps returns exact first disagreeing index or verified prefix agreement"
+
+  - id: OP_TRANSCRIPT_PREFIX_SPLIT
+    sources: [Proof, State]
+    target: Audit
+    arity: 2
+    host_body: transcript_twin_split
+    term_slot: T2_RewriteAndCost
+    congruence_ideal: "twin thread flipped at max(queried)+1 preserves transcript and separates two distinct threads"
+
+  - id: OP_FIBRE_PUSHFORWARD
+    sources: [Code, Contract]
+    target: State
+    arity: 2
+    host_body: fibre_pushforward_exact
+    term_slot: T3_ZeroSumFreeSemiring
+    congruence_ideal: "(q_* w)(b) = sum_{q(e)=b} w(e) evaluated exactly without floating point"
+
+  - id: OP_SUPPORT_HOMOMORPHISM_TEST
+    sources: [Proof, Code]
+    target: Receipt
+    arity: 2
+    host_body: zero_sum_free_support_check
+    term_slot: T3_ZeroSumFreeSemiring
+    congruence_ideal: "FaithfulSupportHom exists <-> ZeroSumFree(zero, add); cancellation counterexample refutes classicality"
+
+  - id: OP_GRAMMAR_COST_SEPARATION
+    sources: [Contract, Receipt]
+    target: Ledger
+    arity: 2
+    host_body: grammar_cost_check
+    term_slot: T4_BoundaryReadout
+    congruence_ideal: "Endpoint quotient vs history equivalence and grammar/ancilla budget are independent Terms"
+

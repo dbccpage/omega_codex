@@ -1,0 +1,50 @@
+# WF_ZJHC_CLASSICAL_COMPUTATION — PFP Workflow Specification
+# Adapted from anomalon/omega_engine_pfp/infrastructure/yaml/prompts/finite_qm/workflow.yaml
+# and proposal_fidelity_protocol_pfp/workflows (WF2, WF3, WF9, WF15, WF54, WF55, WF56).
+schema_id: omega.pfp.classical-computation.workflow.v1
+workflow_id: WF_ZJHC_CLASSICAL_COMPUTATION
+authority_effect: None
+entry_stage: P0_MINE_OPERADS_AND_TRAPS
+terminal_stage: P5_TRIAL_LEDGER_AND_RECORD
+
+modes_bound:
+  - mode_02: "Sealed SPK-001 JSON packets and ReplayManifestV1 bindings"
+  - mode_03: "Seam 2 logit_bias steering probe on chat-completions reader"
+  - mode_04: "Epistemic antibody injections screened by Thymus negative selection"
+  - mode_05: "10-colour planar operad morphisms executed & probe-tested by host (WF56)"
+  - mode_06: "DERIVATION_WITNESS step-by-step trace verification"
+  - mode_14: "Fail-closed TYPED_REFUSAL under missing Terms"
+
+stages:
+  - id: P0_MINE_OPERADS_AND_TRAPS
+    actor: cheap_miners_and_host_audit
+    goal: "Break the unimmunized search space on public calibration cases to collect failure witnesses and textbook gaps."
+    next: P1_THYMUS_AND_OPERAD_GATE
+
+  - id: P1_THYMUS_AND_OPERAD_GATE
+    actor: host_deterministic_gate
+    goal: "Run Thymus negative selection on candidate antibodies against sealed clean self-panel, and execute WF56 probe checks on candidate operad bodies."
+    next: P2_DERIVE_CANDIDATE
+
+  - id: P2_DERIVE_CANDIDATE
+    actor: isolated_multi_provider_readers
+    goal: "Run paired held-out trials (G0 baseline vs G2 immunized operad), Seam 2 logit_bias probe, and multi-provider frontier synthesis (NVIDIA heavy, Sakana Fugu Max/Ultra v2, OpenAI Sol 6.2)."
+    next: P3_HOST_ORACLE_VERIFY
+
+  - id: P3_HOST_ORACLE_VERIFY
+    actor: sovereign_host_oracle_and_lean4
+    goal: "Check raw bytes strictly (zero float coercion, zero duplicate JSON keys), run exact finite oracles matching ClassicalComputationDefinitive.lean, and audit any candidate Lean snippet via Lean 4.33.0."
+    transitions:
+      accepted: P4_ADVERSARIAL_CHALLENGE
+      repairable_candidate_defect: P2_DERIVE_CANDIDATE
+      terminal_refusal: P5_TRIAL_LEDGER_AND_RECORD
+
+  - id: P4_ADVERSARIAL_CHALLENGE
+    actor: openai_astra_6_2_with_host_oracle
+    goal: "Attack the accepted 4-slot Zero-Sum-Free characterization and 6 Grade-5 solutions with explicit countermodels or missing-term probes; host oracle checks every objection."
+    next: P5_TRIAL_LEDGER_AND_RECORD
+
+  - id: P5_TRIAL_LEDGER_AND_RECORD
+    actor: host_ledger
+    goal: "Update append-only hash-chained WF55 trial ledger (keeping rules at TRIAL_GATED_LOCAL, never PROMOTED), verify PromptFamilyV1 and ReplayManifestV1 digests, and emit machine receipts."
+

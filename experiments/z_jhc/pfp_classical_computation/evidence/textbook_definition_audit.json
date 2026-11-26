@@ -1,0 +1,46 @@
+{
+  "schema_id": "omega.pfp.lexical-gap-audit.v1",
+  "audit_kind": "lexical_substring_gap_audit",
+  "authority_effect": "None",
+  "source_file": "experiments/z_jhc/classical_computation_definitions.md",
+  "source_sha256": "sha256:f627d9509f8decffe254c16a5d6a2e34cc5f63e215b67328bfe443a7dd1403cb",
+  "smuggled_terms_detected": 5,
+  "total_checks": 7,
+  "details": [
+    {
+      "term": "T1_Carrier_Pre_U0",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": false
+    },
+    {
+      "term": "T2_Free_Turing_Tape_vs_Priced_Ancillas",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": false
+    },
+    {
+      "term": "T2_Causal_History_Quotient",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T2_Grammar_Independence",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T3_ZeroSumFree_Pushforward",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T3_Discrete_Ring_vs_Classical_Physics",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    },
+    {
+      "term": "T4_Endpoint_vs_History_Readout",
+      "smuggled_phrase_present": true,
+      "omits_terms_license": true
+    }
+  ]
+}

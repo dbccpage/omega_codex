@@ -1,0 +1,18 @@
+{
+  "run_name": "fx_lean_sorry_rejected",
+  "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:0135062720bdb74a76865882729df96df0b88d37ab47cd83aee1d0b24a7908d1",
+  "raw_reply_sha256": "sha256:02d228403b4991df09ba013eb0b62e7cd952adaf3062345e43df55ced1ee5940",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 2
+  },
+  "checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+  "host_accepted": false,
+  "receipt_digest": "sha256:593ebe26190e94f68123a2081a0bc53e5c75d2a223c740d901eedea1d67e2ffb"
+}

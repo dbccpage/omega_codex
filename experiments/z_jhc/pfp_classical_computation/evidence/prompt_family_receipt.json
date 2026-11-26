@@ -1,0 +1,12 @@
+{
+  "schema_id": "omega.pfp.prompt-family-receipt.v1",
+  "authority_effect": "None",
+  "valid": true,
+  "errors": [],
+  "terminal_kind": "TypedResidual",
+  "node_ids": [
+    "sha256:5c057f1c157be26fede8ff56d4d7bba4290537aebe0553ce59a1345c0b7789d4",
+    "sha256:d4a0a255f2273b78af0d2e3a96cf5e831deb16a0f8564e276c756549d45c1747",
+    "sha256:e61d563973fab60de0c4adf0c3bb92ed78f87edaa94e42f66b7a83b65fc36692"
+  ]
+}

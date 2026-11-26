@@ -1,0 +1,81 @@
+{
+  "schema_id": "omega.pfp.provider-preflight.v1",
+  "authority_effect": "None",
+  "providers": {
+    "openai": {
+      "http_status": 200,
+      "total_models": 103,
+      "sample_relevant": [
+        "gpt-4o-mini",
+        "gpt-4o-mini-2024-07-18",
+        "gpt-4o-mini-transcribe",
+        "gpt-4o-mini-transcribe-2025-03-20",
+        "gpt-4o-mini-transcribe-2025-12-15",
+        "gpt-4o-mini-tts",
+        "gpt-4o-mini-tts-2025-03-20",
+        "gpt-4o-mini-tts-2025-12-15",
+        "gpt-5.6-sol",
+        "gpt-6-astra",
+        "gpt-6-astra-healthcare",
+        "gpt-6-sol",
+        "gpt-6.1-sol",
+        "gpt-6.1-sol-healthcare",
+        "gpt-6.2-astra",
+        "gpt-6.2-astra-healthcare",
+        "gpt-6.2-sol",
+        "gpt-6.2-sol-healthcare"
+      ]
+    },
+    "sakana": {
+      "http_status": 200,
+      "total_models": 8,
+      "sample_relevant": [
+        "fugu",
+        "fugu-max",
+        "fugu-max-v1.0",
+        "fugu-ultra",
+        "fugu-ultra-20260615",
+        "fugu-ultra-v1.0",
+        "fugu-ultra-v1.1",
+        "fugu-ultra-v2.0"
+      ]
+    },
+    "nvidia": {
+      "http_status": 200,
+      "total_models": 30,
+      "sample_relevant": [
+        "minimaxai/minimax-m3.1-flash",
+        "mistralai/mistral-large-4-1t-a52b",
+        "moonshotai/kimi-k3.1-pro",
+        "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "nvidia/nemotron-3-ultra-550b-a55b",
+        "nvidia/nemotron-3.5-bolt-e4b",
+        "nvidia/nemotron-3.5-content-safety",
+        "nvidia/nemotron-3.5-embed-1b",
+        "nvidia/nemotron-3.5-embed-8b",
+        "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "nvidia/nv-embedqa-mistral-7b-v2"
+      ]
+    },
+    "groq": {
+      "http_status": 200,
+      "total_models": 11,
+      "sample_relevant": [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "openai/gpt-oss-safeguard-20b",
+        "qwen/qwen3.8-27b"
+      ]
+    },
+    "cerebras": {
+      "http_status": 200,
+      "total_models": 2,
+      "sample_relevant": [
+        "gpt-oss-120b",
+        "qwen-3.8-27b"
+      ]
+    }
+  }
+}
