@@ -98,12 +98,18 @@ fn row_complete(row, manifest) {
     if text_of(row.id) == "" { return false; }
     if has_id(manifest, row.id) == false { return false; }
     if text_of(row.short_name) == "" { return false; }
+    if text_of(row.domain) == "" { return false; }
     if legal_posture(text_of(row.data_posture)) == false { return false; }
+    if text_of(row.contract_status) == "" { return false; }
+    if text_of(row.theory_status) == "" { return false; }
+    if text_of(row.verification_status) == "" { return false; }
+    if text_of(row.index_drift) == "" { return false; }
     if text_of(row.seat_relational) == "" { return false; }
     if text_of(row.seat_opponent) == "" { return false; }
     if text_of(row.seat_woland) == "" { return false; }
     if text_of(row.executable_backing) == "" { return false; }
     if legal_pillar(text_of(row.pillar_verdict)) == false { return false; }
+    if text_of(row.gates_2_to_6) == "" { return false; }
     if text_of(row.falsifier) == "" { return false; }
     if legal_disposition(text_of(row.disposition)) == false { return false; }
     target_ok(row.disposition, text_of(row.consolidate_target), row.id, manifest)
@@ -252,6 +258,8 @@ fn audit_prompt(label, ids, root, baseline) {
     p += ". For every id, open normal_forms/<id>.yaml and, if present, the sibling .md. Compare the id with normal_forms/index.yaml. Search the Rust tree and the frozen Python archive before you set executable_backing. ";
     p += "Emit one record per id. A missing id is a failed shard. Each seat is one or two sentences. Woland names a path you opened. ";
     p += "falsifier is a concrete check that would turn this disposition over, or the check that is already failing. ";
+    p += "gates_2_to_6, domain, contract_status, theory_status, verification_status, and index_drift must be nonempty after trimming. ";
+    p += "Use MISSING, NONE, or a short non-applicability statement when that is the finding. An empty string is refused and the row stays unconfirmed. ";
     p += "index_drift says match, or the field that disagrees. theory_status and verification_status say MISSING when the YAML omits them. ";
     p
 }
@@ -313,23 +321,271 @@ fn debate_prompt(spec, seat, ledger, prior) {
     p
 }
 
-fn close_prompt(tally_text, missing_text, cluster_note, debate_note) {
+fn close_prompt(tally_text, missing_text, evidence_path, ledger, cluster_rows, debate_rows) {
     let p = rules();
-    p += "Phase: closure prose only. The script already owns the disposition tally and the per-contract ledger. Do not replace those numbers. ";
-    p += "Write folder_topology, slices, blast_radius, supports, does_not_support, narrowest, and next_tests. ";
+    p += "Phase: closure prose only. The script already owns the disposition tally. Do not replace those numbers. ";
+    p += "The ledger, verifier corrections, cluster blueprints, and debate rulings in this prompt are the tribunal decisions. ";
+    p += "Use those decisions when you write folder_topology, slices, blast_radius, supports, does_not_support, narrowest, and next_tests. ";
+    p += "A consolidation slice must name the consolidate_target on that ledger row. Do not swap in a different target that shares only a tally count. ";
     p += "supports is limited to files the tribunal read. does_not_support names unchecked physics, unrun solvers, and unimplemented validators. ";
     p += "slices are ordered: metadata and collisions, deletions, cluster merges, demotions and archive moves, then schema SQL, Rust checks, and the JSON mirror. ";
     p += "next_tests names cargo tests or schema gates a human would run before a deletion or move. ";
+    p += "The same evidence was written before this call at ";
+    p += evidence_path;
+    p += ". Do not invent a target, ruling, or cluster survivor that is absent from the JSON below. ";
     p += "<tally>\n";
     p += tally_text;
     p += "\n</tally><unconfirmed>\n";
     p += missing_text;
-    p += "\n</unconfirmed><clusters>\n";
-    p += cluster_note;
-    p += "\n</clusters><debates>\n";
-    p += debate_note;
-    p += "\n</debates>";
+    p += "\n</unconfirmed><ledger-json>\n";
+    p += json_encode(ledger);
+    p += "\n</ledger-json><clusters-json>\n";
+    p += json_encode(cluster_rows);
+    p += "\n</clusters-json><debates-json>\n";
+    p += json_encode(debate_rows);
+    p += "\n</debates-json>";
     p
+}
+
+fn ledger_for_closer(rows) {
+    let out = [];
+    for row in rows {
+        out.push(#{
+            id: row.id,
+            short_name: row.short_name,
+            domain: row.domain,
+            contract_status: row.contract_status,
+            theory_status: row.theory_status,
+            verification_status: row.verification_status,
+            index_drift: row.index_drift,
+            executable_backing: row.executable_backing,
+            pillar_verdict: row.pillar_verdict,
+            gates_2_to_6: row.gates_2_to_6,
+            disposition: row.disposition,
+            consolidate_target: row.consolidate_target,
+            falsifier: row.falsifier,
+            upheld: row.upheld,
+            verifier_evidence: row.verifier_evidence,
+            verifier_reason: row.verifier_reason,
+        });
+    }
+    out
+}
+
+fn clusters_for_closer(specs, results) {
+    let out = [];
+    let i = 0;
+    for spec in specs {
+        let survivors = "";
+        let merged = "";
+        let demoted = "";
+        let archived = "";
+        let deleted = "";
+        let invariants_kept = "";
+        let naming_repairs = "";
+        if i < results.len() {
+            let m = output_map(results[i]);
+            if m != () {
+                survivors = text_of(m.survivors);
+                merged = text_of(m.merged);
+                demoted = text_of(m.demoted);
+                archived = text_of(m.archived);
+                deleted = text_of(m.deleted);
+                invariants_kept = text_of(m.invariants_kept);
+                naming_repairs = text_of(m.naming_repairs);
+            }
+        }
+        out.push(#{
+            key: spec.key,
+            title: spec.title,
+            survivors: survivors,
+            merged: merged,
+            demoted: demoted,
+            archived: archived,
+            deleted: deleted,
+            invariants_kept: invariants_kept,
+            naming_repairs: naming_repairs,
+        });
+        i += 1;
+    }
+    out
+}
+
+fn debates_for_closer(specs, rel_results, opp_results, wol_results) {
+    let out = [];
+    let i = 0;
+    for spec in specs {
+        let rel_r = ();
+        let opp_r = ();
+        let wol_r = ();
+        if i < rel_results.len() { rel_r = rel_results[i]; }
+        if i < opp_results.len() { opp_r = opp_results[i]; }
+        if i < wol_results.len() { wol_r = wol_results[i]; }
+        out.push(#{
+            key: spec.key,
+            title: spec.title,
+            question: spec.question,
+            relational: speech_of(rel_r),
+            opponent: speech_of(opp_r),
+            woland: speech_of(wol_r),
+            ruling: ruling_of(wol_r),
+        });
+        i += 1;
+    }
+    out
+}
+
+fn review_complete(ground_ok, doctrine_ok, confirmed_n, missing_n, other_n, cluster_ok_n, cluster_n, debate_ok_n, debate_n, close_ok) {
+    if ground_ok != true { return false; }
+    if doctrine_ok != true { return false; }
+    if confirmed_n != 112 { return false; }
+    if missing_n != 0 { return false; }
+    if other_n != 0 { return false; }
+    if cluster_ok_n != cluster_n { return false; }
+    if debate_ok_n != debate_n { return false; }
+    close_ok == true
+}
+
+fn demand(ok, msg) {
+    if ok == false { throw msg; }
+}
+
+fn contains_text(hay, needle) {
+    if type_of(hay) != "string" || type_of(needle) != "string" { return false; }
+    let n = hay.len();
+    let m = needle.len();
+    if m == 0 || m > n { return false; }
+    let i = 0;
+    let limit = n - m;
+    while i <= limit {
+        if hay.sub_string(i, m) == needle { return true; }
+        i += 1;
+    }
+    false
+}
+
+fn fixture_row(id, gates) {
+    #{
+        id: id,
+        short_name: "SN",
+        domain: "classical",
+        data_posture: "at_rest",
+        contract_status: "active",
+        theory_status: "established",
+        verification_status: "absent",
+        index_drift: "match",
+        executable_backing: "NONE",
+        pillar_verdict: "N/A-NON_RELATIONAL",
+        gates_2_to_6: gates,
+        seat_relational: "Relational seat.",
+        seat_opponent: "Opponent seat.",
+        seat_woland: "Woland names the contract file.",
+        disposition: "ARCHIVE",
+        consolidate_target: "",
+        falsifier: "Open the YAML and show a missing equivalence.",
+    }
+}
+
+fn uphold_verdict(id) {
+    #{
+        uphold: true,
+        evidence: "read normal_forms/" + id + ".yaml",
+        disposition_if_overturned: "UNCHANGED",
+        consolidate_target: "",
+        reason: "matches the file",
+    }
+}
+
+fn run_self_check(manifest) {
+    let gates = "Gate 2 names an equivalence. Gate 3 states idempotence or an obstruction. Gate 4 names recovery or a residual. Gate 5 names a decision procedure. Gate 6 names the checker or NONE.";
+    let kept_n = 0;
+    for id in manifest {
+        let got = confirmed_from(fixture_row(id, gates), uphold_verdict(id), manifest);
+        if got == () { throw "self-check failed: populated row was rejected " + id; }
+        kept_n += 1;
+    }
+    demand(kept_n == 112, "self-check failed: populated ledger was not 112");
+    let blank = fixture_row("nf.classical.1nf", "");
+    demand(row_complete(blank, manifest) == false, "self-check failed: blank gates_2_to_6 was accepted");
+    demand(confirmed_from(blank, uphold_verdict("nf.classical.1nf"), manifest) == (), "self-check failed: blank gates_2_to_6 was confirmed");
+    let spaced = fixture_row("nf.classical.1nf", "   ");
+    demand(row_complete(spaced, manifest) == false, "self-check failed: whitespace gates_2_to_6 was accepted");
+    let thin = fixture_row("nf.classical.1nf", gates);
+    thin.theory_status = "";
+    demand(row_complete(thin, manifest) == false, "self-check failed: empty theory_status was accepted");
+    thin = fixture_row("nf.classical.1nf", gates);
+    thin.verification_status = "";
+    demand(row_complete(thin, manifest) == false, "self-check failed: empty verification_status was accepted");
+    thin = fixture_row("nf.classical.1nf", gates);
+    thin.index_drift = "";
+    demand(row_complete(thin, manifest) == false, "self-check failed: empty index_drift was accepted");
+    thin = fixture_row("nf.classical.1nf", gates);
+    thin.domain = "";
+    demand(row_complete(thin, manifest) == false, "self-check failed: empty domain was accepted");
+    thin = fixture_row("nf.classical.1nf", gates);
+    thin.contract_status = "  ";
+    demand(row_complete(thin, manifest) == false, "self-check failed: blank contract_status was accepted");
+    let explicit_missing = fixture_row("nf.classical.1nf", gates);
+    explicit_missing.theory_status = "MISSING";
+    explicit_missing.verification_status = "NONE";
+    demand(row_complete(explicit_missing, manifest), "self-check failed: explicit MISSING or NONE was rejected");
+    let tally_same = tally_text(#{
+        keep_classical: 0,
+        keep_canonical: 0,
+        consolidate: 1,
+        demote: 0,
+        archive: 0,
+        delete_n: 0,
+        other: 0,
+    }, 1);
+    let base = fixture_row("nf.classical.1nf", gates);
+    let stored_b = store_row(base, false, "yaml overlap", "consolidate into 3nf", "CONSOLIDATE_INTO", "nf.classical.3nf");
+    let stored_c = store_row(base, false, "yaml overlap", "consolidate into bcnf", "CONSOLIDATE_INTO", "nf.classical.bcnf");
+    let clusters_b = [#{
+        key: "F",
+        title: "Cluster F",
+        survivors: "nf.classical.3nf",
+        merged: "nf.classical.1nf into nf.classical.3nf",
+        demoted: "none",
+        archived: "none",
+        deleted: "none",
+        invariants_kept: "Heath join",
+        naming_repairs: "none",
+    }];
+    let clusters_c = [#{
+        key: "F",
+        title: "Cluster F",
+        survivors: "nf.classical.bcnf",
+        merged: "nf.classical.1nf into nf.classical.bcnf",
+        demoted: "none",
+        archived: "none",
+        deleted: "none",
+        invariants_kept: "Heath join",
+        naming_repairs: "none",
+    }];
+    let debate_rows = [#{
+        key: "boundary",
+        title: "Debate 1",
+        question: "Who keeps the title?",
+        relational: "Flat forms only.",
+        opponent: "Canonical forms too.",
+        woland: "Show the checker.",
+        ruling: "Keep the classical spine and name each target.",
+    }];
+    let prompt_b = close_prompt(tally_same, "none", "scratch/tribunal-evidence.json", [stored_b], clusters_b, debate_rows);
+    let prompt_c = close_prompt(tally_same, "none", "scratch/tribunal-evidence.json", [stored_c], clusters_c, debate_rows);
+    demand(prompt_b != prompt_c, "self-check failed: identical closing prompts for different consolidation targets");
+    demand(contains_text(prompt_b, "nf.classical.3nf"), "self-check failed: closing prompt omitted the 3nf target");
+    demand(contains_text(prompt_c, "nf.classical.bcnf"), "self-check failed: closing prompt omitted the bcnf target");
+    demand(contains_text(prompt_b, "nf.classical.bcnf") == false, "self-check failed: 3nf prompt contained the bcnf target");
+    demand(contains_text(prompt_c, "nf.classical.3nf") == false, "self-check failed: bcnf prompt contained the 3nf target");
+    demand(contains_text(prompt_b, "consolidate into 3nf"), "self-check failed: closing prompt omitted the 3nf verifier correction");
+    demand(contains_text(prompt_c, "consolidate into bcnf"), "self-check failed: closing prompt omitted the bcnf verifier correction");
+    demand(contains_text(prompt_b, "Keep the classical spine and name each target."), "self-check failed: closing prompt omitted the debate ruling");
+    demand(contains_text(prompt_b, "Heath join"), "self-check failed: closing prompt omitted the cluster blueprint");
+    demand(review_complete(true, true, kept_n, 0, 0, 6, 6, 8, 8, true), "self-check failed: full fixture was not complete");
+    demand(review_complete(true, true, 111, 1, 0, 6, 6, 8, 8, true) == false, "self-check failed: a short ledger was marked complete");
+    log("self-check passed: blank gates rejected; distinct targets reach the closer; 112 populated rows confirm");
 }
 
 fn speech_of(r) {
@@ -549,9 +805,11 @@ fn log_budget(where) {
 
 let root = "normal_forms";
 let baseline = "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc";
+let self_check = false;
 if args != () {
     if args.root != () { root = args.root; }
     if args.baseline != () { baseline = args.baseline; }
+    if args.self_check == true { self_check = true; }
 }
 root = trimmed(root);
 baseline = trimmed(baseline);
@@ -613,6 +871,10 @@ for shard in shards {
 }
 if manifest.len() != 112 || duplicate_manifest != 0 {
     complete(#{ status: "REFUSED", reason: "workflow manifest is not 112 unique contract ids", count: manifest.len() });
+}
+if self_check {
+    run_self_check(manifest);
+    complete(#{ status: "SELF_CHECK_PASS", confirmed: 112 });
 }
 
 let ground_schema = #{
@@ -999,13 +1261,24 @@ let tally = tally_of(confirmed);
 let numbers = tally_text(tally, confirmed.len());
 let missing_text = join_ids(missing);
 if missing_text == "" { missing_text = "none"; }
-let cluster_note = "cluster agents: " + cluster_results.len().to_string();
-let debate_note = "debate seats returned relational " + rel_results.len().to_string() + ", opponent " + opp_results.len().to_string() + ", woland " + wol_results.len().to_string();
+let ledger_rows = ledger_for_closer(confirmed);
+let cluster_rows = clusters_for_closer(clusters, cluster_results);
+let debate_rows = debates_for_closer(debates, rel_results, opp_results, wol_results);
+let evidence_doc = json_encode(#{
+    tally_text: numbers,
+    unconfirmed: missing,
+    ledger: ledger_rows,
+    clusters: cluster_rows,
+    debates: debate_rows,
+});
+let evidence_path = write_scratch_file("tribunal-evidence.json", evidence_doc);
+let evidence_path_text = "scratch/tribunal-evidence.json";
+if type_of(evidence_path) == "string" { evidence_path_text = evidence_path; }
 
 phase("Close");
 let closer = ();
 try {
-    closer = agent(close_prompt(numbers, missing_text, cluster_note, debate_note), #{
+    closer = agent(close_prompt(numbers, missing_text, evidence_path_text, ledger_rows, cluster_rows, debate_rows), #{
         label: "close:memo",
         capability_mode: "read-only",
         output_schema: close_schema,
@@ -1048,7 +1321,7 @@ if close_map != () {
     }
 }
 let status = "INCOMPLETE";
-if ground_ok && doctrine_ok && confirmed.len() == 112 && missing.len() == 0 && tally.other == 0 && cluster_ok_n == clusters.len() && debate_ok_n == debates.len() && close_ok {
+if review_complete(ground_ok, doctrine_ok, confirmed.len(), missing.len(), tally.other, cluster_ok_n, clusters.len(), debate_ok_n, debates.len(), close_ok) {
     status = "COMPLETE_FOR_HUMAN_REVIEW";
 }
 
@@ -1062,6 +1335,8 @@ report += "\n- Confirmed rows: ";
 report += confirmed.len().to_string();
 report += " / 112\n- Unconfirmed: ";
 report += missing.len().to_string();
+report += "\n- Closer evidence, written before the closing agent: ";
+report += evidence_path_text;
 report += "\n\n";
 report += numbers;
 report += "\n\nThe six disposition counts above are computed by the workflow from verifier-kept rows. They are a tally of this run, not a property of the contracts.\n\n";
