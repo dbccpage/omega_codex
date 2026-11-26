@@ -36,7 +36,7 @@
   "source_artifacts_verified": 8,
   "repeat_replay_sha256": "8a53d7eba3121c88570216fd7262681bbc04328e7562f30afbf06fe40aa0fc83",
   "independent_clean_checkout": {
-    "tested_commit": "580f657da1efe6e89b2d59670588f34fc5c8562b",
+    "tested_commit": "b7513331ed270de2fddfd890c287aa498f66a9f0",
     "checkout_mode": "independent shared clone, sparse clean working tree",
     "normal_tests": 13,
     "optimized_tests": 13,
@@ -48,7 +48,7 @@
   "required_repository_gates_selected": [],
   "native_builds": 0,
   "provider_calls": 0,
-  "scope": "Finite Python outcomes and byte custody for the tested_files below. The clean checkout commit names the acceptance candidate; tested code/fixture blobs are rechecked after the evidence-only amendment. No Rust parity or canonical DAG discharge.",
+  "scope": "Finite Python outcomes and byte custody for tested_files. The clean-checkout commit is retained in this branch history; the later evidence-only commit preserves these tested blobs. No Rust parity or canonical DAG discharge.",
   "tested_files": [
     {
       "path": "experiments/pfp/eis/code/pfp_eis/__init__.py",
