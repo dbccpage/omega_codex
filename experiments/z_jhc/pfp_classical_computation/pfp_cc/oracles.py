@@ -25,6 +25,7 @@ from .canonical import (
     sha256_bytes,
     validate_json_schema,
 )
+from .transition_verifier import grade_witnessed_transition_reply
 
 PKG_ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = PKG_ROOT.parents[2]
@@ -185,12 +186,12 @@ def get_task_kind(task_id: str) -> str | None:
 
 
 def compute_verifier_digest() -> str:
-    """Cryptographic digest binding canonical.py, oracles.py, and all registered packet schemas."""
+    """Cryptographic digest binding canonical.py, oracles.py, transition_verifier.py, and packet schemas."""
     global _VERIFIER_DIGEST_CACHE
     if _VERIFIER_DIGEST_CACHE is not None:
         return _VERIFIER_DIGEST_CACHE
     h = hashlib.sha256()
-    for rel in ("pfp_cc/canonical.py", "pfp_cc/oracles.py"):
+    for rel in ("pfp_cc/canonical.py", "pfp_cc/oracles.py", "pfp_cc/transition_verifier.py"):
         p = PKG_ROOT / rel
         h.update(rel.encode("utf-8") + b"\0" + p.read_bytes() + b"\0")
     if YAML_PACKETS_DIR.is_dir():
@@ -667,9 +668,12 @@ def grade_task_reply(
     reply: Any,
     *,
     response_schema: dict[str, Any] | None = None,
+    known_residuals: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Independent host oracle grading (local JSON Schema + exact mathematical invariants)."""
     errs: list[str] = []
+    terminal_override: str | None = None
+    extra_meta: dict[str, Any] = {}
     schema_obj = response_schema if isinstance(response_schema, dict) else get_task_schema(task_id)
     if schema_obj is not None:
         errs.extend(validate_json_schema(reply, schema_obj))
@@ -1010,18 +1014,34 @@ def grade_task_reply(
             if not isinstance(rem, list) or len(rem) == 0:
                 errs.append("remaining_parent_obligations must be non-empty")
 
+    elif task_id == "WITNESSED_INTERNAL_TRANSITION_U0_V1":
+        errs.extend(_check_envelope(reply, task_id))
+        w_errs, w_terminal, w_meta = grade_witnessed_transition_reply(
+            reply,
+            known_residuals=known_residuals,
+        )
+        errs.extend(w_errs)
+        extra_meta.update(w_meta)
+        if not errs:
+            terminal_override = w_terminal
+        elif w_terminal == "DUPLICATE_RESIDUAL_NOT_NEW_RESULT":
+            terminal_override = "DUPLICATE_RESIDUAL_NOT_NEW_RESULT"
+
     else:
         errs.append(f"UNREGISTERED_CHECKER_ID: {task_id}")
 
-    return {
+    receipt: dict[str, Any] = {
         "schema_id": "omega.pfp.host-grade-receipt.v1",
         "authority_effect": "None",
         "task_id": task_id,
         "accepted": len(errs) == 0,
-        "terminal": "HOST_ACCEPTED" if len(errs) == 0 else "TYPED_REFUSAL",
+        "terminal": terminal_override if terminal_override is not None else ("HOST_ACCEPTED" if len(errs) == 0 else "TYPED_REFUSAL"),
         "errors": errs,
         "checker_sha256": compute_verifier_digest(),
     }
+    if extra_meta:
+        receipt["transition_meta"] = extra_meta
+    return receipt
 
 
 def _check_lean_candidate_safety(lean_code: str) -> list[str]:
@@ -1218,13 +1238,19 @@ def evaluate_raw_reply(
     response_schema: dict[str, Any] | None = None,
     task_kind: str | None = None,
     write_artifacts_dir: Path | None = None,
+    known_residuals: dict[str, dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Single canonical evaluation pipeline shared by live dispatch and offline replay."""
     verifier_sha = compute_verifier_digest()
     effective_kind = task_kind if task_kind is not None else get_task_kind(task_id)
     try:
         parsed = extract_json_payload(raw_text)
-        host_receipt = grade_task_reply(task_id, parsed, response_schema=response_schema)
+        host_receipt = grade_task_reply(
+            task_id,
+            parsed,
+            response_schema=response_schema,
+            known_residuals=known_residuals,
+        )
         if (effective_kind == "lean_soundness_eval" or task_id in HOST_LEAN_WRAPPERS) and isinstance(parsed, dict):
             lean_code = str(parsed.get("lean_code", ""))
             raw_expected = parsed.get("expected_theorems", [])

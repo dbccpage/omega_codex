@@ -1,0 +1,18 @@
+{
+  "run_name": "fx_wit_fugu_construction",
+  "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+  "model": "gpt-6.2-sol",
+  "provider": "openai",
+  "prompt_sha256": "sha256:6c1c2d7df679816537e5acd79690a73ae288df01b3ddd30aaba17aec2ac4ae30",
+  "raw_reply_sha256": "sha256:8e3833f403e0694d5adfea53fba53727509ec6097a3e63b6b6ba60e6a28f0e97",
+  "decoding_config": {
+    "effort": "high",
+    "temperature": "0",
+    "max_output_tokens": 4096,
+    "logit_bias": null,
+    "generation_id": 0
+  },
+  "checker_digest": "sha256:7e75655bb0ff87ed44f7acf558a09a093bd75bcc87f3f9cb2bd4f9367a251beb",
+  "host_accepted": true,
+  "receipt_digest": "sha256:3e362ef8bfb03efbfd76917e0b2b75d78e7a855282248883ca9027c0fd0b56a1"
+}

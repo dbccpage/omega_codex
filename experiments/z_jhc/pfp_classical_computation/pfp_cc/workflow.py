@@ -12,6 +12,7 @@ from typing import Any
 
 import yaml
 
+from .canonical import canonical_json_bytes, extract_json_payload, sha256_bytes
 from .immune import screen_all_candidates
 from .operad_runner import audit_operad_catalog
 from .oracles import (
@@ -23,6 +24,7 @@ from .prompt_family import (
     replay_run_directory,
 )
 from .providers import BudgetLedger, call_provider, estimate_usage_microusd
+from .transition_verifier import ResidualLedger
 
 PKG_ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = PKG_ROOT.parents[2]
@@ -88,6 +90,7 @@ def execute_single_dispatch(
     vector_store_ids: list[str] | None = None,
     budget: BudgetLedger | None = None,
     runs_dir: Path | None = None,
+    residual_ledger: ResidualLedger | None = None,
 ) -> dict[str, Any]:
     """Render prompt, reserve pre-dispatch budget, publish run directory only after preflight, and grade."""
     base_runs = runs_dir if runs_dir is not None else RUNS_DIR
@@ -199,13 +202,29 @@ def execute_single_dispatch(
         )
 
     schema_obj = schema_cfg.get("schema") if isinstance(schema_cfg, dict) else None
+    known_res = residual_ledger.known_fingerprints() if residual_ledger is not None else None
     host_receipt = evaluate_raw_reply(
         task["task_id"],
         raw_text,
         response_schema=schema_obj,
         task_kind=task.get("kind"),
         write_artifacts_dir=out_dir,
+        known_residuals=known_res,
     )
+    if (
+        residual_ledger is not None
+        and host_receipt.get("accepted")
+        and host_receipt.get("terminal") == "TYPED_RESIDUAL"
+        and (host_receipt.get("transition_meta") or {}).get("is_new_result") is True
+    ):
+        parsed_res = extract_json_payload(raw_text)
+        res_block = parsed_res.get("missing_term_residual") if isinstance(parsed_res, dict) else None
+        if isinstance(res_block, dict):
+            residual_ledger.record_if_novel(
+                run_name=run_name,
+                prompt_digest=sha256_bytes(canonical_json_bytes(rendered)),
+                residual_payload=res_block,
+            )
     (out_dir / "host_receipt.json").write_text(json.dumps(host_receipt, indent=2) + "\n", encoding="utf-8")
 
     manifest = build_replay_manifest(
