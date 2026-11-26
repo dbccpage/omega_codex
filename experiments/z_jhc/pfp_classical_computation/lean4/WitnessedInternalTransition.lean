@@ -6,7 +6,8 @@ AuthorityEffect: None.
 
 Constructive Lean 4.33.0 (`import Init` only, zero `Classical.choice`, zero `sorryAx`)
 formalization of one witnessed internal transition on fixed `Terms` starting from `U0`:
-1. Native `U0` (`U0Ends`, `U0`) and native `UnorderedOccurrence` / `U0.Orbit` obstructions.
+1. Standalone reconstructions of `U0` (`U0Ends`, `U0`) and `UnorderedOccurrence` / `U0.Orbit` obstructions.
+   These declarations match the source fields but have no checked transport to `Unnamed.U0`.
 2. Why `U0` alone and bare `UnorderedOccurrence` cannot host a witnessed equal-to-different
    transition (`u0_equivariant_endomorphism_injective`, `u0_invariant_unary_readout_constant`,
    `native_unordered_occurrence_subsingleton`, `subsingleton_no_witnessed_transition`).
@@ -22,7 +23,7 @@ set_option autoImplicit false
 
 namespace ZjhcWitnessedTransition
 
-/-! ## 1. Native `U0` and Native Unordered Occurrence Terms -/
+/-! ## 1. Standalone `U0` and Unordered Occurrence Terms -/
 
 /-- Free involutive single-orbit two-end structure matching `Unnamed.Ends` in
 `lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean`. -/
@@ -32,7 +33,7 @@ structure U0Ends (H : Type) where
   free : ∀ x, swap x ≠ x
   oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a
 
-/-- Bare unnamed two-ended carrier `U0` (`Unnamed.U0`). -/
+/-- Standalone two-ended carrier matching the fields of `Unnamed.U0`. -/
 structure U0 where
   H : Type
   ends : U0Ends H
@@ -48,11 +49,11 @@ structure PairLabel (H : Type) where
 def SamePair {H : Type} (p q : PairLabel H) : Prop :=
   (p.a = q.a ∧ p.b = q.b) ∨ (p.a = q.b ∧ p.b = q.a)
 
-/-- Native unordered occurrence quotient (`Unnamed.UnorderedOccurrence`). -/
+/-- Reconstructed unordered occurrence quotient (`Unnamed.UnorderedOccurrence`). -/
 def UnorderedOccurrence (H : Type) : Type :=
   Quot (@SamePair H)
 
-/-- Native single-orbit quotient (`Unnamed.U0.Orbit`). -/
+/-- Reconstructed single-orbit quotient (`Unnamed.U0.Orbit`). -/
 def U0.Orbit (u : U0) : Type :=
   Quot (fun x y : u.H => x = y ∨ y = u.ends.swap x)
 

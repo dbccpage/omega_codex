@@ -158,7 +158,7 @@ def verify_witnessed_construction(payload: Any) -> tuple[list[str], dict[str, An
                 emb[p] = target
         if len(emb) == 2 and len(set(emb.values())) != 2:
             errs.append("u0_embedding must be injective")
-        if len(emb) == 2 and not g_errs:
+        if len(emb) == 2 and not g_errs and not u0_errs:
             for p in u0_carrier:
                 if emb[u0_swap[p]] != sym[emb[p]]:
                     errs.append(f"u0_embedding is not swap-equivariant at {p!r}")
@@ -220,6 +220,7 @@ def verify_witnessed_construction(payload: Any) -> tuple[list[str], dict[str, An
                     errs.append(f"readout breaks symmetry invariance at {c!r}: R(G(c)) != R(c)")
                     break
 
+    witness_anchored = False
     wit = payload.get("before_after_witness")
     if not isinstance(wit, dict):
         errs.append("before_after_witness must be an object")
@@ -234,6 +235,13 @@ def verify_witnessed_construction(payload: Any) -> tuple[list[str], dict[str, An
             errs.append("witness.before outside configurations")
         if not after_ok:
             errs.append("witness.after outside configurations")
+        before_embedded = before_ok and before in emb.values()
+        after_native = after_ok and isinstance(native_orb, list) and after in native_orb
+        if before_ok and not before_embedded:
+            errs.append("witness.before must belong to the embedded U0")
+        if after_ok and not after_native:
+            errs.append("witness.after must belong to native_occurrence_orbit")
+        witness_anchored = not errs and before_embedded and after_native
         if isinstance(before, str) and isinstance(after, str) and before in cfg_set and after in cfg_set and not t_errs and not g_errs and len(readout) == len(configs):
             if step[before] != after:
                 errs.append(f"witness.after mismatch: T({before!r})={step[before]!r} != {after!r}")
@@ -290,10 +298,10 @@ def verify_witnessed_construction(payload: Any) -> tuple[list[str], dict[str, An
     sym_involutive = (not g_errs) and all(sym[sym[c]] == c for c in configs)
     step_equivariant = (not t_errs) and (not g_errs) and all(step[sym[c]] == sym[step[c]] for c in configs)
     readout_invariant = (len(readout) == len(configs)) and (not g_errs) and all(readout[sym[c]] == readout[c] for c in configs)
-    if l1_witness_ok and sym_involutive and step_equivariant and readout_invariant:
+    if l1_witness_ok and witness_anchored and sym_involutive and step_equivariant and readout_invariant:
         verified_levels.append("L2_GAUGE_INVARIANT_INTERNAL_CHANGE")
     else:
-        unmet_levels["L2_GAUGE_INVARIANT_INTERNAL_CHANGE"] = "Transition or readout does not respect involutive symmetry gauge."
+        unmet_levels["L2_GAUGE_INVARIANT_INTERNAL_CHANGE"] = "Witness must connect embedded U0 to its occurrence orbit and respect involutive symmetry gauge."
 
     unmet_levels["L3_TERMS_CONSTRUCTED_FROM_U0"] = (
         "Explicit additional_terms supplied beyond bare U0." if valid_terms else "Additional terms missing or invalid."

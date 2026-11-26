@@ -227,6 +227,12 @@ class TestPfpClassicalComputation(unittest.TestCase):
         }
         for rd in fix_dirs:
             res = replay_run_directory(rd)
+            if res["status"] == "CHECKER_VERSION_MISMATCH":
+                reval = revalidate_run_directory(rd)
+                self.assertEqual(reval["status"], "REVALIDATED")
+                expected = expected_outcomes[rd.name] and (lean_available or rd.name != "fx_lean_prob_accepted")
+                self.assertEqual(reval["revalidated_verdict"], expected)
+                continue
             if rd.name == "fx_lean_prob_accepted" and not lean_available:
                 self.assertEqual(res["status"], "RECEIPT_DIGEST_MISMATCH")
                 reval = revalidate_run_directory(rd)

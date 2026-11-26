@@ -1,0 +1,136 @@
+{
+  "schema_id": "omega.pfp.pr587-fixture-revalidation.v1",
+  "authority_effect": "None",
+  "reviewed_parent": "8af289c2ded271075a3eb5ac9a332ec8194b49da",
+  "command": "py -3.12 -m experiments.z_jhc.pfp_classical_computation.pfp_cc.workflow --revalidate-fixtures",
+  "source_sha256": {
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/canonical.py": "de944e37da4f925e4d4235a835e476512bf02035469eb64293ebd82a751e8ee6",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/oracles.py": "da429e1384ca750682c4879f0e3f04b7d95ea1c419e4f1ff8461c32e31600322",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/transition_verifier.py": "2c1c942c4dc1a0f65ebcb7c480435ed2aafea3e24938036036091aef5b974f33",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/prompt_family.py": "29457165c8f72e7148fd0a0e3f585d7b7d169efaa505c64966e4eef901e509fc",
+    "experiments/z_jhc/pfp_classical_computation/pfp_cc/workflow.py": "1c6837bb18f44cf4c1a8323eef65649f7833929530d9561200b3900c19daa133",
+    "experiments/z_jhc/pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml": "dc0af577f8697c6fc811eb678cef87a40d9f5559254581c2bb06354fe909052d"
+  },
+  "revalidated": 4,
+  "all_verdicts_preserved": true,
+  "results": [
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_cal01_valid",
+      "task_id": "CAL_01_SEMIRING_PAIR",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+      "original_verdict": true,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": true,
+      "verdict_changed": false,
+      "revalidated_errors": [],
+      "original_terminal": "HOST_ACCEPTED",
+      "revalidated_terminal": "HOST_ACCEPTED",
+      "original_transition_meta": null,
+      "revalidated_transition_meta": null,
+      "lean_verified": null,
+      "network_calls": 0
+    },
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_lean_prob_accepted",
+      "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+      "original_verdict": true,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": true,
+      "verdict_changed": false,
+      "revalidated_errors": [],
+      "original_terminal": "HOST_ACCEPTED",
+      "revalidated_terminal": "HOST_ACCEPTED",
+      "original_transition_meta": null,
+      "revalidated_transition_meta": null,
+      "lean_verified": true,
+      "network_calls": 0
+    },
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_lean_sorry_rejected",
+      "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+      "original_verdict": false,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": false,
+      "verdict_changed": false,
+      "revalidated_errors": [
+        "forbidden token/command: sorry"
+      ],
+      "original_terminal": "TYPED_REFUSAL",
+      "revalidated_terminal": "TYPED_REFUSAL",
+      "original_transition_meta": null,
+      "revalidated_transition_meta": null,
+      "lean_verified": false,
+      "network_calls": 0
+    },
+    {
+      "schema_id": "omega.pfp.revalidation-receipt.v1",
+      "authority_effect": "None",
+      "run_name": "fx_wit_fugu_construction",
+      "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+      "status": "REVALIDATED",
+      "original_checker_digest": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
+      "original_verdict": true,
+      "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+      "revalidated_verdict": true,
+      "verdict_changed": false,
+      "revalidated_errors": [],
+      "original_terminal": "HOST_ACCEPTED",
+      "revalidated_terminal": "HOST_ACCEPTED",
+      "original_transition_meta": {
+        "outcome_kind": "VALID_CONSTRUCTION",
+        "u0_carrier_size": 2,
+        "config_count": 3,
+        "is_irreversible": true,
+        "is_idempotent": true,
+        "term_count": 4,
+        "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "verified_levels": [
+          "L1_SUPPLIED_FINITE_COMPUTATION",
+          "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+          "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+        ],
+        "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "unmet_levels": {
+          "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+          "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+        },
+        "equivariant_map_count": 3,
+        "equivariant_noninjective_count": 1
+      },
+      "revalidated_transition_meta": {
+        "outcome_kind": "VALID_CONSTRUCTION",
+        "u0_carrier_size": 2,
+        "config_count": 3,
+        "is_irreversible": true,
+        "is_idempotent": true,
+        "term_count": 4,
+        "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "verified_levels": [
+          "L1_SUPPLIED_FINITE_COMPUTATION",
+          "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+          "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+        ],
+        "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+        "unmet_levels": {
+          "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+          "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+        },
+        "equivariant_map_count": 3,
+        "equivariant_noninjective_count": 1
+      },
+      "lean_verified": null,
+      "network_calls": 0
+    }
+  ]
+}

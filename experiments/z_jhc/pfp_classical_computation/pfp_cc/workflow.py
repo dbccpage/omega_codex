@@ -22,6 +22,7 @@ from .oracles import (
 from .prompt_family import (
     build_replay_manifest,
     replay_run_directory,
+    revalidate_run_directory,
 )
 from .providers import BudgetLedger, call_provider, estimate_usage_microusd
 from .transition_verifier import ResidualLedger
@@ -341,6 +342,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--campaign-id", type=str, default=None, help="Restrict --replay-all to runs/campaigns/<campaign-id>/runs.")
     parser.add_argument("--runs-dir", type=str, default=None, help="Explicit directory for --replay-all.")
     parser.add_argument("--replay-fixtures", action="store_true", help="Offline replay of committed sanitized fixtures in evidence/replay_fixtures/.")
+    parser.add_argument("--revalidate-fixtures", action="store_true", help="Explicitly revalidate immutable fixtures with the current verifier, preserving old receipts.")
     args = parser.parse_args(argv)
 
     if args.static_gates:
@@ -372,6 +374,15 @@ def main(argv: list[str] | None = None) -> int:
         rep = run_offline_replay_all(target)
         print(json.dumps(rep, indent=2))
         return 0 if (rep["replayed"] > 0 and rep["all_verified"]) else 1
+    if args.revalidate_fixtures:
+        manifests = sorted(FIXTURES_DIR.rglob("replay_manifest.json"))
+        results = [revalidate_run_directory(p.parent) for p in manifests]
+        consistent = bool(results) and all(
+            r.get("status") == "REVALIDATED" and r.get("verdict_changed") is False
+            for r in results
+        )
+        print(json.dumps({"revalidated": len(results), "all_verdicts_preserved": consistent, "results": results}, indent=2))
+        return 0 if consistent else 1
     if args.replay_fixtures:
         rep = run_offline_replay_all(FIXTURES_DIR)
         print(json.dumps(rep, indent=2))

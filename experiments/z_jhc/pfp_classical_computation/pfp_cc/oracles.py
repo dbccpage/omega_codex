@@ -206,12 +206,12 @@ def get_task_kind(task_id: str) -> str | None:
 
 
 def compute_verifier_digest() -> str:
-    """Cryptographic digest binding canonical.py, oracles.py, transition_verifier.py, and packet schemas."""
+    """Cryptographic digest binding canonical.py, oracles.py, transition_verifier.py, prompt_family.py, and packet schemas."""
     global _VERIFIER_DIGEST_CACHE
     if _VERIFIER_DIGEST_CACHE is not None:
         return _VERIFIER_DIGEST_CACHE
     h = hashlib.sha256()
-    for rel in ("pfp_cc/canonical.py", "pfp_cc/oracles.py", "pfp_cc/transition_verifier.py"):
+    for rel in ("pfp_cc/canonical.py", "pfp_cc/oracles.py", "pfp_cc/transition_verifier.py", "pfp_cc/prompt_family.py"):
         p = PKG_ROOT / rel
         h.update(rel.encode("utf-8") + b"\0" + p.read_bytes() + b"\0")
     if YAML_PACKETS_DIR.is_dir():

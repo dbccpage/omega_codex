@@ -247,7 +247,7 @@ def replay_run_directory(run_dir: Path) -> dict[str, Any]:
     loaded = _check_bundle_hashes(run_dir)
     if isinstance(loaded, dict):
         return loaded
-    manifest, rendered, raw_bytes, _saved_receipt, known_residuals = loaded
+    manifest, rendered, raw_bytes, saved_receipt, known_residuals = loaded
 
     current_verifier_sha = compute_verifier_digest()
     if manifest.get("checker_digest") != current_verifier_sha:
@@ -269,6 +269,17 @@ def replay_run_directory(run_dir: Path) -> dict[str, Any]:
         write_artifacts_dir=None,
         known_residuals=known_residuals,
     )
+    # These fields are deterministic across platforms, unlike compiler version text
+    # and diagnostic paths. Hash custody alone does not establish their meaning.
+    for field in ("accepted", "terminal", "errors", "transition_meta", "lean_verified"):
+        if saved_receipt.get(field) != rechecked.get(field):
+            return {
+                "run_name": run_dir.name,
+                "status": "RECEIPT_DIGEST_MISMATCH",
+                "field": field,
+                "saved": saved_receipt.get(field),
+                "rechecked": rechecked.get(field),
+            }
     rechecked_accepted = bool(rechecked.get("accepted"))
     if rechecked_accepted != bool(manifest.get("host_accepted")):
         return {
@@ -300,7 +311,7 @@ def revalidate_run_directory(run_dir: Path) -> dict[str, Any]:
     loaded = _check_bundle_hashes(run_dir)
     if isinstance(loaded, dict):
         return loaded
-    manifest, rendered, raw_bytes, _saved_receipt, known_residuals = loaded
+    manifest, rendered, raw_bytes, saved_receipt, known_residuals = loaded
 
     rs_cfg = rendered.get("response_schema")
     schema_obj = rs_cfg.get("schema") if isinstance(rs_cfg, dict) else None
@@ -326,6 +337,10 @@ def revalidate_run_directory(run_dir: Path) -> dict[str, Any]:
         "revalidated_verdict": new_accepted,
         "verdict_changed": (orig_accepted != new_accepted),
         "revalidated_errors": list(rechecked.get("errors", [])),
+        "original_terminal": saved_receipt.get("terminal"),
+        "revalidated_terminal": rechecked.get("terminal"),
+        "original_transition_meta": saved_receipt.get("transition_meta"),
+        "revalidated_transition_meta": rechecked.get("transition_meta"),
         "lean_verified": rechecked.get("lean_verified"),
         "network_calls": 0,
     }

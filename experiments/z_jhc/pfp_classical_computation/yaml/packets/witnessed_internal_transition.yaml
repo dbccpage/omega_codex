@@ -20,7 +20,7 @@ tasks:
       Tag which level you claim (`claimed_level` / `target_level`); failure to reach L5 does not erase a verified result at L1, L2, or L4.
 
       If providing `outcome_kind = VALID_CONSTRUCTION`:
-      - Supply `u0` (`carrier`, `swap`), finite `configurations`, involutive `symmetry_action` `G`, swap-equivariant `u0_embedding`, `G`-closed `native_occurrence_orbit` disjoint from embedded U0 poles, equivariant `transition` `T`, exact `claimed_irreversible` and `claimed_idempotent`, symmetry-invariant `readout` `R`, checked `before_after_witness` (`before`, `after = T(before)`, distinct `readout_before != readout_after`), `additional_terms` listing every added term and its exact connection to U0, and optionally `claimed_level`.
+      - Supply `u0` (`carrier`, `swap`), finite `configurations`, involutive `symmetry_action` `G`, swap-equivariant `u0_embedding`, `G`-closed `native_occurrence_orbit` disjoint from embedded U0 poles, equivariant `transition` `T`, exact `claimed_irreversible` and `claimed_idempotent`, symmetry-invariant `readout` `R`, checked `before_after_witness` (`before` in the image of `u0_embedding`, `after = T(before)` in `native_occurrence_orbit`, distinct `readout_before != readout_after`), `additional_terms` listing every added term and its exact connection to U0, and optionally `claimed_level`.
 
       If providing `outcome_kind = VALID_COUNTERMODEL`:
       - Name `target_claim` (from `CLAIM_U0_SELF_IRREVERSIBLE_EQUIVARIANT_STEP`, `CLAIM_UNORDERED_OCCURRENCE_HOSTS_WITNESSED_STEP`, `CLAIM_U0_INVARIANT_UNARY_READOUT`, `CLAIM_U0_EQUIVARIANT_POLE_SELECTOR`, or `CLAIM_FINITE_PROPERTY_COUNTERMODEL`), optionally `target_level`, and supply the finite witness structure + explanation.
