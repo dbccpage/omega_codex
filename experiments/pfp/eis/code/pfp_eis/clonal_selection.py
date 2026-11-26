@@ -112,7 +112,7 @@ def check_kill_condition(clone: ClonalCandidate, parent: ClonalCandidate,
         raise ValueError("PARENT_BINDING_MISMATCH")
     try:
         pattern = re.compile(clone.match_pattern, re.IGNORECASE)
-    except re.error as error:
+    except (re.error, ValueError, OverflowError) as error:
         return False, KillConditionRefusal(
             clone.rule_id, parent.rule_id, clone.match_pattern,
             f"Invalid regular expression syntax: {error}",

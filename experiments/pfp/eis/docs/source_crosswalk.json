@@ -96,7 +96,9 @@
     "Bind receipts to full projected clone and parent bytes and the entire panel; add genesis_effect=None. Target receipt bytes intentionally differ from source receipts.",
     "Retain PURGED_SELF_REACTIVE as historical record vocabulary; neither candidate is mutated or retired.",
     "Expose a standalone function; do not copy the full clonal engine or canonical self-panel loader.",
-    "Reconstruct finite Python cases only. Omit the source test that checks Rust strings as a substitute for native execution."
+    "Reconstruct finite Python cases only. Omit the source test that checks Rust strings as a substitute for native execution.",
+    "Extend the typed-refusal boundary to re.compile ValueError and OverflowError rejections (incompatible flags and oversized repetitions). The pinned source propagates those exceptions; this corrects the target contract rather than claiming full source equivalence.",
+    "Reject non-UTF-8-encodable candidate text before canonical hashing, including surrogate pairs represented as two Python code points. Valid Unicode scalar strings retain their original digests."
   ],
   "holds_on": [
     "caller-supplied finite controlled fixtures",

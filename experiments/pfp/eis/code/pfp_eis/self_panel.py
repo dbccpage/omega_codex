@@ -18,6 +18,10 @@ def canonical_sha256(value: dict) -> str:
 def require_text(value: str, field: str) -> None:
     if type(value) is not str or not value.strip():
         raise ValueError(f"{field} must be a nonempty exact str")
+    try:
+        value.encode("utf-8")
+    except UnicodeEncodeError as error:
+        raise ValueError(f"{field} must be UTF-8 encodable") from error
 
 
 def require_digest(value: str, field: str) -> None:

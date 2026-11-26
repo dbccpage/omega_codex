@@ -28,7 +28,8 @@
     "Finite self fixtures do not establish a population zero false-positive rate.",
     "The source routine emits a record and does not itself retire frozen candidates.",
     "Rust evidence remains narrows; no Rust source-string assertion counts as an executed Rust check.",
-    "The native note has a stale link; use the ledger claim ID."
+    "The native note has a stale link; use the ledger claim ID.",
+    "The pinned Python source catches only re.error. The target deliberately returns typed refusals for ValueError/OverflowError compilation rejections and enforces its UTF-8 text term. Four finite source comparisons do not establish behavior equivalence for all patterns."
   ],
   "counterexample": {
     "model": "An unseen benign string can match a pattern absent from the supplied self panel.",

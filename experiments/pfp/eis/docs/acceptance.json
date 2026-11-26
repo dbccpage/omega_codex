@@ -4,8 +4,8 @@
   "genesis_effect": "None",
   "source_revision": "23af7a1bce7c45ff40931be7a227fbcfcce420d7",
   "python": "3.12.10",
-  "normal_tests": 13,
-  "optimized_tests": 13,
+  "normal_tests": 16,
+  "optimized_tests": 16,
   "skipped_tests": 0,
   "source_comparison_cases": [
     {
@@ -35,20 +35,11 @@
   ],
   "source_artifacts_verified": 8,
   "repeat_replay_sha256": "8a53d7eba3121c88570216fd7262681bbc04328e7562f30afbf06fe40aa0fc83",
-  "independent_clean_checkout": {
-    "tested_commit": "b7513331ed270de2fddfd890c287aa498f66a9f0",
-    "checkout_mode": "independent shared clone, sparse clean working tree",
-    "normal_tests": 13,
-    "optimized_tests": 13,
-    "skipped_tests": 0,
-    "replay_equal": true,
-    "replay_sha256": "8a53d7eba3121c88570216fd7262681bbc04328e7562f30afbf06fe40aa0fc83",
-    "clean_git_status": true
-  },
+  "independent_clean_checkout": "pending",
   "required_repository_gates_selected": [],
   "native_builds": 0,
   "provider_calls": 0,
-  "scope": "Finite Python outcomes and byte custody for tested_files. The clean-checkout commit is retained in this branch history; the later evidence-only commit preserves these tested blobs. No Rust parity or canonical DAG discharge.",
+  "scope": "finite Python projected outcomes and byte custody; Rust evidence remains narrows",
   "tested_files": [
     {
       "path": "experiments/pfp/eis/code/pfp_eis/__init__.py",
@@ -57,13 +48,13 @@
     },
     {
       "path": "experiments/pfp/eis/code/pfp_eis/clonal_selection.py",
-      "sha256": "f901258150e40a765f50792aa01051127e1519cd9fe783f2d96573a03f962c52",
-      "git_blob_oid": "a92d6d4acde6c312fc253d07afdfd077fd7c0e76"
+      "sha256": "63632b3f85cc49b981e2d9655a9934db2bb3f37a24498488a25272fb0c374d64",
+      "git_blob_oid": "7f377d698222d2424119c2b60fd1b0c6e761cccb"
     },
     {
       "path": "experiments/pfp/eis/code/pfp_eis/self_panel.py",
-      "sha256": "98862f3d22540e206f868ae291049d2cb5e38b53ee5d0005fea7fcd3cc32741d",
-      "git_blob_oid": "9a74191f702e26c6402c2484f62df90a71e87be4"
+      "sha256": "864c3738a209199874545f92b5456eccc6a3f147025b5695ab12aaa855ba59cc",
+      "git_blob_oid": "6f1afe3e19a6718ba20df18cae49a03292b1a563"
     },
     {
       "path": "experiments/pfp/eis/code/tests/compare_source.py",
@@ -72,18 +63,18 @@
     },
     {
       "path": "experiments/pfp/eis/code/tests/test_clonal_selection.py",
-      "sha256": "c2188e0133d4057a9b110b3c60b03d7408d5ce6847bae3eef9b7e1397441acca",
-      "git_blob_oid": "e9f7a7f948e0ca756f896a2fb5f4421bc59192fe"
+      "sha256": "a1d2a92ec5c66eae13f3248b1d21fad2ac4cefa96cc56fe8a602ff57c2fa8155",
+      "git_blob_oid": "6804a25df20cc477d747ba0e8889c54c41473ddd"
     },
     {
       "path": "experiments/pfp/eis/docs/source_claim_packet.json",
-      "sha256": "441a4f32ff4d6149efceca395f2ffd26117ae5c880a0d0e22c4588b53b5a7f6d",
-      "git_blob_oid": "62b54820c98d1c44913d91b60fdca1dfb6268872"
+      "sha256": "7f16058713ec851e4d2095ab56daac9f80d3d135206902f4c7cc43a563dc2aa6",
+      "git_blob_oid": "c91cf0e084f672f7b6c4532195dc3cb63cd19c06"
     },
     {
       "path": "experiments/pfp/eis/docs/source_crosswalk.json",
-      "sha256": "0a1bc4b7271ca9b05f1f31af1fe9014ae84c4ba101a101f70a7aa923adaf70a8",
-      "git_blob_oid": "bd4b58777df355584c25381b1c427cad8c2b48d7"
+      "sha256": "2ee9fa1fe01ad445f7a3ccead973b838df48bd0c15d6318b9bad34182588eb03",
+      "git_blob_oid": "04b9d4254bb1373c3b20f1ae47f95309220ed406"
     },
     {
       "path": "experiments/pfp/eis/paper_claim_ledger.md",
@@ -122,5 +113,10 @@
       "exit_code": 0
     }
   ],
-  "status": "PASS"
+  "status": "PENDING_INDEPENDENT_CLEAN_CHECKOUT",
+  "review_regressions": [
+    "ValueError from incompatible ASCII/UNICODE flags returns INVALID_MATCH_PATTERN",
+    "OverflowError from an oversized repetition returns INVALID_MATCH_PATTERN",
+    "Non-UTF-8-encodable candidate strings are rejected before digest creation"
+  ]
 }

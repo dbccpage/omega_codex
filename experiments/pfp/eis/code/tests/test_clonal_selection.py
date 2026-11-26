@@ -68,6 +68,35 @@ class TestFiniteRuleMaintenance(unittest.TestCase):
         self.assertFalse(killed)
         self.assertIsNone(receipt)
 
+    def test_incompatible_regex_flags_are_typed_refusal(self):
+        clone = replace(self.clone, match_pattern="(?a)(?u)a")
+        before = asdict(self.parent)
+        killed, refusal = check_kill_condition(clone, self.parent, SelfPanel.from_strings(["a"]))
+        self.assertFalse(killed)
+        self.assertIs(type(refusal), KillConditionRefusal)
+        self.assertEqual(refusal.code, "INVALID_MATCH_PATTERN")
+        self.assertEqual(asdict(self.parent), before)
+
+    def test_repeat_overflow_is_typed_refusal(self):
+        clone = replace(self.clone, match_pattern="a{4294967295}")
+        before = asdict(self.parent)
+        killed, refusal = check_kill_condition(clone, self.parent, SelfPanel.from_strings(["a"]))
+        self.assertFalse(killed)
+        self.assertIs(type(refusal), KillConditionRefusal)
+        self.assertEqual(refusal.code, "INVALID_MATCH_PATTERN")
+        self.assertEqual(asdict(self.parent), before)
+
+    def test_surrogate_text_is_rejected_before_candidate_hashing(self):
+        valid = replace(self.clone, match_pattern="\U0001f600")
+        panel = SelfPanel.from_strings(["\U0001f600"])
+        killed, receipt = check_kill_condition(valid, self.parent, panel)
+        self.assertTrue(killed)
+        self.assertTrue(receipt.matches_inputs(valid, self.parent, panel))
+        for value in ("\ud83d\ude00", "\ud800", "\udfff"):
+            for field in ("rule_id", "target_epitope", "match_pattern", "parent_id"):
+                with self.subTest(field=field, value=repr(value)), self.assertRaises(ValueError):
+                    replace(valid, **{field: value})
+
     def test_first_match_and_ignorecase_follow_the_source_contract(self):
         panel = SelfPanel.from_strings(["DUALITY", "duality"])
         _, receipt = check_kill_condition(self.clone, self.parent, panel)
