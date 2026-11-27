@@ -13,6 +13,42 @@
       "eol": "LF",
       "trailing_lf": true,
       "sha256": "4c0081f33df4e838f7bf3ea9226bc2667b2f245c84b48c98e7dd8277d1c22496"
+    },
+    {
+      "name": "u0_to_a_bit.md",
+      "relative_path": "experiments/computation/from_u0_to_computation/sources/u0_to_a_bit.md",
+      "folded_from": "experiments/z_jhc/u0_to_a_bit.md",
+      "bytes": 8710,
+      "lines": 67,
+      "lf_count": 67,
+      "crlf_count": 0,
+      "eol": "LF",
+      "trailing_lf": true,
+      "sha256": "218d3b9eef3456a0d71234d2030395bce463b3b6a035ac4908ca124b25cc78c1"
+    },
+    {
+      "name": "what_is_a_classical_computation.md",
+      "relative_path": "experiments/computation/from_u0_to_computation/sources/what_is_a_classical_computation.md",
+      "folded_from": "experiments/z_jhc/what_is_a_classical_computation.md",
+      "bytes": 23289,
+      "lines": 114,
+      "lf_count": 114,
+      "crlf_count": 0,
+      "eol": "LF",
+      "trailing_lf": true,
+      "sha256": "e6b79c4d25083b33110a25483739c0361ec591d1eb68377456a2468c15ae5169"
+    },
+    {
+      "name": "what_is_classical_computation.md",
+      "relative_path": "experiments/computation/from_u0_to_computation/sources/what_is_classical_computation.md",
+      "folded_from": "experiments/z_jhc/what_is_classical_computation.md",
+      "bytes": 9745,
+      "lines": 85,
+      "lf_count": 85,
+      "crlf_count": 0,
+      "eol": "LF",
+      "trailing_lf": true,
+      "sha256": "c7572fe1127fbf97b165c804864464a59f0a1f1685b4083efefdb0384b62120d"
     }
   ]
 }

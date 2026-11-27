@@ -33,7 +33,7 @@ Main components:
    `metric_induced_loop_sep`, and hostile-mimic negative theorems for dropping
    Pythagorean normal rotation, clock phase calibration, and hinge orientation gluing.
 
-Terms used: `S0_lean_core_host`, `simplicial_metric_edge_terms`,
+Terms used: `S0_lean_core_host`, `metric_simplex_edge_table_terms`,
 `lorentzian_interval_terms`, `pythagorean_normal_rotation_terms`,
 `hinge_orientation_gluing_terms`, `clock_phase_calibration_terms`.
 -/

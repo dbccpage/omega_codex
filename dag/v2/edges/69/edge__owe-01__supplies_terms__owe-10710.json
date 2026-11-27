@@ -1,0 +1,15 @@
+{
+  "edge_id": "EDGE::OWE-01::supplies_terms::OWE-10710",
+  "edge_terms_docs": [],
+  "from_id": "OWE-01",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "Node OWE-10710 requires S0_lean_core_host supplied by OWE-01.",
+  "note_sha256": "00c72318b9bc49cd136b3b9252d2bfe518f33d766e628cc8e3f8b1b5978f74c7",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "S0_lean_core_host"
+  ],
+  "to_id": "OWE-10710"
+}

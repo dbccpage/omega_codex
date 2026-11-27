@@ -49,7 +49,6 @@
   ],
   "layer": "5_INTERNAL_METATHEORY",
   "outgoing_edge_ids": [
-    "EDGE::DER-16568::derives::DER-16574",
     "EDGE::DER-16568::extends_to::OWE-4353"
   ],
   "research_map_refs": [

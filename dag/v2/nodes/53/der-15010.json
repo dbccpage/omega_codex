@@ -167,7 +167,8 @@
   },
   "outgoing_edge_ids": [
     "EDGE::DER-15010::derives::DER-15011",
-    "EDGE::DER-15010::derives::DER-15012"
+    "EDGE::DER-15010::derives::DER-15012",
+    "EDGE::DER-15010::derives::DER-16574"
   ],
   "research_map_refs": [
     "N28",

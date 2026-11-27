@@ -40,10 +40,10 @@ M1_M4_DEFERRED_PACKAGES = frozenset({
 })
 
 M1_M4_DEFERRED_MANIFEST_PATHS = (
-    "src/qed/Cargo.toml",
-    "src/wdp_engine/Cargo.toml",
-    "src/runtime/state/Cargo.toml",
-    "src/mub/Cargo.toml",
+    "sciences/physics/quantum_physics/electrodynamics/Cargo.toml",
+    "wdp_engine/Cargo.toml",
+    "runtime/state/Cargo.toml",
+    "sciences/physics/quantum_physics/mub/Cargo.toml",
 )
 
 M1_M4_PACKAGE_NAME_ALIASES = {
@@ -441,7 +441,7 @@ def plan_crate_cargo_commands(
     is_standalone = "workspace" in crate_toml
     has_lib = (
         ("lib" in crate_toml)
-        or (crate_dir / "src" / "lib.rs").is_file()
+        or (crate_dir / "." / "lib.rs").is_file()
         or (crate_dir / "lib.rs").is_file()
     )
     autotests_enabled = crate_toml.get("package", {}).get("autotests", True)

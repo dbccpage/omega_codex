@@ -9,7 +9,7 @@
 // Crate-root names that some mirror files reach through `crate::`.
 pub use omega_codex_kernels::{gcd_u128, ExactRat};
 
-#[path = "../../src/spine/succession"]
+#[path = "../../spine/succession"]
 mod succession {
 use omega_codex_kernels::spine::certificate_verifier;
 use omega_codex_kernels::spine::information::change_cost;

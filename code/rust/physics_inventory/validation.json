@@ -1,0 +1,31 @@
+{
+  "schema": "omega.rust-physics-inventory-validation.v1",
+  "date": "2026-11-26",
+  "status": "passed",
+  "scope": "Document consistency and source-byte verification; no Rust/Lean execution or full semantic correctness audit.",
+  "source_revision_at_scan": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "source_revision_at_validation": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "checks": {
+    "jsonl_files_parsed": 3,
+    "coverage_files": 5512,
+    "inventory_files": 1923,
+    "source_review_notes": 27,
+    "independently_walked_directories": 480,
+    "source_sha256_files_checked": 5512,
+    "claim_and_review_evidence_spans_checked": 16144,
+    "function_spans_checked": 37621,
+    "code_excerpts_checked": 4759,
+    "guide_links_checked": 20,
+    "python_generator_syntax": "passed"
+  },
+  "artifact_sha256": {
+    "build_inventory.py": "c298d4560d01dc317e0edc8286776beb174a7e7deb5a4ca41a3cef1843343937",
+    "physics_files.jsonl": "bd6683f55d8a4beebfddd6c18a109b21c471f7288a6f8075982a10a38df4b864",
+    "README.md": "6253b2fec555a9614029f6c734a65d8ad662c183f94ef83dbef33bfc314883d9",
+    "review_notes.jsonl": "b3857ac445c86513a40c0bc7dd3bcc377df5fbef8a443a73a79b07fec8dba842",
+    "scan_coverage.jsonl": "ffd5205acb54220a66da2392d0196f92abc1dc31abcd6ed686db2c69660cfe14",
+    "scan_summary.json": "35d7fd059723fa1c3dc84d7f23b2abd7d0e3ed63c876f36ae531f36d663ef6d8"
+  },
+  "errors": [],
+  "builds_run": []
+}

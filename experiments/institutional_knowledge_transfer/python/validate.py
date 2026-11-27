@@ -18,7 +18,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 import zlib
 from collections import Counter, defaultdict
-from editions import edition_path
+from editions import BASE, PUBLISHED, accepts, edition_path, git_blob, resolve_at
 from functools import cache
 from html.parser import HTMLParser
 from pathlib import Path, PurePosixPath
@@ -1343,10 +1343,44 @@ def report():
             "checks": sections, "output_sha256": outputs}
 
 
+def published_bundle():
+    """Check the published report and its manifest digests without reading later working-tree bytes."""
+    study = "experiments/institutional_knowledge_transfer"
+    report_blob = git_blob(PUBLISHED, study + "/validation_report.json")
+    manifest_blob = git_blob(PUBLISHED, study + "/source_manifest.json")
+    require(report_blob is not None and manifest_blob is not None, "published bundle is not in this clone")
+    saved = parse(report_blob)
+    manifest = parse(manifest_blob)
+    require(saved.get("result") == "PASS", "published validation report did not pass")
+    same(saved.get("working_revision"), BASE, "published working revision")
+    checked = 0
+    for row in manifest["file_hashes"]:
+        found = resolve_at(BASE, row["path"], row["sha256"])
+        if not accepts(found):
+            found = resolve_at(PUBLISHED, row["path"], row["sha256"])
+        require(accepts(found), f"published digest unresolved: {row['path']} ({found['status']})")
+        checked += 1
+    counts = saved["checks"]["graph"]
+    print(f"PASS published {PUBLISHED[:12]} {counts['claims']} claims, {counts['nodes']} nodes, "
+          f"{counts['edges']} edges, {checked} manifest digests")
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--record", action="store_true", help="write the successful report after all checks")
+    parser.add_argument("--mode", choices=("workspace", "published", "current"), default="workspace",
+                        help="workspace checks this tree; published checks 4562c299; current reports drift")
+    parser.add_argument("--revision", default="HEAD", help="Revision audited by --mode current")
     args = parser.parse_args()
+    if args.mode == "current":
+        require(not args.record, "current mode does not write an edition report")
+        from current_audit import current_report
+        print(json.dumps(current_report(args.revision), indent=2))
+        return 0
+    if args.mode == "published":
+        require(not args.record, "published mode does not write a new edition report")
+        return published_bundle()
     path = OUT / "validation_report.json"
     try:
         result = report()

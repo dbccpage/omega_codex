@@ -1,0 +1,211 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_quantum_physics"
+version = "0.1.0"
+edition = "2021"
+description = "Exact finite quantum physics: states, operators, channels, measurements, correlations and dynamics (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+path = "lib.rs"
+doctest = false
+
+[dependencies]
+omega_general_relativity = { path = "../relativity/general_relativity" }
+engine_policy = { path = "../../../core/policy" }
+engine_certifiers = { path = "../../../core/certifiers" }
+engine_holonomy = { path = "../../../holonomy" }
+linear_algebra = { path = "../../../linear_algebra" }
+engine_homology = { path = "../../../homology" }
+engine_functional = { path = "../../../functional" }
+engine_solvers = { path = "../../../solvers" }
+engine_number_theory = { path = "../../../number_theory" }
+engine_finite_probability = { path = "../../../finite_probability" }
+engine_fusion_categories = { path = "../../../fusion_categories" }
+engine_kernel = { path = "../../../core/kernel" }
+engine_combinatorics = { path = "../../../combinatorics" }
+engine_category_theory = { path = "../../../category_theory" }
+engine_lie_theory = { path = "../../../lie_theory" }
+engine_majorana = { path = "majorana" }
+algebraic_fields = { path = "../../../algebraic_fields" }
+constants = { path = "../../../core/constants" }
+num-rational = { version = "0.4", features = ["serde"] }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+num-integer = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+num-complex = { version = "0.4.6", features = ["serde"] }
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+thiserror = "2"
+serde_json = { version = "1.0", features = ["arbitrary_precision", "raw_value"] }
+
+[build-dependencies]
+governance = { path = "../../../governance" }
+
+[dev-dependencies]
+tempfile = "3"
+serde_json = { version = "1.0", features = ["arbitrary_precision", "raw_value"] }
+proptest = "1.5"
+tfqm_fsp = { path = "fermion_sign_problem" }
+
+[[bin]]
+name = "emit_pfp_workpads"
+path = "bin/emit_pfp_workpads.rs"
+
+[[bin]]
+name = "entropy_cli"
+path = "bin/entropy_cli.rs"
+
+[[bin]]
+name = "finite_cli"
+path = "bin/finite_cli.rs"
+
+[[bin]]
+name = "regge_walk"
+path = "entrypoints/regge_walk.rs"
+
+[[example]]
+name = "grade_two_readouts"
+path = "examples/grade_two_readouts.rs"
+
+[[example]]
+name = "grade_two_pauli"
+path = "examples/grade_two_pauli.rs"
+
+[[test]]
+name = "cli_review"
+path = "tests/cli_review.rs"
+
+[[test]]
+name = "born_normalization_lift"
+path = "../../../tests/born_normalization_lift.rs"
+
+[[test]]
+name = "buildability_criterion_hosts"
+path = "../../../tests/buildability_criterion_hosts.rs"
+
+[[test]]
+name = "causal_order_tests"
+path = "../../../tests/causal_order_tests.rs"
+
+[[test]]
+name = "causal_price_list_tests"
+path = "../../../tests/causal_price_list_tests.rs"
+
+[[test]]
+name = "certified_authority_fence"
+path = "../../../tests/certified_authority_fence.rs"
+
+[[test]]
+name = "cochain_repair_capacity"
+path = "../../../tests/cochain_repair_capacity.rs"
+
+[[test]]
+name = "commuting_observables_tests"
+path = "../../../tests/commuting_observables_tests.rs"
+
+[[test]]
+name = "contextuality_obstruction_tests"
+path = "../../../tests/contextuality_obstruction_tests.rs"
+
+[[test]]
+name = "diagonal_residual_density"
+path = "../../../tests/diagonal_residual_density.rs"
+
+[[test]]
+name = "entropy_tests"
+path = "../../../tests/entropy_tests.rs"
+
+[[test]]
+name = "finite_descent_interface"
+path = "../../../tests/finite_descent_interface.rs"
+
+[[test]]
+name = "finite_frame_and_quotient"
+path = "../../../tests/finite_frame_and_quotient.rs"
+
+[[test]]
+name = "finite_hilbert_boundary_hosts"
+path = "../../../tests/finite_hilbert_boundary_hosts.rs"
+
+[[test]]
+name = "finite_m2_packet"
+path = "../../../tests/finite_m2_packet.rs"
+
+[[test]]
+name = "finite_qm_integration_tests"
+path = "../../../tests/finite_qm_integration_tests.rs"
+
+[[test]]
+name = "group_parameter_tests"
+path = "../../../tests/group_parameter_tests.rs"
+
+[[test]]
+name = "import_independence"
+path = "../../../tests/import_independence.rs"
+
+[[test]]
+name = "ingredient_ladder"
+path = "../../../tests/ingredient_ladder.rs"
+
+[[test]]
+name = "measurement_conditioning"
+path = "../../../tests/measurement_conditioning.rs"
+
+[[test]]
+name = "no_signalling_rivals"
+path = "../../../tests/no_signalling_rivals.rs"
+
+[[test]]
+name = "obstruction_management_firewall"
+path = "../../../tests/obstruction_management_firewall.rs"
+
+[[test]]
+name = "physics_route_parity"
+path = "../../../tests/physics_route_parity.rs"
+
+[[test]]
+name = "qm_atlas_loc"
+path = "../../../tests/qm_atlas_loc.rs"
+
+[[test]]
+name = "qm_parity_proptests"
+path = "../../../tests/qm_parity_proptests.rs"
+
+[[test]]
+name = "quantum_correlation_tests"
+path = "../../../tests/quantum_correlation_tests.rs"
+
+[[test]]
+name = "queue_contextuality"
+path = "../../../tests/queue_contextuality.rs"
+
+[[test]]
+name = "residual_density_boundary"
+path = "../../../tests/residual_density_boundary.rs"
+
+[[test]]
+name = "show_the_packet_protocol"
+path = "../../../tests/show_the_packet_protocol.rs"
+
+[[test]]
+name = "stage08_sector_laws"
+path = "../../../tests/stage08_sector_laws.rs"
+
+[[test]]
+name = "stage08_transition"
+path = "../../../tests/stage08_transition.rs"
+
+[[test]]
+name = "test_fsp"
+path = "../../../tests/test_fsp.rs"
+
+[[test]]
+name = "toric_regression"
+path = "../../../tests/toric_regression.rs"
+
+[[test]]
+name = "tower_walk_registry"
+path = "../../../tests/tower_walk_registry.rs"

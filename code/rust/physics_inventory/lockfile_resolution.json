@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "added_packages": [
+    [
+      "omega_qcd",
+      "0.1.0"
+    ]
+  ],
+  "removed_packages": [],
+  "before_lock_sha256": "6c6e3b77e7743217891568f42879a1bc559dd8a1bf3c15ee331497062f10f470",
+  "after_lock_sha256": "2a4e724d3afcfcccb2ce27c26dcf8891db0492a6c53f0f96d614c3e81449bbc1"
+}

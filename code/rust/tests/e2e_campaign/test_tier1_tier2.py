@@ -89,24 +89,24 @@ M1_M4_DEFERRED_TFQM_ENGINE_ENTRIES = frozenset({
     "tests",
 })
 M1_M4_DEFERRED_OWNER_PREFIXES = (
-    "src/qed",
-    "src/wdp_engine",
-    "src/runtime/lifts",
-    "src/runtime/pipelines",
-    "src/runtime/runtime",
-    "src/runtime/state",
-    "src/runtime/symbol_host_runtime",
-    "src/mub",
+    "sciences/physics/quantum_physics/electrodynamics",
+    "wdp_engine",
+    "runtime/lifts",
+    "runtime/pipelines",
+    "runtime/runtime",
+    "runtime/state",
+    "runtime/symbol_host_runtime",
+    "sciences/physics/quantum_physics/mub",
 )
 M1_M4_DEFERRED_TFQM_MANIFESTS = frozenset({
     "Cargo.toml",
     "tests/tfqm_qc_viability/Cargo.toml",
 })
 M1_M4_DEFERRED_TFQM_REF_FILES = frozenset({
-    "src/checks/checks_g02/tests/test_grade_one_fermions.rs",
-    "src/checks/checks_g03/src/validate.rs",
-    "src/quantum_physics/examples/grade_two_pauli.rs",
-    "src/quantum_physics/src/bin/emit_pfp_workpads.rs",
+    "checks/checks_g02/tests/test_grade_one_fermions.rs",
+    "checks/checks_g03/validate.rs",
+    "sciences/physics/quantum_physics/examples/grade_two_pauli.rs",
+    "sciences/physics/quantum_physics/bin/emit_pfp_workpads.rs",
     "tests/ready_intake.rs",
     "tests/validator_tests.rs",
     "tests/mub/fixture_receipts.rs",
@@ -126,30 +126,30 @@ M1_M4_EXPECTED_EXCLUDES = frozenset({
     "src/tfqm_import/wdp",
 })
 M1_M4_BASELINE_CFG_ANY_FINDINGS = frozenset({
-    ("src/category_theory/src/natural_trans_composition.rs", 1, "#![cfg(any())]"),
-    ("src/homology/src/dgla.rs", 1, "#![cfg(any())]"),
-    ("src/homology/src/l_infinity_operad.rs", 1, "#![cfg(any())]"),
-    ("src/homology/src/lefschetz.rs", 1, "#![cfg(any())]"),
-    ("src/homology/src/transition_scorer.rs", 1, "#![cfg(any())]"),
-    ("src/homotopy_type_theory/src/substitution.rs", 1, "#![cfg(any())]"),
+    ("category_theory/natural_trans_composition.rs", 1, "#![cfg(any())]"),
+    ("homology/dgla.rs", 1, "#![cfg(any())]"),
+    ("homology/l_infinity_operad.rs", 1, "#![cfg(any())]"),
+    ("homology/lefschetz.rs", 1, "#![cfg(any())]"),
+    ("homology/transition_scorer.rs", 1, "#![cfg(any())]"),
+    ("homotopy_type_theory/substitution.rs", 1, "#![cfg(any())]"),
 })
 M1_M4_AP_RS_006_BASELINE_FINDINGS: collections.Counter[tuple[str, str]] = collections.Counter({
-    ("code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs", 'writeln!(out, "def {name} : List (List Nat) := [").unwrap();'): 1,
-    ("code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs", ".unwrap();"): 1,
-    ("code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs", "fs::create_dir_all(path.parent().unwrap())?;"): 1,
-    ("code/rust/src/checks/checks_g03/src/snf_retirement.rs", 'let receipt = parsed(art.g("receipt_json").as_str().expect("owner receipt"));'): 1,
-    ("code/rust/src/checks/checks_g03/src/snf_retirement.rs", 'assert!(link.g("note").as_str().unwrap().contains(theorem), "{id} link misses {theorem}");'): 1,
-    ("code/rust/src/checks/checks_g05/src/bin/check_standing_commitment.rs", '.expect("one new label creates at most one demand per earlier label")'): 1,
-    ("code/rust/src/lggr/evaluation/bound_measurement.rs", '.expect("defects derived from evaluator_gluing_defect are always well-formed"))'): 1,
-    ("code/rust/src/lggr/evaluation/residual_families/signature.rs", '.expect("serde_json::to_vec on QuotientRelation (total serde derive)");'): 1,
-    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on VerifiedExactPhi1::value (BigRational total serde)");'): 1,
-    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on VerifiedExactPhi1::d0 (Vec<Vec<BigRational>> total serde)");'): 1,
-    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on ExactGamma2Result::value (BigRational total serde)");'): 1,
-    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on ExactGamma2Result::d0 (Vec<Vec<BigRational>> total serde)");'): 1,
-    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("collision implies an existing registry record");'): 1,
-    ("code/rust/src/lggr/evaluation/verified_continuation_context_v2.rs", '.expect("defects from evaluator_gluing_defect are well-formed");'): 1,
-    ("code/rust/src/omega_general_relativity/src/certified_authority_fence.rs", 'panic!("crate directory {root:?} has no parent");'): 1,
-    ("code/rust/src/omega_general_relativity/src/certified_authority_fence.rs", 'Err(err) => panic!("read {source:?}: {err}"),'): 1,
+    ("code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs", 'writeln!(out, "def {name} : List (List Nat) := [").unwrap();'): 1,
+    ("code/rust/checks/checks_g02/bin/check_grade_one_source_census.rs", ".unwrap();"): 1,
+    ("code/rust/checks/checks_g02/bin/check_grade_two_receiver.rs", "fs::create_dir_all(path.parent().unwrap())?;"): 1,
+    ("code/rust/checks/checks_g03/snf_retirement.rs", 'let receipt = parsed(art.g("receipt_json").as_str().expect("owner receipt"));'): 1,
+    ("code/rust/checks/checks_g03/snf_retirement.rs", 'assert!(link.g("note").as_str().unwrap().contains(theorem), "{id} link misses {theorem}");'): 1,
+    ("code/rust/checks/checks_g05/bin/check_standing_commitment.rs", '.expect("one new label creates at most one demand per earlier label")'): 1,
+    ("code/rust/lggr/evaluation/bound_measurement.rs", '.expect("defects derived from evaluator_gluing_defect are always well-formed"))'): 1,
+    ("code/rust/lggr/evaluation/residual_families/signature.rs", '.expect("serde_json::to_vec on QuotientRelation (total serde derive)");'): 1,
+    ("code/rust/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on VerifiedExactPhi1::value (BigRational total serde)");'): 1,
+    ("code/rust/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on VerifiedExactPhi1::d0 (Vec<Vec<BigRational>> total serde)");'): 1,
+    ("code/rust/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on ExactGamma2Result::value (BigRational total serde)");'): 1,
+    ("code/rust/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on ExactGamma2Result::d0 (Vec<Vec<BigRational>> total serde)");'): 1,
+    ("code/rust/lggr/evaluation/residual_families/wire.rs", '.expect("collision implies an existing registry record");'): 1,
+    ("code/rust/lggr/evaluation/verified_continuation_context_v2.rs", '.expect("defects from evaluator_gluing_defect are well-formed");'): 1,
+    ("code/rust/sciences/physics/relativity/general_relativity/certified_authority_fence.rs", 'panic!("crate directory {root:?} has no Rust source ancestor");'): 1,
+    ("code/rust/sciences/physics/relativity/general_relativity/certified_authority_fence.rs", 'Err(err) => panic!("read {source:?}: {err}"),'): 1,
     ("code/rust/src/tfqm_import/engine/engine_wdp/src/amplitude_bridge.rs", 'GaussianRational::new(ratio(3, 5), ratio(4, 5)).expect("3/5 and 4/5 are reduced rationals")'): 1,
 })
 M1_M4_BASELINE_CW_TAUT_FINDINGS: collections.Counter[tuple[str, str]] = collections.Counter({
@@ -509,7 +509,7 @@ def read_and_mask_cached(path: Path) -> tuple[str, str]:
 
 def collect_rs_files(
     rust_root: Path,
-    subdirs: tuple[str, ...] = ("src", "tests"),
+    subdirs: tuple[str, ...] = (".", "tests"),
     *,
     exclude_e2e_campaign: bool = True,
     require_nonempty: bool = True,
@@ -850,7 +850,7 @@ def scan_empty_and_tautological_tests(
     for path in files:
         rel = str(path.relative_to(rust_root)).replace("\\", "/")
         raw_text = path.read_bytes().decode("utf-8", errors="strict")
-        is_test_file = rel.startswith("tests/") or "/tests/" in rel
+        is_test_file = rel.startswith("tests") or "/tests/" in rel
         if not is_test_file and "test" not in raw_text:
             continue
         _, masked = read_and_mask_cached(path)
@@ -926,7 +926,7 @@ def scan_trivial_noop_verifiers(files: list[Path], rust_root: Path) -> list[tupl
     hits: list[tuple[str, int, str]] = []
     for path in files:
         rel = str(path.relative_to(rust_root)).replace("\\", "/")
-        if rel.startswith("tests/") or "/tests/" in rel:
+        if rel.startswith("tests") or "/tests/" in rel:
             continue
         raw_text = path.read_bytes().decode("utf-8", errors="strict")
         if (
@@ -1084,8 +1084,8 @@ def _collect_crate_target_roots(manifests: list[Path]) -> set[Path]:
         lib_cfg = data.get("lib")
         if isinstance(lib_cfg, dict) and isinstance(lib_cfg.get("path"), str):
             roots.add((mdir / lib_cfg["path"]).resolve())
-        elif pkg.get("autolib", True) is not False and (mdir / "src" / "lib.rs").is_file():
-            roots.add((mdir / "src" / "lib.rs").resolve())
+        elif pkg.get("autolib", True) is not False and (mdir / "." / "lib.rs").is_file():
+            roots.add((mdir / "." / "lib.rs").resolve())
 
         build_cfg = pkg.get("build")
         if isinstance(build_cfg, str):
@@ -1093,8 +1093,8 @@ def _collect_crate_target_roots(manifests: list[Path]) -> set[Path]:
         elif build_cfg is not False and (mdir / "build.rs").is_file():
             roots.add((mdir / "build.rs").resolve())
 
-        if (mdir / "src" / "main.rs").is_file():
-            roots.add((mdir / "src" / "main.rs").resolve())
+        if (mdir / "." / "main.rs").is_file():
+            roots.add((mdir / "." / "main.rs").resolve())
 
         for section, rel_sub, auto_key in auto_sections:
             sub_dir = mdir / rel_sub
@@ -1236,7 +1236,7 @@ def _collect_path_loaded_files(
 
 
 def scan_broken_path_attributes(files: list[Path], rust_root: Path) -> list[tuple[str, int, str, str]]:
-    """Scan #[path = \"...\"] / #[path = r#\"...\"#] on masked code, matching rustc dir_ownership rules."""
+    """Scan #[path = \"."] / #[path = r#\"."#] on masked code, matching rustc dir_ownership rules."""
     if not files:
         raise EmptyScanError("EmptyScan guard: scan_broken_path_attributes received 0 files")
     manifests = collect_cargo_manifests(rust_root, exclude_e2e_campaign=False, require_nonempty=False)
@@ -1405,7 +1405,7 @@ def parse_ap_rs_006_diff_text(diff_text: str, repo_root: Path | None = None) -> 
 def scan_ap_rs_006_diff(repo_root: Path, base_commit: str = BASELINE_COMMIT) -> list[tuple[str, str]]:
     """Scan added lines in code/rust/src since base_commit for .unwrap/.expect/panic! on library paths."""
     proc = subprocess.run(
-        ["git", "-C", str(repo_root), "diff", "-M", "-U0", base_commit, "--", "code/rust/src"],
+        ["git", "-C", str(repo_root), "diff", "-M", "-U0", base_commit, "--", "code/rust"],
         capture_output=True,
         text=True,
         encoding="utf-8",
@@ -1464,7 +1464,7 @@ class Tier1Tests(unittest.TestCase):
     # --- F1: tfqm_import Elimination / M1-M4 Deferral Scope (6 tests) ---
 
     def test_f1_01_src_tfqm_import_dir_absent(self) -> None:
-        tfqm = self.rust_root / "src" / "tfqm_import"
+        tfqm = self.rust_root / "." / "tfqm_import"
         if get_profile() == "m1_m4":
             self.assertTrue(tfqm.is_dir(), "m1_m4 profile expects deferred src/tfqm_import/ items to remain on disk")
             top_entries = {p.name for p in tfqm.iterdir()}
@@ -1558,24 +1558,24 @@ class Tier1Tests(unittest.TestCase):
     def test_f1_06_all_6_engine_tests_subtrees_relocated(self) -> None:
         if get_profile() == "m1_m4":
             required = [
-                self.rust_root / "src" / "core" / "certifiers" / "fixtures",
-                self.rust_root / "src" / "core" / "contracts" / "fixtures",
-                self.rust_root / "src" / "omega_general_relativity" / "src",
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp",
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_state",
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_general_relativity",
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_quantum_physics" / "fixtures" / "pfp_workpads",
+                self.rust_root / "." / "core" / "certifiers" / "fixtures",
+                self.rust_root / "." / "core" / "contracts" / "fixtures",
+                self.rust_root / "." / "omega_general_relativity" / ".",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_state",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_general_relativity",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_quantum_physics" / "fixtures" / "pfp_workpads",
             ]
             missing = [str(d.relative_to(self.rust_root)) for d in required if not d.exists()]
             self.assertEqual(missing, [], f"Missing completed fixtures or deferred engine/tests subtrees: {missing}")
             return
         expected_dirs = [
-            self.rust_root / "src" / "wdp_engine" / "tests",
-            self.rust_root / "src" / "runtime" / "state" / "tests",
-            self.rust_root / "src" / "quantum_physics" / "fixtures" / "pfp_workpads",
-            self.rust_root / "src" / "core" / "certifiers" / "tests",
-            self.rust_root / "src" / "core" / "contracts" / "tests",
-            self.rust_root / "src" / "omega_general_relativity" / "tests",
+            self.rust_root / "." / "wdp_engine" / "tests",
+            self.rust_root / "." / "runtime" / "state" / "tests",
+            self.rust_root / "." / "quantum_physics" / "fixtures" / "pfp_workpads",
+            self.rust_root / "." / "core" / "certifiers" / "tests",
+            self.rust_root / "." / "core" / "contracts" / "tests",
+            self.rust_root / "." / "omega_general_relativity" / "tests",
         ]
         missing = [str(d.relative_to(self.rust_root)) for d in expected_dirs if not d.exists()]
         self.assertEqual(missing, [], f"Missing relocated engine/tests subtrees: {missing}")
@@ -1597,7 +1597,7 @@ class Tier1Tests(unittest.TestCase):
         self.assertEqual(tfqm_ex, [], f"tfqm_import still in workspace.exclude: {tfqm_ex}")
 
     def test_f2_02_omega_codex_kernels_relocated_with_tests(self) -> None:
-        k_manifest = self.rust_root / "src" / "core" / "omega_codex_kernels" / "Cargo.toml"
+        k_manifest = self.rust_root / "." / "core" / "omega_codex_kernels" / "Cargo.toml"
         self.assertTrue(k_manifest.is_file(), "src/core/omega_codex_kernels/Cargo.toml missing")
         data = load_toml_strict(k_manifest)
         self.assertEqual(data.get("package", {}).get("name"), "omega_codex_kernels")
@@ -1690,20 +1690,20 @@ class Tier1Tests(unittest.TestCase):
         self.assertEqual(upward, [], f"Upward tier edges (tier(dep) > tier(pkg)): {upward}")
 
     def test_f2_06_dev_01_to_06_cycle_breaks(self) -> None:
-        hcat = load_toml_strict(self.rust_root / "src" / "higher_category_theory" / "Cargo.toml")
+        hcat = load_toml_strict(self.rust_root / "." / "higher_category_theory" / "Cargo.toml")
         hcat_dev = hcat.get("dev-dependencies", {})
         self.assertIn("linear_algebra", hcat_dev, "DEV-01 missing from higher_category_theory")
         self.assertIn("engine_number_theory", hcat_dev, "DEV-02 missing from higher_category_theory")
 
-        hom = load_toml_strict(self.rust_root / "src" / "homology" / "Cargo.toml").get("dev-dependencies", {})
+        hom = load_toml_strict(self.rust_root / "." / "homology" / "Cargo.toml").get("dev-dependencies", {})
         self.assertNotIn("engine_contracts", hom, "DEV-03 upward dev-dep still in homology")
         self.assertNotIn("engine_majorana", hom, "DEV-04 upward dev-dep still in homology")
 
-        contracts_mf = self.rust_root / "src" / "core" / "contracts" / "Cargo.toml"
+        contracts_mf = self.rust_root / "." / "core" / "contracts" / "Cargo.toml"
         self.assertTrue(contracts_mf.is_file(), "src/core/contracts/Cargo.toml missing")
         self.assertNotIn("engine_solvers", load_toml_strict(contracts_mf).get("dev-dependencies", {}), "DEV-05 still present")
 
-        policy_mf = self.rust_root / "src" / "core" / "policy" / "Cargo.toml"
+        policy_mf = self.rust_root / "." / "core" / "policy" / "Cargo.toml"
         self.assertTrue(policy_mf.is_file(), "src/core/policy/Cargo.toml missing")
         self.assertNotIn("engine_contracts", load_toml_strict(policy_mf).get("dev-dependencies", {}), "DEV-06 still present")
 
@@ -1720,33 +1720,33 @@ class Tier1Tests(unittest.TestCase):
 
     def test_f3_01_cons01_vec_category_monoidal_lifted(self) -> None:
         for fn in ("vec_category.rs", "vec_monoidal.rs"):
-            self.assertFalse((self.rust_root / "src" / "linear_algebra" / "src" / "linear_algebra" / fn).exists())
-            self.assertTrue((self.rust_root / "src" / "category_theory" / "src" / fn).is_file())
-        la_toml = load_toml_strict(self.rust_root / "src" / "linear_algebra" / "Cargo.toml")
+            self.assertFalse((self.rust_root / "." / "linear_algebra" / "." / "linear_algebra" / fn).exists())
+            self.assertTrue((self.rust_root / "." / "category_theory" / "." / fn).is_file())
+        la_toml = load_toml_strict(self.rust_root / "." / "linear_algebra" / "Cargo.toml")
         self.assertNotIn("engine_category_theory", la_toml.get("dependencies", {}))
-        cat_toml = load_toml_strict(self.rust_root / "src" / "category_theory" / "Cargo.toml")
+        cat_toml = load_toml_strict(self.rust_root / "." / "category_theory" / "Cargo.toml")
         self.assertIn("linear_algebra", cat_toml.get("dependencies", {}))
 
     def test_f3_02_cons02_hott_higher_cat_split(self) -> None:
         for fn in ("a_infinity.rs", "quasi_category.rs"):
-            self.assertFalse((self.rust_root / "src" / "homotopy_type_theory" / "src" / fn).exists())
-            dst = self.rust_root / "src" / "higher_category_theory" / "src" / fn
+            self.assertFalse((self.rust_root / "." / "homotopy_type_theory" / "." / fn).exists())
+            dst = self.rust_root / "." / "higher_category_theory" / "." / fn
             self.assertTrue(dst.is_file(), f"Missing {dst}")
             self.assertEqual(scan_cfg_any([dst], self.rust_root), [], f"#![cfg(any())] remains in {fn}")
-        hcat_lib = (self.rust_root / "src" / "higher_category_theory" / "src" / "lib.rs").read_text(encoding="utf-8")
+        hcat_lib = (self.rust_root / "." / "higher_category_theory" / "." / "lib.rs").read_text(encoding="utf-8")
         self.assertIn("pub mod a_infinity;", hcat_lib)
         self.assertIn("pub mod quasi_category;", hcat_lib)
-        hcat_deps = load_toml_strict(self.rust_root / "src" / "higher_category_theory" / "Cargo.toml").get("dependencies", {})
+        hcat_deps = load_toml_strict(self.rust_root / "." / "higher_category_theory" / "Cargo.toml").get("dependencies", {})
         self.assertIn("engine_kernel", hcat_deps)
-        hott_deps = load_toml_strict(self.rust_root / "src" / "homotopy_type_theory" / "Cargo.toml").get("dependencies", {})
+        hott_deps = load_toml_strict(self.rust_root / "." / "homotopy_type_theory" / "Cargo.toml").get("dependencies", {})
         self.assertNotIn("engine_higher_category_theory", hott_deps)
 
     def test_f3_03_cons03_omega_qed_extracted(self) -> None:
-        qed_mf = self.rust_root / "src" / "qed" / "Cargo.toml"
+        qed_mf = self.rust_root / "." / "qed" / "Cargo.toml"
         if get_profile() == "m1_m4":
             self.assertFalse(qed_mf.exists(), "src/qed/ is deferred in m1_m4")
-            self.assertTrue((self.rust_root / "src" / "tfqm_import" / "fqcd").is_dir(), "deferred src/tfqm_import/fqcd missing")
-            self.assertTrue((self.rust_root / "src" / "quantum_physics" / "Cargo.toml").is_file())
+            self.assertTrue((self.rust_root / "." / "tfqm_import" / "fqcd").is_dir(), "deferred src/tfqm_import/fqcd missing")
+            self.assertTrue((self.rust_root / "." / "quantum_physics" / "Cargo.toml").is_file())
             return
         self.assertTrue(qed_mf.is_file(), "src/qed/Cargo.toml missing")
         qed_toml = load_toml_strict(qed_mf)
@@ -1755,13 +1755,13 @@ class Tier1Tests(unittest.TestCase):
         cons3 = next(c for c in self.plan["non_tfqm_consolidations"] if c["id"] == "CONS-03")
         for mapping in cons3["move_files"]:
             src_rel, dst_rel = [part.strip() for part in mapping.split("->")]
-            if src_rel.startswith("src/quantum_physics/"):
+            if src_rel.startswith("sciences/physics/quantum_physics"):
                 self.assertFalse((self.rust_root / src_rel).exists(), f"Old QED file remains in quantum_physics: {src_rel}")
             self.assertTrue((self.rust_root / dst_rel).is_file(), f"Extracted QED file missing: {dst_rel}")
 
     def test_f3_04_cons04_cons05_holonomy_and_prob_unified(self) -> None:
-        self.assertFalse((self.rust_root / "src" / "discrete_holonomy").exists())
-        hol_toml = load_toml_strict(self.rust_root / "src" / "holonomy" / "Cargo.toml")
+        self.assertFalse((self.rust_root / "." / "discrete_holonomy").exists())
+        hol_toml = load_toml_strict(self.rust_root / "." / "holonomy" / "Cargo.toml")
         self.assertEqual(hol_toml.get("package", {}).get("name"), "engine_holonomy")
         profile = get_profile()
         for mf in collect_cargo_manifests(self.rust_root):
@@ -1770,45 +1770,45 @@ class Tier1Tests(unittest.TestCase):
                 continue
             txt = mf.read_text(encoding="utf-8")
             self.assertNotIn("tfqm_holonomy", txt, f"tfqm_holonomy ref remains in {mf}")
-        self.assertFalse((self.rust_root / "src" / "finite_probability" / "foundations").exists())
-        fp_toml = load_toml_strict(self.rust_root / "src" / "finite_probability" / "Cargo.toml")
+        self.assertFalse((self.rust_root / "." / "finite_probability" / "foundations").exists())
+        fp_toml = load_toml_strict(self.rust_root / "." / "finite_probability" / "Cargo.toml")
         self.assertEqual(fp_toml.get("package", {}).get("name"), "engine_finite_probability")
 
     def test_f3_05_rew01_to_05_imports_rewired(self) -> None:
         profile = get_profile()
-        meron_path = self.rust_root / "src" / "quantum_physics" / "src" / "meron_time_refinement.rs"
+        meron_path = self.rust_root / "." / "quantum_physics" / "." / "meron_time_refinement.rs"
         self.assertTrue(meron_path.is_file())
         meron = meron_path.read_text(encoding="utf-8")
         if profile == "full":
             self.assertIn("engine_majorana::majorana_fock_algebra", meron)
             self.assertNotIn("crate::majorana_fock_algebra::", meron)
-            stone = (self.rust_root / "src" / "quantum_physics" / "src" / "discrete_time_stone.rs").read_text(encoding="utf-8")
+            stone = (self.rust_root / "." / "quantum_physics" / "." / "discrete_time_stone.rs").read_text(encoding="utf-8")
             self.assertIn("engine_number_theory::rational::sqrt_exact", stone)
             self.assertNotIn("crate::number_theory::", stone)
         else:
-            self.assertTrue((self.rust_root / "src" / "tfqm_import" / "qm" / "discrete_time_stone.rs").is_file())
+            self.assertTrue((self.rust_root / "." / "tfqm_import" / "qm" / "discrete_time_stone.rs").is_file())
 
-        lggr_lib = self.rust_root / "src" / "lggr" / "evaluation" / "lib.rs"
+        lggr_lib = self.rust_root / "." / "lggr" / "evaluation" / "lib.rs"
         if not lggr_lib.is_file():
-            lggr_lib = self.rust_root / "src" / "lggr" / "evaluation" / "src" / "lib.rs"
+            lggr_lib = self.rust_root / "." / "lggr" / "evaluation" / "." / "lib.rs"
         self.assertTrue(lggr_lib.is_file(), "lggr/evaluation lib.rs missing")
         lggr_txt = lggr_lib.read_text(encoding="utf-8")
         if "pub use lggr_engine as epk_engine" not in lggr_txt and "pub use crate::lggr_engine as epk_engine" not in lggr_txt:
-            for rs in (self.rust_root / "src" / "lggr" / "evaluation").rglob("*.rs"):
+            for rs in (self.rust_root / "." / "lggr" / "evaluation").rglob("*.rs"):
                 self.assertNotIn("crate::epk_engine", rs.read_text(encoding="utf-8"), f"Unresolved crate::epk_engine in {rs}")
 
-        ainf = (self.rust_root / "src" / "higher_category_theory" / "src" / "a_infinity.rs").read_text(encoding="utf-8")
+        ainf = (self.rust_root / "." / "higher_category_theory" / "." / "a_infinity.rs").read_text(encoding="utf-8")
         self.assertIn("engine_kernel::parity::Parity", ainf)
         self.assertNotIn("crate::ascent::lambdas::", ainf)
 
-        qcat = (self.rust_root / "src" / "higher_category_theory" / "src" / "quasi_category.rs").read_text(encoding="utf-8")
+        qcat = (self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs").read_text(encoding="utf-8")
         self.assertTrue("crate::simplicial_compat" in qcat or "crate::simplicial_set" in qcat)
         self.assertNotIn("crate::ascent::lambdas::", qcat)
 
     def test_f3_06_q01_to_q29_quarantine_deletes_absent_keeps_present(self) -> None:
         groups = self.plan["quarantine_deletions"]
         self.assertEqual(len(groups), 29)
-        src_dir = self.rust_root / "src"
+        src_dir = self.rust_root / "."
         still_present = []
         missing_keep = []
         for g in groups:
@@ -1845,8 +1845,8 @@ class Tier1Tests(unittest.TestCase):
         retired_present = []
         for entry in nd:
             canon_rel = entry["target_canonical_file"]
-            if profile == "m1_m4" and canon_rel.startswith("src/wdp_engine/src/"):
-                canon_rel_disk = "src/tfqm_import/engine/engine_wdp/src/" + canon_rel[len("src/wdp_engine/src/") :]
+            if profile == "m1_m4" and canon_rel.startswith("wdp_engine"):
+                canon_rel_disk = "src/tfqm_import/engine/engine_wdp/src/" + canon_rel[len("wdp_engine") :]
             else:
                 canon_rel_disk = canon_rel
             canon = self.rust_root / canon_rel_disk
@@ -1863,10 +1863,10 @@ class Tier1Tests(unittest.TestCase):
         self.assertEqual(retired_present, [], f"Retired ND duplicate files still exist: {retired_present}")
 
     def test_f3_08_nd12_nd18_lggr_docstrings_backported(self) -> None:
-        base = self.rust_root / "src" / "lggr" / "evaluation"
-        ledger = base / "src" / "ledger.rs" if (base / "src" / "ledger.rs").is_file() else base / "ledger.rs"
+        base = self.rust_root / "." / "lggr" / "evaluation"
+        ledger = base / "." / "ledger.rs" if (base / "." / "ledger.rs").is_file() else base / "ledger.rs"
         store_name = "verified_continuation_context_v2_refusal_store.rs"
-        store = base / "src" / store_name if (base / "src" / store_name).is_file() else base / store_name
+        store = base / "." / store_name if (base / "." / store_name).is_file() else base / store_name
         self.assertTrue(ledger.is_file(), "ND-12 ledger.rs missing")
         self.assertTrue(store.is_file(), "ND-18 refusal_store.rs missing")
         ledger_txt = ledger.read_text(encoding="utf-8")
@@ -1878,8 +1878,8 @@ class Tier1Tests(unittest.TestCase):
     # --- F4: STUB-01..07 Existence, Un-gating & #[path] Resolution (7 tests) ---
 
     def test_f4_01_stub01_parity_file_and_surface(self) -> None:
-        parity = self.rust_root / "src" / "core" / "kernel" / "src" / "parity.rs"
-        lib_rs = self.rust_root / "src" / "core" / "kernel" / "src" / "lib.rs"
+        parity = self.rust_root / "." / "core" / "kernel" / "." / "parity.rs"
+        lib_rs = self.rust_root / "." / "core" / "kernel" / "." / "lib.rs"
         self.assertTrue(parity.is_file(), "STUB-01 parity.rs missing")
         self.assertIn("pub mod parity;", lib_rs.read_text(encoding="utf-8"))
         txt = parity.read_text(encoding="utf-8")
@@ -1887,9 +1887,9 @@ class Tier1Tests(unittest.TestCase):
             self.assertIn(token, txt, f"STUB-01 missing required item {token}")
 
     def test_f4_02_stub02_quasi_category_simplicial_wiring(self) -> None:
-        qcat = self.rust_root / "src" / "higher_category_theory" / "src" / "quasi_category.rs"
-        compat = self.rust_root / "src" / "higher_category_theory" / "src" / "simplicial_compat.rs"
-        lib_rs = self.rust_root / "src" / "higher_category_theory" / "src" / "lib.rs"
+        qcat = self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs"
+        compat = self.rust_root / "." / "higher_category_theory" / "." / "simplicial_compat.rs"
+        lib_rs = self.rust_root / "." / "higher_category_theory" / "." / "lib.rs"
         self.assertTrue(qcat.is_file(), "STUB-02 quasi_category.rs missing from higher_category_theory")
         self.assertEqual(scan_cfg_any([qcat], self.rust_root), [], "quasi_category.rs still gated with #![cfg(any())]")
         qtxt = qcat.read_text(encoding="utf-8")
@@ -1899,40 +1899,40 @@ class Tier1Tests(unittest.TestCase):
 
     def test_f4_03_stub03_wdp_paper_derivation_controls_path(self) -> None:
         if get_profile() == "m1_m4":
-            wdp_lib = self.rust_root / "src" / "tfqm_import" / "engine" / "engine_wdp" / "src" / "lib.rs"
-            target = self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
+            wdp_lib = self.rust_root / "." / "tfqm_import" / "engine" / "engine_wdp" / "." / "lib.rs"
+            target = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
             self.assertTrue(wdp_lib.is_file(), f"Deferred {wdp_lib} missing")
             self.assertTrue(target.is_file(), f"Deferred {target} missing")
             self.assertEqual(scan_broken_path_attributes([wdp_lib], self.rust_root), [])
             return
-        wdp_lib = self.rust_root / "src" / "wdp_engine" / "src" / "lib.rs"
+        wdp_lib = self.rust_root / "." / "wdp_engine" / "." / "lib.rs"
         self.assertTrue(wdp_lib.is_file(), "src/wdp_engine/src/lib.rs missing")
         self.assertEqual(scan_broken_path_attributes([wdp_lib], self.rust_root), [])
-        target = self.rust_root / "src" / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
+        target = self.rust_root / "." / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
         self.assertTrue(target.is_file(), "STUB-03 target derivation_controls/mod.rs missing")
 
     def test_f4_04_stub04_wdp_prod_kernel_routing_path(self) -> None:
         if get_profile() == "m1_m4":
-            dc_mod = self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
-            target = self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "test_finite_routing.rs"
+            dc_mod = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
+            target = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "test_finite_routing.rs"
             self.assertTrue(dc_mod.is_file(), f"Deferred {dc_mod} missing")
             self.assertTrue(target.is_file(), f"Deferred {target} missing")
             self.assertEqual(scan_broken_path_attributes([dc_mod], self.rust_root), [])
             return
-        dc_mod = self.rust_root / "src" / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
+        dc_mod = self.rust_root / "." / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
         self.assertTrue(dc_mod.is_file(), "STUB-04 derivation_controls/mod.rs missing")
         self.assertEqual(scan_broken_path_attributes([dc_mod], self.rust_root), [])
-        target = self.rust_root / "src" / "wdp_engine" / "tests" / "test_finite_routing.rs"
+        target = self.rust_root / "." / "wdp_engine" / "tests" / "test_finite_routing.rs"
         self.assertTrue(target.is_file(), "STUB-04 target test_finite_routing.rs missing")
 
     def test_f4_05_stub05_state_historical_custody_and_repo_root(self) -> None:
         if get_profile() == "m1_m4":
-            psa = self.rust_root / "src" / "tfqm_import" / "engine" / "engine_state" / "src" / "published_series_agreement.rs"
+            psa = self.rust_root / "." / "tfqm_import" / "engine" / "engine_state" / "." / "published_series_agreement.rs"
             self.assertTrue(psa.is_file(), "Deferred published_series_agreement.rs missing")
             self.assertEqual(scan_broken_path_attributes([psa], self.rust_root), [])
             self.assertIn("CARGO_MANIFEST_DIR", psa.read_text(encoding="utf-8"))
             return
-        psa = self.rust_root / "src" / "runtime" / "state" / "src" / "published_series_agreement.rs"
+        psa = self.rust_root / "." / "runtime" / "state" / "." / "published_series_agreement.rs"
         self.assertTrue(psa.is_file(), "STUB-05 published_series_agreement.rs missing")
         self.assertEqual(scan_broken_path_attributes([psa], self.rust_root), [])
         txt = psa.read_text(encoding="utf-8")
@@ -1944,13 +1944,13 @@ class Tier1Tests(unittest.TestCase):
         self.assertGreaterEqual(hops, 4, "repo_root() must ascend at least 4 levels from src/runtime/state")
 
     def test_f4_06_stub06_stub07_algebraic_fields_path_attrs(self) -> None:
-        comp = self.rust_root / "src" / "algebraic_fields" / "src" / "compositum_deg.rs"
-        cyclo = self.rust_root / "src" / "algebraic_fields" / "src" / "cyclo_density.rs"
+        comp = self.rust_root / "." / "algebraic_fields" / "." / "compositum_deg.rs"
+        cyclo = self.rust_root / "." / "algebraic_fields" / "." / "cyclo_density.rs"
         self.assertTrue(comp.is_file(), "STUB-06 compositum_deg.rs missing")
         self.assertTrue(cyclo.is_file(), "STUB-07 cyclo_density.rs missing")
         self.assertEqual(scan_broken_path_attributes([comp, cyclo], self.rust_root), [])
-        self.assertTrue((self.rust_root / "src" / "algebraic_fields" / "src" / "splitting_deg.rs").is_file())
-        self.assertTrue((self.rust_root / "src" / "algebraic_fields" / "src" / "spectral_factors.rs").is_file())
+        self.assertTrue((self.rust_root / "." / "algebraic_fields" / "." / "splitting_deg.rs").is_file())
+        self.assertTrue((self.rust_root / "." / "algebraic_fields" / "." / "spectral_factors.rs").is_file())
 
     def test_f4_07_zero_broken_path_attributes_repo_wide(self) -> None:
         files = collect_rs_files(self.rust_root)
@@ -1973,19 +1973,19 @@ class Tier1Tests(unittest.TestCase):
             "certifiers": "engine_certifiers",
         }
         for folder, pkg in expected.items():
-            mf = self.rust_root / "src" / "core" / folder / "Cargo.toml"
+            mf = self.rust_root / "." / "core" / folder / "Cargo.toml"
             self.assertTrue(mf.is_file(), f"Missing core crate {mf}")
             self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), pkg)
 
     def test_f5_02_src_runtime_6_crates_present(self) -> None:
         profile = get_profile()
         if profile == "m1_m4":
-            pe_mf = self.rust_root / "src" / "runtime" / "prompt_evolution" / "Cargo.toml"
+            pe_mf = self.rust_root / "." / "runtime" / "prompt_evolution" / "Cargo.toml"
             self.assertTrue(pe_mf.is_file(), "Missing completed src/runtime/prompt_evolution/Cargo.toml")
             self.assertEqual(load_toml_strict(pe_mf).get("package", {}).get("name"), "engine_prompt_evolution")
             deferred = ("engine_lifts", "engine_pipelines", "engine_runtime", "engine_state", "engine_symbol_host_runtime")
             for folder in deferred:
-                mf = self.rust_root / "src" / "tfqm_import" / "engine" / folder / "Cargo.toml"
+                mf = self.rust_root / "." / "tfqm_import" / "engine" / folder / "Cargo.toml"
                 self.assertTrue(mf.is_file(), f"Missing deferred M6 runtime manifest {mf}")
                 self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), folder)
             return
@@ -1998,57 +1998,57 @@ class Tier1Tests(unittest.TestCase):
             "symbol_host_runtime": "engine_symbol_host_runtime",
         }
         for folder, pkg in expected.items():
-            mf = self.rust_root / "src" / "runtime" / folder / "Cargo.toml"
+            mf = self.rust_root / "." / "runtime" / folder / "Cargo.toml"
             self.assertTrue(mf.is_file(), f"Missing Option A runtime crate {mf}")
             self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), pkg)
 
     def test_f5_03_src_mub_omega_mub_present(self) -> None:
         if get_profile() == "m1_m4":
-            self.assertFalse((self.rust_root / "src" / "mub" / "Cargo.toml").exists(), "src/mub is deferred in m1_m4")
-            mub_mf = self.rust_root / "src" / "tfqm_import" / "mub" / "Cargo.toml"
+            self.assertFalse((self.rust_root / "." / "mub" / "Cargo.toml").exists(), "src/mub is deferred in m1_m4")
+            mub_mf = self.rust_root / "." / "tfqm_import" / "mub" / "Cargo.toml"
             self.assertTrue(mub_mf.is_file(), "Deferred src/tfqm_import/mub/Cargo.toml missing")
             return
-        mf = self.rust_root / "src" / "mub" / "Cargo.toml"
+        mf = self.rust_root / "." / "mub" / "Cargo.toml"
         self.assertTrue(mf.is_file(), "src/mub/Cargo.toml missing")
         self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), "omega_mub")
 
     def test_f5_04_algebraic_fields_19_modules_and_no_overlaps(self) -> None:
-        af_dir = self.rust_root / "src" / "algebraic_fields"
+        af_dir = self.rust_root / "." / "algebraic_fields"
         mf = af_dir / "Cargo.toml"
         self.assertTrue(mf.is_file(), "src/algebraic_fields/Cargo.toml missing")
         self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), "algebraic_fields")
-        entry = next(e for e in self.plan["tfqm_import_elimination"] if e["target_owner"] == "src/algebraic_fields")
+        entry = next(e for e in self.plan["tfqm_import_elimination"] if e["target_owner"] == "algebraic_fields")
         unique_files = entry["unique_files_to_move"]
         self.assertEqual(len(unique_files), 19)
         for fn in unique_files:
-            self.assertTrue((af_dir / "src" / fn).is_file(), f"Missing algebraic_fields module {fn}")
+            self.assertTrue((af_dir / "." / fn).is_file(), f"Missing algebraic_fields module {fn}")
 
     def test_f5_05_omega_general_relativity_unified_and_fixture(self) -> None:
-        gr_dir = self.rust_root / "src" / "omega_general_relativity"
+        gr_dir = self.rust_root / "." / "omega_general_relativity"
         mf = gr_dir / "Cargo.toml"
         self.assertTrue(mf.is_file())
         self.assertEqual(load_toml_strict(mf).get("package", {}).get("name"), "omega_general_relativity")
-        lib_rs = gr_dir / "src" / "lib.rs"
+        lib_rs = gr_dir / "." / "lib.rs"
         self.assertTrue(lib_rs.is_file())
         self.assertIn("pub mod hinge", lib_rs.read_text(encoding="utf-8"))
         fixtures = list(gr_dir.rglob("regge_4d_receipt.json"))
         if get_profile() == "m1_m4" and not fixtures:
             fixtures = list(
-                (self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_general_relativity").rglob(
+                (self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_general_relativity").rglob(
                     "regge_4d_receipt.json"
                 )
             )
         self.assertTrue(len(fixtures) >= 1, "regge_4d_receipt.json missing from omega_general_relativity / deferred GR fixtures")
 
     def test_f5_06_lggr_evaluation_and_quantum_binaries(self) -> None:
-        lggr_dir = self.rust_root / "src" / "lggr" / "evaluation"
+        lggr_dir = self.rust_root / "." / "lggr" / "evaluation"
         self.assertEqual(load_toml_strict(lggr_dir / "Cargo.toml").get("package", {}).get("name"), "lggr_evaluation")
         for mod_name in ("lggr_iv.rs", "lggr_vi.rs"):
-            self.assertTrue((lggr_dir / mod_name).is_file() or (lggr_dir / "src" / mod_name).is_file(), f"Missing {mod_name}")
-        qp_dir = self.rust_root / "src" / "quantum_physics" / "src"
+            self.assertTrue((lggr_dir / mod_name).is_file() or (lggr_dir / "." / mod_name).is_file(), f"Missing {mod_name}")
+        qp_dir = self.rust_root / "." / "quantum_physics" / "."
         self.assertTrue((qp_dir / "regge_walk.rs").is_file(), "regge_walk.rs missing")
         if get_profile() == "m1_m4":
-            bin_dir = self.rust_root / "src" / "tfqm_import" / "bin"
+            bin_dir = self.rust_root / "." / "tfqm_import" / "bin"
             self.assertTrue((bin_dir / "entropy_cli.rs").is_file(), "Deferred src/tfqm_import/bin/entropy_cli.rs missing")
             self.assertTrue((bin_dir / "finite_cli.rs").is_file(), "Deferred src/tfqm_import/bin/finite_cli.rs missing")
             return
@@ -2058,15 +2058,15 @@ class Tier1Tests(unittest.TestCase):
     # --- F6: Structural Hygiene & Foreign WIP Fences (5 tests) ---
 
     def test_f6_01_no_nested_target_dirs_in_src(self) -> None:
-        src_dir = self.rust_root / "src"
+        src_dir = self.rust_root / "."
         nested = [str(p.relative_to(self.rust_root)) for p in src_dir.rglob("target") if p.is_dir()]
         self.assertEqual(nested, [], f"Nested target/ directories under src/: {nested}")
 
     def test_f6_02_no_duplicate_tfqm_build_rs(self) -> None:
         q04 = next(g for g in self.plan["quarantine_deletions"] if g["group_id"] == "Q-04")
         for d in q04["delete"]:
-            self.assertFalse((self.rust_root / "src" / d).exists(), f"Q-04 build.rs still exists: {d}")
-        bs = self.rust_root / "src" / "core" / "contracts" / "build_support"
+            self.assertFalse((self.rust_root / "." / d).exists(), f"Q-04 build.rs still exists: {d}")
+        bs = self.rust_root / "." / "core" / "contracts" / "build_support"
         self.assertTrue((bs / "contract_shapes_build.rs").is_file())
         self.assertTrue((bs / "jcs_subset.rs").is_file())
 
@@ -2094,7 +2094,7 @@ class Tier1Tests(unittest.TestCase):
             self.rust_root / "tests" / "tfqm_engine" / "projection_layout.rs",
             self.rust_root / "tests" / "tfqm_qc_viability" / "Cargo.toml",
             self.rust_root / "tests" / "mub" / "test_target_3_normalized_triples.rs",
-            self.rust_root / "src" / "quantum_physics" / "src" / "bin" / "emit_pfp_workpads.rs",
+            self.rust_root / "." / "quantum_physics" / "." / "bin" / "emit_pfp_workpads.rs",
         ]
         for p in targets:
             self.assertTrue(p.is_file(), f"Expected test/bin file missing: {p}")
@@ -2207,20 +2207,20 @@ class Tier2Tests(unittest.TestCase):
 
     def test_t2_02_ignore_budget_and_reason_required(self) -> None:
         hits = scan_ignores(self.rs_files, self.rust_root)
-        src_count = sum(1 for rel, *_ in hits if rel.startswith("src/"))
-        tests_count = sum(1 for rel, *_ in hits if rel.startswith("tests/"))
+        src_count = sum(1 for rel, *_ in hits if rel.startswith("."))
+        tests_count = sum(1 for rel, *_ in hits if rel.startswith("tests"))
         self.assertLessEqual(src_count, BASELINE_IGNORE_SRC_BUDGET, f"src/ #[ignore] exceeded {BASELINE_IGNORE_SRC_BUDGET}: {src_count}")
         self.assertLessEqual(tests_count, BASELINE_IGNORE_TESTS_BUDGET, f"tests/ #[ignore] exceeded {BASELINE_IGNORE_TESTS_BUDGET}: {tests_count}")
 
         reasonless = []
         forbidden_areas = (
-            "src/core/kernel/",
-            "src/higher_category_theory/",
-            "src/category_theory/",
-            "src/qed/",
-            "src/holonomy/",
-            "src/finite_probability/",
-            "src/algebraic_fields/",
+            "core/kernel",
+            "higher_category_theory",
+            "category_theory",
+            "sciences/physics/quantum_physics/electrodynamics",
+            "holonomy",
+            "finite_probability",
+            "algebraic_fields",
         )
         forbidden_hits = []
         for rel, lineno, raw_attr, fn_name in hits:
@@ -2288,7 +2288,7 @@ class Tier2Tests(unittest.TestCase):
             load_toml_strict(mf)
         for jf in ("migration_plan.json", "stub_specs.json", "missing_candidates.json", "cluster_verdicts.json"):
             load_json_strict(self.rust_root / jf)
-        nested = [str(p.relative_to(self.rust_root)) for p in (self.rust_root / "src").rglob("target") if p.is_dir()]
+        nested = [str(p.relative_to(self.rust_root)) for p in (self.rust_root / ".").rglob("target") if p.is_dir()]
         self.assertEqual(nested, [])
         if not os.environ.get(SELF_TEST_TMP_ENV):
             self.assertEqual(check_foreign_wip_diff(self.repo_root), [])
@@ -2321,21 +2321,21 @@ class Tier2Tests(unittest.TestCase):
         self.assertEqual(hits, [], f"Code-level tfqm_import identifier remains: {hits}")
 
     def test_t2_f1_02_no_stray_cargo_lock_in_retired_dirs(self) -> None:
-        self.assertFalse((self.rust_root / "src" / "tfqm_import" / "Cargo.lock").exists())
-        self.assertFalse((self.rust_root / "src" / "discrete_holonomy" / "Cargo.lock").exists())
+        self.assertFalse((self.rust_root / "." / "tfqm_import" / "Cargo.lock").exists())
+        self.assertFalse((self.rust_root / "." / "discrete_holonomy" / "Cargo.lock").exists())
 
     def test_t2_f1_03_all_tfqm_import_test_fixtures_nonempty(self) -> None:
         if get_profile() == "m1_m4":
             dirs = (
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp",
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_state",
-                self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_quantum_physics" / "fixtures" / "pfp_workpads",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_state",
+                self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_quantum_physics" / "fixtures" / "pfp_workpads",
             )
         else:
             dirs = (
-                self.rust_root / "src" / "wdp_engine" / "tests",
-                self.rust_root / "src" / "runtime" / "state" / "tests",
-                self.rust_root / "src" / "quantum_physics" / "fixtures" / "pfp_workpads",
+                self.rust_root / "." / "wdp_engine" / "tests",
+                self.rust_root / "." / "runtime" / "state" / "tests",
+                self.rust_root / "." / "quantum_physics" / "fixtures" / "pfp_workpads",
             )
         for d in dirs:
             self.assertTrue(d.is_dir() and any(d.rglob("*")), f"Fixture dir missing or empty: {d}")
@@ -2431,23 +2431,23 @@ class Tier2Tests(unittest.TestCase):
     # --- F3 Boundary & Negative Controls (6 tests) ---
 
     def test_t2_f3_01_cons01_no_circular_import_in_linear_algebra(self) -> None:
-        la_files = collect_rs_files(self.rust_root, subdirs=("src/linear_algebra",), exclude_e2e_campaign=False)
+        la_files = collect_rs_files(self.rust_root, subdirs=("linear_algebra",), exclude_e2e_campaign=False)
         for p in la_files:
             _, masked = read_and_mask_cached(p)
             self.assertNotIn("engine_category_theory", masked, f"CONS-01 cycle ref remains in {p}")
 
     def test_t2_f3_02_cons02_no_hott_to_higher_cat_dep(self) -> None:
-        hott_files = collect_rs_files(self.rust_root, subdirs=("src/homotopy_type_theory",), exclude_e2e_campaign=False)
+        hott_files = collect_rs_files(self.rust_root, subdirs=("homotopy_type_theory",), exclude_e2e_campaign=False)
         for p in hott_files:
             _, masked = read_and_mask_cached(p)
             self.assertNotIn("engine_higher_category_theory", masked)
 
     def test_t2_f3_03_cons03_qed_modules_declared_in_lib_rs(self) -> None:
         if get_profile() == "m1_m4":
-            self.assertFalse((self.rust_root / "src" / "qed" / "src" / "lib.rs").exists())
-            self.assertTrue((self.rust_root / "src" / "tfqm_import" / "fqcd").is_dir())
+            self.assertFalse((self.rust_root / "." / "qed" / "." / "lib.rs").exists())
+            self.assertTrue((self.rust_root / "." / "tfqm_import" / "fqcd").is_dir())
             return
-        qed_lib = self.rust_root / "src" / "qed" / "src" / "lib.rs"
+        qed_lib = self.rust_root / "." / "qed" / "." / "lib.rs"
         self.assertTrue(qed_lib.is_file(), "src/qed/src/lib.rs missing")
         txt = qed_lib.read_text(encoding="utf-8")
         for m in ("dirac_gamma_admission", "feynman_diagram", "fqcd", "campaigns"):
@@ -2461,16 +2461,16 @@ class Tier2Tests(unittest.TestCase):
     def test_t2_f3_05_rew_01_to_05_zero_legacy_crate_paths(self) -> None:
         profile = get_profile()
         checks = [
-            (self.rust_root / "src" / "higher_category_theory" / "src" / "a_infinity.rs", "crate::ascent::lambdas::"),
-            (self.rust_root / "src" / "higher_category_theory" / "src" / "quasi_category.rs", "crate::ascent::lambdas::"),
+            (self.rust_root / "." / "higher_category_theory" / "." / "a_infinity.rs", "crate::ascent::lambdas::"),
+            (self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs", "crate::ascent::lambdas::"),
         ]
         if profile == "full":
             checks.extend([
-                (self.rust_root / "src" / "quantum_physics" / "src" / "meron_time_refinement.rs", "crate::majorana_fock_algebra::"),
-                (self.rust_root / "src" / "quantum_physics" / "src" / "discrete_time_stone.rs", "crate::number_theory::"),
+                (self.rust_root / "." / "quantum_physics" / "." / "meron_time_refinement.rs", "crate::majorana_fock_algebra::"),
+                (self.rust_root / "." / "quantum_physics" / "." / "discrete_time_stone.rs", "crate::number_theory::"),
             ])
         else:
-            self.assertTrue((self.rust_root / "src" / "tfqm_import" / "qm" / "discrete_time_stone.rs").is_file())
+            self.assertTrue((self.rust_root / "." / "tfqm_import" / "qm" / "discrete_time_stone.rs").is_file())
         for path, bad in checks:
             self.assertTrue(path.is_file(), f"Missing rewire target {path}")
             self.assertNotIn(bad, mask_rust_source(path.read_text(encoding="utf-8")), f"Legacy import {bad} remains in {path}")
@@ -2481,8 +2481,8 @@ class Tier2Tests(unittest.TestCase):
         seen_canon = set()
         for entry in self.plan["near_duplicate_resolutions"]:
             canon_rel = entry["target_canonical_file"]
-            if profile == "m1_m4" and canon_rel.startswith("src/wdp_engine/src/"):
-                canon_rel_disk = "src/tfqm_import/engine/engine_wdp/src/" + canon_rel[len("src/wdp_engine/src/") :]
+            if profile == "m1_m4" and canon_rel.startswith("wdp_engine"):
+                canon_rel_disk = "src/tfqm_import/engine/engine_wdp/src/" + canon_rel[len("wdp_engine") :]
             else:
                 canon_rel_disk = canon_rel
             c = self.rust_root / canon_rel_disk
@@ -2499,15 +2499,15 @@ class Tier2Tests(unittest.TestCase):
     # --- F4 Boundary & Negative Controls (6 tests) ---
 
     def test_t2_f4_01_stub01_parity_zero_todo_and_has_tests(self) -> None:
-        parity = self.rust_root / "src" / "core" / "kernel" / "src" / "parity.rs"
+        parity = self.rust_root / "." / "core" / "kernel" / "." / "parity.rs"
         self.assertTrue(parity.is_file())
         self.assertEqual(scan_todo_unimplemented([parity], self.rust_root), [])
         self.assertIn("#[test]", parity.read_text(encoding="utf-8"))
 
     def test_t2_f4_02_stub02_a_infinity_and_quasi_category_no_empty_or_true_tests(self) -> None:
         files = [
-            self.rust_root / "src" / "higher_category_theory" / "src" / "a_infinity.rs",
-            self.rust_root / "src" / "higher_category_theory" / "src" / "quasi_category.rs",
+            self.rust_root / "." / "higher_category_theory" / "." / "a_infinity.rs",
+            self.rust_root / "." / "higher_category_theory" / "." / "quasi_category.rs",
         ]
         for f in files:
             self.assertTrue(f.is_file(), f"Missing {f}")
@@ -2517,33 +2517,33 @@ class Tier2Tests(unittest.TestCase):
 
     def test_t2_f4_03_stub03_paper_derivation_controls_no_mock_ok(self) -> None:
         if get_profile() == "m1_m4":
-            dc = self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
+            dc = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "derivation_controls" / "mod.rs"
         else:
-            dc = self.rust_root / "src" / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
+            dc = self.rust_root / "." / "wdp_engine" / "tests" / "derivation_controls" / "mod.rs"
         self.assertTrue(dc.is_file(), f"Missing {dc}")
         self.assertEqual(scan_trivial_noop_verifiers([dc], self.rust_root), [])
 
     def test_t2_f4_04_stub04_prod_kernel_routing_not_ignored(self) -> None:
         if get_profile() == "m1_m4":
-            tfr = self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "test_finite_routing.rs"
+            tfr = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_wdp" / "test_finite_routing.rs"
         else:
-            tfr = self.rust_root / "src" / "wdp_engine" / "tests" / "test_finite_routing.rs"
+            tfr = self.rust_root / "." / "wdp_engine" / "tests" / "test_finite_routing.rs"
         self.assertTrue(tfr.is_file(), f"Missing {tfr}")
         self.assertEqual(scan_ignores([tfr], self.rust_root), [])
 
     def test_t2_f4_05_stub05_published_series_repo_root_valid(self) -> None:
         if get_profile() == "m1_m4":
-            psa = self.rust_root / "src" / "tfqm_import" / "engine" / "engine_state" / "src" / "published_series_agreement.rs"
-            upstream = self.rust_root / "src" / "tfqm_import" / "engine" / "tests" / "engine_state" / "support" / "upstream_history.rs"
+            psa = self.rust_root / "." / "tfqm_import" / "engine" / "engine_state" / "." / "published_series_agreement.rs"
+            upstream = self.rust_root / "." / "tfqm_import" / "engine" / "tests" / "engine_state" / "support" / "upstream_history.rs"
         else:
-            psa = self.rust_root / "src" / "runtime" / "state" / "src" / "published_series_agreement.rs"
-            upstream = self.rust_root / "src" / "runtime" / "state" / "tests" / "support" / "upstream_history.rs"
+            psa = self.rust_root / "." / "runtime" / "state" / "." / "published_series_agreement.rs"
+            upstream = self.rust_root / "." / "runtime" / "state" / "tests" / "support" / "upstream_history.rs"
         self.assertTrue(psa.is_file(), f"Missing {psa}")
         self.assertTrue(upstream.is_file(), f"Missing {upstream}")
         self.assertEqual(scan_todo_unimplemented([psa, upstream], self.rust_root), [])
 
     def test_t2_f4_06_stub06_07_no_dummy_files_shadowing_path_attr(self) -> None:
-        af_src = self.rust_root / "src" / "algebraic_fields" / "src"
+        af_src = self.rust_root / "." / "algebraic_fields" / "."
         self.assertTrue((af_src / "splitting_deg.rs").is_file())
         self.assertTrue((af_src / "spectral_factors.rs").is_file())
         # Ensure stub_specs fallback files did NOT get created to shadow the real #[path] targets.
@@ -2553,7 +2553,7 @@ class Tier2Tests(unittest.TestCase):
     # --- F5 Boundary & Negative Controls (5 tests) ---
 
     def test_t2_f5_01_src_core_no_upward_deps_on_l3_to_l6(self) -> None:
-        core_dir = self.rust_root / "src" / "core"
+        core_dir = self.rust_root / "." / "core"
         self.assertTrue(core_dir.is_dir(), "src/core/ missing")
         mfs = sorted(core_dir.glob("*/Cargo.toml"))
         self.assertEqual(len(mfs), 10, f"Expected 10 core manifests, found {len(mfs)}")
@@ -2569,13 +2569,13 @@ class Tier2Tests(unittest.TestCase):
             self.assertEqual(normal | dev, set(), f"Core crate {mf} depends on L3..L7: {normal | dev}")
 
     def test_t2_f5_02_src_runtime_no_mub_dependency(self) -> None:
-        rt_dir = self.rust_root / "src" / "runtime"
+        rt_dir = self.rust_root / "." / "runtime"
         self.assertTrue(rt_dir.is_dir(), "src/runtime/ missing")
         mfs = sorted(rt_dir.glob("*/Cargo.toml"))
         if get_profile() == "m1_m4":
             self.assertEqual(len(mfs), 1, f"Expected 1 migrated runtime manifest in m1_m4, found {len(mfs)}")
             for folder in ("engine_lifts", "engine_pipelines", "engine_runtime", "engine_state", "engine_symbol_host_runtime"):
-                mf = self.rust_root / "src" / "tfqm_import" / "engine" / folder / "Cargo.toml"
+                mf = self.rust_root / "." / "tfqm_import" / "engine" / folder / "Cargo.toml"
                 self.assertTrue(mf.is_file(), f"Deferred runtime manifest missing: {mf}")
                 mfs.append(mf)
         else:
@@ -2587,15 +2587,15 @@ class Tier2Tests(unittest.TestCase):
 
     def test_t2_f5_03_src_mub_self_contained_from_tfqm_import(self) -> None:
         if get_profile() == "m1_m4":
-            self.assertTrue((self.rust_root / "src" / "tfqm_import" / "mub" / "Cargo.toml").is_file())
-            self.assertFalse((self.rust_root / "src" / "mub" / "Cargo.toml").exists())
+            self.assertTrue((self.rust_root / "." / "tfqm_import" / "mub" / "Cargo.toml").is_file())
+            self.assertFalse((self.rust_root / "." / "mub" / "Cargo.toml").exists())
             return
-        mub_toml = self.rust_root / "src" / "mub" / "Cargo.toml"
+        mub_toml = self.rust_root / "." / "mub" / "Cargo.toml"
         self.assertTrue(mub_toml.is_file())
         self.assertNotIn("tfqm_import", mub_toml.read_text(encoding="utf-8"))
 
     def test_t2_f5_04_algebraic_fields_16_overlaps_not_duplicated(self) -> None:
-        af_src = self.rust_root / "src" / "algebraic_fields" / "src"
+        af_src = self.rust_root / "." / "algebraic_fields" / "."
         self.assertTrue(af_src.is_dir())
         if get_profile() == "full":
             non_lib_overlaps = (
@@ -2624,7 +2624,7 @@ class Tier2Tests(unittest.TestCase):
             self.assertNotRegex(lib_masked, rf"\bmod\s+{stem}\b", f"Overlap module {stem} declared in algebraic_fields lib.rs")
 
     def test_t2_f5_05_omega_gr_no_duplicate_hinge_crate_name(self) -> None:
-        gr_toml = load_toml_strict(self.rust_root / "src" / "omega_general_relativity" / "Cargo.toml")
+        gr_toml = load_toml_strict(self.rust_root / "." / "omega_general_relativity" / "Cargo.toml")
         self.assertEqual(gr_toml.get("package", {}).get("name"), "omega_general_relativity")
 
     # --- F7 Boundary & Negative Controls (5 tests) ---
@@ -2654,7 +2654,7 @@ class Tier2Tests(unittest.TestCase):
             self.assertEqual(len(text.encode("utf-8")), len(masked.encode("utf-8")))
 
     def test_t2_f7_04_e2e_campaign_self_hygiene_zero_mocking(self) -> None:
-        e2e_rs = collect_rs_files(self.rust_root / E2E_CAMPAIGN_REL, subdirs=("src", "tests"), exclude_e2e_campaign=False)
+        e2e_rs = collect_rs_files(self.rust_root / E2E_CAMPAIGN_REL, subdirs=(".", "tests"), exclude_e2e_campaign=False)
         self.assertEqual(scan_todo_unimplemented(e2e_rs, self.rust_root), [])
         empty_hits, taut_hits = scan_empty_and_tautological_tests(e2e_rs, self.rust_root)
         self.assertEqual(empty_hits, [])
@@ -2690,10 +2690,10 @@ def run_self_tests() -> tuple[bool, list[str]]:
 
         # 1. EmptyScan guard MUST fail on 0-file directory.
         empty_dir = root / "empty_rust"
-        (empty_dir / "src").mkdir(parents=True)
+        (empty_dir / ".").mkdir(parents=True)
         raised = False
         try:
-            collect_rs_files(empty_dir, subdirs=("src",), require_nonempty=True)
+            collect_rs_files(empty_dir, subdirs=(".",), require_nonempty=True)
         except EmptyScanError:
             raised = True
         _expect(raised, "EmptyScan guard raises on 0 .rs files")
@@ -3013,9 +3013,9 @@ def run_self_tests() -> tuple[bool, list[str]]:
         ring_root = root / "ring_rust"
         ring_root.mkdir()
         (ring_root / "Cargo.toml").write_text('[workspace]\nresolver = "2"\n', encoding="utf-8")
-        (ring_root / "src" / "linear_algebra").mkdir(parents=True)
-        (ring_root / "src" / "homotopy_type_theory").mkdir(parents=True)
-        (ring_root / "src" / "dummy.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        (ring_root / "." / "linear_algebra").mkdir(parents=True)
+        (ring_root / "." / "homotopy_type_theory").mkdir(parents=True)
+        (ring_root / "." / "dummy.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
         ring_layers = []
         for i in range(87):
             pkg = f"pkg_{i:02d}"
@@ -3098,7 +3098,7 @@ def run_self_tests() -> tuple[bool, list[str]]:
             "CFG_ANY baseline filter rejects frozen tuples under full profile",
         )
         _expect(
-            len(filter_unexpected_cfg_any_hits(exact_cfg_hits + [("src/homology/src/dgla.rs", 3, "#[cfg(false)]")], profile="m1_m4")) == 1,
+            len(filter_unexpected_cfg_any_hits(exact_cfg_hits + [("homology/dgla.rs", 3, "#[cfg(false)]")], profile="m1_m4")) == 1,
             "CFG_ANY baseline filter rejects extra #[cfg(false)] inside baseline file src/homology/src/dgla.rs",
         )
 
@@ -3144,87 +3144,87 @@ def run_self_tests() -> tuple[bool, list[str]]:
 
         # Fixture 1: Top-level #[path] in src/b.rs -> src/x.rs AND missing stem + sibling decoy fails.
         fx1 = root / "rustc_fx1"
-        (fx1 / "src" / "inline").mkdir(parents=True)
+        (fx1 / "." / "inline").mkdir(parents=True)
         (fx1 / "Cargo.toml").write_text('[package]\nname = "fx1"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
-        (fx1 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
-        (fx1 / "src" / "x.rs").write_text("pub fn x() {}\n", encoding="utf-8")
-        (fx1 / "src" / "inline" / "other.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
-        (fx1 / "src" / "b.rs").write_text('#[path = "x.rs"]\npub mod x;\n', encoding="utf-8")
-        _expect(scan_broken_path_attributes([fx1 / "src" / "b.rs"], fx1) == [], "Fixture 1a: top-level #[path] in src/b.rs resolves to src/x.rs")
-        _check_with_rustc(fx1 / "src" / "lib.rs", True, "fx1_top")
-        (fx1 / "src" / "b.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
-        _expect(len(scan_broken_path_attributes([fx1 / "src" / "b.rs"], fx1)) == 1, "Fixture 1b: plain inline in src/b.rs rejects sibling src/inline decoy even without src/b dir")
-        _check_with_rustc(fx1 / "src" / "lib.rs", False, "fx1_decoy")
+        (fx1 / "." / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx1 / "." / "x.rs").write_text("pub fn x() {}\n", encoding="utf-8")
+        (fx1 / "." / "inline" / "other.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
+        (fx1 / "." / "b.rs").write_text('#[path = "x.rs"]\npub mod x;\n', encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx1 / "." / "b.rs"], fx1) == [], "Fixture 1a: top-level #[path] in src/b.rs resolves to src/x.rs")
+        _check_with_rustc(fx1 / "." / "lib.rs", True, "fx1_top")
+        (fx1 / "." / "b.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        _expect(len(scan_broken_path_attributes([fx1 / "." / "b.rs"], fx1)) == 1, "Fixture 1b: plain inline in src/b.rs rejects sibling src/inline decoy even without src/b dir")
+        _check_with_rustc(fx1 / "." / "lib.rs", False, "fx1_decoy")
 
         # Fixture 2: Plain inline in src/b.rs resolves to src/b/inline/other.rs.
         fx2 = root / "rustc_fx2"
-        (fx2 / "src" / "b" / "inline").mkdir(parents=True)
+        (fx2 / "." / "b" / "inline").mkdir(parents=True)
         (fx2 / "Cargo.toml").write_text('[package]\nname = "fx2"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
-        (fx2 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
-        (fx2 / "src" / "b.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
-        (fx2 / "src" / "b" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
-        _expect(scan_broken_path_attributes([fx2 / "src" / "b.rs"], fx2) == [], "Fixture 2: plain inline in src/b.rs resolves to src/b/inline/other.rs")
-        _check_with_rustc(fx2 / "src" / "lib.rs", True, "fx2_ok")
+        (fx2 / "." / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx2 / "." / "b.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        (fx2 / "." / "b" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx2 / "." / "b.rs"], fx2) == [], "Fixture 2: plain inline in src/b.rs resolves to src/b/inline/other.rs")
+        _check_with_rustc(fx2 / "." / "lib.rs", True, "fx2_ok")
 
         # Fixture 3: Explicit #[path = "thread_files"] mod thread { #[path = "tls.rs"] mod tls; } overrides dir_owned=True.
         fx3 = root / "rustc_fx3"
-        (fx3 / "src" / "thread_files").mkdir(parents=True)
+        (fx3 / "." / "thread_files").mkdir(parents=True)
         (fx3 / "Cargo.toml").write_text('[package]\nname = "fx3"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
-        (fx3 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
-        (fx3 / "src" / "b.rs").write_text('#[path = "thread_files"]\npub mod thread {\n    #[path = "tls.rs"]\n    pub mod tls;\n}\n', encoding="utf-8")
-        (fx3 / "src" / "thread_files" / "tls.rs").write_text("pub fn tls_ok() {}\n", encoding="utf-8")
-        _expect(scan_broken_path_attributes([fx3 / "src" / "b.rs"], fx3) == [], "Fixture 3: explicit #[path] inline mod resolves to src/thread_files/tls.rs")
-        _check_with_rustc(fx3 / "src" / "lib.rs", True, "fx3_ok")
+        (fx3 / "." / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx3 / "." / "b.rs").write_text('#[path = "thread_files"]\npub mod thread {\n    #[path = "tls.rs"]\n    pub mod tls;\n}\n', encoding="utf-8")
+        (fx3 / "." / "thread_files" / "tls.rs").write_text("pub fn tls_ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx3 / "." / "b.rs"], fx3) == [], "Fixture 3: explicit #[path] inline mod resolves to src/thread_files/tls.rs")
+        _check_with_rustc(fx3 / "." / "lib.rs", True, "fx3_ok")
 
         # Fixture 4: #[path]-loaded custom.rs owns directory -> inline resolves to src/inline/other.rs.
         fx4 = root / "rustc_fx4"
-        (fx4 / "src" / "inline").mkdir(parents=True)
+        (fx4 / "." / "inline").mkdir(parents=True)
         (fx4 / "Cargo.toml").write_text('[package]\nname = "fx4"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
-        (fx4 / "src" / "lib.rs").write_text('#[path = "custom.rs"]\npub mod m;\n', encoding="utf-8")
-        (fx4 / "src" / "custom.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
-        (fx4 / "src" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
-        _expect(scan_broken_path_attributes([fx4 / "src" / "custom.rs"], fx4) == [], "Fixture 4a: #[path]-loaded custom.rs owns directory -> src/inline/other.rs")
-        _check_with_rustc(fx4 / "src" / "lib.rs", True, "fx4_ok")
-        (fx4 / "src" / "inline" / "other.rs").unlink()
-        (fx4 / "src" / "custom" / "inline").mkdir(parents=True)
-        (fx4 / "src" / "custom" / "inline" / "other.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
-        _expect(len(scan_broken_path_attributes([fx4 / "src" / "custom.rs"], fx4)) == 1, "Fixture 4b: #[path]-loaded custom.rs rejects custom/inline decoy")
-        _check_with_rustc(fx4 / "src" / "lib.rs", False, "fx4_decoy")
+        (fx4 / "." / "lib.rs").write_text('#[path = "custom.rs"]\npub mod m;\n', encoding="utf-8")
+        (fx4 / "." / "custom.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        (fx4 / "." / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx4 / "." / "custom.rs"], fx4) == [], "Fixture 4a: #[path]-loaded custom.rs owns directory -> src/inline/other.rs")
+        _check_with_rustc(fx4 / "." / "lib.rs", True, "fx4_ok")
+        (fx4 / "." / "inline" / "other.rs").unlink()
+        (fx4 / "." / "custom" / "inline").mkdir(parents=True)
+        (fx4 / "." / "custom" / "inline" / "other.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
+        _expect(len(scan_broken_path_attributes([fx4 / "." / "custom.rs"], fx4)) == 1, "Fixture 4b: #[path]-loaded custom.rs rejects custom/inline decoy")
+        _check_with_rustc(fx4 / "." / "lib.rs", False, "fx4_decoy")
 
         # Fixture 5: Custom Cargo [lib] path target root owns directory -> src/inline/other.rs.
         fx5 = root / "rustc_fx5"
-        (fx5 / "src" / "inline").mkdir(parents=True)
+        (fx5 / "." / "inline").mkdir(parents=True)
         (fx5 / "Cargo.toml").write_text('[package]\nname = "fx5"\nversion = "0.1.0"\nedition = "2021"\n[lib]\npath = "src/custom_root.rs"\n', encoding="utf-8")
-        (fx5 / "src" / "custom_root.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
-        (fx5 / "src" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
-        _expect(scan_broken_path_attributes([fx5 / "src" / "custom_root.rs"], fx5) == [], "Fixture 5: custom [lib] target root owns directory")
-        _check_with_rustc(fx5 / "src" / "custom_root.rs", True, "fx5_ok")
+        (fx5 / "." / "custom_root.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        (fx5 / "." / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx5 / "." / "custom_root.rs"], fx5) == [], "Fixture 5: custom [lib] target root owns directory")
+        _check_with_rustc(fx5 / "." / "custom_root.rs", True, "fx5_ok")
 
         # Fixture 6: Deep nesting inside plain inline mods -> src/b/i1/i2/deep.rs.
         fx6 = root / "rustc_fx6"
-        (fx6 / "src" / "b" / "i1" / "i2").mkdir(parents=True)
+        (fx6 / "." / "b" / "i1" / "i2").mkdir(parents=True)
         (fx6 / "Cargo.toml").write_text('[package]\nname = "fx6"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
-        (fx6 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
-        (fx6 / "src" / "b.rs").write_text('pub mod i1 {\n    pub mod i2 {\n        #[path = "deep.rs"]\n        pub mod d;\n    }\n}\n', encoding="utf-8")
-        (fx6 / "src" / "b" / "i1" / "i2" / "deep.rs").write_text("pub fn deep() {}\n", encoding="utf-8")
-        _expect(scan_broken_path_attributes([fx6 / "src" / "b.rs"], fx6) == [], "Fixture 6a: deep nested inline mods resolve to src/b/i1/i2/deep.rs")
-        _check_with_rustc(fx6 / "src" / "lib.rs", True, "fx6_ok")
-        (fx6 / "src" / "b" / "i1" / "i2" / "deep.rs").unlink()
-        (fx6 / "src" / "i1" / "i2").mkdir(parents=True)
-        (fx6 / "src" / "i1" / "i2" / "deep.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
-        _expect(len(scan_broken_path_attributes([fx6 / "src" / "b.rs"], fx6)) == 1, "Fixture 6b: deep nested inline mods reject sibling decoy")
-        _check_with_rustc(fx6 / "src" / "lib.rs", False, "fx6_decoy")
+        (fx6 / "." / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx6 / "." / "b.rs").write_text('pub mod i1 {\n    pub mod i2 {\n        #[path = "deep.rs"]\n        pub mod d;\n    }\n}\n', encoding="utf-8")
+        (fx6 / "." / "b" / "i1" / "i2" / "deep.rs").write_text("pub fn deep() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx6 / "." / "b.rs"], fx6) == [], "Fixture 6a: deep nested inline mods resolve to src/b/i1/i2/deep.rs")
+        _check_with_rustc(fx6 / "." / "lib.rs", True, "fx6_ok")
+        (fx6 / "." / "b" / "i1" / "i2" / "deep.rs").unlink()
+        (fx6 / "." / "i1" / "i2").mkdir(parents=True)
+        (fx6 / "." / "i1" / "i2" / "deep.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
+        _expect(len(scan_broken_path_attributes([fx6 / "." / "b.rs"], fx6)) == 1, "Fixture 6b: deep nested inline mods reject sibling decoy")
+        _check_with_rustc(fx6 / "." / "lib.rs", False, "fx6_decoy")
 
         # 14. Graph completeness (discover_workspace_model): e2e_campaign cycle + unknown local path dep + unclassified member.
         gdir = root / "graph_ws"
-        (gdir / "src" / "leaf").mkdir(parents=True)
+        (gdir / "." / "leaf").mkdir(parents=True)
         (gdir / "tests" / "e2e_campaign").mkdir(parents=True)
         (gdir / "Cargo.toml").write_text(
             '[workspace]\nresolver = "2"\nmembers = ["src/leaf", "tests/e2e_campaign"]\n',
             encoding="utf-8",
         )
-        (gdir / "src" / "leaf" / "Cargo.toml").write_text(
-            '[package]\nname = "leaf"\nversion = "0.1.0"\n[dev-dependencies]\ne2e_campaign = { path = "../../tests/e2e_campaign" }\n',
+        (gdir / "." / "leaf" / "Cargo.toml").write_text(
+            '[package]\nname = "leaf"\nversion = "0.1.0"\n[dev-dependencies]\ne2e_campaign = { path = "." }\n',
             encoding="utf-8",
         )
         (gdir / "tests" / "e2e_campaign" / "Cargo.toml").write_text(
@@ -3236,15 +3236,15 @@ def run_self_tests() -> tuple[bool, list[str]]:
         _, g_cyc, g_up = run_kahn_dag(gmodel.active_tiers, gmodel.edges)
         _expect(len(g_cyc) == 2 and len(g_up) == 1, "discover_workspace_model catches synthetic cycle & upward edge through e2e_campaign")
 
-        (gdir / "src" / "leaf" / "Cargo.toml").write_text(
+        (gdir / "." / "leaf" / "Cargo.toml").write_text(
             '[package]\nname = "leaf"\nversion = "0.1.0"\n[dependencies]\nghost = { path = "../ghost_missing" }\n',
             encoding="utf-8",
         )
         gmodel_unk = discover_workspace_model(gdir, gplan, profile="m1_m4")
         _expect(len(gmodel_unk.unknown_local_path_deps) == 1, "discover_workspace_model flags unknown local path dependency")
 
-        (gdir / "src" / "stray").mkdir(parents=True)
-        (gdir / "src" / "stray" / "Cargo.toml").write_text('[package]\nname = "stray"\nversion = "0.1.0"\n', encoding="utf-8")
+        (gdir / "." / "stray").mkdir(parents=True)
+        (gdir / "." / "stray" / "Cargo.toml").write_text('[package]\nname = "stray"\nversion = "0.1.0"\n', encoding="utf-8")
         (gdir / "Cargo.toml").write_text(
             '[workspace]\nresolver = "2"\nmembers = ["src/leaf", "src/stray", "tests/e2e_campaign"]\n',
             encoding="utf-8",

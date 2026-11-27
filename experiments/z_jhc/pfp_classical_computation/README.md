@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** `None`  
 **Base Location:** [README.md](README.md) (`experiments/z_jhc/pfp_classical_computation/`)  
-**Synthesis Output:** [what_is_a_classical_computation.md](../what_is_a_classical_computation.md)
+**Synthesis Output:** [what_is_a_classical_computation.md](../../computation/from_u0_to_computation/sources/what_is_a_classical_computation.md)
 
 ## Document Roles in `experiments/z_jhc`
 

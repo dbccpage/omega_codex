@@ -645,7 +645,7 @@ def scan_path_pins(repo_root: Path) -> dict[str, Any]:
     scan_roots = [
         ("dag", repo_root / "dag"),
         ("operations", repo_root / "operations"),
-        ("checks", repo_root / "code/rust/src/checks"),
+        ("checks", repo_root / "code/rust/checks"),
         ("rust_tests", repo_root / "code/rust/tests"),
         ("root_workspace_toml", repo_root / "code/rust/Cargo.toml"),
     ]

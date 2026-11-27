@@ -1265,7 +1265,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
     def test_claim_hygiene_new_authored_docs_and_code(self) -> None:
         """Newly authored README / synthesis docs contain zero forbidden hype words outside verbatim quotes."""
         targets = [
-            PKG_ROOT.parent / "what_is_a_classical_computation.md",
+            PKG_ROOT.parent.parent / "computation" / "from_u0_to_computation" / "sources" / "what_is_a_classical_computation.md",
             PKG_ROOT.parent / "witnessed_internal_transition.md",
             PKG_ROOT / "README.md",
             PKG_ROOT / "pfp_cc" / "transition_verifier.py",

@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16577::motivates_bridge::OWE-11005",
+  "edge_terms_docs": [],
+  "from_id": "DER-16577",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-16577 dyadic handover persistence motivates explicit constitutive presence boundary OWE-11005.",
+  "note_sha256": "a17311e3a5564ccd5265049fcb81892e1c9d6771e5d49ac1614c61bfb06d5827",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-11005"
+}

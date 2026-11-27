@@ -1,0 +1,22 @@
+{
+  "schema": "reader-design-conformance/v1",
+  "source_md": "5_dissection.md",
+  "source_sha256": "f8c2a3900d26b6ffb9a2a5b67244cd0e88226652e4efd0465eae9700f58d1e8c",
+  "sections": [
+    "## 1. Sections 5.3\u20136.2 and Appendix E, sentence by sentence",
+    "## 2. The Conclusion, sentence by sentence",
+    "## 3. What enters from nowhere: the imported machinery",
+    "## 4. The mathematics, in plain terms",
+    "## 5. Put back together: what the paper establishes",
+    "## 6. For anyone who wants to push back"
+  ],
+  "structural_checks": {
+    "six_main_sections": true,
+    "numbered_source_discussion_items": 8,
+    "numbered_conclusion_items": 10,
+    "mathematical_checks_with_repairs": 10,
+    "refutable_statements": 16,
+    "shows_assumes_claims_explicit": true,
+    "four_column_import_ledger": true
+  }
+}

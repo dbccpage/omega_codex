@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-15011::motivates_bridge::OWE-10710",
+  "edge_terms_docs": [],
+  "from_id": "DER-15011",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-15011 polynomial Schlafli identity motivates the open geometric root-branch and Lorentzian cell signature obligation OWE-10710.",
+  "note_sha256": "04f647cc55bce3f52305f430df9f41ecb7808f0a21bd1a7fa6577d32ba18f3cf",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10710"
+}

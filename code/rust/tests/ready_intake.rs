@@ -1,10 +1,10 @@
 //! Exact witnesses for recovered DAG claims. Include the two self-contained WDP
 //! kernels so their original private unit tests also run on this target.
 #[allow(dead_code)]
-#[path = "../src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs"]
+#[path = "../wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs"]
 mod inertia;
 #[allow(dead_code)]
-#[path = "../src/wdp_engine/src/po000_exact.rs"]
+#[path = "../wdp_engine/po000_exact.rs"]
 mod spectrum;
 
 use omega_quantum_physics::stabilizer_code_distance::{

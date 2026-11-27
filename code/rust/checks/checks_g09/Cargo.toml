@@ -1,0 +1,36 @@
+[package]
+name = "checks_g09"
+version = "0.1.0"
+edition = "2021"
+description = "Omega Codex repository checks, group 09: Lean statement-mutation tests, the claim registry, DAG scope counts, admission-replay oracle, statement digests"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+serde_json = "1"
+sha2 = "0.10"
+
+[dev-dependencies]
+omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
+
+[lib]
+path = "lib.rs"
+
+[[bin]]
+name = "build_registry"
+path = "bin/build_registry.rs"
+
+[[bin]]
+name = "check_actor_report"
+path = "bin/check_actor_report.rs"
+
+[[bin]]
+name = "priced_observation_digests"
+path = "bin/priced_observation_digests.rs"
+
+[[bin]]
+name = "register_m5_dag_nodes"
+path = "bin/register_m5_dag_nodes.rs"
+
+[[bin]]
+name = "reproduce_lggr_synthetic_figures"
+path = "bin/reproduce_lggr_synthetic_figures.rs"

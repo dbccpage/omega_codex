@@ -1,0 +1,42 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "supplied-terms",
+  "code": "METRIC-REGGE-LOOP-TERMS",
+  "defines_terms": [
+    "metric_simplex_edge_table_terms",
+    "pythagorean_normal_rotation_terms",
+    "hinge_orientation_gluing_terms",
+    "clock_phase_calibration_terms"
+  ],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10709",
+  "incoming_edge_ids": [
+    "EDGE::OWE-01::supplies_terms::OWE-10709"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [
+    "EDGE::OWE-10709::supplies_terms::DER-16574",
+    "EDGE::OWE-10709::supplies_terms::DER-16579"
+  ],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED: Supplies the four explicit finite terms recorded in MetricInducedReggeHolonomy (DER-16574): metric_simplex_edge_table_terms (distinct from continuum IMG-08 simplicial_metric_edge_terms), pythagorean_normal_rotation_terms, hinge_orientation_gluing_terms, and clock_phase_calibration_terms.",
+  "statement_sha256": "5bd3777d6ab8b8b9533facf89dcead3574954c8a74f23ce305129cbacd92b263",
+  "status_detail": "SUPPLIED_HOST_TERMS",
+  "subjects": [],
+  "title": "Supplied finite simplicial metric edge-table, Pythagorean normal rotation, hinge orientation gluing, and clock phase calibration terms"
+}

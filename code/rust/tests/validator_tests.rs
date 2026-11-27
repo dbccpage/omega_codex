@@ -375,11 +375,11 @@ fn historical_paths_are_explicit_and_not_guessed() {
     );
     assert_eq!(
         relocate("omega_engine/crates_rs/omega_mub/fixtures/a.json"),
-        "code/rust/src/mub/fixtures/a.json"
+        "code/rust/src/sciences/physics/quantum_physics/mub/fixtures/a.json"
     );
     assert_eq!(
-        relocate("code/rust/src/mub/fixtures/a.json"),
-        "code/rust/src/mub/fixtures/a.json"
+        relocate("code/rust/src/sciences/physics/quantum_physics/mub/fixtures/a.json"),
+        "code/rust/src/sciences/physics/quantum_physics/mub/fixtures/a.json"
     );
     assert_eq!(relocate("unrelated/a.json"), "unrelated/a.json");
 }

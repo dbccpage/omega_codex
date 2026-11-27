@@ -224,7 +224,7 @@ def test_self_inventory_complexity_boundaries(mini_repo: Path) -> None:
     # 0-function .rs is valid when methods=[] and total_ccn=0
     zero_fn = copy.deepcopy(inv)
     for item in zero_fn["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["methods"] = []
             item["complexity"]["total_ccn"] = 0
             item["complexity"]["max_ccn"] = 0
@@ -234,7 +234,7 @@ def test_self_inventory_complexity_boundaries(mini_repo: Path) -> None:
     # Inverted line range & ccn <= 0 must fail
     bad_method = copy.deepcopy(inv)
     for item in bad_method["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["methods"][0]["start_line"] = 20
             item["complexity"]["methods"][0]["end_line"] = 10
             item["complexity"]["methods"][0]["ccn"] = 0
@@ -268,14 +268,14 @@ def test_self_inventory_rejects_nan_avg_ccn_bool_ext_extra_test_key_and_empty_me
     # NaN avg_ccn and zero avg_ccn with non-empty methods
     bad_nan = copy.deepcopy(inv)
     for item in bad_nan["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["avg_ccn"] = float("nan")
     errs_nan = validate_inventory_complexity(bad_nan)
     assert any("avg_ccn invalid" in e for e in errs_nan)
 
     bad_avg = copy.deepcopy(inv)
     for item in bad_avg["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["total_ccn"] = 9999
             item["complexity"]["avg_ccn"] = 0.0
     errs_avg = validate_inventory_complexity(bad_avg)
@@ -393,14 +393,14 @@ def test_self_inventory_rejects_complexity_c1_to_c4_bypasses(mini_repo: Path) ->
     # C1: max_ccn > total_ccn
     c1 = copy.deepcopy(inv)
     for item in c1["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["max_ccn"] = 9999
     assert any("max_ccn=9999 > total_ccn=" in e for e in validate_inventory_complexity(c1))
 
     # C2: file_nloc < max(methods.nloc)
     c2 = copy.deepcopy(inv)
     for item in c2["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["file_nloc"] = 0
             item["complexity"]["methods"][0]["nloc"] = 50
     assert any("file_nloc=0 < max(methods.nloc)=50" in e for e in validate_inventory_complexity(c2))
@@ -408,7 +408,7 @@ def test_self_inventory_rejects_complexity_c1_to_c4_bypasses(mini_repo: Path) ->
     # C3: 0-method .rs with non-zero CCN must fail; 0-method .py with top-level mccabe CCN must pass
     c3 = copy.deepcopy(inv)
     for item in c3["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["methods"] = []
             item["complexity"]["total_ccn"] = 999
             item["complexity"]["max_ccn"] = 999
@@ -427,7 +427,7 @@ def test_self_inventory_rejects_complexity_c1_to_c4_bypasses(mini_repo: Path) ->
     # C4: avg_ccn > max_ccn even when strict_method_sum=False
     c4 = copy.deepcopy(inv)
     for item in c4["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["total_ccn"] = 9999
             item["complexity"]["max_ccn"] = 2
             item["complexity"]["avg_ccn"] = 50.0
@@ -461,7 +461,7 @@ def test_self_inventory_closes_new1_to_new5_and_gap_d_gap_f_bypasses(mini_repo: 
     # NEW-4: non-empty methods with file_nloc=0 and method.nloc=0 must fail
     new4 = copy.deepcopy(inv)
     for item in new4["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["file_nloc"] = 0
             item["complexity"]["methods"][0]["nloc"] = 0
     errs_new4 = validate_inventory_complexity(new4)
@@ -475,7 +475,7 @@ def test_self_inventory_closes_new1_to_new5_and_gap_d_gap_f_bypasses(mini_repo: 
     # GAP-D: inflated prod_total_ccn / prod_max_ccn must fail
     gap_d = copy.deepcopy(inv)
     for item in gap_d["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["prod_total_ccn"] = 999999
             item["complexity"]["prod_max_ccn"] = 99
     errs_gap_d = validate_inventory_complexity(gap_d)
@@ -499,7 +499,7 @@ def test_self_inventory_closes_r2_gap2_prod_avg_ccn_and_duplicate_methods(mini_r
     # PROBE-C1a: prod_avg_ccn=0.0 on multi-method .rs file with true mean=2.0 must fail
     c1a = copy.deepcopy(inv)
     for item in c1a["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             m1 = copy.deepcopy(item["complexity"]["methods"][0])
             m1["name"] = "f1"
             m1["ccn"] = 1
@@ -522,7 +522,7 @@ def test_self_inventory_closes_r2_gap2_prod_avg_ccn_and_duplicate_methods(mini_r
     # PROBE-C1b: prod_avg_ccn=1.5 with prod_max_ccn omitted (single prod method ccn=3) must fail
     c1b = copy.deepcopy(inv)
     for item in c1b["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["methods"][0]["ccn"] = 3
             item["complexity"]["total_ccn"] = 3
             item["complexity"]["max_ccn"] = 3
@@ -535,7 +535,7 @@ def test_self_inventory_closes_r2_gap2_prod_avg_ccn_and_duplicate_methods(mini_r
     # PROBE-C1b (0 prod methods): prod_avg_ccn=1.5 with only #[test] methods and prod_max/total omitted must fail
     c1b_zero = copy.deepcopy(inv)
     for item in c1b_zero["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             item["complexity"]["methods"][0]["is_test"] = True
             item["complexity"]["prod_avg_ccn"] = 1.5
     errs_c1b_zero = validate_inventory_complexity(c1b_zero, strict_method_sum=False)
@@ -544,7 +544,7 @@ def test_self_inventory_closes_r2_gap2_prod_avg_ccn_and_duplicate_methods(mini_r
     # PROBE-C1d: duplicate (name, start_line, end_line) method entries must fail
     c1d = copy.deepcopy(inv)
     for item in c1d["files"]:
-        if item["rel_path"] == "rust/src/lib.rs":
+        if item["rel_path"] == "rust/lib.rs":
             dup = copy.deepcopy(item["complexity"]["methods"][0])
             item["complexity"]["methods"].append(dup)
             item["complexity"]["total_ccn"] = 4

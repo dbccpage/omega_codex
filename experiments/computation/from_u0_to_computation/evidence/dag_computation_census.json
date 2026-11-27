@@ -2,15 +2,15 @@
   "authority_effect": "None",
   "dag_summary": {
     "bucket_counts": {
-      "DERIVED": 2089,
+      "DERIVED": 2095,
       "IMAGINED": 10,
       "OWED": 2691
     },
     "edge_kind_counts": {
-      "derives": 1422,
-      "extends_to": 1969,
+      "derives": 1444,
+      "extends_to": 1971,
       "motivates_bridge": 2829,
-      "supplies_terms": 4965
+      "supplies_terms": 4972
     },
     "layer_counts": {
       "0_HOST_AND_ADMISSIONS": 6,
@@ -25,20 +25,20 @@
       "5_INTERNAL_METATHEORY": 801,
       "6_OWED_BRIDGES": 2852,
       "6_WDP_CANONICAL_CHAPTER": 188,
-      "6_WDP_CANONICAL_REPLAY_AND_BRIDGE": 163,
+      "6_WDP_CANONICAL_REPLAY_AND_BRIDGE": 169,
       "7_IMAGINED_COSMOS_EXTENSION": 10,
       "8_ONE_WAY_OF_SEEING_SEAM": 6,
       "9_COMPUTATION_AND_COMPLEXITY": 68,
       "9_INFORMATION_EVALUATOR_DEFECTS": 71
     },
-    "lean_inventory_modules": 961,
-    "lean_inventory_theorems": 23391,
+    "lean_inventory_modules": 967,
+    "lean_inventory_theorems": 23529,
     "schema_version": "1.0.0",
     "status_detail_counts": {
       "ARCHIVED_UNREPLAYED_PAPER": 19,
-      "DERIVED_CONDITIONALLY": 23,
+      "DERIVED_CONDITIONALLY": 24,
       "DISCHARGED_PROOF_OBLIGATION": 1279,
-      "LEAN4_AND_RUST_VERIFIED": 957,
+      "LEAN4_AND_RUST_VERIFIED": 962,
       "LEAN4_VERIFIED": 987,
       "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS": 4,
       "OPEN_PROOF_OBLIGATION": 1348,
@@ -50,8 +50,8 @@
       "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW": 7
     },
     "terms_catalog_count": 116,
-    "total_edges": 11185,
-    "total_nodes": 4790
+    "total_edges": 11216,
+    "total_nodes": 4796
   },
   "layer_9_computation_and_complexity": {
     "bucket_counts": {
@@ -2595,45 +2595,6 @@
         },
         {
           "axiom_counts": {
-            "Quot.sound": 3,
-            "propext": 9
-          },
-          "disallowed_axioms": [],
-          "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMClassCorrespondence.json",
-          "source": "lean4/Computation/TMClassCorrespondence.lean",
-          "theorems_checked": 9,
-          "toolchain": "leanprover/lean4:v4.33.0",
-          "verified": true,
-          "zero_axiom_theorems": 0
-        },
-        {
-          "axiom_counts": {
-            "Quot.sound": 4,
-            "propext": 5
-          },
-          "disallowed_axioms": [],
-          "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMProjection.json",
-          "source": "lean4/Computation/TMProjection.lean",
-          "theorems_checked": 5,
-          "toolchain": "leanprover/lean4:v4.33.0",
-          "verified": true,
-          "zero_axiom_theorems": 0
-        },
-        {
-          "axiom_counts": {
-            "Quot.sound": 7,
-            "propext": 7
-          },
-          "disallowed_axioms": [],
-          "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMSequencing.json",
-          "source": "lean4/Computation/TMSequencing.lean",
-          "theorems_checked": 7,
-          "toolchain": "leanprover/lean4:v4.33.0",
-          "verified": true,
-          "zero_axiom_theorems": 0
-        },
-        {
-          "axiom_counts": {
             "Quot.sound": 9,
             "propext": 9
           },
@@ -2667,6 +2628,45 @@
           "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TerminalTrack.json",
           "source": "lean4/Computation/TerminalTrack.lean",
           "theorems_checked": 4,
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "verified": true,
+          "zero_axiom_theorems": 0
+        },
+        {
+          "axiom_counts": {
+            "Quot.sound": 3,
+            "propext": 9
+          },
+          "disallowed_axioms": [],
+          "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMClassCorrespondence.json",
+          "source": "lean4/Computation/TMClassCorrespondence.lean",
+          "theorems_checked": 9,
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "verified": true,
+          "zero_axiom_theorems": 0
+        },
+        {
+          "axiom_counts": {
+            "Quot.sound": 4,
+            "propext": 5
+          },
+          "disallowed_axioms": [],
+          "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMProjection.json",
+          "source": "lean4/Computation/TMProjection.lean",
+          "theorems_checked": 5,
+          "toolchain": "leanprover/lean4:v4.33.0",
+          "verified": true,
+          "zero_axiom_theorems": 0
+        },
+        {
+          "axiom_counts": {
+            "Quot.sound": 7,
+            "propext": 7
+          },
+          "disallowed_axioms": [],
+          "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMSequencing.json",
+          "source": "lean4/Computation/TMSequencing.lean",
+          "theorems_checked": 7,
           "toolchain": "leanprover/lean4:v4.33.0",
           "verified": true,
           "zero_axiom_theorems": 0
@@ -3248,7 +3248,7 @@
           "lean_file": "lean4/WitnessedDifference/BoxSubdivision.lean",
           "lean_module": "WitnessedDifference.BoxSubdivision",
           "lean_theorems_count": 3,
-          "out_edges": 1,
+          "out_edges": 2,
           "receipt_json": "dag/derivations/08_spine/obligation_derivations/evidence/BoxSubdivision.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
@@ -4634,7 +4634,7 @@
           "lean_module": "WitnessedDifference.LeftTailMinimality",
           "lean_theorems_count": 35,
           "out_edges": 1,
-          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.json",
+          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
         {
@@ -4651,7 +4651,7 @@
           "lean_module": "WitnessedDifference.FormerTwonessBoundary",
           "lean_theorems_count": 29,
           "out_edges": 3,
-          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.json",
+          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_former_twoness_boundary_verification.replay-2026-11-24.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
         {
@@ -4668,7 +4668,7 @@
           "lean_module": "WitnessedDifference.ChoicePrinciplePrices",
           "lean_theorems_count": 32,
           "out_edges": 2,
-          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.json",
+          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_choice_principle_prices_verification.replay-2026-11-24.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
         {
@@ -4685,7 +4685,7 @@
           "lean_module": "WitnessedDifference.CodeUniverse",
           "lean_theorems_count": 27,
           "out_edges": 3,
-          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.json",
+          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_code_universe_verification.replay-2026-11-24.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
         {
@@ -4702,7 +4702,7 @@
           "lean_module": "WitnessedDifference.WCodeSuccession",
           "lean_theorems_count": 46,
           "out_edges": 3,
-          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.json",
+          "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_w_code_succession_verification.replay-2026-11-24.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
         {
@@ -4856,7 +4856,7 @@
           "lean_file": "lean4/WitnessedDifference/CechContextCohomology.lean",
           "lean_module": "WitnessedDifference.CechContextCohomology",
           "lean_theorems_count": 46,
-          "out_edges": 3,
+          "out_edges": 4,
           "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cech_context_cohomology_verification.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
@@ -4873,7 +4873,7 @@
           "lean_file": "lean4/WitnessedDifference/LocalGlobalObstructionSchema.lean",
           "lean_module": "WitnessedDifference.LocalGlobalObstructionSchema",
           "lean_theorems_count": 26,
-          "out_edges": 8,
+          "out_edges": 10,
           "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_local_global_obstruction_schema_verification.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
@@ -4962,7 +4962,7 @@
           "lean_file": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
           "lean_module": "WitnessedDifference.ClassicalZeroClassRetract",
           "lean_theorems_count": 14,
-          "out_edges": 0,
+          "out_edges": 1,
           "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_classical_zero_class_retract_verification.json",
           "status_detail": "LEAN4_AND_RUST_VERIFIED"
         },
@@ -4998,7 +4998,7 @@
           "lean_file": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "lean_module": "WitnessedDifference.NonabelianCurvatureShadow",
           "lean_theorems_count": 36,
-          "out_edges": 3,
+          "out_edges": 4,
           "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_nonabelian_curvature_shadow_verification.json",
           "status_detail": "DERIVED_CONDITIONALLY"
         },

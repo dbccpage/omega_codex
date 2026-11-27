@@ -9,7 +9,7 @@
 pub use omega_codex_kernels::{gcd_u128, ExactRat};
 pub use omega_codex_kernels::spine;
 
-#[path = "../../src/spine/information"]
+#[path = "../../spine/information"]
 mod information {
 pub mod probe_acquisition;
 pub mod binary_coding;
@@ -41,82 +41,82 @@ pub mod window_capacity;
 pub mod lggr_five_trace;
 }
 
-#[path = "../../src/spine/information/lggr_kernel_composition.rs"]
+#[path = "../../spine/information/lggr_kernel_composition.rs"]
 mod lggr_kernel_composition;
 
-#[path = "../../src/spine/information/lggr_evaluator_residual.rs"]
+#[path = "../../spine/information/lggr_evaluator_residual.rs"]
 mod lggr_evaluator_residual;
 
-#[path = "../../src/spine/information/lggr_full_residual.rs"]
+#[path = "../../spine/information/lggr_full_residual.rs"]
 mod lggr_full_residual;
 
-#[path = "../../src/spine/information/lggr_cancellation.rs"]
+#[path = "../../spine/information/lggr_cancellation.rs"]
 mod lggr_cancellation;
 
-#[path = "../../src/spine/information/lggr_metric_definitions.rs"]
+#[path = "../../spine/information/lggr_metric_definitions.rs"]
 mod lggr_metric_definitions;
 
-#[path = "../../src/spine/information/lggr_count_gap.rs"]
+#[path = "../../spine/information/lggr_count_gap.rs"]
 mod lggr_count_gap;
 
-#[path = "../../src/spine/information/lggr_local_dashboard.rs"]
+#[path = "../../spine/information/lggr_local_dashboard.rs"]
 mod lggr_local_dashboard;
 
-#[path = "../../src/spine/information/lggr_local_quotient.rs"]
+#[path = "../../spine/information/lggr_local_quotient.rs"]
 mod lggr_local_quotient;
 
-#[path = "../../src/spine/information/lggr_normal_forms.rs"]
+#[path = "../../spine/information/lggr_normal_forms.rs"]
 mod lggr_normal_forms;
 
-#[path = "../../src/spine/information/lggr_zero_gate.rs"]
+#[path = "../../spine/information/lggr_zero_gate.rs"]
 mod lggr_zero_gate;
 
-#[path = "../../src/spine/information/lggr_decomposition.rs"]
+#[path = "../../spine/information/lggr_decomposition.rs"]
 mod lggr_decomposition;
 
-#[path = "../../src/spine/information/lggr_signed_balance.rs"]
+#[path = "../../spine/information/lggr_signed_balance.rs"]
 mod lggr_signed_balance;
 
-#[path = "../../src/spine/information/lggr_two_rate_dashboard.rs"]
+#[path = "../../spine/information/lggr_two_rate_dashboard.rs"]
 mod lggr_two_rate_dashboard;
 
-#[path = "../../src/spine/information/lggr_defect_moments.rs"]
+#[path = "../../spine/information/lggr_defect_moments.rs"]
 mod lggr_defect_moments;
 
-#[path = "../../src/spine/information/lggr_ngd_exposure.rs"]
+#[path = "../../spine/information/lggr_ngd_exposure.rs"]
 mod lggr_ngd_exposure;
 
-#[path = "../../src/spine/information/lggr_diagnostic_quotient.rs"]
+#[path = "../../spine/information/lggr_diagnostic_quotient.rs"]
 mod lggr_diagnostic_quotient;
 
-#[path = "../../src/spine/information/lggr_packet_insufficiency.rs"]
+#[path = "../../spine/information/lggr_packet_insufficiency.rs"]
 mod lggr_packet_insufficiency;
 
-#[path = "../../src/spine/information/lggr_one_bit_reconstruction.rs"]
+#[path = "../../spine/information/lggr_one_bit_reconstruction.rs"]
 mod lggr_one_bit_reconstruction;
 
-#[path = "../../src/spine/information/lggr_defect_kind.rs"]
+#[path = "../../spine/information/lggr_defect_kind.rs"]
 mod lggr_defect_kind;
 
-#[path = "../../src/spine/information/lggr_bool_key.rs"]
+#[path = "../../spine/information/lggr_bool_key.rs"]
 mod lggr_bool_key;
 
-#[path = "../../src/spine/information/lggr_carrier_kernel.rs"]
+#[path = "../../spine/information/lggr_carrier_kernel.rs"]
 mod lggr_carrier_kernel;
 
-#[path = "../../src/spine/information/lggr_global_failure.rs"]
+#[path = "../../spine/information/lggr_global_failure.rs"]
 mod lggr_global_failure;
 
-#[path = "../../src/spine/information/ordered_field_calculus.rs"]
+#[path = "../../spine/information/ordered_field_calculus.rs"]
 mod ordered_field_calculus;
 
-#[path = "../../src/spine/information/cech_to_holonomy_bridge.rs"]
+#[path = "../../spine/information/cech_to_holonomy_bridge.rs"]
 mod cech_to_holonomy_bridge;
 
-#[path = "../../src/spine/information/dyadic_encounter_handover.rs"]
+#[path = "../../spine/information/dyadic_encounter_handover.rs"]
 mod dyadic_encounter_handover;
 
-#[path = "../../src/spine/information/regge_renormalization_gate.rs"]
+#[path = "../../spine/information/regge_renormalization_gate.rs"]
 mod regge_renormalization_gate;
 
 mod universal_retention;

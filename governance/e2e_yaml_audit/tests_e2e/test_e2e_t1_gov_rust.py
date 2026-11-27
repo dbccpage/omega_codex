@@ -148,7 +148,7 @@ def test_f6_existing_400_rust_records_preserved_and_non_empty(
     )
     assert find_stray_rust_record_files(repo_root) == []
     by_source = rust_records_loaded["by_source"]
-    sample_key = "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+    sample_key = "code/rust/auth_incompleteness/carrier_candidates.rs"
     assert sample_key in by_source
     rec_rel, doc = by_source[sample_key]
     assert validate_companion_document(

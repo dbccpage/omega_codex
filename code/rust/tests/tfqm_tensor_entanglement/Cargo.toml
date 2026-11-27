@@ -9,12 +9,12 @@ autotests = false
 [workspace]
 
 [dev-dependencies]
-linear_algebra = { path = "../../src/linear_algebra" }
+linear_algebra = { path = "../../linear_algebra" }
 num-traits = "0.2"
-omega_finite_probability = { package = "engine_finite_probability", path = "../../src/finite_probability" }
-omega_number_theory = { package = "engine_number_theory", path = "../../src/number_theory" }
+omega_finite_probability = { package = "engine_finite_probability", path = "../../finite_probability" }
+omega_number_theory = { package = "engine_number_theory", path = "../../number_theory" }
 omega_quantum_physics = { package = "tfqm_tensor_quantum_modules", path = "quantum_modules" }
-omega_solvers = { package = "engine_solvers", path = "../../src/solvers" }
+omega_solvers = { package = "engine_solvers", path = "../../solvers" }
 
 [[test]]
 name = "product_non_factorization"

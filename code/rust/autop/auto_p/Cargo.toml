@@ -1,0 +1,64 @@
+# --- yaml
+# title: auto_p_cargo
+# file_name: Cargo.toml
+# file_location: omega_engine/products/auto_p/Cargo.toml
+# status: Liquid
+# invariance_level: Tier 0
+# substrate: TOML
+# ---
+#
+# AutoP compiler crate (EPIC AP-0 build wiring).
+#
+# This tree was previously the Cargo-invisible `.compiler/` directory, extracted
+# from `omega_core/src/compiler/`. AP-0 renamed it to `compiler/`, added this
+# manifest, and made it a workspace member so it builds and its unit tests run.
+# It carries MINIMAL, clearly-labeled stubs for three deleted sibling subsystems
+# (`topos`, `omega_engine_os`, `omega_engine`) — see `lib.rs` and `stubs/`.
+
+[package]
+autotests = false
+name = "auto_p"
+version = "0.1.0"
+edition = "2021"
+description = "AutoP compiler — typed structural contract/proof language (.atp) lowering pipeline"
+authors = ["Anomalon Contributors"]
+license = "PolyForm-Noncommercial-1.0.0"
+publish = false
+
+[lib]
+name = "auto_p"
+path = "lib.rs"
+
+[[bin]]
+name = "autop-check"
+path = "bin/autop_check.rs"
+
+[[bin]]
+name = "autop-sql-nf"
+path = "bin/autop_sql_nf.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+blake3 = { workspace = true, features = ["serde"] }
+logos = "0.14"
+omega_category_theory = { package = "engine_category_theory", path = "../../category_theory" }
+
+[dev-dependencies]
+
+[[bench]]
+name = "ptir_emission_benchmark"
+harness = false
+path = "benches/ptir_emission_benchmark.rs"
+
+[[test]]
+name = "council_projection_bcnf"
+path = "tests/council_projection_bcnf.rs"
+
+[[test]]
+name = "sql_normal_form_profile"
+path = "tests/sql_normal_form_profile.rs"
+
+[[test]]
+name = "test_multi_module_ptir_benchmarks"
+path = "tests/test_multi_module_ptir_benchmarks.rs"
