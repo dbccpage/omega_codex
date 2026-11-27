@@ -52,7 +52,11 @@ def test_gauge_higgs_susy_solver_adapter():
     adapter = GaugeHiggsSUSYSolverAdapter()
     assert isinstance(adapter, GaugeHiggsSUSYSolverAdapter)
 
-    s_in = SolverInput(problem_id="prob_gauge_001", category="simplicial_derivation", data={"vev_gev": 246.0})
+    s_in = SolverInput(
+        problem_id="prob_gauge_001",
+        category="simplicial_derivation",
+        data={"vev_gev": 246.0},
+    )
     output = adapter.solve(s_in)
 
     assert output.status == "HISTORICAL_ANSATZ_DEMO"

@@ -1,29 +1,23 @@
 """Dual-certified L1 quotient solver for degree-2 cochains in 4D Regge calculus.
 
+Thin typed facade over the shared `_dual_witness_core` LP/KKT engine.
 AuthorityEffect: None.
 """
 
 from __future__ import annotations
 
-import math
 from dataclasses import dataclass
 from typing import Any
 
 import numpy as np
 from numpy.typing import NDArray
-from scipy.optimize import linprog
 
-from gr_l1.domain.cochain.l1_seminorm import canonical_float_array_hash_key
-
-
-def _freeze_f64(arr: NDArray[np.float64]) -> NDArray[np.float64]:
-    frozen = np.array(arr, dtype=np.float64, copy=True)
-    frozen.setflags(write=False)
-    return frozen
-
-
-def _arr_key(arr: NDArray[np.float64]) -> tuple[object, ...] | None:
-    return canonical_float_array_hash_key(arr)
+from gr_l1.application.solvers._dual_witness_core import (
+    arr_key,
+    freeze_f64,
+    solve_certified_l1_core,
+    verify_primal_dual_witness_core,
+)
 
 
 @dataclass(frozen=True)
@@ -43,9 +37,9 @@ class Degree2L1QuotientResult:
     authority_effect: str = "None"
 
     def __post_init__(self) -> None:
-        object.__setattr__(self, "primal_beta", _freeze_f64(self.primal_beta))
-        object.__setattr__(self, "primal_residual", _freeze_f64(self.primal_residual))
-        object.__setattr__(self, "dual_witness", _freeze_f64(self.dual_witness))
+        object.__setattr__(self, "primal_beta", freeze_f64(self.primal_beta))
+        object.__setattr__(self, "primal_residual", freeze_f64(self.primal_residual))
+        object.__setattr__(self, "dual_witness", freeze_f64(self.dual_witness))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, Degree2L1QuotientResult):
@@ -72,9 +66,9 @@ class Degree2L1QuotientResult:
                 self.duality_gap,
                 self.is_closed,
                 self.is_certified,
-                _arr_key(self.primal_beta),
-                _arr_key(self.primal_residual),
-                _arr_key(self.dual_witness),
+                arr_key(self.primal_beta),
+                arr_key(self.primal_residual),
+                arr_key(self.dual_witness),
                 self.dual_divergence_norm,
                 self.solver_status,
                 self.authority_effect,
@@ -105,123 +99,60 @@ class Degree2DualCertifiedL1Solver:
     def __init__(self, tol: float = 1e-10) -> None:
         self.tol = tol
 
-    def solve(self, omega: np.ndarray, d1: np.ndarray) -> Degree2L1QuotientResult:
-        n2, n1 = d1.shape
-        omega_vec = np.asarray(omega, dtype=float).flatten()
-        if len(omega_vec) != n2:
-            raise ValueError(f"Length of omega ({len(omega_vec)}) must match rows of d1 ({n2})")
-
-        if np.all(omega_vec == 0.0):
-            return Degree2L1QuotientResult(
-                primal_obj=0.0,
-                dual_obj=0.0,
-                duality_gap=0.0,
-                is_closed=True,
-                is_certified=True,
-                primal_beta=np.zeros(n1, dtype=float),
-                primal_residual=np.zeros(n2, dtype=float),
-                dual_witness=np.zeros(n2, dtype=float),
-                dual_divergence_norm=0.0,
-                solver_status="OPTIMAL_ZERO",
-            )
-
-        solver_opts = {
-            "primal_feasibility_tolerance": max(1e-10, float(self.tol)),
-            "dual_feasibility_tolerance": max(1e-10, float(self.tol)),
-        }
-        c_primal = np.zeros(n1 + n2, dtype=float)
-        c_primal[n1:] = 1.0
-        a_ub = np.vstack([np.hstack([-d1, -np.eye(n2)]), np.hstack([d1, -np.eye(n2)])])
-        b_ub = np.concatenate([-omega_vec, omega_vec])
-        bounds = [(None, None)] * n1 + [(0.0, None)] * n2
-
-        res_primal = linprog(
-            c_primal, A_ub=a_ub, b_ub=b_ub, bounds=bounds, method="highs", options=solver_opts
+    def solve(
+        self,
+        omega: NDArray[np.float64],
+        d1: NDArray[np.float64],
+        weights: NDArray[np.float64] | None = None,
+    ) -> Degree2L1QuotientResult:
+        payload = solve_certified_l1_core(
+            omega=omega,
+            d_mat=d1,
+            tol=self.tol,
+            weights=weights,
+            solver_label="degree-2 L1",
         )
-        if not res_primal.success:
-            raise RuntimeError(f"Primal degree-2 L1 solver failed: {res_primal.message}")
-
-        beta_opt = res_primal.x[:n1]
-        residual = omega_vec - d1 @ beta_opt
-        primal_obj = float(np.sum(np.abs(residual)))
-
-        res_dual = linprog(
-            -omega_vec,
-            A_eq=d1.T,
-            b_eq=np.zeros(n1),
-            bounds=[(-1.0, 1.0)] * n2,
-            method="highs",
-            options=solver_opts,
-        )
-        if not res_dual.success:
-            raise RuntimeError(f"Dual degree-2 L1 solver failed: {res_dual.message}")
-
-        w_opt = res_dual.x
-        dual_obj = float(np.dot(w_opt, omega_vec))
-        div_w = d1.T @ w_opt
-        dual_div_norm = float(np.linalg.norm(div_w, ord=np.inf))
-        duality_gap = abs(primal_obj - dual_obj)
-        is_closed = bool(primal_obj <= self.tol)
-
-        is_certified = bool(
-            res_primal.success
-            and res_dual.success
-            and verify_degree2_primal_dual_witness(omega_vec, d1, beta_opt, w_opt, tol=self.tol)
-        )
-
         return Degree2L1QuotientResult(
-            primal_obj=primal_obj,
-            dual_obj=dual_obj,
-            duality_gap=duality_gap,
-            is_closed=is_closed,
-            is_certified=is_certified,
-            primal_beta=beta_opt,
-            primal_residual=residual,
-            dual_witness=w_opt,
-            dual_divergence_norm=dual_div_norm,
-            solver_status="OPTIMAL" if is_certified else "UNCERTIFIED",
+            primal_obj=payload.primal_obj,
+            dual_obj=payload.dual_obj,
+            duality_gap=payload.duality_gap,
+            is_closed=payload.is_closed,
+            is_certified=payload.is_certified,
+            primal_beta=payload.primal_vars,
+            primal_residual=payload.primal_residual,
+            dual_witness=payload.dual_witness,
+            dual_divergence_norm=payload.dual_divergence_norm,
+            solver_status=payload.solver_status,
         )
 
 
 def verify_degree2_primal_dual_witness(
-    omega: np.ndarray,
-    d1: np.ndarray,
-    beta: np.ndarray,
-    w: np.ndarray,
+    omega: NDArray[np.float64],
+    d1: NDArray[np.float64],
+    beta: NDArray[np.float64],
+    w: NDArray[np.float64],
     tol: float = 1e-10,
+    weights: NDArray[np.float64] | None = None,
 ) -> bool:
     """Verify degree-2 primal/dual KKT feasibility and duality gap strictly against tol."""
-    if not math.isfinite(tol) or tol <= 0.0:
-        return False
-    omega_vec = np.asarray(omega, dtype=float).flatten()
-    beta_vec = np.asarray(beta, dtype=float).flatten()
-    w_vec = np.asarray(w, dtype=float).flatten()
-    d1_mat = np.asarray(d1, dtype=float)
-    if d1_mat.ndim != 2 or omega_vec.shape[0] != d1_mat.shape[0]:
-        return False
-    if beta_vec.shape[0] != d1_mat.shape[1] or w_vec.shape[0] != d1_mat.shape[0]:
-        return False
-    residual = omega_vec - d1_mat @ beta_vec
-    primal_obj = float(np.sum(np.abs(residual)))
-    dual_obj = float(np.dot(w_vec, omega_vec))
-    dual_div_norm = (
-        float(np.linalg.norm(d1_mat.T @ w_vec, ord=np.inf)) if d1_mat.shape[1] > 0 else 0.0
-    )
-    return bool(
-        dual_div_norm <= tol
-        and bool(np.all(np.abs(w_vec) <= 1.0 + tol))
-        and dual_obj <= primal_obj + tol
-        and abs(primal_obj - dual_obj) <= tol
+    return verify_primal_dual_witness_core(
+        omega=omega,
+        d_mat=d1,
+        primal_vars=beta,
+        w=w,
+        tol=tol,
+        weights=weights,
     )
 
 
 def compute_degree2_l1_quotient_with_dual_witness(
-    omega: np.ndarray,
-    d1: np.ndarray,
+    omega: NDArray[np.float64],
+    d1: NDArray[np.float64],
     tol: float = 1e-10,
+    weights: NDArray[np.float64] | None = None,
 ) -> Degree2L1QuotientResult:
     """Compute certified degree-2 L1 quotient distance and dual witness."""
-    return Degree2DualCertifiedL1Solver(tol=tol).solve(omega, d1)
+    return Degree2DualCertifiedL1Solver(tol=tol).solve(omega, d1, weights=weights)
 
 
 Degree2DualWitnessSolver = Degree2DualCertifiedL1Solver

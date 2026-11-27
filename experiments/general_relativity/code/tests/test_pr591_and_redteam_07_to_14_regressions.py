@@ -26,7 +26,13 @@ from gr_l1.application.ddc.router import DdcCascadeRouter
 from gr_l1.application.pipelines.higgs_certificate import generate_certificate
 from gr_l1.application.regge.l1_regge import compute_3d_regge_action_minimization
 from gr_l1.application.regge.wdw_constraint import solve_joint_wdw_constraints
-from gr_l1.application.solvers.network_lp import _solve_l1_lp, vector_residual_after_gauge_fix
+from gr_l1.application.solvers.network_lp import (
+    _solve_l1_lp,
+    multi_cycle_l1_joint,
+    residual_after_gauge_fix,
+    residual_c2_after_gauge_fix,
+    vector_residual_after_gauge_fix,
+)
 from gr_l1.application.solvers.phi_l1_lp import solve_phi
 from gr_l1.domain.cochain.dual_certificate import DivergenceFreeDual, PhiCertificate
 from gr_l1.domain.cochain.l1_seminorm import EdgeCochain
@@ -53,6 +59,7 @@ from gr_l1.domain.solvers.finite_obstruction import (
     try_analyze_finite_cochain,
 )
 from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
+    default_regge_4d_receipt_path,
     load_and_verify_regge_4d_receipt,
     verify_orthogonal_pentatope_parity,
 )
@@ -131,17 +138,7 @@ def test_pr591_review3_and_omc07_receipt_invariants_zero_div_and_fraction_parity
     assert type(parity.value) is Fraction
     assert parity.value == Fraction(1, 576)
 
-    base = json.loads(
-        (
-            Path(__file__).resolve().parents[4]
-            / "code"
-            / "rust"
-            / "src"
-            / "omega_general_relativity"
-            / "fixtures"
-            / "regge_4d_receipt.json"
-        ).read_text(encoding="utf-8")
-    )
+    base = json.loads(default_regge_4d_receipt_path().read_text(encoding="utf-8"))
 
     mutations = [
         ("s4_closure.json", lambda d: d["closed_s4"].__setitem__("closure", False)),
@@ -252,6 +249,20 @@ def test_omc_09_network_lp_empty_and_decoherence_unitary_invariance() -> None:
     assert eval_zero.is_ok() and eval_one.is_ok()
     assert eval_one.value.norm_sq() > Fraction(0, 1)
     assert eval_one.value == eval_zero.value
+
+    # With non-scalar local states (|0><0|), bilinear contraction distinguishes |0><0| vs |1><1|
+    proj0 = DensityMatrix.pure_state((1, 0))
+    qp_proj = QuantumPresheaf(cs).assign_state(e0, proj0).assign_state(e1, proj0)
+    proj_zero = DecoherenceFunctional(qp_proj, DensityMatrix.pure_state((1, 0))).evaluate(
+        (e0, e1), (e0, e1)
+    )
+    proj_one = DecoherenceFunctional(qp_proj, DensityMatrix.pure_state((0, 1))).evaluate(
+        (e0, e1), (e0, e1)
+    )
+    assert proj_zero.is_ok() and proj_one.is_ok()
+    assert proj_zero.value != proj_one.value
+    assert proj_zero.value == GaussianRational.one()
+    assert proj_one.value == GaussianRational.zero()
 
     eye2 = BasicMatrix.identity(2, GaussianRational.zero(), GaussianRational.one()).value
     op_res = df_one.evaluate_operators(eye2, eye2)
@@ -415,17 +426,7 @@ def test_pr591_round3_finding3_receipt_loader_enforces_orthogonal_pentatope_pari
     tmp_path: Path,
 ) -> None:
     """PR #591 R3 #3: Loader enforces orthogonal-pentatope parity before claiming parity scope."""
-    base = json.loads(
-        (
-            Path(__file__).resolve().parents[4]
-            / "code"
-            / "rust"
-            / "src"
-            / "omega_general_relativity"
-            / "fixtures"
-            / "regge_4d_receipt.json"
-        ).read_text(encoding="utf-8")
-    )
+    base = json.loads(default_regge_4d_receipt_path().read_text(encoding="utf-8"))
     base["orthogonal_pentatope"]["signed_volume"] = "1/12"
     base["orthogonal_pentatope"]["volume_squared"] = "1/144"
     bad_parity_path = tmp_path / "wrong_pentatope_parity.json"
@@ -571,7 +572,95 @@ def test_finite_indefinite_extreme_density_state_and_operator_overflow_refusals(
     assert exact_op_ok.value == GaussianRational(Fraction(2 * 10**616, 1), Fraction(0, 1))
 
 
-def test_default_notebook_path_is_shipped():
+def test_presheaf_negative_tolerance_and_network_lp_unknown_method_refusals() -> None:
+    """Reject negative tolerance in QuantumPresheaf and unknown method strings in network_lp."""
+    e0, e1 = CausalEvent(0), CausalEvent(1)
+    cs = CausalSet.from_relations((e0, e1), ((0, 1),))
+    qp = (
+        QuantumPresheaf(cs, event_indexed_qubits=True)
+        .assign_state(e0, DensityMatrix.maximally_mixed(2))
+        .assign_state(e1, DensityMatrix.maximally_mixed(4))
+    )
+    ok_overlap = qp.try_overlap_compatibility()
+    assert ok_overlap.is_ok() and ok_overlap.value.is_compatible is True
+    assert qp.is_consistent() == (True, [])
+
+    neg_overlap = qp.try_overlap_compatibility(tolerance=-1)
+    assert neg_overlap.is_err() and neg_overlap.is_refusal()
+    assert neg_overlap.error.code == "INVALID_TOLERANCE"
+
+    with pytest.raises(ValueError, match="INVALID_TOLERANCE"):
+        qp.is_consistent(tolerance=Fraction(-1, 2))
+
+    net = Network(nodes=[0, 1, 2], edges=[(0, 1), (1, 2), (0, 2)], faces=())
+    with pytest.raises(ValueError, match="Unknown gauge-fix method"):
+        residual_after_gauge_fix(net, {(0, 1): 1.0, (1, 2): 1.0, (0, 2): 0.0}, method="bogus")
+    with pytest.raises(ValueError, match="Unknown vector gauge-fix method"):
+        vector_residual_after_gauge_fix(
+            net,
+            {(0, 1): np.array([1.0, 0.0])},
+            method="bogus",
+        )
+    empty_net = Network(nodes=[0], edges=[], faces=())
+    with pytest.raises(ValueError, match="Unknown gauge-fix method"):
+        residual_after_gauge_fix(empty_net, {}, method="L1")
+    with pytest.raises(ValueError, match="Unknown vector gauge-fix method"):
+        vector_residual_after_gauge_fix(empty_net, {}, method="l2")
+
+
+def test_network_lp_residual_after_gauge_fix_rejects_nonfinite_and_bool() -> None:
+    """residual_after_gauge_fix must reject NaN, Inf, and bool edge values across l1 and l2."""
+    net = Network(nodes=[0, 1, 2], edges=[(0, 1), (1, 2), (0, 2)], faces=())
+    empty_net = Network(nodes=[0], edges=[], faces=())
+    for bad_val in (float("nan"), float("inf"), -float("inf"), True, False, np.bool_(True)):
+        for method in ("l1", "l2"):
+            with pytest.raises(ValueError, match="finite"):
+                residual_after_gauge_fix(net, {(0, 1): bad_val}, method=method)
+            with pytest.raises(ValueError, match="finite"):
+                residual_after_gauge_fix(empty_net, {(0, 1): bad_val}, method=method)
+
+
+def test_network_lp_sibling_solvers_reject_nonfinite_bool_and_handle_zero_dim() -> None:
+    """Sibling network_lp entrypoints enforce finite/non-bool contracts and k_dim == 0."""
+    net_tri = Network(nodes=[0, 1, 2], edges=[(0, 1), (1, 2), (0, 2)], faces=[(0, 1, 2)])
+    net_nofaces = Network(nodes=[0, 1, 2], edges=[(0, 1), (1, 2), (0, 2)], faces=())
+    net_empty = Network(nodes=[0], edges=[], faces=())
+
+    for bad_val in (float("nan"), float("inf"), -float("inf"), True, False, np.bool_(True)):
+        for target_net in (net_tri, net_nofaces, net_empty):
+            with pytest.raises(ValueError, match="finite"):
+                multi_cycle_l1_joint(target_net, {(0, 1): bad_val})
+        for target_net in (net_tri, net_nofaces):
+            with pytest.raises(ValueError, match="finite"):
+                residual_c2_after_gauge_fix(target_net, {(0, 1, 2): bad_val})
+
+    bad_vecs = (
+        np.array([True, False]),
+        np.array([True, 1.0], dtype=object),
+        np.array([np.bool_(False), 1.0], dtype=object),
+        np.array([float("nan"), 0.0]),
+        np.array([float("inf"), 0.0]),
+        np.array([-float("inf"), 0.0]),
+    )
+    for bad_vec in bad_vecs:
+        for method in ("so_k_l2", "so_k_l1"):
+            for target_net in (net_tri, net_nofaces, net_empty):
+                with pytest.raises(ValueError, match="finite"):
+                    vector_residual_after_gauge_fix(
+                        target_net, {(0, 1): bad_vec}, method=method
+                    )
+
+    for method in ("so_k_l2", "so_k_l1"):
+        zero_res = vector_residual_after_gauge_fix(
+            net_nofaces, {(0, 1): np.zeros(0, dtype=float)}, method=method
+        )
+        assert zero_res["residual_size"] == 0.0
+        assert zero_res["is_pure_gauge"] is True
+        assert all(arr.shape == (0,) for arr in zero_res["residual"].values())
+        assert all(arr.shape == (0,) for arr in zero_res["potentials"].values())
+
+
+def test_default_notebook_path_is_shipped() -> None:
+    """PR #593: Default reviewer notebook path resolves to a shipped file."""
     path = run_notebook.default_notebook_path()
     assert path.is_file()
-

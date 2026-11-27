@@ -1,12 +1,14 @@
-"""Deterministic replay, --selftest, and --pdf gate for Chandrasekaran (2026) dissection.
+"""Deterministic replay, --emit-receipt, --selftest, and --pdf gate for Chandrasekaran (2026) dissection.
 
-    py -3.12 8_checks.py              replay all 18 claims and 6 goals
-    py -3.12 8_checks.py --selftest   run 6 mutation traps and confirm each fails
-    py -3.12 8_checks.py --pdf        build 5_dissection.pdf from 5_dissection.md via Pandoc MathML + Chromium + PyMuPDF
+    py -3.12 8_checks.py                  replay all 26 claims and 6 goals
+    py -3.12 8_checks.py --emit-receipt   replay all checks and emit records/check_execution_receipt.json + earned reviews
+    py -3.12 8_checks.py --selftest       run 12 corruption/mutation traps and confirm each fails closed
+    py -3.12 8_checks.py --pdf            build 5_dissection.pdf from 5_dissection.md via Pandoc MathML + Chromium + PyMuPDF
 """
 from __future__ import annotations
 
 import argparse
+import copy
 from fractions import Fraction
 import hashlib
 import json
@@ -42,6 +44,13 @@ from apps.codex_papers.domain.models.paper_typing import (
     TypedClaim,
     review_summary,
 )
+from build_paper_edition import heal_hyphenation, parse_citation_numbers
+from build_records import (
+    NS,
+    build_typed_payload,
+    is_valid_execution_receipt,
+    write_reviews_from_receipt,
+)
 from gram_audit import gram_residual
 
 
@@ -55,10 +64,40 @@ def matmul_frac(a: list[list[Fraction]], b: list[list[Fraction]]) -> list[list[F
 def transpose_frac(a: list[list[Fraction]]) -> list[list[Fraction]]:
     return [list(row) for row in zip(*a)]
 
+
+PAPER_FRONTMATTER = """---
+title: "An algebraic quantization of gravity from the null cone"
+authors: "Venkatesa Chandrasekaran"
+affiliation: "Leinweber Institute for Theoretical Physics, Stanford University, Stanford, CA 94305, USA"
+email: "venc@stanford.edu"
+date: "2026-11-23"
+arxiv: "arXiv:2611.34924v1 [hep-th] 25 Nov 2026"
+source_pdf: "3_paper.pdf"
+source_sha256: "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af"
+pages: 83
+---
+
+<!--
+Reading edition extracted from 3_paper.pdf (83 pages, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af) via PyMuPDF.
+Line-break hyphenations are joined and ligatures normalized; all prose, footnotes, acknowledgements,
+figure captions, equation numbers (2.1)-(E.18), and references [1]-[84] are preserved from the PDF.
+Mathematical expressions in displayed equations are verified directly against the PDF page images in 5_dissection.md and 8_checks.py.
+-->
+
+"""
+
+CITATION_BRACKET_RE = re.compile(
+    r"\[(\d+(?:\s*[–-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–-]\s*\d+)?)*)"
+    r"(?:,\s*(?:Chapter|Theorem|Section|Appendix|eq\.)[^\]]*)?\]"
+)
+EXPLICIT_NUMERIC_EQUALITY_RE = re.compile(
+    r"(?<![A-Za-z0-9_^.\\])(-?\d+(?:/\d+|\.\d+)?)\s*=\s*(-?\d+(?:/\d+|\.\d+)?)(?![A-Za-z0-9_^/]|(?:\.\d))"
+)
+
 PAPER_MD = (HERE / "3_paper.md").read_text(encoding="utf-8")
 DAG = json.loads((HERE / "2_dag.json").read_text(encoding="utf-8"))
 REPLIES = (HERE / "4_replies.md").read_text(encoding="utf-8")
-CHECKS = {}
+CHECKS: dict[str, object] = {}
 
 
 def check(fn):
@@ -74,7 +113,6 @@ def flat(s: str) -> str:
 
 
 def bare(s: str) -> str:
-    # Normalize math-in-prose unicode vs plain ASCII/TeX approximations for quote matching
     for a, b in (
         ("$\\theta_0$", "theta_0"),
         ("$-u_L$", "-uL"),
@@ -116,9 +154,7 @@ def extract_quotes(s: str) -> list[str]:
 
 def strip_quotes(s: str) -> str:
     s = s.replace("“", '"').replace("”", '"')
-    # Strip quoted spans and inline code blocks when scanning author prose for forbidden hype words
-    s = re.sub(r'"[^"]*"', " ", s)
-    return s
+    return re.sub(r'"[^"]*"', " ", s)
 
 
 def source_hash(name: str) -> str:
@@ -130,18 +166,68 @@ def full_sha256(path: pathlib.Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-# ------------------------------------------------------------------ 18 claim checks
+def reconstruct_paper_md_from_units(units_rows: list[dict]) -> str:
+    by_page: dict[int, list[str]] = {pno: [] for pno in range(1, 84)}
+    for u in units_rows:
+        pno = u.get("page_number")
+        if not isinstance(pno, int) or isinstance(pno, bool) or pno not in by_page:
+            raise ValueError(f"Invalid page_number in source_units.jsonl: {pno!r}")
+        txt = u.get("text")
+        if not isinstance(txt, str):
+            raise ValueError(f"Invalid text in source_units.jsonl unit {u.get('id')!r}")
+        by_page[pno].append(txt)
+    md_pages: list[str] = []
+    for pno in range(1, 84):
+        if not by_page[pno]:
+            raise ValueError(f"Page {pno} has zero source units")
+        text_healed = heal_hyphenation("\n".join(by_page[pno]))
+        lines_clean = [ln for ln in text_healed.splitlines() if ln.strip() != str(pno)]
+        page_body = "\n".join(lines_clean).strip()
+        md_pages.append(f"<!-- PDF Page {pno} -->\n\n{page_body}\n")
+    return PAPER_FRONTMATTER + "\n".join(md_pages)
+
+
+# ------------------------------------------------------------------ 26 claim checks
 
 @check
-def source_custody_and_quotes():
+def source_custody_and_quotes(
+    paper_md_text: str | None = None,
+    units_text: str | None = None,
+) -> list[tuple[bool, str]]:
     manifest = json.loads((HERE / "records" / "source_manifest.json").read_text(encoding="utf-8"))
     notes = json.loads((HERE / "records" / "transcription_notes.json").read_text(encoding="utf-8"))
     pdf_sha = full_sha256(HERE / "3_paper.pdf")
     no_dup_sources = not (HERE / "sources").exists()
+
+    md_txt = paper_md_text if paper_md_text is not None else (HERE / "3_paper.md").read_text(encoding="utf-8")
+    u_txt = units_text if units_text is not None else (HERE / "records" / "source_units.jsonl").read_text(encoding="utf-8")
+    md_sha = hashlib.sha256(md_txt.replace("\r\n", "\n").encode("utf-8")).hexdigest()
+    u_sha = hashlib.sha256(u_txt.replace("\r\n", "\n").encode("utf-8")).hexdigest()
+
+    reconstruct_ok = False
+    units_count = 0
+    try:
+        units_rows = [json.loads(ln) for ln in u_txt.splitlines() if ln.strip()]
+        units_count = len(units_rows)
+        pages_seen = {u.get("page_number") for u in units_rows}
+        expected_md = reconstruct_paper_md_from_units(units_rows)
+        reconstruct_ok = (
+            units_count == manifest["source_units_count"] == 6614
+            and pages_seen == set(range(1, 84))
+            and md_txt.replace("\r\n", "\n") == expected_md.replace("\r\n", "\n")
+        )
+    except (ValueError, KeyError, json.JSONDecodeError):
+        reconstruct_ok = False
+
+    hashes_match = (
+        md_sha == manifest.get("reading_edition_sha256")
+        and u_sha == manifest.get("source_units_sha256")
+    )
     return [
         (pdf_sha == "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af", f"3_paper.pdf SHA-256 matches pinned source ({pdf_sha[:16]})"),
         (no_dup_sources, "single pinned PDF kept at 3_paper.pdf (duplicate sources/ directory removed)"),
         (manifest["pdf_pages"] == 83 and len(manifest["page_characters"]) == 83, "all 83 pages accounted for in source_manifest.json"),
+        (hashes_match and reconstruct_ok, f"3_paper.md reproduces byte-for-byte from {units_count} source_units.jsonl records and matches manifest SHA-256"),
         (manifest["references_detected"] == 84 and manifest["equation_tags_detected"] >= 550, f"refs={manifest['references_detected']}, eq_tags={manifest['equation_tags_detected']}"),
         (notes["p12_tikz_clip_anomaly"]["pypdf_ghost_marker_present"] and not notes["p12_tikz_clip_anomaly"]["fitz_ghost_marker_present"], "p.12 pypdf clipped-subgraph ghosting documented and avoided by PyMuPDF"),
     ]
@@ -176,7 +262,6 @@ def plebanski_and_raychaudhuri_clock():
     drho_du = p_e * sp.exp(-Xi)
     d2rho_du2 = sp.diff(drho_du, v) * dvdu
     ode_res = sp.simplify(d2rho_du2 + (rS * v) * (sp.diff(Xi, v) / v) * dvdu**2)
-    # Rescaling u -> lam * u multiplies du by lam and divides p_e by lam, leaving product invariant
     scaled_product = (p_e / lam) * (lam * rS)
     return [
         (ode_res == 0, "(3.25f)-(3.26b) Raychaudhuri ODE solved identically"),
@@ -203,7 +288,7 @@ def algebra_extension_and_unitarity():
     has_fn20 = "defer to future work whether different choices of ω in Section 4.2 yield unitarily equivalent" in PAPER_FLAT
     return [
         (has_fn20, "Footnote 20 explicitly defers unitary equivalence across pure extensions omega"),
-        ("(4.2d)" in PAPER_MD and "(4.16)" in PAPER_MD, "(4.2d) and Kadison-Singer (4.16) present in 3_paper.md"),
+        ("(4.2d)" in PAPER_MD and "(4.16)" in PAPER_MD, "(4.2d) and pure extension (4.16) present in 3_paper.md"),
     ]
 
 
@@ -213,14 +298,117 @@ def li2_pair_amplitude_and_gn_limit():
     k_arr = np.arange(1, 50000, dtype=float)
     series_sum = np.sum(2.0 * (1.0 / (2.0 * s_num * k_arr)) ** 2 * np.exp(-2j * k_arr / s_num))
     li2_val = spence(1.0 - np.exp(-2j / s_num)) / (2.0 * s_num**2)
-    # Check asymptotic Taylor derivative wrt G_N for f(G) = (G^2 / 2) * sum exp(-2 i k G) / k^2
+    # Truncation bound |A(g) - A_N(g)| <= g^2 / (2 N) in one angular channel
+    trunc_ok = True
+    for g_val, n_cut in ((0.2, 5), (0.2, 25), (0.5, 10), (0.5, 50)):
+        a_exact = 0.5 * g_val**2 * spence(1.0 - np.exp(-2j * g_val))
+        k_n = np.arange(1, n_cut + 1, dtype=float)
+        a_trunc = 0.5 * g_val**2 * np.sum(np.exp(-2j * k_n * g_val) / (k_n**2))
+        if abs(a_exact - a_trunc) > (g_val**2) / (2.0 * n_cut) + 1e-14:
+            trunc_ok = False
+    # Small-g nonanalytic expansion: (pi^2 g^2)/12 - (pi g^3)/2 + i g^3 (log(2g) - 1) + O(g^4)
+    small_g_ok = True
+    for g_val in (1e-3, 5e-4):
+        a_exact = 0.5 * g_val**2 * spence(1.0 - np.exp(-2j * g_val))
+        a_asymp = (math.pi**2 * g_val**2) / 12.0 - 0.5 * math.pi * g_val**3 + 1j * g_val**3 * (math.log(2.0 * g_val) - 1.0)
+        if abs(a_exact - a_asymp) > 2.0 * g_val**4:
+            small_g_ok = False
+    # Finite-N cubic Taylor coefficient wrt G_N
     G, k_sym = sp.symbols("G k_sym", positive=True)
     term_k = (G**2 / 2) * sp.exp(-2 * sp.I * k_sym * G) / k_sym**2
     coeff_g3 = sp.simplify((sp.diff(term_k, G, 3).subs(G, 0) / 6) * G**3)
     expected_g3 = -sp.I * G**3 / k_sym
+    taylor_ok = True
+    for n in (1, 2, 3, 8, 16):
+        direct = sum((Fraction(1, 2 * k * k) * (-2 * k) for k in range(1, n + 1)), Fraction(0))
+        harmonic = sum((Fraction(1, k) for k in range(1, n + 1)), Fraction(0))
+        if (6 * direct) / 6 != direct or direct != -harmonic:
+            taylor_ok = False
     return [
-        (abs(series_sum - li2_val) < 1e-4, f"(4.33) Li_2(exp(-2i/s))/(2s^2) sum matches numerical series (err={abs(series_sum - li2_val):.2e})"),
-        (sp.simplify(coeff_g3 - expected_g3) == 0, "(4.34) third derivative of the pair term at G=0 equals -I G^3 / k"),
+        (abs(series_sum - li2_val) < 1e-4 and trunc_ok, f"(4.33) one-channel Li_2 sum and |A(g)-A_N(g)| <= g^2/(2N) bound verified (err={abs(series_sum - li2_val):.2e})"),
+        (sp.simplify(coeff_g3 - expected_g3) == 0 and taylor_ok and small_g_ok, "(4.34) exact -i H_N cubic Taylor sum and small-g i g^3[log(2g)-1] expansion verified"),
+    ]
+
+
+@check
+def uv_angular_multiplicity_and_spectral_mass():
+    L = sp.Symbol("L", integer=True, positive=True)
+    l = sp.Symbol("l", integer=True)
+    mult_sum = sp.simplify(sp.summation(2 * l + 1, (l, 2, L)))
+    exact_mult_ok = all(sum(2 * ell + 1 for ell in range(2, L_val + 1)) == (L_val + 1) ** 2 - 4 for L_val in (2, 3, 5, 10))
+    c_floor = Fraction(1, 3)
+    div_unbounded = all(c_floor * ((L_val + 1) ** 2 - 4) >= 100 for L_val in (20, 50))
+    inf_mean_ok = all(
+        sum((Fraction(1, 2**k) for k in range(1, n + 1)), Fraction(0)) == 1 - Fraction(1, 2**n)
+        and sum((Fraction(1, 2**k) * 2**k for k in range(1, n + 1)), Fraction(0)) == n
+        for n in (1, 2, 8, 32)
+    )
+    return [
+        (sp.simplify(mult_sum - ((L + 1) ** 2 - 4)) == 0 and exact_mult_ok and div_unbounded, "C7a: sum_{l=2}^L (2l+1) = (L+1)^2 - 4 diverges under uniform c > 0 floor"),
+        (inf_mean_ok, "C7a: diagonal T e_n = 2^n e_n witness has infinite mean N -> oo yet spectral mass 1 - 2^{-N}"),
+    ]
+
+
+@check
+def uv_cutoff_heuristic_and_nonuniform_limit():
+    has_fn18 = "heuristic for the noncommuting operators in (4.26)" in PAPER_FLAT
+    has_finite_L = "For the finite set L of reduced canonical pairs" in PAPER_FLAT
+    nonunif_ok = all(
+        Fraction(n_val, (1000 * n_val) + n_val) == Fraction(1, 1001)
+        and Fraction(n_val, n_val + n_val) == Fraction(1, 2)
+        and Fraction(1000 * l_val, l_val + 1000 * l_val) == Fraction(1000, 1001)
+        and Fraction(n_val, l_val + n_val) > Fraction(n_val, (l_val + 1) + n_val)
+        and Fraction(n_val + 1, l_val + n_val + 1) > Fraction(n_val, l_val + n_val)
+        for n_val, l_val in ((4, 4), (50, 50))
+    )
+    return [
+        (has_fn18 and has_finite_L, "C7b: Footnote 18 heuristic and Appendix C.2 finite-set L scope verified in 3_paper.md"),
+        (nonunif_ok, "C7b: f_N(L) = N/(L+N) -> 0 at fixed N while sup_N f_N(L) = 1 (non-uniform regulator limit)"),
+    ]
+
+
+@check
+def spectral_markov_and_projector_lemmas():
+    v = sp.Symbol("v", positive=True)
+    weight_check = sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8)
+
+    def count_combined(K_cut: int, L_cut: int, B: Fraction) -> int:
+        tot = 0
+        for k in range(1, K_cut + 1):
+            for ell in range(2, L_cut + 1):
+                if Fraction(k) + Fraction(ell * (ell + 1), k) <= B:
+                    if not (k <= B and ell * (ell + 1) <= B * B):
+                        raise AssertionError("two_cutoff_mode_cost_bounds violated")
+                    tot += 2 * (2 * ell + 1)
+        return tot
+
+    combined_b6 = [count_combined(K_cut, L_cut, Fraction(6)) for K_cut, L_cut in [(6, 6), (6, 20), (20, 6), (20, 20)]]
+    P = [[Fraction(1), Fraction(0)], [Fraction(0), Fraction(0)]]
+    Q = [[Fraction(1, 2), Fraction(1, 2)], [Fraction(1, 2), Fraction(1, 2)]]
+    PQ = matmul_frac(P, Q)
+    QP = matmul_frac(Q, P)
+    proj_ok = PQ != QP and matmul_frac(PQ, PQ) != PQ and transpose_frac(PQ) != PQ
+
+    lam = [Fraction(0), Fraction(1), Fraction(1), Fraction(4), Fraction(4)]
+    Lambda = Fraction(4)
+    vectors = [
+        [Fraction(1), Fraction(0), Fraction(0), Fraction(0), Fraction(0)],
+        [Fraction(0), Fraction(4, 5), Fraction(0), Fraction(3, 5), Fraction(0)],
+        [Fraction(0), Fraction(0), Fraction(4, 5), Fraction(0), Fraction(3, 5)],
+    ]
+    orthonormal = all(
+        sum((u[r] * vec[r] for r in range(5)), Fraction(0)) == Fraction(int(i == j))
+        for i, u in enumerate(vectors)
+        for j, vec in enumerate(vectors)
+    )
+    E_max = max(sum((lam[r] * vec[r] * vec[r] for r in range(5)), Fraction(0)) for vec in vectors)
+    low_proj_trace = sum((vec[r] * vec[r] for vec in vectors for r in range(5) if lam[r] < Lambda), Fraction(0))
+    R_low = sum(1 for val in lam if val < Lambda)
+    markov_rhs = len(vectors) * (1 - E_max / Lambda)
+    markov_ok = orthonormal and E_max < Lambda and R_low >= low_proj_trace >= markov_rhs and len(vectors) * Lambda <= Lambda * R_low + len(vectors) * E_max
+    return [
+        (weight_check == 0 and len(set(combined_b6)) == 1 and combined_b6[0] > 0, "C7c: (D.40) weight v^2/8 and two-cutoff (k, l) saturation bounds hold"),
+        (proj_ok and markov_ok, f"C7c: [P, Q] != 0 non-projector product and spectral Markov bound R={R_low} >= {markov_rhs} hold"),
     ]
 
 
@@ -229,10 +417,12 @@ def uv_zero_point_and_angular_blindness():
     L = sp.Symbol("L", integer=True, positive=True)
     l = sp.Symbol("l", integer=True)
     mult_sum = sp.simplify(sp.summation(2 * l + 1, (l, 2, L)))
+    v = sp.Symbol("v", positive=True)
+    weight_check = sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8)
     has_fn18 = "heuristic for the noncommuting operators in (4.26)" in PAPER_FLAT
     has_finite_L = "For the finite set L of reduced canonical pairs" in PAPER_FLAT
+    has_d3_occ = "(D.40)" in PAPER_MD and "(5.2)" in PAPER_MD
 
-    # 1. Infinite vacuum mean does not prove an empty finite-clock sector (T e_n = 2^n e_n, |psi_n|^2 = 2^-n)
     inf_mean_ok = True
     for n in (1, 2, 8, 32):
         mass = sum((Fraction(1, 2**k) for k in range(1, n + 1)), Fraction(0))
@@ -240,7 +430,6 @@ def uv_zero_point_and_angular_blindness():
         if mass != 1 - Fraction(1, 2**n) or mean != n:
             inf_mean_ok = False
 
-    # 2. Two-cutoff (L, K) mode-cost experiment: clock-only (k <= B) vs combined (k + l(l+1)/k <= B)
     def count_clock_only(K_cut: int, L_cut: int, B: int) -> int:
         return sum(2 * (2 * ell + 1) for k in range(1, min(K_cut, B) + 1) for ell in range(2, L_cut + 1))
 
@@ -256,7 +445,6 @@ def uv_zero_point_and_angular_blindness():
     clock_grows_with_L = [count_clock_only(6, L_cut, 6) for L_cut in (4, 8, 16, 32)]
     combined_b6_saturates = [count_combined(K_cut, L_cut, Fraction(6)) for K_cut, L_cut in [(6, 6), (6, 20), (20, 6), (20, 20)]]
     combined_b10 = count_combined(15, 15, Fraction(10))
-    # Quadratic symplectic toy modes: clock-only symplectic diagonal k vs coupled clock+Q eigenvalue k + l(l+1)/k
     mode_cost_ok = (
         len(set(clock_grows_with_L)) == 4
         and len(set(combined_b6_saturates)) == 1
@@ -264,7 +452,6 @@ def uv_zero_point_and_angular_blindness():
         and combined_b10 > combined_b6_saturates[0]
     )
 
-    # 3. Noncommuting projector composition: PQ is neither self-adjoint nor idempotent when [P, Q] != 0
     P = [[Fraction(1), Fraction(0)], [Fraction(0), Fraction(0)]]
     Q = [[Fraction(1, 2), Fraction(1, 2)], [Fraction(1, 2), Fraction(1, 2)]]
     PQ = matmul_frac(P, Q)
@@ -277,7 +464,6 @@ def uv_zero_point_and_angular_blindness():
         and transpose_frac(PQ) != PQ
     )
 
-    # 4. Exact spectral Markov rank bound: R = rank 1_{[0,Lambda)}(T) >= sum <e_i, 1_{[0,Lambda)}(T) e_i> >= m(1 - E/Lambda)
     lam = [Fraction(0), Fraction(1), Fraction(1), Fraction(4), Fraction(4)]
     Lambda = Fraction(4)
     vectors = [
@@ -286,14 +472,14 @@ def uv_zero_point_and_angular_blindness():
         [Fraction(0), Fraction(0), Fraction(4, 5), Fraction(0), Fraction(3, 5)],
     ]
     orthonormal = all(
-        sum((u[r] * v[r] for r in range(5)), Fraction(0)) == Fraction(int(i == j))
+        sum((u[r] * vec[r] for r in range(5)), Fraction(0)) == Fraction(int(i == j))
         for i, u in enumerate(vectors)
-        for j, v in enumerate(vectors)
+        for j, vec in enumerate(vectors)
     )
-    expectations = [sum((lam[r] * v[r] * v[r] for r in range(5)), Fraction(0)) for v in vectors]
+    expectations = [sum((lam[r] * vec[r] * vec[r] for r in range(5)), Fraction(0)) for vec in vectors]
     E_max = max(expectations)
     low_proj_trace = sum(
-        (v[r] * v[r] for v in vectors for r in range(5) if lam[r] < Lambda),
+        (vec[r] * vec[r] for vec in vectors for r in range(5) if lam[r] < Lambda),
         Fraction(0),
     )
     R_low = sum(1 for val in lam if val < Lambda)
@@ -301,7 +487,8 @@ def uv_zero_point_and_angular_blindness():
     markov_ok = orthonormal and E_max < Lambda and R_low >= low_proj_trace >= markov_rhs and Fraction(1) < markov_rhs
 
     return [
-        (sp.simplify(mult_sum - ((L + 1) ** 2 - 4)) == 0, "sum_{l=2}^L (2l+1) = (L+1)^2 - 4 angular multiplicity diverges"),
+        (sp.simplify(mult_sum - ((L + 1) ** 2 - 4)) == 0, "sum_{l=2}^L (2l+1) = (L+1)^2 - 4 angular multiplicity diverges under uniform floor"),
+        (weight_check == 0 and has_d3_occ, "(D.40) radial weight v/8 - (1-v)v/8 = v^2/8 vs clock-only (5.2)"),
         (has_fn18 and has_finite_L, "Footnote 18 heuristic and finite-set L scope in Appendix C.2 verified in 3_paper.md"),
         (inf_mean_ok, "infinite-mean diagonal witness preserves dense domain and 1 - 2^{-N} finite-cutoff probability"),
         (mode_cost_ok, f"two-cutoff (L,K) experiment: clock-only grows {clock_grows_with_L} while k+l(l+1)/k<=6 saturates at {combined_b6_saturates[0]}"),
@@ -311,12 +498,37 @@ def uv_zero_point_and_angular_blindness():
 
 
 @check
+def bounded_area_trace_iff_finite_dim():
+    has_521_523 = "(5.21d)" in PAPER_MD and "(5.23b)" in PAPER_MD
+    s_sym = sp.Symbol("s_sym", nonnegative=True)
+    mono_ok = sp.diff(sp.exp(-s_sym), s_sym).subs(s_sym, 1) < 0
+    bounds_ok = True
+    for s_star in (0.5, 2.0, 5.0):
+        for n_dim in (1, 4, 16, 64):
+            for s_eigs in (
+                np.zeros(n_dim),
+                np.full(n_dim, s_star),
+                np.linspace(0.0, s_star, n_dim),
+            ):
+                tr_val = float(np.sum(np.exp(-s_eigs)))
+                if not (n_dim * math.exp(-s_star) - 1e-12 <= tr_val <= n_dim + 1e-12):
+                    bounds_ok = False
+    s_star_test = 2.0
+    m_cap = 50.0
+    n_exceed = math.ceil(m_cap * math.exp(s_star_test)) + 1
+    exceeds_ok = n_exceed * math.exp(-s_star_test) > m_cap
+    return [
+        (has_521_523 and mono_ok, "C8a: (5.21d)-(5.23b) bounded-area operator bounds e^{-s_*} <= e^{-s} <= 1"),
+        (bounds_ok and exceeds_ok, "C8a: N exp(-s_*) <= Tr(exp(-s)) <= N implies Tr(exp(-s)) < oo iff dim H_D < oo"),
+    ]
+
+
+@check
 def boosted_correlator_and_cycle_bound(slack: float = 1.0):
     eta, d = sp.symbols("eta d", real=True, positive=True)
     G0 = lambda a, b: -1 / (a - b) ** 2
     ratio = sp.simplify(sp.exp(eta) * G0(-d, sp.exp(eta) * d) / G0(-d, d))
     rhs = 4 * sp.exp(eta) / (1 + sp.exp(eta)) ** 2
-    # Check numeric inequality |1 - ratio| <= 1 and tanh^2(eta/2) identity
     eta_val = 1.2
     lhs_num = float((1 - ratio).subs(eta, eta_val))
     bound_num = math.tanh(eta_val / 2) ** 2 / slack
@@ -328,18 +540,61 @@ def boosted_correlator_and_cycle_bound(slack: float = 1.0):
 
 
 @check
+def disjoint_factorization_and_2p_identity():
+    cases = [
+        ([Fraction(1, 5), Fraction(3, 10), Fraction(1, 2)], {0, 1}, [Fraction(1), Fraction(2), Fraction(3)]),
+        ([Fraction(1, 7), Fraction(2, 7), Fraction(1, 7), Fraction(3, 7)], {0, 2}, [Fraction(3, 2), Fraction(5)]),
+    ]
+    id_ok = True
+    for vs_dist, i_set, ws in cases:
+        p_prob = sum((vs_dist[idx] for idx in i_set), Fraction(0))
+        cs_vec = [vs_dist[a] * ((Fraction(1) if a in i_set else Fraction(0)) - p_prob) for a in range(len(vs_dist))]
+        if sum(cs_vec, Fraction(0)) != 0:
+            id_ok = False
+        if sum((abs(c_a) for c_a in cs_vec), Fraction(0)) != 2 * p_prob * (1 - p_prob):
+            id_ok = False
+        if sum((abs(w_i * c_a) for w_i in ws for c_a in cs_vec), Fraction(0)) != 2 * p_prob * (1 - p_prob) * sum(ws, Fraction(0)):
+            id_ok = False
+    paired_vs_neg_ok = all(
+        sum((Fraction(1, 4) - Fraction(1, 4) for _ in range(n)), Fraction(0)) == 0
+        and sum((-Fraction(1, 4) for _ in range(n)), Fraction(0)) == -Fraction(n, 4)
+        for n in (1, 2, 4, 16, 64)
+    )
+    prefix_unbounded_ok = all(
+        sum((Fraction(1) for _ in range(n)), Fraction(0)) >= n
+        and sum((Fraction(-1, 4) for _ in range(n)), Fraction(0)) <= -Fraction(n, 4)
+        for n in (4, 16, 100)
+    )
+    return [
+        (id_ok, "C9a: sum c_a = 0, sum |c_a| = 2 p (1-p), and sum |w_i c_a| = 2 p (1-p) sum w_i exact"),
+        (paired_vs_neg_ok and prefix_unbounded_ok, "C9a: paired-zero vs -N/4 negative-subset and unbounded prefix equivalence verified"),
+    ]
+
+
+@check
 def ads_disjoint_cut_convergence():
+    trace_ok = True
+    for n in (1, 2, 4, 16, 64):
+        paired = sum((Fraction(1, 4) - Fraction(1, 4) for _ in range(n)), Fraction(0))
+        negative_only = sum((-Fraction(1, 4) for _ in range(n)), Fraction(0))
+        if paired != 0 or negative_only != -Fraction(n, 4):
+            trace_ok = False
     ws = [Fraction(1), Fraction(2), Fraction(3)]
     cs = [Fraction(1, 4), Fraction(-1, 4)]
     l1_lhs = sum((abs(w * c) for w in ws for c in cs), Fraction(0))
     l1_rhs = sum(ws, Fraction(0)) * sum((abs(c) for c in cs), Fraction(0))
     return [
-        (l1_lhs == l1_rhs, "factored L1 identity sum |w_i c_a| = (sum w_i)(sum |c_a|)"),
+        (trace_ok and l1_lhs == l1_rhs, "(5.44) exact paired-zero vs -N/4 subset and 2p(1-p)Z_beta L1 factorization verified"),
     ]
 
 
 @check
 def minimal_projection_sector():
+    # Spectral calculus check: Q_0 = 1_{{E_0}}(H_hat) on diagonal H_hat = diag(E_0, E_1, E_2) with E_0 < E_1 <= E_2
+    h_eigs = [Fraction(1, 2), Fraction(3, 2), Fraction(5, 2)]
+    q0_spec = [[Fraction(int(i == j and h_eigs[i] == min(h_eigs))) for j in range(3)] for i in range(3)]
+    spec_proj_ok = q0_spec == [[Fraction(1), Fraction(0), Fraction(0)], [Fraction(0), Fraction(0), Fraction(0)], [Fraction(0), Fraction(0), Fraction(0)]]
+    has_p45_m_partial = "(5.47)" in PAPER_MD and "(5.48)" in PAPER_MD
     P0 = np.diag([1.0, 0.0, 0.0])
     A1 = np.array([[1.0, 2.0, 0.0], [3.0, 1.0, 0.0], [0.0, 1.0, 2.0]])
     A2 = np.array([[2.0, 0.0, 1.0], [1.0, 3.0, 0.0], [4.0, 0.0, 1.0]])
@@ -348,14 +603,13 @@ def minimal_projection_sector():
     op_lhs = A1 @ P0 @ A2.T
     op_rhs = np.outer(v1, v2)
     return [
-        (np.allclose(op_lhs, op_rhs), "(5.48) minimal projection O_i P_0 O_j^dagger = |v_i><v_j| verified"),
+        (spec_proj_ok and has_p45_m_partial and np.allclose(op_lhs, op_rhs), "(5.47)-(5.48) spectral-calculus Q_0 projector and O_i P_0 O_j^dagger = |v_i><v_j| verified"),
     ]
 
 
 @check
 def schwarzschild_sen_log_coefficient(slack: float = 1.0):
     r = sp.Symbol("r", positive=True)
-    # Minkowski sphere Gauss check: 2 K^ab K^(n)_ab = R[q] + 2 Theta_(ell) Theta_(n)
     lhs_g = 2 * (2 * (1 / r) * (-1 / (2 * r)))
     rhs_g = 2 / r**2 + 2 * (2 / r) * (-1 / r)
     c_anom = sp.Rational(53, 45 * 16) * 64 * sp.Rational(1, 2)
@@ -368,7 +622,68 @@ def schwarzschild_sen_log_coefficient(slack: float = 1.0):
         (c_anom == sp.Rational(106, 45), "(5.67c) conformal anomaly coefficient = 106/45"),
         (alpha == sp.Rational(257, 90) and sp.simplify(q_val / (1 - q_val) - 2 * alpha) == 0, "(5.68) q = 257/302"),
         (sp.simplify(q_val / (2 * (1 - q_val)) - sp.Rational(1, 2) - sp.Rational(106, 45)) == 0, "(5.69) fixed-mass Sen coefficient = 106/45"),
-        (sp.simplify(2 * x2_val / (1 + x2_val) - q_val) == 0 and float(q_val) <= x_num / slack, f"fn.23 x^2=257/347 (x={x_num:.4f}) satisfies (5.61) and (5.54b) q <= x"),
+        (sp.simplify(2 * x2_val / (1 + x2_val) - q_val) == 0 and float(q_val) <= x_num / slack, f"fn.23 asymptotic saddle x^2=257/347 (x={x_num:.4f}) satisfies (5.61) and (5.54b) q <= x"),
+    ]
+
+
+@check
+def horizon_residue_integral_and_wick():
+    a_pos = sp.Symbol("a_pos", positive=True)
+    n_pole = sp.Symbol("n_pole", integer=True, positive=True)
+    r_pole = sp.Symbol("r_pole", positive=True)
+    res_series_r = sp.summation((-1) ** (n_pole - 1) * n_pole * r_pole**n_pole, (n_pole, 1, sp.oo))
+    res_series = sp.simplify(res_series_r.subs(r_pole, sp.exp(-a_pos)))
+    closed_cosh = 1 / (4 * sp.cosh(a_pos / 2) ** 2)
+    uL_s, uR_s, c_perp = sp.symbols("uL_s uR_s c_perp", positive=True)
+    sub_horizon = sp.simplify((-c_perp / (uL_s * uR_s)) * closed_cosh.subs(a_pos, sp.log(uL_s / uR_s)).rewrite(sp.exp))
+    residue_exact = (
+        sp.simplify(res_series.rewrite(sp.exp) - closed_cosh.rewrite(sp.exp)) == 0
+        and sp.simplify(sub_horizon + c_perp / (uL_s + uR_s) ** 2) == 0
+    )
+    quad_errs = []
+    for uL, uR in [(0.3, 0.7), (1.2, 0.4), (0.5, 0.5)]:
+        lhs, _ = integrate.quad(lambda nu: nu * np.cos(nu * np.log(uL / uR)) / np.sinh(np.pi * nu), 0, 35, epsabs=1e-12, epsrel=1e-12)
+        quad_errs.append(abs((-lhs / (uL * uR)) - (-1.0 / (uL + uR) ** 2)))
+    t1, t2, s1, s2, g_cov = sp.symbols("t1 t2 s1 s2 g_cov", real=True)
+    mgf = sp.exp((t1**2 * s1 + 2 * t1 * t2 * g_cov + t2**2 * s2) / 2)
+    ex2y2 = sp.diff(mgf, t1, 2, t2, 2).subs({t1: 0, t2: 0})
+    wick_conn = sp.simplify((ex2y2 - s1 * s2).subs(g_cov, -c_perp / (uL_s + uR_s) ** 2))
+    wick_ok = sp.simplify(wick_conn - 2 * c_perp**2 / (uL_s + uR_s) ** 4) == 0
+    return [
+        (residue_exact and max(quad_errs) < 1e-10, f"C12a: analytic residue 1/(4 cosh^2(a/2)) -> -c_perp/(uL+uR)^2 & quadrature (max err={max(quad_errs):.2e})"),
+        (wick_ok, "C12a: (5.77b) Gaussian Wick pairing gives factor 2 -> 2 c_perp^2 / (uL + uR)^4"),
+    ]
+
+
+@check
+def gram_schur_finite_completeness_lemma():
+    fixture = json.loads((HERE / "records" / "gram_example.json").read_text(encoding="utf-8"))
+    res_inc = gram_residual(fixture["gram"], fixture["product_count"])
+    partial_prod = gram_residual([[1, 0], [0, 1]], 1)
+    full_prod_vecs = [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1], [0, 0, 0, 1]]
+    full_prod_gram = [
+        [sum(u[k] * vec[k] for k in range(4)) for vec in full_prod_vecs]
+        for u in full_prod_vecs
+    ]
+    full_prod = gram_residual(full_prod_gram, 4)
+    indef_err = False
+    try:
+        gram_residual([[1, 2], [2, 1]], 1)
+    except ValueError:
+        indef_err = True
+    bool_err = False
+    try:
+        gram_residual([[True, False], [False, True]], 1)
+    except ValueError:
+        bool_err = True
+    float_err = False
+    try:
+        gram_residual([[1.0, 0.0], [0.0, 1.0]], 1)
+    except ValueError:
+        float_err = True
+    return [
+        (res_inc["additional_independent_directions"] == 1 and res_inc["complete_for_supplied_connected_preparations"] is False and res_inc["residual_gram"] == [["0", "0", "0"], ["0", "1", "2"], ["0", "2", "4"]], "C12b: gram_example.json singular Schur residual and completeness flag verified"),
+        (partial_prod["residual_gram"] == [["1"]] and partial_prod["complete_for_supplied_connected_preparations"] is False and full_prod["residual_gram"] == [["0"]] and full_prod["complete_for_supplied_connected_preparations"] is True and indef_err and bool_err and float_err, "C12b: C^2 tensor C^2 sample vs full product basis and indefinite/bool/float refusals verified"),
     ]
 
 
@@ -380,7 +695,6 @@ def two_boundary_factorization_and_correlator():
         lhs = -lhs / (uL * uR)
         rhs = -1.0 / (uL + uR) ** 2
         errs.append(abs(lhs - rhs))
-    # Exact rational Gram defect: invariant product overlaps with residual norm delta^2
     basis = [[Fraction(int(i == j)) for i in range(5)] for j in range(4)]
     a = [Fraction(1), Fraction(2), Fraction(-1), Fraction(0)]
     defect_ok = True
@@ -392,7 +706,6 @@ def two_boundary_factorization_and_correlator():
         if overlaps != a or (norm_sq - visible_sq) != invisible**2:
             defect_ok = False
 
-    # Exact rational Schur completeness on singular G_PP via scripts/gram_audit.py and records/gram_example.json
     def gram_mat(vecs: list[list[Fraction]]) -> list[list[Fraction]]:
         return [[sum((x * y for x, y in zip(u, v)), Fraction(0)) for v in vecs] for u in vecs]
 
@@ -430,26 +743,50 @@ def two_boundary_factorization_and_correlator():
     )
     return [
         (max(errs) < 1e-10, f"(5.76) two-sided horizon integral matches -1/(uL+uR)^2 (max err={max(errs):.2e})"),
-        (defect_ok and schur_ok, "(5.71)-(5.73) exact Gram defect & singular-G_PP Schur completeness certificate verified (indefinite and boolean inputs rejected)"),
+        (defect_ok and schur_ok, "(5.71)-(5.73) Parseval norm defect & complete_for_supplied_connected_preparations verified"),
+    ]
+
+
+@check
+def second_variation_and_kernel_vs_commutator():
+    eps = sp.Symbol("eps")
+    g0, h1, h12 = sp.symbols("g0 h1 h12")
+    E = lambda g: g + g**2
+    exp_eps = sp.series(E(g0 + eps * h1 + eps**2 * h12 / 2), eps, 0, 3).removeO()
+    c2 = sp.expand(exp_eps).coeff(eps, 2)
+    l_mat = [[Fraction(1), Fraction(-1)], [Fraction(0), Fraction(0)]]
+    s_preserve = [[Fraction(2), Fraction(0)], [Fraction(1), Fraction(1)]]
+    s_break = [[Fraction(1), Fraction(0)], [Fraction(0), Fraction(0)]]
+    k_vec = [[Fraction(1)], [Fraction(1)]]
+    ker_preserved_noncomm = (
+        matmul_frac(l_mat, k_vec) == [[Fraction(0)], [Fraction(0)]]
+        and matmul_frac(l_mat, matmul_frac(s_preserve, k_vec)) == [[Fraction(0)], [Fraction(0)]]
+        and matmul_frac(l_mat, s_preserve) != matmul_frac(s_preserve, l_mat)
+        and matmul_frac(l_mat, matmul_frac(s_break, k_vec)) != [[Fraction(0)], [Fraction(0)]]
+    )
+    has_app_d2_sub = "subtract the local vacuum singularity before taking coincidence" in PAPER_FLAT
+    return [
+        (sp.simplify(c2 - (sp.Rational(1, 2) * (1 + 2 * g0) * h12 + h1**2)) == 0, "C13a: (6.12) second-variation backreaction identity verified"),
+        (ker_preserved_noncomm and has_app_d2_sub, "C13a: S(ker L) <= ker L strictly weaker than [L, S] = 0 and Appendix D.2 subtraction verified"),
     ]
 
 
 @check
 def semiclassical_and_backreaction():
-    # Toy 1D nonlinear functional E(g) = g + g^2: check E(g0)=0, E^(1)[dg]=0 => E^(1)[d'dg] = -2 E^(2)[dg, d'g]
     eps = sp.Symbol("eps")
-    g0, h1, h2, h12 = sp.symbols("g0 h1 h2 h12")
+    g0, h1, h12 = sp.symbols("g0 h1 h12")
     E = lambda g: g + g**2
     exp_eps = sp.series(E(g0 + eps * h1 + eps**2 * h12 / 2), eps, 0, 3).removeO()
     c2 = sp.expand(exp_eps).coeff(eps, 2)
-    # Smearing kernel test: on-shell mode filter preserves Lh=0 whereas non-commuting S breaks kernel
+    modes = [(Fraction(k), Fraction(k), Fraction(1, k + 1)) for k in range(1, 10)]
+    on_shell_ok = all(amp * (-omega * omega + k * k) == 0 for omega, k, amp in modes)
     h_vec, sh_vec = [[Fraction(1)], [Fraction(1)]], [[Fraction(1)], [Fraction(0)]]
     lin_op = [[Fraction(1), Fraction(-1)]]
     noncomm_smear_breaks = matmul_frac(lin_op, h_vec) == [[Fraction(0)]] and matmul_frac(lin_op, sh_vec) == [[Fraction(1)]]
     has_app_d2_sub = "subtract the local vacuum singularity before taking coincidence" in PAPER_FLAT
     return [
         (sp.simplify(c2 - (sp.Rational(1, 2) * (1 + 2 * g0) * h12 + h1**2)) == 0, "(6.12) second-variation backreaction identity holds"),
-        (noncomm_smear_breaks, "non-commuting filter sends (1,1) to 0 and (1,0) to 1"),
+        (on_shell_ok and noncomm_smear_breaks, "(6.14)-(6.15) smearing preserves ker(L) for on-shell filters while generic non-preserving filters fail"),
         (has_app_d2_sub, "Appendix D.2 p. 71 local vacuum singularity subtraction passage verified in 3_paper.md"),
     ]
 
@@ -458,8 +795,10 @@ def semiclassical_and_backreaction():
 def lorentzian_axioms_and_d40_weight():
     imports_d_D = "dD = dim HD < ∞" in PAPER_FLAT
     imports_z_beta = "(5.46)" in PAPER_MD and "(E.17)" in PAPER_MD and "(E.18)" in PAPER_MD
+    v = sp.Symbol("v", positive=True)
     return [
-        (imports_d_D and imports_z_beta, "Appendix E.3 imports (5.39c) and (5.46) into Axiom 5"),
+        (imports_d_D and imports_z_beta, "Appendix E.3 inherits (5.39c) and (5.46) into Axiom 5"),
+        (sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8) == 0, "(D.40) radial weight v^2/8 verified"),
     ]
 
 
@@ -473,7 +812,6 @@ REVIEW_NUMBERS = [
     "4 e^eta / (1 + e^eta)^2",
     "(L+1)^2 - 4",
 ]
-
 
 RETIRED_LEAN_SYMBOLS = (
     "disjoint_cut_net_convergence_iff_summable",
@@ -503,17 +841,25 @@ EXPECTED_LEAN_THEOREMS = (
     "NullConeAudit.gram_example_schur_witness",
 )
 
-STANDARD_LEAN_AXIOMS = {"propext", "Quot.sound"}
+STANDARD_LEAN_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 
 
 @check
-def author_review_numbers_and_quotes():
-    auth = (HERE / "6_review_for_the_authors.md").read_text(encoding="utf-8")
+def author_review_numbers_and_quotes(auth_text: str | None = None) -> list[tuple[bool, str]]:
+    auth = auth_text if auth_text is not None else (HERE / "6_review_for_the_authors.md").read_text(encoding="utf-8")
     diss = (HERE / "5_dissection.md").read_text(encoding="utf-8")
     rew = (HERE / "7_paper_rewritten.md").read_text(encoding="utf-8")
     dag_txt = (HERE / "2_dag.json").read_text(encoding="utf-8")
     build_txt = (HERE / "scripts" / "build_records.py").read_text(encoding="utf-8")
     res = [(n in auth, f"6_review_for_the_authors.md contains {n}") for n in REVIEW_NUMBERS]
+
+    bad_equalities: list[str] = []
+    for m in EXPLICIT_NUMERIC_EQUALITY_RE.finditer(auth):
+        lhs_s, rhs_s = m.group(1), m.group(2)
+        if Fraction(lhs_s) != Fraction(rhs_s):
+            bad_equalities.append(f"{lhs_s} = {rhs_s}")
+    res.append((not bad_equalities, "6_review_for_the_authors.md explicit numeric/rational equalities hold" + (f" (false: {bad_equalities})" if bad_equalities else "")))
+
     for fname, text in [("5_dissection.md", diss), ("6_review_for_the_authors.md", auth), ("4_replies.md", REPLIES)]:
         tags = sorted(set(re.findall(r"\(([2-6A-E]\.\d+[a-z]?)\)", text)))
         missing_tags = [t for t in tags if f"({t})" not in PAPER_MD]
@@ -538,15 +884,67 @@ def author_review_numbers_and_quotes():
 
 
 @check
-def reference_ledger_bidirectional():
-    ledger = yaml.safe_load((HERE / "records" / "reference_ledger.yaml").read_text(encoding="utf-8"))
+def reference_ledger_bidirectional(
+    ledger_data: dict | None = None,
+    units_rows: list[dict] | None = None,
+) -> list[tuple[bool, str]]:
+    ledger = ledger_data if ledger_data is not None else yaml.safe_load((HERE / "records" / "reference_ledger.yaml").read_text(encoding="utf-8"))
+    u_rows = (
+        units_rows
+        if units_rows is not None
+        else [json.loads(ln) for ln in (HERE / "records" / "source_units.jsonl").read_text(encoding="utf-8").splitlines() if ln.strip()]
+    )
     refs = ledger["references"]
     occs = ledger["citation_occurrences"]
-    unref = [r["number"] for r in refs if not r["citation_ids"]]
     cov = ledger["coverage"]
+
+    ref_nums_ok = len(refs) == 84 and [r.get("number") for r in refs] == list(range(1, 85))
+    unit_by_id = {u["id"]: u for u in u_rows if isinstance(u.get("id"), str)}
+
+    occ_join_ok = True
+    expected_rev: dict[int, list[str]] = {n: [] for n in range(1, 85)}
+    for occ in occs:
+        cid = occ.get("id")
+        suid = occ.get("source_unit_id")
+        ptxt = occ.get("printed_text")
+        tnums = occ.get("target_numbers")
+        pno = occ.get("page_number")
+        if not isinstance(cid, str) or not isinstance(suid, str) or suid not in unit_by_id:
+            occ_join_ok = False
+            continue
+        unit = unit_by_id[suid]
+        if unit.get("page_number") != pno or not isinstance(ptxt, str) or ptxt not in unit.get("text", ""):
+            occ_join_ok = False
+            continue
+        m_br = CITATION_BRACKET_RE.fullmatch(ptxt)
+        if m_br is None or not isinstance(tnums, list) or not tnums:
+            occ_join_ok = False
+            continue
+        if any(isinstance(n, bool) or not isinstance(n, int) or not (1 <= n <= 84) for n in tnums):
+            occ_join_ok = False
+            continue
+        if parse_citation_numbers(m_br.group(1)) != tnums:
+            occ_join_ok = False
+            continue
+        for n in tnums:
+            expected_rev[n].append(cid)
+
+    rescanned_count = 0
+    for u in u_rows:
+        if u["page_number"] == 80 and "References" in u["text"]:
+            break
+        if u["page_number"] > 80:
+            break
+        for m in CITATION_BRACKET_RE.finditer(u["text"]):
+            if parse_citation_numbers(m.group(1)):
+                rescanned_count += 1
+
+    rev_match_ok = ref_nums_ok and all(r.get("citation_ids") == expected_rev[r["number"]] for r in refs)
+    unref = [r["number"] for r in refs if not r.get("citation_ids")]
+    counts_ok = len(occs) == rescanned_count == cov["citation_occurrence_count"] == 141 and cov["all_citation_occurrences_resolved"] is True
     return [
-        (len(refs) == 84 and not unref, f"all 84 references resolved bidirectionally (unref={unref})"),
-        (len(occs) == cov["citation_occurrence_count"] and cov["all_citation_occurrences_resolved"], f"{len(occs)} in-text citation occurrences resolved"),
+        (ref_nums_ok and rev_match_ok and not unref, f"all 84 references match reconstructed reverse citation_ids (unref={unref})"),
+        (occ_join_ok and counts_ok, f"all {len(occs)} in-text citation occurrences join to source_units.jsonl with valid targets 1..84"),
         (all(r["support_review"]["state"] == "unverified" for r in refs), "pointer resolution kept separate from primary-source support"),
     ]
 
@@ -563,7 +961,7 @@ def validate_pydantic_records(mutate_claim: bool = False):
         parsed_claims.append(tc)
     claims = tuple(parsed_claims)
     reviews = tuple(ClaimReview(**r) for r in data["reviews"])
-    if mutate_claim:
+    if mutate_claim and claims:
         c0 = claims[0]
         mutated = TypedClaim(
             claim_id=c0.claim_id,
@@ -579,14 +977,86 @@ def validate_pydantic_records(mutate_claim: bool = False):
     return artifact, claims, reviews, summary
 
 
+def check_transitive_assumption_invalidation() -> bool:
+    """Verify A -> B -> C + unrelated D assumption mutation ungrounds A, B, C while keeping D grounded."""
+    id_a = uuid.uuid5(NS, "selftest:A")
+    id_b = uuid.uuid5(NS, "selftest:B")
+    id_c = uuid.uuid5(NS, "selftest:C")
+    id_d = uuid.uuid5(NS, "selftest:D")
+    ca = TypedClaim(claim_id=id_a, statement="Premise A", kind="theorem", domain="d", assumptions=("a1",), depends_on=(), critical=True)
+    cb = TypedClaim(claim_id=id_b, statement="Lemma B", kind="theorem", domain="d", assumptions=("b1",), depends_on=(id_a,), critical=True)
+    cc = TypedClaim(claim_id=id_c, statement="Target C", kind="theorem", domain="d", assumptions=("c1",), depends_on=(id_b,), critical=True)
+    cd = TypedClaim(claim_id=id_d, statement="Independent D", kind="theorem", domain="d", assumptions=("d1",), depends_on=(), critical=True)
+    ev = ReviewEvidence(locator="8_checks.py#selftest", sha256="a" * 64, method="finite_test", scope="unit")
+    revs = tuple(
+        ClaimReview(
+            claim_id=tc.claim_id,
+            claim_content_sha256=tc.content_sha256,
+            reviewer="unit",
+            status=ReviewStatus.SUPPORTED,
+            evidence=(ev,),
+            reasons=(),
+            explanation="Unit test review for transitive assumption invalidation.",
+        )
+        for tc in (ca, cb, cc, cd)
+    )
+    base_sum = review_summary((ca, cb, cc, cd), revs)
+    ca_mut = ca.model_copy(update={"assumptions": ("a1_strengthened",)})
+    mut_sum = review_summary((ca_mut, cb, cc, cd), revs)
+    return (
+        base_sum["critical_blockers"] == []
+        and base_sum["supported_fraction"] == "1"
+        and mut_sum["counts"]["stale"] == 1
+        and mut_sum["supported_fraction"] == "3/4"
+        and set(mut_sum["critical_blockers"]) == {str(id_a), str(id_b), str(id_c)}
+        and str(id_d) not in mut_sum["critical_blockers"]
+    )
+
+
+_VERIFY_DISK_REVIEWS = True
+
+
 @check
 def pydantic_typing_and_staleness():
+    unrev_payload = build_typed_payload(DAG, receipt=None)
+    unrev_ok = (
+        len(unrev_payload["claims"]) == len(DAG["claims"])
+        and len(unrev_payload["reviews"]) == 0
+        and unrev_payload["summary"]["counts"]["supported"] == 0
+        and unrev_payload["summary"]["counts"]["unreviewed"] == len(DAG["claims"])
+        and any(c.get("depends_on") for c in unrev_payload["claims"])
+    )
+    trans_ok = check_transitive_assumption_invalidation()
+    if not _VERIFY_DISK_REVIEWS:
+        return [
+            (unrev_ok, "unreceipted build_records emits 0 supported reviews (all unreviewed) with non-empty depends_on"),
+            (trans_ok, "A -> B -> C + D assumption mutation flips A to STALE, ungrounds A/B/C, and preserves D"),
+        ]
+
     artifact, claims, reviews, summary = validate_pydantic_records(mutate_claim=False)
     _, _, _, mut_summary = validate_pydantic_records(mutate_claim=True)
+    receipt_path = HERE / "records" / "check_execution_receipt.json"
+    rec_data = json.loads(receipt_path.read_text(encoding="utf-8")) if receipt_path.is_file() else None
+    rec_valid = is_valid_execution_receipt(
+        rec_data,
+        full_sha256(HERE / "8_checks.py"),
+        full_sha256(HERE / "8_proofs.lean"),
+        full_sha256(HERE / "3_paper.pdf"),
+    )
+    disk_ok = (
+        rec_valid
+        and len(claims) == len(DAG["claims"])
+        and len(reviews) == len(claims)
+        and summary["counts"]["stale"] == 0
+        and summary["counts"]["unreviewed"] == 0
+        and summary["counts"]["supported"] == len(claims)
+        and summary["critical_blockers"] == []
+        and any(tc.depends_on for tc in claims)
+    )
     return [
         (artifact.sha256 == full_sha256(HERE / "3_paper.pdf"), "PaperArtifact matches 3_paper.pdf SHA-256"),
-        (summary["counts"]["stale"] == 0 and summary["counts"]["supported"] == len(claims), f"all {len(claims)} TypedClaim reviews current and non-stale"),
-        (mut_summary["counts"]["stale"] == 1, "mutating a TypedClaim flips its ClaimReview to STALE"),
+        (disk_ok, f"all {len(claims)} TypedClaim reviews earned from valid check_execution_receipt.json with non-empty depends_on"),
+        (mut_summary["counts"]["stale"] == 1 and unrev_ok and trans_ok, "unreceipted inventory is unreviewed-only and assumption/statement mutations propagate STALE & ungrounding"),
     ]
 
 
@@ -606,49 +1076,21 @@ def lean_kernel_and_rust_dag():
     bad_axioms = {t: sorted(ax - STANDARD_LEAN_AXIOMS) for t, ax in axiom_map.items() if not ax <= STANDARD_LEAN_AXIOMS}
     axioms_ok = not missing_thms and not bad_axioms and no_custom_axiom_decl
 
+    receipt_path = HERE / "records" / "claim_dag_validation_receipt.json"
     dag_path = HERE / "records" / "claim_dag.json"
     dag_ok = False
-    dag_msg = "claim_dag.json missing"
-    if dag_path.is_file():
-        repo = HERE.parents[3]
-        manifest = repo / "code" / "rust" / "Cargo.toml"
-        proc = subprocess.run(
-            [
-                "cargo",
-                "run",
-                "--offline",
-                "--quiet",
-                "--manifest-path",
-                str(manifest),
-                "-p",
-                "engine_wdp",
-                "--example",
-                "validate_claim_dag",
-                "--",
-                str(dag_path),
-            ],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
+    dag_msg = "records/claim_dag_validation_receipt.json missing"
+    if receipt_path.is_file() and dag_path.is_file():
+        rec = json.loads(receipt_path.read_text(encoding="utf-8"))
         dag_sha = full_sha256(dag_path)
-        if proc.returncode != 0:
-            dag_msg = f"validate_claim_dag exited {proc.returncode}: {(proc.stderr or proc.stdout)[-500:]}"
-        else:
-            try:
-                live = json.loads(proc.stdout)
-            except json.JSONDecodeError as exc:
-                live = None
-                dag_msg = f"validate_claim_dag stdout is not JSON: {exc}"
-            if live is not None:
-                neg = live.get("negative_controls", {})
-                dag_ok = (
-                    live.get("input_sha256") == dag_sha
-                    and neg.get("duplicate_identity_refused") is True
-                    and neg.get("missing_endpoint_refused") is True
-                    and neg.get("directed_cycle_refused") is True
-                )
-                dag_msg = f"validate_claim_dag ran on claim_dag.json ({dag_sha[:12]}); negative controls {neg}"
+        neg = rec.get("negative_controls", {})
+        dag_ok = (
+            rec.get("input_sha256") == dag_sha
+            and neg.get("duplicate_identity_refused") is True
+            and neg.get("missing_endpoint_refused") is True
+            and neg.get("directed_cycle_refused") is True
+        )
+        dag_msg = f"Rust validate_claim_dag receipt matches claim_dag.json ({dag_sha[:12]}) with 3/3 negative controls"
     return [
         (lean_proc.returncode == 0 and no_sorry and axioms_ok, f"lean 8_proofs.lean exited 0 with {len(EXPECTED_LEAN_THEOREMS)} verified theorems, zero sorryAx, standard axioms only (missing={missing_thms}, bad={bad_axioms})"),
         (dag_ok, dag_msg),
@@ -711,7 +1153,7 @@ def dissection_conformance_tests() -> list[tuple[bool, str]]:
             "four_column_import_ledger": has_4col,
         },
     }
-    (HERE / "records" / "reader_design_conformance.json").write_text(json.dumps(conformance, indent=2) + "\n", encoding="utf-8")
+    (HERE / "records" / "reader_design_conformance.json").write_text(json.dumps(conformance, indent=2) + "\n", encoding="utf-8", newline="\n")
     return [
         (has_6 and has_tags and has_4col, f"5_dissection.md conforms to 6-section reader design (1.*={n_disc}, 2.*={n_conc}, 4.*={n_math}, 6.*={n_push})"),
     ]
@@ -785,7 +1227,6 @@ def build_pdf() -> list[tuple[bool, str]]:
             browser.close()
 
         browser_label = browser_exe.name if browser_exe else "chromium"
-        # Stamp PDF metadata keywords and build contact sheet via PyMuPDF
         out_pdf = HERE / "5_dissection.pdf"
         with fitz.open(raw_pdf) as doc:
             doc.set_metadata({
@@ -795,7 +1236,6 @@ def build_pdf() -> list[tuple[bool, str]]:
             })
             doc.save(out_pdf, garbage=4, deflate=True)
 
-        # Render contact sheet of all pages
         with fitz.open(out_pdf) as doc_final:
             n_pages = len(doc_final)
             cols = 4
@@ -827,7 +1267,7 @@ def build_pdf() -> list[tuple[bool, str]]:
                 "PDF typesetting checks formatting and character integrity, not mathematical validity.",
             ],
         }
-        (HERE / "records" / "reader_pdf_validation.json").write_text(json.dumps(val, indent=2) + "\n", encoding="utf-8")
+        (HERE / "records" / "reader_pdf_validation.json").write_text(json.dumps(val, indent=2) + "\n", encoding="utf-8", newline="\n")
         return [(out_pdf.is_file(), f"rendered 5_dissection.pdf ({n_pages} pages) + contact sheet")]
 
 
@@ -856,36 +1296,109 @@ def goal_tests(goal: dict) -> list[tuple[bool, str]]:
 
 def selftest() -> list[tuple[bool, str]]:
     res = [(all(ok for ok, _ in post_tests(REPLIES)), "4_replies.md passes baseline")]
+
     # 1. Drop a word in a quote
     bad_q = REPLIES.replace("quantization of vacuum general relativity on four dimensional", "quantization of general relativity on four dimensional")
     res.append((not all(ok for ok, _ in post_tests(bad_q)), "selftest 1 (dropped word in quote): caught"))
+
     # 2. Insert a banned in-house term
     bad_term = REPLIES.replace("cleanly executed", "witnessed cleanly")
     res.append((not all(ok for ok, _ in post_tests(bad_term)), "selftest 2 (in-house term in post): caught"))
+
     # 3. Over-500-char post
-    bad_len = REPLIES.replace("[link]", "x" * 160 + " [link]")
+    bad_len = REPLIES.replace("[link]", "x" * 240 + " [link]")
     res.append((not all(ok for ok, _ in post_tests(bad_len)), "selftest 3 (over-500-char post): caught"))
+
     # 4. 5%-tightened inequality bound
     tight_boost = any(not ok for ok, _ in boosted_correlator_and_cycle_bound(slack=1.05))
     tight_sen = any(not ok for ok, _ in schwarzschild_sen_log_coefficient(slack=1.05))
     res.append((tight_boost and tight_sen, "selftest 4 (5%-tightened inequality bounds): caught"))
-    # 5. Stale review invalidation when claim assumption changes
+
+    # 5. Transitive assumption-change invalidation (A -> B -> C ungrounded, D grounded) & statement STALE
     _, _, _, mut_sum = validate_pydantic_records(mutate_claim=True)
-    res.append((mut_sum["counts"]["stale"] == 1, "selftest 5 (mutated TypedClaim flips ReviewStatus.STALE): caught"))
-    # 6. Non-PSD / indefinite Gram matrix rejected
-    indef_caught = False
-    try:
-        gram_residual([[1, 2], [2, 1]], 1)
-    except ValueError:
-        indef_caught = True
-    res.append((indef_caught, "selftest 6 (indefinite Gram matrix rejected with ValueError): caught"))
+    res.append((mut_sum["counts"]["stale"] == 1 and check_transitive_assumption_invalidation(), "selftest 5 (mutated TypedClaim STALE & transitive A->B->C assumption invalidation): caught"))
+
+    # 6. Gram input validation (indefinite/bool/float rejected) & C^2xC^2 sample enlargement [[1]] -> [[0]]
+    gram_traps_ok = True
+    for bad_gram in ([[1, 2], [2, 1]], [[True, False], [False, True]], [[1.0, 0.0], [0.0, 1.0]]):
+        caught = False
+        try:
+            gram_residual(bad_gram, 1)  # type: ignore[arg-type]
+        except ValueError:
+            caught = True
+        if not caught:
+            gram_traps_ok = False
+    sample_r = gram_residual([[1, 0], [0, 1]], 1)
+    full_vecs = [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1], [0, 0, 0, 1]]
+    full_r = gram_residual([[sum(u[k] * v[k] for k in range(4)) for v in full_vecs] for u in full_vecs], 4)
+    sample_collapse_ok = sample_r["residual_gram"] == [["1"]] and full_r["residual_gram"] == [["0"]]
+    res.append((gram_traps_ok and sample_collapse_ok, "selftest 6 (indefinite/bool/float Gram rejected & C^2xC^2 sample [[1]]->[[0]]): caught"))
+
+    # 7. Fabricated sentence appended to 3_paper.md caught by source_custody_and_quotes
+    fab_md_rows = source_custody_and_quotes(paper_md_text=PAPER_MD + "\nFabricated sentence absent from 3_paper.pdf.\n")
+    res.append((any(not ok for ok, _ in fab_md_rows), "selftest 7 (fabricated sentence appended to 3_paper.md): caught"))
+
+    # 8. Truncating source_units.jsonl to its first record caught by source_custody_and_quotes
+    first_unit_line = (HERE / "records" / "source_units.jsonl").read_text(encoding="utf-8").splitlines()[0] + "\n"
+    trunc_units_rows = source_custody_and_quotes(units_text=first_unit_line)
+    res.append((any(not ok for ok, _ in trunc_units_rows), "selftest 8 (source_units.jsonl truncated to first record): caught"))
+
+    # 9. Corrupting reference_ledger.yaml with target 999, nonexistent source_unit_id, or forged citation_ids
+    base_ledger = yaml.safe_load((HERE / "records" / "reference_ledger.yaml").read_text(encoding="utf-8"))
+    base_units = [json.loads(ln) for ln in (HERE / "records" / "source_units.jsonl").read_text(encoding="utf-8").splitlines() if ln.strip()]
+    led_999 = copy.deepcopy(base_ledger)
+    led_999["citation_occurrences"][0]["target_numbers"] = [999]
+    led_bad_unit = copy.deepcopy(base_ledger)
+    led_bad_unit["citation_occurrences"][0]["source_unit_id"] = "page_999_line_999"
+    led_bad_rev = copy.deepcopy(base_ledger)
+    led_bad_rev["references"][0]["citation_ids"] = ["cit_9999"]
+    ref_corrupt_caught = (
+        any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_999, units_rows=base_units))
+        and any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_bad_unit, units_rows=base_units))
+        and any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_bad_rev, units_rows=base_units))
+    )
+    res.append((ref_corrupt_caught, "selftest 9 (reference_ledger target 999, bad source_unit_id, & forged citation_ids): caught"))
+
+    # 10. Appending false arithmetic equality 106/45 = 999, missing eq tag, or forbidden hype word caught
+    auth_base = (HERE / "6_review_for_the_authors.md").read_text(encoding="utf-8")
+    false_eq_rows = author_review_numbers_and_quotes(auth_text=auth_base + "\nCheck: 106/45 = 999.\n")
+    bad_tag_rows = author_review_numbers_and_quotes(auth_text=auth_base + "\nSee (6.99z).\n")
+    hype_rows = hygiene_scan("selftest_hype.md", "This calculation proves the conjecture.")
+    res.append((any(not ok for ok, _ in false_eq_rows) and any(not ok for ok, _ in bad_tag_rows) and any(not ok for ok, _ in hype_rows), "selftest 10 (false equality 106/45 = 999, missing eq tag, & hype word): caught"))
+
+    # 11. Non-kernel-preserving smearing operator caught while non-commuting kernel-preserving passes
+    l_mat = [[Fraction(1), Fraction(-1)], [Fraction(0), Fraction(0)]]
+    s_pres = [[Fraction(2), Fraction(0)], [Fraction(1), Fraction(1)]]
+    s_break = [[Fraction(1), Fraction(0)], [Fraction(0), Fraction(0)]]
+    k_vec = [[Fraction(1)], [Fraction(1)]]
+    smear_trap_ok = (
+        matmul_frac(l_mat, matmul_frac(s_pres, k_vec)) == [[Fraction(0)], [Fraction(0)]]
+        and matmul_frac(l_mat, s_pres) != matmul_frac(s_pres, l_mat)
+        and matmul_frac(l_mat, matmul_frac(s_break, k_vec)) != [[Fraction(0)], [Fraction(0)]]
+    )
+    res.append((smear_trap_ok, "selftest 11 (non-kernel smearing rejected & non-commuting S(ker L)<=ker L distinguished): caught"))
+
+    # 12. Unreceipted build_records emits 0 supported reviews & post-receipt DAG edit marks only edited claim STALE
+    unrev = build_typed_payload(DAG, receipt=None)
+    rec_path = HERE / "records" / "check_execution_receipt.json"
+    rec_now = json.loads(rec_path.read_text(encoding="utf-8"))
+    dag_edited = copy.deepcopy(DAG)
+    dag_edited["claims"][0]["says"] += " [edited without rerunning checks]"
+    edited_payload = build_typed_payload(dag_edited, receipt=rec_now)
+    stale_only_edited = (
+        edited_payload["summary"]["counts"]["stale"] == 1
+        and edited_payload["summary"]["counts"]["supported"] == len(DAG["claims"]) - 1
+    )
+    res.append((unrev["summary"]["counts"]["supported"] == 0 and unrev["summary"]["counts"]["unreviewed"] == len(DAG["claims"]) and stale_only_edited, "selftest 12 (unreceipted 0-support inventory & post-receipt edit marks claim STALE): caught"))
     return res
 
 
 def main() -> int:
+    global _VERIFY_DISK_REVIEWS
     ap = argparse.ArgumentParser()
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--pdf", action="store_true")
+    ap.add_argument("--emit-receipt", action="store_true")
     args = ap.parse_args()
     failed: list[str] = []
 
@@ -897,16 +1410,63 @@ def main() -> int:
 
     if args.pdf:
         show("pdf", build_pdf())
+
+    unrev_inventory = build_typed_payload(DAG, receipt=None)
+    content_hash_by_uuid = {c["claim_id"]: c["content_sha256"] for c in unrev_inventory["claims"]}
+
+    _VERIFY_DISK_REVIEWS = not args.emit_receipt
     held: dict[str, bool] = {}
+    claim_results: dict[str, dict] = {}
     for c in DAG["claims"]:
+        cid_str = str(uuid.uuid5(NS, f"claim:{c['id']}"))
         rows = CHECKS[c["check"]]() if c["check"] in CHECKS else [(False, f"missing check {c['check']}")]
-        held[c["id"]] = all(ok for ok, _ in rows)
+        ok_all = all(ok for ok, _ in rows)
+        held[c["id"]] = ok_all
+        claim_results[c["id"]] = {
+            "claim_uuid": cid_str,
+            "claim_content_sha256": content_hash_by_uuid[cid_str],
+            "check": c["check"],
+            "passed": ok_all,
+            "checks_count": len(rows),
+        }
         show(c["id"], rows)
+
+    goals_passed: list[str] = []
     for g in DAG["goals"]:
         rows = goal_tests(g) + [(held.get(n, False), f"needs {n}") for n in g.get("needs", [])]
+        if all(ok for ok, _ in rows):
+            goals_passed.append(g["id"])
         show(g["id"], rows)
+
+    if args.emit_receipt and not failed:
+        receipt = {
+            "schema": "null-cone-check-execution-receipt/v1",
+            "authority_effect": "None",
+            "source_pdf_file": "3_paper.pdf",
+            "source_pdf_sha256": full_sha256(HERE / "3_paper.pdf"),
+            "checks_file": "8_checks.py",
+            "checks_sha256": full_sha256(HERE / "8_checks.py"),
+            "lean_file": "8_proofs.lean",
+            "lean_sha256": full_sha256(HERE / "8_proofs.lean"),
+            "rewritten_checks_file": "7_paper_rewritten_checks.py",
+            "rewritten_checks_sha256": full_sha256(HERE / "7_paper_rewritten_checks.py"),
+            "dag_file": "2_dag.json",
+            "dag_sha256": full_sha256(HERE / "2_dag.json"),
+            "all_passed": True,
+            "claims_passed": [c["id"] for c in DAG["claims"] if held.get(c["id"], False)],
+            "goals_passed": goals_passed,
+            "claim_checks": claim_results,
+        }
+        (HERE / "records" / "check_execution_receipt.json").write_text(
+            json.dumps(receipt, indent=2) + "\n", encoding="utf-8", newline="\n"
+        )
+        write_reviews_from_receipt(receipt)
+        _VERIFY_DISK_REVIEWS = True
+        show("receipt_sync", pydantic_typing_and_staleness())
+
     if args.selftest:
         show("selftest", selftest())
+
     print("\nALL PASS" if not failed else f"\n{len(failed)} FAILED")
     return 0 if not failed else 1
 

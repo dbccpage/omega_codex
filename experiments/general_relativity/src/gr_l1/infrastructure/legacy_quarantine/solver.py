@@ -197,7 +197,7 @@ class BaseSolver(ABC):
         ).encode("utf-8")
         h = hashlib.sha256(content).hexdigest()
         return CheckedOutput(
-            authority_effect="FactOnly" if valid else "None",
+            authority_effect="None",
             verification_hash=h,
             is_valid=valid,
         )

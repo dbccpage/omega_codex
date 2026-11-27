@@ -5,7 +5,6 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-
 from gr_l1.domain.fences.causal_regge_cdt import (
     bare_action_density,
     compare_action_profiles,

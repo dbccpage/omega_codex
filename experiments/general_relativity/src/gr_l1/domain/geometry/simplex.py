@@ -45,7 +45,19 @@ class Simplex:
 
 def cayley_menger_volume_sq(squared_distances: np.ndarray) -> float:
     """Compute squared volume of a d-simplex via the Cayley-Menger determinant."""
-    n = squared_distances.shape[0]
+    raw_arr = np.asarray(squared_distances)
+    if np.issubdtype(raw_arr.dtype, np.bool_) or (
+        raw_arr.dtype == object and any(isinstance(v, (bool, np.bool_)) for v in raw_arr.flat)
+    ):
+        raise ValueError("squared_distances must have numeric dtype, not bool")
+    sq_arr = np.asarray(raw_arr, dtype=float)
+    if sq_arr.ndim != 2 or sq_arr.shape[0] != sq_arr.shape[1] or sq_arr.shape[0] < 1:
+        raise ValueError(
+            f"squared_distances must be a non-empty 2D square matrix, got shape {sq_arr.shape}"
+        )
+    if not np.all(np.isfinite(sq_arr)):
+        raise ValueError("squared_distances must contain finite entries")
+    n = sq_arr.shape[0]
     dim = n - 1
     if dim < 1:
         return 0.0
@@ -53,17 +65,19 @@ def cayley_menger_volume_sq(squared_distances: np.ndarray) -> float:
     cm = np.zeros((n + 1, n + 1), dtype=float)
     cm[0, 1:] = 1.0
     cm[1:, 0] = 1.0
-    cm[1:, 1:] = squared_distances
+    cm[1:, 1:] = sq_arr
 
     det = np.linalg.det(cm)
     coeff = ((-1) ** (dim + 1)) / ((2.0 ** dim) * (math.factorial(dim) ** 2))
-    val = coeff * det
+    val = float(coeff * det)
+    if not math.isfinite(val):
+        raise ValueError("Cayley-Menger determinant produced non-finite value")
     if val < -1e-12:
         raise ValueError(
             f"Invalid simplex geometry: Cayley-Menger squared volume is negative "
-            f"({float(val):.6e}), violating metric embedding constraints."
+            f"({val:.6e}), violating metric embedding constraints."
         )
-    return max(0.0, float(val))
+    return max(0.0, val)
 
 
 def simplex_volume(squared_distances: np.ndarray) -> float:
@@ -132,7 +146,13 @@ def _normalize_tetrahedron_sq_lengths(
 ) -> tuple[float, Dict[Tuple[int, int], float]]:
     if not s:
         raise ValueError("Squared edge lengths must be non-empty, finite, and non-negative")
-    vals = [float(val) for val in s.values()]
+    vals: list[float] = []
+    for val in s.values():
+        if isinstance(val, (bool, np.bool_)) or (
+            isinstance(val, np.ndarray) and np.issubdtype(val.dtype, np.bool_)
+        ):
+            raise ValueError("Squared edge lengths must be finite real numbers, not bool")
+        vals.append(float(val))
     if any(not math.isfinite(val) or val < 0.0 for val in vals):
         raise ValueError("Squared edge lengths must be non-empty, finite, and non-negative")
     max_s = max(vals)

@@ -250,21 +250,33 @@ def _verify_receipt_invariants(receipt: Regge4DReceipt) -> Result[Regge4DReceipt
 
 
 def default_regge_4d_receipt_path() -> Path:
-    """Locate code/rust/src/omega_general_relativity/fixtures/regge_4d_receipt.json."""
-    rel_fixture = (
+    """Locate code/rust/sciences/physics/.../regge_4d_receipt.json."""
+    rel_candidates = (
+        Path("code")
+        / "rust"
+        / "sciences"
+        / "physics"
+        / "relativity"
+        / "general_relativity"
+        / "fixtures"
+        / "regge_4d_receipt.json",
         Path("code")
         / "rust"
         / "src"
-        / "omega_general_relativity"
+        / "sciences"
+        / "physics"
+        / "relativity"
+        / "general_relativity"
         / "fixtures"
-        / "regge_4d_receipt.json"
+        / "regge_4d_receipt.json",
     )
     resolved = Path(__file__).resolve()
     for parent in resolved.parents:
-        candidate = parent / rel_fixture
-        if candidate.is_file():
-            return candidate
-    return resolved.parents[6] / rel_fixture
+        for rel_fixture in rel_candidates:
+            candidate = parent / rel_fixture
+            if candidate.is_file():
+                return candidate
+    return resolved.parents[6] / rel_candidates[0]
 
 
 def load_and_verify_regge_4d_receipt(

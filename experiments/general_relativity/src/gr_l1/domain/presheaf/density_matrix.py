@@ -19,7 +19,10 @@ from gr_l1.domain.presheaf.density import (
     entrywise_l1_distance,
     hilbert_schmidt_distance_sq,
     schatten1_distance,
+    try_entrywise_l1_distance,
+    try_hilbert_schmidt_distance_sq,
     try_partial_trace,
+    try_partial_trace_qubits,
     try_schatten1_distance,
 )
 
@@ -35,6 +38,9 @@ __all__ = [
     "entrywise_l1_distance",
     "hilbert_schmidt_distance_sq",
     "schatten1_distance",
+    "try_entrywise_l1_distance",
+    "try_hilbert_schmidt_distance_sq",
     "try_partial_trace",
+    "try_partial_trace_qubits",
     "try_schatten1_distance",
 ]

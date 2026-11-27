@@ -1,12 +1,13 @@
-"""Tests for Dual Witness Certification on 3+1 Cauchy Sandwich Triangulations with Lapse & Shift Variations.
+"""Tests for Dual Witness Certification on 3+1 Cauchy Sandwich Triangulations.
 
 Strict invariant verification:
-1. 3+1 prism triangulation over spatial Cauchy slice Sigma preserves boundary Sigma_0 U Sigma_1, Euler characteristic, and operator nilpotency (partial^2 = 0, d^2 = 0).
-2. Timelike foliation condition: N_v^2 > |N_v|^2 ensures time-track edges are strictly timelike (s^2 < 0).
-3. Lapse delta N and shift delta N variations generate exact 1-coboundary gauge shifts delta Omega = d_1 beta in C^2.
-4. Pure lapse/shift variations are certified closed: Phi([delta Omega]) = 0, duality gap < 1e-10, dual witness divergence < 1e-10.
-5. Exact gauge invariance of the degree-2 L1 quotient norm: Phi([Omega + delta Omega]) == Phi([Omega]).
-6. Non-trivial Wheeler-DeWitt constraint violations certified by divergence-free 2-cycle witnesses in Z_2 with zero duality gap (< 1e-10) and complementary slackness.
+1. 3+1 prism triangulation over spatial Cauchy slice Sigma preserves boundary Sigma_0 U Sigma_1,
+   Euler characteristic, and operator nilpotency (partial^2 = 0, d^2 = 0).
+2. Timelike foliation condition: N_v^2 > |N_v|^2 ensures time-track edges are strictly timelike.
+3. Lapse delta N and shift delta N^i variations generate exact 1-coboundary gauge shifts.
+4. Pure lapse/shift variations are certified closed: Phi([delta Omega]) = 0, gap < 1e-10.
+5. Exact gauge invariance of the degree-2 L1 quotient norm.
+6. Non-trivial WDW constraint violations certified by divergence-free 2-cycle witnesses in Z_2.
 7. Robustness across foliation thickness Delta t in [0.1, 2.0] and adaptive stellar subdivision.
 
 AuthorityEffect: None.
@@ -17,11 +18,11 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
+from gr_l1.application.solvers.degree2_dual_witness import Degree2DualCertifiedL1Solver
 from gr_l1.domain.regge.cauchy_sandwich import (
     CauchySandwich4Complex,
     build_canonical_3simplex_sandwich,
 )
-from gr_l1.application.solvers.degree2_dual_witness import Degree2DualCertifiedL1Solver
 
 
 class TestCauchySandwichGeometryAndFoliation:
@@ -51,7 +52,9 @@ class TestCauchySandwichGeometryAndFoliation:
         s2_04 = sandwich_standard.lorentzian_complex.edge_squared_interval((0, 4))
         assert s2_04 == pytest.approx(-1.0, abs=1e-12)
 
-        sandwich_subluminal = build_canonical_3simplex_sandwich(dt=1.0, lapse_val=1.0, shift_val=0.5)
+        sandwich_subluminal = build_canonical_3simplex_sandwich(
+            dt=1.0, lapse_val=1.0, shift_val=0.5
+        )
         assert sandwich_subluminal.is_timelike_foliation() is True
         s2_sub = sandwich_subluminal.lorentzian_complex.edge_squared_interval((0, 4))
         assert s2_sub == pytest.approx(-0.75, abs=1e-12)
@@ -105,7 +108,7 @@ class TestLapseShiftVariationsAndCoboundaryInvariants:
 
 
 class TestCauchySandwichDualWitnessCertification:
-    """Rigorous tests of degree-2 dual L1 solver and certified 2-cycle witnesses on Cauchy sandwich."""
+    """Rigorous tests of degree-2 dual L1 solver and 2-cycle witnesses on Cauchy sandwich."""
 
     def test_pure_lapse_shift_variation_exact_closure(self):
         """Pure lapse/shift gauge variations have Phi = 0, zero duality gap, and zero divergence."""
@@ -200,7 +203,7 @@ class TestCauchySandwichDualWitnessCertification:
             assert np.max(np.abs(res.dual_witness)) <= 1.0 + 1e-10
 
     def test_sandwich_adaptive_stellar_subdivision(self):
-        """Verify that stellar subdivision on a Cauchy sandwich 4-simplex preserves dual witness certification."""
+        """Verify stellar subdivision on a 4-simplex preserves dual witness certification."""
         sandwich = build_canonical_3simplex_sandwich(dt=1.0)
         solver = Degree2DualCertifiedL1Solver(tol=1e-10)
 

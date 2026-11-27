@@ -40,6 +40,13 @@ from gr_l1.domain.solvers.hodge_primal_dual import (
     solve_spectral_hodge,
     spectral_hodge_laplacian,
 )
+from gr_l1.domain.solvers.nonlinear_certificate import (
+    AnalyticPremiseStatus,
+    NonlinearLowerBoundCertificate,
+    conditional_lower_bound,
+    evaluate_conditional_lower_bound,
+    verify_quadratic_1d_fixture,
+)
 from gr_l1.domain.solvers.q_obstruction import (
     ParityShadowReceipt,
     QObstructionInput,
@@ -62,6 +69,7 @@ from gr_l1.domain.solvers.q_obstruction import (
 )
 
 __all__ = [
+    "AnalyticPremiseStatus",
     "Certificate",
     "CertificateKind",
     "CochainAnalysis",
@@ -69,6 +77,7 @@ __all__ = [
     "ExactL1Result",
     "HarmonicDecomposition",
     "L1HodgeCoreOutput",
+    "NonlinearLowerBoundCertificate",
     "ParityShadowReceipt",
     "QObstructionInput",
     "QObstructionInputDegree1",
@@ -86,7 +95,9 @@ __all__ = [
     "chambolle_pock_l1_hodge",
     "compute_l2_hodge_graph",
     "compute_l2_hodge_independent",
+    "conditional_lower_bound",
     "degree1_hodge_laplacian",
+    "evaluate_conditional_lower_bound",
     "exact_rational_l1_quotient",
     "gauge_transform_input",
     "imaginary_time_evolve",
@@ -106,5 +117,6 @@ __all__ = [
     "solve_spectral_hodge",
     "spectral_hodge_laplacian",
     "symmetrize",
+    "verify_quadratic_1d_fixture",
     "weighted_to_unit_input",
 ]

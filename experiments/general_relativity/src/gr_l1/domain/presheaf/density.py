@@ -522,6 +522,124 @@ def try_partial_trace(
     return rho.partial_trace_b(keep_dim, rho.dim // keep_dim)
 
 
+def _validate_unique_int_events(
+    events: Sequence[int], label: str
+) -> DomainError | None:
+    if not events:
+        return DomainError("INVALID_DIMENSION", f"{label} must be non-empty")
+    for ev in events:
+        if isinstance(ev, bool) or not isinstance(ev, int):
+            return DomainError("INVALID_LABEL", f"{label} label must be int, got {ev!r}")
+    if len(set(events)) != len(events):
+        return DomainError("DUPLICATE_EVENT", f"{label} must contain unique labels")
+    return None
+
+
+def _validate_qubit_event_subset(
+    dim: int,
+    source_events: Sequence[int],
+    keep_events: Sequence[int],
+) -> Result[tuple[dict[int, int], tuple[int, ...]], DomainError]:
+    for events, label in ((source_events, "source_events"), (keep_events, "keep_events")):
+        err = _validate_unique_int_events(events, label)
+        if err is not None:
+            return Err(err, refusal=True)
+    expected_dim = 1 << len(source_events)
+    if dim != expected_dim:
+        return Err(
+            DomainError(
+                "INCOMPATIBLE_DIMENSION",
+                f"DensityMatrix dim={dim} != 2^{len(source_events)}={expected_dim}",
+            ),
+            refusal=True,
+        )
+    src_pos = {ev: idx for idx, ev in enumerate(source_events)}
+    for ev in keep_events:
+        if ev not in src_pos:
+            return Err(
+                DomainError(
+                    "INVALID_SUBSYSTEM_SUBSET",
+                    f"Keep event {ev} is not in source_events",
+                ),
+                refusal=True,
+            )
+    keep_set = set(keep_events)
+    traced = tuple(ev for ev in source_events if ev not in keep_set)
+    return Ok((src_pos, traced))
+
+
+def _pack_bitmask(index: int, shifts: tuple[int, ...]) -> int:
+    n_bits = len(shifts)
+    mask = 0
+    for pos, shift in enumerate(shifts):
+        if (index >> (n_bits - 1 - pos)) & 1:
+            mask |= 1 << shift
+    return mask
+
+
+def try_partial_trace_qubits(
+    rho: DensityMatrix,
+    source_events: Sequence[int],
+    keep_events: Sequence[int],
+) -> Result[DensityMatrix, DomainError]:
+    """Trace out source_events not in keep_events, preserving keep_events tensor order."""
+    val_res = _validate_qubit_event_subset(rho.dim, source_events, keep_events)
+    if isinstance(val_res, Err):
+        return val_res
+    src_pos, traced = val_res.value
+    n_src = len(source_events)
+    keep_dim = 1 << len(keep_events)
+
+    keep_shifts = tuple(n_src - 1 - src_pos[ev] for ev in keep_events)
+    traced_shifts = tuple(n_src - 1 - src_pos[ev] for ev in traced)
+    row_masks = tuple(_pack_bitmask(r, keep_shifts) for r in range(keep_dim))
+    trace_masks = tuple(_pack_bitmask(t, traced_shifts) for t in range(1 << len(traced)))
+
+    entries: list[GaussianRational] = []
+    for base_r in row_masks:
+        for base_c in row_masks:
+            acc = GaussianRational.zero()
+            for t_bits in trace_masks:
+                acc = acc + rho.entry(base_r | t_bits, base_c | t_bits)
+            entries.append(acc)
+    return DensityMatrix.try_from_raw(keep_dim, entries)
+
+
+def try_entrywise_l1_distance(
+    a: DensityMatrix, b: DensityMatrix
+) -> Result[Fraction, DomainError]:
+    """Return checked exact rational componentwise L1 distance."""
+    if a.dim != b.dim:
+        return Err(
+            DomainError("SHAPE_MISMATCH", f"Dimension mismatch: {a.dim} vs {b.dim}"),
+            refusal=True,
+        )
+    return Ok(
+        sum(
+            ((x - y).l1_component_norm() for x, y in zip(a.data, b.data, strict=True)),
+            Fraction(0, 1),
+        )
+    )
+
+
+def try_hilbert_schmidt_distance_sq(
+    a: DensityMatrix, b: DensityMatrix
+) -> Result[Fraction, DomainError]:
+    """Return checked exact rational (1/2) Tr((a - b)^2)."""
+    if a.dim != b.dim:
+        return Err(
+            DomainError("SHAPE_MISMATCH", f"Dimension mismatch: {a.dim} vs {b.dim}"),
+            refusal=True,
+        )
+    diff_res = a.matrix.sub(b.matrix)
+    if isinstance(diff_res, Err):
+        return Err(diff_res.error.to_domain_error(), refusal=True)
+    sq_res = hs_inner(diff_res.value, diff_res.value)
+    if isinstance(sq_res, Err):
+        return Err(sq_res.error.to_domain_error(), refusal=True)
+    return Ok(Fraction(1, 2) * sq_res.value.re)
+
+
 def entrywise_l1_distance(a: DensityMatrix, b: DensityMatrix) -> Fraction:
     """Return exact rational componentwise L1 sum_{i,j} (|Re(a-b)| + |Im(a-b)|)."""
     if a.dim != b.dim:
@@ -625,6 +743,9 @@ __all__ = [
     "entrywise_l1_distance",
     "hilbert_schmidt_distance_sq",
     "schatten1_distance",
+    "try_entrywise_l1_distance",
+    "try_hilbert_schmidt_distance_sq",
     "try_partial_trace",
+    "try_partial_trace_qubits",
     "try_schatten1_distance",
 ]

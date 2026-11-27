@@ -89,8 +89,11 @@ from gr_l1.domain.regge.path_kernel_lift import (
 from gr_l1.domain.regge.ponzano_regge import (
     PonzanoReggeAsymptotics,
     compute_l1_phase_envelope,
+    evaluate_ponzano_regge_asymptotic,
+    evaluate_roberts_exterior_convention,
     evaluate_schlafli_path_bound,
     evaluate_semiclassical_regge_phase,
+    ponzano_regge_convention,
     verify_regge_action_lipschitz_bound,
 )
 from gr_l1.domain.regge.ponzano_regge_6j import (
@@ -98,6 +101,11 @@ from gr_l1.domain.regge.ponzano_regge_6j import (
     triangle_valid,
     verify_regular_tetrahedron,
     wigner_6j_exact,
+    wigner_6j_float,
+)
+from gr_l1.domain.regge.regge_residual import (
+    ReggeEquationStepResult,
+    evaluate_regge_equation_step,
 )
 from gr_l1.domain.regge.walk import (
     Rung,
@@ -119,6 +127,7 @@ __all__ = [
     "CauchySandwich4Complex",
     "Lorentzian4Complex",
     "PonzanoReggeAsymptotics",
+    "ReggeEquationStepResult",
     "ReggeMonteCarloSolverAdapter",
     "Rung",
     "SolverCertificate",
@@ -148,8 +157,12 @@ __all__ = [
     "delta_eval",
     "diamond_composition",
     "eight_pi_cubed",
+    "evaluate_ponzano_regge_asymptotic",
+    "evaluate_regge_equation_step",
+    "evaluate_roberts_exterior_convention",
     "evaluate_schlafli_path_bound",
     "evaluate_semiclassical_regge_phase",
+    "ponzano_regge_convention",
     "face_holonomy_add",
     "face_inertia",
     "four_pi_cubed",
@@ -203,4 +216,5 @@ __all__ = [
     "w_obstruction_removal",
     "walk_is_consistent",
     "wigner_6j_exact",
+    "wigner_6j_float",
 ]

@@ -1,11 +1,11 @@
 {
   "schema": "reader-pdf-render-validation/v1",
   "source_path": "5_dissection.md",
-  "source_sha256": "f8c2a3900d26b6ffb9a2a5b67244cd0e88226652e4efd0465eae9700f58d1e8c",
-  "source_sha256_prefix16": "f8c2a3900d26b6ff",
+  "source_sha256": "401e7fbcc02624b58e79c90f888d5aad1915b4e39d8dcd152e39abe14e013c4b",
+  "source_sha256_prefix16": "401e7fbcc02624b5",
   "output_path": "5_dissection.pdf",
-  "output_sha256": "bcb31c9600514f70b0ab1c08c38edbea562bb566efb508af08d35dc27111e431",
-  "pages": 19,
+  "output_sha256": "430a44893b827988ae2cb27572e845a9295c389fcd552ca5d0fcc990387c4d78",
+  "pages": 20,
   "toolchain": "pandoc --mathml + playwright chrome.exe + PyMuPDF/1.27.1",
   "contact_sheet": "records/dissection_contact_sheet.png",
   "limits": [

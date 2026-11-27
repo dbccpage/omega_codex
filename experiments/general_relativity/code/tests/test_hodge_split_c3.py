@@ -24,7 +24,6 @@ from gr_l1.domain.fences.hodge_split_c3 import (
     sample_split_bound_c3,
 )
 
-
 SEVEN_THIRDS = 7.0 / 3.0
 SQRT3 = math.sqrt(3.0)
 
