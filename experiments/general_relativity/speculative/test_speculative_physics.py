@@ -53,6 +53,7 @@ from . import (
     verify_combinatorial_fourier_born,
     verify_holonomy_and_gauge_invariance,
 )
+from .spectral_rg_stability import landau_spectral_rg_receipt
 
 
 def test_full_speculative_suite_and_evidence_bound_landau_gates() -> None:
@@ -429,6 +430,48 @@ def test_spectral_rg_counterexamples_and_observer_threshold_calibration() -> Non
     assert obs_cal.value.linf_post_repair_max_drift == 0.0
     assert obs_cal.value.l2_corrections == 100
     assert obs_cal.value.linf_corrections == 100
+
+    # PR #601 Finding 6: landau_spectral_rg_receipt must preserve caller stability_bound.
+    obs_10 = evaluate_observer_stability(stability_bound=10.0, max_correction_budget=0)
+    assert isinstance(obs_10, Ok)
+    assert obs_10.value.stability_bound == 10.0
+    gate_10 = landau_spectral_rg_receipt(obs_receipt=obs_10.value)
+    assert gate_10.passed and gate_10.tolerance == 10.0
+
+    forged = dataclasses.replace(
+        obs_10.value, stability_bound=0.5, post_repair_l1_within_bound=True
+    )
+    assert not landau_spectral_rg_receipt(obs_receipt=forged).passed
+
+
+def test_presheaf_incomplete_event_states_refused() -> None:
+    # PR #601 Finding 5: unassigned isolated events must not yield is_global_section=True or PASS
+    cs_res = CausalSet.build(
+        (CausalEvent(0), CausalEvent(1), CausalEvent(2), CausalEvent(3)), ((0, 1),)
+    )
+    assert isinstance(cs_res, Ok)
+    ket0 = DensityMatrix.pure_state((1.0, 0.0))
+    assert isinstance(ket0, Ok)
+    qp_part1 = QuantumPresheaf(cs_res.value).assign_state(CausalEvent(0), ket0.value)
+    assert isinstance(qp_part1, Ok)
+    qp_part2 = qp_part1.value.assign_state(CausalEvent(1), ket0.value)
+    assert isinstance(qp_part2, Ok)
+
+    cech_rep = CechCohomology(qp_part2.value).evaluate_defect_report()
+    assert isinstance(cech_rep, Ok) and cech_rep.value.status == "COMPLETE"
+
+    audit_err = run_presheaf_measure_audit(cs_res.value, presheaf=qp_part2.value)
+    assert isinstance(audit_err, Err) and audit_err.is_refusal()
+    assert audit_err.error.code == "INCOMPLETE_STATE_ASSIGNMENT"
+
+    anti_res = CausalSet.build((CausalEvent(0), CausalEvent(1), CausalEvent(2)), ())
+    assert isinstance(anti_res, Ok)
+    anti_err = run_presheaf_measure_audit(
+        anti_res.value, presheaf=QuantumPresheaf(anti_res.value)
+    )
+    assert isinstance(anti_err, Err) and anti_err.is_refusal()
+    df_empty = DecoherenceFunctional(QuantumPresheaf(anti_res.value), ket0.value)
+    assert isinstance(df_empty.born_weight((CausalEvent(0),)), Err)
 
 
 def test_transport_large_n_and_holonomy_same_word_baseline() -> None:

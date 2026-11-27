@@ -4,7 +4,7 @@
   "source_pdf_file": "3_paper.pdf",
   "source_pdf_sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
   "checks_file": "8_checks.py",
-  "checks_sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+  "checks_sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
   "lean_file": "8_proofs.lean",
   "lean_sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
   "rewritten_checks_file": "7_paper_rewritten_checks.py",

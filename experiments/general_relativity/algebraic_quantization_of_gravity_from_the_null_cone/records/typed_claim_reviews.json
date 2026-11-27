@@ -395,7 +395,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#source_custody_and_quotes",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "records/source_manifest.json, records/source_units.jsonl, records/transcription_notes.json, 3_paper.md"
         }
@@ -411,7 +411,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#jt_prologue_clock_and_weyl",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 6-10, eqs. (2.4c), (2.5), (2.9b), (2.14)-(2.15)"
         }
@@ -427,7 +427,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#plebanski_and_raychaudhuri_clock",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 12-17, eqs. (3.4)-(3.5), (3.18), (3.25f)-(3.31)"
         }
@@ -443,7 +443,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#unimodular_conformal_metric",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 30, eqs. (4.21a)-(4.22)"
         }
@@ -459,7 +459,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#algebra_extension_and_unitarity",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 25-29, 38 fn. 20, eqs. (4.2d)-(4.2e), (4.16)-(4.18)"
         }
@@ -475,7 +475,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#li2_pair_amplitude_and_gn_limit",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 33-34, eqs. (4.32)-(4.34), fn. 17"
         }
@@ -491,7 +491,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_angular_multiplicity_and_spectral_mass",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "8_proofs.lean zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass; 8_checks.py"
         }
@@ -507,7 +507,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_cutoff_heuristic_and_nonuniform_limit",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 30-31, 35-38, 66-67, eqs. (4.22), (4.26), (5.16), (C.15)-(C.16), fn. 18"
         }
@@ -523,7 +523,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#spectral_markov_and_projector_lemmas",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "8_proofs.lean spectral_markov_rank_bound, two_cutoff_mode_cost_bounds, second_arg_invariant_pred_unbounded_and_penalty_bound; 3_paper.pdf (D.40)"
         }
@@ -539,7 +539,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_zero_point_and_angular_blindness",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 35, 73-75, eqs. (5.2), (D.38)-(D.46c); C7b; C7c"
         }
@@ -555,7 +555,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#bounded_area_trace_iff_finite_dim",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 39-40, eqs. (5.21d), (5.23b); 7_paper_rewritten.md P5a"
         }
@@ -571,7 +571,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#boosted_correlator_and_cycle_bound",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 32, 39-43, 70-73; 8_proofs.lean cycle_variance_bound_and_sign_obstruction; C8a"
         }
@@ -587,7 +587,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#disjoint_factorization_and_2p_identity",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "8_proofs.lean disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset, nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below"
         }
@@ -603,7 +603,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#ads_disjoint_cut_convergence",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 44, eqs. (5.42)-(5.46); C9a"
         }
@@ -619,7 +619,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#minimal_projection_sector",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit; C9"
         }
@@ -635,7 +635,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#schwarzschild_sen_log_coefficient",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency"
         }
@@ -651,7 +651,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#horizon_residue_integral_and_wick",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 50-51, eqs. (5.75)-(5.77b)"
         }
@@ -667,7 +667,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#gram_schur_finite_completeness_lemma",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean gram_orthogonal_residual_iff_in_span, gram_example_schur_witness, int_additive_defect_vanishes_iff_zero"
         }
@@ -683,7 +683,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#two_boundary_factorization_and_correlator",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 49-50, eqs. (5.71)-(5.73); C12b"
         }
@@ -699,7 +699,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#second_variation_and_kernel_vs_commutator",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 52-54, 71, eqs. (6.6)-(6.15), (D.21)"
         }
@@ -715,7 +715,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#semiclassical_and_backreaction",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21); C5; C13a"
         }
@@ -731,7 +731,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#lorentzian_axioms_and_d40_weight",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 76-80, eqs. (E.1)-(E.18); C8; C9; C12"
         }
@@ -747,7 +747,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#author_review_numbers_and_quotes",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "5_dissection.md, 6_review_for_the_authors.md, 4_replies.md, 3_paper.md"
         }
@@ -763,7 +763,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#reference_ledger_bidirectional",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "records/reference_ledger.yaml, records/source_units.jsonl"
         }
@@ -779,7 +779,7 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#pydantic_typing_and_staleness",
-          "sha256": "cc841d9a1819aa781f9aedc3de4c4796c7d193dad102d5ac8b1e614e52584d2a",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
         }
