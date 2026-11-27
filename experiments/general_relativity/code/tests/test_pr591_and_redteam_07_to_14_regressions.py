@@ -567,3 +567,9 @@ def test_finite_indefinite_extreme_density_state_and_operator_overflow_refusals(
     exact_op_ok = valid_func.evaluate_operators(exact_huge_ops, exact_huge_ops)
     assert exact_op_ok.is_ok()
     assert exact_op_ok.value == GaussianRational(Fraction(2 * 10**616, 1), Fraction(0, 1))
+
+
+def test_default_notebook_path_is_shipped():
+    path = run_notebook.default_notebook_path()
+    assert path.is_file()
+

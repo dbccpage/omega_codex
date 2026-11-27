@@ -22,10 +22,19 @@ def test_ddc_cascade_router_tape():
     w = np.array([0.5, -0.5, 0.2])
 
     exact, coexact, harmonic = router.compute_hodge_components(w)
-    assert exact.shape == w.shape
-    assert coexact.shape == w.shape
-    assert harmonic.shape == w.shape
-    assert "C" in router.tape
+    assert np.allclose(exact + coexact + harmonic, w)
+    assert abs(float(exact @ coexact)) < 1e-8
+    assert abs(float(exact @ harmonic)) < 1e-8
+    assert abs(float(coexact @ harmonic)) < 1e-8
+
+    level, tape, residual = router.route_and_execute(w)
+    assert tape == router.tape
+    assert tape[0] == "C" and len(tape) > 1
+    assert level in {"LEVEL_0_REPAIR", "LEVEL_2_EXTENSION", "HALTED_OBSTRUCTION"}
+    if level == "LEVEL_0_REPAIR":
+        assert residual == 0.0
+    else:
+        assert residual > 0.0
 
 
 def test_ddc_trace_recorder(tmp_path):
@@ -57,5 +66,7 @@ def test_cascade_solver_execution():
     receipt = solver.solve(edge_values=edge_vals, max_lifts=1)
 
     assert isinstance(receipt, SolverCascadeReceipt)
-    assert receipt.initial_residual_size >= 0.0
+    assert receipt.terminal_status == "Exact"
+    assert receipt.is_solved() is True
+    assert receipt.final_residual_size < 1e-6
     assert receipt.authority_effect == "None"

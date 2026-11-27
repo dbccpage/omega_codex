@@ -6,7 +6,7 @@ Verifies:
 3. Cascade solver hierarchical residual minimization.
 4. Obligation preservation across degree lifts: an unresolved degree-1 obstruction
    must remain in prior_degree_obligations and prevent false is_solved=True.
-5. Backward-compatibility aliases (DDAEngine, DdaCascadeRouter, DDATraceRecorder).
+5. QuotientDescentRouter is DdcCascadeRouter, and DescentTraceRecorder is DDCTraceRecorder.
 
 AuthorityEffect: None.
 """
@@ -36,10 +36,19 @@ def test_quotient_descent_router_tape():
     w = np.array([0.5, -0.5, 0.2])
 
     exact, coexact, harmonic = router.compute_hodge_components(w)
-    assert exact.shape == w.shape
-    assert coexact.shape == w.shape
-    assert harmonic.shape == w.shape
-    assert "C" in router.tape
+    assert np.allclose(exact + coexact + harmonic, w)
+    assert abs(float(exact @ coexact)) < 1e-8
+    assert abs(float(exact @ harmonic)) < 1e-8
+    assert abs(float(coexact @ harmonic)) < 1e-8
+
+    level, tape, residual = router.route_and_execute(w)
+    assert tape == router.tape
+    assert tape[0] == "C" and len(tape) > 1
+    assert level in {"LEVEL_0_REPAIR", "LEVEL_2_EXTENSION", "HALTED_OBSTRUCTION"}
+    if level == "LEVEL_0_REPAIR":
+        assert residual == 0.0
+    else:
+        assert residual > 0.0
 
 
 def test_descent_trace_recorder(tmp_path):
@@ -71,7 +80,9 @@ def test_cascade_solver_execution():
     receipt = solver.solve(edge_values=edge_vals, max_lifts=1)
 
     assert isinstance(receipt, SolverCascadeReceipt)
-    assert receipt.initial_residual_size >= 0.0
+    assert receipt.terminal_status == "Exact"
+    assert receipt.is_solved() is True
+    assert receipt.final_residual_size == pytest.approx(0.0, abs=1e-6)
     assert receipt.authority_effect == "None"
 
 
@@ -91,13 +102,18 @@ def test_cascade_solver_lift_preserves_prior_degree_obligations():
 
     assert isinstance(receipt, SolverCascadeReceipt)
     assert receipt.initial_residual_size == pytest.approx(3.0)
-
-    if receipt.terminal_status != "Exact":
-        assert not receipt.is_solved()
+    assert receipt.terminal_status == "TYPED_OBSTRUCTION"
+    assert receipt.algebraic_class_id is not None
+    assert "prior-degree-obligation-unresolved" in receipt.algebraic_class_id
+    obligation = receipt.prior_degree_obligations[1]
+    assert obligation[0] == pytest.approx(3.0)
+    assert obligation[1] == pytest.approx(0.0)
+    assert obligation[2] == pytest.approx(3.0)
+    assert receipt.is_solved() is False
 
 
 def test_backward_compatibility_facades():
-    """Verify that legacy DDC names import and behave identically to domain names."""
+    """Verify the paired public names are the same classes."""
     d0 = np.array([[-1.0, 1.0, 0.0], [0.0, -1.0, 1.0], [1.0, 0.0, -1.0]])
     d1 = np.array([[1.0, 1.0, 1.0]])
 
