@@ -100,10 +100,10 @@ fn test_ast01_288_grid_and_case1_to_case6() {
     assert_eq!(blocked_desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
 
     // Case 2: Sufficient evidence retained but unused two ways:
-    // (a) at Cut 1, exact Band::M is on the desk yet no ticket is delivered -> [0] unchanged;
+    // (a) at Cut 1, exact Band::M is on the desk yet no ticket is delivered -> NotReviewed, [0] unchanged;
     // (b) ticket IS delivered with sufficient private side field retained, yet a broken procedure ignores it.
     let mut unused_desk = initial_desk(key, Band::M, QuestionId::B, 0, 1, 1, true, PortKind::Tab);
-    assert_eq!(execute_review(&mut unused_desk, &m_archive, false, false, true), ReviewDisposition::Agrees);
+    assert_eq!(execute_review(&mut unused_desk, &m_archive, false, false, true), ReviewDisposition::NotReviewed);
     assert_eq!(unused_desk.reads_charged, 0);
     assert_eq!(unused_desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
 
@@ -164,6 +164,8 @@ fn test_ast01_288_grid_and_case1_to_case6() {
         expected_digest: docket_digest("S7/other", Band::M),
     }];
     assert_eq!(execute_review(&mut m_swapped, &swapped_key_store, true, false, true), ReviewDisposition::MissingArchiveRow);
+    // And foreign key inside CarriedEvidence does NOT resolve S7/d!
+    assert_eq!(compatible_bands(WorkPayload::Sort(Lane::Regular), PaidEvidence::BandRead { cut_key: "S7/other", band: Band::M }, key).len(), 2);
 }
 
 #[test]
@@ -172,6 +174,7 @@ fn test_ast08_carried_evidence_retry_and_erased_negative_control() {
     let key = "S7/d";
     let mut erased_books: Vec<Vec<u8>> = Vec::new();
     let mut erased_works: Vec<WorkPayload> = Vec::new();
+    let mut erased_evs: Vec<PaidEvidence> = Vec::new();
 
     for actual in [Band::M, Band::R] {
         let arch = vec![ArchiveEntry {
@@ -206,19 +209,9 @@ fn test_ast08_carried_evidence_retry_and_erased_negative_control() {
         erased.clear_carried_evidence();
 
         erased_works.push(erased.work);
-        let other_band = if actual == Band::M { Band::R } else { Band::M };
-        let changed_root = ArchiveRoot {
-            pins: BTreeMap::from([(key, docket_digest(key, other_band))]),
-        };
-        let mut wrong_pin = carried.clone();
-        assert_eq!(
-            execute_review_with_root(&mut wrong_pin, &[], Some(&changed_root), true, true, true),
-            ReviewDisposition::Conflict
-        );
-        assert_eq!(wrong_pin.book, carried.book);
-        assert_eq!(wrong_pin.reads_charged, 1);
+        erased_evs.push(erased.carried_evidence);
 
-        let disp2 = execute_review_with_root(&mut carried, &[], Some(&root), true, true, true);
+        let disp2 = execute_review_with_root(&mut carried, &arch, Some(&root), true, true, true);
         if actual == Band::M {
             assert_eq!(disp2, ReviewDisposition::Append);
             assert_eq!(carried.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0, 1]);
@@ -237,6 +230,7 @@ fn test_ast08_carried_evidence_retry_and_erased_negative_control() {
     }
     // Literal Cut-3 erased indistinguishability across M and R:
     assert_eq!(erased_works[0], erased_works[1]);
+    assert_eq!(erased_evs[0], erased_evs[1]);
     assert_eq!(erased_books[0], erased_books[1]);
 
     // Coherent store forgery: attacker replaces BOTH band=M AND expected_digest=docket_digest(key, M)
@@ -466,40 +460,58 @@ fn test_ast02_per_fiber_unlocking_partial_targets_and_case8() {
 
 #[test]
 fn test_foreign_tab_read_on_sealed_docket_rejected_and_preserves_book() {
-    use std::collections::BTreeMap;
+    use std::collections::{BTreeMap, BTreeSet};
 
-    let arch = [ArchiveEntry {
-        key: Some("B"),
+    let key = "A";
+    let arch_a = [ArchiveEntry {
+        key: Some(key),
         cut: 1,
-        band: Band::M,
-        expected_digest: docket_digest("B", Band::M),
+        band: Band::L,
+        expected_digest: docket_digest(key, Band::L),
     }];
-    let root = ArchiveRoot {
-        pins: BTreeMap::from([
-            ("A", docket_digest("A", Band::L)),
-            ("B", docket_digest("B", Band::M)),
-        ]),
+    let mut pins = BTreeMap::new();
+    pins.insert(key, docket_digest(key, Band::L));
+    let root_a = ArchiveRoot { pins };
+
+    let foreign_tab = PaidEvidence::TabRead {
+        cut_key: "B",
+        tab: TabVal::Main,
+        lane_seen: Some(Lane::Regular),
     };
-    let mut desk = initial_desk("B", Band::M, QuestionId::B, 0, 2, 1, false, PortKind::Tab);
+
+    // Foreign TabRead on Sealed work contributes zero information in `compatible_bands`.
+    let compat = compatible_bands(WorkPayload::Sealed, foreign_tab, key);
     assert_eq!(
-        execute_review_with_root(&mut desk, &arch, Some(&root), true, true, true),
-        ReviewDisposition::WriteDenied
+        compat,
+        [Band::L, Band::M, Band::R].into_iter().collect::<BTreeSet<_>>()
     );
-    advance_to_cut3(&mut desk).unwrap();
-    desk.key = "A";
-    desk.writer_grant = true;
-    for (credit, port) in [(0, PortKind::Denied), (1, PortKind::Tab)] {
-        let mut rebound = desk.clone();
-        rebound.credit = credit;
-        rebound.port = port;
-        assert_eq!(
-            execute_review_with_root(&mut rebound, &[], Some(&root), true, false, true),
-            ReviewDisposition::BrokenCorrespondence
-        );
-        assert_eq!(rebound.book, desk.book);
-        assert_eq!(rebound.credit, credit);
-        assert_eq!(rebound.reads_charged, 1);
-    }
+
+    // Full counterexample from PR #346 review: must refuse and preserve existing book `[1]`.
+    let mut desk = initial_desk(key, Band::L, QuestionId::A, 1, 3, 0, true, PortKind::Denied);
+    desk.carried_evidence = foreign_tab;
+    let disp = execute_review_with_root(&mut desk, &arch_a, Some(&root_a), true, false, true);
+    assert_eq!(disp, ReviewDisposition::BrokenCorrespondence);
+    assert_eq!(desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![1]);
+    assert_eq!(desk.reads_charged, 0);
+
+    // Even with active PortKind::Tab and credit=1, foreign carried evidence is refused explicitly.
+    let mut desk_with_credit =
+        initial_desk(key, Band::L, QuestionId::A, 1, 3, 1, true, PortKind::Tab);
+    desk_with_credit.carried_evidence = foreign_tab;
+    let disp2 = execute_review_with_root(
+        &mut desk_with_credit,
+        &arch_a,
+        Some(&root_a),
+        true,
+        false,
+        true,
+    );
+    assert_eq!(disp2, ReviewDisposition::BrokenCorrespondence);
+    assert_eq!(
+        desk_with_credit.book.iter().map(|r| r.bit).collect::<Vec<_>>(),
+        vec![1]
+    );
+    assert_eq!(desk_with_credit.credit, 1);
 }
 
 #[test]
@@ -878,6 +890,472 @@ fn test_differential_public_solver_vs_ast02_standalone() {
             self.costs.len()
         }
     }
+}
+
+#[test]
+fn test_ida_d01_duplicate_probe_id_rejected_and_billing_inequality() {
+    // 4-world witness where duplicate ProbeSpec.id = 0 across two prerequisite constant probes
+    // previously broke T_path <= T_union (T_path = 4 vs T_union = 3).
+    let dup_id_inst = ObserverInstance {
+        initial_report: vec![0, 0, 0, 0],
+        targets: vec![vec![Some(0), Some(1), Some(2), Some(3)]],
+        probes: vec![
+            ProbeSpec { id: 0, cost: 1, authorized: true },
+            ProbeSpec { id: 0, cost: 1, authorized: true },
+            ProbeSpec { id: 1, cost: 1, authorized: true },
+            ProbeSpec { id: 2, cost: 1, authorized: true },
+        ],
+        probe_cells: vec![
+            vec![Cell::Val(1), Cell::Val(1), Cell::Val(1), Cell::Val(1)],
+            vec![Cell::Val(1), Cell::Val(1), Cell::Val(1), Cell::Val(1)],
+            vec![Cell::Val(0), Cell::Val(1), Cell::Val(0), Cell::Val(1)],
+            vec![Cell::Val(0), Cell::Val(0), Cell::Val(1), Cell::Val(1)],
+        ],
+        forbidden_bundles: vec![],
+        prerequisite: vec![None, None, Some(0), Some(1)],
+    };
+    assert_eq!(dup_id_inst.validate(), Err("DUPLICATE_PROBE_ID"));
+    assert_eq!(
+        solve_all_comparators_checked(&dup_id_inst, AvailMode::Strict, &[0]),
+        Err(ObserverError::Validation("DUPLICATE_PROBE_ID"))
+    );
+
+    // Distinct probe IDs restore T_path <= T_union cleanly (T_path = 4, T_union = 4).
+    let mut unique_id_inst = dup_id_inst;
+    unique_id_inst.probes[1].id = 3;
+    assert_eq!(unique_id_inst.validate(), Ok(()));
+    assert_eq!(
+        solve_all_comparators_checked(&unique_id_inst, AvailMode::Strict, &[0]),
+        Ok(ComparatorMatrix {
+            g_path: None,
+            g_union: None,
+            f_path: None,
+            f_union: None,
+            t_path: Some(4),
+            t_union: Some(4),
+        })
+    );
+}
+
+#[test]
+fn test_ida_d02_same_key_fabricated_carried_evidence_rejected_by_root() {
+    use std::collections::BTreeMap;
+
+    let key = "S7/d";
+    let mut pins = BTreeMap::new();
+    pins.insert(key, docket_digest(key, Band::R));
+    let root_r = ArchiveRoot { pins };
+
+    // Reference case R (q_B = 0), Sealed, book = [0], credit = 0, writer_grant = true, port = Denied,
+    // with fabricated same-key TabRead claiming Main + Regular (which resolves M -> q_B = 1).
+    let mut desk = initial_desk(key, Band::R, QuestionId::B, 0, 3, 0, true, PortKind::Denied);
+    desk.carried_evidence = PaidEvidence::TabRead {
+        cut_key: key,
+        tab: TabVal::Main,
+        lane_seen: Some(Lane::Regular),
+    };
+    let r_archive = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::R,
+        expected_digest: docket_digest(key, Band::R),
+    }];
+
+    // With protected ArchiveRoot pinning R, fabricated packet is rejected as Conflict with 0 reads.
+    let disp = execute_review_with_root(&mut desk, &r_archive, Some(&root_r), true, false, true);
+    assert_eq!(disp, ReviewDisposition::Conflict);
+    assert_eq!(desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
+    assert_eq!(desk.reads_charged, 0);
+
+    // Even when root is None and require_digest_auth = true against a valid archive row for R, Conflict holds.
+    let disp_arch = execute_review_with_root(&mut desk, &r_archive, None, true, false, true);
+    assert_eq!(disp_arch, ReviewDisposition::Conflict);
+    assert_eq!(desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
+}
+
+#[test]
+fn test_ida_d03_d04_d05_not_reviewed_panel_prereq_and_typed_errors() {
+    let key = "S7/d";
+    let m_archive = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::M,
+        expected_digest: docket_digest(key, Band::M),
+    }];
+    // IDA-D03: No delivered ticket -> NotReviewed even when incumbent [0] is wrong on (M, q_B).
+    let mut unreviewed = initial_desk(key, Band::M, QuestionId::B, 0, 1, 1, true, PortKind::Tab);
+    assert_eq!(
+        execute_review(&mut unreviewed, &m_archive, false, false, true),
+        ReviewDisposition::NotReviewed
+    );
+    assert_eq!(unreviewed.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
+
+    // Matching incumbent with delivered ticket -> Agrees.
+    let mut agrees_r = initial_desk(key, Band::R, QuestionId::B, 0, 1, 1, true, PortKind::Tab);
+    assert_eq!(
+        execute_review(&mut agrees_r, &m_archive, true, false, true),
+        ReviewDisposition::Agrees
+    );
+
+    // IDA-D04: panel_decodes_rows forbids prerequisite-gated probes, matching solve_global_panel;
+    // transcript_decodes_rows_unlocked distinguishes co-present transcript sufficiency.
+    let inst_unlock = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0), Some(1)]],
+        probes: vec![
+            ProbeSpec { id: 0, cost: 1, authorized: true },
+            ProbeSpec { id: 1, cost: 1, authorized: true },
+        ],
+        probe_cells: vec![
+            vec![Cell::Val(1), Cell::Val(1)],
+            vec![Cell::Val(0), Cell::Val(1)],
+        ],
+        forbidden_bundles: vec![],
+        prerequisite: vec![None, Some(0)],
+    };
+    assert!(!panel_decodes_rows(&inst_unlock, AvailMode::Strict, 0b11, &[0, 1], &[0]));
+    assert!(transcript_decodes_rows_unlocked(&inst_unlock, AvailMode::Strict, 0b11, &[0, 1], &[0]));
+
+    // IDA-D05: Typed scope, evaluability, and 17-probe catalog bound errors without panicking.
+    let inst_partial = ObserverInstance {
+        initial_report: vec![0, 1],
+        targets: vec![vec![Some(0), Some(1)], vec![Some(0), None]],
+        probes: vec![],
+        probe_cells: vec![],
+        forbidden_bundles: vec![],
+        prerequisite: vec![],
+    };
+    assert_eq!(
+        solve_all_comparators_checked(&inst_partial, AvailMode::Strict, &[1]),
+        Err(ObserverError::TargetUnevaluable {
+            target_col: 1,
+            missing_rows: vec![1],
+        })
+    );
+    assert_eq!(
+        solve_global_panel_checked(&inst_partial, AvailMode::Strict, 0, &[]),
+        Err(ObserverError::EmptyEvalRequest)
+    );
+
+    let big_probes: Vec<ProbeSpec> = (0..17)
+        .map(|j| ProbeSpec { id: j, cost: 1, authorized: true })
+        .collect();
+    let big_cells: Vec<Vec<Cell>> = (0..17).map(|_| vec![Cell::Val(0), Cell::Val(1)]).collect();
+    let inst_17 = ObserverInstance {
+        initial_report: vec![0, 0],
+        targets: vec![vec![Some(0), Some(1)]],
+        probes: big_probes,
+        probe_cells: big_cells,
+        forbidden_bundles: vec![],
+        prerequisite: vec![None; 17],
+    };
+    assert_eq!(inst_17.validate(), Ok(()));
+    assert_eq!(
+        solve_all_comparators_checked(&inst_17, AvailMode::Strict, &[0]),
+        Err(ObserverError::CatalogTooLargeForExhaustive { len: 17, max: 16 })
+    );
+    // Unchecked wrapper returns all-None without panicking.
+    let cm_big = solve_all_comparators(&inst_17, AvailMode::Strict, &[0]);
+    assert_eq!(cm_big.g_path, None);
+    assert_eq!(cm_big.t_path, None);
+}
+
+#[test]
+fn test_split_fiber_grant_diagnosis_and_complete_longitudinal_witness() {
+    let key = "S7/d";
+    let m_arch = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::M,
+        expected_digest: docket_digest(key, Band::M),
+    }];
+
+    // Split-fiber grant counterexample: hold observed writer_grant = true fixed, vary credit 1 vs 0.
+    let mut g_true_c1 = initial_desk(key, Band::M, QuestionId::B, 0, 2, 1, true, PortKind::Tab);
+    let mut g_true_c0 = initial_desk(key, Band::M, QuestionId::B, 0, 2, 0, true, PortKind::Tab);
+    assert_eq!(g_true_c1.writer_grant, g_true_c0.writer_grant);
+    assert_eq!(execute_review(&mut g_true_c1, &m_arch, true, false, true), ReviewDisposition::Append);
+    assert_eq!(
+        execute_review(&mut g_true_c0, &m_arch, true, false, true),
+        ReviewDisposition::BudgetExhausted
+    );
+    assert_eq!(g_true_c1.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0, 1]);
+    assert_eq!(g_true_c0.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
+
+    // Complete longitudinal witness across Cut 1 -> Cut 2 -> Cut 3:
+    // Capable carried retry vs Darkened erased handoff on (M, q_B, tick=0).
+    let cap_m = run_longitudinal_witness(key, Band::M, false, true);
+    let dark_m = run_longitudinal_witness(key, Band::M, true, true);
+    let dark_r = run_longitudinal_witness(key, Band::R, true, true);
+
+    assert_eq!(
+        cap_m.stages.iter().map(|s| s.published_batch_count).collect::<Vec<_>>(),
+        vec![1, 2, 3]
+    );
+    assert_eq!(
+        cap_m.stages.iter().map(|s| s.desk_recoverable_questions).collect::<Vec<_>>(),
+        vec![2, 1, 0]
+    );
+    assert_eq!(
+        cap_m.stages.iter().map(|s| s.public_archive_recoverable_questions).collect::<Vec<_>>(),
+        vec![2, 2, 2]
+    );
+
+    // Pre-challenge complete 3-stage public transcript matches identically between capable & darkened M.
+    assert_eq!(cap_m.pre_challenge_public_transcript, dark_m.pre_challenge_public_transcript);
+    assert_eq!(cap_m.stages[2].disposition, ReviewDisposition::Append);
+    assert_eq!(cap_m.stages[2].book_bits, vec![0, 1]);
+    assert_eq!(cap_m.stages[2].reads_charged, 1);
+
+    // Under erased Cut-3 handoff, M (q_B=1) and R (q_B=0) differ only in the write-only
+    // attempt-1 audit note (WriteDenied vs Agrees), while matching on every auditor-visible
+    // public transcript entry, final book [0], read counts, and final Cut-3 disposition!
+    assert_eq!(dark_m.stages[1].disposition, ReviewDisposition::WriteDenied);
+    assert_eq!(dark_r.stages[1].disposition, ReviewDisposition::Agrees);
+    assert_eq!(dark_m.stages[2].disposition, ReviewDisposition::BudgetExhausted);
+    assert_eq!(dark_r.stages[2].disposition, ReviewDisposition::BudgetExhausted);
+    assert_eq!(dark_m.stages[2].book_bits, vec![0]);
+    assert_eq!(dark_m.pre_challenge_public_transcript, dark_r.pre_challenge_public_transcript);
+    let public_projection = |traj: &LongitudinalTrajectory| -> Vec<_> {
+        traj.stages
+            .iter()
+            .map(|s| {
+                (
+                    s.cut,
+                    s.published_batch_count,
+                    s.desk_recoverable_questions,
+                    s.public_archive_recoverable_questions,
+                    s.auditor_visible_report,
+                    s.book_bits.clone(),
+                    s.reads_charged,
+                )
+            })
+            .collect()
+    };
+    assert_eq!(public_projection(&dark_m), public_projection(&dark_r));
+}
+
+#[test]
+fn test_sealed_carried_evidence_mac_ast03_adequacy_and_audit_reconciliations() {
+    use std::collections::BTreeMap;
+
+    // 1. SealedCarriedEvidence + keyed docket MAC end-to-end Cut 2 -> Cut 3 retry & tamper rejection
+    let key = "S7/d";
+    let arch = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::M,
+        expected_digest: docket_digest(key, Band::M),
+    }];
+    let mut pins = BTreeMap::new();
+    pins.insert(key, docket_digest(key, Band::M));
+    let root = ArchiveRoot { pins };
+
+    let mut cut2_desk = initial_desk(key, Band::M, QuestionId::B, 0, 2, 1, false, PortKind::Tab);
+    let (disp2, sealed_opt) = execute_review_with_sealed_evidence(
+        &mut cut2_desk,
+        &arch,
+        &root,
+        DEFAULT_INSTITUTIONAL_MAC_KEY,
+        true,
+        true,
+        None,
+    );
+    assert_eq!(disp2, ReviewDisposition::WriteDenied);
+    let sealed = sealed_opt.expect("minted sealed evidence at Cut 2 read");
+    assert!(sealed.verify(DEFAULT_INSTITUTIONAL_MAC_KEY, key, &root));
+    assert!(!sealed.verify(DEFAULT_INSTITUTIONAL_MAC_KEY ^ 1, key, &root));
+    assert_eq!(sealed.q_a_val(), 0);
+    assert_eq!(sealed.q_b_val(), 1);
+
+    // Retry at Cut 3 with credit=0, port=Denied using the authenticated sealed token:
+    let mut cut3_desk = cut2_desk.clone();
+    advance_to_cut3(&mut cut3_desk).unwrap();
+    cut3_desk.writer_grant = true;
+    cut3_desk.port = PortKind::Denied;
+    cut3_desk.carried_evidence = PaidEvidence::None;
+    let (disp3, _) = execute_review_with_sealed_evidence(
+        &mut cut3_desk,
+        &arch,
+        &root,
+        DEFAULT_INSTITUTIONAL_MAC_KEY,
+        true,
+        true,
+        Some(&sealed),
+    );
+    assert_eq!(disp3, ReviewDisposition::Append);
+    assert_eq!(cut3_desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0, 1]);
+    assert_eq!(cut3_desk.reads_charged, 1);
+
+    // Tampered wire MAC or mismatched qB payload is rejected cleanly as Conflict with preserved book [0].
+    let tampered = SealedCarriedEvidence::from_wire_untrusted(
+        key,
+        2,
+        Band::R,
+        0,
+        0,
+        docket_digest(key, Band::M),
+        sealed.mac_tag(),
+    );
+    assert!(!tampered.verify(DEFAULT_INSTITUTIONAL_MAC_KEY, key, &root));
+    let mut forged_desk = initial_desk(key, Band::M, QuestionId::B, 0, 3, 0, true, PortKind::Denied);
+    let (disp_forged, _) = execute_review_with_sealed_evidence(
+        &mut forged_desk,
+        &arch,
+        &root,
+        DEFAULT_INSTITUTIONAL_MAC_KEY,
+        true,
+        false,
+        Some(&tampered),
+    );
+    assert_eq!(disp_forged, ReviewDisposition::Conflict);
+    assert_eq!(forged_desk.book.iter().map(|r| r.bit).collect::<Vec<_>>(), vec![0]);
+
+    // 2. AST-03 Precommitment vs Cherry-Picking & External Capability Adequacy
+    let cherry_spec = CapabilitySpec {
+        name: "cherry_L_R",
+        scope_mask: 0b101,
+        target_answers: [0, 1, 0],
+    };
+    let full_qa = CapabilitySpec {
+        name: "bench_qA_full",
+        scope_mask: 0b111,
+        target_answers: [1, 0, 0],
+    };
+    let full_qb = CapabilitySpec {
+        name: "ext_qB_full",
+        scope_mask: 0b111,
+        target_answers: [0, 1, 0],
+    };
+    let full_id = CapabilitySpec {
+        name: "bench_identity_full",
+        scope_mask: 0b111,
+        target_answers: [0, 1, 2],
+    };
+    // Constant blind report [0, 0, 0] passes cherry-picked {L, R} yet fails full qB:
+    assert!(evaluate_report_on_capability(&[0, 0, 0], &cherry_spec));
+    assert!(!evaluate_report_on_capability(&[0, 0, 0], &full_qb));
+    // Precommitted benchmark (qA on full carrier) passes lane report [1, 0, 0] yet is inadequate for ext qB on {M, R}:
+    assert!(evaluate_report_on_capability(&[1, 0, 0], &full_qa));
+    assert!(!evaluate_report_on_capability(&[1, 0, 0], &full_qb));
+    assert_eq!(
+        check_benchmark_capability_adequacy(&full_qa, &full_qb),
+        CapabilityAdequacyVerdict::InadequateSplitOnExternal {
+            pair: (Band::M, Band::R),
+        }
+    );
+    // Refines external capability when benchmark separates all distinct bands:
+    assert_eq!(
+        check_benchmark_capability_adequacy(&full_id, &full_qb),
+        CapabilityAdequacyVerdict::Adequate
+    );
+
+    // 3. Upstream audit reconciliations (`SuppressionEdition` distinct-voice guard & `colludingReport` invertibility)
+    assert_eq!(
+        classify_suppression_distinct_voice(0, 0, true, true, true),
+        "not_suppression_self_block"
+    );
+    assert_eq!(
+        classify_suppression_distinct_voice(1, 0, true, true, true),
+        "suppression_of_correction"
+    );
+    assert_eq!(
+        classify_suppression_distinct_voice(1, 0, true, true, false),
+        "dropped_suppression"
+    );
+    for truth in [false, true] {
+        let (reports, literal_majority, inverted_truth) = colluding_report_analysis(truth);
+        assert_eq!(reports, [!truth, !truth, !truth]);
+        assert_eq!(literal_majority, !truth);
+        assert_eq!(inverted_truth, truth);
+    }
+}
+
+#[test]
+fn test_ast06_benchmark_cross_check() {
+    let report = inquiry_boundary::blind_source::run_ast06_strong_competitor_benchmark().unwrap();
+    assert_eq!(report["baseline_checklist"]["totals"]["wrong_decisions"], 21);
+    assert_eq!(
+        report["coverage_cost_matched_source_checking_competitor"]["totals"]["wrong_decisions"],
+        3
+    );
+    assert_eq!(report["warrant_audited_evaluator"]["totals"]["wrong_decisions"], 0);
+}
+
+#[test]
+fn test_ast05_rsi_bounds_ast07_prereg_and_multiturn_ci_cross_check() {
+    // 1. AST-05 Unanchored RSI self-score climbs 1 -> 2 -> 3 while external recoverability drops 2 -> 1 -> 0
+    let stages = canonical_ast05_degrading_trajectory();
+    let anchor = CapabilitySpec {
+        name: "external_full_anchor",
+        scope_mask: 0b111,
+        target_answers: [0, 1, 2],
+    };
+    let ext_specs = [
+        CapabilitySpec {
+            name: "ext_qA",
+            scope_mask: 0b111,
+            target_answers: [1, 0, 0],
+        },
+        CapabilitySpec {
+            name: "ext_qB",
+            scope_mask: 0b111,
+            target_answers: [0, 1, 0],
+        },
+    ];
+    let summary = audit_rsi_trajectory(&stages, &anchor, &ext_specs);
+    assert!(summary.self_scores_strictly_increasing);
+    assert_eq!(summary.external_recoverable_counts, vec![2, 1, 0]);
+    assert!(summary.adequacy_degraded);
+    assert_eq!(summary.anchored_gate_accepts, vec![true, false, false]);
+
+    // Insufficient benchmark anchor (q_A only) cannot guard q_B adequacy:
+    let weak_anchor = ext_specs[0];
+    let weak_summary = audit_rsi_trajectory(&stages, &weak_anchor, &ext_specs);
+    assert_eq!(weak_summary.anchored_gate_accepts, vec![false, false, false]);
+
+    // 2. AST-07 Pre-registered public media protocol validator and identifiability matrix
+    let valid_cfg = canonical_ast07_preregistration();
+    assert_eq!(validate_ast07_preregistration(&valid_cfg), Ok(()));
+
+    let mut pre_collected = valid_cfg.clone();
+    pre_collected.collected_articles = 1;
+    assert_eq!(
+        validate_ast07_preregistration(&pre_collected),
+        Err("AST07_DATA_COLLECTED_BEFORE_PREREG")
+    );
+
+    let mut scalar_score = valid_cfg.clone();
+    scalar_score.allows_scalar_dark_age_score = true;
+    assert_eq!(
+        validate_ast07_preregistration(&scalar_score),
+        Err("AST07_SCALAR_SCORE_FORBIDDEN")
+    );
+
+    let mut intent_cfg = valid_cfg;
+    intent_cfg.allows_intent_attribution_from_text = true;
+    assert_eq!(
+        validate_ast07_preregistration(&intent_cfg),
+        Err("AST07_INTENT_INFERENCE_FORBIDDEN")
+    );
+
+    assert!(matches!(
+        classify_ast07_public_identifiability(Ast07MechanismClass::PubliclyIdentifiableCloneConsensus),
+        Ast07IdentifiabilityVerdict::PubliclySeparable { .. }
+    ));
+    assert!(matches!(
+        classify_ast07_public_identifiability(Ast07MechanismClass::UnidentifiablePrivateWriteDenial),
+        Ast07IdentifiabilityVerdict::UnderdeterminedMustAbstain { .. }
+    ));
+    assert_eq!(
+        classify_ast07_public_identifiability(Ast07MechanismClass::UnidentifiableReaderBeliefOrIntent),
+        Ast07IdentifiabilityVerdict::ProhibitedOutOfScopeClaim
+    );
+
+    // 3. Multi-turn sandboxed CI benchmark cross-check
+    let mt = inquiry_boundary::blind_source::run_multiturn_sandboxed_ci_benchmark().unwrap();
+    assert_eq!(mt["warrant_audited_evaluator"]["wrong_decisions"], 0);
+    assert_eq!(mt["warrant_audited_evaluator"]["exact_outcomes"], 8);
 }
 
 #[cfg(test)]

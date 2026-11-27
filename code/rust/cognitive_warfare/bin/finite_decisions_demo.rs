@@ -8,7 +8,7 @@ use serde::Serialize;
 use std::error::Error;
 
 const INSTITUTION: &str =
-    include_str!("../../../dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json");
+    include_str!("../../../../dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json");
 const DEMO_REPLAY: &str =
     "cargo run --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --bin finite_decisions_demo";
 
