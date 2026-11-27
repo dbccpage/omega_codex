@@ -1,0 +1,63 @@
+[package]
+name = "checks_g03"
+version = "0.1.0"
+edition = "2021"
+description = "Repository checks: DAG validator and builder, CF against negative mass, discretization defect carriers, OWE-12 cost replay, and their tests"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+sha2 = "0.10"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2"
+hex = "0.4"
+regex = "1"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
+
+[[bin]]
+name = "lean_receipt_closure"
+path = "../../tools/lean_receipt_closure.rs"
+
+
+[lib]
+path = "lib.rs"
+
+[[bin]]
+name = "build_dag"
+path = "bin/build_dag.rs"
+
+[[bin]]
+name = "check_cf_negative_mass"
+path = "bin/check_cf_negative_mass.rs"
+
+[[bin]]
+name = "check_finite_product_fixtures"
+path = "bin/check_finite_product_fixtures.rs"
+
+[[bin]]
+name = "check_ftc_discretization_defect"
+path = "bin/check_ftc_discretization_defect.rs"
+
+[[bin]]
+name = "dag_v2_gate"
+path = "bin/dag_v2_gate.rs"
+
+[[bin]]
+name = "migrate_dag_to_rust_checks"
+path = "bin/migrate_dag_to_rust_checks.rs"
+
+[[bin]]
+name = "next_owed"
+path = "bin/next_owed.rs"
+
+[[bin]]
+name = "terms_ledger"
+path = "bin/terms_ledger.rs"
+
+[[bin]]
+name = "validate_derivation_dag"
+path = "bin/validate_derivation_dag.rs"

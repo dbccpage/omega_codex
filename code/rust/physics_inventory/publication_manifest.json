@@ -1,0 +1,81 @@
+{
+  "schema": "omega.rust-layout-publication.v1",
+  "base_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+  "records_path": "code/rust/physics_inventory/publication_files.jsonl",
+  "record_count": 5570,
+  "metadata_paths": [
+    "code/rust/physics_inventory/.gitignore",
+    "code/rust/physics_inventory/HISTORICAL_SCAN.md",
+    "code/rust/physics_inventory/README.md",
+    "code/rust/physics_inventory/REORGANIZATION.md",
+    "code/rust/physics_inventory/build_inventory.py",
+    "code/rust/physics_inventory/cargo_check_status.json",
+    "code/rust/physics_inventory/flatten_rust_layout.py",
+    "code/rust/physics_inventory/flattening_map.jsonl",
+    "code/rust/physics_inventory/flattening_plan.json",
+    "code/rust/physics_inventory/flattening_preflight.json",
+    "code/rust/physics_inventory/flattening_validation.json",
+    "code/rust/physics_inventory/lockfile_resolution.json",
+    "code/rust/physics_inventory/migration_plan.json",
+    "code/rust/physics_inventory/physics_files.jsonl",
+    "code/rust/physics_inventory/post_flatten_repairs.jsonl",
+    "code/rust/physics_inventory/post_move_repairs.jsonl",
+    "code/rust/physics_inventory/publication_files.jsonl",
+    "code/rust/physics_inventory/publication_manifest.json",
+    "code/rust/physics_inventory/relocation_map.jsonl",
+    "code/rust/physics_inventory/reorganization_validation.json",
+    "code/rust/physics_inventory/reorganize_physics.py",
+    "code/rust/physics_inventory/retarget_governance_paths.py",
+    "code/rust/physics_inventory/review_notes.jsonl",
+    "code/rust/physics_inventory/scan_coverage.jsonl",
+    "code/rust/physics_inventory/scan_summary.json",
+    "code/rust/physics_inventory/target_manifest.json",
+    "code/rust/physics_inventory/validation.json",
+    "code/rust/physics_inventory/verify_publication.py",
+    "governance/rust/math_ownership/PHASE_1.md",
+    "governance/rust/math_ownership/file_record.example.jsonl",
+    "governance/rust/math_ownership/file_record.schema.json"
+  ],
+  "extra_source_paths": [
+    "governance/e2e_yaml_audit/audit_lib/fixtures_factory.py",
+    "governance/e2e_yaml_audit/selftests/test_self_governance.py",
+    "governance/e2e_yaml_audit/tests_e2e/test_e2e_t1_gov_rust.py",
+    "governance/e2e_yaml_audit/tests_e2e/test_e2e_t1_placement.py",
+    "governance/e2e_yaml_audit/tests_e2e/test_e2e_t2_gov_boundaries.py",
+    "governance/e2e_yaml_audit/tests_e2e/test_e2e_t2_inventory_boundaries.py",
+    "governance/e2e_yaml_audit/tests_e2e/test_e2e_t4_workloads.py",
+    "governance/e2e_yaml_audit/tests_e2e/test_e2e_t5_adversarial.py",
+    "governance/rust/audit_four_repos.py",
+    "governance/rust/consolidate_records.py",
+    "governance/rust/migrate_records.py",
+    "governance/rust/refresh_verified_bindings.py"
+  ],
+  "cargo_targets": {
+    "original": 1303,
+    "final": 1305,
+    "preserved_original": 1303,
+    "added": [
+      [
+        "omega_qcd",
+        "build-script-build",
+        [
+          "custom-build"
+        ]
+      ],
+      [
+        "omega_qcd",
+        "omega_qcd",
+        [
+          "lib"
+        ]
+      ]
+    ]
+  },
+  "compilation": "not_run",
+  "unit_tests": "not_run_final_layout",
+  "coverage": "not_measured",
+  "governance_and_receipt_rebinding": "pending",
+  "phase_1_slice_1": "not_started",
+  "limits": "This record binds Git objects and path scope, not mathematical correctness or compilation.",
+  "replay_base_revision": "3ef10a05160ebeecec06101f7fb0ff73a4fe50ab"
+}

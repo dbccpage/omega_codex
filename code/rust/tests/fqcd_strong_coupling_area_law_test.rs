@@ -7,31 +7,45 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Zero};
 
-use omega_qed::fqcd::{
-    a5_cubic_character_invariants, area_law_decay_bound_rational,
-    baryon_vs_gluon_casimir_and_mednykh_2d_towers, beta0_rational_approx,
-    beta0_rational_bounds, binary_icosahedral_2i_invariants, check_geometric_cluster_series_bound,
-    cluster_series_geometric_sum, collar_tube_contraction,
-    complete_blichfeldt_ffk_su3_crystal_hierarchy, const_k, coordination_number_delta,
-    d4_multi_plaquette_collar_bound, finite_coupling_galois_conjugate_suppression,
-    freezing_plaquette_defect_bounds,
-    general_collar_tube_contraction, ginsparg_wilson_overlap_and_luscher_index,
-    hessian_subgroups_and_quartic_adjoint_casimir_obstruction,
-    higher_genus_mednykh_abelianization_and_genus3_bounds,
-    klein_sigma168_invariants_and_su3_chain, loop_perimeter, minimal_spanning_area,
-    normal_directions_count, q8_center_parity_non_screening_verified,
-    q8_cubic_character_invariant_sum, quartic_character_invariants_and_continuum_matching,
-    s3_cubic_character_invariant_sum, s4_cubic_character_invariants,
-    strong_to_freezing_coupling_gap, su2_ade_binary_polyhedral_tower,
-    su2_higher_spin_casimir_and_hessian_defect_bounds,
-    su3_subgroup_tower_and_freezing_scales,
-    temporal_gauge_perron_frobenius_and_2d_mednykh_pachner,
-    theta_vacuum_and_wilson_dirac_operator_identity,
-    twod_character_decimation_area_law,
-    valentiner_sigma1080_invariants, verify_fqcd_strong_coupling_area_law_witness,
-    wilson_dirac_chemical_potential_and_nielsen_ninomiya,
-    wilson_dirac_gamma5_and_two_flavor_positivity,
-};
+use omega_qcd::a5_cubic_character_invariants;
+use omega_qcd::area_law_decay_bound_rational;
+use omega_qcd::baryon_vs_gluon_casimir_and_mednykh_2d_towers;
+use omega_qcd::beta0_rational_approx;
+use omega_qcd::beta0_rational_bounds;
+use omega_qcd::binary_icosahedral_2i_invariants;
+use omega_qcd::check_geometric_cluster_series_bound;
+use omega_qcd::cluster_series_geometric_sum;
+use omega_qcd::collar_tube_contraction;
+use omega_qcd::complete_blichfeldt_ffk_su3_crystal_hierarchy;
+use omega_qcd::const_k;
+use omega_qcd::coordination_number_delta;
+use omega_qcd::d4_multi_plaquette_collar_bound;
+use omega_qcd::finite_coupling_galois_conjugate_suppression;
+use omega_qcd::freezing_plaquette_defect_bounds;
+use omega_qcd::general_collar_tube_contraction;
+use omega_qcd::ginsparg_wilson_overlap_and_luscher_index;
+use omega_qcd::hessian_subgroups_and_quartic_adjoint_casimir_obstruction;
+use omega_qcd::higher_genus_mednykh_abelianization_and_genus3_bounds;
+use omega_qcd::klein_sigma168_invariants_and_su3_chain;
+use omega_qcd::loop_perimeter;
+use omega_qcd::minimal_spanning_area;
+use omega_qcd::normal_directions_count;
+use omega_qcd::q8_center_parity_non_screening_verified;
+use omega_qcd::q8_cubic_character_invariant_sum;
+use omega_qcd::quartic_character_invariants_and_continuum_matching;
+use omega_qcd::s3_cubic_character_invariant_sum;
+use omega_qcd::s4_cubic_character_invariants;
+use omega_qcd::strong_to_freezing_coupling_gap;
+use omega_qcd::su2_ade_binary_polyhedral_tower;
+use omega_qcd::su2_higher_spin_casimir_and_hessian_defect_bounds;
+use omega_qcd::su3_subgroup_tower_and_freezing_scales;
+use omega_qcd::temporal_gauge_perron_frobenius_and_2d_mednykh_pachner;
+use omega_qcd::theta_vacuum_and_wilson_dirac_operator_identity;
+use omega_qcd::twod_character_decimation_area_law;
+use omega_qcd::valentiner_sigma1080_invariants;
+use omega_qcd::verify_fqcd_strong_coupling_area_law_witness;
+use omega_qcd::wilson_dirac_chemical_potential_and_nielsen_ninomiya;
+use omega_qcd::wilson_dirac_gamma5_and_two_flavor_positivity;
 
 fn rat(n: i64, d: i64) -> BigRational {
     BigRational::new(BigInt::from(n), BigInt::from(d))

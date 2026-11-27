@@ -1,0 +1,33 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_number_theory"
+version = "0.1.0"
+edition = "2021"
+description = "Foundational exact number theory: rationals, polynomials, quadratic and cyclotomic fields, real-embedding signs, finite fields, GF(2) linear algebra, character sums (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+path = "lib.rs"
+doctest = false
+
+[dependencies]
+# The scalar tower (`Semiring`/`Ring`/`Field`/`ExactRing`) is owned by linear algebra;
+# every exact scalar here implements it so `BasicMatrix<T>` and the generic exact
+# algorithms apply to it.
+linear_algebra = { path = "../linear_algebra" }
+# Tier 0: the exact rational `Interval` used for isolating intervals and enclosures.
+engine_kernel = { path = "../core/kernel" }
+engine_combinatorics = { path = "../combinatorics" }
+num-rational = { version = "0.4", features = ["serde"] }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+num-integer = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2"
+
+[dev-dependencies]
+# Wire round-trips of the serialisable exact types.
+serde_json = "1.0"
+

@@ -11,17 +11,17 @@ import sys
 from typing import Any
 
 GOVERNANCE_SOURCES = (
-    "code/rust/src/governance/src/score.rs",
-    "code/rust/src/governance/src/policy.rs",
-    "code/rust/src/governance/src/verify.rs",
-    "code/rust/src/governance/src/lib.rs",
-    "code/rust/src/governance/src/buildtime.rs",
-    "code/rust/src/governance/src/bin/governance-check.rs",
+    "code/rust/governance/score.rs",
+    "code/rust/governance/policy.rs",
+    "code/rust/governance/verify.rs",
+    "code/rust/governance/lib.rs",
+    "code/rust/governance/buildtime.rs",
+    "code/rust/governance/bin/governance-check.rs",
 )
 
 CONTRACT_ONLY_SOURCES = (
-    "code/rust/src/genesis_tm/genesis_tm.rs",
-    "code/rust/src/mub/Cargo.toml",
+    "code/rust/genesis_tm/genesis_tm.rs",
+    "code/rust/sciences/physics/quantum_physics/mub/Cargo.toml",
 )
 
 

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "phase": "applied",
+  "records": 5552,
+  "moved_files": 5523,
+  "cargo_targets": 1305,
+  "remaining_authored_src": [],
+  "cargo_metadata_exit": 0,
+  "errors": []
+}

@@ -1,0 +1,432 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:omega:rust-math-ownership:file-record:v1",
+  "title": "Rust mathematical ownership file record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "file_id",
+    "path",
+    "name",
+    "sha256",
+    "bytes",
+    "role",
+    "cargo_memberships",
+    "classification",
+    "dirty",
+    "review",
+    "findings",
+    "coverage"
+  ],
+  "properties": {
+    "schema": {
+      "const": "omega.rust-math-ownership.file/v1"
+    },
+    "file_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^code/rust/.+\\.rs$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[^/\\\\]+\\.rs$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "role": {
+      "enum": [
+        "implementation",
+        "unit_test",
+        "integration_test",
+        "example",
+        "benchmark",
+        "build_hook",
+        "generator",
+        "fixture",
+        "unknown"
+      ]
+    },
+    "cargo_memberships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "package",
+          "manifest",
+          "target",
+          "status"
+        ],
+        "properties": {
+          "package": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "manifest": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "resolved",
+              "unresolved",
+              "not_compiled"
+            ]
+          }
+        }
+      }
+    },
+    "classification": {
+      "enum": [
+        "pure_math",
+        "non_math",
+        null
+      ]
+    },
+    "dirty": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "reviewed_sha256",
+        "actual_behavior",
+        "evidence"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_reviewed",
+            "complete",
+            "stale"
+          ]
+        },
+        "reviewed_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "actual_behavior": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/span"
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "finding_id",
+          "capability",
+          "evidence",
+          "reason",
+          "status",
+          "canonical_provider",
+          "remediation"
+        ],
+        "properties": {
+          "finding_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "capability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "$ref": "#/$defs/span"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "open",
+              "resolved",
+              "not_a_violation",
+              "justified_exception"
+            ]
+          },
+          "canonical_provider": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/$defs/provider"
+              }
+            ]
+          },
+          "remediation": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/$defs/remediation"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "scope",
+        "eligible",
+        "covered_lines",
+        "executable_lines",
+        "report",
+        "commands"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_measured",
+            "measured",
+            "not_applicable",
+            "blocked"
+          ]
+        },
+        "scope": {
+          "const": "unit_only"
+        },
+        "eligible": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "covered_lines": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "executable_lines": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "report": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "commands": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "symbol",
+        "start_line",
+        "end_line"
+      ],
+      "properties": {
+        "symbol": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "start_line": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "end_line": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "provider": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "package",
+        "path",
+        "symbol",
+        "status",
+        "contract_comparison"
+      ],
+      "properties": {
+        "package": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "symbol": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "candidate",
+            "existing_verified",
+            "extension_needed",
+            "new_capability_needed"
+          ]
+        },
+        "contract_comparison": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "remediation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "status",
+        "destination",
+        "callers",
+        "preserved_contracts",
+        "tests"
+      ],
+      "properties": {
+        "action": {
+          "enum": [
+            "reuse_provider",
+            "extract_to_provider",
+            "extend_provider",
+            "move_example_to_math_tests",
+            "retire_duplicate_body",
+            "retain_test_oracle",
+            "retain_domain_formula"
+          ]
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "ready",
+            "in_progress",
+            "verified"
+          ]
+        },
+        "destination": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "callers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "preserved_contracts": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tests": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review": {
+            "properties": {
+              "status": {
+                "const": "complete"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "classification": {
+            "enum": [
+              "pure_math",
+              "non_math"
+            ]
+          },
+          "dirty": {
+            "type": "boolean"
+          },
+          "review": {
+            "properties": {
+              "reviewed_sha256": {
+                "type": "string"
+              },
+              "actual_behavior": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

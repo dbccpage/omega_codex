@@ -1,0 +1,31 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_lifts"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+edition = "2021"
+description = "Lift licenses and lift-forget fixed point types from §7, §14 of the finite obstruction calculus"
+
+# Upstream unit tests and examples are not built here; code/rust only links the library.
+[lib]
+path = "lib.rs"
+doctest = false
+
+[dependencies]
+engine_policy = { path = "../../core/policy" }
+serde = { version = "1.0", features = ["derive"] }
+engine_functional = { path = "../../functional" }
+engine_category_theory = { path = "../../category_theory" }
+engine_types = { path = "../../core/types" }
+engine_solvers = { path = "../../solvers" }
+engine_wdp = { path = "../../wdp_engine" }
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+serde_json = "1.0"
+sha2 = "0.10"
+thiserror = "2"
+regex = "1.10"
+

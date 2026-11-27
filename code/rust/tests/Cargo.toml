@@ -19,6 +19,8 @@ name = "tfqm_rust_metrics"
 path = "rust_metrics.rs"
 
 [dependencies]
+algebraic_fields = { path = "../algebraic_fields" }
+omega_qcd = { path = "../sciences/physics/quantum_physics/chromodynamics" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "=1.0.154"
 sha2 = "0.10"

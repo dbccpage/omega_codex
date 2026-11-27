@@ -206,7 +206,7 @@ def build_valid_dag_manifest() -> dict[str, Any]:
             "dag/derivations_ir.yaml",
         ) or rel.startswith("dag/taxonomy/"):
             disp = "live"
-            consumers = ["code/rust/src/checks/checks_g09"]
+            consumers = ["code/rust/checks/checks_g09"]
             rationale = "Protected live DAG input consumed by checks_g09."
         elif rel.startswith("dag/evidence_relocation"):
             disp = "zero_consumer"
@@ -218,7 +218,7 @@ def build_valid_dag_manifest() -> dict[str, Any]:
             rationale = "Historical static snapshot retained for audit traceability."
         else:
             disp = "stale"
-            consumers = ["code/rust/src/checks/checks_g09"]
+            consumers = ["code/rust/checks/checks_g09"]
             rationale = "Derived snapshot retained per preservation policy."
         files_list.append(
             {

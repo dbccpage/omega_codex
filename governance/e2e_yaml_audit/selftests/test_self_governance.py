@@ -44,14 +44,14 @@ def test_self_gov_valid_mini_repo_passes(mini_repo: Path) -> None:
     policy = load_structured_file(mini_repo / "governance" / "policy.json")
     baseline = load_structured_file(mini_repo / "governance" / "baseline.json")
 
-    rs_path = mini_repo / "code/rust/src/lib.rs"
+    rs_path = mini_repo / "code/rust/lib.rs"
     rs_sha = sha256_bytes(rs_path.read_bytes())
-    comp_rel = canonical_rust_record_path("code/rust/src/lib.rs")
+    comp_rel = canonical_rust_record_path("code/rust/lib.rs")
     assert comp_rel is not None
     comp_doc = load_structured_file(mini_repo / comp_rel)
 
     outcome, errs = verify_source_governance(
-        "code/rust/src/lib.rs", rs_sha, "Rust", comp_doc, comp_rel, policy, baseline
+        "code/rust/lib.rs", rs_sha, "Rust", comp_doc, comp_rel, policy, baseline
     )
     assert outcome == "Pass" and errs == []
     assert find_stray_score_yamls(mini_repo) == []

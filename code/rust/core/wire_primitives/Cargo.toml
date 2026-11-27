@@ -1,0 +1,36 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_wire_primitives"
+version = "0.1.0"
+edition = "2021"
+description = "Rust readings of 19L57G1 primitives and a declared engine. AuthorityEffect: None."
+license = "PolyForm-Noncommercial-1.0.0"
+publish = false
+
+# Zero dependencies on purpose. Every number this crate reports is
+# recomputed from the primitives in src/, by code you can read in one
+# sitting, with nothing pulled from a registry.
+[dependencies]
+
+[[bin]]
+name = "fold_engine"
+path = "main.rs"
+
+# The PO-000 replication receipt: `cargo run --bin po000` prints it;
+# `--write` regenerates omega_engine_ppo/rust_crates/RECEIPT.txt.
+[[bin]]
+name = "po000"
+path = "alpha_projection_obstruction/main.rs"
+
+# Pinned PO-000 receipt conformance checker: `cargo run --release --bin verify_po000`
+[[bin]]
+name = "verify_po000"
+path = "bin/verify_po000.rs"
+
+[lib]
+doctest = false
+name = "engine_wire_primitives"
+path = "lib.rs"
+

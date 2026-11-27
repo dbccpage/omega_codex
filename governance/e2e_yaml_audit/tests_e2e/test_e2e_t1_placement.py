@@ -28,7 +28,7 @@ def test_f8_569_domain_yamls_preserved_and_parse_cleanly(repo_root: Path) -> Non
 
 @pytest.mark.tier1
 def test_f8_contracts_pfp_canonical_corpus_intact_and_duplicate_removed(repo_root: Path) -> None:
-    core_dir = repo_root / "code/rust/src/core/contracts/corpus/contracts_pfp"
+    core_dir = repo_root / "code/rust/core/contracts/corpus/contracts_pfp"
     proto_dir = repo_root / "code/rust/src/protocol/contracts_pfp"
     assert core_dir.is_dir()
     assert not proto_dir.exists()

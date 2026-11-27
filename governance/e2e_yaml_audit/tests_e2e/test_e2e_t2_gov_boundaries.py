@@ -318,15 +318,15 @@ def test_t2_f7_zero_stem_collisions_or_collision_disambiguation_followed(
 
 @pytest.mark.tier2
 def test_t2_f8_9_poison_domain_fixtures_preserved_intact(repo_root: Path) -> None:
-    poison_dir = repo_root / "code/rust/src/core/contracts/fixtures/v1/poison"
+    poison_dir = repo_root / "code/rust/core/contracts/fixtures/v1/poison"
     yamls = sorted(poison_dir.glob("*.yaml"))
     assert len(yamls) == 9, f"Expected 9 poison domain YAMLs, got {len(yamls)}"
 
 
 @pytest.mark.tier2
 def test_t2_f8_04_actions_contracts_and_nf_bcnf_preserved(repo_root: Path) -> None:
-    actions = repo_root / "code/rust/src/core/contracts/corpus/contract_canonical_definitions/04_actions_contracts.yaml"
-    nf_bcnf = repo_root / "code/rust/src/autop/auto_p/contracts/nf.classical.bcnf.yaml"
+    actions = repo_root / "code/rust/core/contracts/corpus/contract_canonical_definitions/04_actions_contracts.yaml"
+    nf_bcnf = repo_root / "code/rust/autop/auto_p/contracts/nf.classical.bcnf.yaml"
     assert actions.is_file() and nf_bcnf.is_file()
     _, errs = verify_domain_yamls_in_code(repo_root)
     assert errs == []

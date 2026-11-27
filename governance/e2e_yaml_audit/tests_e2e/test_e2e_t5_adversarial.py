@@ -389,7 +389,7 @@ def test_t5_f6_01_g5_complexity_ceiling_and_file_max_ccn_consistency(
 
     # Explicitly pin the two >=51 CCN test files remediated from G5='A' -> G5='E'
     for pinned_src, expected_ccn in (
-        ("code/rust/src/checks/checks_g09/tests/test_lggr_carrier_recovery.rs", 55),
+        ("code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs", 55),
         ("code/rust/tests/fqcd_strong_coupling_area_law_test.rs", 52),
     ):
         _, pinned_doc = by_source[pinned_src]
