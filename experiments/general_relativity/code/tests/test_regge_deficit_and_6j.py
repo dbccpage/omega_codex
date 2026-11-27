@@ -14,10 +14,20 @@ from gr_l1.domain.regge.deficit_hexwall import (
     turning_angle_2d,
     verify_linear_divergence,
 )
+from gr_l1.domain.regge.ponzano_regge import (
+    compute_l1_phase_envelope,
+    evaluate_ponzano_regge_asymptotic,
+    evaluate_roberts_exterior_convention,
+    evaluate_schlafli_path_bound,
+    evaluate_semiclassical_regge_phase,
+    verify_regge_action_lipschitz_bound,
+)
 from gr_l1.domain.regge.ponzano_regge_6j import (
+    triangle_delta_squared,
     triangle_valid,
     verify_regular_tetrahedron,
     wigner_6j_exact,
+    wigner_6j_float,
 )
 
 
@@ -117,3 +127,95 @@ class TestPonzanoRegge6j:
     def test_exact_api_refuses_irrational_result(self):
         with pytest.raises(ValueError, match="not rational"):
             wigner_6j_exact(0, 0, 0, 1, 1, 1)
+
+    def test_wigner_6j_exact_rejects_bool_float_and_negative(self):
+        for bad in (True, False, 1.5, -1):
+            with pytest.raises(ValueError, match="non-negative integer"):
+                wigner_6j_exact(bad, 1, 1, 1, 1, 1)  # type: ignore[arg-type]
+            with pytest.raises(ValueError, match="non-negative integer"):
+                wigner_6j_exact(1, 1, 5, bad, 1, 1)  # type: ignore[arg-type]
+            with pytest.raises(ValueError, match="non-negative integer"):
+                triangle_valid(bad, 1, 1)  # type: ignore[arg-type]
+            with pytest.raises(ValueError, match="non-negative integer"):
+                triangle_delta_squared(bad, 1, 1)  # type: ignore[arg-type]
+
+    def test_wigner_6j_float_half_integer_and_asymptotic_roberts_convention(self):
+        assert wigner_6j_float(1, 1, 1, 1, 1, 1) == pytest.approx(1.0 / 6.0, abs=1e-12)
+        assert wigner_6j_float(0.5, 0.5, 1.0, 0.5, 0.5, 1.0) == pytest.approx(
+            1.0 / 6.0, abs=1e-12
+        )
+        assert wigner_6j_float(1, 1, 5, 1, 1, 1) == 0.0
+        with pytest.raises(ValueError, match="not bool"):
+            wigner_6j_float(True, 1, 1, 1, 1, 1)
+
+        roberts = evaluate_roberts_exterior_convention()
+        j80 = next(row for row in roberts["asymptotic_examples"] if row["j"] == 80)
+        assert j80["exterior_plus_pi4_error"] < 2e-5
+        assert j80["interior_plus_pi4_error"] > 0.9
+
+        asymp = evaluate_ponzano_regge_asymptotic([20, 20, 20, 20, 20, 20])
+        assert asymp["exterior_abs_error"] < 1e-5
+
+    def test_schlafli_cone_and_geometric_varying_angles(self):
+        good1 = [2.5, 2.5, 2.5, 2.5, 2.5, 2.5]
+        good2 = [3.5, 2.5, 2.5, 2.5, 2.5, 2.5]
+        ok = evaluate_schlafli_path_bound(good1, good2, math.pi)
+        assert ok["positive_volume_cone_verified"] is True
+
+        degenerate = [10.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+        with pytest.raises(ValueError):
+            evaluate_schlafli_path_bound(good1, degenerate, math.pi)
+
+        lip = verify_regge_action_lipschitz_bound(
+            [2, 2, 2, 2, 2, 2],
+            [3, 2, 2, 2, 2, 2],
+            compute_geometric_angles=True,
+        )
+        assert lip["bound_mode"] == "geometric_varying_angles"
+        assert lip["schlafli_pi_bound_holds"] is True
+
+    def test_ponzano_regge_rejects_bool_and_nonfinite_inputs(self):
+        valid_spins = [2, 2, 2, 2, 2, 2]
+        valid_angles = [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+        # Signed spins remain permitted in fixed-angle evaluation.
+        signed_phase = evaluate_semiclassical_regge_phase(
+            [-1, 0, 1, 2, 3, 4], dihedral_angles=valid_angles
+        )
+        assert signed_phase == pytest.approx(sum((j + 0.5) for j in [-1, 0, 1, 2, 3, 4]))
+
+        bad_scalars: list[object] = [True, False, float("nan"), float("inf"), float("-inf")]
+        for bad in bad_scalars:
+            bad_spins = [bad, 2, 2, 2, 2, 2]
+            bad_angles = [bad, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+            with pytest.raises(ValueError):
+                evaluate_semiclassical_regge_phase(bad_spins)  # type: ignore[arg-type]
+            with pytest.raises(ValueError):
+                evaluate_semiclassical_regge_phase(
+                    valid_spins, dihedral_angles=bad_angles  # type: ignore[arg-type]
+                )
+
+            with pytest.raises(ValueError):
+                compute_l1_phase_envelope(bad_spins)  # type: ignore[arg-type]
+            with pytest.raises(ValueError):
+                compute_l1_phase_envelope(
+                    valid_spins, max_dihedral_angle=bad  # type: ignore[arg-type]
+                )
+
+            for geom in (False, True):
+                with pytest.raises(ValueError):
+                    verify_regge_action_lipschitz_bound(
+                        bad_spins, valid_spins, compute_geometric_angles=geom  # type: ignore[arg-type]
+                    )
+                with pytest.raises(ValueError):
+                    verify_regge_action_lipschitz_bound(
+                        valid_spins, bad_spins, compute_geometric_angles=geom  # type: ignore[arg-type]
+                    )
+            with pytest.raises(ValueError):
+                verify_regge_action_lipschitz_bound(
+                    valid_spins,
+                    valid_spins,
+                    dihedral_angles=bad_angles,  # type: ignore[arg-type]
+                    compute_geometric_angles=False,
+                )

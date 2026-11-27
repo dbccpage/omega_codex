@@ -93,5 +93,10 @@
   "empty_pages": [],
   "equation_tags_detected": 552,
   "references_detected": 84,
-  "citation_occurrences_detected": 141
+  "citation_occurrences_detected": 141,
+  "reading_edition_file": "3_paper.md",
+  "reading_edition_sha256": "510e2e906d4eac3796661fa5e56a4a17c2fd58255c25507330b2accf71fa5737",
+  "source_units_file": "records/source_units.jsonl",
+  "source_units_sha256": "56b784ad6957ed301e7180dcaf429308295b3ce300e0a6de8a22051a69f59d79",
+  "source_units_count": 6614
 }

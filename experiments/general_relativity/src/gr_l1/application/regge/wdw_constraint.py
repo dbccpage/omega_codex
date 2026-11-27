@@ -7,17 +7,38 @@ from __future__ import annotations
 
 import itertools
 import math
+from collections.abc import Mapping, Sequence
 from dataclasses import dataclass, field
-from typing import Any, Dict, List, Optional, Sequence, Tuple
+from fractions import Fraction
+from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
+from numpy.typing import NDArray
 
 from gr_l1.application.solvers.dual_witness import DualCertifiedL1Solver
 from gr_l1.domain.geometry.complex import SimplicialComplex
 from gr_l1.domain.geometry.simplex import (
+    cayley_menger_volume_sq,
     regular_simplex_dihedral_angle,
     tetrahedron_dihedral_angle,
 )
+from gr_l1.domain.result import DomainError, Err, Ok, Result
+from gr_l1.domain.solvers.exact_lp import (
+    ExactL1Result,
+    solve_exact_l1_quotient_checked,
+)
+
+
+def _lookup_edge_value(
+    mapping: Mapping[Tuple[int, int], float],
+    edge: Tuple[int, int],
+    default: float = 0.0,
+) -> float:
+    exact = (edge[0], edge[1])
+    if exact in mapping:
+        return mapping[exact]
+    canon = (min(edge[0], edge[1]), max(edge[0], edge[1]))
+    return mapping.get(canon, default)
 
 
 @dataclass
@@ -31,8 +52,9 @@ class CauchySlice3D:
 
     def __post_init__(self) -> None:
         for edge in self.complex_.cells.get(1, []):
+            pair = (edge[0], edge[1])
             can_e = (min(edge[0], edge[1]), max(edge[0], edge[1]))
-            if can_e not in self.conjugate_momenta:
+            if pair not in self.conjugate_momenta and can_e not in self.conjugate_momenta:
                 self.conjugate_momenta[can_e] = 0.0
 
     def __eq__(self, other: object) -> bool:
@@ -62,26 +84,32 @@ def compute_discrete_scalar_curvature(
     dual_volume: float = 1.0,
     require_complete_data: bool = True,
 ) -> float:
-    """Compute discrete scalar Ricci curvature R(v) = (2/V_v) sum_{e in star(v)} eps_e l_e."""
-    if dual_volume <= 1e-14:
-        raise ValueError("Dual cell volume must be positive")
+    """Compute vertex-partitioned scalar curvature R(v) = (1/V_v) sum_{e in star(v)} eps_e l_e."""
+    del vertex_idx
+    if (
+        isinstance(dual_volume, bool)
+        or not isinstance(dual_volume, (int, float))
+        or not math.isfinite(float(dual_volume))
+        or float(dual_volume) <= 1e-14
+    ):
+        raise ValueError("Dual cell volume must be positive and finite (not bool)")
 
     curv_sum = 0.0
     for e in incident_edges:
         can_e = (min(e[0], e[1]), max(e[0], e[1]))
         if require_complete_data:
-            if can_e not in deficit_angles:
+            if (e[0], e[1]) not in deficit_angles and can_e not in deficit_angles:
                 raise KeyError(f"Missing edge {can_e} in deficit_angles dictionary")
-            if can_e not in edge_lengths:
+            if (e[0], e[1]) not in edge_lengths and can_e not in edge_lengths:
                 raise KeyError(f"Missing edge {can_e} in edge_lengths dictionary")
-            eps = deficit_angles[can_e]
-            length = edge_lengths[can_e]
+            eps = _lookup_edge_value(deficit_angles, (e[0], e[1]))
+            length = _lookup_edge_value(edge_lengths, (e[0], e[1]))
         else:
-            eps = deficit_angles.get(can_e, 0.0)
-            length = edge_lengths.get(can_e, 1.0)
+            eps = _lookup_edge_value(deficit_angles, (e[0], e[1]), 0.0)
+            length = _lookup_edge_value(edge_lengths, (e[0], e[1]), 1.0)
         curv_sum += eps * length
 
-    return float((2.0 / dual_volume) * curv_sum)
+    return float((1.0 / float(dual_volume)) * curv_sum)
 
 
 @dataclass
@@ -101,8 +129,7 @@ class DiscreteWDWConstraintSystem:
         edges = self.slice_.complex_.cells.get(1, [])
         cochain = np.zeros(len(edges), dtype=float)
         for idx, e in enumerate(edges):
-            can_e = (min(e[0], e[1]), max(e[0], e[1]))
-            cochain[idx] = self.slice_.conjugate_momenta.get(can_e, 0.0)
+            cochain[idx] = _lookup_edge_value(self.slice_.conjugate_momenta, (e[0], e[1]), 0.0)
         return cochain
 
     def build_hamiltonian_constraint_cochain(self) -> np.ndarray:
@@ -121,7 +148,7 @@ class DiscreteWDWConstraintSystem:
                 v, incident, self.slice_.edge_lengths, self.deficit_angles
             )
             kinetic = sum(
-                self.slice_.conjugate_momenta.get((min(e[0], e[1]), max(e[0], e[1])), 0.0) ** 2
+                _lookup_edge_value(self.slice_.conjugate_momenta, e, 0.0) ** 2
                 for e in incident
             )
             cochain[idx] = kinetic - r_v
@@ -201,11 +228,11 @@ def build_hamiltonian_scalar_constraint(
 
     h_map: Dict[int, float] = {}
     for v in vertices:
-        incident = [(min(e[0], e[1]), max(e[0], e[1])) for e in edges if v in e]
+        incident = [(e[0], e[1]) for e in edges if v in e]
         r_v = compute_discrete_scalar_curvature(
             v, incident, edge_lengths, deficit_angles, dual_volume=dual_vertex_volume
         )
-        kinetic = sum(conjugate_momenta.get(e, 0.0) ** 2 for e in incident)
+        kinetic = sum(_lookup_edge_value(conjugate_momenta, e, 0.0) ** 2 for e in incident)
         h_map[v] = kinetic - r_v
 
     return h_map
@@ -215,9 +242,9 @@ def build_momentum_vector_constraint(
     edges: Sequence[Tuple[int, int]],
     conjugate_momenta: Dict[Tuple[int, int], float],
 ) -> np.ndarray:
-    """Return momentum constraint 1-cochain."""
+    """Return momentum constraint 1-cochain, preserving oriented edge keys."""
     return np.array(
-        [conjugate_momenta.get((min(e[0], e[1]), max(e[0], e[1])), 0.0) for e in edges],
+        [_lookup_edge_value(conjugate_momenta, e, 0.0) for e in edges],
         dtype=float,
     )
 
@@ -324,13 +351,423 @@ def solve_joint_wdw_constraints(
     }
 
 
+def _freeze_ro(arr: NDArray[np.float64]) -> NDArray[np.float64]:
+    out = np.array(arr, dtype=np.float64, copy=True)
+    out.setflags(write=False)
+    return out
+
+
+@dataclass(frozen=True, slots=True)
+class DeWittSupermetricResult:
+    """Indefinite ADM DeWitt supermetric on a 3D tetrahedron."""
+
+    g_lower: NDArray[np.float64]
+    g_upper: NDArray[np.float64]
+    metric_det: float
+    sqrt_q: float
+    supermetric_contravariant: NDArray[np.float64]
+    eigenvalues: NDArray[np.float64]
+    signature: Tuple[int, int]
+    has_conformal_negative_mode: bool
+    authority_effect: str = "None"
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "g_lower", _freeze_ro(self.g_lower))
+        object.__setattr__(self, "g_upper", _freeze_ro(self.g_upper))
+        object.__setattr__(
+            self, "supermetric_contravariant", _freeze_ro(self.supermetric_contravariant)
+        )
+        object.__setattr__(self, "eigenvalues", _freeze_ro(self.eigenvalues))
+
+    def __eq__(self, other: object) -> bool:
+        if type(self) is not type(other) or not isinstance(other, DeWittSupermetricResult):
+            return False
+        return (
+            bool(np.array_equal(self.g_lower, other.g_lower))
+            and bool(np.array_equal(self.g_upper, other.g_upper))
+            and self.metric_det == other.metric_det
+            and self.sqrt_q == other.sqrt_q
+            and bool(
+                np.array_equal(self.supermetric_contravariant, other.supermetric_contravariant)
+            )
+            and bool(np.array_equal(self.eigenvalues, other.eigenvalues))
+            and self.signature == other.signature
+            and self.has_conformal_negative_mode == other.has_conformal_negative_mode
+            and self.authority_effect == other.authority_effect
+        )
+
+
+@dataclass(frozen=True, slots=True)
+class CoupledWDWSystemResult:
+    """Coupled ADM Hamiltonian + covariant momentum divergence evaluation."""
+
+    hamiltonian_residual: NDArray[np.float64]
+    momentum_divergence: NDArray[np.float64]
+    coupled_action_variation: float
+    dirac_bracket_residual: float
+    authority_effect: str = "None"
+
+    def __post_init__(self) -> None:
+        object.__setattr__(
+            self, "hamiltonian_residual", _freeze_ro(self.hamiltonian_residual)
+        )
+        object.__setattr__(
+            self, "momentum_divergence", _freeze_ro(self.momentum_divergence)
+        )
+
+    def __eq__(self, other: object) -> bool:
+        if type(self) is not type(other) or not isinstance(other, CoupledWDWSystemResult):
+            return False
+        return (
+            bool(np.array_equal(self.hamiltonian_residual, other.hamiltonian_residual))
+            and bool(np.array_equal(self.momentum_divergence, other.momentum_divergence))
+            and self.coupled_action_variation == other.coupled_action_variation
+            and self.dirac_bracket_residual == other.dirac_bracket_residual
+            and self.authority_effect == other.authority_effect
+        )
+
+
+def _validate_positive_length(raw: object, label: str) -> Result[float, DomainError]:
+    if isinstance(raw, bool) or not isinstance(raw, (int, float, np.floating, np.integer)):
+        return Err(
+            DomainError("INVALID_EDGE_LENGTH", f"{label} must be real numeric (not bool)"),
+            refusal=True,
+        )
+    fval = float(raw)
+    if not math.isfinite(fval) or fval <= 0.0:
+        return Err(
+            DomainError("INVALID_EDGE_LENGTH", f"{label} must be finite > 0, got {raw!r}"),
+            refusal=True,
+        )
+    return Ok(fval)
+
+
+def compute_barycentric_dual_volumes(
+    tetrahedra: Sequence[Tuple[int, int, int, int]],
+    edge_lengths: Mapping[Tuple[int, int], float],
+    *,
+    vol_tol: float = 1e-12,
+) -> Result[Dict[int, float], DomainError]:
+    """Compute barycentric dual vertex volumes V_v = (1/4) sum_{tau containing v} V_tau."""
+    if not tetrahedra:
+        return Err(DomainError("EMPTY_COMPLEX", "tetrahedra must be non-empty"), refusal=True)
+    dual_vols: Dict[int, float] = {}
+    for tet in tetrahedra:
+        if len(tet) != 4 or len(set(tet)) != 4:
+            return Err(
+                DomainError("INVALID_TETRAHEDRON", f"Expected 4 distinct vertices, got {tet}"),
+                refusal=True,
+            )
+        sq_mat = np.zeros((4, 4), dtype=np.float64)
+        for i in range(4):
+            for j in range(i + 1, 4):
+                edge = (tet[i], tet[j])
+                val_res = _validate_positive_length(
+                    _lookup_edge_value(edge_lengths, edge, -1.0), f"edge {edge}"
+                )
+                if isinstance(val_res, Err):
+                    return val_res
+                sq = val_res.value * val_res.value
+                sq_mat[i, j] = sq
+                sq_mat[j, i] = sq
+        try:
+            vol_sq = cayley_menger_volume_sq(sq_mat)
+        except ValueError as exc:
+            return Err(DomainError("DEGENERATE_SIMPLEX", str(exc)), refusal=True)
+        if not math.isfinite(vol_sq) or vol_sq <= vol_tol:
+            return Err(
+                DomainError("DEGENERATE_SIMPLEX", f"Tetrahedron {tet} has V^2={vol_sq:.3e}"),
+                refusal=True,
+            )
+        quarter_vol = 0.25 * math.sqrt(vol_sq)
+        for v in tet:
+            dual_vols[v] = dual_vols.get(v, 0.0) + quarter_vol
+    return Ok(dual_vols)
+
+
+_SYM_BASIS: tuple[NDArray[np.float64], ...] = tuple(
+    np.array(m, dtype=np.float64)
+    for m in (
+        [[1.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]],
+        [[0.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 0.0]],
+        [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+        [[0.0, math.sqrt(0.5), 0.0], [math.sqrt(0.5), 0.0, 0.0], [0.0, 0.0, 0.0]],
+        [[0.0, 0.0, math.sqrt(0.5)], [0.0, 0.0, 0.0], [math.sqrt(0.5), 0.0, 0.0]],
+        [[0.0, 0.0, 0.0], [0.0, 0.0, math.sqrt(0.5)], [0.0, math.sqrt(0.5), 0.0]],
+    )
+)
+
+
+def _build_3metric_tetrahedron(
+    edge_lengths: Mapping[Tuple[int, int], float],
+    vertices: Sequence[int],
+) -> Result[NDArray[np.float64], DomainError]:
+    if len(vertices) != 4 or len(set(vertices)) != 4:
+        return Err(
+            DomainError("INVALID_TETRAHEDRON", "vertices must have 4 distinct indices"),
+            refusal=True,
+        )
+    v0 = vertices[0]
+    g_lower = np.zeros((3, 3), dtype=np.float64)
+    for a in range(3):
+        la_res = _validate_positive_length(
+            _lookup_edge_value(edge_lengths, (v0, vertices[a + 1]), -1.0),
+            f"({v0},{vertices[a + 1]})",
+        )
+        if isinstance(la_res, Err):
+            return la_res
+        for b in range(a, 3):
+            lb_res = _validate_positive_length(
+                _lookup_edge_value(edge_lengths, (v0, vertices[b + 1]), -1.0),
+                f"({v0},{vertices[b + 1]})",
+            )
+            if isinstance(lb_res, Err):
+                return lb_res
+            lab = 0.0
+            if a != b:
+                lab_res = _validate_positive_length(
+                    _lookup_edge_value(edge_lengths, (vertices[a + 1], vertices[b + 1]), -1.0),
+                    f"({vertices[a + 1]},{vertices[b + 1]})",
+                )
+                if isinstance(lab_res, Err):
+                    return lab_res
+                lab = lab_res.value
+            val = 0.5 * (la_res.value ** 2 + lb_res.value ** 2 - lab ** 2)
+            g_lower[a, b] = val
+            g_lower[b, a] = val
+    return Ok(g_lower)
+
+
+def dewitt_supermetric_tetrahedron(
+    edge_lengths: Mapping[Tuple[int, int], float],
+    vertices: Sequence[int] = (0, 1, 2, 3),
+) -> Result[DeWittSupermetricResult, DomainError]:
+    """Construct the indefinite (1, 5) 3D ADM DeWitt supermetric G^{ijkl}/sqrt(q)."""
+    g_res = _build_3metric_tetrahedron(edge_lengths, vertices)
+    if isinstance(g_res, Err):
+        return g_res
+    g_lower = g_res.value
+
+    eigs_q = np.linalg.eigvalsh(g_lower)
+    det_q = float(np.linalg.det(g_lower))
+    if np.any(eigs_q <= 1e-12) or det_q <= 1e-12:
+        return Err(
+            DomainError("DEGENERATE_METRIC", f"3-metric is not SPD (det={det_q:.3e})"),
+            refusal=True,
+        )
+    sqrt_q = math.sqrt(det_q)
+    g_upper = np.asarray(np.linalg.inv(g_lower), dtype=np.float64)
+
+    g_super = np.zeros((6, 6), dtype=np.float64)
+    for alpha, e_a in enumerate(_SYM_BASIS):
+        q_ea = g_lower @ e_a @ g_lower
+        tr_ea = float(np.trace(g_lower @ e_a))
+        for beta, e_b in enumerate(_SYM_BASIS):
+            tr_eb = float(np.trace(g_lower @ e_b))
+            frob = float(np.sum(q_ea * e_b))
+            g_super[alpha, beta] = (frob - 0.5 * tr_ea * tr_eb) / sqrt_q
+
+    sup_eigs = np.asarray(np.linalg.eigvalsh(g_super), dtype=np.float64)
+    n_neg = int(np.sum(sup_eigs < -1e-12))
+    n_pos = int(np.sum(sup_eigs > 1e-12))
+    return Ok(
+        DeWittSupermetricResult(
+            g_lower=g_lower,
+            g_upper=g_upper,
+            metric_det=det_q,
+            sqrt_q=sqrt_q,
+            supermetric_contravariant=g_super,
+            eigenvalues=sup_eigs,
+            signature=(n_neg, n_pos),
+            has_conformal_negative_mode=(n_neg == 1 and n_pos == 5),
+        )
+    )
+
+
+def _accumulate_tet_divergence(
+    tet: Tuple[int, ...],
+    edge_lengths: Mapping[Tuple[int, int], float],
+    pi_arr: NDArray[np.float64],
+    vols: Mapping[int, float],
+    v_to_idx: Mapping[int, int],
+    div_vec: NDArray[np.float64],
+) -> None:
+    for a, va in enumerate(tet):
+        local_flux = np.zeros(3, dtype=np.float64)
+        for b, vb in enumerate(tet):
+            if a == b:
+                continue
+            length = _lookup_edge_value(edge_lengths, (va, vb), 1.0)
+            dir_vec = np.zeros(3, dtype=np.float64)
+            dir_vec[(b - a) % 3] = 1.0 / length
+            local_flux += pi_arr @ dir_vec
+        div_vec[v_to_idx[va]] += local_flux / vols[va]
+
+
+def compute_covariant_momentum_divergence(
+    complex_: SimplicialComplex,
+    edge_lengths: Mapping[Tuple[int, int], float],
+    tensor_momenta: Mapping[Tuple[int, ...], NDArray[np.float64]],
+    dual_volumes: Mapping[int, float] | None = None,
+) -> Result[NDArray[np.float64], DomainError]:
+    """Compute discrete covariant divergence (D_j pi^j_i)_v over 3-simplices."""
+    tets = complex_.cells.get(3, [])
+    verts = [v[0] for v in complex_.cells.get(0, [])]
+    if not tets or not verts:
+        return Err(DomainError("EMPTY_COMPLEX", "Need 0-vertices and 3-simplices"), refusal=True)
+
+    if dual_volumes is None:
+        dv_res = compute_barycentric_dual_volumes(
+            [(t[0], t[1], t[2], t[3]) for t in tets], edge_lengths
+        )
+        if isinstance(dv_res, Err):
+            return dv_res
+        vols = dv_res.value
+    else:
+        vols = dict(dual_volumes)
+
+    v_to_idx = {v: idx for idx, v in enumerate(verts)}
+    div_vec = np.zeros((len(verts), 3), dtype=np.float64)
+    for tet in tets:
+        can_tet = tuple(sorted(tet))
+        pi_t = tensor_momenta.get(can_tet, tensor_momenta.get(tet))
+        if pi_t is None:
+            return Err(
+                DomainError("MISSING_MOMENTUM", f"Missing tensor momentum for {can_tet}"),
+                refusal=True,
+            )
+        pi_arr = np.asarray(pi_t, dtype=np.float64)
+        if pi_arr.shape != (3, 3) or not np.all(np.isfinite(pi_arr)):
+            return Err(
+                DomainError("INVALID_MOMENTUM", f"Momentum for {can_tet} must be finite 3x3"),
+                refusal=True,
+            )
+        dm_res = dewitt_supermetric_tetrahedron(edge_lengths, tet)
+        if isinstance(dm_res, Err):
+            return dm_res
+        _accumulate_tet_divergence(tet, edge_lengths, pi_arr, vols, v_to_idx, div_vec)
+    return Ok(np.asarray(np.linalg.norm(div_vec, axis=1), dtype=np.float64))
+
+
+def evaluate_dirac_bracket_residual(
+    lapse_a: Mapping[int, float],
+    lapse_b: Mapping[int, float],
+    edge_lengths: Mapping[Tuple[int, int], float],
+    edges: Sequence[Tuple[int, int]],
+    hamiltonian_residuals: Mapping[int, float],
+) -> Result[float, DomainError]:
+    """Evaluate discrete ADM hypersurface-deformation bracket consistency residual."""
+    if not edges:
+        return Err(DomainError("EMPTY_EDGES", "edges must be non-empty"), refusal=True)
+    bracket_sum = 0.0
+    for u, v in edges:
+        l_res = _validate_positive_length(_lookup_edge_value(edge_lengths, (u, v), -1.0), "edge")
+        if isinstance(l_res, Err):
+            return l_res
+        na_u, na_v = float(lapse_a.get(u, 0.0)), float(lapse_a.get(v, 0.0))
+        nb_u, nb_v = float(lapse_b.get(u, 0.0)), float(lapse_b.get(v, 0.0))
+        if not all(math.isfinite(x) for x in (na_u, na_v, nb_u, nb_v)):
+            return Err(DomainError("NON_FINITE_LAPSE", "Lapse values must be finite"), refusal=True)
+        # Antisymmetric discrete bracket smear (N1 d N2 - N2 d N1) / l_uv
+        smear = (na_u * (nb_v - nb_u) - nb_u * (na_v - na_u)) / l_res.value
+        h_diff = float(hamiltonian_residuals.get(v, 0.0)) - float(hamiltonian_residuals.get(u, 0.0))
+        bracket_sum += abs(smear * h_diff)
+    return Ok(float(bracket_sum))
+
+
+def evaluate_coupled_wdw_system(
+    complex_: SimplicialComplex,
+    edge_lengths: Mapping[Tuple[int, int], float],
+    tensor_momenta: Mapping[Tuple[int, ...], NDArray[np.float64]],
+    deficit_angles: Mapping[Tuple[int, int], float],
+    lapse: Mapping[int, float] | None = None,
+    shift_norm: Mapping[int, float] | None = None,
+) -> Result[CoupledWDWSystemResult, DomainError]:
+    """Evaluate coupled ADM scalar H_perp (with DeWitt kinetic term) and momentum divergence."""
+    tets = complex_.cells.get(3, [])
+    verts = [v[0] for v in complex_.cells.get(0, [])]
+    edges = [(e[0], e[1]) for e in complex_.cells.get(1, [])]
+    dv_res = compute_barycentric_dual_volumes(
+        [(t[0], t[1], t[2], t[3]) for t in tets], edge_lengths
+    )
+    if isinstance(dv_res, Err):
+        return dv_res
+    dual_vols = dv_res.value
+
+    div_res = compute_covariant_momentum_divergence(
+        complex_, edge_lengths, tensor_momenta, dual_volumes=dual_vols
+    )
+    if isinstance(div_res, Err):
+        return div_res
+
+    h_vec = np.zeros(len(verts), dtype=np.float64)
+    kinetic_v: Dict[int, float] = {v: 0.0 for v in verts}
+    for tet in tets:
+        dm_res = dewitt_supermetric_tetrahedron(edge_lengths, tet)
+        if isinstance(dm_res, Err):
+            return dm_res
+        can_tet = tuple(sorted(tet))
+        pi_arr = np.asarray(tensor_momenta.get(can_tet, tensor_momenta.get(tet)), dtype=np.float64)
+        pi_q = dm_res.value.g_lower @ pi_arr
+        kin_tet = float(np.sum(pi_q * pi_q.T) - 0.5 * (np.trace(pi_q) ** 2)) / dm_res.value.sqrt_q
+        for v in tet:
+            kinetic_v[v] += 0.25 * kin_tet
+
+    h_map: Dict[int, float] = {}
+    for idx, v in enumerate(verts):
+        inc = [e for e in edges if v in e]
+        r_v = compute_discrete_scalar_curvature(
+            v, inc, dict(edge_lengths), dict(deficit_angles), dual_volume=dual_vols[v]
+        )
+        h_val = kinetic_v[v] - r_v
+        h_vec[idx] = h_val
+        h_map[v] = h_val
+
+    n_map = lapse if lapse is not None else {v: 1.0 for v in verts}
+    s_map = shift_norm if shift_norm is not None else {v: 0.0 for v in verts}
+    coupled_var = float(
+        sum(float(n_map.get(v, 1.0)) * h_map[v] for v in verts)
+        + sum(float(s_map.get(v, 0.0)) * float(div_res.value[idx]) for idx, v in enumerate(verts))
+    )
+    dirac_res = evaluate_dirac_bracket_residual(
+        n_map, {v: float(n_map.get(v, 1.0)) * 0.5 for v in verts}, edge_lengths, edges, h_map
+    )
+    if isinstance(dirac_res, Err):
+        return dirac_res
+
+    return Ok(
+        CoupledWDWSystemResult(
+            hamiltonian_residual=h_vec,
+            momentum_divergence=div_res.value,
+            coupled_action_variation=coupled_var,
+            dirac_bracket_residual=dirac_res.value,
+        )
+    )
+
+
+def solve_exact_wdw_quotient_checked(
+    omega_joint_q: Sequence[Fraction | int],
+    d_joint_q: Sequence[Sequence[Fraction | int]],
+) -> Result[ExactL1Result, DomainError]:
+    """Solve joint rational WDW constraint quotient via exact_lp (fail-closed)."""
+    return solve_exact_l1_quotient_checked(omega_joint_q, d_joint_q)
+
+
 __all__ = [
     "CauchySlice3D",
+    "CoupledWDWSystemResult",
+    "DeWittSupermetricResult",
     "DiscreteWDWConstraintSystem",
     "build_hamiltonian_scalar_constraint",
     "build_joint_constraint_system",
     "build_momentum_vector_constraint",
     "build_total_constraint_cochain",
+    "compute_barycentric_dual_volumes",
+    "compute_covariant_momentum_divergence",
     "compute_discrete_scalar_curvature",
+    "dewitt_supermetric_tetrahedron",
+    "evaluate_coupled_wdw_system",
+    "evaluate_dirac_bracket_residual",
+    "solve_exact_wdw_quotient_checked",
     "solve_joint_wdw_constraints",
 ]

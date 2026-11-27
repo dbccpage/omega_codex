@@ -15,15 +15,9 @@ from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
 def default_notebook_path() -> Path:
-    """Resolve the reviewer notebook this package ships."""
+    """Resolve the package-local reviewer notebook path."""
     exp_root = Path(__file__).resolve().parents[3]
-    return (
-        exp_root
-        / "002_constraint_closure_and_the_l1structure_of_physical_law"
-        / "code"
-        / "jupyter_notebooks"
-        / "reviewer_constraint_closure_l1.ipynb"
-    )
+    return exp_root / "jupyter_notebooks" / "reviewer_constraint_closure_l1.ipynb"
 
 
 def _configure_windows_selector_loop() -> None:

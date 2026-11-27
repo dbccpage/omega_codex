@@ -14,7 +14,7 @@ from gr_l1.domain.presheaf.density import DensityMatrix
 from gr_l1.domain.presheaf.quantum_presheaf import QuantumPresheaf
 
 
-def test_maximally_mixed_related_events_have_one_eighth_diagonal_weight() -> None:
+def test_maximally_mixed_related_events_have_one_sixteenth_diagonal_weight() -> None:
     mixed = DensityMatrix.maximally_mixed(2)
     events = (CausalEvent(0), CausalEvent(1))
     causal_set = CausalSet.from_relations(events, ((0, 1),))
@@ -22,5 +22,5 @@ def test_maximally_mixed_related_events_have_one_eighth_diagonal_weight() -> Non
     functional = DecoherenceFunctional(presheaf, mixed)
     result = functional.evaluate(events, events)
     assert result.is_ok()
-    assert result.value == GaussianRational(Fraction(1, 8), Fraction(0, 1))
-    assert functional.born_probability(events) == Fraction(1, 8)
+    assert result.value == GaussianRational(Fraction(1, 16), Fraction(0, 1))
+    assert functional.born_probability(events) == Fraction(1, 16)

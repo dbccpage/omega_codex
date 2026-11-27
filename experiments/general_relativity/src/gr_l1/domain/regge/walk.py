@@ -12,6 +12,12 @@ from types import MappingProxyType
 from typing import Any
 
 from gr_l1.domain.regge.climb import su2_tetra_admissible
+from gr_l1.domain.regge.metric_returns import (
+    compare_metric_return_reversal,
+    exact_metric_returns,
+    spin_lift_test,
+    verify_spin2_element,
+)
 
 
 def l1(v: tuple[int, ...]) -> int:
@@ -348,8 +354,10 @@ __all__ = [
     "Rung",
     "Walk",
     "causal_speed_analogy",
+    "compare_metric_return_reversal",
     "d0",
     "d1",
+    "exact_metric_returns",
     "face_inertia",
     "l1",
     "leftovers",
@@ -361,5 +369,7 @@ __all__ = [
     "rung2_triangle",
     "rung3_tetrahedron",
     "rung4_four_simplex",
+    "spin_lift_test",
+    "verify_spin2_element",
     "walk_is_consistent",
 ]

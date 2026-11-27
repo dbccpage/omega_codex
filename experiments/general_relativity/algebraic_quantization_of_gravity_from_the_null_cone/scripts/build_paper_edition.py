@@ -287,6 +287,31 @@ def main() -> None:
         for u in units:
             f.write(json.dumps(u, ensure_ascii=False) + "\n")
 
+    # Write 3_paper.md before manifest so derived hashes are bound in source_manifest.json
+    front = """---
+title: "An algebraic quantization of gravity from the null cone"
+authors: "Venkatesa Chandrasekaran"
+affiliation: "Leinweber Institute for Theoretical Physics, Stanford University, Stanford, CA 94305, USA"
+email: "venc@stanford.edu"
+date: "2026-11-23"
+arxiv: "arXiv:2611.34924v1 [hep-th] 25 Nov 2026"
+source_pdf: "3_paper.pdf"
+source_sha256: "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af"
+pages: 83
+---
+
+<!--
+Reading edition extracted from 3_paper.pdf (83 pages, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af) via PyMuPDF.
+Line-break hyphenations are joined and ligatures normalized; all prose, footnotes, acknowledgements,
+figure captions, equation numbers (2.1)-(E.18), and references [1]-[84] are preserved from the PDF.
+Mathematical expressions in displayed equations are verified directly against the PDF page images in 5_dissection.md and 8_checks.py.
+-->
+
+"""
+    md_out = HERE / "3_paper.md"
+    md_out.write_text(front + "\n".join(md_pages), encoding="utf-8", newline="\n")
+    units_path = RECORDS / "source_units.jsonl"
+
     # Write source_manifest.json
     manifest = {
         "source_file": "3_paper.pdf",
@@ -300,6 +325,11 @@ def main() -> None:
         "equation_tags_detected": len(all_eq_tags),
         "references_detected": len(refs),
         "citation_occurrences_detected": len(citation_occurrences),
+        "reading_edition_file": "3_paper.md",
+        "reading_edition_sha256": hashlib.sha256(md_out.read_bytes()).hexdigest(),
+        "source_units_file": "records/source_units.jsonl",
+        "source_units_sha256": hashlib.sha256(units_path.read_bytes()).hexdigest(),
+        "source_units_count": len(units),
     }
     (RECORDS / "source_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
@@ -434,29 +464,6 @@ def main() -> None:
         "equation_tags_sorted": sorted(all_eq_tags),
     }
     (RECORDS / "transcription_notes.json").write_text(json.dumps(notes, indent=2) + "\n", encoding="utf-8")
-
-    # Write 3_paper.md
-    front = """---
-title: "An algebraic quantization of gravity from the null cone"
-authors: "Venkatesa Chandrasekaran"
-affiliation: "Leinweber Institute for Theoretical Physics, Stanford University, Stanford, CA 94305, USA"
-email: "venc@stanford.edu"
-date: "2026-11-23"
-arxiv: "arXiv:2611.34924v1 [hep-th] 25 Nov 2026"
-source_pdf: "3_paper.pdf"
-source_sha256: "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af"
-pages: 83
----
-
-<!--
-Reading edition extracted from 3_paper.pdf (83 pages, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af) via PyMuPDF.
-Line-break hyphenations are joined and ligatures normalized; all prose, footnotes, acknowledgements,
-figure captions, equation numbers (2.1)-(E.18), and references [1]-[84] are preserved from the PDF.
-Mathematical expressions in displayed equations are verified directly against the PDF page images in 5_dissection.md and 8_checks.py.
--->
-
-"""
-    (HERE / "3_paper.md").write_text(front + "\n".join(md_pages), encoding="utf-8", newline="\n")
     print(f"OK: extracted {len(doc)} pages, {len(units)} lines, {len(all_eq_tags)} eq tags, {len(refs)} refs, {len(citation_occurrences)} citation occurrences, unreferenced={unreferenced}")
 
 

@@ -1,0 +1,171 @@
+# `experiments/general_relativity` — Discrete General Relativity, $\ell^1$ Constraint Closure & Speculative Audit Estate
+
+**AuthorityEffect:** `None`
+**Python Target:** `>=3.12` (`numpy`, `scipy`, `sympy`, `fractions.Fraction`, `@dataclass(frozen=True, slots=True)`, Railway-Oriented Programming `Result[T, DomainError]`)
+**Formal Target:** Core Lean 4 (`v4.33.0`, zero `Mathlib`, zero `sorry`, zero custom axioms)
+**Rust Parity Reference:** `code/rust/src/omega_general_relativity/` and `code/rust/src/quantum_physics/src/regge_walk.rs`
+
+---
+
+## 1. Purpose & Estate Overview
+
+`experiments/general_relativity/` houses the discrete General Relativity, $\ell^1$ cochain obstruction, Regge geometry, null-cone comparison, and quarantined/decomposed speculative derivation artefacts for the Genesis-to-Cosmos reconstruction.
+
+Across every subpackage, claims hold only **on supplied terms**: local presentations, transport maps, exact rational/integer certificates, and explicit countermodels separating formal distinction, structural obstruction, operational specification, and performed witnessing.
+
+```text
+experiments/general_relativity/
+├── llm.txt                                              # Estate-wide LLM map, module guide, and claim boundaries
+├── pyproject.toml                                       # Editable package config for gr-l1 (ruff, mypy, pytest, import-linter)
+├── REGGE_WALK.md                                        # Five-rung constructive spine from pair swap to 4D Regge metric returns
+├── big_bang_and_the_gtoc_universe.md                    # GR-000 manuscript: probe vs predecessor repair vs extension vs loss
+├── big_bang_and_the_gtoc_universe_claim_ledger.md       # GR-000 claim ledger
+├── scaling_limits_on_l1_causal_lattice.md               # GR-001 manuscript: causal propagation, coarse loss, conditional scaling
+├── constraint_closure_and_the_l1structure_of_physical_law.md               # GR-002 manuscript: finite l1 quotient & dual witnesses
+├── constraint_closure_and_the_l1structure_of_physical_law_claim_ledger.md  # GR-002 active claim ledger
+├── constraint_closure_l1_toy_model_claim_ledger.md      # Historical GR-002 v1.1 toy-model demotion ledger
+├── spectral_sequences_growth_filtration.md              # Bounded filtrations and relative cohomology note (under §3.2 repair)
+├── regge_wall_alpha_conjecture.md                       # Planar hex-wall defect/response note and boundary turning demotion
+├── salvage_assessment_20260802.md                       # Class A/B/C triage of historical GUT/L1 scripts + phase-closure erratum
+├── GR_REVIEW_2026-11-26.md                              # Adversarial math & physics prose review (incl. 4D Bianchi countermodel)
+├── gr_py_refactor.md                                    # Clean Architecture / DDD / ROP Python refactoring blueprint
+├── panep_math_phys_review.md                            # Multi-lens KWIK/KWIO math, physics, Lean 4, Rust & architecture audit
+├── src/gr_l1/                                           # Installable Clean Architecture Python package (domain/app/infra/cli)
+├── code/                                                # Pytest unit, regression, and e2e suites + regenerated JSON receipts
+├── lean4/                                               # Standalone Core Lean 4.33.0 formalizations (GR002 lake package)
+├── algebraic_quantization_of_gravity_from_the_null_cone/# Full dissection, checks & Lean proofs for Chandrasekaran (2026)
+├── speculative/                                         # Decomposed, evidence-bound ROP suite for historical speculative scripts
+└── docs/                                                # Reserved local documentation directory (currently empty)
+```
+
+---
+
+## 2. Top-Level Manuscripts, Ledgers & Audit Reports
+
+| File | Scope & Epistemic Status |
+|---|---|
+| `REGGE_WALK.md` | Constructive 5-rung walk (0: pair/swap, 1: directed edge, 2: integer/sign triangle holonomy & 1-bit loop memory under fixed initial sign, 3: five-tetrahedra 3D star, 4: five-4-simplex star and exact rational 6-sector normal-plane rotations, plus non-involutory $U \neq U^{-1}$ and $\mathrm{Spin}(2)$ lift controls). |
+| `big_bang_and_the_gtoc_universe.md` + `*_claim_ledger.md` | GR-000 manuscript separating a successor diagnostic from a predecessor datum repair, complex extension, and lossy coarse-graining. Does not force physical spacetime dimension from cochain degree alone. |
+| `scaling_limits_on_l1_causal_lattice.md` | GR-001 manuscript studying finite causal-cone propagation, coarse-map information loss, and conditional continuum scaling hypotheses. |
+| `constraint_closure_and_the_l1structure_of_physical_law.md` + ledgers | GR-002 manuscript developing the exact finite quotient $\Phi_D(\omega) = \min_\alpha \|\omega - D\alpha\|_1 = \max_{D^T w = 0, \|w\|_\infty \le 1} w^T \omega$, the direct-sum Hamiltonian encoding $D_{\text{joint}} = (d_0, 0)^T$, the 5-triangle uncoupled descent failure ($5 \to 20/3$), ray homogeneity $\Phi_D(t\omega) = |t|\Phi_D(\omega)$, and finite Hodge–Dirac linear algebra. |
+| `spectral_sequences_growth_filtration.md` | Retains bounded-filtration convergence and pair long exact sequences; per `GR_REVIEW_2026-11-26.md` §3.2, cell attachment makes an old non-trivial 1-cocycle non-closed rather than repaired, and $E_\infty$ over $\mathbb{Z}$ leaves extension ambiguity ($\mathbb{Z}/4$ vs $\mathbb{Z}/2 \oplus \mathbb{Z}/2$). |
+| `regge_wall_alpha_conjecture.md` | Records the planar $\{3,6\}$ hex-disk coordination deficit $\sum (6 - k_v) = 6 + 18R$ under interior formula $2\pi - \sum \theta$, contrasted against the boundary turning formula $\pi - \sum \theta$ where the spurious linear wall growth disappears (leaving total turning $2\pi$). |
+| `salvage_assessment_20260802.md` | Classifies historical scripts into Class A (finite $\ell^1$ accounting, non-cancellation, loop transport), Class B (bookkeeping analogies), and Class C (quarantined SM/GUT/Higgs/246 GeV/$\alpha$/SUSY claims), including the fixed-angle counterexample $(1,1,1)$ at $\theta = 2\pi/3$ where $\prod e^{iq_i\theta} = 1$ with $\sum q_i = 3 \neq 0$. |
+| `GR_REVIEW_2026-11-26.md` | Integrated mathematical review establishing the 4D periodic Freudenthal triangulation counterexample to linearized scalar Bianchi closure ($d_2 \dot{\varepsilon}(\tau)|_{t=0} = 1 + \sqrt{3}/2 \neq 0$), requiring framed matrix/bivector transport $\prod_h T_h U_h^{\sigma_h} T_h^{-1} = I$. |
+| `gr_py_refactor.md` & `panep_math_phys_review.md` | Engineering and mathematical audit blueprints documenting package architecture, scanner baselines, Lean theorem scope, and remaining KWIO obligations. |
+
+---
+
+## 3. `src/gr_l1/` — Clean Architecture Python Package (`gr-l1`)
+
+Configured via `pyproject.toml` (`pythonpath = ["src"]`, `mypy` strict on `domain` and `application`, inward dependency contracts enforced between `domain` $\leftarrow$ `application` $\leftarrow$ `{infrastructure, entrypoints}`).
+
+| Subpackage | Modules | Mathematical & Engineering Role |
+|---|---|---|
+| `domain/result.py`, `domain/ports.py` | `Result`, `Ok`, `Err`, `DomainError`, `LinearProgramSolver`, `TraceSink`, `RustKernelPort` | Core ROP monad and abstract ports; zero external solver/plotting imports. |
+| `domain/geometry/` | `simplex.py`, `complex.py`, `finite_cochain_complex.py`, `higher_simplex_assembly.py`, `poset.py` | Simplicial complexes, Cayley–Menger determinants, higher-simplex incidence assembly, causal posets, and $\partial_{k-1}\partial_k = 0$ cochain complexes. |
+| `domain/cochain/` | `dual_certificate.py`, `holonomy.py`, `l1_functor.py`, `l1_seminorm.py`, `network.py`, `presentation.py` | Quotient $\ell^1$ seminorms, dual witness verification ($D^T w = 0, \|w\|_\infty \le 1$), cochain functoriality, loop holonomy, and network presentations. |
+| `domain/solvers/` | `exact_lp.py`, `finite_obstruction.py`, `hodge_primal_dual.py`, `nonlinear_certificate.py`, `q_obstruction.py`, `evidence.py`, `network_simplex/{basis,boundary,error,graph,solution,solver}.py` | Pure-`Fraction` Bland simplex LP solver with zero duality-gap certificates, Gauss–Jordan rational obstruction witnesses, integer network-simplex min-cost flow, and primal-dual Hodge solvers. |
+| `domain/regge/` | `walk.py`, `climb.py`, `alpha_wall.py`, `deficit_hexwall.py`, `bianchi.py`, `cauchy_sandwich.py`, `lorentzian_regge.py`, `monte_carlo.py`, `path_kernel_lift.py`, `ponzano_regge.py`, `ponzano_regge_6j.py` | 5-rung Regge walk, $C_3$ triad climb, exact `Fraction` Racah Wigner-$6j$ (`{1 1 1; 1 1 1} = 1/6`), hex shortest-path kernel lifts, 1$\to$5 Pachner subdivisions, and explicit epistemic non-claim flags. |
+| `domain/presheaf/` | `causal_set.py`, `density_matrix.py`, `quantum_presheaf.py`, `decoherence.py` | Acyclic causal posets, density matrices, partial-trace restrictions, and decoherence functionals inside `gr_l1`. |
+| `domain/fences/` | `barbero_immirzi.py`, `causal_regge_cdt.py`, `cosmological_ads.py`, `high_energy.py`, `hodge_dirac_susy.py`, `hodge_split_c3.py`, `horizon_boundary.py`, `l1_sm_susy_proximity.py`, `linear_energy_obstruction.py`, `sm_susy_proximity.py` | Epistemic fences quarantining falsified high-energy numerology, showing $\dim H^1 = 0$ on contractible wheel disks, bounding $C_3$ Hodge-split inflation ($7/3$), and rejecting 3-2-1 uniqueness over a 10-group finite catalog. |
+| `application/ddc/` | `engine.py`, `router.py`, `cascade_solver.py`, `growth_iterator.py` | Discrete Descent / DDC cascade routing, normal-cell attachment, and subdivision iterators. |
+| `application/solvers/` | `_dual_witness_core.py`, `dual_witness.py`, `degree2_dual_witness.py`, `degree_generic_residual.py`, `network_lp.py`, `phi_l1_lp.py` | Degree-1, degree-2, and degree-generic dual-certified $\ell^1$ residual orchestrators. |
+| `application/regge/`, `application/fences/`, `application/pipelines/` | `l1_regge.py`, `wdw_constraint.py`, `l1_topological_defects.py`, `certified.py`, `higgs_certificate.py`, `pure_diagnostics.py` | Direct-sum toy constraint systems, SHA-256 fingerprinted pipeline steps, linear-ray certificate emitter, and claim-vs-reality kill-track diagnostics. |
+| `infrastructure/` | `trace_recorder.py`, `rust_bridge/regge_4d_receipt.py`, `legacy_quarantine/{gauge_higgs_susy_derivation,gauge_higgs_susy_solver,regge_susy_saturation_solver,solver}.py` | JSON trace persistence, 4D Regge Rust receipt verifier, and isolated historical Class-C quarantine modules (never promote). |
+| `entrypoints/` | `claim_vs_reality.py`, `claim_vs_reality_plots.py`, `run_notebook.py` | CLI runners and diagnostic plotting entrypoints. |
+
+---
+
+## 4. `code/` — Verification Suites & Regenerable Certificates
+
+- `code/README.md` & `code/run_notebook.ps1`: Layout guide and PowerShell launcher (exits `ERROR [MISSING_NOTEBOOK]` when no `.ipynb` is present).
+- `code/higgs_pure_linear_certificate.json` & `code/latest_ddc_trace.json`: Deterministic pipeline and DDC trace receipts.
+- `code/tests/` (`conftest.py` + 29 test suites): Unit, property, solver-parity, and red-team regression tests covering `src/gr_l1/` phases 1–5, exact LP witnesses, Wigner $6j$, Cauchy sandwich, Pachner subdivisions, and Track B fences.
+- `code/tests/e2e/` (`conftest.py` + 8 end-to-end suites): Cross-layer verification of Bianchi/Lorentz metric returns, Lean 4 theorem alignment, Gram/Kasner/wall checks, nonlinear/dual certificates, null-cone bundle integrity, prose claim ledgers, and workflows.
+
+---
+
+## 5. `lean4/` — Standalone Core Lean 4 Formalization (`GR002`)
+
+Built with `leanprover/lean4:v4.33.0` (`lakefile.toml`, zero external dependencies, zero `sorry`, zero custom axioms). Formalizes concrete finite identities on $\mathbb{Q}$, $\mathbb{Z}$, $\mathbb{N}$, and fixed low-dimensional tuples:
+
+| Module (`lean4/GR002/`) | Verified Scope (Finite / Exact Carrier) |
+|---|---|
+| `HodgeDiracSUSY.lean` | $d_1(d_0(\alpha)) = 0$ and $\Delta_1 w = 3w$ on $K_3$ ($\mathbb{R}^3$ / $\mathbb{Q}^3$ triples; linear algebra only, not physical spacetime SUSY). |
+| `HodgeSplitC3.lean` | Basis-vector evaluation of $R_{\text{split}} = 7/3$ on $C_3$ triples. |
+| `LinearEnergy.lean` | Homogeneous scaling of $\|\cdot\|_1$ on 3-tuples and unique root $t = 0$ of $|t|\Phi$ for $\Phi > 0$. |
+| `PonzanoRegge6j.lean` | Exact rational Racah sum arithmetic $(-24 + 120)/576 = 1/6$ for the regular $\{1\,1\,1; 1\,1\,1\}$ fixture. |
+| `ReggeDeficit.lean` | Arithmetic identity $24 + 18(R - 1) = 6 + 18R$ ($R \ge 1$) for interior hex-disk coordination units. |
+| `TopDimensionVanishing.lean` | Bounded-degree cutoff predicate $k > D \implies 0$ on $\mathbb{N}$. |
+| `ExactRat.lean`, `RestrictionContractivity.lean`, `LossCocycle.lean`, `LorentzNormObstruction.lean`, `NonlinearL1Bound.lean`, `GramSchurCompleteness.lean`, `PhaseClosureCounterexample.lean`, `AxiomAudit.lean` | Finite §5 extension lemmas: exact rational helpers, restriction contractivity, coarse-loss cocycle identity, Lorentzian norm sign obstruction, nonlinear $\ell^1$ bounds, Schur complement Gram checks, the $(1,1,1)$ at $2\pi/3$ phase-closure counterexample, and `#print axioms` verification. |
+
+*(Root files `lean4/*.lean` mirror/import the `GR002.*` library targets declared in `lakefile.toml`.)*
+
+---
+
+## 6. `algebraic_quantization_of_gravity_from_the_null_cone/` — Null-Cone Dissection Bundle
+
+Self-contained review and conditional clean-room verification of V. Chandrasekaran, *"An algebraic quantization of gravity from the null cone"* (`arXiv:2611.34924v1 [hep-th]`, 83 pp.):
+
+- **Source & DAG (`1_README.md`, `2_dag.json`, `3_paper.pdf`, `3_paper.md`):** SHA-256-pinned source PDF, 83-page PyMuPDF extraction, 6 goals (`G1`–`G6`), 18 atomic claims (`C1`–`C18`), and 6 openly retained withdrawn items (`W1`–`W6`).
+- **Critique & Reconstruction (`4_replies.md`, `5_dissection.md`, `5_dissection.pdf`, `6_review_for_the_authors.md`, `7_paper_rewritten.md`):** Assumption accounting (starting from classical Lorentzian GR rather than primitive difference), domain/gluing/cutoff questions, and conditional reconstruction.
+- **Executable Checks & Proofs (`7_paper_rewritten_checks.py`, `8_checks.py`, `8_proofs.lean`, `scripts/`, `records/`):** 26 clean-room SymPy/NumPy/SciPy/`Fraction` checks, 18 replay checks with `--selftest` traps, 18 Core Lean 4.33.0 theorems (`0` `sorry`), 84-entry bidirectional reference ledger, and `engine_wdp` claim-DAG validation receipts.
+
+---
+
+## 7. `speculative/` — Decomposed & Repaired Speculative Physics Suite
+
+Self-contained ROP package (`experiments/general_relativity/speculative/`, intentionally separate from `src/gr_l1/`) decomposing the six historical speculative monoliths (originally 26,433 lines) with all `GR_REFACTOR_REVIEW_2026-11-26` mathematical, receipt, and numerical repairs applied:
+
+| File | Repaired Scope & Adversarial Controls |
+|---|---|
+| `core.py` | `DomainError`, `Ok`, `Err` (array-safe `_exact_typed_equal` supporting `Ok(np.eye(2)) == Ok(np.eye(2))`), evidence-bearing `LandauReceipt` (`status: PASS | FAIL | NOT_RUN`, `observations_checked`, `observed_value`, `tolerance`, `evidence_kind`, `input_summary`, `assumptions`), `guard_int`, `guard_finite_float`, `guard_nonnegative_float`, `guard_positive_float`. |
+| `dimensional_reduction.py` | Overflow/underflow-safe $c = l/t$, $\hbar = m l c$, $G = (l/m)c^2$ (valid across $10^{-110}$ to $10^{110}$ where representable); explicitly flags default $(l_P, t_P, m_P)$ evaluation as an algebraic round trip (`default_si_comparison_is_round_trip=True`, `independently_determines_si_constants=False`). |
+| `quantum_presheaf.py` | `DensityMatrix` rejecting nonfinite entries and nonfinite/negative `tol`; `partial_trace_qubits` validating unique factor labels and permuting ket/bra axes to match requested `keep_events` order; `DecoherenceFunctional` binding initial subsystems by named event factors (`initial_factors`) for relabeling invariance; `CechCohomology` refusing unassigned covering edges with `CechDefectReport`; `evaluate_overlap_compatibility` exposing Hasse-compatible states whose shared-past marginals have trace distance 1; `PresheafMeasureReceipt` preserving raw weights (`conditioning_defined=False` on zero sum) and reporting `NOT_RUN` when `< 3` chains exist for Sorkin $I_3$. |
+| `l1_defect_combinatorics.py` | Fixes midpoint gluing suffix lookup (`d_out`, recovering `2` at `(4, 1)`, `31,752` exact and `108,254` at-most at `(20, 10)`); computes exact integer Laurent constant coefficient $\sum_k N_k^2$ (equal-sector pairs vs ordinary closed paths $\sum_k N_k$) with anti-aliased quadrature, non-grid-aligned shift, and exact `Fraction` comparison; frames $S = \begin{pmatrix}1&1\\0&2\end{pmatrix}$ strictly as a non-orthogonal eigenvector warning while verifying Cholesky $\|Rf\|^2 = f^T S f = 11$; validates per-slit transmission in `evaluate_double_slit_walk` and weights incoherent mixtures by actual channel transmission. |
+| `spectral_rg_stability.py` | Validates `steps >= 1`, records matrix dimensions per RG step, separates ensemble endpoint reduction (`mean_pooling_endpoint_error_reduced`) from per-step monotonicity (`preserves_normality_universally=False`; normal $8\times 8$ permutation maps to error $0.4082$); records both TV and cluster-carrier $L^\infty$ state discrepancies (`evaluate_ring_rg_routes_on_section` shows $C_5$ TV defect $0$ with state discrepancy $0.25$); separates pre- and post-repair observer drift under explicit per-norm thresholds and exact-reference reset flags. |
+| `transport_holonomy_tiling.py` | Cancellation-safe Taylor series for $1 - \operatorname{sinc}(h)^2$ (yielding $d_1 \approx 8.225 \times 10^{-19}$ and $C \approx 30.038$ bits at $N = 10^9$); verifies full matrix covariance $\|W'_{\text{fwd}} - V_1 W_{\text{fwd}} V_1^\dagger\|_F$, compares reversed words strictly against their own reversed baseline ($0$ diff at $V_i = I_3$), and distinguishes unitarity attenuation $\operatorname{Tr}(I - U^\dagger U)/3$ from conjugacy-sensitive Wilson traces $\operatorname{Re}\operatorname{Tr}(I - U)/3$ on $\operatorname{diag}(-1,-1,1)$. |
+| `gauge_selection_rge.py` | Conditional 20-group catalog filter and exact rational $SU(3)/SU(2)$ Casimir/anomaly/Weinberg ratios; separates inverse-coupling positivity ($\alpha_i^{-1} > 0$) from stated perturbativity ($\alpha_i \le 0.5$, catching near-pole $\alpha_s \sim 10^6$) without claiming microcausality; validates strictly increasing positive Lieb–Robinson distances and requires an explicit `signal_lower_bound` to exclude $v_{\text{LR}} < c$. |
+| `__init__.py` | Flattened 15-stage `run_speculative_suite()` (zero nested lambdas; strict `mypy` completes in seconds; preserves exact first-error order and `Err` values) and `_build_suite_receipt()` auditing the exact stored module receipts without rerunning defaults. |
+| `test_speculative_physics.py` | Pytest + Hypothesis positive, counterexample, numerical-guard, and first-error orchestration test suite. |
+
+---
+
+## 8. Claim-Discipline Summary
+
+1. **What this estate supports:**
+   - Exact rational finite quotient $\ell^1$ optimization $\Phi_D(\omega) = \min_\alpha \|\omega - D\alpha\|_1$ with independently verified primal-dual certificates ($D^T w = 0, \|w\|_\infty \le 1$) and integer network-simplex parity.
+   - Finite Regge return constructions (exact rational 6-sector normal-plane rotations, 1-bit negative-loop memory under fixed initial sign and endpoint readout, planar $\{3,6\}$ interior vs boundary turning accounting, and 3D/4D regular-simplex Schläfli obstructions).
+   - Named-factor event-indexed quantum presheaf restrictions, Hasse vs overlap marginal obstruction diagnostics, exact 1D turn-path dynamic programming and midpoint gluing, Laurent constant-term sector-pair identities, framed matrix holonomy covariance, and conditional 1-loop/Casimir rational algebra.
+   - Explicit countermodels falsifying linearized 4D scalar Bianchi closure, fixed-angle phase-closure implication, mean-pooling normality preservation, TV-implies-state RG commutativity, and uncalibrated norm-uniqueness claims.
+2. **What this estate does not support:**
+   - Does not derive continuum Einstein equations, Lorentz invariance, the Born rule, microcausality, or Standard Model / GUT / Higgs / SUSY parameters ($M_Z, M_{\text{SUSY}}, M_{\text{GUT}}, v = 246\text{ GeV}, \alpha^{-1} \approx 137.036$) from primitive difference.
+   - Does not establish joint quantum state completion from Hasse covering-edge compatibility alone, or unitary curvature flatness from zero attenuation $\operatorname{Tr}(I - U^\dagger U)/3 = 0$.
+3. **Narrowest defensible claim:**
+   - `experiments/general_relativity/` provides a multi-layer research testbed—combining Clean Architecture Python solvers (`gr_l1`), Core Lean 4 finite proofs (`GR002`), an external null-cone paper audit bundle, and an evidence-bound speculative negative-control suite—for testing what local finite presentations preserve under transport, coarse-graining, and gluing on explicit terms.
+4. **Next test needed:**
+   - Couple `evaluate_overlap_compatibility` (and diagonal marginal feasibility LPs) in `speculative/quantum_presheaf.py` and framed $SO(3,1)/U(3)$ dual-cell holonomy closure to the exact `Fraction` LP solver (`gr_l1.domain.solvers.exact_lp`) on 3D/4D simplicial complexes with non-trivial shared causal-past intersections.
+
+---
+
+## 9. Verification Commands
+
+Run from the repository root (`c:\Users\a343o\source\repos\omega_codex`) or `experiments/general_relativity/`:
+
+```powershell
+# 1. Speculative suite: pytest, ruff, and fast strict mypy
+py -3.12 -m pytest experiments/general_relativity/speculative/test_speculative_physics.py -p no:cacheprovider --basetemp=scratch/pytest_spec_tmp -q
+py -3.12 -m ruff check --config experiments/general_relativity/pyproject.toml experiments/general_relativity/speculative
+py -3.12 -m mypy --config-file experiments/general_relativity/pyproject.toml --explicit-package-bases --strict experiments/general_relativity/speculative
+
+# 2. Main gr_l1 Clean Architecture package tests
+py -3.12 -m pytest experiments/general_relativity/code/tests -p no:cacheprovider --basetemp=scratch/pytest_gr_l1_tmp -q
+
+# 3. Null-cone dissection replay checks
+py -3.12 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py --selftest
+py -3.12 experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py
+
+# 4. Standalone Core Lean 4 package (from experiments/general_relativity/lean4)
+# Check for active lake builds first per AGENTS.md before invoking lake build
+```

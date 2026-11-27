@@ -5,6 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
 from collections.abc import Mapping
 from dataclasses import dataclass
 from types import MappingProxyType
@@ -87,6 +88,40 @@ class GaugeFixResult:
         return getattr(self, key, default)
 
 
+def _validate_real_mapping(values: Mapping[Any, float], name: str) -> None:
+    for val in values.values():
+        if isinstance(val, (bool, np.bool_)) or not math.isfinite(float(val)):
+            raise ValueError(f"{name} must contain finite real values")
+
+
+def _is_bool_array(raw: np.ndarray) -> bool:
+    if np.issubdtype(raw.dtype, np.bool_):
+        return True
+    if raw.dtype == object:
+        return any(isinstance(item, (bool, np.bool_)) for item in raw.flat)
+    return False
+
+
+def _validate_vector_mapping(vector_edge_values: Mapping[Any, Any]) -> None:
+    expected_dim: int | None = None
+    for vec in vector_edge_values.values():
+        raw = np.asarray(vec)
+        if _is_bool_array(raw):
+            raise ValueError("vector_edge_values must contain finite real numeric entries")
+        arr = np.asarray(raw, dtype=float)
+        if arr.ndim != 1:
+            raise ValueError(f"vector_edge_values entries must be 1D vectors, got {arr.ndim}D")
+        if expected_dim is None:
+            expected_dim = arr.shape[0]
+        elif arr.shape[0] != expected_dim:
+            raise ValueError(
+                f"vector_edge_values dimension mismatch: "
+                f"expected {expected_dim}, got {arr.shape[0]}"
+            )
+        if not np.all(np.isfinite(arr)):
+            raise ValueError("vector_edge_values must contain finite entries")
+
+
 def _solve_l1_lp(design: np.ndarray, target: np.ndarray) -> tuple[np.ndarray, np.ndarray, float]:
     if not (np.all(np.isfinite(design)) and np.all(np.isfinite(target))):
         raise ValueError("Design matrix and target vector must contain finite values")
@@ -109,13 +144,16 @@ def residual_c2_after_gauge_fix(
     face_values: Mapping[tuple[Any, Any, Any], float],
 ) -> GaugeFixResult:
     """Extract 1-cochain potential beta minimizing ||c2 - d1^T @ beta|| under L1 norm."""
+    _validate_real_mapping(face_values, "face_values")
     faces = network.faces or ()
     if not faces:
         return GaugeFixResult.from_dicts(
             residual_size=0.0, residual={}, potentials={}, is_pure_gauge=True
         )
     d1 = build_face_boundary(network)
-    c2 = np.array([face_values.get(f, 0.0) for f in faces])
+    c2 = np.array([face_values.get(f, 0.0) for f in faces], dtype=float)
+    if not (np.all(np.isfinite(c2)) and np.all(np.isfinite(d1))):
+        raise ValueError("face_values and boundary matrix must contain finite values")
     beta, residual_vec, size = _solve_l1_lp(d1.T, c2)
     residual = {f: float(residual_vec[j]) for j, f in enumerate(faces)}
     pots = {e: float(beta[i]) for i, e in enumerate(network.edges)}
@@ -130,12 +168,17 @@ def residual_after_gauge_fix(
     method: str = "l1",
 ) -> GaugeFixResult:
     """Extract potential field alpha minimizing ||h - d0 @ alpha|| under L1 or L2 norm."""
+    if method not in ("l1", "l2"):
+        raise ValueError(f"Unknown gauge-fix method {method!r}; expected 'l1' or 'l2'")
+    _validate_real_mapping(edge_values, "edge_values")
     if not network.edges:
         return GaugeFixResult.from_dicts(
             residual_size=0.0, residual={}, potentials={}, is_pure_gauge=True
         )
     d0, node_idx = build_incidence(network)
-    h = np.array([edge_values.get(e, 0.0) for e in network.edges])
+    h = np.array([edge_values.get(e, 0.0) for e in network.edges], dtype=float)
+    if not (np.all(np.isfinite(h)) and np.all(np.isfinite(d0))):
+        raise ValueError("edge_values and incidence matrix must contain finite values")
     if method == "l1":
         alpha, residual_vec, size = _solve_l1_lp(d0, h)
     else:
@@ -154,6 +197,7 @@ def multi_cycle_l1_joint(
     edge_values: Mapping[tuple[Any, Any], float],
 ) -> dict[str, Any]:
     """Joint multi-cycle L1 descent minimizing ||h - d0 @ alpha - d1 @ beta||_1."""
+    _validate_real_mapping(edge_values, "edge_values")
     if not network.edges:
         return {
             "residual_size": 0.0,
@@ -176,7 +220,9 @@ def multi_cycle_l1_joint(
     d0, node_idx = build_incidence(network)
     d1 = build_face_boundary(network)
     n_v, n_f = len(network.nodes), len(faces)
-    h = np.array([edge_values.get(e, 0.0) for e in network.edges])
+    h = np.array([edge_values.get(e, 0.0) for e in network.edges], dtype=float)
+    if not (np.all(np.isfinite(h)) and np.all(np.isfinite(d0)) and np.all(np.isfinite(d1))):
+        raise ValueError("edge_values and incidence/boundary matrices must contain finite values")
     joint_coeffs, residual_vec, size = _solve_l1_lp(np.hstack([d0, d1]), h)
     alpha = joint_coeffs[:n_v]
     beta = joint_coeffs[n_v : n_v + n_f]
@@ -189,12 +235,33 @@ def multi_cycle_l1_joint(
     }
 
 
+def _solve_vector_gauge_l1(
+    d0: np.ndarray, h_mat: np.ndarray, n_v: int, k_dim: int
+) -> np.ndarray:
+    if n_v == 0:
+        return np.zeros((0, k_dim), dtype=float)
+
+    def objective(x_flat: np.ndarray) -> float:
+        alpha = x_flat.reshape((n_v, k_dim))
+        return float(np.sum(np.linalg.norm(h_mat - d0 @ alpha, axis=1)))
+
+    opt_res = minimize(objective, np.zeros(n_v * k_dim), method="BFGS")
+    if opt_res.x is None or not np.all(np.isfinite(opt_res.x)):
+        raise RuntimeError(f"Vector gauge-fix optimizer failed: {opt_res.message}")
+    return np.asarray(opt_res.x, dtype=float).reshape((n_v, k_dim))
+
+
 def vector_residual_after_gauge_fix(
     network: Network,
     vector_edge_values: Mapping[tuple[Any, Any], np.ndarray],
     method: str = "so_k_l2",
 ) -> dict[str, Any]:
     """Extract vector potential field alpha minimizing edge residuals under SO(k) norms."""
+    if method not in ("so_k_l2", "so_k_l1"):
+        raise ValueError(
+            f"Unknown vector gauge-fix method {method!r}; expected 'so_k_l2' or 'so_k_l1'"
+        )
+    _validate_vector_mapping(vector_edge_values)
     if not network.edges:
         return {"residual_size": 0.0, "residual": {}, "potentials": {}, "is_pure_gauge": True}
     if not vector_edge_values:
@@ -207,24 +274,24 @@ def vector_residual_after_gauge_fix(
     d0, node_idx = build_incidence(network)
     n_v, n_e = len(network.nodes), len(network.edges)
     k_dim = len(next(iter(vector_edge_values.values())))
+    if k_dim == 0:
+        return {
+            "residual_size": 0.0,
+            "residual": {e: np.zeros(0, dtype=float) for e in network.edges},
+            "potentials": {n: np.zeros(0, dtype=float) for n in network.nodes},
+            "is_pure_gauge": True,
+        }
     h_mat = np.zeros((n_e, k_dim))
     for i, e in enumerate(network.edges):
         h_mat[i, :] = vector_edge_values.get(e, np.zeros(k_dim))
 
-    if not np.all(np.isfinite(h_mat)):
-        raise ValueError("vector_edge_values must contain finite entries")
+    if not (np.all(np.isfinite(h_mat)) and np.all(np.isfinite(d0))):
+        raise ValueError("vector_edge_values and incidence matrix must contain finite entries")
 
     if method == "so_k_l2":
         alpha_mat, _, _, _ = np.linalg.lstsq(d0, h_mat, rcond=None)
     else:
-        def objective(x_flat: np.ndarray) -> float:
-            alpha = x_flat.reshape((n_v, k_dim))
-            return float(np.sum(np.linalg.norm(h_mat - d0 @ alpha, axis=1)))
-
-        opt_res = minimize(objective, np.zeros(n_v * k_dim), method="BFGS")
-        if opt_res.x is None or not np.all(np.isfinite(opt_res.x)):
-            raise RuntimeError(f"Vector gauge-fix optimizer failed: {opt_res.message}")
-        alpha_mat = opt_res.x.reshape((n_v, k_dim))
+        alpha_mat = _solve_vector_gauge_l1(d0, h_mat, n_v, k_dim)
 
     residual_mat = h_mat - d0 @ alpha_mat
     size = float(np.sum(np.linalg.norm(residual_mat, axis=1)))

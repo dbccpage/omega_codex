@@ -80,6 +80,31 @@ class CausalSet:
             return True
         return (a.label, b.label) in self.relations
 
+    def strictly_precedes(self, a: CausalEvent, b: CausalEvent) -> bool:
+        """Return True iff a < b strictly in the causal partial order."""
+        return a.label != b.label and (a.label, b.label) in self.relations
+
+    def causal_past_labels(self, event: CausalEvent) -> tuple[int, ...]:
+        """Return sorted event labels in J^-(event) = {z : z <= event}."""
+        return tuple(
+            ev.label for ev in self.events if self.precedes(ev, event)
+        )
+
+    def covering_edges(self) -> tuple[tuple[CausalEvent, CausalEvent], ...]:
+        """Return Hasse covering edges (a < b with no intermediate z)."""
+        edges: list[tuple[CausalEvent, CausalEvent]] = []
+        for a in self.events:
+            for b in self.events:
+                if not self.strictly_precedes(a, b):
+                    continue
+                is_cover = not any(
+                    self.strictly_precedes(a, z) and self.strictly_precedes(z, b)
+                    for z in self.events
+                )
+                if is_cover:
+                    edges.append((a, b))
+        return tuple(edges)
+
     @classmethod
     def from_relations(
         cls,
