@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-24T22:30:14Z",
+  "generated_at_utc": "2026-11-27T23:29:56Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_with_ephemeral_chalmers_core_olean",
   "allowed_axioms": [
@@ -10,7 +10,7 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "722ac7d9dccde6219c8a37d35d62de122e9844ffaee78a4dce831588be0fd6c6",
+  "readme_sha256": "5725a3236b09407f124c636b9e6530c40ebea38414cfc818f1e582897c610ad9",
   "totals": {
     "module_count": 13,
     "theorem_count": 308,

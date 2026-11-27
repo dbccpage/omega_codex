@@ -165,6 +165,7 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
     "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
     "experiments/chalmers/code/python/test_review_524_preflight.py",
+    "experiments/chalmers/code/python/verify_capstone_recertification.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
 
@@ -176,6 +177,8 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/docs/capstone_contract.md",
+    "experiments/chalmers/capstone_manifest.json",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
@@ -215,6 +218,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+    "experiments/chalmers/docs/capstone_contract.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -225,6 +229,8 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/docs/capstone_contract.md",
+    "experiments/chalmers/capstone_manifest.json",
     "experiments/chalmers/lean4/ChalmersCore.lean",
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
@@ -279,6 +285,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
     "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
     "experiments/chalmers/code/python/promote_verified_swarm_packets.py",
+    "experiments/chalmers/code/python/verify_capstone_recertification.py",
     "experiments/chalmers/code/python/check_unified_package.py",
     "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
     "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
@@ -1929,6 +1936,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     "--verify-receipt",
                 ],
             ),
+            (
+                "verify_capstone_recertification.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/verify_capstone_recertification.py",
+                    "--self-test",
+                ],
+            ),
         ]
     )
 
@@ -1979,6 +1994,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "many_shadows_unified_carrier.py": 10,
         "qualia_three_way_verdict_audit.py": 10,
         "test_review_524_preflight.py": 5,
+        "verify_capstone_recertification.py": 4,
     }
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)

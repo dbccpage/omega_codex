@@ -8,8 +8,8 @@ Indexes the mainline and byte-preserved Rust suites referenced by [`../../paper.
 
 ## 1. Mainline Report-Closure Regression (`checks_g03`)
 
-- **Test target:** [`../../../../code/rust/src/checks/checks_g03/tests/test_report_closure.rs`](../../../../code/rust/src/checks/checks_g03/tests/test_report_closure.rs)
-- **Spine:** [`../../../../code/rust/src/spine/information/report_closure.rs`](../../../../code/rust/src/spine/information/report_closure.rs)
+- **Test target:** [`../../../../code/rust/checks/checks_g03/tests/test_report_closure.rs`](../../../../code/rust/checks/checks_g03/tests/test_report_closure.rs)
+- **Spine:** [`../../../../code/rust/spine/information/report_closure.rs`](../../../../code/rust/spine/information/report_closure.rs)
 - **Scope (`GR-01`):** `4` finite report-closure and fiber-collision contract checks on agreed `Terms`.
 
 Check active builds (`Get-Process cargo, rustc, lake -ErrorAction SilentlyContinue`), reuse matching receipts, or run from repository root when explicit availability is confirmed:
@@ -17,6 +17,18 @@ Check active builds (`Get-Process cargo, rustc, lake -ErrorAction SilentlyContin
 ```powershell
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --test test_report_closure
 ```
+
+### Promoted Mainline Chalmers Rust Regression Suites (`code/rust/checks/`)
+
+Note: PR #599 flattened the checks layout to `code/rust/checks/` (removing the extra `src/` nesting). The mainline Chalmers suites currently live at:
+
+| Suite (`Crate`) | Path | Scope on Declared `Terms` |
+| --- | --- | --- |
+| **`test_chalmers_s2_dag_provenance` (`checks_g03`)** | [`../../../../code/rust/checks/checks_g03/tests/test_chalmers_s2_dag_provenance.rs`](../../../../code/rust/checks/checks_g03/tests/test_chalmers_s2_dag_provenance.rs) | Slice 2 DAG declaration-use provenance & ready obligations (`OWE-10710`..`10712`, `OWE-11005`). |
+| **`test_chalmers_path1_path2_mainline` (`checks_g07`)** | [`../../../../code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs`](../../../../code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs) | Exact rational `SO(4, Q)` Regge holonomy (`DER-16574`) and junction (`DER-16573`). |
+| **`test_chalmers_paths3_to_5_mainline` (`checks_g07`)** | [`../../../../code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs`](../../../../code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs) | Paths 3–5 mainline integration replay (`DER-16575`–`DER-16578`). |
+| **`test_chalmers_s3_joint_lorentzian_spinor` (`checks_g07`)** | [`../../../../code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs`](../../../../code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs) | Exact zero-float replay for Slice 3 `DER-16579` (24-cell `(3,1)` inertia, `Spin(2)` lift, `proper_image`). |
+| **`test_chalmers_mainline_mutations` (`checks_g09`)** | [`../../../../code/rust/checks/checks_g09/tests/test_chalmers_mainline_mutations.rs`](../../../../code/rust/checks/checks_g09/tests/test_chalmers_mainline_mutations.rs) | Hostile mutation and boundary controls for mainline Chalmers modules. |
 
 ---
 
@@ -37,4 +49,4 @@ Verified against committed SHA-256 digests by [`check_paper.py`](../../sources/g
 1. **Supports:** Exact paths, offline commands, and SHA-256 custody for `test_report_closure.rs` and the three Reunion suites (`encounter_controls.rs`, `living_decision.rs`, `lamp_and_reserve.rs`).
 2. **Does not support:** Operational Rust contract checks do not verify relativistic hardware accuracy or human lived experience.
 3. **Narrowest claim:** Preserved Rust sources match their committed SHA-256 hashes in the replay receipts, and `checks_g03::test_report_closure` exercises mainline report-descent contracts offline.
-4. **Next test needed:** Port any Living Decision or Stage II/III interlock gate selected for promotion into `code/rust/src/checks/` with a fresh offline Cargo receipt.
+4. **Next test needed:** Port any Living Decision or Stage II/III interlock gate selected for promotion into `code/rust/checks/` with a fresh offline Cargo receipt.
