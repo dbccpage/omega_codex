@@ -1,0 +1,131 @@
+{
+  "schema": "pfp.eis.finite-rule-maintenance-acceptance.v1",
+  "authority_effect": "None",
+  "genesis_effect": "None",
+  "source_revision": "23af7a1bce7c45ff40931be7a227fbcfcce420d7",
+  "python": "3.12.10",
+  "normal_tests": 16,
+  "optimized_tests": 16,
+  "skipped_tests": 0,
+  "source_comparison_cases": [
+    {
+      "case": "invalid_regex",
+      "killed": false,
+      "matched": true,
+      "record_kind": "KillConditionRefusal"
+    },
+    {
+      "case": "benign_match",
+      "killed": true,
+      "matched": true,
+      "record_kind": "KillConditionReceipt"
+    },
+    {
+      "case": "clean_nonmatch",
+      "killed": false,
+      "matched": true,
+      "record_kind": null
+    },
+    {
+      "case": "first_case_insensitive_match",
+      "killed": true,
+      "matched": true,
+      "record_kind": "KillConditionReceipt"
+    }
+  ],
+  "source_artifacts_verified": 8,
+  "repeat_replay_sha256": "8a53d7eba3121c88570216fd7262681bbc04328e7562f30afbf06fe40aa0fc83",
+  "independent_clean_checkout": {
+    "tested_commit": "1cbb08c0f87c27da5673828e40eb046cfebbd41a",
+    "checkout_mode": "independent shared clone, sparse clean working tree",
+    "normal_tests": 16,
+    "optimized_tests": 16,
+    "skipped_tests": 0,
+    "replay_equal": true,
+    "replay_sha256": "8a53d7eba3121c88570216fd7262681bbc04328e7562f30afbf06fe40aa0fc83",
+    "clean_git_status": true
+  },
+  "required_repository_gates_selected": [],
+  "native_builds": 0,
+  "provider_calls": 0,
+  "scope": "Finite Python outcomes and byte custody for tested_files. The clean-checkout commit is retained in this branch history; the later evidence-only commit preserves these tested blobs. No Rust parity or canonical DAG discharge.",
+  "tested_files": [
+    {
+      "path": "experiments/pfp/eis/code/pfp_eis/__init__.py",
+      "sha256": "9a92d5c260ec84364bb26ad7a36719a28c9c88843e2065e3571db3567141364d",
+      "git_blob_oid": "f87396ed43f484f21f35f0383275beb912a1f8ca"
+    },
+    {
+      "path": "experiments/pfp/eis/code/pfp_eis/clonal_selection.py",
+      "sha256": "63632b3f85cc49b981e2d9655a9934db2bb3f37a24498488a25272fb0c374d64",
+      "git_blob_oid": "7f377d698222d2424119c2b60fd1b0c6e761cccb"
+    },
+    {
+      "path": "experiments/pfp/eis/code/pfp_eis/self_panel.py",
+      "sha256": "864c3738a209199874545f92b5456eccc6a3f147025b5695ab12aaa855ba59cc",
+      "git_blob_oid": "6f1afe3e19a6718ba20df18cae49a03292b1a563"
+    },
+    {
+      "path": "experiments/pfp/eis/code/tests/compare_source.py",
+      "sha256": "2b2881a59097b4ed1be9f9ec80959aed18776d3686fb4fee3ee2d2e413672b37",
+      "git_blob_oid": "634a8a737a5d59e3cfd18a88ad164ae78a4a0568"
+    },
+    {
+      "path": "experiments/pfp/eis/code/tests/test_clonal_selection.py",
+      "sha256": "a1d2a92ec5c66eae13f3248b1d21fad2ac4cefa96cc56fe8a602ff57c2fa8155",
+      "git_blob_oid": "6804a25df20cc477d747ba0e8889c54c41473ddd"
+    },
+    {
+      "path": "experiments/pfp/eis/docs/source_claim_packet.json",
+      "sha256": "7f16058713ec851e4d2095ab56daac9f80d3d135206902f4c7cc43a563dc2aa6",
+      "git_blob_oid": "c91cf0e084f672f7b6c4532195dc3cb63cd19c06"
+    },
+    {
+      "path": "experiments/pfp/eis/docs/source_crosswalk.json",
+      "sha256": "2ee9fa1fe01ad445f7a3ccead973b838df48bd0c15d6318b9bad34182588eb03",
+      "git_blob_oid": "04b9d4254bb1373c3b20f1ae47f95309220ed406"
+    },
+    {
+      "path": "experiments/pfp/eis/paper_claim_ledger.md",
+      "sha256": "7f5ac81a303cac1705292cb48262459d98983c25f82c1825c2c8eb6cacfebbec",
+      "git_blob_oid": "520c178adc05eb8787a0ae95cad2f1956d0c3c87"
+    },
+    {
+      "path": "experiments/pfp/eis/README.md",
+      "sha256": "744c044b00560d40ce9dcd2a7309b31dd196e9d705ece46bca968cb29a2d6916",
+      "git_blob_oid": "d178419577bce18d9add8ec4e65a8602bffd5b36"
+    }
+  ],
+  "runs": [
+    {
+      "name": "unit_normal",
+      "exit_code": 0
+    },
+    {
+      "name": "unit_optimized",
+      "exit_code": 0
+    },
+    {
+      "name": "source_comparison",
+      "exit_code": 0
+    },
+    {
+      "name": "replay_first",
+      "exit_code": 0
+    },
+    {
+      "name": "replay_repeat",
+      "exit_code": 0
+    },
+    {
+      "name": "markdownlint",
+      "exit_code": 0
+    }
+  ],
+  "status": "PASS",
+  "review_regressions": [
+    "ValueError from incompatible ASCII/UNICODE flags returns INVALID_MATCH_PATTERN",
+    "OverflowError from an oversized repetition returns INVALID_MATCH_PATTERN",
+    "Non-UTF-8-encodable candidate strings are rejected before digest creation"
+  ]
+}
