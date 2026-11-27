@@ -681,6 +681,24 @@ def create_server(
                     self._send_json(200, asdict(res.value))
                 return
 
+            if path.startswith("/api/v2/packets/omissions/"):
+                handle = unquote(path[len("/api/v2/packets/omissions/") :])
+                expected_rev = qs.get("snapshot_revision", [None])[0]
+                res = v2_read.fetch_omission_manifest(handle, expected_snapshot_revision=expected_rev)
+                if res.is_err():
+                    self._send_api_error(res.error)
+                else:
+                    self._send_json(
+                        200,
+                        {
+                            "omission_manifest_handle": handle,
+                            "snapshot_revision": expected_rev or v2_read.current_snapshot_version(),
+                            "omitted_items": list(res.value),
+                            "count": len(res.value),
+                        },
+                    )
+                return
+
             if path.startswith("/api/v2/edges/"):
                 edge_id = unquote(path[len("/api/v2/edges/") :])
                 res = edge_uc.execute(edge_id)

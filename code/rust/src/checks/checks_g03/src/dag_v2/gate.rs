@@ -519,7 +519,7 @@ fn evaluate_loaded(
     }
     checks.push(make_check(GateCheckId::AcyclicDeductive, cycle_fail, Vec::new()));
 
-    // 4. TERMS_SUPPLIED
+    // 4. TERMS_SUPPLIED (catalog bijection + per-route premise_group_ids & discharged_terms, no catalog bypass)
     let mut terms_fail = Vec::new();
     for (term, provider_id) in &store.terms_catalog {
         if term.trim().is_empty() {
@@ -559,7 +559,6 @@ fn evaluate_loaded(
             }
         }
     }
-    let mut expected_supplies: BTreeSet<(String, String)> = BTreeSet::new();
     for (nid, (_, node)) in &store.nodes {
         if node.holds_on.is_empty() {
             terms_fail.push(format!("Node {nid}: holds_on must be non-empty"));
@@ -587,34 +586,25 @@ fn evaluate_loaded(
                     "Node {nid}: non-IMAGINED node cannot hold on IMAGINED term '{term}' from '{provider_id}'"
                 ));
             }
-            if provider_id != nid {
-                expected_supplies.insert((provider_id.clone(), nid.clone()));
-            }
         }
     }
-    let mut actual_supplies: BTreeSet<(String, String)> = BTreeSet::new();
     for (eid, (_, edge)) in &store.edges {
         for term in &edge.terms_applied {
-            if !store.terms_catalog.contains_key(term) {
+            if term.trim().is_empty() || !store.terms_catalog.contains_key(term) {
                 terms_fail.push(format!(
-                    "Edge {eid}: terms_applied references unknown term '{term}'"
+                    "Edge {eid}: terms_applied references unknown or empty term '{term}'"
                 ));
             }
         }
-        if matches!(edge.kind, crate::dag_v2::model::EdgeKind::SuppliesTerms) {
-            actual_supplies.insert((edge.from_id.clone(), edge.to_id.clone()));
+        for term in &edge.discharged_terms {
+            if term.trim().is_empty() || !store.terms_catalog.contains_key(term) {
+                terms_fail.push(format!(
+                    "Edge {eid}: discharged_terms references unknown or empty term '{term}'"
+                ));
+            }
         }
     }
-    for (p, t) in expected_supplies.difference(&actual_supplies) {
-        terms_fail.push(format!(
-            "MISSING_SUPPLIES_TERMS_EDGE: '{p}' supplies holds_on term to '{t}' without supplies_terms edge"
-        ));
-    }
-    for (p, t) in actual_supplies.difference(&expected_supplies) {
-        terms_fail.push(format!(
-            "SPURIOUS_SUPPLIES_TERMS_EDGE: '{p} -> {t}' has supplies_terms edge not matched by holds_on"
-        ));
-    }
+    evaluate_terms_supplied_per_route(store, &mut terms_fail);
     checks.push(make_check(GateCheckId::TermsSupplied, terms_fail, Vec::new()));
 
     // 5. EDGE_DOCS_COMPLETE
@@ -967,12 +957,71 @@ fn evaluate_loaded(
         rust_warn,
     ));
 
-    // 9. TAXONOMY_REVIEW_CURRENT
+    // 9. TAXONOMY_REVIEW_CURRENT (includes G1 claim/evidence correspondence checks)
     let mut tax_fail = Vec::new();
     let mut tax_warn = Vec::new();
+    let mut claim_alignment_mismatches = 0usize;
+    let mut unresolved_discrepancy_records = 0usize;
     for (nid, (_, node)) in &store.nodes {
         if !is_node_in_scope(nid, &scope_nodes, &scope_edges, &store.edges) {
             continue;
+        }
+        let strict_corr = opts.mode == VerifyMode::Strict
+            || matches!(node.gate_status, NodeGateStatus::Approved)
+            || proposal_scope.is_some();
+        let mut alignment_matched = false;
+        if let Some(ref ca) = node.claim_alignment {
+            let st = ca.status.trim();
+            if st != "MATCHED" {
+                claim_alignment_mismatches += 1;
+                let msg = format!(
+                    "CLAIM_CORRESPONDENCE_MISMATCH: node '{nid}' claim_alignment.status is '{st}' (requires MATCHED)"
+                );
+                if strict_corr {
+                    tax_fail.push(msg);
+                } else {
+                    tax_warn.push(msg);
+                }
+            } else {
+                let stale_sha = ca
+                    .reviewed_statement_sha256
+                    .as_deref()
+                    .is_some_and(|rsha| rsha.trim() != node.statement_sha256.as_str());
+                if stale_sha {
+                    claim_alignment_mismatches += 1;
+                    tax_fail.push(format!(
+                        "STALE_CLAIM_ALIGNMENT: node '{nid}' claim_alignment.reviewed_statement_sha256 != statement_sha256 ({})",
+                        node.statement_sha256
+                    ));
+                } else {
+                    alignment_matched = true;
+                }
+            }
+        }
+        if node.discrepancy_record.is_some() && !alignment_matched {
+            unresolved_discrepancy_records += 1;
+            let msg = format!(
+                "UNRESOLVED_DISCREPANCY_RECORD: node '{nid}' carries unresolved discrepancy_record without current MATCHED claim_alignment"
+            );
+            if strict_corr {
+                tax_fail.push(msg);
+            } else {
+                tax_warn.push(msg);
+            }
+        }
+        if opts.require_explicit_correspondence
+            && matches!(node.bucket, Bucket::Derived)
+            && node.artifacts.iter().any(|a| {
+                matches!(
+                    a,
+                    ArtifactLocator::LeanDecl { .. } | ArtifactLocator::RustCheck { .. }
+                )
+            })
+            && !alignment_matched
+        {
+            tax_fail.push(format!(
+                "CLAIM_CORRESPONDENCE_UNREVIEWED: DERIVED node '{nid}' has formal/check artifacts without explicit MATCHED claim_alignment"
+            ));
         }
         if let Some(ref rev) = node.taxonomy_review {
             if let Some(ref rsha) = rev.reviewed_statement_sha256 {
@@ -1053,6 +1102,14 @@ fn evaluate_loaded(
             }
         }
     }
+    summary.insert(
+        "claim_alignment_mismatches".to_string(),
+        claim_alignment_mismatches,
+    );
+    summary.insert(
+        "unresolved_discrepancy_records".to_string(),
+        unresolved_discrepancy_records,
+    );
     checks.push(make_check(
         GateCheckId::TaxonomyReviewCurrent,
         tax_fail,
@@ -1084,6 +1141,368 @@ fn evaluate_loaded(
     };
     receipt.receipt_sha256 = compute_receipt_sha256(&receipt).unwrap_or_default();
     receipt
+}
+
+fn group_incoming_routes<'a>(edges: &[&'a EdgeTransitionV2]) -> Vec<Vec<&'a EdgeTransitionV2>> {
+    let mut grouped: BTreeMap<String, Vec<&'a EdgeTransitionV2>> = BTreeMap::new();
+    let mut ungrouped: Vec<&'a EdgeTransitionV2> = Vec::new();
+    for &edge in edges {
+        let clean_groups: Vec<String> = edge
+            .premise_group_ids
+            .iter()
+            .map(|g| g.trim())
+            .filter(|g| !g.is_empty())
+            .map(str::to_string)
+            .collect();
+        if clean_groups.is_empty() {
+            ungrouped.push(edge);
+        } else {
+            for gid in clean_groups {
+                grouped.entry(gid).or_default().push(edge);
+            }
+        }
+    }
+    if grouped.is_empty() {
+        return if ungrouped.is_empty() {
+            Vec::new()
+        } else {
+            vec![ungrouped]
+        };
+    }
+    grouped
+        .into_values()
+        .map(|mut g_edges| {
+            g_edges.extend(ungrouped.iter().copied());
+            g_edges
+        })
+        .collect()
+}
+
+fn bounded_term_product<'a>(
+    choices: &[&'a [BTreeSet<String>]],
+    limit: usize,
+) -> Vec<BTreeSet<String>> {
+    let mut rows: Vec<BTreeSet<String>> = vec![BTreeSet::new()];
+    for group in choices {
+        if group.is_empty() {
+            continue;
+        }
+        let mut next_rows: Vec<BTreeSet<String>> = Vec::new();
+        'outer: for prefix in &rows {
+            for item in *group {
+                let mut merged = prefix.clone();
+                merged.extend(item.iter().cloned());
+                if !next_rows.contains(&merged) {
+                    next_rows.push(merged);
+                    if next_rows.len() >= limit {
+                        break 'outer;
+                    }
+                }
+            }
+        }
+        rows = next_rows;
+    }
+    rows
+}
+
+fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<String>) {
+    let mut incoming_ded: BTreeMap<&str, Vec<&EdgeTransitionV2>> = store
+        .nodes
+        .keys()
+        .map(|k| (k.as_str(), Vec::new()))
+        .collect();
+    let mut in_deg: BTreeMap<&str, usize> = store.nodes.keys().map(|k| (k.as_str(), 0)).collect();
+    let mut adj: BTreeMap<&str, Vec<&str>> = store
+        .nodes
+        .keys()
+        .map(|k| (k.as_str(), Vec::new()))
+        .collect();
+
+    for (_, edge) in store.edges.values() {
+        if !edge.is_deductive {
+            continue;
+        }
+        if store.nodes.contains_key(&edge.from_id) && store.nodes.contains_key(&edge.to_id) {
+            if let Some(list) = incoming_ded.get_mut(edge.to_id.as_str()) {
+                list.push(edge);
+            }
+            if let Some(d) = in_deg.get_mut(edge.to_id.as_str()) {
+                *d += 1;
+            }
+            if let Some(list) = adj.get_mut(edge.from_id.as_str()) {
+                list.push(edge.to_id.as_str());
+            }
+        }
+    }
+
+    let mut queue: VecDeque<&str> = in_deg
+        .iter()
+        .filter_map(|(k, d)| (*d == 0).then_some(*k))
+        .collect();
+    let mut topo: Vec<&str> = Vec::with_capacity(store.nodes.len());
+    let mut in_topo: BTreeSet<&str> = BTreeSet::new();
+    while let Some(u) = queue.pop_front() {
+        topo.push(u);
+        in_topo.insert(u);
+        if let Some(nbrs) = adj.get(u) {
+            for &v in nbrs {
+                if let Some(d) = in_deg.get_mut(v) {
+                    *d -= 1;
+                    if *d == 0 {
+                        queue.push_back(v);
+                    }
+                }
+            }
+        }
+    }
+    for k in store.nodes.keys() {
+        if !in_topo.contains(k.as_str()) {
+            topo.push(k.as_str());
+        }
+    }
+
+    let mut supplied_by_node: BTreeMap<&str, Vec<BTreeSet<String>>> = BTreeMap::new();
+    for nid in topo {
+        let Some((_, node)) = store.nodes.get(nid) else {
+            continue;
+        };
+        let local_defs: BTreeSet<String> = node
+            .defines_terms
+            .iter()
+            .map(|t| t.trim())
+            .filter(|t| !t.is_empty())
+            .map(str::to_string)
+            .collect();
+        let local_holds: BTreeSet<String> = node
+            .holds_on
+            .iter()
+            .map(|t| t.trim())
+            .filter(|t| !t.is_empty())
+            .map(str::to_string)
+            .collect();
+        let inc_edges = incoming_ded.get(nid).map(Vec::as_slice).unwrap_or(&[]);
+        let routes = group_incoming_routes(inc_edges);
+
+        if !matches!(node.bucket, Bucket::Derived) {
+            let external_holds: BTreeSet<String> =
+                local_holds.difference(&local_defs).cloned().collect();
+            if routes.is_empty() {
+                if !external_holds.is_empty() {
+                    let missing: Vec<String> = external_holds.iter().cloned().collect();
+                    terms_fail.push(format!(
+                        "MISSING_SUPPLIES_TERMS_EDGE: node '{nid}' holds on unsupplied external term(s) [{}] without incoming deductive route",
+                        missing.join(", ")
+                    ));
+                }
+                supplied_by_node.insert(nid, vec![local_defs]);
+                continue;
+            }
+            let mut satisfied_sets: Vec<BTreeSet<String>> = Vec::new();
+            let mut best_missing: Option<Vec<String>> = None;
+            for route in &routes {
+                let mut discharged: BTreeSet<String> = BTreeSet::new();
+                let mut applied: BTreeSet<String> = BTreeSet::new();
+                let mut parent_ids: Vec<&str> = Vec::new();
+                for edge in route {
+                    for dt in &edge.discharged_terms {
+                        let clean = dt.trim();
+                        if !clean.is_empty() {
+                            discharged.insert(clean.to_string());
+                        }
+                    }
+                    for ta in &edge.terms_applied {
+                        let clean = ta.trim();
+                        if !clean.is_empty() {
+                            applied.insert(clean.to_string());
+                        }
+                    }
+                    let pid = edge.from_id.as_str();
+                    if supplied_by_node.contains_key(pid) && !parent_ids.contains(&pid) {
+                        parent_ids.push(pid);
+                    }
+                }
+                let parent_choices: Vec<&[BTreeSet<String>]> = parent_ids
+                    .iter()
+                    .filter_map(|p| supplied_by_node.get(p).map(Vec::as_slice))
+                    .collect();
+                for combo in bounded_term_product(&parent_choices, 64) {
+                    let mut avail = local_defs.clone();
+                    avail.extend(combo);
+                    let remaining: BTreeSet<String> =
+                        avail.difference(&discharged).cloned().collect();
+                    let mut missing: Vec<String> = Vec::new();
+                    for t in &applied {
+                        if !avail.contains(t) {
+                            missing.push(t.clone());
+                        }
+                    }
+                    for t in &external_holds {
+                        if !remaining.contains(t) && !missing.contains(t) {
+                            missing.push(t.clone());
+                        }
+                    }
+                    if missing.is_empty() {
+                        let mut propagated = remaining;
+                        propagated.extend(local_defs.iter().cloned());
+                        if !satisfied_sets.contains(&propagated) {
+                            satisfied_sets.push(propagated);
+                        }
+                    } else if best_missing
+                        .as_ref()
+                        .map_or(true, |b| missing.len() < b.len())
+                    {
+                        best_missing = Some(missing);
+                    }
+                }
+            }
+            if !satisfied_sets.is_empty() {
+                supplied_by_node.insert(nid, satisfied_sets);
+            } else {
+                let missing = best_missing
+                    .unwrap_or_else(|| external_holds.iter().cloned().collect());
+                terms_fail.push(format!(
+                    "TERMS_SUPPLIED_VIOLATION: node '{nid}' lacks a deductive route supplying required term(s) [{}]",
+                    missing.join(", ")
+                ));
+                supplied_by_node.insert(nid, vec![local_defs]);
+            }
+            continue;
+        }
+
+        // Bucket::Derived: every required term must be supplied by >= 1 deductive route (no catalog bypass)
+        if routes.is_empty() {
+            if !local_holds.is_empty() {
+                let missing: Vec<String> = local_holds.iter().cloned().collect();
+                terms_fail.push(format!(
+                    "TERMS_SUPPLIED_VIOLATION: DERIVED node '{nid}' uses unsupplied term(s) [{}] without incoming deductive route (terms_catalog membership does not supply terms)",
+                    missing.join(", ")
+                ));
+            }
+            supplied_by_node.insert(nid, vec![BTreeSet::new()]);
+            continue;
+        }
+
+        let mut satisfied_sets: Vec<BTreeSet<String>> = Vec::new();
+        let mut best_missing: Option<Vec<String>> = None;
+        for route in &routes {
+            let mut discharged: BTreeSet<String> = BTreeSet::new();
+            let mut applied: BTreeSet<String> = BTreeSet::new();
+            let mut parent_ids: Vec<&str> = Vec::new();
+            for edge in route {
+                for dt in &edge.discharged_terms {
+                    let clean = dt.trim();
+                    if !clean.is_empty() {
+                        discharged.insert(clean.to_string());
+                    }
+                }
+                for ta in &edge.terms_applied {
+                    let clean = ta.trim();
+                    if !clean.is_empty() {
+                        applied.insert(clean.to_string());
+                    }
+                }
+                let pid = edge.from_id.as_str();
+                if supplied_by_node.contains_key(pid) && !parent_ids.contains(&pid) {
+                    parent_ids.push(pid);
+                }
+            }
+            let parent_choices: Vec<&[BTreeSet<String>]> = parent_ids
+                .iter()
+                .filter_map(|p| supplied_by_node.get(p).map(Vec::as_slice))
+                .collect();
+            for combo in bounded_term_product(&parent_choices, 64) {
+                let mut avail = local_defs.clone();
+                avail.extend(combo);
+                let remaining: BTreeSet<String> = avail.difference(&discharged).cloned().collect();
+                let mut missing: Vec<String> = Vec::new();
+                for t in &applied {
+                    if !avail.contains(t) {
+                        missing.push(t.clone());
+                    }
+                }
+                for t in &local_holds {
+                    if !remaining.contains(t) && !missing.contains(t) {
+                        missing.push(t.clone());
+                    }
+                }
+                if missing.is_empty() {
+                    let mut propagated = remaining;
+                    propagated.extend(local_defs.iter().cloned());
+                    if !satisfied_sets.contains(&propagated) {
+                        satisfied_sets.push(propagated);
+                    }
+                } else if best_missing
+                    .as_ref()
+                    .map_or(true, |b| missing.len() < b.len())
+                {
+                    best_missing = Some(missing);
+                }
+            }
+        }
+        if !satisfied_sets.is_empty() {
+            supplied_by_node.insert(nid, satisfied_sets);
+        } else {
+            let missing =
+                best_missing.unwrap_or_else(|| local_holds.iter().cloned().collect());
+            terms_fail.push(format!(
+                "TERMS_SUPPLIED_VIOLATION: DERIVED node '{nid}' lacks a deductive route supplying required term(s) [{}] (cross-group borrowing and catalog bypass forbidden)",
+                missing.join(", ")
+            ));
+            supplied_by_node.insert(nid, vec![BTreeSet::new()]);
+        }
+    }
+
+    // Validate supplies_terms edges do not claim terms not provided by from_id
+    for (eid, (_, edge)) in &store.edges {
+        if !matches!(edge.kind, crate::dag_v2::model::EdgeKind::SuppliesTerms) {
+            continue;
+        }
+        let Some((_, from_node)) = store.nodes.get(&edge.from_id) else {
+            continue;
+        };
+        let mut from_terms: BTreeSet<String> = from_node
+            .defines_terms
+            .iter()
+            .map(|t| t.trim().to_string())
+            .filter(|t| !t.is_empty())
+            .collect();
+        if let Some(sets) = supplied_by_node.get(edge.from_id.as_str()) {
+            for s in sets {
+                from_terms.extend(s.iter().cloned());
+            }
+        }
+        if from_terms.is_empty() {
+            terms_fail.push(format!(
+                "SPURIOUS_SUPPLIES_TERMS_EDGE: edge '{eid}' source '{}' defines or supplies no terms",
+                edge.from_id
+            ));
+            continue;
+        }
+        if !edge.terms_applied.is_empty() {
+            for t in &edge.terms_applied {
+                if !from_terms.contains(t) {
+                    terms_fail.push(format!(
+                        "SPURIOUS_SUPPLIES_TERMS_EDGE: edge '{eid}' claims terms_applied '{t}' not provided by '{}'",
+                        edge.from_id
+                    ));
+                }
+            }
+        } else if edge.premise_group_ids.is_empty() && edge.discharged_terms.is_empty() {
+            if let Some((_, to_node)) = store.nodes.get(&edge.to_id) {
+                let to_holds: BTreeSet<String> = to_node
+                    .holds_on
+                    .iter()
+                    .map(|t| t.trim().to_string())
+                    .collect();
+                if from_terms.is_disjoint(&to_holds) {
+                    terms_fail.push(format!(
+                        "SPURIOUS_SUPPLIES_TERMS_EDGE: '{} -> {}' has supplies_terms edge not matched by holds_on",
+                        edge.from_id, edge.to_id
+                    ));
+                }
+            }
+        }
+    }
 }
 
 fn make_check(id: GateCheckId, failures: Vec<String>, warnings: Vec<String>) -> GateCheck {

@@ -1276,3 +1276,135 @@ def test_sharded_dag_v2_read_adapter_concurrent_ensure_loaded_single_scan() -> N
             t.join(timeout=10)
         assert errors == []
         assert load_calls == 1
+
+
+def test_v2_proposals_preserve_g1_correspondence_and_discharged_terms_through_rust_gate() -> None:
+    """Verify HTTP /api/v2/proposals/* preserves claim_alignment, discrepancy_record, and discharged_terms into dag_v2_gate."""
+    dag_bin = REPO_ROOT / "code" / "rust" / "target" / "debug" / "dag_v2_gate.exe"
+    with tempfile.TemporaryDirectory() as tmp:
+        base = Path(tmp)
+        v2_root, preview_dir, dotenv_path = _build_synthetic_v2_repo(base)
+        server = create_server(
+            "127.0.0.1",
+            0,
+            preview_dir=preview_dir,
+            dotenv_path=dotenv_path,
+            v2_root=v2_root,
+            repo_root=base,
+            binary_path=dag_bin if dag_bin.is_file() else None,
+            scratch_dir=base / "scratch",
+        )
+        port = server.server_address[1]
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        try:
+            url = f"http://127.0.0.1:{port}"
+
+            # 1. Node proposal with claim_alignment.status = MISMATCH must preserve claim_alignment & fail TAXONOMY_REVIEW_CURRENT
+            st, mis_prop = _http_json(
+                f"{url}/api/v2/proposals/node",
+                method="POST",
+                body={
+                    "snapshot_revision": 5,
+                    "actor_ref": "reviewer-1",
+                    "node": {
+                        "id": "THE-MIS",
+                        "title": "Mismatched Proposal",
+                        "statement": "Broad statement exceeding finite check.",
+                        "holds_on": ["T_HOST"],
+                        "claim_alignment": {"status": "MISMATCH", "note": "DER-49 class discrepancy."},
+                    },
+                },
+            )
+            assert st == 201
+            assert mis_prop["payload"]["nodes"][0]["claim_alignment"]["status"] == "MISMATCH"
+            st, mis_ver = _http_json(f"{url}/api/v2/proposals/{mis_prop['proposal_id']}/verify", method="POST", body={})
+            assert st == 422 and mis_ver["error"] == "GATE_BLOCKED"
+            tax_chk = next(
+                c
+                for c in mis_ver["details"]["gate_receipt"]["checks"]
+                if c["id"] == "TAXONOMY_REVIEW_CURRENT"
+            )
+            assert tax_chk["passed"] is False
+            assert any("CLAIM_CORRESPONDENCE_MISMATCH" in f for f in tax_chk["failures"])
+
+            # 2. Node proposal with unresolved discrepancy_record must preserve discrepancy_record & fail TAXONOMY_REVIEW_CURRENT
+            st, disc_prop = _http_json(
+                f"{url}/api/v2/proposals/node",
+                method="POST",
+                body={
+                    "snapshot_revision": 5,
+                    "actor_ref": "reviewer-1",
+                    "node": {
+                        "id": "THE-DISC",
+                        "title": "Discrepancy Proposal",
+                        "statement": "Unresolved discrepancy statement.",
+                        "holds_on": ["T_HOST"],
+                        "discrepancy_record": {
+                            "recorded": "2026-11-27",
+                            "previous_statement": "Old broad claim.",
+                            "finding": "Checks only three finite cases.",
+                        },
+                    },
+                },
+            )
+            assert st == 201
+            assert "discrepancy_record" in disc_prop["payload"]["nodes"][0]
+            st, disc_ver = _http_json(f"{url}/api/v2/proposals/{disc_prop['proposal_id']}/verify", method="POST", body={})
+            assert st == 422 and disc_ver["error"] == "GATE_BLOCKED"
+            tax_chk2 = next(
+                c
+                for c in disc_ver["details"]["gate_receipt"]["checks"]
+                if c["id"] == "TAXONOMY_REVIEW_CURRENT"
+            )
+            assert tax_chk2["passed"] is False
+            assert any("UNRESOLVED_DISCREPANCY_RECORD" in f for f in tax_chk2["failures"])
+
+            # 3. Edge proposal with discharged_terms must preserve discharged_terms into staged payload & pass/block through dag_v2_gate
+            lean_sha_val = _sha256_hex((base / "lean4" / "DemoCore.lean").read_bytes())
+            valid_doc: dict[str, object] = {
+                "doc_id": "DOC-DISCH-API",
+                "title": "Discharged terms edge doc",
+                "rule_ids": ["RULE-01"],
+                "terms_applied": ["T_HOST"],
+                "rationale": "Edge discharging T_HOST.",
+                "countermodels_and_excluded_scope": ["None."],
+                "witness_locators": [
+                    {"kind": "local_disk", "role": "witness", "path": "lean4/DemoCore.lean", "content_sha256": lean_sha_val}
+                ],
+                "approval_status": "APPROVED",
+                "reviewer_ref": "human:jeremy",
+            }
+            valid_doc["doc_sha256"] = compute_doc_sha256(valid_doc)
+            st, disch_edge = _http_json(
+                f"{url}/api/v2/proposals/edge",
+                method="POST",
+                body={
+                    "snapshot_revision": 5,
+                    "actor_ref": "human:jeremy",
+                    "edge": {
+                        "from_id": "DER-01",
+                        "to_id": "DER-02",
+                        "kind": "derives",
+                        "terms_applied": ["T_HOST"],
+                        "discharged_terms": ["T_HOST"],
+                        "edge_terms_docs": ["DOC-DISCH-API"],
+                        "note": "Discharges T_HOST on DER-01 -> DER-02.",
+                    },
+                    "terms_docs": [valid_doc],
+                },
+            )
+            assert st == 201
+            assert disch_edge["payload"]["edges"][0]["discharged_terms"] == ["T_HOST"]
+            st, disch_ver = _http_json(f"{url}/api/v2/proposals/{disch_edge['proposal_id']}/verify", method="POST", body={})
+            # DER-02 still holds on T_HOST, and discharging T_HOST on the ungrouped route removes T_HOST -> TERMS_SUPPLIED fails!
+            assert st == 422 and disch_ver["error"] == "GATE_BLOCKED"
+            terms_chk = next(
+                c
+                for c in disch_ver["details"]["gate_receipt"]["checks"]
+                if c["id"] == "TERMS_SUPPLIED"
+            )
+            assert terms_chk["passed"] is False
+        finally:
+            server.shutdown()
+            server.server_close()

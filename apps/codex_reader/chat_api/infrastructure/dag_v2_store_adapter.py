@@ -83,6 +83,7 @@ class ShardedDagV2ReadAdapter:
         self._receipts_by_target: dict[tuple[str, str], dict[str, Any]] = {}
         self._subject_systems: list[dict[str, Any]] = []
         self._terms_catalog: dict[str, Any] = {}
+        self._omission_manifests: dict[str, tuple[str, tuple[dict[str, Any], ...]]] = {}
 
     def _ensure_loaded(self) -> None:
         if self._loaded:
@@ -449,6 +450,58 @@ class ShardedDagV2ReadAdapter:
             )
         )
 
+    def _resolve_term_definitions(self, holds_on: list[Any]) -> dict[str, list[dict[str, object]]]:
+        term_defs: dict[str, list[dict[str, object]]] = {}
+        for term in holds_on:
+            tname = str(term).strip()
+            if not tname or tname in term_defs:
+                continue
+            entries: list[dict[str, object]] = []
+            cat_val = self._terms_catalog.get(tname)
+            supplier_ids: list[str] = []
+            if isinstance(cat_val, str) and cat_val.strip():
+                supplier_ids.append(cat_val.strip())
+            elif isinstance(cat_val, list):
+                supplier_ids.extend(str(x).strip() for x in cat_val if str(x).strip())
+            for cand_n in self._nodes.values():
+                if tname in (cand_n.get("defines_terms") or []) and str(cand_n["id"]) not in supplier_ids:
+                    supplier_ids.append(str(cand_n["id"]))
+            for sid in supplier_ids:
+                sup = self._nodes.get(sid)
+                entries.append(
+                    {
+                        "supplier_id": sid,
+                        "status_detail": sup.get("status_detail", "SUPPLIED_HOST_TERMS") if sup else "SUPPLIED_HOST_TERMS",
+                        "statement": str(sup.get("statement", "")) if sup else "",
+                    }
+                )
+            if not entries:
+                entries.append({"supplier_id": "", "status_detail": "DECLARED_TERM", "statement": ""})
+            term_defs[tname] = entries
+        return term_defs
+
+    def fetch_omission_manifest(
+        self,
+        handle: str,
+        *,
+        expected_snapshot_revision: str | None = None,
+    ) -> Result[tuple[dict[str, Any], ...], ApiError]:
+        self._ensure_loaded()
+        stored = self._omission_manifests.get(handle)
+        if stored is None:
+            return Err(ApiError(ApiErrorCode.NOT_FOUND, f"Unknown omission manifest handle: {handle!r}", 404))
+        bound_rev, items = stored
+        target_rev = expected_snapshot_revision or self._snapshot_version
+        if bound_rev != target_rev:
+            return Err(
+                ApiError(
+                    ApiErrorCode.OPTIMISTIC_CONCURRENCY_MISMATCH,
+                    f"Stale omission handle {handle!r} bound to {bound_rev!r}, expected {target_rev!r}",
+                    409,
+                )
+            )
+        return Ok(items)
+
     def build_context_packet(self, req: ContextPacketRequest) -> Result[ContextPacketResult, ApiError]:
         search_res = self.search_hybrid(
             HybridSearchRequest(
@@ -465,12 +518,50 @@ class ShardedDagV2ReadAdapter:
         included_nodes: list[dict[str, Any]] = []
         included_edges: list[dict[str, Any]] = []
         included_docs: list[dict[str, Any]] = []
+        included_terms: dict[str, list[dict[str, object]]] = {}
         seen_edge_ids: set[str] = set()
         seen_doc_ids: set[str] = set()
         omitted_by_budget: list[dict[str, Any]] = []
+        full_omission_manifest: list[dict[str, Any]] = []
         omitted_count = 0
 
-        used_tokens = 48  # Base envelope overhead
+        def _make_handle(items: list[dict[str, Any]]) -> str | None:
+            if not items:
+                return None
+            digest = hashlib.sha256(
+                json.dumps(items, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+            ).hexdigest()[:16]
+            return f"omit::{self._snapshot_version}::{digest}"
+
+        def _serialize_tokens(
+            nodes_l: list[dict[str, Any]],
+            edges_l: list[dict[str, Any]],
+            docs_l: list[dict[str, Any]],
+            terms_d: dict[str, list[dict[str, object]]],
+            omit_l: list[dict[str, Any]],
+            status_s: str,
+            est_toks: int,
+            handle_s: str | None,
+        ) -> int:
+            env: dict[str, Any] = {
+                "snapshot_seq": self._snapshot_seq,
+                "snapshot_revision": self._snapshot_version,
+                "question": req.question,
+                "token_budget": req.token_budget,
+                "estimated_tokens_used": est_toks,
+                "token_estimate_method": "max_words_x1.35_and_utf8_bytes_div4",
+                "budget_status": status_s,
+                "included_nodes": nodes_l,
+                "included_edges": edges_l,
+                "included_terms_docs": docs_l,
+                "included_term_definitions": terms_d,
+                "omitted_count": omitted_count,
+                "omitted_by_budget": omit_l,
+            }
+            if handle_s is not None:
+                env["omission_manifest_handle"] = handle_s
+            return estimate_tokens(json.dumps(env, sort_keys=True, separators=(",", ":"), ensure_ascii=False))
+
         for hit in hits:
             node = self._nodes.get(str(hit["id"]))
             if node is None:
@@ -481,8 +572,8 @@ class ShardedDagV2ReadAdapter:
                 "bucket": node.get("bucket", ""),
                 "status_detail": node.get("status_detail", ""),
                 "gate_status": node.get("gate_status", ""),
-                "holds_on": node.get("holds_on", []),
-                "statement": str(node.get("statement", ""))[:800],
+                "holds_on": list(node.get("holds_on") or []),
+                "statement": str(node.get("statement", "")),
             }
             cand_edges: list[dict[str, Any]] = []
             cand_docs: list[dict[str, Any]] = []
@@ -502,19 +593,63 @@ class ShardedDagV2ReadAdapter:
                         if d["doc_id"] not in seen_doc_ids:
                             cand_docs.append(d)
 
-            cost = estimate_tokens(json.dumps({"node": compact_node, "edges": cand_edges, "docs": cand_docs}))
-            if used_tokens + cost <= req.token_budget:
-                used_tokens += cost
-                included_nodes.append(compact_node)
+            cand_terms = dict(included_terms)
+            for tname, tdefs in self._resolve_term_definitions(compact_node["holds_on"]).items():
+                if tname not in cand_terms:
+                    cand_terms[tname] = tdefs
+
+            cand_nodes_all = included_nodes + [compact_node]
+            cand_edges_all = included_edges + cand_edges
+            cand_docs_all = included_docs + cand_docs
+            cur_handle = _make_handle(full_omission_manifest)
+            cand_total = _serialize_tokens(
+                cand_nodes_all,
+                cand_edges_all,
+                cand_docs_all,
+                cand_terms,
+                omitted_by_budget,
+                "PARTIAL_BUDGET_TRUNCATED",
+                req.token_budget,
+                cur_handle,
+            )
+
+            if cand_total <= req.token_budget:
+                included_nodes = cand_nodes_all
+                included_edges = cand_edges_all
+                included_docs = cand_docs_all
+                included_terms = cand_terms
                 for ce in cand_edges:
                     seen_edge_ids.add(str(ce["edge_id"]))
-                    included_edges.append(ce)
                 for cd in cand_docs:
                     seen_doc_ids.add(str(cd["doc_id"]))
-                    included_docs.append(cd)
             else:
                 omitted_count += 1
-                omitted_by_budget.append({"id": node["id"], "estimated_tokens": cost})
+                bundle_cost = estimate_tokens(
+                    json.dumps(
+                        {"node": compact_node, "edges": cand_edges, "docs": cand_docs, "terms": cand_terms},
+                        sort_keys=True,
+                        separators=(",", ":"),
+                        ensure_ascii=False,
+                    )
+                )
+                omit_entry = {"id": node["id"], "estimated_tokens": bundle_cost, "holds_on": compact_node["holds_on"]}
+                full_omission_manifest.append(omit_entry)
+                next_handle = _make_handle(full_omission_manifest)
+                cand_omit = omitted_by_budget + [omit_entry]
+                if (
+                    _serialize_tokens(
+                        included_nodes,
+                        included_edges,
+                        included_docs,
+                        included_terms,
+                        cand_omit,
+                        "PARTIAL_BUDGET_TRUNCATED",
+                        req.token_budget,
+                        next_handle,
+                    )
+                    <= req.token_budget
+                ):
+                    omitted_by_budget = cand_omit
 
         if omitted_count == 0:
             budget_status = "COMPLETE_WITHIN_BUDGET"
@@ -523,41 +658,83 @@ class ShardedDagV2ReadAdapter:
         else:
             budget_status = "INSUFFICIENT_CONTEXT_BUDGET"
 
-        term_defs: dict[str, list[dict[str, object]]] = {}
-        for inc_n in included_nodes:
-            for term in inc_n.get("holds_on") or []:
-                tname = str(term).strip()
-                if not tname or tname in term_defs:
-                    continue
-                entries: list[dict[str, object]] = []
-                cat_val = self._terms_catalog.get(tname)
-                supplier_ids: list[str] = []
-                if isinstance(cat_val, str) and cat_val.strip():
-                    supplier_ids.append(cat_val.strip())
-                elif isinstance(cat_val, list):
-                    supplier_ids.extend(str(x).strip() for x in cat_val if str(x).strip())
-                for cand_n in self._nodes.values():
-                    if tname in (cand_n.get("defines_terms") or []) and str(cand_n["id"]) not in supplier_ids:
-                        supplier_ids.append(str(cand_n["id"]))
-                for sid in supplier_ids:
-                    sup = self._nodes.get(sid)
-                    entries.append(
-                        {
-                            "supplier_id": sid,
-                            "status_detail": sup.get("status_detail", "SUPPLIED_HOST_TERMS") if sup else "SUPPLIED_HOST_TERMS",
-                            "statement": str(sup.get("statement", ""))[:400] if sup else "",
-                        }
+        manifest_handle = _make_handle(full_omission_manifest)
+        final_tokens = _serialize_tokens(
+            included_nodes,
+            included_edges,
+            included_docs,
+            included_terms,
+            omitted_by_budget,
+            budget_status,
+            req.token_budget,
+            manifest_handle,
+        )
+        while final_tokens > req.token_budget and omitted_by_budget:
+            omitted_by_budget.pop()
+            final_tokens = _serialize_tokens(
+                included_nodes,
+                included_edges,
+                included_docs,
+                included_terms,
+                omitted_by_budget,
+                budget_status,
+                req.token_budget,
+                manifest_handle,
+            )
+
+        if final_tokens <= req.token_budget:
+            final_tokens = _serialize_tokens(
+                included_nodes,
+                included_edges,
+                included_docs,
+                included_terms,
+                omitted_by_budget,
+                budget_status,
+                final_tokens,
+                manifest_handle,
+            )
+
+        if final_tokens > req.token_budget:
+            for dropped_node in included_nodes:
+                omitted_count += 1
+                full_omission_manifest.append(
+                    {
+                        "id": dropped_node["id"],
+                        "estimated_tokens": estimate_tokens(
+                            json.dumps(dropped_node, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+                        ),
+                        "holds_on": dropped_node.get("holds_on", []),
+                    }
+                )
+            manifest_handle = _make_handle(full_omission_manifest)
+            budget_status = "INSUFFICIENT_CONTEXT_BUDGET"
+            included_nodes = []
+            included_edges = []
+            included_docs = []
+            included_terms = {}
+            omitted_by_budget = []
+            final_tokens = _serialize_tokens([], [], [], {}, [], budget_status, req.token_budget, manifest_handle)
+            if final_tokens <= req.token_budget:
+                final_tokens = _serialize_tokens([], [], [], {}, [], budget_status, final_tokens, manifest_handle)
+            if final_tokens > req.token_budget:
+                return Err(
+                    ApiError(
+                        ApiErrorCode.VALIDATION_ERROR,
+                        f"Packet envelope requires at least {final_tokens} estimated tokens (budget={req.token_budget})",
+                        422,
+                        details={"minimum_required_tokens": final_tokens},
                     )
-                if not entries:
-                    entries.append({"supplier_id": "", "status_detail": "DECLARED_TERM", "statement": ""})
-                term_defs[tname] = entries
+                )
+
+        if manifest_handle is not None:
+            self._omission_manifests[manifest_handle] = (self._snapshot_version, tuple(full_omission_manifest))
 
         return Ok(
             ContextPacketResult(
                 snapshot_seq=self._snapshot_seq,
                 question=req.question,
                 token_budget=req.token_budget,
-                estimated_tokens_used=used_tokens,
+                estimated_tokens_used=final_tokens,
                 token_estimate_method="max_words_x1.35_and_utf8_bytes_div4",
                 budget_status=budget_status,
                 included_nodes=tuple(included_nodes),
@@ -566,7 +743,8 @@ class ShardedDagV2ReadAdapter:
                 omitted_count=omitted_count,
                 omitted_by_budget=tuple(omitted_by_budget),
                 snapshot_revision=self._snapshot_version,
-                included_term_definitions=term_defs,
+                included_term_definitions=included_terms,
+                omission_manifest_handle=manifest_handle,
             )
         )
 

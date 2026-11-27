@@ -410,6 +410,7 @@ class ContextPacketResult:
     omitted_by_budget: tuple[dict[str, object], ...]
     snapshot_revision: str = ""
     included_term_definitions: dict[str, list[dict[str, object]]] = field(default_factory=dict)
+    omission_manifest_handle: str | None = None
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other):
@@ -428,6 +429,7 @@ class ContextPacketResult:
             self.omitted_by_budget,
             self.snapshot_revision,
             self.included_term_definitions,
+            self.omission_manifest_handle,
         ) == (
             other.snapshot_seq,
             other.question,
@@ -442,6 +444,7 @@ class ContextPacketResult:
             other.omitted_by_budget,
             other.snapshot_revision,
             other.included_term_definitions,
+            other.omission_manifest_handle,
         )
 
 

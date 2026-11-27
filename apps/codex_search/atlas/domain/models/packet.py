@@ -33,6 +33,8 @@ class EvidencePacket:
     omitted_by_budget: tuple[dict[str, Any], ...]
     minimum_required_tokens_for_first_bundle: int | None = None
     token_estimate_method: str = TOKEN_ESTIMATE_METHOD
+    omission_manifest_handle: str | None = None
+    omission_manifest: tuple[dict[str, Any], ...] = ()
 
     def to_dict(self) -> dict[str, Any]:
         payload: dict[str, Any] = {
@@ -52,4 +54,6 @@ class EvidencePacket:
         }
         if self.minimum_required_tokens_for_first_bundle is not None:
             payload["minimum_required_tokens_for_first_bundle"] = self.minimum_required_tokens_for_first_bundle
+        if self.omission_manifest_handle is not None:
+            payload["omission_manifest_handle"] = self.omission_manifest_handle
         return payload
