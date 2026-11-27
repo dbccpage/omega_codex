@@ -1,0 +1,15 @@
+{
+  "revision": "3ef10a05160ebeecec06101f7fb0ff73a4fe50ab",
+  "moved_files": 728,
+  "edited_files": 149,
+  "new_files": [
+    "code/rust/src/functional/src/operator_theory/mod.rs",
+    "code/rust/src/sciences/physics/quantum_physics/chromodynamics/Cargo.toml",
+    "code/rust/src/sciences/physics/quantum_physics/chromodynamics/build.rs",
+    "code/rust/src/sciences/physics/quantum_physics/src/information/spectrum_entropy_comparison.rs",
+    "code/rust/src/sciences/physics/quantum_physics/src/information/state_trace_distance.rs"
+  ],
+  "math_modules": 18,
+  "normal_dependency_graph": "acyclic",
+  "applied": true
+}

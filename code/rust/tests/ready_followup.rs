@@ -1,13 +1,13 @@
 //! Exact computations for the ready queue after OWE-3068.
 pub use engine_majorana::{gf2_terminalizer, majorana_fock_algebra, repair_limit, tetron};
 #[allow(dead_code)]
-#[path = "../src/majorana/src/braid_action.rs"]
+#[path = "../sciences/physics/quantum_physics/majorana/braid_action.rs"]
 mod braid;
 #[allow(dead_code)]
-#[path = "../src/majorana/src/harmonic.rs"]
+#[path = "../sciences/physics/quantum_physics/majorana/harmonic.rs"]
 mod harmonic;
 #[allow(dead_code)]
-#[path = "../src/majorana/src/sparse_kitaev.rs"]
+#[path = "../sciences/physics/quantum_physics/majorana/sparse_kitaev.rs"]
 mod kitaev;
 
 use num_rational::BigRational as Q;
@@ -47,23 +47,23 @@ fn cabello_vertex_census() {
 
 // Reuse the original tests, including their independently constructed adversarial inputs.
 #[allow(dead_code)]
-#[path = "../src/core/measurement/src/affine_calibration.rs"]
+#[path = "../core/measurement/affine_calibration.rs"]
 mod calibration;
 #[allow(dead_code)]
-#[path = "../src/finite_probability/entropy_exact.rs"]
+#[path = "../finite_probability/entropy_exact.rs"]
 mod entropy;
 #[allow(dead_code)]
-#[path = "../src/finite_probability/pfp_realification_j.rs"]
+#[path = "../finite_probability/pfp_realification_j.rs"]
 mod realification;
 #[allow(dead_code)]
-#[path = "../src/finite_probability/bell_separator_extension.rs"]
+#[path = "../finite_probability/bell_separator_extension.rs"]
 mod separator;
 pub use omega_finite_probability::{error, joint_table, simplex, stochastic_map};
 #[allow(dead_code)]
-#[path = "../src/finite_probability/log_form.rs"]
+#[path = "../finite_probability/log_form.rs"]
 mod logs;
 #[allow(dead_code)]
-#[path = "../src/finite_probability/test_support.rs"]
+#[path = "../finite_probability/test_support.rs"]
 mod test_support;
 
 #[test]

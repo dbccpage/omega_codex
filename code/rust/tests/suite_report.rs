@@ -255,15 +255,15 @@ fn campaign_inventory_holds() -> Result<(), &'static str> {
         return Err("campaign module count is not 93");
     }
     let registries = [
-        include_str!("../src/quantum_physics/src/campaigns/mod.rs"),
-        include_str!("../src/qed/src/campaigns/mod.rs"),
+        include_str!("../sciences/physics/quantum_physics/verification/campaigns/mod.rs"),
+        include_str!("../sciences/physics/quantum_physics/electrodynamics/campaigns/mod.rs"),
     ];
     let mut modules: std::collections::BTreeSet<&str> = registries
         .iter()
         .flat_map(|registry| registry.lines())
         .filter_map(|line| line.trim().strip_prefix("pub mod ")?.strip_suffix(';'))
         .collect();
-    if include_str!("../src/quantum_physics/src/lib.rs").lines().any(|line| line.trim() == "pub mod engine_bridge;") {
+    if include_str!("../sciences/physics/quantum_physics/lib.rs").lines().any(|line| line.trim() == "pub mod engine_bridge;") {
         modules.insert("engine_bridge");
     }
     if !NAMES.iter().all(|name| modules.contains(name)) {

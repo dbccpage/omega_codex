@@ -1,0 +1,63 @@
+[package]
+name = "checks_g04"
+version = "0.1.0"
+edition = "2021"
+description = "Omega Codex repository checks, group 04: exact finite censuses, certificate replays, derivation-paper generators and the tri-partite audit"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+serde_json = "1"
+checks_g03 = { path = "../checks_g03" }
+checks_g07 = { path = "../checks_g07" }
+checks_g08 = { path = "../checks_g08" }
+
+[lib]
+path = "lib.rs"
+
+[[bin]]
+name = "author_m4_papers"
+path = "bin/author_m4_papers.rs"
+
+[[bin]]
+name = "bench_incremental_repair"
+path = "bin/bench_incremental_repair.rs"
+
+[[bin]]
+name = "check_f2_degree_tower"
+path = "bin/check_f2_degree_tower.rs"
+
+[[bin]]
+name = "check_gamma_reconciliation"
+path = "bin/check_gamma_reconciliation.rs"
+
+[[bin]]
+name = "check_local_tomography"
+path = "bin/check_local_tomography.rs"
+
+[[bin]]
+name = "check_natural_section_holonomy_census"
+path = "bin/check_natural_section_holonomy_census.rs"
+
+[[bin]]
+name = "check_obstruction_readings_census"
+path = "bin/check_obstruction_readings_census.rs"
+
+[[bin]]
+name = "generate_all_missing_derivation_papers"
+path = "bin/generate_all_missing_derivation_papers.rs"
+
+[[bin]]
+name = "generate_tripartite_correspondence_audit"
+path = "bin/generate_tripartite_correspondence_audit.rs"
+
+[[bin]]
+name = "generate_wdp_derivation_papers"
+path = "bin/generate_wdp_derivation_papers.rs"
+
+[[bin]]
+name = "generate_wdp_wave2_derivation_papers"
+path = "bin/generate_wdp_wave2_derivation_papers.rs"

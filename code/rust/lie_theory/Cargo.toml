@@ -1,0 +1,26 @@
+[package]
+autoexamples = false
+autobins = false
+name = "engine_lie_theory"
+version = "0.1.0"
+edition = "2021"
+description = "Exact finite groups, Lie groups and Lie algebras over number fields: Cayley charts, SU(2)/SO(3), Lorentz boosts, su(N), Clifford algebras, Pauli/symplectic groups, Weyl-Heisenberg (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+algebraic_fields = { path = "../algebraic_fields" }
+engine_category_theory = { path = "../category_theory" }
+# Exact scalars (rationals, cyclotomic and quadratic fields, GF(2)) are owned by number theory;
+# exact matrices and elimination are owned by linear algebra. This crate builds group and
+# Lie-algebra structure on top of them and carries no private copy of either.
+engine_number_theory = { path = "../number_theory" }
+linear_algebra = { path = "../linear_algebra" }
+num-rational = "0.4"
+num-bigint = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+thiserror = "2"
+
+
+[lib]
+path = "lib.rs"

@@ -1,0 +1,187 @@
+//! Shared helpers for the repository checks that replaced the Python scripts.
+//! Kept small on purpose: repository root, JSON reading, SHA-256 of files, and the DAG.
+
+pub mod papers_port;
+pub mod python_port;
+
+use serde_json::Value;
+use sha2::{Digest, Sha256};
+use std::path::{Path, PathBuf};
+
+/// The omega_codex repository root: three levels above `code/rust/src/checks/<crate>`,
+/// or `OMEGA_CODEX_ROOT` when set.
+pub fn repo_root() -> PathBuf {
+    if let Ok(p) = std::env::var("OMEGA_CODEX_ROOT") {
+        return PathBuf::from(p);
+    }
+    let here = Path::new(env!("CARGO_MANIFEST_DIR"));
+    here.ancestors().nth(5).expect("repo root above code/rust/src/checks/<crate>").to_path_buf()
+}
+
+/// Locate registered Lean sources, including the source roots declared in lakefile.toml.
+pub fn lean_module_source(module: &str) -> String {
+    let suffix = format!("{}.lean", module.replace('.', "/"));
+    let recovered_dir = match module {
+        "PointedObstructionClassifier" | "PrimitiveAdmissibleRepair" | "PrimitiveLiftCandidate" |
+        "PrimitiveLiftCertificate" | "PrimitiveObstructionPipeline" | "PrimitiveRepairBoundary" |
+        "PrimitiveRepairCertificate" | "PrimitiveRepairWitness" | "PrimitiveSpineSummary" |
+        "PrimitiveTerminalPacket" => Some("lean4/Tfqm"),
+        _ if module.starts_with("Imported.LegacyTopLevel.") => Some("lean4/Tfqm"),
+        "AnswerKeeping" | "BoundAxioms" | "BudgetedReleases" | "ConfirmedRuns" | "CycleWords" |
+        "DualEndpoints" | "FaceProducts" | "HingeDeficits" | "IsolatedRoots" | "JointPayoffs" |
+        "LoopProducts" | "MirrorPairs" | "NamedFrames" | "OrderedLog" | "OutwardBounds" |
+        "OverlapChoices" | "PatchedViews" | "ReindexedFibres" | "RimCochains" | "SameBackground" |
+        "ScaleSteps" | "ScopeFence" | "SignedCells" | "SignedTotals" | "SizeKeeping" |
+        "StableProfiles" | "StepWeights" | "TablePolynomial" | "TableRoots" | "UnitRows" |
+        "UseOnceTerms" | "WeightedUpdate" | "WitnessedTriples" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine"),
+        "AuthorityGap" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N005TheAuthorityGap/Lean4"),
+        "AuthorityResidual" | "ExceptionPipeline" | "QuotientBoundary" | "RoleFailure" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4"),
+        "BoundedStabilization" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/PromptCivilization"),
+        "Braided" | "CoherenceTheorems" | "CompactlyGenerated" | "DendroidalSet" | "DoubleCategory" |
+        "Enriched" | "ModelCategory" | "OperadicNerve" | "Ribbon" | "SimplicialSet" |
+        "StableInfinityCategory" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory"),
+        "Family" | "GrammarCeiling" | "GrammarDepthCeiling" | "Level17HodgeDecomposition" | "Level18ZeroFloatLaw" |
+        "LiftPatchSemantics" | "OperationTreeFold" | "RuntimeLimits" | "Sweeper" | "TokenFrontier" |
+        "TowerZeta" | "TriggerNotLicense" | "TypedPacketShadow" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"),
+        "FiniteBoundary" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4"),
+        "IdentityTypes" | "TotalUnimodularity" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4"),
+        "Kernel" | "Semantics" | "Syntax" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP"),
+        "Level20AutopoieticCohomology" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/Tfqm/Legacy"),
+        "Representation" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003RepresentationAbundanceIsNotPhysicalAuthority/Lean4"),
+        "Topology50" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4"),
+        "CoreL02530DiagonalShortcutRefusal" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/Archive/Core"),
+        "L1cLpDuality" | "L1cT04ComplementarySlackness" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology"),
+        "Legacy.PrimitiveDifference" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/Tfqm"),
+        "LpCochains" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4"),
+        _ if module.starts_with("AutoPFinite.") => Some("lean4/AutoP"),
+        "AtpuC5Circuit" => Some("lean4/Atpu"),
+        "RationalForest" => Some("lean4/DerivationSources/N06Wdp/LggrCochainRecovery"),
+        "MinimaxRecovery" => Some("lean4/DerivationSources/N09Information/LggrMinimaxRecovery"),
+        "L1cT03WeakDuality" | "L1cGeneralCertificate" | "L1cT01Attainment" | "L1cT02QuotientNorm" | "L1cLpCochains" | "L1cLpStrictUniqueness" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/L1NativeCohomology"),
+        "FiniteAuthority" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4"),
+        "Regulate" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N018ConstraintLevelRegulationViaMultiChannelObstructionDiagnostics/Lean4"),
+        "DegreeSeparation" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N004DegreeWiseDsl/Lean4"),
+        "Proposal" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N026OperatorProposalLayerForFiniteL1ObstructionSystems/Lean4"),
+        "ResidualNonCreation" =>
+            Some("lean4/DerivationSources/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"),
+        "Diagonalization" => Some("lean4/DerivationSources/Integration/RecoveredSources/N19L57G1"),
+        "ObserverHierarchy" | "SeparationCapacity" => Some("lean4/DerivationSources/Integration/Shortlist44/Observer"),
+        "RelationalRsiNoGo" | "RsiImpossible" | "ReviewCountermodels" =>
+            Some("atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4"),
+        _ => None,
+    };
+    if let Some(dir) = recovered_dir {
+        return format!("{dir}/{suffix}");
+    }
+    let archive = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources";
+    let directory = match module {
+        _ if module.starts_with("Derivation.") => "N19L57G1/Lean4",
+        "AntimorphicInvolution" | "Demo3ProtocolInvariants" | "Expressivity"
+        | "ConfluenceFlip" | "FidelityAdequacy" | "NormalFormsCore" | "SLevel"
+        | "ExactRat" | "ExactRat.Basic" | "ExactRat.Laws" | "ExactRat.Linear" | "ExactRat.Poly" => "Anomalon/Lean4",
+        "ClassOperations" | "ClosedFaces" | "CommutingChecks" | "DistanceForm" | "FarBlind" | "FilteredPages"
+        | "ForcedDifferences" | "JointRank" | "OrderedSplits" | "SideReduction" | "SplitWeights" | "SquareOne"
+        | "RefinedSums" => "Anomalon/Lean4/ResearchPrograms/LevelEngine",
+        "ProtectedRewrite" | "ConcretePromptRewrite" | "ConcreteHintDPO" | "GateIdeal"
+        | "PlanarTree" | "SlotSelection" | "ExplicitInputAction" | "ExplicitGraftLaws"
+        | "SymmetricGateQuotient" => "Anomalon/Lean4/ResearchPrograms/Woland",
+        "C750Definitions" | "C750Purity" | "C750Reduction" | "CoupledRelationalProjectors" => "Anomalon/Lean4/QuantumMechanics",
+        "Bicategory" | "DGCategory" | "DerivedCategory" | "HigherFunctor" | "HigherNaturalTransformation"
+        | "Monoidal" | "Regression" | "Triangulated" | "TwoCategory" => "Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory",
+        _ => return format!("lean4/{suffix}"),
+    };
+    format!("{archive}/{directory}/{suffix}")
+}
+
+/// A path relative to the repository root.
+pub fn repo_path(rel: &str) -> PathBuf {
+    repo_root().join(rel)
+}
+
+/// Read and parse a JSON file relative to the repository root.
+pub fn read_json(rel: &str) -> Result<Value, String> {
+    let p = repo_path(rel);
+    let text = std::fs::read_to_string(&p).map_err(|e| format!("{}: {e}", p.display()))?;
+    serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))
+}
+
+/// Locate the current bytes of a repository-relative input named in an older receipt.
+/// Current files and unrelated paths continue to use their own names.
+pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
+    use std::collections::HashMap;
+    use std::sync::OnceLock;
+
+    let relative = relative.as_ref();
+    let direct = root.join(relative);
+    if direct.exists() {
+        return direct;
+    }
+    static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
+    let moves = MOVES.get_or_init(|| {
+        include_str!("../../../../dag/derivation_layout.tsv").lines().skip(1)
+            .filter_map(|line| {
+                let mut fields = line.split('\t');
+                Some((fields.next()?, fields.next()?))
+            })
+            .collect()
+    });
+    let key = relative.strip_prefix(root).unwrap_or(relative).to_string_lossy().replace('\\', "/");
+    moves.get(key.as_str()).map_or(direct, |target| root.join(target))
+}
+
+/// Lower-case hex SHA-256 of raw bytes.
+pub fn sha256_hex(bytes: &[u8]) -> String {
+    let d = Sha256::digest(bytes);
+    d.iter().map(|b| format!("{b:02x}")).collect()
+}
+
+/// Lower-case hex SHA-256 of a file's raw bytes (relative to the repository root).
+pub fn sha256_file(rel: &str) -> Result<String, String> {
+    let p = repo_path(rel);
+    std::fs::read(&p).map(|b| sha256_hex(&b)).map_err(|e| format!("{}: {e}", p.display()))
+}
+
+/// The derivation DAG (`dag/derivation_dag.json`).
+pub fn dag() -> Result<Value, String> {
+    read_json("dag/derivation_dag.json")
+}
+
+/// The DAG nodes as a slice of JSON objects.
+pub fn dag_nodes(dag: &Value) -> &[Value] {
+    dag["nodes"].as_array().map(|v| v.as_slice()).unwrap_or(&[])
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn sha256_known_vector() {
+        assert_eq!(sha256_hex(b"abc"), "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad");
+    }
+    #[test]
+    fn dag_loads() {
+        let d = dag().unwrap();
+        assert!(dag_nodes(&d).len() >= 490);
+    }
+}

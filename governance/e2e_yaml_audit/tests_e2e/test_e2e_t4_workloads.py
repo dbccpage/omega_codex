@@ -205,7 +205,7 @@ def test_t4_04_dag_step_minus2_and_checks_g09_invariants_replay(
     assert m is not None, "dag/README.md missing 4796 node figure"
 
     # Verify checks_g09/tests/support/lggr_custody.rs include_str! target exists on disk
-    custody_rs = (repo_root / "code/rust/src/checks/checks_g09/tests/support/lggr_custody.rs").read_text(
+    custody_rs = (repo_root / "code/rust/checks/checks_g09/tests/support/lggr_custody.rs").read_text(
         encoding="utf-8"
     )
     assert "dag/derivation_layout.tsv" in custody_rs

@@ -1,0 +1,7 @@
+*.zip
+*.log
+*_metadata.json
+lock_resolution.json
+publication_pathspecs.txt
+publication_commit_body.txt
+publication_git_state.json

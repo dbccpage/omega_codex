@@ -1,0 +1,17 @@
+[package]
+name = "omega_qcd"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+path = "lib.rs"
+doctest = false
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+
+[build-dependencies]
+governance = { path = "../../../../governance" }

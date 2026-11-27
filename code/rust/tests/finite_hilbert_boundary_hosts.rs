@@ -1,6 +1,6 @@
 use engine_quantum_physics::campaigns::carrier::{d3_eisenstein_norm_holds, Eisenstein};
 use engine_quantum_physics::domain::finite_spinfoam_model::sphere_euler;
-use engine_quantum_physics::domain::gaussian_rational::sample_norm_identity;
+use algebraic_fields::gaussian_identities::sample_norm_identity;
 use engine_quantum_physics::domain::simplicial_entropy_schedule::area_model;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/domain/finite_spinfoam_model.rs Claim: urn:fqm:hilbert-boundary:sphere-euler-two-and-gaussian-norm AuthorityEffect: None";
 const SAMPLE: i64 = 6;

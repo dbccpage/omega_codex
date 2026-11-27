@@ -233,10 +233,10 @@ fn digest_text(value: &str) -> Result<(), ReceiptError> {
 
 fn relocate(value: &str) -> String {
     const RULES: [(&str, &str); 5] = [
-        ("omega_engine/crates_rs/tests/omega_mub/", "code/rust/tests/mub/"),
+        ("omega_engine/crates_rs/tests/omega_mub/", "code/rust/tests/mub"),
         (
             "omega_engine/crates_rs/omega_mub/fixtures/omega_mub_",
-            "code/rust/src/mub/fixtures/mub_",
+            "code/rust/src/sciences/physics/quantum_physics/mub/fixtures/mub_",
         ),
         (
             "omega_engine_atlas/coda_atlas/F004_papers/010_mub6/",
@@ -246,7 +246,7 @@ fn relocate(value: &str) -> String {
             "atlas/archive/papers/core/mub6/",
             "atlas/archive/quantum_like_files/mub6/",
         ),
-        ("omega_engine/crates_rs/omega_mub/", "code/rust/src/mub/"),
+        ("omega_engine/crates_rs/omega_mub/", "code/rust/sciences/physics/quantum_physics/mub"),
     ];
     for (old, new) in RULES {
         if let Some(suffix) = value.strip_prefix(old) {

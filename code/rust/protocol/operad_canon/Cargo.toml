@@ -1,0 +1,17 @@
+[package]
+name = "omega_operad_canon"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+edition = "2021"
+description = "Closed operad type vocabularies, sub-colour payload schemas, and deterministic JSON/Python renderings"
+
+[dependencies]
+engine_types = { path = "../../core/types" }
+serde = { version = "1.0", features = ["derive"] }
+
+[[bin]]
+name = "operad_canon"
+path = "bin/operad_canon.rs"
+
+[lib]
+path = "lib.rs"

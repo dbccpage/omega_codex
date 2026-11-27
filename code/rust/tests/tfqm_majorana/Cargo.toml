@@ -13,12 +13,12 @@ name = "majorana_parity_algebra"
 path = "majorana_parity_algebra.rs"
 
 [dev-dependencies]
-engine_majorana = { path = "../../src/majorana" }
-engine_fusion_categories = { path = "../../src/fusion_categories" }
-engine_homology = { path = "../../src/homology" }
-engine_lie_theory = { path = "../../src/lie_theory" }
-engine_number_theory = { path = "../../src/number_theory" }
-linear_algebra = { path = "../../src/linear_algebra" }
+engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
+engine_fusion_categories = { path = "../../fusion_categories" }
+engine_homology = { path = "../../homology" }
+engine_lie_theory = { path = "../../lie_theory" }
+engine_number_theory = { path = "../../number_theory" }
+linear_algebra = { path = "../../linear_algebra" }
 
 [workspace]
 resolver = "2"

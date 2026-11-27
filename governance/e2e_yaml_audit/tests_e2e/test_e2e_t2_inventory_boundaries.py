@@ -203,10 +203,10 @@ def test_t2_f3_live_ast_python_test_counts_exact_8_files(repo_root: Path) -> Non
 @pytest.mark.tier2
 def test_t2_f3_live_rust_inline_attr_scan_finds_multi_cfg_and_cfg_not_test(repo_root: Path) -> None:
     ent = count_rust_test_attrs(
-        (repo_root / "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs").read_text(encoding="utf-8")
+        (repo_root / "code/rust/algebraic_fields/entropy_dichotomy.rs").read_text(encoding="utf-8")
     )
     vf = count_rust_test_attrs(
-        (repo_root / "code/rust/src/variety_fisher/lib.rs").read_text(encoding="utf-8")
+        (repo_root / "code/rust/variety_fisher/lib.rs").read_text(encoding="utf-8")
     )
     assert ent["cfg_test"] >= 6 and ent["test_attrs"] > 0
     assert vf["cfg_not_test"] >= 1 and vf["cfg_test"] >= 1 and vf["test_attrs"] > 0
@@ -261,7 +261,7 @@ def test_t2_f4_all_8_python_files_scored_with_mccabe_or_lizard(
 
 @pytest.mark.tier2
 def test_t2_f4_live_lizard_and_mccabe_run_on_edge_py_files(repo_root: Path) -> None:
-    macros_path = repo_root / "code/rust/src/core/contracts/src/enforcement_generate_macros.py"
+    macros_path = repo_root / "code/rust/core/contracts/enforcement_generate_macros.py"
     src = macros_path.read_text(encoding="utf-8")
     liz = lizard.analyze_file.analyze_source_code(str(macros_path), src)
     assert len(liz.function_list) == 0
