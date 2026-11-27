@@ -54,3 +54,7 @@ path = "bin/check_primitive_difference.rs"
 [[bin]]
 name = "trotter_characteristic_polynomials"
 path = "bin/trotter_characteristic_polynomials.rs"
+
+[[bin]]
+name = "omega_comparator"
+path = "bin/omega_comparator.rs"

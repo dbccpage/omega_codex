@@ -8,14 +8,14 @@ use serde_json::Value;
 use sha2::{Digest, Sha256};
 use std::path::{Path, PathBuf};
 
-/// The omega_codex repository root: three levels above `code/rust/src/checks/<crate>`,
+/// The omega_codex repository root: four directories above `code/rust/checks/common`,
 /// or `OMEGA_CODEX_ROOT` when set.
 pub fn repo_root() -> PathBuf {
     if let Ok(p) = std::env::var("OMEGA_CODEX_ROOT") {
         return PathBuf::from(p);
     }
     let here = Path::new(env!("CARGO_MANIFEST_DIR"));
-    here.ancestors().nth(5).expect("repo root above code/rust/src/checks/<crate>").to_path_buf()
+    here.ancestors().nth(4).expect("repo root above code/rust/checks/common").to_path_buf()
 }
 
 /// Locate registered Lean sources, including the source roots declared in lakefile.toml.

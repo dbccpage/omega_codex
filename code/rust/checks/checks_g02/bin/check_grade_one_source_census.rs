@@ -236,7 +236,7 @@ fn adapters(src: &Source, out: &mut String) -> Result<()> {
         if !same {
             let old_import = "import_module(\"payload.observer_glue.spec\")";
             let relocated =
-                "import_module(__package__.rsplit(\".", 1)[0] + \".payload.observer_glue.spec\")";
+                "import_module(__package__.rsplit(\".\", 1)[0] + \".payload.observer_glue.spec\")";
             if file != "T023.py"
                 || b.matches(old_import).count() != 1
                 || b.replacen(old_import, relocated, 1) != stripped

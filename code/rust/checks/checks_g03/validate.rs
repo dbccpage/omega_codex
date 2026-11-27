@@ -1211,10 +1211,10 @@ name = \"k\"
 
 [[test]]
 name = \"port_wdp\"
-path = \"tests/port/wdp.rs"
+path = \"tests/port/wdp.rs\"
 
 [[test]]
-path = \"tests/port/po.rs"
+path = \"tests/port/po.rs\"
 name = \"port_po\"
 ";
         assert_eq!(kernel_test_name(manifest, "tests/port/wdp.rs").as_deref(), Some("port_wdp"));

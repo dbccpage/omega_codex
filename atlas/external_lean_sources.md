@@ -54,6 +54,18 @@ Every external repository listed here enters Omega Codex through one of two stri
 | [`mo271/FormalBook`](https://github.com/mo271/FormalBook), [`AlexKontorovich/PrimeNumberTheoremAnd`](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd), [`fpvandoorn/carleson`](https://github.com/fpvandoorn/carleson), [`ImperialCollegeLondon/FLT`](https://github.com/ImperialCollegeLondon/FLT) | `Apache-2.0` | Lean 4 + Mathlib (active Nov 2026) | Large-scale community blueprint formalizations (combinatorics/number theory, analytic number theory, harmonic analysis, modularity/algebraic geometry). | Blueprint-management methodology (dependency graphs, modular lemma decomposition, LeanBlueprint workflow) and classical combinatorial/analytic reference lemmas. | **Methodology / reference** |
 | [`sinhp/Poly`](https://github.com/sinhp/Poly) & [`ToposInstitute/lean-poly`](https://github.com/ToposInstitute/lean-poly) | **`NONE` (No license file — Red)** | Lean 4 + Mathlib | Polynomial functors (`Poly`), lenses, and categorical wiring diagrams. | Conceptually adjacent to Omega Codex's operad/presentation-transport and `UCode`/`WCodeSuccession` (`DER-14200`–`14201`) layers; **ideas/reading only—do not copy code** unless an explicit open-source license is added upstream. | **Read-only inspiration (Red license)** |
 
+### 2.4 `TIER_1` Specification Spot-Check Against `StandardTapeClasses` and `FromU0ToComputation` (`2026-11-26`)
+
+The in-tree baseline `FromU0ToComputation` is `8` `.lean` files and `324,137` bytes, matching `baseline_from_u0_to_computation` in [`tier1_lean_spec_spotcheck_receipt.json`](../experiments/computation/tier1_lean_spec_spotcheck_receipt.json). [`StandardTapeClasses.lean`](../lean4/Computation/StandardTapeClasses.lean) is `9,634` bytes in that receipt. The script does not count theorems. External rows below are that receipt's machine-local scan, not a rescan of this commit:
+
+| Spec (`C:\Users\a343o\source\repos\math\lean` or local) | Comparator `enable_nanoda` / Choice Policy | Challenge vs Solution Markers | Recommended Track A / Track B Boundary |
+|---|---|---|---|
+| `243` `ChoicelessPolynomialTime.lean` & `WitnessedChoice.lean` | `false` / `Classical.choice` permitted | Receipt solution scans: `26` files / `822,038` bytes / `218` classical, and `27` files / `1,144,538` bytes / `318` classical. | **Track A:** Finite witnessed-choice orbit pattern (`WitnessesHistory`) mapped to `RelativeReferenceComputation` (`relNand`) & Track 4 equivariant sections. **Track B:** Mathlib `HF`/`TM2` separation. |
+| `103` `LogspaceEquality.lean` | `false` / `Classical.choice` permitted | Receipt: challenge `4,821` bytes, `0` classical / `0` noncomputable; solution `39` files / `1,889,558` bytes with `38` `autoImplicit true`. | **Track A:** Multi-head read-only-input `Machine q w h` + integer-scaled `LogSpace`/`RL`/`BPL` *specs* (resolving Domain 3's `MISSING` `L`/`BPL`). **Track B:** `Umbra` proof (quarantined pending review). |
+| `380` `LinearProgramming.lean` | `false` / `Classical.choice` permitted | Receipt: challenge `7,543` bytes, `0` classical / `0` noncomputable; solution `1,526` files / `8,106,402` bytes / `1,188` noncomputable. | **Track A:** Two-bank `RAM` + `ratBits` + sparse Farkas `Certificate` bridging `StandardTapeClasses` and `DER-12910` (`PhiOneDichotomyFixtures`). **Track B:** Optimization proof (quarantined). |
+| `279` `ExactQuantumFactoring.lean` | `false` / `Classical.choice` permitted | Receipt: challenge `6,189` bytes; solution `552` files / `2,488,235` bytes / `169` classical / `659` noncomputable. | **Track A:** 20-gate syntax, `Function.Injective wire`, `Circuit.encode`, `CorrectEncoding`, and `StandardP` length-uniformity onto `CyclotomicQFT` (`OWE-60`). **Track B:** `ℂ`-analytic `PhysicalTree` factoring proof. |
+| `3sum-apsp` EndStatement.lean (not in this commit) | **`true`** / `Classical.choice` in full solution | The challenge file is not in this commit. | The word-RAM note is not a file in this tree. |
+
 ---
 
 ## 3. External Rust Crates & Proof-Checking Engines
@@ -88,9 +100,19 @@ Omega Codex uses pure Rust (`code/rust/`) for exact rational certifiers, DAG/ter
 | [`qevedo/qevedo-simulator`](https://github.com/qevedo/qevedo-simulator) | `MIT` | Active `2026-11-22` | Rust quantum simulator with stabilizer, MPS, and near-Clifford backends. | Reference architecture for testing stabilizer/Clifford + CCZ / T-gate boundary behavior alongside `BookedPhase` (`DER-9800`–`9818`) and `CheapPhases` (`DER-9820`–`9824`). |
 | [`circlefin/malachite`](https://github.com/circlefin/malachite) | `Apache-2.0` | `465`★ (`2026-10-19`) | Modular Byzantine Fault Tolerant (BFT) consensus engine in Rust *(distinct from `mhogrefe/malachite` bignums)*. | Concrete engineering reference for **Domain 8** distributed consensus models when designing finite consensus obstruction lemmas in Omega Codex. |
 
+### 3.4 Native Lean 4 Comparator & Rust Verification / Mutation-Testing Stack (`2026-11-26`)
+
+| Tool / Crate | Status in `omega_codex` | Purpose & Guarantees | Reference |
+|---|---|---|---|
+| Native `checks_g02::comparator` + `omega_comparator` CLI | **Installed (`code/rust/`)** | Strict `comparator.json` parsing (`forbid_classical_choice`, `require_non_vacuity`), comment-stripped bypass-hazard scanning (`axiom`, `opaque`, `sorry`, `admit`, `native_decide`, `@[implemented_by]`, `@[csimp]`, `@[extern]`, `@[init]`, `unsafe`), nonce-guarded Lean comparator driver, and optional external `lean4export` + `nanoda_bin` invocation. | [`comparator.rs`](../code/rust/src/checks/checks_g02/src/comparator.rs), [`omega_comparator.rs`](../code/rust/src/checks/checks_g02/src/bin/omega_comparator.rs) |
+| Rust Testing & Mutation-Sensitivity Toolkit | **Installed (`checks_g02::comparator`)** | `run_mutation_sensitivity_suite` (fail-closed mutation killing), `verify_double_run_deterministic_json` (byte identity, LF-only, zero floats), and `scan_rust_test_quality` (flags empty `#[test]` bodies, bare `#[ignore]`, tautological asserts). Complements `proptest` in `code/rust/Cargo.toml`. | [`test_omega_comparator.rs`](../code/rust/src/checks/checks_g02/tests/test_omega_comparator.rs) |
+| Upstream External Lean Comparator Pipeline (`leanprover/comparator`, `lean4export`, `nanoda_lib`, `lean4checker`, `landrun`) | **Linux CI Reference (`Apache-2.0` / `MIT`)** | Full external kernel export/replay + Landlock sandbox for standalone CI checks (`enable_nanoda: true` at `v4.33.0`). | `verify-comparator.sh` is not in this commit. |
+
 ---
 
 ## 4. Concrete Blueprint Pipeline (Next 6 Months)
+
+> **Track Intake Rule (Confirmed `2026-11-27`):** Prefer zero-Mathlib **Track A** reconstructions whenever practical without disproportionate reimplementation cost; reserve **Track B** (`ExternalHosts`) for Mathlib-heavy analytic/algebraic proofs where zero-Mathlib reconstruction is not worth the effort.
 
 1. **Completed (`2026-11-24`):**
    - Reconstructed **Aaronson–Wigderson (2009) Lemma 4.3 (Query Evasion on the Boolean Cube)**—inspired by `brilliant-hq/pequalnp-proofs` (`PEqualNP.Library.L063` / `Helpers.QueryEvasion` at commit `2b6fa22c8415`, `Apache-2.0`; logged in [`pequalnp_and_external_lean_2026_11_24_receipt.md`](../experiments/computation/from_u0_to_computation/sources/pequalnp_and_external_lean_2026_11_24_receipt.md))—as a fully constructive, zero-Mathlib, zero-`Classical.choice` core Lean `4.33.0` module in [`experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean`](../experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean).
