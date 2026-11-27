@@ -43,35 +43,48 @@ class DensityMatrix:
         return float(sum(self.data[self._idx(i, i)].real for i in range(self.dim)))
 
     def purity(self) -> float:
-        """Return Tr(rho^2) for Hermitian matrices."""
-        return float(sum(abs(v) ** 2 for v in self.data))
+        """Return Tr(rho^2) for Hermitian matrices without Python float overflow."""
+        arr = self.to_array()
+        with np.errstate(over="ignore", invalid="ignore"):
+            return float(np.sum(np.abs(arr) ** 2))
 
     def is_pure(self, tolerance: float = 1e-9) -> bool:
-        """Return True iff Tr(rho^2) is within tolerance of 1."""
-        return abs(self.purity() - 1.0) < tolerance
+        """Return True iff Tr(rho^2) is finite and within tolerance of 1."""
+        pur = self.purity()
+        return bool(np.isfinite(pur) and abs(pur - 1.0) < tolerance)
 
     def is_hermitian(self, tolerance: float = 1e-9) -> bool:
         """Return True iff entries are finite and rho == rho^dagger within tolerance."""
         arr = self.to_array()
         if not (np.all(np.isfinite(arr.real)) and np.all(np.isfinite(arr.imag))):
             return False
-        return bool(np.allclose(arr, arr.conj().T, atol=tolerance, rtol=0.0))
+        with np.errstate(over="ignore", invalid="ignore"):
+            half_skew = 0.5 * arr - 0.5 * arr.conj().T
+            if not (np.all(np.isfinite(half_skew.real)) and np.all(np.isfinite(half_skew.imag))):
+                return False
+            return bool(np.all(np.abs(half_skew) <= 0.5 * tolerance))
 
     def is_positive_semidefinite(self, tolerance: float = 1e-9) -> bool:
         """Return True iff Hermitian and minimum eigenvalue >= -tolerance."""
         if not self.is_hermitian(tolerance=tolerance):
             return False
         arr = self.to_array()
-        herm = 0.5 * (arr + arr.conj().T)
-        evals = np.linalg.eigvalsh(herm)
-        return bool(np.all(evals >= -tolerance))
+        with np.errstate(over="ignore", invalid="ignore"):
+            herm = 0.5 * arr + 0.5 * arr.conj().T
+            if not (np.all(np.isfinite(herm.real)) and np.all(np.isfinite(herm.imag))):
+                return False
+            try:
+                evals = np.linalg.eigvalsh(herm)
+            except np.linalg.LinAlgError:
+                return False
+        return bool(np.all(np.isfinite(evals)) and np.all(evals >= -tolerance))
 
     def is_valid_state(self, tolerance: float = 1e-9) -> bool:
         """Return True iff rho is Hermitian, positive semidefinite, and unit trace."""
-        return (
-            self.is_positive_semidefinite(tolerance=tolerance)
-            and abs(self.trace() - 1.0) <= tolerance
-        )
+        if not self.is_positive_semidefinite(tolerance=tolerance):
+            return False
+        tr = self.trace()
+        return bool(np.isfinite(tr) and abs(tr - 1.0) <= tolerance)
 
     def to_array(self) -> np.ndarray:
         """Convert row-major tuple storage to complex ndarray of shape (d, d)."""

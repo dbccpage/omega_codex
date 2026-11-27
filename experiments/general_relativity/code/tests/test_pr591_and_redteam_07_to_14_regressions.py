@@ -5,19 +5,21 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from dataclasses import replace
-from fractions import Fraction
 import importlib.util
 import inspect
 import json
 import os
-from pathlib import Path
+import socket
 import subprocess
 import sys
+from dataclasses import replace
+from fractions import Fraction
+from pathlib import Path
 
 import numpy as np
 import pytest
 
+import gr_l1.entrypoints.run_notebook as run_notebook
 from gr_l1.application.ddc.engine import DDCEngine, DDCStepCert
 from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.application.ddc.router import DdcCascadeRouter
@@ -45,8 +47,10 @@ from gr_l1.domain.solvers.evidence import (
     SolverResult,
 )
 from gr_l1.domain.solvers.exact_lp import solve_exact_l1_quotient_checked
-from gr_l1.domain.solvers.finite_obstruction import FiniteCochainComplex, try_analyze_finite_cochain
-import gr_l1.entrypoints.run_notebook as run_notebook
+from gr_l1.domain.solvers.finite_obstruction import (
+    FiniteCochainComplex,
+    try_analyze_finite_cochain,
+)
 from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
     load_and_verify_regge_4d_receipt,
     verify_orthogonal_pentatope_parity,
@@ -117,7 +121,7 @@ def test_pr591_review2_certificate_and_dual_reject_nan_and_inf() -> None:
 def test_pr591_review3_and_omc07_receipt_invariants_zero_div_and_fraction_parity(
     tmp_path: Path,
 ) -> None:
-    """PR #591 #3 [P2] & OMC-07: Receipt enforces closed_s4/refinement fields, 1/0, and Fraction V^2."""
+    """PR #591 #3 [P2] & OMC-07: Receipt enforces closed_s4/refinement, 1/0, and Fraction V^2."""
     ok_res = load_and_verify_regge_4d_receipt()
     assert ok_res.is_ok()
     receipt = ok_res.value
@@ -263,7 +267,9 @@ def test_omc_10_and_11_wdw_ddc_moves_router_and_growth_steps() -> None:
     regge_res = compute_3d_regge_action_minimization()
     assert regge_res["model_scope"] == "fixed_valency_zero_dof_l1_evaluation"
 
-    wdw_res = solve_joint_wdw_constraints([0, 1], [(0, 1)], {(0, 1): 0.0}, {0: 1.0, 1: -1.0}, tol=1e-10)
+    wdw_res = solve_joint_wdw_constraints(
+        [0, 1], [(0, 1)], {(0, 1): 0.0}, {0: 1.0, 1: -1.0}, tol=1e-10
+    )
     assert wdw_res["constraint_model"] == "diagonal_kinetic_proxy_uncoupled_h_perp"
     assert wdw_res["is_certified"] is True
 
@@ -278,7 +284,13 @@ def test_omc_10_and_11_wdw_ddc_moves_router_and_growth_steps() -> None:
     with pytest.raises(ValueError, match="Unknown DDC move_type"):
         engine.step_ddc(move_type="bogus")
 
-    bad_step_cert = DDCStepCert(before_hash="z" * 64, after_hash="z" * 64, move_type="exact_d0", delta_phi1=0.0, delta_gamma2=0.0)
+    bad_step_cert = DDCStepCert(
+        before_hash="z" * 64,
+        after_hash="z" * 64,
+        move_type="exact_d0",
+        delta_phi1=0.0,
+        delta_gamma2=0.0,
+    )
     assert bad_step_cert.is_valid() is False
 
     with pytest.raises(ValueError, match="nilpotency"):
@@ -318,12 +330,21 @@ def test_omc_12_to_14_bounds_notebook_evidence_and_trace_sink(tmp_path: Path) ->
     )
     assert valid_cert_res.value == 42
 
-    bad_complex = FiniteCochainComplex.from_rows((3, 3, 1), ((-1, 1, 0), (0, -1, 1), (-1, 0, 1)), ((1, 1, -1),))
+    bad_complex = FiniteCochainComplex.from_rows(
+        (3, 3, 1), ((-1, 1, 0), (0, -1, 1), (-1, 0, 1)), ((1, 1, -1),)
+    )
     analysis_res = try_analyze_finite_cochain(bad_complex, (1, 2, 3))
     assert analysis_res.is_ok()
 
     recorder = DDCTraceRecorder(trace_dir=str(tmp_path / "trace"))
-    recorder.emit({"operation_type": "TEST", "tape_token": "E", "residual_before": 1.0, "residual_after": 0.5})
+    recorder.emit(
+        {
+            "operation_type": "TEST",
+            "tape_token": "E",
+            "residual_before": 1.0,
+            "residual_after": 0.5,
+        }
+    )
     assert (tmp_path / "trace" / "latest_ddc_trace.json").is_file()
     assert not (tmp_path / "trace" / ".write_probe").exists()
 
@@ -331,7 +352,7 @@ def test_omc_12_to_14_bounds_notebook_evidence_and_trace_sink(tmp_path: Path) ->
 def test_pr591_round3_finding1_small_nonzero_rational_ray_is_not_zero_coboundary(
     tmp_path: Path,
 ) -> None:
-    """PR #591 R3 #1: Exact nonzero Fraction ray (1e-14, 1e-200) must not be marked zero coboundary."""
+    """PR #591 R3 #1: Small nonzero Fraction rays (1e-14, 1e-400) are not zero coboundaries."""
     tiny_cert = generate_certificate(
         tmp_path / "tiny_ray.json",
         omega_unit=(Fraction(1, 10**14), 0, 0),
@@ -345,8 +366,9 @@ def test_pr591_round3_finding1_small_nonzero_rational_ray_is_not_zero_coboundary
 
     underflow_cert = generate_certificate(
         tmp_path / "underflow_ray.json",
-        omega_unit=(Fraction(1, 10**200), 0, 0),
+        omega_unit=(Fraction(1, 10**400), 0, 0),
     )
+    assert underflow_cert["exact_unit_quotient"] == str(Fraction(1, 10**400))
     assert underflow_cert["ray_classification"] == "nontrivial_homogeneous_ray"
     assert underflow_cert["r2_scores"]["r2_linear"] == pytest.approx(1.0, abs=1e-6)
     assert "exact coboundary" not in underflow_cert["verdict"]
@@ -382,7 +404,7 @@ def test_pr591_round3_finding2_decoherence_rejects_invalid_and_unnormalized_loca
 def test_pr591_round3_finding3_receipt_loader_enforces_orthogonal_pentatope_parity(
     tmp_path: Path,
 ) -> None:
-    """PR #591 R3 #3: Loader must enforce orthogonal-pentatope parity before claiming parity scope."""
+    """PR #591 R3 #3: Loader enforces orthogonal-pentatope parity before claiming parity scope."""
     base = json.loads(
         (
             Path(__file__).resolve().parents[4]
@@ -443,10 +465,20 @@ def test_pr591_round3_finding4_notebook_missing_kernel_and_trivial_execution(
         from jupyter_client.kernelspec import KernelSpecManager
 
         specs = KernelSpecManager().find_kernel_specs()
+        can_bind_loopback = True
+        try:
+            with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe_sock:
+                probe_sock.bind(("127.0.0.1", 0))
+        except OSError:
+            can_bind_loopback = False
+
         live_res = run_notebook.execute_notebook(nb_path, timeout=30, kernel_name="python3")
-        if "python3" in specs:
+        if "python3" in specs and can_bind_loopback:
             assert live_res.is_ok()
             assert live_res.value == nb_path
+        elif "python3" in specs:
+            assert live_res.is_err() and live_res.is_refusal()
+            assert live_res.error.code == "NOTEBOOK_EXECUTION_FAILED"
         else:
             assert live_res.is_err() and live_res.error.code == "MISSING_KERNEL"
     else:
@@ -463,3 +495,59 @@ def test_pr591_round3_finding5_finite_cochain_try_analyze_catches_zero_division(
     bad_str_res = try_analyze_finite_cochain(cpx, ("bad",))
     assert bad_str_res.is_err() and bad_str_res.is_refusal()
     assert bad_str_res.error.code == "COCHAIN_ANALYSIS_FAILED"
+
+
+def test_finite_indefinite_extreme_density_state_and_operator_overflow_refusals() -> None:
+    """PR #593 P2: Extreme 1e308 indefinite state and overflowing operators return typed Err."""
+    chain = (CausalEvent(0), CausalEvent(1))
+    causal_set = CausalSet.from_relations(chain, ((0, 1),))
+    local = DensityMatrix(
+        3,
+        (
+            1e308 + 0j,
+            0j,
+            0j,
+            0j,
+            -1e308 + 0j,
+            0j,
+            0j,
+            0j,
+            1 + 0j,
+        ),
+    )
+    assert local.is_hermitian() is True
+    assert local.trace() == 1.0
+    assert local.is_positive_semidefinite() is False
+    assert local.is_valid_state() is False
+    assert QuantumPresheaf(causal_set).try_assign_state(chain[0], local).is_err()
+
+    presheaf = QuantumPresheaf(causal_set, states=((0, local), (1, local)))
+    initial = DensityMatrix.pure_state((1 + 0j, 0j, 0j))
+    functional = DecoherenceFunctional(presheaf, initial)
+
+    with np.errstate(over="ignore", invalid="ignore"):
+        result = functional.evaluate(chain, chain)
+    assert result.is_err() and result.is_refusal()
+    assert result.error.code == "INVALID_DENSITY_MATRIX"
+
+    for scalar_call in (
+        lambda: functional.amplitude(chain),
+        lambda: functional.born_probability(chain),
+        lambda: functional.interference(chain, chain),
+        lambda: functional.sorkin_third_order(chain, chain[:1], chain[1:]),
+    ):
+        with pytest.raises(ValueError, match="INVALID_DENSITY_MATRIX"):
+            scalar_call()
+
+    bad_initial_func = DecoherenceFunctional(QuantumPresheaf(causal_set), local)
+    assert bad_initial_func.evaluate(chain, chain).error.code == "INVALID_DENSITY_MATRIX"
+
+    valid_func = DecoherenceFunctional(
+        QuantumPresheaf(causal_set),
+        DensityMatrix.maximally_mixed(2),
+    )
+    huge_ops = np.full((2, 2), 1e308, dtype=complex)
+    with np.errstate(over="ignore", invalid="ignore"):
+        op_overflow = valid_func.evaluate_operators(huge_ops, huge_ops)
+    assert op_overflow.is_err() and op_overflow.is_refusal()
+    assert op_overflow.error.code == "NON_FINITE_RESULT"

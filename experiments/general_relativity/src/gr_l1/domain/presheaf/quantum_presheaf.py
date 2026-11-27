@@ -66,7 +66,18 @@ class QuantumPresheaf:
         self, event: CausalEvent, state: DensityMatrix
     ) -> Result[QuantumPresheaf, DomainError]:
         """Validate that state is a physical density matrix before assigning at event."""
-        if not state.is_positive_semidefinite():
+        try:
+            psd_ok = state.is_positive_semidefinite()
+            tr_val = state.trace()
+        except (ArithmeticError, ValueError, RuntimeError) as exc:
+            return Err(
+                DomainError(
+                    "INVALID_DENSITY_MATRIX",
+                    f"State validation failed at event {event.label}: {exc}",
+                ),
+                refusal=True,
+            )
+        if not psd_ok:
             return Err(
                 DomainError(
                     "INVALID_DENSITY_MATRIX",
@@ -74,7 +85,7 @@ class QuantumPresheaf:
                 ),
                 refusal=True,
             )
-        if abs(state.trace() - 1.0) > 1e-9:
+        if not (tr_val == tr_val and abs(tr_val - 1.0) <= 1e-9):
             return Err(
                 DomainError(
                     "UNNORMALIZED_STATE",

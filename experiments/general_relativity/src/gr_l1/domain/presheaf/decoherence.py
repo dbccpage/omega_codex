@@ -19,12 +19,21 @@ from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
 def _validate_density_state(rho: DensityMatrix, label: str) -> DomainError | None:
-    if not rho.is_positive_semidefinite():
+    try:
+        is_psd = rho.is_positive_semidefinite()
+        tr = rho.trace()
+        pur = rho.purity()
+    except (np.linalg.LinAlgError, ArithmeticError, ValueError) as exc:
+        return DomainError(
+            "INVALID_DENSITY_MATRIX",
+            f"{label} failed numerical density validation: {exc}",
+        )
+    if not is_psd or not math.isfinite(pur):
         return DomainError(
             "INVALID_DENSITY_MATRIX",
             f"{label} must be finite, Hermitian, and positive semidefinite",
         )
-    if abs(rho.trace() - 1.0) > 1e-9:
+    if not math.isfinite(tr) or abs(tr - 1.0) > 1e-9:
         return DomainError("UNNORMALIZED_STATE", f"{label} trace must equal 1")
     return None
 
@@ -49,10 +58,10 @@ def _edge_step_amplitude(
     if rho_a is None or rho_b is None:
         return Ok(complex(1.0 / math.sqrt(2.0), 0.0))
     d = min(rho_a.dim, rho_b.dim)
-    overlap = complex(0.0, 0.0)
-    for i in range(d):
-        for j in range(d):
-            overlap += rho_a.entry(i, j) * rho_b.entry(j, i)
+    with np.errstate(over="ignore", invalid="ignore"):
+        overlap = complex(
+            np.trace(rho_a.to_array()[:d, :d] @ rho_b.to_array()[:d, :d])
+        )
     phase = (
         cmath.exp(1j * (b.coords[0] - a.coords[0]))
         if a.coords and b.coords
@@ -182,7 +191,17 @@ class DecoherenceFunctional:
                 refusal=True,
             )
         rho = self.initial_state.to_array()
-        return Ok(complex(np.trace(op_a @ rho @ op_b.conj().T)))
+        with np.errstate(over="ignore", invalid="ignore"):
+            tr_val = complex(np.trace(op_a @ rho @ op_b.conj().T))
+        if not _is_finite_complex(tr_val):
+            return Err(
+                DomainError(
+                    "NON_FINITE_RESULT",
+                    "Operator decoherence trace overflowed to nonfinite value",
+                ),
+                refusal=True,
+            )
+        return Ok(tr_val)
 
     def try_born_probability(self, chain: Sequence[CausalEvent]) -> Result[float, DomainError]:
         """Checked diagonal Born weight |T(chain)|^2 * Tr(rho_init^2)."""
@@ -210,10 +229,10 @@ class DecoherenceFunctional:
     def interference(
         self, chain_a: Sequence[CausalEvent], chain_b: Sequence[CausalEvent]
     ) -> float:
-        """Return Re(D(alpha, beta)) after validating initial_state."""
+        """Return Re(D(alpha, beta)) after validating initial_state and local states."""
         res = self.evaluate(chain_a, chain_b)
         if isinstance(res, Err):
-            raise ValueError(res.error.message)
+            raise ValueError(f"{res.error.code}: {res.error.message}")
         return float(res.value.real)
 
     def sorkin_third_order(
@@ -225,7 +244,7 @@ class DecoherenceFunctional:
         """Evaluate Sorkin third-order interference I_3(A, B, C)."""
         err = self._validate_initial_state()
         if err is not None:
-            raise ValueError(err.message)
+            raise ValueError(f"{err.code}: {err.message}")
         weight = self.initial_state.purity()
         t_a = self.amplitude(chain_a)
         t_b = self.amplitude(chain_b)
