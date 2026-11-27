@@ -109,8 +109,16 @@ def run_record(args, env, stdin=None):
 
 
 sys.path.insert(0, str(OUTPUT / "python"))
-from editions import BASE, edition_path, git_file
+from editions import BASE, accepts, edition_path, failure_kind, git_file, resolve_at
 from replay_receipts import execution_context, record_replay
+
+
+def at_base(path, expected=None, role="file"):
+    """Read historical bytes. Only an exact path or a same-digest relocation is usable."""
+    found = resolve_at(BASE, path, expected)
+    if not accepts(found):
+        raise ValueError(f"{failure_kind(found, role)}: {path} at {BASE}")
+    return found["data"]
 
 
 def module_for(source):
@@ -227,7 +235,16 @@ def main():
                         help="Optional checkout for comparing source bytes. Its compiled objects are never imported.")
     parser.add_argument("--lean", default=shutil.which("lean"), help="Pinned Lean executable or elan proxy.")
     parser.add_argument("--record", action="store_true", help="Record the three successful runs and refresh their validation.")
+    parser.add_argument("--mode", choices=("published", "current"), default="published",
+                        help="published reads 245a3c53 and 18104e53; current reports drift and writes nothing")
+    parser.add_argument("--revision", default="HEAD", help="Revision audited by --mode current")
     args = parser.parse_args()
+    if args.mode == "current":
+        if args.record:
+            raise SystemExit("current mode does not write an edition report")
+        from current_audit import current_report
+        print(json.dumps(current_report(args.revision), indent=2))
+        return
     with tempfile.TemporaryDirectory(prefix="institution-lean-") as directory:
         receipts = replay(args, Path(directory))
     if args.record:
@@ -248,8 +265,11 @@ def replay(args, directory):
     base = {**execution_context([Path(__file__), SOURCE]), "toolchain": EXPECTED_PIN, "lean_version": actual_version}
     modules, coverage, expected = {}, {}, {}
     for mod, path in CENSUS.items():
-        raw_receipt = git_file(BASE, path.as_posix())
-        checked_hash(ROOT / path, digest(raw_receipt))
+        live = ROOT / path
+        # The digest selects the historical blob. A later directory move with the same bytes resolves.
+        raw_receipt = at_base(path.as_posix(), digest(live.read_bytes()) if live.is_file() else None)
+        demand(live.is_file() and digest(live.read_bytes()) == digest(raw_receipt),
+               f"{path.as_posix()}: working tree receipt is not the historical object")
         original = json.loads(raw_receipt)
         source = original["source"]
         demand(original["verified"] and original["toolchain"] == EXPECTED_PIN, str(path))
@@ -270,10 +290,10 @@ def replay(args, directory):
                               "historical_axioms": sorted(original["dependencies"][short])}
     demand(set(coverage) == set(decls), "Unmapped canonical declarations")
     def pinned_source(path):
-        raw = git_file(BASE, path)
-        h = digest(raw)
-        checked_hash(ROOT / path, h)
-        demand(expected.get(path, h) == h, "Registered digest differs from the source edition: " + path)
+        registered = expected.get(path)
+        raw = at_base(path, registered, role="import")
+        demand(registered is None or digest(raw) == registered,
+               "Registered digest differs from the source edition: " + path)
         return raw
     correction = (DARK / "lean4/InstitutionalCorrectionModel.lean").as_posix()
     fixture_imports = project_imports(pinned_source(correction), ROOT)
@@ -383,8 +403,12 @@ def audit_editions(base, env, lean, artifacts, fixture_imports):
     for n in queued_names:
         d = theorem_header(queued_lines, n)
         d["axioms"] = checks["institutional"]["axioms"]["Experiment.InstitutionalCorrectionModel." + n]
-        demand(not any(l.startswith("theorem " + n) for l in lines(ROOT / queued)), "Queued source is now at active path")
         queued_details[n] = d
+    historical_active = at_base(queued).decode("utf-8-sig").splitlines()
+    for n in queued_names:
+        # The historical active file must not already be the submitted member. The working tree may be.
+        demand(not any(line.startswith("theorem " + n) for line in historical_active),
+               "Historical active source already contained " + n)
     checked_fix = ROOT / queued
     # The original institutional receipt does not bind the current source bytes. A fresh
     # small check of that single file supplies current evidence for IDA-C03.
@@ -433,7 +457,9 @@ def audit_editions(base, env, lean, artifacts, fixture_imports):
             "queued_correction":{"source_archive":(PROMOTION/"submitted_sources.zip").as_posix(),"archive_sha256":submitted["archive_sha256"],
                 "member":queued,"source_sha256":digest(queued_bytes),"historical_execution":(PROMOTION/"execution.json").as_posix(),
                 "historical_execution_sha256":file_hash(ROOT/PROMOTION/"execution.json"),"native_record":checks["institutional"],
-                "declarations":queued_details,"active_source_differs":True,"current_kernel_run":False}}
+                "declarations":queued_details,
+                "active_source_differs": file_hash(checked_fix) != digest(queued_bytes),
+                "current_kernel_run":False}}
 
 
 if __name__ == "__main__":

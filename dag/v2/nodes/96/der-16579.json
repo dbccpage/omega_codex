@@ -10,7 +10,7 @@
       "module": "WitnessedDifference.JointLorentzianCausalSpinor",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "73992da7c3f5b3e14233591c6af1ddfd5d373a8306cf17bad957c39182bddef3",
+      "source_sha256": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
       "theorems": [
         "int_sq_pos",
         "int_eq_of_pos_mul_eq",
@@ -159,9 +159,9 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24-cell (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
+  "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24 pentachora (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
   "statement_sha256": "e1b2e56f34324837b810781fc95cd079f0f79995b58707d346f03f5f1ef5c884",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [],
-  "title": "Shared 1+3 simplicial Cauchy sandwich, 24-cell (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, and proper SR x GR x QM image"
+  "title": "Shared 1+3 simplicial Cauchy sandwich, 24 pentachora (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, and proper SR x GR x QM image"
 }

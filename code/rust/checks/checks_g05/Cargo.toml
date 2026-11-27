@@ -1,0 +1,94 @@
+[package]
+name = "checks_g05"
+version = "0.1.0"
+edition = "2021"
+description = "Repository checks ported from the root Python scripts (group 05): exact certificate checks, receipt audits and their tests"
+
+# The grp_* features exist only so that the modules could be written and built
+# independently; the default build has all of them.
+[features]
+default = ["grp_a", "grp_b", "grp_c", "grp_d"]
+grp_a = []
+grp_b = []
+grp_c = []
+grp_d = []
+
+[dependencies]
+codex_check_common = { path = "../common" }
+serde_json = "1"
+sha2 = "0.10"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
+checks_g03 = { path = "../checks_g03" }
+checks_g06 = { path = "../checks_g06" }
+checks_g08 = { path = "../checks_g08" }
+
+[lib]
+path = "lib.rs"
+
+[[bin]]
+name = "audit_wdp_derivation_papers"
+path = "bin/audit_wdp_derivation_papers.rs"
+
+[[bin]]
+name = "check_car_jordan_wigner"
+path = "bin/check_car_jordan_wigner.rs"
+
+[[bin]]
+name = "check_claim_scope_receipts"
+path = "bin/check_claim_scope_receipts.rs"
+
+[[bin]]
+name = "check_cycle_balance_phi1"
+path = "bin/check_cycle_balance_phi1.rs"
+
+[[bin]]
+name = "check_drop_one_imports"
+path = "bin/check_drop_one_imports.rs"
+
+[[bin]]
+name = "check_glyph_renamings"
+path = "bin/check_glyph_renamings.rs"
+
+[[bin]]
+name = "check_l1_cochain_classifier"
+path = "bin/check_l1_cochain_classifier.rs"
+
+[[bin]]
+name = "check_no_cloning_storage"
+path = "bin/check_no_cloning_storage.rs"
+
+[[bin]]
+name = "check_relative_holonomy_bridge"
+path = "bin/check_relative_holonomy_bridge.rs"
+
+[[bin]]
+name = "check_relative_phase_witness"
+path = "bin/check_relative_phase_witness.rs"
+
+[[bin]]
+name = "check_sharp_observer_census"
+path = "bin/check_sharp_observer_census.rs"
+
+[[bin]]
+name = "check_snf_certificates"
+path = "bin/check_snf_certificates.rs"
+
+[[bin]]
+name = "check_standing_commitment"
+path = "bin/check_standing_commitment.rs"
+
+[[bin]]
+name = "check_tsirelson_sos"
+path = "bin/check_tsirelson_sos.rs"
+
+[[bin]]
+name = "generate_test_gap_catalog"
+path = "bin/generate_test_gap_catalog.rs"
+
+[[bin]]
+name = "migrate_papers_to_rust"
+path = "bin/migrate_papers_to_rust.rs"

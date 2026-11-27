@@ -6,7 +6,7 @@ publish = false
 
 [[test]]
 name = "qc_self_obstruction"
-path = "../../src/quantum_physics/src/campaigns/qc_self_obstruction.rs"
+path = "../../sciences/physics/quantum_physics/verification/campaigns/qc_self_obstruction.rs"
 
 [dev-dependencies]
 num-bigint = "0.4"

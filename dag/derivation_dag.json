@@ -176075,8 +176075,8 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
-      "title": "Shared 1+3 simplicial Cauchy sandwich, 24-cell (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, and proper SR x GR x QM image",
-      "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24-cell (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
+      "title": "Shared 1+3 simplicial Cauchy sandwich, 24 pentachora (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, and proper SR x GR x QM image",
+      "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24 pentachora (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
       "research_map_refs": [
         "N28"
       ],

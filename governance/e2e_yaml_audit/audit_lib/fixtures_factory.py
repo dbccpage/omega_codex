@@ -206,7 +206,7 @@ def build_valid_dag_manifest() -> dict[str, Any]:
             "dag/derivations_ir.yaml",
         ) or rel.startswith("dag/taxonomy/"):
             disp = "live"
-            consumers = ["code/rust/src/checks/checks_g09"]
+            consumers = ["code/rust/checks/checks_g09"]
             rationale = "Protected live DAG input consumed by checks_g09."
         elif rel.startswith("dag/evidence_relocation"):
             disp = "zero_consumer"
@@ -218,7 +218,7 @@ def build_valid_dag_manifest() -> dict[str, Any]:
             rationale = "Historical static snapshot retained for audit traceability."
         else:
             disp = "stale"
-            consumers = ["code/rust/src/checks/checks_g09"]
+            consumers = ["code/rust/checks/checks_g09"]
             rationale = "Derived snapshot retained per preservation policy."
         files_list.append(
             {
@@ -260,7 +260,7 @@ def build_valid_dag_extract() -> dict[str, Any]:
 def create_synthetic_mini_repo(root: Path) -> Path:
     """Create a complete valid synthetic mini-repo under `root` for hermetic selftests."""
     code_samples: dict[str, bytes] = {
-        "rust/src/lib.rs": b"pub fn add(a: i32, b: i32) -> i32 { a + b }\n",
+        "rust/lib.rs": b"pub fn add(a: i32, b: i32) -> i32 { a + b }\n",
         "rust/src/mod.rs.legacy": b"// legacy\n",
         "rust/src/prompt.rs.parked": b"// parked\n",
         "rust/src/tool.py": b"def helper(x):\n    return x + 1\n",

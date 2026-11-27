@@ -1,0 +1,48 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_functional"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+edition = "2021"
+
+[lib]
+path = "lib.rs"
+doctest = false
+
+[dependencies]
+engine_number_theory = { path = "../number_theory" }
+linear_algebra = { path = "../linear_algebra" }
+# Core mathematical structures
+nalgebra = { version = "0.33", features = ["serde-serialize"] }
+num-complex = "0.4"
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Hashing and cryptography
+blake3 = "1.5"
+sha2 = "0.10"
+
+# Error handling
+thiserror = "2.0"
+anyhow = "1.0"
+
+# Tier 0 substrate: validated observer identity
+engine_kernel = { path = "../core/kernel" }
+
+[dev-dependencies]
+approx = "0.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+num-bigint = { version = "0.4", features = ["serde"] }
+num-rational = { version = "0.4", features = ["serde"] }
+syn = { version = "2", features = ["full", "visit"] }
+quote = "1"
+

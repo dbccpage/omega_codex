@@ -1,0 +1,5 @@
+{
+  "status": "not_run",
+  "reason": "The isolated publication replay performs source-custody and Cargo-resolution checks; final-layout compilation/tests remain outstanding.",
+  "phase_1_slice_1": "not_started"
+}

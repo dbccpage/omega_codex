@@ -1,0 +1,39 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_policy"
+version = "0.1.0"
+edition = "2021"
+description = "Layer 6: admissibility evaluation and ActionLicense minting for the engine execution waist"
+authors = ["Engine contributors"]
+license = "PolyForm-Noncommercial-1.0.0"
+
+# Unit tests and binaries compile cleanly against workspace crates.
+[lib]
+path = "lib.rs"
+doctest = false
+
+[dependencies]
+num-rational = "0.4"
+num-traits = "0.2"
+engine_kernel = { path = "../kernel" }
+engine_functional = { path = "../../functional" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+thiserror = "2"
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+num-bigint = "0.4"
+
+[[bin]]
+name = "policy_manifest_gate"
+path = "bin/policy_manifest_gate.rs"
+
+[[bin]]
+name = "policy_gate_eval"
+path = "bin/policy_gate_eval.rs"
+

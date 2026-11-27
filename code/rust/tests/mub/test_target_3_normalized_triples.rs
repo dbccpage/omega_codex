@@ -162,7 +162,7 @@ fn test_negative_controls() {
 
 #[test]
 fn test_ast_zero_float_discipline() {
-    let src = include_str!("../../src/mub/native/mub6_normalized_triples.rs");
+    let src = include_str!("../../sciences/physics/quantum_physics/mub/native/mub6_normalized_triples.rs");
     assert!(
         !src.contains("f32"),
         "mub6_normalized_triples.rs must contain zero f32 occurrences"

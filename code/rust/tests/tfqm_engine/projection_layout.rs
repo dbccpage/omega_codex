@@ -3,11 +3,11 @@ use serde_json::Value;
 use std::{fs, path::Path};
 
 const LEGACY: &str = "code/rust/src/engine/engine_contracts/corpus";
-const CORE_CORPUS: &str = "code/rust/src/core/contracts/corpus";
+const CORE_CORPUS: &str = "code/rust/core/contracts/corpus";
 
 fn copy_fixture(root: &Path, layout: &str) -> (String, String) {
     let source = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../src/core/contracts/corpus");
+        .join("../../core/contracts/corpus");
     let manifest_name = Path::new(MANIFEST).strip_prefix(LEGACY).unwrap();
     let mut manifest: Value =
         serde_json::from_slice(&fs::read(source.join(manifest_name)).unwrap()).unwrap();

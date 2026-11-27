@@ -1,97 +1,98 @@
 [workspace]
 members = [
-    "src/core/omega_codex_kernels",
-    "src/cognitive_warfare",
-    "src/code_manipulation",
-    "src/divergence",
-    "src/combinatorics",
-    "src/category_theory",
-    "src/linear_algebra",
-    "src/number_theory",
-    "src/homotopy_type_theory",
-    "src/fusion_categories",
-    "src/functional",
-    "src/lie_theory",
-    "src/higher_category_theory",
-    "src/operad_theory",
-    "src/homology",
-    "src/quantum_physics",
-    "src/qed",
-    "src/omega_general_relativity",
-    "src/algebraic_fields",
-    "src/sheaf_theory",
-    "src/genesis_tm",
-    "src/gleason_checks",
-    "src/chsh_norm_admission",
-    "src/lggr/evaluation",
-    "src/finite_probability",
-    "src/holonomy",
-    "src/majorana",
-    "src/solvers",
-    "src/variety_fisher",
-    "src/checks/*",
-    "src/autop/autop_s1",
-    "src/autop/autop_s2",
-    "src/autop/auto_p",
-    "src/atpu/atpu_c5_protocol",
-    "src/atpu/atpu_c5",
-    "src/atpu/atpu_c5_firmware",
-    "src/atpu/omega_atpu",
-    "src/tfqm_*",
-    "src/variety_graph",
-    "src/classical_action_wave",
-    "src/lggr",
-    "src/governance",
-    "src/core/constants",
-    "src/core/kernel",
-    "src/core/wire_primitives",
-    "src/core/policy",
-    "src/core/types",
-    "src/core/measurement",
-    "src/core/replay",
-    "src/core/contracts",
-    "src/core/certifiers",
-    "src/core/ooutwire_primitives",
-    "src/wdp_engine",
-    "src/protocol/epistemic_immune_system",
-    "src/protocol/intelligence",
-    "src/protocol/obstruction_transfer",
-    "src/protocol/operad_canon",
-    "src/protocol/operads",
-    "src/protocol/pfp_immune",
-    "src/protocol/pfp_operads",
-    "src/protocol/prompt_civilization",
-    "src/protocol/sandbox",
-    "src/runtime/lifts",
-    "src/runtime/pipelines",
-    "src/runtime/runtime",
-    "src/runtime/state",
-    "src/runtime/symbol_host_runtime",
-    "src/mub",
-    "src/auth_incompleteness",
-    "src/fsp",
-    "src/ravera_dfm",
-    "src/three_role_gate",
-    "src/tools/energy_slope_harness",
-    "src/tools/first_things_review",
-    "src/least_action_replay",
-    "src/sciences/biology",
-    "src/sciences/chemistry",
-    "src/sciences/economics",
-    "src/sciences/machine_learning",
+    "core/omega_codex_kernels",
+    "cognitive_warfare",
+    "code_manipulation",
+    "divergence",
+    "combinatorics",
+    "category_theory",
+    "linear_algebra",
+    "number_theory",
+    "homotopy_type_theory",
+    "fusion_categories",
+    "functional",
+    "lie_theory",
+    "higher_category_theory",
+    "operad_theory",
+    "homology",
+    "sciences/physics/quantum_physics",
+    "sciences/physics/quantum_physics/electrodynamics",
+    "sciences/physics/relativity/general_relativity",
+    "algebraic_fields",
+    "sheaf_theory",
+    "genesis_tm",
+    "sciences/physics/quantum_physics/verification/gleason_checks",
+    "sciences/physics/quantum_physics/foundations/chsh_norm_admission",
+    "lggr/evaluation",
+    "finite_probability",
+    "holonomy",
+    "sciences/physics/quantum_physics/majorana",
+    "solvers",
+    "variety_fisher",
+    "checks/*",
+    "autop/autop_s1",
+    "autop/autop_s2",
+    "autop/auto_p",
+    "atpu/atpu_c5_protocol",
+    "atpu/atpu_c5",
+    "atpu/atpu_c5_firmware",
+    "atpu/omega_atpu",
+    "sciences/physics/quantum_physics/states/tensor_composition",
+    "variety_graph",
+    "sciences/physics/quantum_physics/semiclassical/classical_action_wave",
+    "lggr",
+    "governance",
+    "core/constants",
+    "core/kernel",
+    "core/wire_primitives",
+    "core/policy",
+    "core/types",
+    "core/measurement",
+    "core/replay",
+    "core/contracts",
+    "core/certifiers",
+    "core/ooutwire_primitives",
+    "wdp_engine",
+    "protocol/epistemic_immune_system",
+    "protocol/intelligence",
+    "protocol/obstruction_transfer",
+    "protocol/operad_canon",
+    "protocol/operads",
+    "protocol/pfp_immune",
+    "protocol/pfp_operads",
+    "protocol/prompt_civilization",
+    "protocol/sandbox",
+    "runtime/lifts",
+    "runtime/pipelines",
+    "runtime/runtime",
+    "runtime/state",
+    "runtime/symbol_host_runtime",
+    "sciences/physics/quantum_physics/mub",
+    "auth_incompleteness",
+    "sciences/physics/quantum_physics/fermion_sign_problem",
+    "sciences/physics/quantum_physics/field_theory/dressing_field_method",
+    "three_role_gate",
+    "tools/energy_slope_harness",
+    "tools/first_things_review",
+    "sciences/physics/verification/least_action_replay",
+    "sciences/biology",
+    "sciences/chemistry",
+    "sciences/economics",
+    "sciences/machine_learning",
     "tests/e2e_campaign",
+    "sciences/physics/quantum_physics/chromodynamics",
 ]
 default-members = [
-    "src/core/omega_codex_kernels",
-    "src/algebraic_fields",
-    "src/homology",
-    "src/divergence",
-    "src/code_manipulation",
+    "core/omega_codex_kernels",
+    "algebraic_fields",
+    "homology",
+    "divergence",
+    "code_manipulation",
 ]
 resolver = "2"
 
 [workspace.dependencies]
-omega_codex_kernels = { path = "src/core/omega_codex_kernels" }
+omega_codex_kernels = { path = "core/omega_codex_kernels" }
 num-rational = "0.4"
 num-bigint = "0.4"
 num-traits = "0.2"
@@ -102,49 +103,49 @@ thiserror = "2"
 blake3 = "1.5"
 hex = "0.4"
 nalgebra = "0.33"
-linear_algebra = { path = "src/linear_algebra" }
-algebraic_fields = { path = "src/algebraic_fields" }
-engine_homology = { path = "src/homology" }
-engine_policy = { path = "src/core/policy" }
-engine_measurement = { path = "src/core/measurement" }
-engine_replay = { path = "src/core/replay" }
-engine_contracts = { path = "src/core/contracts" }
-engine_certifiers = { path = "src/core/certifiers" }
-engine_functional = { path = "src/functional" }
-engine_solvers = { path = "src/solvers" }
-constants = { path = "src/core/constants" }
-engine_kernel = { path = "src/core/kernel" }
-engine_wire_primitives = { path = "src/core/wire_primitives" }
-engine_prompt_evolution = { package = "omega_prompt_civilization", path = "src/protocol/prompt_civilization" }
-engine_combinatorics = { path = "src/combinatorics" }
-engine_lie_theory = { path = "src/lie_theory" }
-omega_general_relativity = { path = "src/omega_general_relativity" }
-engine_general_relativity = { package = "omega_general_relativity", path = "src/omega_general_relativity" }
-engine_lifts = { path = "src/runtime/lifts" }
-engine_pipelines = { path = "src/runtime/pipelines" }
-engine_runtime = { path = "src/runtime/runtime" }
-engine_state = { path = "src/runtime/state" }
-engine_symbol_host_runtime = { path = "src/runtime/symbol_host_runtime" }
-engine_quantum_physics = { path = "src/quantum_physics" }
-omega_qed = { path = "src/qed" }
-engine_number_theory = { path = "src/number_theory" }
-engine_holonomy = { path = "src/holonomy" }
-engine_types = { path = "src/core/types" }
-engine_category_theory = { path = "src/category_theory" }
-engine_finite_probability = { path = "src/finite_probability" }
-tfqm_fsp = { path = "src/fsp" }
-engine_fusion_categories = { path = "src/fusion_categories" }
-engine_higher_category_theory = { path = "src/higher_category_theory" }
-engine_homotopy_type_theory = { path = "src/homotopy_type_theory" }
-lggr_evaluation = { path = "src/lggr/evaluation" }
-engine_majorana = { path = "src/majorana" }
-omega_mub = { path = "src/mub" }
-engine_operad_theory = { path = "src/operad_theory" }
-engine_sheaf_theory = { path = "src/sheaf_theory" }
-engine_wdp = { path = "src/wdp_engine" }
+linear_algebra = { path = "linear_algebra" }
+algebraic_fields = { path = "algebraic_fields" }
+engine_homology = { path = "homology" }
+engine_policy = { path = "core/policy" }
+engine_measurement = { path = "core/measurement" }
+engine_replay = { path = "core/replay" }
+engine_contracts = { path = "core/contracts" }
+engine_certifiers = { path = "core/certifiers" }
+engine_functional = { path = "functional" }
+engine_solvers = { path = "solvers" }
+constants = { path = "core/constants" }
+engine_kernel = { path = "core/kernel" }
+engine_wire_primitives = { path = "core/wire_primitives" }
+engine_prompt_evolution = { package = "omega_prompt_civilization", path = "protocol/prompt_civilization" }
+engine_combinatorics = { path = "combinatorics" }
+engine_lie_theory = { path = "lie_theory" }
+omega_general_relativity = { path = "sciences/physics/relativity/general_relativity" }
+engine_general_relativity = { package = "omega_general_relativity", path = "sciences/physics/relativity/general_relativity" }
+engine_lifts = { path = "runtime/lifts" }
+engine_pipelines = { path = "runtime/pipelines" }
+engine_runtime = { path = "runtime/runtime" }
+engine_state = { path = "runtime/state" }
+engine_symbol_host_runtime = { path = "runtime/symbol_host_runtime" }
+engine_quantum_physics = { path = "sciences/physics/quantum_physics" }
+omega_qed = { path = "sciences/physics/quantum_physics/electrodynamics" }
+engine_number_theory = { path = "number_theory" }
+engine_holonomy = { path = "holonomy" }
+engine_types = { path = "core/types" }
+engine_category_theory = { path = "category_theory" }
+engine_finite_probability = { path = "finite_probability" }
+tfqm_fsp = { path = "sciences/physics/quantum_physics/fermion_sign_problem" }
+engine_fusion_categories = { path = "fusion_categories" }
+engine_higher_category_theory = { path = "higher_category_theory" }
+engine_homotopy_type_theory = { path = "homotopy_type_theory" }
+lggr_evaluation = { path = "lggr/evaluation" }
+engine_majorana = { path = "sciences/physics/quantum_physics/majorana" }
+omega_mub = { path = "sciences/physics/quantum_physics/mub" }
+engine_operad_theory = { path = "operad_theory" }
+engine_sheaf_theory = { path = "sheaf_theory" }
+engine_wdp = { path = "wdp_engine" }
 proptest = "1.5"
 sha2 = "0.10"
-governance = { path = "src/governance" }
+governance = { path = "governance" }
 toml_edit = { version = "0.25", default-features = false }
 
 # One profile for the whole workspace (member crates cannot set their own). The exact-rational

@@ -1,9 +1,6 @@
 /-!
 # JointLorentzianCausalSpinor: Shared 1+3 Cauchy Sandwich, 6-Sector Return, Spin Lift Obstruction, and Non-Cartesian Joint Image
 
-Synthesized and verified from the multi-provider derivation blast (`PKT_D1`, `U1`, `U2`, `U3`:
-`gpt-6.2-astra`, `gpt-6.2-sol`, `fugu-max`, `fugu-ultra-v2.0`, `nemotron-3-ultra-550b`).
-
 Constructive Lean 4.33.0 core module (`set_option autoImplicit false`, zero Mathlib,
 dependencies strictly within `{propext, Quot.sound}`).
 
@@ -15,17 +12,17 @@ Formalizes:
    via the order-4 cover-compatible transition `traverseSpin` driven by `starLoop : HingeStar6 → Shared1P3SimplicialLoop`,
    matching the quadratic readout sequence `[4, 2, 0, 2, 4]` (`spin_traversal_readouts`) and establishing the
    1-bit lower and upper report-descent bounds (`one_bit_lower_bound`, `one_bit_upper_bound`).
-2. **Shared 1+3 Simplicial Complex, 24-Cell `(3,1)` Inertia Check & Lapse-Tilt / `(2,2)` Falsifiers (`Shared1P3SimplicialLoop`, `hasLorentzianCellsB`, `tilt_receipt`, `tampered_2_2_rejected`, `finite_certificates`):**
+2. **Shared 1+3 Simplicial Complex, 24 pentachora `(3,1)` Inertia Check & Lapse-Tilt / `(2,2)` Falsifiers (`Shared1P3SimplicialLoop`, `hasLorentzianCellsB`, `tilt_receipt`, `tampered_2_2_rejected`, `finite_certificates`):**
    One shared rational squared-interval table `lSq : Vertex → Vertex → Q` over 6 base tetrahedra extruded
    into 24 pentachora (`cell`) determines symmetry/zero-diagonal (`isSymmetricZeroDiagB`), vertical worldline
    proper-time (`hasTimelikeTracksB`), 3-minor spatial slice positivity (`isSpacelikeSliceB`), all 24
    4-simplex Gram leading-minor `(3,1)` Lorentzian inertia certificates (`hasLorentzianCellsB`), and 6-sector
    hinge holonomy (`starB`, `turn`). Exhibits both the non-uniform lapse counterexample `tilted` (`isSpacelikeSliceB tilted = false`)
    and the off-diagonal `(2,2)` signature counterexample `tampered22` (`tampered_2_2_rejected`, rejected by `validPyth` via `hasLorentzianCellsB`).
-3. **Subtype-Preserving Frame-Covariant Regauging (`validPyth_regauge`, `covariant_readout`, `legacy_regauge_always_invalid`):**
-   Pushing a frame `g : So4Q` onto `frames` and rotating `detAxis ↦ g.m * detAxis` preserves `validPyth`
-   (`assignedOverride = none`) and keeps the detector inner product invariant for all `g : So4Q` without
-   requiring `stabilizesE2`.
+3. **Frame regauging (`validPyth_regauge`, `covariant_readout`, `legacy_regauge_always_invalid`):**
+   `validPyth` ignores `frames` and `detAxis` and requires `assignedOverride = none`.
+   `regaugeCovariant` changes only `frames` and `detAxis`, so `validPyth_regauge` holds because those
+   fields are outside the predicate. The frame-invariant inner product is `covariant_readout`.
 4. **Non-Cartesian Joint Constraint (`recombiner_receipt`, `proper_image`):**
    Derives `num4 k true + num4 k false = 4` and `num4 k true = 2 + 2 * clockSign k * dot4 e2 (planeM (turn k) * e2)`
    from quadratic weight `sq u.1 + sq u.2`, and shows in this calibrated finite family that the joint image in `SR × GR × QM` is a strictly
@@ -756,6 +753,9 @@ def inducedHolonomy (m : MetricSimplexArmLoop) : Hol :=
   ⟨developed m.frames
     (m.assignedOverride.getD (planeM (turn m.data)))⟩
 
+-- `validPyth` ignores `frames` and `detAxis` and requires `assignedOverride = none`.
+-- `regaugeCovariant` changes only `frames` and `detAxis`, so the predicate is unchanged.
+-- The frame-invariant inner product is `covariant_readout`.
 theorem validPyth_regauge (m : MetricSimplexArmLoop) (g : So4Q) :
     m.validPyth → (m.regaugeCovariant g).validPyth := fun h => h
 

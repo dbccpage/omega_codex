@@ -767,6 +767,7 @@ name = "engine_category_theory"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "engine_number_theory",
  "linear_algebra",
  "num-rational",
  "num-traits",
@@ -2330,6 +2331,16 @@ dependencies = [
  "serde_json",
  "sha2",
  "thiserror",
+]
+
+[[package]]
+name = "omega_qcd"
+version = "0.1.0"
+dependencies = [
+ "governance",
+ "num-bigint",
+ "num-rational",
+ "num-traits",
 ]
 
 [[package]]
