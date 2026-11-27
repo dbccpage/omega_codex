@@ -18,8 +18,7 @@
   "id": "OWE-11005",
   "incoming_edge_ids": [
     "EDGE::DER-16577::motivates_bridge::OWE-11005",
-    "EDGE::OWE-01::supplies_terms::OWE-11005",
-    "EDGE::OWE-11004::motivates_bridge::OWE-11005"
+    "EDGE::OWE-01::supplies_terms::OWE-11005"
   ],
   "layer": "6_OWED_BRIDGES",
   "outgoing_edge_ids": [],

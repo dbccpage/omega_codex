@@ -100,7 +100,8 @@
   },
   "outgoing_edge_ids": [
     "EDGE::DER-15011::derives::DER-15012",
-    "EDGE::DER-15011::motivates_bridge::OWE-10701"
+    "EDGE::DER-15011::motivates_bridge::OWE-10701",
+    "EDGE::DER-15011::motivates_bridge::OWE-10710"
   ],
   "research_map_refs": [
     "N28",

@@ -150,9 +150,7 @@
   ],
   "id": "DER-16574",
   "incoming_edge_ids": [
-    "EDGE::DER-12710::derives::DER-16574",
     "EDGE::DER-14502::derives::DER-16574",
-    "EDGE::DER-14701::derives::DER-16574",
     "EDGE::DER-15010::derives::DER-16574",
     "EDGE::DER-16573::derives::DER-16574",
     "EDGE::OWE-01::supplies_terms::DER-16574",

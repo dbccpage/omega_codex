@@ -243334,18 +243334,6 @@
       "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.FiniteHermitianization (Q, Mat, det) from TFQ-0617."
     },
     {
-      "from": "DER-12710",
-      "to": "DER-16574",
-      "kind": "derives",
-      "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.FiniteGravityObstructions from DER-12710."
-    },
-    {
-      "from": "DER-14701",
-      "to": "DER-16574",
-      "kind": "derives",
-      "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.NonabelianCurvatureShadow from DER-14701."
-    },
-    {
       "from": "DER-15010",
       "to": "DER-16574",
       "kind": "derives",
@@ -243406,28 +243394,10 @@
       "note": "DER-16574 declares finite simplicial metric, Pythagorean normal, hinge gluing, and clock phase terms supplied by OWE-10709."
     },
     {
-      "from": "OWE-10701",
-      "to": "OWE-10710",
-      "kind": "motivates_bridge",
-      "note": "OWE-10710 splits out the open geometric root-branch and Lorentzian cell signature obligations beyond OWE-10701."
-    },
-    {
-      "from": "OWE-10705",
-      "to": "OWE-10711",
-      "kind": "motivates_bridge",
-      "note": "OWE-10711 splits out the open coupled 4D simplicial matter-geometry backreaction obligation beyond OWE-10705."
-    },
-    {
       "from": "DER-16574",
       "to": "OWE-10711",
       "kind": "motivates_bridge",
       "note": "DER-16574 passive metric-induced holonomy stops short of full 4D coupled stress-energy backreaction OWE-10711."
-    },
-    {
-      "from": "OWE-10706",
-      "to": "OWE-10712",
-      "kind": "motivates_bridge",
-      "note": "OWE-10712 splits out the open shape-regular Lorentzian continuum convergence obligation beyond OWE-10706."
     },
     {
       "from": "DER-16578",
@@ -243436,16 +243406,16 @@
       "note": "DER-16578 finite dyadic regulator and bad-aspect-ratio witness motivate continuum convergence obligation OWE-10712."
     },
     {
-      "from": "OWE-11004",
-      "to": "OWE-11005",
-      "kind": "motivates_bridge",
-      "note": "OWE-11005 splits out the open constitutive presence boundary beyond finite testimony refinement OWE-11004."
-    },
-    {
       "from": "DER-16577",
       "to": "OWE-11005",
       "kind": "motivates_bridge",
       "note": "DER-16577 dyadic handover persistence motivates explicit constitutive presence boundary OWE-11005."
+    },
+    {
+      "from": "DER-15011",
+      "to": "OWE-10710",
+      "kind": "motivates_bridge",
+      "note": "DER-15011 polynomial Schlafli identity motivates the open geometric root-branch and Lorentzian cell signature obligation OWE-10710."
     }
   ],
   "terms_catalog": {

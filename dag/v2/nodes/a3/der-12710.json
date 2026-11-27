@@ -90,7 +90,6 @@
   "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
   "outgoing_edge_ids": [
     "EDGE::DER-12710::derives::DER-14701",
-    "EDGE::DER-12710::derives::DER-16574",
     "EDGE::DER-12710::extends_to::OWE-10701",
     "EDGE::DER-12710::extends_to::OWE-10704",
     "EDGE::DER-12710::extends_to::OWE-10705",

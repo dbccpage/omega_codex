@@ -20,7 +20,7 @@
     "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23529 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16."
   },
   "counts": {
-    "edges": 11231,
+    "edges": 11226,
     "lean_modules": 967,
     "lean_theorems": 23529,
     "nodes": 4801,
@@ -29,7 +29,7 @@
   },
   "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "lean_inventory_ref": "indexes/lean_inventory.json",
-  "migrated_from_v1_sha256": "4ee73e7ba2cb6640ff55bd29e8166f8de0bd6f58005d0558c2d6ab6ccb5ffa47",
+  "migrated_from_v1_sha256": "47dd220e6f1e9f3ea371153c88e481dbc4e13a6775c92461638eb277a8140786",
   "review_checkpoints": [
     {
       "artifacts": [

@@ -23,9 +23,7 @@
     "EDGE::OWE-01::supplies_terms::OWE-10705"
   ],
   "layer": "6_OWED_BRIDGES",
-  "outgoing_edge_ids": [
-    "EDGE::OWE-10705::motivates_bridge::OWE-10711"
-  ],
+  "outgoing_edge_ids": [],
   "research_map_refs": [
     "N28",
     "N30"
