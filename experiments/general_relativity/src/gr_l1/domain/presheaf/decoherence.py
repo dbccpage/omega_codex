@@ -18,6 +18,55 @@ from gr_l1.domain.presheaf.quantum_presheaf import QuantumPresheaf
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
+def _validate_density_state(rho: DensityMatrix, label: str) -> DomainError | None:
+    if not rho.is_positive_semidefinite():
+        return DomainError(
+            "INVALID_DENSITY_MATRIX",
+            f"{label} must be finite, Hermitian, and positive semidefinite",
+        )
+    if abs(rho.trace() - 1.0) > 1e-9:
+        return DomainError("UNNORMALIZED_STATE", f"{label} trace must equal 1")
+    return None
+
+
+def _is_finite_complex(val: complex) -> bool:
+    return math.isfinite(val.real) and math.isfinite(val.imag)
+
+
+def _edge_step_amplitude(
+    a: CausalEvent,
+    b: CausalEvent,
+    rho_a: DensityMatrix | None,
+    rho_b: DensityMatrix | None,
+) -> Result[complex, DomainError]:
+    if any(not math.isfinite(float(c)) for c in a.coords) or any(
+        not math.isfinite(float(c)) for c in b.coords
+    ):
+        return Err(
+            DomainError("NON_FINITE_INPUT", "Event coordinates must be finite"),
+            refusal=True,
+        )
+    if rho_a is None or rho_b is None:
+        return Ok(complex(1.0 / math.sqrt(2.0), 0.0))
+    d = min(rho_a.dim, rho_b.dim)
+    overlap = complex(0.0, 0.0)
+    for i in range(d):
+        for j in range(d):
+            overlap += rho_a.entry(i, j) * rho_b.entry(j, i)
+    phase = (
+        cmath.exp(1j * (b.coords[0] - a.coords[0]))
+        if a.coords and b.coords
+        else complex(1.0, 0.0)
+    )
+    step = overlap * phase
+    if not _is_finite_complex(step):
+        return Err(
+            DomainError("NON_FINITE_RESULT", "Nonfinite transition step amplitude"),
+            refusal=True,
+        )
+    return Ok(step)
+
+
 @dataclass(frozen=True, slots=True)
 class DecoherenceFunctional:
     """Bilinear Sorkin decoherence functional D(alpha, beta) coupled to initial_state."""
@@ -33,46 +82,50 @@ class DecoherenceFunctional:
             other.initial_state,
         )
 
-    def _compute_amplitude(self, chain: Sequence[CausalEvent]) -> complex:
+    def _validate_chain_states(self, chain: Sequence[CausalEvent]) -> DomainError | None:
+        for ev in chain:
+            rho = self.quantum_presheaf.get_state(ev)
+            if rho is not None:
+                err = _validate_density_state(rho, f"local state at event {ev.label}")
+                if err is not None:
+                    return err
+        return None
+
+    def try_amplitude(self, chain: Sequence[CausalEvent]) -> Result[complex, DomainError]:
+        """Validate assigned local states along chain and return transition amplitude."""
+        chain_err = self._validate_chain_states(chain)
+        if chain_err is not None:
+            return Err(chain_err, refusal=True)
         if len(chain) < 2:
-            return complex(1.0, 0.0)
+            return Ok(complex(1.0, 0.0))
         amplitude = complex(1.0, 0.0)
         cs = self.quantum_presheaf.causal_set
         for k in range(len(chain) - 1):
             a, b = chain[k], chain[k + 1]
             if not cs.precedes(a, b):
-                return complex(0.0, 0.0)
-            rho_a = self.quantum_presheaf.get_state(a)
-            rho_b = self.quantum_presheaf.get_state(b)
-            if rho_a is not None and rho_b is not None:
-                d = min(rho_a.dim, rho_b.dim)
-                overlap = complex(0.0, 0.0)
-                for i in range(d):
-                    for j in range(d):
-                        overlap += rho_a.entry(i, j) * rho_b.entry(j, i)
-                phase = (
-                    cmath.exp(1j * (b.coords[0] - a.coords[0]))
-                    if a.coords and b.coords
-                    else complex(1.0, 0.0)
+                return Ok(complex(0.0, 0.0))
+            step_res = _edge_step_amplitude(
+                a, b, self.quantum_presheaf.get_state(a), self.quantum_presheaf.get_state(b)
+            )
+            if isinstance(step_res, Err):
+                return step_res
+            amplitude *= step_res.value
+            if not _is_finite_complex(amplitude):
+                return Err(
+                    DomainError("NON_FINITE_RESULT", "Nonfinite chain transition amplitude"),
+                    refusal=True,
                 )
-                amplitude *= overlap * phase
-            else:
-                amplitude *= complex(1.0 / math.sqrt(2.0), 0.0)
-        return amplitude
+        return Ok(amplitude)
 
     def amplitude(self, chain: Sequence[CausalEvent]) -> complex:
-        """Compute transition amplitude T(chain)."""
-        return self._compute_amplitude(chain)
+        """Compute transition amplitude T(chain), raising ValueError on invalid local states."""
+        res = self.try_amplitude(chain)
+        if isinstance(res, Err):
+            raise ValueError(f"{res.error.code}: {res.error.message}")
+        return res.value
 
     def _validate_initial_state(self) -> DomainError | None:
-        if not self.initial_state.is_positive_semidefinite():
-            return DomainError(
-                "INVALID_DENSITY_MATRIX",
-                "initial_state must be finite, Hermitian, and positive semidefinite",
-            )
-        if abs(self.initial_state.trace() - 1.0) > 1e-9:
-            return DomainError("UNNORMALIZED_STATE", "initial_state trace must equal 1")
-        return None
+        return _validate_density_state(self.initial_state, "initial_state")
 
     def evaluate(
         self,
@@ -83,10 +136,20 @@ class DecoherenceFunctional:
         err = self._validate_initial_state()
         if err is not None:
             return Err(err, refusal=True)
-        t_a = self._compute_amplitude(chain_a)
-        t_b = self._compute_amplitude(chain_b)
+        amp_a = self.try_amplitude(chain_a)
+        if isinstance(amp_a, Err):
+            return amp_a
+        amp_b = self.try_amplitude(chain_b)
+        if isinstance(amp_b, Err):
+            return amp_b
         state_weight = self.initial_state.purity()
-        return Ok(t_a.conjugate() * state_weight * t_b)
+        val = amp_a.value.conjugate() * state_weight * amp_b.value
+        if not _is_finite_complex(val):
+            return Err(
+                DomainError("NON_FINITE_RESULT", "Decoherence evaluation produced nonfinite value"),
+                refusal=True,
+            )
+        return Ok(val)
 
     def evaluate_operators(
         self,
@@ -121,13 +184,28 @@ class DecoherenceFunctional:
         rho = self.initial_state.to_array()
         return Ok(complex(np.trace(op_a @ rho @ op_b.conj().T)))
 
-    def born_probability(self, chain: Sequence[CausalEvent]) -> float:
-        """Diagonal Born weight |T(chain)|^2 * Tr(rho_init^2)."""
+    def try_born_probability(self, chain: Sequence[CausalEvent]) -> Result[float, DomainError]:
+        """Checked diagonal Born weight |T(chain)|^2 * Tr(rho_init^2)."""
         err = self._validate_initial_state()
         if err is not None:
-            raise ValueError(err.message)
-        t = self._compute_amplitude(chain)
-        return float((abs(t) ** 2) * self.initial_state.purity())
+            return Err(err, refusal=True)
+        amp_res = self.try_amplitude(chain)
+        if isinstance(amp_res, Err):
+            return amp_res
+        prob = float((abs(amp_res.value) ** 2) * self.initial_state.purity())
+        if not math.isfinite(prob):
+            return Err(
+                DomainError("NON_FINITE_RESULT", "Born probability is nonfinite"),
+                refusal=True,
+            )
+        return Ok(prob)
+
+    def born_probability(self, chain: Sequence[CausalEvent]) -> float:
+        """Diagonal Born weight |T(chain)|^2 * Tr(rho_init^2)."""
+        res = self.try_born_probability(chain)
+        if isinstance(res, Err):
+            raise ValueError(f"{res.error.code}: {res.error.message}")
+        return res.value
 
     def interference(
         self, chain_a: Sequence[CausalEvent], chain_b: Sequence[CausalEvent]

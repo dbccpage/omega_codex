@@ -7,6 +7,7 @@ from __future__ import annotations
 
 from dataclasses import replace
 from fractions import Fraction
+import importlib.util
 import inspect
 import json
 import os
@@ -325,3 +326,140 @@ def test_omc_12_to_14_bounds_notebook_evidence_and_trace_sink(tmp_path: Path) ->
     recorder.emit({"operation_type": "TEST", "tape_token": "E", "residual_before": 1.0, "residual_after": 0.5})
     assert (tmp_path / "trace" / "latest_ddc_trace.json").is_file()
     assert not (tmp_path / "trace" / ".write_probe").exists()
+
+
+def test_pr591_round3_finding1_small_nonzero_rational_ray_is_not_zero_coboundary(
+    tmp_path: Path,
+) -> None:
+    """PR #591 R3 #1: Exact nonzero Fraction ray (1e-14, 1e-200) must not be marked zero coboundary."""
+    tiny_cert = generate_certificate(
+        tmp_path / "tiny_ray.json",
+        omega_unit=(Fraction(1, 10**14), 0, 0),
+    )
+    assert tiny_cert["exact_unit_quotient"] == str(Fraction(1, 10**14))
+    assert tiny_cert["ray_classification"] == "nontrivial_homogeneous_ray"
+    assert tiny_cert["fits"]["linear_coeffs"][0] == pytest.approx(1e-14, rel=1e-6)
+    assert tiny_cert["r2_scores"]["r2_linear"] == pytest.approx(1.0, abs=1e-6)
+    assert "exact coboundary" not in tiny_cert["verdict"]
+    assert "V-shaped" in tiny_cert["verdict"]
+
+    underflow_cert = generate_certificate(
+        tmp_path / "underflow_ray.json",
+        omega_unit=(Fraction(1, 10**200), 0, 0),
+    )
+    assert underflow_cert["ray_classification"] == "nontrivial_homogeneous_ray"
+    assert underflow_cert["r2_scores"]["r2_linear"] == pytest.approx(1.0, abs=1e-6)
+    assert "exact coboundary" not in underflow_cert["verdict"]
+
+
+def test_pr591_round3_finding2_decoherence_rejects_invalid_and_unnormalized_local_states() -> None:
+    """PR #591 R3 #2: Invalid or unnormalized event-local density matrices must be refused."""
+    e0, e1 = CausalEvent(0), CausalEvent(1)
+    cs = CausalSet.from_relations((e0, e1), ((0, 1),))
+    init_zero = DensityMatrix.pure_state((1.0 + 0j, 0.0 + 0j))
+
+    nan_local = DensityMatrix(2, (complex(float("nan")), 0j, 0j, 0j))
+    assert QuantumPresheaf(cs).try_assign_state(e0, nan_local).is_err()
+
+    qp_nan = QuantumPresheaf(cs).assign_state(e0, nan_local).assign_state(e1, nan_local)
+    df_nan = DecoherenceFunctional(qp_nan, init_zero)
+    nan_eval = df_nan.evaluate((e0, e1), (e0, e1))
+    assert nan_eval.is_err() and nan_eval.is_refusal()
+    assert nan_eval.error.code == "INVALID_DENSITY_MATRIX"
+    assert df_nan.try_born_probability((e0, e1)).is_err()
+    with pytest.raises(ValueError, match="INVALID_DENSITY_MATRIX"):
+        df_nan.born_probability((e0, e1))
+
+    unnorm_local = DensityMatrix.pure_state((2.0 + 0j, 0.0 + 0j))
+    assert QuantumPresheaf(cs).try_assign_state(e0, unnorm_local).is_err()
+    qp_unnorm = QuantumPresheaf(cs).assign_state(e0, unnorm_local).assign_state(e1, unnorm_local)
+    df_unnorm = DecoherenceFunctional(qp_unnorm, init_zero)
+    unnorm_eval = df_unnorm.evaluate((e0, e1), (e0, e1))
+    assert unnorm_eval.is_err() and unnorm_eval.is_refusal()
+    assert unnorm_eval.error.code == "UNNORMALIZED_STATE"
+
+
+def test_pr591_round3_finding3_receipt_loader_enforces_orthogonal_pentatope_parity(
+    tmp_path: Path,
+) -> None:
+    """PR #591 R3 #3: Loader must enforce orthogonal-pentatope parity before claiming parity scope."""
+    base = json.loads(
+        (
+            Path(__file__).resolve().parents[4]
+            / "code"
+            / "rust"
+            / "src"
+            / "omega_general_relativity"
+            / "fixtures"
+            / "regge_4d_receipt.json"
+        ).read_text(encoding="utf-8")
+    )
+    base["orthogonal_pentatope"]["signed_volume"] = "1/12"
+    base["orthogonal_pentatope"]["volume_squared"] = "1/144"
+    bad_parity_path = tmp_path / "wrong_pentatope_parity.json"
+    bad_parity_path.write_text(json.dumps(base), encoding="utf-8")
+
+    res = load_and_verify_regge_4d_receipt(bad_parity_path)
+    assert res.is_err() and res.is_refusal()
+    assert res.error.code == "PARITY_MISMATCH"
+
+
+def test_pr591_round3_finding4_notebook_missing_kernel_and_trivial_execution(
+    tmp_path: Path,
+) -> None:
+    """PR #591 R3 #4: Missing kernel returns Err(MISSING_KERNEL); valid 1-cell notebook executes."""
+    assert "type: ignore" not in inspect.getsource(run_notebook)
+
+    nb_payload = {
+        "cells": [
+            {
+                "cell_type": "code",
+                "execution_count": None,
+                "id": "cell-1",
+                "metadata": {},
+                "outputs": [],
+                "source": ["val = 1 + 1\n", "print(val)\n"],
+            }
+        ],
+        "metadata": {},
+        "nbformat": 4,
+        "nbformat_minor": 5,
+    }
+    nb_path = tmp_path / "trivial_ok.ipynb"
+    nb_path.write_text(json.dumps(nb_payload), encoding="utf-8")
+
+    has_runner = all(
+        importlib.util.find_spec(pkg) is not None
+        for pkg in ("nbformat", "nbclient", "jupyter_client")
+    )
+    missing_kernel_res = run_notebook.execute_notebook(
+        nb_path,
+        timeout=5,
+        kernel_name="nonexistent_kernel_xyz_999",
+    )
+    assert missing_kernel_res.is_err() and missing_kernel_res.is_refusal()
+    if has_runner:
+        assert missing_kernel_res.error.code == "MISSING_KERNEL"
+        from jupyter_client.kernelspec import KernelSpecManager
+
+        specs = KernelSpecManager().find_kernel_specs()
+        live_res = run_notebook.execute_notebook(nb_path, timeout=30, kernel_name="python3")
+        if "python3" in specs:
+            assert live_res.is_ok()
+            assert live_res.value == nb_path
+        else:
+            assert live_res.is_err() and live_res.error.code == "MISSING_KERNEL"
+    else:
+        assert missing_kernel_res.error.code == "MISSING_NOTEBOOK_RUNNER"
+
+
+def test_pr591_round3_finding5_finite_cochain_try_analyze_catches_zero_division() -> None:
+    """PR #591 R3 #5: Zero-denominator rational string returns Err instead of ZeroDivisionError."""
+    cpx = FiniteCochainComplex.from_rows((1, 1, 0), ((1,),), ())
+    zero_div_res = try_analyze_finite_cochain(cpx, ("1/0",))
+    assert zero_div_res.is_err() and zero_div_res.is_refusal()
+    assert zero_div_res.error.code == "COCHAIN_ANALYSIS_FAILED"
+
+    bad_str_res = try_analyze_finite_cochain(cpx, ("bad",))
+    assert bad_str_res.is_err() and bad_str_res.is_refusal()
+    assert bad_str_res.error.code == "COCHAIN_ANALYSIS_FAILED"

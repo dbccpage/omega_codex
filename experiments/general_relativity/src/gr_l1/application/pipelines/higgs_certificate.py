@@ -49,34 +49,45 @@ def generate_certificate(
         else tuple(Fraction(val) for val in omega_unit)
     )
 
+    exact_unit_obj = exact_rational_l1_quotient(unit_q, d0_q).primal_obj
+    is_zero_ray = exact_unit_obj == 0
+
     phi_vals = np.linspace(0.1, 5.0, 50)
-    energies_pure = np.array(
-        [
-            float(
-                exact_rational_l1_quotient(
-                    [Fraction(str(round(float(phi), 10))) * w for w in unit_q],
-                    d0_q,
-                ).primal_obj
-            )
-            for phi in phi_vals
-        ],
-        dtype=float,
-    )
+    energies_q = [
+        exact_rational_l1_quotient(
+            [Fraction(str(round(float(phi), 10))) * w for w in unit_q],
+            d0_q,
+        ).primal_obj
+        for phi in phi_vals
+    ]
+    energies_pure = np.array([float(val) for val in energies_q], dtype=float)
     denom = float(np.sum((energies_pure - np.mean(energies_pure)) ** 2))
-    is_zero_ray = bool(np.allclose(energies_pure, 0.0, atol=1e-12)) or denom <= 0.0
 
-    fit_lin = np.polyfit(phi_vals, energies_pure, 1)
-    pred_lin = np.poly1d(fit_lin)(phi_vals)
-    r2_lin = _r2_score(energies_pure, pred_lin, denom)
-
-    fit_quad = np.polyfit(phi_vals, energies_pure, 2)
-    pred_quad = np.poly1d(fit_quad)(phi_vals)
-    r2_quad = _r2_score(energies_pure, pred_quad, denom)
-
-    phi_sq = phi_vals**2
-    fit_quartic = np.polyfit(phi_sq, energies_pure, 2)
-    pred_quartic = np.poly1d(fit_quartic)(phi_sq)
-    r2_quartic = _r2_score(energies_pure, pred_quartic, denom)
+    if is_zero_ray:
+        fit_lin = np.zeros(2, dtype=float)
+        fit_quad = np.zeros(3, dtype=float)
+        fit_quartic = np.zeros(3, dtype=float)
+        r2_lin = 0.0
+        r2_quad = 0.0
+        r2_quartic = 0.0
+    else:
+        fit_lin = np.polyfit(phi_vals, energies_pure, 1)
+        fit_quad = np.polyfit(phi_vals, energies_pure, 2)
+        phi_sq = phi_vals**2
+        fit_quartic = np.polyfit(phi_sq, energies_pure, 2)
+        if denom > 0.0:
+            r2_lin = _r2_score(energies_pure, np.poly1d(fit_lin)(phi_vals), denom)
+            r2_quad = _r2_score(energies_pure, np.poly1d(fit_quad)(phi_vals), denom)
+            r2_quartic = _r2_score(energies_pure, np.poly1d(fit_quartic)(phi_sq), denom)
+        else:
+            normed = np.array([float(val / exact_unit_obj) for val in energies_q], dtype=float)
+            norm_denom = float(np.sum((normed - np.mean(normed)) ** 2))
+            norm_lin = np.poly1d(np.polyfit(phi_vals, normed, 1))(phi_vals)
+            norm_quad = np.poly1d(np.polyfit(phi_vals, normed, 2))(phi_vals)
+            norm_quart = np.poly1d(np.polyfit(phi_sq, normed, 2))(phi_sq)
+            r2_lin = _r2_score(normed, norm_lin, norm_denom)
+            r2_quad = _r2_score(normed, norm_quad, norm_denom)
+            r2_quartic = _r2_score(normed, norm_quart, norm_denom)
 
     if is_zero_ray:
         ray_classification = "exact_coboundary_zero_ray"
@@ -102,6 +113,7 @@ def generate_certificate(
         "claim_ledger_ref": "HELL-C8",
         "claim_status": "FAILED",
         "live_quotient_evaluated": True,
+        "exact_unit_quotient": str(exact_unit_obj),
         "ray_classification": ray_classification,
         "verdict": verdict,
         "r2_scores": {

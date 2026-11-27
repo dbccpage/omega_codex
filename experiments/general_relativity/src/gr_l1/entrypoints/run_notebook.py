@@ -5,8 +5,10 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import importlib
 import sys
 from pathlib import Path
+from typing import Any
 
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
@@ -20,11 +22,17 @@ def default_notebook_path() -> Path:
 def execute_notebook(
     notebook_path: Path | None = None,
     timeout: int = 120,
+    kernel_name: str = "python3",
 ) -> Result[Path, DomainError]:
     """Execute a Jupyter notebook through nbclient/nbformat with typed ROP refusals."""
     if isinstance(timeout, bool) or timeout <= 0:
         return Err(
             DomainError("INVALID_TIMEOUT", f"timeout must be positive int, got {timeout!r}"),
+            refusal=True,
+        )
+    if not kernel_name or not kernel_name.strip():
+        return Err(
+            DomainError("INVALID_KERNEL_NAME", "kernel_name must be a non-empty string"),
             refusal=True,
         )
     target = default_notebook_path() if notebook_path is None else Path(notebook_path)
@@ -35,20 +43,41 @@ def execute_notebook(
         )
 
     try:
-        import nbformat
-        from nbclient import NotebookClient
-        from nbclient.exceptions import CellExecutionError
+        nbformat_mod: Any = importlib.import_module("nbformat")
+        nbclient_mod: Any = importlib.import_module("nbclient")
+        nbclient_exc: Any = importlib.import_module("nbclient.exceptions")
+        kernelspec_mod: Any = importlib.import_module("jupyter_client.kernelspec")
     except ImportError as exc:
         return Err(
-            DomainError("MISSING_NOTEBOOK_RUNNER", f"nbclient/nbformat unavailable: {exc}"),
+            DomainError(
+                "MISSING_NOTEBOOK_RUNNER",
+                f"Notebook execution packages unavailable (install .[notebooks]): {exc}",
+            ),
             refusal=True,
         )
 
+    no_such_kernel_cls: type[BaseException] = kernelspec_mod.NoSuchKernel
+    cell_exec_err_cls: type[BaseException] = nbclient_exc.CellExecutionError
+    dead_kernel_err_cls: type[BaseException] = nbclient_exc.DeadKernelError
+
     try:
-        nb_node = nbformat.read(target, as_version=4)  # type: ignore[no-untyped-call]
-        client = NotebookClient(nb_node, timeout=timeout, kernel_name="python3")
+        nb_node = nbformat_mod.read(target, as_version=4)
+        client = nbclient_mod.NotebookClient(nb_node, timeout=timeout, kernel_name=kernel_name)
         client.execute()
-    except (CellExecutionError, TimeoutError, OSError, ValueError) as exc:
+    except no_such_kernel_cls as exc:
+        return Err(
+            DomainError("MISSING_KERNEL", f"Jupyter kernel {kernel_name!r} not found: {exc}"),
+            refusal=True,
+        )
+    except (
+        cell_exec_err_cls,
+        dead_kernel_err_cls,
+        KeyError,
+        RuntimeError,
+        TimeoutError,
+        OSError,
+        ValueError,
+    ) as exc:
         return Err(
             DomainError("NOTEBOOK_EXECUTION_FAILED", f"Notebook execution failed: {exc}"),
             refusal=True,

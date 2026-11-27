@@ -62,6 +62,28 @@ class QuantumPresheaf:
             states=tuple(sorted(states.items())),
         )
 
+    def try_assign_state(
+        self, event: CausalEvent, state: DensityMatrix
+    ) -> Result[QuantumPresheaf, DomainError]:
+        """Validate that state is a physical density matrix before assigning at event."""
+        if not state.is_positive_semidefinite():
+            return Err(
+                DomainError(
+                    "INVALID_DENSITY_MATRIX",
+                    f"State at event {event.label} must be finite, Hermitian, and PSD",
+                ),
+                refusal=True,
+            )
+        if abs(state.trace() - 1.0) > 1e-9:
+            return Err(
+                DomainError(
+                    "UNNORMALIZED_STATE",
+                    f"State at event {event.label} must have trace 1",
+                ),
+                refusal=True,
+            )
+        return Ok(self.assign_state(event, state))
+
     def get_state(self, event: CausalEvent) -> DensityMatrix | None:
         """Return local density matrix at event, or None if unassigned."""
         return dict(self.states).get(event.label)

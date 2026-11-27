@@ -280,7 +280,7 @@ def try_analyze_finite_cochain(
     """ROP wrapper for analyze_finite_cochain converting input/invariant errors to Err."""
     try:
         return Ok(analyze_finite_cochain(complex_, beta))
-    except (TypeError, ValueError, RuntimeError) as exc:
+    except (TypeError, ValueError, ZeroDivisionError, RuntimeError) as exc:
         return Err(DomainError("COCHAIN_ANALYSIS_FAILED", str(exc)), refusal=True)
 
 
@@ -305,4 +305,5 @@ __all__ = [
     "analyze_finite_cochain",
     "self_check",
     "solve_finite_cochain_obstruction",
+    "try_analyze_finite_cochain",
 ]
