@@ -1,0 +1,35 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "OWE-10701-GEOMETRIC-ROOT-BRANCH",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10710",
+  "incoming_edge_ids": [
+    "EDGE::DER-15011::motivates_bridge::OWE-10710",
+    "EDGE::OWE-01::supplies_terms::OWE-10710"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED (split from discharged polynomial Schlafli obligation OWE-10701): Requires selecting the oriented nondegenerate geometric square-root branch, enforcing 4D Lorentzian simplex signature across active cells, and reconciling boundary variation terms beyond box cells.",
+  "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [],
+  "title": "Oriented nondegenerate geometric square-root branch and active Lorentzian cell signature for OWE-10701"
+}

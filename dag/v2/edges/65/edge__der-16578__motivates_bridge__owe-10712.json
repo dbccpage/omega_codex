@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16578::motivates_bridge::OWE-10712",
+  "edge_terms_docs": [],
+  "from_id": "DER-16578",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-16578 finite dyadic regulator and bad-aspect-ratio witness motivate continuum convergence obligation OWE-10712.",
+  "note_sha256": "292a9280af57b0f3b5f1db18a07f25e88efed935c0ee0353a71e00ecac98556f",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10712"
+}

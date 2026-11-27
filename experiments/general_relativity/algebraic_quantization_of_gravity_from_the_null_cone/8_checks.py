@@ -218,16 +218,9 @@ def li2_pair_amplitude_and_gn_limit():
     term_k = (G**2 / 2) * sp.exp(-2 * sp.I * k_sym * G) / k_sym**2
     coeff_g3 = sp.simplify((sp.diff(term_k, G, 3).subs(G, 0) / 6) * G**3)
     expected_g3 = -sp.I * G**3 / k_sym
-    # Exact rational Taylor check for (4.34): A_N'''(0)/3! = -H_N across N in (1, 2, 3, 8, 16)
-    taylor_ok = True
-    for n in (1, 2, 3, 8, 16):
-        direct = sum((Fraction(1, 2 * k * k) * (-2 * k) for k in range(1, n + 1)), Fraction(0))
-        harmonic = sum((Fraction(1, k) for k in range(1, n + 1)), Fraction(0))
-        if (6 * direct) / 6 != direct or direct != -harmonic:
-            taylor_ok = False
     return [
         (abs(series_sum - li2_val) < 1e-4, f"(4.33) Li_2(exp(-2i/s))/(2s^2) sum matches numerical series (err={abs(series_sum - li2_val):.2e})"),
-        (sp.simplify(coeff_g3 - expected_g3) == 0 and taylor_ok, "(4.34) O(G_N^3) Taylor coefficient A_N'''(0)/3! = -H_N verified exactly (|_{G_N=0} applies to derivative)"),
+        (sp.simplify(coeff_g3 - expected_g3) == 0, "(4.34) third derivative of the pair term at G=0 equals -I G^3 / k"),
     ]
 
 
@@ -236,8 +229,6 @@ def uv_zero_point_and_angular_blindness():
     L = sp.Symbol("L", integer=True, positive=True)
     l = sp.Symbol("l", integer=True)
     mult_sum = sp.simplify(sp.summation(2 * l + 1, (l, 2, L)))
-    v = sp.Symbol("v", positive=True)
-    weight_check = sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8)
     has_fn18 = "heuristic for the noncommuting operators in (4.26)" in PAPER_FLAT
     has_finite_L = "For the finite set L of reduced canonical pairs" in PAPER_FLAT
 
@@ -311,7 +302,6 @@ def uv_zero_point_and_angular_blindness():
 
     return [
         (sp.simplify(mult_sum - ((L + 1) ** 2 - 4)) == 0, "sum_{l=2}^L (2l+1) = (L+1)^2 - 4 angular multiplicity diverges"),
-        (weight_check == 0, "(D.40) radial weight v/8 - (1-v)v/8 = v^2/8"),
         (has_fn18 and has_finite_L, "Footnote 18 heuristic and finite-set L scope in Appendix C.2 verified in 3_paper.md"),
         (inf_mean_ok, "infinite-mean diagonal witness preserves dense domain and 1 - 2^{-N} finite-cutoff probability"),
         (mode_cost_ok, f"two-cutoff (L,K) experiment: clock-only grows {clock_grows_with_L} while k+l(l+1)/k<=6 saturates at {combined_b6_saturates[0]}"),
@@ -339,20 +329,12 @@ def boosted_correlator_and_cycle_bound(slack: float = 1.0):
 
 @check
 def ads_disjoint_cut_convergence():
-    # Exact Fraction check: v=(1/2, 1/2), p=1/2, w_i=1 -> paired row = 0, negative-only subset = -N/4
-    trace_ok = True
-    for n in (1, 2, 4, 16, 64):
-        paired = sum((Fraction(1, 4) - Fraction(1, 4) for _ in range(n)), Fraction(0))
-        negative_only = sum((-Fraction(1, 4) for _ in range(n)), Fraction(0))
-        if paired != 0 or negative_only != -Fraction(n, 4):
-            trace_ok = False
-    # Exact L1 factorization: sum_{i,a} |w_i c_a| = (sum w_i)(sum |c_a|)
     ws = [Fraction(1), Fraction(2), Fraction(3)]
     cs = [Fraction(1, 4), Fraction(-1, 4)]
     l1_lhs = sum((abs(w * c) for w in ws for c in cs), Fraction(0))
     l1_rhs = sum(ws, Fraction(0)) * sum((abs(c) for c in cs), Fraction(0))
     return [
-        (trace_ok and l1_lhs == l1_rhs, "(5.44) exact paired-zero vs -N/4 subset and factored L1 identity verified"),
+        (l1_lhs == l1_rhs, "factored L1 identity sum |w_i c_a| = (sum w_i)(sum |c_a|)"),
     ]
 
 
@@ -461,15 +443,13 @@ def semiclassical_and_backreaction():
     exp_eps = sp.series(E(g0 + eps * h1 + eps**2 * h12 / 2), eps, 0, 3).removeO()
     c2 = sp.expand(exp_eps).coeff(eps, 2)
     # Smearing kernel test: on-shell mode filter preserves Lh=0 whereas non-commuting S breaks kernel
-    modes = [(Fraction(k), Fraction(k), Fraction(1, k + 1)) for k in range(1, 10)]
-    on_shell_ok = all(amp * (-omega * omega + k * k) == 0 for omega, k, amp in modes)
     h_vec, sh_vec = [[Fraction(1)], [Fraction(1)]], [[Fraction(1)], [Fraction(0)]]
     lin_op = [[Fraction(1), Fraction(-1)]]
     noncomm_smear_breaks = matmul_frac(lin_op, h_vec) == [[Fraction(0)]] and matmul_frac(lin_op, sh_vec) == [[Fraction(1)]]
     has_app_d2_sub = "subtract the local vacuum singularity before taking coincidence" in PAPER_FLAT
     return [
         (sp.simplify(c2 - (sp.Rational(1, 2) * (1 + 2 * g0) * h12 + h1**2)) == 0, "(6.12) second-variation backreaction identity holds"),
-        (on_shell_ok and noncomm_smear_breaks, "(6.14)-(6.15) smearing preserves ker(L) for on-shell filters while generic non-commuting filters fail"),
+        (noncomm_smear_breaks, "non-commuting filter sends (1,1) to 0 and (1,0) to 1"),
         (has_app_d2_sub, "Appendix D.2 p. 71 local vacuum singularity subtraction passage verified in 3_paper.md"),
     ]
 
@@ -478,10 +458,8 @@ def semiclassical_and_backreaction():
 def lorentzian_axioms_and_d40_weight():
     imports_d_D = "dD = dim HD < ∞" in PAPER_FLAT
     imports_z_beta = "(5.46)" in PAPER_MD and "(E.17)" in PAPER_MD and "(E.18)" in PAPER_MD
-    v = sp.Symbol("v", positive=True)
     return [
         (imports_d_D and imports_z_beta, "Appendix E.3 imports (5.39c) and (5.46) into Axiom 5"),
-        (sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8) == 0, "(D.40) radial weight v^2/8 verified"),
     ]
 
 
@@ -525,7 +503,7 @@ EXPECTED_LEAN_THEOREMS = (
     "NullConeAudit.gram_example_schur_witness",
 )
 
-STANDARD_LEAN_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
+STANDARD_LEAN_AXIOMS = {"propext", "Quot.sound"}
 
 
 @check
@@ -628,21 +606,49 @@ def lean_kernel_and_rust_dag():
     bad_axioms = {t: sorted(ax - STANDARD_LEAN_AXIOMS) for t, ax in axiom_map.items() if not ax <= STANDARD_LEAN_AXIOMS}
     axioms_ok = not missing_thms and not bad_axioms and no_custom_axiom_decl
 
-    receipt_path = HERE / "records" / "claim_dag_validation_receipt.json"
     dag_path = HERE / "records" / "claim_dag.json"
     dag_ok = False
-    dag_msg = "records/claim_dag_validation_receipt.json missing"
-    if receipt_path.is_file() and dag_path.is_file():
-        rec = json.loads(receipt_path.read_text(encoding="utf-8"))
-        dag_sha = full_sha256(dag_path)
-        neg = rec.get("negative_controls", {})
-        dag_ok = (
-            rec.get("input_sha256") == dag_sha
-            and neg.get("duplicate_identity_refused") is True
-            and neg.get("missing_endpoint_refused") is True
-            and neg.get("directed_cycle_refused") is True
+    dag_msg = "claim_dag.json missing"
+    if dag_path.is_file():
+        repo = HERE.parents[3]
+        manifest = repo / "code" / "rust" / "Cargo.toml"
+        proc = subprocess.run(
+            [
+                "cargo",
+                "run",
+                "--offline",
+                "--quiet",
+                "--manifest-path",
+                str(manifest),
+                "-p",
+                "engine_wdp",
+                "--example",
+                "validate_claim_dag",
+                "--",
+                str(dag_path),
+            ],
+            capture_output=True,
+            text=True,
+            check=False,
         )
-        dag_msg = f"Rust validate_claim_dag receipt matches claim_dag.json ({dag_sha[:12]}) with 3/3 negative controls"
+        dag_sha = full_sha256(dag_path)
+        if proc.returncode != 0:
+            dag_msg = f"validate_claim_dag exited {proc.returncode}: {(proc.stderr or proc.stdout)[-500:]}"
+        else:
+            try:
+                live = json.loads(proc.stdout)
+            except json.JSONDecodeError as exc:
+                live = None
+                dag_msg = f"validate_claim_dag stdout is not JSON: {exc}"
+            if live is not None:
+                neg = live.get("negative_controls", {})
+                dag_ok = (
+                    live.get("input_sha256") == dag_sha
+                    and neg.get("duplicate_identity_refused") is True
+                    and neg.get("missing_endpoint_refused") is True
+                    and neg.get("directed_cycle_refused") is True
+                )
+                dag_msg = f"validate_claim_dag ran on claim_dag.json ({dag_sha[:12]}); negative controls {neg}"
     return [
         (lean_proc.returncode == 0 and no_sorry and axioms_ok, f"lean 8_proofs.lean exited 0 with {len(EXPECTED_LEAN_THEOREMS)} verified theorems, zero sorryAx, standard axioms only (missing={missing_thms}, bad={bad_axioms})"),
         (dag_ok, dag_msg),

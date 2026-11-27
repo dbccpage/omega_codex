@@ -1,0 +1,16 @@
+[package]
+autotests = false
+name = "omega_economics"
+version = "0.1.0"
+edition = "2021"
+description = "Best-effort dual-face scaffold for omega_economics (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[dependencies]
+
+[[test]]
+name = "scaffold_not_certified"
+path = "tests/scaffold_not_certified.rs"
+
+[lib]
+path = "lib.rs"

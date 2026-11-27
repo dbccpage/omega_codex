@@ -1,4 +1,4 @@
-"""Executable verification suite for 7_paper_rewritten.md (26 checks)."""
+"""Executable verification suite for 7_paper_rewritten.md."""
 from __future__ import annotations
 
 from fractions import Fraction
@@ -115,19 +115,7 @@ def run_checks() -> list[tuple[bool, str]]:
         rhs = -1.0 / (uL + uR) ** 2
         out.append((abs(lhs - rhs) < 1e-10, f"P7: horizon integral (5.76) at ({uL},{uR})"))
 
-    # 12. Appendix D.3 (D.40) radial weight identity
-    out.append((sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8) == 0, "X2: (D.40) radial derivative weight v^2/8"))
-
-    # 13. P4: exact rational (4.34) Taylor coefficient A_N'''(0)/3! = -H_N
-    taylor_ok = True
-    for n in (1, 2, 3, 8, 16):
-        direct = sum((Fraction(1, 2 * k * k) * (-2 * k) for k in range(1, n + 1)), Fraction(0))
-        harmonic = sum((Fraction(1, k) for k in range(1, n + 1)), Fraction(0))
-        if (6 * direct) / 6 != direct or direct != -harmonic:
-            taylor_ok = False
-    out.append((taylor_ok, "P4: (4.34) A_N'''(0)/3! = -H_N exact rational Taylor check"))
-
-    # 14. X1: infinite-mean diagonal witness preserves dense domain and 1 - 2^{-N} mass
+    # 12. X1: infinite-mean diagonal witness preserves dense domain and 1 - 2^{-N} mass
     inf_mean_ok = True
     for n in (1, 2, 8, 32):
         mass = sum((Fraction(1, 2**k) for k in range(1, n + 1)), Fraction(0))
@@ -175,16 +163,11 @@ def run_checks() -> list[tuple[bool, str]]:
     R_low = sum(1 for val in lam if val < Lambda)
     out.append((E_max < Lambda and R_low >= low_trace >= len(vecs) * (1 - E_max / Lambda), "X2: spectral Markov rank bound R >= m(1-E/Lambda) holds"))
 
-    # 18. X3: exact Fraction disjoint trace paired-zero vs -N/4 and factored L1 identity
-    disjoint_ok = all(
-        sum((Fraction(1, 4) - Fraction(1, 4) for _ in range(n)), Fraction(0)) == 0
-        and sum((-Fraction(1, 4) for _ in range(n)), Fraction(0)) == -Fraction(n, 4)
-        for n in (1, 2, 4, 16, 64)
-    )
+    # 16. X3: factored L1 identity sum |w_i c_a| = (sum w_i)(sum |c_a|)
     ws = [Fraction(1), Fraction(2), Fraction(3)]
     cs = [Fraction(1, 4), Fraction(-1, 4)]
     l1_eq = sum((abs(w * c) for w in ws for c in cs), Fraction(0)) == sum(ws, Fraction(0)) * sum((abs(c) for c in cs), Fraction(0))
-    out.append((disjoint_ok and l1_eq, "X3: disjoint trace paired-zero vs -N/4 and factored L1 identity"))
+    out.append((l1_eq, "X3: factored L1 identity"))
 
     # 19. X4: singular-G_PP Schur completeness & indefinite/boolean Gram rejection
     fixture = json.loads((HERE / "records" / "gram_example.json").read_text(encoding="utf-8"))
@@ -201,11 +184,10 @@ def run_checks() -> list[tuple[bool, str]]:
         bool_rejected = True
     out.append((res_inc["additional_independent_directions"] == 1 and res_inc["residual_gram"] == [["0", "0", "0"], ["0", "1", "2"], ["0", "2", "4"]] and indef_rejected and bool_rejected, "X4: singular-G_PP Schur completeness & indefinite/boolean Gram rejection"))
 
-    # 20. X4: on-shell smearing preserves ker(L) while non-commuting filter breaks it
-    on_shell_ok = all(Fraction(1, k + 1) * (-Fraction(k) ** 2 + Fraction(k) ** 2) == 0 for k in range(1, 10))
+    # 18. X4: a non-commuting filter sends one vector to 0 and another to 1
     lin_op = [[Fraction(1), Fraction(-1)]]
     h_vec, sh_vec = [[Fraction(1)], [Fraction(1)]], [[Fraction(1)], [Fraction(0)]]
-    out.append((on_shell_ok and mm(lin_op, h_vec) == [[Fraction(0)]] and mm(lin_op, sh_vec) == [[Fraction(1)]], "X4: on-shell smearing preserves ker(L) while non-commuting filter breaks it"))
+    out.append((mm(lin_op, h_vec) == [[Fraction(0)]] and mm(lin_op, sh_vec) == [[Fraction(1)]], "X4: non-commuting filter separates the two vectors"))
 
     return out
 

@@ -10,7 +10,7 @@ use residual_density_calculus as residual_density;
 
 // The archived test expects the programme adapter under its original crate name.
 // Compile the migrated adapter against the archived ledger type.
-#[path = "../../src/quantum_physics/src/campaigns/sector_conditioning.rs"]
+#[path = "../../sciences/physics/quantum_physics/verification/campaigns/sector_conditioning.rs"]
 pub mod sector_conditioning;
 pub mod campaigns {
     pub use super::{residual_density_calculus, sector_conditioning};

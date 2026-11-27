@@ -218,17 +218,17 @@ def run_pr516_audit_and_recovery(
     del_rs_blobs = batch_read(repo, [f"{BASE_REV}:{p}" for p in del_rs_paths])
 
     known_consolidations = {
-        "code/rust/src/discrete_holonomy/": "code/rust/src/holonomy/",
-        "code/rust/src/finite_probability/foundations/": "code/rust/src/finite_probability/",
-        "code/rust/src/tfqm_import/auth_incompleteness/": "code/rust/src/auth_incompleteness/",
+        "code/rust/src/discrete_holonomy/": "code/rust/holonomy/",
+        "code/rust/src/finite_probability/foundations/": "code/rust/finite_probability/",
+        "code/rust/src/tfqm_import/auth_incompleteness/": "code/rust/auth_incompleteness/",
         "code/rust/src/tfqm_import/fsp/": "code/rust/src/fsp/",
-        "code/rust/src/tfqm_import/governance/": "code/rust/src/governance/",
+        "code/rust/src/tfqm_import/governance/": "code/rust/governance/",
         "code/rust/src/tfqm_import/ravera_dfm/": "code/rust/src/ravera_dfm/",
-        "code/rust/src/tfqm_import/qm/normal_forms/": "code/rust/src/checks/normal_forms/",
+        "code/rust/src/tfqm_import/qm/normal_forms/": "code/rust/checks/normal_forms/",
         "code/rust/src/tfqm_import/engine/engine_general_relativity/": "code/rust/src/omega_general_relativity/",
-        "code/rust/src/tfqm_import/engine/engine_local_green_global_red_lggr/": "code/rust/src/lggr/evaluation/",
-        "code/rust/src/tfqm_import/wdp/": "code/rust/src/wdp_engine/",
-        "code/rust/src/tfqm_import/linear_algebra/": "code/rust/src/algebraic_fields/",
+        "code/rust/src/tfqm_import/engine/engine_local_green_global_red_lggr/": "code/rust/lggr/evaluation/",
+        "code/rust/src/tfqm_import/wdp/": "code/rust/wdp_engine/",
+        "code/rust/src/tfqm_import/linear_algebra/": "code/rust/algebraic_fields/",
         "code/rust/src/tfqm_import/qm/": "code/rust/src/quantum_physics/",
     }
 
@@ -295,8 +295,8 @@ def run_pr516_audit_and_recovery(
                     succ = [cons_owner] if cons_owner else [top_sym[0]["path"]]
                 elif p == "code/rust/build.rs":
                     disp = "RETIRED_UMBRELLA_BUILD_HOOK"
-                    succ = ["code/rust/src/mub/build.rs"]
-                elif p in ("code/rust/lib.rs", "code/rust/src/lib.rs") or p.startswith(
+                    succ = ["code/rust/sciences/physics/quantum_physics/mub/build.rs"]
+                elif p in ("code/rust/lib.rs", "code/rust/lib.rs") or p.startswith(
                     "code/rust/src/tfqm_import/"
                 ):
                     disp = "RETIRED_FACADE_OR_SHIM"
@@ -592,11 +592,11 @@ def run_pr516_audit_and_recovery(
             else:
                 reason = f"retired_{dl['disposition'].lower()}"
         elif p == "code/rust/src/tfqm_import/wdp/Cargo.contract.score.yaml":
-            succ_path = "code/rust/src/wdp_engine/Cargo.toml"
+            succ_path = "code/rust/wdp_engine/Cargo.toml"
             disp = "mapped_to_successor"
             reason = "wdp_crate_manifest_successor"
         elif p == "code/rust/src/tfqm_import/wdp/build.contract.score.yaml":
-            succ_path = "code/rust/src/wdp_engine/build.rs"
+            succ_path = "code/rust/wdp_engine/build.rs"
             disp = "mapped_to_successor"
             reason = "wdp_build_hook_successor"
 

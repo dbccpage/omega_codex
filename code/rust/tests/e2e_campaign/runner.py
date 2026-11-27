@@ -450,7 +450,7 @@ def _evaluate_source_inventory_results(
         src_rel = m.get("source", "")
         mod_name = m.get("name", "")
         line_no = int(m.get("line", 0) or 0)
-        src_file = rust_root / "src" / src_rel
+        src_file = rust_root / "." / src_rel
         sibling_resolved = (
             (src_file.parent / f"{mod_name}.rs").is_file()
             or (src_file.parent / mod_name / "mod.rs").is_file()
@@ -531,7 +531,7 @@ def _run_source_inventory_audit(rust_root: Path, *, profile: str = "full") -> di
         inv_path = tmp_dir / "inventory.jsonl"
         miss_path = tmp_dir / "missing_candidates.json"
         run_rc, run_out, run_err = run_cmd(
-            [str(exe), str(rust_root / "src"), str(inv_path), str(miss_path)],
+            [str(exe), str(rust_root / "."), str(inv_path), str(miss_path)],
             cwd=rust_root,
             env=os.environ.copy(),
             timeout=300,
@@ -550,7 +550,7 @@ def _run_source_inventory_audit(rust_root: Path, *, profile: str = "full") -> di
             for line in inv_path.read_text(encoding="utf-8").splitlines()
             if "tfqm_import" in line
         ]
-        rs_files = t12.collect_rs_files(rust_root, subdirs=("src",))
+        rs_files = t12.collect_rs_files(rust_root, subdirs=(".",))
         broken_paths = t12.scan_broken_path_attributes(rs_files, rust_root)
         ok, audit_details = _evaluate_source_inventory_results(
             rust_root, summary, missing_data, tfqm_paths, broken_paths, profile=profile
@@ -568,7 +568,7 @@ def _run_source_inventory_audit(rust_root: Path, *, profile: str = "full") -> di
 
 
 def _omega_codex_kernels_test_cmd(rust_root: Path, root_manifest: Path) -> list[str]:
-    k_manifest = rust_root / "src" / "core" / "omega_codex_kernels" / "Cargo.toml"
+    k_manifest = rust_root / "." / "core" / "omega_codex_kernels" / "Cargo.toml"
     k_toml = t12.load_toml_strict(k_manifest)
     test_names = [
         t["name"]
@@ -691,7 +691,7 @@ def run_tier4(
             )
         )
 
-    k_manifest = rust_root / "src" / "core" / "omega_codex_kernels" / "Cargo.toml"
+    k_manifest = rust_root / "." / "core" / "omega_codex_kernels" / "Cargo.toml"
     if not k_manifest.is_file():
         results.append(
             {
@@ -887,20 +887,20 @@ def _run_self_test_mode(
         assert comp_rc == 0, f"rustc --edition 2021 source_inventory.rs failed: {comp_err}"
 
         clean_rust = si_tmp_dir / "clean_rust"
-        (clean_rust / "src" / "demo_pkg").mkdir(parents=True)
-        (clean_rust / "src" / "demo_pkg" / "lib.rs").write_text(
+        (clean_rust / "." / "demo_pkg").mkdir(parents=True)
+        (clean_rust / "." / "demo_pkg" / "lib.rs").write_text(
             "pub mod alpha;\npub mod beta;\npub fn root_ok() -> i32 { alpha::a() + beta::b() }\n",
             encoding="utf-8",
         )
-        (clean_rust / "src" / "demo_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 1 }\n", encoding="utf-8")
-        (clean_rust / "src" / "demo_pkg" / "beta.rs").write_text(
+        (clean_rust / "." / "demo_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 1 }\n", encoding="utf-8")
+        (clean_rust / "." / "demo_pkg" / "beta.rs").write_text(
             "use crate::alpha;\npub fn b() -> i32 { alpha::a() + 1 }\n",
             encoding="utf-8",
         )
         clean_inv = si_tmp_dir / "clean_inv.jsonl"
         clean_miss = si_tmp_dir / "clean_miss.json"
         rc_c, out_c, err_c = run_cmd(
-            [str(exe), str(clean_rust / "src"), str(clean_inv), str(clean_miss)],
+            [str(exe), str(clean_rust / "."), str(clean_inv), str(clean_miss)],
             cwd=clean_rust,
             env=os.environ.copy(),
             timeout=120,
@@ -914,17 +914,17 @@ def _run_self_test_mode(
         assert ok_c, f"clean 3-file source_inventory output failed evaluation: {det_c}"
 
         dup_rust = si_tmp_dir / "dup_rust"
-        (dup_rust / "src" / "dup_pkg").mkdir(parents=True)
-        (dup_rust / "src" / "dup_pkg" / "lib.rs").write_text(
+        (dup_rust / "." / "dup_pkg").mkdir(parents=True)
+        (dup_rust / "." / "dup_pkg" / "lib.rs").write_text(
             "pub mod alpha;\npub mod dup;\npub fn root_dup() -> i32 { alpha::a() + dup::a() }\n",
             encoding="utf-8",
         )
-        (dup_rust / "src" / "dup_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
-        (dup_rust / "src" / "dup_pkg" / "dup.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
+        (dup_rust / "." / "dup_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
+        (dup_rust / "." / "dup_pkg" / "dup.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
         dup_inv = si_tmp_dir / "dup_inv.jsonl"
         dup_miss = si_tmp_dir / "dup_miss.json"
         rc_d, out_d, err_d = run_cmd(
-            [str(exe), str(dup_rust / "src"), str(dup_inv), str(dup_miss)],
+            [str(exe), str(dup_rust / "."), str(dup_inv), str(dup_miss)],
             cwd=dup_rust,
             env=os.environ.copy(),
             timeout=120,
@@ -943,7 +943,7 @@ def _run_self_test_mode(
     # 3. Exhaustive campaign_model.plan_crate_cargo_commands across every active m1_m4 plan entry + standalone/missing-manifest controls
     with tempfile.TemporaryDirectory(prefix="e2e_cmd_selftest_") as cmd_tmp:
         cmd_root = Path(cmd_tmp)
-        standalone_dir = cmd_root / "src" / "standalone_demo"
+        standalone_dir = cmd_root / "." / "standalone_demo"
         standalone_dir.mkdir(parents=True)
         (standalone_dir / "Cargo.toml").write_text(
             '[workspace]\n[package]\nname = "standalone_demo"\nversion = "0.1.0"\nedition = "2021"\n',
@@ -998,7 +998,7 @@ def _run_self_test_mode(
     assert (CAMPAIGN_DIR / "tests" / "tier3_full_migration.rs.template").is_file(), "tests/tier3_full_migration.rs.template missing"
     root_toml = t12.load_toml_strict(rust_root / "Cargo.toml")
     assert "tests/e2e_campaign" in root_toml.get("workspace", {}).get("members", []), "tests/e2e_campaign must be in workspace.members"
-    e2e_rs = t12.collect_rs_files(CAMPAIGN_DIR, subdirs=("src", "tests"), exclude_e2e_campaign=False)
+    e2e_rs = t12.collect_rs_files(CAMPAIGN_DIR, subdirs=(".", "tests"), exclude_e2e_campaign=False)
     assert t12.scan_todo_unimplemented(e2e_rs, CAMPAIGN_DIR) == [], "todo!/unimplemented! found in e2e_campaign"
     empty_hits, taut_hits = t12.scan_empty_and_tautological_tests(e2e_rs, CAMPAIGN_DIR)
     assert empty_hits == [] and taut_hits == [], f"Test-quality violation in e2e_campaign: {empty_hits} {taut_hits}"

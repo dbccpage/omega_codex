@@ -145,7 +145,7 @@ fn retained_sources_have_dag_and_claim_bindings() {
     let ledger = std::fs::read_to_string(root.join("atlas/atlas_claim_ledger.md")).unwrap();
     for binding in map["rust_bindings"].as_array().unwrap() {
         let path = binding["path"].as_str().unwrap();
-        assert!(path.starts_with("code/rust/src/") && path.ends_with(".rs"));
+        assert!(path.starts_with("code/rust") && path.ends_with(".rs"));
         assert!(root.join(path).is_file());
         let ids = binding["claim_ids"].as_array().unwrap();
         assert!(!ids.is_empty());

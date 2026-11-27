@@ -1,0 +1,12 @@
+[package]
+name = "codex_check_common"
+version = "0.1.0"
+edition = "2021"
+description = "Shared helpers for the Omega Codex repository checks (repo root, JSON, SHA-256, the DAG)"
+
+[dependencies]
+serde_json = "1"
+sha2 = "0.10"
+
+[lib]
+path = "lib.rs"

@@ -19,10 +19,10 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 - Main-line retired terms: 21
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 23, `R4`: 16, `R5`: 12, `R6`: 22, `R7`: 21
 - Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 20, `R4`: 12, `R5`: 10, `R6`: 15, `R7`: 17
-- Catalog terms: 116 (`OPEN`: 90, retired: 26)
-- `S0_lean_core_host` holders: 2225
+- Catalog terms: 120 (`OPEN`: 94, retired: 26)
+- `S0_lean_core_host` holders: 2230
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 1348 open, 1065 ready
+- Open obligations (`next_owed`): 1352 open, 1069 ready
 
 ## Catalog
 
@@ -31,7 +31,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 41 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 31 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 69 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 2225 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 2230 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
@@ -51,6 +51,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | causal_poset_window_terms | IMG-02 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | circle_haar_integral_terms | OWE-48 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | class_count_representative_length_terms | OWE-27 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | DISCHARGED_BY DER-14851 |
+| clock_phase_calibration_terms | OWE-10709 | SUPPLIED_HOST_TERMS | 1 | - | NONE | OPEN |
 | complex_matrix_host_terms | OWE-61 | DISCHARGED_PROOF_OBLIGATION | 1 | - | B-PHYS | OPEN |
 | composite_tensor_pairing_terms | IMG-05 | PLANNED_STAGE | 1 | - | B-PHYS | OPEN |
 | computable_decider_class_bridge | OWE-63 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
@@ -82,6 +83,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | heterogeneous_crossing_carrier_terms | OWE-29 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14301 |
 | heterogeneous_family_closure_terms | OWE-32 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14401 |
 | higher_simplicial_carrier_terms | IMG-01 | PLANNED_STAGE | 1 | - | B-GEO | OPEN |
+| hinge_orientation_gluing_terms | OWE-10709 | SUPPLIED_HOST_TERMS | 1 | - | NONE | OPEN |
 | holonomy_root_choice_terms | OWE-28 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | PRICED (WLEM / DER-14502) |
 | infinite_completion_terms | OWE-10 | OPEN_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
 | inner_axis_exchange_terms | OWE-10310 | SUPPLIED_HOST_TERMS | 1 | - | B-PHYS | OPEN |
@@ -91,13 +93,14 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | internal_syntax_encoding_terms | IMG-10 | PLANNED_STAGE | 1 | R7 | - | OPEN |
 | karp_np_completeness | OWE-53 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | located_relation_terms | OWE-44 | PRICED_PROOF_OBLIGATION | 1 | R2 | - | OPEN |
-| lorentzian_interval_terms | OWE-10600 | OPEN_PROOF_OBLIGATION | 4 | - | B-PHYS | NEEDED DER-14700 |
+| lorentzian_interval_terms | OWE-10600 | OPEN_PROOF_OBLIGATION | 5 | - | B-PHYS, NONE | NEEDED DER-14700 |
 | marked_neighbourhood_graph_behavioural_quotient | OWE-114 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | marked_neighbourhood_graph_large_n_variety | OWE-115 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | marked_neighbourhood_graph_not_connected | OWE-113 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | marked_neighbourhood_graph_open_items | OWE-111 | DISCHARGED_PROOF_OBLIGATION | 0 | - | - | OPEN |
 | marked_neighbourhood_graph_source_text | OWE-111 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
 | marked_neighbourhood_graph_step_bound | OWE-112 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | OPEN |
+| metric_simplex_edge_table_terms | OWE-10709 | SUPPLIED_HOST_TERMS | 1 | - | NONE | OPEN |
 | mixing_weight_keeping_terms | OWE-10300 | OPEN_PROOF_OBLIGATION | 2 | - | B-PHYS | OPEN |
 | multi_round_law_and_repair_persistence_terms | OWE-13 | PRICED_PROOF_OBLIGATION | 2 | R3 | - | OPEN |
 | obstruction_witness_under_closure_terms | OWE-33 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14502 |
@@ -114,6 +117,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | presentation_family_search_hardness_open_question | OWE-119 | DISCHARGED_PROOF_OBLIGATION | 1 | R7 | - | OPEN |
 | presentation_record_equality_terms | OWE-30 | DISCHARGED_PROOF_OBLIGATION | 1 | R6 | - | DISCHARGED_BY DER-14300 |
 | primitive_dyadic_root_tower_terms | OWE-49 | DISCHARGED_PROOF_OBLIGATION | 1 | R5 | - | OPEN |
+| pythagorean_normal_rotation_terms | OWE-10709 | SUPPLIED_HOST_TERMS | 1 | - | NONE | OPEN |
 | quarter_turn_invariance_terms | OWE-10301 | SUPPLIED_HOST_TERMS | 3 | - | B-PHYS | OPEN |
 | ratio_only_observation_terms | OWE-10308 | SUPPLIED_HOST_TERMS | 1 | - | B-PHYS | OPEN |
 | real_analysis_host_terms | OWE-46 | OPEN_PROOF_OBLIGATION | 8 | R3, R4, R5 | B-PHYS, B-EXT | OPEN |

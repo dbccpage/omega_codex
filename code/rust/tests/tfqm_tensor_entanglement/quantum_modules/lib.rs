@@ -1,24 +1,24 @@
 //! Original Engine modules used by the two Stage 27 entanglement test suites.
 
-#[path = "../../../src/quantum_physics/src/bipartite_operator.rs"]
+#[path = "../../../sciences/physics/quantum_physics/states/bipartite_operator.rs"]
 pub mod bipartite_operator;
-#[path = "../../../src/quantum_physics/src/density_matrix.rs"]
+#[path = "../../../sciences/physics/quantum_physics/states/density_matrix.rs"]
 pub mod density_matrix;
-#[path = "../../../src/quantum_physics/src/exact_channel.rs"]
+#[path = "../../../sciences/physics/quantum_physics/channels/exact_channel.rs"]
 pub mod exact_channel;
-#[path = "../../../src/quantum_physics/src/exact_hermitian.rs"]
+#[path = "../../../functional/operator_theory/exact_hermitian.rs"]
 pub mod exact_hermitian;
-#[path = "../../../src/quantum_physics/src/exact_operator.rs"]
+#[path = "../../../functional/operator_theory/exact_operator.rs"]
 pub mod exact_operator;
-#[path = "../../../src/quantum_physics/src/hilbert_space.rs"]
+#[path = "../../../sciences/physics/quantum_physics/states/hilbert_space.rs"]
 pub mod hilbert_space;
-#[path = "../../../src/quantum_physics/src/kraus_operators.rs"]
+#[path = "../../../sciences/physics/quantum_physics/channels/kraus_operators.rs"]
 pub mod kraus_operators;
-#[path = "../../../src/quantum_physics/src/pauli.rs"]
+#[path = "../../../sciences/physics/quantum_physics/observables/pauli.rs"]
 pub mod pauli;
-#[path = "../../../src/quantum_physics/src/quantum_channel.rs"]
+#[path = "../../../sciences/physics/quantum_physics/channels/quantum_channel.rs"]
 pub mod quantum_channel;
-#[path = "../../../src/quantum_physics/src/quantum_state.rs"]
+#[path = "../../../sciences/physics/quantum_physics/states/quantum_state.rs"]
 pub mod quantum_state;
-#[path = "../../../src/quantum_physics/src/trace_norm_certificate.rs"]
+#[path = "../../../functional/operator_theory/trace_norm_certificate.rs"]
 pub mod trace_norm_certificate;

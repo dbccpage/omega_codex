@@ -1,7 +1,7 @@
 /-!
 # Bounded formal checks for Chandrasekaran (2026) "An algebraic quantization of gravity from the null cone"
 
-Core Lean 4 only (no Mathlib, no sorry, no custom axioms, no native_decide).
+Core Lean 4 only (no Mathlib, no sorry, no custom axioms, no Classical.choice, no native_decide).
 Every theorem operates on finite or elementary algebraic carriers, with names matched to actual Lean types:
 1. `weighted_cauchy_schwarz` & `cauchy_schwarz_area_clock_bound`: discrete weighted Cauchy-Schwarz over `List (Nat × Nat)` and conditional scalar `Nat` implication for (5.21a)-(5.21d).
 2. `sen_log_coefficient_and_fn23_consistency`: exact cleared-denominator integer arithmetic encoding `106/45`, `257/302`, `257/347`, and `q^2 < x^2 < q` for (5.67c)-(5.69) and Footnote 23 (5.61).
@@ -917,19 +917,30 @@ paired rows sum to `0` for every `N`, while the negative-only finite subset sums
 theorem disjoint_cut_paired_zero_vs_neg_subset (N : Nat) :
     pairedRowSum N = 0 ∧ negSubsetSum N = -(N : Int) := by
   induction N with
-  | zero => simp [pairedRowSum, negSubsetSum]
+  | zero =>
+    refine ⟨rfl, ?_⟩
+    rw [Int.natCast_zero]
+    exact Int.neg_zero.symm
   | succ n ih =>
-    simp only [pairedRowSum, negSubsetSum]
-    omega
+    obtain ⟨h0, hneg⟩ := ih
+    refine ⟨?_, ?_⟩
+    · rw [pairedRowSum, h0, Int.zero_add, Int.add_right_neg]
+    · rw [negSubsetSum, hneg, Int.natCast_add, Int.natCast_one, ← Int.neg_add]
 
 /-! ## 8. Additive defect, finite Gram orthogonal residual, and exact Schur witness -/
 
 /-- Elementary integer equivalence: `(sum_prod + delta_bu) - sum_prod = 0 ↔ delta_bu = 0`. -/
 theorem int_additive_defect_vanishes_iff_zero (sum_prod delta_bu : Int) :
-    let norm_sq := sum_prod + delta_bu
-    (norm_sq - sum_prod = 0 ↔ delta_bu = 0) := by
-  intro norm_sq
-  omega
+    (sum_prod + delta_bu) - sum_prod = 0 ↔ delta_bu = 0 := by
+  constructor
+  · intro h
+    have heq : sum_prod + delta_bu = sum_prod := Int.sub_eq_zero.mp h
+    have : sum_prod + delta_bu = sum_prod + 0 := by
+      rw [Int.add_zero]
+      exact heq
+    exact Int.add_left_cancel this
+  · intro h
+    rw [h, Int.add_zero, Int.sub_self]
 
 def linComb {p d : Nat} (P : Fin p → Fin d → Int) (α : Fin p → Int) : Fin d → Int :=
   fun k => sumFinInt (fun i => α i * P i k)

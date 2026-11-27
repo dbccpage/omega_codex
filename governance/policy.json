@@ -1,7 +1,7 @@
 {
   "schema_version": "tfqm.governance-policy.v1",
   "AuthorityEffect": "None",
-  "description": "Single source of truth for contract governance. Read by the governance crate (code/rust/src/governance), by every workspace build.rs, by governance-check, and by ops/contracts_and_scores/score_scope_contracts.py and ops/contracts_and_scores/contract_scores.py.",
+  "description": "Single source of truth for contract governance. Read by the governance crate (code/rust/governance), by every workspace build.rs, by governance-check, and by ops/contracts_and_scores/score_scope_contracts.py and ops/contracts_and_scores/contract_scores.py.",
   "rubric": "SCORING.md",
   "level_order": [
     "L1",
@@ -71,7 +71,7 @@
       "dag/sealed_runs/**",
       "sealed_runs/**",
       "atlas/**",
-      "code/rust/src/engine/**",
+      "code/rust/engine/**",
       "lean4/contract.lean",
       "lean4/contract/**"
     ]
@@ -80,7 +80,7 @@
     {
       "glob": "code/rust/**/build.rs",
       "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13",
-      "template": "code/rust/src/governance/hook/build.rs",
+      "template": "code/rust/governance/hook/build.rs",
       "reason": "The build hook (two comment lines and a main) that calls governance::verify_crate_contracts!(). It carries no logic of its own; the logic it calls is scored with the governance crate. Only byte-identical copies are exempt; any other build.rs needs its own companion."
     }
   ],

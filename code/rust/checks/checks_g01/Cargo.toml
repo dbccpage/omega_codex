@@ -1,0 +1,16 @@
+[package]
+name = "checks_g01"
+version = "0.1.0"
+edition = "2021"
+description = "The dual-adversary critique tables (data in dag/wdp_adversarial_critiques.json) and a shape check for them"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+serde_json = "1"
+
+[lib]
+path = "lib.rs"
+
+[[bin]]
+name = "wdp_adversarial_critiques"
+path = "bin/wdp_adversarial_critiques.rs"

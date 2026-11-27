@@ -18,7 +18,7 @@ DUPLICATE_SIBLINGS = frozenset(
 )
 
 SUBJECT_OVERRIDES = {
-    "code/rust/tests/cli_review.contract.score.yaml": "code/rust/src/quantum_physics/tests/cli_review.rs",
+    "code/rust/tests/cli_review.contract.score.yaml": "code/rust/sciences/physics/quantum_physics/tests/cli_review.rs",
 }
 
 

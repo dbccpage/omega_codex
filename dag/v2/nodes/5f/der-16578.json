@@ -84,7 +84,8 @@
   ],
   "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
   "outgoing_edge_ids": [
-    "EDGE::DER-16578::extends_to::OWE-10706"
+    "EDGE::DER-16578::extends_to::OWE-10706",
+    "EDGE::DER-16578::motivates_bridge::OWE-10712"
   ],
   "research_map_refs": [
     "N28"

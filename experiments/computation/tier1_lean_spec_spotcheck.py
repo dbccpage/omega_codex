@@ -69,7 +69,11 @@ def _scan_lean_file(path: Path) -> dict[str, Any]:
 
 
 def _scan_dir_summary(dir_path: Path) -> dict[str, Any]:
+    if not dir_path.is_dir():
+        raise FileNotFoundError(f"missing Lean directory: {dir_path}")
     files = sorted(dir_path.rglob("*.lean"))
+    if not files:
+        raise FileNotFoundError(f"Lean directory has no .lean files: {dir_path}")
     totals = {
         "file_count": len(files),
         "total_bytes": 0,
@@ -211,20 +215,14 @@ def build_receipt() -> dict[str, Any]:
         },
         {
             "id": "3sum_apsp_EndStatement",
-            "challenge_file": (
-                REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp", "EndStatement.lean")
-                if REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp", "EndStatement.lean").is_file()
-                else Path(r"c:\Users\a343o\source\repos\omega_codex\experiments\anthropic_math_ideas\3sum-apsp\EndStatement.lean")
+            "challenge_file": REPO_ROOT.joinpath(
+                "experiments", "anthropic_math_ideas", "3sum-apsp", "EndStatement.lean"
             ),
-            "comparator_json": (
-                REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp", "comparator-endstatement.json")
-                if REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp", "comparator-endstatement.json").is_file()
-                else Path(r"c:\Users\a343o\source\repos\omega_codex\experiments\anthropic_math_ideas\3sum-apsp\comparator-endstatement.json")
+            "comparator_json": REPO_ROOT.joinpath(
+                "experiments", "anthropic_math_ideas", "3sum-apsp", "comparator-endstatement.json"
             ),
-            "solution_dir": (
-                REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp", "ThreeSumApsp")
-                if REPO_ROOT.joinpath("experiments", "anthropic_math_ideas", "3sum-apsp", "ThreeSumApsp").is_dir()
-                else Path(r"c:\Users\a343o\source\repos\omega_codex\experiments\anthropic_math_ideas\3sum-apsp\ThreeSumApsp")
+            "solution_dir": REPO_ROOT.joinpath(
+                "experiments", "anthropic_math_ideas", "3sum-apsp", "ThreeSumApsp"
             ),
             "machine_model": "Zero-Mathlib 9-instruction BitVec W word RAM (W >= b*(log2 n + 1)), integer BigO via T^den <= K n^num, plus ModelChecks footprint lower bounds",
             "baseline_delta": (

@@ -1,0 +1,35 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "OWE-10706-LORENTZIAN-CONTINUUM",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10712",
+  "incoming_edge_ids": [
+    "EDGE::DER-16578::motivates_bridge::OWE-10712",
+    "EDGE::OWE-01::supplies_terms::OWE-10712"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED (split from OWE-10706 and finite dyadic regulator DER-16578): Requires a shape-regular Lorentzian refinement family with comparison maps across mesh depths and continuum PDE error control beyond fixed-size box regulators.",
+  "statement_sha256": "c3a9e33e76af23fd60ddacee6d4ce4ce24957340f181b42a4ad2d21532e5147a",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [],
+  "title": "Shape-regular Lorentzian refinement family and continuum convergence obligation split from OWE-10706"
+}
