@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try the relations</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      line-height: 1.55;
+      background: #f5f3ea;
+      color: #202923;
+    }
+    body { margin: 0; }
+    main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.2rem; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.1; }
+    h1 { font-size: clamp(2.2rem, 5vw, 4.3rem); margin: .5rem 0 1rem; }
+    h2 { font-size: 2rem; margin: 0 0 .7rem; }
+    section {
+      background: #fffdf6; border: 1px solid #a4b5a8;
+      margin: 1.25rem 0; padding: clamp(1rem, 3vw, 1.8rem);
+      border-radius: .65rem;
+    }
+    a { color: #165542; text-underline-offset: .2em; }
+    button, select { font: inherit; }
+    button {
+      padding: .36rem .65rem; border: 1px solid #43826c;
+      border-radius: .25rem; background: #e7f1e9; color: #17372b; cursor: pointer;
+    }
+    button:hover { background: #d1e6d7; }
+    :focus-visible { outline: 3px solid #836117; outline-offset: 3px; }
+    .reports, .readings {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .6rem; margin: .9rem 0;
+    }
+    .report { background: #edf3ed; border-left: 4px solid #43826c; padding: .65rem .8rem; }
+    .circuit {
+      list-style: none; display: flex; flex-wrap: wrap;
+      align-items: center; gap: .4rem; padding: 0; margin: .9rem 0;
+    }
+    .card { background: #edf3ed; padding: .25rem .5rem; font-weight: 700; }
+    .feedback { margin-bottom: 0; min-height: 1.6em; }
+    .numbers { font-variant-numeric: tabular-nums; }
+    input[type="range"] { vertical-align: middle; accent-color: #25694f; max-width: 55%; }
+    @media (max-width: 32rem) { .reports, .readings { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Packet"><a href="README.md">Lesson</a> · <a href="dag.md">Dependency map</a></nav>
+  <h1>Try the relations</h1>
+  <p>Predict what each report can tell you. Change the terms and see what survives.</p>
+
+  <section aria-labelledby="mirror-title">
+    <h2 id="mirror-title">The mirror</h2>
+    <p>Both encounters give the same visible response. Can the report settle whether the ends share one occupant?</p>
+    <div class="reports">
+      <div class="report"><strong>Encounter A</strong><br>Report · gaze returned<br><span id="mirror-left" hidden>Occupants · 1, 1</span></div>
+      <div class="report"><strong>Encounter B</strong><br>Report · gaze returned<br><span id="mirror-right" hidden>Occupants · 1, 2</span></div>
+    </div>
+    <button id="reveal" type="button" aria-controls="mirror-left mirror-right" aria-expanded="false">Reveal the occupants</button>
+    <p class="feedback" id="mirror-result" aria-live="polite"></p>
+  </section>
+
+  <section aria-labelledby="triangle-title">
+    <h2 id="triangle-title">The triangle</h2>
+    <p>Follow the arrows. Will you return to the same face of card A? Toggle any arrow to test your prediction.</p>
+    <ol class="circuit" aria-label="Directed circuit from A around to A">
+      <li class="card">A</li>
+      <li><button type="button" data-edge="0">keep →</button></li>
+      <li class="card">B</li>
+      <li><button type="button" data-edge="1">keep →</button></li>
+      <li class="card">C</li>
+      <li><button type="button" data-edge="2">flip →</button></li>
+      <li class="card">A</li>
+    </ol>
+    <button id="walk" type="button">Walk the circuit</button>
+    <button id="rename" type="button">Swap the face names on B</button>
+    <p class="feedback" id="loop-result" aria-live="polite"></p>
+  </section>
+
+  <section aria-labelledby="scale-title">
+    <h2 id="scale-title">Scale and the cone</h2>
+    <p>Two displacements are written as (time, distance), with the light speed set to one. Apply the same positive factor to both coordinates. Predict which answers follow the scale.</p>
+    <label for="scale">Coordinate factor</label>
+    <input type="range" id="scale" min="1" max="5" value="1">
+    <output id="scale-value" class="numbers" for="scale">1</output>
+    <div class="readings numbers" aria-live="polite">
+      <div class="report">
+        <strong id="light-coords">(1, 1)</strong><br>On the light cone<br>
+        Squared interval <output id="light-interval">0</output>
+      </div>
+      <div class="report">
+        <strong id="clock-coords">(1, 0)</strong><br>Inside the future cone<br>
+        Squared interval <output id="clock-interval">1</output>
+      </div>
+    </div>
+    <p>The finite example uses the formula time² − distance². The cone readings agree for every factor here, while the clock interval changes. Ask which extra record fixes the unit.</p>
+  </section>
+</main>
+<script>
+  "use strict";
+
+  const byId = (id) => document.getElementById(id);
+  const reveal = byId("reveal");
+
+  reveal.addEventListener("click", () => {
+    const shown = reveal.getAttribute("aria-expanded") === "true";
+    reveal.setAttribute("aria-expanded", String(!shown));
+    byId("mirror-left").hidden = shown;
+    byId("mirror-right").hidden = shown;
+    reveal.textContent = shown ? "Reveal the occupants" : "Cover the occupants";
+    byId("mirror-result").textContent = shown
+      ? ""
+      : "Same report, different answers to the occupant question.";
+  });
+
+  const flips = [false, false, true];
+  const labels = ["A to B", "B to C", "C to A"];
+  const edgeButtons = [...document.querySelectorAll("[data-edge]")];
+  const loopResult = byId("loop-result");
+
+  function showEdges() {
+    edgeButtons.forEach((button, index) => {
+      const action = flips[index] ? "flip" : "keep";
+      button.textContent = action + " →";
+      button.setAttribute("aria-label", labels[index] + ": " + action + ". Toggle arrow.");
+      button.setAttribute("aria-pressed", String(flips[index]));
+    });
+  }
+
+  function returnsFlipped() {
+    return flips.filter(Boolean).length % 2 === 1;
+  }
+
+  edgeButtons.forEach((button, index) => {
+    button.addEventListener("click", () => {
+      flips[index] = !flips[index];
+      showEdges();
+      loopResult.textContent = "Arrow changed. Predict again and walk the circuit.";
+    });
+  });
+
+  byId("walk").addEventListener("click", () => {
+    loopResult.textContent = returnsFlipped()
+      ? "You return flipped. Neither starting face gives a consistent assignment."
+      : "You return to your starting face. Either starting face extends to the circuit.";
+  });
+
+  byId("rename").addEventListener("click", () => {
+    flips[0] = !flips[0];
+    flips[1] = !flips[1];
+    showEdges();
+    loopResult.textContent = returnsFlipped()
+      ? "Both arrows at B changed names. The circuit still flips the starting face."
+      : "Both arrows at B changed names. The circuit still returns to the starting face.";
+  });
+
+  showEdges();
+
+  const scale = byId("scale");
+
+  function showScale() {
+    const factor = Number(scale.value);
+    byId("scale-value").textContent = String(factor);
+    byId("light-coords").textContent = "(" + factor + ", " + factor + ")";
+    byId("clock-coords").textContent = "(" + factor + ", 0)";
+    byId("light-interval").textContent = "0";
+    byId("clock-interval").textContent = String(factor * factor);
+  }
+
+  scale.addEventListener("input", showScale);
+  showScale();
+</script>
+</body>
+</html>
