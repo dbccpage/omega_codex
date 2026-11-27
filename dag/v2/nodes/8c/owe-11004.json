@@ -29,7 +29,9 @@
     "EDGE::OWE-01::supplies_terms::OWE-11004"
   ],
   "layer": "5_INTERNAL_METATHEORY",
-  "outgoing_edge_ids": [],
+  "outgoing_edge_ids": [
+    "EDGE::OWE-11004::motivates_bridge::OWE-11005"
+  ],
   "research_map_refs": [
     "N28"
   ],

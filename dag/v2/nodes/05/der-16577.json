@@ -83,7 +83,9 @@
     "EDGE::OWE-01::supplies_terms::DER-16577"
   ],
   "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
-  "outgoing_edge_ids": [],
+  "outgoing_edge_ids": [
+    "EDGE::DER-16577::motivates_bridge::OWE-11005"
+  ],
   "research_map_refs": [
     "N28"
   ],

@@ -30,6 +30,7 @@
   ],
   "layer": "6_OWED_BRIDGES",
   "outgoing_edge_ids": [
+    "EDGE::OWE-10706::motivates_bridge::OWE-10712",
     "EDGE::OWE-10706::motivates_bridge::OWE-46"
   ],
   "research_map_refs": [

@@ -175645,7 +175645,12 @@
       ],
       "statement": "Derives So4Q star-loop holonomy directly from exact Cayley-Menger normal determinants and Schur-complement inner products on Pythagorean plane rotations, enforcing cyclic shared-face metric compatibility (sectorsMetricCompatibleB) on MetricHingeStar, separating flatMetricLoop (4*p_+ = 4) from curvedMetricLoop (m_22 = 277729/390625, 4*p_+ = 1336708/390625) with four hostile term-drop and ungluable-5-sector mimics on S0_lean_core_host; OWE-10705 remains OWED.",
       "holds_on": [
-        "S0_lean_core_host"
+        "S0_lean_core_host",
+        "metric_simplex_edge_table_terms",
+        "lorentzian_interval_terms",
+        "pythagorean_normal_rotation_terms",
+        "hinge_orientation_gluing_terms",
+        "clock_phase_calibration_terms"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -175916,6 +175921,141 @@
         "rust_modules": [
           "code/rust/src/spine/information/regge_renormalization_gate.rs",
           "code/rust/src/omega_general_relativity/src/exact_regge/refinement.rs"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10709",
+      "code": "METRIC-REGGE-LOOP-TERMS",
+      "bucket": "OWED",
+      "status_detail": "SUPPLIED_HOST_TERMS",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Supplied finite simplicial metric edge-table, Pythagorean normal rotation, hinge orientation gluing, and clock phase calibration terms",
+      "statement": "OWED: Supplies the four explicit finite terms recorded in MetricInducedReggeHolonomy (DER-16574): metric_simplex_edge_table_terms (distinct from continuum IMG-08 simplicial_metric_edge_terms), pythagorean_normal_rotation_terms, hinge_orientation_gluing_terms, and clock_phase_calibration_terms.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [
+        "metric_simplex_edge_table_terms",
+        "pythagorean_normal_rotation_terms",
+        "hinge_orientation_gluing_terms",
+        "clock_phase_calibration_terms"
+      ],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10710",
+      "code": "OWE-10701-GEOMETRIC-ROOT-BRANCH",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Oriented nondegenerate geometric square-root branch and active Lorentzian cell signature for OWE-10701",
+      "statement": "OWED (split from discharged polynomial Schlafli obligation OWE-10701): Requires selecting the oriented nondegenerate geometric square-root branch, enforcing 4D Lorentzian simplex signature across active cells, and reconciling boundary variation terms beyond box cells.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10711",
+      "code": "OWE-10705-BACKREACTION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Coupled 4D simplicial Regge-plus-matter stationary backreaction obligation split from OWE-10705",
+      "statement": "OWED (split from finite matter-coupling discharge OWE-10705 and passive metric-to-holonomy DER-16574): Requires a 4D simplicial Regge-plus-matter stationary action in which interior hinge variations balance nonzero matter stress-energy on a shared Lorentzian complex.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-10712",
+      "code": "OWE-10706-LORENTZIAN-CONTINUUM",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Shape-regular Lorentzian refinement family and continuum convergence obligation split from OWE-10706",
+      "statement": "OWED (split from OWE-10706 and finite dyadic regulator DER-16578): Requires a shape-regular Lorentzian refinement family with comparison maps across mesh depths and continuum PDE error control beyond fixed-size box regulators.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+        ]
+      }
+    },
+    {
+      "id": "OWE-11005",
+      "code": "OWE-11004-CONSTITUTIVE-PRESENCE",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Constitutive presence bridge and Fork C independence obligation split from OWE-11004",
+      "statement": "OWED (split from finite testimony refinement OWE-11004 and dyadic handover capacity DER-16577): Either supply an explicit non-circular constitutive presence bridge or preserve the explicit encounter terms boundary across dark-copy projections.",
+      "research_map_refs": [
+        "N33"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
         ]
       }
     }
@@ -243044,18 +243184,6 @@
       "note": "Imports EncounterClocks timelike calibration laws and validTimelike legs."
     },
     {
-      "from": "DER-16565",
-      "to": "DER-16573",
-      "kind": "derives",
-      "note": "Specializes core discrete interferometer witness structures."
-    },
-    {
-      "from": "DER-16566",
-      "to": "DER-16573",
-      "kind": "derives",
-      "note": "Couples S3 regauged holonomy readout across timelike arm pairings."
-    },
-    {
       "from": "OWE-01",
       "to": "DER-16574",
       "kind": "supplies_terms",
@@ -243074,12 +243202,6 @@
       "note": "Lifts timelike arm loops to metric-induced SO(4) Schur holonomy."
     },
     {
-      "from": "DER-16568",
-      "to": "DER-16574",
-      "kind": "derives",
-      "note": "Builds on closed interferometer Regge star and clock phase calibration."
-    },
-    {
       "from": "DER-16574",
       "to": "OWE-10705",
       "kind": "extends_to",
@@ -243096,18 +243218,6 @@
       "to": "DER-16575",
       "kind": "derives",
       "note": "Connects core carrier shadows into LocalGlobalObstructionSchema."
-    },
-    {
-      "from": "DER-16565",
-      "to": "DER-16575",
-      "kind": "derives",
-      "note": "Mainlines S3, mRefl, and EnactedCarrierPi shadow primitives."
-    },
-    {
-      "from": "DER-16569",
-      "to": "DER-16575",
-      "kind": "derives",
-      "note": "Mainlines Prop. 2 dark-copy collision and PubliclyGrounded null-lift invariance."
     },
     {
       "from": "OWE-01",
@@ -243216,6 +243326,126 @@
       "to": "OWE-10706",
       "kind": "extends_to",
       "note": "Extends dyadic Regge renormalization gate toward OWE-10706; OWE-10706 remains OWED."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.FiniteHermitianization (Q, Mat, det) from TFQ-0617."
+    },
+    {
+      "from": "DER-12710",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.FiniteGravityObstructions from DER-12710."
+    },
+    {
+      "from": "DER-14701",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.NonabelianCurvatureShadow from DER-14701."
+    },
+    {
+      "from": "DER-15010",
+      "to": "DER-16574",
+      "kind": "derives",
+      "note": "MetricInducedReggeHolonomy directly imports WitnessedDifference.CayleyMengerSchlafli (SqTable, gramMat) from DER-15010."
+    },
+    {
+      "from": "DER-13002",
+      "to": "DER-16575",
+      "kind": "derives",
+      "note": "ChalmersCoreBridge directly imports Reasoning.ReportDescent (Descends, FibreConstant) from DER-13002."
+    },
+    {
+      "from": "DER-15009",
+      "to": "DER-16575",
+      "kind": "derives",
+      "note": "ChalmersCoreBridge directly imports WitnessedDifference.FiniteCorrespondenceGate from DER-15009."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10709",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10709 requires S0_lean_core_host supplied by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10710",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10710 requires S0_lean_core_host supplied by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10711",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10711 requires S0_lean_core_host supplied by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-10712",
+      "kind": "supplies_terms",
+      "note": "Node OWE-10712 requires S0_lean_core_host supplied by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "OWE-11005",
+      "kind": "supplies_terms",
+      "note": "Node OWE-11005 requires S0_lean_core_host supplied by OWE-01."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-16574",
+      "kind": "supplies_terms",
+      "note": "DER-16574 declares lorentzian_interval_terms supplied by OWE-10600."
+    },
+    {
+      "from": "OWE-10709",
+      "to": "DER-16574",
+      "kind": "supplies_terms",
+      "note": "DER-16574 declares finite simplicial metric, Pythagorean normal, hinge gluing, and clock phase terms supplied by OWE-10709."
+    },
+    {
+      "from": "OWE-10701",
+      "to": "OWE-10710",
+      "kind": "motivates_bridge",
+      "note": "OWE-10710 splits out the open geometric root-branch and Lorentzian cell signature obligations beyond OWE-10701."
+    },
+    {
+      "from": "OWE-10705",
+      "to": "OWE-10711",
+      "kind": "motivates_bridge",
+      "note": "OWE-10711 splits out the open coupled 4D simplicial matter-geometry backreaction obligation beyond OWE-10705."
+    },
+    {
+      "from": "DER-16574",
+      "to": "OWE-10711",
+      "kind": "motivates_bridge",
+      "note": "DER-16574 passive metric-induced holonomy stops short of full 4D coupled stress-energy backreaction OWE-10711."
+    },
+    {
+      "from": "OWE-10706",
+      "to": "OWE-10712",
+      "kind": "motivates_bridge",
+      "note": "OWE-10712 splits out the open shape-regular Lorentzian continuum convergence obligation beyond OWE-10706."
+    },
+    {
+      "from": "DER-16578",
+      "to": "OWE-10712",
+      "kind": "motivates_bridge",
+      "note": "DER-16578 finite dyadic regulator and bad-aspect-ratio witness motivate continuum convergence obligation OWE-10712."
+    },
+    {
+      "from": "OWE-11004",
+      "to": "OWE-11005",
+      "kind": "motivates_bridge",
+      "note": "OWE-11005 splits out the open constitutive presence boundary beyond finite testimony refinement OWE-11004."
+    },
+    {
+      "from": "DER-16577",
+      "to": "OWE-11005",
+      "kind": "motivates_bridge",
+      "note": "DER-16577 dyadic handover persistence motivates explicit constitutive presence boundary OWE-11005."
     }
   ],
   "terms_catalog": {
@@ -243334,7 +243564,11 @@
     "inner_slot_independence_terms": "OWE-10310",
     "short_certificate_length_for_reach": "OWE-10900",
     "ast06_shared_probe_fixture_terms": "OWE-8040",
-    "inner_axis_exchange_terms": "OWE-10310"
+    "inner_axis_exchange_terms": "OWE-10310",
+    "metric_simplex_edge_table_terms": "OWE-10709",
+    "pythagorean_normal_rotation_terms": "OWE-10709",
+    "hinge_orientation_gluing_terms": "OWE-10709",
+    "clock_phase_calibration_terms": "OWE-10709"
   },
   "buckets": {
     "DERIVED": {
@@ -243342,7 +243576,7 @@
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2691,
+      "count": 2696,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -243351,9 +243585,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23529 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1348 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4796-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2691), or IMAGINED (10), all 23529 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23529 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4801-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2696), or IMAGINED (10), all 23529 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

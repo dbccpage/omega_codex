@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
-  "source_sha256": "0adc8758e8cc259b58635fab0572b899558db7da2061df7d83be424b8c70d3b1",
+  "source_sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
   "direct_imports": {
     "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
     "lean4/WitnessedDifference/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",

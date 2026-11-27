@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 1348. Ready now: 1065. Second wave: 0. Still blocked: 283.
+Open obligations: 1352. Ready now: 1065. Second wave: 0. Still blocked: 287.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|

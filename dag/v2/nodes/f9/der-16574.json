@@ -10,7 +10,7 @@
       "module": "WitnessedDifference.MetricInducedReggeHolonomy",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "0adc8758e8cc259b58635fab0572b899558db7da2061df7d83be424b8c70d3b1",
+      "source_sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
       "theorems": [
         "det_mat4",
         "fin4_all",
@@ -141,19 +141,30 @@
   "defines_terms": [],
   "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
-    "S0_lean_core_host"
+    "S0_lean_core_host",
+    "metric_simplex_edge_table_terms",
+    "lorentzian_interval_terms",
+    "pythagorean_normal_rotation_terms",
+    "hinge_orientation_gluing_terms",
+    "clock_phase_calibration_terms"
   ],
   "id": "DER-16574",
   "incoming_edge_ids": [
+    "EDGE::DER-12710::derives::DER-16574",
     "EDGE::DER-14502::derives::DER-16574",
-    "EDGE::DER-16568::derives::DER-16574",
+    "EDGE::DER-14701::derives::DER-16574",
+    "EDGE::DER-15010::derives::DER-16574",
     "EDGE::DER-16573::derives::DER-16574",
-    "EDGE::OWE-01::supplies_terms::DER-16574"
+    "EDGE::OWE-01::supplies_terms::DER-16574",
+    "EDGE::OWE-10600::supplies_terms::DER-16574",
+    "EDGE::OWE-10709::supplies_terms::DER-16574",
+    "EDGE::TFQ-0617::derives::DER-16574"
   ],
   "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
   "outgoing_edge_ids": [
     "EDGE::DER-16574::derives::DER-16578",
-    "EDGE::DER-16574::extends_to::OWE-10705"
+    "EDGE::DER-16574::extends_to::OWE-10705",
+    "EDGE::DER-16574::motivates_bridge::OWE-10711"
   ],
   "research_map_refs": [
     "N28"

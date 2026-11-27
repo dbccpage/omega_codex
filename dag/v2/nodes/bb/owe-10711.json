@@ -1,0 +1,36 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "OWE-10705-BACKREACTION",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-10711",
+  "incoming_edge_ids": [
+    "EDGE::DER-16574::motivates_bridge::OWE-10711",
+    "EDGE::OWE-01::supplies_terms::OWE-10711",
+    "EDGE::OWE-10705::motivates_bridge::OWE-10711"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N28"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED (split from finite matter-coupling discharge OWE-10705 and passive metric-to-holonomy DER-16574): Requires a 4D simplicial Regge-plus-matter stationary action in which interior hinge variations balance nonzero matter stress-energy on a shared Lorentzian complex.",
+  "statement_sha256": "5445031dc1b5ec936ff128de28c4759e85280c7506a44036cfb74c339895905d",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [],
+  "title": "Coupled 4D simplicial Regge-plus-matter stationary backreaction obligation split from OWE-10705"
+}
