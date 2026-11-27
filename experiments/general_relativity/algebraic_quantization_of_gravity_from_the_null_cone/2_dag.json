@@ -1,0 +1,305 @@
+{
+  "title": "Chandrasekaran (2026) null-cone quantum gravity: goals, claims, checks",
+  "how_to_read": [
+    "goals: target review deliverables. A goal holds only when every claim it depends on passes and its done_when checks pass.",
+    "claims: atomic statements tagged by role (shows, assumes, claims) and basis (witnessed, derived, supplied). Agreement between reviewers counts for nothing.",
+    "withdrawn: prior reviewer claims overturned by self-audit or recalculation, preserved openly.",
+    "files: inventory of all deliverables in this bundle."
+  ],
+  "source": {
+    "citation": "Venkatesa Chandrasekaran, 'An algebraic quantization of gravity from the null cone', arXiv:2611.34924v1 [hep-th], 23 November 2026 (83 pp.)",
+    "url_or_file": "3_paper.pdf",
+    "sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
+    "bytes": 1979526,
+    "pages": 83
+  },
+  "goals": [
+    {
+      "id": "G1",
+      "want": "Six-section back-to-front reader dissection bound to verified checks and PDF render.",
+      "output": "5_dissection.md, 5_dissection.pdf",
+      "needs": ["C1", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14", "C15", "C16"],
+      "done_when": [
+        "no in-house terms or forbidden hype vocabulary outside verbatim source quotes",
+        "every >=4-word quotation matches 3_paper.md",
+        "every equation label cited exists in 3_paper.md",
+        "conforms to the 6-section reader design",
+        "5_dissection.pdf carries matching source-sha256 keyword and passes geometry/glyph checks"
+      ]
+    },
+    {
+      "id": "G2",
+      "want": "Constructive, equation-anchored technical letter to the author.",
+      "output": "6_review_for_the_authors.md",
+      "needs": ["C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14", "C15"],
+      "done_when": [
+        "no in-house terms or forbidden hype vocabulary outside verbatim quotes",
+        "every equation label cited exists in 3_paper.md",
+        "every recomputed check number appears in 6_review_for_the_authors.md"
+      ]
+    },
+    {
+      "id": "G3",
+      "want": "Clean-room conditional mathematical rewrite and accompanying verification script.",
+      "output": "7_paper_rewritten.md, 7_paper_rewritten_checks.py",
+      "needs": ["C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14"],
+      "done_when": [
+        "7_paper_rewritten_checks.py exits 0",
+        "no in-house terms or forbidden hype vocabulary"
+      ]
+    },
+    {
+      "id": "G4",
+      "want": "Short public-facing summary posts bound to verified claims.",
+      "output": "4_replies.md",
+      "needs": ["C1", "C6", "C8", "C9", "C12", "C14"],
+      "done_when": [
+        "each post <= 500 characters",
+        "final post leaves >= 100 characters for link",
+        "no in-house or retired terms",
+        "every quote matches 3_paper.md"
+      ]
+    },
+    {
+      "id": "G5",
+      "want": "Single-command deterministic replay, mutation selftest, and Lean 4 kernel check.",
+      "output": "8_checks.py, 8_proofs.lean",
+      "needs": ["C17", "C18"],
+      "done_when": [
+        "8_checks.py exits 0 only when all claims and goals pass",
+        "8_checks.py --selftest catches all 6 mutation traps",
+        "lean 8_proofs.lean exits 0 with standard axioms only"
+      ]
+    },
+    {
+      "id": "G6",
+      "want": "Source custody, bidirectional 84-reference ledger, Pydantic typing, and sovereign Rust DAG validation.",
+      "output": "records/source_manifest.json, records/paper_intake.yaml, records/reference_ledger.yaml, records/typed_claim_reviews.json, records/claim_dag.json, records/claim_dag_validation_receipt.json",
+      "needs": ["C1", "C16", "C17", "C18"],
+      "done_when": [
+        "all 83 pages represented in paper_intake.yaml",
+        "all 84 references and in-text citations resolved bidirectionally",
+        "Rust validate_claim_dag exits 0 with all 3 negative controls passing"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "number",
+      "check": "source_custody_and_quotes",
+      "says": "Pinned source 3_paper.pdf has 83 pages, 1,979,526 bytes, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af, 552 detected equation tags, and 84 references; p. 12 exhibits pypdf clipped-subgraph ghosting absent in PyMuPDF, and p. 48 interleaves footnote equations (5.60)-(5.61) and (5.63)-(5.64).",
+      "rests_on": "records/source_manifest.json, records/transcription_notes.json, 3_paper.md"
+    },
+    {
+      "id": "C2",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "jt_prologue_clock_and_weyl",
+      "says": "In JT gravity (Section 2), the regularized affine clock u_*(w) in (2.4c) vanishes at epsilon=1, reduces to L_AdS sinh(w/(2 L_AdS)) at epsilon=0, satisfies dPhi = c sin(tau)/cos(sigma) vanishing at both corners in (2.9b), and yields 2*pi*n*hbar*int u_* |h(u_*)|^4 du_* in (2.15) with an infinite orthonormal family Psi_n at fixed dilaton.",
+      "rests_on": "3_paper.pdf pp. 6-10, eqs. (2.4c), (2.5), (2.9b), (2.14)-(2.15)"
+    },
+    {
+      "id": "C3",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "plebanski_and_raychaudhuri_clock",
+      "says": "On a smooth expanding null cone (Section 3.2), rho(v) with d_u rho = p_{epsilon,y} exp(-Xi_y(v)) solves the Raychaudhuri equation d^2 rho/du^2 + (rho/8)(d_u qbar)^AB (d_u qbar_AB) = 0 in (3.25f)-(3.26d), and u_*(y) = rho_S(y) int_epsilon^1 exp(Xi_y(v)) dv in (3.27) is invariant under positive affine rescalings.",
+      "rests_on": "3_paper.pdf pp. 12-16, eqs. (3.4)-(3.5), (3.25f)-(3.27)"
+    },
+    {
+      "id": "C4",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "unimodular_conformal_metric",
+      "says": "The unimodular parametrization qbar_AB(z1, z2) in (4.21a) has det(qbar) = 1 identically and induces the DeWitt metric (1/2) qbar^{AC} qbar^{BD} delta qbar_AB delta' qbar_CD = delta z^1 delta' z^1 + exp(2 z^1) delta z^2 delta' z^2 in (4.21b)-(4.21c), making the ordered integrand in (4.22) formally positive.",
+      "rests_on": "3_paper.pdf p. 30, eqs. (4.21a)-(4.22)"
+    },
+    {
+      "id": "C5",
+      "role": "assumes",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "algebra_extension_and_unitarity",
+      "says": "Section 4.1-4.2 defines the C*-algebra A by the supremum over unitary representations satisfying (4.2d)-(4.2e) and chooses a pure extension omega (4.16) via [60] (a standard existence step once a nonzero C*-algebra and genuine subalgebra exist, without claiming uniqueness and deferring equivalence in fn. 20); constructing a non-trivial representation compatible with nonlinear (4.2d), bounding bosonic occupation numbers, and tracking observable dependence on omega remain open.",
+      "rests_on": "3_paper.pdf pp. 25-29, 38 fn. 20, eqs. (4.2d)-(4.2e), (4.16)-(4.18)"
+    },
+    {
+      "id": "C6",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "li2_pair_amplitude_and_gn_limit",
+      "says": "For fixed-variance mode pairs (Delta q_k)^2 = 1/(2 s k) in (4.32)-(4.33), the connected two-point sum converges absolutely for every s > 0 to Li_2(exp(-2i/s))/(2 s^2), whose O(G_N^3) Taylor term (G_N^3/3!) d^3/dG_N^3[...]|_{G_N=0} = -(i/s^3) H_N diverges logarithmically as N -> infinity (standard Taylor evaluation of the derivative leaving outer G_N^3 intact); however, the affine shift 1/(s omega_1) proportional to G_N is put in by hand (fn. 17) for one angular harmonic.",
+      "rests_on": "3_paper.pdf pp. 33-34, eqs. (4.32)-(4.34), fn. 17"
+    },
+    {
+      "id": "C7",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "uv_zero_point_and_angular_blindness",
+      "says": "Three scoped gaps affect (4.22), (4.26), (5.2), and (5.19): (a) un-normal-ordered (4.22) has divergent expectation on |Omega_A> over radial modes k and angular harmonics l=2..L (sum (2l+1) = (L+1)^2 - 4), removing |Omega_A> from the form domain without implying an empty finite-clock sector (T e_n = 2^n e_n witness, (5.4)-(5.19)), while a mode-normalization lemma linking (4.7)/(4.32)/(D.41) and a bosonic occupation budget remain unproved; (b) (C.15a)-(C.16d) cover finite sets L and (5.16) relies on a noncommuting heuristic (fn. 18) without a uniform (L, K) cutoff-removal bound; (c) (5.2) omits Appendix D.3's transverse focusing bound Q[h] <= Q_* in (D.38)-(D.46c), leaving high-l spectral Markov rank bounds rank 1_{[0,Lambda]}(T) >= m(1 - E/Lambda) and noncommuting projector composition [P_clock, P_Q] != 0 open.",
+      "rests_on": "3_paper.pdf pp. 30-31, 35-38, 66-67, 73-75, eqs. (4.22), (4.26), (5.2), (5.4)-(5.19), (C.15)-(C.16), (D.38)-(D.46c); 8_proofs.lean zero_point_angular_sum_diverges, two_cutoff_mode_cost_bounds, infinite_mean_finite_cutoff_mass, spectral_markov_rank_bound"
+    },
+    {
+      "id": "C8",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "boosted_correlator_and_cycle_bound",
+      "says": "The relative boost ratio in (5.29) equals 4 exp(eta)/(1+exp(eta))^2 = 1 - tanh^2(eta/2) exactly, and one-cut Cauchy-Schwarz (4.30) holds on constructed Hilbert vectors/unitaries without establishing closed thermal trace finiteness Tr(C^dagger C) < infinity; the cycle-permutation argument (5.30)-(5.38), (D.23)-(D.25) is conditional on non-triviality of H_D, boost-cut commutativity of P_D at S without corner dressing, and a remainder bound for (5.28a) below the boost margin.",
+      "rests_on": "3_paper.pdf pp. 32, 39-43, 70-73, eqs. (4.30), (5.21)-(5.39), (D.22)-(D.36); 8_proofs.lean cycle_variance_bound_and_sign_obstruction"
+    },
+    {
+      "id": "C9",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "ads_disjoint_cut_convergence",
+      "says": "The AdS boundary finiteness deduction Z_beta = Tr(C^dagger C) < infinity in (5.44)-(5.46) rearranges an unclosed infinite sum over a disconnected manifold (AdS_4 cylinder disjoint from D): paired rows can cancel to 0 while negative-only finite subsets grow as -N/4, and sum |w_i c_a| = (sum w_i)(sum |c_a|), so assuming unconditional finite-subset net convergence as F -> infinity is algebraically equivalent to already assuming Z_beta = sum w_i < infinity.",
+      "rests_on": "3_paper.pdf p. 44, eqs. (5.42)-(5.46); 8_proofs.lean nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below, disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset"
+    },
+    {
+      "id": "C10",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "minimal_projection_sector",
+      "says": "On a sector generated from a finite-dimensional ground-state subspace Q_0, minimal projection P_0 gives P_0 M_partial P_0 = C P_0 and rank-one operators O_i P_0 O_j^dagger = |v_i><v_j| in (5.47)-(5.48), conditional on Marolf's perturbative boundary algebra claim Q_0 in M_partial [17] holding nonperturbatively.",
+      "rests_on": "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit"
+    },
+    {
+      "id": "C11",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "schwarzschild_sen_log_coefficient",
+      "says": "The Gauss identity (5.67b), the one-loop conformal-anomaly factor (53/(45*(4*pi)^2)) * 8*pi * 8*pi * (1/2) = 106/45 in (5.67c), the shift +1/2 giving alpha = 257/90 and q = 257/302 in (5.68), the fixed-mass Legendre/Jacobian conversion q/(2(1-q)) - 1/2 = 106/45 in (5.69), and Footnote 23's x^2 = 257/347 satisfying 2*x^2/(1+x^2) = 257/302 are all exact; however, marginality (5.51) is imposed on the classical Schwarzschild saddle in (5.66) rather than as a quantum operator constraint on H_D, and the text on p. 47 writes as if l(D)/r_h > 1 - epsilon were a free ratio while q = 257/302 forces x = sqrt(257/347) approx 0.8606.",
+      "rests_on": "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency"
+    },
+    {
+      "id": "C12",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "two_boundary_factorization_and_correlator",
+      "says": "In Section 5.4, the two-boundary factorization norm identity (5.73) rests on the trace-pairing ansatz <M_1|M_2> = Tr(N_{M1}^dagger N_{M2}) in (5.71), which presupposes vanishing Schur Gram residual S = G_{CC} - G_{CP} G_{PP}^+ G_{PC} = 0 and omits any baby-universe / disconnected-topology variance (Delta_BU) that models like [74] include; meanwhile, the two-sided horizon integral (5.76) -c_perp/(u_L u_R) int_0^infty nu cos(nu log(u_L/u_R))/sinh(pi nu) dnu = -c_perp/(u_L + u_R)^2 and Wick factor 2 in (5.77b) check out exactly.",
+      "rests_on": "3_paper.pdf pp. 49-51, eqs. (5.70)-(5.77b); scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean int_additive_defect_vanishes_iff_zero, gram_orthogonal_residual_iff_in_span, gram_example_schur_witness"
+    },
+    {
+      "id": "C13",
+      "role": "claims",
+      "basis": "witnessed",
+      "kind": "derived",
+      "check": "semiclassical_and_backreaction",
+      "says": "Section 6.1 recovers classical Einstein equations in the hbar -> 0 stationary-phase limit (6.3)-(6.4) assuming sharp coherent states in H_D; in Section 6.2, Appendix D.2 (p. 71, before (D.21), citing (6.14)) explicitly states local vacuum singularity subtraction before coincidence [33, 63], leaving open the full tensor prescription in (6.13), finite renormalization ambiguities, Ward/Bianchi conservation, and verification that the actual smearing map S preserves ker E^{(1)} and constraint subspaces (on-shell mode filters pass while generic spacetime filters can fail).",
+      "rests_on": "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21)"
+    },
+    {
+      "id": "C14",
+      "role": "assumes",
+      "basis": "witnessed",
+      "kind": "reading",
+      "check": "lorentzian_axioms_and_d40_weight",
+      "says": "Appendix E proves equivalence between Lorentzian closed-manifold axioms and Marolf-et-al. Euclidean axioms [36] conditional on Axiom 5 (finite compact-energy trace, which imports (5.39c) dim H_D < infinity and (5.45) Z_beta < infinity) and conditional on first-order gravity gluing satisfying (E.15a) without replica/wormhole defects; Appendix D.3's Q[h] weight identity v/8 - (1-v)v/8 = v^2/8 confirms the radial derivative term in (D.40).",
+      "rests_on": "3_paper.pdf pp. 73-80, eqs. (D.37)-(D.55), (E.1)-(E.18)"
+    },
+    {
+      "id": "C15",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "reading",
+      "check": "author_review_numbers_and_quotes",
+      "says": "Every recomputed numerical constant and symbolic ratio in 6_review_for_the_authors.md and every >=4-word quotation and equation tag in 5_dissection.md match 3_paper.md and 8_checks.py.",
+      "rests_on": "5_dissection.md, 6_review_for_the_authors.md, 3_paper.md"
+    },
+    {
+      "id": "C16",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "number",
+      "check": "reference_ledger_bidirectional",
+      "says": "All 84 bibliography entries [1]-[84] and all 141 in-text citation occurrences resolve bidirectionally in records/reference_ledger.yaml without unreferenced entries; primary-source support remains unverified separately.",
+      "rests_on": "records/reference_ledger.yaml"
+    },
+    {
+      "id": "C17",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "number",
+      "check": "pydantic_typing_and_staleness",
+      "says": "apps.codex_papers.domain.models.paper_typing validates all typed claim and review records in records/typed_claim_reviews.json and marks dependent reviews STALE when a claim assumption changes.",
+      "rests_on": "records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
+    },
+    {
+      "id": "C18",
+      "role": "shows",
+      "basis": "witnessed",
+      "kind": "lean",
+      "check": "lean_kernel_and_rust_dag",
+      "says": "8_proofs.lean passes Lean 4.33.0 with zero sorry and standard axioms only, and records/claim_dag.json passes Rust validate_claim_dag with all 3 negative controls.",
+      "rests_on": "8_proofs.lean, records/claim_dag_validation_receipt.json"
+    }
+  ],
+  "withdrawn": [
+    {
+      "id": "W1",
+      "said": "Footnote 23's relation q = 2 x^2 / (1 + x^2) in (5.61) depends continuously on the free ratio x = (1 - epsilon) r_h / l(D) and therefore contradicts the universal constant q = 257/302 in (5.68).",
+      "why": "Self-audit and exact rational calculation showed that on the thermal ensemble rho_D with fixed Schwarzschild mass/area expectation 4*pi*r_h^2 = <A>_l, the parameter x^2 is pinned by the logarithmic scaling exponent alpha = q/(2(1-q)) = 257/90 to x^2 = alpha/(alpha+1) = 257/347, at which 2*x^2/(1+x^2) = 257/302 identically (and q^2 < x^2 < q respects (5.54b)-(5.54c)). The genuine flaw is not an algebraic contradiction between (5.61) and (5.68), but rather the p. 47 prose treating l(D)/r_h as an independent ratio while the thermal saddle pins x, together with imposing marginality classically in (5.66) rather than as an operator condition on H_D.",
+      "caught_by": "self-audit and exact rational verification (8_proofs.lean sen_log_coefficient_and_fn23_consistency)"
+    },
+    {
+      "id": "W2",
+      "said": "Equation (4.34) writes |_{G_N=0} while retaining G_N^3 / s^3, which annihilates the G_N^3 Taylor term.",
+      "why": "With s = A/(4 G_N hbar), (4.34) uses standard Taylor notation (g^3/3!) A_N'''(0) where evaluation at zero applies to the derivative d^3/dG_N^3[...] and leaves the outer G_N^3 intact; exact rational computation recovers -i H_N. Only the single-harmonic and hand-inserted 1/(s omega_1) scope caveats remain.",
+      "caught_by": "exact rational Taylor check in 8_checks.py::li2_pair_amplitude_and_gn_limit"
+    },
+    {
+      "id": "W3",
+      "said": "Keeping smearing fixed in (6.14) universally invalidates the linearized vacuum equation E^{(1)}[h] = 0 used in (6.15).",
+      "why": "Section 6.2 constructs delta_I g by differentiating a family of exact classical solutions (6.11)-(6.12), so finite combinations of on-shell modes preserve ker E^{(1)}. The right test is whether the chosen smearing map S satisfies S(ker E^{(1)}) <= ker E^{(1)} (e.g. [L, S] = 0).",
+      "caught_by": "exact Fraction kernel-preservation vs non-commuting filter check in 8_checks.py::semiclassical_and_backreaction"
+    },
+    {
+      "id": "W4",
+      "said": "Section 6.2 omits local singularity subtraction at coincidence p' -> p in (6.14).",
+      "why": "Appendix D.2 (p. 71, immediately before (D.21), citing (6.14)) explicitly states local vacuum singularity subtraction before coincidence in both affine and transverse coordinates [33, 63]. The open gaps are specifying the full tensor prescription in (6.13), finite ambiguities, Ward/Bianchi conservation, and smearing kernel preservation.",
+      "caught_by": "primary-source audit of 3_paper.md p. 71 and 8_checks.py::semiclassical_and_backreaction"
+    },
+    {
+      "id": "W5",
+      "said": "Divergent Gaussian expectation of (4.22) proves that the finite-clock sector is empty or lacks a dense domain.",
+      "why": "An infinite expectation in |Omega_A> removes that vector from the form domain but does not establish an empty finite-clock sector or absence of a dense domain (e.g. T e_n = 2^n e_n, |psi_n|^2 = 2^-n has infinite expectation yet finite-cutoff probability 1 - 2^-N). The real gap is uniform (L, K) cutoff removal beyond (C.15)-(C.16) and Footnote 18's heuristic, plus unbounded bosonic occupation numbers.",
+      "caught_by": "exact Fraction counterexample in 8_checks.py::uv_zero_point_and_angular_blindness and 8_proofs.lean infinite_mean_finite_cutoff_mass"
+    },
+    {
+      "id": "W6",
+      "said": "Classical amplitude rescaling as l -> infinity proves P_D admits infinitely many mutually orthogonal quantum states under one spectral cutoff, and (4.16) raises a Kadison-Singer uniqueness obstruction.",
+      "why": "Classical profiles do not establish orthogonal quantum states under one spectral cutoff; the decisive test is the spectral Markov bound rank 1_{[0,Lambda]}(T) >= m(1 - E/Lambda) together with comparing (5.2) to Appendix D.3's Q[h] (and accounting for [P_clock, P_Q] != 0). Likewise, choosing a pure extension omega via [60] is an existence step (fn. 20 defers equivalence without claiming uniqueness), so the gap is constructing a representation compatible with (4.2d) and checking observable dependence on omega.",
+      "caught_by": "exact spectral Markov and [P_clock, P_Q] checks in 8_checks.py and 8_proofs.lean spectral_markov_rank_bound"
+    }
+  ],
+  "files": [
+    {"file": "1_README.md", "role": "Folder guide, epistemic rules, 7-dimension coverage, replay commands"},
+    {"file": "2_dag.json", "role": "Goal, claim, check, and withdrawal graph"},
+    {"file": "3_paper.pdf", "role": "Pinned byte-exact copy of the 83-page preprint"},
+    {"file": "3_paper.md", "role": "Full-text 83-page reading edition extracted via PyMuPDF"},
+    {"file": "4_replies.md", "role": "Six short public posts bound to verified claims"},
+    {"file": "5_dissection.md", "role": "Canonical 6-section back-to-front reader dissection"},
+    {"file": "5_dissection.pdf", "role": "Typeset PDF built from 5_dissection.md with source-sha256 keyword binding"},
+    {"file": "6_review_for_the_authors.md", "role": "Constructive, equation-anchored letter to the author"},
+    {"file": "7_paper_rewritten.md", "role": "Clean-room conditional mathematical reconstruction"},
+    {"file": "7_paper_rewritten_checks.py", "role": "26 SymPy/NumPy/SciPy/Fraction checks for 7_paper_rewritten.md"},
+    {"file": "8_checks.py", "role": "Single-command deterministic replay, --selftest (6 traps), and --pdf gate"},
+    {"file": "8_proofs.lean", "role": "Core Lean 4.33.0 bounded proofs (no Mathlib, zero sorry, 18 verified theorems)"},
+    {"file": "scripts/gram_audit.py", "role": "Exact rational Schur completeness auditor for PSD Gram matrices"},
+    {"file": "scripts/build_paper_edition.py", "role": "Deterministic PDF intake and extraction generator"},
+    {"file": "records/", "role": "Intake manifest, 83-page custody YAML, 84-ref ledger, gram_example.json, Pydantic reviews, Rust DAG receipt, PDF validation"}
+  ]
+}
