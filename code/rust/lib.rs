@@ -522,8 +522,10 @@ pub fn replay_admission_ledger(events: &[LedgerEvent], budget: u64) -> Result<Re
 // Ported from code/python (2026-11-12).
 pub mod wdp;
 pub mod po;
+#[path = "sciences/physics/quantum_physics/foundations/gauge_selection/mod.rs"]
 pub mod gauge_selection;
 pub mod wdp_genesis_bridges;
+#[path = "sciences/physics/quantum_physics/supplements/mod.rs"]
 pub mod wdp_quantum_supplements;
 pub mod wdp_standalone_calculi;
 pub mod comparison_propagation;

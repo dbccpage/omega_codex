@@ -260,7 +260,7 @@ def build_valid_dag_extract() -> dict[str, Any]:
 def create_synthetic_mini_repo(root: Path) -> Path:
     """Create a complete valid synthetic mini-repo under `root` for hermetic selftests."""
     code_samples: dict[str, bytes] = {
-        "rust/src/lib.rs": b"pub fn add(a: i32, b: i32) -> i32 { a + b }\n",
+        "rust/lib.rs": b"pub fn add(a: i32, b: i32) -> i32 { a + b }\n",
         "rust/src/mod.rs.legacy": b"// legacy\n",
         "rust/src/prompt.rs.parked": b"// parked\n",
         "rust/src/tool.py": b"def helper(x):\n    return x + 1\n",

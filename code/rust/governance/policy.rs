@@ -256,7 +256,7 @@ impl Policy {
     /// Canonical folder-per-source record path for a Rust source under `code/rust/`.
     pub fn canonical_rust_record_path(&self, rel_path: &str) -> Option<String> {
         let _ = self;
-        let sub = rel_path.strip_prefix("code/rust")?;
+        let sub = rel_path.strip_prefix("code/rust/")?;
         if sub.is_empty() {
             return None;
         }
