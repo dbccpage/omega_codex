@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 1348. Ready now: 1065. Second wave: 0. Still blocked: 283.
+Open obligations: 1352. Ready now: 1069. Second wave: 0. Still blocked: 283.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -19,7 +19,7 @@ Open obligations: 1348. Ready now: 1065. Second wave: 0. Still blocked: 283.
 | B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 51 | 0 |
+| NONE | 55 | 0 |
 | B-INTAKE | 1005 | 0 |
 
 ## R2
@@ -106,7 +106,7 @@ Open obligations: 1348. Ready now: 1065. Second wave: 0. Still blocked: 283.
 | OWE-8024 | 0 | 1 | Seat names and rumor text stay unformalized |
 | OWE-8025 | 0 | 1 | Actor names and flight labels stay unformalized |
 
-11 more ready in NONE.
+15 more ready in NONE.
 
 ## B-INTAKE
 

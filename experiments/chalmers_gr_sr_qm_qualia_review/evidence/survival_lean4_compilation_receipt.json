@@ -1,6 +1,6 @@
 {
   "workflow": "WF-CHALMERS-SURVIVAL-AUDIT",
-  "timestamp_utc": "2026-11-25T22:45:00Z",
+  "timestamp_utc": "2026-11-27T01:45:00Z",
   "toolchain": "leanprover/lean4:v4.33.0",
   "status": "PASS",
   "lean_constraints": {
@@ -16,7 +16,7 @@
   "verified_lean_modules": [
     {
       "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
-      "sha256": "0adc8758e8cc259b58635fab0572b899558db7da2061df7d83be424b8c70d3b1",
+      "sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
       "command": "lake build WitnessedDifference.MetricInducedReggeHolonomy",
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json",
       "receipt_verified_command": "cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.MetricInducedReggeHolonomy --verify-receipt",

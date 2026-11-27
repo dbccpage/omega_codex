@@ -1,0 +1,35 @@
+{
+  "artifacts": [
+    {
+      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
+      "role": "document_reference"
+    }
+  ],
+  "bucket": "OWED",
+  "claim_role": "open-obligation",
+  "code": "OWE-11004-CONSTITUTIVE-PRESENCE",
+  "defines_terms": [],
+  "gate_status": "OWED",
+  "holds_on": [
+    "S0_lean_core_host"
+  ],
+  "id": "OWE-11005",
+  "incoming_edge_ids": [
+    "EDGE::DER-16577::motivates_bridge::OWE-11005",
+    "EDGE::OWE-01::supplies_terms::OWE-11005"
+  ],
+  "layer": "6_OWED_BRIDGES",
+  "outgoing_edge_ids": [],
+  "research_map_refs": [
+    "N33"
+  ],
+  "revision": 1,
+  "schema_version": "2.0.0",
+  "statement": "OWED (split from finite testimony refinement OWE-11004 and dyadic handover capacity DER-16577): Either supply an explicit non-circular constitutive presence bridge or preserve the explicit encounter terms boundary across dark-copy projections.",
+  "statement_sha256": "a843c2d019642ca44cb86d5eb9f23602fc1ee0a0a7060e961d3a9cb3a10185af",
+  "status_detail": "OPEN_PROOF_OBLIGATION",
+  "subjects": [],
+  "title": "Constitutive presence bridge and Fork C independence obligation split from OWE-11004"
+}
