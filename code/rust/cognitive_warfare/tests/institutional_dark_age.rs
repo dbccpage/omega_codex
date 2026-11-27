@@ -4,6 +4,43 @@
 use inquiry_boundary::institutional_dark_age::*;
 
 #[test]
+#[allow(non_snake_case)]
+fn test_absent_ticket_returns_NotReviewed_and_delivered_agreement_returns_Agrees_read_charges_final_books() {
+    let key = "S7/d";
+    let m_archive = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::M,
+        expected_digest: docket_digest(key, Band::M),
+    }];
+    let mut absent = initial_desk(key, Band::M, QuestionId::B, 0, 1, 1, true, PortKind::Tab);
+    let absent_disposition = execute_review(&mut absent, &m_archive, false, false, true);
+    assert_eq!(absent_disposition, ReviewDisposition::NotReviewed);
+    assert_eq!(absent.reads_charged, 0);
+    assert_eq!(absent.book.iter().map(|row| row.bit).collect::<Vec<_>>(), vec![0]);
+
+    let mut delivered = initial_desk(key, Band::R, QuestionId::B, 0, 1, 1, true, PortKind::Tab);
+    let delivered_disposition = execute_review(&mut delivered, &m_archive, true, false, true);
+    assert_eq!(delivered_disposition, ReviewDisposition::Agrees);
+    assert_eq!(delivered.book.iter().map(|row| row.bit).collect::<Vec<_>>(), vec![0]);
+
+    let r_archive = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: Band::R,
+        expected_digest: docket_digest(key, Band::R),
+    }];
+    let mut pins = std::collections::BTreeMap::new();
+    pins.insert(key, docket_digest(key, Band::R));
+    let root = ArchiveRoot { pins };
+    let mut charged = initial_desk(key, Band::R, QuestionId::B, 0, 2, 1, false, PortKind::Tab);
+    let charged_disposition = execute_review_with_root(&mut charged, &r_archive, Some(&root), true, true, true);
+    assert_eq!(charged_disposition, ReviewDisposition::Agrees);
+    assert_eq!(charged.reads_charged, 1);
+    assert_eq!(charged.book.iter().map(|row| row.bit).collect::<Vec<_>>(), vec![0]);
+}
+
+#[test]
 fn test_fixed_finite_checks_and_chain_minimality() {
     // Reject unequal lengths (fixes AST-08 ADV-04)
     assert_eq!(factors_checked(&[0u8], &[0u8, 1u8]), Err("LENGTH_MISMATCH"));
