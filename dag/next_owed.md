@@ -80,6 +80,7 @@ Open obligations: 1352. Ready now: 1069. Second wave: 0. Still blocked: 283.
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
 | OWE-8111 | 0 | 2 | LGGR LP certificates for CF and N_min in Rust |
+| OWE-10710 | 0 | 2 | Oriented nondegenerate geometric square-root branch and active Lorentzian cell signature for OWE-10701 |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
@@ -104,7 +105,6 @@ Open obligations: 1352. Ready now: 1069. Second wave: 0. Still blocked: 283.
 | OWE-8022 | 0 | 1 | Individual ledger rows stay owed |
 | OWE-8023 | 0 | 1 | Change-log replay pointers stay observations |
 | OWE-8024 | 0 | 1 | Seat names and rumor text stay unformalized |
-| OWE-8025 | 0 | 1 | Actor names and flight labels stay unformalized |
 
 15 more ready in NONE.
 

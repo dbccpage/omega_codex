@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16579::motivates_bridge::IMG-08",
+  "edge_terms_docs": [],
+  "from_id": "DER-16579",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-16579 promotes the fixed finite 1+3 simplicial metric table toward downstream dynamical simplicial Regge gravity IMG-08.",
+  "note_sha256": "90ac391f341fc56c8d009fe19e412b19c1df1e2b1977b02a0d3b329fd8d8cfab",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "IMG-08"
+}

@@ -1,0 +1,18 @@
+{
+  "edge_id": "EDGE::OWE-10709::supplies_terms::DER-16579",
+  "edge_terms_docs": [],
+  "from_id": "OWE-10709",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": true,
+  "kind": "supplies_terms",
+  "note": "DER-16579 declares metric_simplex_edge_table_terms, pythagorean_normal_rotation_terms, hinge_orientation_gluing_terms, and clock_phase_calibration_terms supplied by OWE-10709.",
+  "note_sha256": "9ca6f2e7ed0e8f9bef4f176a82f356e9c6656234e6525a6f8f81c36f463944fe",
+  "schema_version": "2.0.0",
+  "terms_applied": [
+    "clock_phase_calibration_terms",
+    "hinge_orientation_gluing_terms",
+    "metric_simplex_edge_table_terms",
+    "pythagorean_normal_rotation_terms"
+  ],
+  "to_id": "DER-16579"
+}

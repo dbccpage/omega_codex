@@ -597,5 +597,10 @@ name = "test_chalmers_paths3_to_5_mainline"
 path = "tests/test_chalmers_paths3_to_5_mainline.rs"
 required-features = ["grp_c"]
 
+[[test]]
+name = "test_chalmers_s3_joint_lorentzian_spinor"
+path = "tests/test_chalmers_s3_joint_lorentzian_spinor.rs"
+required-features = ["grp_c"]
+
 [lib]
 path = "lib.rs"

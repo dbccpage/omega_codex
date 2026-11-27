@@ -11381,6 +11381,16 @@
         "WitnessedDifference.ChalmersCoreBridge"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.JointLorentzianCausalSpinor",
+      "namespace": "WitnessedDifference.JointLorentzianCausalSpinor.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json"
     }
   ]
 }

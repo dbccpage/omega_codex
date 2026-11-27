@@ -33,7 +33,8 @@
     "EDGE::OWE-10600::supplies_terms::DER-12601",
     "EDGE::OWE-10600::supplies_terms::DER-12610",
     "EDGE::OWE-10600::supplies_terms::DER-14700",
-    "EDGE::OWE-10600::supplies_terms::DER-16574"
+    "EDGE::OWE-10600::supplies_terms::DER-16574",
+    "EDGE::OWE-10600::supplies_terms::DER-16579"
   ],
   "research_map_refs": [
     "RT-07"
