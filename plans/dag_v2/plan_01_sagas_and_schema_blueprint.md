@@ -1,7 +1,8 @@
 # Plan 01 — Delivery Slices, Logical Records and Migration
 
 **Status:** Planning only — synchronized with version 2 on 26 November 2026.  
-**AuthorityEffect:** None. Implementation, builds, deployment, publication and merge are outside this change.  
+**AuthorityEffect:** None. This PR changes planning documents only; it does not implement or run the proposed system. The user authorized this PR's merge after required checks pass.  
+**Execution handoff:** After merge, Gemini reviews this version 2 suite and the [handoff](GEMINI_HANDOFF.md), then implements under the user's review-and-go task. Planning status describes this PR, not a permanent stop on that subsequent authorized work.  
 **Pilot addendum:** Three original Algebrica-style pages for DER-52, DER-49 and OWE-3665; T7-CMP/T7-COR are proposed checks, not performed results.  
 **Controlling design:** [Version 2](implementation_plan_v2.md), including its late companion-plan reconciliation.  
 **Review baseline:** `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`; this is a pinned review edition, not a claim about today's `origin/main`. Re-pin the implementation base before executing any future slice.  
@@ -24,9 +25,11 @@ The first UI slice is the **horizontal heat-map reader**, with all **25 loose at
 | G0 | Re-pin the chosen source edition and inventory; expose existing packets and a thin stage strip, node list and detail panel. Reconcile the newer DER-16573/DER-16574 bindings if using the later cached-main edition identified in version 2. | Keep editions distinct, original atlas bytes and aliases intact, and old reader entry point available. Record the selected source and actual checks; prepare the three-page editorial source mappings alongside G1. |
 | G1 | Remove the compiler's catalog-term bypass; require claim/declaration correspondence; add a small native AND-OR route and obligation-outcome pilot. Use DER-49, DER-52, OWE-3665 and a TFQM multi-input route. | T1/T2 through real entry points, whole-store checks, additive metadata and compatibility with older snapshots. No bulk automatic approval of legacy edges. |
 | G2 | Add two presentation families, exact obstruction/countermodel links, typed history and external work/edition/result identity. Export two results from one external source with original attribution and local contribution roles. | T3/T5/T8. Preserve theorem IDs, source versions and old judgments. Unknown disclosure/reuse permission yields metadata-only intake. |
-| G3 | Reuse one packet contract across CLI/API, index symbol spans, expose omission manifests, separate support/impact/reproduction queries, trial incremental validation. | T4/T6; compare with full recomputation. Retain full structural validation until equivalence and mutation controls pass. Caches rebuild from pinned source. |
+| G3 | Reuse one packet contract across CLI/API, index symbol spans, expose omission manifests, separate support/impact/reproduction queries, trial incremental validation. | T4/T6/T10; compare with full recomputation and check atomic publication, stale patches, rollback and recovery. Retain full structural validation until equivalence and mutation controls pass. Caches rebuild from pinned source. |
 | G4 | Complete the heat map's evidence, route, history, transition and credit bindings. Add original-format atlas access, accessible navigation and reader export paths. | T7 covers all 25 artifacts, all four media, historical/current editions and unplaced nodes; T7-CMP/T7-COR cover the three-page pilot and its exports. Retain a working prior reader snapshot. |
 | G5 | Independently trial storage consolidation, task-relative compression, bounded fork-and-flush or obstruction-based recruitment. | T9/T10 plus workload, cost and useful-outcome measurements. Each trial can be disabled without losing source records or history. |
+
+T10's snapshot, stale-patch, migration and recovery checks apply to the first slice changing those mechanisms, including G0/G1/G2 where relevant, and are required for G3 publication changes. Only the optional storage/scale trials wait for G5. A read-only G0 reader does not introduce a new publication mechanism.
 
 The initial heat map belongs to G0; G4 completes it. Source-span indexing, metadata-only citation intake and accessibility can progress independently against stable ports. Route semantics and their consumers must release together. Index-layout changes also require coordinated consumer migration.
 
@@ -85,7 +88,9 @@ A closure is relative to an exact question. A counterexample can complete a refu
 | Lost content | A quotient kernel, a pair no longer distinguishable, an explicit tolerance, or an unreviewed loss obligation. |
 | Added expressibility | A specified task or distinction obtainable in the successor, with evidence. |
 | New terms | Supplier and scope for each addition, including host rules where relevant. |
-| Necessity, choice, debt |
+| Necessity, choice, debt | A necessity proposition, the actual selection, and outstanding proof/witness obligations, independently recorded. |
+| Competitors | Alternative successor IDs and their shared comparison task and terms. |
+| Distinguishing test | A readout, counterexample, cost, or preservation criterion that could separate the alternatives. |
 
 Necessity, selection and debt are independent fields rather than a mutually exclusive FORCED/CHOSEN/OWED enum. A necessity theorem quantifies over a declared comparison class with an evidenced successful member. State task, class and cost for lower bounds. Retrodictive recovery of old observations does not imply discovery or uniqueness of the successor.
 

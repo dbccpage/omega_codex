@@ -1,7 +1,8 @@
 # Plan 03 — Bounded Coordination and Existing Runtime Integration
 
 **Status:** Planning only — synchronized with version 2 on 26 November 2026.  
-**AuthorityEffect:** None. Implementation, builds, deployment, publication and merge are outside this change.  
+**AuthorityEffect:** None. This PR changes planning documents only; it does not implement or run the proposed system. The user authorized this PR's merge after required checks pass.  
+**Execution handoff:** After merge, Gemini reviews this version 2 suite and the [handoff](GEMINI_HANDOFF.md), then implements under the user's review-and-go task. Planning status describes this PR, not a permanent stop on that subsequent authorized work.  
 **Pilot addendum:** Three original Algebrica-style pages for DER-52, DER-49 and OWE-3665; T7-CMP/T7-COR are proposed checks, not performed results.  
 **Controlling design:** [Version 2](implementation_plan_v2.md), including its late companion-plan reconciliation.  
 **Review baseline:** `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`; this is a pinned review edition, not a claim about today's `origin/main`. Re-pin the implementation base before executing any future slice.  

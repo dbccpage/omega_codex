@@ -1,7 +1,8 @@
 # Plan 02 — Acceptance Tests and Verification Evidence
 
 **Status:** Planning only — synchronized with version 2 on 26 November 2026.  
-**AuthorityEffect:** None. Implementation, builds, deployment, publication and merge are outside this change.  
+**AuthorityEffect:** None. This PR changes planning documents only; it does not implement or run the proposed system. The user authorized this PR's merge after required checks pass.  
+**Execution handoff:** After merge, Gemini reviews this version 2 suite and the [handoff](GEMINI_HANDOFF.md), then implements under the user's review-and-go task. Planning status describes this PR, not a permanent stop on that subsequent authorized work.  
 **Pilot addendum:** Three original Algebrica-style pages for DER-52, DER-49 and OWE-3665; T7-CMP/T7-COR are proposed checks, not performed results.  
 **Controlling design:** [Version 2](implementation_plan_v2.md), including its late companion-plan reconciliation.  
 **Review baseline:** `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`; this is a pinned review edition, not a claim about today's `origin/main`. Re-pin the implementation base before executing any future slice.  
@@ -24,7 +25,7 @@ Resolve actual gate commands and CI wiring at the selected implementation revisi
 | Seam | Behavior to verify | Tests / milestone |
 | --- | --- | --- |
 | A — Compiler, support query and Rust gate | Exact claim/evidence correspondence, actual Terms supply, inference discharge, AND-OR routes and criterion-sensitive closure. | T1/T2, G1. |
-| B — Snapshot and persistence boundary | Authoritative source, stable identities, atomic publication, migration, rollback and rebuildable views. Physical SQL contracts apply only if that option is selected. | T10, G0/G3/G5. |
+| B — Snapshot and persistence boundary | Authoritative source, stable identities, atomic publication, migration, rollback and rebuildable views. Physical SQL contracts apply only if that option is selected. | T10 at the first affected slice (G0-G3); G5 adds optional scale/storage trials. |
 | C — Artifact dependency and locator service | Exact statement/artifact bindings, line/symbol spans, reproduction closure and stale evidence. | T1/T4/T6, G1/G3. |
 | D — Typed relations and presentation checks | Separate derivation from transport/history/reading order; preservation/loss and composition witnesses. | T3/T8, G2. |
 | E — Packet, patch and query ports | Equivalent CLI/API interpretation, final-envelope accounting, complete fetchable omissions and stale/concurrent proposal handling. | T4/T6/T10, G3. |
@@ -32,7 +33,7 @@ Resolve actual gate commands and CI wiring at the selected implementation revisi
 | G — Thin atlas reader | Horizontal heat map; four media plus Connections/Receipts; all 25 loose atlas files; honest status and navigation. | T7 including T7-CMP/T7-COR, G0/G4. |
 | H — Byte custody and portability | Edition-bound source manifests, newline policy, exact checkout bytes and source-bound receipts. | Relevant T1/T5/T7/T10 checks, including isolated core.autocrlf=true coverage where required. |
 
-These are semantic seams, not a mandate to introduce eight new modules or a new framework.
+These are semantic seams, not a mandate to introduce eight new modules or a new framework. T10 is a release prerequisite whenever snapshot publication, stale-patch handling, endpoint migration or recovery changes; it is not deferred to optional G5 trials.
 
 ## 3. Canonical T1–T10 acceptance inventory
 
@@ -81,7 +82,7 @@ The initial reader is part of G0 and works without a new database. G4 adds compl
 
 T7-CMP and T7-COR extend T7; they do not replace the original 25-file and horizontal heat-map acceptance checks or add another top-level T-number. Scope is exactly DER-52, DER-49 and OWE-3665, as specified in the [master pilot](implementation_plan.md#three-page-algebrica-style-pilot). These are future evaluations, not completed results.
 
-**T7-CMP — comprehension before speed.** Compare the existing reader/source materials with the three original pilot pages at the same pinned claim/evidence edition. Before evaluation, fix a small reader cohort, task set, answer rubric and time budget; record participants and task order, and counterbalance order to reduce learning effects. Separate human comprehension results from automated link checks.
+**T7-CMP — comprehension before speed.** Compare the existing reader/source materials with the three original pilot pages at the same pinned claim/evidence edition. Before evaluation, fix a small reader cohort, task set, answer rubric and time budget; record participants and task order, and counterbalance order to reduce learning effects. Predeclare cohort size, minimum completed paired sessions and matched-correct task pairs, exclusion/missing-data rules, and the aggregation unit for the median. Fix these thresholds before observing results. Missing the completion or comparison minimum makes the pilot inconclusive, even if the completed subset has no errors. Human reader responses are required; agent answers or automated link checks cannot stand in for them. Separate human comprehension results from automated link checks.
 
 | Page / question | Required understanding in the answer rubric |
 | --- | --- |

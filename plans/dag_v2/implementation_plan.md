@@ -1,7 +1,8 @@
 # Master Plan — Omega Codex DAG, Evidence and Atlas Reader
 
 **Status:** Planning only — synchronized with version 2 on 26 November 2026.  
-**AuthorityEffect:** None. Implementation, builds, deployment, publication and merge are outside this change.  
+**AuthorityEffect:** None. This PR changes planning documents only; it does not implement or run the proposed system. The user authorized this PR's merge after required checks pass.  
+**Execution handoff:** After merge, Gemini reviews this version 2 suite and the [handoff](GEMINI_HANDOFF.md), then implements under the user's review-and-go task. Planning status describes this PR, not a permanent stop on that subsequent authorized work.  
 **Pilot addendum:** Three original Algebrica-style pages for DER-52, DER-49 and OWE-3665; T7-CMP/T7-COR are proposed checks, not performed results.  
 **Controlling design:** [Version 2](implementation_plan_v2.md), including its late companion-plan reconciliation.  
 **Review baseline:** `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`; this is a pinned review edition, not a claim about today's `origin/main`. Re-pin the implementation base before executing any future slice.  
@@ -107,9 +108,11 @@ Prepare the source mappings and manually reviewed explanations alongside G0/G1; 
 | G0 — Baseline and reader pilot | Select the exact implementation edition; expose existing reader/packet services and the 25-file inventory; prepare the three-page editorial source mappings alongside G1 review. | IDs, terms and source links resolve; old reader and original formats remain available. |
 | G1 — Correct interpretation | Fix compiler correspondence and term supply; pilot native routes and typed closure. | T1/T2 through actual entry points plus whole-store structural checks. |
 | G2 — Presentations, failures and external credit | Add two presentation families, criterion-sensitive closure and two distinct results from one external work. | T3/T5/T8, including faithful original credit and disclosure-aware export. |
-| G3 — Complete incremental queries | Consolidate packet behavior; implement fetchable omission manifests and compare incremental impact with full results. | T4/T6 plus recovery of rebuildable views. |
+| G3 — Complete incremental queries | Consolidate packet behavior; implement fetchable omission manifests and compare incremental impact with full results. | T4/T6/T10, including atomic publication, stale-patch refusal, rollback and recovery of rebuildable views. |
 | G4 — Reader completion | Bind the thin heat map to reviewed routes, media, transitions, credits, obligations and all atlas formats; integrate the three reviewed explanatory pages and exports. | T7 on current and historical editions, including T7-CMP comprehension and T7-COR correction checks. |
 | G5 — Optional scale trials | Evaluate storage consolidation, bounded fork-and-flush, recruitment and task-relative compression. | T9/T10 and measured benefits justify each continuation. |
+
+T10's snapshot, stale-patch, migration and recovery checks apply to the first slice changing those mechanisms, including G0/G1/G2 where relevant, and are required for G3 publication changes. Only the optional storage/scale trials wait for G5. A read-only G0 reader does not introduce a new publication mechanism.
 
 G0's thin reader is the first visible milestone. G4 completes its evidence and historical-edition integration; G4 is not permission to postpone the initial heat map until the backend is replaced.
 

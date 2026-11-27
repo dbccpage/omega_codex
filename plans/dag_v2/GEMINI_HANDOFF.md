@@ -10,12 +10,24 @@ roles, concurrency, budgets and checkpoints yourself; explain that choice
 briefly in the work record. If a named skill is unavailable, report the
 gap and your proposed equivalent without claiming to have run it.
 
-The user authorized committing, pushing and opening a PR for this
-planning work and including this handoff. That does not authorize
-implementing the DAG redesign or three pilot pages. Use the skills for
-the current review and planning scope. A later explicit implementation
-instruction may extend that scope; until then, keep implementation,
-deployment and merge pending.
+The user authorized review, repairs and merge of this planning-only PR
+once required checks pass. After merge, the user will task you to review
+the merged version 2 plans and this handoff, then go. Treat that task as
+the implementation start: review the plan, record any material unresolved
+choices, then carry out the accepted G0-G4 slices and their checks.
+
+Use goal, boost, teamwork and swarm for that review and implementation
+as you judge best. Continue routine work within the accepted scope
+without asking for approval at every slice. G5 remains optional and
+subject to its measured-benefit and trial-budget decisions. Material
+changes of claim or scope and actions expressly reserved by the user
+remain decisions under AGENTS.md.
+
+The planning-only labels describe what this PR delivers. They do not
+override the user's subsequent review-and-go instruction. Merge of a
+plan is not evidence that its proposed implementation or checks exist.
+Deployment, publication and later implementation PR merges follow the
+authorization in the user's task and repository instructions.
 
 ## Start here
 
@@ -23,16 +35,19 @@ deployment and merge pending.
    [CONTRIBUTING.md](../../CONTRIBUTING.md) at your checkout.
 2. Read the [package guide](README.md), [master](implementation_plan.md),
    [version 2 investigation](implementation_plan_v2.md), then Plans 01-05.
-   The frozen earlier plans are historical evidence, not the active
-   execution schedule.
+   Use the merged repository copies as the working plans. The Gemini
+   brain-folder copies, investigation prompt and frozen earlier plans
+   preserve prior scope and decisions; they are historical evidence,
+   not overrides of the user's current task.
 3. Record your exact Git head, working-tree state and current remote base.
    The investigation pin is
    c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e; the packaging base is
    35edeff58136b1f9ec29797c020443b10e668858.
    Reconcile later changes without rewriting either historical edition.
-4. Check the current PR diff and review findings. Preserve unrelated work.
-   Record remaining decisions, acceptance criteria and the next small
-   proposed slice with its dependencies.
+4. Confirm PR #592's merged commit and review findings. Preserve unrelated
+   work. Record remaining decisions, acceptance criteria and the first
+   small implementation slice with its dependencies. Re-pin the current
+   source baseline before changing code or claim prose.
 
 ## Orchestration constraints
 
@@ -102,8 +117,11 @@ following is a handoff summary, not a replacement rubric.
 - **T7-CMP:** Compare baseline and pilot at the same pinned edition.
   Fix the cohort, tasks, rubric and time budget before evaluation;
   counterbalance task order and retain all attempts, errors and
-  abandonments. Every completed session must get all three scope
-  discriminators right. Record critical scope/credit errors. The proposed
+  abandonments. Predeclare cohort size, minimum paired completions and
+  matched-correct comparisons, missing-data rules and median aggregation.
+  Too few usable responses is inconclusive. Use human readers; agent
+  answers cannot replace them. Every completed session must get all three
+  scope discriminators right. Record critical scope/credit errors. The proposed
   25% median time improvement applies only to tasks answered correctly
   in both conditions; report accuracy and all-task time alongside it.
   Faster wrong answers fail; insufficient comparable data is inconclusive.
@@ -118,9 +136,11 @@ following is a handoff summary, not a replacement rubric.
   corrections follow their actual dependencies without unrelated proof
   replay.
 
-Both checks are currently **not run**. Inspect them together before
-proposing expansion. They supplement the existing T7 heat-map and
-25-file checks.
+Both checks are currently **not run**. Arrange the human-reader evaluation
+within the pilot budget. If readers are unavailable, report that limitation,
+continue independent engineering work and keep T7-CMP/G4 incomplete.
+Inspect both checks together before proposing expansion. They supplement
+the existing T7 heat-map and 25-file checks.
 
 ## Keep these decisions consistent
 
@@ -133,6 +153,9 @@ Keep positive, negative, partial and conditional results tied to their
 actual closure criteria. Preserve open obligations and counterexamples.
 Retain global structural checks until incremental equivalence is shown.
 Use atomic snapshots and consistent endpoint indexes during migration.
+Run the applicable T10 publication, stale-patch, recovery and migration
+checks at the first slice changing those mechanisms; they cannot wait
+for optional G5 storage trials.
 
 Git remains authoritative with rebuildable views. PostgreSQL, 6NF,
 a new web stack, cloud infrastructure and a new orchestrator remain
@@ -142,11 +165,12 @@ budget honest and the full omission manifest fetchable.
 
 ## Return from this handoff
 
-Return an exact-edition review, any remaining contradictions and a small
-proposed next slice with owners, dependencies, checks and unresolved
-choices. State which of goal, boost, teamwork and swarm you actually used
-and why. Report completed checks separately from proposed checks.
+Start the user's review-and-go task with an exact-edition review and
+a small execution plan naming owners, dependencies, checks and unresolved
+choices. Then proceed through the accepted implementation slices. Report
+which of goal, boost, teamwork and swarm you used and why, actual changes,
+completed checks, remaining obligations and any material decisions.
 
-Keep planning edits reviewable. Do not imply that the PR's existence,
-a copied artifact, a valid hash or a successful documentation check
-implements D1, proves a displayed claim or authorizes a merge.
+Keep implementation slices reviewable and preserve all historical sources.
+No copied artifact, hash or documentation check establishes D1, a displayed
+mathematical claim, or completion of a proposed acceptance test.

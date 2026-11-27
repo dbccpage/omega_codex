@@ -1,7 +1,8 @@
 # Plan 04 — Exact-Edition Review and Findings Workflow
 
 **Status:** Planning only — synchronized with version 2 on 26 November 2026.  
-**AuthorityEffect:** None. Implementation, builds, deployment, publication and merge are outside this change.  
+**AuthorityEffect:** None. This PR changes planning documents only; it does not implement or run the proposed system. The user authorized this PR's merge after required checks pass.  
+**Execution handoff:** After merge, Gemini reviews this version 2 suite and the [handoff](GEMINI_HANDOFF.md), then implements under the user's review-and-go task. Planning status describes this PR, not a permanent stop on that subsequent authorized work.  
 **Pilot addendum:** Three original Algebrica-style pages for DER-52, DER-49 and OWE-3665; T7-CMP/T7-COR are proposed checks, not performed results.  
 **Controlling design:** [Version 2](implementation_plan_v2.md), including its late companion-plan reconciliation.  
 **Review baseline:** `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`; this is a pinned review edition, not a claim about today's `origin/main`. Re-pin the implementation base before executing any future slice.  
@@ -18,7 +19,7 @@ The [frozen earlier workflow](implementation_plan_v2_inputs/plan_04_codex_advers
 5. Give every finding an evidence-bound disposition. Batch compatible repairs and review the changed candidate, including their interactions.
 6. Before any separately authorized publication or merge, validate the exact candidate and all relevant required gates. Explicit merge authorization remains necessary.
 
-No source edit, model response, review vote or absence of reported findings automatically establishes mathematical support. Routine repairs within an authorized slice proceed; material changes of scope or claim remain decisions. This planning task itself creates no PR, messages, builds or merges.
+No source edit, model response, review vote or absence of reported findings automatically establishes mathematical support. Routine repairs within an authorized slice proceed; material changes of scope or claim remain decisions. This PR delivers planning documents without running the proposed system. The user authorized review, repair and merge after required checks pass; Gemini receives a separate post-merge review-and-go implementation task.
 
 ## 2. Review packet contract
 
@@ -66,7 +67,7 @@ The packet identifies each substantive paragraph, example, figure/caption and it
 
 Adversarial checks must attempt these failures: attribute DER-52's Rust pairwise checks to the Lean theorem; present DER-49's broad manuscript assertion as verified because its cited file exists; turn OWE-3665's counterexample into positive bridge closure; treat a conceptual link as a proof premise; or retain a positive label after a source-scope correction. Each must be rejected or visibly corrected. A known mismatch page may be released as an audit/discrepancy presentation, never as a positive proof without matching reviewed evidence.
 
-Require the T7-CMP answer rubric, paired-condition results with all attempts, correctness and timing separated, and author/reviewer effort. Require the T7-COR independently specified affected-output set, observed invalidation/review/rebuild evidence and preserved historical outputs. A missed caption/export or fabricated credit blocks expansion. A small pilot's zero observed errors is not a general guarantee.
+Require the T7-CMP answer rubric, predeclared cohort/completion/comparison thresholds and aggregation unit, paired-condition human responses with all attempts, correctness and timing separated, and author/reviewer effort. An undersized or selectively completed sample is inconclusive, not a pass. Require the T7-COR independently specified affected-output set, observed invalidation/review/rebuild evidence and preserved historical outputs. A missed caption/export or fabricated credit blocks expansion. A small pilot's zero observed errors is not a general guarantee.
 
 A reviewer may accept a manually scoped pilot without waiting for all backend migrations, provided its correspondence and dependencies are explicit. Any automated source-change handling remains a proposed capability until checked. The 25% time target is conditional on correct answers and does not override semantic failures.
 

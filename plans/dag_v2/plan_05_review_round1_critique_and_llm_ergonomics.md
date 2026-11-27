@@ -1,7 +1,8 @@
 # Plan 05 — Evidence Register, Contradiction Resolution and Packet Fidelity
 
 **Status:** Planning only — synchronized with version 2 on 26 November 2026.  
-**AuthorityEffect:** None. Implementation, builds, deployment, publication and merge are outside this change.  
+**AuthorityEffect:** None. This PR changes planning documents only; it does not implement or run the proposed system. The user authorized this PR's merge after required checks pass.  
+**Execution handoff:** After merge, Gemini reviews this version 2 suite and the [handoff](GEMINI_HANDOFF.md), then implements under the user's review-and-go task. Planning status describes this PR, not a permanent stop on that subsequent authorized work.  
 **Pilot addendum:** Three original Algebrica-style pages for DER-52, DER-49 and OWE-3665; T7-CMP/T7-COR are proposed checks, not performed results.  
 **Controlling design:** [Version 2](implementation_plan_v2.md), including its late companion-plan reconciliation.  
 **Review baseline:** `c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e`; this is a pinned review edition, not a claim about today's `origin/main`. Re-pin the implementation base before executing any future slice.  
@@ -22,7 +23,7 @@ Use PROVED only for the exact established theorem and its terms/kernel axiom dep
 These are observations recorded by the preceding review, not fresh results from this document edit. The source witnesses remain tied to c83fe2e6. The final column reports that prior reconciliation.
 
 | Subject / Metric | Round 1 Claim | Recorded Disk Reality (`c83fe2e6`) | Exact Source Witness | Status |
-|---|---:|---:|---|---|
+| --- | ---: | ---: | --- | --- |
 | **Immediate `atlas/` files** | `25` regular files + `archive/` | **`25`** regular files + **`1`** subdir (`archive/`, `8,357` files: `8,322` unreferenced, `35` referenced) | `Path('atlas').iterdir()`, `dag/taxonomy/summary.json` | Recorded match |
 | **Total DAG v1 / v2 Nodes** | `4,796` | **`4,796`** (`OWED: 2,691`, `DERIVED: 2,095`, `IMAGINED: 10`; `gate_status`: `LEGACY_UNATTESTED: 2,364`, `OWED: 1,422`, `APPROVED: 1,010`) | `dag/derivation_dag.json`, `dag/v2/manifest.json`, `dag/v2/nodes/` | Recorded match |
 | **Total DAG v1 / v2 Edges** | `11,216` (`LEGACY_UNATTESTED`) | **`11,216`** (`LEGACY_UNATTESTED: 11,216`, `0` unmatched; `supplies_terms: 4,972`, `motivates_bridge: 2,829`, `extends_to: 1,971`, `derives: 1,444`, `discharges: 0`; `terms_docs: 0`) | `dag/v2/edges/`, `dag/v2/manifest.json` | Recorded match |
@@ -62,6 +63,8 @@ The historical open-register and wall counts intentionally differ from the newer
 | Different models/actors automatically establish independent evidence; one regression prevents a whole defect class forever. | Preserve evidence/evaluator lineage, independently reconstruct selected results, and measure recurrence and integration rejection. | Plans 03/04; T9. |
 | Advanced visualizations become the initial UI. | First deliver the horizontal heat map, node list and four-media detail; preserve all 25 loose atlas files. Advanced views remain optional later work. | All plans; T7. |
 
+The PR #592 review also restores all ten presentation-transition fields from version 2 in Plan 01, makes T10 mandatory at the first affected publication/migration slice rather than only optional G5, and requires predeclared human-sample thresholds for T7-CMP. The execution handoff distinguishes this planning-only PR from Gemini's subsequent review-and-go task.
+
 These contradictions are resolved in the planning prescriptions. The observed implementation defects remain open until their corresponding slices are implemented and checked.
 
 ### Historical wording and structural corrections carried forward
@@ -79,7 +82,7 @@ The existing HTML exhibit uses a machine-local atlas link and an edition-wide st
 The figures below are earlier on-disk observations. Byte/4 token estimates are rough and have no asserted ±15% accuracy bound. Runtime latency, cost savings and scalability require measurement.
 
 | Bloat / Failure Source | Measured Reality (`c83fe2e6`) | Impact on LLM Agents |
-|---|---|---|
+| --- | --- | --- |
 | **Top-level monoliths (`atlas/` + `dag/`)** | `25` `atlas/` files = **`45,238,614` B (`45.24 MB`, ~11.3M tok)** (`atlas_claim_ledger.md` `10.50 MB`, `atlas_claim_map.yaml` `7.12 MB`); `dag/derivation_dag.json` = **`16,915,881` B (`16.92 MB`)**; `atlas/archive/` = `8,357` files (`396.3 MB`). | Loading these complete monoliths into a bounded worker context is unsuitable; use revision-bound slices. |
 | **`dag/v2/nodes/` inline bloat & outliers** | `4,796` files = **`18,598,180` B (`18.60 MB`)** (mean `3,878` B / `~970` tok; P99 `11,345` B). Outliers: **`OWE-3000`** = **`117,774` B** (`2,400` inline edges), **`OWE-01`** = **`106,473` B** (`2,225` inline edges), **`DER-9710`** = **`23,605` B** (`250+` inline theorem names), **`DER-263`** = `21,353` B. `subjects[]` consumes **`3.86 MB` (`20.8%`)** via repeated 64-char `statement_sha256` strings. | Whole-node replacement copies large endpoint records and increases shared-write conflicts; token figures are rough byte-based estimates. |
 | **`0 / 14,327` line spans & schema block** | **`0` of `14,327`** `ArtifactLocator` entries carry `line_start`/`line_end`. `dag_v2.schema.json:101-136` sets `"additionalProperties": false` on `LeanDeclLocator` and `RustCheckLocator`, **forbidding** `line_start`, `line_end`, `symbol`, and `theorem_spans`. | Workers solving gaps cannot slice `.lean`/`.rs` symbols and fall back to whole-file reads. |
