@@ -11,6 +11,7 @@ dependencies = ["numpy", "scipy", "sympy"]
 
 [project.optional-dependencies]
 plots = ["matplotlib"]
+notebooks = ["nbclient", "nbformat"]
 dev = ["pytest", "hypothesis", "ruff", "mypy"]
 
 [tool.setuptools.packages.find]
@@ -45,6 +46,11 @@ strict = true
 module = ["scipy", "scipy.*", "scipy.optimize", "sympy", "sympy.*", "matplotlib", "matplotlib.*"]
 ignore_missing_imports = true
 
+[[tool.mypy.overrides]]
+module = ["nbclient", "nbclient.*", "nbformat", "nbformat.*"]
+ignore_missing_imports = true
+follow_imports = "silent"
+
 [tool.importlinter]
 root_package = "gr_l1"
 
@@ -58,5 +64,14 @@ forbidden_modules = [
     "gr_l1.entrypoints",
     "scipy",
     "matplotlib",
+]
+
+[[tool.importlinter.contracts]]
+name = "Application inward dependency fence"
+type = "forbidden"
+source_modules = ["gr_l1.application"]
+forbidden_modules = [
+    "gr_l1.infrastructure",
+    "gr_l1.entrypoints",
 ]
 

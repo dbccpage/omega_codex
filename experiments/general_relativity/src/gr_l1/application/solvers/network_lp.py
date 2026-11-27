@@ -88,6 +88,8 @@ class GaugeFixResult:
 
 
 def _solve_l1_lp(design: np.ndarray, target: np.ndarray) -> tuple[np.ndarray, np.ndarray, float]:
+    if not (np.all(np.isfinite(design)) and np.all(np.isfinite(target))):
+        raise ValueError("Design matrix and target vector must contain finite values")
     n_rows, n_cols = design.shape
     c = np.concatenate([np.zeros(n_cols), np.ones(n_rows)])
     eye = np.eye(n_rows)
@@ -95,10 +97,11 @@ def _solve_l1_lp(design: np.ndarray, target: np.ndarray) -> tuple[np.ndarray, np
     b_ub = np.concatenate([target, -target])
     bounds = [(None, None)] * n_cols + [(0, None)] * n_rows
     res = linprog(c, A_ub=a_ub, b_ub=b_ub, bounds=bounds, method="highs")
-    if res.success:
-        coeffs = res.x[:n_cols]
-        return coeffs, target - design @ coeffs, float(res.fun)
-    return np.zeros(n_cols), target, float(np.sum(np.abs(target)))
+    if not res.success or res.x is None:
+        raise RuntimeError(f"L1 gauge-fix LP failed: {res.message}")
+    coeffs = np.asarray(res.x[:n_cols], dtype=float)
+    residual = target - design @ coeffs
+    return coeffs, residual, float(np.sum(np.abs(residual)))
 
 
 def residual_c2_after_gauge_fix(
@@ -194,12 +197,22 @@ def vector_residual_after_gauge_fix(
     """Extract vector potential field alpha minimizing edge residuals under SO(k) norms."""
     if not network.edges:
         return {"residual_size": 0.0, "residual": {}, "potentials": {}, "is_pure_gauge": True}
+    if not vector_edge_values:
+        return {
+            "residual_size": 0.0,
+            "residual": {e: np.zeros(0, dtype=float) for e in network.edges},
+            "potentials": {n: np.zeros(0, dtype=float) for n in network.nodes},
+            "is_pure_gauge": True,
+        }
     d0, node_idx = build_incidence(network)
     n_v, n_e = len(network.nodes), len(network.edges)
     k_dim = len(next(iter(vector_edge_values.values())))
     h_mat = np.zeros((n_e, k_dim))
     for i, e in enumerate(network.edges):
         h_mat[i, :] = vector_edge_values.get(e, np.zeros(k_dim))
+
+    if not np.all(np.isfinite(h_mat)):
+        raise ValueError("vector_edge_values must contain finite entries")
 
     if method == "so_k_l2":
         alpha_mat, _, _, _ = np.linalg.lstsq(d0, h_mat, rcond=None)
@@ -209,6 +222,8 @@ def vector_residual_after_gauge_fix(
             return float(np.sum(np.linalg.norm(h_mat - d0 @ alpha, axis=1)))
 
         opt_res = minimize(objective, np.zeros(n_v * k_dim), method="BFGS")
+        if opt_res.x is None or not np.all(np.isfinite(opt_res.x)):
+            raise RuntimeError(f"Vector gauge-fix optimizer failed: {opt_res.message}")
         alpha_mat = opt_res.x.reshape((n_v, k_dim))
 
     residual_mat = h_mat - d0 @ alpha_mat

@@ -1,43 +1,71 @@
-"""TPP Launcher & Automated Notebook Execution Script for Paper Package 002.
+"""Notebook Execution Entrypoint via nbclient/nbformat (ROP Result, zero raw exec).
 
 AuthorityEffect: None.
 """
 
 from __future__ import annotations
 
-import json
 import sys
 from pathlib import Path
 
+from gr_l1.domain.result import DomainError, Err, Ok, Result
 
-def main(notebook_path: Path | None = None) -> int:
-    """Execute reviewer notebook code cells in order."""
-    if notebook_path is None:
-        exp_root = Path(__file__).resolve().parents[3]
-        notebook_path = (
-            exp_root / "jupyter_notebooks" / "reviewer_constraint_closure_l1.ipynb"
+
+def default_notebook_path() -> Path:
+    """Resolve the package-local reviewer notebook path."""
+    exp_root = Path(__file__).resolve().parents[3]
+    return exp_root / "jupyter_notebooks" / "reviewer_constraint_closure_l1.ipynb"
+
+
+def execute_notebook(
+    notebook_path: Path | None = None,
+    timeout: int = 120,
+) -> Result[Path, DomainError]:
+    """Execute a Jupyter notebook through nbclient/nbformat with typed ROP refusals."""
+    if isinstance(timeout, bool) or timeout <= 0:
+        return Err(
+            DomainError("INVALID_TIMEOUT", f"timeout must be positive int, got {timeout!r}"),
+            refusal=True,
+        )
+    target = default_notebook_path() if notebook_path is None else Path(notebook_path)
+    if not target.is_file():
+        return Err(
+            DomainError("MISSING_NOTEBOOK", f"Notebook path {target} does not exist"),
+            refusal=True,
         )
 
-    if not notebook_path.exists():
-        print(f"ERROR: Notebook path {notebook_path} does not exist!")
-        return 1
+    try:
+        import nbformat
+        from nbclient import NotebookClient
+        from nbclient.exceptions import CellExecutionError
+    except ImportError as exc:
+        return Err(
+            DomainError("MISSING_NOTEBOOK_RUNNER", f"nbclient/nbformat unavailable: {exc}"),
+            refusal=True,
+        )
 
-    nb_data = json.loads(notebook_path.read_text(encoding="utf-8"))
-    global_env: dict[str, object] = {}
-    for code_cell_count, cell in enumerate(
-        (c for c in nb_data.get("cells", ()) if c.get("cell_type") == "code"),
-        start=1,
-    ):
-        code_str = "".join(cell.get("source", ()))
-        try:
-            exec(compile(code_str, f"<cell-{code_cell_count}>", "exec"), global_env)
-        except Exception as exc:
-            print(f"ERROR executing Cell {code_cell_count}: {exc}")
-            return 1
+    try:
+        nb_node = nbformat.read(target, as_version=4)  # type: ignore[no-untyped-call]
+        client = NotebookClient(nb_node, timeout=timeout, kernel_name="python3")
+        client.execute()
+    except (CellExecutionError, TimeoutError, OSError, ValueError) as exc:
+        return Err(
+            DomainError("NOTEBOOK_EXECUTION_FAILED", f"Notebook execution failed: {exc}"),
+            refusal=True,
+        )
+    return Ok(target)
+
+
+def main(notebook_path: Path | None = None) -> int:
+    """CLI wrapper returning 0 on Ok and 1 on typed Err."""
+    res = execute_notebook(notebook_path=notebook_path)
+    if isinstance(res, Err):
+        print(f"ERROR [{res.error.code}]: {res.error.message}")
+        return 1
     return 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
 
-__all__ = ["main"]
+__all__ = ["default_notebook_path", "execute_notebook", "main"]

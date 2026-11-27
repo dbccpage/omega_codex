@@ -8,6 +8,7 @@ from __future__ import annotations
 from typing import Any
 
 import numpy as np
+
 from gr_l1.domain.fences import l1_sm_susy_proximity as l1_prox
 
 GROUP_MENU = [(g.name, g.order, g.abelian) for g in l1_prox.FINITE_MENU]

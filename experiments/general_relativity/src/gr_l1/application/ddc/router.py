@@ -43,6 +43,14 @@ class DdcCascadeRouter:
     def __init__(self, d0: np.ndarray, d1: np.ndarray) -> None:
         self.d0 = np.asarray(d0, dtype=float)
         self.d1 = np.asarray(d1, dtype=float)
+        if self.d0.ndim != 2 or self.d1.ndim != 2:
+            raise ValueError("d0 and d1 must be 2D matrices")
+        if self.d1.shape[1] != self.d0.shape[0]:
+            raise ValueError(
+                f"Shape mismatch: d1 cols ({self.d1.shape[1]}) != d0 rows ({self.d0.shape[0]})"
+            )
+        if self.d1.shape[0] > 0 and not np.allclose(self.d1 @ self.d0, 0.0, atol=1e-9):
+            raise ValueError("Complex nilpotency violated: d1 @ d0 != 0")
         self.tape: List[str] = ["C"]
 
     def compute_hodge_components(

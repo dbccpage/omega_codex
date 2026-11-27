@@ -6,6 +6,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import hashlib
+import math
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Any, Dict, List, Optional, Tuple
@@ -25,6 +26,13 @@ from gr_l1.domain.geometry.higher_simplex_assembly import (
     boundary_sum,
     discover_higher_cells_for_lift,
 )
+
+_HEX_CHARS = frozenset("0123456789abcdefABCDEF")
+_VALID_DDC_MOVES = frozenset({"exact_d0", "coexact_curl", "multi_cycle_l1"})
+
+
+def _is_sha256_hex(digest: str) -> bool:
+    return len(digest) == 64 and all(ch in _HEX_CHARS for ch in digest)
 
 
 class TerminationStatus(Enum):
@@ -66,7 +74,15 @@ class FoundationCert:
         )
 
     def is_valid(self) -> bool:
-        return len(self.carrier_hash) == 64 and self.authority_effect == "None"
+        scalars_ok = (
+            math.isfinite(self.phi1)
+            and math.isfinite(self.gamma2)
+            and math.isfinite(self.chi)
+            and self.phi1 >= 0.0
+            and self.gamma2 >= 0.0
+            and self.chi >= 0.0
+        )
+        return _is_sha256_hex(self.carrier_hash) and scalars_ok and self.authority_effect == "None"
 
 
 @dataclass
@@ -103,9 +119,12 @@ class DDCStepCert:
         )
 
     def is_valid(self) -> bool:
+        scalars_ok = math.isfinite(self.delta_phi1) and math.isfinite(self.delta_gamma2)
         return (
-            len(self.before_hash) == 64
-            and len(self.after_hash) == 64
+            _is_sha256_hex(self.before_hash)
+            and _is_sha256_hex(self.after_hash)
+            and self.move_type in _VALID_DDC_MOVES
+            and scalars_ok
             and self.authority_effect == "None"
         )
 
@@ -269,6 +288,8 @@ class DDCEngine:
             float(sum(abs(v) for v in cand_curls.values())) if cand_curls else 0.0
         )
         self.current_edge_values = candidate
+        is_monotonic = cand_gamma2 <= gamma2_before + 1e-12
+        loss_ledger["curl_step_monotonic"] = 1.0 if is_monotonic else 0.0
         loss_ledger["curl_mass_canceled"] = float(max(0.0, gamma2_before - cand_gamma2))
         loss_ledger["delta_gamma2"] = float(cand_gamma2 - gamma2_before)
         return loss_ledger
@@ -279,6 +300,10 @@ class DDCEngine:
         """Algorithm 2: Single DDC repair step (exact d0 gauge fix or coexact curl)."""
         if self.current_bag is None:
             raise RuntimeError("Must call run_foundation before step_ddc")
+        if move_type not in _VALID_DDC_MOVES:
+            raise ValueError(
+                f"Unknown DDC move_type {move_type!r}; expected one of {sorted(_VALID_DDC_MOVES)}"
+            )
 
         before_hash = self.current_bag.fingerprint()
         res_before = residual_after_gauge_fix(

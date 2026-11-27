@@ -276,9 +276,13 @@ def test_pr591_finding5_receipt_rejects_coercions_and_violated_invariants(tmp_pa
     """Finding 5: Rust receipt verifier enforces exact types and all advertised invariants."""
     valid_payload: dict[str, object] = {
         "authority_effect": "None",
+        "classical_regge_action": "not_evaluated_transcendental_deficit",
         "scalar": "BigRational",
         "float_arithmetic": False,
         "flat_einstein_hilbert": "0",
+        "holonomy_identity": True,
+        "manufactured_bound_accepts": True,
+        "manufactured_bound_rejects": True,
         "orthogonal_pentatope": {
             "signed_volume": "1/24",
             "volume_squared": "1/576",
@@ -287,15 +291,31 @@ def test_pr591_finding5_receipt_rejects_coercions_and_violated_invariants(tmp_pa
             "nondegenerate": True,
             "simple": True,
         },
-        "closed_s4": {"euler_characteristic": 2, "pentatopes": 240, "vertices": 32},
-        "refinement": {"children": 16, "volume_conserved": True},
+        "closed_s4": {
+            "closure": True,
+            "euler_characteristic": 2,
+            "nondegenerate": True,
+            "pentatopes": 240,
+            "simple": True,
+            "vertices": 32,
+        },
+        "refinement": {
+            "children": 16,
+            "defect_bound_holds": True,
+            "flat_proxy": "0",
+            "volume_conserved": True,
+        },
     }
 
+    valid_path = tmp_path / "valid_receipt.json"
+    valid_path.write_text(json.dumps(valid_payload), encoding="utf-8")
+    assert load_and_verify_regge_4d_receipt(valid_path).is_ok()
+
     bad_cases = [
-        ("str_bool.json", {**valid_payload, "refinement": {"children": 16, "volume_conserved": "false"}}),
-        ("float_euler.json", {**valid_payload, "closed_s4": {"euler_characteristic": 2.9, "pentatopes": 240, "vertices": 32}}),
+        ("str_bool.json", {**valid_payload, "refinement": {**valid_payload["refinement"], "volume_conserved": "false"}}),  # type: ignore[dict-item]
+        ("float_euler.json", {**valid_payload, "closed_s4": {**valid_payload["closed_s4"], "euler_characteristic": 2.9}}),  # type: ignore[dict-item]
         ("nonzero_flat.json", {**valid_payload, "flat_einstein_hilbert": "1/5"}),
-        ("negative_counts.json", {**valid_payload, "closed_s4": {"euler_characteristic": 2, "pentatopes": -5, "vertices": 32}}),
+        ("negative_counts.json", {**valid_payload, "closed_s4": {**valid_payload["closed_s4"], "pentatopes": -5}}),  # type: ignore[dict-item]
         (
             "false_closure.json",
             {

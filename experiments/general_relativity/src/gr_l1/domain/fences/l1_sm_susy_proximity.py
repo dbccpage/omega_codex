@@ -188,6 +188,7 @@ class CochainGrading:
 
 
 def triangle_grading() -> CochainGrading:
+    """Return hollow 1-skeleton C3 grading: |V|=3 even, |E|=3 odd, no 2-cells."""
     even_dim = 3
     odd_dim = 3
     return CochainGrading(

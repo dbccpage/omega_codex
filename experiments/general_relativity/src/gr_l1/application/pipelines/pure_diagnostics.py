@@ -5,10 +5,19 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+from fractions import Fraction
+
 import numpy as np
 
 from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
 from gr_l1.domain.geometry.poset import Poset
+from gr_l1.domain.solvers.exact_lp import exact_rational_l1_quotient
+
+_C3_D0: tuple[tuple[Fraction, ...], ...] = (
+    (Fraction(-1), Fraction(1), Fraction(0)),
+    (Fraction(0), Fraction(-1), Fraction(1)),
+    (Fraction(1), Fraction(0), Fraction(-1)),
+)
 
 
 def run_fermion_pure_diagnostic() -> dict[str, object]:
@@ -28,13 +37,24 @@ def run_fermion_pure_diagnostic() -> dict[str, object]:
 
 
 def run_higgs_pure_diagnostic() -> dict[str, object]:
-    """Measure Higgs energy landscape without quartic additions."""
+    """Measure live exact-LP Higgs energy landscape without quartic additions."""
     phi_vals = np.linspace(0.1, 5.0, 10)
-    energies = np.array([phi for phi in phi_vals])
+    energies = np.array(
+        [
+            float(
+                exact_rational_l1_quotient(
+                    [Fraction(str(round(float(phi), 10))), Fraction(0), Fraction(0)],
+                    _C3_D0,
+                ).primal_obj
+            )
+            for phi in phi_vals
+        ],
+        dtype=float,
+    )
     fit_lin = np.polyfit(phi_vals, energies, 1)
     p1 = np.poly1d(fit_lin)
     denom = float(np.sum((energies - np.mean(energies)) ** 2))
-    r2_lin = float(1.0 - np.sum((energies - p1(phi_vals)) ** 2) / denom)
+    r2_lin = float(1.0 - np.sum((energies - p1(phi_vals)) ** 2) / denom) if denom > 0 else 0.0
     return {
         "r2_linear": r2_lin,
         "status": "FAILED",

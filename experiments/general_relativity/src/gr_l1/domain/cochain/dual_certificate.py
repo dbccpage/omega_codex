@@ -33,6 +33,36 @@ def _arrays_equal(left: NDArray[np.float64] | None, right: NDArray[np.float64] |
     return bool(np.array_equal(left, right))
 
 
+def _all_finite(arr: NDArray[np.float64]) -> bool:
+    return bool(np.all(np.isfinite(arr)))
+
+
+def _resolve_weights(
+    weights: NDArray[np.float64] | None,
+    template: NDArray[np.float64],
+) -> Result[NDArray[np.float64], DomainError]:
+    w = np.ones_like(template) if weights is None else np.asarray(weights, dtype=np.float64)
+    if w.shape != template.shape:
+        return Err(
+            DomainError(
+                "WEIGHTS_SHAPE_MISMATCH",
+                f"weights shape {w.shape} does not match dual values shape {template.shape}",
+            ),
+            refusal=True,
+        )
+    if not _all_finite(w):
+        return Err(
+            DomainError("NON_FINITE_INPUT", "weights contain NaN or Inf values"),
+            refusal=True,
+        )
+    if np.any(w < 0.0):
+        return Err(
+            DomainError("NEGATIVE_WEIGHTS", "weights must be non-negative"),
+            refusal=True,
+        )
+    return Ok(w)
+
+
 @dataclass(frozen=True, slots=True)
 class DivergenceFreeDual:
     """Dual witness phi for the weighted L1 obstruction problem."""
@@ -64,6 +94,11 @@ class DivergenceFreeDual:
         weights: NDArray[np.float64] | None = None,
     ) -> Result[DivergenceFreeDual, DomainError]:
         """Validate divergence-free and box constraints, returning an explicit ROP Result."""
+        if isinstance(tol, bool) or not math.isfinite(tol) or tol < 0.0:
+            return Err(
+                DomainError("INVALID_TOLERANCE", "tol must be finite and non-negative"),
+                refusal=True,
+            )
         b_arr = np.asarray(B, dtype=np.float64)
         v_arr = np.asarray(values, dtype=np.float64)
         if b_arr.ndim != 2 or v_arr.ndim != 1 or b_arr.shape[0] != v_arr.shape[0]:
@@ -71,22 +106,22 @@ class DivergenceFreeDual:
                 DomainError("SHAPE_MISMATCH", "B rows must match dual vector length"),
                 refusal=True,
             )
+        if not (_all_finite(b_arr) and _all_finite(v_arr)):
+            return Err(
+                DomainError("NON_FINITE_INPUT", "B and dual values must be finite"),
+                refusal=True,
+            )
+        w_res = _resolve_weights(weights, v_arr)
+        if isinstance(w_res, Err):
+            return w_res
+        w = w_res.value
         div = b_arr.T @ v_arr
-        if np.any(np.abs(div) > tol):
-            max_div = float(np.max(np.abs(div)))
+        if not _all_finite(div) or np.any(np.abs(div) > tol):
+            max_div = float(np.max(np.abs(div))) if div.size else 0.0
             return Err(
                 DomainError(
                     "NON_ZERO_DIVERGENCE",
                     f"dual witness is not divergence-free. Max div: {max_div}",
-                ),
-                refusal=True,
-            )
-        w = np.ones_like(v_arr) if weights is None else np.asarray(weights, dtype=np.float64)
-        if w.shape != v_arr.shape:
-            return Err(
-                DomainError(
-                    "WEIGHTS_SHAPE_MISMATCH",
-                    f"weights shape {w.shape} does not match dual values shape {v_arr.shape}",
                 ),
                 refusal=True,
             )
@@ -120,11 +155,20 @@ class DivergenceFreeDual:
         return float(np.dot(self.values, omega.values))
 
     def is_feasible(self, B: NDArray[np.float64], tol: float = 1e-7) -> bool:
-        """Re-check dual feasibility from B (divergence-free + per-edge box)."""
-        div = B.T @ self.values
-        if np.any(np.abs(div) > tol):
+        """Re-check dual feasibility from B (finiteness + divergence-free + per-edge box)."""
+        if isinstance(tol, bool) or not math.isfinite(tol) or tol < 0.0:
+            return False
+        b_arr = np.asarray(B, dtype=np.float64)
+        if b_arr.ndim != 2 or self.values.ndim != 1 or b_arr.shape[0] != self.values.shape[0]:
+            return False
+        if not (_all_finite(b_arr) and _all_finite(self.values)):
             return False
         w = np.ones_like(self.values) if self.weights is None else self.weights
+        if w.shape != self.values.shape or not _all_finite(w) or np.any(w < 0.0):
+            return False
+        div = b_arr.T @ self.values
+        if not _all_finite(div) or np.any(np.abs(div) > tol):
+            return False
         return bool(not np.any(np.abs(self.values) > w + tol))
 
 
@@ -140,12 +184,15 @@ class PhiCertificate:
     tol: float = 1e-6
     weights: NDArray[np.float64] | None = None
     omega: EdgeCochain | None = None
+    alpha: NDArray[np.float64] | None = None
 
     def __post_init__(self) -> None:
         if self.B is not None:
             object.__setattr__(self, "B", _freeze_array(self.B))
         if self.weights is not None:
             object.__setattr__(self, "weights", _freeze_array(self.weights))
+        if self.alpha is not None:
+            object.__setattr__(self, "alpha", _freeze_array(self.alpha))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, PhiCertificate):
@@ -159,6 +206,7 @@ class PhiCertificate:
             and _arrays_equal(self.B, other.B)
             and _arrays_equal(self.weights, other.weights)
             and self.omega == other.omega
+            and _arrays_equal(self.alpha, other.alpha)
         )
 
     def __hash__(self) -> int:
@@ -172,31 +220,73 @@ class PhiCertificate:
                 _array_hash_key(self.B),
                 _array_hash_key(self.weights),
                 self.omega,
+                _array_hash_key(self.alpha),
             )
         )
 
+    def _primal_witness_matches(self, tol: float) -> bool:
+        if self.B is None or self.omega is None or self.alpha is None:
+            return False
+        if (
+            self.B.ndim != 2
+            or self.omega.values.ndim != 1
+            or self.residual.values.ndim != 1
+            or self.alpha.ndim != 1
+        ):
+            return False
+        if (
+            self.B.shape[0] != self.omega.values.shape[0]
+            or self.residual.values.shape != self.omega.values.shape
+            or self.alpha.shape != (self.B.shape[1],)
+        ):
+            return False
+        if not (
+            _all_finite(self.B)
+            and _all_finite(self.omega.values)
+            and _all_finite(self.residual.values)
+            and _all_finite(self.alpha)
+            and _all_finite(self.dual.values)
+        ):
+            return False
+        if self.weights is not None and (
+            self.weights.shape != self.omega.values.shape
+            or not _all_finite(self.weights)
+            or bool(np.any(self.weights < 0.0))
+        ):
+            return False
+        expected_residual = self.omega.values - self.B @ self.alpha
+        if not _all_finite(expected_residual):
+            return False
+        if expected_residual.size == 0:
+            return True
+        return float(np.max(np.abs(self.residual.values - expected_residual))) <= tol
+
     def _objectives_match_witnesses(self, tol: float) -> bool:
-        if not (math.isfinite(self.phi1) and math.isfinite(self.dual_value)):
+        if not (math.isfinite(self.phi1) and math.isfinite(self.dual_value)) or self.omega is None:
             return False
         recomputed_phi1 = self.residual.l1_norm(self.weights)
         recomputed_dual = self.dual.pairing(self.residual)
+        recomputed_omega_dual = self.dual.pairing(self.omega)
+        if not (
+            math.isfinite(recomputed_phi1)
+            and math.isfinite(recomputed_dual)
+            and math.isfinite(recomputed_omega_dual)
+        ):
+            return False
         if abs(self.phi1 - recomputed_phi1) > tol or abs(self.dual_value - recomputed_dual) > tol:
             return False
-        if self.omega is not None:
-            if self.omega.values.shape != self.residual.values.shape:
-                return False
-            if abs(self.dual.pairing(self.omega) - self.dual_value) > tol:
-                return False
-        return True
+        return abs(recomputed_omega_dual - self.dual_value) <= tol
 
     def verify(self, tol: float | None = None) -> bool:
-        """Verify dual feasibility, recomputed objectives, weak-duality direction, and gap."""
+        """Verify primal repair, dual feasibility, recomputed objectives, and zero gap."""
         t = self.tol if tol is None else tol
-        if self.B is None or not math.isfinite(t) or t <= 0.0:
+        if self.B is None or isinstance(t, bool) or not math.isfinite(t) or t <= 0.0:
             return False
         if not _arrays_equal(self.dual.weights, self.weights):
             return False
-        if not self.dual.is_feasible(self.B, tol=max(t, 1e-7)):
+        if not self._primal_witness_matches(t):
+            return False
+        if not self.dual.is_feasible(self.B, tol=t):
             return False
         if not self._objectives_match_witnesses(t):
             return False

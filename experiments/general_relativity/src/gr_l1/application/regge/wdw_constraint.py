@@ -279,7 +279,7 @@ def solve_joint_wdw_constraints(
     solver = DualCertifiedL1Solver(tol=tol)
     res = solver.solve(omega_joint, d_joint)
 
-    check_atol = max(1e-7, tol * 10)
+    check_atol = float(tol)
     alpha = getattr(res, "primal_alpha", None)
     w = getattr(res, "dual_witness", None)
     r = getattr(res, "primal_residual", None)
@@ -287,12 +287,28 @@ def solve_joint_wdw_constraints(
     div_norm = getattr(res, "dual_divergence_norm", None)
 
     if alpha is not None and w is not None and r is not None and gap is not None:
-        res_ok = np.allclose(r, omega_joint - d_joint @ alpha, atol=check_atol)
-        div_ok = (div_norm is not None and div_norm <= check_atol) or np.linalg.norm(
-            d_joint.T @ w, ord=np.inf
-        ) <= check_atol
-        bounds_ok = np.all(np.abs(w) <= 1.0 + check_atol)
-        gap_ok = gap <= check_atol
+        alpha_arr = np.asarray(alpha, dtype=float)
+        w_arr = np.asarray(w, dtype=float)
+        r_arr = np.asarray(r, dtype=float)
+        all_finite = (
+            bool(np.all(np.isfinite(alpha_arr)))
+            and bool(np.all(np.isfinite(w_arr)))
+            and bool(np.all(np.isfinite(r_arr)))
+            and math.isfinite(float(gap))
+        )
+        res_ok = all_finite and np.allclose(
+            r_arr, omega_joint - d_joint @ alpha_arr, atol=check_atol, rtol=0.0
+        )
+        has_cols = bool(all_finite and w_arr.size and d_joint.shape[1])
+        div_inf = float(np.linalg.norm(d_joint.T @ w_arr, ord=np.inf)) if has_cols else 0.0
+        div_norm_ok = (
+            div_norm is not None
+            and math.isfinite(float(div_norm))
+            and float(div_norm) <= check_atol
+        )
+        div_ok = all_finite and (div_norm_ok or div_inf <= check_atol)
+        bounds_ok = all_finite and bool(np.all(np.abs(w_arr) <= 1.0 + check_atol))
+        gap_ok = all_finite and (0.0 <= float(gap) <= check_atol)
         is_certified = bool(res_ok and div_ok and bounds_ok and gap_ok)
     else:
         is_certified = bool(getattr(res, "is_certified", False))
@@ -303,6 +319,7 @@ def solve_joint_wdw_constraints(
         "hamiltonian_l1_violation": h_norm,
         "is_closed": res.is_closed,
         "is_certified": is_certified,
+        "constraint_model": "diagonal_kinetic_proxy_uncoupled_h_perp",
         "authority_effect": "None",
     }
 

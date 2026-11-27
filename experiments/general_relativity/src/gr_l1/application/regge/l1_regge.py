@@ -68,6 +68,7 @@ def compute_3d_regge_action_minimization(
         "minimized_regge_action": minimized_action,
         "boundary_curvature_scaling": boundary_curvature_scaling,
         "lp_solver_success": res.success,
+        "model_scope": "fixed_valency_zero_dof_l1_evaluation",
         "authority": "None",
     }
 

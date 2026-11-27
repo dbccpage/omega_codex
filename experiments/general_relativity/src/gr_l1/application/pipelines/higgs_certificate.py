@@ -63,6 +63,7 @@ def generate_certificate(
         dtype=float,
     )
     denom = float(np.sum((energies_pure - np.mean(energies_pure)) ** 2))
+    is_zero_ray = bool(np.allclose(energies_pure, 0.0, atol=1e-12)) or denom <= 0.0
 
     fit_lin = np.polyfit(phi_vals, energies_pure, 1)
     pred_lin = np.poly1d(fit_lin)(phi_vals)
@@ -77,19 +78,32 @@ def generate_certificate(
     pred_quartic = np.poly1d(fit_quartic)(phi_sq)
     r2_quartic = _r2_score(energies_pure, pred_quartic, denom)
 
+    if is_zero_ray:
+        ray_classification = "exact_coboundary_zero_ray"
+        verdict = (
+            "The supplied omega_unit is an exact coboundary in im(d0), so the sampled "
+            "quotient energy E(phi) = Phi_D(phi * omega_unit) is identically zero across the ray "
+            f"(zero variance; R2_linear = {r2_lin:.6f} by convention). Homogeneity holds trivially "
+            "at zero without producing a double-well potential."
+        )
+    else:
+        ray_classification = "nontrivial_homogeneous_ray"
+        verdict = (
+            "Along a fixed ray on a fixed-carrier complex with linear correction space, "
+            "the sampled residual energy E(phi) obeys fixed-carrier quotient "
+            f"homogeneity Phi_D(t*omega) = |t|*Phi_D(omega) (R2_linear = {r2_lin:.6f}). "
+            "This V-shaped profile cannot produce a Mexican-hat double well without "
+            "manual polynomial injection."
+        )
+
     cert_data: dict[str, Any] = {
         "certificate_name": "higgs_pure_linear_certificate",
         "authority_effect": "None",
         "claim_ledger_ref": "HELL-C8",
         "claim_status": "FAILED",
         "live_quotient_evaluated": True,
-        "verdict": (
-            "Along a fixed ray on a fixed-carrier complex with linear correction space, "
-            "the sampled residual energy E(phi) obeys fixed-carrier quotient "
-            "homogeneity Phi_D(t*omega) = |t|*Phi_D(omega) (R2_linear = 1.000000). "
-            "This V-shaped profile cannot produce a Mexican-hat double well without "
-            "manual polynomial injection."
-        ),
+        "ray_classification": ray_classification,
+        "verdict": verdict,
         "r2_scores": {
             "r2_linear": round(r2_lin, 6),
             "r2_quadratic": round(r2_quad, 6),

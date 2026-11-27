@@ -50,6 +50,29 @@ class DensityMatrix:
         """Return True iff Tr(rho^2) is within tolerance of 1."""
         return abs(self.purity() - 1.0) < tolerance
 
+    def is_hermitian(self, tolerance: float = 1e-9) -> bool:
+        """Return True iff entries are finite and rho == rho^dagger within tolerance."""
+        arr = self.to_array()
+        if not (np.all(np.isfinite(arr.real)) and np.all(np.isfinite(arr.imag))):
+            return False
+        return bool(np.allclose(arr, arr.conj().T, atol=tolerance, rtol=0.0))
+
+    def is_positive_semidefinite(self, tolerance: float = 1e-9) -> bool:
+        """Return True iff Hermitian and minimum eigenvalue >= -tolerance."""
+        if not self.is_hermitian(tolerance=tolerance):
+            return False
+        arr = self.to_array()
+        herm = 0.5 * (arr + arr.conj().T)
+        evals = np.linalg.eigvalsh(herm)
+        return bool(np.all(evals >= -tolerance))
+
+    def is_valid_state(self, tolerance: float = 1e-9) -> bool:
+        """Return True iff rho is Hermitian, positive semidefinite, and unit trace."""
+        return (
+            self.is_positive_semidefinite(tolerance=tolerance)
+            and abs(self.trace() - 1.0) <= tolerance
+        )
+
     def to_array(self) -> np.ndarray:
         """Convert row-major tuple storage to complex ndarray of shape (d, d)."""
         return np.array(self.data, dtype=complex).reshape(self.dim, self.dim)

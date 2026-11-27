@@ -9,6 +9,33 @@ from scipy.optimize import linprog
 
 from gr_l1.domain.cochain.dual_certificate import DivergenceFreeDual, PhiCertificate
 from gr_l1.domain.cochain.l1_seminorm import EdgeCochain
+from gr_l1.domain.result import Err
+
+
+def _validate_phi_inputs(
+    B: np.ndarray,
+    omega: np.ndarray,
+    weights: Optional[np.ndarray],
+) -> tuple[int, int, np.ndarray]:
+    if B.ndim != 2:
+        raise ValueError("B must be a 2D array")
+    if omega.ndim != 1:
+        raise ValueError("omega must be a 1D array")
+    if B.shape[0] != omega.shape[0]:
+        raise ValueError(
+            f"Shape mismatch: B has {B.shape[0]} rows but omega has {omega.shape[0]} elements"
+        )
+    if not (np.all(np.isfinite(B)) and np.all(np.isfinite(omega))):
+        raise ValueError("B and omega must contain finite values")
+    m, n = B.shape
+    if weights is None:
+        return m, n, np.ones(m)
+    w = np.asarray(weights, dtype=float)
+    if w.shape != (m,):
+        raise ValueError(f"weights length {w.shape} does not match edge count {m}")
+    if not np.all(np.isfinite(w)) or np.any(w < 0):
+        raise ValueError("weights must be finite and non-negative")
+    return m, n, w
 
 
 def solve_phi(
@@ -24,25 +51,7 @@ def solve_phi(
     ``|phi_e| <= w_e``. ``cert.phi1`` is a float estimate until ``cert.verify()``
     succeeds.
     """
-    if B.ndim != 2:
-        raise ValueError("B must be a 2D array")
-    if omega.ndim != 1:
-        raise ValueError("omega must be a 1D array")
-    if B.shape[0] != omega.shape[0]:
-        raise ValueError(
-            f"Shape mismatch: B has {B.shape[0]} rows but omega has {omega.shape[0]} elements"
-        )
-
-    m, n = B.shape
-
-    if weights is None:
-        w = np.ones(m)
-    else:
-        w = np.asarray(weights, dtype=float)
-        if w.shape != (m,):
-            raise ValueError(f"weights length {w.shape} does not match edge count {m}")
-        if np.any(w < 0):
-            raise ValueError("weights must be non-negative")
+    m, n, w = _validate_phi_inputs(B, omega, weights)
 
     c = np.r_[np.zeros(n), w]
     A_ub = np.vstack([np.c_[-B, -np.eye(m)], np.c_[B, -np.eye(m)]])
@@ -77,12 +86,12 @@ def solve_phi(
     h1 = h1_scaled * scale if scale > 0 else h1_scaled
     phi1_val = phi1_val_scaled * scale if scale > 0 else phi1_val_scaled
 
-    try:
-        dual = DivergenceFreeDual.create(
-            B, phi_vec, weights=None if weights is None else w
-        )
-    except ValueError:
-        dual = DivergenceFreeDual(phi_vec, None if weights is None else w)
+    dual_res = DivergenceFreeDual.try_create(
+        B, phi_vec, tol=1e-6, weights=None if weights is None else w
+    )
+    if isinstance(dual_res, Err):
+        raise RuntimeError(f"Dual witness validation failed: {dual_res.error.message}")
+    dual = dual_res.value
 
     cert = PhiCertificate(
         phi1=phi1_val,
@@ -93,6 +102,7 @@ def solve_phi(
         tol=1e-6,
         weights=None if weights is None else w,
         omega=EdgeCochain(omega),
+        alpha=f_star,
     )
 
     return f_star, h1, cert

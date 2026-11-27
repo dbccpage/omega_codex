@@ -110,6 +110,7 @@ class CellGrowthIterator:
         section = section_0
         l1_history: List[float] = []
         all_augmentations: List[Extension] = []
+        steps_executed = 0
 
         for step in range(self.max_steps):
             current_norm = float(np.sum(np.abs(poset.coboundary(section))))
@@ -125,6 +126,7 @@ class CellGrowthIterator:
                 )
 
             poset, section, new_norm, aux = self.step(poset, section)
+            steps_executed = step + 1
             all_augmentations.extend(aux)
             if (
                 not aux
@@ -141,7 +143,7 @@ class CellGrowthIterator:
             l1_norm_history=l1_history,
             augmentations=all_augmentations,
             converged=(final_norm < self.tolerance),
-            steps=self.max_steps,
+            steps=steps_executed,
         )
 
 

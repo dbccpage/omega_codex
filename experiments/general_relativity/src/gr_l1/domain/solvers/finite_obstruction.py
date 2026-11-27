@@ -19,6 +19,7 @@ from gr_l1.domain.geometry.finite_cochain_complex import (
     Scalar,
     Vector,
 )
+from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
 class Verdict(str, Enum):
@@ -211,11 +212,11 @@ def analyze_finite_cochain(
         verdict = Verdict.INVALID_COMPLEX
     elif not _is_zero(closure_defect):
         if primitive_witness is not None:
-            raise AssertionError("valid complex produced a nonclosed exact cochain")
+            raise RuntimeError("valid complex produced a nonclosed exact cochain")
         verdict = Verdict.CURVATURE
     elif primitive_witness is not None:
         if _matvec(complex_.d0, primitive_witness) != checked_beta:
-            raise AssertionError("internal exact solver produced an invalid witness")
+            raise RuntimeError("internal exact solver produced an invalid witness")
         verdict = Verdict.EXACT_REPAIR
     else:
         verdict = Verdict.CLOSED_RESIDUAL
@@ -225,7 +226,7 @@ def analyze_finite_cochain(
         period_rhs = tuple(Fraction(0) for _ in range(complex_.c0_dimension)) + (Fraction(1),)
         period_witness = _solve_exact(period_constraints, period_rhs, complex_.c1_dimension)
         if period_witness is None:
-            raise AssertionError("closed nonexact cochain has no dual period witness")
+            raise RuntimeError("closed nonexact cochain has no dual period witness")
         period_boundary_defect = _matvec(boundary1, period_witness)
         period_pairing = _dot(checked_beta, period_witness)
         boundary2 = _transpose(complex_.d1, complex_.c2_dimension, complex_.c1_dimension)
@@ -233,7 +234,7 @@ def analyze_finite_cochain(
             _solve_exact(boundary2, period_witness, complex_.c2_dimension) is not None
         )
         if not _is_zero(period_boundary_defect) or period_pairing == 0 or period_is_boundary:
-            raise AssertionError("period witness invariants violated")
+            raise RuntimeError("period witness invariants violated")
 
     payload = {
         "authority_effect": "None",
@@ -270,6 +271,17 @@ def analyze_finite_cochain(
 
 
 solve_finite_cochain_obstruction = analyze_finite_cochain
+
+
+def try_analyze_finite_cochain(
+    complex_: FiniteCochainComplex,
+    beta: Sequence[int | str | Fraction],
+) -> Result[CochainAnalysis, DomainError]:
+    """ROP wrapper for analyze_finite_cochain converting input/invariant errors to Err."""
+    try:
+        return Ok(analyze_finite_cochain(complex_, beta))
+    except (TypeError, ValueError, RuntimeError) as exc:
+        return Err(DomainError("COCHAIN_ANALYSIS_FAILED", str(exc)), refusal=True)
 
 
 def self_check() -> tuple[CochainAnalysis, CochainAnalysis]:

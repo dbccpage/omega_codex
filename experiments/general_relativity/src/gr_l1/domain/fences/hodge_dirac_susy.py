@@ -40,7 +40,7 @@ def build_operators_glued_triangles() -> tuple[np.ndarray, np.ndarray]:
 
 
 def build_dirac_operator(d0: np.ndarray, d1: np.ndarray) -> np.ndarray:
-    """Build the full de Rham Dirac operator D on (C^0 (+) C^2) (+) C^1."""
+    """Build finite-dimensional matrix D = d + d* on filled (C^0 (+) C^2) (+) C^1."""
     n_edge, n_vert = d0.shape
     n_face = d1.shape[0]
     n_even = n_vert + n_face

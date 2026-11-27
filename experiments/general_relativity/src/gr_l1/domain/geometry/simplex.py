@@ -237,7 +237,12 @@ def compute_simplex_dihedral_angles(
         )
 
     for k, length in edge_lengths.items():
-        if not (isinstance(length, (int, float)) and math.isfinite(length) and length > 0):
+        if (
+            isinstance(length, bool)
+            or not isinstance(length, (int, float))
+            or not math.isfinite(length)
+            or length <= 0
+        ):
             raise ValueError(
                 f"Edge length for {k} must be positive and finite, got {length}"
             )

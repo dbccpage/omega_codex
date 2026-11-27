@@ -9,9 +9,29 @@ import json
 import os
 import tempfile
 import time
+from collections.abc import Mapping
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+
+
+def _coerce_float(val: object, default: float = 0.0) -> float:
+    if isinstance(val, (int, float)) and not isinstance(val, bool):
+        return float(val)
+    return default
+
+
+def _atomic_write_json(target: Path, data: Mapping[str, object]) -> None:
+    target.parent.mkdir(parents=True, exist_ok=True)
+    payload = json.dumps(data, indent=2)
+    fd, tmp_name = tempfile.mkstemp(prefix=".tmp_", suffix=".json", dir=str(target.parent))
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            handle.write(payload)
+        os.replace(tmp_name, target)
+    except OSError:
+        Path(tmp_name).unlink(missing_ok=True)
+        raise
 
 
 @dataclass
@@ -70,15 +90,28 @@ class DDCTraceRecorder:
             try:
                 workspace_dir = Path(mirror_dir)
                 workspace_dir.mkdir(parents=True, exist_ok=True)
-                probe = workspace_dir / ".write_probe"
-                probe.write_text("", encoding="utf-8")
-                probe.unlink(missing_ok=True)
                 self.agents_dir = workspace_dir
             except OSError:
                 self.agents_dir = None
 
         self.records: List[DDCOperationRecord] = []
         self.tape: List[str] = []
+
+    def emit(self, record: Mapping[str, object]) -> None:
+        """Satisfy domain.ports.TraceSink by appending a structured record."""
+        op_type = str(record.get("operation_type", "EXTERNAL"))
+        tape_token = str(record.get("tape_token", "T"))
+        res_before = _coerce_float(record.get("residual_before", 0.0))
+        res_after = _coerce_float(record.get("residual_after", 0.0))
+        raw_meta = record.get("metadata")
+        meta: Optional[Dict[str, Any]] = dict(raw_meta) if isinstance(raw_meta, Mapping) else None
+        self.record_step(
+            op_type=op_type,
+            tape_token=tape_token,
+            res_before=res_before,
+            res_after=res_after,
+            metadata=meta,
+        )
 
     def record_step(
         self,
@@ -105,7 +138,7 @@ class DDCTraceRecorder:
         return rec
 
     def flush_to_disk(self) -> None:
-        """Write trace record log and DAG trace JSON to disk."""
+        """Write trace record log and DAG trace JSON to disk atomically."""
         data = {
             "tape": self.tape,
             "tape_sequence": "".join(self.tape),
@@ -113,11 +146,11 @@ class DDCTraceRecorder:
             "operations": [asdict(r) for r in self.records],
         }
         trace_file = self.trace_dir / "latest_ddc_trace.json"
-        trace_file.write_text(json.dumps(data, indent=2), encoding="utf-8")
+        _atomic_write_json(trace_file, data)
 
         if self.agents_dir is not None:
             agents_file = self.agents_dir / "latest_ddc_trace.json"
-            agents_file.write_text(json.dumps(data, indent=2), encoding="utf-8")
+            _atomic_write_json(agents_file, data)
 
 
 _global_recorder: Optional[DDCTraceRecorder] = None

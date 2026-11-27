@@ -5,9 +5,12 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass, field
 from enum import Enum, auto
 from typing import Generic, Optional, Protocol, TypeVar
+
+from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 AUTHORITY_EFFECT_NONE = "None"
 EVIDENCE_ONLY = "EvidenceOnly"
@@ -141,12 +144,58 @@ class SolverResult(Generic[OutputT]):
         return cls(value=value, diagnostics=diagnostics)
 
     @classmethod
+    def try_new_certified(
+        cls,
+        value: OutputT,
+        diagnostics: SolverDiagnostics,
+    ) -> Result[SolverResult[OutputT], DomainError]:
+        """Construct a certified SolverResult when convergence, certificates, and gap hold."""
+        if not isinstance(diagnostics, SolverDiagnostics):
+            return Err(
+                DomainError("INVALID_DIAGNOSTICS", "diagnostics must be SolverDiagnostics"),
+                refusal=True,
+            )
+        if not diagnostics.converged:
+            return Err(
+                DomainError("NOT_CONVERGED", "cannot certify non-converged solver output"),
+                refusal=True,
+            )
+        if not diagnostics.certificates or any(
+            not isinstance(cert, Certificate) or len(cert.payload) == 0
+            for cert in diagnostics.certificates
+        ):
+            return Err(
+                DomainError(
+                    "MISSING_CERTIFICATE_WITNESS",
+                    "certified output requires at least one non-empty Certificate payload",
+                ),
+                refusal=True,
+            )
+        gap = diagnostics.primal_dual_gap
+        if gap is not None:
+            if not math.isfinite(gap) or gap < 0.0:
+                return Err(
+                    DomainError("INVALID_GAP", f"primal_dual_gap must be finite >= 0, got {gap}"),
+                    refusal=True,
+                )
+            tol = diagnostics.tolerance
+            if tol is not None and (not math.isfinite(tol) or gap > tol):
+                return Err(
+                    DomainError("DUALITY_GAP_EXCEEDED", f"primal_dual_gap {gap} > tol {tol}"),
+                    refusal=True,
+                )
+        return Ok(cls(value=value, diagnostics=diagnostics))
+
+    @classmethod
     def new_certified(
         cls,
         value: OutputT,
         diagnostics: SolverDiagnostics,
     ) -> SolverResult[OutputT]:
-        return cls.new_with_diagnostics(value, diagnostics)
+        res = cls.try_new_certified(value, diagnostics)
+        if isinstance(res, Err):
+            raise ValueError(res.error.message)
+        return res.value
 
     @classmethod
     def new_untrusted(cls, value: OutputT) -> SolverResult[OutputT]:

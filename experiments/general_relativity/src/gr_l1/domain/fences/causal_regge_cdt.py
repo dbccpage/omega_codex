@@ -63,11 +63,15 @@ def mcmc_causal_comparison(
     seed: int = 42,
 ) -> dict[str, Any]:
     """Run Metropolis-Hastings MCMC comparing bare vs penalized ensembles."""
+    if n_steps <= 0:
+        raise ValueError(f"n_steps must be positive, got {n_steps}")
     k_min, k_max = k_range
+    if k_min > k_max:
+        raise ValueError(f"Invalid k_range {k_range}: k_min > k_max")
 
     def run_mcmc(is_causal: bool) -> dict[int, float]:
         rng = np.random.default_rng(seed)
-        k = 6
+        k = max(k_min, min(6, k_max))
         visits = {kv: 0 for kv in range(k_min, k_max + 1)}
 
         def get_s(kv: int) -> float:
@@ -93,10 +97,12 @@ def mcmc_causal_comparison(
     unconstrained_fracs = run_mcmc(is_causal=False)
     causal_fracs = run_mcmc(is_causal=True)
 
-    k6_unconstrained = unconstrained_fracs[6]
-    k6_causal = causal_fracs[6]
-    runaway_unconstrained = sum(unconstrained_fracs[k] for k in range(10, k_max + 1))
-    runaway_causal = sum(causal_fracs[k] for k in range(10, k_max + 1))
+    k6_unconstrained = unconstrained_fracs.get(6, 0.0)
+    k6_causal = causal_fracs.get(6, 0.0)
+    runaway_unconstrained = sum(
+        unconstrained_fracs[k] for k in range(max(10, k_min), k_max + 1)
+    )
+    runaway_causal = sum(causal_fracs[k] for k in range(max(10, k_min), k_max + 1))
 
     return {
         "k_range": k_range,

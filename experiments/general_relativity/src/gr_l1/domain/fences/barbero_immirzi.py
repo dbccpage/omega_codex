@@ -64,9 +64,13 @@ def mcmc_valency_demo(
     seed: int = 42,
 ) -> dict[str, Any]:
     """Run Metropolis-Hastings over valencies k in [k_min, k_max]."""
-    rng = np.random.default_rng(seed)
+    if n_steps <= 0:
+        raise ValueError(f"n_steps must be positive, got {n_steps}")
     k_min, k_max = k_range
-    k = 6
+    if k_min > k_max:
+        raise ValueError(f"Invalid k_range {k_range}: k_min > k_max")
+    rng = np.random.default_rng(seed)
+    k = max(k_min, min(6, k_max))
 
     visits = {kv: 0 for kv in range(k_min, k_max + 1)}
     current_s = action_density(k)

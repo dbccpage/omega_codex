@@ -5,6 +5,7 @@ Zero numpy/scipy dependencies. AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
 from collections.abc import Sequence
 from dataclasses import dataclass
 from fractions import Fraction
@@ -68,7 +69,11 @@ class ExactL1Result:
 def _to_fraction(value: object, label: str) -> Fraction:
     if isinstance(value, bool):
         raise ValueError(f"{label} contains boolean scalar {value!r}")
-    if isinstance(value, (int, float, str, Fraction)):
+    if isinstance(value, float):
+        if not math.isfinite(value):
+            raise ValueError(f"{label} contains non-finite float {value!r}")
+        return Fraction(value)
+    if isinstance(value, (int, str, Fraction)):
         return Fraction(value)
     raise ValueError(f"{label} contains unsupported scalar type {type(value).__name__}")
 
@@ -85,7 +90,7 @@ def _validate_inputs(
         )
     try:
         omega_q = [_to_fraction(val, f"omega[{i}]") for i, val in enumerate(omega)]
-    except ValueError as exc:
+    except (ValueError, ZeroDivisionError, OverflowError) as exc:
         return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
 
     if m == 0:
@@ -101,7 +106,7 @@ def _validate_inputs(
             )
         try:
             d0_q.append([_to_fraction(val, f"d0[{i}][{j}]") for j, val in enumerate(row)])
-        except ValueError as exc:
+        except (ValueError, ZeroDivisionError, OverflowError) as exc:
             return Err(DomainError("INVALID_SCALAR", str(exc)), refusal=True)
     return Ok((omega_q, d0_q))
 
@@ -264,23 +269,37 @@ def _pivot_tableau(tab: _SimplexTableau, leave_row: int, enter_col: int) -> None
 def _exact_l1_simplex_q(
     omega_q: list[Fraction],
     d0_q: list[list[Fraction]],
-) -> tuple[list[Fraction], list[Fraction]]:
+    max_iterations: int = 10_000,
+) -> Result[tuple[list[Fraction], list[Fraction]], DomainError]:
     """Solve min ||omega - d0 alpha||_1 and its exact dual witness over Fraction."""
     m = len(d0_q)
     n = len(d0_q[0]) if m > 0 else 0
     if n == 0:
         w_q = [Fraction(1) if v > 0 else (Fraction(-1) if v < 0 else Fraction(0)) for v in omega_q]
-        return [], w_q
+        return Ok(([], w_q))
 
     tab = _build_initial_tableau(d0_q, omega_q)
+    iterations = 0
     while True:
         enter_col = _select_entering_bland(tab.rc)
         if enter_col is None:
             break
+        if iterations >= max_iterations:
+            return Err(
+                DomainError(
+                    "MAX_ITERATIONS_EXCEEDED",
+                    f"Exact simplex exceeded iteration limit {max_iterations}",
+                ),
+                refusal=True,
+            )
         leave_row = _select_leaving_bland(tab, enter_col)
         if leave_row is None:
-            raise RuntimeError("Unbounded L1 primal simplex tableau (unexpected)")
+            return Err(
+                DomainError("UNBOUNDED_TABLEAU", "Unbounded L1 primal simplex tableau"),
+                refusal=True,
+            )
         _pivot_tableau(tab, leave_row, enter_col)
+        iterations += 1
 
     x_sol = [Fraction(0)] * (2 * n + 2 * m)
     for row_idx, var_idx in enumerate(tab.basis):
@@ -290,7 +309,7 @@ def _exact_l1_simplex_q(
         tab.row_signs[i] * (Fraction(1) - tab.rc[tab.init_basis_cols[i]])
         for i in range(m)
     ]
-    return alpha_q, dual_q
+    return Ok((alpha_q, dual_q))
 
 
 def _build_certified_result(
@@ -331,8 +350,21 @@ def _build_certified_result(
 def solve_exact_l1_quotient_checked(
     omega: Sequence[object],
     d0: Sequence[Sequence[object]],
+    max_iterations: int = 10_000,
 ) -> Result[ExactL1Result, DomainError]:
     """Compute and verify exact rational L1 quotient and dual witness via ROP Result."""
+    if (
+        isinstance(max_iterations, bool)
+        or not isinstance(max_iterations, int)
+        or max_iterations < 0
+    ):
+        return Err(
+            DomainError(
+                "INVALID_BOUND",
+                f"max_iterations must be non-negative int, got {max_iterations!r}",
+            ),
+            refusal=True,
+        )
     validated = _validate_inputs(omega, d0)
     if isinstance(validated, Err):
         return validated
@@ -364,7 +396,10 @@ def solve_exact_l1_quotient_checked(
             )
         )
 
-    alpha_q, dual_q = _exact_l1_simplex_q(omega_q, d0_q)
+    simplex_res = _exact_l1_simplex_q(omega_q, d0_q, max_iterations=max_iterations)
+    if isinstance(simplex_res, Err):
+        return simplex_res
+    alpha_q, dual_q = simplex_res.value
     return Ok(_build_certified_result(omega_q=omega_q, d0_q=d0_q, alpha_q=alpha_q, dual_q=dual_q))
 
 

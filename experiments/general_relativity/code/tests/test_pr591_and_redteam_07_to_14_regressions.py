@@ -1,0 +1,327 @@
+"""Negative and positive regressions for PR #591 review and OMC-GR-2026-11-26-07..14.
+
+AuthorityEffect: None.
+"""
+
+from __future__ import annotations
+
+from dataclasses import replace
+from fractions import Fraction
+import inspect
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+import numpy as np
+import pytest
+
+from gr_l1.application.ddc.engine import DDCEngine, DDCStepCert
+from gr_l1.application.ddc.growth_iterator import CellGrowthIterator
+from gr_l1.application.ddc.router import DdcCascadeRouter
+from gr_l1.application.pipelines.higgs_certificate import generate_certificate
+from gr_l1.application.regge.l1_regge import compute_3d_regge_action_minimization
+from gr_l1.application.regge.wdw_constraint import solve_joint_wdw_constraints
+from gr_l1.application.solvers.network_lp import _solve_l1_lp, vector_residual_after_gauge_fix
+from gr_l1.application.solvers.phi_l1_lp import solve_phi
+from gr_l1.domain.cochain.dual_certificate import DivergenceFreeDual, PhiCertificate
+from gr_l1.domain.cochain.l1_seminorm import EdgeCochain
+from gr_l1.domain.cochain.network import Network
+from gr_l1.domain.fences.barbero_immirzi import mcmc_valency_demo
+from gr_l1.domain.fences.causal_regge_cdt import mcmc_causal_comparison
+from gr_l1.domain.geometry.poset import Poset
+from gr_l1.domain.geometry.simplex import compute_simplex_dihedral_angles
+from gr_l1.domain.presheaf.causal_set import CausalEvent, CausalSet
+from gr_l1.domain.presheaf.decoherence import DecoherenceFunctional
+from gr_l1.domain.presheaf.density_matrix import DensityMatrix
+from gr_l1.domain.presheaf.quantum_presheaf import QuantumPresheaf
+from gr_l1.domain.regge.monte_carlo import ReggeMonteCarloSolverAdapter, SolverInput
+from gr_l1.domain.solvers.evidence import (
+    Certificate,
+    CertificateKind,
+    SolverDiagnostics,
+    SolverResult,
+)
+from gr_l1.domain.solvers.exact_lp import solve_exact_l1_quotient_checked
+from gr_l1.domain.solvers.finite_obstruction import FiniteCochainComplex, try_analyze_finite_cochain
+import gr_l1.entrypoints.run_notebook as run_notebook
+from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
+    load_and_verify_regge_4d_receipt,
+    verify_orthogonal_pentatope_parity,
+)
+from gr_l1.infrastructure.trace_recorder import DDCTraceRecorder
+
+TRIANGLE_B = np.array([[-1.0, 1.0, 0.0], [0.0, -1.0, 1.0], [1.0, 0.0, -1.0]])
+
+
+def test_pr591_review1_phi_certificate_requires_primal_repair_witness() -> None:
+    """PR #591 #1 [P1]: Coordinated zero-residual forgery without primal witness must fail."""
+    omega = np.array([1.0, 1.0, 1.0])
+    _, _, cert = solve_phi(TRIANGLE_B, omega)
+    assert cert.alpha is not None
+    assert cert.phi1 == pytest.approx(3.0, abs=1e-9)
+    assert cert.verify() is True
+
+    forged_zero = replace(
+        cert,
+        phi1=0.0,
+        dual_value=0.0,
+        residual=EdgeCochain(np.zeros(3)),
+        dual=DivergenceFreeDual(np.zeros(3)),
+    )
+    assert forged_zero.verify() is False
+
+    missing_alpha = replace(cert, alpha=None)
+    assert missing_alpha.verify() is False
+
+    wrong_alpha = replace(cert, alpha=np.array([1.0, 0.0, 0.0]))
+    assert wrong_alpha.verify() is False
+
+    forged_standalone = PhiCertificate(
+        phi1=0.0,
+        residual=EdgeCochain(np.zeros(3)),
+        dual=DivergenceFreeDual(np.zeros(3)),
+        dual_value=0.0,
+        B=TRIANGLE_B,
+        omega=EdgeCochain(omega),
+        alpha=np.zeros(3),
+    )
+    assert forged_standalone.verify() is False
+
+
+def test_pr591_review2_certificate_and_dual_reject_nan_and_inf() -> None:
+    """PR #591 #2 [P2]: Nonfinite arrays in dual factory, feasibility, or certificate must fail."""
+    nan_res = DivergenceFreeDual.try_create(TRIANGLE_B, np.full(3, np.nan))
+    assert nan_res.is_err() and nan_res.is_refusal()
+    assert nan_res.error.code == "NON_FINITE_INPUT"
+
+    inf_w = DivergenceFreeDual.try_create(
+        TRIANGLE_B,
+        np.array([1.0, 1.0, 1.0]),
+        weights=np.array([np.inf, 1.0, 1.0]),
+    )
+    assert inf_w.is_err() and inf_w.error.code == "NON_FINITE_INPUT"
+
+    nan_dual = DivergenceFreeDual(np.full(3, np.nan))
+    assert nan_dual.is_feasible(TRIANGLE_B) is False
+
+    _, _, cert = solve_phi(TRIANGLE_B, np.array([1.0, 1.0, 1.0]))
+    assert replace(cert, dual=nan_dual).verify() is False
+    assert replace(cert, residual=EdgeCochain(np.full(3, np.nan))).verify() is False
+    assert replace(cert, omega=EdgeCochain(np.array([np.inf, 0.0, 0.0]))).verify() is False
+    assert replace(cert, alpha=np.full(3, np.nan)).verify() is False
+
+
+def test_pr591_review3_and_omc07_receipt_invariants_zero_div_and_fraction_parity(
+    tmp_path: Path,
+) -> None:
+    """PR #591 #3 [P2] & OMC-07: Receipt enforces closed_s4/refinement fields, 1/0, and Fraction V^2."""
+    ok_res = load_and_verify_regge_4d_receipt()
+    assert ok_res.is_ok()
+    receipt = ok_res.value
+    parity = verify_orthogonal_pentatope_parity(receipt)
+    assert parity.is_ok()
+    assert type(parity.value) is Fraction
+    assert parity.value == Fraction(1, 576)
+
+    base = json.loads(
+        (
+            Path(__file__).resolve().parents[4]
+            / "code"
+            / "rust"
+            / "src"
+            / "omega_general_relativity"
+            / "fixtures"
+            / "regge_4d_receipt.json"
+        ).read_text(encoding="utf-8")
+    )
+
+    mutations = [
+        ("s4_closure.json", lambda d: d["closed_s4"].__setitem__("closure", False)),
+        ("s4_nondeg.json", lambda d: d["closed_s4"].__setitem__("nondegenerate", False)),
+        ("s4_simple.json", lambda d: d["closed_s4"].__setitem__("simple", False)),
+        ("s4_small_v.json", lambda d: d["closed_s4"].__setitem__("vertices", 1)),
+        ("ref_bound.json", lambda d: d["refinement"].__setitem__("defect_bound_holds", False)),
+        ("holonomy.json", lambda d: d.__setitem__("holonomy_identity", False)),
+        ("div_zero.json", lambda d: d["orthogonal_pentatope"].__setitem__("signed_volume", "1/0")),
+    ]
+    for filename, mutate in mutations:
+        mutated = json.loads(json.dumps(base))
+        mutate(mutated)
+        target = tmp_path / filename
+        target.write_text(json.dumps(mutated), encoding="utf-8")
+        res = load_and_verify_regge_4d_receipt(target)
+        assert res.is_err() and res.is_refusal(), f"Expected refusal for {filename}"
+
+
+def test_pr591_review4_notebook_runner_import_does_not_require_matplotlib() -> None:
+    """PR #591 #4 [P2]: Importing gr_l1.entrypoints.run_notebook must not load matplotlib."""
+    exp_dir = Path(__file__).resolve().parents[2]
+    env = dict(os.environ)
+    env["PYTHONPATH"] = str(exp_dir / "src")
+    cmd = [
+        sys.executable,
+        "-c",
+        (
+            "import sys; sys.modules['matplotlib'] = None; "
+            "import gr_l1.entrypoints.run_notebook as rn; "
+            "assert callable(rn.main)"
+        ),
+    ]
+    proc = subprocess.run(
+        cmd,
+        cwd=str(exp_dir),
+        env=env,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert proc.returncode == 0, proc.stderr
+
+
+def test_pr591_review5_higgs_zero_ray_verdict_matches_computation(tmp_path: Path) -> None:
+    """PR #591 #5 [P2]: Exact coboundary zero-ray verdict must match R2_linear=0.0."""
+    triangle_d0 = (
+        (Fraction(-1), Fraction(1), Fraction(0)),
+        (Fraction(0), Fraction(-1), Fraction(1)),
+        (Fraction(1), Fraction(0), Fraction(-1)),
+    )
+    zero_cert = generate_certificate(
+        tmp_path / "zero_ray.json",
+        d0=triangle_d0,
+        omega_unit=(1, -1, 0),
+    )
+    assert zero_cert["r2_scores"]["r2_linear"] == 0.0
+    assert zero_cert["ray_classification"] == "exact_coboundary_zero_ray"
+    assert "R2_linear = 0.000000" in zero_cert["verdict"]
+    assert "V-shaped" not in zero_cert["verdict"]
+
+    nontrivial = generate_certificate(
+        tmp_path / "nontrivial.json",
+        d0=triangle_d0,
+        omega_unit=(2, 0, 0),
+    )
+    assert nontrivial["ray_classification"] == "nontrivial_homogeneous_ray"
+    assert "R2_linear = 1.000000" in nontrivial["verdict"]
+    assert "V-shaped" in nontrivial["verdict"]
+
+
+def test_omc_08_exact_lp_rejects_nonfinite_and_bounds_iterations() -> None:
+    """OMC-08: solve_exact_l1_quotient_checked catches OverflowError/NaN and bounds pivots."""
+    inf_res = solve_exact_l1_quotient_checked([float("inf")], [[1]])
+    assert inf_res.is_err() and inf_res.is_refusal()
+    assert inf_res.error.code == "INVALID_SCALAR"
+
+    nan_res = solve_exact_l1_quotient_checked([float("nan")], [[1]])
+    assert nan_res.is_err() and nan_res.is_refusal()
+    assert nan_res.error.code == "INVALID_SCALAR"
+
+    bounded_res = solve_exact_l1_quotient_checked([1, 1, 2], [[1], [1], [1]], max_iterations=0)
+    assert bounded_res.is_err() and bounded_res.is_refusal()
+    assert bounded_res.error.code == "MAX_ITERATIONS_EXCEEDED"
+
+
+def test_omc_09_network_lp_empty_and_decoherence_unitary_invariance() -> None:
+    """OMC-09: Empty vector mapping, nonfinite LP refusal, and basis-invariant decoherence."""
+    net = Network(nodes=[0, 1], edges=[(0, 1)], faces=())
+    vec_res = vector_residual_after_gauge_fix(net, {})
+    assert vec_res["residual_size"] == 0.0
+    assert vec_res["is_pure_gauge"] is True
+
+    with pytest.raises(ValueError, match="finite"):
+        _solve_l1_lp(np.array([[np.nan]]), np.array([1.0]))
+
+    e0, e1 = CausalEvent(0), CausalEvent(1)
+    cs = CausalSet.from_relations((e0, e1), ((0, 1),))
+    qp = (
+        QuantumPresheaf(cs)
+        .assign_state(e0, DensityMatrix.maximally_mixed(2))
+        .assign_state(e1, DensityMatrix.maximally_mixed(2))
+    )
+    df_zero = DecoherenceFunctional(qp, DensityMatrix.pure_state((1.0 + 0j, 0.0 + 0j)))
+    df_one = DecoherenceFunctional(qp, DensityMatrix.pure_state((0.0 + 0j, 1.0 + 0j)))
+    eval_zero = df_zero.evaluate((e0, e1), (e0, e1))
+    eval_one = df_one.evaluate((e0, e1), (e0, e1))
+    assert eval_zero.is_ok() and eval_one.is_ok()
+    assert abs(eval_one.value) > 0.0
+    assert eval_one.value == pytest.approx(eval_zero.value, abs=1e-12)
+
+    op_res = df_one.evaluate_operators(np.eye(2, dtype=complex), np.eye(2, dtype=complex))
+    assert op_res.is_ok()
+    assert op_res.value == pytest.approx(1.0 + 0j, abs=1e-12)
+
+    non_herm = DensityMatrix(dim=2, data=(0.5 + 0j, 1.0 + 0j, 0.0 + 0j, 0.5 + 0j))
+    bad_df = DecoherenceFunctional(qp, non_herm).evaluate((e0,), (e0,))
+    assert bad_df.is_err() and bad_df.is_refusal()
+    assert bad_df.error.code == "INVALID_DENSITY_MATRIX"
+
+
+def test_omc_10_and_11_wdw_ddc_moves_router_and_growth_steps() -> None:
+    """OMC-10 & OMC-11: Model scope tags, invalid move_type, nilpotency, and early-exit steps."""
+    regge_res = compute_3d_regge_action_minimization()
+    assert regge_res["model_scope"] == "fixed_valency_zero_dof_l1_evaluation"
+
+    wdw_res = solve_joint_wdw_constraints([0, 1], [(0, 1)], {(0, 1): 0.0}, {0: 1.0, 1: -1.0}, tol=1e-10)
+    assert wdw_res["constraint_model"] == "diagonal_kinetic_proxy_uncoupled_h_perp"
+    assert wdw_res["is_certified"] is True
+
+    mc_res = ReggeMonteCarloSolverAdapter().solve(
+        SolverInput(problem_id="mc", data={"n_hinges": 4, "n_steps": 20, "seed": 1})
+    )
+    assert mc_res.certificate.witness_data["equilibrium_certified"] is False
+
+    net = Network(nodes=[0, 1, 2], edges=[(0, 1), (1, 2), (2, 0)], faces=())
+    engine = DDCEngine(net)
+    engine.run_foundation({(0, 1): 1.0, (1, 2): 0.0, (2, 0): -1.0})
+    with pytest.raises(ValueError, match="Unknown DDC move_type"):
+        engine.step_ddc(move_type="bogus")
+
+    bad_step_cert = DDCStepCert(before_hash="z" * 64, after_hash="z" * 64, move_type="exact_d0", delta_phi1=0.0, delta_gamma2=0.0)
+    assert bad_step_cert.is_valid() is False
+
+    with pytest.raises(ValueError, match="nilpotency"):
+        DdcCascadeRouter(TRIANGLE_B, np.array([[1.0, 1.0, 0.0]]))
+
+    poset = Poset(num_vertices=3, edges=[(0, 1), (1, 2), (2, 0)])
+    it_res = CellGrowthIterator(max_steps=50).iterate(poset, np.array([1.0, 0.0, -1.0]))
+    assert it_res.steps < 50
+
+
+def test_omc_12_to_14_bounds_notebook_evidence_and_trace_sink(tmp_path: Path) -> None:
+    """OMC-12..14: k_range bounds, bool guard, nbclient runner, certified evidence, atomic trace."""
+    bi_res = mcmc_valency_demo(n_steps=20, k_range=(10, 15), seed=42)
+    assert set(bi_res["fractions"].keys()) == {10, 11, 12, 13, 14, 15}
+    cdt_res = mcmc_causal_comparison(n_steps=20, k_range=(10, 15), seed=42)
+    assert cdt_res["k_range"] == (10, 15)
+
+    with pytest.raises(ValueError, match="positive and finite"):
+        compute_simplex_dihedral_angles([0, 1], {(0, 1): True}, 1)  # type: ignore[dict-item]
+
+    nb_res = run_notebook.execute_notebook(tmp_path / "does_not_exist.ipynb")
+    assert nb_res.is_err() and nb_res.error.code == "MISSING_NOTEBOOK"
+    assert "exec(" not in inspect.getsource(run_notebook)
+
+    with pytest.raises(ValueError, match="converged"):
+        SolverResult.new_certified(object(), SolverDiagnostics(converged=False))
+    with pytest.raises(ValueError, match="Certificate"):
+        SolverResult.new_certified(object(), SolverDiagnostics(converged=True, certificates=()))
+    valid_cert_res = SolverResult.new_certified(
+        42,
+        SolverDiagnostics(
+            converged=True,
+            primal_dual_gap=0.0,
+            tolerance=1e-6,
+            certificates=(Certificate(CertificateKind.DualWitness, b"witness"),),
+        ),
+    )
+    assert valid_cert_res.value == 42
+
+    bad_complex = FiniteCochainComplex.from_rows((3, 3, 1), ((-1, 1, 0), (0, -1, 1), (-1, 0, 1)), ((1, 1, -1),))
+    analysis_res = try_analyze_finite_cochain(bad_complex, (1, 2, 3))
+    assert analysis_res.is_ok()
+
+    recorder = DDCTraceRecorder(trace_dir=str(tmp_path / "trace"))
+    recorder.emit({"operation_type": "TEST", "tape_token": "E", "residual_before": 1.0, "residual_after": 0.5})
+    assert (tmp_path / "trace" / "latest_ddc_trace.json").is_file()
+    assert not (tmp_path / "trace" / ".write_probe").exists()

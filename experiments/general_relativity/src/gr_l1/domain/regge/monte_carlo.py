@@ -238,6 +238,8 @@ def run_regge_monte_carlo_simulation(
         "mean_action_per_hinge": total_action / max(1, n_hinges),
         "budget_heuristic_reached": budget_heuristic_reached,
         "has_adequate_sampling": budget_heuristic_reached,
+        "equilibrium_certified": False,
+        "convergence_status": "BUDGET_HEURISTIC_ONLY_UNVERIFIED_EQUILIBRIUM",
         "equilibrium_assertion": "NOT_CERTIFIED_BUDGET_HEURISTIC_ONLY",
         "authority_effect": "None",
     }
@@ -304,9 +306,11 @@ class ReggeMonteCarloSolverAdapter:
                 witness_data={
                     "sampling_data": mc_res,
                     "budget_heuristic_met": is_adequate,
+                    "equilibrium_certified": False,
+                    "convergence_status": mc_res["convergence_status"],
                     "statistical_assessment": (
                         "Finite MCMC sample trajectory, data identity hashed; "
-                        "equilibrium not formally guaranteed."
+                        "equilibrium not formally certified."
                     ),
                 },
                 is_valid=is_adequate,

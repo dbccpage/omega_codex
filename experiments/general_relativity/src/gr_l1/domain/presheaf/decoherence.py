@@ -10,6 +10,8 @@ import math
 from collections.abc import Sequence
 from dataclasses import dataclass
 
+import numpy as np
+
 from gr_l1.domain.presheaf.causal_set import CausalEvent
 from gr_l1.domain.presheaf.density_matrix import DensityMatrix
 from gr_l1.domain.presheaf.quantum_presheaf import QuantumPresheaf
@@ -62,26 +64,70 @@ class DecoherenceFunctional:
         """Compute transition amplitude T(chain)."""
         return self._compute_amplitude(chain)
 
+    def _validate_initial_state(self) -> DomainError | None:
+        if not self.initial_state.is_positive_semidefinite():
+            return DomainError(
+                "INVALID_DENSITY_MATRIX",
+                "initial_state must be finite, Hermitian, and positive semidefinite",
+            )
+        if abs(self.initial_state.trace() - 1.0) > 1e-9:
+            return DomainError("UNNORMALIZED_STATE", "initial_state trace must equal 1")
+        return None
+
     def evaluate(
         self,
         chain_a: Sequence[CausalEvent],
         chain_b: Sequence[CausalEvent],
     ) -> Result[complex, DomainError]:
-        """Evaluate D(alpha, beta) = T(alpha)* * rho_init[0, 0] * T(beta)."""
-        if abs(self.initial_state.trace() - 1.0) > 1e-9:
-            return Err(
-                DomainError("UNNORMALIZED_STATE", "initial_state trace must equal 1"),
-                refusal=True,
-            )
+        """Evaluate basis-invariant D(alpha, beta) = T(alpha)* * Tr(rho^2) * T(beta)."""
+        err = self._validate_initial_state()
+        if err is not None:
+            return Err(err, refusal=True)
         t_a = self._compute_amplitude(chain_a)
         t_b = self._compute_amplitude(chain_b)
-        rho_weight = self.initial_state.entry(0, 0)
-        return Ok(t_a.conjugate() * rho_weight * t_b)
+        state_weight = self.initial_state.purity()
+        return Ok(t_a.conjugate() * state_weight * t_b)
+
+    def evaluate_operators(
+        self,
+        c_a: np.ndarray,
+        c_b: np.ndarray,
+    ) -> Result[complex, DomainError]:
+        """Evaluate exact bilinear Sorkin functional Tr(C_a rho C_b^dagger)."""
+        err = self._validate_initial_state()
+        if err is not None:
+            return Err(err, refusal=True)
+        op_a = np.asarray(c_a, dtype=complex)
+        op_b = np.asarray(c_b, dtype=complex)
+        d = self.initial_state.dim
+        if op_a.shape != (d, d) or op_b.shape != (d, d):
+            return Err(
+                DomainError(
+                    "SHAPE_MISMATCH",
+                    f"Operators must have shape ({d}, {d}), got {op_a.shape} and {op_b.shape}",
+                ),
+                refusal=True,
+            )
+        if not (
+            np.all(np.isfinite(op_a.real))
+            and np.all(np.isfinite(op_a.imag))
+            and np.all(np.isfinite(op_b.real))
+            and np.all(np.isfinite(op_b.imag))
+        ):
+            return Err(
+                DomainError("NON_FINITE_INPUT", "Class operators must have finite entries"),
+                refusal=True,
+            )
+        rho = self.initial_state.to_array()
+        return Ok(complex(np.trace(op_a @ rho @ op_b.conj().T)))
 
     def born_probability(self, chain: Sequence[CausalEvent]) -> float:
-        """Diagonal Born weight |T(chain)|^2 * Re(rho_init[0, 0])."""
+        """Diagonal Born weight |T(chain)|^2 * Tr(rho_init^2)."""
+        err = self._validate_initial_state()
+        if err is not None:
+            raise ValueError(err.message)
         t = self._compute_amplitude(chain)
-        return float((abs(t) ** 2) * self.initial_state.entry(0, 0).real)
+        return float((abs(t) ** 2) * self.initial_state.purity())
 
     def interference(
         self, chain_a: Sequence[CausalEvent], chain_b: Sequence[CausalEvent]
@@ -99,7 +145,10 @@ class DecoherenceFunctional:
         chain_c: Sequence[CausalEvent],
     ) -> float:
         """Evaluate Sorkin third-order interference I_3(A, B, C)."""
-        weight = self.initial_state.entry(0, 0).real
+        err = self._validate_initial_state()
+        if err is not None:
+            raise ValueError(err.message)
+        weight = self.initial_state.purity()
         t_a = self.amplitude(chain_a)
         t_b = self.amplitude(chain_b)
         t_c = self.amplitude(chain_c)
