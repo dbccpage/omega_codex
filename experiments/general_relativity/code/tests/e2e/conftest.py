@@ -261,14 +261,32 @@ def run_lake_env_lean(
     )
 
 
+def _find_precompiled_validate_claim_dag(repo_root: Path) -> Path | None:
+    exe_name = "validate_claim_dag.exe" if os.name == "nt" else "validate_claim_dag"
+    rel = Path("code") / "rust" / "target" / "debug" / "examples" / exe_name
+    direct = repo_root / rel
+    if direct.is_file():
+        return direct
+    git_marker = repo_root / ".git"
+    if git_marker.is_file():
+        raw = git_marker.read_text(encoding="utf-8", errors="ignore").strip()
+        if raw.lower().startswith("gitdir:"):
+            gitdir = Path(raw.split(":", 1)[1].strip())
+            if not gitdir.is_absolute():
+                gitdir = (repo_root / gitdir).resolve()
+            if gitdir.parent.name == "worktrees" and gitdir.parents[1].name == ".git":
+                shared = gitdir.parents[2] / rel
+                if shared.is_file():
+                    return shared
+    return None
+
+
 def run_validate_claim_dag(
     dag_path: Path, repo_root: Path, timeout: float = 120.0
 ) -> subprocess.CompletedProcess[str]:
     """Execute Rust ``validate_claim_dag`` binary (or ``cargo run --offline`` fallback)."""
-    precompiled = repo_root / "code" / "rust" / "target" / "debug" / "examples" / (
-        "validate_claim_dag.exe" if os.name == "nt" else "validate_claim_dag"
-    )
-    if precompiled.is_file():
+    precompiled = _find_precompiled_validate_claim_dag(repo_root)
+    if precompiled is not None:
         cmd = [str(precompiled), str(dag_path)]
     else:
         cargo = shutil.which("cargo")

@@ -140,7 +140,7 @@
     "output_contract": "ALL PASS exit 0, check_execution_receipt.json, and Lean 4 standard-axiom check",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "8_checks.py --selftest catches all 12 corruption, staleness, Gram, and arithmetic traps",
@@ -166,7 +166,7 @@
     "output_contract": "Closed densely defined limiting clock operator and uniform noncommuting bound",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass, and f_N(L)=N/(L+N) witness",
@@ -185,7 +185,7 @@
     "output_contract": "Full-space transverse-focusing control or joint clock-and-focusing form domain",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "two_cutoff_mode_cost_bounds, [P_clock, P_Q] != 0, and spectral_markov_rank_bound",
@@ -204,7 +204,7 @@
     "output_contract": "Boost-cut commutativity and cycle-gluing finiteness dim H_D < oo in (5.38)-(5.39c)",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "cycle_variance_bound_and_sign_obstruction and C8a Tr(exp(-s)) < oo iff dim H_D < oo",
@@ -223,7 +223,7 @@
     "output_contract": "Finite-dimensional bounded-area diamond Hilbert space H_D",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "spectral_markov_rank_bound in 8_proofs.lean",
@@ -242,7 +242,7 @@
     "output_contract": "Independent Z_beta < oo proof (enabling Q_0 in M_partial) and path-integral derivation of (5.71)",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "disjoint_product_l1_sum_factorizes, gram_orthogonal_residual_iff_in_span, and C^2xC^2 sample control",
