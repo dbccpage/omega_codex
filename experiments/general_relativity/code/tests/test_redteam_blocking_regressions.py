@@ -5,9 +5,9 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from fractions import Fraction
 import hashlib
 import json
+from fractions import Fraction
 from pathlib import Path
 
 import numpy as np
@@ -68,7 +68,10 @@ def test_omc_03_dual_certified_solver_strict_tol_failure() -> None:
     alpha = np.array([0.0, 0.0, 0.0])
 
     # Positive control: exact triangle dual witness passes at strict tol=1e-10
-    assert verify_primal_dual_witness(omega, d0, alpha, np.array([1.0, 1.0, 1.0]), tol=1e-10) is True
+    assert (
+        verify_primal_dual_witness(omega, d0, alpha, np.array([1.0, 1.0, 1.0]), tol=1e-10)
+        is True
+    )
     assert (
         verify_degree2_primal_dual_witness(omega, d0, alpha, np.array([1.0, 1.0, 1.0]), tol=1e-10)
         is True

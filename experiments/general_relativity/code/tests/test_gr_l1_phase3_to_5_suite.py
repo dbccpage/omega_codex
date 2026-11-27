@@ -5,11 +5,11 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from fractions import Fraction
 import json
 import math
-from pathlib import Path
 import tomllib
+from fractions import Fraction
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -37,6 +37,7 @@ from gr_l1.domain.presheaf import (
     CechCohomology,
     DecoherenceFunctional,
     DensityMatrix,
+    DensityMatrixCandidate,
     QuantumPresheaf,
     entrywise_l1_distance,
     schatten1_distance,
@@ -49,13 +50,15 @@ from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
 
 
 def test_quantum_presheaf_sorkin_i3_live_initial_state_and_refusals() -> None:
-    """Verify Sorkin I_3 = 0, live initial_state coupling, and ROP refusals."""
-    e0 = CausalEvent(0, (0.0,))
-    e1 = CausalEvent(1, (1.0,))
+    """Verify exact Sorkin I_3 == 0, live initial_state coupling, and ROP refusals."""
+    e0 = CausalEvent(0, (Fraction(0),))
+    e1 = CausalEvent(1, (Fraction(1),))
     cs = CausalSet.from_relations((e0, e1), ((0, 1),))
 
     with pytest.raises(ValueError, match="positive int"):
-        DensityMatrix(dim=True, data=(complex(1.0, 0.0),))
+        DensityMatrix.from_raw(dim=True, entries=(1,))
+    with pytest.raises(TypeError, match="FLOAT_FORBIDDEN"):
+        DensityMatrix.pure_state((1.0, 0.0))
 
     qp = (
         QuantumPresheaf(cs)
@@ -71,25 +74,26 @@ def test_quantum_presheaf_sorkin_i3_live_initial_state_and_refusals() -> None:
     assert order_refusal.is_err() and order_refusal.is_refusal()
     assert order_refusal.error.code == "ORDER_VIOLATION"
 
-    df_pure = DecoherenceFunctional(qp, DensityMatrix.pure_state((1.0 + 0j, 0.0 + 0j)))
+    df_pure = DecoherenceFunctional(qp, DensityMatrix.pure_state((1, 0)))
     df_mixed = DecoherenceFunctional(qp, DensityMatrix.maximally_mixed(2))
     val_pure = df_pure.evaluate((e0, e1), (e0, e1))
     val_mixed = df_mixed.evaluate((e0, e1), (e0, e1))
     assert val_pure.is_ok() and val_mixed.is_ok()
     assert val_pure.value != val_mixed.value
-    assert abs(df_pure.sorkin_third_order((e0, e1), (e0,), (e1,))) < 1e-12
+    assert df_pure.sorkin_third_order((e0, e1), (e0,), (e1,)) == Fraction(0, 1)
 
-    unnorm = DensityMatrix(dim=2, data=(1.0 + 0j, 0j, 0j, 1.0 + 0j))
+    unnorm = DensityMatrixCandidate.from_raw(dim=2, entries=(1, 0, 0, 1))
     unnorm_res = DecoherenceFunctional(qp, unnorm).evaluate((e0,), (e0,))
     assert unnorm_res.is_err() and unnorm_res.is_refusal()
+    assert unnorm_res.error.code == "UNNORMALIZED_STATE"
 
 
 def test_presheaf_schatten1_vs_entrywise_l1_norms() -> None:
-    """Verify honest distinction between Schatten-1 trace distance and entrywise L1."""
-    a = DensityMatrix.pure_state((1.0 + 0j, 0.0 + 0j))
-    b = DensityMatrix.pure_state((0.0 + 0j, 1.0 + 0j))
-    assert abs(schatten1_distance(a, b) - 1.0) < 1e-12
-    assert abs(entrywise_l1_distance(a, b) - 2.0) < 1e-12
+    """Verify honest distinction between exact Schatten-1 trace distance and entrywise L1."""
+    a = DensityMatrix.pure_state((1, 0))
+    b = DensityMatrix.pure_state((0, 1))
+    assert schatten1_distance(a, b) == Fraction(1, 1)
+    assert entrywise_l1_distance(a, b) == Fraction(2, 1)
 
     e0, e1 = CausalEvent(0), CausalEvent(1)
     cs = CausalSet.from_relations((e0, e1), ((0, 1),))
@@ -99,7 +103,7 @@ def test_presheaf_schatten1_vs_entrywise_l1_norms() -> None:
         .assign_state(e1, DensityMatrix.maximally_mixed(4))
     )
     coh = CechCohomology(qp)
-    assert 0.0 <= coh.h1_obstruction() <= 1.0
+    assert Fraction(0, 1) <= coh.h1_obstruction() <= Fraction(1, 1)
 
 
 def test_salvaged_holonomy_and_u3_gauge_invariance() -> None:
@@ -311,11 +315,22 @@ def test_pr591_finding5_receipt_rejects_coercions_and_violated_invariants(tmp_pa
     valid_path.write_text(json.dumps(valid_payload), encoding="utf-8")
     assert load_and_verify_regge_4d_receipt(valid_path).is_ok()
 
+    ref_base = dict(valid_payload["refinement"])  # type: ignore[arg-type]
+    s4_base = dict(valid_payload["closed_s4"])  # type: ignore[arg-type]
     bad_cases = [
-        ("str_bool.json", {**valid_payload, "refinement": {**valid_payload["refinement"], "volume_conserved": "false"}}),  # type: ignore[dict-item]
-        ("float_euler.json", {**valid_payload, "closed_s4": {**valid_payload["closed_s4"], "euler_characteristic": 2.9}}),  # type: ignore[dict-item]
+        (
+            "str_bool.json",
+            {**valid_payload, "refinement": {**ref_base, "volume_conserved": "false"}},
+        ),
+        (
+            "float_euler.json",
+            {**valid_payload, "closed_s4": {**s4_base, "euler_characteristic": 2.9}},
+        ),
         ("nonzero_flat.json", {**valid_payload, "flat_einstein_hilbert": "1/5"}),
-        ("negative_counts.json", {**valid_payload, "closed_s4": {**valid_payload["closed_s4"], "pentatopes": -5}}),  # type: ignore[dict-item]
+        (
+            "negative_counts.json",
+            {**valid_payload, "closed_s4": {**s4_base, "pentatopes": -5}},
+        ),
         (
             "false_closure.json",
             {

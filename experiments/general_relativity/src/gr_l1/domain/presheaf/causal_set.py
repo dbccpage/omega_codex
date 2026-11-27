@@ -1,4 +1,4 @@
-"""Finite causal-set poset carrier for salvaged quantum presheaves.
+"""Finite causal-set poset carrier over exact rational event coordinates.
 
 AuthorityEffect: None.
 """
@@ -7,19 +7,39 @@ from __future__ import annotations
 
 from collections.abc import Iterable, Sequence
 from dataclasses import dataclass
+from fractions import Fraction
+
+from gr_l1.domain.presheaf.basic_matrix import coerce_exact_fraction
+from gr_l1.domain.result import Err
 
 
 @dataclass(frozen=True, slots=True)
 class CausalEvent:
-    """Labeled causal-set element with optional finite coordinate tuple."""
+    """Labeled causal-set element with optional exact Fraction coordinate tuple."""
 
     label: int
-    coords: tuple[float, ...] = ()
+    coords: tuple[int | Fraction, ...] = ()
+
+    def __post_init__(self) -> None:
+        if isinstance(self.label, bool) or not isinstance(self.label, int):
+            raise TypeError(f"INVALID_LABEL: CausalEvent label must be int, got {self.label!r}")
+        exact_coords: list[Fraction] = []
+        for coord in self.coords:
+            res = coerce_exact_fraction(coord)
+            if isinstance(res, Err):
+                if res.error.code == "FLOAT_FORBIDDEN":
+                    raise TypeError(f"{res.error.code}: {res.error.message}")
+                raise ValueError(f"{res.error.code}: {res.error.message}")
+            exact_coords.append(res.value)
+        object.__setattr__(self, "coords", tuple(exact_coords))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, CausalEvent):
             return False
         return (self.label, self.coords) == (other.label, other.coords)
+
+    def __hash__(self) -> int:
+        return hash((CausalEvent, self.label, self.coords))
 
 
 @dataclass(frozen=True, slots=True)
@@ -38,6 +58,9 @@ class CausalSet:
         if type(self) is not type(other) or not isinstance(other, CausalSet):
             return False
         return (self.events, self.relations) == (other.events, other.relations)
+
+    def __hash__(self) -> int:
+        return hash((CausalSet, self.events, self.relations))
 
     @property
     def size(self) -> int:

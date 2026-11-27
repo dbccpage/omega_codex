@@ -305,4 +305,5 @@ __all__ = [
     "analyze_finite_cochain",
     "self_check",
     "solve_finite_cochain_obstruction",
+    "try_analyze_finite_cochain",
 ]
