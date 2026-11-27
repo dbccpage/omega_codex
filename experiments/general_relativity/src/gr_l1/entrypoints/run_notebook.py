@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import sys
 from pathlib import Path
+from typing import Callable, cast
 
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
@@ -36,19 +37,26 @@ def execute_notebook(
 
     try:
         import nbformat
+        from jupyter_client.kernelspec import NoSuchKernel
         from nbclient import NotebookClient
         from nbclient.exceptions import CellExecutionError
     except ImportError as exc:
         return Err(
-            DomainError("MISSING_NOTEBOOK_RUNNER", f"nbclient/nbformat unavailable: {exc}"),
+            DomainError("MISSING_NOTEBOOK_RUNNER", f"notebook dependencies unavailable: {exc}"),
             refusal=True,
         )
 
     try:
-        nb_node = nbformat.read(target, as_version=4)  # type: ignore[no-untyped-call]
+        read_notebook = cast(Callable[..., nbformat.NotebookNode], nbformat.read)
+        nb_node = read_notebook(target, as_version=4)
         client = NotebookClient(nb_node, timeout=timeout, kernel_name="python3")
         client.execute()
-    except (CellExecutionError, TimeoutError, OSError, ValueError) as exc:
+    except NoSuchKernel as exc:
+        return Err(
+            DomainError("MISSING_NOTEBOOK_KERNEL", f"Python notebook kernel unavailable: {exc}"),
+            refusal=True,
+        )
+    except (CellExecutionError, TimeoutError, OSError, ValueError, RuntimeError) as exc:
         return Err(
             DomainError("NOTEBOOK_EXECUTION_FAILED", f"Notebook execution failed: {exc}"),
             refusal=True,

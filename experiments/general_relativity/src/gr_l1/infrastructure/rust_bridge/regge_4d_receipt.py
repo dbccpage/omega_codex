@@ -357,7 +357,13 @@ def load_and_verify_regge_4d_receipt(
             refusal=True,
         )
 
-    return _verify_receipt_invariants(receipt)
+    invariants = _verify_receipt_invariants(receipt)
+    if isinstance(invariants, Err):
+        return invariants
+    parity = verify_orthogonal_pentatope_parity(receipt)
+    if isinstance(parity, Err):
+        return parity
+    return invariants
 
 
 def _exact_det_q(matrix: list[list[Fraction]]) -> Fraction:

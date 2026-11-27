@@ -11,7 +11,7 @@ dependencies = ["numpy", "scipy", "sympy"]
 
 [project.optional-dependencies]
 plots = ["matplotlib"]
-notebooks = ["nbclient", "nbformat"]
+notebooks = ["nbclient", "nbformat", "ipykernel"]
 dev = ["pytest", "hypothesis", "ruff", "mypy"]
 
 [tool.setuptools.packages.find]
@@ -47,7 +47,7 @@ module = ["scipy", "scipy.*", "scipy.optimize", "sympy", "sympy.*", "matplotlib"
 ignore_missing_imports = true
 
 [[tool.mypy.overrides]]
-module = ["nbclient", "nbclient.*", "nbformat", "nbformat.*"]
+module = ["nbclient", "nbclient.*", "nbformat", "nbformat.*", "jupyter_client", "jupyter_client.*"]
 ignore_missing_imports = true
 follow_imports = "silent"
 

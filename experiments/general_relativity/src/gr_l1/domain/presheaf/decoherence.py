@@ -18,6 +18,26 @@ from gr_l1.domain.presheaf.quantum_presheaf import QuantumPresheaf
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
+def _density_state_error(state: DensityMatrix, label: str) -> DomainError | None:
+    if not state.is_positive_semidefinite():
+        return DomainError(
+            "INVALID_DENSITY_MATRIX",
+            f"{label} must be finite, Hermitian, and positive semidefinite",
+        )
+    if abs(state.trace() - 1.0) > 1e-9:
+        return DomainError("UNNORMALIZED_STATE", f"{label} trace must equal 1")
+    return None
+
+
+def _finite_result(value: complex) -> Result[complex, DomainError]:
+    if not (math.isfinite(value.real) and math.isfinite(value.imag)):
+        return Err(
+            DomainError("NON_FINITE_RESULT", "Decoherence calculation produced a nonfinite value"),
+            refusal=True,
+        )
+    return Ok(value)
+
+
 @dataclass(frozen=True, slots=True)
 class DecoherenceFunctional:
     """Bilinear Sorkin decoherence functional D(alpha, beta) coupled to initial_state."""
@@ -33,7 +53,7 @@ class DecoherenceFunctional:
             other.initial_state,
         )
 
-    def _compute_amplitude(self, chain: Sequence[CausalEvent]) -> complex:
+    def _amplitude_value(self, chain: Sequence[CausalEvent]) -> complex:
         if len(chain) < 2:
             return complex(1.0, 0.0)
         amplitude = complex(1.0, 0.0)
@@ -60,19 +80,29 @@ class DecoherenceFunctional:
                 amplitude *= complex(1.0 / math.sqrt(2.0), 0.0)
         return amplitude
 
+    def _compute_amplitude(
+        self, chain: Sequence[CausalEvent]
+    ) -> Result[complex, DomainError]:
+        for event in chain:
+            state = self.quantum_presheaf.get_state(event)
+            if state is not None:
+                err = _density_state_error(state, f"local state at event {event.label}")
+                if err is not None:
+                    return Err(err, refusal=True)
+        try:
+            return _finite_result(self._amplitude_value(chain))
+        except (ValueError, OverflowError) as exc:
+            return Err(DomainError("NON_FINITE_RESULT", str(exc)), refusal=True)
+
     def amplitude(self, chain: Sequence[CausalEvent]) -> complex:
-        """Compute transition amplitude T(chain)."""
-        return self._compute_amplitude(chain)
+        """Compute T(chain), raising ValueError on invalid local states or nonfinite output."""
+        result = self._compute_amplitude(chain)
+        if isinstance(result, Err):
+            raise ValueError(result.error.message)
+        return result.value
 
     def _validate_initial_state(self) -> DomainError | None:
-        if not self.initial_state.is_positive_semidefinite():
-            return DomainError(
-                "INVALID_DENSITY_MATRIX",
-                "initial_state must be finite, Hermitian, and positive semidefinite",
-            )
-        if abs(self.initial_state.trace() - 1.0) > 1e-9:
-            return DomainError("UNNORMALIZED_STATE", "initial_state trace must equal 1")
-        return None
+        return _density_state_error(self.initial_state, "initial_state")
 
     def evaluate(
         self,
@@ -84,9 +114,13 @@ class DecoherenceFunctional:
         if err is not None:
             return Err(err, refusal=True)
         t_a = self._compute_amplitude(chain_a)
+        if isinstance(t_a, Err):
+            return t_a
         t_b = self._compute_amplitude(chain_b)
+        if isinstance(t_b, Err):
+            return t_b
         state_weight = self.initial_state.purity()
-        return Ok(t_a.conjugate() * state_weight * t_b)
+        return _finite_result(t_a.value.conjugate() * state_weight * t_b.value)
 
     def evaluate_operators(
         self,
@@ -119,15 +153,15 @@ class DecoherenceFunctional:
                 refusal=True,
             )
         rho = self.initial_state.to_array()
-        return Ok(complex(np.trace(op_a @ rho @ op_b.conj().T)))
+        with np.errstate(over="ignore", invalid="ignore"):
+            return _finite_result(complex(np.trace(op_a @ rho @ op_b.conj().T)))
 
     def born_probability(self, chain: Sequence[CausalEvent]) -> float:
         """Diagonal Born weight |T(chain)|^2 * Tr(rho_init^2)."""
-        err = self._validate_initial_state()
-        if err is not None:
-            raise ValueError(err.message)
-        t = self._compute_amplitude(chain)
-        return float((abs(t) ** 2) * self.initial_state.purity())
+        result = self.evaluate(chain, chain)
+        if isinstance(result, Err):
+            raise ValueError(result.error.message)
+        return float(result.value.real)
 
     def interference(
         self, chain_a: Sequence[CausalEvent], chain_b: Sequence[CausalEvent]

@@ -48,6 +48,8 @@ def generate_certificate(
         if omega_unit is None
         else tuple(Fraction(val) for val in omega_unit)
     )
+    unit_objective = exact_rational_l1_quotient(unit_q, d0_q).primal_obj
+    is_zero_ray = unit_objective == 0
 
     phi_vals = np.linspace(0.1, 5.0, 50)
     energies_pure = np.array(
@@ -63,7 +65,6 @@ def generate_certificate(
         dtype=float,
     )
     denom = float(np.sum((energies_pure - np.mean(energies_pure)) ** 2))
-    is_zero_ray = bool(np.allclose(energies_pure, 0.0, atol=1e-12)) or denom <= 0.0
 
     fit_lin = np.polyfit(phi_vals, energies_pure, 1)
     pred_lin = np.poly1d(fit_lin)(phi_vals)
@@ -102,6 +103,7 @@ def generate_certificate(
         "claim_ledger_ref": "HELL-C8",
         "claim_status": "FAILED",
         "live_quotient_evaluated": True,
+        "unit_quotient_exact": str(unit_objective),
         "ray_classification": ray_classification,
         "verdict": verdict,
         "r2_scores": {
