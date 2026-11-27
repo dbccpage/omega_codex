@@ -8,8 +8,7 @@ This bundle reviews Venkatesa Chandrasekaran, *"An algebraic quantization of gra
 |---|---|
 | `1_README.md` | This guide, epistemic rules, 7-dimension coverage, and replay commands. |
 | `2_dag.json` | Machine-readable goals (`G1`–`G6`), atomic claims (`C1`–`C18`), withdrawn claims (`W1`–`W6`), and file inventory. |
-| `sources/an_algebraic_quantization_of_gravity_from_the_null_cone.pdf` | Relocated original source PDF (`d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`). |
-| `3_paper.pdf`, `3_paper.md` | Pinned 83-page source PDF (`d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`) and full PyMuPDF reading edition. |
+| `3_paper.pdf`, `3_paper.md` | Pinned 83-page source PDF as dissected (`d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`) and full PyMuPDF reading edition. |
 | `4_replies.md` | Six short summary posts (`<= 500` chars each), bound to `2_dag.json` IDs. |
 | `5_dissection.md`, `5_dissection.pdf` | Back-to-front 6-section reader dissection and typeset PDF bound by `source-sha256`. |
 | `6_review_for_the_authors.md` | Constructive, equation-anchored letter to the author (`A1`–`A5`, `B1`–`B5`, misprints, roadmap). |

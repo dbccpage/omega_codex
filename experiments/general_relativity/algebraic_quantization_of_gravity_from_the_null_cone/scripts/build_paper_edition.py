@@ -290,7 +290,7 @@ def main() -> None:
     # Write source_manifest.json
     manifest = {
         "source_file": "3_paper.pdf",
-        "original_workspace_file": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/sources/an_algebraic_quantization_of_gravity_from_the_null_cone.pdf",
+        "original_workspace_file": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf",
         "sha256": sha,
         "bytes": len(raw),
         "pdf_pages": len(doc),

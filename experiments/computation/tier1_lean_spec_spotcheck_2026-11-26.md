@@ -58,6 +58,8 @@ To bring Comparator-grade statement enforcement and fail-closed Rust mutation te
 
 ## 3. Recommended Promotion Order for Tracks `T1`–`T5`
 
+**Author Intake Policy (Confirmed `2026-11-27`):** Prefer zero-Mathlib **Track A** reconstructions wherever practical; fall back to quarantined **Track B** (`ExternalHosts`) bridges only where reimplementing deep Mathlib machinery (`Polynomial ℝ`, analytic `ℂ`, large algebraic libraries) is not worth the effort.
+
 1. **First (lowest friction, zero Mathlib):** Adopt `3sum-apsp`'s `EndStatement.lean` word-RAM pattern + `ThreeSumLowerBound.lean` non-vacuity footprint pattern alongside `checks_g02::comparator` (`MutationSensitivitySuite` + `omega_comparator`).
 2. **Second (Track `T2.1` / `T4.1`):** Formalize `RelativeReferenceComputation` (`relNand`) and `EquivariantSections` using finite carrier symmetry insights from `243` `WitnessedChoice.lean`, keeping the core zero-Mathlib (`[propext, Quot.sound]`).
 3. **Third (`OWE-58` / `DER-12910` & Domain 3 `LogSpace` & `OWE-60`):** Port only the clean *specifications* (`Machine q w h` integer `LogSpace`/`RL`/`BPL`, `RAM` + `ratBits` + sparse Farkas, and `20-gate`/`Circuit.encode`/`CorrectEncoding` onto `CyclotomicQFT` + `StandardTapeClasses`) in Track A; keep all unreviewed multi-megabyte OpenAI Mathlib proof trees quarantined strictly under `ExternalHosts` (Track B).

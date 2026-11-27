@@ -137,11 +137,10 @@ def source_custody_and_quotes():
     manifest = json.loads((HERE / "records" / "source_manifest.json").read_text(encoding="utf-8"))
     notes = json.loads((HERE / "records" / "transcription_notes.json").read_text(encoding="utf-8"))
     pdf_sha = full_sha256(HERE / "3_paper.pdf")
-    relocated = HERE / "sources" / "an_algebraic_quantization_of_gravity_from_the_null_cone.pdf"
-    relocated_ok = relocated.is_file() and full_sha256(relocated) == pdf_sha
+    no_dup_sources = not (HERE / "sources").exists()
     return [
         (pdf_sha == "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af", f"3_paper.pdf SHA-256 matches pinned source ({pdf_sha[:16]})"),
-        (relocated_ok, f"sources/an_algebraic_quantization_of_gravity_from_the_null_cone.pdf present and matches pinned SHA-256 ({pdf_sha[:16]})"),
+        (no_dup_sources, "single pinned PDF kept at 3_paper.pdf (duplicate sources/ directory removed)"),
         (manifest["pdf_pages"] == 83 and len(manifest["page_characters"]) == 83, "all 83 pages accounted for in source_manifest.json"),
         (manifest["references_detected"] == 84 and manifest["equation_tags_detected"] >= 550, f"refs={manifest['references_detected']}, eq_tags={manifest['equation_tags_detected']}"),
         (notes["p12_tikz_clip_anomaly"]["pypdf_ghost_marker_present"] and not notes["p12_tikz_clip_anomaly"]["fitz_ghost_marker_present"], "p.12 pypdf clipped-subgraph ghosting documented and avoided by PyMuPDF"),

@@ -29,7 +29,7 @@
       },
       "dag_computation_census": {
         "replay_identical": true,
-        "sha256": "dd332c4f6a50ac655f1240346730daaf13a0dde846120f8eef2ee58cf82a3987"
+        "sha256": "2ecaed5805983225a25e717276871e804394b55714550db1e155279ae1bc5a8a"
       },
       "exact_qi_circuit_replay": {
         "replay_identical": true,
