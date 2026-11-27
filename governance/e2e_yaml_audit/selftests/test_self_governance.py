@@ -431,7 +431,7 @@ def test_self_gov_rejects_outer_yaml_non_finite_json_and_stray_rust_records(mini
     cargo_rec = mini_repo / "governance/rust/records/Cargo.toml/record.contract.score.yaml"
     cargo_rec.parent.mkdir(parents=True, exist_ok=True)
     cargo_rec.write_text("{}", encoding="utf-8")
-    doc_yaml = mini_repo / "governance/rust/records/src/lib.rs/record.doc.yaml"
+    doc_yaml = mini_repo / "governance/rust/records/lib.rs/record.doc.yaml"
     doc_yaml.write_text("doc: ok\n", encoding="utf-8")
     assert find_stray_rust_record_files(mini_repo) == []
 
