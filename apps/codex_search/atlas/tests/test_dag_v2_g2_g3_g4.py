@@ -1234,3 +1234,291 @@ def test_clean_architecture_domain_purity_for_all_dag_v2_services() -> None:
                 names.append(node.module)
             for name in names:
                 assert not (set(name.split(".")) & forbidden), f"{fpath} imports forbidden outer layer {name!r}"
+
+
+def test_p1_1_atomic_snapshot_store_blocks_patch_id_path_escape(tmp_path: Path) -> None:
+    """P1 #1: Traversals in patch_id cannot escape staging or touch unrelated sibling directories."""
+    store_root = tmp_path / "store"
+    victim_dir = tmp_path / "victim"
+    victim_dir.mkdir()
+    keep_file = victim_dir / "KEEP.txt"
+    keep_file.write_text("DO_NOT_TOUCH", encoding="utf-8")
+
+    store = AtomicSnapshotStore(store_root)
+    m1 = store.initialize(nodes={}, edges={}).unwrap()
+    pub = store.publish_patch(
+        ProposalPatch(
+            patch_id="x/../../victim",
+            idempotency_key="idem-escape",
+            base_snapshot_seq=m1.snapshot_seq,
+            base_etag=m1.etag,
+            upsert_nodes={},
+            upsert_edges={},
+        )
+    )
+    assert pub.is_ok, pub
+    m2 = pub.unwrap()
+    assert m2.snapshot_seq == 2
+    assert m2.applied_patch_id == "x/../../victim"
+    assert keep_file.read_text(encoding="utf-8") == "DO_NOT_TOUCH"
+    assert not (store_root / "snapshots" / "seq_0002" / "KEEP.txt").exists()
+
+
+def test_p2_8_atomic_snapshot_store_initialize_refuses_clobber_after_init(tmp_path: Path) -> None:
+    """P2 #8: Duplicate initialize succeeds only for exact seq_0001 no-op and refuses otherwise."""
+    nodes_1 = {
+        "OWE-1": {"id": "OWE-1", "bucket": "OWED", "holds_on": ["T1"], "defines_terms": ["T1"]}
+    }
+    edges_1: dict[str, dict[str, object]] = {}
+
+    noop_store = AtomicSnapshotStore(tmp_path / "noop_store")
+    m1 = noop_store.initialize(nodes=nodes_1, edges=edges_1).unwrap()
+    idem_before = (tmp_path / "noop_store" / "idempotency_index.json").read_bytes()
+    manifest_before = (tmp_path / "noop_store" / "snapshots" / "seq_0001" / "manifest.json").read_bytes()
+
+    dup_same = noop_store.initialize(nodes=nodes_1, edges=edges_1)
+    assert dup_same.is_ok and dup_same.unwrap().etag == m1.etag
+    assert (tmp_path / "noop_store" / "idempotency_index.json").read_bytes() == idem_before
+    assert (tmp_path / "noop_store" / "snapshots" / "seq_0001" / "manifest.json").read_bytes() == manifest_before
+
+    dup_diff = noop_store.initialize(
+        nodes={"OWE-DIFF": {"id": "OWE-DIFF", "bucket": "OWED", "holds_on": ["T2"], "defines_terms": ["T2"]}},
+        edges={},
+    )
+    assert dup_diff.is_err and "SNAPSHOT_STORE_ALREADY_INITIALIZED" in dup_diff.unwrap_err().message
+
+    m2 = noop_store.publish_patch(
+        ProposalPatch(
+            patch_id="P-2",
+            idempotency_key="idem-p2",
+            base_snapshot_seq=m1.snapshot_seq,
+            base_etag=m1.etag,
+            upsert_nodes={"OWE-2": {"id": "OWE-2", "bucket": "OWED", "holds_on": ["T2"], "defines_terms": ["T2"]}},
+            upsert_edges={},
+        )
+    ).unwrap()
+    assert m2.snapshot_seq == 2
+    idem_after_p2 = (tmp_path / "noop_store" / "idempotency_index.json").read_bytes()
+
+    reinit_after_p2 = noop_store.initialize(nodes=nodes_1, edges=edges_1)
+    assert reinit_after_p2.is_err and "SNAPSHOT_STORE_ALREADY_INITIALIZED" in reinit_after_p2.unwrap_err().message
+    assert noop_store.current_manifest().unwrap().snapshot_seq == 2
+    assert (tmp_path / "noop_store" / "idempotency_index.json").read_bytes() == idem_after_p2
+
+    noop_store.rollback_to(1).unwrap()
+    reinit_after_rb = noop_store.initialize(nodes=nodes_1, edges=edges_1)
+    assert reinit_after_rb.is_err and "SNAPSHOT_STORE_ALREADY_INITIALIZED" in reinit_after_rb.unwrap_err().message
+    assert noop_store.read_snapshot(2).is_ok
+
+
+def test_p1_3_and_p2_6_impact_closures_discharge_and_7_joint_parents() -> None:
+    """P1 #3 & P2 #6: Reject discharging conclusion holds_on, accept 7 joint parents (>64 combos), report budget exhaustion."""
+    # 1. P1 #3: edge discharges T_req while DER-C still holds on T_req
+    nodes_disch = {
+        "OWE-S": {
+            "id": "OWE-S",
+            "bucket": "OWED",
+            "holds_on": ["T_req"],
+            "defines_terms": ["T_req"],
+            "incoming_edge_ids": [],
+            "outgoing_edge_ids": ["E-SC"],
+        },
+        "DER-C": {
+            "id": "DER-C",
+            "bucket": "DERIVED",
+            "holds_on": ["T_req"],
+            "defines_terms": [],
+            "incoming_edge_ids": ["E-SC"],
+            "outgoing_edge_ids": [],
+        },
+    }
+    edges_disch = {
+        "E-SC": {
+            "edge_id": "E-SC",
+            "from_id": "OWE-S",
+            "to_id": "DER-C",
+            "kind": "derives",
+            "is_deductive": True,
+            "terms_applied": ["T_req"],
+            "discharged_terms": ["T_req"],
+        }
+    }
+    rep_disch = validate_snapshot_full(nodes_disch, edges_disch)
+    assert rep_disch.valid is False
+    assert "DER-C" in rep_disch.unsupplied_term_nodes
+    inc_disch = validate_snapshot_incremental(
+        {}, {}, GraphPatchDelta(patch_id="P-DISCH", upsert_nodes=nodes_disch, upsert_edges=edges_disch)
+    )
+    assert inc_disch.valid is False and "DER-C" in inc_disch.unsupplied_term_nodes
+
+    # 2. P2 #6 positive: 7 joint parents with 2 routes each (2^7 = 128 > 64) where choice #1 on all 7 uses wrong alt term
+    nodes_7: dict[str, dict[str, object]] = {}
+    edges_7: dict[str, dict[str, object]] = {}
+    der_in: list[str] = []
+    for k in range(7):
+        alt_id = f"OWE-ALT-{k}"
+        req_id = f"OWE-REQ-{k}"
+        pk_id = f"DER-P-{k}"
+        e_alt = f"E-ALT-{k}"
+        e_req = f"E-REQ-{k}"
+        e_to = f"E-TO-{k}"
+        nodes_7[alt_id] = {
+            "id": alt_id,
+            "bucket": "OWED",
+            "holds_on": [f"ALT_{k}"],
+            "defines_terms": [f"ALT_{k}"],
+            "incoming_edge_ids": [],
+            "outgoing_edge_ids": [e_alt],
+        }
+        nodes_7[req_id] = {
+            "id": req_id,
+            "bucket": "OWED",
+            "holds_on": [f"REQ_{k}"],
+            "defines_terms": [f"REQ_{k}"],
+            "incoming_edge_ids": [],
+            "outgoing_edge_ids": [e_req],
+        }
+        nodes_7[pk_id] = {
+            "id": pk_id,
+            "bucket": "DERIVED",
+            "holds_on": [f"ALT_{k}"],
+            "defines_terms": [],
+            "incoming_edge_ids": [e_alt, e_req],
+            "outgoing_edge_ids": [e_to],
+        }
+        # Route G1 provides only ALT_k; Route G2 provides REQ_k cleanly? Give pk_id holds_on=[]?
+        # Even simpler: pk_id defines_terms=[f"ALT_{k}"]? No, make G1 hold ALT_k + S0 and G2 hold REQ_k + ALT_k.
+        nodes_7[pk_id]["holds_on"] = []
+        nodes_7[alt_id]["defines_terms"] = [f"A_BASE_{k}"]
+        nodes_7[alt_id]["holds_on"] = [f"A_BASE_{k}"]
+        nodes_7[req_id]["defines_terms"] = [f"REQ_{k}"]
+        nodes_7[req_id]["holds_on"] = [f"REQ_{k}"]
+        edges_7[e_alt] = {
+            "edge_id": e_alt,
+            "from_id": alt_id,
+            "to_id": pk_id,
+            "kind": "derives",
+            "is_deductive": True,
+            "premise_group_ids": ["G_A"],
+            "terms_applied": [f"A_BASE_{k}"],
+        }
+        edges_7[e_req] = {
+            "edge_id": e_req,
+            "from_id": req_id,
+            "to_id": pk_id,
+            "kind": "derives",
+            "is_deductive": True,
+            "premise_group_ids": ["G_B"],
+            "terms_applied": [f"REQ_{k}"],
+        }
+        edges_7[e_to] = {
+            "edge_id": e_to,
+            "from_id": pk_id,
+            "to_id": "DER-JOIN-7",
+            "kind": "derives",
+            "is_deductive": True,
+            "premise_group_ids": ["JOIN"],
+            "terms_applied": [],
+        }
+        der_in.append(e_to)
+    nodes_7["DER-JOIN-7"] = {
+        "id": "DER-JOIN-7",
+        "bucket": "DERIVED",
+        "holds_on": [f"REQ_{k}" for k in range(7)],
+        "defines_terms": [],
+        "incoming_edge_ids": der_in,
+        "outgoing_edge_ids": [],
+    }
+    rep_7 = validate_snapshot_full(nodes_7, edges_7)
+    assert rep_7.valid is True, rep_7
+    assert rep_7.budget_exhausted_nodes == ()
+
+    # 3. P2 #6 negative control: 13 joint parents (2^13 = 8192 > 4096) with needed combo past cap reports budget_exhausted_nodes
+    nodes_13: dict[str, dict[str, object]] = {}
+    edges_13: dict[str, dict[str, object]] = {}
+    in_13: list[str] = []
+    for k in range(13):
+        a_id, b_id, p_id = f"O13-A-{k}", f"O13-B-{k}", f"D13-P-{k}"
+        ea, eb, et = f"E13-A-{k}", f"E13-B-{k}", f"E13-T-{k}"
+        nodes_13[a_id] = {"id": a_id, "bucket": "OWED", "holds_on": [f"AA_{k}"], "defines_terms": [f"AA_{k}"], "incoming_edge_ids": [], "outgoing_edge_ids": [ea]}
+        nodes_13[b_id] = {"id": b_id, "bucket": "OWED", "holds_on": [f"BB_{k}"], "defines_terms": [f"BB_{k}"], "incoming_edge_ids": [], "outgoing_edge_ids": [eb]}
+        nodes_13[p_id] = {"id": p_id, "bucket": "DERIVED", "holds_on": [], "defines_terms": [], "incoming_edge_ids": [ea, eb], "outgoing_edge_ids": [et]}
+        edges_13[ea] = {"edge_id": ea, "from_id": a_id, "to_id": p_id, "kind": "derives", "is_deductive": True, "premise_group_ids": ["G1"], "terms_applied": [f"AA_{k}"]}
+        edges_13[eb] = {"edge_id": eb, "from_id": b_id, "to_id": p_id, "kind": "derives", "is_deductive": True, "premise_group_ids": ["G2"], "terms_applied": [f"BB_{k}"]}
+        edges_13[et] = {"edge_id": et, "from_id": p_id, "to_id": "D13-JOIN", "kind": "derives", "is_deductive": True, "premise_group_ids": ["J"], "terms_applied": []}
+        in_13.append(et)
+    nodes_13["D13-JOIN"] = {
+        "id": "D13-JOIN",
+        "bucket": "DERIVED",
+        "holds_on": [f"BB_{k}" for k in range(13)],
+        "defines_terms": [],
+        "incoming_edge_ids": in_13,
+        "outgoing_edge_ids": [],
+    }
+    rep_13 = validate_snapshot_full(nodes_13, edges_13)
+    assert rep_13.valid is False
+    assert rep_13.budget_exhausted_nodes == ("D13-JOIN",)
+
+
+def test_p2_9_and_p2_10_pilot_canonical_binding_and_immutable_editions(tmp_path: Path) -> None:
+    """P2 #9 & P2 #10: Canonical prose edits update example/caption across formats; editions are write-once immutable."""
+    fixture_ws = tmp_path / "ws_pilot_p2"
+    manifest_src = REPO_ROOT / "plans" / "dag_v2" / "pilot_source_manifest.json"
+    manifest = json.loads(manifest_src.read_text(encoding="utf-8"))
+    for page in manifest["pages"]:
+        for src in page["sources"]:
+            rel = src["path"]
+            dst = fixture_ws / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(REPO_ROOT / rel, dst)
+
+    der52_prose_rel = manifest["pages"][0]["sources"][1]["path"]
+    der52_prose = fixture_ws / der52_prose_rel
+    marker = "CANONICAL_PROSE_EDIT_MARKER_P2_9"
+    der52_prose.write_text(
+        der52_prose.read_text(encoding="utf-8") + f"\n\n{marker}: updated canonical figure/example text.\n",
+        encoding="utf-8",
+    )
+    manifest["pages"][0]["sources"][1]["sha256"] = _sha256_bytes(der52_prose.read_bytes())
+    manifest_path = fixture_ws / "pilot_source_manifest.json"
+    manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
+    out_root = tmp_path / "pilot_out"
+    uc = RenderPilotPagesUseCase()
+    ed1 = uc.execute(
+        workspace_root=fixture_ws,
+        manifest_path=manifest_path,
+        out_root=out_root,
+        edition_label="ed_p2_immutable",
+    ).unwrap()
+    p52 = ed1.pages["DER-52"]
+    outputs_by_id = {o["output_id"]: o for o in p52.json_export["outputs"]}
+    assert marker in outputs_by_id["der52_intro_example"]["body"]
+    assert marker in outputs_by_id["der52_parity_figure_and_caption"]["body"]
+    assert marker in p52.markdown_export
+    assert marker in p52.html
+
+    # Exact idempotent re-render of same edition succeeds without changing bytes
+    snap_html = (out_root / "editions" / "ed_p2_immutable" / "der_52.html").read_bytes()
+    noop_ed = uc.execute(
+        workspace_root=fixture_ws,
+        manifest_path=manifest_path,
+        out_root=out_root,
+        edition_label="ed_p2_immutable",
+    )
+    assert noop_ed.is_ok
+    assert (out_root / "editions" / "ed_p2_immutable" / "der_52.html").read_bytes() == snap_html
+
+    # Different content reusing same edition_label fails closed with PILOT_EDITION_IMMUTABLE
+    der52_prose.write_text(
+        der52_prose.read_text(encoding="utf-8") + "\n\nMUTATION_REUSE_CHECK\n",
+        encoding="utf-8",
+    )
+    reuse_err = uc.execute(
+        workspace_root=fixture_ws,
+        manifest_path=manifest_path,
+        out_root=out_root,
+        edition_label="ed_p2_immutable",
+    )
+    assert reuse_err.is_err and "PILOT_EDITION_IMMUTABLE" in reuse_err.unwrap_err().message
+    assert (out_root / "editions" / "ed_p2_immutable" / "der_52.html").read_bytes() == snap_html

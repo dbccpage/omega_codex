@@ -1711,3 +1711,163 @@ fn g1_verify_proposal_enforces_correspondence_discharged_terms_and_premise_group
     assert_eq!(r_disch.status, GateStatus::Blocked);
     assert!(check_failed(&r_disch, GateCheckId::TermsSupplied));
 }
+
+#[test]
+fn p1_2_and_p2_6_matched_requires_sha256_and_7_joint_parents_pass() {
+    let (mut mem, opts) = base_memory_fixture();
+    let n2_rel = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let orig_n2: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n2_rel]).unwrap();
+
+    // P1 #2: MATCHED claim_alignment with reviewed_statement_sha256 = None fails closed in both verify_store and verify_proposal
+    let mut n2_none = orig_n2.clone();
+    n2_none.claim_alignment = Some(ClaimAlignment {
+        status: "MATCHED".to_string(),
+        reviewed: Some("2026-11-27".to_string()),
+        note: Some("Omitted sha256.".to_string()),
+        reviewed_statement_sha256: None,
+    });
+    let mut mem_none = mem.clone();
+    put_node(&mut mem_none, &n2_none);
+    let r_none_store = verify_store(&mem_none, &opts);
+    assert_eq!(r_none_store.status, GateStatus::Blocked);
+    assert!(check_failed(&r_none_store, GateCheckId::TaxonomyReviewCurrent));
+
+    let mut base_opts = opts.clone();
+    base_opts.mode = VerifyMode::MigratedBaseline;
+    let prop_none = ProposalV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        proposal_id: "PROP-P1-2-NONE-SHA".to_string(),
+        snapshot_revision: 1,
+        actor_ref: Some("reviewer-1".to_string()),
+        target_kind: TargetKind::Proposal,
+        gate_status: "QUARANTINED_UNVERIFIED".to_string(),
+        nodes: vec![n2_none],
+        edges: vec![],
+        terms_docs: vec![],
+        created_at_utc: None,
+    };
+    let r_none_prop = verify_proposal(&mem, &prop_none, &base_opts);
+    assert_eq!(r_none_prop.status, GateStatus::Blocked);
+    assert!(check_failed(&r_none_prop, GateCheckId::TaxonomyReviewCurrent));
+
+    // P2 #6: 7 joint parents with 2 routes each (2^7 = 128 > 64) passes verify_store
+    let step_sha = sha256_hex(mem.repo_files["lean4/MedStep.lean"].as_slice());
+    let mut terms_cat: BTreeMap<String, String> =
+        serde_json::from_slice(&mem.v2_files["indexes/terms_catalog.json"]).unwrap();
+    let n1_rel = format!("nodes/{}/{}.json", shard_prefix("MED-001"), fs_stem("MED-001"));
+    let mut med1: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n1_rel]).unwrap();
+
+    let mk_edge_doc = |doc_id: &str, terms: Vec<String>| {
+        let mut d = make_doc(
+            doc_id,
+            DocApprovalStatus::Approved,
+            Some("reviewer-1"),
+            vec![ArtifactLocator::LocalDisk {
+                role: "witness".to_string(),
+                path: "lean4/MedStep.lean".to_string(),
+                line_start: Some(1),
+                line_end: Some(2),
+                content_sha256: Some(step_sha.clone()),
+                symbol: None,
+                note: None,
+                correspondence_status: None,
+            }],
+        );
+        d.terms_applied = terms;
+        d.doc_sha256 = compute_doc_sha256(&d).unwrap();
+        d
+    };
+
+    let mut join_in = Vec::new();
+    for k in 0..7 {
+        let a_id = format!("J7-A-{k}");
+        let b_id = format!("J7-B-{k}");
+        let p_id = format!("J7-P-{k}");
+        let alt_t = format!("J7_ALT_{k}");
+        let req_t = format!("J7_REQ_{k}");
+        terms_cat.insert(alt_t.clone(), a_id.clone());
+        terms_cat.insert(req_t.clone(), b_id.clone());
+
+        let ea = format!("EDGE::{a_id}::derives::{p_id}");
+        let eb = format!("EDGE::{b_id}::derives::{p_id}");
+        let es = format!("EDGE::MED-001::supplies_terms::{p_id}");
+        let et = format!("EDGE::{p_id}::derives::J7-JOIN");
+        med1.outgoing_edge_ids.push(es.clone());
+
+        for (nid, term, eid) in [(&a_id, alt_t.clone(), &ea), (&b_id, req_t.clone(), &eb)] {
+            let mut n = orig_n2.clone();
+            n.id = nid.clone();
+            n.code = nid.clone();
+            n.bucket = Bucket::Owed;
+            n.gate_status = NodeGateStatus::Owed;
+            n.status_detail = "SUPPLIED_HOST_TERMS".to_string();
+            n.holds_on = vec![term.clone()];
+            n.defines_terms = vec![term];
+            n.incoming_edge_ids = vec![];
+            n.outgoing_edge_ids = vec![eid.clone()];
+            n.artifacts = vec![];
+            n.claim_alignment = None;
+            n.discrepancy_record = None;
+            put_node(&mut mem, &n);
+        }
+        let mut pk = orig_n2.clone();
+        pk.id = p_id.clone();
+        pk.code = p_id.clone();
+        pk.holds_on = vec!["MED_T1".to_string()];
+        pk.defines_terms = vec![];
+        pk.incoming_edge_ids = vec![ea.clone(), eb.clone(), es.clone()];
+        pk.outgoing_edge_ids = vec![et.clone()];
+        put_node(&mut mem, &pk);
+
+        for (eid, frm, to, pg_list, ta, kind) in [
+            (&ea, &a_id, &p_id, vec!["G_ALT".to_string()], vec![alt_t], EdgeKind::Derives),
+            (&eb, &b_id, &p_id, vec!["G_REQ".to_string()], vec![req_t], EdgeKind::Derives),
+            (&es, &"MED-001".to_string(), &p_id, vec![], vec!["MED_T1".to_string()], EdgeKind::SuppliesTerms),
+            (&et, &p_id, &"J7-JOIN".to_string(), vec!["G_JOIN".to_string()], vec![], EdgeKind::Derives),
+        ] {
+            let doc_terms = if ta.is_empty() {
+                vec!["MED_T1".to_string()]
+            } else {
+                ta.clone()
+            };
+            let edoc = mk_edge_doc(&format!("DOC-{eid}"), doc_terms);
+            let edge = EdgeTransitionV2 {
+                schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+                edge_id: eid.clone(),
+                from_id: frm.clone(),
+                to_id: to.clone(),
+                kind,
+                is_deductive: true,
+                premise_group_ids: pg_list,
+                terms_applied: ta,
+                discharged_terms: vec![],
+                edge_terms_docs: vec![EdgeTermsDocEntry::Inline(edoc)],
+                gate_status: EdgeGateStatus::Approved,
+                gate_receipt_sha256: None,
+                note: "Joint parent test edge.".to_string(),
+                note_sha256: None,
+            };
+            put_edge(&mut mem, &edge);
+        }
+        join_in.push(et);
+    }
+    put_node(&mut mem, &med1);
+    mem.insert_v2_text(
+        "indexes/terms_catalog.json",
+        serde_json::to_string(&terms_cat).unwrap(),
+    );
+
+    let mut join7 = orig_n2.clone();
+    join7.id = "J7-JOIN".to_string();
+    join7.code = "J7-JOIN".to_string();
+    let mut join_holds = vec!["MED_T1".to_string()];
+    join_holds.extend((0..7).map(|k| format!("J7_REQ_{k}")));
+    join7.holds_on = join_holds;
+    join7.defines_terms = vec![];
+    join7.incoming_edge_ids = join_in;
+    join7.outgoing_edge_ids = vec![];
+    put_node(&mut mem, &join7);
+
+    let r_7p = verify_store(&mem, &opts);
+    assert_eq!(r_7p.status, GateStatus::Pass, "7-parent check failed: {:?}", r_7p.checks);
+}

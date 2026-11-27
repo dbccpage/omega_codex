@@ -58,8 +58,10 @@ class RightsPolicy:
             status = self.code_rights.upper()
         elif key == "data":
             status = self.data_rights.upper()
-        else:
+        elif key == "prose":
             status = self.prose_rights.upper()
+        else:
+            return False
         return status in (
             ModalityRightsStatus.OPEN_LICENSE.value,
             ModalityRightsStatus.PERMISSION_GRANTED.value,
@@ -68,11 +70,13 @@ class RightsPolicy:
     @staticmethod
     def resolve_modality(source_kind: str = "text") -> str:
         kind = source_kind.strip().lower()
-        if kind in ("lean", "rust", "python", "code"):
+        if kind in ("lean", "rust", "python", "code", "script"):
             return "code"
-        if kind in ("data", "csv", "tsv", "json", "yaml", "dataset"):
+        if kind in ("data", "csv", "tsv", "json", "yaml", "yml", "dataset"):
             return "data"
-        return "prose"
+        if kind in ("text", "prose", "arxiv_tex", "tex", "markdown", "zenodo_md", "pdf", "md", "txt"):
+            return "prose"
+        return "unknown"
 
     def is_metadata_only(self, source_kind: str = "text") -> bool:
         return not self.allows_body_copy(self.resolve_modality(source_kind))

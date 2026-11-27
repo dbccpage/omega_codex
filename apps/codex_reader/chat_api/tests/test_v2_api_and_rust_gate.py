@@ -1408,3 +1408,46 @@ def test_v2_proposals_preserve_g1_correspondence_and_discharged_terms_through_ru
         finally:
             server.shutdown()
             server.server_close()
+
+
+def test_p2_7_http_packet_build_matches_wire_bytes_token_estimate() -> None:
+    """P2 #7: Real HTTP /api/v2/packets/build wire body matches estimated_tokens_used and never exceeds token_budget."""
+    from chat_api.domain.v2_models import estimate_tokens
+
+    dag_bin = REPO_ROOT / "code" / "rust" / "target" / "debug" / "dag_v2_gate.exe"
+    with tempfile.TemporaryDirectory(dir=str(REPO_ROOT)) as td:
+        base = Path(td)
+        v2_root, preview_dir, dotenv_path = _build_synthetic_v2_repo(base)
+        server = create_server(
+            "127.0.0.1",
+            0,
+            preview_dir=preview_dir,
+            dotenv_path=dotenv_path,
+            v2_root=v2_root,
+            repo_root=base,
+            binary_path=dag_bin if dag_bin.is_file() else None,
+            scratch_dir=base / "scratch",
+        )
+        port = int(server.server_address[1])
+        t = threading.Thread(target=server.serve_forever, daemon=True)
+        t.start()
+        try:
+            url = f"http://127.0.0.1:{port}"
+            for budget in (1200, 180):
+                req = request.Request(
+                    f"{url}/api/v2/packets/build",
+                    data=json.dumps({"question": "Host basis", "token_budget": budget}).encode("utf-8"),
+                    method="POST",
+                    headers={"Content-Type": "application/json"},
+                )
+                with request.urlopen(req, timeout=15) as resp:
+                    assert resp.status == 200
+                    raw_text = resp.read().decode("utf-8")
+                parsed = json.loads(raw_text)
+                wire_tokens = estimate_tokens(raw_text)
+                assert wire_tokens <= budget, f"wire={wire_tokens} > budget={budget}: {raw_text}"
+                assert wire_tokens == parsed["estimated_tokens_used"]
+        finally:
+            server.shutdown()
+            server.server_close()
+            t.join(timeout=2.0)

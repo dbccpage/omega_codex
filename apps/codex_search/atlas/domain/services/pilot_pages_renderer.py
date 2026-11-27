@@ -7,6 +7,7 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 from dataclasses import dataclass
+import re
 from typing import Any, Mapping, Sequence
 
 from ..rop import AtlasErrorCode, Err, Ok, Refusal, Result
@@ -27,6 +28,53 @@ def _esc(text: str) -> str:
         .replace('"', "&quot;")
         .replace("'", "&#x27;")
     )
+
+
+def _extract_canonical_prose_blocks(
+    *,
+    prose_texts: Sequence[str],
+    exp: Mapping[str, Any],
+) -> tuple[str, str, str]:
+    """Bind example_paragraph and figure_and_caption dynamically to canonical prose sources."""
+    raw_combined = "\n\n".join(t.strip() for t in prose_texts if t and t.strip()).strip()
+    if not raw_combined:
+        return "", str(exp["lead"]), str(exp["figure_caption"])
+
+    paras: list[str] = []
+    for block in re.split(r"\r?\n\s*\r?\n", raw_combined):
+        cleaned = re.sub(r"\s+", " ", re.sub(r"(?m)^#+\s*", "", block)).strip()
+        if cleaned:
+            paras.append(cleaned)
+    substantive = [p for p in paras if not p.startswith("<!--")]
+    chosen_paras = substantive or paras
+    if not chosen_paras:
+        excerpt = raw_combined[:500]
+        return excerpt, str(exp["lead"]), f"{exp['figure_caption']} [Canonical source: {excerpt}]"
+
+    first_para = chosen_paras[0]
+    if len(chosen_paras) > 1 and chosen_paras[-1] != first_para:
+        example_body = f"{first_para[:420]} — {chosen_paras[-1][:360]}"
+        tail_excerpt = chosen_paras[-1][:360]
+    else:
+        example_body = first_para[:760]
+        tail_excerpt = first_para[:360]
+
+    fig_para = next(
+        (
+            p
+            for p in chosen_paras
+            if any(k in p.lower() for k in ("figure", "parity", "frustrat", "shift", "matrix", "obstruction", "trace"))
+        ),
+        chosen_paras[1] if len(chosen_paras) > 1 else chosen_paras[0],
+    )
+    if tail_excerpt and tail_excerpt not in fig_para:
+        fig_excerpt = f"{fig_para[:320]} | {tail_excerpt[:240]}"
+    else:
+        fig_excerpt = fig_para[:520]
+
+    canonical_snippet = raw_combined[:500]
+    figure_body = f"{exp['figure_caption']} [Canonical source: {fig_excerpt}]"
+    return canonical_snippet, example_body, figure_body
 
 
 @dataclass(frozen=True)
@@ -166,11 +214,11 @@ def render_three_page_pilot_bundle(
         }
 
         prose_paths = [str(s["path"]) for s in page_spec["sources"] if s.get("kind") == "canonical_prose"]
-        canonical_prose_snippet = ""
-        for p in prose_paths:
-            if p in prose_excerpts_by_path:
-                canonical_prose_snippet = prose_excerpts_by_path[p].strip()[:500]
-                break
+        bound_prose_texts = [prose_excerpts_by_path[p] for p in prose_paths if p in prose_excerpts_by_path]
+        canonical_prose_snippet, bound_example_body, bound_figure_body = _extract_canonical_prose_blocks(
+            prose_texts=bound_prose_texts,
+            exp=exp,
+        )
 
         if page_status != "VALID":
             badge_text = "STALE_NEEDS_RE_REVIEW (positive verification label blocked)"
@@ -208,9 +256,9 @@ def render_three_page_pilot_bundle(
                 else ""
             )
             if okind == "example_paragraph":
-                body = f"{exp['lead']}{stale_banner}"
+                body = f"{bound_example_body}{stale_banner}"
             elif okind == "figure_and_caption":
-                body = f"{exp['figure_caption']}{stale_banner}"
+                body = f"{bound_figure_body}{stale_banner}"
             elif okind == "status_panel":
                 body = (
                     f"Status={ostatus}; Correspondence={correspondence_status}; "

@@ -32,6 +32,7 @@ from ..domain.v2_models import (
     parse_optional_list,
     parse_strict_int,
     parse_strict_str,
+    serialize_canonical_json,
 )
 from ..infrastructure.codex_papers_adapter import CodexPapersAdapter
 from ..infrastructure.dag_v2_store_adapter import (
@@ -305,8 +306,10 @@ def create_server(
             data: Any,
             *,
             close_connection: bool = False,
+            canonical: bool = False,
         ) -> None:
-            payload = json.dumps(data, ensure_ascii=False).encode("utf-8")
+            raw_json = serialize_canonical_json(data) if (canonical and isinstance(data, dict)) else json.dumps(data, ensure_ascii=False)
+            payload = raw_json.encode("utf-8")
             should_close = close_connection or status == 413
             if should_close:
                 self.close_connection = True
@@ -803,7 +806,7 @@ def create_server(
                 if res.is_err():
                     self._send_api_error(res.error)
                 else:
-                    self._send_json(200, asdict(res.value))
+                    self._send_json(200, asdict(res.value), canonical=True)
                 return
 
             if path == "/api/v2/proposals/node":
@@ -1019,10 +1022,16 @@ def create_server(
                         )
                     )
                     return
-                attach_raw = body.get("attach_to", "")
-                if not isinstance(attach_raw, str):
+                attach_raw = body.get("attach_to")
+                if attach_raw is not None and not isinstance(attach_raw, str):
                     self._send_api_error(
-                        ApiError(ApiErrorCode.VALIDATION_ERROR, "attach_to must be a string", 400)
+                        ApiError(ApiErrorCode.VALIDATION_ERROR, "attach_to must be a string or null", 400)
+                    )
+                    return
+                allow_unplaced_raw = body.get("allow_unplaced", False)
+                if type(allow_unplaced_raw) is not bool:
+                    self._send_api_error(
+                        ApiError(ApiErrorCode.VALIDATION_ERROR, "allow_unplaced must be a boolean", 400)
                     )
                     return
                 snap_raw = body.get("snapshot_revision")
@@ -1044,6 +1053,8 @@ def create_server(
                     "bucket",
                     "requested_gate_status",
                     "gate_status",
+                    "disclosure_terms",
+                    "local_contribution_role",
                 )
                 for fname in str_fields:
                     if fname in body and body[fname] is not None and not isinstance(body[fname], str):
@@ -1051,6 +1062,63 @@ def create_server(
                             ApiError(ApiErrorCode.VALIDATION_ERROR, f"{fname} must be a string", 400)
                         )
                         return
+
+                rights_policy_val: dict[str, object] | None = None
+                if "rights_policy" in body and body["rights_policy"] is not None:
+                    if not isinstance(body["rights_policy"], dict):
+                        self._send_api_error(
+                            ApiError(ApiErrorCode.VALIDATION_ERROR, "rights_policy must be a JSON object", 400)
+                        )
+                        return
+                    rights_policy_val = dict(body["rights_policy"])
+                if "disclosure_terms" in body and body["disclosure_terms"] is not None:
+                    dt_top = str(body["disclosure_terms"])
+                    if rights_policy_val is None:
+                        rights_policy_val = {"disclosure_terms": dt_top}
+                    elif "disclosure_terms" in rights_policy_val and rights_policy_val["disclosure_terms"] is not None:
+                        if str(rights_policy_val["disclosure_terms"]).upper() != dt_top.upper():
+                            self._send_api_error(
+                                ApiError(
+                                    ApiErrorCode.VALIDATION_ERROR,
+                                    "disclosure_terms conflicts with rights_policy.disclosure_terms",
+                                    400,
+                                )
+                            )
+                            return
+                    else:
+                        rights_policy_val["disclosure_terms"] = dt_top
+
+                dict_fields = ("external_work", "external_edition", "external_result", "local_contribution")
+                for dfname in dict_fields:
+                    if dfname in body and body[dfname] is not None and not isinstance(body[dfname], dict):
+                        self._send_api_error(
+                            ApiError(ApiErrorCode.VALIDATION_ERROR, f"{dfname} must be a JSON object", 400)
+                        )
+                        return
+
+                local_contrib_dict = body.get("local_contribution")
+                contrib_role_val = body.get("local_contribution_role")
+                if contrib_role_val is None and isinstance(local_contrib_dict, dict):
+                    raw_role = local_contrib_dict.get("role") or local_contrib_dict.get("local_contribution_role")
+                    if raw_role is not None and not isinstance(raw_role, str):
+                        self._send_api_error(
+                            ApiError(ApiErrorCode.VALIDATION_ERROR, "local_contribution.role must be a string", 400)
+                        )
+                        return
+                    contrib_role_val = raw_role
+
+                raw_contribs = body.get("local_contributors")
+                if raw_contribs is None and isinstance(local_contrib_dict, dict):
+                    raw_contribs = local_contrib_dict.get("contributors") or local_contrib_dict.get("local_contributors")
+                local_contribs_tuple: tuple[str, ...] = ()
+                if raw_contribs is not None:
+                    if not isinstance(raw_contribs, list) or any(not isinstance(c, str) for c in raw_contribs):
+                        self._send_api_error(
+                            ApiError(ApiErrorCode.VALIDATION_ERROR, "local_contributors must be a list of strings", 400)
+                        )
+                        return
+                    local_contribs_tuple = tuple(raw_contribs)
+
                 authority_effect_val = body["authority_effect"] if "authority_effect" in body and body["authority_effect"] is not None else "None"
                 req = IngestSourceRequest(
                     attach_to=attach_raw,
@@ -1074,6 +1142,13 @@ def create_server(
                         if body.get("requested_gate_status") is not None
                         else body.get("gate_status")
                     ),
+                    allow_unplaced=allow_unplaced_raw,
+                    rights_policy=rights_policy_val,
+                    external_work=body.get("external_work"),
+                    external_edition=body.get("external_edition"),
+                    external_result=body.get("external_result"),
+                    local_contribution_role=str(contrib_role_val or "cites"),
+                    local_contributors=local_contribs_tuple,
                 )
                 res = ingest_source_uc.execute(req)
                 if res.is_err():

@@ -28,6 +28,7 @@ from ..domain.v2_models import (
     PrerequisiteChainResult,
     Result,
     estimate_tokens,
+    serialize_canonical_json,
 )
 
 
@@ -557,10 +558,9 @@ class ShardedDagV2ReadAdapter:
                 "included_term_definitions": terms_d,
                 "omitted_count": omitted_count,
                 "omitted_by_budget": omit_l,
+                "omission_manifest_handle": handle_s,
             }
-            if handle_s is not None:
-                env["omission_manifest_handle"] = handle_s
-            return estimate_tokens(json.dumps(env, sort_keys=True, separators=(",", ":"), ensure_ascii=False))
+            return estimate_tokens(serialize_canonical_json(env))
 
         for hit in hits:
             node = self._nodes.get(str(hit["id"]))
@@ -683,16 +683,20 @@ class ShardedDagV2ReadAdapter:
             )
 
         if final_tokens <= req.token_budget:
-            final_tokens = _serialize_tokens(
-                included_nodes,
-                included_edges,
-                included_docs,
-                included_terms,
-                omitted_by_budget,
-                budget_status,
-                final_tokens,
-                manifest_handle,
-            )
+            for _ in range(3):
+                nxt = _serialize_tokens(
+                    included_nodes,
+                    included_edges,
+                    included_docs,
+                    included_terms,
+                    omitted_by_budget,
+                    budget_status,
+                    final_tokens,
+                    manifest_handle,
+                )
+                if nxt == final_tokens:
+                    break
+                final_tokens = nxt
 
         if final_tokens > req.token_budget:
             for dropped_node in included_nodes:
@@ -700,9 +704,7 @@ class ShardedDagV2ReadAdapter:
                 full_omission_manifest.append(
                     {
                         "id": dropped_node["id"],
-                        "estimated_tokens": estimate_tokens(
-                            json.dumps(dropped_node, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
-                        ),
+                        "estimated_tokens": estimate_tokens(serialize_canonical_json(dropped_node)),
                         "holds_on": dropped_node.get("holds_on", []),
                     }
                 )
@@ -715,7 +717,11 @@ class ShardedDagV2ReadAdapter:
             omitted_by_budget = []
             final_tokens = _serialize_tokens([], [], [], {}, [], budget_status, req.token_budget, manifest_handle)
             if final_tokens <= req.token_budget:
-                final_tokens = _serialize_tokens([], [], [], {}, [], budget_status, final_tokens, manifest_handle)
+                for _ in range(3):
+                    nxt = _serialize_tokens([], [], [], {}, [], budget_status, final_tokens, manifest_handle)
+                    if nxt == final_tokens:
+                        break
+                    final_tokens = nxt
             if final_tokens > req.token_budget:
                 return Err(
                     ApiError(

@@ -931,8 +931,8 @@ def test_t5_rights_data_modality_default_unknown_and_private_disclosure(tmp_path
     }
     assert compiler._safe_export_statement(open_prose_only_node) == "OPEN_LICENSE_PROSE_BODY"
 
-    # 4. Negative control: blank/non-string reviewed_statement_sha256 in claim_alignment fails closed
-    for bad_sha in ("", "   ", 12345):
+    # 4. Negative control: blank/non-string/omitted/null reviewed_statement_sha256 in claim_alignment fails closed
+    for bad_sha in ("", "   ", 12345, None):
         err = compiler._verify_claim_correspondence(
             nid="DER-BLANK",
             node={
@@ -944,3 +944,255 @@ def test_t5_rights_data_modality_default_unknown_and_private_disclosure(tmp_path
             require_explicit=False,
         )
         assert err is not None and err.code == "CLAIM_CORRESPONDENCE_VIOLATION"
+    err_omitted = compiler._verify_claim_correspondence(
+        nid="DER-OMIT",
+        node={
+            "bucket": "DERIVED",
+            "claim_alignment": {"status": "MATCHED"},
+            "discrepancy_record": {"recorded": "2026-11-26", "previous_statement": "Old", "finding": "Mismatch"},
+            "artifacts": [],
+        },
+        expected_sha="a" * 64,
+        require_explicit=False,
+    )
+    assert err_omitted is not None and err_omitted.code == "CLAIM_CORRESPONDENCE_VIOLATION"
+
+
+def test_p1_3_compiler_rejects_discharged_conclusion_holds_on(tmp_path: Path) -> None:
+    """P1 #3: Compiler fails closed when an incoming edge discharges a term that conclusion holds_on still requires."""
+    ws = tmp_path / "ws_disch_p1_3"
+    _build_g1_workspace(ws)
+    e_path = ws / "dag" / "v2" / "edges" / "EDGE__OWE-01__supplies_terms__DER-10.json"
+    edge = json.loads(e_path.read_text(encoding="utf-8"))
+    edge["discharged_terms"] = ["S0_host"]
+    e_path.write_text(json.dumps(edge), encoding="utf-8")
+
+    compiler = PaperFromDagCompiler(reader=DagV2FsReader(workspace_root=ws), export_port=DepositEnvelopeBuilder())
+    res = compiler.compile(PaperCompileRequest(dag_ids=("DER-10",), out_dir=str(tmp_path / "out_disch_fail")))
+    assert res.is_err
+    assert res.unwrap_err().code == "TERMS_SUPPLIED_VIOLATION"
+
+
+def test_p1_5_ingest_csv_python_unknown_and_conflict_never_fall_back_to_prose(tmp_path: Path) -> None:
+    """P1 #5: Open prose_rights never allows .csv, .py, unknown binary, or conflicting formats to copy raw bodies."""
+    from apps.codex_papers.domain.models.external_ingest import (
+        IngestSourceRequest,
+        ModalityRightsStatus,
+        RightsPolicy,
+    )
+    from apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
+    from apps.codex_papers.infrastructure.persistence.source_parsers import DeterministicSourceParser
+    from apps.codex_papers.use_cases.external_ingestion_pipeline import ExternalIngestionPipeline
+
+    ws = tmp_path / "ws_mod_p1_5"
+    _build_g1_workspace(ws)
+    pipeline = ExternalIngestionPipeline(
+        reader=DagV2FsReader(workspace_root=ws),
+        cas_store=CasIngestStore(workspace_root=ws),
+        parser=DeterministicSourceParser(),
+    )
+    prose_open_only = RightsPolicy(
+        prose_rights=ModalityRightsStatus.OPEN_LICENSE.value,
+        code_rights=ModalityRightsStatus.UNKNOWN.value,
+        data_rights=ModalityRightsStatus.UNKNOWN.value,
+    )
+
+    for fname, mtype, secret in (
+        ("table.csv", "text/csv", "SECRET_CSV_COL1,SECRET_CSV_COL2\n1,2\n"),
+        ("helper.py", "text/x-python", "def secret_fn():\n    return 'SECRET_PY_BODY'\n"),
+        ("opaque.bin", "application/octet-stream", "SECRET_BIN_PAYLOAD\x00"),
+        ("table.csv", "text/markdown", "SECRET_CONFLICT_PAYLOAD"),
+    ):
+        res = pipeline.ingest(
+            IngestSourceRequest(
+                attach_to="DER-10",
+                scheme="url",
+                identifier=f"src-{fname}-{mtype}",
+                uri=f"https://example.org/{fname}",
+                filename=fname,
+                media_type=mtype,
+                content=secret,
+                rights_policy=prose_open_only,
+            )
+        )
+        assert res.is_ok, (fname, mtype, res)
+        prop = res.unwrap()
+        assert prop.storage_object["metadata_only"] is True
+        marker = secret.split("\n", 1)[0].rstrip("\x00")
+        assert marker not in prop.new_nodes[0]["statement"]
+        cas_text = (ws / prop.storage_object["storage_key"]).read_bytes().decode("utf-8", errors="replace")
+        assert marker not in cas_text
+
+
+def test_p2_6_compiler_7_joint_parents_and_budget_exhausted(tmp_path: Path) -> None:
+    """P2 #6: Compiler succeeds for 7 joint parents (>64 combos) and reports TERMS_SEARCH_BUDGET_EXHAUSTED past 4096."""
+    def _mk_doc(doc_id: str, terms: list[str]) -> dict[str, object]:
+        return {
+            "doc_id": doc_id,
+            "title": f"Doc {doc_id}",
+            "rule_ids": ["R1"],
+            "terms_applied": terms,
+            "rationale": f"Doc {doc_id}.",
+            "countermodels_and_excluded_scope": ["Outside scope."],
+            "witness_locators": [],
+            "approval_status": "APPROVED",
+            "doc_sha256": _sha256_text(doc_id),
+        }
+
+    def _seed_joint_workspace(target_ws: Path, count: int, prefix: str) -> str:
+        for sub in ("nodes", "edges", "terms_docs", "proposals", "receipts"):
+            (target_ws / "dag" / "v2" / sub).mkdir(parents=True, exist_ok=True)
+        (target_ws / "dag" / "v2" / "manifest.json").write_text(
+            json.dumps({"schema_version": "2.0.0", "snapshot_seq": 1, "snapshot_revision": f"rev-{prefix}"}),
+            encoding="utf-8",
+        )
+        s0_out: list[str] = []
+        join_id = f"JOIN-{prefix}"
+        join_in: list[str] = []
+        for k in range(count):
+            a_id, b_id, p_id = f"{prefix}-A-{k}", f"{prefix}-B-{k}", f"{prefix}-P-{k}"
+            ea = f"EDGE::{a_id}::derives::{p_id}"
+            eb = f"EDGE::{b_id}::derives::{p_id}"
+            es = f"EDGE::S0-{prefix}::supplies_terms::{p_id}"
+            et = f"EDGE::{p_id}::derives::{join_id}"
+            s0_out.append(es)
+            for nid, term, out_e in (
+                (a_id, f"{prefix}_AA_{k}", ea),
+                (b_id, f"{prefix}_BB_{k}", eb),
+            ):
+                (target_ws / "dag" / "v2" / "nodes" / f"{nid}.json").write_text(
+                    json.dumps(
+                        {
+                            "schema_version": "2.0.0",
+                            "id": nid,
+                            "code": nid,
+                            "title": nid,
+                            "statement": nid,
+                            "statement_sha256": _sha256_text(nid),
+                            "bucket": "OWED",
+                            "status_detail": "SUPPLIED_HOST_TERMS",
+                            "layer": "0_HOST",
+                            "holds_on": [term],
+                            "defines_terms": [term],
+                            "subjects": [{"system": "MSC2020", "code": "68Q45"}],
+                            "outgoing_edge_ids": [out_e],
+                            "incoming_edge_ids": [],
+                            "artifacts": [],
+                            "revision": 1,
+                            "gate_status": "APPROVED",
+                        }
+                    ),
+                    encoding="utf-8",
+                )
+            (target_ws / "dag" / "v2" / "nodes" / f"{p_id}.json").write_text(
+                json.dumps(
+                    {
+                        "schema_version": "2.0.0",
+                        "id": p_id,
+                        "code": p_id,
+                        "title": p_id,
+                        "statement": p_id,
+                        "statement_sha256": _sha256_text(p_id),
+                        "bucket": "DERIVED",
+                        "status_detail": "RUST_VERIFIED",
+                        "layer": "1_CORE",
+                        "holds_on": ["S0_host"],
+                        "defines_terms": [],
+                        "subjects": [{"system": "MSC2020", "code": "68Q45"}],
+                        "outgoing_edge_ids": [et],
+                        "incoming_edge_ids": [ea, eb, es],
+                        "artifacts": [],
+                        "revision": 1,
+                        "gate_status": "APPROVED",
+                    }
+                ),
+                encoding="utf-8",
+            )
+            for eid, frm, to, kind, pg, terms in (
+                (ea, a_id, p_id, "derives", ["GA"], [f"{prefix}_AA_{k}"]),
+                (eb, b_id, p_id, "derives", ["GB"], [f"{prefix}_BB_{k}"]),
+                (es, f"S0-{prefix}", p_id, "supplies_terms", [], ["S0_host"]),
+                (et, p_id, join_id, "derives", ["GJ"], []),
+            ):
+                (target_ws / "dag" / "v2" / "edges" / f"{eid.replace('::', '__')}.json").write_text(
+                    json.dumps(
+                        {
+                            "schema_version": "2.0.0",
+                            "edge_id": eid,
+                            "from_id": frm,
+                            "to_id": to,
+                            "kind": kind,
+                            "is_deductive": True,
+                            "premise_group_ids": pg,
+                            "terms_applied": terms,
+                            "edge_terms_docs": [_mk_doc(f"DOC-{eid}", terms or ["S0_host"])],
+                            "gate_status": "APPROVED",
+                            "note": prefix,
+                        }
+                    ),
+                    encoding="utf-8",
+                )
+            join_in.append(et)
+
+        (target_ws / "dag" / "v2" / "nodes" / f"S0-{prefix}.json").write_text(
+            json.dumps(
+                {
+                    "schema_version": "2.0.0",
+                    "id": f"S0-{prefix}",
+                    "code": f"S0-{prefix}",
+                    "title": f"Host {prefix}",
+                    "statement": "Host S0_host",
+                    "statement_sha256": _sha256_text("Host S0_host"),
+                    "bucket": "OWED",
+                    "status_detail": "SUPPLIED_HOST_TERMS",
+                    "layer": "0_HOST",
+                    "holds_on": ["S0_host"],
+                    "defines_terms": ["S0_host"],
+                    "subjects": [{"system": "MSC2020", "code": "68Q45"}],
+                    "outgoing_edge_ids": s0_out,
+                    "incoming_edge_ids": [],
+                    "artifacts": [],
+                    "revision": 1,
+                    "gate_status": "APPROVED",
+                }
+            ),
+            encoding="utf-8",
+        )
+        (target_ws / "dag" / "v2" / "nodes" / f"{join_id}.json").write_text(
+            json.dumps(
+                {
+                    "schema_version": "2.0.0",
+                    "id": join_id,
+                    "code": join_id,
+                    "title": join_id,
+                    "statement": f"{join_id} statement.",
+                    "statement_sha256": _sha256_text(f"{join_id} statement."),
+                    "bucket": "DERIVED",
+                    "status_detail": "RUST_VERIFIED",
+                    "layer": "2_CORE",
+                    "holds_on": ["S0_host"] + [f"{prefix}_BB_{k}" for k in range(count)],
+                    "defines_terms": [],
+                    "subjects": [{"system": "MSC2020", "code": "68Q45"}],
+                    "outgoing_edge_ids": [],
+                    "incoming_edge_ids": join_in,
+                    "artifacts": [],
+                    "revision": 1,
+                    "gate_status": "APPROVED",
+                }
+            ),
+            encoding="utf-8",
+        )
+        return join_id
+
+    ws = tmp_path / "ws_7_parents"
+    j7_id = _seed_joint_workspace(ws, 7, "J7")
+    compiler = PaperFromDagCompiler(reader=DagV2FsReader(workspace_root=ws), export_port=DepositEnvelopeBuilder())
+    res_7 = compiler.compile(PaperCompileRequest(dag_ids=(j7_id,), out_dir=str(tmp_path / "out_7p")))
+    assert res_7.is_ok, res_7
+
+    ws_13 = tmp_path / "ws_13_parents"
+    j13_id = _seed_joint_workspace(ws_13, 13, "J13")
+    compiler_13 = PaperFromDagCompiler(reader=DagV2FsReader(workspace_root=ws_13), export_port=DepositEnvelopeBuilder())
+    res_13 = compiler_13.compile(PaperCompileRequest(dag_ids=(j13_id,), out_dir=str(tmp_path / "out_13p")))
+    assert res_13.is_err
+    assert res_13.unwrap_err().code == "TERMS_SEARCH_BUDGET_EXHAUSTED"

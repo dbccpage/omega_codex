@@ -15,6 +15,7 @@ import threading
 import time
 import tracemalloc
 from typing import Any, Iterator, Mapping
+import uuid
 
 if os.name == "nt":
     import msvcrt
@@ -145,6 +146,32 @@ class AtomicSnapshotStore:
         except OSError as exc:
             return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"SNAPSHOT_STORE_LOCK_ERROR: {exc}"))
 
+    @staticmethod
+    def _assert_contained(base_dir: Path, candidate: Path, *, allow_equal: bool = False) -> Result[Path, Refusal]:
+        """Verify candidate resolves strictly inside base_dir without symlink escapes."""
+        base_resolved = base_dir.resolve()
+        try:
+            if candidate.is_symlink():
+                return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"UNSAFE_PATH_SYMLINK: {candidate}"))
+            cand_resolved = candidate.resolve()
+        except OSError as exc:
+            return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"UNSAFE_PATH_RESOLUTION: {exc}"))
+        if not cand_resolved.is_relative_to(base_resolved):
+            return Err(
+                Refusal(
+                    AtlasErrorCode.VALIDATION_ERROR,
+                    f"PATH_CONTAINMENT_VIOLATION: {cand_resolved} escapes {base_resolved}",
+                )
+            )
+        if not allow_equal and cand_resolved == base_resolved:
+            return Err(
+                Refusal(
+                    AtlasErrorCode.VALIDATION_ERROR,
+                    f"PATH_CONTAINMENT_VIOLATION: {cand_resolved} equals container {base_resolved}",
+                )
+            )
+        return Ok(cand_resolved)
+
     def _initialize_locked(
         self,
         *,
@@ -152,9 +179,6 @@ class AtomicSnapshotStore:
         edges: Mapping[str, Mapping[str, Any]],
         snapshot_revision: str = "seq_0001",
     ) -> Result[SnapshotManifest, Refusal]:
-        self._snapshots_dir.mkdir(parents=True, exist_ok=True)
-        self._staging_dir.mkdir(parents=True, exist_ok=True)
-
         # Synchronize endpoint arrays on initial import
         init_patch = ProposalPatch(
             patch_id="PATCH-INIT-0001",
@@ -168,8 +192,59 @@ class AtomicSnapshotStore:
         if sync_res.is_err:
             return Err(sync_res.unwrap_err())
         clean_nodes, clean_edges = sync_res.unwrap()
-
         etag = compute_snapshot_etag(snapshot_seq=1, nodes=clean_nodes, edges=clean_edges)
+
+        existing_snap_entries = (
+            [p for p in self._snapshots_dir.iterdir()] if self._snapshots_dir.is_dir() else []
+        )
+        already_initialized = (
+            self._current_ptr.exists()
+            or self._idempotency_path.exists()
+            or bool(existing_snap_entries)
+        )
+        if already_initialized:
+            if not self._current_ptr.exists():
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.VALIDATION_ERROR,
+                        "SNAPSHOT_STORE_ALREADY_INITIALIZED: partial store artifacts exist without active pointer.",
+                    )
+                )
+            cur_res = self.current_manifest()
+            if cur_res.is_err:
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.VALIDATION_ERROR,
+                        f"SNAPSHOT_STORE_ALREADY_INITIALIZED: unreadable manifest ({cur_res.unwrap_err().message}).",
+                    )
+                )
+            cur_manifest = cur_res.unwrap()
+            if (
+                self._next_monotonic_seq(cur_manifest.snapshot_seq) != 2
+                or sorted(p.name for p in existing_snap_entries) != ["seq_0001"]
+                or not (self._snapshots_dir / "seq_0001" / "manifest.json").is_file()
+            ):
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.VALIDATION_ERROR,
+                        "SNAPSHOT_STORE_ALREADY_INITIALIZED: store already contains snapshots beyond seq_0001.",
+                    )
+                )
+            if (
+                cur_manifest.snapshot_seq != 1
+                or cur_manifest.snapshot_revision != snapshot_revision
+                or cur_manifest.etag != etag
+            ):
+                return Err(
+                    Refusal(
+                        AtlasErrorCode.VALIDATION_ERROR,
+                        "SNAPSHOT_STORE_ALREADY_INITIALIZED: existing seq_0001 manifest does not match initialize payload.",
+                    )
+                )
+            return Ok(cur_manifest)
+
+        self._snapshots_dir.mkdir(parents=True, exist_ok=True)
+        self._staging_dir.mkdir(parents=True, exist_ok=True)
         snap_rel = "snapshots/seq_0001"
         snap_dir = self._root / snap_rel
         self._write_immutable_snapshot_dir(snap_dir, 1, snapshot_revision, etag, None, None, None, clean_nodes, clean_edges)
@@ -344,6 +419,9 @@ class AtomicSnapshotStore:
         next_etag = compute_snapshot_etag(snapshot_seq=next_seq, nodes=next_nodes, edges=next_edges)
         snap_rel = f"snapshots/{next_rev}"
         final_dir = self._root / snap_rel
+        final_check = self._assert_contained(self._snapshots_dir, final_dir)
+        if final_check.is_err:
+            return Err(final_check.unwrap_err())
         if final_dir.exists():
             return Err(
                 Refusal(
@@ -351,7 +429,11 @@ class AtomicSnapshotStore:
                     f"Immutable snapshot directory already exists: {snap_rel}",
                 )
             )
-        stage_dir = self._staging_dir / f"stage_{next_rev}_{patch.patch_id}"
+        stage_token = uuid.uuid4().hex
+        stage_dir = self._staging_dir / f"stage_{next_rev}_{stage_token}"
+        stage_check = self._assert_contained(self._staging_dir, stage_dir)
+        if stage_check.is_err:
+            return Err(stage_check.unwrap_err())
         if stage_dir.exists():
             shutil.rmtree(stage_dir)
 
@@ -446,6 +528,9 @@ class AtomicSnapshotStore:
         aborted: list[str] = []
         if self._staging_dir.is_dir():
             for entry in sorted(self._staging_dir.iterdir(), key=lambda p: p.name):
+                entry_check = self._assert_contained(self._staging_dir, entry)
+                if entry_check.is_err:
+                    return Err(entry_check.unwrap_err())
                 aborted.append(entry.name)
                 if entry.is_dir():
                     shutil.rmtree(entry)

@@ -983,14 +983,14 @@ fn evaluate_loaded(
                     tax_warn.push(msg);
                 }
             } else {
-                let stale_sha = ca
-                    .reviewed_statement_sha256
-                    .as_deref()
-                    .is_some_and(|rsha| rsha.trim() != node.statement_sha256.as_str());
-                if stale_sha {
+                let stale_or_missing_sha = !matches!(
+                    ca.reviewed_statement_sha256.as_deref().map(str::trim),
+                    Some(rsha) if !rsha.is_empty() && rsha == node.statement_sha256.as_str()
+                );
+                if stale_or_missing_sha {
                     claim_alignment_mismatches += 1;
                     tax_fail.push(format!(
-                        "STALE_CLAIM_ALIGNMENT: node '{nid}' claim_alignment.reviewed_statement_sha256 != statement_sha256 ({})",
+                        "STALE_CLAIM_ALIGNMENT: node '{nid}' claim_alignment.reviewed_statement_sha256 is missing or != statement_sha256 ({})",
                         node.statement_sha256
                     ));
                 } else {
@@ -1178,31 +1178,73 @@ fn group_incoming_routes<'a>(edges: &[&'a EdgeTransitionV2]) -> Vec<Vec<&'a Edge
         .collect()
 }
 
-fn bounded_term_product<'a>(
-    choices: &[&'a [BTreeSet<String>]],
+fn bounded_term_product_with_relevance(
+    choices: &[&[BTreeSet<String>]],
+    relevant: &BTreeSet<String>,
     limit: usize,
-) -> Vec<BTreeSet<String>> {
-    let mut rows: Vec<BTreeSet<String>> = vec![BTreeSet::new()];
+) -> (Vec<BTreeSet<String>>, bool) {
+    let mut exact_est: usize = 1;
+    let mut exceeds_limit = false;
     for group in choices {
+        if !group.is_empty() {
+            match exact_est.checked_mul(group.len()) {
+                Some(prod) if prod <= limit => exact_est = prod,
+                _ => {
+                    exceeds_limit = true;
+                    break;
+                }
+            }
+        }
+    }
+
+    let pruned_owned: Vec<Vec<BTreeSet<String>>> = if exceeds_limit {
+        choices
+            .iter()
+            .map(|group| {
+                let mut seen_proj: BTreeSet<BTreeSet<String>> = BTreeSet::new();
+                let mut kept: Vec<BTreeSet<String>> = Vec::new();
+                for item in *group {
+                    let proj: BTreeSet<String> = item.intersection(relevant).cloned().collect();
+                    if seen_proj.insert(proj) {
+                        kept.push(item.clone());
+                    }
+                }
+                kept
+            })
+            .collect()
+    } else {
+        Vec::new()
+    };
+
+    let active_groups: Vec<&[BTreeSet<String>]> = if exceeds_limit {
+        pruned_owned.iter().map(Vec::as_slice).collect()
+    } else {
+        choices.to_vec()
+    };
+
+    let mut rows: Vec<BTreeSet<String>> = vec![BTreeSet::new()];
+    let mut truncated = false;
+    for group in active_groups {
         if group.is_empty() {
             continue;
         }
         let mut next_rows: Vec<BTreeSet<String>> = Vec::new();
         'outer: for prefix in &rows {
-            for item in *group {
+            for item in group {
                 let mut merged = prefix.clone();
                 merged.extend(item.iter().cloned());
                 if !next_rows.contains(&merged) {
-                    next_rows.push(merged);
                     if next_rows.len() >= limit {
+                        truncated = true;
                         break 'outer;
                     }
+                    next_rows.push(merged);
                 }
             }
         }
         rows = next_rows;
     }
-    rows
+    (rows, truncated)
 }
 
 fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<String>) {
@@ -1299,6 +1341,7 @@ fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<S
             }
             let mut satisfied_sets: Vec<BTreeSet<String>> = Vec::new();
             let mut best_missing: Option<Vec<String>> = None;
+            let mut route_truncated = false;
             for route in &routes {
                 let mut discharged: BTreeSet<String> = BTreeSet::new();
                 let mut applied: BTreeSet<String> = BTreeSet::new();
@@ -1325,7 +1368,12 @@ fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<S
                     .iter()
                     .filter_map(|p| supplied_by_node.get(p).map(Vec::as_slice))
                     .collect();
-                for combo in bounded_term_product(&parent_choices, 64) {
+                let mut relevant: BTreeSet<String> = applied.clone();
+                relevant.extend(external_holds.iter().cloned());
+                let (combos, was_truncated) =
+                    bounded_term_product_with_relevance(&parent_choices, &relevant, 4096);
+                route_truncated = route_truncated || was_truncated;
+                for combo in combos {
                     let mut avail = local_defs.clone();
                     avail.extend(combo);
                     let remaining: BTreeSet<String> =
@@ -1357,6 +1405,11 @@ fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<S
             }
             if !satisfied_sets.is_empty() {
                 supplied_by_node.insert(nid, satisfied_sets);
+            } else if route_truncated {
+                terms_fail.push(format!(
+                    "TERMS_SEARCH_BUDGET_EXHAUSTED: node '{nid}' term-route search exhausted cap (4096) without finding a valid witness or exhaustive refutation"
+                ));
+                supplied_by_node.insert(nid, vec![local_defs]);
             } else {
                 let missing = best_missing
                     .unwrap_or_else(|| external_holds.iter().cloned().collect());
@@ -1384,6 +1437,7 @@ fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<S
 
         let mut satisfied_sets: Vec<BTreeSet<String>> = Vec::new();
         let mut best_missing: Option<Vec<String>> = None;
+        let mut route_truncated = false;
         for route in &routes {
             let mut discharged: BTreeSet<String> = BTreeSet::new();
             let mut applied: BTreeSet<String> = BTreeSet::new();
@@ -1410,7 +1464,12 @@ fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<S
                 .iter()
                 .filter_map(|p| supplied_by_node.get(p).map(Vec::as_slice))
                 .collect();
-            for combo in bounded_term_product(&parent_choices, 64) {
+            let mut relevant: BTreeSet<String> = applied.clone();
+            relevant.extend(local_holds.iter().cloned());
+            let (combos, was_truncated) =
+                bounded_term_product_with_relevance(&parent_choices, &relevant, 4096);
+            route_truncated = route_truncated || was_truncated;
+            for combo in combos {
                 let mut avail = local_defs.clone();
                 avail.extend(combo);
                 let remaining: BTreeSet<String> = avail.difference(&discharged).cloned().collect();
@@ -1441,6 +1500,11 @@ fn evaluate_terms_supplied_per_route(store: &LoadedStore, terms_fail: &mut Vec<S
         }
         if !satisfied_sets.is_empty() {
             supplied_by_node.insert(nid, satisfied_sets);
+        } else if route_truncated {
+            terms_fail.push(format!(
+                "TERMS_SEARCH_BUDGET_EXHAUSTED: DERIVED node '{nid}' term-route search exhausted cap (4096) without finding a valid witness or exhaustive refutation"
+            ));
+            supplied_by_node.insert(nid, vec![BTreeSet::new()]);
         } else {
             let missing =
                 best_missing.unwrap_or_else(|| local_holds.iter().cloned().collect());

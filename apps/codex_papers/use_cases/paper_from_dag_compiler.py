@@ -818,14 +818,16 @@ class PaperFromDagCompiler:
                     details={"node_id": nid, "claim_alignment_status": align_status},
                 )
             rev_sha = claim_alignment.get("reviewed_statement_sha256")
-            if rev_sha is not None:
-                if not isinstance(rev_sha, str) or rev_sha.strip() != expected_sha:
-                    return DagCompileError(
-                        code="CLAIM_CORRESPONDENCE_VIOLATION",
-                        message=f"Node {nid} claim_alignment is bound to stale or malformed statement_sha256.",
-                        http_status=422,
-                        details={"node_id": nid},
-                    )
+            if not isinstance(rev_sha, str) or not rev_sha.strip() or rev_sha.strip() != expected_sha:
+                return DagCompileError(
+                    code="CLAIM_CORRESPONDENCE_VIOLATION",
+                    message=(
+                        f"Node {nid} claim_alignment is missing reviewed_statement_sha256 "
+                        "or is bound to stale or malformed statement_sha256."
+                    ),
+                    http_status=422,
+                    details={"node_id": nid},
+                )
             alignment_matched = True
 
         discrepancy = node.get("discrepancy_record")
@@ -1018,16 +1020,18 @@ class PaperFromDagCompiler:
             routes = self._group_incoming_edges(incoming_ded)
             satisfied_states: List[Tuple[Set[str], bool, Tuple[str, ...]]] = []
             best_missing: List[str] | None = None
+            budget_exhausted = False
+            search_limit = 4096
 
             for route in routes:
-                route_req = list(local_holds_list)
+                applied_terms: List[str] = []
                 discharged_here: Set[str] = set()
                 route_parents: List[str] = []
                 for edge in route:
                     for t in edge.get("terms_applied") or []:
                         ts = str(t).strip()
-                        if ts and ts not in route_req:
-                            route_req.append(ts)
+                        if ts and ts not in applied_terms:
+                            applied_terms.append(ts)
                     for dt in edge.get("discharged_terms") or []:
                         dts = str(dt).strip()
                         if dts:
@@ -1037,7 +1041,25 @@ class PaperFromDagCompiler:
                         route_parents.append(p)
 
                 parent_choices = [valid_states[p] for p in route_parents] or [[(set(), False, ())]]
+                total_combos = 1
+                for ch in parent_choices:
+                    total_combos *= max(1, len(ch))
+                if total_combos > search_limit:
+                    relevant = local_holds_set | set(applied_terms)
+                    pruned_choices: List[List[Tuple[Set[str], bool, Tuple[str, ...]]]] = []
+                    for ch in parent_choices:
+                        seen_proj: Dict[Tuple[frozenset[str], bool], Tuple[Set[str], bool, Tuple[str, ...]]] = {}
+                        for pset, powed, pholds in ch:
+                            proj_key = (frozenset(pset & relevant), powed)
+                            if proj_key not in seen_proj:
+                                seen_proj[proj_key] = (pset, powed, pholds)
+                        pruned_choices.append(list(seen_proj.values()))
+                    parent_choices = pruned_choices
+
                 for combos_checked, combo in enumerate(product(*parent_choices), start=1):
+                    if combos_checked > search_limit:
+                        budget_exhausted = True
+                        break
                     supplied_here = set(local_defs)
                     route_owed = intrinsic_owed
                     route_holds: List[str] = []
@@ -1048,10 +1070,14 @@ class PaperFromDagCompiler:
                             if t not in discharged_here and t not in route_holds:
                                 route_holds.append(t)
                     for t in local_holds_list:
-                        if t not in discharged_here and t not in route_holds:
+                        if t not in route_holds:
                             route_holds.append(t)
 
-                    missing = [t for t in route_req if t not in supplied_here]
+                    remaining_here = supplied_here - discharged_here
+                    missing: List[str] = [t for t in applied_terms if t not in supplied_here]
+                    for t in local_holds_list:
+                        if t not in remaining_here and t not in missing:
+                            missing.append(t)
                     if not missing:
                         if not route_holds:
                             return Err(
@@ -1062,16 +1088,30 @@ class PaperFromDagCompiler:
                                     details={"node_id": nid},
                                 )
                             )
-                        propagated = (supplied_here - discharged_here) | local_defs | (local_holds_set - discharged_here)
+                        propagated = remaining_here | local_defs | local_holds_set
                         state = (propagated, route_owed, tuple(route_holds))
                         if state not in satisfied_states:
                             satisfied_states.append(state)
                     elif best_missing is None or len(missing) < len(best_missing):
                         best_missing = missing
-                    if combos_checked >= 64:
-                        break
 
             if not satisfied_states:
+                if budget_exhausted:
+                    return Err(
+                        DagCompileError(
+                            code="TERMS_SEARCH_BUDGET_EXHAUSTED",
+                            message=(
+                                f"DERIVED node {nid} term-route search exhausted limit ({search_limit}) "
+                                "without finding a valid witness or exhaustive refutation."
+                            ),
+                            http_status=422,
+                            details={
+                                "node_id": nid,
+                                "search_limit": search_limit,
+                                "route_count": len(routes),
+                            },
+                        )
+                    )
                 return Err(
                     DagCompileError(
                         code="TERMS_SUPPLIED_VIOLATION",

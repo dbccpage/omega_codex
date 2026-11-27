@@ -232,12 +232,32 @@ class ExternalIngestionPipeline:
                 uri_hint=req.uri,
             )
 
-            effective_rights = req.rights_policy
-            if effective_rights is None and (req.external_work is not None or req.external_result is not None):
-                effective_rights = RightsPolicy()
-            metadata_only = (
-                effective_rights is not None and effective_rights.is_metadata_only(parsed.source_kind)
-            )
+            effective_rights = req.rights_policy if req.rights_policy is not None else RightsPolicy()
+            allowed_rights = {"OPEN_LICENSE", "PERMISSION_GRANTED", "METADATA_ONLY", "UNKNOWN"}
+            allowed_disclosure = {"PUBLIC", "PRIVATE_IDEA", "RESTRICTED"}
+            allowed_roles = {"cites", "imports", "adapts", "compares", "independently_reproduces"}
+            if (
+                effective_rights.prose_rights.upper() not in allowed_rights
+                or effective_rights.code_rights.upper() not in allowed_rights
+                or effective_rights.data_rights.upper() not in allowed_rights
+                or effective_rights.disclosure_terms.upper() not in allowed_disclosure
+            ):
+                return Err(
+                    IngestError(
+                        code="INVALID_RIGHTS_POLICY",
+                        message="Invalid modality rights status or disclosure_terms in rights_policy.",
+                        http_status=400,
+                    )
+                )
+            if req.local_contribution_role.strip().lower() not in allowed_roles:
+                return Err(
+                    IngestError(
+                        code="INVALID_LOCAL_CONTRIBUTION_ROLE",
+                        message=f"Unsupported local_contribution_role: {req.local_contribution_role!r}",
+                        http_status=400,
+                    )
+                )
+            metadata_only = effective_rights.is_metadata_only(parsed.source_kind)
             if metadata_only:
                 stub_payload = {
                     "metadata_only": True,

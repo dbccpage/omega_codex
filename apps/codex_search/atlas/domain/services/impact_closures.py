@@ -40,6 +40,7 @@ class StructuralValidationReport:
     visited_artifact_count: int
     validated_node_count: int
     mode: str
+    budget_exhausted_nodes: tuple[str, ...] = ()
 
 
 def compute_backward_support_closure(
@@ -267,26 +268,52 @@ def _group_incoming_routes(edges: Sequence[Mapping[str, Any]]) -> list[list[Mapp
     return [grouped[gid] + ungrouped for gid in sorted(grouped)]
 
 
-def _bounded_product(choices: Sequence[Sequence[set[str]]], limit: int = 64) -> list[tuple[set[str], ...]]:
-    rows: list[tuple[set[str], ...]] = [()]
+def _bounded_product(
+    choices: Sequence[Sequence[set[str]]],
+    limit: int = 4096,
+    *,
+    relevant_terms: set[str] | None = None,
+) -> tuple[list[tuple[set[str], ...]], bool]:
+    total = 1
     for group in choices:
+        total *= max(1, len(group))
+    working_choices = choices
+    if total > limit and relevant_terms is not None:
+        pruned: list[list[set[str]]] = []
+        for group in choices:
+            seen_proj: dict[frozenset[str], set[str]] = {}
+            for item in group:
+                key = frozenset(item & relevant_terms)
+                if key not in seen_proj:
+                    seen_proj[key] = item
+            pruned.append(list(seen_proj.values()))
+        working_choices = pruned
+
+    rows: list[tuple[set[str], ...]] = [()]
+    truncated = False
+    for group in working_choices:
+        if not group:
+            continue
         next_rows: list[tuple[set[str], ...]] = []
         for prefix in rows:
             for item in group:
-                next_rows.append(prefix + (item,))
                 if len(next_rows) >= limit:
+                    truncated = True
                     break
-            if len(next_rows) >= limit:
+                next_rows.append(prefix + (item,))
+            if truncated:
                 break
         rows = next_rows
-    return rows
+        if truncated:
+            break
+    return rows, truncated
 
 
 def _check_term_supply(
     nodes: Mapping[str, Mapping[str, Any]],
     edges: Mapping[str, Mapping[str, Any]],
     subset_ids: frozenset[str] | None = None,
-) -> dict[str, tuple[str, ...]]:
+) -> tuple[dict[str, tuple[str, ...]], tuple[str, ...]]:
     incoming: dict[str, list[Mapping[str, Any]]] = {nid: [] for nid in nodes}
     for edge in edges.values():
         if not _is_deductive_edge(edge):
@@ -320,6 +347,7 @@ def _check_term_supply(
 
     supplied_by_node: dict[str, list[set[str]]] = {}
     unsupplied: dict[str, tuple[str, ...]] = {}
+    budget_exhausted: list[str] = []
     for nid in topo:
         node = nodes[nid]
         defs = {str(t).strip() for t in (node.get("defines_terms") or []) if str(t).strip()}
@@ -341,15 +369,16 @@ def _check_term_supply(
 
         satisfied_sets: list[set[str]] = []
         best_missing: tuple[str, ...] | None = None
+        route_truncated = False
         for route in routes:
-            req = set(holds)
+            applied: set[str] = set()
             discharged: set[str] = set()
             parents: list[str] = []
             for edge in route:
                 for t in edge.get("terms_applied") or []:
                     ts = str(t).strip()
                     if ts:
-                        req.add(ts)
+                        applied.add(ts)
                 for dt in edge.get("discharged_terms") or []:
                     dts = str(dt).strip()
                     if dts:
@@ -358,13 +387,23 @@ def _check_term_supply(
                 if p in supplied_by_node and p not in parents:
                     parents.append(p)
             parent_choices = [supplied_by_node[p] for p in parents] or [[set()]]
-            for combo in _bounded_product(parent_choices, limit=64):
+            combos, was_truncated = _bounded_product(
+                parent_choices,
+                limit=4096,
+                relevant_terms=holds | applied,
+            )
+            route_truncated = route_truncated or was_truncated
+            for combo in combos:
                 avail = set(defs)
                 for pset in combo:
                     avail.update(pset)
-                missing = tuple(sorted(t for t in req if t not in avail))
+                remaining = avail - discharged
+                missing_set = {t for t in applied if t not in avail} | {
+                    t for t in holds if t not in remaining
+                }
+                missing = tuple(sorted(missing_set))
                 if not missing:
-                    propagated = (avail - discharged) | defs | (holds - discharged)
+                    propagated = remaining | defs | holds
                     if propagated not in satisfied_sets:
                         satisfied_sets.append(propagated)
                 elif best_missing is None or len(missing) < len(best_missing):
@@ -376,8 +415,11 @@ def _check_term_supply(
             # Do NOT leak unsupplied holds downstream as if supplied
             supplied_by_node[nid] = [set(defs)]
             if subset_ids is None or nid in subset_ids:
-                unsupplied[nid] = best_missing or tuple(sorted(holds))
-    return dict(sorted(unsupplied.items()))
+                if route_truncated:
+                    budget_exhausted.append(nid)
+                else:
+                    unsupplied[nid] = best_missing or tuple(sorted(holds))
+    return dict(sorted(unsupplied.items())), tuple(sorted(budget_exhausted))
 
 
 def validate_snapshot_full(
@@ -387,9 +429,9 @@ def validate_snapshot_full(
     """Full global structural validator over the entire candidate snapshot."""
     asym = _check_asymmetric_edges(nodes, edges)
     cycles = _detect_deductive_cycle_nodes(nodes, edges)
-    unsupplied = _check_term_supply(nodes, edges, subset_ids=None)
+    unsupplied, budget_exhausted = _check_term_supply(nodes, edges, subset_ids=None)
     artifact_count = sum(len(n.get("artifacts") or []) for n in nodes.values())
-    valid = not asym and not cycles and not unsupplied
+    valid = not asym and not cycles and not unsupplied and not budget_exhausted
     return StructuralValidationReport(
         valid=valid,
         cycle_nodes=cycles,
@@ -398,6 +440,7 @@ def validate_snapshot_full(
         visited_artifact_count=artifact_count,
         validated_node_count=len(nodes),
         mode="full",
+        budget_exhausted_nodes=budget_exhausted,
     )
 
 
@@ -457,12 +500,12 @@ def validate_snapshot_incremental(
 
     asym = _check_asymmetric_edges(merged_nodes, merged_edges)
     cycles = _detect_deductive_cycle_nodes(merged_nodes, merged_edges)
-    unsupplied = _check_term_supply(
+    unsupplied, budget_exhausted = _check_term_supply(
         merged_nodes,
         merged_edges,
         subset_ids=impact_nodes if impact_nodes else frozenset(),
     )
-    valid = not asym and not cycles and not unsupplied
+    valid = not asym and not cycles and not unsupplied and not budget_exhausted
     return StructuralValidationReport(
         valid=valid,
         cycle_nodes=cycles,
@@ -471,6 +514,7 @@ def validate_snapshot_incremental(
         visited_artifact_count=visited_artifacts,
         validated_node_count=len(impact_nodes) if impact_nodes else len(delta.upsert_nodes),
         mode="incremental",
+        budget_exhausted_nodes=budget_exhausted,
     )
 
 
