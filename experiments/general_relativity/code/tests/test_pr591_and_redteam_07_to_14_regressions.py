@@ -35,9 +35,10 @@ from gr_l1.domain.fences.barbero_immirzi import mcmc_valency_demo
 from gr_l1.domain.fences.causal_regge_cdt import mcmc_causal_comparison
 from gr_l1.domain.geometry.poset import Poset
 from gr_l1.domain.geometry.simplex import compute_simplex_dihedral_angles
+from gr_l1.domain.presheaf.basic_matrix import BasicMatrix, GaussianRational
 from gr_l1.domain.presheaf.causal_set import CausalEvent, CausalSet
 from gr_l1.domain.presheaf.decoherence import DecoherenceFunctional
-from gr_l1.domain.presheaf.density_matrix import DensityMatrix
+from gr_l1.domain.presheaf.density import DensityMatrix, DensityMatrixCandidate
 from gr_l1.domain.presheaf.quantum_presheaf import QuantumPresheaf
 from gr_l1.domain.regge.monte_carlo import ReggeMonteCarloSolverAdapter, SolverInput
 from gr_l1.domain.solvers.evidence import (
@@ -244,19 +245,22 @@ def test_omc_09_network_lp_empty_and_decoherence_unitary_invariance() -> None:
         .assign_state(e0, DensityMatrix.maximally_mixed(2))
         .assign_state(e1, DensityMatrix.maximally_mixed(2))
     )
-    df_zero = DecoherenceFunctional(qp, DensityMatrix.pure_state((1.0 + 0j, 0.0 + 0j)))
-    df_one = DecoherenceFunctional(qp, DensityMatrix.pure_state((0.0 + 0j, 1.0 + 0j)))
+    df_zero = DecoherenceFunctional(qp, DensityMatrix.pure_state((1, 0)))
+    df_one = DecoherenceFunctional(qp, DensityMatrix.pure_state((0, 1)))
     eval_zero = df_zero.evaluate((e0, e1), (e0, e1))
     eval_one = df_one.evaluate((e0, e1), (e0, e1))
     assert eval_zero.is_ok() and eval_one.is_ok()
-    assert abs(eval_one.value) > 0.0
-    assert eval_one.value == pytest.approx(eval_zero.value, abs=1e-12)
+    assert eval_one.value.norm_sq() > Fraction(0, 1)
+    assert eval_one.value == eval_zero.value
 
-    op_res = df_one.evaluate_operators(np.eye(2, dtype=complex), np.eye(2, dtype=complex))
+    eye2 = BasicMatrix.identity(2, GaussianRational.zero(), GaussianRational.one()).value
+    op_res = df_one.evaluate_operators(eye2, eye2)
     assert op_res.is_ok()
-    assert op_res.value == pytest.approx(1.0 + 0j, abs=1e-12)
+    assert op_res.value == GaussianRational.one()
 
-    non_herm = DensityMatrix(dim=2, data=(0.5 + 0j, 1.0 + 0j, 0.0 + 0j, 0.5 + 0j))
+    non_herm = DensityMatrixCandidate.from_raw(
+        dim=2, entries=(Fraction(1, 2), 1, 0, Fraction(1, 2))
+    )
     bad_df = DecoherenceFunctional(qp, non_herm).evaluate((e0,), (e0,))
     assert bad_df.is_err() and bad_df.is_refusal()
     assert bad_df.error.code == "INVALID_DENSITY_MATRIX"
@@ -375,24 +379,28 @@ def test_pr591_round3_finding1_small_nonzero_rational_ray_is_not_zero_coboundary
 
 
 def test_pr591_round3_finding2_decoherence_rejects_invalid_and_unnormalized_local_states() -> None:
-    """PR #591 R3 #2: Invalid or unnormalized event-local density matrices must be refused."""
+    """PR #591 R3 #2: Float inputs, indefinite candidates, and unnormalized local states fail."""
     e0, e1 = CausalEvent(0), CausalEvent(1)
     cs = CausalSet.from_relations((e0, e1), ((0, 1),))
-    init_zero = DensityMatrix.pure_state((1.0 + 0j, 0.0 + 0j))
+    init_zero = DensityMatrix.pure_state((1, 0))
 
-    nan_local = DensityMatrix(2, (complex(float("nan")), 0j, 0j, 0j))
-    assert QuantumPresheaf(cs).try_assign_state(e0, nan_local).is_err()
+    float_nan_res = DensityMatrix.try_from_raw(2, (float("nan"), 0, 0, 0))
+    assert float_nan_res.is_err() and float_nan_res.is_refusal()
+    assert float_nan_res.error.code == "FLOAT_FORBIDDEN"
 
-    qp_nan = QuantumPresheaf(cs).assign_state(e0, nan_local).assign_state(e1, nan_local)
-    df_nan = DecoherenceFunctional(qp_nan, init_zero)
-    nan_eval = df_nan.evaluate((e0, e1), (e0, e1))
-    assert nan_eval.is_err() and nan_eval.is_refusal()
-    assert nan_eval.error.code == "INVALID_DENSITY_MATRIX"
-    assert df_nan.try_born_probability((e0, e1)).is_err()
+    indef_local = DensityMatrixCandidate.from_raw(2, (2, 0, 0, -1))
+    assert QuantumPresheaf(cs).try_assign_state(e0, indef_local).is_err()
+
+    qp_indef = QuantumPresheaf(cs).assign_state(e0, indef_local).assign_state(e1, indef_local)
+    df_indef = DecoherenceFunctional(qp_indef, init_zero)
+    indef_eval = df_indef.evaluate((e0, e1), (e0, e1))
+    assert indef_eval.is_err() and indef_eval.is_refusal()
+    assert indef_eval.error.code == "INVALID_DENSITY_MATRIX"
+    assert df_indef.try_born_probability((e0, e1)).is_err()
     with pytest.raises(ValueError, match="INVALID_DENSITY_MATRIX"):
-        df_nan.born_probability((e0, e1))
+        df_indef.born_probability((e0, e1))
 
-    unnorm_local = DensityMatrix.pure_state((2.0 + 0j, 0.0 + 0j))
+    unnorm_local = DensityMatrixCandidate.from_raw(2, (4, 0, 0, 0))
     assert QuantumPresheaf(cs).try_assign_state(e0, unnorm_local).is_err()
     qp_unnorm = QuantumPresheaf(cs).assign_state(e0, unnorm_local).assign_state(e1, unnorm_local)
     df_unnorm = DecoherenceFunctional(qp_unnorm, init_zero)
@@ -498,35 +506,39 @@ def test_pr591_round3_finding5_finite_cochain_try_analyze_catches_zero_division(
 
 
 def test_finite_indefinite_extreme_density_state_and_operator_overflow_refusals() -> None:
-    """PR #593 P2: Extreme 1e308 indefinite state and overflowing operators return typed Err."""
+    """PR #593 P2: Exact 10**308 indefinite state and float/complex inputs return typed Err."""
     chain = (CausalEvent(0), CausalEvent(1))
     causal_set = CausalSet.from_relations(chain, ((0, 1),))
-    local = DensityMatrix(
+
+    float_try = DensityMatrix.try_from_raw(3, (1e308 + 0j, 0j, 0j, 0j, -1e308 + 0j, 0j, 0j, 0j, 1))
+    assert float_try.is_err() and float_try.is_refusal()
+    assert float_try.error.code == "FLOAT_FORBIDDEN"
+
+    local = DensityMatrixCandidate.from_raw(
         3,
         (
-            1e308 + 0j,
-            0j,
-            0j,
-            0j,
-            -1e308 + 0j,
-            0j,
-            0j,
-            0j,
-            1 + 0j,
+            10**308,
+            0,
+            0,
+            0,
+            -(10**308),
+            0,
+            0,
+            0,
+            1,
         ),
     )
     assert local.is_hermitian() is True
-    assert local.trace() == 1.0
+    assert local.trace() == GaussianRational.one()
     assert local.is_positive_semidefinite() is False
     assert local.is_valid_state() is False
     assert QuantumPresheaf(causal_set).try_assign_state(chain[0], local).is_err()
 
     presheaf = QuantumPresheaf(causal_set, states=((0, local), (1, local)))
-    initial = DensityMatrix.pure_state((1 + 0j, 0j, 0j))
+    initial = DensityMatrix.pure_state((1, 0, 0))
     functional = DecoherenceFunctional(presheaf, initial)
 
-    with np.errstate(over="ignore", invalid="ignore"):
-        result = functional.evaluate(chain, chain)
+    result = functional.evaluate(chain, chain)
     assert result.is_err() and result.is_refusal()
     assert result.error.code == "INVALID_DENSITY_MATRIX"
 
@@ -546,8 +558,12 @@ def test_finite_indefinite_extreme_density_state_and_operator_overflow_refusals(
         QuantumPresheaf(causal_set),
         DensityMatrix.maximally_mixed(2),
     )
-    huge_ops = np.full((2, 2), 1e308, dtype=complex)
-    with np.errstate(over="ignore", invalid="ignore"):
-        op_overflow = valid_func.evaluate_operators(huge_ops, huge_ops)
-    assert op_overflow.is_err() and op_overflow.is_refusal()
-    assert op_overflow.error.code == "NON_FINITE_RESULT"
+    float_ops = ((1e308, 1e308), (1e308, 1e308))
+    op_float_refusal = valid_func.evaluate_operators(float_ops, float_ops)
+    assert op_float_refusal.is_err() and op_float_refusal.is_refusal()
+    assert op_float_refusal.error.code == "FLOAT_FORBIDDEN"
+
+    exact_huge_ops = ((10**308, 10**308), (10**308, 10**308))
+    exact_op_ok = valid_func.evaluate_operators(exact_huge_ops, exact_huge_ops)
+    assert exact_op_ok.is_ok()
+    assert exact_op_ok.value == GaussianRational(Fraction(2 * 10**616, 1), Fraction(0, 1))

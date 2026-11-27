@@ -1,4 +1,4 @@
-"""Quantum presheaf and Cech cohomology over a finite causal set.
+"""Exact float-free QuantumPresheaf and Cech cohomology over a finite causal set.
 
 AuthorityEffect: None.
 """
@@ -6,23 +6,41 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from fractions import Fraction
 
+from gr_l1.domain.presheaf.basic_matrix import coerce_exact_fraction
 from gr_l1.domain.presheaf.causal_set import CausalEvent, CausalSet
-from gr_l1.domain.presheaf.density_matrix import (
+from gr_l1.domain.presheaf.density import (
     DensityMatrix,
-    schatten1_distance,
+    DensityMatrixCandidate,
     try_partial_trace,
+    try_schatten1_distance,
 )
 from gr_l1.domain.result import DomainError, Err, Ok, Result
+
+StateCarrier = DensityMatrix | DensityMatrixCandidate
+
+
+def _ensure_validated_state(
+    state: StateCarrier, label: str
+) -> Result[DensityMatrix, DomainError]:
+    if isinstance(state, DensityMatrix):
+        return Ok(state)
+    if isinstance(state, DensityMatrixCandidate):
+        return state.validate()
+    return Err(
+        DomainError("INVALID_DENSITY_MATRIX", f"Unsupported state carrier at {label}"),
+        refusal=True,
+    )
 
 
 @dataclass(frozen=True, slots=True)
 class QuantumPresheaf:
-    """Immutable tuple-backed presheaf Q: Caus(C)^op -> Hilb."""
+    """Immutable tuple-backed presheaf Q: Caus(C)^op -> Hilb over exact Q(i) states."""
 
     causal_set: CausalSet
     dimensions: tuple[tuple[int, int], ...] = ()
-    states: tuple[tuple[int, DensityMatrix], ...] = ()
+    states: tuple[tuple[int, StateCarrier], ...] = ()
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, QuantumPresheaf):
@@ -32,6 +50,9 @@ class QuantumPresheaf:
             other.dimensions,
             other.states,
         )
+
+    def __hash__(self) -> int:
+        return hash((QuantumPresheaf, self.causal_set, self.dimensions, self.states))
 
     def _past_size(self, event: CausalEvent) -> int:
         count = 1
@@ -49,9 +70,11 @@ class QuantumPresheaf:
         return 1 << min(max(1, past), 3)
 
     def assign_state(
-        self, event: CausalEvent, state: DensityMatrix
+        self, event: CausalEvent, state: StateCarrier
     ) -> QuantumPresheaf:
         """Return a new QuantumPresheaf with state assigned at event."""
+        if not isinstance(state, (DensityMatrix, DensityMatrixCandidate)):
+            raise TypeError("state must be DensityMatrix or DensityMatrixCandidate")
         dims = dict(self.dimensions)
         states = dict(self.states)
         dims[event.label] = state.dim
@@ -63,46 +86,22 @@ class QuantumPresheaf:
         )
 
     def try_assign_state(
-        self, event: CausalEvent, state: DensityMatrix
+        self, event: CausalEvent, state: StateCarrier
     ) -> Result[QuantumPresheaf, DomainError]:
-        """Validate that state is a physical density matrix before assigning at event."""
-        try:
-            psd_ok = state.is_positive_semidefinite()
-            tr_val = state.trace()
-        except (ArithmeticError, ValueError, RuntimeError) as exc:
-            return Err(
-                DomainError(
-                    "INVALID_DENSITY_MATRIX",
-                    f"State validation failed at event {event.label}: {exc}",
-                ),
-                refusal=True,
-            )
-        if not psd_ok:
-            return Err(
-                DomainError(
-                    "INVALID_DENSITY_MATRIX",
-                    f"State at event {event.label} must be finite, Hermitian, and PSD",
-                ),
-                refusal=True,
-            )
-        if not (tr_val == tr_val and abs(tr_val - 1.0) <= 1e-9):
-            return Err(
-                DomainError(
-                    "UNNORMALIZED_STATE",
-                    f"State at event {event.label} must have trace 1",
-                ),
-                refusal=True,
-            )
-        return Ok(self.assign_state(event, state))
+        """Validate state as an exact physical DensityMatrix before assigning at event."""
+        val_res = _ensure_validated_state(state, f"event {event.label}")
+        if isinstance(val_res, Err):
+            return val_res
+        return Ok(self.assign_state(event, val_res.value))
 
-    def get_state(self, event: CausalEvent) -> DensityMatrix | None:
-        """Return local density matrix at event, or None if unassigned."""
+    def get_state(self, event: CausalEvent) -> StateCarrier | None:
+        """Return local state carrier at event, or None if unassigned."""
         return dict(self.states).get(event.label)
 
     def restriction(
         self, x: CausalEvent, y: CausalEvent
     ) -> Result[DensityMatrix, DomainError]:
-        """Restrict state from x to y (with y <= x) via partial trace."""
+        """Restrict state from x to y (with y <= x) via exact partial trace."""
         if not self.causal_set.precedes(y, x):
             return Err(
                 DomainError(
@@ -111,12 +110,16 @@ class QuantumPresheaf:
                 ),
                 refusal=True,
             )
-        rho_x = self.get_state(x)
-        if rho_x is None:
+        raw_x = self.get_state(x)
+        if raw_x is None:
             return Err(
                 DomainError("MISSING_STATE", f"No state assigned at event {x.label}"),
                 refusal=True,
             )
+        rho_x_res = _ensure_validated_state(raw_x, f"event {x.label}")
+        if isinstance(rho_x_res, Err):
+            return rho_x_res
+        rho_x = rho_x_res.value
         d_y = self.local_dimension(y)
         if d_y == rho_x.dim:
             return Ok(rho_x)
@@ -130,8 +133,38 @@ class QuantumPresheaf:
             )
         return try_partial_trace(rho_x, keep_dim=d_y)
 
-    def is_consistent(self, tolerance: float = 1e-6) -> tuple[bool, list[str]]:
-        """Verify sheaf restriction compatibility across all ordered pairs y <= x."""
+    def _pair_tear(
+        self, x: CausalEvent, y: CausalEvent, tol: Fraction
+    ) -> str | None:
+        raw_y = self.get_state(y)
+        if raw_y is None:
+            return None
+        val_y = _ensure_validated_state(raw_y, f"event {y.label}")
+        if isinstance(val_y, Err):
+            return f"Refusal at ({x.label},{y.label}): {val_y.error.code}"
+        res = self.restriction(x, y)
+        if isinstance(res, Err):
+            return f"Refusal at ({x.label},{y.label}): {res.error.code}"
+        dist_res = try_schatten1_distance(res.value, val_y.value)
+        if isinstance(dist_res, Err):
+            return f"Refusal at ({x.label},{y.label}): {dist_res.error.code}"
+        if dist_res.value > tol:
+            return (
+                f"Sheaf tear at ({x.label},{y.label}): "
+                f"schatten1 trace distance = {dist_res.value}"
+            )
+        return None
+
+    def is_consistent(
+        self, tolerance: int | Fraction = Fraction(0, 1)
+    ) -> tuple[bool, list[str]]:
+        """Check exact rational restriction compatibility across ordered pairs y <= x."""
+        tol_res = coerce_exact_fraction(tolerance)
+        if isinstance(tol_res, Err):
+            if tol_res.error.code == "FLOAT_FORBIDDEN":
+                raise TypeError(f"{tol_res.error.code}: {tol_res.error.message}")
+            raise ValueError(f"{tol_res.error.code}: {tol_res.error.message}")
+        tol = tol_res.value
         tears: list[str] = []
         for x in self.causal_set.events:
             if self.get_state(x) is None:
@@ -139,25 +172,15 @@ class QuantumPresheaf:
             for y in self.causal_set.events:
                 if y.label == x.label or not self.causal_set.precedes(y, x):
                     continue
-                rho_y = self.get_state(y)
-                if rho_y is None:
-                    continue
-                res = self.restriction(x, y)
-                if isinstance(res, Err):
-                    tears.append(f"Refusal at ({x.label},{y.label}): {res.error.code}")
-                    continue
-                dist = schatten1_distance(res.value, rho_y)
-                if dist > tolerance:
-                    tears.append(
-                        f"Sheaf tear at ({x.label},{y.label}): "
-                        f"schatten1 trace distance = {dist:.6f}"
-                    )
+                tear = self._pair_tear(x, y, tol)
+                if tear is not None:
+                    tears.append(tear)
         return len(tears) == 0, tears
 
 
 @dataclass(frozen=True, slots=True)
 class CechCohomology:
-    """Cech H^1 obstruction diagnostics over causal covering edges."""
+    """Exact rational Cech coboundary obstruction diagnostics over covering edges."""
 
     quantum_presheaf: QuantumPresheaf
 
@@ -165,6 +188,9 @@ class CechCohomology:
         if type(self) is not type(other) or not isinstance(other, CechCohomology):
             return False
         return self.quantum_presheaf == other.quantum_presheaf
+
+    def __hash__(self) -> int:
+        return hash((CechCohomology, self.quantum_presheaf))
 
     def _edges(self) -> list[tuple[CausalEvent, CausalEvent]]:
         cs = self.quantum_presheaf.causal_set
@@ -183,73 +209,84 @@ class CechCohomology:
                     edges.append((a, b))
         return edges
 
-    def try_coboundary_norm(self) -> Result[float, DomainError]:
-        """Return sum of Schatten-1 trace distances across covering edges, or Err on refusal."""
-        total = 0.0
+    def try_coboundary_norm(self) -> Result[Fraction, DomainError]:
+        """Return exact rational sum of Schatten-1 trace distances across covering edges."""
+        total = Fraction(0, 1)
         for a, b in self._edges():
-            rho_a = self.quantum_presheaf.get_state(a)
-            rho_b = self.quantum_presheaf.get_state(b)
-            if rho_a is None or rho_b is None:
+            raw_a = self.quantum_presheaf.get_state(a)
+            raw_b = self.quantum_presheaf.get_state(b)
+            if raw_a is None or raw_b is None:
                 continue
+            val_a = _ensure_validated_state(raw_a, f"event {a.label}")
+            if isinstance(val_a, Err):
+                return val_a
             res = self.quantum_presheaf.restriction(b, a)
             if isinstance(res, Err):
                 return res
-            if res.value.dim != rho_a.dim:
+            if res.value.dim != val_a.value.dim:
                 return Err(
                     DomainError(
                         "INCOMPATIBLE_DIMENSION",
-                        f"Restricted dimension {res.value.dim} != assigned {rho_a.dim}",
+                        f"Restricted dimension {res.value.dim} != assigned {val_a.value.dim}",
                     ),
                     refusal=True,
                 )
-            total += schatten1_distance(res.value, rho_a)
-        return Ok(float(total))
+            dist_res = try_schatten1_distance(res.value, val_a.value)
+            if isinstance(dist_res, Err):
+                return dist_res
+            total += dist_res.value
+        return Ok(total)
 
-    def try_h1_obstruction(self) -> Result[float, DomainError]:
-        """Return normalized obstruction in [0, 1], propagating restriction refusals."""
+    def try_h1_obstruction(self) -> Result[Fraction, DomainError]:
+        """Return exact rational normalized obstruction in [0, 1] intersect Q."""
         norm_res = self.try_coboundary_norm()
         if isinstance(norm_res, Err):
             return norm_res
         edges = self._edges()
         if not edges:
-            return Ok(0.0)
-        return Ok(min(1.0, norm_res.value / float(len(edges))))
+            return Ok(Fraction(0, 1))
+        return Ok(min(Fraction(1, 1), norm_res.value / Fraction(len(edges), 1)))
 
-    def try_is_classical(self, threshold: float = 0.05) -> Result[bool, DomainError]:
-        """Check whether normalized obstruction is strictly below threshold."""
+    def try_is_classical(
+        self, threshold: int | Fraction = Fraction(1, 20)
+    ) -> Result[bool, DomainError]:
+        """Check whether exact normalized obstruction is strictly below threshold."""
+        thr_res = coerce_exact_fraction(threshold)
+        if isinstance(thr_res, Err):
+            return thr_res
         h1_res = self.try_h1_obstruction()
         if isinstance(h1_res, Err):
             return h1_res
-        return Ok(h1_res.value < threshold)
+        return Ok(h1_res.value < thr_res.value)
 
-    def try_decoherence_parameter(self) -> Result[float, DomainError]:
-        """Return 1 - h1_obstruction, propagating any restriction refusal."""
+    def try_decoherence_parameter(self) -> Result[Fraction, DomainError]:
+        """Return exact 1 - h1_obstruction in [0, 1] intersect Q."""
         h1_res = self.try_h1_obstruction()
         if isinstance(h1_res, Err):
             return h1_res
-        return Ok(1.0 - h1_res.value)
+        return Ok(Fraction(1, 1) - h1_res.value)
 
-    def coboundary_norm(self) -> float:
-        """Return sum of Schatten-1 trace distances across assigned covering edges."""
+    def coboundary_norm(self) -> Fraction:
         res = self.try_coboundary_norm()
         if isinstance(res, Err):
             raise ValueError(f"{res.error.code}: {res.error.message}")
         return res.value
 
-    def h1_obstruction(self) -> float:
-        """Return normalized obstruction in [0, 1] using trace-distance ceiling 1.0 per edge."""
+    def h1_obstruction(self) -> Fraction:
         res = self.try_h1_obstruction()
         if isinstance(res, Err):
             raise ValueError(f"{res.error.code}: {res.error.message}")
         return res.value
 
-    def is_classical(self, threshold: float = 0.05) -> bool:
+    def is_classical(self, threshold: int | Fraction = Fraction(1, 20)) -> bool:
         res = self.try_is_classical(threshold=threshold)
         if isinstance(res, Err):
+            if res.error.code == "FLOAT_FORBIDDEN":
+                raise TypeError(f"{res.error.code}: {res.error.message}")
             raise ValueError(f"{res.error.code}: {res.error.message}")
         return res.value
 
-    def decoherence_parameter(self) -> float:
+    def decoherence_parameter(self) -> Fraction:
         res = self.try_decoherence_parameter()
         if isinstance(res, Err):
             raise ValueError(f"{res.error.code}: {res.error.message}")

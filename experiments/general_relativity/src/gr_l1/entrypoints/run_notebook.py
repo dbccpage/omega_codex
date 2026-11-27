@@ -5,6 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import asyncio
 import importlib
 import sys
 from pathlib import Path
@@ -17,6 +18,31 @@ def default_notebook_path() -> Path:
     """Resolve the package-local reviewer notebook path."""
     exp_root = Path(__file__).resolve().parents[3]
     return exp_root / "jupyter_notebooks" / "reviewer_constraint_closure_l1.ipynb"
+
+
+def _configure_windows_selector_loop() -> None:
+    if sys.platform != "win32":
+        return
+    policy_cls: Any = getattr(asyncio, "WindowsSelectorEventLoopPolicy", None)
+    if policy_cls is not None and not isinstance(asyncio.get_event_loop_policy(), policy_cls):
+        asyncio.set_event_loop_policy(policy_cls())
+
+
+def _load_notebook_modules() -> Result[tuple[Any, Any, Any, Any], DomainError]:
+    try:
+        nbformat_mod: Any = importlib.import_module("nbformat")
+        nbclient_mod: Any = importlib.import_module("nbclient")
+        nbclient_exc: Any = importlib.import_module("nbclient.exceptions")
+        kernelspec_mod: Any = importlib.import_module("jupyter_client.kernelspec")
+    except ImportError as exc:
+        return Err(
+            DomainError(
+                "MISSING_NOTEBOOK_RUNNER",
+                f"Notebook execution packages unavailable (install .[notebooks]): {exc}",
+            ),
+            refusal=True,
+        )
+    return Ok((nbformat_mod, nbclient_mod, nbclient_exc, kernelspec_mod))
 
 
 def execute_notebook(
@@ -42,27 +68,24 @@ def execute_notebook(
             refusal=True,
         )
 
-    try:
-        nbformat_mod: Any = importlib.import_module("nbformat")
-        nbclient_mod: Any = importlib.import_module("nbclient")
-        nbclient_exc: Any = importlib.import_module("nbclient.exceptions")
-        kernelspec_mod: Any = importlib.import_module("jupyter_client.kernelspec")
-    except ImportError as exc:
-        return Err(
-            DomainError(
-                "MISSING_NOTEBOOK_RUNNER",
-                f"Notebook execution packages unavailable (install .[notebooks]): {exc}",
-            ),
-            refusal=True,
-        )
-
+    mods_res = _load_notebook_modules()
+    if isinstance(mods_res, Err):
+        return mods_res
+    nbformat_mod, nbclient_mod, nbclient_exc, kernelspec_mod = mods_res.value
     no_such_kernel_cls: type[BaseException] = kernelspec_mod.NoSuchKernel
     cell_exec_err_cls: type[BaseException] = nbclient_exc.CellExecutionError
     dead_kernel_err_cls: type[BaseException] = nbclient_exc.DeadKernelError
 
+    _configure_windows_selector_loop()
     try:
+        kernelspec_mod.KernelSpecManager().get_kernel_spec(kernel_name)
         nb_node = nbformat_mod.read(target, as_version=4)
-        client = nbclient_mod.NotebookClient(nb_node, timeout=timeout, kernel_name=kernel_name)
+        client = nbclient_mod.NotebookClient(
+            nb_node,
+            timeout=timeout,
+            startup_timeout=max(timeout, 120),
+            kernel_name=kernel_name,
+        )
         client.execute()
     except no_such_kernel_cls as exc:
         return Err(
