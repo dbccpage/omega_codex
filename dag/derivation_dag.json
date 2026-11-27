@@ -10227,6 +10227,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "WitnessedDifference.JointLorentzianCausalSpinor",
+      "source": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
+      "theorems_checked": 94,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -176058,6 +176068,135 @@
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
         ]
       }
+    },
+    {
+      "id": "DER-16579",
+      "code": "CHALMERS-S3-SHARED-1P3-SPINOR",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "title": "Shared 1+3 simplicial Cauchy sandwich, 24-cell (3,1) inertia, cover-compatible Spin(2) lift, 1-bit sheet memory, and proper SR x GR x QM image",
+      "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24-cell (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
+      "research_map_refs": [
+        "N28"
+      ],
+      "holds_on": [
+        "S0_lean_core_host",
+        "metric_simplex_edge_table_terms",
+        "lorentzian_interval_terms",
+        "pythagorean_normal_rotation_terms",
+        "hinge_orientation_gluing_terms",
+        "clock_phase_calibration_terms"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+        "lean_module": "WitnessedDifference.JointLorentzianCausalSpinor",
+        "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
+        "lean_theorems": [
+          "int_sq_pos",
+          "int_eq_of_pos_mul_eq",
+          "int_le_of_pos_mul_le",
+          "equiv_refl",
+          "equiv_symm",
+          "equiv_trans",
+          "norm_equiv",
+          "addRaw_resp",
+          "add_resp",
+          "neg_resp",
+          "subRaw_resp",
+          "sub_resp",
+          "mulRaw_resp",
+          "mul_resp",
+          "invRaw_resp",
+          "inv_resp",
+          "le_iff",
+          "lt_iff",
+          "mk_norm",
+          "mk_add",
+          "mk_sub",
+          "mk_mul",
+          "mk_neg",
+          "mk_ofNat",
+          "add_comm",
+          "add_assoc",
+          "add_left_comm",
+          "add_zero",
+          "zero_add",
+          "add_neg_cancel",
+          "neg_add_cancel",
+          "add_neg_cancel_left",
+          "neg_add_cancel_left",
+          "cancel_1",
+          "cancel_1b",
+          "cancel_2",
+          "cancel_2b",
+          "cancel_3",
+          "cancel_3b",
+          "cancel_4",
+          "cancel_4b",
+          "cancel_5",
+          "cancel_5b",
+          "cancel_6",
+          "cancel_6b",
+          "sub_eq_add_neg",
+          "neg_neg",
+          "neg_zero",
+          "neg_add",
+          "mul_comm",
+          "mul_assoc",
+          "mul_left_comm",
+          "one_mul",
+          "mul_one",
+          "zero_mul",
+          "mul_zero",
+          "mul_add",
+          "add_mul",
+          "mul_sub",
+          "sub_mul",
+          "mul_neg",
+          "neg_mul",
+          "two_mul",
+          "mul_two",
+          "mmV",
+          "spin_obstruction",
+          "lift_receipt",
+          "tilt_receipt",
+          "finite_certificates",
+          "tampered_2_2_witness_minors",
+          "fin4_all",
+          "fin6_all",
+          "sectorFactor_uniform",
+          "turn_uniform",
+          "sector_receipt",
+          "legacy_regauge_always_invalid",
+          "tampered_2_2_rejected",
+          "validPyth_regauge",
+          "covariant_readout",
+          "leg_receipt",
+          "walk_uniform",
+          "recombiner_receipt",
+          "obs_eval",
+          "proper_image",
+          "stepLift_covers_turn",
+          "cover_spinAmp",
+          "spinAmp_traverseSpin",
+          "traverseSpin_order4",
+          "traverseSpin_twice_not_id",
+          "spin_traversal_readouts",
+          "collision_blocks_descent",
+          "qBaseVec_collision",
+          "one_bit_lower_bound",
+          "one_bit_upper_bound"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -243416,6 +243555,36 @@
       "to": "OWE-10710",
       "kind": "motivates_bridge",
       "note": "DER-15011 polynomial Schlafli identity motivates the open geometric root-branch and Lorentzian cell signature obligation OWE-10710."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16579",
+      "kind": "supplies_terms",
+      "note": "DER-16579 declares S0_lean_core_host supplied by OWE-01."
+    },
+    {
+      "from": "OWE-10600",
+      "to": "DER-16579",
+      "kind": "supplies_terms",
+      "note": "DER-16579 declares lorentzian_interval_terms supplied by OWE-10600."
+    },
+    {
+      "from": "OWE-10709",
+      "to": "DER-16579",
+      "kind": "supplies_terms",
+      "note": "DER-16579 declares metric_simplex_edge_table_terms, pythagorean_normal_rotation_terms, hinge_orientation_gluing_terms, and clock_phase_calibration_terms supplied by OWE-10709."
+    },
+    {
+      "from": "DER-16579",
+      "to": "OWE-10710",
+      "kind": "motivates_bridge",
+      "note": "DER-16579 provides finite shared 1+3 simplicial signature and Spin(2) lift foundations motivating open geometric root-branch obligation OWE-10710."
+    },
+    {
+      "from": "DER-16579",
+      "to": "IMG-08",
+      "kind": "motivates_bridge",
+      "note": "DER-16579 promotes the fixed finite 1+3 simplicial metric table toward downstream dynamical simplicial Regge gravity IMG-08."
     }
   ],
   "terms_catalog": {
@@ -243542,7 +243711,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2095,
+      "count": 2096,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -243555,9 +243724,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23529 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2096 derived results (checked by 23623 constructive Lean 4.33.0 theorems across 968 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4801-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2696), or IMAGINED (10), all 23529 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4802-node derivation DAG is explicitly typed as DERIVED (2096), OWED (2696), or IMAGINED (10), all 23623 theorems across 968 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

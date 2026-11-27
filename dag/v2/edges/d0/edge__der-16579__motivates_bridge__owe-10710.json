@@ -1,0 +1,13 @@
+{
+  "edge_id": "EDGE::DER-16579::motivates_bridge::OWE-10710",
+  "edge_terms_docs": [],
+  "from_id": "DER-16579",
+  "gate_status": "LEGACY_UNATTESTED",
+  "is_deductive": false,
+  "kind": "motivates_bridge",
+  "note": "DER-16579 provides finite shared 1+3 simplicial signature and Spin(2) lift foundations motivating open geometric root-branch obligation OWE-10710.",
+  "note_sha256": "d0a1f3a843be1ae46591ed0c252cdad9012f4ccfe9bcf5526f8c2e31571a9ef7",
+  "schema_version": "2.0.0",
+  "terms_applied": [],
+  "to_id": "OWE-10710"
+}

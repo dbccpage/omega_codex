@@ -1,7 +1,7 @@
 {
   "buckets": {
     "DERIVED": {
-      "count": 2095,
+      "count": 2096,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "IMAGINED": {
@@ -15,21 +15,21 @@
   },
   "claim_hygiene_scope": {
     "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4801-node derivation DAG is explicitly typed as DERIVED (2095), OWED (2696), or IMAGINED (10), all 23529 theorems across 967 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 4802-node derivation DAG is explicitly typed as DERIVED (2096), OWED (2696), or IMAGINED (10), all 23623 theorems across 968 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source.",
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2095 derived results (checked by 23529 constructive Lean 4.33.0 theorems across 967 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16."
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2096 derived results (checked by 23623 constructive Lean 4.33.0 theorems across 968 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16."
   },
   "counts": {
-    "edges": 11226,
-    "lean_modules": 967,
-    "lean_theorems": 23529,
-    "nodes": 4801,
+    "edges": 11231,
+    "lean_modules": 968,
+    "lean_theorems": 23623,
+    "nodes": 4802,
     "terms_catalog": 120,
     "terms_docs": 0
   },
   "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "lean_inventory_ref": "indexes/lean_inventory.json",
-  "migrated_from_v1_sha256": "47dd220e6f1e9f3ea371153c88e481dbc4e13a6775c92461638eb277a8140786",
+  "migrated_from_v1_sha256": "528f902c0cf44d57a02a0ce8c987319fae2a5b72075c21e53d475c321de21298",
   "review_checkpoints": [
     {
       "artifacts": [

@@ -9789,5 +9789,15 @@
     "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_regge_renormalization_gate_verification.json",
     "source": "lean4/WitnessedDifference/ReggeRenormalizationGate.lean",
     "theorems_checked": 3
+  },
+  {
+    "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "module": "WitnessedDifference.JointLorentzianCausalSpinor",
+    "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
+    "source": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+    "theorems_checked": 94
   }
 ]

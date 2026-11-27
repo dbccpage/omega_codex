@@ -778,6 +778,7 @@ roots = [
   "WitnessedDifference.CechToHolonomyBridge",
   "WitnessedDifference.DyadicEncounterHandover",
   "WitnessedDifference.ReggeRenormalizationGate",
+  "WitnessedDifference.JointLorentzianCausalSpinor",
 ]
 
 [[lean_lib]]

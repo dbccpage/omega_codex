@@ -1,0 +1,373 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+  "source_sha256": "73992da7c3f5b3e14233591c6af1ddfd5d373a8306cf17bad957c39182bddef3",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 94,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "int_sq_pos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_eq_of_pos_mul_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "int_le_of_pos_mul_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equiv_refl": [],
+    "equiv_symm": [],
+    "equiv_trans": [
+      "propext",
+      "Quot.sound"
+    ],
+    "norm_equiv": [],
+    "addRaw_resp": [
+      "propext"
+    ],
+    "add_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "subRaw_resp": [
+      "propext"
+    ],
+    "sub_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mulRaw_resp": [
+      "propext"
+    ],
+    "mul_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invRaw_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inv_resp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lt_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mk_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mk_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mk_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mk_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mk_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mk_ofNat": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_left_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_neg_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_add_cancel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_neg_cancel_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_add_cancel_left": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_1b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_2b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_3b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_4b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_5b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_6": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cancel_6b": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_eq_add_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_left_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "add_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sub_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mmV": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spin_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lift_receipt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tilt_receipt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_certificates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tampered_2_2_witness_minors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fin4_all": [
+      "propext"
+    ],
+    "fin6_all": [
+      "propext"
+    ],
+    "sectorFactor_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "turn_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sector_receipt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "legacy_regauge_always_invalid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tampered_2_2_rejected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validPyth_regauge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "covariant_readout": [
+      "propext",
+      "Quot.sound"
+    ],
+    "leg_receipt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_uniform": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recombiner_receipt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obs_eval": [
+      "propext",
+      "Quot.sound"
+    ],
+    "proper_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stepLift_covers_turn": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cover_spinAmp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spinAmp_traverseSpin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "traverseSpin_order4": [],
+    "traverseSpin_twice_not_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spin_traversal_readouts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collision_blocks_descent": [],
+    "qBaseVec_collision": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_bit_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "one_bit_upper_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
