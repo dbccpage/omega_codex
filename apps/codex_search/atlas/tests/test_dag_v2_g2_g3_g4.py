@@ -659,7 +659,7 @@ def test_g3_t6_packet_budget_omission_manifest_symbol_spans_and_summary_collisio
     lean_spans = extract_symbol_line_spans((REPO_ROOT / lean_rel).read_text(encoding="utf-8"), file_path=lean_rel)
     assert any(s.symbol_name == "three_window_frustrated_parity_obstruction" and s.line_start > 0 for s in lean_spans)
 
-    rust_rel = "code/rust/src/spine/information/local_observation.rs"
+    rust_rel = "code/rust/spine/information/local_observation.rs"
     rust_spans = extract_symbol_line_spans((REPO_ROOT / rust_rel).read_text(encoding="utf-8"), file_path=rust_rel)
     assert len(rust_spans) >= 1 and all(s.line_end >= s.line_start for s in rust_spans)
 
