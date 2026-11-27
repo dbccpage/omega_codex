@@ -82,7 +82,7 @@
     },
     {
       "claim_id": "f00bd3ac-3e46-570d-ac59-305144b67000",
-      "statement": "Three scoped gaps affect (4.22), (4.26), (5.2), and (5.19): (a) un-normal-ordered (4.22) has divergent expectation on |Omega_A> over radial modes k and angular harmonics l=2..L (sum (2l+1) = (L+1)^2 - 4), removing |Omega_A> from the form domain without implying an empty finite-clock sector (T e_n = 2^n e_n witness, (5.4)-(5.19)), while a mode-normalization lemma linking (4.7)/(4.32)/(D.41) and a bosonic occupation budget remain unproved; (b) (C.15a)-(C.16d) cover finite sets L and (5.16) relies on a noncommuting heuristic (fn. 18) without a uniform (L, K) cutoff-removal bound; (c) (5.2) omits Appendix D.3's transverse focusing bound Q[h] <= Q_* in (D.38)-(D.46c), leaving high-l spectral Markov rank bounds rank 1_{[0,Lambda]}(T) >= m(1 - E/Lambda) and noncommuting projector composition [P_clock, P_Q] != 0 open.",
+      "statement": "Three scoped gaps affect (4.22), (4.26), (5.2), and (5.19): (a) un-normal-ordered (4.22) diverges conditionally under a uniform positive per-mode lower bound c_l >= c_0 > 0 over l=2..L (sum (2l+1) = (L+1)^2 - 4), removing |Omega_A> from the form domain without implying an empty finite-clock sector (T e_n = 2^n e_n witness, (5.4)-(5.19)); positivity alone does not imply divergence (c_l = 2^-l/(2l+1) gives sum 1/2 - 2^-L < 1/2), leaving the mode-normalization lower bound linking (4.7)/(4.32)/(D.41) and a bosonic occupation budget as open obligations; (b) (C.15a)-(C.16d) cover finite sets L and (5.16) relies on a noncommuting heuristic (fn. 18) without a uniform (L, K) cutoff-removal bound; (c) (5.2) omits Appendix D.3's transverse focusing bound Q[h] <= Q_* in (D.38)-(D.46c), leaving high-l spectral Markov rank bounds rank 1_{[0,Lambda]}(T) >= m(1 - E/Lambda) and noncommuting projector composition [P_clock, P_Q] != 0 open.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
@@ -90,7 +90,7 @@
       ],
       "depends_on": [],
       "critical": true,
-      "content_sha256": "bccc4e4d200daf3bd0694d8d8f2cca389172c20cd8fd04a0e1ed7ee1b5655355"
+      "content_sha256": "5987d0131e5c77bc23e4d62237f7c8cceb6689a7072fda316563c6ebfc1d4b19"
     },
     {
       "claim_id": "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
@@ -234,13 +234,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#source_custody_and_quotes",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "records/source_manifest.json, records/transcription_notes.json, 3_paper.md"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::source_custody_and_quotes (shows / witnessed)."
+      "explanation": "Replayed 5/5 passing checks via 8_checks.py::source_custody_and_quotes (shows / witnessed)."
     },
     {
       "claim_id": "912abe05-09f6-5f2e-9739-62c6be1e46ec",
@@ -250,13 +250,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#jt_prologue_clock_and_weyl",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 6-10, eqs. (2.4c), (2.5), (2.9b), (2.14)-(2.15)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::jt_prologue_clock_and_weyl (shows / witnessed)."
+      "explanation": "Replayed 3/3 passing checks via 8_checks.py::jt_prologue_clock_and_weyl (shows / witnessed)."
     },
     {
       "claim_id": "f23da507-60c7-515c-8e7a-bba302b5ad13",
@@ -266,13 +266,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#plebanski_and_raychaudhuri_clock",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 12-16, eqs. (3.4)-(3.5), (3.25f)-(3.27)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::plebanski_and_raychaudhuri_clock (shows / witnessed)."
+      "explanation": "Replayed 2/2 passing checks via 8_checks.py::plebanski_and_raychaudhuri_clock (shows / witnessed)."
     },
     {
       "claim_id": "09058f05-580c-5707-900c-8ef230f74941",
@@ -282,13 +282,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#unimodular_conformal_metric",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 30, eqs. (4.21a)-(4.22)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::unimodular_conformal_metric (shows / witnessed)."
+      "explanation": "Replayed 2/2 passing checks via 8_checks.py::unimodular_conformal_metric (shows / witnessed)."
     },
     {
       "claim_id": "609702b5-3b6f-5539-add2-8c70df2b88ad",
@@ -298,13 +298,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#algebra_extension_and_unitarity",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 25-29, 38 fn. 20, eqs. (4.2d)-(4.2e), (4.16)-(4.18)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::algebra_extension_and_unitarity (assumes / witnessed)."
+      "explanation": "Replayed 2/2 passing checks via 8_checks.py::algebra_extension_and_unitarity (assumes / witnessed)."
     },
     {
       "claim_id": "739f669a-1b17-5ba5-a9ef-9c65841301d5",
@@ -314,29 +314,29 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#li2_pair_amplitude_and_gn_limit",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 33-34, eqs. (4.32)-(4.34), fn. 17"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::li2_pair_amplitude_and_gn_limit (shows / witnessed)."
+      "explanation": "Replayed 2/2 passing checks via 8_checks.py::li2_pair_amplitude_and_gn_limit (shows / witnessed)."
     },
     {
       "claim_id": "f00bd3ac-3e46-570d-ac59-305144b67000",
-      "claim_content_sha256": "bccc4e4d200daf3bd0694d8d8f2cca389172c20cd8fd04a0e1ed7ee1b5655355",
+      "claim_content_sha256": "5987d0131e5c77bc23e4d62237f7c8cceb6689a7072fda316563c6ebfc1d4b19",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_zero_point_and_angular_blindness",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 30-31, 35-38, 66-67, 73-75, eqs. (4.22), (4.26), (5.2), (5.4)-(5.19), (C.15)-(C.16), (D.38)-(D.46c); 8_proofs.lean zero_point_angular_sum_diverges, two_cutoff_mode_cost_bounds, infinite_mean_finite_cutoff_mass, spectral_markov_rank_bound"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::uv_zero_point_and_angular_blindness (claims / witnessed)."
+      "explanation": "Replayed 8/8 passing checks via 8_checks.py::uv_zero_point_and_angular_blindness (claims / witnessed)."
     },
     {
       "claim_id": "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
@@ -346,13 +346,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#boosted_correlator_and_cycle_bound",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 32, 39-43, 70-73, eqs. (4.30), (5.21)-(5.39), (D.22)-(D.36); 8_proofs.lean cycle_variance_bound_and_sign_obstruction"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::boosted_correlator_and_cycle_bound (shows / witnessed)."
+      "explanation": "Replayed 3/3 passing checks via 8_checks.py::boosted_correlator_and_cycle_bound (shows / witnessed)."
     },
     {
       "claim_id": "865951b9-c471-5e1c-9649-349d6e6e56b0",
@@ -362,13 +362,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#ads_disjoint_cut_convergence",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 44, eqs. (5.42)-(5.46); 8_proofs.lean nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below, disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::ads_disjoint_cut_convergence (claims / witnessed)."
+      "explanation": "Replayed 1/1 passing checks via 8_checks.py::ads_disjoint_cut_convergence (claims / witnessed)."
     },
     {
       "claim_id": "6df2c2cc-4d12-5ff6-b395-a7c400c37860",
@@ -378,13 +378,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#minimal_projection_sector",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::minimal_projection_sector (shows / witnessed)."
+      "explanation": "Replayed 1/1 passing checks via 8_checks.py::minimal_projection_sector (shows / witnessed)."
     },
     {
       "claim_id": "081b17a4-db69-5b43-b03c-4fe7f5ce3d81",
@@ -394,13 +394,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#schwarzschild_sen_log_coefficient",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::schwarzschild_sen_log_coefficient (shows / witnessed)."
+      "explanation": "Replayed 5/5 passing checks via 8_checks.py::schwarzschild_sen_log_coefficient (shows / witnessed)."
     },
     {
       "claim_id": "a82467b1-6250-59e5-931e-781477dc454e",
@@ -410,13 +410,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#two_boundary_factorization_and_correlator",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 49-51, eqs. (5.70)-(5.77b); scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean int_additive_defect_vanishes_iff_zero, gram_orthogonal_residual_iff_in_span, gram_example_schur_witness"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::two_boundary_factorization_and_correlator (claims / witnessed)."
+      "explanation": "Replayed 2/2 passing checks via 8_checks.py::two_boundary_factorization_and_correlator (claims / witnessed)."
     },
     {
       "claim_id": "a3f86582-7f44-55a6-9beb-3fe11b0dcde7",
@@ -426,13 +426,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#semiclassical_and_backreaction",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::semiclassical_and_backreaction (claims / witnessed)."
+      "explanation": "Replayed 3/3 passing checks via 8_checks.py::semiclassical_and_backreaction (claims / witnessed)."
     },
     {
       "claim_id": "54cd09e9-6b62-540c-b709-15ef2aec21ea",
@@ -442,13 +442,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#lorentzian_axioms_and_d40_weight",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 73-80, eqs. (D.37)-(D.55), (E.1)-(E.18)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::lorentzian_axioms_and_d40_weight (assumes / witnessed)."
+      "explanation": "Replayed 1/1 passing checks via 8_checks.py::lorentzian_axioms_and_d40_weight (assumes / witnessed)."
     },
     {
       "claim_id": "8f5a6799-c10c-5fc6-83ac-eda1f961b588",
@@ -458,13 +458,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#author_review_numbers_and_quotes",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "5_dissection.md, 6_review_for_the_authors.md, 3_paper.md"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::author_review_numbers_and_quotes (shows / witnessed)."
+      "explanation": "Replayed 15/15 passing checks via 8_checks.py::author_review_numbers_and_quotes (shows / witnessed)."
     },
     {
       "claim_id": "be435ece-ec9e-5705-a3b1-69ff1728b669",
@@ -474,13 +474,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#reference_ledger_bidirectional",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "records/reference_ledger.yaml"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::reference_ledger_bidirectional (shows / witnessed)."
+      "explanation": "Replayed 3/3 passing checks via 8_checks.py::reference_ledger_bidirectional (shows / witnessed)."
     },
     {
       "claim_id": "0539cebe-f155-5d70-a255-c387cd8ffddf",
@@ -490,13 +490,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#pydantic_typing_and_staleness",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "finite_test",
           "scope": "records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::pydantic_typing_and_staleness (shows / witnessed)."
+      "explanation": "Verified in post-write replay pass via 8_checks.py::pydantic_typing_and_staleness (shows / witnessed)."
     },
     {
       "claim_id": "c3a7bdd9-ade8-5865-a902-02720f45da19",
@@ -506,13 +506,13 @@
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#lean_kernel_and_rust_dag",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
           "method": "lean_kernel",
           "scope": "8_proofs.lean, records/claim_dag_validation_receipt.json"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::lean_kernel_and_rust_dag (shows / witnessed)."
+      "explanation": "Verified in post-write replay pass via 8_checks.py::lean_kernel_and_rust_dag (shows / witnessed)."
     }
   ],
   "summary": {

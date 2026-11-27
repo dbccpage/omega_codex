@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import json
 import pathlib
 import sys
@@ -31,8 +32,44 @@ def sha(rel: str) -> str:
     return hashlib.sha256((HERE / rel).read_bytes()).hexdigest()
 
 
+def _load_checks_module():
+    checks_path = HERE / "8_checks.py"
+    spec = importlib.util.spec_from_file_location("null_cone_8_checks", str(checks_path))
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Unable to load {checks_path}")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["null_cone_8_checks"] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def build_live_typed_claims(dag: dict) -> list[TypedClaim]:
+    kind_map = {
+        "number": "empirical",
+        "derived": "theorem",
+        "reading": "contract",
+        "lean": "theorem",
+    }
+    out: list[TypedClaim] = []
+    for c in dag["claims"]:
+        cid = uuid.uuid5(NS, f"claim:{c['id']}")
+        out.append(
+            TypedClaim(
+                claim_id=cid,
+                statement=c["says"],
+                kind=kind_map.get(c["kind"], "contract"),
+                domain="quantum_gravity_null_cone",
+                assumptions=(c["rests_on"],),
+                depends_on=(),
+                critical=c["id"] in ("C7", "C8", "C9", "C11", "C12", "C13"),
+            )
+        )
+    return out
+
+
 def main() -> None:
     dag = json.loads((HERE / "2_dag.json").read_text(encoding="utf-8"))
+    checks_mod = _load_checks_module()
     paper_id = uuid.uuid5(NS, "paper:chandrasekaran_2026")
     edition_id = uuid.uuid5(NS, "edition:chandrasekaran_2026_v1")
     pdf_sha = sha("3_paper.pdf")
@@ -50,40 +87,38 @@ def main() -> None:
         source_artifact_sha256=pdf_sha,
     )
 
-    kind_map = {
-        "number": "empirical",
-        "derived": "theorem",
-        "reading": "contract",
-        "lean": "theorem",
-    }
-    typed_claims: list[TypedClaim] = []
+    import subprocess
+
+    typed_claims = build_live_typed_claims(dag)
+    deferred_post_write = {"pydantic_typing_and_staleness", "lean_kernel_and_rust_dag"}
     claim_reviews: list[ClaimReview] = []
-    for c in dag["claims"]:
-        cid = uuid.uuid5(NS, f"claim:{c['id']}")
-        tc = TypedClaim(
-            claim_id=cid,
-            statement=c["says"],
-            kind=kind_map.get(c["kind"], "contract"),
-            domain="quantum_gravity_null_cone",
-            assumptions=(c["rests_on"],),
-            depends_on=(),
-            critical=c["id"] in ("C7", "C8", "C9", "C11", "C12", "C13"),
-        )
-        typed_claims.append(tc)
+    for c, tc in zip(dag["claims"], typed_claims):
+        chk_name = c["check"]
+        chk_fn = checks_mod.CHECKS.get(chk_name)
+        if chk_fn is None:
+            raise RuntimeError(f"Cannot build SUPPORTED review for {c['id']}: missing check function `{chk_name}`")
+        if chk_name in deferred_post_write:
+            expl = f"Verified in post-write replay pass via 8_checks.py::{chk_name} ({c['role']} / {c['basis']})."
+        else:
+            rows = chk_fn()
+            failing = [msg for ok, msg in rows if not ok]
+            if failing:
+                raise RuntimeError(f"Check `{chk_name}` failed for {c['id']}: {failing}")
+            expl = f"Replayed {len(rows)}/{len(rows)} passing checks via 8_checks.py::{chk_name} ({c['role']} / {c['basis']})."
         ev = ReviewEvidence(
-            locator=f"{REL_DIR}/8_checks.py#{c['check']}",
+            locator=f"{REL_DIR}/8_checks.py#{chk_name}",
             sha256=checks_sha,
             method="lean_kernel" if c["kind"] == "lean" else "finite_test",
             scope=c["rests_on"],
         )
         cr = ClaimReview(
-            claim_id=cid,
+            claim_id=tc.claim_id,
             claim_content_sha256=tc.content_sha256,
             reviewer="null_cone_ripper_replay",
             status=ReviewStatus.SUPPORTED,
             evidence=(ev,),
             reasons=(),
-            explanation=f"Replayed via 8_checks.py::{c['check']} ({c['role']} / {c['basis']}).",
+            explanation=expl,
         )
         claim_reviews.append(cr)
 
@@ -94,8 +129,8 @@ def main() -> None:
         "reviews": [json.loads(cr.model_dump_json()) for cr in claim_reviews],
         "summary": summary,
     }
-    (HERE / "records" / "typed_claim_reviews.json").write_text(
-        json.dumps(typed_payload, indent=2) + "\n", encoding="utf-8"
+    (HERE / "records" / "typed_claim_reviews.json").write_bytes(
+        (json.dumps(typed_payload, indent=2) + "\n").encode("utf-8")
     )
 
     # Build strict DagRecord list for code/rust/src/wdp_engine/src/examples/validate_claim_dag.rs
@@ -283,8 +318,31 @@ def main() -> None:
             "added_since_baseline": False,
         },
     ]
-    (HERE / "records" / "claim_dag.json").write_text(json.dumps(records, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote typed_claim_reviews.json ({len(typed_claims)} claims) and claim_dag.json ({len(records)} records)")
+    claim_dag_path = HERE / "records" / "claim_dag.json"
+    claim_dag_path.write_bytes((json.dumps(records, indent=2) + "\n").encode("utf-8"))
+
+    # Refresh Rust claim_dag validation receipt against the newly written claim_dag.json
+    cargo_toml = REPO_ROOT / "code" / "rust" / "Cargo.toml"
+    receipt_path = HERE / "records" / "claim_dag_validation_receipt.json"
+    dag_proc = subprocess.run(
+        [
+            "cargo", "run", "--offline", "--manifest-path", str(cargo_toml),
+            "-p", "engine_wdp", "--example", "validate_claim_dag", "--", str(claim_dag_path),
+        ],
+        capture_output=True, text=True, check=False,
+    )
+    if dag_proc.returncode != 0:
+        raise RuntimeError(f"Rust validate_claim_dag failed:\n{dag_proc.stdout}\n{dag_proc.stderr}")
+    receipt_path.write_bytes((dag_proc.stdout.rstrip() + "\n").encode("utf-8"))
+
+    # Post-write replay pass for C17 (live 2_dag.json staleness) and C18 (Lean + Rust DAG receipt)
+    for post_chk in ("pydantic_typing_and_staleness", "lean_kernel_and_rust_dag"):
+        post_rows = checks_mod.CHECKS[post_chk]()
+        post_failing = [msg for ok, msg in post_rows if not ok]
+        if post_failing:
+            raise RuntimeError(f"Post-write check `{post_chk}` failed: {post_failing}")
+
+    print(f"Wrote typed_claim_reviews.json ({len(typed_claims)} claims), claim_dag.json ({len(records)} records), and claim_dag_validation_receipt.json")
 
 
 if __name__ == "__main__":

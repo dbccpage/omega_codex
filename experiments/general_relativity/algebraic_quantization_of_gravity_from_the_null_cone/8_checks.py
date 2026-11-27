@@ -229,6 +229,8 @@ def uv_zero_point_and_angular_blindness():
     L = sp.Symbol("L", integer=True, positive=True)
     l = sp.Symbol("l", integer=True)
     mult_sum = sp.simplify(sp.summation(2 * l + 1, (l, 2, L)))
+    v = sp.Symbol("v", real=True)
+    weight_check = sp.simplify(v / 8 - (1 - v) * v / 8 - v**2 / 8)
     has_fn18 = "heuristic for the noncommuting operators in (4.26)" in PAPER_FLAT
     has_finite_L = "For the finite set L of reduced canonical pairs" in PAPER_FLAT
 
@@ -300,8 +302,17 @@ def uv_zero_point_and_angular_blindness():
     markov_rhs = len(vectors) * (1 - E_max / Lambda)
     markov_ok = orthonormal and E_max < Lambda and R_low >= low_proj_trace >= markov_rhs and Fraction(1) < markov_rhs
 
+    # 5. Positivity alone does not imply divergence: c_l = 2^-l / (2l+1) > 0 sums to 1/2 - 2^-L < 1/2
+    pos_convergent_ok = True
+    for L_val in (2, 4, 8, 16):
+        s_val = sum((Fraction(2 * ell + 1, 1) * Fraction(1, (2**ell) * (2 * ell + 1)) for ell in range(2, L_val + 1)), Fraction(0))
+        if s_val != Fraction(1, 2) - Fraction(1, 2**L_val) or not (s_val < Fraction(1, 2)):
+            pos_convergent_ok = False
+
     return [
-        (sp.simplify(mult_sum - ((L + 1) ** 2 - 4)) == 0, "sum_{l=2}^L (2l+1) = (L+1)^2 - 4 angular multiplicity diverges"),
+        (sp.simplify(mult_sum - ((L + 1) ** 2 - 4)) == 0, "sum_{l=2}^L (2l+1) = (L+1)^2 - 4 angular multiplicity diverges under uniform lower bound"),
+        (pos_convergent_ok, "positivity alone without lower bound can converge: c_l = 2^-l/(2l+1) sums to 1/2 - 2^-L < 1/2"),
+        (weight_check == 0, "(D.40) radial weight v/8 - (1-v)v/8 = v^2/8"),
         (has_fn18 and has_finite_L, "Footnote 18 heuristic and finite-set L scope in Appendix C.2 verified in 3_paper.md"),
         (inf_mean_ok, "infinite-mean diagonal witness preserves dense domain and 1 - 2^{-N} finite-cutoff probability"),
         (mode_cost_ok, f"two-cutoff (L,K) experiment: clock-only grows {clock_grows_with_L} while k+l(l+1)/k<=6 saturates at {combined_b6_saturates[0]}"),
@@ -552,41 +563,44 @@ def reference_ledger_bidirectional():
 
 
 def validate_pydantic_records(mutate_claim: bool = False):
+    import importlib.util as _ilu
+    br_path = HERE / "scripts" / "build_records.py"
+    spec = _ilu.spec_from_file_location("null_cone_build_records", str(br_path))
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Unable to load {br_path}")
+    br_mod = _ilu.module_from_spec(spec)
+    sys.modules["null_cone_build_records"] = br_mod
+    spec.loader.exec_module(br_mod)
+
     data = json.loads((HERE / "records" / "typed_claim_reviews.json").read_text(encoding="utf-8"))
     artifact = PaperArtifact(**data["paper_artifact"])
-    parsed_claims: list[TypedClaim] = []
+    stored_claims: list[TypedClaim] = []
     for raw in data["claims"]:
         stored_hash = raw.get("content_sha256")
         tc = TypedClaim(**{k: v for k, v in raw.items() if k != "content_sha256"})
         if stored_hash is not None and stored_hash != tc.content_sha256:
             raise ValueError(f"TypedClaim {tc.claim_id} content_sha256 mismatch: {stored_hash} != {tc.content_sha256}")
-        parsed_claims.append(tc)
-    claims = tuple(parsed_claims)
-    reviews = tuple(ClaimReview(**r) for r in data["reviews"])
+        stored_claims.append(tc)
+
+    live_dag = json.loads((HERE / "2_dag.json").read_text(encoding="utf-8"))
     if mutate_claim:
-        c0 = claims[0]
-        mutated = TypedClaim(
-            claim_id=c0.claim_id,
-            statement=c0.statement + " [mutated]",
-            kind=c0.kind,
-            domain=c0.domain,
-            assumptions=c0.assumptions,
-            depends_on=c0.depends_on,
-            critical=c0.critical,
-        )
-        claims = (mutated,) + claims[1:]
-    summary = review_summary(claims, reviews)
-    return artifact, claims, reviews, summary
+        # Simulate an ordinary filesystem edit to C7 inside live 2_dag.json (adding a premise to rests_on)
+        live_dag["claims"][6]["rests_on"] = live_dag["claims"][6]["rests_on"] + "; uniform (L,K) cutoff removal"
+    live_claims = tuple(br_mod.build_live_typed_claims(live_dag))
+    reviews = tuple(ClaimReview(**r) for r in data["reviews"])
+    live_matches_stored = tuple(stored_claims) == live_claims
+    summary = review_summary(live_claims, reviews)
+    return artifact, live_claims, reviews, summary, live_matches_stored
 
 
 @check
 def pydantic_typing_and_staleness():
-    artifact, claims, reviews, summary = validate_pydantic_records(mutate_claim=False)
-    _, _, _, mut_summary = validate_pydantic_records(mutate_claim=True)
+    artifact, claims, reviews, summary, live_matches_stored = validate_pydantic_records(mutate_claim=False)
+    _, _, _, mut_summary, _ = validate_pydantic_records(mutate_claim=True)
     return [
         (artifact.sha256 == full_sha256(HERE / "3_paper.pdf"), "PaperArtifact matches 3_paper.pdf SHA-256"),
-        (summary["counts"]["stale"] == 0 and summary["counts"]["supported"] == len(claims), f"all {len(claims)} TypedClaim reviews current and non-stale"),
-        (mut_summary["counts"]["stale"] == 1, "mutating a TypedClaim flips its ClaimReview to STALE"),
+        (live_matches_stored and summary["counts"]["stale"] == 0 and summary["counts"]["supported"] == len(claims), f"all {len(claims)} live 2_dag.json TypedClaim reviews current and non-stale"),
+        (mut_summary["counts"]["stale"] == 1 and mut_summary["counts"]["supported"] == len(claims) - 1, "editing a live 2_dag.json claim flips its ClaimReview to STALE"),
     ]
 
 
@@ -610,8 +624,7 @@ def lean_kernel_and_rust_dag():
     dag_ok = False
     dag_msg = "claim_dag.json missing"
     if dag_path.is_file():
-        repo = HERE.parents[3]
-        manifest = repo / "code" / "rust" / "Cargo.toml"
+        manifest = REPO_ROOT / "code" / "rust" / "Cargo.toml"
         proc = subprocess.run(
             [
                 "cargo",
@@ -869,9 +882,9 @@ def selftest() -> list[tuple[bool, str]]:
     tight_boost = any(not ok for ok, _ in boosted_correlator_and_cycle_bound(slack=1.05))
     tight_sen = any(not ok for ok, _ in schwarzschild_sen_log_coefficient(slack=1.05))
     res.append((tight_boost and tight_sen, "selftest 4 (5%-tightened inequality bounds): caught"))
-    # 5. Stale review invalidation when claim assumption changes
-    _, _, _, mut_sum = validate_pydantic_records(mutate_claim=True)
-    res.append((mut_sum["counts"]["stale"] == 1, "selftest 5 (mutated TypedClaim flips ReviewStatus.STALE): caught"))
+    # 5. Stale review invalidation when live 2_dag.json claim assumption changes
+    _, _, _, mut_sum, live_eq_mut = validate_pydantic_records(mutate_claim=True)
+    res.append((not live_eq_mut and mut_sum["counts"]["stale"] == 1 and mut_sum["counts"]["supported"] == 17, "selftest 5 (edited live 2_dag.json claim flips ReviewStatus.STALE): caught"))
     # 6. Non-PSD / indefinite Gram matrix rejected
     indef_caught = False
     try:

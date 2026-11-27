@@ -42,7 +42,7 @@
     "kind": "python",
     "artifact": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py",
-      "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+      "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
       "anchor": "main_replay"
     },
     "scope": "Executable symbolic, numerical, and quote-fidelity replay."
@@ -117,14 +117,14 @@
     "kind": "implemented_finite_route",
     "owner": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py",
-      "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+      "sha256": "d7850945689aad2443962375adf1f17e30d4aa0c15c1024ec61632b052e92d15",
       "anchor": "main_replay"
     },
     "input_contract": "18 claims + 5_dissection.md + 6_review_for_the_authors.md",
     "output_contract": "ALL PASS exit 0 and Lean 4 standard-axiom check",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "8_checks.py --selftest catches quote drop, banned term, >500 char, 5%-tightened bound, STALE claim mutation, and indefinite Gram matrix",
@@ -150,7 +150,7 @@
     "output_contract": "Uniform (L, K) cutoff-removal bound and occupation budget on full Fock space",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "zero_point_angular_sum_diverges and infinite_mean_finite_cutoff_mass in 8_proofs.lean",
@@ -169,7 +169,7 @@
     "output_contract": "Joint subspace or combined constraint incorporating Q[h] <= Q_* from (D.40)",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "second_arg_invariant_pred_unbounded_and_penalty_bound, two_cutoff_mode_cost_bounds, and spectral_markov_rank_bound in 8_proofs.lean",
@@ -188,7 +188,7 @@
     "output_contract": "Direct AdS trace-class proof and vanishing Schur Gram residual S = 0",
     "oracle": {
       "path": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
-      "sha256": "495653842d2f3710f7fe4a55f127114ad281eb50d3efb946c7b3039326b43c65",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
       "anchor": "NullConeAudit"
     },
     "negative_control": "nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below, disjoint_product_l1_sum_factorizes, gram_orthogonal_residual_iff_in_span, and gram_example_schur_witness",

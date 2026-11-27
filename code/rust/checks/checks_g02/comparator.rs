@@ -4,26 +4,28 @@
 //! - Parses Palomar / `leanprover/comparator` configuration files (`comparator.json`),
 //!   including strict policy extensions (`forbid_classical_choice`, `require_non_vacuity`).
 //! - Scans Lean 4 sources (comment/string-stripped) for kernel/compiler bypass hazards
-//!   (`axiom`, `opaque`, `sorry`, `admit`, `native_decide`, `Lean.ofReduceBool`,
-//!   `Lean.trustCompiler`, `@[implemented_by]`, `@[csimp]`, `@[extern]`, `@[init]`, `unsafe`),
-//!   plus axiom/noncomputable counters (`Classical.choice`, `noncomputable`, `autoImplicit`).
+//!   (`axiom`, `private axiom`, `opaque`, `sorry`, `admit`, `native_decide`,
+//!   `Lean.ofReduceBool`, `Lean.trustCompiler`, `@[implemented_by]`, `@[csimp]`,
+//!   `@[extern]`, `@[init]`, `unsafe`, `#eval`/`#exec`), plus axiom/noncomputable counters.
 //! - Generates a nonce-tagged Lean 4 kernel Comparator driver (`OMEGA-CMP-<nonce>`) that
-//!   refuses a non-identifier name, requires each configured name to resolve in both the
-//!   challenge module and the solution module, and checks definitional equality of types.
-//!   Definitions also compare values. A non-vacuity name is rejected when its type has a
-//!   `False` hypothesis. Permitted axioms come from `collectAxioms`. A missing challenge or
-//!   solution file is an error. Optional `lean4export` + `nanoda_bin` replay stays available.
+//!   refuses non-identifier names, loads `challenge_module` and `solution_module` into two
+//!   separate Lean `Environment`s, rejects solutions importing `challenge_module`, verifies
+//!   Challenge ownership, strict declaration kinds (`.thmInfo` vs `.defnInfo`), structural
+//!   universe/binder-alpha equality of types and definition values, non-trivial bound
+//!   non-vacuity witnesses (rejecting `False` hypotheses and `True`/`PUnit`/`Unit`), and
+//!   `Lean.collectAxioms` across all theorems, definitions, and non-vacuity witnesses.
+//!   Enforces pre-build hazard scans and pre/post root+closure SHA-256 immutability for both
+//!   challenge and solution sources; missing source files fail explicitly.
 //! - Provides a Rust Testing & Mutation-Sensitivity Toolkit (`MutationSensitivitySuite`,
-//!   `verify_double_run_deterministic_json`, and `scan_rust_test_quality`) to prevent empty,
-//!   silently skipped, nondeterministic, or unfalsifiable Rust test suites.
+//!   `verify_double_run_deterministic_json`, and `scan_rust_test_quality`).
 
-use crate::lean_checker::{blank_comments_and_strings, has_unsupported_declaration, import_closure, module_source_rel};
+use crate::lean_checker::{blank_comments_and_strings, has_unsupported_declaration, lean_imported_modules, module_source_rel};
 use crate::pyjson::J;
 use crate::tempdir::TempDir;
 use codex_check_common::sha256_hex;
 use serde_json::Value;
 use std::collections::{BTreeMap, BTreeSet};
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::process::Command;
 
 /// Parsed configuration for Challenge-vs-Solution Lean 4 comparison.
@@ -83,8 +85,10 @@ impl LeanBypassScan {
 pub struct ComparatorReport {
     pub passed: bool,
     pub matched_theorems: BTreeMap<String, Vec<String>>,
-    pub matched_definitions: BTreeSet<String>,
-    pub checked_non_vacuity: BTreeSet<String>,
+    pub matched_definitions: BTreeMap<String, Vec<String>>,
+    pub checked_non_vacuity: BTreeMap<String, Vec<String>>,
+    pub challenge_root_sha256: String,
+    pub solution_root_sha256: String,
     pub nanoda_verified: bool,
 }
 
@@ -193,10 +197,52 @@ fn count_bounded_word(text: &str, word: &str) -> usize {
     count
 }
 
+fn strip_leading_attrs_and_mods(mut s: &str) -> &str {
+    loop {
+        s = s.trim_start();
+        if let Some(rest) = s.strip_prefix("@[") {
+            let mut depth = 1usize;
+            let mut end = None;
+            for (i, c) in rest.char_indices() {
+                match c {
+                    '[' => depth += 1,
+                    ']' => {
+                        depth -= 1;
+                        if depth == 0 {
+                            end = Some(i);
+                            break;
+                        }
+                    }
+                    _ => {}
+                }
+            }
+            if let Some(idx) = end {
+                s = &rest[idx + 1..];
+                continue;
+            }
+            break;
+        }
+        let mut matched_mod = false;
+        for m in ["private", "protected", "local", "scoped", "noncomputable", "partial", "unsafe", "nonrec"] {
+            if let Some(after) = s.strip_prefix(m) {
+                if after.chars().next().is_some_and(char::is_whitespace) {
+                    s = after;
+                    matched_mod = true;
+                    break;
+                }
+            }
+        }
+        if !matched_mod {
+            break;
+        }
+    }
+    s.trim_start()
+}
+
 fn count_line_keyword(code: &str, kw: &str) -> usize {
     code.lines()
         .filter(|line| {
-            let trimmed = line.trim_start();
+            let trimmed = strip_leading_attrs_and_mods(line);
             trimmed
                 .strip_prefix(kw)
                 .is_some_and(|rest| rest.chars().next().is_some_and(char::is_whitespace))
@@ -214,7 +260,9 @@ pub fn scan_lean_bypass_hazards(source: &str, is_solution: bool) -> LeanBypassSc
     scan.native_decide_count = count_bounded_word(&code, "native_decide");
     scan.kernel_reduce_trust_count =
         count_bounded_word(&code, "Lean.ofReduceBool") + count_bounded_word(&code, "Lean.trustCompiler");
-    scan.unsafe_count = count_line_keyword(&code, "unsafe") + count_bounded_word(&code, "unsafeCast");
+    scan.unsafe_count = count_line_keyword(&code, "unsafe")
+        + count_bounded_word(&code, "unsafe")
+        + count_bounded_word(&code, "unsafeCast");
     scan.io_eval_count = count_line_keyword(&code, "#eval")
         + count_line_keyword(&code, "#exec")
         + count_bounded_word(&code, "run_meta");
@@ -290,26 +338,54 @@ fn require_lean_ident(kind: &str, name: &str) -> Result<(), String> {
     }
 }
 
-fn qualified_lean_name(module: &str, name: &str) -> String {
-    if name == module || name.starts_with(&format!("{module}.")) {
-        name.to_string()
-    } else {
-        format!("{module}.{name}")
+/// Resolve the `.lean` source path for `module` inside Lake workspace `root`.
+pub fn resolve_module_source(root: &Path, module: &str) -> Option<PathBuf> {
+    let rel_lean4 = module_source_rel(module);
+    let rel_plain = module.replace('.', "/") + ".lean";
+    let candidates = [
+        root.join(&rel_lean4),
+        root.join(&rel_plain),
+        root.join("src").join(&rel_plain),
+    ];
+    candidates.into_iter().find(|p| p.is_file())
+}
+
+/// Collect SHA-256 digests of every workspace `.lean` file in `module`'s transitive import
+/// closure (root module excluded), using workspace-aware source resolution.
+pub fn module_import_closure(root: &Path, module: &str) -> BTreeMap<String, String> {
+    let mut seen: BTreeSet<String> = BTreeSet::new();
+    let mut stack = vec![module.to_string()];
+    let mut out = BTreeMap::new();
+    while let Some(m) = stack.pop() {
+        let Some(path) = resolve_module_source(root, &m) else {
+            continue;
+        };
+        let Ok(raw) = std::fs::read(&path) else {
+            continue;
+        };
+        if m != module {
+            let key = path
+                .strip_prefix(root)
+                .unwrap_or(&path)
+                .to_string_lossy()
+                .replace('\\', "/");
+            out.insert(key, sha256_hex(&raw));
+        }
+        for imp in lean_imported_modules(&String::from_utf8_lossy(&raw)) {
+            if seen.insert(imp.clone()) {
+                stack.push(imp);
+            }
+        }
     }
+    out
 }
 
-fn rust_binder(name: &str) -> String {
-    name.chars()
-        .map(|c| if c.is_ascii_alphanumeric() { c } else { '_' })
-        .collect()
-}
-
-/// Generate a nonce-tagged Lean 4 driver checking Challenge vs Solution declaration compatibility.
-///
-/// A name that is not a Lean identifier is an error, and no driver is emitted. Each theorem
-/// and definition is resolved in the challenge module and in the solution module. Types must
-/// be definitionally equal. Definition values must be definitionally equal. A non-vacuity
-/// witness is rejected when its type has a `False` hypothesis.
+/// Generate a nonce-tagged Lean 4 driver checking Challenge vs Solution declarations in two
+/// separate Lean `Environment`s. Rejects non-identifier names, enforces non-circularity,
+/// Challenge ownership, strict declaration kinds, structural universe/binder-alpha equality
+/// of types and definition values, non-trivial bound non-vacuity witnesses (no `False`
+/// hypotheses and no `True`/`PUnit`/`Unit` types), and `Lean.collectAxioms` on every entry
+/// in `solution_module`.
 pub fn comparator_lean_driver(config: &ComparatorConfig, nonce: &str) -> Result<String, String> {
     require_lean_ident("challenge_module", &config.challenge_module)?;
     require_lean_ident("solution_module", &config.solution_module)?;
@@ -325,97 +401,204 @@ pub fn comparator_lean_driver(config: &ComparatorConfig, nonce: &str) -> Result<
 
     let mut body = String::new();
     body.push_str("import Lean\n");
-    body.push_str(&format!("import {}\n", config.challenge_module));
-    body.push_str(&format!("import {}\n", config.solution_module));
-    body.push_str("open Lean Meta Elab Command\n\n");
+    body.push_str("open Lean\n\n");
     body.push_str(
-        r#"private def infoIn (env : Environment) (idx : ModuleIdx) (nm : Name) : MetaM ConstantInfo := do
-  let some info := env.find? nm | throwError s!"missing declaration {nm}"
-  let some got := env.getModuleIdxFor? nm | throwError s!"{nm} has no module index"
-  if got != idx then throwError s!"{nm} is not in the required module"
-  if let .axiomInfo _ := info then throwError s!"custom axiom forbidden: {nm}"
-  return info
+        r#"private def canonExprLevelParams (lparams : List Name) (e : Expr) : Expr :=
+  let dummyLevels := (List.range lparams.length).map fun i => Level.param (Name.mkSimple s!"_u{i}")
+  e.instantiateLevelParams lparams dummyLevels
 
-private partial def hasFalseHyp (t : Expr) : MetaM Bool := do
-  let t ← whnf t
-  if !t.isForall then
-    return false
-  if (← isDefEq (← whnf t.bindingDomain!) (mkConst ``False)) then
-    return true
-  hasFalseHyp t.bindingBody!
+private partial def exprAlphaEq : Expr → Expr → Bool
+  | .mdata _ a, b => exprAlphaEq a b
+  | a, .mdata _ b => exprAlphaEq a b
+  | .bvar i, .bvar j => i == j
+  | .fvar a, .fvar b => a == b
+  | .sort u, .sort v => u.normalize == v.normalize
+  | .const n1 ls1, .const n2 ls2 =>
+    n1 == n2 && ls1.length == ls2.length &&
+      (ls1.zip ls2).all fun (a, b) => a.normalize == b.normalize
+  | .app f1 a1, .app f2 a2 => exprAlphaEq f1 f2 && exprAlphaEq a1 a2
+  | .lam _ t1 b1 bi1, .lam _ t2 b2 bi2 => bi1 == bi2 && exprAlphaEq t1 t2 && exprAlphaEq b1 b2
+  | .forallE _ t1 b1 bi1, .forallE _ t2 b2 bi2 => bi1 == bi2 && exprAlphaEq t1 t2 && exprAlphaEq b1 b2
+  | .letE _ t1 v1 b1 _, .letE _ t2 v2 b2 _ => exprAlphaEq t1 t2 && exprAlphaEq v1 v2 && exprAlphaEq b1 b2
+  | .lit a, .lit b => a == b
+  | .proj s1 i1 e1, .proj s2 i2 e2 => s1 == s2 && i1 == i2 && exprAlphaEq e1 e2
+  | _, _ => false
 
-private def checkTheorem (env : Environment) (chIdx solIdx : ModuleIdx) (chName solName : Name) : MetaM (List String) := do
-  let chInfo ← infoIn env chIdx chName
-  let solInfo ← infoIn env solIdx solName
-  unless (← isDefEq chInfo.type solInfo.type) do
-    throwError s!"type mismatch {chName} vs {solName}"
-  let axs ← collectAxioms solName
-  return (axs.qsort Name.lt).toList.map toString
+private partial def hasFalseHyp : Expr → Bool
+  | .mdata _ b => hasFalseHyp b
+  | .forallE _ dom body _ =>
+    match dom.consumeMData with
+    | .const ``False _ => true
+    | _ => hasFalseHyp body
+  | _ => false
 
-private def checkDefinition (env : Environment) (chIdx solIdx : ModuleIdx) (chName solName : Name) : MetaM Unit := do
-  let chInfo ← infoIn env chIdx chName
-  let solInfo ← infoIn env solIdx solName
-  unless (← isDefEq chInfo.type solInfo.type) do
-    throwError s!"type mismatch {chName} vs {solName}"
-  match chInfo.value?, solInfo.value? with
-  | some a, some b =>
-    unless (← isDefEq a b) do
-      throwError s!"value mismatch {chName} vs {solName}"
-  | _, _ => throwError s!"definition {solName} has no value"
+private partial def isTrivialWitnessType : Expr → Bool
+  | .mdata _ b => isTrivialWitnessType b
+  | .forallE _ _ b _ => isTrivialWitnessType b
+  | .const nm _ => nm == ``True || nm == ``PUnit || nm == ``Unit
+  | _ => false
 
-private def checkNonVacuous (env : Environment) (solIdx : ModuleIdx) (solName : Name) : MetaM Unit := do
-  let info ← infoIn env solIdx solName
-  if (← hasFalseHyp info.type) then
-    throwError s!"vacuous False hypothesis in {solName}"
+private def collectSortedAxioms (env : Environment) (nm : Name) : IO (List String) := do
+  let ctx : Core.Context := { fileName := "<omega_comparator>", fileMap := default }
+  let st : Core.State := { env := env }
+  match ← ((Core.CoreM.run (Lean.collectAxioms nm) ctx st).toBaseIO) with
+  | .ok (axs, _) => return (axs.qsort Name.lt).toList.map toString
+  | .error e => throw (IO.userError (← e.toMessageData.toString))
+
+private def resolveTargetNames (envCh envSol : Environment) (chIdx : ModuleIdx) (chMod solMod nm : Name) : IO (Name × ConstantInfo × Name × ConstantInfo) := do
+  let qCh := if chMod.isPrefixOf nm then nm else chMod ++ nm
+  let qSol := if solMod.isPrefixOf nm then nm else solMod ++ nm
+  let (chName, cCh) ←
+    match envCh.find? nm with
+    | some ci =>
+      if envCh.getModuleIdxFor? nm == some chIdx then pure (nm, ci)
+      else throw (IO.userError s!"declaration `{nm}` is not owned by challenge module")
+    | none =>
+      match envCh.find? qCh with
+      | some ci =>
+        if envCh.getModuleIdxFor? qCh == some chIdx then pure (qCh, ci)
+        else throw (IO.userError s!"declaration `{qCh}` is not owned by challenge module")
+      | none => throw (IO.userError s!"missing declaration in challenge: {nm}")
+  let solCand := if chName == nm then nm else qSol
+  let (solName, cSol) ←
+    match envSol.find? solCand with
+    | some ci => pure (solCand, ci)
+    | none =>
+      match envSol.find? nm with
+      | some ci => pure (nm, ci)
+      | none => throw (IO.userError s!"missing declaration in solution: {solCand}")
+  return (chName, cCh, solName, cSol)
+
+private def checkTheoremPair (envCh envSol : Environment) (chIdx : ModuleIdx) (chMod solMod nm : Name) : IO (List String) := do
+  let (_chName, cCh, solName, cSol) ← resolveTargetNames envCh envSol chIdx chMod solMod nm
+  let .thmInfo thCh := cCh
+    | throw (IO.userError s!"challenge `{nm}` is not a theorem declaration")
+  let .thmInfo thSol := cSol
+    | throw (IO.userError s!"solution `{nm}` is not a theorem declaration")
+  if thCh.levelParams.length != thSol.levelParams.length then
+    throw (IO.userError s!"theorem `{nm}` universe arity mismatch")
+  let tCh := canonExprLevelParams thCh.levelParams thCh.type
+  let tSol := canonExprLevelParams thSol.levelParams thSol.type
+  if !exprAlphaEq tCh tSol then
+    throw (IO.userError s!"theorem `{nm}` type does not match challenge")
+  collectSortedAxioms envSol solName
+
+private def checkDefPair (envCh envSol : Environment) (chIdx : ModuleIdx) (chMod solMod nm : Name) : IO (List String) := do
+  let (_chName, cCh, solName, cSol) ← resolveTargetNames envCh envSol chIdx chMod solMod nm
+  let .defnInfo dCh := cCh
+    | throw (IO.userError s!"challenge `{nm}` is not a definition")
+  let .defnInfo dSol := cSol
+    | throw (IO.userError s!"solution `{nm}` is not a definition")
+  if dCh.levelParams.length != dSol.levelParams.length then
+    throw (IO.userError s!"definition `{nm}` universe arity mismatch")
+  if dCh.safety != dSol.safety then
+    throw (IO.userError s!"definition `{nm}` safety mismatch")
+  let tCh := canonExprLevelParams dCh.levelParams dCh.type
+  let tSol := canonExprLevelParams dSol.levelParams dSol.type
+  if !exprAlphaEq tCh tSol then
+    throw (IO.userError s!"definition `{nm}` type does not match challenge")
+  let vCh := canonExprLevelParams dCh.levelParams dCh.value
+  let vSol := canonExprLevelParams dSol.levelParams dSol.value
+  if !exprAlphaEq vCh vSol then
+    throw (IO.userError s!"definition `{nm}` value does not match challenge")
+  collectSortedAxioms envSol solName
+
+private def checkNonVacuityPair (envCh envSol : Environment) (chIdx : ModuleIdx) (chMod solMod nm : Name) : IO (List String) := do
+  let (_chName, cCh, solName, cSol) ← resolveTargetNames envCh envSol chIdx chMod solMod nm
+  if isTrivialWitnessType cCh.type then
+    throw (IO.userError s!"non-vacuity witness `{nm}` has trivial True/Unit type")
+  if hasFalseHyp cCh.type then
+    throw (IO.userError s!"non-vacuity witness `{nm}` has vacuous False hypothesis")
+  match cSol with
+  | .thmInfo _ | .defnInfo _ => pure ()
+  | _ => throw (IO.userError s!"non-vacuity witness `{nm}` in solution must be theorem or def")
+  if cCh.levelParams.length != cSol.levelParams.length then
+    throw (IO.userError s!"non-vacuity witness `{nm}` universe arity mismatch")
+  let tCh := canonExprLevelParams cCh.levelParams cCh.type
+  let tSol := canonExprLevelParams cSol.levelParams cSol.type
+  if !exprAlphaEq tCh tSol then
+    throw (IO.userError s!"non-vacuity witness `{nm}` type does not match challenge")
+  if hasFalseHyp tSol then
+    throw (IO.userError s!"non-vacuity witness `{nm}` in solution has vacuous False hypothesis")
+  collectSortedAxioms envSol solName
 
 "#,
     );
-    body.push_str("#eval show CommandElabM Unit from do\n");
-    body.push_str("  let env ← getEnv\n");
+    body.push_str("def main : IO Unit := do\n");
+    body.push_str("  initSearchPath (← findSysroot)\n");
     body.push_str(&format!(
-        "  let some chIdx := env.getModuleIdx? `{}\n    | throwError \"challenge module missing\"\n",
+        "  let envCh ← importModules #[{{ module := `{0} }}] {{}} 0\n",
         config.challenge_module
     ));
     body.push_str(&format!(
-        "  let some solIdx := env.getModuleIdx? `{}\n    | throwError \"solution module missing\"\n",
+        "  let envSol ← importModules #[{{ module := `{0} }}] {{}} 0\n",
         config.solution_module
     ));
-    for thm in &config.theorem_names {
-        let ch_name = qualified_lean_name(&config.challenge_module, thm);
-        let sol_name = qualified_lean_name(&config.solution_module, thm);
-        let binder = rust_binder(thm);
+    body.push_str(&format!(
+        "  let some chIdx := envCh.getModuleIdx? `{}\n    | throw (IO.userError \"challenge module missing\")\n",
+        config.challenge_module
+    ));
+    body.push_str(&format!(
+        "  let some _solIdx := envSol.getModuleIdx? `{}\n    | throw (IO.userError \"solution module missing\")\n",
+        config.solution_module
+    ));
+    body.push_str(&format!(
+        "  if (envSol.getModuleIdx? `{}).isSome then\n    throw (IO.userError \"solution module must not import challenge module\")\n",
+        config.challenge_module
+    ));
+    for (idx, thm) in config.theorem_names.iter().enumerate() {
         body.push_str(&format!(
-            "  let axs_{binder} ← liftTermElabM (checkTheorem env chIdx solIdx `{ch_name} `{sol_name})\n  IO.println s!\"{nonce}\\tTHM\\t{thm}\\t{{\",\".intercalate axs_{binder}}}\"\n"
+            "  let axs_thm_{idx} ← checkTheoremPair envCh envSol chIdx `{0} `{1} `{thm}\n  IO.println s!\"{nonce}\\tTHM\\t{thm}\\t{{\",\".intercalate axs_thm_{idx}}}\"\n",
+            config.challenge_module, config.solution_module
         ));
     }
-    for defn in &config.definition_names {
-        let ch_name = qualified_lean_name(&config.challenge_module, defn);
-        let sol_name = qualified_lean_name(&config.solution_module, defn);
+    for (idx, defn) in config.definition_names.iter().enumerate() {
         body.push_str(&format!(
-            "  let _ ← liftTermElabM (checkDefinition env chIdx solIdx `{ch_name} `{sol_name})\n  IO.println s!\"{nonce}\\tDEF\\t{defn}\"\n"
+            "  let axs_def_{idx} ← checkDefPair envCh envSol chIdx `{0} `{1} `{defn}\n  IO.println s!\"{nonce}\\tDEF\\t{defn}\\t{{\",\".intercalate axs_def_{idx}}}\"\n",
+            config.challenge_module, config.solution_module
         ));
     }
-    for witness in &config.require_non_vacuity {
-        let sol_name = qualified_lean_name(&config.solution_module, witness);
+    for (idx, witness) in config.require_non_vacuity.iter().enumerate() {
         body.push_str(&format!(
-            "  let _ ← liftTermElabM (checkNonVacuous env solIdx `{sol_name})\n  IO.println s!\"{nonce}\\tNV\\t{witness}\"\n"
+            "  let axs_nv_{idx} ← checkNonVacuityPair envCh envSol chIdx `{0} `{1} `{witness}\n  IO.println s!\"{nonce}\\tNV\\t{witness}\\t{{\",\".intercalate axs_nv_{idx}}}\"\n",
+            config.challenge_module, config.solution_module
         ));
     }
     body.push_str(&format!("  IO.println s!\"{nonce}\\tEND\\tOK\"\n"));
+    body.push_str("\n#eval main\n");
     Ok(body)
 }
 
+fn validate_axioms_field(category: &str, name: &str, axs: &str, config: &ComparatorConfig) -> Result<Vec<String>, String> {
+    let ax_list: Vec<String> = axs
+        .split(',')
+        .filter(|s| !s.is_empty())
+        .map(str::to_string)
+        .collect();
+    for a in &ax_list {
+        if a == "sorryAx" || !config.permitted_axioms.contains(a) {
+            return Err(format!("{category} `{name}` uses disallowed axiom `{a}`"));
+        }
+        if config.forbid_classical_choice && a == "Classical.choice" {
+            return Err(format!("{category} `{name}` violates forbid_classical_choice policy"));
+        }
+    }
+    Ok(ax_list)
+}
+
 /// Strictly parse nonce-tagged comparator driver stdout, rejecting spoofing, missing entries,
-/// duplicate reports, and disallowed axioms.
+/// duplicate reports, and disallowed axioms across ALL declaration categories.
 pub fn parse_comparator_report(
     stdout: &str,
     nonce: &str,
     config: &ComparatorConfig,
+    challenge_root_sha256: &str,
+    solution_root_sha256: &str,
     nanoda_verified: bool,
 ) -> Result<ComparatorReport, String> {
     let mut matched_theorems = BTreeMap::new();
-    let mut matched_definitions = BTreeSet::new();
-    let mut checked_non_vacuity = BTreeSet::new();
+    let mut matched_definitions = BTreeMap::new();
+    let mut checked_non_vacuity = BTreeMap::new();
     let mut saw_end = false;
 
     for line in stdout.lines() {
@@ -428,30 +611,20 @@ pub fn parse_comparator_report(
         let cols: Vec<&str> = rest.split('\t').collect();
         match cols.as_slice() {
             ["THM", name, axs] => {
-                let ax_list: Vec<String> = axs
-                    .split(',')
-                    .filter(|s| !s.is_empty())
-                    .map(str::to_string)
-                    .collect();
-                for a in &ax_list {
-                    if a == "sorryAx" || !config.permitted_axioms.contains(a) {
-                        return Err(format!("theorem {name} uses disallowed axiom `{a}`"));
-                    }
-                    if config.forbid_classical_choice && a == "Classical.choice" {
-                        return Err(format!("theorem {name} violates forbid_classical_choice policy"));
-                    }
-                }
+                let ax_list = validate_axioms_field("theorem", name, axs, config)?;
                 if matched_theorems.insert((*name).to_string(), ax_list).is_some() {
                     return Err(format!("duplicate theorem report for {name}"));
                 }
             }
-            ["DEF", name] => {
-                if !matched_definitions.insert((*name).to_string()) {
+            ["DEF", name, axs] => {
+                let ax_list = validate_axioms_field("definition", name, axs, config)?;
+                if matched_definitions.insert((*name).to_string(), ax_list).is_some() {
                     return Err(format!("duplicate definition report for {name}"));
                 }
             }
-            ["NV", name] => {
-                if !checked_non_vacuity.insert((*name).to_string()) {
+            ["NV", name, axs] => {
+                let ax_list = validate_axioms_field("non-vacuity witness", name, axs, config)?;
+                if checked_non_vacuity.insert((*name).to_string(), ax_list).is_some() {
                     return Err(format!("duplicate non-vacuity report for {name}"));
                 }
             }
@@ -471,12 +644,12 @@ pub fn parse_comparator_report(
         }
     }
     for d in &config.definition_names {
-        if !matched_definitions.contains(d) {
+        if !matched_definitions.contains_key(d) {
             return Err(format!("missing definition `{d}` in comparator report"));
         }
     }
     for w in &config.require_non_vacuity {
-        if !checked_non_vacuity.contains(w) {
+        if !checked_non_vacuity.contains_key(w) {
             return Err(format!("missing non-vacuity witness `{w}` in comparator report"));
         }
     }
@@ -489,26 +662,77 @@ pub fn parse_comparator_report(
         matched_theorems,
         matched_definitions,
         checked_non_vacuity,
+        challenge_root_sha256: challenge_root_sha256.to_string(),
+        solution_root_sha256: solution_root_sha256.to_string(),
         nanoda_verified,
     })
 }
 
-/// Run the native comparator inside a Lean Lake workspace `root`, enforcing pre/post SHA-256
-/// immutability of the challenge source and optional `lean4export` + `nanoda_bin` verification.
+/// Run the native comparator inside a Lean Lake workspace `root`, enforcing:
+/// - Explicit presence and pre/post SHA-256 immutability of both root `.lean` files and their closures,
+/// - Pre-execution bypass-hazard scans on solution root + closure and challenge root,
+/// - Separate-environment Challenge vs Solution declaration comparison via `lake env lean`,
+/// - Optional `lean4export` + `nanoda_bin` external verification when `enable_nanoda = true`.
 pub fn run_lean_comparator(root: &Path, config: &ComparatorConfig) -> Result<ComparatorReport, String> {
-    let ch_rel = module_source_rel(&config.challenge_module);
-    let sol_rel = module_source_rel(&config.solution_module);
-    let ch_path = root.join(&ch_rel);
-    let sol_path = root.join(&sol_rel);
-    if !ch_path.is_file() {
-        return Err(format!("challenge source not found: {}", ch_path.display()));
+    let ch_path = resolve_module_source(root, &config.challenge_module).ok_or_else(|| {
+        format!(
+            "missing required source file for challenge_module `{}` under `{}`",
+            config.challenge_module,
+            root.display()
+        )
+    })?;
+    let sol_path = resolve_module_source(root, &config.solution_module).ok_or_else(|| {
+        format!(
+            "missing required source file for solution_module `{}` under `{}`",
+            config.solution_module,
+            root.display()
+        )
+    })?;
+
+    let ch_raw = std::fs::read(&ch_path).map_err(|e| format!("{}: {e}", ch_path.display()))?;
+    let sol_raw = std::fs::read(&sol_path).map_err(|e| format!("{}: {e}", sol_path.display()))?;
+    let ch_before = sha256_hex(&ch_raw);
+    let sol_before = sha256_hex(&sol_raw);
+    let ch_closure_before = module_import_closure(root, &config.challenge_module);
+    let sol_closure_before = module_import_closure(root, &config.solution_module);
+
+    // Pre-execution source bypass hazard scans
+    let ch_scan = scan_lean_bypass_hazards(&String::from_utf8_lossy(&ch_raw), false);
+    if ch_scan.custom_axioms_or_opaque > 0
+        || ch_scan.native_decide_count > 0
+        || ch_scan.kernel_reduce_trust_count > 0
+        || ch_scan.code_replacement_attrs > 0
+        || ch_scan.unsafe_count > 0
+        || ch_scan.io_eval_count > 0
+    {
+        return Err(format!(
+            "challenge_module source bypass hazards detected: {}",
+            ch_scan.hazards.join("; ")
+        ));
     }
-    if !sol_path.is_file() {
-        return Err(format!("solution source not found: {}", sol_path.display()));
+
+    let check_sol_src = |label: &str, src: &str| -> Result<(), String> {
+        let scan = scan_lean_bypass_hazards(src, true);
+        if scan.has_hard_hazard() {
+            return Err(format!(
+                "solution source `{label}` bypass hazards detected: {}",
+                scan.hazards.join("; ")
+            ));
+        }
+        if config.forbid_classical_choice && scan.classical_markers > 0 {
+            return Err(format!(
+                "solution source `{label}` violates forbid_classical_choice ({} Classical markers)",
+                scan.classical_markers
+            ));
+        }
+        Ok(())
+    };
+    check_sol_src(&config.solution_module, &String::from_utf8_lossy(&sol_raw))?;
+    for rel in sol_closure_before.keys() {
+        let imp_src = std::fs::read_to_string(root.join(rel))
+            .map_err(|e| format!("read imported solution source {rel}: {e}"))?;
+        check_sol_src(rel, &imp_src)?;
     }
-    let ch_before = sha256_hex(&std::fs::read(&ch_path).map_err(|e| format!("{}: {e}", ch_path.display()))?);
-    let sol_before = sha256_hex(&std::fs::read(&sol_path).map_err(|e| format!("{}: {e}", sol_path.display()))?);
-    let closure_before = import_closure(root, &config.solution_module);
 
     let out_build = Command::new("lake")
         .args(["build", &config.challenge_module, &config.solution_module])
@@ -524,7 +748,10 @@ pub fn run_lean_comparator(root: &Path, config: &ComparatorConfig) -> Result<Com
     }
 
     let tmp = TempDir::new_in(&root.join(".lake"), "omega-cmp-")?;
-    let nonce = format!("OMEGA-CMP-{}", &sha256_hex(format!("{}:{}", std::process::id(), config.solution_module).as_bytes())[..16]);
+    let nonce = format!(
+        "OMEGA-CMP-{}",
+        &sha256_hex(format!("{}:{}", std::process::id(), config.solution_module).as_bytes())[..16]
+    );
     let driver_path = tmp.path().join("ComparatorDriver.lean");
     let driver = comparator_lean_driver(config, &nonce)?;
     std::fs::write(&driver_path, driver.as_bytes())
@@ -553,6 +780,8 @@ pub fn run_lean_comparator(root: &Path, config: &ComparatorConfig) -> Result<Com
         })?;
         let mut exp_args = vec![config.solution_module.clone()];
         exp_args.extend(config.theorem_names.iter().cloned());
+        exp_args.extend(config.definition_names.iter().cloned());
+        exp_args.extend(config.require_non_vacuity.iter().cloned());
         let exp_out = Command::new(&exporter)
             .args(&exp_args)
             .current_dir(root)
@@ -576,18 +805,21 @@ pub fn run_lean_comparator(root: &Path, config: &ComparatorConfig) -> Result<Com
 
     let ch_after = sha256_hex(&std::fs::read(&ch_path).map_err(|e| format!("{}: {e}", ch_path.display()))?);
     if ch_after != ch_before {
-        return Err("challenge module mutated during comparator verification".into());
+        return Err("challenge root module mutated during comparator verification".into());
     }
     let sol_after = sha256_hex(&std::fs::read(&sol_path).map_err(|e| format!("{}: {e}", sol_path.display()))?);
     if sol_after != sol_before {
-        return Err("solution module mutated during comparator verification".into());
+        return Err("solution root module mutated during comparator verification".into());
     }
-    if import_closure(root, &config.solution_module) != closure_before {
+    if module_import_closure(root, &config.challenge_module) != ch_closure_before {
+        return Err("challenge import closure mutated during comparator verification".into());
+    }
+    if module_import_closure(root, &config.solution_module) != sol_closure_before {
         return Err("solution import closure mutated during comparator verification".into());
     }
 
     let stdout = String::from_utf8_lossy(&out_cmp.stdout);
-    parse_comparator_report(&stdout, &nonce, config, nanoda_verified)
+    parse_comparator_report(&stdout, &nonce, config, &ch_before, &sol_before, nanoda_verified)
 }
 
 // ---------------------------------------------------------------------------------------
