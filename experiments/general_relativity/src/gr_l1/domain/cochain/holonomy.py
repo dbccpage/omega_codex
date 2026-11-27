@@ -11,6 +11,7 @@ import math
 from dataclasses import dataclass
 
 import numpy as np
+from numpy.typing import NDArray
 
 
 @dataclass(frozen=True, slots=True)
@@ -147,11 +148,17 @@ def verify_u3_gauge_d_invariance(
     alpha_unit: float = 3.0 / math.pi,
     seed: int = 42,
     tol: float = 1e-12,
+    link_matrix: NDArray[np.complex128] | None = None,
 ) -> GaugeInvarianceReceipt:
     """Verify U(3) vertex-gauge invariance of D = Tr(I - T_cycle^dag T_cycle) / 3."""
     rng = np.random.default_rng(seed)
     ident = np.eye(3, dtype=complex)
-    link = alpha_unit * ident
+    if link_matrix is None:
+        link = alpha_unit * ident
+    else:
+        link = np.asarray(link_matrix, dtype=complex)
+        if link.shape != (3, 3):
+            raise ValueError(f"link_matrix must have shape (3, 3), got {link.shape}")
     t_cycle = link @ link @ link
     d_base = float(np.trace(ident - t_cycle.conj().T @ t_cycle).real / 3.0)
 
@@ -159,7 +166,7 @@ def verify_u3_gauge_d_invariance(
     t12_p = v1 @ link @ v2.conj().T
     t23_p = v2 @ link @ v3.conj().T
     t31_p = v3 @ link @ v1.conj().T
-    t_cycle_p = t31_p @ t23_p @ t12_p
+    t_cycle_p = t12_p @ t23_p @ t31_p
     d_prime = float(np.trace(ident - t_cycle_p.conj().T @ t_cycle_p).real / 3.0)
     diff = abs(d_base - d_prime)
     return GaugeInvarianceReceipt(

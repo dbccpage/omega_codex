@@ -163,7 +163,7 @@ class ReggeSUSYSaturationSolverAdapter(BaseSolver):
             certificate=SolverCertificate(
                 certificate_type="RESIDUAL_BOUND",
                 witness_data=witness_data,
-                is_valid=True,
+                is_valid=(status == "SOLVED"),
                 certificate_hash=cert_hash,
             ),
             metadata={"authority_effect": "None"},

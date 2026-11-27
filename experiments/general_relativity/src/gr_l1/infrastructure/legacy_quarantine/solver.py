@@ -176,21 +176,28 @@ class BaseSolver(ABC):
         raise NotImplementedError
 
     def verify_output(self, output: SolverOutput) -> CheckedOutput:
-        valid = output.certificate is not None and output.certificate.is_valid
+        cert = output.certificate
+        cert_hash = ""
+        valid = False
+        if output.status == "SOLVED" and cert is not None and cert.is_valid:
+            expected_bytes = json.dumps(
+                dict(cert.witness_data), sort_keys=True, default=str
+            ).encode("utf-8")
+            expected_hash = hashlib.sha256(expected_bytes).hexdigest()
+            cert_hash = cert.certificate_hash
+            valid = cert.certificate_hash == expected_hash
         content = json.dumps(
             {
                 "problem_id": output.problem_id,
                 "solver_id": output.solver_id,
                 "status": output.status,
-                "cert_hash": output.certificate.certificate_hash
-                if output.certificate
-                else "",
+                "cert_hash": cert_hash,
             },
             sort_keys=True,
         ).encode("utf-8")
         h = hashlib.sha256(content).hexdigest()
         return CheckedOutput(
-            authority_effect="FactOnly",
+            authority_effect="FactOnly" if valid else "None",
             verification_hash=h,
             is_valid=valid,
         )

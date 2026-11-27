@@ -11,6 +11,8 @@ from typing import Any, Dict, List, Optional
 import numpy as np
 import scipy.optimize as opt
 
+from gr_l1.application.solvers.dual_witness import DualCertifiedL1Solver
+
 
 def evaluate_2simplex_face_inertia_transition() -> Dict[str, Any]:
     """Evaluate topological transition when attaching a 2-cell face to partial Delta^2."""
@@ -52,7 +54,7 @@ def evaluate_c3_hodge_split_inflation(
     norm_d0_alpha_l1 = float(np.sum(np.abs(d0_alpha)))
     norm_h_l1 = float(np.sum(np.abs(h_l2)))
 
-    phi_1 = 1.0
+    phi_1 = float(DualCertifiedL1Solver().solve(omega, d0_matrix).primal_obj)
     phi_2 = float(np.linalg.norm(h_l2))
     r_split = (norm_d0_alpha_l1 + norm_h_l1) / max(1e-12, norm_omega_l1)
     r_rep = float(np.sum(np.abs(h_l2))) / max(1e-12, phi_1)
@@ -72,7 +74,7 @@ def evaluate_c3_hodge_split_inflation(
         "is_sharp_c3_ceiling": abs(r_split - 7.0 / 3.0) < 1e-12,
         "interpretation": (
             "R_split hits the 7/3 sharp analytic ceiling on C_3 for single-edge indicator; "
-            "R_rep = 1 because L2 residual is already L1-optimal."
+            "R_rep = 1 when the L2 residual is L1-optimal."
         ),
         "authority": "None",
     }
@@ -193,14 +195,15 @@ def derive_cosmological_constant_residual(
 
     theta_hyper = math.acos(1.0 / 4.0)
     epsilon_4d = [2.0 * math.pi - n_val * theta_hyper for n_val in hinge_valencies_4d]
-    action_terms = [
-        abs(eps + (1.0 / max(1e-6, immirzi_gamma)) * math.sin(eps))
-        for eps in epsilon_4d
+    signed_action_terms = [
+        eps + (1.0 / max(1e-6, immirzi_gamma)) * math.sin(eps) for eps in epsilon_4d
     ]
+    action_terms = [abs(term) for term in signed_action_terms]
 
     total_l1_residual = float(sum(action_terms))
     total_cell_volume = float(len(hinge_valencies_4d)) * cell_volume_l_p4
     lambda_residual_density = total_l1_residual / max(1e-12, total_cell_volume)
+    signed_mean_action = float(sum(signed_action_terms)) / max(1e-12, total_cell_volume)
 
     return {
         "lean4_proof_witness": (
@@ -209,6 +212,9 @@ def derive_cosmological_constant_residual(
         "hinge_valencies_4d": hinge_valencies_4d,
         "epsilon_4d_rad": epsilon_4d,
         "immirzi_gamma": immirzi_gamma,
+        "signed_action_terms": signed_action_terms,
+        "signed_mean_action": signed_mean_action,
+        "is_dark_energy_derived": False,
         "total_l1_residual": total_l1_residual,
         "total_cell_volume_l_p4": total_cell_volume,
         "lambda_residual_density": lambda_residual_density,

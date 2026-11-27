@@ -5,6 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 from typing import Any
 
@@ -162,13 +163,10 @@ class Degree2DualCertifiedL1Solver:
         duality_gap = abs(primal_obj - dual_obj)
         is_closed = bool(primal_obj <= self.tol)
 
-        check_atol = max(1e-7, self.tol * 10)
-        res_ok = np.allclose(residual, omega_vec - d1 @ beta_opt, atol=check_atol)
-        div_ok = dual_div_norm <= check_atol
-        bounds_ok = np.all(np.abs(w_opt) <= 1.0 + check_atol)
-        gap_ok = duality_gap <= check_atol
         is_certified = bool(
-            res_primal.success and res_dual.success and res_ok and div_ok and bounds_ok and gap_ok
+            res_primal.success
+            and res_dual.success
+            and verify_degree2_primal_dual_witness(omega_vec, d1, beta_opt, w_opt, tol=self.tol)
         )
 
         return Degree2L1QuotientResult(
@@ -183,6 +181,38 @@ class Degree2DualCertifiedL1Solver:
             dual_divergence_norm=dual_div_norm,
             solver_status="OPTIMAL" if is_certified else "UNCERTIFIED",
         )
+
+
+def verify_degree2_primal_dual_witness(
+    omega: np.ndarray,
+    d1: np.ndarray,
+    beta: np.ndarray,
+    w: np.ndarray,
+    tol: float = 1e-10,
+) -> bool:
+    """Verify degree-2 primal/dual KKT feasibility and duality gap strictly against tol."""
+    if not math.isfinite(tol) or tol <= 0.0:
+        return False
+    omega_vec = np.asarray(omega, dtype=float).flatten()
+    beta_vec = np.asarray(beta, dtype=float).flatten()
+    w_vec = np.asarray(w, dtype=float).flatten()
+    d1_mat = np.asarray(d1, dtype=float)
+    if d1_mat.ndim != 2 or omega_vec.shape[0] != d1_mat.shape[0]:
+        return False
+    if beta_vec.shape[0] != d1_mat.shape[1] or w_vec.shape[0] != d1_mat.shape[0]:
+        return False
+    residual = omega_vec - d1_mat @ beta_vec
+    primal_obj = float(np.sum(np.abs(residual)))
+    dual_obj = float(np.dot(w_vec, omega_vec))
+    dual_div_norm = (
+        float(np.linalg.norm(d1_mat.T @ w_vec, ord=np.inf)) if d1_mat.shape[1] > 0 else 0.0
+    )
+    return bool(
+        dual_div_norm <= tol
+        and bool(np.all(np.abs(w_vec) <= 1.0 + tol))
+        and dual_obj <= primal_obj + tol
+        and abs(primal_obj - dual_obj) <= tol
+    )
 
 
 def compute_degree2_l1_quotient_with_dual_witness(
@@ -201,4 +231,5 @@ __all__ = [
     "Degree2DualWitnessSolver",
     "Degree2L1QuotientResult",
     "compute_degree2_l1_quotient_with_dual_witness",
+    "verify_degree2_primal_dual_witness",
 ]
