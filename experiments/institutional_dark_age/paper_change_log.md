@@ -2,7 +2,7 @@
 
 ## 2026-11-26 · Maintained port of the submitted institutional machine
 
-The working-tree `InstitutionalCorrectionModel.lean` is the submitted Lean text. The `inquiry-boundary` crate carries the D01–D05, retry, custody, and diagnosis witnesses and keeps `strong_control` and `evaluate_warrant`. `ObserverCompletionModel.lean` was not replaced. An undelivered ticket returns `NotReviewed`; a delivered agreement still returns `Agrees`. CAND-01, CAND-02, and CAND-04 are ported in this tree on base `25f6b6b2db89bb77b968e6746528e0d95a805cb0`. The frozen ZIPs are unchanged. Cross-language agreement on the executed fixtures is finite conformance. DER-10608 and DER-10609 remain the owners of their existing results. No new DAG node was added.
+The working-tree `InstitutionalCorrectionModel.lean` is the submitted Lean text. The `inquiry-boundary` crate carries the D01–D05, retry, custody, and diagnosis witnesses and keeps `strong_control` and `evaluate_warrant`. `ObserverCompletionModel.lean` was not replaced. An undelivered ticket returns `NotReviewed`; a delivered agreement still returns `Agrees`. CAND-01, CAND-02, and CAND-04 are ported in this tree. The historical base is `25f6b6b2db89bb77b968e6746528e0d95a805cb0`. The maintained Rust port is `3c9ad3f89ad7ff2a06bd60dd8d305ea0fe9275a9`. The frozen ZIPs are unchanged. Cross-language agreement on the executed fixtures is finite conformance. DER-10608 and DER-10609 remain the owners of their existing results. No new DAG node was added.
 
 ## 2026-11-26 · Claim/evidence review and edition clarification
 
