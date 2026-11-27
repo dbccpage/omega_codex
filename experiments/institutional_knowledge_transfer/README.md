@@ -30,6 +30,20 @@ python -B ../omega-transfer-425/experiments/institutional_knowledge_transfer/pyt
 python -B experiments/institutional_knowledge_transfer/audit/lggr/python/audit_sources.py --check --source-checkout ../omega-transfer-425
 ```
 
+From this checkout, without adding a worktree, the same tools take an explicit mode. `published` reads the bundle at `4562c2996d3d0ce892257a4d26b6da116e545540` and the working sources at `245a3c538d1235f2f9640addec3c96afbcb653d3`. Each path is resolved in the Git tree that supplied its digest. A same-byte move passes. A changed digest, a missing object, and a stale import do not. At `245a3c53` the retention receipt is `dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json`, before the `evidence/` relocation. `current` audits a named revision and reports changed bytes, moved paths, stale spans, and unsupported claims. It writes no edition report. The workspace default of `validate.py` and `audit_sources.py --check` still reproduces the three failures recorded by the 2026-11-26 review.
+
+```powershell
+$study = 'experiments/institutional_knowledge_transfer'
+python -B "$study/python/validate.py" --mode published
+python -B "$study/python/validate.py" --mode current
+python -B "$study/python/test_edition_resolve.py"
+python -B "$study/audit/lggr/python/audit_sources.py" --mode published
+python -B "$study/audit/formal/python/replay.py" --mode current
+python -B "$study/audit/formal/python/replay.py"
+```
+
+The last command is the maintained formal driver on the historical inputs. It uses the pinned Lean 4.33.0 toolchain. `--record` is rejected in `current` mode and is not part of a drift audit.
+
 For the individual checks below, run from the published worktree. Use the eight-volume command above for the inventory check. Use Python 3.10+ with Pillow for rendering, Node for the independent adversarial replay, and `rustc` for the small brute-force cross-check. Opening the HTML requires only a browser. The original working edition is `245a3c538d1235f2f9640addec3c96afbcb653d3`; the named source checkout compared here is `18104e53a94f4f4bd585a6f6f81a24b3aa73230e`. Both Git objects are required to regenerate the edition comparison.
 
 ```powershell

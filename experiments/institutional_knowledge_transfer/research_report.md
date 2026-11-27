@@ -6,6 +6,18 @@ An unlimited, perfectly indexed archive can answer every question in its declare
 
 For a declared case x, the sender can use s(x) at its outgoing port and the receiver initially has r(x). The task is the vector a(x) of answers to named questions. A total usable transcript includes the receiver's prior, authorized incoming messages, accessible memory, agreed reference conventions and any permitted evidence requests. A local protocol order determines when a response or revision can occur. The case list is the finite design of the comparison. It need not exhaust either participant's future circumstances.
 
+| Interface term | What this manuscript counts |
+|---|---|
+| Carrier | The stored record or message that reaches the actor. |
+| Target | The declared question's answer on the named case. |
+| Complete observation | Prior, authorized messages, accessible memory, public metadata, and permitted evidence requests. |
+| Legal action | A send, lookup, lesson, or authorized correction the schedule permits. |
+| Decoder | The learner's installed interpreter, including the rule family it assumes. |
+| Cost | Wire bits, delivered copies, cells, lookups, or serial sends named by the comparison. |
+| Time window | The schedule order, including disconnection before a held-out task. |
+
+The installed interpreter, the paid labels, the public metadata, and the held-out task are separate. A transcript can identify a rule while the installed interpreter abstains on a novel prompt. DER-11, DER-209, DER-11010, and DER-16107 remain the owners where this manuscript applies their mathematics. No new operational, network, or teaching node is added.
+
 | Demand | Success criterion | Witness at the interface |
 |---|---|---|
 | Literal fidelity | Recover the specified original bits | The lookup learner copies all four training labels for each of 16 rules. |
@@ -40,6 +52,8 @@ Deterministic postprocessing cannot separate an input pair that is already tied.
 ## What changes with institution size
 
 The ideal source and the newcomer are outside the count. Every group receives the same two correct seed bits, at members 0 and n−1. Every run covers the four (a,b) cases and the three tasks a, b and their XOR. The principal comparison fixes **12 total durable data cells, 8 transmitted bits including source grants and lessons, 24 delivered copies, 36 lookups, and 24 serial send opportunities**. Public schedules and routes cannot encode the secret. Unicast costs one wire bit and one delivered copy. On broadcast the same single bit costs one wire bit and n−1 delivered copies. Cells can hold only the declared coordinates. A blocked or missing answer counts as a failure to decide. Cases are enumerated. The table is not estimated human accuracy.
+
+The table reports **scheduled results** for the fixed-total comparison class in the preceding paragraph. A cell is not, by itself, an attained optimum or a bound.
 
 | Members | Chain | Star | Ring | Broadcast |
 |---:|---:|---:|---:|---:|
@@ -86,4 +100,14 @@ The Rust implementations also distinguish the tasks. `first_fiber_collision` com
 
 The separate graph cross-references all eight supplied LGGR packages. Their 365 package files match the historical pins and the named checkout. All 238 registered source spans were recovered, including 159 numbered ledger entries. The selected claims include mathematical proofs, finite checks, refutations, source hypotheses and unresolved extensions. The additional 15 cognitive-warfare companion manuscripts and the institutional ledger have source-level entries. A registered archival package establishes custody. A formal theorem citation requires the matching declaration, terms and proof.
 
-The pinned Lean 4.33.0 pass elaborated five local declarations and exercised six boundary controls. The replay rebuilt the audited project imports from pinned Git source, then read the kernel types, proof-body references and axioms of 46 existing declarations across 13 canonical modules. The fixed-width decoder equivalence has an empty axiom list. The small Boolean loop wrapper uses `propext`. The archived attained-image decoder selects a representative using classical choice. The canonical port instead uses a quotient, and the finite list lookup supplies an explicit construction. The stronger institutional retry claims are in a separately hashed submitted archive. The Bell source packet matches 61 of its 62 inventoried inputs, with the vendored dependency archive unavailable. The Bell kernel result here is historical. These distinctions remain visible in the receipts. [Formal audit](audit/formal/README.md) · [Source manifest](source_manifest.json) · [Validation report](validation_report.json)
+The pinned Lean 4.33.0 pass elaborated five local declarations and exercised six boundary controls. The replay rebuilt the audited project imports from pinned Git source, then read the kernel types, proof-body references and axioms of 46 existing declarations across 13 canonical modules. The fixed-width decoder equivalence has an empty axiom list. The small Boolean loop wrapper uses `propext`. The archived attained-image decoder selects a representative using classical choice. The canonical port instead uses a quotient, and the finite list lookup supplies an explicit construction. The stronger institutional retry claims are in the maintained `InstitutionalCorrectionModel.lean`, which is the submitted text. The ZIP remains the frozen copy. Agreement of those Lean declarations with the Rust fixtures on the executed cases is finite conformance. The Bell source packet matches 61 of its 62 inventoried inputs, with the vendored dependency archive unavailable. The Bell kernel result here is historical. These distinctions remain visible in the receipts. Published replay is `python -B experiments/institutional_knowledge_transfer/python/validate.py --mode published` and `python -B experiments/institutional_knowledge_transfer/audit/formal/python/replay.py`. Current audit is `--mode current` on the validator, the formal driver, or the eight-volume auditor. Those current commands write no edition report. The workspace defaults still reproduce the three failures recorded by the 2026-11-26 review. [Formal audit](audit/formal/README.md) · [Source manifest](source_manifest.json) · [Validation report](validation_report.json)
+
+## Program standing on this tree
+
+The base commit is `25f6b6b2db89bb77b968e6746528e0d95a805cb0`. This section depends on the replay tools and the institutional port in the same tree. There is no separate merge. `apps/codex_search/omega_memory.sqlite3` is absent, so no atlas packet was read. That absence is not a proof.
+
+M4 keeps the recorded discriminating cases. Ten-member star and ring schedules score 32/120 and 36/120. The stated optima for that fixed-total class are 40/120 and 40/120. Exactly 56 of 70 four-prompt sets identify all sixteen affine rules. That 56 is a finite census of those prompt sets, not a bound for every prompt design. Loops, the empty domain, nonseparating lessons, out-of-family inputs, and charged feedback stay controls in the existing audits. No new topology, quota, noise, or learner term was varied here. A general optimum beyond those attained routes is unresolved. [Adversary audit](audit/adversary/README.md)
+
+M5 stays protocol text. [obligations.yaml](obligations.yaml) already states the recipient protocol. No human study was run and no recipient outcome was produced. Empirical standing is unclaimed.
+
+M7 is unimplemented. The arithmetic-tag result stays accepted-field consistency with the pinned row. No authentication protocol was selected.

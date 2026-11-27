@@ -28,10 +28,77 @@ def edition_path(name):
     return path
 
 
+PUBLISHED = "4562c2996d3d0ce892257a4d26b6da116e545540"
+
+
 def git(*args):
     return subprocess.check_output(["git",*args],cwd=ROOT)
 def sha(raw): return hashlib.sha256(raw).hexdigest()
 def git_file(rev, name): return git("show",rev+":"+name)
+
+
+def git_blob(rev, path):
+    """Raw blob bytes. Missing paths return None and never substitute a later file."""
+    proc = subprocess.run(
+        ["git", "-c", "core.autocrlf=false", "cat-file", "blob", f"{rev}:{path}"],
+        cwd=ROOT, capture_output=True)
+    if proc.returncode != 0:
+        return None
+    return proc.stdout
+
+
+def evidence_candidates(path):
+    """Same-digest moves that insert or drop one evidence/ segment.
+
+    Path depth is the ceiling. A same-filename walk of the whole tree is the
+    upgrade if a move is not an evidence/ insertion; common names make that walk
+    read every matching blob.
+    """
+    candidates = []
+    if "/evidence/" in path:
+        candidates.append(path.replace("/evidence/", "/", 1))
+    parts = path.split("/")
+    for i in range(1, len(parts)):
+        alt = "/".join(parts[:i] + ["evidence"] + parts[i:])
+        if alt not in candidates:
+            candidates.append(alt)
+    return candidates
+
+
+def resolve_at(rev, path, expected=None):
+    """Locate `path` in `rev`. Identical bytes at an evidence/ move are a relocation.
+
+    A path that is present with a different digest is `changed` and is not replaced.
+    An import with that outcome is a stale import. A digest found nowhere is `missing`.
+    """
+    data = git_blob(rev, path)
+    if data is not None:
+        got = sha(data)
+        if expected is None or got == expected:
+            return {"status": "exact", "revision": rev, "path": path, "sha256": got, "data": data}
+        return {"status": "changed", "revision": rev, "path": path, "sha256": got,
+                "expected": expected, "data": data}
+    if expected is None:
+        return {"status": "missing", "revision": rev, "path": path, "expected": None}
+    candidates = evidence_candidates(path)
+    for alt in candidates:
+        alt_data = git_blob(rev, alt)
+        if alt_data is not None and sha(alt_data) == expected:
+            return {"status": "relocated", "revision": rev, "path": alt, "requested": path,
+                    "sha256": expected, "data": alt_data}
+    return {"status": "missing", "revision": rev, "path": path, "expected": expected}
+
+
+def accepts(found):
+    return found["status"] in {"exact", "relocated"}
+
+
+def failure_kind(found, role="file"):
+    if found["status"] == "changed" and role == "import":
+        return "stale_import"
+    return found["status"]
+
+
 def record():
     dag="dag/derivation_dag.json"
     original,extra=[json.loads(git_file(k,dag)) for k in (BASE,NAMED)]

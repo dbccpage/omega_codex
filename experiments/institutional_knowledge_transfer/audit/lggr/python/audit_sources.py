@@ -703,9 +703,39 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check",action="store_true",help="Compare results to the saved records without writing.")
     parser.add_argument("--compare-checkout",type=Path,help="Also compare all supplied package bytes in a second local checkout.")
-    parser.add_argument("--source-checkout", type=Path, default=ROOT,
+    parser.add_argument("--source-checkout", type=Path, default=None,
                         help="Read all source inputs from the audited edition in this checkout.")
+    parser.add_argument("--mode", choices=("workspace", "published", "current"), default="workspace",
+                        help="published reconstructs the eight volumes at the pinned revision; current reports drift")
+    parser.add_argument("--revision", default="HEAD", help="Revision audited by --mode current")
     args=parser.parse_args()
+    repo = ROOT
+    if args.mode == "current":
+        if not args.check and args.source_checkout is None:
+            import sys
+            sys.path.insert(0, str(OUTPUT.parents[1] / "python"))
+            from current_audit import current_report
+            print(json.dumps(current_report(args.revision), indent=2))
+            print(json.dumps({"edition_report_written": False, "sources_json": "unchanged"}))
+            return
+    if args.mode == "published":
+        import io, tarfile, tempfile
+        raw = subprocess.check_output(
+            ["git", "-c", "core.autocrlf=false", "archive", "--format=tar", PIN,
+             "atlas/archive/100_lggr", "dag/derivations/lggr", "dag/derivation_dag.json",
+             "lean4/LGGR",
+             "lean4/WitnessedDifference/FiberMinimaxAcceptor.lean",
+             "lean4/WitnessedDifference/EvaluatorGluingDefect.lean",
+             "lean4/WitnessedDifference/PathSum.lean",
+             "lean4/ZeroEquivalence.lean"], cwd=repo)
+        hold = tempfile.TemporaryDirectory(prefix="lggr-published-")
+        with tarfile.open(fileobj=io.BytesIO(raw), mode="r:") as tar:
+            tar.extractall(hold.name, filter="data")
+        args.source_checkout = Path(hold.name)
+        args.check = True
+        args._hold = hold
+    elif args.source_checkout is None:
+        args.source_checkout = repo
     ROOT = args.source_checkout.resolve()
     out=run()
     files=[f for p in out["sources.json"]["packages"] for f in p["archive_files"]]

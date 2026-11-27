@@ -1,5 +1,9 @@
 # Institutional Darkening change log
 
+## 2026-11-26 · Maintained port of the submitted institutional machine
+
+The working-tree `InstitutionalCorrectionModel.lean` is the submitted Lean text. The `inquiry-boundary` crate carries the D01–D05, retry, custody, and diagnosis witnesses and keeps `strong_control` and `evaluate_warrant`. `ObserverCompletionModel.lean` was not replaced. An undelivered ticket returns `NotReviewed`; a delivered agreement still returns `Agrees`. CAND-01, CAND-02, and CAND-04 are ported in this tree on base `25f6b6b2db89bb77b968e6746528e0d95a805cb0`. The frozen ZIPs are unchanged. Cross-language agreement on the executed fixtures is finite conformance. DER-10608 and DER-10609 remain the owners of their existing results. No new DAG node was added.
+
 ## 2026-11-26 · Claim/evidence review and edition clarification
 
 Added a manuscript/evidence crosswalk for all 57 current ledger entries and distinguished current Lean, promoted Lean, submitted ZIP sources, executable fixtures and open claims. Corrected the paper's ticket-repair wording to identify the submitted edition: the earlier checked-in `runReview` still returns `.agrees` without a delivered ticket. The submitted machine and 20-test Rust wrapper were replayed; the [joint review](../institutional_program_review/REVIEW.md) records exact checks, required implementation/reproduction work, further research and overlap with the cognitive warfare papers. No new result was registered in the DAG and no historical receipt was rewritten.
