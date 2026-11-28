@@ -1,44 +1,75 @@
 {
   "batch_snapshots": [
     {
-      "accepted": 1181,
+      "accepted": 1301,
       "batch": "checks.jsonl",
-      "sha256": "ee66b34411a663bdf552ef8812560d8ab3da90ebe40eb511b5ba172ec5ada5f3",
-      "total": 1181
+      "sha256": "2da212682b679249f21e6542279bc9ef3d53e6e47ed07f607676fce8d888d4a3",
+      "total": 1301
     },
     {
-      "accepted": 900,
+      "accepted": 1000,
       "batch": "mathematics.jsonl",
-      "sha256": "aff42d309c20e1b74be68310b58ff8df0713365700eb67c0c076fc1ba4a5ac41",
-      "total": 900
+      "sha256": "651b8ee8532e9f5c2aed018380b579715142696cc60d11940fd74f6288d58cef",
+      "total": 1000
     },
     {
-      "accepted": 974,
+      "accepted": 1095,
       "batch": "sciences.jsonl",
-      "sha256": "a04057403065b5922bea27844d2633ca31235fc67bdb054a84b64f769986e627",
-      "total": 974
+      "sha256": "c4b89e52a3d9ab9d66c66c885a37dbb5695aa7f1458d8e8271978938f04a03bd",
+      "total": 1095
     },
     {
-      "accepted": 1221,
+      "accepted": 1315,
       "batch": "systems.jsonl",
-      "sha256": "b3d8bbc73d72330869455b802c5169f0f50eef60ba26c0ef2ab9c16eb94d717c",
-      "total": 1221
+      "sha256": "f6a48c51a6a592b2d9493b937d5c2412d3cb66c462eeaa993b9b3f4e839f0204",
+      "total": 1315
     }
   ],
-  "dirty": 1408,
+  "catalog_entries": 19,
+  "completion_gate": {
+    "command": "py -3.12 -X utf8 -u -m governance.rust.math_ownership.inspection --check --require-complete",
+    "pending": 0,
+    "result": "PASS",
+    "reviewed": 4717
+  },
+  "dirty": 1572,
+  "dirty_by_classification": {
+    "non_math": 688,
+    "pure_math": 884
+  },
+  "finding_dispositions": {
+    "justified_exception": 251,
+    "not_a_violation": 19,
+    "open": 1578
+  },
   "integrity_tests": {
     "command": "py -3.12 -X utf8 -u -m unittest discover -s governance/rust/math_ownership/inspection_tests -p 'test*.py' -v",
-    "elapsed_seconds": 7.016,
+    "elapsed_seconds": 7.486,
     "passed": 10,
     "result": "OK"
   },
-  "pending": 435,
-  "previous_checkpoint": "a404cbb9cdc7e703b400ac93fd4a8a79eb1eafcc",
-  "reviewed": 4282,
+  "non_math": 3044,
+  "on_disk_regeneration": {
+    "command": "py -3.12 -X utf8 -u -m governance.rust.math_ownership.inspection --require-complete",
+    "result": "PASS"
+  },
+  "open_findings": 1578,
+  "pending": 0,
+  "previous_checkpoint": "c0fda5e1945d21120db584edd4a310726ac28a6c",
+  "publication_bindings": {
+    "INSPECTION.md": "007636a9c554d8d84acdc0764a83b1f83825d5da76ff8429f9bb0468c19544ba",
+    "README.md": "c598f17c101a0043c9bc2d64fed0d90febc65f2bf78aa8618876f2108a1aecf0",
+    "ownership.jsonl": "fbfa084e5afc249ce94defee1f38cba9927822392439abaac22a2b703e4afb26",
+    "providers.jsonl": "dff118b7c0ecc6db274abd4c4453aae6fedd5aee02386dc6d9237fce9ad0aad2",
+    "review_progress.json": "5017ffa025d44fb8308d8b01b0e6a3c3b5d2c7da49467e7a41ea70830a21b896",
+    "reviews.jsonl": "0e267826de0263b45ee6bf42e46031270b6f067df50140c833ff8825e9378653"
+  },
+  "pure_math": 1673,
+  "reviewed": 4717,
   "rust_tree": "138d0d2fdedeecc425dd1d9b6426f4ca8bc0be99",
   "source_changes_by_this_checkpoint": [],
   "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a",
   "stale_decisions_excluded": [],
-  "validation": "inspection.build_view passed against every frozen Rust/Cargo blob, LF evidence coordinates and unique scope assignment; ten focused integrity tests passed; on-disk collection regenerated ownership/progress with census artifact, tooling, source and provider bindings; artifact counts, LF, links and unchanged Rust tree verified",
+  "validation": "inspection.build_view passed against every frozen Rust/Cargo blob, LF evidence coordinates and unique scope assignment; ten focused integrity tests passed; on-disk collection regenerated ownership/progress; --check --require-complete passed with all 4717 files reviewed; artifact counts, LF, links and unchanged Rust tree verified",
   "workflow_note": "The legacy paper republication checklist command is absent in this repository; its external read-only validator reports CODEX_RESEARCH_PACKAGE_ABSENT for the retired atlas/research layout. No paper/checklist files are changed; Rust ownership integrity tests and source-bound collection are the applicable checks."
 }

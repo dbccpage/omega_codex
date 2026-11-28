@@ -1,15 +1,15 @@
 # Phase 1 Slice 2: source inspection
 
-Status: started, not complete. The census PR merged at
+Status: file-level source inspection complete. The census PR merged at
 d158bc5b1b43e1e82a5d959fa6387a44b9440a84 after governance, Rust, Lean and Vercel
 checks passed on its exact head, 8d4e792dc72fc560bfb7d5240f3b72941d9d8209.
 
-The current census has **4,717 Rust files**. The published checkpoint contains
-**4,282 source inspections: 1,527 pure_math and 2,755 non_math**, with **1,408 dirty
-files and 1,414 open findings**. **435 files remain unreviewed.** The provider
-catalog is a partial set of 19 inspected API capabilities, not a completed
-provider audit. Worker batches continue separately; these counts describe only
-the validated decisions in reviews.jsonl and ownership.jsonl.
+The current census has **4,717 Rust files**, and all have current source-bound
+inspections: **1,673 pure_math and 3,044 non_math**, with **1,572 dirty files and
+1,578 open findings**. **No files remain unreviewed.** The provider catalog is a
+partial set of 19 inspected API capabilities, not a completed provider audit.
+These counts describe the validated decisions in reviews.jsonl and
+ownership.jsonl; classification does not depend on discovered Cargo membership.
 
 The PR branch externally received a main merge at
 1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a while this review was running.
@@ -58,6 +58,14 @@ equivalent. A single supported open ownership finding is enough to make a file
 dirty. Provider calls, domain-specific scalar laws, ordinary record counting
 and input-format checks do not automatically become contraband. Independent
 bounded test oracles need an explicit source-local justification.
+
+Classification follows executable purpose: abstract algebra, topology,
+probability, geometry and formal computation can be pure_math even when a file
+has a physical name. Physical models, operational policy, custody and adapters
+are non_math even when they call mathematical providers. Dirty is independent
+of this split. An owned mathematical algorithm is not dirty merely because it
+uses a familiar technique; an open finding identifies a reusable lower-level
+kernel or a concrete parallel implementation and records contract differences.
 
 The batches identify generic algebra, graphs, cochains, simplices, probability,
 norms and optimization hidden in application/physics/checker modules. They also
@@ -122,7 +130,7 @@ The inspection tests include real temporary Git/census integration, pending-row
 preservation, stale unreviewed rows, source/evidence corruption, provider
 bindings and dirty consistency. No Rust implementation change, extraction,
 retirement, source movement, full build, or coverage result belongs to this
-initial inspection batch.
+inspection slice.
 
 ## Checks performed for this initial batch
 
@@ -145,21 +153,30 @@ candidate-provider references. Ten focused inspection integrity tests passed,
 including a Rust-parser regression for LF row coordinates when control or
 Unicode separators occur inside a source row. The source set is unchanged by
 this audit.
-The require-complete condition remains unsatisfied while 435 rows are pending.
+The final `--check --require-complete` command passed with 4,717 current
+reviews and zero pending rows. On-disk regeneration with `--require-complete`
+also passed. The ten focused tests passed in 7.486 seconds.
 
-## Remaining work
+## Handoff to Slice 3
 
-Inspect every remaining implementation, test, fixture, generator, inactive
-module and loose file. Record actual operations and source spans, choose one of
-the two classes, and identify misplaced/duplicated mathematical bodies. Expand
-the provider catalog across matrices, simplices, chains/cochains, norms,
-probability, groups, optimization and the other actual capabilities encountered.
+The file-level pass covers implementations, tests, fixtures, generators,
+inactive modules and loose files in the frozen census. Each current path has
+one explicit classification and a description of actual operations, bound to
+its source hash. The 163 syntactic Cargo membership issues remain discovery
+diagnostics; inspection does not resolve compilation or feature reachability.
 
-Reconcile duplicate variants and ownership/caller contexts. Explicitly justify
-bounded independent test oracles and domain formulas. Revise earlier decisions
-when cross-file evidence changes them, preserving history in Git. No review is
-complete merely because a detector found no token match.
+Dirty findings identify the source capability and explain the ownership issue.
+Candidate providers are suggestions with contract comparisons, not approved
+replacements. A null candidate means that a suitable API has not yet been
+located in the partial catalog; it does not establish that none exists.
 
-The whole Slice 2 PR remains unfinished until every file has a current review,
-every ownership context is explained and provider gaps are explicit. Production
-remediation routines are reserved for Slice 3; unit coverage remains Slice 4.
+Slice 3 must reconcile owners and callers, compare scalar domains, dimensions,
+ordering, resource ceilings, refusal behavior and witness/certificate contracts,
+and choose extraction or reuse routines. Independent bounded test oracles have
+explicit justifications, and earlier decisions can be revised when cross-file
+evidence changes them, preserving their history in Git.
+
+All remediation fields remain null. No Rust source was changed, moved or
+renamed. Production remediation belongs to Slice 3; unit coverage remains
+Slice 4. This completed ownership inspection is not an exhaustive numerical
+correctness audit, proof of provider equivalence or a coverage measurement.
