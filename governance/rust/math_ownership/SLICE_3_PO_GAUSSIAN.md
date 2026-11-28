@@ -39,3 +39,12 @@ the open matrix and L1 findings. The [verified receipt](slice3_po_gaussian_recei
 records the exact log hashes and executed names. Original routines and the
 pre-edit consumer inventory remain frozen. A later integration publication must
 preserve this tested snapshot and record its combined checks separately.
+
+
+Current focused local verification
+
+Local verification at e6823acca9c814869fe644fd06305fe334e84fa4: 3 unit and 2 integration methods passed, zero failed or ignored. The actual --lib/--test commands and reversible raw logs are recorded in po_gaussian_local_verification.json. Per-file unit-only coverage remains unmeasured.
+
+The [local integration record](po_gaussian_local_verification.json) binds the current ownership artifacts and verifies the original receipt at its own historical revision. Original plans and published evidence remain frozen. The user authorizes local Rust tests and review as the merge gate, ignoring CircleCI credit failures and app goal status.
+
+Current main already supplies the normal number-theory dependency. This integration removes the redundant dev entry from the original plan. PO matrix and LP findings remain open.

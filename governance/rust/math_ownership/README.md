@@ -130,7 +130,7 @@ The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) uses the actual canonical 
 
 The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) replaces private coefficient kernels in NMR and the H3 integration oracle with the actual combinatorics API. Seven local unit methods and one integration method passed, with zero failed or ignored. The [local verification](bounded_binomial_local_verification.json) closes both findings and preserves the original plans and publication receipt. Chemistry remains the owner of the physical multiplet interpretation.
 
-The [PO Gaussian batch](SLICE_3_PO_GAUSSIAN.md) retires the public PO scalar copy and uses the actual number-theory Gaussian rational type in its sole syntactic consumer. Typed scalar division retains zero refusal. Original publication and hosted verification remain separate; focused local execution on the combined source is pending. The matrix and LP findings remain open.
+The [po gaussian batch](SLICE_3_PO_GAUSSIAN.md) uses the actual canonical math owner while preserving its recorded caller contracts. 3 local unit and 2 integration methods passed, with zero failed or ignored. Its [local verification](po_gaussian_local_verification.json) records the exact source and raw logs, preserves original publication/hosted evidence, and verifies the selected remediation. Per-file unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
