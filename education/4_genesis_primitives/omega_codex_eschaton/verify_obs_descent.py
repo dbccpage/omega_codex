@@ -29,6 +29,7 @@ TARGETS = {
     "stage-compat": ("EschatonStageRefinementCompat", "StageRefinementCompat", "stage_refinement_compat.json"),
     "three-point": ("EschatonThreePointMapInvalidation", "ThreePointMapInvalidation", "three_point_map_invalidation.json"),
     "continuation": ("EschatonClosureContinuation", "ClosureContinuation", "closure_continuation.json"),
+    "fidelity": ("EschatonNetworkFidelity", "NetworkFidelity", "network_fidelity.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -95,7 +96,7 @@ def collect(mode):
             expected.update("DiffInterface." + group + "." + name for name in public)
     if set(audit) != expected or not expected:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
@@ -136,6 +137,11 @@ if __name__ == "__main__":
                     registrations.append(("EschatonLocalPorts", "WitnessedDifference.EdgeWithoutNodes"))
                 if name == "EschatonReportCollisionCompat":
                     registrations.append(("EschatonFrozenSeparationCapacity", "Derivation.SeparationCapacity"))
+                if name == "EschatonNetworkFidelity":
+                    registrations.extend((
+                        ("EschatonFrozenNoOutsideFidelity", "Derivation.NoOutsideFidelity"),
+                        ("EschatonFrozenFidelityGenerator", "Derivation.EndogenousFidelityGenerator"),
+                    ))
                 registrations.append((name, "OmegaCodexEschaton." + leaf))
             for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
@@ -144,7 +150,8 @@ if __name__ == "__main__":
                     expected = []
                     for lib, root in registrations[i:]:
                         source_dir = "lean4"
-                        if lib == "EschatonFrozenSeparationCapacity":
+                        if lib in ("EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
+                                   "EschatonFrozenFidelityGenerator"):
                             source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
                         expected.append({"name": lib, "srcDir": source_dir, "roots": [root]})
                     if suffix == {"lean_lib": expected}:

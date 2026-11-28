@@ -1520,3 +1520,18 @@ roots = ["OmegaCodexEschaton.ThreePointMapInvalidation"]
 name = "EschatonClosureContinuation"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ClosureContinuation"]
+
+[[lean_lib]]
+name = "EschatonFrozenNoOutsideFidelity"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.NoOutsideFidelity"]
+
+[[lean_lib]]
+name = "EschatonFrozenFidelityGenerator"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.EndogenousFidelityGenerator"]
+
+[[lean_lib]]
+name = "EschatonNetworkFidelity"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.NetworkFidelity"]
