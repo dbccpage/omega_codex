@@ -1485,3 +1485,18 @@ roots = ["OmegaCodexEschaton.PointedOccurrence"]
 name = "EschatonPointedOccurrenceCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.PointedOccurrenceCompat"]
+
+[[lean_lib]]
+name = "EschatonReportCollision"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ReportCollision"]
+
+[[lean_lib]]
+name = "EschatonFrozenSeparationCapacity"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.SeparationCapacity"]
+
+[[lean_lib]]
+name = "EschatonReportCollisionCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ReportCollisionCompat"]
