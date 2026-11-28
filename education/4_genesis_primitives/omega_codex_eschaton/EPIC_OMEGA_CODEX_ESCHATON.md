@@ -154,6 +154,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S6.2 lesson](Succession_and_Duration.md) replays the same ending with different gaps and maps the 35 execution and succession projects.
 
+[The S6.3 lesson](Transport_and_Obstruction.md) compares the outer loop with its two faces and traces the 19 transport, parity and cost projects.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

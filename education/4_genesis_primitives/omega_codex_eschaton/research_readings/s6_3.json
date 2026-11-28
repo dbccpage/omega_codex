@@ -1,0 +1,930 @@
+{
+  "story": "S6.3",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "owner_revision": "da4b17107a56eb8c66af705661bbe8753c7f5501",
+  "projects": [
+    {
+      "directory": "research/balance_carrier",
+      "dag": [
+        "OWE-6199"
+      ],
+      "finding": "Weight each divisor-chain step by −1. The sum over chains ending at a positive integer gives its balance. A fresh layer’s reduced denominator distinguishes its layer index.",
+      "scope": "The archive supplies divisibility, integer weights and the quotient receiver. OWE-6199 is a related bounded balance computation.",
+      "files": [
+        {
+          "path": "research/balance_carrier/lean/BalanceCarrier/AxiomReport.lean",
+          "git_blob": "f71ce85c3f58115f0add6e09614061d266c7782b",
+          "role": "audit",
+          "line": 11,
+          "anchor": "#print axioms BalanceCarrier.Receiver.R_refl"
+        },
+        {
+          "path": "research/balance_carrier/lean/BalanceCarrier/Balance.lean",
+          "git_blob": "12e8f4ea3b263e6788cd66b5cc2ddb5e2de3671d",
+          "role": "proof",
+          "line": 431,
+          "anchor": "runningBalance_checkpoints"
+        },
+        {
+          "path": "research/balance_carrier/lean/BalanceCarrier/LayerObserver.lean",
+          "git_blob": "ddd238d5897e66d5a4886825da762322f354b067",
+          "role": "proof",
+          "line": 152,
+          "anchor": "layer_observer_separates"
+        },
+        {
+          "path": "research/balance_carrier/lean/BalanceCarrier/Receiver.lean",
+          "git_blob": "6586e54d17735b5200d543216f66a4dd04f40b19",
+          "role": "proof",
+          "line": 109,
+          "anchor": "receiver_is_union"
+        },
+        {
+          "path": "research/balance_carrier/lean/BalanceCarrier/WalkCarrier.lean",
+          "git_blob": "e6a3e54ffa753ab6ab61e00cac1abca754961e8a",
+          "role": "proof",
+          "line": 252,
+          "anchor": "walkSum_neg_one_eq_balance"
+        },
+        {
+          "path": "research/balance_carrier/lean/BalanceCarrier.lean",
+          "git_blob": "fbf8ace59d1499e123155d9c177d46b23938b083",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import BalanceCarrier.Receiver"
+        },
+        {
+          "path": "research/balance_carrier/lean/lakefile.lean",
+          "git_blob": "0ca55ec381b8afa2f59929126bc5bf670eb2e01b",
+          "role": "build",
+          "line": 4,
+          "anchor": "package balance_carrier"
+        }
+      ]
+    },
+    {
+      "directory": "research/closed_family",
+      "dag": [
+        "DER-130"
+      ],
+      "finding": "A section respects the generated words of isomorphisms exactly when it respects the declared arrows. The same sections survive a second closure.",
+      "scope": "The carrier, admissible pairs and generating family are inputs. Closure preserves the existence question.",
+      "files": [
+        {
+          "path": "research/closed_family/lean/ClosedFamily/AxiomReport.lean",
+          "git_blob": "99dd73b7c4ec5158d2b701d4b52dc1cd16015974",
+          "role": "audit",
+          "line": 15,
+          "anchor": "#print axioms ClosedFamily.Closure.sec_closure_eq"
+        },
+        {
+          "path": "research/closed_family/lean/ClosedFamily/Base.lean",
+          "git_blob": "e25a0babaa103f90ef616980f8d04f5f13a687bd",
+          "role": "proof",
+          "line": 215,
+          "anchor": "mapPair_symm_right"
+        },
+        {
+          "path": "research/closed_family/lean/ClosedFamily/Closure.lean",
+          "git_blob": "6631aac5eec16ff95de2d0bef858410f860c64ab",
+          "role": "proof",
+          "line": 235,
+          "anchor": "natural_iff_natural_closure"
+        },
+        {
+          "path": "research/closed_family/lean/ClosedFamily.lean",
+          "git_blob": "8411b203142593919e07a6af9401c5606cc0aa6b",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ClosedFamily.Base"
+        },
+        {
+          "path": "research/closed_family/lean/lakefile.lean",
+          "git_blob": "c11cea2418c80f5e2acf45c5a2be776b58ccc590",
+          "role": "build",
+          "line": 4,
+          "anchor": "package closed_family"
+        }
+      ]
+    },
+    {
+      "directory": "research/concurrency",
+      "dag": [
+        "DER-128"
+      ],
+      "finding": "Disjoint read/write conditions give commuting squares. The explicit shared-memory write and read/write examples exhibit failed squares.",
+      "scope": "A three-register state, update functions and their footprints are supplied. Independence depends on which locations the operations read and write.",
+      "files": [
+        {
+          "path": "research/concurrency/lean/Carrier.lean",
+          "git_blob": "098fec49eeb5923bb54a980a09cf70759fd7ecb9",
+          "role": "proof",
+          "line": 115,
+          "anchor": "pack3_lt"
+        },
+        {
+          "path": "research/concurrency/lean/CommuteSquare.lean",
+          "git_blob": "d43fa27ab3f92ea5505e72f58418f818f2a0bacd",
+          "role": "proof",
+          "line": 157,
+          "anchor": "read_write_conflict_fails_commute"
+        },
+        {
+          "path": "research/concurrency/lean/Footprint.lean",
+          "git_blob": "34e6731c651e10e2d31d876021d6be3e13741bfa",
+          "role": "proof",
+          "line": 223,
+          "anchor": "not_both_wm_disjoint"
+        },
+        {
+          "path": "research/concurrency/lean/Inventory.lean",
+          "git_blob": "bdaa206db4ad302169359755631cb090eff2f6e9",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/concurrency/lean/ObserverExchange.lean",
+          "git_blob": "d583e7c53b48298c4abbbb5cd4339b03cbdbf37a",
+          "role": "proof",
+          "line": 64,
+          "anchor": "decision_divergence"
+        }
+      ]
+    },
+    {
+      "directory": "research/conservation_ladder",
+      "dag": [
+        "DER-107"
+      ],
+      "finding": "For a supplied invariant integer expression, generator and path stationary at positive indices, its discrete charge equals its initial value at every step. An anisotropic example changes charge.",
+      "scope": "The model begins with an action and a stationarity equation. It supplies neither the physical action nor the path of a universe.",
+      "files": [
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder/Action.lean",
+          "git_blob": "8e8b48eb52161e61c7864ce26225b7b97a1e3aaa",
+          "role": "proof",
+          "line": 224,
+          "anchor": "charge_const"
+        },
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder/AxiomReport.lean",
+          "git_blob": "2f949ed01ceca8e92915aa796bb87bd889a01034",
+          "role": "audit",
+          "line": 4,
+          "anchor": "#print axioms ResearchConservationLadder.Expr.evalD_eq"
+        },
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder/Central.lean",
+          "git_blob": "e705f3db97d90f7bc0adb7a10a1c48f8dbf9ae86",
+          "role": "proof",
+          "line": 155,
+          "anchor": "aniso_charge_moves"
+        },
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder/Dual.lean",
+          "git_blob": "3928da88d79957256e1a23f3b26364f2d325df2c",
+          "role": "proof",
+          "line": 104,
+          "anchor": "ddir_smul",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/ResearchConservationLadder/Dual.lean"
+          ]
+        },
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder/Native.lean",
+          "git_blob": "574a88534fd242e03e0daa8235cde186f69c61b3",
+          "role": "proof",
+          "line": 51,
+          "anchor": "passage_conserved_blind"
+        },
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder/Reachable.lean",
+          "git_blob": "01fc48fddf9dcc35b3af2b6a00279cd63af49f1b",
+          "role": "proof",
+          "line": 96,
+          "anchor": "dupState_unreachable"
+        },
+        {
+          "path": "research/conservation_ladder/lean/ResearchConservationLadder.lean",
+          "git_blob": "6a59eb5c28996a5288be49db9e87d4df9694ed65",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ResearchConservationLadder.Dual"
+        }
+      ]
+    },
+    {
+      "directory": "research/convention_price",
+      "dag": [
+        "OWE-3187",
+        "OWE-6174"
+      ],
+      "finding": "Changing the labels once at each vertex preserves closed-walk parity. Choosing independent slots per hop can erase every reported hop parity.",
+      "scope": "Vertex choices must agree across visits. The cure uses a different set of allowed choices.",
+      "files": [
+        {
+          "path": "research/convention_price/lean/ConventionPrice/AxiomReport.lean",
+          "git_blob": "f492497e062d400248c641fad9752cb6ae9df4e1",
+          "role": "audit",
+          "line": 9,
+          "anchor": "#print axioms ConventionPrice.holo_nil"
+        },
+        {
+          "path": "research/convention_price/lean/ConventionPrice/ParityLaws.lean",
+          "git_blob": "bcf27d44818acb9fcc832da79ee912df90f8c332",
+          "role": "proof",
+          "line": 149,
+          "anchor": "pointwise_cycle_invariant",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/ConventionPrice/ParityLaws.lean"
+          ]
+        },
+        {
+          "path": "research/convention_price/lean/ConventionPrice/Promotion.lean",
+          "git_blob": "fd5b511783eee7a604463d21512c3d03ce516dab",
+          "role": "proof",
+          "line": 41,
+          "anchor": "cure_kills"
+        },
+        {
+          "path": "research/convention_price/lean/ConventionPrice.lean",
+          "git_blob": "20a02912cd42ca1f0a46e2fb645de3672ef3aa8b",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ConventionPrice.ParityLaws"
+        },
+        {
+          "path": "research/convention_price/lean/lakefile.lean",
+          "git_blob": "0ed95e86eab78361026d942ba06142e1b0d2adf1",
+          "role": "build",
+          "line": 4,
+          "anchor": "package convention_price"
+        }
+      ]
+    },
+    {
+      "directory": "research/exchange_coefficients",
+      "dag": [
+        "DER-166",
+        "OWE-6188"
+      ],
+      "finding": "A closed odd exchange path stays odd under vertex sign changes. The star and square have explicit odd paths in their two-occupant graphs.",
+      "scope": "The graph, two occupied sites, signs and legal moves are supplied. The examples give no unrestricted graph classification.",
+      "files": [
+        {
+          "path": "research/exchange_coefficients/lean/ClaimExample.lean",
+          "git_blob": "fd7758a8203155af5c2afd80753ba6824af728d8",
+          "role": "proof",
+          "line": 26,
+          "anchor": "conjecture_not_certified"
+        },
+        {
+          "path": "research/exchange_coefficients/lean/ExamplesAudit.lean",
+          "git_blob": "ce5e1331255e7f8ff064d1b5f6699023ebf5c610",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ExchangeCoefficients"
+        },
+        {
+          "path": "research/exchange_coefficients/lean/ExchangeCoefficients.lean",
+          "git_blob": "a408060d05b81b1368f4da7c5d4da463bf5d6d32",
+          "role": "proof",
+          "line": 147,
+          "anchor": "closed_odd_gauge"
+        },
+        {
+          "path": "research/exchange_coefficients/lean/lakefile.lean",
+          "git_blob": "dbe54a7a38aa220333e2edbc6b51ea401978fb63",
+          "role": "build",
+          "line": 3,
+          "anchor": "package exchange_coefficients"
+        }
+      ]
+    },
+    {
+      "directory": "research/family_embedding",
+      "dag": [
+        "DER-131"
+      ],
+      "finding": "Embedding the original family in the heterogeneous representation preserves section existence in both directions. The clean and obstructed two-object fixtures give opposite answers.",
+      "scope": "An available arrow in every hom-cell is compatible with failure of a natural section.",
+      "files": [
+        {
+          "path": "research/family_embedding/lean/FamilyEmbedding/AxiomReport.lean",
+          "git_blob": "89b39651df0ad566b8432b7be6da715bdf8ed6cf",
+          "role": "audit",
+          "line": 3,
+          "anchor": "#print axioms FamilyEmbedding.mapPair_along"
+        },
+        {
+          "path": "research/family_embedding/lean/FamilyEmbedding.lean",
+          "git_blob": "1289f93c6527784a9307454988579c9ee33e130f",
+          "role": "proof",
+          "line": 100,
+          "anchor": "natural_section_iff_embed"
+        },
+        {
+          "path": "research/family_embedding/lean/lakefile.lean",
+          "git_blob": "cd10980635da802bf96b07817a10dd22e288ecb4",
+          "role": "build",
+          "line": 4,
+          "anchor": "package family_embedding"
+        }
+      ]
+    },
+    {
+      "directory": "research/fresh_characters",
+      "dag": [
+        "OWE-6196",
+        "OWE-6199"
+      ],
+      "finding": "The zero-step total agrees with freshCount at levels 1 through 20. At those levels, steps with the same gcd with the level have the same total.",
+      "scope": "The arithmetic and score are specified. The register distinguishes bounded evaluations from the all-level conjectures.",
+      "files": [
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters/AxiomReport.lean",
+          "git_blob": "aef13472d2b301ad50cd2086b7ca79951229a2d0",
+          "role": "audit",
+          "line": 9,
+          "anchor": "#print axioms FreshCharacters.Char.freshMembers_length"
+        },
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters/Balance.lean",
+          "git_blob": "c4ef2cc6b20e47148a0fd1562b49a407daec5d7e",
+          "role": "proof",
+          "line": 431,
+          "anchor": "runningBalance_checkpoints"
+        },
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters/Characters.lean",
+          "git_blob": "2650b1e44ac5a7338da983d97200f0c4efac5889",
+          "role": "proof",
+          "line": 208,
+          "anchor": "additive_trivial_total_ne_freshCount"
+        },
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters/FreshPart.lean",
+          "git_blob": "d730efed7761e8488fc63bd1eb896ede4f851968",
+          "role": "proof",
+          "line": 166,
+          "anchor": "total_depends_on_shared_divisor_to_20"
+        },
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters/Receiver.lean",
+          "git_blob": "1957b0c13df6ff911bb791a19007addfed65a37e",
+          "role": "proof",
+          "line": 109,
+          "anchor": "receiver_is_union",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/FreshCharacters/Receiver.lean"
+          ]
+        },
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters/Steps.lean",
+          "git_blob": "0a16d0f7283fcefadb346064bdc58d10da9d8795",
+          "role": "proof",
+          "line": 46,
+          "anchor": "repAdd_rot_zero"
+        },
+        {
+          "path": "research/fresh_characters/lean/FreshCharacters.lean",
+          "git_blob": "4b721af48f0467ed0016434013177973c8896df0",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import FreshCharacters.Receiver"
+        },
+        {
+          "path": "research/fresh_characters/lean/lakefile.lean",
+          "git_blob": "074b646cdd03f47e96922017700eb233d73f6203",
+          "role": "build",
+          "line": 4,
+          "anchor": "package fresh_characters"
+        }
+      ]
+    },
+    {
+      "directory": "research/m109_obstruction_homology",
+      "dag": [
+        "OWE-6230",
+        "DER-125"
+      ],
+      "finding": "Four integer costs with nonzero signed sum around a square cannot be differences of a potential on its vertices. The native rule-span square realizes this obstruction.",
+      "scope": "Agreement of route endpoints and an additive target are required. A vanishing sum on one square tests only that square.",
+      "files": [
+        {
+          "path": "research/m109_obstruction_homology/lean/Inventory.lean",
+          "git_blob": "40c01a566fca28edc200e4b362892087332cab60",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms abstract_chain_nilpotency"
+        },
+        {
+          "path": "research/m109_obstruction_homology/lean/ObstructionHomology.lean",
+          "git_blob": "1a8e6ab0adc82ec662cd3b94f893dcaaac361bf4",
+          "role": "proof",
+          "line": 166,
+          "anchor": "native_rule_span_not_exact"
+        }
+      ]
+    },
+    {
+      "directory": "research/m114_solver_adapter",
+      "dag": [
+        "DER-202",
+        "OWE-6232"
+      ],
+      "finding": "For declared integer constraints, a supplied nonnegative combination with zero left side and negative right side rules out feasibility. A refused solver step preserves state.",
+      "scope": "Checking a proposed certificate supplies soundness. Completeness, finding a certificate, and a general time bound are further obligations.",
+      "files": [
+        {
+          "path": "research/m114_solver_adapter/lean/Inventory.lean",
+          "git_blob": "5b0823db6a61ac1991fdd1601c92bf1fb6f3da32",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms primal_soundness"
+        },
+        {
+          "path": "research/m114_solver_adapter/lean/SolverAdapter.lean",
+          "git_blob": "1ce5d249bce96dfe4c394672bc025c1fb6854cac",
+          "role": "proof",
+          "line": 89,
+          "anchor": "farkas_dual_soundness"
+        }
+      ]
+    },
+    {
+      "directory": "research/natural_sections",
+      "dag": [
+        "DER-132",
+        "DER-133",
+        "DER-170"
+      ],
+      "finding": "Fixed admissible pairs on the closed walks characterize natural sections on the declared family. On a chorded square both face products must be neutral. Their outer product alone can hide opposite defects.",
+      "scope": "The 20 files also compare parity, cuts, refinements, weights, gauges and budgets. A four-label fixture admits a section with nontrivial holonomy on other pairs.",
+      "files": [
+        {
+          "path": "research/natural_sections/lean/lakefile.lean",
+          "git_blob": "8d7c18fdf53ec560eaf2bd5779c612a3f1a63b61",
+          "role": "build",
+          "line": 4,
+          "anchor": "package natural_sections"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/Aggregation.lean",
+          "git_blob": "d4332c183788bf71a52cf9839fae0ed05622219a",
+          "role": "proof",
+          "line": 151,
+          "anchor": "aggregation_determines_suppMass"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/AxiomReport.lean",
+          "git_blob": "d4d7f547cd2314b0ae21e5a922d86c0eabe5eb67",
+          "role": "audit",
+          "line": 20,
+          "anchor": "#print axioms NaturalSections.natural_section_of_fixed_pair"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/Budgets.lean",
+          "git_blob": "8e4f07ff77447d22cf5dd571a7e9376ab51d630a",
+          "role": "proof",
+          "line": 260,
+          "anchor": "polyBounded_without_gen_linear"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/CutAndCounts.lean",
+          "git_blob": "9f01333b98f8475c2f40a7ffc260b6ec7a3731d5",
+          "role": "proof",
+          "line": 147,
+          "anchor": "dynamics_blind_to_class"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/EquivariantBridge.lean",
+          "git_blob": "cc08c63447dd6c09cf7bf95f009cd9d43cde749d",
+          "role": "proof",
+          "line": 174,
+          "anchor": "bridge_statement_is_the_sealed_statement"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/HopFixture.lean",
+          "git_blob": "77a13fcec01adbf6b7d2030907fc754a2a7fb7bd",
+          "role": "proof",
+          "line": 173,
+          "anchor": "chain_square_star_separation"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/HopFixture3.lean",
+          "git_blob": "7e40c43da4a5eb805abd49ea867fc8408ce7a80d",
+          "role": "proof",
+          "line": 177,
+          "anchor": "parity_and_fixed_pair_come_apart"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/HopFixture4.lean",
+          "git_blob": "484f5215b7af9935b6cf21f7ec951bd340d8dd0b",
+          "role": "proof",
+          "line": 126,
+          "anchor": "nontrivial_holonomy_with_natural_section"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/HopFixturePhase.lean",
+          "git_blob": "094cd65c4749555e0068f51650c167106b65d4fa",
+          "role": "proof",
+          "line": 252,
+          "anchor": "section_iff_flux_zero_fin4"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/LayerBalance.lean",
+          "git_blob": "493bdc275a5d064e51a1bca336a5a1f70ad9adca",
+          "role": "proof",
+          "line": 442,
+          "anchor": "runningBalance_checkpoints",
+          "byte_identical_paths": [
+            "lean4/Reasoning/GradeTwo/ReceiverSource/NaturalSections/LayerBalance.lean"
+          ]
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/PhaseReceiver.lean",
+          "git_blob": "ba88fa7cfba02a49d7d582f8a48aee56322e53c2",
+          "role": "proof",
+          "line": 328,
+          "anchor": "half_ne_zero",
+          "byte_identical_paths": [
+            "lean4/Reasoning/GradeTwo/ReceiverSource/NaturalSections/PhaseReceiver.lean"
+          ]
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/QuotientMass.lean",
+          "git_blob": "6789aad94c87ca8cee74ec0ec6ee8214a444ed35",
+          "role": "proof",
+          "line": 386,
+          "anchor": "repair_mass_le_one_iff"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/Refinement.lean",
+          "git_blob": "486fa106c9d1fbc9f93bba737cfb1fcc2c6ad125",
+          "role": "proof",
+          "line": 476,
+          "anchor": "replE_square_flip_inhabited"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/Represent.lean",
+          "git_blob": "95705c91d07cb102cdf86b22b01749a8e33de273",
+          "role": "proof",
+          "line": 75,
+          "anchor": "natural_section_iff_repres"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/SignRepair.lean",
+          "git_blob": "a21cb5cc02d9fc17437c26b6d93a3804ccf5af89",
+          "role": "proof",
+          "line": 420,
+          "anchor": "fibrewise_odd_cancels"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/SlotExchange.lean",
+          "git_blob": "f4f71ddd7197c2e40cf83e0347a76fa22abbaea0",
+          "role": "proof",
+          "line": 239,
+          "anchor": "mixed_residual_negative"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/TwoComplex.lean",
+          "git_blob": "a788e31f7b791a1cbb83228469e1461b40b02b71",
+          "role": "proof",
+          "line": 347,
+          "anchor": "outer_zero_but_obstructed"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections/WeightedLayer.lean",
+          "git_blob": "29e6f0f4505ab3cc6b0f31f52dbc28c1eaa6ae31",
+          "role": "proof",
+          "line": 467,
+          "anchor": "signW_not_conj_closed"
+        },
+        {
+          "path": "research/natural_sections/lean/NaturalSections.lean",
+          "git_blob": "21401be9eb5c18d3f98788cfcf30283f4620afe9",
+          "role": "proof",
+          "line": 345,
+          "anchor": "natural_section_iff_holonomy",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/NaturalSections.lean",
+            "lean4/Reasoning/GradeTwo/ReceiverSource/NaturalSections.lean"
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "research/oriented_boundary",
+      "dag": [
+        "DER-03"
+      ],
+      "finding": "Swapping the two sides preserves the one-row sheet. Adding one oriented judgment makes the swap fail, with exactly one distinguishing row.",
+      "scope": "The extra judgment supplies the orientation. DER-03 provides a related symmetry bound with its own carrier.",
+      "files": [
+        {
+          "path": "research/oriented_boundary/lean/OrientedBoundary/Basic.lean",
+          "git_blob": "fdc4c2aa71647bf26b62973f9d32f8db4022682c",
+          "role": "proof",
+          "line": 83,
+          "anchor": "s2o_breaks_at_one_witness"
+        },
+        {
+          "path": "research/oriented_boundary/lean/OrientedBoundary.lean",
+          "git_blob": "704862c7203bb8a737458ee3f902b3e46c1cbe96",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import OrientedBoundary.Basic"
+        }
+      ]
+    },
+    {
+      "directory": "research/path_dependent_cost",
+      "dag": [
+        "DER-125"
+      ],
+      "finding": "The sum of local span prices is additive under concatenation. Commit–grow and grow–commit reach the same state at different span prices, so an endpoint potential cannot encode them.",
+      "scope": "The order dependence uses a cost that reads the starting state of each edge. The constant edge count agrees on both routes.",
+      "files": [
+        {
+          "path": "research/path_dependent_cost/lean/lakefile.lean",
+          "git_blob": "190124b57bf728a9c8788c650fcb694baa8dd278",
+          "role": "build",
+          "line": 4,
+          "anchor": "package path_dependent_cost"
+        },
+        {
+          "path": "research/path_dependent_cost/lean/PathDependentCost/AxiomReport.lean",
+          "git_blob": "dff2efaa42c0ee4c36f9cb51aeef16c187039918",
+          "role": "audit",
+          "line": 14,
+          "anchor": "#print axioms PathDependentCost.actList_append"
+        },
+        {
+          "path": "research/path_dependent_cost/lean/PathDependentCost/Cochain.lean",
+          "git_blob": "9c78233059659180d6d07843ab76f6c98081829a",
+          "role": "proof",
+          "line": 236,
+          "anchor": "span_is_not_exact"
+        },
+        {
+          "path": "research/path_dependent_cost/lean/PathDependentCost.lean",
+          "git_blob": "f58e6db134d526638d21c6679427e37dfaa6cc3a",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import PathDependentCost.Cochain"
+        }
+      ]
+    },
+    {
+      "directory": "research/reach_additivity",
+      "dag": [
+        "DER-125"
+      ],
+      "finding": "An integer difference of endpoint values telescopes. Counting a stationary move gives a nonzero closed walk. Truncated natural-number differences can break additivity on a rise followed by a fall.",
+      "scope": "Monotonicity restores the natural-number difference law. The target and the allowed moves are part of the terms.",
+      "files": [
+        {
+          "path": "research/reach_additivity/lean/lakefile.lean",
+          "git_blob": "62e28f0942813b05e2000116f5e918b769b1d971",
+          "role": "build",
+          "line": 4,
+          "anchor": "package reach_additivity"
+        },
+        {
+          "path": "research/reach_additivity/lean/ReachAdditivity/Additive.lean",
+          "git_blob": "55563e5bc936364401bdaa3f48bb64552ed3d4dd",
+          "role": "proof",
+          "line": 229,
+          "anchor": "natDiff_not_additive"
+        },
+        {
+          "path": "research/reach_additivity/lean/ReachAdditivity/AxiomReport.lean",
+          "git_blob": "cc642082a514c9ed469f1a3d7057e3fe3d10f96f",
+          "role": "audit",
+          "line": 14,
+          "anchor": "#print axioms ReachAdditivity.actList_nil"
+        },
+        {
+          "path": "research/reach_additivity/lean/ReachAdditivity.lean",
+          "git_blob": "b63045487c99f1db37c3422ce27416aa07bb10f7",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ReachAdditivity.Additive"
+        }
+      ]
+    },
+    {
+      "directory": "research/reach_measure",
+      "dag": [
+        "OWE-6256",
+        "OWE-6257"
+      ],
+      "finding": "The two responses can agree on item price while their reach differs. The unary rule has reach n on the specified base and the instance has reach one. The gap is unbounded as n varies.",
+      "scope": "Reach needs the base and the response grammar. A statistic factoring through the item price alone loses that information.",
+      "files": [
+        {
+          "path": "research/reach_measure/lean/lakefile.lean",
+          "git_blob": "650cae6c08cbea0983c9a1bead648709868fb9e2",
+          "role": "build",
+          "line": 4,
+          "anchor": "package reach_measure"
+        },
+        {
+          "path": "research/reach_measure/lean/ReachMeasure/AxiomReport.lean",
+          "git_blob": "fcf6228538f0b74509d7fd1ba3057e320a1b18d9",
+          "role": "audit",
+          "line": 8,
+          "anchor": "#print axioms ReachMeasure.mu1_agree"
+        },
+        {
+          "path": "research/reach_measure/lean/ReachMeasure/Blindness.lean",
+          "git_blob": "8f8465d1105e0fedc68644b9fa2e6487d9155288",
+          "role": "proof",
+          "line": 128,
+          "anchor": "gap_unbounded",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/ReachMeasure/Blindness.lean"
+          ]
+        },
+        {
+          "path": "research/reach_measure/lean/ReachMeasure.lean",
+          "git_blob": "9fddfd64356602f863f28027be4555eb8a1e2f21",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ReachMeasure.Blindness"
+        }
+      ]
+    },
+    {
+      "directory": "research/redheffer",
+      "dag": [
+        "OWE-6199"
+      ],
+      "finding": "The reduced matrix is upper triangular at every size; its diagonal product equals runningBalance for positive sizes. The source constructs column-reduction equivalences for sizes 1 through 6.",
+      "scope": "An unrestricted equality for the original determinant requires the corresponding equivalence at each size. OWE-6199 provides an arithmetic comparison only.",
+      "files": [
+        {
+          "path": "research/redheffer/RedhefferObstruction.lean",
+          "git_blob": "d2c06721b55156261760480bcca3b29f5720fec4",
+          "role": "proof",
+          "line": 436,
+          "anchor": "redheffer_inductive_column_reduction"
+        }
+      ]
+    },
+    {
+      "directory": "research/seventh_constructor",
+      "dag": [
+        "OWE-3678",
+        "OWE-3681"
+      ],
+      "finding": "An isomorphism-invariant quotient collapses the swap endpoints. The presentation sign still distinguishes the move. The same two-swap cycle has zero cumulative μ1 and positive μ2.",
+      "scope": "The two prices, conservative grammar and initial two-datum regime are supplied. Quoting a cost requires specifying its measure.",
+      "files": [
+        {
+          "path": "research/seventh_constructor/lean/ConservativeGrammar.lean",
+          "git_blob": "227bc836d2107bf889477574f2ba43cabff4c9d5",
+          "role": "proof",
+          "line": 195,
+          "anchor": "swap_preserves_internal_scope"
+        },
+        {
+          "path": "research/seventh_constructor/lean/Inventory.lean",
+          "git_blob": "c35ce77d8b4c6d3387b4f62b228c3347686a7bfe",
+          "role": "audit",
+          "line": 28,
+          "anchor": "#print axioms SeventhConstructor.swap_preserves_cardinal_potential"
+        },
+        {
+          "path": "research/seventh_constructor/lean/lakefile.lean",
+          "git_blob": "f7762459179efc0e31c724d20fcb8390413e5fc4",
+          "role": "build",
+          "line": 4,
+          "anchor": "package seventh_constructor"
+        },
+        {
+          "path": "research/seventh_constructor/lean/MovegraphTopology.lean",
+          "git_blob": "9a4a44a01adf7bd3885ed5b4b5def4ba049fd89c",
+          "role": "proof",
+          "line": 187,
+          "anchor": "presentation_quotient_obstruction"
+        },
+        {
+          "path": "research/seventh_constructor/lean/OperationalPricing.lean",
+          "git_blob": "a3175f6e247c0778fb7c5c2d92921e5ed97036c5",
+          "role": "proof",
+          "line": 127,
+          "anchor": "circulation_cost_contrast"
+        }
+      ]
+    },
+    {
+      "directory": "research/sign_tower",
+      "dag": [
+        "DER-9108",
+        "OWE-3686"
+      ],
+      "finding": "Capability cost is a potential difference on exact move edges. The transposition defect is nonzero in the separate rational involution calculation.",
+      "scope": "The archive specifies distinct move edges, signed data and exactness hypotheses. DER-9108 offers a comparison with a quotient that loses a signed defect.",
+      "files": [
+        {
+          "path": "research/sign_tower/lean/Carrier.lean",
+          "git_blob": "541c1e7b9be414d64b54b49efbca8c15f1503d96",
+          "role": "proof",
+          "line": 178,
+          "anchor": "symm_witness_sign_product"
+        },
+        {
+          "path": "research/sign_tower/lean/History.lean",
+          "git_blob": "2b200e17df7535ae42f7c4ed0a0de906f393d27a",
+          "role": "proof",
+          "line": 144,
+          "anchor": "form_fiber_parity_balanced"
+        },
+        {
+          "path": "research/sign_tower/lean/Inventory.lean",
+          "git_blob": "deccaefc34c7adec1aef1137649f1f5f929e5463",
+          "role": "audit",
+          "line": 31,
+          "anchor": "#print axioms Carrier.canonical_orbit_invariance"
+        },
+        {
+          "path": "research/sign_tower/lean/lakefile.lean",
+          "git_blob": "3485523d7bd9de6155eb4be493928c95392d1f15",
+          "role": "build",
+          "line": 4,
+          "anchor": "package sign_tower"
+        },
+        {
+          "path": "research/sign_tower/lean/Movegraph.lean",
+          "git_blob": "99002899a2755f3d837286e353127d3bb6be7c67",
+          "role": "proof",
+          "line": 174,
+          "anchor": "capability_not_isomorphic_to_signed_defect"
+        },
+        {
+          "path": "research/sign_tower/lean/Obstruction.lean",
+          "git_blob": "cd5aa461d1d9f5d4de1790705b2f496529ce6b8b",
+          "role": "proof",
+          "line": 135,
+          "anchor": "capability_cost_is_exact_coboundary"
+        },
+        {
+          "path": "research/sign_tower/lean/ScaleDynamics.lean",
+          "git_blob": "eee67912ad284afa144b3a38d963f9cc9596ff68",
+          "role": "proof",
+          "line": 150,
+          "anchor": "positivity_bridge_structural_gap"
+        }
+      ]
+    },
+    {
+      "directory": "research/twin_pricing",
+      "dag": [
+        "DER-126",
+        "OWE-3705"
+      ],
+      "finding": "Explicit distinct threads form related twins. In base two their integer-valued truncated readings differ by one at the indicated depths. Three prescribed cumulative sequences exceed every finite bound.",
+      "scope": "The unboundedness quantifies over finite depths and the stated charges. It does not assign a cost to arbitrary identifications or prove a topological continuum.",
+      "files": [
+        {
+          "path": "research/twin_pricing/lean/Inventory.lean",
+          "git_blob": "4dd6fe944b177280cd45c2aae569461ae2a031aa",
+          "role": "audit",
+          "line": 29,
+          "anchor": "#print axioms TwinRelation.twins_differ_at_scale"
+        },
+        {
+          "path": "research/twin_pricing/lean/lakefile.lean",
+          "git_blob": "b60d277a5605544d5a6366ed31ffe756cd288464",
+          "role": "build",
+          "line": 4,
+          "anchor": "package twin_pricing"
+        },
+        {
+          "path": "research/twin_pricing/lean/QuotientTopology.lean",
+          "git_blob": "aab8a82c79beac169df748a20d9ca4ec80564266",
+          "role": "proof",
+          "line": 306,
+          "anchor": "dyadic_valuation_integer_difference"
+        },
+        {
+          "path": "research/twin_pricing/lean/TwinRelation.lean",
+          "git_blob": "334c201438cfb7d9cc4874cf189a7c463d9f55f8",
+          "role": "proof",
+          "line": 155,
+          "anchor": "twin_pair_distinct_and_related"
+        },
+        {
+          "path": "research/twin_pricing/lean/ValuationPricing.lean",
+          "git_blob": "c5cda1762a7189c6351e1a62f835d3186dc50872",
+          "role": "proof",
+          "line": 253,
+          "anchor": "continuum_price_infinite"
+        }
+      ]
+    }
+  ]
+}

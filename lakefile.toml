@@ -1671,3 +1671,8 @@ roots = ["OmegaCodexEschaton.ReadingFClasses"]
 name = "EschatonSuccessionDuration"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.SuccessionDuration"]
+
+[[lean_lib]]
+name = "EschatonTransportObstruction"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.TransportObstruction"]

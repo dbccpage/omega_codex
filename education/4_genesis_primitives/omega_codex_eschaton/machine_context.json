@@ -247,6 +247,10 @@
     "succession_duration_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json",
       "sha256_lf": "44a3e17707c67371a01d1e8e1eab2aca44ef7f5c379957afd185ed51ad01984e"
+    },
+    "transport_obstruction_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json",
+      "sha256_lf": "38db0159957cec1c7eaa0aeea3a3ef28885043847dbfbaf470a71d1ea5b93634"
     }
   },
   "sealed_source_inventory": {
@@ -747,6 +751,21 @@
       ],
       "finite_checks": [
         "succession_duration"
+      ]
+    },
+    {
+      "id": "s6_3",
+      "title": "Can you read the inside from the boundary?",
+      "lesson": "Transport_and_Obstruction.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.TransportObstruction.hasSection",
+        "OmegaCodexEschaton.TransportObstruction.outerObserver",
+        "OmegaCodexEschaton.TransportObstruction.face_report_factors",
+        "OmegaCodexEschaton.TransportObstruction.boundary_pair_obstruction",
+        "OmegaCodexEschaton.TransportObstruction.minimum_one_of_outer_flat_obstruction"
+      ],
+      "finite_checks": [
+        "transport_obstruction"
       ]
     }
   ]
