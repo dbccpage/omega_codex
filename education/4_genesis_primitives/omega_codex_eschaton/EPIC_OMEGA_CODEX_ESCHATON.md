@@ -94,7 +94,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 ---
 
-[S1.2 lesson and proof map](Factor_Domains.md) compares the quotient, realized image, finite list and section. The [S1.3 lesson](Observer_Pairs.md) tests two questions on one pile and an update on the live subset. Its [independent review question](Live_Transition_Handoff.md) gives the pinned stage example.
+[S1.2 lesson and proof map](Factor_Domains.md) compares the quotient, realized image, finite list and section. The [S1.3 lesson](Observer_Pairs.md) tests two questions on one pile and an update on the live subset. Its [independent review question](Live_Transition_Handoff.md) gives the pinned stage example. The [S1.4 lesson](Relative_Compression.md) compares two tied refinements and proves the scope of the finite chain bound.
 
 ### Maintained reconstruction after S1.1
 

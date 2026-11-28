@@ -17,6 +17,8 @@ TARGETS = {
     "factors-compat": ("EschatonFactorDomainsCompat", "FactorDomainsCompat", "factor_domains_compat.json"),
     "pairs": ("EschatonObserverPairs", "ObserverPairs", "observer_pairs.json"),
     "pairs-compat": ("EschatonObserverPairsCompat", "ObserverPairsCompat", "observer_pairs_compat.json"),
+    "compression": ("EschatonRelativeCompression", "RelativeCompression", "relative_compression.json"),
+    "compression-compat": ("EschatonRelativeCompressionCompat", "RelativeCompressionCompat", "relative_compression_compat.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -64,7 +66,7 @@ def collect(mode):
     visit(proof)
     if mode == "native" and set(sources) != NATIVE_SOURCES:
         raise ValueError(f"Unexpected native source closure: {sorted(sources)}")
-    if mode in ("factors", "pairs") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
+    if mode in ("factors", "pairs", "compression") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
         raise ValueError("The maintained target imports recovered sources")
     source = (ROOT / proof).read_text(encoding="utf-8")
     names = re.findall(r"^(?:abbrev|def|structure|theorem) (\w+)", source, re.M)
@@ -73,7 +75,7 @@ def collect(mode):
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
     if set(audit) != {namespace + name for name in names} or not names:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "compression-compat") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
@@ -106,13 +108,17 @@ if __name__ == "__main__":
             # An older receipt binds a byte-exact prefix. Only an ordered suffix
             # of separately registered Eschaton leaf libraries may follow it.
             lakefile = (ROOT / "lakefile.toml").read_text(encoding="utf-8")
-            registrations = list(TARGETS.values())
-            for i, (name, _, _) in enumerate(registrations):
+            registrations = []
+            for name, leaf, _ in TARGETS.values():
+                if name == "EschatonRelativeCompression":
+                    registrations.append(("EschatonSignatureOwner", "Reasoning.ObserverResolution"))
+                registrations.append((name, "OmegaCodexEschaton." + leaf))
+            for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
                 if marker and hashlib.sha256(before.encode()).hexdigest() == recorded["lakefile_sha256_lf"]:
                     suffix = tomllib.loads(marker + rest)
-                    expected = [{"name": n, "srcDir": "lean4", "roots": ["OmegaCodexEschaton." + leaf]}
-                                for n, leaf, _ in registrations[i:]]
+                    expected = [{"name": n, "srcDir": "lean4", "roots": [root]}
+                                for n, root in registrations[i:]]
                     if suffix == {"lean_lib": expected}:
                         break
             else:

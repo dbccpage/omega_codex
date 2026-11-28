@@ -341,6 +341,39 @@ def check_factor_domains() -> dict[str, object]:
             "unused_green_outputs": [decoder["green"] for decoder in decoders]}
 
 
+def check_relative_compression() -> dict[str, object]:
+    domain = (0, 1, 2)
+    questions = (lambda x: int(x == 0), lambda x: int(x == 1))
+
+    def signature(family, x):
+        return tuple(q(x) for q in family)
+
+    def labels(order, family):
+        return [next(y for y in order if signature(family, y) == signature(family, x)) for x in domain]
+
+    def partition(family):
+        return {(x, y) for x, y in product(domain, repeat=2) if signature(family, x) == signature(family, y)}
+
+    first, second = questions[:1], questions[1:]
+    assert labels(domain, first) == [0, 1, 1]
+    assert labels(domain[::-1], first) == [0, 2, 2]
+    assert partition(first) != partition(second)
+    assert partition(first) == partition(first + first)
+    assert partition(first) == partition(first + (lambda x: 9 + sum(signature(first, x)),))
+    counts = [len(set(labels(domain, family))) for family in ((), first, questions)]
+    assert counts == [1, 2, 3]
+
+    # Each singleton indicator can expose a collision. Check every total report
+    # from the three cards to three possible labels.
+    reports = list(product(domain, repeat=len(domain)))
+    for report in reports:
+        adequate = all(report[x] != report[y] or (x == z) == (y == z)
+                       for x, y, z in product(domain, repeat=3))
+        assert adequate == (len(set(report)) == len(domain))
+    return {"check": "relative_compression", "status": "PASS", "strict_chain_class_counts": counts,
+            "reports_checked": len(reports), "one_question_partitions_differ": True}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -395,6 +428,7 @@ def run_all_checks() -> dict[str, object]:
         check_extension_three_point_map_invalidation(),
         check_factor_domains(),
         check_pair_and_update_domains(),
+        check_relative_compression(),
         check_source_and_receipt_hashes(),
     ]
     return {

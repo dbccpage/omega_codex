@@ -65,6 +65,16 @@
       "repo_path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
       "origin": "maintained_omega_codex"
+    },
+    "RelativeCompression.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "sha256_lf": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+      "origin": "maintained_omega_codex"
+    },
+    "RelativeCompressionCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "sha256_lf": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -123,6 +133,14 @@
     "observer_pairs_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
       "sha256_lf": "b6cf84b0e265350d5464d97968cae9f509dfca59774ffff566205d686ece5411"
+    },
+    "relative_compression_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+      "sha256_lf": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+    },
+    "relative_compression_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
+      "sha256_lf": "9700b90e834035e73853f412f3581488320cd2df97f43e61fb84bb42b555cf88"
     }
   },
   "sealed_source_inventory": {
@@ -345,6 +363,27 @@
       "finite_checks": [
         "lesson_001_delta_constant_vs_cross_observer",
         "pair_and_update_domains"
+      ]
+    },
+    {
+      "id": "s1_4",
+      "title": "How many piles does your question need?",
+      "lesson": "Relative_Compression.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.RelativeCompression.pQ_exact",
+        "OmegaCodexEschaton.RelativeCompression.pQ_adequate",
+        "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+        "OmegaCodexEschaton.RelativeCompression.descent_witness",
+        "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective",
+        "OmegaCodexEschaton.RelativeCompression.dup_no_refine",
+        "OmegaCodexEschaton.RelativeCompression.postcompose_no_refine",
+        "OmegaCodexEschaton.RelativeCompression.refinement_not_unique",
+        "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+        "OmegaCodexEschaton.RelativeCompression.chain_bounded",
+        "OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all"
+      ],
+      "finite_checks": [
+        "relative_compression"
       ]
     }
   ]
