@@ -7,6 +7,7 @@ in ctx.repo_root and cross-checks results against Independent Oracles A through 
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 
 from .e2e_common import (
@@ -85,8 +86,8 @@ def _t1_fi01_01(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi01_02(ctx: E2EContext) -> dict[str, Any]:
-    lean_bin = ctx.lean_bin_dir.joinpath("lean")
-    lake_bin = ctx.lean_bin_dir.joinpath("lake")
+    lean_bin = ctx.tool("lean")
+    lake_bin = ctx.tool("lake")
     require(lean_bin.exists(), f"Missing lean binary at {lean_bin}")
     require(lake_bin.exists(), f"Missing lake binary at {lake_bin}")
 
@@ -102,7 +103,7 @@ def _t1_fi01_02(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi01_03(ctx: E2EContext) -> dict[str, Any]:
-    cargo_bin = ctx.cargo_bin_dir.joinpath("cargo")
+    cargo_bin = ctx.tool("cargo")
     manifest = ctx.repo_root.joinpath("code", "rust", "Cargo.toml")
     require(manifest.exists(), f"Missing Cargo workspace manifest {manifest}")
     res = run_cmd(
@@ -153,8 +154,8 @@ def _t1_fi01_04(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi01_05(ctx: E2EContext) -> dict[str, Any]:
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    lake_bin = str(ctx.tool("lake"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
 
     lb = run_cmd(
@@ -377,7 +378,7 @@ def _t1_fi03_05(ctx: E2EContext) -> dict[str, Any]:
     lean_file = ctx.repo_root.joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
     require(lean_file.exists(), f"Missing {lean_file}")
 
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     bld = run_cmd(
         ctx,
         [lake_bin, "build", "Computation.SignedTensorCrossing"],
@@ -472,7 +473,7 @@ def _t1_fi04_05(ctx: E2EContext) -> dict[str, Any]:
         "test_signed_tensor_crossing" in g07_toml.read_text(encoding="utf-8"),
         "checks_g07/Cargo.toml must register [[test]] test_signed_tensor_crossing",
     )
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     res = run_cmd(
         ctx,
@@ -988,7 +989,7 @@ def _t1_fi11_05(ctx: E2EContext) -> dict[str, Any]:
     mod_path = u0_lean_dir.joinpath("FromU0ToComputation", "SignedTensorReframing.lean")
     require(mod_path.exists(), f"Missing {mod_path}")
 
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     bld = run_cmd(
         ctx,
         [lake_bin, "build", "FromU0ToComputation.SignedTensorReframing"],
@@ -1035,7 +1036,7 @@ def _t1_fi12_03(ctx: E2EContext) -> dict[str, Any]:
         "perm" in low and "det" in low
     )
     has_m0 = ("m_0" in prose) or ("non-effective" in low) or ("noneffective" in low)
-    has_bool_ideal = ("x_i^2" in prose) or ("x^2 - x" in prose) or ("x_i^2 - x_i" in prose) or ("boolean" in low and "ideal" in low)
+    has_bool_ideal = ("boolean" in low and "ideal" in low) or bool(re.search(r"(x(?:_[0-9i]+)?)\^2\s*-\s*\1\b", prose))
     require(
         has_char2_guard and has_m0 and has_bool_ideal,
         "paper.md must state char-2 PERM=det vs HC_m guard, non-effective m_0, and Boolean ideal barrier",
@@ -1410,7 +1411,7 @@ def _t1_fi16_04(ctx: E2EContext) -> dict[str, Any]:
         "code", "rust", "checks", "checks_g09", "tests", "test_signed_tensor_crossing_mutations.rs"
     )
     require(mut_rs.exists(), f"Missing {mut_rs}")
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     res = run_cmd(
         ctx,
@@ -1434,7 +1435,7 @@ def _t1_fi16_04(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _t1_fi16_05(ctx: E2EContext) -> dict[str, Any]:
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     res = run_cmd(
         ctx,

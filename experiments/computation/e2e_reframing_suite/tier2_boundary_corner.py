@@ -40,6 +40,7 @@ from .e2e_common import (
     check_lower_bound_triples,
     check_pseudometric_separation_fence,
     detect_active_heavy_builds,
+    is_within_allowed_scratch,
     extract_certificates_summary,
     extract_der193_bridge_summary,
     extract_normalized_ledgers,
@@ -241,7 +242,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
 def _require_positive_root_lean_build(ctx: E2EContext) -> None:
     stc = ctx.repo_root.joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
     require(stc.is_file(), f"Missing {stc}")
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     bld = run_cmd(
         ctx,
         [lake_bin, "build", "Computation.SignedTensorCrossing"],
@@ -271,15 +272,15 @@ def _require_no_missing_lean_module(stderr_txt: str, label: str) -> None:
 def _t2_fi01_01(ctx: E2EContext) -> dict[str, Any]:
     require(ctx.repo_root.joinpath("lean-toolchain").is_file(), "Missing lean-toolchain in repo_root")
     require(ctx.repo_root.joinpath("code", "rust", "Cargo.toml").is_file(), "Missing Cargo.toml in repo_root")
-    require(ctx.lean_bin_dir.joinpath("lean").is_file(), "Missing lean binary")
-    require(ctx.cargo_bin_dir.joinpath("cargo").is_file(), "Missing cargo binary")
+    require(ctx.tool("lean").is_file(), "Missing lean binary")
+    require(ctx.tool("cargo").is_file(), "Missing cargo binary")
 
     r_resolved = ctx.repo_root.resolve()
     s_resolved = ctx.scratch_root.resolve()
     require(not str(r_resolved).startswith("/tmp"), f"repo_root must not use /tmp: {r_resolved}")
     require(not str(s_resolved).startswith("/tmp"), f"Scratch path must never use /tmp: {s_resolved}")
     require(s_resolved != r_resolved and r_resolved not in s_resolved.parents, "Scratch must be outside repo_root")
-    require("jetski/scratch" in str(s_resolved), f"Scratch path must reside under jetski/scratch: {s_resolved}")
+    require(is_within_allowed_scratch(s_resolved), f"Unregistered scratch root: {s_resolved}")
 
     repo_tmp_leaks = [
         p.name
@@ -346,8 +347,8 @@ def _t2_fi01_03(ctx: E2EContext) -> dict[str, Any]:
 def _t2_fi01_04(ctx: E2EContext) -> dict[str, Any]:
     require(ctx.repo_root.joinpath("lakefile.toml").is_file(), "Missing root lakefile.toml")
     require(ctx.repo_root.joinpath("code", "rust", "Cargo.toml").is_file(), "Missing Cargo.toml")
-    require(ctx.lean_bin_dir.joinpath("lake").is_file(), "Missing lake binary")
-    require(ctx.cargo_bin_dir.joinpath("cargo").is_file(), "Missing cargo binary")
+    require(ctx.tool("lake").is_file(), "Missing lake binary")
+    require(ctx.tool("cargo").is_file(), "Missing cargo binary")
 
     live_active = detect_active_heavy_builds()
     for pid_v, comm_v in live_active:
@@ -691,7 +692,7 @@ def _t2_fi04_01(ctx: E2EContext) -> dict[str, Any]:
 
 def _t2_fi04_02(ctx: E2EContext) -> dict[str, Any]:
     _require_positive_root_lean_build(ctx)
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     neg_src = (
         "import Computation.SignedTensorCrossing\n"
         "theorem bad_false_symm : (1 : Int) = (-1 : Int) := by decide\n"
@@ -809,7 +810,7 @@ def _t2_fi05_02(ctx: E2EContext) -> dict[str, Any]:
     require(oa["ranks_q"]["row"][1] > 7, "rk_Q(R_row) == 8 > 7")
     require(oa["ranks_q"]["col"][1] > 8, "rk_Q(R_col) == 64 > 8")
     _require_positive_root_lean_build(ctx)
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     neg_src = (
         "import Computation.SignedTensorCrossing\n"
         "theorem bad_rank_bound : (8 : Nat) ≤ 7 := by decide\n"
@@ -973,7 +974,7 @@ def _t2_fi06_04(ctx: E2EContext) -> dict[str, Any]:
     ranks = extract_ranks_over_q(payload)
     require_eq(require_int(payload["nonneg_rank_sum_lower_bound"], "nn_lb"), 64, "Nonneg lower bound 64")
     require_eq(ranks["row"][1] + ranks["col"][2], 16, "Signed sum 16")
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     require(Path(manifest).is_file(), f"Missing {manifest}")
     ct = run_cmd(
@@ -2010,7 +2011,7 @@ def _t2_fi16_01(ctx: E2EContext) -> dict[str, Any]:
         "Exact hazard buckets incremented",
     )
 
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     probe_choice = (
         "import Lean\n"
         "import Computation.SignedTensorCrossing\n"
@@ -2087,7 +2088,7 @@ def _t2_fi16_03(ctx: E2EContext) -> dict[str, Any]:
         "code", "rust", "checks", "checks_g09", "tests", "test_signed_tensor_crossing_mutations.rs"
     )
     require(mut_rs.is_file(), f"Missing {mut_rs}")
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     surviving_mutant = (
         "import Computation.SignedTensorCrossing\n"
         "theorem surviving_tautology : (2 : Nat) + 2 = 4 := rfl\n"
@@ -2119,11 +2120,21 @@ def _t2_fi16_04(ctx: E2EContext) -> dict[str, Any]:
     require(len(tuple_matches) >= 10, f"Expected >= 10 mutations, found {len(tuple_matches)}")
     labels = [m[0] for m in tuple_matches]
     require_eq(len(labels), len(set(labels)), "Distinct mutation labels")
+    targets = {label: (lean_p.name, lean_src) for label in labels}
+    if "const REFRAMING_MUTATIONS:" in rs_txt:
+        mono = ctx.repo_root.joinpath("experiments", "computation", "from_u0_to_computation", "lean4", "FromU0ToComputation", "SignedTensorReframing.lean")
+        mono_text = mono.read_text(encoding="utf-8")
+        table = rs_txt.partition("const REFRAMING_MUTATIONS:")[2].partition("\n];")[0]
+        mono_labels = [label for label, _, _ in parse_rust_mutation_tuples(table)]
+        require_eq(len(mono_labels), 4, "Monograph statement mutations")
+        require_eq(len(labels) - len(mono_labels), 16, "Crossing statement mutations")
+        targets.update({label: (mono.name, mono_text) for label in mono_labels})
     for lbl, old_s, new_s in tuple_matches:
         old_norm = old_s.replace("\r\n", "\n")
         new_norm = new_s.replace("\r\n", "\n")
         require(old_norm != new_norm, f"No-op mutation in {lbl}")
-        require_eq(lean_src.count(old_norm), 1, f"Anchor for {lbl} must occur once in SignedTensorCrossing.lean")
+        module, source = targets[lbl]
+        require_eq(source.count(old_norm), 1, f"Anchor for {lbl} must occur once in {module}")
     return {"mutation_tuples_verified": len(tuple_matches)}
 
 

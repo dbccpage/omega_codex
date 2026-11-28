@@ -2,10 +2,10 @@
 """Primary CLI runner for the Opaque-Box 4-Tier E2E Reframing Test Suite (FI-17).
 
 Supports:
-- Default (live execution of Tiers 1-4 against --repo-root, exiting 0 iff 100% pass)
+- Default (live execution of Tiers 1-5 against --repo-root, exiting 0 iff 100% pass)
 - --tier {1,2,3,4,5,all}
 - --json (deterministic UTF-8 LF-only float-free JSON output)
-- --dry-run (inventory of all 198 tests and FI-01..FI-16 counts with zero live builds)
+- --dry-run (inventory of the 198 base checks and six hardening controls and FI-01..FI-16 counts with zero live builds)
 - --self-test (AST/hygiene audit + Oracles A-E + empty-repo 0/198 + mock_pass & mock_alt 198/198 + 45/45 kills)
 - --repo-root, --scratch-dir, --lean-bin-dir, --cargo-bin-dir, --expected-branch, --base-commit
 """
@@ -57,11 +57,7 @@ def _load_suite_modules() -> dict[str, Any]:
         "tier3": importlib.import_module(f"{pkg}.tier3_cross_feature"),
         "tier4": importlib.import_module(f"{pkg}.tier4_real_world_scenarios"),
     }
-    tier5_file = SUITE_DIR.joinpath("tier5_adversarial_hardening.py")
-    if tier5_file.exists():
-        mods["tier5"] = importlib.import_module(f"{pkg}.tier5_adversarial_hardening")
-    else:
-        mods["tier5"] = None
+    mods["tier5"] = importlib.import_module(f"{pkg}.tier5_adversarial_hardening")
     return mods
 
 
@@ -99,7 +95,7 @@ def _build_parser(common_mod: Any) -> argparse.ArgumentParser:
     parser.add_argument(
         "--scratch-dir",
         default=None,
-        help="Optional scratch parent directory inside /home/antigravity/.gemini/jetski/scratch.",
+        help="Optional child of the configured OMEGA_E2E_SCRATCH_ROOT.",
     )
     parser.add_argument(
         "--lean-bin-dir",
@@ -226,9 +222,8 @@ def main(argv: list[str] | None = None) -> int:
     t2_specs = mods["tier2"].build_tier2_specs()
     t3_specs = mods["tier3"].build_tier3_specs()
     t4_specs = mods["tier4"].build_tier4_specs()
-    t5_specs: tuple[Any, ...] = (
-        mods["tier5"].build_tier5_specs() if mods["tier5"] is not None else ()
-    )
+    t5_specs = mods["tier5"].build_tier5_specs()
+    cm.require(len(t5_specs) > 0, "Missing live hardening controls")
     tiers_1_to_4 = (*t1_specs, *t2_specs, *t3_specs, *t4_specs)
 
     repo_root = Path(args.repo_root).expanduser().resolve()
@@ -251,22 +246,6 @@ def main(argv: list[str] | None = None) -> int:
 
     # 1. --dry-run mode (zero external subprocess execution)
     if args.dry_run:
-        if args.tier == "5" and not t5_specs:
-            err_payload = {
-                "authority_effect": "None",
-                "detail": "tier5_adversarial_hardening.py is not yet created (scheduled for M6 Phase 2)",
-                "mode": "dry-run",
-                "status": "FAIL",
-                "tier_requested": "5",
-            }
-            _emit_output(
-                err_payload,
-                args.json,
-                cm,
-                ["[FAIL] --tier 5 requested, but tier5_adversarial_hardening.py is not yet created."],
-            )
-            return 1
-
         selected = (
             t1_specs
             if args.tier == "1"
@@ -353,23 +332,6 @@ def main(argv: list[str] | None = None) -> int:
             return 1
 
     # 3. Live execution mode (Tiers 1-4 or single tier against --repo-root)
-    if args.tier == "5" and not t5_specs:
-        err_payload = {
-            "authority_effect": "None",
-            "detail": "tier5_adversarial_hardening.py is not yet created (scheduled for M6 Phase 2)",
-            "mode": "live",
-            "schema": "omega.e2e_reframing_suite.live.v1",
-            "status": "FAIL",
-            "tier_requested": "5",
-        }
-        _emit_output(
-            err_payload,
-            args.json,
-            cm,
-            ["[FAIL] --tier 5 requested, but tier5_adversarial_hardening.py is not yet created."],
-        )
-        return 1
-
     selected_specs = (
         t1_specs
         if args.tier == "1"

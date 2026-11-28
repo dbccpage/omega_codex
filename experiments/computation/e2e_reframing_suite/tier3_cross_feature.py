@@ -65,7 +65,7 @@ def _cf_01(ctx: E2EContext) -> dict[str, Any]:
     ssc = ctx.repo_root.joinpath("lean4", "Computation", "SignedSumCount.lean")
     before = sha256_file(ssc)
     require_eq(before, PINNED_SIGNED_SUM_COUNT_SHA256, "Pre-build SignedSumCount SHA-256")
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     bld = run_cmd(
         ctx,
         [lake_bin, "build", "Computation.SignedTensorCrossing"],
@@ -81,7 +81,7 @@ def _cf_01(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _cf_02(ctx: E2EContext) -> dict[str, Any]:
-    lv = run_cmd(ctx, [str(ctx.lean_bin_dir.joinpath("lean")), "--version"], cache_key="lean_version")
+    lv = run_cmd(ctx, [str(ctx.tool("lean")), "--version"], cache_key="lean_version")
     require("4.33.0" in lv.stdout, "Lean 4.33.0 version")
     p1 = ctx.repo_root.joinpath("lean4", "Computation", "SignedTensorCrossing.lean")
     p2 = ctx.repo_root.joinpath(
@@ -159,7 +159,7 @@ def _cf_05(ctx: E2EContext) -> dict[str, Any]:
     rec_obj, _ = load_committed_receipt_json(ctx)
     require_eq(extract_ranks_over_q(rec_obj), oa["ranks_q"], "Committed receipt 9 Q-ranks")
 
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     ct = run_cmd(
         ctx,
@@ -420,7 +420,7 @@ def _cf_20(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _cf_21(ctx: E2EContext) -> dict[str, Any]:
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     res = run_cmd(
         ctx,
@@ -536,7 +536,7 @@ def _cf_26(ctx: E2EContext) -> dict[str, Any]:
 
 
 def _cf_27(ctx: E2EContext) -> dict[str, Any]:
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     r1 = run_cmd(
         ctx,

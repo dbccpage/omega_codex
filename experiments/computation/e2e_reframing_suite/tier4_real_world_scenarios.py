@@ -77,8 +77,8 @@ def _rw_01(ctx: E2EContext) -> dict[str, Any]:
     require(lg64["total_arith_ops"] < lg64["unsplit_min_ops"], "Step 3 FC8(64,2,4) strict op saving")
     require_eq(lg64["peak_memory_entries"], 2097152, "Step 3 FC8(64,2,4) peak memory")
 
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    lake_bin = str(ctx.tool("lake"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     lb = run_cmd(
         ctx,
@@ -164,7 +164,7 @@ def _rw_03(ctx: E2EContext) -> dict[str, Any]:
     u0_lean_dir = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "lean4"
     )
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     bld = run_cmd(
         ctx,
         [lake_bin, "build", "FromU0ToComputation.SignedTensorReframing"],
@@ -193,7 +193,7 @@ def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     require_eq(sha256_file(ssc), PINNED_SIGNED_SUM_COUNT_SHA256, "Step 1 SignedSumCount pin")
 
     # Step 2: Build both Lean targets sequentially behind single-build lock
-    lake_bin = str(ctx.lean_bin_dir.joinpath("lake"))
+    lake_bin = str(ctx.tool("lake"))
     u0_lean_dir = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "lean4"
     )
@@ -234,7 +234,7 @@ def _rw_04(ctx: E2EContext) -> dict[str, Any]:
     require_eq((ax1["bad_declarations"], ax2["bad_declarations"]), ([], []), "Step 3 axioms clean")
 
     # Step 4: Run checks_g09 statement-mutation falsification
-    cargo_bin = str(ctx.cargo_bin_dir.joinpath("cargo"))
+    cargo_bin = str(ctx.tool("cargo"))
     manifest = str(ctx.repo_root.joinpath("code", "rust", "Cargo.toml"))
     mut = run_cmd(
         ctx,

@@ -1,7 +1,7 @@
 """Hermetic --self-test workspace generator and 3-gate authenticity/mutation verifier.
 
 Stages hermetic workspaces and comment-aware mock lean/lake/cargo shims inside a unique
-child directory under /home/antigravity/.gemini/jetski/scratch/teamwork_tmp/ (cleaned in
+child directory under the configured scratch root (cleaned in
 finally: without touching caller parent scratch directories), and verifies:
 - Gate A: Dual empty-repo zero-pass gate (0/198 on non-git empty dir and 0/198 on git-init empty dir)
 - Gate B: 198/198 PASS on canonical mock_pass AND 198/198 PASS on mock_alt_compliant
@@ -19,6 +19,7 @@ from pathlib import Path
 import re
 import shutil
 import stat
+import tempfile
 import sys
 import time
 from typing import Any
@@ -574,7 +575,7 @@ if "--version" in args:
 
 if len(args) >= 2 and args[0] == "env" and args[1] == "lean":
     lean_bin = str(Path(__file__).resolve().parent.joinpath("lean"))
-    proc = subprocess.run([lean_bin, *args[2:]])
+    proc = subprocess.run([sys.executable, "-B", lean_bin, *args[2:]])
     raise SystemExit(proc.returncode)
 
 if len(args) >= 2 and args[0] == "build":
@@ -1728,10 +1729,8 @@ def run_hermetic_selftest(
         else DEFAULT_SCRATCH_PARENT
     )
     parent_dir.mkdir(parents=True, exist_ok=True)
-    scratch_base = parent_dir.joinpath(f"e2e_selftest_{os.getpid()}_{time.monotonic_ns()}")
-    scratch_base.mkdir(parents=True, exist_ok=False)
-
-    try:
+    with tempfile.TemporaryDirectory(prefix="e2e_selftest_", dir=parent_dir) as child:
+        scratch_base = Path(child)
         bins_dir = scratch_base.joinpath("mock_bins")
         _stage_mock_toolchain_bins(bins_dir)
 
@@ -2739,5 +2738,3 @@ def run_hermetic_selftest(
             "oracles_verified": ["A", "B", "C", "D", "E"],
             "status": "PASS",
         }
-    finally:
-        shutil.rmtree(scratch_base, ignore_errors=True)
