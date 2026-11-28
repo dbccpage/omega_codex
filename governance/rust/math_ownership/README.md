@@ -77,12 +77,13 @@ caller units join a seven-unit selection, all unrun at publication. Its
 [receipt](slice3_canonical_word_root_receipt.json) keeps the finding open and
 records the new normal dependency and unchanged provider source.
 
-The [Farkas-pairing batch](SLICE_3_FARKAS_DOT.md) replaces one private rational
-dot kernel with two direct canonical calls. Its
-[routine](slice3_farkas_dot_routine.jsonl) precedes edits; the
-[receipt](slice3_farkas_dot_receipt.json) records four new solver unit tests and
-pending execution of ten selected provider/solver methods. The finding remains
-open until actual focused checks pass.
+The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
+product for both feasibility and certificate bounds. One provider unit and nine
+solver units passed on the reviewed branch and again on the integrated source.
+The solver finding is resolved. The [pre-CI receipt](slice3_farkas_dot_receipt.json),
+[hosted results](slice3_farkas_dot_hosted_verification.json) and
+[integration results](slice3_farkas_dot_integration_verification.json)
+identify the source and checks for each stage.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

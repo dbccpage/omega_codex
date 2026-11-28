@@ -15,11 +15,21 @@ bound-dot length error to the existing `FarkasDefect::Length` fields. Preserve
 multiplier/column/bound check order, empty sums, arbitrary precision, positive
 denominators and all simplex/pivot-budget behavior. Add no forwarding API.
 
-Add focused literal rational feasibility, weighted Farkas, malformed-input
-precedence and empty/zero-dimensional regression tests. Run the existing
-provider unit test and the complete solver unit group in hosted CI. Re-review
-source, regenerate the census and ownership, and verify exact raw Git input
-bytes. Keep the finding open until actual focused checks pass. Historical
-receipts stay frozen; no local native build resumes after the disk stop.
-These tests do not establish the outstanding per-file 85 percent unit-only
-coverage floor or a fresh theorem result.
+## Verification
+
+The four added tests exercise fractional feasibility, weighted and large
+certificates, refusal precedence, and empty or zero-dimensional systems. On the
+reviewed head `466914e91`, CircleCI step 109 passed the canonical provider unit
+and all nine Farkas solver units. The original pre-CI receipt records the
+earlier pending state. The separate hosted record preserves the test names,
+counts and raw-log hashes. [Pre-CI receipt](slice3_farkas_dot_receipt.json) ·
+[Hosted verification](slice3_farkas_dot_hosted_verification.json)
+
+Integration retained the Farkas, exact inner-product, canonical word-root, and
+empty-RREF CI groups. The solver and dot provider have the reviewed bytes.
+Changes from main include the lockfile and a linear-algebra module. Both
+focused Cargo selections therefore ran again against the combined source,
+offline and locked, with one job in the existing shared cache. All ten selected
+tests passed. The regenerated ownership ledger resolves this finding.
+Per-file unit-only coverage remains unmeasured.
+[Integrated source and checks](slice3_farkas_dot_integration_verification.json)

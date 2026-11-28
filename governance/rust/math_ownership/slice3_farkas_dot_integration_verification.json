@@ -1,0 +1,209 @@
+{
+  "audit_verification": {
+    "census_reproduction": "pass",
+    "census_unit_tests": 29,
+    "dirty_files": 1540,
+    "finding": "resolved",
+    "locked_offline_cargo_metadata": {
+      "resolved_package_nodes": 369,
+      "workspace_members": 92
+    },
+    "open_findings": 1549,
+    "ownership_reproduction": "pass",
+    "ownership_unit_tests": 15,
+    "provider_verification_rows_updated": 1,
+    "raw_git_input_comparison": {
+      "distinct_blobs": 4819,
+      "paths": 4842,
+      "revision": "099bb92f5c9faf3b41020ca027f5b916f1a616d6"
+    },
+    "reviewed_files": 4718,
+    "solver_ownership_row_changes": 1
+  },
+  "batch": "slice3-farkas-dot",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 6791,
+      "sha256": "816d0bf155eb85111144f551a859181a3165784c399ed439a6a96d7809ff768f"
+    },
+    "code/rust/Cargo.lock": {
+      "bytes": 86651,
+      "sha256": "910cf4ba77fd0ef78d0a7af5e70f65bfec1713ff529924bd9392d7e38ed31ede"
+    },
+    "code/rust/Cargo.toml": {
+      "bytes": 5933,
+      "sha256": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8"
+    },
+    "code/rust/linear_algebra/Cargo.toml": {
+      "bytes": 604,
+      "sha256": "61f13c88735f6ce48a9d64f8434d72c7c2bb61ef34b117a2daeb0a1d62584e84"
+    },
+    "code/rust/linear_algebra/exact_field/matrix.rs": {
+      "bytes": 58939,
+      "sha256": "3457bc72f5c8e3da790e3e90d281ed1827320832891e8ad1ef732292d0cfbb09"
+    },
+    "code/rust/linear_algebra/linear_algebra/image_kernel.rs": {
+      "bytes": 36985,
+      "sha256": "cc30c6c38b0f3345260c7f33d0dd250d50f720c8a5290adae1994206c6f7f502"
+    },
+    "code/rust/linear_algebra/scalars.rs": {
+      "bytes": 10935,
+      "sha256": "861c74e17b84a5641b1e199246148be5d02f23e8304f6e046421ef0a2c5f14e8"
+    },
+    "code/rust/solvers/Cargo.toml": {
+      "bytes": 1554,
+      "sha256": "0321c972088ae8d4ebf17426447162205488907db3051b017efb2f841ccc35f6"
+    },
+    "code/rust/solvers/solver_convex_farkas_feasibility.rs": {
+      "bytes": 15734,
+      "sha256": "400f6411bbe2713248f2ac4ee8384a15305a49ec888539fe19550d33f0df6639"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 14470,
+      "sha256": "3e1b8bc35fb9cdbf236279fbe0e1ff4e7b3b923ef13522e97157f237d70877c3"
+    },
+    "governance/rust/math_ownership/SLICE_3_FARKAS_DOT.md": {
+      "bytes": 2186,
+      "sha256": "1ab33b9432cf01398ecdcbfa1e4e591d39ee419780b3dd0b6f9753da5f0eacfb"
+    },
+    "governance/rust/math_ownership/census.py": {
+      "bytes": 26542,
+      "sha256": "989b60840c101610e3fa9388097e13210dfa96c23481f32f11c98760d193bc62"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "1c048ca80fc09f8b76f77f6527c374cbfa8aba1e4f0400f8347fbfeb55e88a6f"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "214d3dfafd8fde4b9bc3534946305149edf83a030ae5ab08cecb192fa0252928"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6324006,
+      "sha256": "bc93b44101cf8d1ae533c4906b726a8ef47f31088483d1fc719521482bbfb0b3"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 33930,
+      "sha256": "b8a5676caeed1cb66555945756508b0ad7d90fdf1f1ebbf909fd24c296db841d"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "47d3145443f95c3b24159de86d164344548fd3e3d73443243d2f1f6ab1889ced"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4468536,
+      "sha256": "2064137046f1ee14071ccc79b4e1f2322f340b626292c73fde50a92a1b81b338"
+    },
+    "governance/rust/math_ownership/slice3_farkas_dot_hosted_verification.json": {
+      "bytes": 16642,
+      "sha256": "11bbf8a7412b9dfe88b1dc996c5e1cb4f6678a2ddc712dc8e2e6fb68b8ca525a"
+    },
+    "governance/rust/math_ownership/slice3_farkas_dot_receipt.json": {
+      "bytes": 5307,
+      "sha256": "c02542fe7eb233cc06f343cef0a3f3c5664b10a98f83c3a1b030a99716598f19"
+    },
+    "governance/rust/math_ownership/slice3_farkas_dot_routine.jsonl": {
+      "bytes": 1765,
+      "sha256": "fc92a996401b8a06650c5507be53389eeb64f49318f5b25c48462a345228a6ea"
+    }
+  },
+  "coverage": "not_measured",
+  "frozen_pre_ci_receipt": "slice3_farkas_dot_receipt.json",
+  "hosted_verification": {
+    "job": "04ae3ecd-fca3-471b-ae80-f3ff614dcb86",
+    "matched_raw_log_steps": [
+      106,
+      107,
+      108,
+      109
+    ],
+    "original_verification_commit": "820bd25fa82a7c249542233b562f02524457db2c",
+    "path": "slice3_farkas_dot_hosted_verification.json",
+    "tested_revision": "466914e9114468bc182c7cd54aa261bf93298449",
+    "verified_original_receipt_bindings": 14
+  },
+  "integration": {
+    "ci_test_groups": [
+      "Test canonical exact inner products",
+      "Test canonical integer roots in word inversion",
+      "Test empty rational row reduction",
+      "Test canonical Farkas pairings"
+    ],
+    "dot_provider_source_matches_reviewed_head": true,
+    "lockfile_and_direct_crate_changes_since_review": [
+      "code/rust/Cargo.lock",
+      "code/rust/linear_algebra/linear_algebra/image_kernel.rs"
+    ],
+    "solver_source_matches_reviewed_head": true
+  },
+  "local_verification": {
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "commands": [
+      {
+        "exit_code": 0,
+        "failed": 0,
+        "filter": "dot_is_the_bilinear_sum_and_checks_lengths",
+        "ignored": 0,
+        "log": {
+          "bytes": 662,
+          "sha256": "fcd1c66c679064f52a84ce8215c1670ef15819b85a942ff505adb0cba0e76e33"
+        },
+        "min_free_bytes": 10491277312,
+        "package": "linear_algebra",
+        "passed": 1,
+        "seconds": 19.06,
+        "target": "lib",
+        "tests": [
+          "exact_field::matrix::tests::dot_is_the_bilinear_sum_and_checks_lengths"
+        ]
+      },
+      {
+        "exit_code": 0,
+        "failed": 0,
+        "filter": "solver_convex_farkas_feasibility::tests",
+        "ignored": 0,
+        "log": {
+          "bytes": 64732,
+          "sha256": "4d47834320c46e7a49ce5b551d2b3cc25897b9aa42bd5b34d577ac06caaeb668"
+        },
+        "min_free_bytes": 10423029760,
+        "package": "engine_solvers",
+        "passed": 9,
+        "seconds": 103.69,
+        "target": "lib",
+        "tests": [
+          "solver_convex_farkas_feasibility::tests::boundary_cases",
+          "solver_convex_farkas_feasibility::tests::canonical_pairing_keeps_empty_and_zero_dimensional_sums",
+          "solver_convex_farkas_feasibility::tests::canonical_pairing_keeps_shape_before_scalar_refusals",
+          "solver_convex_farkas_feasibility::tests::canonical_pairing_preserves_fractional_row_feasibility",
+          "solver_convex_farkas_feasibility::tests::canonical_pairing_replays_weighted_and_large_farkas_witnesses",
+          "solver_convex_farkas_feasibility::tests::feasible_box_returns_a_replayed_point",
+          "solver_convex_farkas_feasibility::tests::infeasible_pair_returns_a_replayed_farkas_certificate",
+          "solver_convex_farkas_feasibility::tests::malformed_input_and_budget_are_typed",
+          "solver_convex_farkas_feasibility::tests::tampered_farkas_certificates_are_rejected"
+        ]
+      }
+    ],
+    "debug_information": false,
+    "incremental": false,
+    "jobs": 1,
+    "locked": true,
+    "offline": true,
+    "replay": [
+      "CARGO_INCREMENTAL=0 cargo test --offline --locked --manifest-path code/rust/Cargo.toml --target-dir <shared-target> -j 1 --config profile.test.debug=0 --config profile.dev.debug=0 -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths",
+      "CARGO_INCREMENTAL=0 cargo test --offline --locked --manifest-path code/rust/Cargo.toml --target-dir <shared-target> -j 1 --config profile.test.debug=0 --config profile.dev.debug=0 -p engine_solvers --lib solver_convex_farkas_feasibility::tests"
+    ],
+    "shared_cache": true,
+    "tested_revision": "099bb92f5c9faf3b41020ca027f5b916f1a616d6",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  },
+  "main_parent": "3e7c4c7a87b265e4be7a8837aa8c86152f94b607",
+  "reviewed_head": "466914e9114468bc182c7cd54aa261bf93298449",
+  "scope": "One provider unit and nine Farkas solver units. The combined-head native result is local.",
+  "status": "verified",
+  "tested_head": "099bb92f5c9faf3b41020ca027f5b916f1a616d6"
+}
