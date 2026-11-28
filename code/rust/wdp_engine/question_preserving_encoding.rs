@@ -22,31 +22,31 @@ pub const MAX_REPORT_BYTES: usize = 2048;
 pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
     let inputs: &[(&str, &[u8])] = &[
         (
-            "code/rust/src/engine/engine_wdp/src/question_preserving_encoding.rs",
+            "code/rust/wdp_engine/question_preserving_encoding.rs",
             include_bytes!("question_preserving_encoding.rs"),
         ),
         (
-            "code/rust/src/engine/engine_wdp/src/examples/question_preserving_encoding.rs",
+            "code/rust/wdp_engine/examples/question_preserving_encoding.rs",
             include_bytes!("examples/question_preserving_encoding.rs"),
         ),
         (
-            "code/rust/src/engine/tests/engine_wdp/test_question_preserving_encoding.rs",
+            "code/rust/wdp_engine/tests/test_question_preserving_encoding.rs",
             include_bytes!(concat!(
                 env!("CARGO_MANIFEST_DIR"),
                 "/tests/test_question_preserving_encoding.rs"
             )),
         ),
         (
-            "code/rust/src/engine/engine_category_theory/src/finite_report_query.rs",
+            "code/rust/category_theory/finite_report_query.rs",
             include_bytes!("../category_theory/finite_report_query.rs"),
         ),
         (
-            "code/rust/src/engine/engine_functional/src/gamma2.rs",
+            "code/rust/functional/gamma2.rs",
             include_bytes!("../functional/gamma2.rs"),
         ),
         (
             "code/rust/Cargo.lock",
-            include_bytes!("Cargo.lock"),
+            include_bytes!("../Cargo.lock"),
         ),
     ];
     inputs

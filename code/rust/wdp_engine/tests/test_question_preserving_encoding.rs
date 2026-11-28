@@ -1,9 +1,26 @@
 use engine_wdp::question_preserving_encoding::{
-    candidates, check, cochain_proposal, direct_proposal, encode_cochain, encode_direct,
+    candidates, check, cochain_proposal, compiled_source_sha256, direct_proposal, encode_cochain, encode_direct,
     experiment, parse_cochain, parse_direct, verify_cochain, verify_direct, Refusal, Task,
     MAX_REPORT_BYTES,
 };
 use serde_json::{json, Value};
+use sha2::{Digest, Sha256};
+
+#[test]
+fn compiled_source_bindings_match_current_workspace() {
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .ancestors()
+        .find(|root| root.join("code/rust/Cargo.toml").is_file())
+        .expect("test runs inside the checked-in Rust workspace");
+    let bindings = compiled_source_sha256();
+    assert_eq!(bindings.len(), 6);
+    assert!(bindings.contains_key("code/rust/Cargo.lock"));
+    for (relative, digest) in bindings {
+        let bytes = std::fs::read(root.join(relative))
+            .unwrap_or_else(|error| panic!("bound source {relative}: {error}"));
+        assert_eq!(digest, hex::encode(Sha256::digest(bytes)), "{relative}");
+    }
+}
 
 fn zero() -> Task {
     Task {
