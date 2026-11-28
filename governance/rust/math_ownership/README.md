@@ -77,6 +77,13 @@ Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
 methods, including both provider units and all 14 new domain regressions. All
 14 findings have verified remediation and are resolved.
 
+The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
+joins verified parents without changing their mathematical source bodies. Its
+[integration receipt](science_post_inner_products_integration.json) gives the
+current bindings and pending combined-head execution; earlier verified batch
+receipts remain frozen. The [final dot-publication verification](inner_product_publication_verification.json)
+records PR #641's repeated 39-test pass and observed merge.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
