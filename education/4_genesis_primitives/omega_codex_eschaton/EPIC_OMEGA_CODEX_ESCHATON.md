@@ -136,6 +136,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S3.2 lesson](Closure_Continuation.md) tests the old swap after a two-color repair and exhibits a same-carrier repair.
 
+[The S3.3 lesson](Network_Fidelity.md) follows a loop that fixes one ordered pair and moves another.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

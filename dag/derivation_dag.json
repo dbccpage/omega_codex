@@ -33570,7 +33570,13 @@
           "code/rust/src/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/integration/der_132_natural_section_fidelity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Network_Fidelity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/NetworkFidelity.lean"
         ]
       }
     },

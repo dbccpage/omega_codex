@@ -211,6 +211,10 @@
     "closure_continuation_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json",
       "sha256_lf": "885451b0b977519db41ff70231af6bec92189a296596aec472ac30d3bc2a88d3"
+    },
+    "network_fidelity_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json",
+      "sha256_lf": "323c8857b460ccdf32df739bf1a31e1b1fb123af7fabb378fa7c6f3a463e44e5"
     }
   },
   "sealed_source_inventory": {
@@ -547,6 +551,24 @@
       "finite_checks": [
         "extension_three_point_map_invalidation",
         "closure_continuation"
+      ]
+    },
+    {
+      "id": "s3_3",
+      "title": "What comes back after a trip around the square?",
+      "lesson": "Network_Fidelity.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.NetworkFidelity.edge_coherent",
+        "OmegaCodexEschaton.NetworkFidelity.walk_action",
+        "OmegaCodexEschaton.NetworkFidelity.moved_loop_blocks",
+        "OmegaCodexEschaton.NetworkFidelity.four_label_boundary",
+        "OmegaCodexEschaton.NetworkFidelity.notes_split_report",
+        "OmegaCodexEschaton.NetworkFidelity.support_fidelity_boundary",
+        "OmegaCodexEschaton.NetworkFidelity.operational_notes",
+        "OmegaCodexEschaton.NetworkFidelity.projection_cannot_read_leftover"
+      ],
+      "finite_checks": [
+        "network_fidelity"
       ]
     }
   ]

@@ -530,6 +530,54 @@ def check_closure_continuation() -> dict[str, object]:
             "old_collision_cases": old_collision_preserved, "equality_repairs": equality_repairs}
 
 
+def check_network_fidelity() -> dict[str, object]:
+    from itertools import combinations, permutations
+
+    neighbors = ((1, 2), (0, 3), (0, 3), (1, 2))
+    sites = tuple(combinations(range(4), 2))
+    edges = {site: {} for site in sites}
+    for site in sites:
+        for i in range(2):
+            for dest in neighbors[site[i]]:
+                if dest in site:
+                    continue
+                moved = list(site)
+                moved[i] = dest
+                edges[site][tuple(sorted(moved))] = moved[0] > moved[1]
+
+    def carry(pair, flip):
+        return tuple(1 - value if flip and value < 2 else value for value in pair)
+
+    route = ((0, 1), (0, 3), (0, 2), (1, 2), (0, 1))
+    flips = [edges[a][b] for a, b in zip(route, route[1:])]
+    assert flips == [False, False, False, True]
+    section_counts = []
+    for count in (2, 4):
+        solutions = []
+        for initial in permutations(range(count), 2):
+            assigned = {sites[0]: initial}
+            work = [sites[0]]
+            coherent = True
+            while work:
+                a = work.pop()
+                for b, flip in edges[a].items():
+                    image = carry(assigned[a], flip)
+                    assert carry(image, edges[b][a]) == assigned[a]
+                    if b in assigned:
+                        coherent &= image == assigned[b]
+                    else:
+                        assigned[b] = image
+                        work.append(b)
+            assert set(assigned) == set(sites)
+            if coherent:
+                solutions.append(initial)
+        assert set(solutions) == (set() if count == 2 else {(2, 3), (3, 2)})
+        section_counts.append(len(solutions))
+    return {"check": "network_fidelity", "status": "PASS", "configurations": len(sites),
+            "directed_edges": sum(len(row) for row in edges.values()),
+            "two_and_four_label_sections": section_counts}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -590,6 +638,7 @@ def run_all_checks() -> dict[str, object]:
         check_report_collision(),
         check_stage_refinement(),
         check_closure_continuation(),
+        check_network_fidelity(),
         check_source_and_receipt_hashes(),
     ]
     return {
