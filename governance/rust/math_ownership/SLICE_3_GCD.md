@@ -40,7 +40,8 @@ A single `engine_runtime` integration target includes all 27 existing test
 modules, preserving their private scopes and file-relative fixtures. This runs
 the previously unrouted `suite_report.rs` as well. The test target uses existing
 runtime dependencies plus an explicit test-only `algebraic_fields` dependency
-for the existing Hilbert test. No math-to-domain dependency is added.
+for the existing Hilbert test and `tfqm_fsp` for the suite report. No
+math-to-domain dependency is added.
 
 Use one Cargo job and the shared target cache after checking active builds.
 The routines contain the two focused Cargo commands. Refresh discovery at the
@@ -81,3 +82,13 @@ The [failure](wdp_source_bindings_failure.json) and
 [passing prerequisite](wdp_source_bindings_verification.json) preserve both
 outcomes. The current consumer run remains pending; none of the 27 findings
 is closed by prerequisite compilation alone.
+
+The next hosted attempt passed the provider tests and source-binding regression,
+then exposed two unresolved crate references in the formerly unrouted suite
+report. The [preserved failure](slice3_gcd_consumer_failure_1c5caab98.json)
+identifies both E0433 diagnostics. Use the current `engine_quantum_physics`
+crate name and declare the real `tfqm_fsp` package as a test-only dependency.
+The dependency graph passes locked offline metadata validation without a local
+build. All 114 consumer tests remain in the target; none is filtered or removed.
+This changes one existing `library_agrees` body only to correct its crate name;
+645 other existing consumer function bodies remain byte-identical.

@@ -269,7 +269,7 @@ fn campaign_inventory_holds() -> Result<(), &'static str> {
 
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
     tfqm_fsp::fsp_crate_invariants_hold()
-        .and_then(|()| omega_quantum_physics::domain::domain_invariants_hold())
+        .and_then(|()| engine_quantum_physics::domain::domain_invariants_hold())
         .map_err(|_| violated("root inventory", 0, value))?;
     campaign_inventory_holds().map_err(|_| violated("campaign inventory", 0, value))?;
     require(value == 10, "root mass", value, 10)

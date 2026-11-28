@@ -53,6 +53,7 @@ name = "replays"
 path = "examples/replays.rs"
 
 [dev-dependencies]
+tfqm_fsp = { path = "../../sciences/physics/quantum_physics/fermion_sign_problem" }
 algebraic_fields = { path = "../../algebraic_fields" }
 num-rational = "0.4"
 
