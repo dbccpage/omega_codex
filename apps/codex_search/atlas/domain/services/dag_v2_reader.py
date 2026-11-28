@@ -427,7 +427,10 @@ def build_thin_heatmap_model(
 
         artifacts = [a for a in (node.get("artifacts") or []) if isinstance(a, dict)]
         lean_artifacts = [a for a in artifacts if a.get("kind") == "lean_decl"]
-        prose_artifacts = [a for a in artifacts if a.get("kind") == "local_disk"]
+        prose_artifacts = [
+            a for a in artifacts
+            if a.get("kind") == "local_disk" and a.get("role") != "rust_implementation"
+        ]
         rust_impls, rust_checks = _classify_rust_artifacts(artifacts)
 
         media_availability = {
@@ -466,6 +469,10 @@ def build_thin_heatmap_model(
                     "rust_implementation": rust_impls,
                     "rust_checks": rust_checks,
                 },
+                "receipt_paths": sorted({
+                    artifact["receipt_path"] for artifact in artifacts
+                    if isinstance(artifact.get("receipt_path"), str) and artifact["receipt_path"]
+                }),
                 "connections": node_edges,
                 "reviewed_routes": routes_by_target.get(nid, []),
                 "obligation_outcomes": obligations_by_id.get(nid, []),
@@ -528,7 +535,11 @@ def render_thin_heatmap_html(model: Mapping[str, Any]) -> str:
 *{{box-sizing:border-box}}body{{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}}
 main{{max-width:1320px;margin:auto;padding:24px clamp(14px,3vw,48px)}}
 header{{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:12px}}
-.mono{{font:13px/1.4 Consolas,monospace;overflow-wrap:anywhere;word-break:break-word}}#stages{{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px;margin:16px 0}}
+.mono{{font:13px/1.4 Consolas,monospace;overflow-wrap:anywhere;word-break:break-word}}h1{{font:600 clamp(1.7rem,4vw,2.6rem)/1.15 Georgia,serif;margin:0}}#stages{{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(130px,1fr);overflow-x:auto;gap:6px;margin:16px 0;padding:3px}}
+#pilot-links{{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px}}
+#page-controls{{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px}}
+[hidden]{{display:none!important}}\n#page-controls button,.tab-link{{padding:4px 8px}}
+#detail-meta{{color:var(--muted)}}
 .stage{{min-width:0;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:8px;text-align:left;cursor:pointer;overflow-wrap:anywhere;word-break:break-word}}
 .stage strong{{display:block;overflow-wrap:anywhere;word-break:break-word}}
 .stage[aria-pressed=true]{{border-color:var(--accent);background:#e7eee6}}
@@ -552,17 +563,24 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
 <body>
 <main>
 <header>
-  <strong>Ω Omega Codex · DAG v2 Horizontal Heat-Map Reader</strong>
+  <h1>Omega Codex Derivation Atlas</h1>
   <span class="mono" id="edition-badge">Edition: {edition}</span>
 </header>
 <div style="margin:14px 0;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-  <label for="search">Find node:</label>
-  <input id="search" type="search" placeholder="DER-52, DER-49, OWE-3665, or unplaced..." style="padding:6px 10px;min-width:260px">
+  <label for="search">Find a derivation</label>
+  <input id="search" type="search" placeholder="ID, title or layer" style="padding:6px 10px;width:260px">
   <span id="edge-summary" class="mono"></span>
 </div>
+<nav id="pilot-links" aria-label="Featured derivations" hidden></nav>
 <nav id="stages" aria-label="Reading stages and unplaced nodes"></nav>
 <div id="legend" class="legend" aria-label="Status legend"></div>
-<section id="list-panel" class="panel" aria-label="Filtered nodes"><h2 id="list-title">Nodes</h2><div id="rows"></div></section>
+<section id="list-panel" class="panel" aria-label="Filtered nodes"><h2 id="list-title">Nodes</h2><div id="rows"></div>
+  <div id="page-controls" hidden>
+    <button type="button" id="prev-page">Previous page</button>
+    <span id="page-number" aria-live="polite"></span>
+    <button type="button" id="next-page">Next page</button>
+  </div>
+</section>
 <section id="detail-panel" class="panel" hidden aria-label="Selected node detail">
   <div style="display:flex;justify-content:space-between;align-items:center">
     <strong id="detail-id" class="mono"></strong>
@@ -591,7 +609,18 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
     ["closed", "Discharged"],
     ["other", "Other"]
   ];
-  let selectedStage = null, activeTab = "Prose", lastFocusedId = null, pinnedReturnId = null;
+  let selectedStage = null, activeTab = "Prose", pinnedReturnId = null;
+  let page = 0;
+  const pageSize = 100;
+  const stageLabel = stage => stage.toLowerCase().replaceAll("_", " ");
+  const pilotLinks = document.getElementById("pilot-links");
+  for (const pilot of DATA.pilot_pages || []) {{
+    const a = document.createElement("a");
+    a.href = pilot.href;
+    a.textContent = "Read " + pilot.id;
+    pilotLinks.appendChild(a);
+  }}
+  pilotLinks.hidden = !pilotLinks.children.length;
   const edgeParts = Object.entries(DATA.edge_gate_status_counts).map(([k,v]) => k + ": " + v);
   document.getElementById("edge-summary").textContent = "Edges (" + DATA.edge_count + "): " + (edgeParts.join(", ") || "none");
 
@@ -617,7 +646,8 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
       btn.type = "button";
       btn.setAttribute("aria-pressed", String(selectedStage === s.stage));
       const titleEl = document.createElement("strong");
-      titleEl.textContent = s.stage;
+      titleEl.textContent = stageLabel(s.stage);
+      btn.title = s.stage;
       const countEl = document.createElement("div");
       countEl.className = "mono";
       countEl.textContent = String(s.counts.total);
@@ -635,7 +665,7 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
       btn.appendChild(titleEl);
       btn.appendChild(countEl);
       btn.appendChild(barEl);
-      btn.onclick = () => {{ selectedStage = selectedStage === s.stage ? null : s.stage; pinnedReturnId = null; renderStages(); renderList(); }};
+      btn.onclick = () => {{ selectedStage = selectedStage === s.stage ? null : s.stage; page = 0; renderStages(); renderList(); stagesEl.children[DATA.stages.indexOf(s)].focus(); }};
       stagesEl.appendChild(btn);
     }});
   }}
@@ -651,21 +681,28 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
     atlasList.appendChild(li);
   }});
 
-  function renderList(){{
+  function filteredNodes(){{
     const q = document.getElementById("search").value.trim().toLowerCase();
-    const filtered = DATA.nodes.filter(n => (!selectedStage || n.layer === selectedStage) && (!q || n.id.toLowerCase().includes(q) || n.title.toLowerCase().includes(q) || n.layer.toLowerCase().includes(q)));
-    document.getElementById("list-title").textContent = (selectedStage || "All stages") + " (" + filtered.length + " / " + DATA.node_count + ")";
+    return DATA.nodes.filter(n => (!selectedStage || n.layer === selectedStage) && (!q || n.id.toLowerCase().includes(q) || n.title.toLowerCase().includes(q) || n.layer.toLowerCase().includes(q)));
+  }}
+
+  function renderList(){{
+    const filtered = filteredNodes();
+    document.getElementById("list-title").textContent = (selectedStage ? stageLabel(selectedStage) : "All stages") + " (" + filtered.length + " / " + DATA.node_count + ")";
     const rows = document.getElementById("rows");
     rows.replaceChildren();
-    let visible = filtered.slice(0, 200);
-    if(pinnedReturnId && !visible.some(n => n.id === pinnedReturnId)){{
-      const match = filtered.find(n => n.id === pinnedReturnId);
-      if(match) visible = [match].concat(visible.slice(0, 199));
-    }}
+    const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+    page = Math.min(page, totalPages - 1);
+    const offset = page * pageSize;
+    const visible = filtered.slice(offset, offset + pageSize);
+    document.getElementById("page-controls").hidden = totalPages === 1;
+    document.getElementById("page-number").textContent = "Page " + (page + 1) + " of " + totalPages;
+    document.getElementById("prev-page").disabled = page === 0;
+    document.getElementById("next-page").disabled = page + 1 === totalPages;
     visible.forEach(n => {{
       const a = document.createElement("a");
       a.className = "row";
-      a.setAttribute("href", "#" + n.id);
+      a.setAttribute("href", "#" + encodeURIComponent(n.id));
       a.setAttribute("data-node-id", n.id);
       const idSpan = document.createElement("span");
       idSpan.className = "mono";
@@ -681,7 +718,34 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
   function renderTab(node){{
     const pane = document.getElementById("tab-pane");
     pane.replaceChildren();
+    const activeButton = document.querySelector('#tabs [aria-selected="true"]');
+    pane.setAttribute("aria-labelledby", activeButton.id);
     const pre = document.createElement("pre");
+    function showSources(title, records) {{
+      if (!records.length) return;
+      const heading = document.createElement("h3");
+      heading.textContent = title;
+      pane.appendChild(heading);
+      const list = document.createElement("ul");
+      for (const record of records) {{
+        const path = record.file || record.path;
+        if (typeof path !== "string" || !path) continue;
+        const parts = path.split("/");
+        if (parts.some(part => part === "" || part === "." || part === "..")) continue;
+        const item = document.createElement("li");
+        const label = path + (record.target ? " · " + record.target : "");
+        if (DATA.source_base_href) {{
+          const a = document.createElement("a");
+          a.href = DATA.source_base_href + parts.map(part => encodeURIComponent(part)).join("/");
+          a.textContent = label;
+          item.appendChild(a);
+        }} else {{
+          item.textContent = label;
+        }}
+        list.appendChild(item);
+      }}
+      if (list.children.length) pane.appendChild(list);
+    }}
     if(activeTab === "Prose"){{
       pre.textContent = node.statement + "\\n\\nTerms (holds_on): " + (node.holds_on.join(", ") || "none")
         + "\\nMedia availability: " + JSON.stringify(node.media_availability, null, 2);
@@ -710,6 +774,37 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
       }}, null, 2);
     }}
     pane.appendChild(pre);
+    if (activeTab === "Prose") {{
+      showSources("Prose sources", node.media.prose);
+      const pilot = (DATA.pilot_pages || []).find(page => page.id === node.id);
+      if (pilot) {{
+        const a = document.createElement("a");
+        a.className = "tab-link";
+        a.href = pilot.href;
+        a.textContent = "Read the illustrated derivation";
+        pane.appendChild(a);
+      }}
+    }} else if (activeTab === "Lean") {{
+      showSources("Lean source", node.media.lean);
+    }} else if (activeTab === "Rust") {{
+      showSources("Implementation", node.media.rust_implementation);
+      showSources("Checks", node.media.rust_checks);
+    }} else if (activeTab === "Receipts") {{
+      showSources("Registered receipts", (node.receipt_paths || []).map(path => ({{path}})));
+    }} else if (activeTab === "Connections") {{
+      const list = document.createElement("ul");
+      for (const edge of node.connections) {{
+        const peer = edge.from_id === node.id ? edge.to_id : edge.from_id;
+        if (!Object.hasOwn(byId, peer)) continue;
+        const item = document.createElement("li");
+        const a = document.createElement("a");
+        a.href = "#" + encodeURIComponent(peer);
+        a.textContent = peer + " · " + edge.kind + " · " + edge.gate_status;
+        item.appendChild(a);
+        list.appendChild(item);
+      }}
+      pane.prepend(list);
+    }}
   }}
 
   function selectTab(node, tabName, moveFocus){{
@@ -726,8 +821,7 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
 
   function openNode(id){{
     const node = byId[id]; if(!node) return;
-    lastFocusedId = id;
-    pinnedReturnId = id;
+    if (!document.getElementById("list-panel").hidden) pinnedReturnId = id;
     document.getElementById("list-panel").hidden = true;
     document.getElementById("detail-panel").hidden = false;
     document.getElementById("detail-id").textContent = node.id;
@@ -740,6 +834,8 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
       b.type = "button";
       b.setAttribute("role", "tab");
       b.setAttribute("data-tab", t);
+      b.setAttribute("aria-controls", "tab-pane");
+      b.id = "media-tab-" + idx;
       b.textContent = t;
       const isSelected = t === activeTab;
       b.setAttribute("aria-selected", String(isSelected));
@@ -761,11 +857,17 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
     document.getElementById("detail-panel").hidden = true;
     document.getElementById("list-panel").hidden = false;
     if(location.hash) history.replaceState(null, "", location.pathname + location.search);
-    if(lastFocusedId){{
-      let prev = document.querySelector('#rows a[data-node-id="' + CSS.escape(lastFocusedId) + '"]');
-      if(!prev){{
-        renderList();
-        prev = document.querySelector('#rows a[data-node-id="' + CSS.escape(lastFocusedId) + '"]');
+    const returnId = pinnedReturnId;
+    pinnedReturnId = null;
+    if(returnId){{
+      let prev = document.querySelector('#rows a[data-node-id="' + CSS.escape(returnId) + '"]');
+      if (!prev) {{
+        const index = filteredNodes().findIndex(node => node.id === returnId);
+        if (index >= 0) {{
+          page = Math.floor(index / pageSize);
+          renderList();
+          prev = document.querySelector('#rows a[data-node-id="' + CSS.escape(returnId) + '"]');
+        }}
       }}
       if(prev){{ prev.focus(); return; }}
     }}
@@ -773,12 +875,21 @@ footer{{margin-top:24px;padding-top:12px;border-top:1px solid var(--line);font-s
   }}
 
   document.getElementById("back-btn").onclick = closeNode;
-  document.getElementById("search").oninput = () => {{ pinnedReturnId = null; renderList(); }};
+  document.getElementById("search").oninput = () => {{ page = 0; renderList(); }};
+  document.getElementById("prev-page").onclick = () => {{ if (page > 0) page--; renderList(); }};
+  document.getElementById("next-page").onclick = () => {{ page++; renderList(); }};
   window.addEventListener("keydown", e => {{ if(e.key === "Escape" && !document.getElementById("detail-panel").hidden) closeNode(); }});
-  window.addEventListener("hashchange", () => {{ const id = location.hash.slice(1); if(id && byId[id]) openNode(id); else closeNode(); }});
+  function followHash() {{
+    let id;
+    try {{ id = decodeURIComponent(location.hash.slice(1)); }}
+    catch {{ return; }}
+    if (id && Object.hasOwn(byId, id)) {{ activeTab = "Prose"; openNode(id); }}
+    else if (!document.getElementById("detail-panel").hidden) closeNode();
+  }}
+  window.addEventListener("hashchange", followHash);
   renderStages();
   renderList();
-  if(location.hash && byId[location.hash.slice(1)]) openNode(location.hash.slice(1));
+  followHash();
 }})();
 </script>
 </body>
