@@ -13,6 +13,8 @@ TARGETS = {
     "bridge": ("EschatonObsDescent", "ObsDescentBridge", "obs_descent_bridge.json"),
     "native": ("EschatonObservation", "Observation", "observation.json"),
     "compat": ("EschatonObservationCompat", "ObservationCompat", "observation_compat.json"),
+    "factors": ("EschatonFactorDomains", "FactorDomains", "factor_domains.json"),
+    "factors-compat": ("EschatonFactorDomainsCompat", "FactorDomainsCompat", "factor_domains_compat.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -60,6 +62,8 @@ def collect(mode):
     visit(proof)
     if mode == "native" and set(sources) != NATIVE_SOURCES:
         raise ValueError(f"Unexpected native source closure: {sorted(sources)}")
+    if mode == "factors" and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
+        raise ValueError("The maintained factor comparison imports recovered sources")
     source = (ROOT / proof).read_text(encoding="utf-8")
     names = re.findall(r"^(?:abbrev|def|structure|theorem) (\w+)", source, re.M)
     if mode == "native":
@@ -67,8 +71,13 @@ def collect(mode):
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
     if set(audit) != {namespace + name for name in names} or not names:
         raise ValueError("Incomplete compiler dependency report")
-    if any(set(deps) - {"Quot.sound"} for deps in audit.values()):
-        raise ValueError(f"Unexpected proof dependencies: {audit}")
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat") else {"Quot.sound"}
+    for name, deps in audit.items():
+        permitted = allowed
+        if mode == "factors" and name == namespace + "image_factor_iff":
+            permitted = allowed | {"Classical.choice"}
+        if set(deps) - permitted:
+            raise ValueError(f"Unexpected proof dependencies for {name}: {deps}")
     return {"target": target, "lean_toolchain": pin, "commands": [
         ["lake", "build", target], ["lake", "env", "lean", proof.as_posix()]],
         "exit_codes": [0, 0], "sources_sha256_lf": sources,
@@ -91,18 +100,22 @@ if __name__ == "__main__":
                            encoding="utf-8", newline="\n")
     else:
         recorded = json.loads(receipt.read_text(encoding="utf-8"))
-        if args.target == "bridge" and evidence["lakefile_sha256_lf"] != recorded["lakefile_sha256_lf"]:
-            # Replay S1.1 with its original receipt. The only permitted delta to
-            # that exact Lake prefix is registration of the two native-slice targets.
+        if evidence["lakefile_sha256_lf"] != recorded["lakefile_sha256_lf"]:
+            # An older receipt binds a byte-exact prefix. Only an ordered suffix
+            # of separately registered Eschaton leaf libraries may follow it.
             lakefile = (ROOT / "lakefile.toml").read_text(encoding="utf-8")
-            before, marker, suffix = lakefile.partition('\n[[lean_lib]]\nname = "EschatonObservation"')
-            extra = tomllib.loads(marker + suffix)
-            allowed = [{"name": name, "srcDir": "lean4", "roots": ["OmegaCodexEschaton." + leaf]}
-                       for name, leaf, _ in (TARGETS["native"], TARGETS["compat"])]
-            if extra != {"lean_lib": allowed} or hashlib.sha256(before.encode()).hexdigest() != recorded["lakefile_sha256_lf"]:
-                raise SystemExit("Historical bridge Lake configuration differs")
-            # The current full configuration is bound in both new receipts.
-            evidence["lakefile_sha256_lf"] = recorded["lakefile_sha256_lf"]
+            registrations = list(TARGETS.values())
+            for i, (name, _, _) in enumerate(registrations):
+                before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
+                if marker and hashlib.sha256(before.encode()).hexdigest() == recorded["lakefile_sha256_lf"]:
+                    suffix = tomllib.loads(marker + rest)
+                    expected = [{"name": n, "srcDir": "lean4", "roots": ["OmegaCodexEschaton." + leaf]}
+                                for n, leaf, _ in registrations[i:]]
+                    if suffix == {"lean_lib": expected}:
+                        break
+            else:
+                raise SystemExit("Historical Lake configuration differs")
+            recorded = dict(recorded, lakefile_sha256_lf=evidence["lakefile_sha256_lf"])
         if evidence != recorded:
             raise SystemExit("Compiler or source evidence differs from the recorded slice")
     print(f"{target}: {len(evidence['axioms'])} declarations, {len(evidence['sources_sha256_lf'])} source files")

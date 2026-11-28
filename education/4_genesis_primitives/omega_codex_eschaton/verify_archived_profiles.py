@@ -1,4 +1,5 @@
-"""Type-check the maintained factors against three original PreMssn theorem signatures."""
+"""Type-check maintained factors at their original archived theorem statements."""
+import argparse
 from pathlib import Path
 import os
 import sys
@@ -16,9 +17,10 @@ def archived(module):
     return subprocess.check_output(["git", "show", f"{REVISION}:{ARCHIVE}/{module}.lean"], cwd=ROOT)
 
 
-def compare():
+def compare(factors=False):
     # Lake has already prepared the root project's native object files.
-    subprocess.run(["lake", "build", "EschatonObservation"], cwd=ROOT, check=True)
+    target = "EschatonFactorDomains" if factors else "EschatonObservation"
+    subprocess.run(["lake", "build", target], cwd=ROOT, check=True)
     with tempfile.TemporaryDirectory(prefix="eschaton-archive-") as tmp:
         stage = Path(tmp)
         for module in ("Paper", "Observation"):
@@ -38,23 +40,31 @@ def compare():
         for module in ("Paper", "Observation"):
             subprocess.run([lean, "-o", f"{module}.olean", f"{module}.lean"],
                            cwd=stage, env=env, check=True)
-        source = (stage / "Observation.lean").read_text(encoding="utf-8")
-        examples = ["import Observation", f"import {NATIVE}", "namespace PreMssn.Observation",
-                    "universe u v w s"]
-        for name, arguments in [
-            ("task_descent_iff", "observe task"),
-            ("task_descent_unique", "observe task f g hf hg"),
-            ("collapsed_quotient_barrier", "observe task a b same different"),
-        ]:
+        if factors:
+            module, namespace, native = "Paper", "PreMssn", "OmegaCodexEschaton.FactorDomains"
+            pairs = [("history_report_criterion", "image_factor_iff", "report answer"),
+                     ("history_factor_unique", "image_factor_unique", "report answer a b ha hb")]
+        else:
+            module, namespace, native = "Observation", "PreMssn.Observation", NATIVE
+            pairs = [(name, name, args) for name, args in [
+                ("task_descent_iff", "observe task"),
+                ("task_descent_unique", "observe task f g hf hg"),
+                ("collapsed_quotient_barrier", "observe task a b same different"),
+            ]]
+        source = (stage / f"{module}.lean").read_text(encoding="utf-8")
+        examples = [f"import {module}", f"import {native}", f"namespace {namespace}", "universe u v w s"]
+        for name, maintained, arguments in pairs:
             start = source.index(f"theorem {name} ")
             stop = source.index(" := by", start)
             signature = source[start:stop].removeprefix(f"theorem {name}")
-            examples.append(f"example{signature} := {NATIVE}.{name} {arguments}")
-        examples.append("end PreMssn.Observation")
+            examples.append(f"example{signature} := {native}.{maintained} {arguments}")
+        examples.append(f"end {namespace}")
         subprocess.run([lean, "--stdin"], input="\n".join(examples), encoding="utf-8",
                        cwd=stage, env=env, check=True)
-    print("Three archived theorem statements inhabited by the maintained proofs.")
+    print(f"{len(pairs)} archived theorem statements inhabited by the maintained proofs.")
 
 
 if __name__ == "__main__":
-    compare()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--factors", action="store_true", help="check the two report-image statements")
+    compare(parser.parse_args().factors)
