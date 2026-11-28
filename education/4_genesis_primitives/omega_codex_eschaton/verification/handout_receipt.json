@@ -1,7 +1,7 @@
 {
   "schema": "eschaton_handout_generation_receipt_v1",
   "generator": "education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py",
-  "generator_sha256_lf": "55c7f56dfb4cfeddb3410a43cfa44febfd8a5c9cba01b26d79a2bfe1a86406f6",
+  "generator_sha256_lf": "a70564d18c0cfe9c45f5c402675ff73f38e58bd6a0641051f04ef352cfb582d8",
   "markdown": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.md",
   "markdown_sha256_lf": "e03fcff2ace903cafabec3d8b4aeadc292f4af8f30781be9eb7f34fdca2c6ddf",
   "html": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.html",

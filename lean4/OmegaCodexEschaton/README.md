@@ -6,6 +6,8 @@ Maintained destination for the piecemeal Lean `v4.33.0` (core Lean only, zero Ma
 
 ## Current Build-Status Boundary
 
+The [native observer](Observation.lean) builds with `lake build EschatonObservation`. Its only project dependencies are `ZeroEquivalence` and `PrimitiveDifference`. Use [ObservationCompat](ObservationCompat.lean) (`lake build EschatonObservationCompat`) to compare against recovered Genesis. From the [lesson directory](../../education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md#the-maintained-observer), run `python verify_obs_descent.py --target native` or `--target compat` to check the corresponding receipt.
+
 1. **Story S1.1.** Build `lake build EschatonObsDescent`. Run `python education/4_genesis_primitives/omega_codex_eschaton/verify_obs_descent.py` to replay the [bridge](ObsDescentBridge.lean) and compare all seven compiler dependency reports with their [receipt](../../education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json). This is a separate narrow check.
 2. **CircleCI root Lean check:** `.circleci/config.yml` currently builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence`. A green CI Lean job on the seed branch does **not** compile `_ow/oc_eschaton/` experiments.
 3. **Seed experiment replay:** [`../../_ow/oc_eschaton/ThreePointMapInvalidation.lean`](../../_ow/oc_eschaton/ThreePointMapInvalidation.lean) is classified as an **opt-in reproducible seed experiment**, covered by its preserved original receipt (`_ow/oc_eschaton/verification/lean_verification_receipt.json`) and its standalone replay harness (`python _ow/oc_eschaton/replay_three_point.py` -> `_ow/oc_eschaton/verification/lean_replay_receipt.json`).

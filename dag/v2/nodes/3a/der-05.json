@@ -83,6 +83,18 @@
       "role": "secondary_lean_source"
     },
     {
+      "content_sha256": "a2dfcf3935a0522aa1c5e6fb994790d8f3f88b15b16da5d8774d7a73e00797a4",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -125,7 +137,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cedc89dc43d6a14c859409bd12b21b81c709948460bcbd97f392e32749e89fde",
+      "content_sha256": "6f17d8630c7da1fe6eaf4a5ffd863e4f60cd781225d5ee9b6a5ebe194ef4e922",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
       "role": "document_reference"
@@ -161,15 +173,27 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "824d1ec156aee496d30ebcbeb7db6b1e893fbcab29f2fe08a322dcef370ace7f",
+      "content_sha256": "d2e0447f59d22cf36cb10a72cd0b5d690daacaa0f32a75d270a994eb74f4dac6",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b96eaf3dbace652de648fdec4017905200030efe31d2ea90cf58fc675a86d185",
+      "content_sha256": "3e16e9d654f980f69bf7e4c00899a51f64a1a1d2f3b76e30c228137ce9ac10d2",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4f5cda0994ee2543a9aeb923f36eb546d1a1ad2c9704e7b8fcbdfb0cd30efd1a",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "3586a2668d6587d34bb06f34473bd8d17f94a1fd6d4430e124ad50aa92c836e2",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
       "role": "document_reference"
     },
     {
@@ -286,8 +310,8 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Every observation kernel K : alpha -> beta induces an equivalence relation zeroRel; the canonical map factors injectively through ResidualQuotient K; collapse to a subsingleton quotient holds iff all pairs are zero-related; static kernel equivalence does not determine terminal behavior under admissible extensions.",
-  "statement_sha256": "d815821858162886778d2c6f895f63ff565f08a2af82a36a6dfb5f402191c77b",
+  "statement": "For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.",
+  "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
     {
@@ -296,7 +320,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "observation-kernel-quotient",
       "role": "primary",
-      "statement_sha256": "d815821858162886778d2c6f895f63ff565f08a2af82a36a6dfb5f402191c77b",
+      "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",
       "system": "MSC2020"
     },
     {
@@ -305,13 +329,13 @@
       "label": "General algebraic systems",
       "review_slug": "observation-kernel-quotient",
       "role": "secondary",
-      "statement_sha256": "d815821858162886778d2c6f895f63ff565f08a2af82a36a6dfb5f402191c77b",
+      "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A static equivalence relation captures equality of observations and factors the readout. Later behavior under extensions needs more data.",
-    "reviewed_statement_sha256": "d815821858162886778d2c6f895f63ff565f08a2af82a36a6dfb5f402191c77b",
+    "reviewed_statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",
     "slug": "observation-kernel-quotient",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

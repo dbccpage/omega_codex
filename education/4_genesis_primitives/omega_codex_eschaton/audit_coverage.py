@@ -1,4 +1,4 @@
-"""Audit the S1.1 coverage ledger against the pinned Git trees. Optionally list every leaf."""
+"""Audit the Eschaton coverage ledger against the pinned Git trees. Optionally list every leaf."""
 import argparse
 import csv
 import hashlib
@@ -68,7 +68,16 @@ def audit(tree_file, emit):
     require(all(genesis[p]["sha"] == r["git_blob"] for p, r in source_index.items()), "Index blob drift")
     recovered = ROOT / ledger["recovered_root"]
     for family in ledger["reviewed_declaration_families"]:
+        require(family["disposition"] in ledger["dispositions"], "Unknown family disposition")
+        for decl in family["declarations"].values():
+            if "disposition" in decl:
+                require(decl["disposition"] == "maintained_owner_reused" and decl.get("owner"),
+                        "Declaration reuse requires a named owner")
         path = family["path"]
+        if "evidence" in family:
+            evidence = json.loads((HERE / family["evidence"]).read_text(encoding="utf-8"))
+            require(evidence["sources_sha256_lf"].get(path) == family["sha256_lf"], path)
+            require(set(family["declarations"]) <= evidence["axioms"].keys(), "Missing declaration audit")
         if family["repository"] == "19L57G1":
             obj = genesis[path]["sha"]
             data = (recovered / path.removeprefix("lean4/")).read_bytes()

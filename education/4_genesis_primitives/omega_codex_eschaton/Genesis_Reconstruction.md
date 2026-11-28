@@ -201,6 +201,39 @@ Why necessary? Equal classes are the same input to `q̄`, so their answers must 
 > provided every question you keep  
 > agrees within its pile.
 
+### The maintained observer
+
+Lay out three cards. A and B are red, C is blue. Cover the letters. Which questions can someone answer from the visible piles?
+
+| Card | Report | Is red? | Is A? |
+| --- | --- | --- | --- |
+| A | red | yes | yes |
+| B | red | yes | no |
+| C | blue | no | no |
+
+For “is red?”, write **yes** on the red pile and **no** on the blue pile. For “is A?”, the red pile would need both labels. A and B alone disprove the existence of that decoder.
+
+| Lean declaration | What you supply and what follows |
+| --- | --- |
+| `Observer`, `Observer.mk` | Supply the input and comparison types, then fill five fields. The native types may live in different universes. |
+| `Observer.delta`, `Observer.Zero` | Give a two-input comparison and a predicate on its result. A proof that the result counts as zero can be used without an algorithm deciding zero. |
+| `Observer.zero_refl`, `zero_symm`, `zero_trans` | Supply a proof for self-comparison, a proof that zero survives reversing the two inputs, and a proof that successive zero comparisons compose. Arbitrary comparisons need not satisfy these laws. |
+| `kernelObs view`, `kernel_zeroRel` | Give only a reporting function. The constructor compares the ordered pair of reports and uses equality for zero. The three laws come from equality. The theorem identifies its zero pairs exactly with equal reports. |
+| `ZeroRel O`, `obsSetoid O` | Apply the zero predicate to the comparison. Package this relation with the three supplied laws as an equivalence relation. |
+| `ObsQuotient O`, `project O` | Form Lean’s quotient by this equivalence. Project each card to its pile. These wrappers reuse Lean core’s quotient and projection. |
+| `ClassConstant O f` | Define the obligation for the chosen question. Every two zero-related inputs must give the same answer. |
+| `descend O f h`, `descend_project` | Supply the agreement proof `h`. Reuse Omega’s `unaryFactor` to define the answer on piles. Applying it to a card’s pile computes the original answer by definition. |
+| `descends_iff` | Specialize Omega’s `unary_descends_iff`. A factor exists exactly when the question satisfies the agreement obligation. |
+| `factor_unique` | Specialize Omega’s `unaryFactor_unique`. A candidate factor agreeing on every projected card equals the constructed function on the entire quotient. |
+
+Now remove all three cards. There are zero classes, including when the declared color type still contains red and blue. Every question on the empty input satisfies agreement vacuously. There is exactly one function from the empty quotient to any answer type, even an empty one. Giving answers to unused colors on a separate report type is a different task.
+
+The declarations above form the maintained unary observer. The Python card exercise checks the displayed finite case. Lean proves the criterion for every observer on the stated terms. At the frozen interface’s `Type 0`, the compatibility proof translates observers in both directions, checks both round trips, and identifies the relations, setoids, quotients, projections, constancy, lifts and report constructors by reduction. The old S1.1 bridge remains the record of the earlier correspondence.
+
+[Native definitions and proofs](../../../lean4/OmegaCodexEschaton/Observation.lean) · [Frozen comparison](../../../lean4/OmegaCodexEschaton/ObservationCompat.lean) · [Native compiler receipt](verification/observation.json) · [Compatibility compiler receipt](verification/observation_compat.json)
+
+From this lesson directory, replay each source closure with `python verify_obs_descent.py --target native` and `python verify_obs_descent.py --target compat`. Both use Lean 4.33.0. The hosted core job builds three other targets. To verify the existing handout, use `python generate_handout.py --check` with PyMuPDF installed in that interpreter.
+
 ### Read the bridge in Lean
 
 Cover the card letters and leave the colors visible. Predict the answer to “red?” for A and B. Then try “A?” on the same two cards. The two questions use exactly the same piles.

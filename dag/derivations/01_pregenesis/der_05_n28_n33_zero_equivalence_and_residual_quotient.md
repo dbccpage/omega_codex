@@ -104,15 +104,15 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-05: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
 
-- **Statement** S1.1 specializes unary descent on the quotient by the frozen observer's zero relation. A question factors exactly when it is constant on each class. The factor equals the frozen quotient lift everywhere.
+- **Statement** The native observer and the frozen S1.1 observer both support unary descent on their zero classes. A question factors exactly when it is constant on each class. On the shared types their projections and lifts agree by reduction.
 
-- **Holds On (Terms)** The registered node holds on `S0_lean_core_host` and `M2_indexed_context_family`. This specialization takes a single `DiffObs X R`, its supplied zero-equivalence proofs, and a named `f : X → Y` at `Type 0`. The proof uses Lean equality and quotient elimination. No indexed family, selected representatives, finite carrier or decision procedure appears as an extra argument.
+- **Holds On (Terms)** The registered node holds on `S0_lean_core_host` and `M2_indexed_context_family`. The native observer takes a comparison, zero predicate and three equivalence laws, with `X : Type u`, `R : Type v` and `f : X → Y` for `Y : Type w`. The compatibility theorem specializes to `Type 0`. The proof uses Lean equality and quotient elimination. No indexed family, selected representatives, finite carrier or decision procedure appears as an extra argument.
 
-- **Discharges / Extends** Adds correspondence evidence to DER-05. The proof specializes `unary_descends_iff` and `unaryFactor_unique` at `DiffInterface.obsSetoid O`. The adapter reuses the comparison and zero predicate. The existing typed parents OWE-01 and OWE-04, status and mathematical dependencies carry forward. S1.3 and S3.2 cover subsequent questions about updates. The authorization, L1, spine, succession and continuum obligations remain open on their own terms.
+- **Discharges / Extends** Reconstructs the selected unary observer interface in Eschaton and records its correspondence. The proof specializes `unary_descends_iff` and `unaryFactor_unique` at `DiffInterface.obsSetoid O`. The adapter reuses the comparison and zero predicate. The existing typed parents OWE-01 and OWE-04, status and mathematical dependencies carry forward. S1.3 and S3.2 cover subsequent questions about updates. The authorization, L1, spine, succession and continuum obligations remain open on their own terms.
 
-- **Counterexamples / Excluded Scope** countermodel: Two red cards agree in the observer quotient and disagree on “is A?”. The Boolean kernels in `same_zeroRel_different_descent` have identical zero relations and different raw-comparator descent verdicts. obstructs: Neither a question separating zero-related inputs nor arbitrary raw comparison values can be recovered merely by forming the quotient. Unused report values also escape quotient-wide uniqueness.
+- **Counterexamples / Excluded Scope** countermodel: Two red cards agree in the observer quotient and disagree on “is A?”. The Boolean kernels in `same_zeroRel_different_descent` have identical zero relations and different raw-comparator descent verdicts. obstructs: Neither a question separating zero-related inputs nor arbitrary raw comparison values can be recovered merely by forming the quotient. For an arbitrary report codomain, factors need not agree on unattained values.
 
-- **Lean / Rust / Receipt Pointers** [Bridge](../../../lean4/OmegaCodexEschaton/ObsDescentBridge.lean) · [Compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json) · [Owner receipt](lean_receipts/zero_equivalence_verification.json) · [Rust owner checker](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Lesson 001](../../../education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md#read-the-bridge-in-lean)
+- **Lean / Rust / Receipt Pointers** [Native observer](../../../lean4/OmegaCodexEschaton/Observation.lean) · [Native audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json) · [Compatibility audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json) · [Bridge](../../../lean4/OmegaCodexEschaton/ObsDescentBridge.lean) · [Compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json) · [Owner receipt](lean_receipts/zero_equivalence_verification.json) · [Rust owner checker](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Lesson 001](../../../education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md#read-the-bridge-in-lean)
 
 ## §1. Mathematical Statement
 
@@ -120,20 +120,19 @@ claim_hygiene: "STRICT_COMPLIANT"
 This derivation manuscript specifies the formal mathematical structure, constructive Lean 4.33.0 correspondence, executable Python/Rust verification mechanics, and falsification boundaries for node `DER-05` (`N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT`) within stage `01_pregenesis`.
 
 ### 1.2 Formal Mathematical Statement
-Every observation kernel K : alpha -> beta induces an equivalence relation zeroRel; the canonical map factors injectively through ResidualQuotient K; collapse to a subsingleton quotient holds iff all pairs are zero-related; static kernel equivalence does not determine terminal behavior under admissible extensions.
+For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.
 
-### 1.3 Admitted Structural Imports
-- **Declared Host & Regime Admissions**: `S0_lean_core_host`, `M2_indexed_context_family`
-- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `ZeroEquivalence`.
+### 1.3 Supplied terms
 
-### 1.4 Governing Obligation
-Establish and check the invariant declarations in `ZeroEquivalence` (`lean4/ZeroEquivalence.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+`Kernel α β` contains a comparison `δ : α → α → β`, a predicate `Zero : β → Prop`, and proofs of reflexivity, symmetry and transitivity for `Zero (δ x y)`. The general theorem takes arbitrary types. Forming its quotient uses the supplied laws. The unary question supplies its own answer type.
 
-### 1.5 Claim Hygiene Scope
-- **What it supports**: The formal properties established by `ZeroEquivalence` (`62` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
-- **What it does not support**: Unconditional discharge of open bridge obligations (`OWE-05` through `OWE-16`) or extrapolation to continuous/continuum physical field theories without explicit additional admissions.
-- **Narrowest defensible claim**: In the constructive Lean 4.33.0 kernel (using at most `propext` and `Quot.sound`) and matching Python/Rust test harnesses, the stated finite-carrier relations hold across all tested configurations.
-- **Next test needed**: Cross-stage composition and adversarial boundary mutation checks in `code/python/tests/mutation/test_adversarial_m5_genesis_and_router_mutations.py`.
+### 1.4 Verification
+
+The [owner receipt](lean_receipts/zero_equivalence_verification.json) audits the maintained general kernel. The native and compatibility receipts above bind the local Lean sources used for the Eschaton reconstruction.
+
+### 1.5 Scope of the finite checks
+
+The historical Python/Rust fixtures in §3–4 test particular carriers and comparisons. Arithmetic and finite enumeration belong to those fixtures. The Lean unary theorem has neither premise. Update compatibility and the continuum obligations retain their separate terms.
 
 ---
 
@@ -213,7 +212,7 @@ All declarations in `ZeroEquivalence` are compiled under Lean 4.33.0 core withou
 
 ---
 
-## §3. Computational Complexity / Mechanics
+## §3. Historical finite verification mechanics
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
@@ -227,10 +226,10 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 
 ---
 
-## §4. Falsification Criteria / Negative Controls
+## §4. Historical fixture controls and DAG references
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ZeroEquivalence` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`.
+A counterexample satisfying the mathematical terms would challenge the corresponding theorem. A fixture disagreement calls for checking the implementation against those terms. A receipt hash mismatch calls for checking which source was run.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.
