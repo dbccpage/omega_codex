@@ -70,6 +70,13 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) retires private
+coefficient kernels from the NMR multiplet model and H3 seed integration test.
+Both use the real combinatorics API within checked caller bounds. Four new unit
+methods join seven unit / one integration selection, all unrun at publication.
+Its [receipt](slice3_bounded_binomial_receipt.json) leaves both findings open and
+records the normal-versus-test-only dependency distinction.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
