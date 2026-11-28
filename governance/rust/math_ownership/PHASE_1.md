@@ -1,6 +1,6 @@
 # Phase 1: canonical ownership of Rust mathematics
 
-Status: planned, not started. Written 2026-11-27.
+Status: Slice 1 implemented; Slices 2-4 not started. Updated 2026-11-27.
 
 The objective is one canonical home for each mathematical object and operation
 in omega_codex. Existing math crates are the default providers. Application,
@@ -53,8 +53,14 @@ the task-owned changes on clean main, preserving other work. Begin Slice 1 only
 after the PR is reviewed and merged. Record its actual merge revision; do not
 substitute the feature head.
 
-No Phase 1 inventory, full classification, remediation or coverage target is
-claimed complete by this plan.
+The prerequisite merged in PR #599 at
+2f2bb82e997771d43c2a5b5ce8299faad25ca2bf. Slice 1 starts from its descendant
+main revision e62b834471eaa85453fb23fa0e4a9fc5ec48e070.
+
+At planning time, no Phase 1 inventory, full classification, remediation or
+coverage target was claimed complete. The current [Slice 1 census](README.md)
+supplies the file ledger;
+classification, remediation and coverage remain outstanding.
 
 ## Scope
 

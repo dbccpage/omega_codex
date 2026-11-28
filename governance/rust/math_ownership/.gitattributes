@@ -1,0 +1,8 @@
+# Keep census input and output hashes independent of checkout conversion.
+*.json -text
+*.jsonl -text
+*.py text eol=lf
+requirements.txt text eol=lf
+README.md text eol=lf
+# The existing plan retains its original CRLF bytes.
+PHASE_1.md whitespace=cr-at-eol
