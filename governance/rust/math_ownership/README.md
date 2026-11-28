@@ -70,6 +70,13 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [probability-moment power batch](SLICE_3_PROBABILITY_POWER.md) retires the
+simplex module's private scalar exponentiation and uses the canonical Rational
+constructor and actual unsigned power trait. It preserves the full u32 exponent
+range and reduces accepted raw fractions before powering. Three new unit methods
+join the 22-method simplex group, all unrun at publication; its
+[receipt](slice3_probability_power_receipt.json) keeps the finding open.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
