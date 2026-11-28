@@ -1,0 +1,71 @@
+{
+  "target": "EschatonObservation",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonObservation"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/Observation.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/Observation.lean": "a2dfcf3935a0522aa1c5e6fb994790d8f3f88b15b16da5d8774d7a73e00797a4",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+  },
+  "lakefile_sha256_lf": "0b1e699a50668956bc160785d9caf5e67f48b90b324f2690e7ecf53e141a77bb",
+  "compiler_output": [
+    "'OmegaCodexEschaton.Observation.Observer' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.Observer.mk' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.Observer.delta' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.Observer.Zero' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.Observer.zero_refl' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.Observer.zero_symm' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.Observer.zero_trans' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.ZeroRel' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.obsSetoid' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.ObsQuotient' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.project' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.ClassConstant' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.descend' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.descend_project' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.descends_iff' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.Observation.factor_unique' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.Observation.kernelObs' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.kernel_zeroRel' does not depend on any axioms"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.Observation.Observer": [],
+    "OmegaCodexEschaton.Observation.Observer.mk": [],
+    "OmegaCodexEschaton.Observation.Observer.delta": [],
+    "OmegaCodexEschaton.Observation.Observer.Zero": [],
+    "OmegaCodexEschaton.Observation.Observer.zero_refl": [],
+    "OmegaCodexEschaton.Observation.Observer.zero_symm": [],
+    "OmegaCodexEschaton.Observation.Observer.zero_trans": [],
+    "OmegaCodexEschaton.Observation.ZeroRel": [],
+    "OmegaCodexEschaton.Observation.obsSetoid": [],
+    "OmegaCodexEschaton.Observation.ObsQuotient": [],
+    "OmegaCodexEschaton.Observation.project": [],
+    "OmegaCodexEschaton.Observation.ClassConstant": [],
+    "OmegaCodexEschaton.Observation.descend": [],
+    "OmegaCodexEschaton.Observation.descend_project": [],
+    "OmegaCodexEschaton.Observation.descends_iff": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.Observation.factor_unique": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.Observation.kernelObs": [],
+    "OmegaCodexEschaton.Observation.kernel_zeroRel": []
+  }
+}
