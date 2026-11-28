@@ -11366,9 +11366,16 @@
           "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
           "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
           "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
-          "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean"
+          "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
+          "education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json"
         ],
-        "lean_module": "RetentionAndRefusal"
+        "lean_module": "RetentionAndRefusal",
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean"
+        ]
       },
       "holds_on": [
         "S0_lean_core_host"

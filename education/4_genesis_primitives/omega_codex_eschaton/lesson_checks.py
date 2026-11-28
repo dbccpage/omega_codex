@@ -303,6 +303,20 @@ def check_extension_three_point_map_invalidation() -> dict[str, object]:
     }
 
 
+def check_factor_domains() -> dict[str, object]:
+    cards = {"A": "red", "B": "red", "C": "blue"}
+    answers = {card: color == "red" for card, color in cards.items()}
+    decoders = [{"red": True, "blue": False, "green": unused} for unused in (False, True)]
+    for decoder in decoders:
+        assert all(decoder[color] == answers[card] for card, color in cards.items())
+    assert decoders[0] != decoders[1]
+    section = {"red": "B", "blue": "C"}
+    assert all(cards[card] == color for color, card in section.items())
+    assert all(answers[section[color]] == answers[card] for card, color in cards.items())
+    return {"check": "factor_domains", "status": "PASS", "realized": sorted(section),
+            "unused_green_outputs": [decoder["green"] for decoder in decoders]}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -355,6 +369,7 @@ def run_all_checks() -> dict[str, object]:
         check_lesson_002_active_obstruction_gates(),
         check_handout_005_positive_rational_scale_quotient(),
         check_extension_three_point_map_invalidation(),
+        check_factor_domains(),
         check_source_and_receipt_hashes(),
     ]
     return {

@@ -94,6 +94,8 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 ---
 
+[S1.2 lesson and proof map](Factor_Domains.md) compares the quotient, realized image, finite list and section.
+
 ### Maintained reconstruction after S1.1
 
 Jeremy accepted the frozen-to-maintained correspondence in PR #616. For the rest of the campaign, completion of a reconstruction requires a maintained implementation of the selected Genesis primitives in `OmegaCodexEschaton`, the paired lesson, and a source-bound check. Record existing Omega owners and aliases as reuse. Keep frozen imports in separately compiled compatibility modules and check the transitive local sources of the native target.
