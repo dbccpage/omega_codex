@@ -223,3 +223,12 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
+sealed rational API over canonical matrix storage for later PO comparison.
+Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
+and a bounded extreme-empty-shape regression; native execution remains unrun.
+The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
+failed jobs on the latest science/functional publications had no start time
+and the explicit free-plan-no-credits-available reason. Billing and runner
+choices remain with the user. No PO finding or coverage requirement closes.
