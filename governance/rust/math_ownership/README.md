@@ -124,6 +124,8 @@ The [science reconciliation](science_gcd_reconciliation_verification.json) recor
 separately proves the unchanged dependency closures and reuses the 43 science
 unit passes.
 
+The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64 Euclidean loop in exact Smith-form class counts and calls the actual number-theory API. Two provider and two consumer unit methods passed locally. The [local verification](holonomy_gcd_local_verification.json) closes the finding while preserving the original routine and publication receipt. All fifty-four other original function bodies remain unchanged.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 

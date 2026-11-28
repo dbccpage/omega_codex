@@ -16,6 +16,7 @@ default = []
 engine_functional = { path = "../functional" }
 engine_kernel = { path = "../core/kernel" }
 engine_homology = { path = "../homology" }
+engine_number_theory = { path = "../number_theory" }
 linear_algebra = { path = "../linear_algebra" }
 num-rational = { version = "0.4.2", features = ["serde"] }
 num-bigint = { version = "0.4.6", features = ["serde"] }
