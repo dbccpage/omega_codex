@@ -329,6 +329,7 @@ footer{{margin-top:24px;border-top:1px solid #cbd6cd;padding-top:12px;font:13px/
 <header>
   <div class="badge" data-stale="{str(page_status != 'VALID').lower()}">{_esc(badge_text)}</div>
   <h1>{_esc(cid)}: {_esc(page_spec['title'])}</h1>
+  <nav aria-label="Exports for {_esc(cid)}"><a href="{_esc(cid.lower().replace('-', '_'))}.md">Markdown</a> <a href="{_esc(cid.lower().replace('-', '_'))}.export.json">JSON</a> <a href="{_esc(cid.lower().replace('-', '_'))}.bib">BibTeX</a></nav>
   <p><strong>Canonical statement:</strong> {_esc(statement)}</p>
   <p><strong>Terms (holds_on):</strong> {_esc(', '.join(holds_on) if holds_on else 'none')}</p>
 </header>
