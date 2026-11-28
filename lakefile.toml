@@ -1565,3 +1565,13 @@ roots = ["AutonomousStepping"]
 name = "EschatonSupplyAndDemand"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.SupplyAndDemand"]
+
+[[lean_lib]]
+name = "EschatonFrozenMinimalityF"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.MinimalityF"]
+
+[[lean_lib]]
+name = "EschatonResponsePrices"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ResponsePrices"]
