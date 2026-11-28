@@ -3,7 +3,10 @@
 The [source-bound routines](slice3_science_gcd_routines.jsonl) precede Rust
 edits and bind all 14 selected files at `8d83ecacf`. They contain 15 call sites
 across biology, chemistry, economics and machine learning. Each selected audit
-row has one open finding. Existing domain formulas and fraction carriers stay
+row has one open finding. The independent PR starts from merged main
+`eda9fbe6d`; all selected pre-edit file hashes match that main revision. It
+contains no changes from the separately reviewed inner-product PR #641.
+Existing domain formulas and fraction carriers stay
 with their disciplines; only their generic Euclidean kernels are replaced.
 
 The number-theory module currently offers native `usize` GCD and a separately

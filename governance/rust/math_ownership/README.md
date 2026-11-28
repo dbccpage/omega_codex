@@ -60,6 +60,12 @@ Its [receipt](gcd_post_weyl_integration.json) distinguishes unchanged provider
 and test bodies from the pending complete combined-head native checks. The
 earlier batch receipts remain frozen at their original tested snapshots.
 
+The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
+Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
+[routines](slice3_science_gcd_routines.jsonl) precede edits. The
+[receipt](slice3_science_gcd_receipt.json) records 16 new unit methods and pending
+execution of 43 selected provider/domain tests. All 14 findings remain open.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 

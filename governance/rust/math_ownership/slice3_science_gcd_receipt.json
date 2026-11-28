@@ -1,0 +1,221 @@
+{
+  "audit_verification": {
+    "census_check": "PASS",
+    "census_generation": "PASS",
+    "ownership_check": "PASS",
+    "ownership_generation": "PASS",
+    "raw_git_inputs": 4842,
+    "unique_blob_objects": 4819
+  },
+  "base_revision": "eda9fbe6d5ca4aaed4358dee33cc122c6bcb2d32",
+  "batch": "slice3-science-unsigned-gcd",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 6895,
+      "sha256": "940a62e39d41b357ac09db62ca894b64fbb23ec5e99bb5f5b74f2cd4f6845d58"
+    },
+    "code/rust/Cargo.lock": {
+      "bytes": 86745,
+      "sha256": "da916afeb5f27c6498c3c6ebd79fe0c012aa5ab77d3e7538c4d918a923f3308a"
+    },
+    "code/rust/number_theory/rational.rs": {
+      "bytes": 25367,
+      "sha256": "c9caf470a4d84ed8531a9a5a14f62e62c4dff9df6c6e1df0a96a3189cec2f8ec"
+    },
+    "code/rust/sciences/biology/Cargo.toml": {
+      "bytes": 437,
+      "sha256": "a86d881a1f2962395d720bd76dd8c0511c082bc2c46df9f332e05c8549c21dc8"
+    },
+    "code/rust/sciences/biology/biodiversity.rs": {
+      "bytes": 5511,
+      "sha256": "b1d51e48724db4bf104ff288f5ad6d2e05c992d2d60d1ec3368fc1f7444fcaf1"
+    },
+    "code/rust/sciences/biology/gene_expression.rs": {
+      "bytes": 4901,
+      "sha256": "90809c4849f068dfcdba7da45e22ed08bee12c84837872f243f8d723841b4803"
+    },
+    "code/rust/sciences/biology/metabolic_pathway.rs": {
+      "bytes": 4713,
+      "sha256": "a1b1f8359eacb97cf671e193af9388f988024fc695b498599cc74b31d1b162ff"
+    },
+    "code/rust/sciences/biology/niche.rs": {
+      "bytes": 4816,
+      "sha256": "3854646f570038b65752a33b8bc37540616feb24e0020dd701aecec0fc239d96"
+    },
+    "code/rust/sciences/chemistry/Cargo.toml": {
+      "bytes": 461,
+      "sha256": "2429ef1ee06e0319bb49b1c356ac680101d500497e08d24b5651f978fc2e1124"
+    },
+    "code/rust/sciences/chemistry/bond.rs": {
+      "bytes": 5546,
+      "sha256": "1c561f19111148722fe613431e78312e03226bd18ab45e55aafafe0264e82584"
+    },
+    "code/rust/sciences/chemistry/catalysis.rs": {
+      "bytes": 4396,
+      "sha256": "d6cff36cb49b279ed7c6406d0f29cccbc74beae301805d698f289cf47695ed3a"
+    },
+    "code/rust/sciences/chemistry/force_field.rs": {
+      "bytes": 4577,
+      "sha256": "9972b68177b07048909a3ef01d622b904c0c0daac241a99d9c1775fd5f2ceab0"
+    },
+    "code/rust/sciences/chemistry/mass_spectrometry.rs": {
+      "bytes": 4072,
+      "sha256": "03ab2bb234343709c7e55e8932702cf2e5fab2a232e70329167349c6066ea7f2"
+    },
+    "code/rust/sciences/chemistry/surface_science.rs": {
+      "bytes": 8405,
+      "sha256": "56296f014ef79a35247cd4164b3daf14411a75fcec3beb01728b9215377c9ec2"
+    },
+    "code/rust/sciences/economics/Cargo.toml": {
+      "bytes": 397,
+      "sha256": "b84f6809480de15342a3897bc409da24abd424e491cba3dc8fcb6b45ccd2f5d2"
+    },
+    "code/rust/sciences/economics/development_economics.rs": {
+      "bytes": 5348,
+      "sha256": "e743a035f8d49281d7708e1ed68de1f29c0547d9eb1a7ed2a502051da22655a5"
+    },
+    "code/rust/sciences/economics/gravity_model.rs": {
+      "bytes": 4088,
+      "sha256": "ec624a8cfe7b134cabce758ef476abd6c223d9771ffb188308baf0dfd44f7e6f"
+    },
+    "code/rust/sciences/economics/poverty_measure.rs": {
+      "bytes": 3849,
+      "sha256": "a42bda281c7878e00204f2d3717c3b2aeda6ad871697fa0f3c45bccd5a3cac9e"
+    },
+    "code/rust/sciences/economics/utility_function.rs": {
+      "bytes": 4622,
+      "sha256": "1cd00757a092322e8ef55ecfbc1e6e8ef8ebcd2d537b10ebb09a1b885f83efc4"
+    },
+    "code/rust/sciences/machine_learning/Cargo.toml": {
+      "bytes": 411,
+      "sha256": "13f8a2682d38d7b9a50571a7ff26cdaa7e2424574f263703b0cd7da108cffff4"
+    },
+    "code/rust/sciences/machine_learning/diffusion_model.rs": {
+      "bytes": 4518,
+      "sha256": "6dc7cb4816963fe7fff2cca262428890381d9d2ad0d9266ec9646053a683a856"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 12645,
+      "sha256": "d287b9d493b3bcb36e9db8ba097607a3b6219790dc90f7c9a27069ed1bc6d6b8"
+    },
+    "governance/rust/math_ownership/SLICE_3_SCIENCE_GCD.md": {
+      "bytes": 2485,
+      "sha256": "224f482b53efdf0371b812c3f8bdc669b8a7a6f01650ac0b1abde151b47b8f40"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "2fe33bdfe919939acc4c2f9595f1954bf773e8e749ba9b2ae25042b45073d3e0"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "cf575ca8774ea90307dd78882b7d18bc393a4728fbdd298f689fcc3937b5477f"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
+      "bytes": 14656,
+      "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6334576,
+      "sha256": "346fc43fa042f3eadf12e639269129ba9437120f79f54ff3d903ac7ec73e2d99"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 32743,
+      "sha256": "757cf59a67b71316353a4a523648d0112eb371bfc5d290c18ca2cec8e6a167c5"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "0bce2f27e7391c718d28da34bed76d75caf3e0e168f0f356f0eb2f6766ad3cbd"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4479326,
+      "sha256": "258f02e31223e9b1c4dc1d1cf6d94cc193fc7107907d1a81b589bfd36e5fde20"
+    },
+    "governance/rust/math_ownership/slice3_science_gcd_routines.jsonl": {
+      "bytes": 19823,
+      "sha256": "0dfd6bb66adf0280036e9bfc0c53f23405f4d3639876d1de910244b4582ac7fd"
+    }
+  },
+  "counts": {
+    "catalog_entries": 27,
+    "dirty": 1543,
+    "non_math": 3045,
+    "open_findings": 1552,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4718,
+    "total_files": 4718
+  },
+  "independent_from_pr": 641,
+  "limits": [
+    "This independent branch starts from merged main eda9fbe6d. The 14 pre-edit source hashes are identical to the original planning base; the dot refactor is absent.",
+    "All 14 selected findings remain open with in-progress routines; mathematical provider status is candidate until actual execution.",
+    "Earlier verified receipts and pre-edit plans remain unchanged.",
+    "Focused test execution is not a theorem, a full-workspace result or the outstanding per-file 85 percent unit-only coverage measurement."
+  ],
+  "native_verification": {
+    "commands": [
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib unsigned_gcd_u64_tests",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib biodiversity::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib gene_expression::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib metabolic_pathway::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib niche::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib bond::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib catalysis::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib force_field::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib mass_spectrometry::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib surface_science::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib development_economics::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib gravity_model::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib poverty_measure::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib utility_function::",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_machine_learning --lib diffusion_model::"
+    ],
+    "expected_selected_methods": 43,
+    "local_builds": "No local native build resumed after the disk stop.",
+    "merge_condition": "All 15 focused commands actually pass, all current-head checks are green, and final review has no actionable findings.",
+    "result": "pending_hosted_ci",
+    "source_test_attributes": {
+      "code/rust/sciences/biology/biodiversity.rs": 4,
+      "code/rust/sciences/biology/gene_expression.rs": 4,
+      "code/rust/sciences/biology/metabolic_pathway.rs": 4,
+      "code/rust/sciences/biology/niche.rs": 2,
+      "code/rust/sciences/chemistry/bond.rs": 4,
+      "code/rust/sciences/chemistry/catalysis.rs": 2,
+      "code/rust/sciences/chemistry/force_field.rs": 2,
+      "code/rust/sciences/chemistry/mass_spectrometry.rs": 3,
+      "code/rust/sciences/chemistry/surface_science.rs": 5,
+      "code/rust/sciences/economics/development_economics.rs": 2,
+      "code/rust/sciences/economics/gravity_model.rs": 2,
+      "code/rust/sciences/economics/poverty_measure.rs": 3,
+      "code/rust/sciences/economics/utility_function.rs": 2,
+      "code/rust/sciences/machine_learning/diffusion_model.rs": 2
+    }
+  },
+  "routines": "governance/rust/math_ownership/slice3_science_gcd_routines.jsonl",
+  "routines_base_revision": "8d83ecacfe32503ebaf21246972c751abedadddc",
+  "schema": "omega.rust-math-ownership.remediation/v1",
+  "scope": "14 private native-u64 Euclidean bodies removed; 15 direct calls to the canonical number-theory API. All 14 findings remain open pending hosted execution.",
+  "source_review": {
+    "callers_only_direct_substitutions": 15,
+    "dependency_direction": "Four science crates depend inward on engine_number_theory; existing number-theory dependencies unchanged.",
+    "earlier_resolutions_preserved": true,
+    "existing_max_one_callers_preserved": 2,
+    "existing_number_theory_function_bodies_byte_identical": 51,
+    "former_sentinel_one_helpers": 7,
+    "independent_dot_refactor_absent": true,
+    "locked_full_offline_metadata": "PASS: 369 resolved packages; 92 workspace members; no native compilation",
+    "new_unit_methods": 16,
+    "only_selected_review_rows_changed": 15,
+    "other_science_function_bodies_byte_identical": 106,
+    "removed_private_kernels": 14,
+    "rustfmt_parse": "PASS for all 15 changed Rust files",
+    "surface_unreachable_checked_remainder_result_removed": true,
+    "zero_zero_sentinel_one_callers_preserved": 8
+  },
+  "source_revision": "128c7c8fdb23c3387b6271fb5e9943b04c7af244",
+  "status": "in_progress"
+}
