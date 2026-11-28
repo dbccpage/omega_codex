@@ -1,6 +1,6 @@
 # Phase 1: canonical ownership of Rust mathematics
 
-Status: Slice 1 implemented; Slices 2-4 not started. Updated 2026-11-27.
+Status: Slice 1 merged; Slice 2 in progress; Slices 3-4 not started.
 
 The objective is one canonical home for each mathematical object and operation
 in omega_codex. Existing math crates are the default providers. Application,
@@ -116,6 +116,10 @@ Acceptance:
 - Existing source implementations and historical manifests are unchanged.
 
 ## Slice 2 / PR 2: inspect every file and mark ownership violations
+
+Started from census merge d158bc5b1b43e1e82a5d959fa6387a44b9440a84.
+See the [inspection ledger and progress](INSPECTION.md). The initial body-review
+batch is not completion of this slice.
 
 First establish a provider catalog for mathematical capabilities and objects:
 scalar/field arithmetic, matrices and operators, normalized positive operators,

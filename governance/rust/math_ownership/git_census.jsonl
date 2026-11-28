@@ -1355,6 +1355,9 @@
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/bin/replay_reserve_obligations.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/binary_cycle_feasibility.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/blind_source.rs"}
+{"git_status":"tracked","path":"code/rust/cognitive_warfare/blind_source/ast06_competitor.rs"}
+{"git_status":"tracked","path":"code/rust/cognitive_warfare/blind_source/sandboxed_ci.rs"}
+{"git_status":"tracked","path":"code/rust/cognitive_warfare/blind_source/sandboxed_ci_corpus.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/blind_source/strong_control.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/bounded_loss.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/certified_guarded_transition_planner.rs"}
@@ -1383,6 +1386,7 @@
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/economics_benchmark/schedule.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/economics_benchmark/validation.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/epistemic_witnesses.rs"}
+{"git_status":"tracked","path":"code/rust/cognitive_warfare/examples/promotion_evidence.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/fiber_minimax.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/finite_decisions.rs"}
 {"git_status":"tracked","path":"code/rust/cognitive_warfare/finite_decisions/canonical_json.rs"}

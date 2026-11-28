@@ -1,20 +1,20 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 734275,
-      "sha256": "eb93c75bd4f5d020ff60354d04f0ab5c6617af511869efec0cd1060ad7b436be"
+      "bytes": 734934,
+      "sha256": "b35150b22bf81be936dafe6a2a793e87b529d653d405edbc8c1ca0712072c845"
     },
     "cargo_targets.jsonl": {
-      "bytes": 300417,
-      "sha256": "a2844d5df8f84e923869aff4da68cf62b9c80a5216578d84d05acadb70ac48a3"
+      "bytes": 300648,
+      "sha256": "5023d44eef6ab1beaa1233fbf183e6053897b53ec765b11f4c4ca3231f8d9cb5"
     },
     "files.jsonl": {
-      "bytes": 3600401,
-      "sha256": "bff6fef0f3c39246ed13f5827f8edee7df88170514a8ab118e981879739ad45d"
+      "bytes": 3603446,
+      "sha256": "76e0211c8611628bff10b611a5d8fcc07a6d6de1e7cf7ac9673e41aadcacae88"
     },
     "git_census.jsonl": {
-      "bytes": 428287,
-      "sha256": "04808a3536a8984761d335b47ae4803bf21813e2f7c978498b1a4da838ca7639"
+      "bytes": 428664,
+      "sha256": "fd983178af08a4d913741c197c65b1d6a458b4bb790ecdb518fa8c52077a782c"
     },
     "membership_issues.jsonl": {
       "bytes": 21788,
@@ -34,10 +34,10 @@
     "encountered_roots": [],
     "policy_sha256": "922338d80979f2122ad8e158b541dd376b119c0135a27451ac88b04b6d6e4471"
   },
-  "file_count": 4711,
+  "file_count": 4715,
   "independent_census": {
     "counts": {
-      "tracked": 4711
+      "tracked": 4715
     },
     "excluded_git_paths": [],
     "filesystem_only": [],
@@ -6751,9 +6751,9 @@
       "sha256": "aa8104bb07aa35b1d1f78853d270b08723b10dd580748e2bf3720b949556392e"
     },
     {
-      "bytes": 3364,
+      "bytes": 3367,
       "path": "code/rust/cognitive_warfare/bin/finite_decisions_demo.rs",
-      "sha256": "01545a92139c62ccc9461a21e7d9b38113fdd5a6a567d47d5289c6ef7603412d"
+      "sha256": "139cee18b38840ccfcf4db5cfa9ca4e759a2f57652b47358ea0d279a9b50d99a"
     },
     {
       "bytes": 1717,
@@ -6826,9 +6826,24 @@
       "sha256": "179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa"
     },
     {
-      "bytes": 70822,
+      "bytes": 69659,
       "path": "code/rust/cognitive_warfare/blind_source.rs",
-      "sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c"
+      "sha256": "818e2ef8740b82f4971fcdf8e545fc66e265652843f3b5690ce06f45bd7e2e97"
+    },
+    {
+      "bytes": 15511,
+      "path": "code/rust/cognitive_warfare/blind_source/ast06_competitor.rs",
+      "sha256": "df716cdb22485ea4318472421fa72854b32f24c2a2b067b401afed8535da04cc"
+    },
+    {
+      "bytes": 20106,
+      "path": "code/rust/cognitive_warfare/blind_source/sandboxed_ci.rs",
+      "sha256": "727e239e43ab8dfca7db0bd56b329226ea67f5dd21142ba533d152b2296ecdff"
+    },
+    {
+      "bytes": 27172,
+      "path": "code/rust/cognitive_warfare/blind_source/sandboxed_ci_corpus.rs",
+      "sha256": "bb017327f8dc79841c76c8c2d0a44c92b142f0e6b8b2f5f52defd52a8b97c34b"
     },
     {
       "bytes": 11119,
@@ -6971,6 +6986,11 @@
       "sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc"
     },
     {
+      "bytes": 740,
+      "path": "code/rust/cognitive_warfare/examples/promotion_evidence.rs",
+      "sha256": "24f7dbdc103e274ec75e4e49ea4ccf6480ebb90fd7111ee6d921727e82c22742"
+    },
+    {
       "bytes": 3147,
       "path": "code/rust/cognitive_warfare/fiber_minimax.rs",
       "sha256": "1db7f8bc623895bf92cc1edde27f738eb9c778f1216670d737e4742b0d925549"
@@ -7011,9 +7031,9 @@
       "sha256": "62c1b97f4930ec7f4f962364d69596965ea3ef22ad3e9d5d8324164a8344d46a"
     },
     {
-      "bytes": 24797,
+      "bytes": 24887,
       "path": "code/rust/cognitive_warfare/institution.rs",
-      "sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47"
+      "sha256": "01bce8b59a3227c73fba2e95421e8b8ed8785e49f2dc6a228fe640569404de1a"
     },
     {
       "bytes": 8196,
@@ -7021,9 +7041,9 @@
       "sha256": "45243b12bfe4c03e6c0e5d79c146dede47cd5603e4d9481a4f90aa22e8a935ad"
     },
     {
-      "bytes": 36083,
+      "bytes": 63149,
       "path": "code/rust/cognitive_warfare/institutional_dark_age.rs",
-      "sha256": "517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b"
+      "sha256": "4f7152bd46263d98699851aef8ca11e628438542c2454320287cad38ac8215bb"
     },
     {
       "bytes": 48273,
@@ -7326,9 +7346,9 @@
       "sha256": "70b71575d669369f9464982a6d979ee78a34976140f52d7fa92bb9afdd013cd0"
     },
     {
-      "bytes": 50012,
+      "bytes": 71291,
       "path": "code/rust/cognitive_warfare/tests/institutional_dark_age.rs",
-      "sha256": "83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3"
+      "sha256": "5ac3a9067453e51a43ddef13426a70f1a73e894f8324315ce5ce93fa30f4b7d7"
     },
     {
       "bytes": 9203,
@@ -7446,9 +7466,9 @@
       "sha256": "cbe53985fd13dac625fdd8f10135358fae5ba5a80f0a81e67b81acd8a8610b99"
     },
     {
-      "bytes": 36603,
+      "bytes": 40525,
       "path": "code/rust/cognitive_warfare/tests/papers_009_011.rs",
-      "sha256": "dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841"
+      "sha256": "9fb4dfc649a06886a2273c1e51fa43a8191122c880b48eb5897fef9a9a2d6f43"
     },
     {
       "bytes": 2143,
@@ -24233,27 +24253,27 @@
   ],
   "links": [],
   "membership": {
-    "declared_roots": 1308,
+    "declared_roots": 1309,
     "issues": 163,
-    "reference_edges": 3520,
-    "referenced_files": 4591,
+    "reference_edges": 3523,
+    "referenced_files": 4595,
     "without_target_reference": 120
   },
   "package_count": 92,
   "roles": {
     "benchmark": 1,
     "build_hook": 21,
-    "example": 67,
-    "implementation": 3363,
+    "example": 68,
+    "implementation": 3366,
     "integration_test": 959,
     "unknown": 300
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "645a753dd08336ad945ac7ceddf6cd7cca753a89",
+  "source_revision": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
   "status": "complete",
-  "target_count": 1308,
+  "target_count": 1309,
   "tool_inputs": [
     {
       "path": "governance/rust/math_ownership/census.py",

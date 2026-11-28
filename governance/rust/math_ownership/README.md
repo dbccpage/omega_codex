@@ -4,12 +4,16 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The initial census contains **4,711 Rust files** and **1,308 Cargo targets**
-across **92 workspace packages**. All 4,711 Rust paths are tracked; there were no
+The merged-main census contains **4,715 Rust files** and **1,309 Cargo targets**
+across **92 workspace packages**. All 4,715 Rust paths are tracked; there were no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,591 files, with 120 files
+encountered. The graph records target routes for 4,595 files, with 120 files
 without a discovered route and 163 explicit membership issues. These counts
 describe this source snapshot, not every checkout.
+
+Slice 2 is now [in progress](INSPECTION.md). Its current classifications and
+dirty flags are in [ownership.jsonl](ownership.jsonl); reviews stay separate
+from discovery so unreviewed files cannot become implicitly clean.
 
 ## Files
 

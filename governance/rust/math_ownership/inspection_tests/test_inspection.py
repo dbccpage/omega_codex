@@ -1,0 +1,141 @@
+"""Mechanical safeguards for explicit human/model source-review decisions."""
+import copy
+import json
+from pathlib import Path
+import shutil
+import tempfile
+import unittest
+from unittest.mock import patch
+
+from jsonschema.exceptions import ValidationError
+from governance.rust.math_ownership import census as c
+from governance.rust.math_ownership import inspection as i
+
+
+class InspectionTests(unittest.TestCase):
+    def setUp(self):
+        self.inputs = {"code/rust/a.rs": b"pub fn alpha() {}\n",
+                       "code/rust/b.rs": b"pub fn beta() {}\n"}
+        self.schema = json.loads((i.HERE / "file_record.schema.json").read_bytes())
+        self.base = c.make_records(self.inputs, [], {}, {})
+        self.decision = {k: copy.deepcopy(self.base[0][k]) for k in i.REVIEW_KEYS}
+        self.decision.update(classification="non_math", dirty=False)
+        self.decision["review"] = {"status": "complete", "reviewed_sha256": self.base[0]["sha256"],
+                                  "actual_behavior": "Defines a fixture function with an empty body.",
+                                  "evidence": [{"symbol": "alpha", "start_line": 1, "end_line": 1}]}
+
+    def finding(self):
+        return {"finding_id": "fixture-1", "capability": "fixture",
+                "evidence": {"symbol": "alpha", "start_line": 1, "end_line": 1},
+                "reason": "A scoped test finding.", "status": "open",
+                "canonical_provider": None, "remediation": None}
+
+    def view(self, decisions=None, providers=None, inputs=None):
+        return i.build_view(self.base, decisions if decisions is not None else [self.decision],
+                            inputs if inputs is not None else self.inputs, providers or [], self.schema)
+
+    def test_unreviewed_files_never_become_clean_or_classified(self):
+        result = self.view()
+        self.assertEqual(result[0]["classification"], "non_math")
+        self.assertFalse(result[0]["dirty"])
+        self.assertIsNone(result[1]["classification"])
+        self.assertIsNone(result[1]["dirty"])
+        self.assertEqual(result[1]["review"]["status"], "not_reviewed")
+        self.assertIsNone(self.base[0]["classification"])
+
+    def test_missing_census_rows_and_stale_unreviewed_rows_are_rejected(self):
+        self.base.pop()
+        with self.assertRaisesRegex(c.CensusError, "cover the Rust source set"):
+            self.view()
+        self.base = c.make_records(self.inputs, [], {}, {})
+        self.base[1]["bytes"] += 1
+        with self.assertRaisesRegex(c.CensusError, "Stale census"):
+            self.view()
+
+    def test_dirty_matches_open_findings(self):
+        self.decision["findings"] = [self.finding()]
+        with self.assertRaisesRegex(c.CensusError, "Dirty"):
+            self.view()
+        self.decision["dirty"] = True
+        self.assertTrue(self.view()[0]["dirty"])
+        self.decision["findings"] = []
+        with self.assertRaisesRegex(c.CensusError, "Dirty"):
+            self.view()
+
+    def test_source_hash_and_review_hash_are_both_bound(self):
+        changed = dict(self.inputs, **{"code/rust/a.rs": b"pub fn changed() {}\n"})
+        with self.assertRaisesRegex(c.CensusError, "Stale (census|review)"):
+            self.view(inputs=changed)
+        self.decision["review"]["reviewed_sha256"] = "0" * 64
+        with self.assertRaisesRegex(c.CensusError, "current-hash"):
+            self.view()
+
+    def test_spans_must_have_real_lines_and_symbols(self):
+        for span in ({"symbol": "alpha", "start_line": 2, "end_line": 1},
+                     {"symbol": "alpha", "start_line": 1, "end_line": 2},
+                     {"symbol": "missing", "start_line": 1, "end_line": 1}):
+            with self.subTest(span=span):
+                self.decision["review"]["evidence"] = [span]
+                with self.assertRaises(c.CensusError):
+                    self.view()
+
+    def test_only_the_two_classifications_are_accepted(self):
+        self.decision["classification"] = "mixed"
+        with self.assertRaises(ValidationError):
+            self.view()
+
+    def test_orphan_duplicate_and_altered_identity_are_rejected(self):
+        with self.assertRaisesRegex(c.CensusError, "Duplicate"):
+            self.view([self.decision, self.decision])
+        self.decision["file_id"] = "wrong"
+        with self.assertRaisesRegex(c.CensusError, "identity"):
+            self.view()
+
+    def test_provider_candidates_need_current_catalog_evidence(self):
+        self.decision["dirty"] = True
+        self.decision["findings"] = [self.finding()]
+        provider = {"package": "fixture", "path": "code/rust/b.rs", "symbol": "beta",
+                    "sha256": c.digest(self.inputs["code/rust/b.rs"]),
+                    "evidence": [{"symbol": "beta", "start_line": 1, "end_line": 1}],
+                    "contract": "Empty fixture function.", "limits": "No mathematical contract."}
+        self.decision["findings"][0]["canonical_provider"] = {
+            "package": "fixture", "path": provider["path"], "symbol": "beta",
+            "status": "candidate", "contract_comparison": "Unverified fixture candidate."}
+        with self.assertRaisesRegex(c.CensusError, "catalog"):
+            self.view()
+        self.assertTrue(self.view(providers=[provider])[0]["dirty"])
+        provider["sha256"] = "0" * 64
+        with self.assertRaisesRegex(c.CensusError, "Stale provider"):
+            self.view(providers=[provider])
+
+    def test_actual_collection_binds_all_inputs_and_refuses_changed_sources(self):
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name).resolve()
+            out = root / "governance/rust/math_ownership"
+            out.mkdir(parents=True)
+            for file in ("census.py", "requirements.txt", "file_record.schema.json", "exclusions.json", "inspection.py"):
+                shutil.copyfile(i.HERE / file, out / file)
+            (out / "inspection_tests").mkdir()
+            shutil.copyfile(Path(__file__), out / "inspection_tests/test_inspection.py")
+            for path, data in self.inputs.items():
+                p = root / path
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_bytes(data)
+            c.run(root, "git", "init", "-q")
+            with patch.object(c, "HERE", out), patch.object(c, "cargo_targets", return_value=[]):
+                artifacts = c.collect(root, out, "fixture", "fixture")
+            c.publish(out, artifacts, None)
+            (out / "reviews.jsonl").write_bytes(c.encode(self.decision))
+            (out / "providers.jsonl").write_bytes(b"")
+            result = i.collect(root)
+            progress = json.loads(result["review_progress.json"])
+            self.assertEqual(progress["reviewed"], 1)
+            self.assertEqual(progress["pending"], 1)
+            self.assertEqual(progress["status"], "in_progress")
+            (root / "code/rust/b.rs").write_bytes(b"changed unreviewed source")
+            with self.assertRaisesRegex(c.CensusError, "Sources differ"):
+                i.collect(root)
+
+
+if __name__ == "__main__":
+    unittest.main()
