@@ -1,0 +1,85 @@
+{
+  "schema": "omega.local-rust-selected-verification/v1",
+  "head": "17d8c534179d30f95c503d448f68e7dee3eabad1",
+  "started_at_utc": "2026-11-28T23:15:34.671589+00:00",
+  "target_directory": "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+  "toolchain": {
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rustc_verbose": "rustc 1.99.0 (b940084d7 2026-09-28)\nbinary: rustc\ncommit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4\ncommit-date: 2026-09-28\nhost: x86_64-pc-windows-msvc\nrelease: 1.99.0\nLLVM version: 23.1.1"
+  },
+  "environment": {
+    "CARGO_INCREMENTAL": "0"
+  },
+  "start_reserve_bytes": 4294967296,
+  "stop_reserve_bytes": 3221225472,
+  "reserve_scope": "Selected offline checks with existing dependency cache; no downloads, incremental output or debug information.",
+  "initial_free_bytes": 4938338304,
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "engine_number_theory",
+        "--lib",
+        "unsigned_gcd_u64_tests"
+      ],
+      "target_kind": "unit",
+      "exit_code": 0,
+      "elapsed_seconds": 2.157,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-mutation-ratio-gcd-local-rust-current-1.log",
+      "log_sha256": "cfc05f101f6021c528e4715fcf55557987afd1b11cc61e0bf5f03240bd51934b",
+      "log_bytes": 502,
+      "result_lines": [
+        "test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 272 filtered out; finished in 0.01s"
+      ],
+      "disk_stopped": false,
+      "free_bytes": 4938248192
+    },
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--target-dir",
+        "C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target",
+        "-j",
+        "1",
+        "--config",
+        "profile.test.debug=0",
+        "--config",
+        "profile.dev.debug=0",
+        "-p",
+        "engine_wdp",
+        "--lib",
+        "mutation_suite::"
+      ],
+      "target_kind": "unit",
+      "exit_code": 1,
+      "elapsed_seconds": 176.453,
+      "log": "C:\\Users\\a343o\\AppData\\Local\\Temp\\omega-mutation-ratio-gcd-local-rust-current-2.log",
+      "log_sha256": "f50dd560a37df8c1ecddc6cf9440d5053383732a9ce0967ffd307bcb725f7145",
+      "log_bytes": 120084,
+      "result_lines": [],
+      "disk_stopped": true,
+      "free_bytes": 3203932160
+    }
+  ],
+  "result": "STOPPED_DISK_RESERVE"
+}

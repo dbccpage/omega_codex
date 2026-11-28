@@ -30,19 +30,12 @@ fn refuse(code: &str, detail: impl std::fmt::Display) -> String {
     format!("{code}: {detail}")
 }
 
-fn gcd(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        (a, b) = (b, a % b);
-    }
-    a
-}
-
 /// `num/den` in lowest terms, or `0` when the denominator is zero.
 fn ratio(num: u64, den: u64) -> String {
     if den == 0 || num == 0 {
         return "0".into();
     }
-    let g = gcd(num, den);
+    let g = engine_number_theory::rational::gcd_u64(num, den);
     if den / g == 1 {
         (num / g).to_string()
     } else {
@@ -293,5 +286,56 @@ mod tests {
         let mut arity = request(json!([[0, 1]]), json!([1]), 2);
         arity["test_ids"] = json!(["a", "b"]);
         assert_eq!(code(arity), "COLUMN_ARITY");
+    }
+}
+
+#[cfg(test)]
+mod gcd_math_ownership {
+    use super::*;
+
+    #[test]
+    fn ratio_spelling_keeps_zero_convention_and_full_native_range() {
+        for (n, d, expected) in [
+            (0, 0, "0"),
+            (u64::MAX, 0, "0"),
+            (0, u64::MAX, "0"),
+            (u64::MAX, u64::MAX, "1"),
+            (u64::MAX, u64::MAX / 3, "3"),
+            (
+                u64::MAX - 1,
+                u64::MAX,
+                "18446744073709551614/18446744073709551615",
+            ),
+            (6, 9, "2/3"),
+            (4, 2, "2"),
+        ] {
+            assert_eq!(ratio(n, d), expected);
+        }
+    }
+
+    #[test]
+    fn analysis_json_keeps_large_price_and_empty_suite_ratios() {
+        let request = json!({
+            "schema": REQUEST_SCHEMA,
+            "test_ids": ["t0", "t1"],
+            "columns": [[0, 1], [0, 0]],
+            "prices": [1, u64::MAX - 2],
+            "n_points": 2,
+        });
+        let out = analyse(&request).unwrap();
+        assert_eq!(out["mutation_score"], "1");
+        assert_eq!(out["ease_ratio"], "1/18446744073709551614");
+        assert_eq!(out["ease_cost"], 1);
+        assert_eq!(out["ease_witness"], json!([0]));
+        assert_eq!(out["status"], "VERIFIED_FINITE");
+        assert_eq!(out["authority_effect"], "None");
+        let empty = analyse(&json!({
+            "schema": REQUEST_SCHEMA, "test_ids": [], "columns": [], "prices": [], "n_points": 1,
+        }))
+        .unwrap();
+        assert_eq!(empty["mutation_score"], "0");
+        assert_eq!(empty["ease_ratio"], "0");
+        assert_eq!(empty["ease_cost"], 0);
+        assert_eq!(empty["ease_witness"], json!([]));
     }
 }
