@@ -144374,7 +144374,15 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/shortlist_44/README.md"
+          "dag/derivations/integration/shortlist_44/README.md",
+          "dag/derivations/integration/shortlist_44/der_16400_observer_descent.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Observer_Pairs.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+          "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean"
         ]
       }
     },
