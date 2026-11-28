@@ -56,9 +56,19 @@ routines; per-file unit-only line coverage remains unmeasured.
 
 The [post-Weyl GCD integration](GCD_POST_WEYL.md) joins the two verified
 parents, preserves all 29 resolutions and refreshes the combined source audit.
-Its [receipt](gcd_post_weyl_integration.json) distinguishes unchanged provider
-and test bodies from the pending complete combined-head native checks. The
-earlier batch receipts remain frozen at their original tested snapshots.
+Its [publication receipt](gcd_post_weyl_integration.json) is the frozen pre-CI
+snapshot. The separate [completed verification](gcd_post_weyl_verification.json)
+records all four green checks and 127 passing selected tests at reviewed head
+`8f3cfe594`, followed by verified merge `eda9fbe6d`. Earlier batch receipts
+remain frozen at their original tested snapshots.
+
+The [exact inner-product batch](SLICE_3_INNER_PRODUCTS.md) replaces two private
+rational dot kernels with seven direct canonical calls, preserving caller
+shape checks and refusal order. Its [receipt](slice3_inner_product_receipt.json)
+records 39 passing selected methods: 12 unit and 27 integration tests. Both
+selected dot findings have verified remediation and are resolved. A
+separate generic max-form LP ownership finding remains open in the certifier,
+which stays dirty after dot remediation.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

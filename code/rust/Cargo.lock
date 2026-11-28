@@ -785,6 +785,7 @@ dependencies = [
  "engine_policy",
  "engine_types",
  "hex",
+ "linear_algebra",
  "nalgebra",
  "num-bigint",
  "num-rational",
