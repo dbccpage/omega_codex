@@ -36,6 +36,7 @@ TARGETS = {
     "passage": ("EschatonPassageAttachment", "PassageAttachment", "passage_attachment.json"),
     "boundary": ("EschatonBoundaryWeights", "BoundaryWeights", "boundary_weights.json"),
     "interpreters": ("EschatonInterpreterLimits", "InterpreterLimits", "interpreter_limits.json"),
+    "f-classes": ("EschatonReadingFClasses", "ReadingFClasses", "reading_f_classes.json"),
 }
 INTERPRETER_MODULES = ("InterpreterBoundary", "LocalStrategy", "G1Class")
 BOUNDARY_MODULES = ("LadderGeneral", "BoundaryCancellation", "RenamingStructure", "WeightProfile")
@@ -114,7 +115,7 @@ def collect(mode):
             expected.update("DiffInterface." + group + "." + name for name in public)
     if set(audit) != expected or not expected:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity", "passage", "boundary", "interpreters") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity", "passage", "boundary", "interpreters", "f-classes") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
@@ -172,6 +173,8 @@ if __name__ == "__main__":
                     registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in BOUNDARY_MODULES)
                 if name == "EschatonInterpreterLimits":
                     registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in INTERPRETER_MODULES)
+                if name == "EschatonReadingFClasses":
+                    registrations.append(("EschatonResearchFClass", "FClassDistinctness"))
                 registrations.append((name, "OmegaCodexEschaton." + leaf))
             for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
@@ -184,6 +187,8 @@ if __name__ == "__main__":
                                    "EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
                                    "EschatonFrozenFidelityGenerator", "EschatonFrozenMinimalityF", "EschatonFrozenHorizon"):
                             source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+                        if lib == "EschatonResearchFClass":
+                            source_dir = "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean"
                         if lib in SUPPLY_DEPENDENCIES:
                             source_dir = SUPPLY_DEPENDENCIES[lib][1]
                         expected.append({"name": lib, "srcDir": source_dir, "roots": [root]})
