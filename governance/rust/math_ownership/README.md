@@ -64,7 +64,9 @@ The [exact inner-product batch](SLICE_3_INNER_PRODUCTS.md) replaces two private
 rational dot kernels with seven direct canonical calls, preserving caller
 shape checks and refusal order. Its [receipt](slice3_inner_product_receipt.json)
 records pending focused provider, LP-certifier and Lorentz execution. Both
-selected findings remain open until their actual focused checks pass.
+selected dot findings remain open until their actual focused checks pass. A
+separate generic max-form LP ownership finding remains open in the certifier,
+which stays dirty after dot remediation.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

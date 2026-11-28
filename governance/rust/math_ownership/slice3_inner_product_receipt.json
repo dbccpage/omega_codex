@@ -1,23 +1,23 @@
 {
   "audit_verification": {
-    "discovery_check": "PASS: census.py --check",
-    "discovery_regeneration": "PASS",
+    "discovery_check": "PASS",
+    "discovery_regeneration": "PASS at current committed Rust source",
     "historical_receipts_and_pre_edit_plans_unchanged": true,
     "new_provider_entries": 0,
-    "ownership_check": "PASS: inspection --check --require-complete",
-    "ownership_regeneration": "PASS",
+    "ownership_check": "PASS",
+    "ownership_regeneration": "PASS; includes the newly identified open generic LP finding",
     "reused_provider_limits_updated": 1
   },
-  "base_revision": "98aed97caaf220398c84200fc10f9e8c65b0c928",
+  "base_revision": "8f3cfe5946e5e8d1ba4954f1f3a91e4af04fc30c",
   "batch": "slice3-exact-inner-products",
   "bindings": {
     ".circleci/config.yml": {
-      "bytes": 4582,
-      "sha256": "ac364a3fb918f65175848c196b5fbce23aafb687d87bea1fea61fc744aafc51b"
+      "bytes": 5663,
+      "sha256": "1274ff44b6ae39497b1e52de08a41ebc527449ceb94b47f95531e36485429b3f"
     },
     "code/rust/Cargo.lock": {
-      "bytes": 86592,
-      "sha256": "1140ccb961a9f06ec55cc970732144c6fdb6540fa7cf48646e6143c81d7b3bbc"
+      "bytes": 86626,
+      "sha256": "db0b04f13b791177f397e72e44a111c99e92dd888013159d6e2d4d628e9e451f"
     },
     "code/rust/core/certifiers/Cargo.toml": {
       "bytes": 821,
@@ -36,20 +36,20 @@
       "sha256": "3457bc72f5c8e3da790e3e90d281ed1827320832891e8ad1ef732292d0cfbb09"
     },
     "governance/rust/math_ownership/README.md": {
-      "bytes": 11209,
-      "sha256": "bd5ccbc00192b26f9e271804b5d4e0d8bd353abb552227dfc25143fa984539f1"
+      "bytes": 12773,
+      "sha256": "c861ad50ba5cbb6b6eafee7d6ee49880a904cdd2e0e54c63a7e9621d80d25887"
     },
     "governance/rust/math_ownership/SLICE_3_INNER_PRODUCTS.md": {
-      "bytes": 2267,
-      "sha256": "602bcafc9c77c2f25747f0fb0a3d04253f5f93d785e5c37f9b3cff03c51e63d1"
+      "bytes": 3368,
+      "sha256": "b7c97106c44801b464392fa46dd1c2ce610d06898387812bd69b44857b866cad"
     },
     "governance/rust/math_ownership/census_manifest.json": {
-      "bytes": 918873,
-      "sha256": "31e15bcd0db304d6da2cbd58c4ef156d2de1fc9b7650a711313c5a31b6c7a405"
+      "bytes": 919070,
+      "sha256": "ffae94711bb56205e632aa67f4aad4eddb737456f230ea553d33a7e290db32a5"
     },
     "governance/rust/math_ownership/files.jsonl": {
-      "bytes": 3608388,
-      "sha256": "065caa06444a99a3d98c54358143368affb27380b1410acadbcb849afe82b6d0"
+      "bytes": 3613046,
+      "sha256": "c8f7f83ab4a0edcb71e1625f40a22b63cb4cff509120aded7eceac5857c64cb9"
     },
     "governance/rust/math_ownership/inspection.py": {
       "bytes": 12372,
@@ -60,20 +60,20 @@
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
     },
     "governance/rust/math_ownership/ownership.jsonl": {
-      "bytes": 6285126,
-      "sha256": "c598e4e4d0bb4ddceebac0027c1bcfb5a1fae283a05a886fd1c0c09242fcf487"
+      "bytes": 6318794,
+      "sha256": "7ba1eb558ec0866a7538069943a17c582f93e9ada5e0bd527b8ae7f6c03a32c4"
     },
     "governance/rust/math_ownership/providers.jsonl": {
-      "bytes": 28813,
-      "sha256": "ac578ba15dc66201d49d648fabf355ecc78505e03865cfed818dc2693116a735"
+      "bytes": 31316,
+      "sha256": "9577e75576a54dc5429d8fd6e65387eefe74cbe5e3f87b835f9d5794f198db62"
     },
     "governance/rust/math_ownership/review_progress.json": {
       "bytes": 1069,
-      "sha256": "e50f19270b7afb20333e63f20a0c228b91bd53e9798cd3fec27c9a2117dde0e0"
+      "sha256": "dffaaaae8a7a37115b23a65ddd8c8cdbd25db5d0cb0dbfb749c020b3e85390ae"
     },
     "governance/rust/math_ownership/reviews.jsonl": {
-      "bytes": 4433404,
-      "sha256": "8dde1ce0fbc990ca6c2470e9029756f5315fa898799898c445a773fa88abc8c2"
+      "bytes": 4463276,
+      "sha256": "2bc8e09f2274258d36e8415408952a78c57240cd8a5ec70c833f389d17c4ae50"
     },
     "governance/rust/math_ownership/slice3_inner_product_routines.jsonl": {
       "bytes": 3576,
@@ -81,23 +81,24 @@
     }
   },
   "counts": {
-    "catalog_entries": 24,
-    "dirty": 1572,
-    "non_math": 3044,
-    "open_findings": 1581,
+    "catalog_entries": 26,
+    "dirty": 1543,
+    "non_math": 3045,
+    "open_findings": 1553,
     "pending": 0,
     "pure_math": 1673,
-    "reviewed": 4717,
-    "total_files": 4717
+    "reviewed": 4718,
+    "total_files": 4718
   },
   "git_source_verification": {
     "method": "One ls-tree snapshot and one cat-file --batch read; exact worktree-byte and manifest SHA-256 comparisons.",
     "result": "PASS",
-    "unique_blob_objects": 4818,
-    "verified_inputs": 4841
+    "unique_blob_objects": 4819,
+    "verified_inputs": 4842
   },
   "limits": [
-    "Both selected findings remain open with in-progress routines.",
+    "This PR is stacked on PR #627; its parent receipts remain frozen, and their passes do not imply execution of this child head.",
+    "Both selected dot findings remain open with in-progress routines. One additional generic LP ownership finding remains open, so the certifier will remain dirty after dot remediation.",
     "Public length guards or self-pairing prevent supported callers from depending on the old private zip truncation.",
     "Existing scalar-validation rules, authority metadata and mathematical/Lean statements are preserved.",
     "No theorem, workspace-wide test, engineering-score promotion or per-file unit-only coverage measurement is claimed."
@@ -112,6 +113,11 @@
     "local_builds": "No local native build resumed after the recorded disk stop.",
     "merge_condition": "All four scoped commands actually pass, the current head checks are green, and no actionable review findings remain.",
     "result": "pending_hosted_ci",
+    "retained_parent_groups": [
+      "WDP source bindings",
+      "checked GCD provider and full consumers",
+      "physics GCD provider, Weyl units and CLI"
+    ],
     "source_test_attributes": {
       "code/rust/core/certifiers/phi1_certifier.rs": 7,
       "code/rust/lie_theory/lorentz.rs": 4,
@@ -120,21 +126,27 @@
     }
   },
   "routines": "governance/rust/math_ownership/slice3_inner_product_routines.jsonl",
+  "routines_base_revision": "98aed97caaf220398c84200fc10f9e8c65b0c928",
   "schema": "omega.rust-math-ownership.remediation/v1",
-  "scope": "Two private BigRational dot kernels replaced by seven direct calls to the existing exact-field matrix API; seven focused unit tests and existing regression targets. Both findings remain open.",
+  "scope": "Two private BigRational dot kernels replaced by seven direct calls to the existing exact-field matrix API; seven focused unit tests and existing regression targets. Dot resolutions await CI; a separate generic LP ownership issue is recorded open.",
   "source_review": {
-    "all_classifications_dirty_flags_finding_ids_and_statuses_unchanged": true,
+    "all_classifications_dirty_flags_finding_ids_and_statuses_unchanged": false,
     "all_other_existing_certifier_function_bodies_byte_identical": 28,
     "all_other_existing_lorentz_function_bodies_byte_identical": 29,
     "all_other_review_rows_byte_identical": true,
     "changed_source_reviews": 2,
     "dependency_direction": "engine_certifiers adds a direct dependency on already-workspace linear_algebra; no math-to-domain dependency.",
     "direct_canonical_calls": 7,
+    "existing_finding_ids_and_statuses_preserved": true,
     "locked_metadata": "PASS: cargo metadata --offline --locked --no-deps --manifest-path code/rust/Cargo.toml --format-version 1",
+    "new_open_findings": 1,
     "new_unit_test_methods": 7,
+    "parent_classifications_and_resolutions_preserved": true,
+    "parent_source_and_test_groups_preserved": true,
     "removed_private_helpers": 2,
     "rustfmt_parse": "PASS for both changed Rust files"
   },
-  "source_revision": "abe74f02b320b7af0ec1717c024f9349874fe0b3",
+  "source_revision": "13e050e502e30ab215362f194c60c55c4da2f860",
+  "stacked_base_branch": "codex/rust-math-slice3-checked-gcd",
   "status": "in_progress"
 }

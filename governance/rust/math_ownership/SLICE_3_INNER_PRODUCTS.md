@@ -1,9 +1,12 @@
 # Slice 3: canonical exact inner products
 
-The base is merged PR #628 at
+The original planning base is merged PR #628 at
 `98aed97caaf220398c84200fc10f9e8c65b0c928`. The
 [source-bound routines](slice3_inner_product_routines.jsonl) precede Rust edits.
-Two local rational dot products duplicate the existing canonical API
+The PR is stacked on signed-GCD integration `8f3cfe594` (PR #627),
+which contains merged PR #631. All parent source, resolutions and CI groups
+remain intact. The two selected source files are unchanged by those parents
+before this batch. Two local rational dot products duplicate the canonical API
 `linear_algebra::exact_field::matrix::dot`.
 
 The LP certifier calls its helper for row feasibility and two objectives.
@@ -35,3 +38,15 @@ removed helpers and all seven direct provider calls, and verify raw Git bytes.
 Keep both findings open until the actual focused commands pass. Historical
 receipts remain frozen. These tests do not discharge theorem obligations or
 measure the per-file 85 percent unit-only coverage floor.
+
+The re-review identifies a separate remaining ownership issue: the generic
+max-form LP verifier still lives in the certificate/authority adapter. Record
+`MATH-LP-rust:99d2b07a-1172-5e71-a8ea-f49925e1a227` as open, with no verified
+canonical provider. Existing quotient-L1 verification is a different contract.
+A later batch must select the mathematical owner, extract shape/feasibility/
+objective checks and leave metadata sealing here. Preserve shape-first refusal,
+negative-variable/primal/dual/gap precedence, zero-dimensional acceptance, raw
+scalar assumptions and the existing public certificate API. Reuse the added LP
+regressions and add direct math-provider tests before closing that finding.
+This batch changes neither that verifier's ownership nor its other arithmetic;
+the certifier therefore remains dirty after the dot finding is resolved.
