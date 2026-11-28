@@ -4,7 +4,7 @@
 > - **Authors:** Krzysztof A. Meissner (University of Warsaw) and Roger Penrose (Mathematical Institute, University of Oxford)
 > - **Source:** `arXiv:2503.24263v1 [gr-qc]` (LaTeX header date: `17.03.2025`)
 > - **Preserved Raw Files:** [`meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex`](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex) · [`meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf`](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf)
-> - **Conversion Integrity:** Generated deterministically by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) with all 27 bibliography items, inline citation markers `[[1]](#ref-1)`–`[[27]](#ref-27)`, abstract, and equation anchors intact.
+> - **Conversion Integrity:** Generated deterministically by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) with all 27 bibliography items, inline citation markers `[[1]](#ref-1)`–`[[27]](#ref-27)`, abstract, and all 112 numbered equations (`(1)`–`(112)`, plus 3 `\nonumber` display blocks, matching `arXiv:2503.24263v1.pdf`).
 
 ## Abstract
 
@@ -20,7 +20,7 @@ It should be emphasized that the usually assumed early inflationary phase [[9]](
 
 The common boundary of two successive aeons, connected in the way described here, is referred to as their *crossover* 3-surface, this representing both the conformal infinity of the earlier aeon and the conformally stretched big-bang moment of the subsequent one, both being spacelike 3-surfaces [[2]](#ref-2), [[3]](#ref-3), this being dependent on the assumed positivity of the cosmological constant $\Lambda$, which leads to each aeon having a de Sitter-like remote future. Accordingly, our own aeon's Big Bang (where the capitalized “Big Bang” denotes the origin of the particular aeon that we inhabit) would be considered, when appropriately conformally stretched, to be the conformal continuation of the conformal infinity of a previous aeon, where we denote by $\mathcal X$ the crossover 3-surface joining these two aeons.
 
-Arguments put forward in [[5]](#ref-5) suggest that the dark-matter content of an aeon, at a time corresponding to our current moment, would be starting to decay into gravitons, so that eventually -- apart from the effects of $\Lambda$ -- gravitons would dominate the final stages of the aeon. However, since gravitons are quantum particles, one might be tempted to take the view that it would have to be a ”quantum-gravity” picture governing the transition to the big bang of the following aeon, which might, perhaps, be more in line with much current thinking about the underlying physical nature of the Big Bang. In the CCC picture, on the other hand, the space-time geometry at crossover remains entirely classical though with a conformal, rather than the usual metric structure being smooth at crossover.
+Arguments put forward in [[5]](#ref-5) suggest that the dark-matter content of an aeon, at a time corresponding to our current moment, would be starting to decay into gravitons, so that eventually -- apart from the effects of $\Lambda$ -- gravitons would dominate the final stages of the aeon. However, since gravitons are quantum particles, one might be tempted to take the view that it would have to be a “quantum-gravity” picture governing the transition to the big bang of the following aeon, which might, perhaps, be more in line with much current thinking about the underlying physical nature of the Big Bang. In the CCC picture, on the other hand, the space-time geometry at crossover remains entirely classical though with a conformal, rather than the usual metric structure being smooth at crossover.
 
 To appreciate how a universe phase dominated by quantum entities (gravitons) can remain essentially classical, it is perhaps helpful to compare this situation with that of an ordinary gas, being composed of atoms or molecules which would individually require quantum descriptions; yet we can still take the gas itself to have an adequately classical description. Accordingly, we can take the view that a universe stage which is dominated by gravitons may also have an adequate classical description. Nevertheless, we need to appreciate the kind of space-time geometry that locally represents the purely gravitational degrees of freedom. These may be described by the Weyl (conformal) curvature tensor $C_{abcd}$ -- it actually turns out to have a very simple (and more appropriate) 2-spinor description, which is the same as that for a spin-2 massless quantum particle. Thus, as with the gas considered above, we can indeed take a space-time dominated by gravitons as being described as a classical space-time, which is dominated (apart from the effects of $\Lambda$) by Weyl curvature named below Gravitational Wave Epoch.
 
@@ -156,7 +156,7 @@ $$ F_{ab} = \varphi_{AB} \varepsilon_{A' B' } + \varepsilon_{AB} {\overline\varp
 
 which we may compare with [(13)](#lbl-2.f). Again, we can consider wave-functions, this time for photons, for which we would take [(20)](#lbl-2.i) to give a splitting into negative ($s=-1$) and positive ($s=+1$) helicities (with the positive helicity $\check\varphi_{A' B' }$ that is independent of the negative helicity $\varpi_{AB}$).
 
-Here, we are not concerned with wave-functions as such, but the 2-spinor formalism is still enormously helpful, particularly in relation to conformal invariance. For spin $n/2$ (with $n\ne ­0$), in conformally flat space-time $\mathcal M$, we can consider the equation
+Here, we are not concerned with wave-functions as such, but the 2-spinor formalism is still enormously helpful, particularly in relation to conformal invariance. For spin $n/2$ (with $n\ne 0$), in conformally flat space-time $\mathcal M$, we can consider the equation
 
 <a id="lbl-2.j"></a>
 $$ \nabla^{AA' } \phi_{ABC\ldots F} = 0. \tag{21} $$
@@ -241,12 +241,12 @@ satisfies the free Maxwell equation
 <a id="lbl-3.d"></a>
 $$ \nabla^{AA' } \phi_{AB}=0, \tag{33} $$
 
-(see [(19)](#lbl-2.h)), where we have come down from spin 2 to spin 1 in two steps of $\frac12$. However, it is more economical to lower the spin by 1 in a single step, by using what would be a symmetric rank 2 twistor, rather than two independent rank 1 twistors (each coming from a solution of [(29)](#lbl-3.a)). The equation for a symmetric rank-2 twistor (sometimes referred to as a “Killing spinor”; see [[[3]](#ref-3) eq(6.7.16), [[18]](#ref-18)) is
+(see [(19)](#lbl-2.h)), where we have come down from spin 2 to spin 1 in two steps of $\frac12$. However, it is more economical to lower the spin by 1 in a single step, by using what would be a symmetric rank 2 twistor, rather than two independent rank 1 twistors (each coming from a solution of [(29)](#lbl-3.a)). The equation for a symmetric rank-2 twistor (sometimes referred to as a “Killing spinor”; see [[3]](#ref-3) eq(6.7.16), [[18]](#ref-18)) is
 
 <a id="lbl-3.e"></a>
 $$ \nabla_{A'}^{(A} \kappa^{BC)} = 0 \tag{34} $$
 
-where $\kappa^{AB}=\kappa^{BA}$, which is a conformally invariant equation, $\kappa^{AB}$ having conformal weight 0. [[12]](#ref-12).The solution space of such quantities is $10(=4\times 5/2)$-dimensional, being the symmetric product of the 4-dimensional twistor space $\mathbb T$ with itself [[3]](#ref-3), section 6.4]. Accordingly, we can replace [(32)](#lbl-3.c) by
+where $\kappa^{AB}=\kappa^{BA}$, which is a conformally invariant equation, $\kappa^{AB}$ having conformal weight 0. [[12]](#ref-12).The solution space of such quantities is $10(=4\times 5/2)$-dimensional, being the symmetric product of the 4-dimensional twistor space $\mathbb T$ with itself ([[3]](#ref-3), section 6.4). Accordingly, we can replace [(32)](#lbl-3.c) by
 
 <a id="lbl-3.f"></a>
 $$ \phi_{AB}= \psi_{ABCD} \kappa^{CD} \tag{35} $$
@@ -297,7 +297,7 @@ in which case the magnetic charge would be zero. With the expression given in [(
 <a id="lbl-3.p"></a>
 $$ F_{ab}^\star= \frac12 e_{abcd} F^{cd} = -\mathrm{i} \phi_{AB} \varepsilon_{A' B'}+\mathrm{i} \tilde{\varepsilon}_{AB} \bar{\phi}_{A' B'} \tag{43} $$
 
-(see [(40)](#lbl-3.k)), where it would now be the real part of the integral [(36)](#lbl-3.g) (with $ -\mathrm{i}\phi_{AB}$ in place of $\phi_{AB}$) that provides us with the electric charge and the imaginary part, the magnetic charge (which would be zero by [(42)](#lbl-3.n)).
+(see [(40)](#lbl-3.k)), where it would now be the real part of the integral [(36)](#lbl-3.g) (with $-\mathrm{i}\phi_{AB}$ in place of $\phi_{AB}$) that provides us with the electric charge and the imaginary part, the magnetic charge (which would be zero by [(42)](#lbl-3.n)).
 
 In an appropriately corresponding way, the source quantity for the spin-2 case of weak-field gravity, as arising from the 10 independent choices of the complex quantity $\kappa^{AB}$, would not be expected to involve all the10 independent *complex* quantities that would arise from the 10-complex-dimensional space of solutions of [(34)](#lbl-3.e). Indeed, for a real space-time metric $g_{ab}$, there is a Hermiticity relation that reduces these 10 complex source quantities to 10 real ones, these comprising the 4 of mass-momentum and the 6 of angular momentum (see [[14]](#ref-14), [[3]](#ref-3)).
 
@@ -316,7 +316,7 @@ What does this mean, when there is no canonical identification between the actua
 
 The essential issue is whether or not the crossover 3-surface $\mathcal X$ remains, in an appropriate sense, “flat” when near a Hawking point H on $\mathcal X$. If, in this sense, $\mathcal X$ has a “hill” or a “dip” near H, we would find that O’s future light cone lies to the future or to the past of $\mathcal T$. This could have an effect on the observed size of the Hawking points, their being a bit smaller in the case of a hill and a bit larger in the case of a dip.
 
-In view of the apparent anomaly, concerning this diameter, that will be addressed below, one might question whether a significant separation between H and O might be large enough to become relevant. However, this seems unlikely to us, because any such separation would have to come about from the actual mass value foreach galactic cluster, since there are no other parameters available in the very late stages of the aeon $\mathcal B$. Moreover, there are vast variations in the sizes of galactic clusters, as observed in our aeon $\mathcal A$, and we must suppose that such large variations would have applied also to the earlier aeon also. However, the stark conclusion of [[6]](#ref-6), at a 99.98\% confidence level, shows that the observed spots are all pretty-well of the same angular size, without the very large differences that would be anticipated if the separations between H and O for different Hawking points were to depend significantly on such mass differences between different Hawking points. Accordingly, we are rejecting an explanation of this kind for the apparent anomaly discussed in Section V, for this reason. It seems reasonable to suppose that there is, in fact, no significant separation between H and O, and in our discussion that follows, we take H and O to be effectively coincident.
+In view of the apparent anomaly, concerning this diameter, that will be addressed below, one might question whether a significant separation between H and O might be large enough to become relevant. However, this seems unlikely to us, because any such separation would have to come about from the actual mass value foreach galactic cluster, since there are no other parameters available in the very late stages of the aeon $\mathcal B$. Moreover, there are vast variations in the sizes of galactic clusters, as observed in our aeon $\mathcal A$, and we must suppose that such large variations would have applied also to the earlier aeon also. However, the stark conclusion of [[6]](#ref-6), at a 99.98% confidence level, shows that the observed spots are all pretty-well of the same angular size, without the very large differences that would be anticipated if the separations between H and O for different Hawking points were to depend significantly on such mass differences between different Hawking points. Accordingly, we are rejecting an explanation of this kind for the apparent anomaly discussed in Section V, for this reason. It seems reasonable to suppose that there is, in fact, no significant separation between H and O, and in our discussion that follows, we take H and O to be effectively coincident.
 
 We choose standard coordinates for $\mathbb M$ as in (3.q), where the time-axis ($\tau$-axis) is $\tilde{h}$, where its unit vector $t^a$ points along this axis. We take $x^a$ to represent the Minkowskian position vector of a variable point under consideration, with respect to O (=H), and we have $x^0=\tau$. We now define $\tilde{\kappa}^{AB}$ by
 
@@ -365,8 +365,7 @@ $$ x^a =\frac{r}{\sqrt{2}} (o^A o^{A'}-i^A i^{A' }) + \tau t^a, \tag{51} $$
 where $r$ is the spatial $\mathbb M$-distance from $\tilde{h}$, and where $\tau$ is the conformal time parameter of [(44)](#lbl-3.q). Putting these two together, we obtain
 
 <a id="lbl-3.xn"></a>
-$$ \tilde{\phi}_{AB}=-\frac{6mG}{r^2}   o_{(A} o_B i_C i_{D)} o^C i^D
-=\frac{mG}{r^2}   o_{(A} i_{B)}. \tag{52} $$
+$$ \tilde{\phi}_{AB}=-\frac{6mG}{r^2}   o_{(A} o_B i_C i_{D)} o^C i^D =\frac{mG}{r^2}   o_{(A} i_{B)}. \tag{52} $$
 
 Taking $\mathcal S$ to be a sphere of radius $r$ in the Euclidean 3-space $\tau=$const., we find that
 
@@ -420,9 +419,9 @@ $$ R^{a}_{b}-\frac12R \delta^{a}_{b}-\Lambda \delta^{a}_{b}=8\pi G T^a_b \tag{60
 
 In standard cosmologu we distinguish three epochs
 
-- Radiation Dominated Epoch (RDE):\\$T^a_b= \mathrm{diag}(\rho,-\rho/3,-\rho/3,-\rho/3)$, $\rho\gg \Lambda$
+- Radiation Dominated Epoch (RDE): $T^a_b= \mathrm{diag}(\rho,-\rho/3,-\rho/3,-\rho/3)$, $\rho\gg \Lambda$
 
-- Matter Dominated Epoch (MDE):\\ $T^a_b= \mathrm{diag}(\rho,0,0,0)$, $\rho\gg \Lambda$
+- Matter Dominated Epoch (MDE): $T^a_b= \mathrm{diag}(\rho,0,0,0)$, $\rho\gg \Lambda$
 
 - Lambda Dominated Epoch (LDE): $T^a_b=0$
 
@@ -553,14 +552,12 @@ $$ t(\eta)=\frac12 A\eta^2+\frac13 B^2\eta^3+\frac{1}{56} H_\Lambda^2 A B^4\eta^
 An expansion that is sufficiently accurate for $10^{18}\ {\rm s}<\eta<\eta_\infty$ is given by
 
 <a id="lbl-latesola"></a>
-$$ a(\eta)=\frac{1}{H_\Lambda(\eta_\infty-\eta)}-\frac12 B^2(\eta_\infty-\eta)^2
-+\frac3{28} B^4 H_\Lambda(\eta_\infty-\eta)^5-\frac1{56} B^6 H_\Lambda^2(\eta_\infty-\eta)^8+\ldots $$
+$$ a(\eta)=\frac{1}{H_\Lambda(\eta_\infty-\eta)}-\frac12 B^2(\eta_\infty-\eta)^2 +\frac3{28} B^4 H_\Lambda(\eta_\infty-\eta)^5-\frac1{56} B^6 H_\Lambda^2(\eta_\infty-\eta)^8+\ldots $$
 
 and for the cosmic time
 
 <a id="lbl-latesolt"></a>
-$$ t(\eta)=-\frac{1}{H_\Lambda}\ln\left(\frac{H_\Lambda(\eta_\infty-\eta)}{2.114}\right)+\frac16 B^2(\eta_\infty-\eta)^3
--\frac1{56} B^4 H_\Lambda(\eta_\infty-\eta)^6+\frac1{504} B^6 H_\Lambda^2(\eta_\infty-\eta)^9+\ldots $$
+$$ t(\eta)=-\frac{1}{H_\Lambda}\ln\left(\frac{H_\Lambda(\eta_\infty-\eta)}{2.114}\right)+\frac16 B^2(\eta_\infty-\eta)^3 -\frac1{56} B^4 H_\Lambda(\eta_\infty-\eta)^6+\frac1{504} B^6 H_\Lambda^2(\eta_\infty-\eta)^9+\ldots $$
 
 where
 
@@ -649,9 +646,7 @@ $$ A\sim h\frac{\sin\left((k(z/c-t)^{\frac23}\right)}{\sqrt{k(z/c-t)}},\ \ \ \ t
 where the standard values observed by LIGO/Virgo/Kagra [[25]](#ref-25) $h\sim 10^{-21}$ and $k\sim 100$ Hz ($t>z/c$ would correspond to the ringdown). An ansatz for the metric (for one of the polarizations travelling in the $z$ direction)) is
 
 <a id="lbl-gravwavesolution"></a>
-$$ \mathrm{d} s^2=c^2\mathrm{d} t^2-\mathrm{d} x^2-\mathrm{d} y^2-\mathrm{d} z^2
-+2h\frac{\sin(k(z/c-t)^\frac23)}{\sqrt{k(z/c-t)}}\mathrm{d} x \mathrm{d} y
--h^2 p(k(z/c-t))\mathrm{d} x^2 \tag{94} $$
+$$ \mathrm{d} s^2=c^2\mathrm{d} t^2-\mathrm{d} x^2-\mathrm{d} y^2-\mathrm{d} z^2 +2h\frac{\sin(k(z/c-t)^\frac23)}{\sqrt{k(z/c-t)}}\mathrm{d} x \mathrm{d} y -h^2 p(k(z/c-t))\mathrm{d} x^2 \tag{94} $$
 
 Requiring that
 
@@ -661,9 +656,7 @@ $$ R_{\mu\nu}=O(h^3) \tag{95} $$
 gives a differential equation for the function $p(s)$ that can be solved (with $p(0)=0$):
 
 <a id="eq-mp-96"></a>
-$$ p(s)=s^\frac13+\frac{7\left(1-\cos(2 s^\frac23)\right)}{16s}+\frac{5\sin(2 s^\frac23)}{16s^\frac13}
--\frac{2\sqrt{\pi}}{3}{\rm C}\left(\frac{2s^\frac13}{\sqrt{\pi}}\right)-\frac{s}{12}\left({\rm si}(2s^\frac23)
-+\frac{\cos(2s^\frac23)}{2s^\frac23}\right) \tag{96} $$
+$$ p(s)=s^\frac13+\frac{7\left(1-\cos(2 s^\frac23)\right)}{16s}+\frac{5\sin(2 s^\frac23)}{16s^\frac13} -\frac{2\sqrt{\pi}}{3}{\rm C}\left(\frac{2s^\frac13}{\sqrt{\pi}}\right)-\frac{s}{12}\left({\rm si}(2s^\frac23) +\frac{\cos(2s^\frac23)}{2s^\frac23}\right) \tag{96} $$
 
 where C$(s)=\int_0^s\mathrm{d} t\cos(t^2)$is the Fresnel C function and si$(s)=-\int_s^\infty\mathrm{d} t\frac{\sin(t)}{t}$ is the integral sine function. Weyl tensor for the metric [(94)](#lbl-gravwavesolution) is of order $h$
 
@@ -758,13 +751,12 @@ what corresponds to (see [(81)](#lbl-latesolt))
 <a id="eq-mp-109"></a>
 $$ t_{col}\sim 42\cdot 10^9\ {\rm years} \tag{109} $$
 
-i.e.at 95\% of the conformal diagram and 3 times the age of our present Universe in the previous aeon. If we assume that the Grand Arc is part of the full ring of radius , say, $\eta_{GA}\sim 3\cdot 10^{17}$ s (3 Gpc) then the collision time would be earlier
+i.e.at 95% of the conformal diagram and 3 times the age of our present Universe in the previous aeon. If we assume that the Grand Arc is part of the full ring of radius , say, $\eta_{GA}\sim 3\cdot 10^{17}$ s (3 Gpc) then the collision time would be earlier
 
 <a id="eq-mp-110"></a>
-$$ \eta_{col}\sim \eta_\infty -\eta_{GA}\sim 1.7\cdot 10^{18}\ {\rm s}\Rightarrow 
-t_{col}\sim 23\cdot 10^9\ {\rm years} \tag{110} $$
+$$ \eta_{col}\sim \eta_\infty -\eta_{GA}\sim 1.7\cdot 10^{18}\ {\rm s}\Rightarrow t_{col}\sim 23\cdot 10^9\ {\rm years} \tag{110} $$
 
-i.e. at 85\% of the conformal diagram and twice the age our present Universe (but in the previous aeon). Both numbers seem to be plausible for the collisions of very large black holes since in our Universe even now there exist huge black holes of the order of $10^{11}$ solar masses or more.
+i.e. at 85% of the conformal diagram and twice the age our present Universe (but in the previous aeon). Both numbers seem to be plausible for the collisions of very large black holes since in our Universe even now there exist huge black holes of the order of $10^{11}$ solar masses or more.
 
 The Big Ring is smaller [[27]](#ref-27) and has radius $\eta_{BR}\sim 2\cdot 10^{16}$ s (200 Mpc, present size) at the same redshift $z\sim 0.8$. If we assume that the structure was born by a collision of massive black holes in the previous aeon then the collision should have taken place at
 
@@ -776,7 +768,7 @@ what corresponds to (see [(81)](#lbl-latesolt))
 <a id="eq-mp-112"></a>
 $$ t_{col}\sim 70\cdot 10^9\ {\rm years} \tag{112} $$
 
-i.e. at 99\% of the conformal diagram and 5 times the age of our present Universe (in the previous aeon) what again seems to be plausible for the collisions of very large black holes at the end of an aeon.
+i.e. at 99% of the conformal diagram and 5 times the age of our present Universe (in the previous aeon) what again seems to be plausible for the collisions of very large black holes at the end of an aeon.
 
 ## X. Conclusions
 
@@ -812,7 +804,7 @@ In the paper a theorem is proved, using twistor theory introduced by one of the 
 
 <a id="ref-13"></a>**[13]** (`Kerr`) R.P. Kerr, Phys.Rev.Lett. **11** (1963) 237
 
-<a id="ref-14"></a>**[14]** (`AT`) A. Trautman, *Radiation and boundary conditions in the theory of gravitation*, Bull. Acad. Polon. Sci. sér. sci math., astr. et phys. **6** (1958) 407; A. Trautman, *Conservation laws in general relativity*, in {Gravitation: An Introduction to Current Research}, Ed. L. Witten (Wiley, New York) (1962); H. Bondi, *Gravitational waves in general relativity* Nature London **186**, (1960) 535.; H. Bondi, M.G.J. van der Burg A.W.K. Metzner, *Gravitational waves in general relativity*. VII. Waves from axi-symmetric isolated systems, Proc. Roy. Soc. London **A269** (1962) 21-52.; R.K. Sachs, *Gravitational waves in general relativity*. VIII. Waves in asymptotically flat space-time, Proc. Roy. Soc. London **A270** (1962) 103-26.; R.K. Sachs, R.K. *Asymptotic symmetries in gravitational theory*, Phys. Rev. **128**, (1962) 2851-64.; E.T. Newman and R. Penrose, *An approach to gravitational radiation by a method of spin coefficients*, J. Math. Phys **3**, (1962) 566-78, (Errata **4** (1963) 998).
+<a id="ref-14"></a>**[14]** (`AT`) A. Trautman, *Radiation and boundary conditions in the theory of gravitation*, Bull. Acad. Polon. Sci. sér. sci math., astr. et phys. **6** (1958) 407; A. Trautman, *Conservation laws in general relativity*, in *Gravitation: An Introduction to Current Research*, Ed. L. Witten (Wiley, New York) (1962); H. Bondi, *Gravitational waves in general relativity* Nature London **186**, (1960) 535.; H. Bondi, M.G.J. van der Burg A.W.K. Metzner, *Gravitational waves in general relativity*. VII. Waves from axi-symmetric isolated systems, Proc. Roy. Soc. London **A269** (1962) 21-52.; R.K. Sachs, *Gravitational waves in general relativity*. VIII. Waves in asymptotically flat space-time, Proc. Roy. Soc. London **A270** (1962) 103-26.; R.K. Sachs, R.K. *Asymptotic symmetries in gravitational theory*, Phys. Rev. **128**, (1962) 2851-64.; E.T. Newman and R. Penrose, *An approach to gravitational radiation by a method of spin coefficients*, J. Math. Phys **3**, (1962) 566-78, (Errata **4** (1963) 998).
 
 <a id="ref-15"></a>**[15]** (`Friedrich`) H. Friedrich, *On the existence of n-geodesically complete or future complete solutions of Einstein’s field equations with smooth asymptotic structure*, Commun. Math. Phys., **107**, (1986) 587-609.; H. Friedrich, *Einstein’s equation and conformal structure* In *The Geometric Universe; Science, Geometry, and the Work of Roger Penrose*, eds. S.A. Huggett, L.J. Mason, K.P. Tod, S.T. Tsou, and N.M.J. Woodhouse (Oxford Univ. Press, Oxford) (1998).
 

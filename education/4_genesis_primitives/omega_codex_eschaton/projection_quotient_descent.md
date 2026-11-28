@@ -207,7 +207,7 @@ def ratio_report(a: Fraction, b: Fraction) -> Fraction:
 p1 = (Fraction(2), Fraction(1))
 p2 = (Fraction(6), Fraction(3))  # (k * a, k * b) with k = 3 > 0
 assert ratio_report(*p1) == ratio_report(*p2) == Fraction(2)
-assert (p1[0] == 2 * p1[1]) == (p2[0] == 2 * p2[1]) is True   # ratio question descends
+assert (p1[0] == 2 * p1[1]) and (p2[0] == 2 * p2[1])           # ratio question descends
 assert (p1[0] == 2) != (p2[0] == 2)                            # raw-scale question blocked
 ```
 

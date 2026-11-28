@@ -83,12 +83,44 @@ def resolve_lake_binary(explicit: str | None) -> Path:
     if env_lake:
         candidates.append(Path(env_lake))
 
-    repo_root = OC_ESCHATON_DIR.parent.parent
     exe_name = "lake.exe" if os.name == "nt" else "lake"
+    toolchain_rel = Path("toolchains") / "leanprover--lean4---v4.33.0" / "bin" / exe_name
+
+    elan_home = os.environ.get("ELAN_HOME")
+    if elan_home:
+        candidates.append(Path(elan_home) / toolchain_rel)
+
+    repo_root = OC_ESCHATON_DIR.parent.parent
+    search_roots: list[Path] = [repo_root, *repo_root.parents]
+
+    # Support isolated git worktrees placed outside the main checkout parent directory
+    if repo_root.is_dir():
+        try:
+            git_common = subprocess.run(
+                ["git", "rev-parse", "--git-common-dir"],
+                cwd=repo_root,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                check=False,
+            )
+            if git_common.returncode == 0 and git_common.stdout.strip():
+                common_dir = (repo_root / git_common.stdout.strip()).resolve()
+                search_roots.extend([common_dir, *common_dir.parents])
+        except OSError:
+            pass
+
+    seen_roots: set[Path] = set()
+    for anc in search_roots:
+        if anc in seen_roots:
+            continue
+        seen_roots.add(anc)
+        candidates.append(anc / ".elan" / toolchain_rel)
+
     candidates.extend(
         [
-            repo_root.parent / ".elan" / "toolchains" / "leanprover--lean4---v4.33.0" / "bin" / exe_name,
-            Path.home() / ".elan" / "toolchains" / "leanprover--lean4---v4.33.0" / "bin" / exe_name,
+            Path.home() / ".local" / "lean-4.33.0" / "bin" / exe_name,
+            Path.home() / ".elan" / toolchain_rel,
         ]
     )
     which_lake = shutil.which("lake")

@@ -6,7 +6,7 @@
 > - **LaTeX Source:** `arXiv:2212.06914` — [`markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex`](markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex)
 > - **Dedication:** *Dedicated to Peter Norman Stevens 1946–2022, who inspired.*
 > - **Keywords:** Cosmology, Cyclic cosmology, Conformal infinity, FLRW
-> - **Conversion Integrity:** Generated deterministically by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) with the complete abstract, TikZ crossover figure diagram, numbered equations and anchors, and all 13 Springer Open Access references (`[[1]](#ref-1)`–`[[13]](#ref-13)`). Note: in Section 7, the arXiv `.tex` source contains the minor unfinished phrase `given as a minor side-remark in, was incorrect` (copy-edited in the published Springer PDF to `given as a minor side-remark, was incorrect`).
+> - **Conversion Integrity & Edition Offset Note:** Generated deterministically by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) with the complete abstract, TikZ crossover figure diagram, numbered equations and anchors (`(1)`–`(56d)`), and all 13 Springer Open Access references (`[[1]](#ref-1)`–`[[13]](#ref-13)`). Two minor edition differences between `arXiv:2212.06914.tex` and the typeset Springer PDF (`10.1007/s10714-023-03142-3`): (1) on PDF p. 7 (Sec. 3.1), Springer promoted inline $g_{ab} = -\hat{a}\check{a}\tilde{g}_{ab}$ to display equation `(21)`, shifting arXiv equation numbers `(21)`–`(56d)` (including recalled trace equation `(50)`) to `(22)`–`(57d)` (and `(51)`) in the Springer PDF; (2) in Sec. 7, the arXiv `.tex` phrase `given as a minor side-remark in, was incorrect` was copy-edited in Springer to `given as a minor side-remark, was incorrect`.
 
 ## Abstract
 
@@ -32,9 +32,7 @@ Whilst this theory requires controversial physical assumptions, such as the asym
 In our discussions of CCC, we will concentrate on two consecutive aeons and call them the *past aeon* and *future aeon* to avoid ambiguities that arise by refering to one of them as the 'present'. Quantities in the previous and future aeons are represented by hats $\hat{}$ and checks $\check{}$ respectively, mimicking lightcones. In the conformally invariant bandage region, the metric of each aeon can be related to a *bridging metric* $g$ via
 
 <a id="lbl-eq-metricdefns"></a>
-$$ \hat{g}_{ab} = \hat{\Omega}^2g_{ab},\qquad
-
-    \check{g}_{ab} = \check{\Omega}^2g_{ab}. \tag{1} $$
+$$ \hat{g}_{ab} = \hat{\Omega}^2g_{ab},\qquad \check{g}_{ab} = \check{\Omega}^2g_{ab}. \tag{1} $$
 
 In order to make a connection between aeons, Penrose put forward the *Reciprocal Hypothesis* [[1]](#ref-1),
 
@@ -49,13 +47,7 @@ $$ \check{g}_{ab} = \hat{\Omega}^{-4}\hat{g}_{ab}. \tag{3} $$
 Hence, once $\hat{\Omega}$ is known, so is the future aeon. The natural question to ask at this point is how can $\hat{\Omega}$ be determined? The conformal rescaling of the previous aeon's scalar curvature $\hat{R}$ to the bridging metric's scalar curvature $R$ is
 
 <a id="lbl-eq-RicciTrafo"></a>
-$$ (\Box + \frac{1}{6}R)\hat{\Omega} 
-
-    = \frac{1}{6}\hat{R}\hat{\Omega}^3 \iff (\hat{\Box} 
-
-    + \frac{1}{6}\hat{R})(\hat{\Omega}^{-1}) 
-
-    = \frac{1}{6}R\hat{\Omega}^{-3}, \tag{4} $$
+$$ (\Box + \frac{1}{6}R)\hat{\Omega} = \frac{1}{6}\hat{R}\hat{\Omega}^3 \iff (\hat{\Box} + \frac{1}{6}\hat{R})(\hat{\Omega}^{-1}) = \frac{1}{6}R\hat{\Omega}^{-3}, \tag{4} $$
 
 written with respect to different connections for use later. Penrose proposes this must be satisfied with the restriction $\hat{R}=4\hat{\lambda}=R$, where $\hat{\lambda}$ is the cosmological constant. This then yields a second order hyperbolic equation for $\hat{\Omega}$, determined solely by quantities in the past aeon, called the *Phantom Field Equation*, which fixes the conformal factor up to two pieces of initial data on $\mathcal{C}$. Newman [[6]](#ref-6), Tod [[7]](#ref-7) and Nurowski [[8]](#ref-8) all differ from Penrose by not enforcing that $R=\hat{R}$ but rather that $R$ is possibly some other constant. There are multiple options in choosing the initial data [[9]](#ref-9) that have been put forward. However, a unique, physically motivated method to determine $\hat{\Omega}$ remains to be seen.
 
@@ -69,15 +61,7 @@ Then the Einstein equation in the future aeon is [[7]](#ref-7)
 <a id="eq-ms-6"></a>
 $$
 \begin{aligned}
-\check{G}_{ab} + \hat{\lambda} \hat{g}_{ab}
-
-    &= -\check{\Omega}^4\hat{T}_{ab} 
-
-    + 4\frac{\check{\nabla}_a\check{\nabla}_b\check{\Omega}}{\check{\Omega}} 
-
-    + \frac{\check{\nabla}_a\check{\Omega}\check{\nabla}_b\check{\Omega} }{\check{\Omega}^2}
-
-    + \Big{(}8\frac{\check{\nabla}_c\check{\nabla}^c\check{\Omega}}{\check{\Omega}^2} - 4\frac{\check{\square}\check{\Omega}}{\check{\Omega}}\Big{)}\check{g}_{ab} \\
+\check{G}_{ab} + \hat{\lambda} \hat{g}_{ab} &= -\check{\Omega}^4\hat{T}_{ab} + 4\frac{\check{\nabla}_a\check{\nabla}_b\check{\Omega}}{\check{\Omega}} + \frac{\check{\nabla}_a\check{\Omega}\check{\nabla}_b\check{\Omega} }{\check{\Omega}^2} + \Big{(}8\frac{\check{\nabla}_c\check{\nabla}^c\check{\Omega}}{\check{\Omega}^2} - 4\frac{\check{\square}\check{\Omega}}{\check{\Omega}}\Big{)}\check{g}_{ab} \\
 &= -\check{U}_{ab}, \quad (6)
 \end{aligned}
 $$
@@ -95,12 +79,8 @@ So far, three similar sets of solutions exist in the literature that satisfy thi
 <a id="eq-ms-8"></a>
 $$
 \begin{aligned}
-\text{d}s^2 
-
-    &= \text{d}t^2 - a(t)^2\Big{(}\frac{1}{1 - k r^2}\text{d}r^2 + r^2\text{d}\sigma^2\Big{)} \\
-&= a(\tau)^2(\text{d}\tau^2 - \frac{1}{1 - k r^2}\text{d}r^2 - r^2\text{d}\sigma^2)
-
-    = a(\tau)^2\tilde{g}, \quad (8)
+\text{d}s^2 &= \text{d}t^2 - a(t)^2\Big{(}\frac{1}{1 - k r^2}\text{d}r^2 + r^2\text{d}\sigma^2\Big{)} \\
+&= a(\tau)^2(\text{d}\tau^2 - \frac{1}{1 - k r^2}\text{d}r^2 - r^2\text{d}\sigma^2) = a(\tau)^2\tilde{g}, \quad (8)
 \end{aligned}
 $$
 
@@ -113,13 +93,8 @@ with equation of state $\hat{\rho} = 3\hat{p}$. The Einstein equations for this 
 
 $$
 \begin{aligned}
-\Big{(}\frac{a'(t)}{a(t)}\Big{)}^2 
-
-    &= \frac{\lambda}{3} - \frac{k}{a(t)^2} + \frac{\kappa}{3}\rho(t), \\
-
-    \frac{a''(t)}{a(t)}
-
-    &= \frac{\lambda}{3} - \frac12\kappa p(t) - \frac16\kappa\rho(t).
+\Big{(}\frac{a'(t)}{a(t)}\Big{)}^2 &= \frac{\lambda}{3} - \frac{k}{a(t)^2} + \frac{\kappa}{3}\rho(t), \\
+\frac{a''(t)}{a(t)} &= \frac{\lambda}{3} - \frac12\kappa p(t) - \frac16\kappa\rho(t).
 \end{aligned}
 $$
 
@@ -149,9 +124,7 @@ and further specifies $c_1 = (\hat{\lambda}/\hat{m})^{1/4}$ so that the future a
 If one wanted to adhere to Penrose's $\hat{\lambda}=\lambda$ assumption, then an alternate choice $\displaystyle c_1 = \sqrt{\frac{2\hat{\lambda}}{3k}}$ can be used. This yields another class of solutions to CCC where the density parameter and cosmological constant are no longer the same in each aeon, but rather satisfy
 
 <a id="eq-ms-12"></a>
-$$ \check{m} = \frac{9k^2}{4\hat{\lambda}},\qquad
-
-    \check{\lambda} = \frac{4\hat{\lambda}^2\hat{m}}{9k^2}. \tag{12} $$
+$$ \check{m} = \frac{9k^2}{4\hat{\lambda}},\qquad \check{\lambda} = \frac{4\hat{\lambda}^2\hat{m}}{9k^2}. \tag{12} $$
 
 An important property of this class of solutions is that $\check{m} = \hat{m}$ and $\check{\lambda}=\hat{\lambda}$ iff the additional relationship
 
@@ -161,18 +134,12 @@ $$ \hat{m}\hat{\lambda} = \frac94k^2 \tag{13} $$
 holds. If this is taken to be satisfied then our new class of solutions and Tod's are the same. Thus, if one wants to satisfy that the cosmological constant is the same in all three spaces while maintaing $\hat{\lambda}=\lambda=\check{\lambda}$, an additional restriction between the density parameter and cosmological constant must be satisfied. Further, it is easy to see that if one slightly violates this relationship while enforcing $\hat{\lambda}=\lambda$, either the cosmological constant will iterate to zero and the density parameter will iterate to positive infinity, or vice versa, showing that this solution is an unstable bifurcation. This can be seen explicity by the recurrence relations
 
 <a id="eq-ms-14"></a>
-$$ \lambda_{i+1} = \frac{4\lambda_i^2m_i}{9k^2}, \qquad
-
-    m_{i+1} = \frac{9k^2}{4\lambda_i}, \tag{14} $$
+$$ \lambda_{i+1} = \frac{4\lambda_i^2m_i}{9k^2}, \qquad m_{i+1} = \frac{9k^2}{4\lambda_i}, \tag{14} $$
 
 where $\lambda_i$ and $m_i$ are the cosmological constant and density parameter associated to aeon $i$. These can be written in terms of an initial choice of $\lambda_0$ and $m_0$ as
 
 <a id="eq-ms-15"></a>
-$$ \lambda_i = \Big{(}\frac49m_0\Big{)}^{i-1}\lambda_0^i, \qquad
-
-    m_i = \Big{(}\frac49\lambda_0\Big{)}^{1-i}m_0^{2-i}, \qquad
-
-    i\in\mathbb{N}. \tag{15} $$
+$$ \lambda_i = \Big{(}\frac49m_0\Big{)}^{i-1}\lambda_0^i, \qquad m_i = \Big{(}\frac49\lambda_0\Big{)}^{1-i}m_0^{2-i}, \qquad i\in\mathbb{N}. \tag{15} $$
 
 These sequences cannot both converge unless $m\lambda = (4/9)k^2$ in which case we have $\check{m} = \hat{m}$ and $\check{\lambda} = \hat{\lambda}$ and so these parameters are the same in every aeon.
 
@@ -187,11 +154,7 @@ Newman considers nearly the same setting as Tod, namely an FLRW universe on each
 First, from the reciprocal hypothesis and that each aeon has a metric of the form Eq. [(8)](#lbl-eq-FLRW), we obtain that
 
 <a id="eq-ms-16"></a>
-$$ \hat{\Omega}^4 = \Big{(}\frac{\hat{a}}{\check{a}}\Big{)}^2
-
-    \Leftrightarrow
-
-    \hat{\Omega}^2 = -\frac{\hat{a}}{\check{a}}, \tag{16} $$
+$$ \hat{\Omega}^4 = \Big{(}\frac{\hat{a}}{\check{a}}\Big{)}^2 \Leftrightarrow \hat{\Omega}^2 = -\frac{\hat{a}}{\check{a}}, \tag{16} $$
 
 We solve the Friedmann equation [(10)](#lbl-eq-Friedmann) by perform perturbations in the neighbourhood of $\mathcal{C}$ w.r.t. conformal time $\tau$. Defining $\Gamma := \hat{\tau} - \hat{\tau}_\infty = \check{\tau}$ so that $\Gamma$ vanishes on $\mathcal{C}$ coming from either aeon, we find that
 
@@ -199,21 +162,9 @@ We solve the Friedmann equation [(10)](#lbl-eq-Friedmann) by perform perturbatio
 <a id="eq-ms-18"></a>
 $$
 \begin{aligned}
-\hat{a} 
-
-    &= -\frac{1}{\sqrt{\hat{\Lambda}}}\Gamma^{-1} 
-
-    - \frac{k}{6\sqrt{\hat{\Lambda}}}\Gamma
-
-    + \frac{1}{360\sqrt{\hat{\Lambda}}}(36\hat{M}\hat{\Lambda} - 7k^2)\Gamma^3 \quad (17) \\
+\hat{a} &= -\frac{1}{\sqrt{\hat{\Lambda}}}\Gamma^{-1} - \frac{k}{6\sqrt{\hat{\Lambda}}}\Gamma + \frac{1}{360\sqrt{\hat{\Lambda}}}(36\hat{M}\hat{\Lambda} - 7k^2)\Gamma^3 \quad (17) \\
 &+ \frac{1}{15120\sqrt{\hat{\Lambda}}}(108k\hat{M}\hat{\Lambda} - 31k^3)\Gamma^5, \\
-\check{a}
-
-    &= \sqrt{\check{M}}\Gamma 
-
-    - \frac{k}{6}\sqrt{\check{M}}\Gamma^3
-
-    + \frac{1}{120}\sqrt{\check{M}}(12\check{M}\check{\Lambda} + k^2)\Gamma^5, \quad (18)
+\check{a} &= \sqrt{\check{M}}\Gamma - \frac{k}{6}\sqrt{\check{M}}\Gamma^3 + \frac{1}{120}\sqrt{\check{M}}(12\check{M}\check{\Lambda} + k^2)\Gamma^5, \quad (18)
 \end{aligned}
 $$
 
@@ -223,20 +174,8 @@ where we have defined $\Lambda := \lambda/3$ and $M := m/3$ along with the analo
 <a id="lbl-eq-Op"></a>
 $$
 \begin{aligned}
-\hat{\Omega}^2 
-
-    &= \frac{1}{\sqrt{\hat{\Lambda}\check{M}}}\Gamma^{-2}
-
-    + \frac{k}{3\sqrt{\hat{\Lambda}\check{M}}}
-
-    + \frac{2k^2 - 3(\hat{M}\hat{\Lambda} + \check{M}\check{\Lambda})}{30\sqrt{\check{M}\hat{\Lambda}}}\Gamma^2, \quad (19) \\
-\hat{\Omega}
-
-    &= -\frac{1}{(\check{M}\hat{\Lambda})^{1/4}}\Gamma^{-1} 
-
-    - \frac{k}{6(\check{M}\hat{\Lambda})^{1/4}}\Gamma
-
-    - \frac{7k^2 - 18(\hat{M}\hat{\Lambda} + \check{M}\check{\Lambda})}{360(\check{M}\hat{\Lambda})^{1/4}}\Gamma^3. \quad (20)
+\hat{\Omega}^2 &= \frac{1}{\sqrt{\hat{\Lambda}\check{M}}}\Gamma^{-2} + \frac{k}{3\sqrt{\hat{\Lambda}\check{M}}} + \frac{2k^2 - 3(\hat{M}\hat{\Lambda} + \check{M}\check{\Lambda})}{30\sqrt{\check{M}\hat{\Lambda}}}\Gamma^2, \quad (19) \\
+\hat{\Omega} &= -\frac{1}{(\check{M}\hat{\Lambda})^{1/4}}\Gamma^{-1} - \frac{k}{6(\check{M}\hat{\Lambda})^{1/4}}\Gamma - \frac{7k^2 - 18(\hat{M}\hat{\Lambda} + \check{M}\check{\Lambda})}{360(\check{M}\hat{\Lambda})^{1/4}}\Gamma^3. \quad (20)
 \end{aligned}
 $$
 
@@ -253,11 +192,7 @@ $$ a^2\hat{\Omega}'' + 2aa'\hat{\Omega}'+\frac23\lambda a^4\hat{\Omega} = \frac2
 where a prime denotes $\text{d}/\text{d}\Gamma$. Using Eqs [(21)](#lbl-eq-asq) and [(20)](#lbl-eq-Op), we find that the equation can be solved at all orders by the choice
 
 <a id="lbl-eq-lambda"></a>
-$$ \lambda = \frac{3k}{2}\sqrt{\frac{\hat{\Lambda}}{\check{M}}}
-
-    \Leftrightarrow
-
-    R = 6k\sqrt{\frac{\hat{\Lambda}}{\hat{M}}}. \tag{23} $$
+$$ \lambda = \frac{3k}{2}\sqrt{\frac{\hat{\Lambda}}{\check{M}}} \Leftrightarrow R = 6k\sqrt{\frac{\hat{\Lambda}}{\hat{M}}}. \tag{23} $$
 
 Note that, unlike in [[6]](#ref-6), at this stage we have not needed to make any assumptions about how the previous aeon's parameters relate to the future aeon's. This arises from allowing $k\neq0$. Further, it is clear that Eq. [(23)](#lbl-eq-lambda) is the same as Tod's in Eq. [(11)](#lbl-eq-Todlambda) with his choice $c_1 = (\hat{\lambda}/\hat{m})^{1/4}$.
 
@@ -293,9 +228,7 @@ $$ \Pi^a\Pi_a = 1 + Q\check{\Omega}^2 + O(\check{\Omega}^3). \tag{27} $$
 The linear term is taken to vanish while the quadratic term $Q$ is taken as a universal constant relating to a Higgs-type mechanism. He dubs the above the *supressed rest-mass hypothesis*. This then imposes two conditions on the Yamabe equation, but does not yet fix a unique solution. Assuming the above expansion, one can obtain other useful expansions which contain $Q$. These are
 
 <a id="eq-ms-28"></a>
-$$ \nabla^a\check{\Omega}\nabla_a\check{\Omega} = 1 + (Q-2)\check{\Omega}^2 + O(\check{\Omega}^3), \qquad
-
-    \nabla^a\Pi_a = 2Q\check{\Omega} + O(\check{\Omega}^2). \tag{28} $$
+$$ \nabla^a\check{\Omega}\nabla_a\check{\Omega} = 1 + (Q-2)\check{\Omega}^2 + O(\check{\Omega}^3), \qquad \nabla^a\Pi_a = 2Q\check{\Omega} + O(\check{\Omega}^2). \tag{28} $$
 
 Newman finds that these expansions are inconsistent with his results, which he guesses spawn from his different choice $\lambda=0\neq\hat{\lambda}$. We find this is in fact not the reason. We present generalized expansions with no assumptions on $\hat{\lambda}$ and $\lambda$ to show this. They become
 
@@ -304,24 +237,16 @@ Newman finds that these expansions are inconsistent with his results, which he g
 <a id="lbl-eq-P3"></a>
 $$
 \begin{aligned}
-\Pi^a\Pi_a 
-
-    &= \frac{\hat{\lambda}}{3} + Q\check{\Omega}^2 + O(\check{\Omega}^3), \quad (29) \\
-\nabla^a\check{\Omega}\nabla_a\check{\Omega}
-
-    &= \frac{\hat{\lambda}}{3} + (Q - \frac23\hat{\lambda})\check{\Omega}^2 + O(\check{\Omega}^3), \quad (30) \\
-\nabla^a\Pi_a 
-
-    &= [\frac23(\lambda - \hat{\lambda}) + 2Q]\check{\Omega} + O(\check{\Omega}^2). \quad (31)
+\Pi^a\Pi_a &= \frac{\hat{\lambda}}{3} + Q\check{\Omega}^2 + O(\check{\Omega}^3), \quad (29) \\
+\nabla^a\check{\Omega}\nabla_a\check{\Omega} &= \frac{\hat{\lambda}}{3} + (Q - \frac23\hat{\lambda})\check{\Omega}^2 + O(\check{\Omega}^3), \quad (30) \\
+\nabla^a\Pi_a &= [\frac23(\lambda - \hat{\lambda}) + 2Q]\check{\Omega} + O(\check{\Omega}^2). \quad (31)
 \end{aligned}
 $$
 
 When $\lambda=0,\lambda=3$ we see that Eq. [(31)](#lbl-eq-P3) reduces to
 
 <a id="eq-ms-32"></a>
-$$ \nabla^a\Pi_a 
-
-    = 2(Q - 1)\check{\Omega} + O(\check{\Omega}^2), \tag{32} $$
+$$ \nabla^a\Pi_a = 2(Q - 1)\check{\Omega} + O(\check{\Omega}^2), \tag{32} $$
 
 At this point we note that it was not correct for Newman to compare his expansion using the specializations $\hat{\lambda}=3,\lambda=k=0$ to $\nabla^a\Pi_a = 2Q\check{\Omega} + O(\check{\Omega}^2)$, as this expression is only valid when $\lambda=\hat{\lambda}=3$ via Eq. [(31)](#lbl-eq-P3). Thus, the inconsistency found when expanding $\nabla^a\Pi_a$ was *not* caused by his choice of $k=0$.
 
@@ -340,13 +265,7 @@ As a minor side remark that is not at all the main result of his paper, Nurowski
 Writing down the Einstein equations for the previous aeon with metric and energy-momentum tensor given by Eqs [(8)](#lbl-eq-FLRW) and [(9)](#lbl-eq-TabPrev) respectively but without fixing an equation of state yields
 
 <a id="eq-ms-34"></a>
-$$ \hat{\lambda}(1 + \hat{\omega})\hat{a}(t)^2 
-
-    - (1 + 3\hat{\omega})(k + \hat{a}'(t)^2)
-
-    - 2\hat{a}(t)\hat{a}''(t) 
-
-    = 0, \tag{34} $$
+$$ \hat{\lambda}(1 + \hat{\omega})\hat{a}(t)^2 - (1 + 3\hat{\omega})(k + \hat{a}'(t)^2) - 2\hat{a}(t)\hat{a}''(t) = 0, \tag{34} $$
 
 where we have now chosen $\hat{\omega} := \hat{p} / \hat{\rho}$ as a constant. The corresponding equation in the future aeon related through $\check{g}_{ab} = \hat{\Omega}^{-4}(t)\hat{g}_{ab}$ is
 
@@ -354,74 +273,42 @@ where we have now chosen $\hat{\omega} := \hat{p} / \hat{\rho}$ as a constant. T
 <a id="eq-ms-35"></a>
 $$
 \begin{gathered}
--(1 + 3\check{\omega})(k + \hat{a}'(t)^2)\check{\Omega}(t)^4
-
-    + 2(\hat{a}(t)\check{\Omega}(t)^3)[2(2 + 3\check{\omega})\hat{a}'(t)\check{\Omega}'(t)
-
-    - \check{\Omega}(t)\hat{a}''(t)] \\
-+ \hat{a}(t)^2[\check{\lambda}(1 + \check{\omega})
-
-    + 4\hat{\Omega}(t)^2(-(2 + 3\check{\omega})\hat{\Omega}'(t)^2
-
-    + \hat{\Omega}(t)\hat{\Omega}''(t))]
-
-    = 0, \quad (35)
+-(1 + 3\check{\omega})(k + \hat{a}'(t)^2)\check{\Omega}(t)^4 + 2(\hat{a}(t)\check{\Omega}(t)^3)[2(2 + 3\check{\omega})\hat{a}'(t)\check{\Omega}'(t) - \check{\Omega}(t)\hat{a}''(t)] \\
++ \hat{a}(t)^2[\check{\lambda}(1 + \check{\omega}) + 4\hat{\Omega}(t)^2(-(2 + 3\check{\omega})\hat{\Omega}'(t)^2 + \hat{\Omega}(t)\hat{\Omega}''(t))] = 0, \quad (35)
 \end{gathered}
 $$
 
-where we have now chosen $\check{\omega} := \check{p} / \check{\rho}$ as a constant also. We can here make the choice $\hat{\Omega}(t) = c_1\hat{a}(t)$, and eliminating $\hat{a}”(t)$ from the above two equations gives
+where we have now chosen $\check{\omega} := \check{p} / \check{\rho}$ as a constant also. We can here make the choice $\hat{\Omega}(t) = c_1\hat{a}(t)$, and eliminating $\hat{a}''(t)$ from the above two equations gives
 
 <a id="lbl-eq-Together"></a>
 <a id="eq-ms-36"></a>
 $$
 \begin{gathered}
--\check{\lambda}(1 + \check{\omega}) 
-
-    + kc_1^2(2 + 3\hat{\omega})\hat{\Omega}(t)^2 \\
-+\hat{\Omega}(t)^2[-\hat{\lambda}(1 + \hat{\omega})\hat{\Omega}(t)^2
-
-    + (2 + 3\hat{\omega})\hat{\Omega}'(t)^2
-
-    + 3\check{\omega}(kc_1^2 + \hat{\Omega}'(t)^2]
-
-    = 0. \quad (36)
+-\check{\lambda}(1 + \check{\omega}) + kc_1^2(2 + 3\hat{\omega})\hat{\Omega}(t)^2 \\
++\hat{\Omega}(t)^2[-\hat{\lambda}(1 + \hat{\omega})\hat{\Omega}(t)^2 + (2 + 3\hat{\omega})\hat{\Omega}'(t)^2 + 3\check{\omega}(kc_1^2 + \hat{\Omega}'(t)^2] = 0. \quad (36)
 \end{gathered}
 $$
 
-This can be solved directly, but following the procedure in [[8]](#ref-8) we can take another derivative, use Eq. [(35)](#lbl-eq-Omegappfuture) to eliminate $\hat{\Omega}”(t)$ and assuming $\hat{\Omega}'(t) \neq 0$ obtain
+This can be solved directly, but following the procedure in [[8]](#ref-8) we can take another derivative, use Eq. [(35)](#lbl-eq-Omegappfuture) to eliminate $\hat{\Omega}''(t)$ and assuming $\hat{\Omega}'(t) \neq 0$ obtain
 
 <a id="eq-ms-37"></a>
 $$
 \begin{gathered}
 -\check{\lambda}(1 + \check{\omega})[2 + 3(\hat{\omega} + \check{\omega}] \\
-+ \hat{\Omega}(t)^2\Big{(}6c_1^2 - 4\hat{\lambda}\hat{\Omega}(t)^2 + 6\hat{\Omega}'(t)^2
-
-    + 3\check{\omega}(5 + 3\check{\omega})(kc_1^2 + \hat{\Omega}'(t)^2) \\
-+ \hat{\omega}[9kc_1^2(1 + \check{\omega})
-
-    -4\hat{\lambda}\hat{\Omega}(t)^2
-
-    + 9(1 + \check{\omega})\hat{\Omega}'(t)^2]\Big{)}
-
-    = 0. \quad (37)
++ \hat{\Omega}(t)^2\Big{(}6c_1^2 - 4\hat{\lambda}\hat{\Omega}(t)^2 + 6\hat{\Omega}'(t)^2 + 3\check{\omega}(5 + 3\check{\omega})(kc_1^2 + \hat{\Omega}'(t)^2) \\
++ \hat{\omega}[9kc_1^2(1 + \check{\omega}) -4\hat{\lambda}\hat{\Omega}(t)^2 + 9(1 + \check{\omega})\hat{\Omega}'(t)^2]\Big{)} = 0. \quad (37)
 \end{gathered}
 $$
 
 Finally, replacing $\hat{\Omega}'(t)$ in the above using Eq. [(36)](#lbl-eq-Together) yields the simple equation
 
 <a id="eq-ms-38"></a>
-$$ \check{\lambda}(1 - 3\hat{\omega})(1 + \check{\omega})
-
-    - \hat{\lambda}(1 + \hat{\omega})(1 - 3\check{\omega})\hat{\Omega}(t)^4
-
-    = 0. \tag{38} $$
+$$ \check{\lambda}(1 - 3\hat{\omega})(1 + \check{\omega}) - \hat{\lambda}(1 + \hat{\omega})(1 - 3\check{\omega})\hat{\Omega}(t)^4 = 0. \tag{38} $$
 
 Neglecting having a constant $\hat{\Omega}(t)$ implies we must satisfy
 
 <a id="eq-ms-39"></a>
-$$ \check{\lambda}(1 - 3\hat{\omega})(1 + \check{\omega}) = 0, \qquad
-
-    \hat{\lambda}(1 + \hat{\omega})(1 - 3\check{\omega}) = 0. \tag{39} $$
+$$ \check{\lambda}(1 - 3\hat{\omega})(1 + \check{\omega}) = 0, \qquad \hat{\lambda}(1 + \hat{\omega})(1 - 3\check{\omega}) = 0. \tag{39} $$
 
 The solutions are
 
@@ -435,16 +322,8 @@ $$
 \hat{\omega} = \check{\omega} = -1, \quad (40) \\
 \hat{\omega} = \check{\omega} = \frac13, \quad (41) \\
 \hat{\lambda} = \check{\lambda} = 0, \quad (42) \\
-\hat{\lambda} = 0, \qquad
-
-    \hat{\omega} = \frac13 \text{ or } 
-
-    \check{\omega} = -1, \quad (43) \\
-\check{\lambda} = 0, \qquad
-
-    \hat{\omega} = -1 \text{ or } 
-
-    \check{\omega} = 1/3. \quad (44)
+\hat{\lambda} = 0, \qquad \hat{\omega} = \frac13 \text{ or } \check{\omega} = -1, \quad (43) \\
+\check{\lambda} = 0, \qquad \hat{\omega} = -1 \text{ or } \check{\omega} = 1/3. \quad (44)
 \end{gathered}
 $$
 
@@ -453,15 +332,7 @@ We choose Eq. [(41)](#lbl-eq-omegasoln) which corresponds to $\hat{T}_{ab}$ and 
 <a id="eq-ms-45"></a>
 $$
 \begin{gathered}
-\hat{\Omega}(t)^2 
-
-    = \frac{1}{48\hat{\lambda}}e^{-2(t + c_2)\sqrt{\hat{\lambda}/3}}
-
-    \Big{[}9\Big{(}e^{2c_2\sqrt{\hat{\lambda}/3}}
-
-    + 4kc_1^2e^{2t\sqrt{\hat{\lambda}/3}}\Big{)}^2
-
-    - 64\hat{\lambda}\check{\lambda} e^{4t\sqrt{\hat{\lambda}/3}}\Big{]}, \quad (45)
+\hat{\Omega}(t)^2 = \frac{1}{48\hat{\lambda}}e^{-2(t + c_2)\sqrt{\hat{\lambda}/3}} \Big{[}9\Big{(}e^{2c_2\sqrt{\hat{\lambda}/3}} + 4kc_1^2e^{2t\sqrt{\hat{\lambda}/3}}\Big{)}^2 - 64\hat{\lambda}\check{\lambda} e^{4t\sqrt{\hat{\lambda}/3}}\Big{]}, \quad (45)
 \end{gathered}
 $$
 
@@ -544,26 +415,10 @@ where $N_a = \nabla_a\check{\Omega}$. These expansions for the given CCC model a
 <a id="eq-ms-56d"></a>
 $$
 \begin{aligned}
-N^aN^b\Phi_{ab} 
-
-        &= \frac14c_1^2k\hat{\lambda}
-
-        - \frac34c_1^4k^2\check{\Omega}^2
-
-        +O(\check{\Omega}^4), \quad (56a) \\
-N^aN^b\nabla_aN_b
-
-        &= -\frac13c_1^2k\hat{\lambda}\check{\Omega}
-
-        + O(\check{\Omega}^3), \quad (56b) \\
-\nabla_a\Pi^a
-
-        &= (\frac23\hat{\lambda} - kc_1^2)\check{\Omega} + O(\check{\Omega}^3), \quad (56c) \\
-3\Pi^a\Pi_a - \hat{\lambda}
-
-        &= (2\hat{\lambda} - 3kc_1^2)\check{\Omega}^2
-
-        + O(\check{\Omega}^4). \quad (56d)
+N^aN^b\Phi_{ab} &= \frac14c_1^2k\hat{\lambda} - \frac34c_1^4k^2\check{\Omega}^2 +O(\check{\Omega}^4), \quad (56a) \\
+N^aN^b\nabla_aN_b &= -\frac13c_1^2k\hat{\lambda}\check{\Omega} + O(\check{\Omega}^3), \quad (56b) \\
+\nabla_a\Pi^a &= (\frac23\hat{\lambda} - kc_1^2)\check{\Omega} + O(\check{\Omega}^3), \quad (56c) \\
+3\Pi^a\Pi_a - \hat{\lambda} &= (2\hat{\lambda} - 3kc_1^2)\check{\Omega}^2 + O(\check{\Omega}^4). \quad (56d)
 \end{aligned}
 $$
 

@@ -48,8 +48,12 @@ def is_transitive(domain: tuple[int, ...], rel: set[tuple[int, int]]) -> bool:
 
 def check_lesson_000_raw_delta_vs_zero() -> dict[str, object]:
     view = {"A": "red", "B": "red", "C": "blue"}
-    delta = lambda x, y: (view[x], view[y])
-    zero = lambda r: r[0] == r[1]
+
+    def delta(x: str, y: str) -> tuple[str, str]:
+        return (view[x], view[y])
+
+    def zero(r: tuple[str, str]) -> bool:
+        return r[0] == r[1]
 
     d_ab = delta("A", "B")
     d_cc = delta("C", "C")
@@ -141,7 +145,9 @@ def check_lesson_001_delta_constant_vs_cross_observer() -> dict[str, object]:
     domain = (0, 1)
     z_o1 = {(x, y) for x, y in product(domain, repeat=2) if 0 == 0}
     z_o2 = {(x, y) for x, y in product(domain, repeat=2) if x == y}
-    delta2 = lambda x, y: (x, y)
+
+    def delta2(x: int, y: int) -> tuple[int, int]:
+        return (x, y)
 
     delta_constant_o2 = all(
         delta2(x, y) == delta2(x2, y2)
@@ -158,7 +164,10 @@ def check_lesson_001_delta_constant_vs_cross_observer() -> dict[str, object]:
 
     # ObsDescent.collapseAllObs on Bool: Zero is always True while delta(x, y) = (x != y)
     z_collapse = set(product((False, True), repeat=2))
-    delta_collapse = lambda x, y: (x != y)
+
+    def delta_collapse(x: bool, y: bool) -> bool:
+        return x != y
+
     delta_constant_collapse = all(
         delta_collapse(x, y) == delta_collapse(x2, y2)
         for x, x2, y, y2 in product((False, True), repeat=4)
@@ -177,8 +186,11 @@ def check_lesson_001_delta_constant_vs_cross_observer() -> dict[str, object]:
 
 def check_lesson_001_compression_quantifier_gap() -> dict[str, object]:
     # Presentation p merges 0 and 1 (p(0)=0, p(1)=0, p(2)=2); question q is identity.
-    p = lambda x: 0 if x in (0, 1) else x
-    q = lambda x: x
+    def p(x: int) -> int:
+        return 0 if x in (0, 1) else x
+
+    def q(x: int) -> int:
+        return x
 
     def fiber_constant(dom: list[int]) -> bool:
         return all(q(x) == q(y) for x in dom for y in dom if p(x) == p(y))
@@ -249,8 +261,11 @@ def check_extension_three_point_map_invalidation() -> dict[str, object]:
     old_view = (0, 0, 0)
     new_view = (0, 0, 1)
 
-    kernel = lambda v: {(x, y) for x, y in pairs if v[x] == v[y]}
-    image = lambda rel, fn: {(fn[x], fn[y]) for x, y in rel}
+    def kernel(v: tuple[int, ...]) -> set[tuple[int, int]]:
+        return {(x, y) for x, y in pairs if v[x] == v[y]}
+
+    def image(rel: set[tuple[int, int]], fn: tuple[int, ...]) -> set[tuple[int, int]]:
+        return {(fn[x], fn[y]) for x, y in rel}
 
     z_old = kernel(old_view)
     z_new = kernel(new_view)
