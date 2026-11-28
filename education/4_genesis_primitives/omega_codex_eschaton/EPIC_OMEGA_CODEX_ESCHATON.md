@@ -164,6 +164,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S7.2 lesson](Finite_Quantum_Fixtures.md) test a shared assignment on nine rows and compare quadratic and cubic three-path readings.
 
+[The S7.3 lesson](Crossover_Questions.md) compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

@@ -10422,6 +10422,76 @@
       "dag": [
         "DER-113"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "96ce6da4699d3c7b25908a00ea27bb67ed0c32d4",
+      "path": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
+      "git_blob": "5006cad85962d3b64fa5ef63967943d848b6a4b8",
+      "sha256_lf": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6",
+      "imports": [
+        "WitnessedDifference.DyadicPresentation"
+      ],
+      "declarations": {
+        "FiniteToContinuum.DyadicDualThreads.third_spec": {
+          "line": 64,
+          "source_signature": "theorem third_spec (n : Nat) : third n < 2 ^ n ∧ (3 * third n) % 2 ^ n = 1 % 2 ^ n"
+        },
+        "FiniteToContinuum.DyadicDualThreads.third_not_integer": {
+          "line": 110,
+          "source_signature": "theorem third_not_integer :\n    ¬ ∃ m : Int, ∀ n : Nat, m % ((2 : Int) ^ n) = ((third n : Nat) : Int)"
+        },
+        "FiniteToContinuum.DyadicDualThreads.third_prefix_is_natural": {
+          "line": 182,
+          "source_signature": "theorem third_prefix_is_natural (n : Nat) :\n    ∀ j, j ≤ n → ((third n : Nat) : Int) % ((2 : Int) ^ j) = ((third j : Nat) : Int)"
+        }
+      },
+      "holds_on": [
+        "integer source, residues modulo the powers of two, specified bonding maps"
+      ],
+      "omega_owner": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The inverse-of-three thread agrees with some integer at each finite cutoff and with no single integer at all cutoffs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Crossover_Questions.md",
+      "story": "S7.3",
+      "dag": [
+        "DER-177"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "96ce6da4699d3c7b25908a00ea27bb67ed0c32d4",
+      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "git_blob": "62b91aafdc7ecfd91e0c898abb29f8f2af7e518c",
+      "sha256_lf": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
+      "imports": [
+        "WitnessedDifference.ConeDilation"
+      ],
+      "declarations": {
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel": {
+          "line": 502,
+          "source_signature": "theorem dilate_two_cone_countermodel :\n    (∀ t x : Q, FutureCausal (dilate 2 t x).1 (dilate 2 t x).2 ↔ FutureCausal t x) ∧\n    squaredInterval (dilate 2 1 0).1 (dilate 2 1 0).2 = 4 ∧\n    squaredInterval 1 0 = 1"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval": {
+          "line": 490,
+          "source_signature": "theorem quad11_calibrated_eq_squaredInterval {A B C : Q}\n    (h1 : quad11 A B C 1 1 = 0) (h2 : quad11 A B C 1 (-1) = 0)\n    (hclock : quad11 A B C 1 0 = 1) (t x : Q) :\n    quad11 A B C t x = squaredInterval t x"
+        }
+      },
+      "holds_on": [
+        "supplied rational plane, quadratic constraint and unit calibration"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Cone-equivalent presentations can disagree on an interval reading, so the named readout requires calibration.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Crossover_Questions.md",
+      "story": "S7.3",
+      "dag": [
+        "DER-14700"
+      ]
     }
   ],
   "later_queue": {

@@ -60,6 +60,18 @@
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Crossover_Questions.md",
+      "content_sha256": "7e5e58101fb8b9282ce0029cd3a3429b851211b10450814096f6031308defebb"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "dag/derivations/08_finite_to_continuum/der_177_eschaton_crossover_question.md",
+      "content_sha256": "5a11f2bd92b762f3be594c86fb9ea90b98ba0572a6731c9e67fda3369954c415"
     }
   ],
   "bucket": "DERIVED",

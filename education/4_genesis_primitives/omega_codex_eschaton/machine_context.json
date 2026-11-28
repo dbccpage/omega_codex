@@ -287,6 +287,10 @@
     "wdp_finite_commutator_trace_verification_binding": {
       "repo_path": "dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json",
       "sha256_lf": "11dca64b361662483d91ef0c1ac07839e4e7bbbd828de6c3ed0fdc74147bbbd5"
+    },
+    "ftc_dyadic_dual_threads_verification_binding": {
+      "repo_path": "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json",
+      "sha256_lf": "5e95dbe91829942e9cbe148526c52aef213ec2bd0b92146118c3c65d841d251e"
     }
   },
   "sealed_source_inventory": {
@@ -875,6 +879,21 @@
       ],
       "finite_checks": [
         "finite_quantum_tables"
+      ]
+    },
+    {
+      "id": "s7_3",
+      "title": "Does agreement at every finite stage give you a world?",
+      "lesson": "Crossover_Questions.md",
+      "lean_declarations": [
+        "FiniteToContinuum.DyadicDualThreads.third_spec",
+        "FiniteToContinuum.DyadicDualThreads.third_not_integer",
+        "FiniteToContinuum.DyadicDualThreads.third_prefix_is_natural",
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel",
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval"
+      ],
+      "finite_checks": [
+        "prefix_and_scale"
       ]
     }
   ]
