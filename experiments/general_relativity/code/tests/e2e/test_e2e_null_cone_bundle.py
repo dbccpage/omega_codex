@@ -181,23 +181,26 @@ def test_f2_t1_pinned_source_custody_and_reference_ledger(
 ) -> None:
     """Pinned PDF bytes/SHA-256, 83 pages, and 84 references remain intact."""
     pdf_main = null_cone_dir / "3_paper.pdf"
-    pdf_src = (
-        null_cone_dir
-        / "sources"
-        / "an_algebraic_quantization_of_gravity_from_the_null_cone.pdf"
-    )
     manifest = json.loads(_read_nc(null_cone_dir, "records/source_manifest.json"))
+    assert not (null_cone_dir / "sources").exists(), (
+        "Duplicate sources/ directory must remain removed (PR #596)"
+    )
     assert e2e.sha256_bytes(pdf_main) == e2e.PINNED_3_PAPER_SHA256
-    if pdf_src.is_file():
-        assert e2e.sha256_bytes(pdf_src) == e2e.PINNED_3_PAPER_SHA256
     assert pdf_main.stat().st_size == 1979526
+    assert manifest["source_file"] == "3_paper.pdf"
+    assert manifest["original_workspace_file"] == (
+        "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf"
+    )
     assert manifest["sha256"] == e2e.PINNED_3_PAPER_SHA256
-    assert e2e.sha256_bytes(null_cone_dir / "3_paper.md") == manifest["reading_edition_sha256"]
+    assert manifest["pdf_pages"] == 83
+    assert (
+        e2e.sha256_bytes(null_cone_dir / "3_paper.md")
+        == manifest["reading_edition_sha256"]
+    )
     assert (
         e2e.sha256_bytes(null_cone_dir / "records" / "source_units.jsonl")
         == manifest["source_units_sha256"]
     )
-    assert manifest["pdf_pages"] == 83
     assert manifest["references_detected"] == 84
     assert manifest["citation_occurrences_detected"] == 141
 

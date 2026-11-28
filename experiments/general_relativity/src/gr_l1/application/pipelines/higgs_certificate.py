@@ -98,12 +98,12 @@ def try_compute_higgs_certificate_data(
         else:
             normed = np.array([float(val / exact_unit_obj) for val in energies_q], dtype=float)
             norm_denom = float(np.sum((normed - np.mean(normed)) ** 2))
-            fit_lin = np.polyfit(phi_vals, normed, 1)
-            fit_quad = np.polyfit(phi_vals, normed, 2)
-            fit_quartic = np.polyfit(phi_sq, normed, 2)
-            r2_lin = _r2_score(normed, np.poly1d(fit_lin)(phi_vals), norm_denom)
-            r2_quad = _r2_score(normed, np.poly1d(fit_quad)(phi_vals), norm_denom)
-            r2_quartic = _r2_score(normed, np.poly1d(fit_quartic)(phi_sq), norm_denom)
+            norm_lin = np.poly1d(np.polyfit(phi_vals, normed, 1))(phi_vals)
+            norm_quad = np.poly1d(np.polyfit(phi_vals, normed, 2))(phi_vals)
+            norm_quart = np.poly1d(np.polyfit(phi_sq, normed, 2))(phi_sq)
+            r2_lin = _r2_score(normed, norm_lin, norm_denom)
+            r2_quad = _r2_score(normed, norm_quad, norm_denom)
+            r2_quartic = _r2_score(normed, norm_quart, norm_denom)
 
     if is_zero_ray:
         ray_classification = "exact_coboundary_zero_ray"
@@ -139,7 +139,6 @@ def try_compute_higgs_certificate_data(
             "r2_quartic": round(r2_quartic, 6),
         },
         "fits": {
-            "scaled_by_exact_unit_quotient": (not is_zero_ray) and denom <= 0.0,
             "linear_coeffs": [float(c) for c in fit_lin],
             "quadratic_coeffs": [float(c) for c in fit_quad],
             "quartic_coeffs": [float(c) for c in fit_quartic],

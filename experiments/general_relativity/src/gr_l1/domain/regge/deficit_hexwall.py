@@ -8,14 +8,6 @@ from __future__ import annotations
 import math
 from typing import Any
 
-from gr_l1.domain.regge.alpha_wall import (
-    hinge_area_partition_diagnostic,
-    phase_closure_counterexample,
-    refinement_diagnostic,
-    rhombus_wall,
-    rhombus_wall_turning_report,
-)
-
 
 def deficit_angle_2d(k: int) -> float:
     """Deficit angle at a vertex with k incident triangles in a 2D equilateral mesh."""
@@ -94,11 +86,6 @@ def verify_linear_divergence(R_values: list[int] | None = None) -> dict[str, Any
 __all__ = [
     "deficit_angle_2d",
     "hexagonal_disk_deficit",
-    "hinge_area_partition_diagnostic",
-    "phase_closure_counterexample",
-    "refinement_diagnostic",
-    "rhombus_wall",
-    "rhombus_wall_turning_report",
     "turning_angle_2d",
     "verify_linear_divergence",
 ]

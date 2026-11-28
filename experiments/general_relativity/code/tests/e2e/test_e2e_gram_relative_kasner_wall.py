@@ -53,7 +53,7 @@ def _call_kasner_checked(
     except TypeError:
         _, v_fn = e2e.require_module_any(
             ["gr_l1.domain.regge.kasner", "gr_l1.domain.regge.lorentzian_regge"],
-            ["evaluate_kasner_jet", "validate_kasner_exponents"],
+            ["evaluate_kasner_vacuum_jet"],
         )
         return v_fn(exponents, t)
 
@@ -284,26 +284,28 @@ def test_f6_t1_partial_delta4_wdw_normalization_51_8061411(e2e: Any) -> None:
     curv_fn = e2e.require_public_api(
         "gr_l1.application.regge.wdw_constraint", ["compute_discrete_scalar_curvature"]
     )
-    h_fn = e2e.require_public_api(
+    ham_fn = e2e.require_public_api(
         "gr_l1.application.regge.wdw_constraint", ["build_hamiltonian_scalar_constraint"]
     )
-    edges = list(combinations(range(5), 2))
-    tets = list(combinations(range(5), 4))
+    vertices = list(range(5))
+    edges = list(combinations(vertices, 2))
+    tets = list(combinations(vertices, 4))
     eps_val = 2.0 * math.pi - 3.0 * math.acos(1.0 / 3.0)
     lengths = {e: 1.0 for e in edges}
     deficits = {e: eps_val for e in edges}
     momenta = {e: 0.0 for e in edges}
-    h_map = h_fn(list(range(5)), edges, tets, lengths, momenta, dual_vertex_volume=1.0)
+    h_map = ham_fn(vertices, edges, tets, lengths, momenta, dual_vertex_volume=1.0)
     total = 0.0
-    for v in range(5):
+    for v in vertices:
         inc = [e for e in edges if v in e]
         assert len(inc) == 4
         r_v = curv_fn(v, inc, lengths, deficits, dual_volume=1.0)
         assert abs(r_v - (4.0 * eps_val)) < 1e-6, (
-            f"Expected +4*(2pi-3acos(1/3))={4.0 * eps_val:.6f} scalar curvature, got {r_v:.6f}"
+            f"Expected R(v)=4*(2pi-3acos(1/3))={4.0 * eps_val:.6f} per vertex, got {r_v:.6f}"
         )
         assert abs(h_map[v] - (-4.0 * eps_val)) < 1e-6, (
-            f"Expected H_perp=-4*(2pi-3acos(1/3))={-4.0 * eps_val:.6f}, got {h_map[v]:.6f}"
+            f"Expected H_perp(v)=-4*(2pi-3acos(1/3))={-4.0 * eps_val:.6f} per vertex, "
+            f"got {h_map[v]:.6f}"
         )
         total += abs(h_map[v])
     expected_total = 20.0 * eps_val

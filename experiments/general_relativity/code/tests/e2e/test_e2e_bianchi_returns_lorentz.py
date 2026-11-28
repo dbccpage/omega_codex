@@ -136,8 +136,8 @@ def test_f5_t1_freudenthal_4torus_linearized_scalar_bianchi_counterexample(e2e: 
     """Freudenthal R^4/(3Z)^4 produces (81,1215,4050,4860,1944) and derivative 1+sqrt(3)/2."""
     _, fn = e2e.require_module_any(
         [
-            "gr_l1.domain.regge.bianchi",
             "gr_l1.domain.regge.freudenthal_bianchi",
+            "gr_l1.domain.regge.bianchi",
             "gr_l1.domain.regge.lorentzian_regge",
         ],
         [
@@ -161,7 +161,11 @@ def test_f5_t1_freudenthal_4torus_linearized_scalar_bianchi_counterexample(e2e: 
 def test_f5_t1_ordered_dual_cell_bianchi_word_identity(e2e: Any) -> None:
     """Ordered dual-cell Bianchi product ``prod T_h U_h^{sigma_h} T_h^{-1} == I`` holds."""
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.bianchi", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.freudenthal_bianchi",
+            "gr_l1.domain.regge.bianchi",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         [
             "ordered_dual_cell_bianchi_word",
             "evaluate_dual_cell_bianchi_word",
@@ -181,7 +185,11 @@ def test_f5_t1_ordered_dual_cell_bianchi_word_identity(e2e: Any) -> None:
 def test_f5_t1_rational_metric_returns_involutory_and_noninvolutory(e2e: Any) -> None:
     """Rational metric returns verify (CBA)^2=I, C^6=-I, and generic U=R(3/5,4/5)^6 != U^{-1}."""
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.regge.bianchi"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.regge.bianchi",
+        ],
         [
             "exact_metric_returns",
             "evaluate_rational_metric_return",
@@ -193,10 +201,11 @@ def test_f5_t1_rational_metric_returns_involutory_and_noninvolutory(e2e: Any) ->
     u_inv = _mat_inv_2x2(u)
     assert u != u_inv
     assert _mat_mul(u, u_inv) == [[Fraction(1), Fraction(0)], [Fraction(0), Fraction(1)]]
-    if isinstance(out, dict):
-        assert out.get("noninvolutory_distinct_from_inverse") is True or (
-            "generic_return_distinct_from_inverse" in out
-        )
+    assert isinstance(out, dict), f"Expected dict return from exact_metric_returns, got {out!r}"
+    assert (
+        out.get("noninvolutory_distinct_from_inverse") is True
+        or out.get("generic_return_distinct_from_inverse") is True
+    ), f"Expected True noninvolutory distinction flag in {out!r}"
 
 
 @pytest.mark.tier1
@@ -204,7 +213,11 @@ def test_f5_t1_rational_metric_returns_involutory_and_noninvolutory(e2e: Any) ->
 def test_f5_t1_spin2_order4_lift_vs_so2_order2_and_readout_memory(e2e: Any) -> None:
     """Spin(2) lift u=(0,1) has order 4 (u^2=-1, u^4=1) vs SO(2) order 2 and readout memory."""
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         ["spin_lift_test", "verify_spin2_lift", "evaluate_spin2_lift_and_memory"],
     )
     out = _unwrap_result(fn())
@@ -301,8 +314,8 @@ def test_f5_t2_freudenthal_degenerate_t_boundary_fails_spd(e2e: Any) -> None:
     """Negative control: large negative edge perturbation t=-2 fails Freudenthal Gram SPD."""
     _, fn = e2e.require_module_any(
         [
-            "gr_l1.domain.regge.bianchi",
             "gr_l1.domain.regge.freudenthal_bianchi",
+            "gr_l1.domain.regge.bianchi",
             "gr_l1.domain.regge.lorentzian_regge",
         ],
         [
@@ -329,7 +342,11 @@ def test_f5_t2_freudenthal_degenerate_t_boundary_fails_spd(e2e: Any) -> None:
 def test_f5_t2_bianchi_word_detects_missing_transport_or_wrong_order(e2e: Any) -> None:
     """Negative control: omitting T_h, flipping sigma_h, or swapping factors breaks identity."""
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.bianchi", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.freudenthal_bianchi",
+            "gr_l1.domain.regge.bianchi",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         [
             "ordered_dual_cell_bianchi_word",
             "evaluate_dual_cell_bianchi_word",
@@ -341,7 +358,21 @@ def test_f5_t2_bianchi_word_detects_missing_transport_or_wrong_order(e2e: Any) -
 
     no_transport = _unwrap_result(fn([ident, ident], rotations, signs))
     bad_sign = _unwrap_result(fn(transports, rotations, [1, 1]))
-    swapped = _unwrap_result(fn(list(reversed(transports)), list(reversed(rotations)), [-1, 1]))
+    # Note: for two factors A*B = I, B*A = I holds in any group; order sensitivity
+    # requires at least three non-commuting factors A*B*C = I -> B*A*C != I.
+    r_mat = rotations[0]
+    t0_mat = transports[0]
+    u1_mat = rotations[1]
+    r_inv_u1_inv = _mat_mul(
+        [[r_mat[j][i] for j in range(3)] for i in range(3)],
+        [[u1_mat[j][i] for j in range(3)] for i in range(3)],
+    )
+    triple_id = _unwrap_result(fn([t0_mat, ident, ident], [r_mat, r_mat, r_inv_u1_inv], [1, 1, 1]))
+    triple_ok = (
+        triple_id.get("is_identity") if isinstance(triple_id, dict) else triple_id.is_identity
+    )
+    assert triple_ok is True
+    swapped = _unwrap_result(fn([ident, t0_mat, ident], [r_mat, r_mat, r_inv_u1_inv], [1, 1, 1]))
     for bad in (no_transport, bad_sign, swapped):
         is_id = bad.get("is_identity") if isinstance(bad, dict) else bad.is_identity
         assert is_id is False, f"Corrupted dual-cell Bianchi word falsely returned identity: {bad}"
@@ -352,7 +383,11 @@ def test_f5_t2_bianchi_word_detects_missing_transport_or_wrong_order(e2e: Any) -
 def test_f5_t2_metric_return_distinguishes_reversal_on_noninvolutory_only(e2e: Any) -> None:
     """Loop reversal changes U=R(3/5,4/5)^6 (U != U^-1) while leaving -I unchanged."""
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.regge.bianchi"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.regge.bianchi",
+        ],
         ["compare_metric_return_reversal", "reverse_metric_return"],
     )
     ident = [[Fraction(1), Fraction(0)], [Fraction(0), Fraction(1)]]
@@ -450,7 +485,11 @@ def test_f5_t2_lorentz_boost_rejects_zero_or_negative_t_and_improper_so3(e2e: An
 def test_f5_t2_spin2_rejects_non_unit_lift_and_separates_order2_from_order4(e2e: Any) -> None:
     """Negative control: non-unit spinor (2, 0) fails Spin(2) check and order 2 != 4."""
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         ["verify_spin2_element", "spin_lift_order", "evaluate_spin2_lift_and_memory"],
     )
     assert _is_call_rejected(fn, (2, 0), allow_false=True), (

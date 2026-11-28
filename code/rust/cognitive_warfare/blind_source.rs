@@ -7,8 +7,7 @@
 
 use crate::assertion_audit::{
     audit_assertion, audit_summary_transport, classify_emission_mechanism,
-    evaluate_compatible_family, invalidate_on_target_change, make_execution_receipt,
-    AuditContext,
+    evaluate_compatible_family, invalidate_on_target_change, make_execution_receipt, AuditContext,
 };
 use crate::py::{flag, get, int, is_str, opt_eq, py_str, str_in, truthy, Object};
 use crate::finite_decisions::digest;
@@ -20,6 +19,19 @@ use std::collections::BTreeSet;
 
 mod strong_control;
 pub use strong_control::run_strong_comparison;
+
+mod ast06_competitor;
+mod sandboxed_ci;
+mod sandboxed_ci_corpus;
+pub use ast06_competitor::{
+    coverage_cost_matched_source_checking_competitor, run_ast06_strong_competitor_benchmark,
+};
+pub use sandboxed_ci::{
+    SandboxedCiReplayOracle, SandboxedCiSession, evaluate_multiturn_ci_log_baseline,
+    evaluate_multiturn_ci_log_competitor, run_multiturn_sandboxed_ci_benchmark,
+    warrant_audited_multiturn_ci_evaluator,
+};
+pub use sandboxed_ci_corpus::build_multiturn_ci_corpus;
 
 pub type Result<T> = std::result::Result<T, String>;
 
@@ -1637,4 +1649,3 @@ pub fn run_experiment() -> Result<Value> {
         },
     }))
 }
-

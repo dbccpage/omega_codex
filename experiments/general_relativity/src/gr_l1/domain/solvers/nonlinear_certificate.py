@@ -307,10 +307,73 @@ def verify_quadratic_1d_fixture() -> dict[str, object]:
     }
 
 
+def _five_triangle_fan_d1_and_omega() -> tuple[list[list[int]], list[Fraction]]:
+    from itertools import combinations
+
+    vertices = tuple(range(7))
+    faces = [(0, 1, i) for i in vertices[2:]]
+    edges = sorted({e for f in faces for e in combinations(f, 2)})
+    edge_idx: dict[tuple[int, int], int] = {(e[0], e[1]): idx for idx, e in enumerate(edges)}
+    d1: list[list[int]] = [[0] * len(edges) for _ in faces]
+    for row, face in enumerate(faces):
+        d1[row][edge_idx[(face[1], face[2])]] = 1
+        d1[row][edge_idx[(face[0], face[2])]] = -1
+        d1[row][edge_idx[(face[0], face[1])]] = 1
+    omega = [Fraction(0)] * len(edges)
+    omega[edge_idx[(0, 1)]] = Fraction(1)
+    return d1, omega
+
+
+def _fan_apply_d1(d1: Sequence[Sequence[int]], vec: Sequence[Fraction]) -> list[Fraction]:
+    return [
+        sum((d1[r][c] * vec[c] for c in range(len(vec))), Fraction(0))
+        for r in range(len(d1))
+    ]
+
+
+def _fan_steepest_step(
+    d1: Sequence[Sequence[int]],
+    omega: Sequence[Fraction],
+    divisor: int,
+) -> list[Fraction]:
+    res = _fan_apply_d1(d1, omega)
+    n_edges = len(omega)
+    grad = [
+        sum((d1[r][c] * res[r] for r in range(len(d1))), Fraction(0))
+        for c in range(n_edges)
+    ]
+    return [omega[c] - grad[c] / divisor for c in range(n_edges)]
+
+
+def five_triangle_fan_descent() -> dict[str, object]:
+    """Check simultaneous /3 descent failure (5 -> 20/3) and /7 fixture repair."""
+    d1, omega = _five_triangle_fan_d1_and_omega()
+    before = sum((abs(x) for x in _fan_apply_d1(d1, omega)), Fraction(0))
+    failed = _fan_steepest_step(d1, omega, divisor=3)
+    unit_step_after = sum((abs(x) for x in _fan_apply_d1(d1, failed)), Fraction(0))
+    repaired = _fan_steepest_step(d1, omega, divisor=7)
+    damped_after = sum((abs(x) for x in _fan_apply_d1(d1, repaired)), Fraction(0))
+    if before != 5 or unit_step_after != Fraction(20, 3) or damped_after != 0:
+        raise RuntimeError("Unexpected 5-triangle fan descent invariant values")
+    return {
+        "status": "CHECKED_EXACT",
+        "before": str(before),
+        "unit_step_after": str(unit_step_after),
+        "fixture_specific_damped_after": str(damped_after),
+        "damped_update": "omega - d1.T @ (d1 @ omega) / 7",
+        "scope": (
+            "The damped repair is checked only for this fixture; "
+            "no universal L1 descent claim."
+        ),
+        "authority_effect": "None",
+    }
+
+
 __all__ = [
     "AnalyticPremiseStatus",
     "NonlinearLowerBoundCertificate",
     "conditional_lower_bound",
     "evaluate_conditional_lower_bound",
+    "five_triangle_fan_descent",
     "verify_quadratic_1d_fixture",
 ]

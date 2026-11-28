@@ -72,7 +72,7 @@ def test_t3_02_f1_f5_gr002_freudenthal_bianchi_matches_python(
         encoding="utf-8"
     )
     _, fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.bianchi", "gr_l1.domain.regge.freudenthal_bianchi"],
+        ["gr_l1.domain.regge.freudenthal_bianchi", "gr_l1.domain.regge.bianchi"],
         [
             "four_torus_linearized_scalar_bianchi",
             "freudenthal_linearized_scalar_bianchi_counterexample",
@@ -113,18 +113,27 @@ def test_t3_04_f1_f5_regge_walk_prose_matches_noninvolutory_and_spin2(
     walk_md = (exp_root / "REGGE_WALK.md").read_text(encoding="utf-8")
     assert ("U^{-1}" in walk_md or "U⁻¹" in walk_md) and "Spin(2)" in walk_md
     _, ret_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.regge.bianchi"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.regge.bianchi",
+        ],
         ["exact_metric_returns", "evaluate_rational_metric_return"],
     )
     _, spin_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         ["spin_lift_test", "verify_spin2_lift"],
     )
     ret_out = _unwrap_result(ret_fn())
-    if isinstance(ret_out, dict):
-        assert ret_out.get("noninvolutory_distinct_from_inverse") is True or bool(
-            ret_out.get("generic_return_distinct_from_inverse")
-        )
+    assert isinstance(ret_out, dict), f"Expected dict from ret_fn(), got {ret_out!r}"
+    assert (
+        ret_out.get("noninvolutory_distinct_from_inverse") is True
+        or ret_out.get("generic_return_distinct_from_inverse") is True
+    ), f"Expected True noninvolutory flag in {ret_out!r}"
     spin_out = _unwrap_result(spin_fn())
     assert spin_out["spin_order"] == 4 and spin_out["vector_order"] == 2
 
@@ -338,7 +347,7 @@ def test_t3_11_f4_f5_bianchi_failure_vs_exact_l1_quotient_on_freudenthal_cochain
         "gr_l1.domain.solvers.exact_lp", ["solve_exact_l1_quotient_checked"]
     )
     _, bianchi_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.bianchi", "gr_l1.domain.regge.freudenthal_bianchi"],
+        ["gr_l1.domain.regge.freudenthal_bianchi", "gr_l1.domain.regge.bianchi"],
         [
             "four_torus_linearized_scalar_bianchi",
             "freudenthal_linearized_scalar_bianchi_counterexample",
@@ -450,7 +459,11 @@ def test_t3_15_f5_f6_kasner_curved_vacuum_vs_lorentz_norm_nogo(e2e: Any) -> None
 def test_t3_16_f5_f6_spin2_lift_and_phase_closure_period_vs_anisotropy(e2e: Any) -> None:
     """Spin(2) order-4 vs SO(2) order-2 aligns with phase-period modulo 2*pi and anisotropy."""
     _, spin_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         ["spin_lift_test", "verify_spin2_lift"],
     )
     _, pc_fn = e2e.require_module_any(

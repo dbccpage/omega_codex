@@ -134,11 +134,19 @@ def test_f4_t1_weighted_exact_l1_quotient_and_dual_box(e2e: Any) -> None:
         out = _unwrap_result(
             fn(_TRIANGLE_D0, omega, [0, 2, 1], [Fraction(1, 2)] * 3, weights=weights)
         )
-        assert out is True or (
-            getattr(out, "primal_obj", expected_obj) == expected_obj
-            and getattr(out, "dual_obj", expected_obj) == expected_obj
-            and getattr(out, "duality_gap", 0) == 0
-        )
+        missing = object()
+        if out is not True:
+            if isinstance(out, dict):
+                primal = out.get("primal_obj", missing)
+                dual = out.get("dual_obj", missing)
+                gap = out.get("duality_gap", missing)
+            else:
+                primal = getattr(out, "primal_obj", missing)
+                dual = getattr(out, "dual_obj", missing)
+                gap = getattr(out, "duality_gap", missing)
+            assert primal == expected_obj and dual == expected_obj and gap == 0, (
+                f"Expected True or certified weighted obj={expected_obj}, got {out!r}"
+            )
 
 
 @pytest.mark.tier1
@@ -267,10 +275,10 @@ def test_f4_t1_five_triangle_fan_descent_failure_and_damped_fixture(e2e: Any) ->
         ["five_triangle_fan_descent", "fan_descent_fixture", "check_fan_descent"],
     )
     rep = _unwrap_result(fan_fn())
-    if isinstance(rep, dict):
-        assert Fraction(rep["before"]) == 5
-        assert Fraction(rep["unit_step_after"]) == Fraction(20, 3)
-        assert Fraction(rep["fixture_specific_damped_after"]) == 0
+    assert isinstance(rep, dict), f"Expected dict report from fan_fn(), got {rep!r}"
+    assert Fraction(rep["before"]) == 5
+    assert Fraction(rep["unit_step_after"]) == Fraction(20, 3)
+    assert Fraction(rep["fixture_specific_damped_after"]) == 0
 
 
 @pytest.mark.tier1

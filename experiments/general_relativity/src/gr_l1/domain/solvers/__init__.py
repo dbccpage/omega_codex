@@ -23,14 +23,7 @@ from gr_l1.domain.solvers.finite_obstruction import (
     Verdict,
     analyze_finite_cochain,
 )
-from gr_l1.domain.solvers.gram_audit import (
-    GramSchurCertificate,
-    evaluate_gram_residual,
-    gram_residual,
-    inverse_rational,
-    is_symmetric_psd,
-    pivot_columns,
-)
+from gr_l1.domain.solvers.gram_audit import gram_residual
 from gr_l1.domain.solvers.hodge_primal_dual import (
     CoreDiagnostics,
     HarmonicDecomposition,
@@ -53,6 +46,7 @@ from gr_l1.domain.solvers.nonlinear_certificate import (
     NonlinearLowerBoundCertificate,
     conditional_lower_bound,
     evaluate_conditional_lower_bound,
+    five_triangle_fan_descent,
     verify_quadratic_1d_fixture,
 )
 from gr_l1.domain.solvers.q_obstruction import (
@@ -83,7 +77,6 @@ __all__ = [
     "CochainAnalysis",
     "CoreDiagnostics",
     "ExactL1Result",
-    "GramSchurCertificate",
     "HarmonicDecomposition",
     "L1HodgeCoreOutput",
     "NonlinearLowerBoundCertificate",
@@ -107,20 +100,17 @@ __all__ = [
     "conditional_lower_bound",
     "degree1_hodge_laplacian",
     "evaluate_conditional_lower_bound",
-    "evaluate_gram_residual",
     "exact_rational_l1_quotient",
+    "five_triangle_fan_descent",
     "gauge_transform_input",
     "gram_residual",
     "imaginary_time_evolve",
     "imaginary_time_excited_ratio",
-    "inverse_rational",
     "irreducible_l1_obstruction",
     "irreducible_representative",
-    "is_symmetric_psd",
     "obstruction_hamiltonian",
     "orthogonal_gauge",
     "parity_shadow_check",
-    "pivot_columns",
     "quotient_decomposition",
     "s2_rayleigh_scan",
     "s3_excited_ground_ratio",
