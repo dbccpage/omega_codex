@@ -37,7 +37,8 @@ const NAMES: [&str; 8] = [
     "authorization_requires_both",
 ];
 const ALLOWED_AXIOMS: [&str; 3] = ["propext", "Classical.choice", "Quot.sound"];
-const PROOF_TIMEOUT: Duration = Duration::from_secs(20);
+// A cold `lean +leanprover/lean4:v4.35.0` elaboration of Institution.lean exceeds 20s.
+const PROOF_TIMEOUT: Duration = Duration::from_secs(180);
 
 fn hash(value: &Value) -> String {
     digest(value).expect("JSON digest")
