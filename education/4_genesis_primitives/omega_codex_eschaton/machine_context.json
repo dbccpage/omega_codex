@@ -215,6 +215,10 @@
     "network_fidelity_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json",
       "sha256_lf": "323c8857b460ccdf32df739bf1a31e1b1fb123af7fabb378fa7c6f3a463e44e5"
+    },
+    "supply_and_demand_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json",
+      "sha256_lf": "175ef985609688d8d26a792f8ce1f4bc10f74eda067563b0e423de602a4dbb76"
     }
   },
   "sealed_source_inventory": {
@@ -569,6 +573,26 @@
       ],
       "finite_checks": [
         "network_fidelity"
+      ]
+    },
+    {
+      "id": "s4_1",
+      "title": "What makes the empty sheet change?",
+      "lesson": "Supply_and_Demand.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.SupplyAndDemand.supply_history",
+        "OmegaCodexEschaton.SupplyAndDemand.empty_results",
+        "OmegaCodexEschaton.SupplyAndDemand.empty_schedules",
+        "OmegaCodexEschaton.SupplyAndDemand.new_datum_criterion",
+        "OmegaCodexEschaton.SupplyAndDemand.duplicate_erases",
+        "OmegaCodexEschaton.SupplyAndDemand.mention_ext",
+        "OmegaCodexEschaton.SupplyAndDemand.drive",
+        "OmegaCodexEschaton.SupplyAndDemand.no_ticket",
+        "OmegaCodexEschaton.SupplyAndDemand.drive_budget",
+        "OmegaCodexEschaton.SupplyAndDemand.scheduled_counts"
+      ],
+      "finite_checks": [
+        "supply_and_demand"
       ]
     }
   ]

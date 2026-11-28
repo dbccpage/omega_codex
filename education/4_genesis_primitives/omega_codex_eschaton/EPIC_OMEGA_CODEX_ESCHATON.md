@@ -138,6 +138,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S3.3 lesson](Network_Fidelity.md) follows a loop that fixes one ordered pair and moves another.
 
+[The S4.1 lesson](Supply_and_Demand.md) compares two histories on one empty sheet, then follows the returned demand through a two-step budget.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

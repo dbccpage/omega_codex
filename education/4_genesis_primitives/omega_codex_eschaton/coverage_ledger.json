@@ -5180,6 +5180,781 @@
       "dag": [
         "DER-132"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "git_blob": "a72b651e326d5f4de53b78c00fd7bcdd05a8cc70",
+      "sha256_lf": "9c4f626b1d68ea65f526146fd33ae33ddbdcdd80c60c85d87375e6fa08428246",
+      "imports": [
+        "Derivation.Erasure",
+        "Derivation.Ext",
+        "Ignition",
+        "AutonomousStepping"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.SupplyAndDemand.supply_history": {
+          "line": 11,
+          "source_signature": "theorem supply_history (history : List Event) (only : Ignition.AllSupply history) (r : Regime) :\n    replayE history r = some r"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.empty_results": {
+          "line": 14,
+          "source_signature": "theorem empty_results (i : Inst) (d e : Nat) :\n    ¬ derivable genesis i ∧ collapsed genesis d e"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.empty_schedules": {
+          "line": 18,
+          "source_signature": "theorem empty_schedules :\n    replayE [.supply 0] genesis = some genesis ∧\n    replayE (Ignition.block genesis) genesis = some (Ignition.blockState genesis) ∧\n    Ignition.blockState genesis ≠ genesis"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.new_datum_criterion": {
+          "line": 27,
+          "source_signature": "theorem new_datum_criterion {r : Regime} (wf : r.wf) (rules : r.rules = []) (a : Nat) :\n    collapsed (Ignition.grow r) a r.data ↔ ¬ Ignition.Mentioned r a"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.duplicate_erases": {
+          "line": 31,
+          "source_signature": "theorem duplicate_erases (t : TRegime) (token : Nat) (present : token ∈ t.tokens) :\n    eraseEvent t (.admitDatum token) = .supply token ∧\n      (replayT [.admitDatum token] t).map TRegime.erase = some t.erase"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.mention_ext": {
+          "line": 38,
+          "source_signature": "theorem mention_ext {r s : Regime} (same : RegimeExt r s) (d : Nat) :\n    Ignition.Mentioned r d ↔ Ignition.Mentioned s d"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.drive": {
+          "line": 49,
+          "source_signature": "def drive : Nat → CarrierState → Option Demand → CarrierState\n  | 0, s, _ => s\n  | n + 1, s, d =>\n    match step_demand s d with\n    | .transition next ticket => drive n next (some ticket)\n    | .quiescent stopped | .refusal stopped _ => stopped"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.no_ticket": {
+          "line": 56,
+          "source_signature": "theorem no_ticket (fuel : Nat) (s : CarrierState) : drive fuel s none = s"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.drive_budget": {
+          "line": 59,
+          "source_signature": "theorem drive_budget (s : CarrierState) (number priority : Nat) (status : DemandStatus)\n    (eligible : status = .pending ∨ status = .reopened) (b : Nat) :\n    drive b s (some ⟨number, priority, b, status⟩) = run_budget s b"
+        },
+        "OmegaCodexEschaton.SupplyAndDemand.scheduled_counts": {
+          "line": 71,
+          "source_signature": "theorem scheduled_counts (s : CarrierState) (number priority budget : Nat) :\n    let result"
+        }
+      },
+      "holds_on": [
+        "sealed replay grammar",
+        "opaque tokens, recorded instances and contexts",
+        "demand status, budget and explicit resubmission policy"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "model_specialization",
+      "decision": "Proves both lawful histories at the empty regime and derives scheduled counters from actual demand transitions.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ],
+      "evidence": "verification/supply_and_demand.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Basic.lean",
+      "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1",
+      "sha256_lf": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "imports": [],
+      "declarations": {
+        "Derivation.Regime": {
+          "line": 53,
+          "source_signature": "structure Regime"
+        },
+        "Derivation.Event": {
+          "line": 134,
+          "source_signature": "inductive Event"
+        },
+        "Derivation.stepE": {
+          "line": 145,
+          "source_signature": "def stepE (r : Regime) : Event → Option Regime\n  | .supply _ => some r\n  | .admitDatum => some { r with data"
+        },
+        "Derivation.replayE": {
+          "line": 166,
+          "source_signature": "def replayE (h : List Event) (base : Regime) : Option Regime"
+        },
+        "Derivation.collapsed": {
+          "line": 117,
+          "source_signature": "def collapsed (r : Regime) (d d' : Nat) : Prop"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Uses the event grammar and contextual derivability judgments.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Basic.lean",
+      "git_blob": "610d8fc982853807eb892eaaf683fc4eb2959cc1",
+      "sha256_lf": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+      "imports": [],
+      "declarations": {
+        "Derivation.Regime": {
+          "line": 53,
+          "source_signature": "structure Regime"
+        },
+        "Derivation.Event": {
+          "line": 134,
+          "source_signature": "inductive Event"
+        },
+        "Derivation.stepE": {
+          "line": 145,
+          "source_signature": "def stepE (r : Regime) : Event → Option Regime\n  | .supply _ => some r\n  | .admitDatum => some { r with data"
+        },
+        "Derivation.replayE": {
+          "line": 166,
+          "source_signature": "def replayE (h : List Event) (base : Regime) : Option Regime"
+        },
+        "Derivation.collapsed": {
+          "line": 117,
+          "source_signature": "def collapsed (r : Regime) (d d' : Nat) : Prop"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Uses the event grammar and contextual derivability judgments.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Inertia.lean",
+      "git_blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "sha256_lf": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.genesis": {
+          "line": 14,
+          "source_signature": "def genesis : Regime"
+        },
+        "Derivation.genesis_underivable": {
+          "line": 21,
+          "source_signature": "theorem genesis_underivable (i : Inst) : ¬ derivable genesis i"
+        },
+        "Derivation.supply_no_op": {
+          "line": 17,
+          "source_signature": "theorem supply_no_op (r : Regime) (t : Nat) :\n    stepE r (.supply t) = some r"
+        },
+        "Derivation.collapsed_of_no_insts": {
+          "line": 40,
+          "source_signature": "theorem collapsed_of_no_insts (r : Regime) (hi : r.insts = [])\n    (d d' : Nat) : collapsed r d d'"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Empty stores and bare supplies determine the inert case.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Inertia.lean",
+      "git_blob": "99c0597259c0f759a1790a970a432e7e9b59d4b5",
+      "sha256_lf": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.genesis": {
+          "line": 14,
+          "source_signature": "def genesis : Regime"
+        },
+        "Derivation.genesis_underivable": {
+          "line": 21,
+          "source_signature": "theorem genesis_underivable (i : Inst) : ¬ derivable genesis i"
+        },
+        "Derivation.supply_no_op": {
+          "line": 17,
+          "source_signature": "theorem supply_no_op (r : Regime) (t : Nat) :\n    stepE r (.supply t) = some r"
+        },
+        "Derivation.collapsed_of_no_insts": {
+          "line": 40,
+          "source_signature": "theorem collapsed_of_no_insts (r : Regime) (hi : r.insts = [])\n    (d d' : Nat) : collapsed r d d'"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Empty stores and bare supplies determine the inert case.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Mention.lean",
+      "git_blob": "3bde13ea2aa871aa8fdd2a7848a4789567a648f8",
+      "sha256_lf": "68722b804252dd95129d8619db0b2e11ac36d4245747aab1acddea52172f6f03",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.mem_plug_of_hole": {
+          "line": 40,
+          "source_signature": "theorem mem_plug_of_hole {c : Ctx} (h : none ∈ c.slots) (d : Nat) :\n    d ∈ (plug c d).2"
+        },
+        "Derivation.collapsed_fresh_datum": {
+          "line": 124,
+          "source_signature": "theorem collapsed_fresh_datum (r : Regime) (d d' : Nat)\n    (hwf : ∀ p ∈ r.insts, ∀ a ∈ p.2, a < r.data) :\n    collapsed { r with data"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Hole substitution exposes mentions in recorded instances. The Ignition criterion specializes the result to a fresh datum.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Mention.lean",
+      "git_blob": "3bde13ea2aa871aa8fdd2a7848a4789567a648f8",
+      "sha256_lf": "68722b804252dd95129d8619db0b2e11ac36d4245747aab1acddea52172f6f03",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.mem_plug_of_hole": {
+          "line": 40,
+          "source_signature": "theorem mem_plug_of_hole {c : Ctx} (h : none ∈ c.slots) (d : Nat) :\n    d ∈ (plug c d).2"
+        },
+        "Derivation.collapsed_fresh_datum": {
+          "line": 124,
+          "source_signature": "theorem collapsed_fresh_datum (r : Regime) (d d' : Nat)\n    (hwf : ∀ p ∈ r.insts, ∀ a ∈ p.2, a < r.data) :\n    collapsed { r with data"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Hole substitution exposes mentions in recorded instances. The Ignition criterion specializes the result to a fresh datum.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Erasure.lean",
+      "git_blob": "b855d58a7196c13591b6d43c3dac68adb58f146c",
+      "sha256_lf": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.eraseEvent": {
+          "line": 68,
+          "source_signature": "def eraseEvent (t : TRegime) : TEvent → Event\n  | .supply tok => .supply tok\n  | .admitDatum tok =>\n      if tok ∈ t.tokens then .supply tok else .admitDatum\n  | .admitForm a => .admitForm a\n  | .admitInst f args => .admitInst f args\n  | .admitRuleAll f => .admitRuleAll f\n  | .impose i j => .impose i j"
+        },
+        "Derivation.erase_replay": {
+          "line": 138,
+          "source_signature": "theorem erase_replay (h : List TEvent) (base : TRegime) :\n    (replayT h base).map TRegime.erase =\n      replayE (eraseHistory base h) base.erase"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "A duplicate token erases to a bare supply under the actual erasure simulation.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Erasure.lean",
+      "git_blob": "b855d58a7196c13591b6d43c3dac68adb58f146c",
+      "sha256_lf": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.eraseEvent": {
+          "line": 68,
+          "source_signature": "def eraseEvent (t : TRegime) : TEvent → Event\n  | .supply tok => .supply tok\n  | .admitDatum tok =>\n      if tok ∈ t.tokens then .supply tok else .admitDatum\n  | .admitForm a => .admitForm a\n  | .admitInst f args => .admitInst f args\n  | .admitRuleAll f => .admitRuleAll f\n  | .impose i j => .impose i j"
+        },
+        "Derivation.erase_replay": {
+          "line": 138,
+          "source_signature": "theorem erase_replay (h : List TEvent) (base : TRegime) :\n    (replayT h base).map TRegime.erase =\n      replayE (eraseHistory base h) base.erase"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "A duplicate token erases to a bare supply under the actual erasure simulation.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Ext.lean",
+      "git_blob": "c8f26439772ad3d02c8e66c48dc59aa8bbd360ef",
+      "sha256_lf": "6c597b6410a07ec153c6192ae2269bc604fd8b6e97941108af1d27b4a8e83d0e",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.SetEq": {
+          "line": 21,
+          "source_signature": "def SetEq {α : Type} (l1 l2 : List α) : Prop"
+        },
+        "Derivation.RegimeExt": {
+          "line": 37,
+          "source_signature": "def RegimeExt (r s : Regime) : Prop"
+        },
+        "Derivation.collapsed_ext": {
+          "line": 62,
+          "source_signature": "theorem collapsed_ext {r s : Regime} (h : RegimeExt r s) (d d' : Nat) :\n    collapsed r d d' ↔ collapsed s d d'"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Setwise agreement of instance membership transports mentions and contextual collapse.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Ext.lean",
+      "git_blob": "c8f26439772ad3d02c8e66c48dc59aa8bbd360ef",
+      "sha256_lf": "6c597b6410a07ec153c6192ae2269bc604fd8b6e97941108af1d27b4a8e83d0e",
+      "imports": [
+        "Derivation.Basic"
+      ],
+      "declarations": {
+        "Derivation.SetEq": {
+          "line": 21,
+          "source_signature": "def SetEq {α : Type} (l1 l2 : List α) : Prop"
+        },
+        "Derivation.RegimeExt": {
+          "line": 37,
+          "source_signature": "def RegimeExt (r s : Regime) : Prop"
+        },
+        "Derivation.collapsed_ext": {
+          "line": 62,
+          "source_signature": "theorem collapsed_ext {r s : Regime} (h : RegimeExt r s) (d d' : Nat) :\n    collapsed r d d' ↔ collapsed s d d'"
+        }
+      },
+      "holds_on": [
+        "regime, event grammar and indicated membership or well-formedness conditions"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Setwise agreement of instance membership transports mentions and contextual collapse.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/eschaton/sources/f7bc4af9/research/local_reuse/lean/LocalReuse.lean",
+      "git_blob": "af0ea77eb5845dce58888dc582fc4adb56547e86",
+      "sha256_lf": "624bbd8db7609885f84190e744dbf0edb2ef9b091ea44e7a926e5ab7819242ac",
+      "imports": [
+        "Derivation.Erasure",
+        "Derivation.Inertia",
+        "Derivation.Progress",
+        "Derivation.Rounds",
+        "Derivation.TraceAlgebra"
+      ],
+      "declarations": {
+        "LocalReuse.replayE_suffix": {
+          "line": 19,
+          "source_signature": "theorem replayE_suffix (pre suffix : List Event) (base : Regime) :\n    replayE (pre ++ suffix) base =\n      (replayE pre base).bind (fun cut => replayE suffix cut)"
+        }
+      },
+      "holds_on": [
+        "specified histories, tickets or local replay hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "research/local_reuse/lean/LocalReuse.lean",
+      "git_blob": "af0ea77eb5845dce58888dc582fc4adb56547e86",
+      "sha256_lf": "624bbd8db7609885f84190e744dbf0edb2ef9b091ea44e7a926e5ab7819242ac",
+      "imports": [
+        "Derivation.Erasure",
+        "Derivation.Inertia",
+        "Derivation.Progress",
+        "Derivation.Rounds",
+        "Derivation.TraceAlgebra"
+      ],
+      "declarations": {
+        "LocalReuse.replayE_suffix": {
+          "line": 19,
+          "source_signature": "theorem replayE_suffix (pre suffix : List Event) (base : Regime) :\n    replayE (pre ++ suffix) base =\n      (replayE pre base).bind (fun cut => replayE suffix cut)"
+        }
+      },
+      "holds_on": [
+        "specified histories, tickets or local replay hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "source_equality",
+      "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/eschaton/sources/f7bc4af9/research/ignition/lean/Ignition.lean",
+      "git_blob": "1f444f80116b6ad438247662719e5c617525fbc9",
+      "sha256_lf": "b2051e09657a7b0f43d7b7fce026bf032dd806157b014022d9ee075b410e484d",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Inertia",
+        "Derivation.Mention",
+        "Derivation.Progress",
+        "Derivation.Minimality",
+        "Derivation.Rounds",
+        "Derivation.Compression",
+        "Derivation.PresentationRelativity",
+        "LocalReuse"
+      ],
+      "declarations": {
+        "Ignition.AllSupply": {
+          "line": 75,
+          "source_signature": "def AllSupply (h : List Event) : Prop"
+        },
+        "Ignition.inert_history": {
+          "line": 79,
+          "source_signature": "theorem inert_history : ∀ (h : List Event), AllSupply h → ∀ r : Regime,\n    replayE h r = some r\n  | [], _, _ => rfl\n  | e :: rest, hall, r => by\n      obtain ⟨t, ht⟩"
+        },
+        "Ignition.Mentioned": {
+          "line": 96,
+          "source_signature": "def Mentioned (r : Regime) (d : Nat) : Prop"
+        },
+        "Ignition.grow_demand_iff": {
+          "line": 238,
+          "source_signature": "theorem grow_demand_iff {r : Regime} (hwf : r.wf) (hrules : r.rules = [])\n    (a : Nat) : collapsed (grow r) a r.data ↔ ¬ Mentioned r a"
+        },
+        "Ignition.Good": {
+          "line": 460,
+          "source_signature": "def Good (r : Regime) : Prop"
+        },
+        "Ignition.block": {
+          "line": 535,
+          "source_signature": "def block (r : Regime) : List Event"
+        },
+        "Ignition.blockState": {
+          "line": 544,
+          "source_signature": "def blockState (r : Regime) : Regime"
+        },
+        "Ignition.runHist_replays": {
+          "line": 679,
+          "source_signature": "theorem runHist_replays {r : Regime} (hg : Good r) :\n    ∀ k, replayE (runHist r k) r = some (runState r k)\n  | 0 => rfl\n  | k + 1 => by\n      show replayE (runHist r k ++ block (runState r k)) r = some (blockState (runState r k))\n      rw [LocalReuse.replayE_suffix, runHist_replays hg k]\n      exact block_replays (runState_good hg k)"
+        },
+        "Ignition.runState_data": {
+          "line": 691,
+          "source_signature": "theorem runState_data (r : Regime) : ∀ k, (runState r k).data = r.data + 2 * k\n  | 0 => rfl\n  | k + 1 => by\n      show (runState r k).data + 2 = r.data + 2 * (k + 1)\n      rw [runState_data r k]\n      omega"
+        },
+        "Ignition.idle_and_active_both_lawful": {
+          "line": 732,
+          "source_signature": "theorem idle_and_active_both_lawful {r : Regime} (hg : Good r) :\n    replayE [Event.supply 0] r = some r ∧\n      replayE (block r) r = some (blockState r) ∧ blockState r ≠ r"
+        }
+      },
+      "holds_on": [
+        "specified histories, tickets or local replay hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "research/ignition/lean/Ignition.lean",
+      "git_blob": "1f444f80116b6ad438247662719e5c617525fbc9",
+      "sha256_lf": "b2051e09657a7b0f43d7b7fce026bf032dd806157b014022d9ee075b410e484d",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Inertia",
+        "Derivation.Mention",
+        "Derivation.Progress",
+        "Derivation.Minimality",
+        "Derivation.Rounds",
+        "Derivation.Compression",
+        "Derivation.PresentationRelativity",
+        "LocalReuse"
+      ],
+      "declarations": {
+        "Ignition.AllSupply": {
+          "line": 75,
+          "source_signature": "def AllSupply (h : List Event) : Prop"
+        },
+        "Ignition.inert_history": {
+          "line": 79,
+          "source_signature": "theorem inert_history : ∀ (h : List Event), AllSupply h → ∀ r : Regime,\n    replayE h r = some r\n  | [], _, _ => rfl\n  | e :: rest, hall, r => by\n      obtain ⟨t, ht⟩"
+        },
+        "Ignition.Mentioned": {
+          "line": 96,
+          "source_signature": "def Mentioned (r : Regime) (d : Nat) : Prop"
+        },
+        "Ignition.grow_demand_iff": {
+          "line": 238,
+          "source_signature": "theorem grow_demand_iff {r : Regime} (hwf : r.wf) (hrules : r.rules = [])\n    (a : Nat) : collapsed (grow r) a r.data ↔ ¬ Mentioned r a"
+        },
+        "Ignition.Good": {
+          "line": 460,
+          "source_signature": "def Good (r : Regime) : Prop"
+        },
+        "Ignition.block": {
+          "line": 535,
+          "source_signature": "def block (r : Regime) : List Event"
+        },
+        "Ignition.blockState": {
+          "line": 544,
+          "source_signature": "def blockState (r : Regime) : Regime"
+        },
+        "Ignition.runHist_replays": {
+          "line": 679,
+          "source_signature": "theorem runHist_replays {r : Regime} (hg : Good r) :\n    ∀ k, replayE (runHist r k) r = some (runState r k)\n  | 0 => rfl\n  | k + 1 => by\n      show replayE (runHist r k ++ block (runState r k)) r = some (blockState (runState r k))\n      rw [LocalReuse.replayE_suffix, runHist_replays hg k]\n      exact block_replays (runState_good hg k)"
+        },
+        "Ignition.runState_data": {
+          "line": 691,
+          "source_signature": "theorem runState_data (r : Regime) : ∀ k, (runState r k).data = r.data + 2 * k\n  | 0 => rfl\n  | k + 1 => by\n      show (runState r k).data + 2 = r.data + 2 * (k + 1)\n      rw [runState_data r k]\n      omega"
+        },
+        "Ignition.idle_and_active_both_lawful": {
+          "line": 732,
+          "source_signature": "theorem idle_and_active_both_lawful {r : Regime} (hg : Good r) :\n    replayE [Event.supply 0] r = some r ∧\n      replayE (block r) r = some (blockState r) ∧ blockState r ≠ r"
+        }
+      },
+      "holds_on": [
+        "specified histories, tickets or local replay hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "source_equality",
+      "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "00cc849f30cacce4128418a3baa5cf305491f79d",
+      "path": "atlas/eschaton/sources/f7bc4af9/research/g015_autonomous_stepping/lean/AutonomousStepping.lean",
+      "git_blob": "083a9fc230c99a7dbda7a362b14abd657bfc84ff",
+      "sha256_lf": "f39db06dcd56bdf3ff92fcb74c53439199f4b4bd7a8d387a3389a86a22a5bc7f",
+      "imports": [],
+      "declarations": {
+        "G015AutonomousStepping.Demand": {
+          "line": 25,
+          "source_signature": "structure Demand"
+        },
+        "G015AutonomousStepping.CarrierState": {
+          "line": 32,
+          "source_signature": "structure CarrierState"
+        },
+        "G015AutonomousStepping.step_demand": {
+          "line": 45,
+          "source_signature": "def step_demand (s : CarrierState) (d : Option Demand) : StepResult"
+        },
+        "G015AutonomousStepping.run_budget": {
+          "line": 99,
+          "source_signature": "def run_budget (s : CarrierState) (b : Nat) : CarrierState"
+        },
+        "G015AutonomousStepping.inert_history_quiescent": {
+          "line": 64,
+          "source_signature": "theorem inert_history_quiescent (s : CarrierState) :\n    step_demand s none = StepResult.quiescent s"
+        },
+        "G015AutonomousStepping.refusal_preserves_state": {
+          "line": 69,
+          "source_signature": "theorem refusal_preserves_state (s : CarrierState) (dem : Demand) (h : dem.status = DemandStatus.active) :\n    ∃ reason, step_demand s (some dem) = StepResult.refusal s reason"
+        },
+        "G015AutonomousStepping.resource_conservation": {
+          "line": 76,
+          "source_signature": "theorem resource_conservation (s : CarrierState) (dem : Demand)\n    (h_stat : dem.status = DemandStatus.pending ∨ dem.status = DemandStatus.reopened)\n    (h_pos : dem.budget > 0) :\n    ∃ (s' : CarrierState) (d' : Demand),\n      step_demand s (some dem) = StepResult.transition s' d' ∧\n      s'.steps = s.steps + 1 ∧\n      s'.resource = s.resource + 1"
+        },
+        "G015AutonomousStepping.finite_saturation_steps": {
+          "line": 105,
+          "source_signature": "theorem finite_saturation_steps (s : CarrierState) (b : Nat) :\n    (run_budget s b).steps = s.steps + b"
+        },
+        "G015AutonomousStepping.finite_saturation_resources": {
+          "line": 116,
+          "source_signature": "theorem finite_saturation_resources (s : CarrierState) (b : Nat) :\n    (run_budget s b).resource = s.resource + b"
+        }
+      },
+      "holds_on": [
+        "specified histories, tickets or local replay hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "specialization",
+      "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "research/g015_autonomous_stepping/lean/AutonomousStepping.lean",
+      "git_blob": "083a9fc230c99a7dbda7a362b14abd657bfc84ff",
+      "sha256_lf": "f39db06dcd56bdf3ff92fcb74c53439199f4b4bd7a8d387a3389a86a22a5bc7f",
+      "imports": [],
+      "declarations": {
+        "G015AutonomousStepping.Demand": {
+          "line": 25,
+          "source_signature": "structure Demand"
+        },
+        "G015AutonomousStepping.CarrierState": {
+          "line": 32,
+          "source_signature": "structure CarrierState"
+        },
+        "G015AutonomousStepping.step_demand": {
+          "line": 45,
+          "source_signature": "def step_demand (s : CarrierState) (d : Option Demand) : StepResult"
+        },
+        "G015AutonomousStepping.run_budget": {
+          "line": 99,
+          "source_signature": "def run_budget (s : CarrierState) (b : Nat) : CarrierState"
+        },
+        "G015AutonomousStepping.inert_history_quiescent": {
+          "line": 64,
+          "source_signature": "theorem inert_history_quiescent (s : CarrierState) :\n    step_demand s none = StepResult.quiescent s"
+        },
+        "G015AutonomousStepping.refusal_preserves_state": {
+          "line": 69,
+          "source_signature": "theorem refusal_preserves_state (s : CarrierState) (dem : Demand) (h : dem.status = DemandStatus.active) :\n    ∃ reason, step_demand s (some dem) = StepResult.refusal s reason"
+        },
+        "G015AutonomousStepping.resource_conservation": {
+          "line": 76,
+          "source_signature": "theorem resource_conservation (s : CarrierState) (dem : Demand)\n    (h_stat : dem.status = DemandStatus.pending ∨ dem.status = DemandStatus.reopened)\n    (h_pos : dem.budget > 0) :\n    ∃ (s' : CarrierState) (d' : Demand),\n      step_demand s (some dem) = StepResult.transition s' d' ∧\n      s'.steps = s.steps + 1 ∧\n      s'.resource = s.resource + 1"
+        },
+        "G015AutonomousStepping.finite_saturation_steps": {
+          "line": 105,
+          "source_signature": "theorem finite_saturation_steps (s : CarrierState) (b : Nat) :\n    (run_budget s b).steps = s.steps + b"
+        },
+        "G015AutonomousStepping.finite_saturation_resources": {
+          "line": 116,
+          "source_signature": "theorem finite_saturation_resources (s : CarrierState) (b : Nat) :\n    (run_budget s b).resource = s.resource + b"
+        }
+      },
+      "holds_on": [
+        "specified histories, tickets or local replay hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "correspondence": "source_equality",
+      "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Supply_and_Demand.md",
+      "story": "S4.1",
+      "dag": [
+        "DER-16822"
+      ]
     }
   ],
   "later_queue": {
@@ -5202,5 +5977,43 @@
     "correspondence_verified": "Checked agreement of the named representations.",
     "maintained_owner_reused": "Existing maintained implementation or proof used for the stated task.",
     "reconstructed_in_omega": "Selected native interface implemented, taught and compiler-checked independently of recovered modules."
-  }
+  },
+  "research_source_root": "atlas/eschaton/sources/f7bc4af9",
+  "reviewed_research_sources": [
+    {
+      "path": "research/local_reuse/lean/LocalReuse.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "af0ea77eb5845dce58888dc582fc4adb56547e86",
+      "story": "S4.1",
+      "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix."
+    },
+    {
+      "path": "research/ignition/lean/Ignition.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "1f444f80116b6ad438247662719e5c617525fbc9",
+      "story": "S4.1",
+      "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant."
+    },
+    {
+      "path": "research/ignition/lean/Inventory.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "8b28d495958aba08a78e356340e24cac59849dae",
+      "story": "S4.1",
+      "decision": "Environment census and dependency-printing commands for Ignition, including generated declarations. The archived audit records 93 theorem declarations including generated ones."
+    },
+    {
+      "path": "research/g015_autonomous_stepping/lean/AutonomousStepping.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "083a9fc230c99a7dbda7a362b14abd657bfc84ff",
+      "story": "S4.1",
+      "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy."
+    },
+    {
+      "path": "research/g015_autonomous_stepping/lean/Inventory.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "1fa8becce211eb621fb72be34863bb234b5bb158",
+      "story": "S4.1",
+      "decision": "Prints the dependencies of five named theorems and lists them in its executable output."
+    }
+  ]
 }
