@@ -54,7 +54,7 @@ The integration harness is not counted as unit-only coverage. The 85 percent
 per-file coverage floor remains outstanding. This batch targets only the 27
 selected GCD findings; other arithmetic and physical claims retain their scope.
 
-## Verification progress
+## Verification history
 
 The provider's three unit tests passed, including all 16,641 bounded input pairs.
 The first consumer build exposed the pre-existing quantum module-route failure;
@@ -80,8 +80,8 @@ include. Its three provider tests passed. PR #628 repaired that prerequisite
 and verified runtime compilation plus the binding regression before merge.
 The [failure](wdp_source_bindings_failure.json) and
 [passing prerequisite](wdp_source_bindings_verification.json) preserve both
-outcomes. The current consumer run remains pending; none of the 27 findings
-is closed by prerequisite compilation alone.
+outcomes. At that point the consumer run remained pending; prerequisite compilation
+alone closed none of the 27 findings.
 
 The next hosted attempt passed the provider tests and source-binding regression,
 then exposed two unresolved crate references in the formerly unrouted suite
@@ -92,3 +92,20 @@ The dependency graph passes locked offline metadata validation without a local
 build. All 114 consumer tests remain in the target; none is filtered or removed.
 This changes one existing `library_agrees` body only to correct its crate name;
 645 other existing consumer function bodies remain byte-identical.
+
+## Verified result
+
+At tested head `a62853222c4fa1f3301f4aa6d502ad6b8038fd42`, CircleCI job
+`6ef583d8-b4ff-4f6f-9ab9-b283a1c94d59`, step 107 passed the three provider
+unit tests (268 filtered out), then all 114 consumer integration tests with no
+failures, ignored tests or filters. The actual test-name inventory covers all
+27 source modules and all six new refusal-mapping tests. All four PR checks
+were green at that tested head.
+
+The receipt retains both failed hosted attempts, the stopped local attempt,
+and the passing result with its exact log hash. All 27 selected findings now
+have verified routines. The original pre-edit plans remain frozen. This final
+verification publication changes audit/docs only; Rust and Cargo inputs remain
+byte-identical to the passing head. No local native build resumed. Independent
+source review found no remaining actionable issue in this batch. Per-file
+unit-only line coverage and all other ownership findings remain outstanding.

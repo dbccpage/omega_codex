@@ -1,8 +1,8 @@
 {
   "audit_verification": {
-    "all_previous_classifications_dirty_flags_finding_ids_and_statuses_unchanged": true,
     "changed_existing_review_rows": 28,
     "changed_manifest_inputs": 31,
+    "classifications_and_finding_ids_unchanged": true,
     "discovery_check": "PASS: census.py --check",
     "discovery_regeneration": "PASS",
     "historical_receipts_and_checkpoint_unchanged": true,
@@ -10,9 +10,10 @@
     "new_review_rows": 1,
     "old_provider_entries_byte_identical": 23,
     "old_provider_entry_rebound": "checked_integer_sqrt source-file hash updated; its function body and prior assessment remain unchanged. No fresh square-root execution claimed.",
-    "ownership_check": "PASS: inspection --check --require-complete",
-    "ownership_regeneration": "PASS",
-    "routines_in_progress": 27
+    "ownership_check": "PASS: inspection --check --require-complete after verified dispositions",
+    "ownership_regeneration": "PASS after resolving all 27 selected findings",
+    "resolved_findings": 27,
+    "routines_verified": 27
   },
   "base_revision": "98aed97caaf220398c84200fc10f9e8c65b0c928",
   "batch": "slice3-checked-gcd-2",
@@ -38,12 +39,12 @@
       "sha256": "7477af6309388d55643cf861a65c00051856fc2f7a9c2b11daa9f689a18a41f4"
     },
     "governance/rust/math_ownership/README.md": {
-      "bytes": 11326,
-      "sha256": "7682f277acd2b0a2235c9bb8da9755fd17b4928aebe66d3f0b303122ce2e9cef"
+      "bytes": 11439,
+      "sha256": "09a640a59e589296dc3aefd78898a29e600a351c7af7021bb0484ab03980a6b1"
     },
     "governance/rust/math_ownership/SLICE_3_GCD.md": {
-      "bytes": 5399,
-      "sha256": "525ffcb0c5195b15c15c6c04bb673e2b556ec0e6ef4dc251a4c62b8a31be4d30"
+      "bytes": 6373,
+      "sha256": "cf4ba5787b6774a89c4cf38672e5c9b37618c49b947acd42480fca106e279883"
     },
     "governance/rust/math_ownership/census_manifest.json": {
       "bytes": 919070,
@@ -62,20 +63,20 @@
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
     },
     "governance/rust/math_ownership/ownership.jsonl": {
-      "bytes": 6309176,
-      "sha256": "824e11257d44180635be29dbd759e8c711ad28bf1fabdfaf454629534a4f2f16"
+      "bytes": 6311092,
+      "sha256": "9a9963c6dde0aa1b4d7339447769fc7962cd83e5e7291e4bb428eb82029c41c2"
     },
     "governance/rust/math_ownership/providers.jsonl": {
-      "bytes": 30071,
-      "sha256": "c2a1cab41a1448759bafdd70be11decb76e74f2446095cb1a9bdbdd8cbcd60f0"
+      "bytes": 30210,
+      "sha256": "25a2f95b6fdc084bcd00f5e9baa88decb49dcd9af243cb8a8fe9531210c3766d"
     },
     "governance/rust/math_ownership/review_progress.json": {
       "bytes": 1069,
-      "sha256": "6ff0ac4785596c1dc70327f33947d29f13de913bd7775c4e0fd142dc5ad61788"
+      "sha256": "2e8b2effece0285d58e3b0dae7b5398862915433180e66f1eb5b301671909f72"
     },
     "governance/rust/math_ownership/reviews.jsonl": {
-      "bytes": 4453544,
-      "sha256": "f77b0bffad75d9d374fa5098921733e3ebff7004f22a3cba54d31cb4b145a586"
+      "bytes": 4455460,
+      "sha256": "7c17bb4e5fc433f0c00297e222f47e60f07a8d9f5201c463df3fc35bf49503b6"
     },
     "governance/rust/math_ownership/slice3_gcd_consumer_failure_1c5caab98.json": {
       "bytes": 1051,
@@ -91,8 +92,49 @@
     }
   },
   "consumer_verification": {
+    "actual_modules": [
+      "born_normalization_lift",
+      "buildability_criterion_hosts",
+      "causal_order_tests",
+      "causal_price_list_tests",
+      "certified_authority_fence",
+      "cochain_repair_capacity",
+      "commuting_observables_tests",
+      "contextuality_obstruction_tests",
+      "diagonal_residual_density",
+      "engine_bridge_tests",
+      "finite_descent_interface",
+      "finite_hilbert_boundary_hosts",
+      "finite_m2_packet",
+      "finite_qm_integration_tests",
+      "group_parameter_tests",
+      "import_independence",
+      "ingredient_ladder",
+      "measurement_conditioning",
+      "no_signalling_rivals",
+      "obstruction_management_firewall",
+      "physics_route_parity",
+      "quantum_correlation_tests",
+      "residual_density_boundary",
+      "show_the_packet_protocol",
+      "suite_report",
+      "toric_regression",
+      "tower_walk_registry"
+    ],
+    "actual_refusal_test_methods": [
+      "born_normalization_lift::canonical_gcd_refusals_preserve_claim_payloads",
+      "causal_price_list_tests::canonical_gcd_refusals_preserve_claim_payloads",
+      "engine_bridge_tests::canonical_gcd_refusals_preserve_claim_payloads",
+      "finite_m2_packet::canonical_gcd_refusals_preserve_claim_payloads",
+      "measurement_conditioning::canonical_gcd_refusals_preserve_claim_payloads",
+      "quantum_correlation_tests::canonical_gcd_refusals_preserve_claim_payloads"
+    ],
+    "all_four_checks_at_tested_head": "success",
     "closure_condition": "Hosted provider and consumer runs pass on matching Rust/Cargo bytes; then publish verified routines and resolved findings with fresh artifact checks.",
+    "exit_code": 0,
     "expected_source_test_attributes": 114,
+    "failed": 0,
+    "filtered_out": 0,
     "hosted_attempts": [
       {
         "consumer_tests_ran": false,
@@ -117,7 +159,9 @@
       }
     ],
     "hosted_command": "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 --config profile.test.package.engine_wdp.debug=0 --config profile.test.package.engine_runtime.debug=0 -p engine_runtime --test math_ownership_gcd_consumers",
+    "ignored": 0,
     "ignored_source_test_attributes": 0,
+    "job": "6ef583d8-b4ff-4f6f-9ab9-b283a1c94d59",
     "local_attempts": [
       {
         "exit_code": 101,
@@ -132,14 +176,20 @@
         "source_revision": "242abf3e19d7eeed0e49fc7805af7e86ee86218a"
       }
     ],
+    "log_bytes": 352843,
+    "log_sha256": "5ab07c74303deaa5fa1dc2edbc92cb83a2df77694445390da70fdae548be79f2",
+    "passed": 114,
     "prerequisite": "governance/rust/math_ownership/wdp_source_bindings_verification.json",
-    "result": "pending"
+    "result": "PASS",
+    "step": 107,
+    "tested_head": "a62853222c4fa1f3301f4aa6d502ad6b8038fd42",
+    "workflow": "4743cae7-c7ca-408a-ac33-ece6fd47bccd"
   },
   "counts": {
     "catalog_entries": 25,
-    "dirty": 1572,
+    "dirty": 1545,
     "non_math": 3045,
-    "open_findings": 1581,
+    "open_findings": 1554,
     "pending": 0,
     "pure_math": 1673,
     "reviewed": 4718,
@@ -158,8 +208,7 @@
     "verified_inputs": 4842
   },
   "limits": [
-    "No GCD finding is marked resolved in this draft.",
-    "Source review and passing provider tests do not substitute for the pending full consumer run.",
+    "Only the 27 selected findings are resolved. All other ownership findings and the per-file unit-only coverage floor remain outstanding.",
     "No further local native build is started after the disk stop; hosted CI supplies test execution.",
     "Historical engineering-score receipts retain their original bytes and do not certify changed source.",
     "No workspace-wide test, theorem or per-file coverage claim; the 85 percent unit-only floor remains outstanding."
@@ -169,6 +218,15 @@
     "build_elapsed_seconds": 25.68,
     "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --target-dir C:/Users/a343o/source/repos/omega_codex/code/rust/target -j 1 -p engine_number_theory --lib checked_gcd_tests",
     "filtered_out": 268,
+    "hosted_pass": {
+      "failed": 0,
+      "filtered_out": 268,
+      "ignored": 0,
+      "job": "6ef583d8-b4ff-4f6f-9ab9-b283a1c94d59",
+      "passed": 3,
+      "step": 107,
+      "tested_head": "a62853222c4fa1f3301f4aa6d502ad6b8038fd42"
+    },
     "passed_test_methods": 3,
     "provider_source_bytes_match_revision": "9770c63af",
     "result": "PASS",
@@ -176,7 +234,7 @@
   },
   "routines": "governance/rust/math_ownership/slice3_gcd_routines.jsonl",
   "schema": "omega.rust-math-ownership.remediation/v1",
-  "scope": "27 checked-GCD findings: six direct canonical calls and 21 unused-body retirements; one math-provider extension and one integration harness. All selected findings remain open pending hosted consumer execution.",
+  "scope": "27 checked-GCD findings resolved: six direct canonical calls and 21 unused-body retirements, verified by provider unit tests and the complete consumer target.",
   "source_review": {
     "direct_call_substitutions": 6,
     "existing_top_level_provider_function_bodies_byte_identical": 25,
@@ -191,8 +249,14 @@
       "result": "PASS static source check, not Rust execution",
       "successor_declared_names": 95
     },
-    "suite_report_link_repair": "The only other changed existing body is library_agrees: omega_quantum_physics -> engine_quantum_physics; add the already-workspace tfqm_fsp as a test-only dependency."
+    "suite_report_link_repair": "The only other changed existing body is library_agrees: omega_quantum_physics -> engine_quantum_physics; add the already-workspace tfqm_fsp as a test-only dependency.",
+    "verification_publication": {
+      "changed_review_rows": 28,
+      "changed_source_inputs": 0,
+      "comparison_revision": "a62853222c4fa1f3301f4aa6d502ad6b8038fd42",
+      "other_review_rows_byte_identical": true
+    }
   },
   "source_revision": "3a9f4ae86f8b3fd91db487324edf8e4639357734",
-  "status": "in_progress"
+  "status": "verified"
 }

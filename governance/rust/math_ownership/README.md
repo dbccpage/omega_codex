@@ -34,10 +34,11 @@ Its [receipt](quantum_module_routes_receipt.json) records native compilation,
 source and graph changes; all four affected math findings remain open.
 
 The [checked-GCD batch](SLICE_3_GCD.md) defines 27 source-bound remediation
-routines and adds a combined consumer test target. The provider unit tests
-passed; consumer execution is pending in hosted CI. Its
-[receipt](slice3_gcd_receipt.json) records the actual verification state.
-All 27 selected findings remain open until consumer checks pass.
+routines and adds a combined consumer test target. Three provider unit tests
+and all 114 consumer tests passed, including all 27 source modules and six
+refusal regressions. Its [receipt](slice3_gcd_receipt.json) records the exact
+hosted result; all 27 selected findings now have verified remediation and are
+resolved. The integration result is separate from unit-only line coverage.
 
 The [WDP source-binding prerequisite](WDP_SOURCE_BINDINGS.md) repairs the
 workspace lockfile include and names current files in its digest map. The
