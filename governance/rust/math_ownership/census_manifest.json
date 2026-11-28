@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "dccb30a619f7d6c5c697a4d92e8a96347a85cb22a8be15e13e8b9ec2bd61d570"
+      "sha256": "d5e91aa0e6bfa0f29cde06e79e31f32bc1edeb19f9aa02dbe126481ed2dd8238"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -46,9 +46,9 @@
   },
   "inputs": [
     {
-      "bytes": 86651,
+      "bytes": 86681,
       "path": "code/rust/Cargo.lock",
-      "sha256": "910cf4ba77fd0ef78d0a7af5e70f65bfec1713ff529924bd9392d7e38ed31ede"
+      "sha256": "7b72f8b4717f3059fa3a8c6887f467ac5528d57ca9e5ea6826e397048ff30978"
     },
     {
       "bytes": 5933,
@@ -8311,9 +8311,9 @@
       "sha256": "7ae8c12f2f72ee4fe6f6e23dc5cec164e3fcc8e1911a7ea62967f7f5c8cdeaee"
     },
     {
-      "bytes": 3499,
+      "bytes": 3565,
       "path": "code/rust/core/omega_codex_kernels/Cargo.toml",
-      "sha256": "c64225e1c993626d7c74811a9a956c9bc42e7b47bb38d389c195c7ef32232bfb"
+      "sha256": "da760071eab9f014bdde7d89a3590c4709cf64f1fae9fd9f073dee7ebeeb10a3"
     },
     {
       "bytes": 1333,
@@ -17211,9 +17211,9 @@
       "sha256": "729706350f34eb9b56ccd57ba1f0d9b789e5308ba5d6904d3e39f0c877abf8c4"
     },
     {
-      "bytes": 4193,
+      "bytes": 8099,
       "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs003_observer_geometries.rs",
-      "sha256": "d05a74f2cffcf5a36b46e445d5ee9ff844b23827ea8e117e970644711e13a07c"
+      "sha256": "d50948372f8bd96e92d97dcbf2f99c9b3bc72d9321267c74ab6b6c6225234691"
     },
     {
       "bytes": 526,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "b84b976a32a4ef8bd07c34bffa80cefa46f0f0ca",
+  "source_revision": "8d103a707dbec95d3d2abc5acbef6f6d4e3a9522",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [
