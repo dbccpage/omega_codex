@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "214d3dfafd8fde4b9bc3534946305149edf83a030ae5ab08cecb192fa0252928"
+      "sha256": "dccb30a619f7d6c5c697a4d92e8a96347a85cb22a8be15e13e8b9ec2bd61d570"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -10336,9 +10336,9 @@
       "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
     },
     {
-      "bytes": 27840,
+      "bytes": 29485,
       "path": "code/rust/finite_probability/simplex.rs",
-      "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+      "sha256": "7ec36e1597ec7ed93b551bf3ad822de26a793cad20be24548eb54fd92a7b8229"
     },
     {
       "bytes": 6288,
@@ -20081,9 +20081,9 @@
       "sha256": "55f62e18a01c97fb7c6b9b39a74cc192e8da456a435c14570071f06e674fc0bb"
     },
     {
-      "bytes": 15734,
+      "bytes": 12995,
       "path": "code/rust/solvers/solver_convex_farkas_feasibility.rs",
-      "sha256": "400f6411bbe2713248f2ac4ee8384a15305a49ec888539fe19550d33f0df6639"
+      "sha256": "a55578086b795588f9eaf3e231c37e37605c78d55e5842f992b920095d253515"
     },
     {
       "bytes": 19239,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "099bb92f5c9faf3b41020ca027f5b916f1a616d6",
+  "source_revision": "b84b976a32a4ef8bd07c34bffa80cefa46f0f0ca",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [
