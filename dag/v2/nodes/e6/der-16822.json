@@ -17,6 +17,12 @@
       ]
     },
     {
+      "content_sha256": "9c4f626b1d68ea65f526146fd33ae33ddbdcdd80c60c85d87375e6fa08428246",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "504e9fa132c71f81c0f92e58efe13b7c1ab1d7f97d066ee3255d7122d7ca5022",
       "crate": "checks_g05",
       "file": "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs",
@@ -28,6 +34,24 @@
       "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "867d0d92adef62cb860f9c759599def8326f50724b70e75336431eed23b151b9",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/grade_one_agent_1/paired/der_16822_supply_and_demand.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad78eaf3e8ad859651b8833a972916dc6e50d79fbc4e8066519b18a6d2f9ac39",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Supply_and_Demand.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "175ef985609688d8d26a792f8ce1f4bc10f74eda067563b0e423de602a4dbb76",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json",
       "role": "document_reference"
     }
   ],

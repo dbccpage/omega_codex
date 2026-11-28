@@ -153,33 +153,16 @@ pub struct RationalValue {
     pub denominator: BigInt,
 }
 
-fn compute_gcd(mut a: BigInt, mut b: BigInt) -> BigInt {
-    use num_traits::Zero;
-    while !b.is_zero() {
-        let temp = b.clone();
-        b = a % b;
-        a = temp;
-    }
-    use num_traits::Signed;
-    a.abs()
-}
-
 impl RationalValue {
     pub fn try_new(numerator: BigInt, denominator: BigInt) -> Option<Self> {
         use num_traits::Zero;
         if denominator.is_zero() {
             return None;
         }
-        let gcd = compute_gcd(numerator.clone(), denominator.clone());
-        let mut num = numerator / &gcd;
-        let mut den = denominator / &gcd;
-        if den < BigInt::zero() {
-            num = -num;
-            den = -den;
-        }
+        let (numerator, denominator) = BigRational::new(numerator, denominator).into_raw();
         Some(Self {
-            numerator: num,
-            denominator: den,
+            numerator,
+            denominator,
         })
     }
 
@@ -547,5 +530,47 @@ mod l4_boundary_tests_b5dddba1 {
         assert!(zero_cap.is_err());
         assert_eq!(BoundaryErrorb5dddba1::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
         assert_eq!(BoundaryErrorb5dddba1::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+}
+
+#[cfg(test)]
+mod rational_normalization_ownership {
+    use super::*;
+
+    #[test]
+    fn signed_and_zero_parts_keep_literal_normal_forms() {
+        for (n, d, expected_n, expected_d) in [
+            (-2, -4, 1, 2),
+            (2, -4, -1, 2),
+            (-2, 4, -1, 2),
+            (0, -9, 0, 1),
+            (18, 6, 3, 1),
+        ] {
+            let actual = RationalValue::try_new(n.into(), d.into()).unwrap();
+            assert_eq!(actual.numerator, BigInt::from(expected_n));
+            assert_eq!(actual.denominator, BigInt::from(expected_d));
+        }
+        assert_eq!(RationalValue::try_new(0.into(), 0.into()), None);
+        assert_eq!(RationalValue::try_new((-7).into(), 0.into()), None);
+    }
+
+    #[test]
+    fn huge_common_factors_keep_existing_dto_and_wire_fields() {
+        let factor = BigInt::from(1u8) << 300usize;
+        let actual = RationalValue::try_new(-21 * &factor, -35 * &factor).unwrap();
+        assert_eq!(actual.numerator, BigInt::from(3));
+        assert_eq!(actual.denominator, BigInt::from(5));
+        let wire = serde_json::to_value(&actual).unwrap();
+        assert_eq!(
+            wire,
+            serde_json::json!({
+                "numerator": BigInt::from(3),
+                "denominator": BigInt::from(5),
+            })
+        );
+        assert_eq!(
+            serde_json::from_value::<RationalValue>(wire).unwrap(),
+            actual
+        );
     }
 }

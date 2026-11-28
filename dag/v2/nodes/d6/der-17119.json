@@ -16,6 +16,12 @@
       ]
     },
     {
+      "content_sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
@@ -31,6 +37,24 @@
       "content_sha256": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
       "kind": "local_disk",
       "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "16bea50a718824ee51b0d40e019d0586adb2e33e8fdbe286c2b65bafe50a7a12",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent4_source_readouts/der_17119_passage_attachment.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "deec450c22ce8ea42da3ca1019e3226a4b1a054199e984fcd6f560483ca9bfad",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
       "role": "document_reference"
     }
   ],

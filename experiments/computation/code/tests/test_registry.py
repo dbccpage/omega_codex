@@ -8,7 +8,9 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from checkout_sources import check_source_bytes, check_visible_capture
 from custody import ROOT, relative
+from graph_checks import check_requested_readings
 from registry import first_difference, published_record
 
 
@@ -29,6 +31,42 @@ class ReceiptValidation(unittest.TestCase):
             with patch("registry.ROOT", experiment), patch("registry.blob_at", return_value=registry[path]["git_blob"]), patch("registry.subprocess.check_output", return_value=(ROOT / path).read_bytes()):
                 with self.assertRaisesRegex(ValueError, "pin_reads_entry"):
                     published_record(registry[path])
+
+    def test_shortening_an_intake_file_and_its_range_together_fails(self):
+        graph = json.loads((ROOT / "computation_dag.json").read_bytes())
+        rows = list(map(json.loads, (ROOT / graph["source_inventory"]).read_bytes().splitlines()))
+        row = next(r for r in rows if "catalog_248" in r["scopes"] and r["line_count"] > 1)
+        row.update(line_count=1, reviewed_ranges=[[1, 1]])
+        with self.assertRaisesRegex(ValueError, "differs from frozen intake"):
+            check_requested_readings(ROOT, graph, rows)
+
+    def test_visible_checkout_binds_count_content_and_review(self):
+        graph = json.loads((ROOT / "computation_dag.json").read_bytes())
+        capture = graph["checkout_capture"]["research_relocation"]
+        reviewed = {tuple(json.loads(line)) for line in
+                    (ROOT / capture["visible_manifest"]).read_bytes().splitlines()}
+        check_visible_capture(capture, reviewed, {})
+        with self.assertRaisesRegex(ValueError, "path count"):
+            check_visible_capture(dict(capture, visible_paths=1), reviewed, {})
+        with self.assertRaisesRegex(ValueError, "digest"):
+            check_visible_capture(dict(capture, visible_paths_and_digests_sha256="0" * 64), reviewed, {})
+        reviewed.pop()
+        with self.assertRaisesRegex(ValueError, "no reviewed content"):
+            check_visible_capture(capture, reviewed, {})
+
+    def test_cached_checkout_bytes_must_match_the_declared_git_origin(self):
+        graph = json.loads((ROOT / "computation_dag.json").read_bytes())
+        rows = list(map(json.loads, (ROOT / graph["checkout_inventory"]).read_bytes().splitlines()))
+        row = next(r for r in rows if "bridge_commit" in r["paths"] and
+                   r.get("git_source", {}).get("path") == "experiments/computation/.gitattributes")
+        raw = (ROOT / ".gitattributes").read_bytes()
+        wrong = dict(row, git_source=dict(row["git_source"], path="experiments/computation/README.md"))
+        with patch("checkout_sources.read", return_value=raw):
+            check_source_bytes([row])
+            with self.assertRaisesRegex(ValueError, "Git source differs"):
+                check_source_bytes([wrong])
+            with self.assertRaisesRegex(ValueError, "line count differs"):
+                check_source_bytes([dict(row, line_count=1)])
 
     def test_only_repository_relative_paths(self):
         for invalid in ("../elsewhere", "/tmp/foo", "C:/elsewhere", "foo\\bar"):

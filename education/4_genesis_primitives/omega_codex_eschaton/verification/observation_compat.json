@@ -1,0 +1,59 @@
+{
+  "target": "EschatonObservationCompat",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonObservationCompat"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/ObservationCompat.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/ObservationCompat.lean": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+    "lean4/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCore.lean": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea"
+  },
+  "lakefile_sha256_lf": "0b1e699a50668956bc160785d9caf5e67f48b90b324f2690e7ecf53e141a77bb",
+  "compiler_output": [
+    "'OmegaCodexEschaton.ObservationCompat.ofFrozen' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.toFrozen' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.frozen_roundtrip' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.native_roundtrip' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.zeroRel_iff' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.setoid_eq' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.quotient_eq' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.project_eq' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.classConstant_iff' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.descend_eq' does not depend on any axioms",
+    "'OmegaCodexEschaton.ObservationCompat.kernelObs_eq' does not depend on any axioms"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.ObservationCompat.ofFrozen": [],
+    "OmegaCodexEschaton.ObservationCompat.toFrozen": [],
+    "OmegaCodexEschaton.ObservationCompat.frozen_roundtrip": [],
+    "OmegaCodexEschaton.ObservationCompat.native_roundtrip": [],
+    "OmegaCodexEschaton.ObservationCompat.zeroRel_iff": [],
+    "OmegaCodexEschaton.ObservationCompat.setoid_eq": [],
+    "OmegaCodexEschaton.ObservationCompat.quotient_eq": [],
+    "OmegaCodexEschaton.ObservationCompat.project_eq": [],
+    "OmegaCodexEschaton.ObservationCompat.classConstant_iff": [],
+    "OmegaCodexEschaton.ObservationCompat.descend_eq": [],
+    "OmegaCodexEschaton.ObservationCompat.kernelObs_eq": []
+  }
+}

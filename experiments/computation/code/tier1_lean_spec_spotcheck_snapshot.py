@@ -15,9 +15,9 @@ import re
 import sys
 from typing import Any
 
-CODE_DIR = Path(__file__).resolve().parent
-PACKAGE_DIR = CODE_DIR.parent
-REPO_ROOT = PACKAGE_DIR.parent.parent.parent
+REPO_ROOT = Path(__file__).resolve().parents[3]
+PACKAGE_DIR = REPO_ROOT / "experiments" / "computation" / "sources"
+CODE_DIR = PACKAGE_DIR / "snapshot_recovery"
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath(
     "evidence", "tier1_lean_spec_spotcheck_receipt.json"
 )

@@ -84,21 +84,6 @@ impl std::fmt::Display for BinomialMultipletError {
 
 impl std::error::Error for BinomialMultipletError {}
 
-fn binomial(n: u32, k: u32) -> Result<u128, BinomialMultipletError> {
-    let k = k.min(n - k);
-    let mut value = 1u128;
-    for step in 1..=k {
-        value = value
-            .checked_mul(u128::from(n - k + step))
-            .ok_or(BinomialMultipletError::BinomialOverflow { k })?;
-        if value % u128::from(step) != 0 {
-            return Err(BinomialMultipletError::BinomialOverflow { k });
-        }
-        value /= u128::from(step);
-    }
-    Ok(value)
-}
-
 impl BinomialMultiplet {
     pub fn try_from_carrier(carrier: &NmrSpectroscopy) -> Result<Self, BinomialMultipletError> {
         if carrier.label.is_empty() {
@@ -110,7 +95,10 @@ impl BinomialMultiplet {
         let mut intensities = Vec::new();
         let mut sum = 0u128;
         for k in 0..=n {
-            let term = binomial(n, k)?;
+            let count = engine_combinatorics::enumeration::binomial(u64::from(n), u64::from(k))
+                .map_err(|_| BinomialMultipletError::BinomialOverflow { k: k.min(n - k) })?;
+            let term = u128::from(engine_combinatorics::enumeration::to_u64(&count)
+                .ok_or(BinomialMultipletError::BinomialOverflow { k: k.min(n - k) })?);
             sum = sum.checked_add(term).ok_or(BinomialMultipletError::BinomialOverflow { k })?;
             intensities.push(term);
         }
@@ -146,5 +134,41 @@ mod binomial_multiplet_tests {
         let carrier = NmrSpectroscopy::new(40, "wide");
         let multiplet = BinomialMultiplet::try_from_carrier(&carrier);
         assert!(matches!(multiplet, Err(BinomialMultipletError::DegreeTooLarge { degree: 40 })));
+    }
+}
+
+
+#[cfg(test)]
+mod math_ownership_binomial_tests {
+    use super::*;
+
+    #[test]
+    fn canonical_counts_keep_literal_multiplets_at_zero_small_and_maximum_degrees() {
+        let zero = BinomialMultiplet::try_from_carrier(&NmrSpectroscopy::new(0, "zero")).unwrap();
+        assert_eq!(zero.intensities(), &[1]);
+        assert_eq!(zero.power_of_two(), 1);
+        let four = BinomialMultiplet::try_from_carrier(&NmrSpectroscopy::new(4, "four")).unwrap();
+        assert_eq!(four.intensities(), &[1, 4, 6, 4, 1]);
+        assert_eq!(four.power_of_two(), 16);
+        let maximum = BinomialMultiplet::try_from_carrier(&NmrSpectroscopy::new(32, "maximum")).unwrap();
+        assert_eq!(maximum.intensities().len(), 33);
+        assert_eq!(maximum.intensities()[0], 1);
+        assert_eq!(maximum.intensities()[16], 601_080_390);
+        assert_eq!(maximum.intensities()[32], 1);
+        assert_eq!(maximum.power_of_two(), 4_294_967_296);
+    }
+
+    #[test]
+    fn empty_label_still_precedes_degree_refusal() {
+        for degree in [33, usize::MAX] {
+            assert_eq!(
+                BinomialMultiplet::try_from_carrier(&NmrSpectroscopy::new(degree, "")),
+                Err(BinomialMultipletError::EmptyLabel)
+            );
+            assert_eq!(
+                BinomialMultiplet::try_from_carrier(&NmrSpectroscopy::new(degree, "wide")),
+                Err(BinomialMultipletError::DegreeTooLarge { degree })
+            );
+        }
     }
 }

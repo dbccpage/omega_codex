@@ -94,7 +94,11 @@ def run(mode, check_pdf_blobs=False):
                for c in claims.values() if "record" in c))
     records = {name: published_record(claim) for name, claim in claims.items() if "record" in claim}
     graph, sources = load_context()
-    check_graph(ROOT, graph, sources)
+    requested = check_graph(ROOT, graph, sources)
+    from native_imports import validate as check_native_imports
+    check_native_imports(graph, sources)
+    from checkout_sources import validate as check_checkout_sources
+    checkout_counts = check_checkout_sources(graph, sources, check_blobs=mode != "validate")
     validate_claims(graph, sources, claims, records)
     if check_pdf_blobs:
         from claims.openai_overview import validate
@@ -102,4 +106,6 @@ def run(mode, check_pdf_blobs=False):
     from native_replay import verify
     native = verify(mode, graph, sources)
     return {"nodes": len(graph["nodes"]), "edges": len(graph["edges"]), "sources": len(sources),
-            "mode": mode, "native": native, "semantic_review": "incomplete"}
+            "mode": mode, "native": native, "checkout_versions": checkout_counts, "requested_source_review": requested,
+            "semantic_review": "complete" if all(row["review_status"] == "reviewed_in_full"
+                                                 for row in sources) else "incomplete"}

@@ -15,6 +15,7 @@
 //! [`FeasibilityError::BudgetExhausted`], never a verdict.
 
 use crate::solver_lp_standard_form::{StandardLp, StandardLpError};
+use linear_algebra::exact_field::matrix as exact_matrix;
 use num_rational::BigRational as Q;
 use num_traits::{One, Signed, Zero};
 use thiserror::Error;
@@ -153,11 +154,14 @@ impl LinearInequalitySystem {
         if point.iter().any(|x| !valid(x)) {
             return Err(FeasibilityError::InvalidRational);
         }
-        Ok(self
-            .rows
-            .iter()
-            .zip(&self.rhs)
-            .all(|(row, b)| &dot(row, point) <= b))
+        for (row, bound) in self.rows.iter().zip(&self.rhs) {
+            let value = exact_matrix::dot(row, point)
+                .map_err(|_| FeasibilityError::CertificateMismatch)?;
+            if value > *bound {
+                return Ok(false);
+            }
+        }
+        Ok(true)
     }
 
     /// Replays a Farkas certificate.
@@ -185,7 +189,13 @@ impl LinearInequalitySystem {
                 return Err(FarkasDefect::NonzeroCombination { column });
             }
         }
-        if !dot(&self.rhs, multipliers).is_negative() {
+        let bound = exact_matrix::dot(&self.rhs, multipliers).map_err(|_| {
+            FarkasDefect::Length {
+                expected: self.rhs.len(),
+                actual: multipliers.len(),
+            }
+        })?;
+        if !bound.is_negative() {
             return Err(FarkasDefect::NonNegativeBound);
         }
         Ok(())
@@ -245,10 +255,6 @@ impl LinearInequalitySystem {
             Err(_) => Err(FeasibilityError::CertificateMismatch),
         }
     }
-}
-
-fn dot(a: &[Q], b: &[Q]) -> Q {
-    a.iter().zip(b).map(|(x, y)| x * y).sum()
 }
 
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
@@ -361,5 +367,53 @@ mod tests {
             Err(FeasibilityError::Length { .. })
         ));
         assert_eq!(sys.decide(0), Err(FeasibilityError::BudgetExhausted));
+    }
+
+    #[test]
+    fn canonical_pairing_preserves_fractional_row_feasibility() {
+        let sys = LinearInequalitySystem::try_new(
+            2,
+            vec![vec![q(1) / q(2), q(1) / q(3)], vec![q(-1), q(0)]],
+            vec![q(5) / q(6), q(0)],
+        ).unwrap();
+        assert_eq!(sys.is_satisfied_by(&[q(1), q(1)]), Ok(true));
+        assert_eq!(sys.is_satisfied_by(&[q(1), q(2)]), Ok(false));
+        assert_eq!(sys.is_satisfied_by(&[q(-1), q(1)]), Ok(false));
+    }
+
+    #[test]
+    fn canonical_pairing_replays_weighted_and_large_farkas_witnesses() {
+        let sys = LinearInequalitySystem::try_new(
+            1, vec![vec![q(2)], vec![q(-3)]], vec![q(1), q(-3)],
+        ).unwrap();
+        assert_eq!(sys.verify_farkas(&[q(3), q(2)]), Ok(()));
+        assert_eq!(sys.verify_farkas(&[q(3) / q(7), q(2) / q(7)]), Ok(()));
+        let scale = Q::from_integer(BigInt::from(1) << 200usize);
+        assert_eq!(sys.verify_farkas(&[&scale * q(3), &scale * q(2)]), Ok(()));
+        assert_eq!(sys.verify_farkas(&[q(3), q(1)]), Err(FarkasDefect::NonzeroCombination { column: 0 }));
+    }
+
+    #[test]
+    fn canonical_pairing_keeps_shape_before_scalar_refusals() {
+        let sys = LinearInequalitySystem::try_new(
+            2, vec![vec![q(1), q(0)], vec![q(-1), q(0)]], vec![q(0), q(-1)],
+        ).unwrap();
+        let invalid = Q::new_raw(BigInt::from(1), BigInt::from(0));
+        assert_eq!(sys.is_satisfied_by(&[invalid.clone()]), Err(FeasibilityError::Length { expected: 2, actual: 1 }));
+        assert_eq!(sys.is_satisfied_by(&[invalid.clone(), q(0)]), Err(FeasibilityError::InvalidRational));
+        assert_eq!(sys.verify_farkas(&[invalid.clone()]), Err(FarkasDefect::Length { expected: 2, actual: 1 }));
+        assert_eq!(sys.verify_farkas(&[invalid, q(1)]), Err(FarkasDefect::NegativeMultiplier { row: 0 }));
+    }
+
+    #[test]
+    fn canonical_pairing_keeps_empty_and_zero_dimensional_sums() {
+        let empty = LinearInequalitySystem::empty(3);
+        assert_eq!(empty.is_satisfied_by(&[q(0), q(0), q(0)]), Ok(true));
+        assert_eq!(empty.verify_farkas(&[]), Err(FarkasDefect::NonNegativeBound));
+        let constants = LinearInequalitySystem::try_new(
+            0, vec![vec![], vec![]], vec![q(-1), q(1)],
+        ).unwrap();
+        assert_eq!(constants.is_satisfied_by(&[]), Ok(false));
+        assert_eq!(constants.verify_farkas(&[q(2), q(1)]), Ok(()));
     }
 }

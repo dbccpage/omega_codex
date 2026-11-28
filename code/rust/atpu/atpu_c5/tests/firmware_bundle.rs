@@ -22,7 +22,7 @@ const VERIFICATION_BUNDLE: &str =
 fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
-        .nth(5)
+        .nth(4)
         .unwrap()
         .to_owned()
 }

@@ -10,9 +10,9 @@ use std::str;
 
 const BASE: &str = "dag/derivations/cw_migration";
 const PREFIX: [&str; 3] = [
-    "../../lean4",
-    ".",
-    "tests",
+    "../../../lean4/",
+    "../../../code/rust/src/",
+    "../../../code/rust/tests/",
 ];
 
 // None means OWE-8032, not "skip the existence check".
@@ -108,7 +108,7 @@ fn krate() -> &'static Path {
     Path::new(env!("CARGO_MANIFEST_DIR"))
 }
 fn repo() -> &'static Path {
-    krate().ancestors().nth(4).unwrap()
+    krate().ancestors().nth(3).unwrap()
 }
 fn directory(r: &Row) -> PathBuf {
     repo().join(BASE).join("source").join(r.dir)
@@ -174,7 +174,7 @@ fn without_digest<'a>(r: &Row, raw: &'a [u8]) -> Result<[&'a str; 3], Fault> {
             }
             let file = dest.split(['#', '?']).next().unwrap_or(dest);
             if !in_family
-                && !dest.starts_with("../../atlas/archive")
+                && !dest.starts_with("../../../atlas/archive/")
                 && (file.ends_with(".rs") || file.ends_with(".lean"))
             {
                 return Err(Fault::Links);
@@ -267,7 +267,7 @@ fn historical_count_is_per_suite_not_per_note() {
         .split("<a id=\"").next().unwrap();
     let list = block.split_once("The crate tests ").unwrap().1
         .split_once(" passed on 2026-11-17").unwrap().0;
-    let observed: Vec<(&str, usize)> = list.split("code/rust/cognitive_warfare/tests")
+    let observed: Vec<(&str, usize)> = list.split("code/rust/src/cognitive_warfare/tests/")
         .skip(1).map(|s| {
             let (file, tail) = s.split_once(" (").unwrap();
             let (n, _) = tail.split_once(" tests)").unwrap();

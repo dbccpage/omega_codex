@@ -7,6 +7,7 @@
 //! character/Gauss-sum theorem boundary visible for Lean/Omega authority.
 
 use engine_number_theory::finite_field::is_prime;
+use engine_number_theory::rational::gcd_usize;
 use serde::Serialize;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
@@ -109,7 +110,7 @@ pub fn verify_odd_prime_weyl_schema(p: usize) -> OddPrimeWeylReport {
         }
     };
 
-    let determinant_two_invertible = gcd(2, p) == 1;
+    let determinant_two_invertible = gcd_usize(2, p) == 1;
 
     OddPrimeWeylReport {
         dimension: p,
@@ -154,15 +155,6 @@ pub fn count_same_basis_linear_reductions(p: usize) -> usize {
 
 pub fn count_cross_basis_quadratic_reductions(p: usize) -> usize {
     checked_cross_basis_quadratic_reductions(p).unwrap_or(0)
-}
-
-fn gcd(mut a: usize, mut b: usize) -> usize {
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    a
 }
 
 // Origin: code/rust/src/engine/engine_quantum_physics/src/mub/odd_prime_weyl.rs
@@ -271,6 +263,33 @@ mod tests {
             assert!(report.determinant_two_invertible);
             assert!(report.error.is_none());
         }
+    }
+
+    #[test]
+    fn canonical_gcd_keeps_literal_weyl_counts() {
+        let report = verify_odd_prime_weyl_schema(19);
+        assert_eq!(report.status, OddPrimeWeylStatus::ProofSchemaVerified);
+        assert_eq!(report.dimension, 19);
+        assert_eq!(report.basis_count, 20);
+        assert_eq!(report.same_basis_linear_reductions, 6_498);
+        assert_eq!(report.cross_basis_quadratic_reductions, 123_462);
+        assert!(report.determinant_two_invertible);
+        assert_eq!(report.theorem_obligations.len(), 4);
+        assert!(report.error.is_none());
+    }
+
+    #[test]
+    fn canonical_gcd_keeps_work_budget_refusal() {
+        let report = verify_odd_prime_weyl_schema(65_537);
+        assert_eq!(report.status, OddPrimeWeylStatus::UnsupportedDimension);
+        assert_eq!(report.basis_count, 0);
+        assert_eq!(report.same_basis_linear_reductions, 0);
+        assert_eq!(report.cross_basis_quadratic_reductions, 0);
+        assert!(!report.determinant_two_invertible);
+        assert_eq!(
+            report.error.as_deref(),
+            Some("dimension 65537 exceeds maximum verified prime budget 65535")
+        );
     }
 
     #[test]

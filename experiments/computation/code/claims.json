@@ -1676,7 +1676,7 @@
   },
   "@native": {
     "result": "derivations/native_replay.json",
-    "result_sha256": "d1af60081b66f82c95a5cf40839488e689f381d042d4e5fcd118e1ba9027563c",
+    "result_sha256": "31bd7046aca63678f47c7254e5ea2dc7e08a99f33d733290e578ed21334ca02e",
     "choice_by_declaration": {
       "BlindSquare": [
         "ComputationReview.BlindSquare.mixed_count",

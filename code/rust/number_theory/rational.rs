@@ -164,6 +164,42 @@ pub fn gcd_usize(a: usize, b: usize) -> usize {
     a.gcd(&b)
 }
 
+/// Greatest common divisor over the full native `u64` range.
+///
+/// `gcd_u64(0, 0) = 0`; a single zero returns the other operand. No value is
+/// narrowed to the platform's pointer width or converted to a signed integer.
+pub fn gcd_u64(a: u64, b: u64) -> u64 {
+    a.gcd(&b)
+}
+
+/// Refusals when a positive GCD must fit in the signed input representation.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, thiserror::Error)]
+pub enum PositiveGcdError {
+    #[error("the magnitude of {value} does not fit in i64")]
+    SignOverflow { value: i64 },
+    #[error("zero and zero have no positive greatest common divisor")]
+    BothZero,
+}
+
+/// Positive GCD of signed inputs, refusing `i64::MIN` on either side and `(0, 0)`.
+///
+/// Magnitudes are checked left first, even if a later GCD could fit. This keeps
+/// the signed-input refusal contract distinct from an unsigned-magnitude GCD.
+pub fn checked_positive_gcd_i64(left: i64, right: i64) -> Result<i64, PositiveGcdError> {
+    let left = left
+        .checked_abs()
+        .ok_or(PositiveGcdError::SignOverflow { value: left })?;
+    let right = right
+        .checked_abs()
+        .ok_or(PositiveGcdError::SignOverflow { value: right })?;
+    let divisor = left.gcd(&right);
+    if divisor == 0 {
+        Err(PositiveGcdError::BothZero)
+    } else {
+        Ok(divisor)
+    }
+}
+
 /// The least common multiple, `None` when it does not fit in `usize`. `lcm(0, n) = 0`.
 pub fn checked_lcm_usize(a: usize, b: usize) -> Option<usize> {
     if a == 0 || b == 0 {
@@ -484,6 +520,20 @@ mod tests {
         assert_eq!(checked_lcm_usize(usize::MAX, usize::MAX - 1), None);
     }
 
+    #[test]
+    fn gcd_usize_boundary_contract() {
+        for (left, right, expected) in [
+            (0, 0, 0),
+            (0, usize::MAX, usize::MAX),
+            (usize::MAX, 0, usize::MAX),
+            (usize::MAX, usize::MAX, usize::MAX),
+            (usize::MAX, usize::MAX - 1, 1),
+            (48, 18, 6),
+        ] {
+            assert_eq!(gcd_usize(left, right), expected);
+        }
+    }
+
     /// Whether `m` has no square divisor above 1, by the naive definition.
     fn naive_squarefree(m: &BigInt) -> bool {
         let m = m.abs();
@@ -617,5 +667,98 @@ mod tests {
         assert!(primes_up_to(1).is_empty());
         assert_eq!(primes_up_to(2), vec![2]);
         assert_eq!(default_primes().len(), 78_498);
+    }
+}
+
+#[cfg(test)]
+mod checked_gcd_tests {
+    use super::{checked_positive_gcd_i64, PositiveGcdError};
+
+    #[test]
+    fn positive_gcd_preserves_signs_zeros_and_signed_range() {
+        for (left, right, expected) in [
+            (54, 24, 6),
+            (-54, 24, 6),
+            (54, -24, 6),
+            (-54, -24, 6),
+            (0, -63, 63),
+            (-63, 0, 63),
+            (i64::MAX, 0, i64::MAX),
+            (0, -i64::MAX, i64::MAX),
+            (i64::MAX, i64::MAX - 1, 1),
+        ] {
+            assert_eq!(checked_positive_gcd_i64(left, right), Ok(expected));
+        }
+    }
+
+    #[test]
+    fn positive_gcd_refuses_unrepresentable_magnitudes_and_both_zero() {
+        for (left, right) in [
+            (i64::MIN, 0),
+            (0, i64::MIN),
+            (i64::MIN, 1),
+            (1, i64::MIN),
+            (i64::MIN, i64::MIN),
+        ] {
+            assert_eq!(
+                checked_positive_gcd_i64(left, right),
+                Err(PositiveGcdError::SignOverflow { value: i64::MIN })
+            );
+        }
+        assert_eq!(
+            checked_positive_gcd_i64(0, 0),
+            Err(PositiveGcdError::BothZero)
+        );
+    }
+
+    #[test]
+    fn positive_gcd_matches_bounded_independent_divisor_search() {
+        for left in -64i64..=64 {
+            for right in -64i64..=64 {
+                let expected = (1..=left.abs().max(right.abs()))
+                    .rev()
+                    .find(|divisor| left % divisor == 0 && right % divisor == 0)
+                    .ok_or(PositiveGcdError::BothZero);
+                assert_eq!(
+                    checked_positive_gcd_i64(left, right),
+                    expected,
+                    "left={left}, right={right}"
+                );
+            }
+        }
+    }
+}
+
+#[cfg(test)]
+mod unsigned_gcd_u64_tests {
+    use super::gcd_u64;
+
+    #[test]
+    fn native_width_boundaries_and_zero_convention() {
+        for (left, right, expected) in [
+            (0, 0, 0),
+            (0, u64::MAX, u64::MAX),
+            (u64::MAX, 0, u64::MAX),
+            (u64::MAX, u64::MAX, u64::MAX),
+            (u64::MAX, u64::MAX - 1, 1),
+            (1u64 << 63, 0, 1u64 << 63),
+            (1u64 << 63, u64::MAX - 1, 2),
+            (91, 77, 7),
+        ] {
+            assert_eq!(gcd_u64(left, right), expected);
+        }
+    }
+
+    #[test]
+    fn bounded_values_match_independent_divisor_search() {
+        for left in 0u64..=128 {
+            for right in 0u64..=128 {
+                let expected = (1..=left.max(right))
+                    .rev()
+                    .find(|divisor| left % divisor == 0 && right % divisor == 0)
+                    .unwrap_or(0);
+                assert_eq!(gcd_u64(left, right), expected, "left={left}, right={right}");
+            }
+        }
     }
 }

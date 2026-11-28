@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 633,
+  "raw_stdout_sha256": "1aca805e46c67dbbb3ba3bd1194d4fe8c43eb9509899d073fbf4f861958130c6",
+  "stdout": "   Compiling omega_machine_learning v0.1.0 (C:\\Users\\a343o\\.codex\\worktrees\\science-gcd-pr643-reconcile\\omega_codex\\code\\rust\\sciences\\machine_learning)\n    Finished `test` profile [unoptimized] target(s) in 1.53s\n     Running unittests lib.rs (C:/Users/a343o/source/repos/omega_codex/code/rust/target\\debug\\deps\\omega_machine_learning-7729ec82d336253a.exe)\n\nrunning 2 tests\ntest diffusion_model::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards ... ok\ntest diffusion_model::tests::new_and_fence ... ok\n\ntest result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 101 filtered out; finished in 0.00s\n\n"
+}

@@ -4,11 +4,11 @@ use omega_autop_s1::digest;
 use std::collections::{BTreeMap, BTreeSet};
 
 const NETLIST: &str =
-    include_str!("../../../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv");
+    include_str!("../../../../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv");
 const DESIGN: &str =
-    include_str!("../../../../dag/derivations/integration/omega_products_2026-11-13/design_check.json");
+    include_str!("../../../../../dag/derivations/integration/omega_products_2026-11-13/design_check.json");
 const SVG: &[u8] =
-    include_bytes!("../../../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg");
+    include_bytes!("../../../../../dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg");
 
 #[test]
 fn committed_netlist_reproduces_all_512_input_cases_and_design_counts() {

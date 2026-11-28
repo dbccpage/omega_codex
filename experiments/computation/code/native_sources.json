@@ -1,6 +1,16 @@
 {
   "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
   "lean": {
+    "Derivation.DiffInterface": {
+      "path": "_ow/oc_eschaton/DiffInterface.lean",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469"
+    },
+    "Derivation.ThreePointMapInvalidation": {
+      "path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "sha256": "7e125c61d241d00ff237e7ec6400abe05915c0a6592fbc1be43d57ca678a06ed"
+    },
     "Computation.AuthorizationBoundary": {
       "path": "lean4/Computation/AuthorizationBoundary.lean",
       "sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767"
@@ -36,6 +46,10 @@
     "Computation.CostModelIndependence": {
       "path": "lean4/Computation/CostModelIndependence.lean",
       "sha256": "ad74e7d71fcfef5a54151bce2e4a0f70a1037b8ab5ea52e7285ece9c654576f2"
+    },
+    "Computation.CountDerivLowerBounds": {
+      "path": "lean4/Computation/CountDerivLowerBounds.lean",
+      "sha256": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
     },
     "Computation.DiagonalHalting": {
       "path": "lean4/Computation/DiagonalHalting.lean",
@@ -92,6 +106,10 @@
     "Computation.ReachCertificate": {
       "path": "lean4/Computation/ReachCertificate.lean",
       "sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
+    },
+    "Computation.ReplacementCostAndReversalBarrier": {
+      "path": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+      "sha256": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28"
     },
     "Computation.Rewriting": {
       "path": "lean4/Computation/Rewriting.lean",

@@ -35,7 +35,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_6897bce4<T> for std::result::Res
     }
 }
 use num_rational::BigRational;
-use num_traits::Zero;
+use engine_solvers::solver_lp_max_form_certificate::{verify_max_form_pair, MaxFormLpError};
 use engine_functional::phi1::{Phi1FormReplayError, Phi1Functional};
 use engine_types::{
     EvidenceStatus, ImplementationState, NormativeEffect, OperationalEffect, ReleaseAuthority,
@@ -218,38 +218,6 @@ pub enum CertificateError {
 pub struct Phi1Verifier;
 
 impl Phi1Verifier {
-    fn check_primal_dual_feasibility(
-        primal: &[BigRational],
-        dual: &[BigRational],
-        a: &[Vec<BigRational>],
-        b: &[BigRational],
-        c: &[BigRational],
-    ) -> Result<(), CertificateError> {
-        let zero = BigRational::zero();
-        if primal.iter().any(|value| value < &zero) || dual.iter().any(|value| value < &zero) {
-            return Err(CertificateError::Infeasible);
-        }
-
-        if a.iter()
-            .zip(b)
-            .any(|(row, bound)| dot(row, primal) > *bound)
-        {
-            return Err(CertificateError::Infeasible);
-        }
-
-        for (column, c_val) in c.iter().enumerate() {
-            let transpose_value = a
-                .iter()
-                .zip(dual)
-                .map(|(row, dual_value)| row[column].clone() * dual_value.clone())
-                .sum::<BigRational>();
-            if transpose_value < *c_val {
-                return Err(CertificateError::Infeasible);
-            }
-        }
-        Ok(())
-    }
-
     /// Verify a maximum-form LP primal/dual pair using exact rational arithmetic.
     ///
     /// The convention is:
@@ -275,24 +243,11 @@ impl Phi1Verifier {
         let a = a.as_ref();
         let b = b.as_ref();
         let c = c.as_ref();
-        let row_count = a.len();
-        let column_count = primal.len();
-
-        if b.len() != row_count
-            || dual.len() != row_count
-            || c.len() != column_count
-            || a.iter().any(|row| row.len() != column_count)
-        {
-            return Err(CertificateError::Infeasible);
-        }
-
-        Self::check_primal_dual_feasibility(primal, dual, a, b, c)?;
-
-        let primal_objective = dot(c, primal);
-        let dual_objective = dot(b, dual);
-        if primal_objective != dual_objective {
-            return Err(CertificateError::DualityGapDetected);
-        }
+        let (primal_objective, dual_objective) = verify_max_form_pair(primal, dual, a, b, c)
+            .map_err(|error| match error {
+                MaxFormLpError::Infeasible => CertificateError::Infeasible,
+                MaxFormLpError::DualityGap => CertificateError::DualityGapDetected,
+            })?;
 
         Ok(Phi1Certificate {
             primal: primal.to_vec(),
@@ -316,13 +271,6 @@ impl Phi1Verifier {
             },
         })
     }
-}
-
-fn dot(left: &[BigRational], right: &[BigRational]) -> BigRational {
-    left.iter()
-        .zip(right)
-        .map(|(left, right)| left.clone() * right.clone())
-        .sum()
 }
 
 // ═════════════════════════════════════════════════════════════════════════════
@@ -496,5 +444,52 @@ mod phi1_form_tests {
             cert.verify_generators(&breaking),
             Err(Phi1FormError::DualNotPerpendicular { .. })
         ));
+    }
+
+    #[test]
+    fn canonical_dot_lp_objectives_are_sixteen() {
+        let cert = Phi1Verifier::verify(
+            [ri(2), ri(5)],
+            [ri(3), ri(2)],
+            [vec![ri(1), ri(0)], vec![ri(0), ri(1)]],
+            [ri(2), ri(5)],
+            [ri(3), ri(2)],
+        ).unwrap();
+        assert_eq!(cert.primal_objective(), &ri(16));
+        assert_eq!(cert.dual_objective(), &ri(16));
+    }
+
+    #[test]
+    fn canonical_dot_lp_empty_dimensions_keep_zero_objectives() {
+        let vector: Vec<BigRational> = vec![];
+        let rows: Vec<Vec<BigRational>> = vec![];
+        let cert = Phi1Verifier::verify(&vector, &vector, &rows, &vector, &vector).unwrap();
+        assert_eq!(cert.primal_objective(), &ri(0));
+        assert_eq!(cert.dual_objective(), &ri(0));
+    }
+
+    #[test]
+    fn canonical_dot_lp_shapes_refuse_before_arithmetic() {
+        let ragged = Phi1Verifier::verify(
+            [ri(1), ri(2)], [ri(1)], [vec![ri(1)]], [ri(1)], [ri(1), ri(1)],
+        );
+        assert_eq!(ragged.map(|_| ()), Err(CertificateError::Infeasible));
+        let invalid = BigRational::new_raw(BigInt::from(1), BigInt::from(0));
+        let wrong_objective = Phi1Verifier::verify(
+            [invalid], [ri(1)], [vec![ri(1)]], [ri(1)], Vec::<BigRational>::new(),
+        );
+        assert_eq!(wrong_objective.map(|_| ()), Err(CertificateError::Infeasible));
+    }
+
+    #[test]
+    fn canonical_dot_lp_preserves_feasibility_and_gap_precedence() {
+        let infeasible = Phi1Verifier::verify(
+            [ri(2)], [ri(1)], [vec![ri(1)]], [ri(1)], [ri(1)],
+        );
+        assert_eq!(infeasible.map(|_| ()), Err(CertificateError::Infeasible));
+        let gap = Phi1Verifier::verify(
+            [ri(1)], [ri(2)], [vec![ri(1)]], [ri(1)], [ri(1)],
+        );
+        assert_eq!(gap.map(|_| ()), Err(CertificateError::DualityGapDetected));
     }
 }

@@ -124,19 +124,12 @@ impl BiodiversityCensus {
 
     pub fn diversity_ratio(&self) -> (u64, u64) {
         let numer = self.pair_denom - self.pair_numer;
-        let g = gcd_u64(numer, self.pair_denom);
+        let g = engine_number_theory::rational::gcd_u64(numer, self.pair_denom);
         (numer / g, self.pair_denom / g)
     }
 }
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    a
-}
+
 
 #[cfg(test)]
 mod biodiversity_census_checks {
@@ -154,5 +147,18 @@ mod biodiversity_census_checks {
             BiodiversityCensus::try_from_counts(&[1]),
             Err(BiodiversityCensusError::FewerThanTwoIndividuals)
         ));
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let mixed = BiodiversityCensus::try_from_counts(&[2, 2]).unwrap();
+        assert_eq!(mixed.diversity_ratio(), (2, 3));
+        assert_eq!(BiodiversityCensus::try_from_counts(&[4]).unwrap().diversity_ratio(), (0, 1));
+        assert!(matches!(BiodiversityCensus::try_from_counts(&[1]), Err(BiodiversityCensusError::FewerThanTwoIndividuals)));
     }
 }

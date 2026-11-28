@@ -9,10 +9,34 @@ Canonical educational packet and campaign coordination home paired with [`../../
 - **[EPIC_OMEGA_CODEX_ESCHATON.md](EPIC_OMEGA_CODEX_ESCHATON.md)** — Five-member operating agreement (**Jeremy**, **ChatGPT**, **Codex**, **Gemini**, **Grok**), anti-mess git/worktree/build fences, 6-part slice Definition of Done, and Sagas `S0`–`S7`.
 - **[Codex_Eschaton_Reconstruction_Prompt.md](../../../_ow/oc_eschaton/Codex_Eschaton_Reconstruction_Prompt.md)** — Ready-to-send operational prompt for Codex aligned with the repaired PR #610 seed and Story `S1.1`.
 
+The [coverage ledger](coverage_ledger.json) records the source populations and declaration-level decisions. [Lesson 001](Genesis_Reconstruction.md#read-the-bridge-in-lean) follows the first compiled correspondence.
+
+To resolve the ledger's pinned subtrees into individual paths and Git blobs, run these commands at the repository root. The checker verifies the recursive Genesis tree against its Merkle root, reconciles the 560 frozen Lean files with the existing source index and checks each reviewed declaration against pinned source. Add `--list` for the baseline TSV. Content dispositions apply only to named declarations.
+
+```sh
+gh api 'repos/dbccpage/19L57G1/git/trees/17a3c22a8ceed7704f8a30095bb1246c491ec324?recursive=1' > genesis-tree.json
+python education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py genesis-tree.json
+```
+
+
 ## 2. Working Notebook & Runnable Companion Packet
 
 - **[Genesis_Reconstruction.md](Genesis_Reconstruction.md)** — Working notebook (Edition 0.2: Lessons 000–002 + worked 3-point map-preservation extension + verification scope).
-- **[lesson_checks.py](lesson_checks.py)** — Python 3 standard-library check suite (9 checks covering raw vs. zero comparison, non-equivalence counterexamples, unary & transition descent, `DeltaConstant` vs. cross-observer congruence, compression quantifier gap, 3-gate `ActiveObstruction`, positive-rational scale quotient, exhaustive $2^9 = 512$ relation enumeration on `Fin 3`, and SHA-256 packet audit).
+- **[Primitive witness lesson](Primitive_Witness.md)** — Test which terms force two different ends, then try to realize the three-card relation with piles.
+- **[Pointed occurrence lesson](Pointed_Occurrence.md)** — Send the two ends of an arrow to a target, then test whether they account for every place.
+- **[Report collision lesson](Report_Collision.md)** — Compare silent and counted refusals, then move the same reporting window along a six-position chain.
+- **[Stage and refinement lesson](Stage_Refinement.md)** — Try two return trips from one red report, then test which pairs meet the three obstruction gates.
+- **[Closure and continuation lesson](Closure_Continuation.md)** — Move three cards to see why separating a demanded pair can break a previously usable update.
+- **[Network fidelity lesson](Network_Fidelity.md)** — Follow two labels around a square and compare what returns after four reversible moves.
+- **[What makes the empty sheet change?](Supply_and_Demand.md)** — Compares two histories on one empty sheet, then follows the returned demand through a two-step budget.
+- **[What does it cost to tell two data apart?](Response_Prices.md)** — Compares item-only and arity prices on the two supplied separation tasks.
+- **[When do all local readers miss the same distinction?](Window_Capacity.md)** — Counts common windows and records the disposition of all twelve parked files.
+- **[Can repairing a view add a vertex?](Passage_Attachment.md)** — Counts the separately supplied attachment blocks along a mixed passage trace.
+- **[Why do the corners cancel?](Boundary_Weights.md)** — Traces both deletion orders and compares the balanced and least-cost residuals.
+- **[What can a table of interpreters describe?](Interpreter_Limits.md)** — Builds a missing row and compares two total extensions that agree on every code.
+- **[How many ways can two entries tell 1 from 2?](Reading_F_Classes.md)** — Tests the arity bound behind five Reading F repairs and maps 18 research directories.
+- **[What can the last page of a history tell you?](Succession_and_Duration.md)** — Replays the same ending with different gaps and maps the 35 execution and succession projects.
+- **[Classroom checks](lesson_checks.py)** — Run the finite examples and packet hash audit. The [committed report](verification/local_python.json) lists each check and its result.
 - **[machine_context.json](machine_context.json)** — Pinned source/receipt SHA-256 digests, 75-file `Derivation/` census (62 umbrella + `LocalStrategy` + 12 `ParkedAudit`), and lesson declaration map.
 - **[verification/local_python.json](verification/local_python.json)** — Deterministic output of `python lesson_checks.py`.
 

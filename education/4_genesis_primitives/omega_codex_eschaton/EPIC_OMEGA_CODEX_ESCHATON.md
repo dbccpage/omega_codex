@@ -94,6 +94,18 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 ---
 
+[S1.2 lesson and proof map](Factor_Domains.md) compares the quotient, realized image, finite list and section. The [S1.3 lesson](Observer_Pairs.md) tests two questions on one pile and an update on the live subset. Its [independent review question](Live_Transition_Handoff.md) gives the pinned stage example. The [S1.4 lesson](Relative_Compression.md) compares two tied refinements and proves the scope of the finite chain bound.
+
+### Maintained reconstruction after S1.1
+
+Jeremy accepted the frozen-to-maintained correspondence in PR #616. For the rest of the campaign, completion of a reconstruction requires a maintained implementation of the selected Genesis primitives in `OmegaCodexEschaton`, the paired lesson, and a source-bound check. Record existing Omega owners and aliases as reuse. Keep frozen imports in separately compiled compatibility modules and check the transitive local sources of the native target.
+
+The [native observer](../../../lean4/OmegaCodexEschaton/Observation.lean) completes the selected unary interface through `kernelObs`. Its [compatibility target](../../../lean4/OmegaCodexEschaton/ObservationCompat.lean) compares it at the frozen universes. Binary descent, transition compatibility and closure remain later work. S1.2 next compares quotient, realized image and a report type with a supplied section.
+
+For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](Genesis_Reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
+
+Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-52 Rust path. For DER-9704, locate an actual owner check or record the missing binding as open. Regenerate the affected registries, compare the before/after failure lists, and run all three estate gates before reporting a repair.
+
 ### Saga 2 — Primitive Difference, First Distinction & Authorization Boundaries
 *Goal: Reconstruct and cross-link the foundational distinction, involution/categorical initiality, and report-collision families while protecting open authorization boundaries.* (~25–30 PRs)
 
@@ -102,6 +114,12 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **S2.1** | **Witnessed Irreflexivity & Non-Equivalence Controls:** Bridge frozen `PrimDiff`, `PrimitiveCore`, and `Apartness` with maintained `lean4/PrimitiveDifference.lean` (`irrefl_witness_ne`, `selfdiff_consistent`, `meta_diff_without_assertion`, `D2_S2_collapse_equiv`), teaching explicitly why an irreflexive difference relation need not be the complement of an equivalence relation. | **Codex** | Gemini + Jeremy | ChatGPT |
 | **S2.2** | **Pointed Initiality, Involution Two-Cycles & Occurrence Support:** Reconstruct/bridge `PrimitiveCats`, `Bridge`, `Breaking` with Omega's `Beginning`, `EdgeWithoutNodes`, `ExternalWitness`, and `OccurrenceCoverage` (including empty-carrier satisfaction of involution laws, 4-point multiple two-cycles, and 3-cycle odd-parity non-2-colorability). | **Codex** | **Gemini + Jeremy** (symmetry/initiality edge cases) | ChatGPT |
 | **S2.3** | **Report Collision, Refusal Frontier & Paper 0 Boundary:** Bridge `Refusal`, `RefusalFrontier`, `Generator`, `SeparationCapacity` with maintained `MirrorNonIdentification.lean` and `04_authorization` (`tfq_0332`), keeping decidability and finite-model terms explicit and preserving `tfq_0332`'s open Paper 0 report-erasure obligation untouched unless separately discharged. | **Codex** | **Grok** (premise & decidability audit) | ChatGPT + Jeremy |
+
+[The S2.1 lesson](Primitive_Witness.md) starts with a self-loop on one card and uses an isolated third card to test when difference can define piles.
+
+[The S2.2 lesson](Pointed_Occurrence.md) compares a pointed arrow, occupied flip orbits and the three-edge coloring obstruction.
+
+[The S2.3 lesson](Report_Collision.md) asks what a silent record can count and which positions a bounded chain report can distinguish.
 
 ---
 
@@ -113,6 +131,28 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **S3.1** | **Stage Terms, Three-Gate Obstruction & Refinement Coarsening:** Maintain `Stage`, `ActiveObstruction` (separating `live`, `retained`, `ZeroRel`, `guarded`, and off-diagonal demand `D`), `Refines O' O` (`ZeroRel O' ⊆ ZeroRel O`), and `ObsDescent.coarsenMap` (fine-to-coarse surjection vs. section vs. two-sided inverse). | **Codex** | Gemini + Jeremy | ChatGPT |
 | **S3.2** | **Promote `ThreePointMapInvalidation` & `ClosureStep.PreservesMaps`:** Promote the reviewed seed extension into `lean4/OmegaCodexEschaton/` alongside `ClosureSymmetry`, `QuotientRetention`, and `ResidualClosure`, establishing exact relationships with existing sealed closure theorems, registering its narrow CI/Lake check, and recording DAG/derivation updates. | **Codex** (with Gemini/Jeremy seed handoff) | **Grok** (adversarial check on carrier-preserving vs. carrier-extending repairs) | ChatGPT + Jeremy |
 | **S3.3** | **No-Outside Support Projection, Round-Trip Fidelity & Loop Holonomy:** Reconstruct/bridge `NoOutside`, `NoOutsideFidelity`, `PresentationNaturality`, `PresentationRelativity`, `PresentationDescent`, `FidelityClosure`, and `EndogenousFidelityGenerator` with Omega's `NaturalSectionHolonomy` and `ProjectionFactor` (local edge coherence coexisting with nontrivial loop holonomy obstruction). | **Codex** | **Gemini + Jeremy** (holonomy countermodels & visual diagrams) | ChatGPT |
+
+[The S3.1 lesson](Stage_Refinement.md) asks when a coarser report can recover a fine class and which stage pairs count as obstructed.
+
+[The S3.2 lesson](Closure_Continuation.md) tests the old swap after a two-color repair and exhibits a same-carrier repair.
+
+[The S3.3 lesson](Network_Fidelity.md) follows a loop that fixes one ordered pair and moves another.
+
+[The S4.1 lesson](Supply_and_Demand.md) compares two histories on one empty sheet, then follows the returned demand through a two-step budget.
+
+[The S4.2 lesson](Response_Prices.md) compares item-only and arity prices on the two supplied separation tasks.
+
+[The S4.3 lesson](Window_Capacity.md) counts common windows and records the disposition of all twelve parked files.
+
+[The S5.1 lesson](Passage_Attachment.md) counts the separately supplied attachment blocks along a mixed passage trace.
+
+[The S5.2 lesson](Boundary_Weights.md) traces both deletion orders and compares the balanced and least-cost residuals.
+
+[The S5.3 lesson](Interpreter_Limits.md) builds a missing row and compares two total extensions that agree on every code.
+
+[The S6.1 lesson](Reading_F_Classes.md) tests the arity bound behind five Reading F repairs and maps 18 research directories.
+
+[The S6.2 lesson](Succession_and_Duration.md) replays the same ending with different gaps and maps the 35 execution and succession projects.
 
 ---
 
@@ -144,7 +184,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | Story ID | Story Deliverable | Primary Owner | Verifier / Support | Referee |
 |---|---|---|---|---|
 | **S6.1** | **Research Family A — Difference, Presentation & Typed Translation (18 dirs):** Content review & DAG mapping of `admission_sign_shadow`, `diagonal_identity`, `f_class_distinctness`, `g010_primitive_removal`, `g012_typed_translation`, `g014_observer_descent`, `higher_order_diagonalization`, `iso_sound*`, `m104_equality_order`, `primitive_difference_tower`, `reading_f_iso`, `s9_obligations`, `setting_translation`, `side_free`, `symmetry_floor`, `typed_translation`, `uncollapse`. | **Codex** | Grok | ChatGPT |
-| **S6.2** | **Research Family B — Demand, Execution, Succession & Duration (26 dirs):** Content review & DAG mapping of `alpha_engine`, `boundary_seed`, `described_replay`, `endogenous_demand`, `g001`, `g011`, `g013`, `g015`, `g018`, `ignition`, `instance_demand`, `interpreter_verdict`, `local_reuse`, `magnification`, `multi_depth`, `native_bridge`, `native_structure`, `reachable`, `record_reading`, `represented_execution`, `second_*` (9 dirs), `self_interpreter`, `standing_commitment`, `target_a_execution`, `unboundedness`. | **Codex** | Gemini + Jeremy (`second_succession` / `second_duration` teaching controls) | ChatGPT |
+| **S6.2** | **Research Family B — Demand, Execution, Succession & Duration (35 dirs):** Content review & DAG mapping of `alpha_engine`, `boundary_seed`, `described_replay`, `endogenous_demand`, `g001`, `g011`, `g013`, `g015`, `g018`, `ignition`, `instance_demand`, `interpreter_verdict`, `local_reuse`, `magnification`, `multi_depth`, `native_bridge`, `native_structure`, `reachable`, `record_reading`, `represented_execution`, `second_*` (11 dirs), `self_interpreter`, `standing_commitment`, `target_a_execution`, `unboundedness`. | **Codex** | Gemini + Jeremy (`second_succession` / `second_duration` teaching controls) | ChatGPT |
 | **S6.3** | **Research Family C — Transport, Obstruction, Cochain Cost & Parity (19 dirs):** Content review & cross-mapping with `WitnessedDifference` / `LGGR` across `balance_carrier`, `closed_family`, `concurrency`, `conservation_ladder`, `convention_price`, `exchange_coefficients`, `family_embedding`, `fresh_characters`, `m109_obstruction_homology`, `m114_solver_adapter`, `natural_sections` (20 files), `oriented_boundary`, `path_dependent_cost`, `reach_additivity`, `reach_measure`, `redheffer`, `seventh_constructor`, `sign_tower`, `twin_pricing`. | **Codex** | **Gemini + Jeremy** + **Grok** | ChatGPT |
 | **S6.4** | **Research Family D — Institutions, Internal Syntax/Algebra & Visibility (15 dirs) + Non-Lean Research Dirs (25 prose/script dirs):** Content review & disposition of `actor_institution`, `domain_adapters`, `evidence_graph`, `institution_forces`, `internal_syntax_logic`, `limit_and_observer`, `m105_number_tower`, `m108_internal_algebra`, `observer_visibility`, `two_theorems`, `x300`–`x310`, plus all 25 remaining immediate `research/` folders without Lean files (completing 127/127 directories and 2,915/2,915 tracked files). | **Codex** | Grok | ChatGPT |
 | **S6.5** | **Witnessed Erasure, Occurrence Cost & Unary Budget Lessons (`DER-44977`, `DER-44985`):** Paired two-column lessons and DAG tie-outs for `WitnessedDifferenceErasure.lean` (punctured Fano 6-report vs. 7-report parity boundary), `WitnessedOccurrenceCost.lean` (grammar-dependent second-end erasure & 25 ordinary vs. 5 equivariant sections), and `UnaryWitnessBudget.lean`. | **Gemini + Jeremy** (co-authored with **Codex**) | **Grok** (complexity-premise & quantifier audit) | ChatGPT + Jeremy |
@@ -167,6 +207,5 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
-3. **Narrowest defensible claim:** PR #610's seed reproducibility, teaching-packet, rendering/receipt, provenance, optional-mode replay, build-status, and Penrose-corpus findings are repaired and merged on `main`, and Story `S1.1` (`ObsDescentBridge` + canonical Coverage Ledger) is ready for Codex to execute in an isolated worktree off `main`.
-4. **Next test needed:** Codex opening the `S1.1` PR off `main` with narrow Lean `v4.33.0` compilation, `#print axioms`, `lesson_checks.py`, `build_dag --check`, Atlas snapshot checks, and explicit answers to ChatGPT's four `S1.1` review questions.
-
+3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
+4. **Next review.** Inspect the native import closure and the round-trip and factor proofs before advancing to S1.2.

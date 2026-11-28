@@ -8,7 +8,7 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[3] / "experiments" / "z_jhc" / "pfp_classical_computation"
 LAM = "\u039b"
 DEMO = "z_jhc_classical_computation"
 QUESTION = "What is a classical computation?\n"

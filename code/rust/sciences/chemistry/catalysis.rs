@@ -81,14 +81,7 @@ impl std::fmt::Display for MichaelisMentenError {
 
 impl std::error::Error for MichaelisMentenError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 impl MichaelisMentenWitness {
     pub fn try_for_catalysis(
@@ -110,10 +103,23 @@ impl MichaelisMentenWitness {
         if denominator == 0 {
             return Err(MichaelisMentenError::ZeroDenominator);
         }
-        let divisor = gcd_u64(numerator, denominator);
+        let divisor = engine_number_theory::rational::gcd_u64(numerator, denominator).max(1);
         Ok((
             numerator.checked_div(divisor).ok_or(MichaelisMentenError::Overflow)?,
             denominator.checked_div(divisor).ok_or(MichaelisMentenError::Overflow)?,
         ))
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let catalyst = Catalysis::new(6, "reaction");
+        assert_eq!(MichaelisMentenWitness::try_for_catalysis(&catalyst, 10, 4).unwrap().velocity(), Ok((6, 1)));
+        assert_eq!(MichaelisMentenWitness::try_for_catalysis(&catalyst, 0, 4).unwrap().velocity(), Ok((0, 1)));
+        assert!(matches!(MichaelisMentenWitness::try_for_catalysis(&Catalysis::new(0, "empty"), 1, 0), Err(MichaelisMentenError::ZeroDenominator)));
     }
 }

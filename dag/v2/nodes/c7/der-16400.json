@@ -17,9 +17,45 @@
       ]
     },
     {
+      "content_sha256": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "dafa55a9bcbe7760517639d363aa8a491221576223dc522cefb0a33837fae1c4",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/der_16400_observer_descent.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c374c6cd5cc86ba99874bf9be74eb62f4521378cd0d7d03dc2b1f84ce8199c4d",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Observer_Pairs.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "2c0c75a971432fe177fe64e49749fda14ea38fbcbfafe5f40620a6afc74d7b0a",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b6cf84b0e265350d5464d97968cae9f509dfca59774ffff566205d686ece5411",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
       "role": "document_reference"
     }
   ],
