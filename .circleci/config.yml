@@ -106,6 +106,29 @@ jobs:
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_solvers --lib solver_convex_farkas_feasibility::tests
       - run:
+          name: Test canonical functional sum normalization
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib checked_gcd_tests
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_functional --lib functional_sum_math_ownership::
+      - run:
+          name: Test canonical binomial provider and bounded consumers
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_combinatorics --lib enumeration::math_ownership_binomial_tests::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib nmr_spectroscopy::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p checks_g10 --test h3_seed_third_fourth h3_seed_fourth_closed_form_and_bra_once
+      - run:
+          name: Test canonical Gaussian scalar retirement
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib cyclotomic::tests::test_gaussian
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib scalar::tests::gaussian_rationals_form_a_field
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --test port_po unit::gaussian
+      - run:
+          name: Test canonical max-form LP verification
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_solvers --lib solver_lp_max_form_certificate::tests
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_certifiers --lib phi1_certifier::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths
+      - run:
           name: Test canonical standard-form LP pairings
           command: |
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_solvers --lib solver_lp_standard_form::

@@ -10,7 +10,7 @@ use std::{
 fn root() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
-        .nth(5)
+        .nth(4)
         .unwrap()
         .to_path_buf()
 }

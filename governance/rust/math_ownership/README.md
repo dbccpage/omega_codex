@@ -4,13 +4,16 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,718 Rust files** and **1,310 Cargo targets**
-across **92 workspace packages**. All 4,718 Rust paths are tracked; there were no
+The current census contains **4,722 Rust files** and **1,312 Cargo targets**
+across **92 workspace packages**. All 4,722 Rust paths are tracked; there were
+no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,633 files, with 85 files
+encountered. The graph records target routes for 4,637 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `679b26095`, not every checkout. The earlier merged-main
-census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
+describe source revision `dceb496db`, not every checkout. The earlier
+merged-main
+census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
+the
 subsequent source changes without discarding historical decisions.
 
 Slice 2 has completed its [file-level source inspection](INSPECTION.md).
@@ -45,7 +48,8 @@ workspace lockfile include and names current files in its digest map. The
 [publication receipt](wdp_source_bindings_receipt.json) is its frozen pre-CI
 snapshot. The [hosted verification](wdp_source_bindings_verification.json)
 records the passing runtime compilation and filesystem-backed binding test
-at PR #628's exact reviewed head. No math finding is closed by that prerequisite.
+at PR #628's exact reviewed head. No math finding is closed by that
+prerequisite.
 
 The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
 with the existing number-theory API and retires an unused CLI-test copy.
@@ -87,14 +91,16 @@ simplex module's private scalar exponentiation and uses the canonical Rational
 constructor and actual unsigned power trait. It preserves the full u32 exponent
 range and reduces accepted raw fractions before powering. Three new unit methods
 join the 22-method simplex group. Its original
-[receipt](slice3_probability_power_receipt.json) preserves the publication state;
+[receipt](slice3_probability_power_receipt.json) preserves the publication
+state;
 the [local verification](probability_power_local_verification.json) records all
 22 units passing and closes the finding.
 
 The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
 product for both feasibility and certificate bounds. One provider unit and nine
 solver units passed on the reviewed branch and again on the integrated source.
-The solver finding is resolved. The [pre-CI receipt](slice3_farkas_dot_receipt.json),
+The solver finding is resolved. The [pre-CI
+receipt](slice3_farkas_dot_receipt.json),
 [hosted results](slice3_farkas_dot_hosted_verification.json) and
 [integration results](slice3_farkas_dot_integration_verification.json)
 identify the source and checks for each stage.
@@ -117,14 +123,64 @@ methods, including both provider units and all 14 new domain regressions. All
 The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
 joins verified parents without changing their mathematical source bodies. Its
 [integration receipt](science_post_inner_products_integration.json) gives the
-bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
+bindings used before the combined run. Its [execution
+record](science_post_inner_products_verification.json) gives the subsequent
+results. The [final dot-publication
+verification](inner_product_publication_verification.json)
 records PR #641's repeated 39-test pass and observed merge.
 
-The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The [current integration record](science_gcd_current_integration_local_verification.json)
+The [science reconciliation](science_gcd_reconciliation_verification.json)
+records 80 local unit passes at its original combined source: 43 science, seven
+canonical-root and 30 empty-RREF methods. The [current integration
+record](science_gcd_current_integration_local_verification.json)
 separately proves the unchanged dependency closures and reuses the 43 science
 unit passes.
 
-The [standard-form LP dot batch](SLICE_3_STANDARD_LP_DOT.md) replaces the private scalar sum and column pairing loops with four calls to the actual canonical rational dot API. Shape guards, equality-form LP meaning and free-sign duals remain. Original publication and hosted results stay separate; eight focused local unit checks on the combined source are pending.
+The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64
+Euclidean loop in exact Smith-form class counts and calls the actual
+number-theory API. Two provider and two consumer unit methods passed locally.
+The [local verification](holonomy_gcd_local_verification.json) closes the
+finding while preserving the original routine and publication receipt. All
+fifty-four other original function bodies remain unchanged.
+
+The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) uses the actual canonical
+math owner while preserving its recorded caller contracts. 7 local unit and 0
+integration methods passed, with zero failed or ignored. Its [local
+verification](functional_sum_local_verification.json) records the exact source
+and raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) replaces private
+coefficient kernels in NMR and the H3 integration oracle with the actual
+combinatorics API. Seven local unit methods and one integration method passed,
+with zero failed or ignored. The [local
+verification](bounded_binomial_local_verification.json) closes both findings and
+preserves the original plans and publication receipt. Chemistry remains the
+owner of the physical multiplet interpretation.
+
+The [PO Gaussian batch](SLICE_3_PO_GAUSSIAN.md) uses the actual canonical math
+owner while preserving its recorded caller contracts. 3 local unit and 2
+integration methods passed, with zero failed or ignored. Its [local
+verification](po_gaussian_local_verification.json) records the exact source and
+raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [current Gaussian
+integration](po_gaussian_current_integration_local_verification.json) separately
+records two port methods rerun after PR #622 added kernel source, with three
+unchanged provider units retained under an exact dependency comparison. The
+[upstream ownership refresh](po_gaussian_upstream_source_review.json) inspects
+19 changed files and three additions, leaving six new generic-math findings
+open. All 4,722 files have current ownership decisions.
+
+The [max-form LP verifier batch](SLICE_3_LP_VERIFIER.md) uses the actual
+canonical math owner while preserving its recorded caller contracts. 14 local
+unit and 0 integration methods passed, with zero failed or ignored. Its [local
+verification](lp_verifier_local_verification.json) records the exact source and
+raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [standard-form LP dot batch](SLICE_3_STANDARD_LP_DOT.md) replaces its private pairings with the actual exact linear-algebra dot API, preserving equality/minimization, free-sign dual variables and ordered boolean refusals. Original publication and hosted evidence remain separate; current focused local verification is pending.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
@@ -189,7 +245,8 @@ byte, including the manifest. It accepts a descendant of the recorded source
 revision when all recorded inputs and observations still match. A changed
 source, missing/extra file, altered record, changed generator, or changed
 schema fails verification. The source revision records the checkout used to
-generate the census; it does not claim every file was committed at that revision.
+generate the census; it does not claim every file was committed at that
+revision.
 Git reconciliation records that distinction.
 
 Refresh after deliberate source changes using the generator, inspect the diff,
@@ -214,7 +271,8 @@ There are no filename, topic, crate-membership, or mathematical-content filters.
 A separate Git traversal lists tracked, untracked, and ignored files with
 NUL-delimited paths. Any unexplained difference fails generation. Unreadable
 files and files that change during a read fail. The scanner repeats discovery,
-byte reads, and Git reconciliation after building the reference graph; persistent
+byte reads, and Git reconciliation after building the reference graph;
+persistent
 changes during the scan fail without publishing a new complete bundle.
 
 In-scope file links retain their own path/ID and record their resolved target.
@@ -268,7 +326,8 @@ modules, literal and expression includes, macros, syntax gaps, ambiguous
 modules, raw identifiers, invalid UTF-8, stable IDs, schema constraints,
 and empty review/coverage fields.
 
-Only this governance directory changes in Slice 1. Existing Rust implementations,
+Only this governance directory changes in Slice 1. Existing Rust
+implementations,
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.

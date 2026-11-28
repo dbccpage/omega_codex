@@ -1,4 +1,4 @@
-//! Refusal outcomes, Gaussian rationals and an exact rational matrix for the
+//! Refusal outcomes and the remaining exact rational matrix/L1 kernels for the
 //! Projection Obstruction port.
 //!
 //! Ported from `code/python/src/po/core.py` (omega_codex, 2026-11-12).
@@ -103,66 +103,6 @@ pub fn qr(num: i64, den: i64) -> BigRational {
 /// Vector of integers as exact rationals.
 pub fn qv(vals: &[i64]) -> Vec<BigRational> {
     vals.iter().map(|&v| q(v)).collect()
-}
-
-/// Exact Gaussian rational `real + imag * i`.
-#[derive(Clone, Debug, PartialEq, Eq, Hash)]
-pub struct GaussianRational {
-    pub real: BigRational,
-    pub imag: BigRational,
-}
-
-impl GaussianRational {
-    pub fn new(real: BigRational, imag: BigRational) -> Self {
-        Self { real, imag }
-    }
-
-    pub fn from_ints(real: i64, imag: i64) -> Self {
-        Self::new(q(real), q(imag))
-    }
-
-    pub fn add(&self, other: &Self) -> Self {
-        Self::new(&self.real + &other.real, &self.imag + &other.imag)
-    }
-
-    pub fn sub(&self, other: &Self) -> Self {
-        Self::new(&self.real - &other.real, &self.imag - &other.imag)
-    }
-
-    pub fn mul(&self, other: &Self) -> Self {
-        Self::new(
-            &self.real * &other.real - &self.imag * &other.imag,
-            &self.real * &other.imag + &self.imag * &other.real,
-        )
-    }
-
-    pub fn scale(&self, c: &BigRational) -> Self {
-        Self::new(&self.real * c, &self.imag * c)
-    }
-
-    /// Division; refuses a zero divisor (Python raised `ZeroDivisionError`).
-    pub fn div(&self, other: &Self) -> Outcome<Self> {
-        let denom = other.norm_sq();
-        if denom.is_zero() {
-            return Err(Refused::invalid("Division by zero Gaussian rational"));
-        }
-        Ok(Self::new(
-            (&self.real * &other.real + &self.imag * &other.imag) / &denom,
-            (&self.imag * &other.real - &self.real * &other.imag) / &denom,
-        ))
-    }
-
-    pub fn neg(&self) -> Self {
-        Self::new(-&self.real, -&self.imag)
-    }
-
-    pub fn conj(&self) -> Self {
-        Self::new(self.real.clone(), -&self.imag)
-    }
-
-    pub fn norm_sq(&self) -> BigRational {
-        &self.real * &self.real + &self.imag * &self.imag
-    }
 }
 
 /// Exact matrix over `BigRational` with Gaussian elimination, rank and

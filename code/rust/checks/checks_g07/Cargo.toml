@@ -30,6 +30,7 @@ omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 
 [dev-dependencies]
 engine_number_theory = { path = "../../number_theory" }
+linear_algebra = { path = "../../linear_algebra" }
 omega_general_relativity = { path = "../../sciences/physics/relativity/general_relativity" }
 
 [[bin]]
@@ -601,6 +602,10 @@ required-features = ["grp_c"]
 name = "test_chalmers_s3_joint_lorentzian_spinor"
 path = "tests/test_chalmers_s3_joint_lorentzian_spinor.rs"
 required-features = ["grp_c"]
+
+[[test]]
+name = "test_signed_tensor_crossing"
+path = "tests/test_signed_tensor_crossing.rs"
 
 [lib]
 path = "lib.rs"

@@ -379,6 +379,7 @@ dependencies = [
  "checks_g09",
  "codex_check_common",
  "engine_number_theory",
+ "linear_algebra",
  "num-bigint",
  "num-integer",
  "num-rational",
@@ -417,6 +418,7 @@ name = "checks_g10"
 version = "0.1.0"
 dependencies = [
  "codex_check_common",
+ "engine_combinatorics",
  "num-bigint",
  "num-rational",
  "num-traits",
@@ -783,9 +785,9 @@ dependencies = [
  "engine_functional",
  "engine_kernel",
  "engine_policy",
+ "engine_solvers",
  "engine_types",
  "hex",
- "linear_algebra",
  "nalgebra",
  "num-bigint",
  "num-rational",
@@ -906,6 +908,7 @@ dependencies = [
  "engine_functional",
  "engine_homology",
  "engine_kernel",
+ "engine_number_theory",
  "governance",
  "linear_algebra",
  "num-bigint",
@@ -2175,6 +2178,7 @@ dependencies = [
 name = "omega_chemistry"
 version = "0.1.0"
 dependencies = [
+ "engine_combinatorics",
  "engine_homology",
  "engine_number_theory",
  "nalgebra",

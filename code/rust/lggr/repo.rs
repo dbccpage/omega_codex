@@ -18,10 +18,10 @@ const MAP: [(&str, &str); 15] = [
     ("atlas/retired_code", "atlas/archive/120_lggr_retired_code"),
     ("atlas", "atlas"),
     ("lean4", "lean4/LGGR"),
-    ("code/rust", "code/rust/lggr"),
     ("code/rust/tests", "code/rust/tests/lggr"),
     ("code/rust/Cargo.toml", "code/rust/lggr/Cargo.toml"),
     ("code/rust/README.md", "code/rust/lggr/README.md"),
+    ("code/rust/src", "code/rust/lggr"),
     ("MANIFEST.sha256", "dag/derivations/lggr/MANIFEST.sha256"),
     ("provenance.json", "dag/derivations/lggr/provenance.json"),
     ("README.md", "dag/derivations/lggr/LGGR_README.md"),
@@ -166,7 +166,7 @@ mod tests {
     #[test]
     fn map_round_trips() {
         for p in ["dag/derivation_dag.json", "dag/derivations/01_descent/x.json", "atlas/archive/papers/a.md",
-                  "atlas/retired_code/README.md", "atlas/atlas.md", "lean4/LggrVII.lean", "code/rust/lib.rs", "code/rust/tests/archive_review.rs", "code/rust/Cargo.toml",
+                  "atlas/retired_code/README.md", "atlas/atlas.md", "lean4/LggrVII.lean", "code/rust/src/lib.rs", "code/rust/tests/archive_review.rs", "code/rust/Cargo.toml",
                   "README.md", "MANIFEST.sha256"] {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }

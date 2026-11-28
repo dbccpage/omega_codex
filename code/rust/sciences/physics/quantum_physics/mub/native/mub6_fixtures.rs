@@ -128,7 +128,7 @@ macro_rules! fixture_set {
             SET.get_or_init(|| {
                 $crate::native::census::mub6_fixtures::FixtureSet::parse(
                     $name,
-                    include_str!(concat!(env!("CARGO_MANIFEST_DIR"), "/fixtures", $name, ".json")),
+                    include_str!(concat!(env!("CARGO_MANIFEST_DIR"), "/fixtures/", $name, ".json")),
                 )
             })
         }

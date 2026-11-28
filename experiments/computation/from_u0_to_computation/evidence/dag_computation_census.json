@@ -2,15 +2,15 @@
   "authority_effect": "None",
   "dag_summary": {
     "bucket_counts": {
-      "DERIVED": 2095,
+      "DERIVED": 2096,
       "IMAGINED": 10,
-      "OWED": 2691
+      "OWED": 2696
     },
     "edge_kind_counts": {
-      "derives": 1444,
+      "derives": 1443,
       "extends_to": 1971,
-      "motivates_bridge": 2829,
-      "supplies_terms": 4972
+      "motivates_bridge": 2835,
+      "supplies_terms": 4982
     },
     "layer_counts": {
       "0_HOST_AND_ADMISSIONS": 6,
@@ -23,35 +23,35 @@
       "3_POST_SEAL_SEPARATION_AND_RETENTION": 152,
       "4_LOCAL_GLOBAL_AND_L1_GEOMETRY": 228,
       "5_INTERNAL_METATHEORY": 801,
-      "6_OWED_BRIDGES": 2852,
+      "6_OWED_BRIDGES": 2857,
       "6_WDP_CANONICAL_CHAPTER": 188,
-      "6_WDP_CANONICAL_REPLAY_AND_BRIDGE": 169,
+      "6_WDP_CANONICAL_REPLAY_AND_BRIDGE": 170,
       "7_IMAGINED_COSMOS_EXTENSION": 10,
       "8_ONE_WAY_OF_SEEING_SEAM": 6,
       "9_COMPUTATION_AND_COMPLEXITY": 68,
       "9_INFORMATION_EVALUATOR_DEFECTS": 71
     },
-    "lean_inventory_modules": 967,
-    "lean_inventory_theorems": 23529,
+    "lean_inventory_modules": 968,
+    "lean_inventory_theorems": 23623,
     "schema_version": "1.0.0",
     "status_detail_counts": {
       "ARCHIVED_UNREPLAYED_PAPER": 19,
       "DERIVED_CONDITIONALLY": 24,
       "DISCHARGED_PROOF_OBLIGATION": 1279,
-      "LEAN4_AND_RUST_VERIFIED": 962,
+      "LEAN4_AND_RUST_VERIFIED": 963,
       "LEAN4_VERIFIED": 987,
       "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS": 4,
-      "OPEN_PROOF_OBLIGATION": 1348,
+      "OPEN_PROOF_OBLIGATION": 1352,
       "PLANNED_STAGE": 10,
       "PRICED_PROOF_OBLIGATION": 21,
       "RUST_VERIFIED": 118,
-      "SUPPLIED_HOST_TERMS": 16,
+      "SUPPLIED_HOST_TERMS": 17,
       "UNFREEZING_CHOICE": 1,
       "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW": 7
     },
-    "terms_catalog_count": 116,
-    "total_edges": 11216,
-    "total_nodes": 4796
+    "terms_catalog_count": 120,
+    "total_edges": 11231,
+    "total_nodes": 4802
   },
   "layer_9_computation_and_complexity": {
     "bucket_counts": {
@@ -2760,17 +2760,18 @@
       ]
     },
     "lean4_Computation": {
-      "lean_file_count": 68,
+      "lean_file_count": 69,
       "with_receipt_elsewhere": 4,
       "with_receipt_in_08_spine": 25,
       "with_receipt_in_29_computation": 34,
-      "without_dag_receipt": 5,
+      "without_dag_receipt": 6,
       "without_dag_receipt_files": [
         "lean4/Computation/FiniteRelabelingCongruence.lean",
         "lean4/Computation/FiniteRelabelingWords.lean",
         "lean4/Computation/PresentationTransportBoundary.lean",
         "lean4/Computation/R7DisjointInterchange.lean",
-        "lean4/Computation/R7NativeBoundary.lean"
+        "lean4/Computation/R7NativeBoundary.lean",
+        "lean4/Computation/SignedTensorCrossing.lean"
       ]
     }
   },

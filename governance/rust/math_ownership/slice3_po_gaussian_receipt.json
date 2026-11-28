@@ -1,0 +1,165 @@
+{
+  "audit_verification": {
+    "all_26_prior_catalog_rows_byte_identical": true,
+    "census_check": "PASS",
+    "census_generation": "PASS",
+    "historical_receipts_unchanged": true,
+    "new_catalog_capabilities": 5,
+    "only_two_selected_review_rows_changed": true,
+    "ownership_check": "PASS",
+    "ownership_generation": "PASS",
+    "raw_git_inputs": 4842,
+    "unique_blob_objects": 4819
+  },
+  "base_revision": "eda9fbe6d5ca4aaed4358dee33cc122c6bcb2d32",
+  "batch": "slice3-po-gaussian-retirement",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 5577,
+      "sha256": "1b55eeb2e641061b2e6e9f66e159e643edc1d5c03fbc056669253800aa14a4cc"
+    },
+    "code/rust/Cargo.lock": {
+      "bytes": 86632,
+      "sha256": "0a223012df80098146a00ec03f751f5c44cf9bb633dd496c58ccac1acc189b76"
+    },
+    "code/rust/core/omega_codex_kernels/Cargo.toml": {
+      "bytes": 3519,
+      "sha256": "079d8c32e6939856e6b6597d56c56e02edec1144fdabed7200a319b21f539bb1"
+    },
+    "code/rust/functional/phi1.rs": {
+      "bytes": 44587,
+      "sha256": "cc6a7d7fa8ab62a7d31a307d6f783cac03c6a6771c23cf35d3aa088cc609af18"
+    },
+    "code/rust/linear_algebra/backend/basic_matrix.rs": {
+      "bytes": 49891,
+      "sha256": "0d2702201308842075ea426296a7f5ee2a130f2cd3886aabdb8f5a7c508b7d48"
+    },
+    "code/rust/linear_algebra/exact_field/elimination.rs": {
+      "bytes": 59060,
+      "sha256": "684b1160b0f2385d40883d99a7fb15ec209c7b9402d5b665d8c6f4f42739f981"
+    },
+    "code/rust/number_theory/cyclotomic.rs": {
+      "bytes": 32744,
+      "sha256": "ef94a3bba77d413e675d805063cb30b6a4d2886892103a72881b4615343fe9d9"
+    },
+    "code/rust/number_theory/scalar.rs": {
+      "bytes": 17164,
+      "sha256": "ed455b3598b31dd9bca4c86135ba701345880e7ac5c8fda691b1360b7c4bbea9"
+    },
+    "code/rust/po/core_types.rs": {
+      "bytes": 10288,
+      "sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d"
+    },
+    "code/rust/tests/port/po/unit.rs": {
+      "bytes": 22044,
+      "sha256": "05ae6b14ba529a9f618ed2fd4551d807a736c7334c43e2431d6d5ce8ea3a38ab"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 12747,
+      "sha256": "2f9cfee483186d218f925a0e7517404749ca7b919af63e7df4d67843b41114c6"
+    },
+    "governance/rust/math_ownership/SLICE_3_PO_GAUSSIAN.md": {
+      "bytes": 2078,
+      "sha256": "d6cd8a0df9dc2044d5d714f7267fb6062aa726922b2e6dada7a81c915d5895a6"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "af270de31824ad6ab3c75b8d9bc8324af0ea40cc06dc4618c46e8d50adc5094f"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "6b2efb7a10a596a40269af3293bbffbb67a1f24c5ccc42bbf76f12544ce728b7"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
+      "bytes": 14656,
+      "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6318719,
+      "sha256": "abb701550834f9467c0765206c137cf10942d9cc1bd4ecd5b5a02f833e82a48c"
+    },
+    "governance/rust/math_ownership/po_gaussian_consumers.json": {
+      "bytes": 12547,
+      "sha256": "c43f2a1e27f71e1e901b9cc661bff883316ab42cfdd1ae520f78b495d883cc06"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 37447,
+      "sha256": "c6f5c4860e686a91fb9df1d982583171d065fceb544bf4471cea5229876b9dae"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "a4ddec57d69f4b9ad117fad97daadff11541ef92ca1d3005a825780c6de608a9"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4463184,
+      "sha256": "09f99f0f9d47e549666670c6ee0e3bdc24c14fb0936ab42a38ec312ab4549987"
+    },
+    "governance/rust/math_ownership/slice3_po_core_routines.jsonl": {
+      "bytes": 6953,
+      "sha256": "f88e07ab87fe841f1d512cabe77b8312c3e694e1472e3f325e80cfd0b4dd2cfe"
+    }
+  },
+  "consumer_inventory": "governance/rust/math_ownership/po_gaussian_consumers.json",
+  "counts": {
+    "catalog_entries": 31,
+    "dirty": 1543,
+    "non_math": 3045,
+    "open_findings": 1552,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4718,
+    "total_files": 4718
+  },
+  "independent_from_prs": [
+    641,
+    643,
+    644
+  ],
+  "limits": [
+    "The consumer inventory is frozen pre-edit syntactic evidence. Native compilation is required; arbitrary macro expansion and external consumers are not proven absent.",
+    "All three core findings remain open before actual native verification. The file stays dirty for the two unimplemented matrix/L1 routines even after Gaussian verification.",
+    "The five new catalog rows record inspected real APIs, not completion of the proposed matrix/L1 migrations or immunity of their provider files.",
+    "No theorem, full-workspace test, engineering-score promotion or per-file 85 percent unit-only coverage result is claimed."
+  ],
+  "native_verification": {
+    "commands": [
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib cyclotomic::tests::test_gaussian",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib scalar::tests::gaussian_rationals_form_a_field",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --test port_po unit::gaussian"
+    ],
+    "expected_port_fixture_methods": 2,
+    "expected_provider_methods": 3,
+    "expected_selected_methods": 5,
+    "local_builds": "No local native build resumed after the disk stop.",
+    "merge_condition": "All three focused commands actually pass, current-head checks are green, and final review has no actionable findings.",
+    "result": "pending_hosted_ci"
+  },
+  "routines": "governance/rust/math_ownership/slice3_po_core_routines.jsonl",
+  "schema": "omega.rust-math-ownership.remediation/v1",
+  "scope": "Retire the unused public PO Gaussian rational carrier and its ten methods; migrate its sole syntactic port-test consumer directly to canonical number-theory APIs. Matrix and L1 remain open with proposed concrete routines.",
+  "source_review": {
+    "canonical_division": "engine_number_theory::scalar::divide, not GaussianRat::inv",
+    "intentional_public_api_change": "The unused PO GaussianRational type/API is removed. Its test consumer uses canonical re/im fields and observes ScalarError::ZeroInverse instead of the removed Refused result. External callers are not claimed compatible.",
+    "locked_offline_full_dependency_metadata": "PASS: 369 resolved packages, 92 workspace members; only a dev dependency was added, no native build.",
+    "migrated_existing_test_methods": 1,
+    "new_dev_dependencies": [
+      "engine_number_theory"
+    ],
+    "new_normal_dependencies": 0,
+    "new_public_forwarding_facades": 0,
+    "new_test_methods": 1,
+    "other_core_function_bodies_byte_identical": 24,
+    "other_open_core_routines": "PO-CORE-002 and PO-CORE-003 proposed; no matrix/L1 code changed.",
+    "other_port_function_bodies_byte_identical": 40,
+    "provider_evidence": "Qualified method spans were matched to exact impl owners; similarly named test trait methods are excluded.",
+    "retired_methods": 10,
+    "retired_public_scalar_carriers": 1,
+    "rust_and_yaml_parse": "PASS"
+  },
+  "source_revision": "c4827b0229fb5f6c6782594f6a402057be1b6915",
+  "status": "in_progress"
+}
