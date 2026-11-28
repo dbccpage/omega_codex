@@ -36,6 +36,8 @@ An initial review inspected PR #610 (`feat/omega-codex-eschaton-seed`) at `27f89
 
 ```text
 PR #610: https://github.com/dbccpage/omega_codex/pull/610
+Prior reviewed seed head: 27f89173efe4a2d98ce0ec48a618f0800595de30
+Saga 0 seed-repair commit on PR #610: b8366bb30cf1cbc484492ac91dd59804302ef122 (refresh `git rev-parse origin/feat/omega-codex-eschaton-seed` for current tip)
 Genesis pin (read-only): f7bc4af97ed616c9f03c791dc038ae65146bd9ff (https://github.com/dbccpage/19L57G1)
 Lean toolchain: leanprover/lean4:v4.33.0
 ```
@@ -73,6 +75,7 @@ Every slice's active derivation section must carry the repository's **five-field
 Update the applicable canonical DAG claim, evidence, status, and typed edges in the same PR. When the mathematical dependency graph is unchanged, attach the new correspondence/verification evidence to the existing claim and note that no dependency edge changed—do not invent an artificial edge to produce a graph diff.
 
 Preserve open repository boundaries explicitly:
+
 - `dag/derivations/04_authorization/tfq_0332_...` holds the Paper 0 report-erasure boundary open.
 - `dag/derivations/07_l1_emergence/tfq_0355_...` holds the residual-to-weight / Hilbert-lift gap open.
 A quotient or descent slice must never silently alter either status.
@@ -110,6 +113,7 @@ _ow/penrose/
 ```
 
 Required pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) areas:
+
 - `lean4/Derivation/`: **75 Lean files** total—**62** directly imported by `lean4/Derivation.lean`, **1** transitive non-umbrella module (`Derivation.LocalStrategy` via `G1Class`), and **12** parked modules covered by `lean4/ParkedAudit.lean`. Reconstruct the exact declaration/import graph and keep these populations distinct.
 - `research/`: **483 Lean files** across **102 immediate directories containing Lean**, within **127 immediate research directories and 2,915 tracked files** overall (prose, scripts, configs included).
 
@@ -161,6 +165,7 @@ Each slice lesson must include: (1) concrete plain-English question & example be
 Before running `lake` or `cargo`, check active processes across worktrees (`AGENTS.md`: max one heavy build at a time; reuse matching verified builds). Compile changed narrow targets under `leanprover/lean4:v4.33.0`, inspect full theorem signatures and `#print axioms` (`propext`, `Quot.sound`, choice reported honestly; zero `sorryAx` or custom axioms), run applicable Rust checks (`check_primitive_difference`, `validate_derivation_dag`, `build_dag --check`), and record exact commands, exit codes, and unchecked scope.
 
 Aim for one coherent claim family per PR (~300–600 handwritten lines as a reviewability guide). In your PR description and completion report, answer ChatGPT's eight checkpoint questions explicitly:
+
 1. Which maintained definition/theorem is the canonical owner, and what exact correspondence connects it to frozen `19L57G1`?
 2. Which DAG claim IDs and typed edges were read and updated, and which obligations remain open?
 3. Does the result factor through a quotient, a realized report image, or a full report codomain with a supplied section?
