@@ -1,4 +1,4 @@
-# DER-16400 · Comparing differences modulo a setoid
+# DER-16400: Comparing differences modulo a setoid
 
 - **Statement** A comparison descends on both input quotient arguments with values in an answer quotient precisely when changing either input to an equivalent representative preserves the answer's class.
 

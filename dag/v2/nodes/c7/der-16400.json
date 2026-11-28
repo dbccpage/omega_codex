@@ -35,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1a343196d374d3d8ef53ecbd2f0699b46097970a8f6b2bac5db54aa108092c9c",
+      "content_sha256": "dafa55a9bcbe7760517639d363aa8a491221576223dc522cefb0a33837fae1c4",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/der_16400_observer_descent.md",
       "role": "document_reference"
