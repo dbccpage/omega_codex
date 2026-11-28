@@ -1535,3 +1535,33 @@ roots = ["Derivation.EndogenousFidelityGenerator"]
 name = "EschatonNetworkFidelity"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.NetworkFidelity"]
+
+[[lean_lib]]
+name = "EschatonFrozenMention"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Mention"]
+
+[[lean_lib]]
+name = "EschatonFrozenTraceAlgebra"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.TraceAlgebra"]
+
+[[lean_lib]]
+name = "EschatonResearchLocalReuse"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/local_reuse/lean"
+roots = ["LocalReuse"]
+
+[[lean_lib]]
+name = "EschatonResearchIgnition"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/ignition/lean"
+roots = ["Ignition"]
+
+[[lean_lib]]
+name = "EschatonResearchStepping"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/g015_autonomous_stepping/lean"
+roots = ["AutonomousStepping"]
+
+[[lean_lib]]
+name = "EschatonSupplyAndDemand"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.SupplyAndDemand"]
