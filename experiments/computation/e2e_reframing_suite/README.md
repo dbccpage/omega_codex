@@ -32,6 +32,8 @@ The self-test uses two synthetic repositories and compiler shims. Its 198 checks
 
 ## CLI Usage
 
+Live replay checks that HEAD descends from the pinned base on a branch or at a detached commit. Pass `--expected-branch NAME` to require a particular branch as well.
+
 ```bash
 # 1. Print full 204-test inventory and per-feature coverage without invoking compilers
 PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/computation/e2e_reframing_suite/run_e2e.py --dry-run

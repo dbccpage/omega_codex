@@ -108,8 +108,7 @@ def _build_parser(common_mod: Any) -> argparse.ArgumentParser:
     )
     parser.add_argument(
         "--expected-branch",
-        default=common_mod.DEFAULT_EXPECTED_BRANCH,
-        help="Expected git feature branch name.",
+        help="Also require this git branch name. The base ancestry check always runs.",
     )
     parser.add_argument(
         "--base-commit",

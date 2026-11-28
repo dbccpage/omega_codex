@@ -13,6 +13,7 @@ Zero real cargo or lake invocations occur during --self-test.
 from __future__ import annotations
 
 from collections.abc import Callable
+from dataclasses import replace
 import json
 import os
 from pathlib import Path
@@ -25,7 +26,6 @@ import time
 from typing import Any
 
 from .e2e_common import (
-    DEFAULT_EXPECTED_BRANCH,
     DEFAULT_SCRATCH_PARENT,
     PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
@@ -54,6 +54,9 @@ from .e2e_oracles import (
     oracle_d_der193_summary,
     oracle_e_pseudometric_summary,
 )
+
+
+FIXTURE_BRANCH = "feat/computation-tensor-reframing"
 
 
 def _write_executable(path: Path, code: str) -> None:
@@ -793,7 +796,7 @@ def _stage_mock_pass_repo(
     run_cmd(tmp_ctx, ["git", "init", "-q"], cwd=mock_repo, extra_env=git_env)
     run_cmd(
         tmp_ctx,
-        ["git", "checkout", "-q", "-b", DEFAULT_EXPECTED_BRANCH],
+        ["git", "checkout", "-q", "-b", FIXTURE_BRANCH],
         cwd=mock_repo,
         extra_env=git_env,
     )
@@ -1260,7 +1263,7 @@ def _stage_mock_pass_repo(
         scratch_root=mock_repo.parent,
         lean_bin_dir=bins_dir,
         cargo_bin_dir=bins_dir,
-        expected_branch=DEFAULT_EXPECTED_BRANCH,
+        expected_branch=FIXTURE_BRANCH,
         base_commit=base_sha,
         real_codex_root=None,
         skip_build_lock=True,
@@ -1637,7 +1640,7 @@ def _stage_mock_alt_compliant_repo(
         scratch_root=alt_repo.parent,
         lean_bin_dir=bins_dir,
         cargo_bin_dir=bins_dir,
-        expected_branch=DEFAULT_EXPECTED_BRANCH,
+        expected_branch=FIXTURE_BRANCH,
         base_commit=base_sha,
         real_codex_root=None,
         skip_build_lock=True,
@@ -1772,7 +1775,7 @@ def run_hermetic_selftest(
             scratch_root=empty_scratch_2,
             lean_bin_dir=bins_dir,
             cargo_bin_dir=bins_dir,
-            expected_branch=DEFAULT_EXPECTED_BRANCH,
+            expected_branch=FIXTURE_BRANCH,
             real_codex_root=None,
             skip_build_lock=True,
         )
@@ -1785,7 +1788,7 @@ def run_hermetic_selftest(
         run_cmd(empty_ctx_2, ["git", "init", "-q"], cwd=empty_git, extra_env=git_env)
         run_cmd(
             empty_ctx_2,
-            ["git", "checkout", "-q", "-b", DEFAULT_EXPECTED_BRANCH],
+            ["git", "checkout", "-q", "-b", FIXTURE_BRANCH],
             cwd=empty_git,
             extra_env=git_env,
         )
@@ -1840,6 +1843,23 @@ def run_hermetic_selftest(
         # GATE C: 45-Corruption Kill Suite (45 / 45 PASS -> FAIL)
         # -------------------------------------------------------------------
         spec_by_id = {s.test_id: s for s in all_specs}
+        revision_check = spec_by_id["T1-FI01-01"]
+        detached = run_cmd(mock_ctx, ["git", "switch", "--detach", "HEAD"])
+        require_eq(detached.returncode, 0, "Detach compliant fixture at its tested revision")
+        try:
+            portable = replace(mock_ctx, expected_branch=None, _cache={})
+            require_eq(execute_spec_fn(revision_check, portable).status, "PASS", "Detached replay")
+            wrong_branch = replace(mock_ctx, _cache={})
+            wrong = execute_spec_fn(revision_check, wrong_branch)
+            require(wrong.status == "FAIL" and "Active git branch name" in wrong.detail,
+                    "Explicit branch mismatch must fail on detached HEAD")
+            bad_base = replace(portable, base_commit="0" * 40, _cache={})
+            ancestry = execute_spec_fn(revision_check, bad_base)
+            require(ancestry.status == "FAIL" and "HEAD must descend" in ancestry.detail,
+                    "Pinned ancestry must still fail for an unavailable revision")
+        finally:
+            restored = run_cmd(mock_ctx, ["git", "switch", FIXTURE_BRANCH])
+            require_eq(restored.returncode, 0, "Restore fixture branch")
 
         def check_killed(
             mut_id: str,
@@ -2563,7 +2583,7 @@ def run_hermetic_selftest(
                 scratch_root=scratch_base,
                 lean_bin_dir=bins_dir,
                 cargo_bin_dir=bins_dir,
-                expected_branch=DEFAULT_EXPECTED_BRANCH,
+                expected_branch=FIXTURE_BRANCH,
                 base_commit=mock_ctx.base_commit,
                 real_codex_root=None,
                 skip_build_lock=True,
@@ -2599,7 +2619,7 @@ def run_hermetic_selftest(
             )
             run_cmd(
                 om_ctx,
-                ["git", "checkout", "-q", DEFAULT_EXPECTED_BRANCH],
+                ["git", "checkout", "-q", FIXTURE_BRANCH],
                 cwd=om_repo,
                 extra_env=git_env,
             )

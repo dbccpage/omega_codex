@@ -69,7 +69,8 @@ from .e2e_oracles import (
 def _t1_fi01_01(ctx: E2EContext) -> dict[str, Any]:
     br = run_cmd(ctx, ["git", "branch", "--show-current"], cache_key="git_branch")
     require_eq(br.returncode, 0, "git branch --show-current exit")
-    require_eq(br.stdout.strip(), ctx.expected_branch, "Active git branch name")
+    if ctx.expected_branch is not None:
+        require_eq(br.stdout.strip(), ctx.expected_branch, "Active git branch name")
 
     anc = run_cmd(
         ctx,

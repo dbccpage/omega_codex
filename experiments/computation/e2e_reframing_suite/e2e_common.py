@@ -41,7 +41,6 @@ PINNED_REVIEW_BRIDGES_RECEIPT_DIGEST = (
     "0f8a2ac06958cdde8e5ad6a0e2496159da7057e121214d908dbdba3ef127f438"
 )
 PINNED_BASE_COMMIT = "01bbb3db8af4c7be435f481c7b8779b2dc8d7476"
-DEFAULT_EXPECTED_BRANCH = "feat/computation-tensor-reframing"
 ALLOWED_SCRATCH_ROOT = Path(os.environ.get("OMEGA_E2E_SCRATCH_ROOT", Path.home().joinpath(".cache", "omega-codex", "reframing"))).expanduser().resolve()
 DEFAULT_SCRATCH_PARENT = ALLOWED_SCRATCH_ROOT
 DEFAULT_LEAN_BIN_DIR = Path(shutil.which("lake") or "lake").absolute().parent
@@ -220,7 +219,7 @@ class E2EContext:
     scratch_root: Path
     lean_bin_dir: Path = DEFAULT_LEAN_BIN_DIR
     cargo_bin_dir: Path = DEFAULT_CARGO_BIN_DIR
-    expected_branch: str = DEFAULT_EXPECTED_BRANCH
+    expected_branch: str | None = None
     base_commit: str = PINNED_BASE_COMMIT
     lock_timeout_sec: int = 600
     real_codex_root: Path | None = None

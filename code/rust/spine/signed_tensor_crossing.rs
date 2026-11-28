@@ -2876,7 +2876,8 @@ pub fn ladder_unsplit_edges(k: usize) -> Vec<WEdge> {
     edges
 }
 
-/// `(4 * k + 2)`-node signed branch edges for `Ladder2x(k+1)` (`SignedTensorCrossing.lean:L5216`).
+/// Mirrors `ladderBranchEdges`: emit the rungs for `k` and one cell for each supplied bit.
+/// A branch of `Ladder2x(k+1)` has `sigma.len() == k` and `4 * k + 2` nodes.
 pub fn ladder_branch_edges(k: usize, sigma: &[bool]) -> Vec<WEdge> {
     let med_base = 2 * (k + 1);
     let mut edges: Vec<WEdge> = (0..=k)
@@ -2886,7 +2887,7 @@ pub fn ladder_branch_edges(k: usize, sigma: &[bool]) -> Vec<WEdge> {
             dim: 2,
         })
         .collect();
-    for (j, &use_c) in sigma.iter().take(k).enumerate() {
+    for (j, &use_c) in sigma.iter().enumerate() {
         let m1 = med_base + 2 * j;
         let m2 = med_base + 2 * j + 1;
         edges.push(WEdge {

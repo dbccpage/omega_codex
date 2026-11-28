@@ -343,6 +343,11 @@ fn test_fi08_fi09_fi10_exhaustive_135135_trees_and_winning_vs_losing_families() 
     let l1_u_edges = ladder_unsplit_edges(1);
     let l1_r_edges = ladder_branch_edges(1, &[false]);
     let l1_c_edges = ladder_branch_edges(1, &[true]);
+    // Lean's raw constructor consumes the entire list, even outside the length-k family.
+    let extended = ladder_branch_edges(1, &[false, true]);
+    assert_eq!(&extended[..l1_r_edges.len()], l1_r_edges.as_slice());
+    assert_eq!(extended.len(), l1_r_edges.len() + 7);
+    assert_eq!(extended.last(), Some(&WEdge { u: 6, v: 7, dim: 8 }));
     assert_eq!(
         trees4.iter().map(|t| tree_ops(4, &l1_u_edges, t).unwrap()).min().unwrap(),
         272
