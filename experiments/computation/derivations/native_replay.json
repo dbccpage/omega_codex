@@ -608,6 +608,16 @@
       "catalog_projection::edge_reports_and_histories",
       "catalog_projection::repair_gain_and_arrivals"
     ],
+    "derivations/circuit_lengths.json": [
+      "circuit_lengths::all_single_gate_normalizations",
+      "circuit_lengths::empty_length_exception",
+      "circuit_lengths::witness_width_and_suffix"
+    ],
+    "derivations/classical_campaign_evidence.json": [
+      "continuation::agreeing_on_a_prefix_and_agreeing_forever_are_different",
+      "continuation::delayed_disabled_action_distinguishes_equal_reports",
+      "continuation::one_step_criterion_agrees_with_product_search"
+    ],
     "derivations/coefficient_counter_evidence.json": [
       "coefficient_counter::agreeing_decisions_can_hide_a_counting_error",
       "coefficient_counter::each_target_has_its_own_threshold",
@@ -633,6 +643,11 @@
     "derivations/erased_line_boundary.json": [
       "erased_line_boundary::two_removed_lines_determine_equality_or_inequality_with_multiplicity"
     ],
+    "derivations/eth_statement_terms.json": [
+      "crossing_reports::eight_square_cancellation_and_crossing",
+      "crossing_reports::independent_one_bit_messages_cannot_test_pair_equality",
+      "crossing_reports::interactive_equality_on_four_pairs_costs_three_public_bits"
+    ],
     "derivations/external_paper_routes.json": [
       "shared_edges::compact_cnf_word_omits_unused_variable",
       "shared_edges::shared_edges_and_compatible_rows_give_the_same_count"
@@ -644,10 +659,19 @@
       "fourier_windows::tests::measured_modular_function_fibers_in_a_512_slot_register",
       "fourier_windows::tests::parseval_in_five_residues_permits_nonzero_zero_square_sum"
     ],
+    "derivations/fano_section.json": [
+      "fano_section::a_section_can_select_either_sign_at_each_pole",
+      "fano_section::signed_counts_and_exact_recovery_at_both_poles"
+    ],
     "derivations/gate_cost.json": [
       "gate_cost::all_programs_through_three_operations",
       "gate_cost::empty_direct_and_unavailable_outputs",
       "gate_cost::four_input_nand_descriptions_and_truth_tables"
+    ],
+    "derivations/grid_patterns.json": [
+      "grid_patterns::block_sum",
+      "grid_patterns::network_choice",
+      "grid_patterns::signed_fibers"
     ],
     "derivations/kleene_interpreter_evidence.json": [
       "kleene_interpreter::constructors_and_nonzero_search_start",
@@ -714,6 +738,12 @@
       "tests::every_column_matches_positive_dft",
       "tests::every_divisor_comb_has_exact_peaks_and_zeros",
       "tests::literal_and_compact_phase_counts"
+    ],
+    "derivations/query_and_sat_evidence.json": [
+      "algebraic_queries::tests::every_f3_zero_query_record_has_exactly_the_predicted_boolean_tables",
+      "algebraic_queries::tests::two_f5_off_cube_values_recover_both_boolean_values",
+      "eth_free_code::tests::every_small_valid_code_ends_before_its_random_suffix",
+      "eth_free_code::tests::width_zero_formulas_have_distinct_words_and_answers"
     ],
     "derivations/reach_witness_evidence.json": [
       "reach_witness::shared_branch_versus_independent_choices",
@@ -846,6 +876,10 @@
       "witness_marks::six_lines_have_nonuniform_mark_multiplicity",
       "witness_marks::two_distinct_flag_assignments_for_one_repeated_positive_literal"
     ],
+    "derivations/witness_payload.json": [
+      "witness_payload::framed_words",
+      "witness_payload::same_literals_different_readers"
+    ],
     "derivations/witness_queries.json": [
       "witness_queries::all_small_adaptive_verifiers_give_the_predicted_threshold",
       "witness_queries::framed_variable_length_changes_the_number_of_certificates",
@@ -864,6 +898,7 @@
   },
   "inputs": {
     "code/bytecode.py": "af72a9378fadaccdb42de1bd65ce634dc566194abc5f8606b37fd47bd1df10bf",
+    "code/checkout_sources.py": "11d974ba90679b351cead50fb48b4269e369ac4b88f10ba11c70fe40d8e541d2",
     "code/claims/__init__.py": "a6c402a5b58883bc3830d63ab0e60053dfda0c14c5976ac52c52509193b59b1b",
     "code/claims/alphabet_readouts.py": "7890c13bc6d08307468e7263b4d7e601b45db74e2c99d7500744de9a6cbeab27",
     "code/claims/archived_machines.py": "476d69e2adad25c7c8b05ca2af69476053e7505f67f701c9dbee51d2821928f8",
@@ -937,13 +972,14 @@
     "code/claims/witnessed_latch.py": "5d9b25e2dce7bb94dc8fa00cbbc0df4a7f213e63b46ca956860ce4c3d44a16d5",
     "code/claims/word_code.py": "d951a7c11ce832be55d68156aa15810366d0f822fb908b97fbc4701c49387e66",
     "code/custody.py": "bd1629e1788d4001440487885aa72e01849f4f419cf7b03722ed65cb0606fae7",
-    "code/graph_checks.py": "f3bd58fb4649d2733dd21f605a9cf53d9b92f0c4ba8dcf6dc751905c525b88af",
-    "code/native_replay.py": "1de1c2c36e6e29bdb1c36159b6b414e3043c207551f49843f7b32c2fe15655e3",
-    "code/native_sources.json": "5d3a112b9417fe6e6d56fbae5a8c820c2f0ea81e3c2881905c262eaece038f94",
+    "code/graph_checks.py": "510442c904fafa6d448edf90eaac2fc396b5b358cecfb5f510a4bcd7c637bef4",
+    "code/native_imports.py": "f55d297f57fc8347d0d741a1dc6d425b70274124249d82615a18fdcdfc1ce7e1",
+    "code/native_replay.py": "fd6def475a8f81f74a34eda005a8aaaa6a345603591e7a0d1a5c51a181a802a8",
+    "code/native_sources.json": "e92eb2d12c0d9c67e07cd2b1a5c7c00bc22131f6944e388cc03adb872dec00c8",
     "code/prepare_native.py": "5efaf0cf9f0b4ecd861c1986f958c7a054bb1c34df0957c4bf6f91435134b19c",
     "code/published.py": "56326e73493f8ead5c493744c4abfa1e7be24add6c125e655cc5b7b2511ee991",
-    "code/registry.py": "8da4b6d09c5c4c81952284365e08b2db073c3f3a1c7c04b8b4124b257bbc37b8",
-    "code/review_corpus.py": "6aecc5e99d9400061e845ba4c0a54c1f43f79dd79985a3a679c733dd93d6280e",
+    "code/registry.py": "a62406317c4bf1da0aa3250fe24465027b93ff769e42ead7e7188c340e7deacb",
+    "code/review_corpus.py": "a3ca864b01e69cdd325d8c19c444dfe5f3b8f33127247bd410257b6ab12452ad",
     "code/support/__init__.py": "cb3a2b663873707bf081d3e58f725fc2d4d11fcf4dca49b3240c0bbb02008633",
     "code/support/circuit_lengths.py": "6989bd35943b84b0a17c482fdde05aa2dee2385a6131cf926fb91e0669a1ee39",
     "code/support/eth_statements.py": "ec9f31860df3d7a23a50221f41cd9abb28e5d19366ea5bcda0726ac8c8c9cb1e",
@@ -963,16 +999,20 @@
     "code/support/stack_projection.py": "ba930f995bf6ed45eb3a4872359bdc707d5b93fe300a2bcb1056f0d1927394d1",
     "code/support/stage_and_relabeling.py": "1ddf530c8f4601bf783f5f77070e17cd20c5b43e41fb58174103dedc05bd7459",
     "lean/Audit.lean": "7de1a062b50915b7b8063908d074b95876906576105d627d062f53d8c362a256",
+    "lean/ComputationReview/AffineRotation.lean": "542510c32422e5e3e74a4b3d88035ae72f23938337d2c4b809946fd4717517bc",
     "lean/ComputationReview/AlgebraicQueries.lean": "48c8080af4ac0e290e670dee48335fbd87757211e38f1bfc9f2f7ab00b883b8b",
     "lean/ComputationReview/AlphabetReadouts.lean": "715937ecdcfd1496427717705b237c0065a7266213d125dc68f28b88bec1f915",
     "lean/ComputationReview/BinaryDecoderCases.lean": "383bda300117609ffaf81b234b6282ccc8b8654f7026a1b8611836661778976f",
     "lean/ComputationReview/BlindSquare.lean": "9e0e2b20b7cac0c483023c1e5cde534dc1482ce68880884ed47a501f8f853396",
     "lean/ComputationReview/BoundaryCounts.lean": "01231309f94cab2383212c245b2570c6b0971e99105eb2e8031d43efee9d24f9",
+    "lean/ComputationReview/BoundaryLabels.lean": "a91e5cda582f473ab0203188610820feb6aa4e8abfe1e0df6e08aff95f808a58",
     "lean/ComputationReview/BundleValues.lean": "67a6465c8d1420b58f2f96fe47c1150b56a3acee3e95a3ab14612cd8320eb46e",
     "lean/ComputationReview/CatalogLimits.lean": "6c48f27b3bfc21e08c716cff709edf361ab75395d66cc151c85d6f97743206ca",
     "lean/ComputationReview/CatalogProjection.lean": "f2428fd6959c88da72490556f4820ae4ce7a9aa1c5af986e812b30f866442a77",
+    "lean/ComputationReview/ChannelAgreement.lean": "8f38d292b1bcbdfa6a336fe69ad82ed95f310b53648cb8b8b31f7795710068ac",
     "lean/ComputationReview/CircuitLengths.lean": "69d42bcc6fbaa4ff41bffa26c963b7841c4dc4e75e18f999ee5435aeb7086933",
     "lean/ComputationReview/ClauseSum.lean": "ee7b2da03256493e8548f914eea90e8b06efdfcc624c82276b4e326fab2893fb",
+    "lean/ComputationReview/ClusterTests.lean": "b43c7f783f52100248cf19bb3c080a440a83614a5f98bd0e62b8ee3be3e534d2",
     "lean/ComputationReview/CoefficientCounter.lean": "67f3ae1c7f38da7ae8b6d1753ed46455819fe3383e4048a0cc970176258edeb3",
     "lean/ComputationReview/CogenticOracleCost.lean": "aa0766006c4b5ff45a582b53b6391d0e2b38d029b1627cb15bed91794efb8cce",
     "lean/ComputationReview/CogenticProjections.lean": "31481f8c0a17531840740e3b924bdffe8248a60345ab984e1b90d19bba8d0e0e",
@@ -983,6 +1023,7 @@
     "lean/ComputationReview/CutThreshold.lean": "9fe000336ea9a5f406de3179da1b7c2f2d10730f172787a3891473ec2c25f876",
     "lean/ComputationReview/CutWords.lean": "efec28fbe0d73c4b0a260b3aa6be89f396e9aaa78a1e8129167835db0a758278",
     "lean/ComputationReview/EdgeReports.lean": "df39374f2839391e04b01067268a37146d149a523c9bb4da34c309a74c61c663",
+    "lean/ComputationReview/EqualityReadouts.lean": "80804151cfaafaa448507e401be143f2bcfed265a69d2cc036311e9a2ee980a5",
     "lean/ComputationReview/ErasedLineBoundary.lean": "1953488925188a882367ed531eae40d9adf193fc1867f413ee11a413c2ec5b50",
     "lean/ComputationReview/FactorOutput.lean": "3c75db87e3f9e6e5205204e459b1791e5bd46223997dcdda6f72e3d645594f81",
     "lean/ComputationReview/FanoSection.lean": "b34821152d0f47e0d66bbbadb2f6c5de64aa550f4b91704f26d906df1d84e574",
@@ -994,17 +1035,22 @@
     "lean/ComputationReview/InspectCompiledObjects.lean": "cfad09bc1eb10845d442b7ec157f43cce517369452cbf575795b3f61123a0c6c",
     "lean/ComputationReview/IsingCycle.lean": "9d822d8a35e9e6c1e290fb86b07b9c2bccc91e913d106b91b2729a31e683809b",
     "lean/ComputationReview/KleeneInterpreter.lean": "cf48cf2700dca1947553185c54979446ce18282ff4910e68646b77c574c5a2c0",
-    "lean/ComputationReview/LeafMultiplicity.lean": "4c7505da93a36b351056323fb93c4ec3ca8259fc685b8af7189328c6a0631b92",
+    "lean/ComputationReview/LaurentPrecision.lean": "822bda714897199760260ee6f3a806ce833ece20ae378e71d5f8f50a993d9d7a",
+    "lean/ComputationReview/LeafMultiplicity.lean": "2c855435a281e3d9cd7d7af96468cdc5eed6f06dc363872d54c1ebdb981dbed7",
     "lean/ComputationReview/LiveQuotientContinuation.lean": "14b7e769c0c0cb28a48a973014a784143eb0510ad9838d850646d702133a96af",
+    "lean/ComputationReview/LookupGate.lean": "88b0c4c977e503b35a7f4a0c867a07314f8fcf2194d6c8af1e72f662006adb47",
+    "lean/ComputationReview/MatchedTapeClock.lean": "967cb0ddd7e94f08e45d3bb0abd62f7b731af0ad7c31726821d1977a30b007c7",
     "lean/ComputationReview/NamedBudget.lean": "ea6d8234a1aad8b4f40b5ddd8d8e5c32e0ee8102db16adc2873c701aae6286ca",
+    "lean/ComputationReview/OccupationCutoff.lean": "45ca3bbdd38cee4cc93f8536356c9e8373c803ca2454bd796a88d46aecd205b2",
     "lean/ComputationReview/OpenTwins.lean": "c7755b4b8e58fcf4d26f05d9ce8bbdc3c442cf4c6302c25d8627aa144a814504",
-    "lean/ComputationReview/OracleCosts.lean": "f2854c64070a69f1eb2c9e6d5df00ddd3a741a9e59821c75af5c52027aa66b91",
+    "lean/ComputationReview/OracleCosts.lean": "b97b179901c6189a0bc30d16b23e2874a6da28040b82a59a1ad2e9f291a46f0f",
     "lean/ComputationReview/OrderedSearch.lean": "ffcc14baf5d16aec89670d469e54f649f9bf8bedebbbec4a5c1bfcc634e887eb",
     "lean/ComputationReview/PairMarginals.lean": "ffe279a68e329c11c867eb29cd4ffc03cc4578be7310a2e31d2c1e4e45ce7219",
     "lean/ComputationReview/PhaseCount.lean": "e889246b6688e7ec40d939b071fcd7df4bc5c1e027662e9cde1533e2fe5f697d",
     "lean/ComputationReview/PhaseEncoding.lean": "3f686ec6ef72be4c6b0cf21556ecb7370e8bd001b63516a3b02a6ddfbcc9a911",
     "lean/ComputationReview/PredictionAndHistory.lean": "9dbee7133fb9f24e2cc232170b78eb3e5fda127de229b13f60aca0695dcc0e46",
     "lean/ComputationReview/PrefixBudget.lean": "645aa725a1c9185e23032e395e2a5b9ae14d30af4d372f0003e9cf73121d681a",
+    "lean/ComputationReview/QuadraticWords.lean": "72f825d917bb4f4e86b50aa9fb35401936da4e74363b2067513a712aa20dac65",
     "lean/ComputationReview/ReachWitness.lean": "803382fe23949aa936d5072ff36453dc48e6c55c7a861bff05318601c7515307",
     "lean/ComputationReview/Relabeling.lean": "094a2caf11ef12f099a3cb4a094d429f3e9858c55c085c1a392549b51f07c32d",
     "lean/ComputationReview/RelativeNandComparison.lean": "5203705830ec5c18372aa11fabb1d8dcf907a7a19f48ca65140439903d5ba8a9",
@@ -1030,29 +1076,36 @@
     "lean/ComputationReview/TransitionCoverage.lean": "519cda5eb71ae1e4c129bf9c41e4234c1a2a1e54f10d78e1cefd22ac36655e69",
     "lean/ComputationReview/TwoIndexDecoder.lean": "f89464d2c406166efa8861860b5c2095ef25e34fa0e8d4f5e9655311ba84fc59",
     "lean/ComputationReview/TwoPulseProjection.lean": "3061438239e92d5159709fce186cd11f9a2a0b3fd144152c62b72fd742041f97",
+    "lean/ComputationReview/UnaryTapeCost.lean": "621307f95aa0150e378f668bd5925de983462e2c9467bb12f7211c8e46a1958f",
     "lean/ComputationReview/WeightProfile.lean": "c4c5ef6d022fd0473a037fd078ff9f2de68a5247c2708119942d2f5542ee71c8",
     "lean/ComputationReview/WidthRegime.lean": "c83e1142f85b4e53e15b306e8a1936ee5cb041ee4d2aafc1904fc9b05b8e0593",
     "lean/ComputationReview/WidthWeights.lean": "0c52aa863092815b6ac950e21322ea8befabcfe7205d70096316ac1cc986d866",
+    "lean/ComputationReview/WindowWords.lean": "bea08c7dae292464e2a9e449c4dd7f862dd234b99e360d58963d07bdbd4dbedf",
     "lean/ComputationReview/WitnessMarks.lean": "60ad428bce3f923a919cb8a80b53045b888efa813ea4b5cdc98b47e97d3eeb20",
     "lean/ComputationReview/WitnessPayload.lean": "2a059df9f645c109a5532943990ed7ec34e599ba11ae1813d52742c762e5030d",
     "lean/ComputationReview/WitnessQueries.lean": "e1d1cbe53685c7eea0e29d4a3f9566ee21a61080c9d24a58194fee29dcd95aec",
     "lean/ComputationReview/WordCode.lean": "0856c683cedc7bb48198bfaa06da7dc1c40b58aca0644bfb94ef29a9f2330b4a",
     "lean/lake-manifest.json": "3da0d78c9267b10904a004e4c62529f606cba6dda7f52f1e0e6b4889131a9760",
-    "lean/lakefile.toml": "9552ad716d389a52e74a0253c2d2e41dc1e47d80620c0361067e25f940afd757",
+    "lean/lakefile.toml": "2bb99907bb73fe56e885ef730217cd620cbd63bddb77ea8dc7322b31ef65cef5",
     "lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "rust/Cargo.lock": "2d75ad70a8c6c950cfeeece513e5eb63bbdc93f6b6f63827f8984d4225dc5c6d",
     "rust/Cargo.toml": "63eb76e875f21fc2e10c9dfa42bd4f3a3b524d82abf16a6570d35e036bbdf49e",
     "rust/src/acceptance_reports.rs": "5008698cae843f20f96d94873daecd46152c252effa8a0f4bf6f04884fe1b08c",
+    "rust/src/affine_rotation.rs": "b40efb9398d650b28a5470233fcbace0fe82d221fbf38428cc98a17e295b87a3",
     "rust/src/algebraic_queries.rs": "f3acf8000900dd15c864b0298fe727a62d4e4c17016749e0f8688925ae1f0759",
     "rust/src/alphabet_readouts.rs": "c564c872ff8601b58832356cdbd247c0b364f854b76100c5fd2505d48610eda5",
     "rust/src/binary_decoder_cases.rs": "b189aca632cf9306a75a7861cf2de1daa0122ffa3e01fb14c54a7f7789255c3d",
     "rust/src/binary_operations.rs": "033d140195f7267e1c33a35481449091a5ca67746161d42d0c879978f5d85201",
     "rust/src/blind_square.rs": "4c40cb5ef770bb85a13abd6287ebab190fd2dc4804433cf63121c891c1c6ac69",
     "rust/src/boundary_counts.rs": "9ec85f70d0ea461de94fc630ea78805375d9c121406d909f931fae0dcd8f2c80",
+    "rust/src/boundary_labels.rs": "69acc5f413bce96e328935e7ae0c96092ddf870bf64d8dc29046deb41bb7ec53",
     "rust/src/bundle_values.rs": "4bf74b97857eea0f42ed4357f05bb996c595be29b18e3cb1fe572c9135040ac4",
     "rust/src/catalog_limits.rs": "eb5c10ac069c7dea11d2b8efe28bb7da3c80d372495d5a51263552c8439e79aa",
     "rust/src/catalog_projection.rs": "a2055c7e7350d1354de77a94c0d4b83f00a65005bf2be3c873af76db6c39afe2",
+    "rust/src/channel_agreement.rs": "68b31b3edb6198fa41226383fd35a9184e4ae8ae75e14fe54d510b587ea2ce2d",
+    "rust/src/choice_reports.rs": "a96a066df44ac2efc25995d1b9708bb233f91ee9efbdad1cb1125c57478e93af",
     "rust/src/circuit_lengths.rs": "1bbb71a789ac8ad47c5cc3b798ce45d789b3e15f396258e48917284f67d895c3",
+    "rust/src/cluster_tests.rs": "f26c566497d984509a52eae4a2a04e104cf1de5422687030355f2d99e55896f2",
     "rust/src/coefficient_counter.rs": "d0c381ddb8b044ca5949f5e914305b4721c5cecce1ec66295dc1c7a62aa7569c",
     "rust/src/cogentic_controls.rs": "d8585da5f2c206759461570fb6397918ed9bd100f24ab98cbab2856ece9d3380",
     "rust/src/cogentic_projections.rs": "4b959c352859268baca32dc5a5347e75136ab90863f61fd996f41587099503e2",
@@ -1063,6 +1116,7 @@
     "rust/src/cut_threshold.rs": "2fb0647634d287d7bbdca97739cdeadf28d5360dcca1bf9ded725b8d0cdec9ba",
     "rust/src/cut_words.rs": "d5d3998cf0e40718185bb742f8e6eabea5e824da868084e8683979c23cdd1ce0",
     "rust/src/edge_reports.rs": "0bd1ca0471a5db4382a91b27e20026fcb8546060185d3b83ffdea5af371bc168",
+    "rust/src/equality_readouts.rs": "708cbea43281b137ea598c1c0f7170e133251cd05f70e13e686089c7383c2a37",
     "rust/src/erased_line_boundary.rs": "89b7b342d942e7b18a56445d848bb50cfd53ebba18917e37acdd00b15fb76569",
     "rust/src/eth_free_code.rs": "55b2832de52e10c9fd33eb550af3907fa683fb6389f7a0b80ea2afc6554b1ebc",
     "rust/src/factor_output.rs": "63227e4cfa83cffa1c5bf4bab743f030e1a1f5c522c18a8040e142322da60925",
@@ -1073,19 +1127,25 @@
     "rust/src/grid_patterns.rs": "233ef7ed107de02e51c51925c83168a8be9d9c2438940b0c6f342b5604c87e45",
     "rust/src/ising_cycle.rs": "570d403d3d8098f7cf50a367dbe1f596ae23cc3d58bb638d16783b5fd719111d",
     "rust/src/kleene_interpreter.rs": "75a290d95efe506eeb76683f1e3f64401d94dcc53cdc0799f177d3f2ee3b02bf",
-    "rust/src/leaf_multiplicity.rs": "a5ffebae720bf72ba2a07a0bc0f96dca300941c28fc0fa949c78532151f5664a",
-    "rust/src/lib.rs": "3a9faf3ced58010b42ea3d310acc939cff436f658b7a2392c76e6c02099e8c7a",
+    "rust/src/laurent_precision.rs": "6c007e45d392141b8a8f85061cf998798dbf679bff21b354272f9fa941ae0ff8",
+    "rust/src/leaf_multiplicity.rs": "38dfa4a1bccf7bfc4c308946066a13ad72d7da0486756ffe12500487b4006551",
+    "rust/src/lib.rs": "5dbc3cdc914ca61fb9855c73dd1a04f96d39cf3f9e5f6b1195d4bca0d9ccb159",
+    "rust/src/lookup_gate.rs": "3014a3d3314adad0d7909d9d92545597f4ac3523d75b832094b71c55efecfd93",
     "rust/src/machine_boundary.rs": "04cb33bb01ab1a36e59f64c31de03b0f608f2298f06809921246cace2f12aed0",
+    "rust/src/matched_tape_clock.rs": "7d8e5ceb8e546ad4cbbede313cb339e0bd8e81fd0254eb90115e01b1647e8fa1",
     "rust/src/named_budget.rs": "2c3c6d599c3142112e56877b5224d4c596fdfbee68d5acf770bb72124e4bb924",
+    "rust/src/occupation_cutoff.rs": "a083de89ae9caf62901cd0c9820da1c788dd7d6561845f4976319a1e6a59c5b1",
     "rust/src/open_twins.rs": "0265a535f9c2736afb9ce1d1545080dc6345ba88775f699f4fb1041af9e295b6",
-    "rust/src/oracle_costs.rs": "8c627979bf869d3150fefe1ab7362264c3ed12055fb8b5cc18eec8c8488aa8da",
+    "rust/src/oracle_costs.rs": "38ed00f25464ca7fdb6a117bf790a5415e25cd50d8474c468b82335e287d4c37",
     "rust/src/ordered_search.rs": "b94309e7c9d6dd22026adc4b6ed45a48acf3033378bdff373ac5105ecb5db487",
     "rust/src/pair_marginals.rs": "b4d169aca69e498cff7c8d6c363c11dac49089f4e115a2c8d8c0af4956b18be8",
     "rust/src/phase_count.rs": "20012056c2bb3e26cf0d06d69e05a85edd0a849a4e8f30fa6da47f667716f50d",
+    "rust/src/pointer_read.rs": "564889bfb315fbb0f9522939c5d2ab6194e8aef819062e61dae958316aca2887",
     "rust/src/prediction_and_history.rs": "8deb11266adb364da131ebeb6b0f79c7cc39c8cf80a5b779a39b3681c0f3559f",
     "rust/src/prefix_budget.rs": "6a0d9e273a8c64bcf11b0a093505fbf260a38670fb8b2d8918fe9e2f2cd0b820",
     "rust/src/primitive_controls.rs": "e8acc961edfbbd8e177e5729f8adb8e5caeeabd571c5fbf0c8fb515e20a4ea4c",
     "rust/src/qft_gates.rs": "1cf0f24cb95923f6bce8b15b49615f15b4d167ed9cc9b77e42dafdbd3059e01a",
+    "rust/src/quadratic_words.rs": "32da17a8de8c1c282704c16724741bcae9e7ef8dd7ee3461dfea83db6d5f58e9",
     "rust/src/quantum_readout.rs": "a985074b07ab03df034082897c6bd1716cd6ba983f44980152ad21622d6d5376",
     "rust/src/reach_witness.rs": "27f1d48c95f5ebf8b3abc5dfb8e4d0657adb006ab2aa4b95af3b45b9e25bb027",
     "rust/src/relabeling.rs": "a37bc3b68d4ca52508c48905783488d639a6e239d7fea2f18b99c9be3c505f17",
@@ -1108,10 +1168,12 @@
     "rust/src/tensor_placement.rs": "7129613977a6a3b74d0cab9d4c747da33627add0f0c75ae4eefada8a961a2fea",
     "rust/src/transition_coverage.rs": "036e667ebf36f8abb0da412fbe1940b35a52ea6e1e0042833b630a9ef276541e",
     "rust/src/two_pulse_projection.rs": "39fe7680f139698af92b5526b1af2b96c9f58c849928e9ccb3c8dad274b04443",
+    "rust/src/unary_tape_cost.rs": "34f57461cdd9319b8383290ac8a634490ed81716c4bc431f4277aab327af6e18",
     "rust/src/vp_clause_sum.rs": "fc58a3ddac3275d47e5f5fb83c4f744662b2c7b8c3e0d6ccd7320e0eb682d998",
     "rust/src/weight_profile.rs": "2e0ff74c5b8b9436742843cace5e99c77d3b19b59b0b59b5d14e3398cec53f42",
     "rust/src/width_regime.rs": "6dd2a91713d1151e0e5fc5e9c991500f33afc32ca403efa143659a8e33d8425e",
     "rust/src/width_weights.rs": "1d68e042b1eeb7a94fe3638eb06d3977f420f97efbd6f1ee98f0fc51bb3bbf24",
+    "rust/src/window_words.rs": "895676c416451cc169ffb350143350f359505d6c42ebb49c46ead27175389880",
     "rust/src/witness_marks.rs": "5e666e2171ed9a3e20eb13953182fe3367e9fd0f4608a3e6337f0b8d12e20720",
     "rust/src/witness_payload.rs": "727e83feb78b70d8960943a86b3483fde9e8b1f12faf1f5bb0420e8863210c14",
     "rust/src/witness_queries.rs": "51acc6dfc0941f08f7641b913b60582102413ecf60926542a6afe574325d459c",
@@ -1120,6 +1182,20 @@
   },
   "native": {
     "axioms": {
+      "AffineRotation": {
+        "ComputationReview.AffineRotation.field_and_ring_energy": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.AffineRotation.rotations_reverse": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.AffineRotation.slope_collision": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "AlgebraicQueries": {
         "ComputationReview.AlgebraicQueries.Reader.ask.inj": [],
         "ComputationReview.AlgebraicQueries.Reader.ask.injEq": [
@@ -1273,6 +1349,23 @@
         ],
         "ComputationReview.BoundaryCounts.sumBit.eq_1": []
       },
+      "BoundaryLabels": {
+        "ComputationReview.BoundaryLabels.decode": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.BoundaryLabels.same_report": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.BoundaryLabels.truncated_collision": [
+          "propext"
+        ],
+        "ComputationReview.BoundaryLabels.widths": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "BundleValues": {
         "BundleValues.Values.mk.inj": [],
         "BundleValues.Values.mk.injEq": [
@@ -1370,6 +1463,33 @@
         "CatalogProjection.reduction_direction": [],
         "CatalogProjection.unique_gluing": []
       },
+      "ChannelAgreement": {
+        "ComputationReview.ChannelAgreement.Network.Linked.brecOn": [],
+        "ComputationReview.ChannelAgreement.Network.agree_of_linked": [
+          "propext"
+        ],
+        "ComputationReview.ChannelAgreement.Network.compatible_iff_unique_component_label": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.ChannelAgreement.Network.forced_equality_iff_linked": [
+          "propext"
+        ],
+        "ComputationReview.ChannelAgreement.Network.mk.inj": [],
+        "ComputationReview.ChannelAgreement.Network.mk.injEq": [
+          "propext"
+        ],
+        "ComputationReview.ChannelAgreement.Network.mk.sizeOf_spec": [],
+        "ComputationReview.ChannelAgreement.blind_channel_splits": [],
+        "ComputationReview.ChannelAgreement.complementary_reports": [],
+        "ComputationReview.ChannelAgreement.redundant_blind_channel": [
+          "propext"
+        ],
+        "ComputationReview.ChannelAgreement.relayCount.eq_1": [],
+        "ComputationReview.ChannelAgreement.relay_count_eq": [
+          "propext"
+        ]
+      },
       "CircuitLengths": {
         "ComputationReview.CircuitLengths.Gate.mk.inj": [],
         "ComputationReview.CircuitLengths.Gate.mk.injEq": [
@@ -1420,6 +1540,30 @@
         ],
         "ComputationReview.ClauseSum.two_witnesses_vanish": [],
         "ComputationReview.ClauseSum.weight_complement": []
+      },
+      "ClusterTests": {
+        "ComputationReview.ClusterTests.changesAfter.eq_1": [],
+        "ComputationReview.ClusterTests.changesAfter.eq_2": [],
+        "ComputationReview.ClusterTests.changesAfter.eq_def": [],
+        "ComputationReview.ClusterTests.crossings.eq_1": [],
+        "ComputationReview.ClusterTests.crossings.eq_2": [],
+        "ComputationReview.ClusterTests.crossings_eq_occupied_sub_one": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.ClusterTests.incidentBits_eq_support": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.ClusterTests.occupied.eq_1": [],
+        "ComputationReview.ClusterTests.returning_to_a_cluster": [],
+        "ComputationReview.ClusterTests.same_unit_answers": [
+          "propext"
+        ],
+        "ComputationReview.ClusterTests.two_cluster_reordering": [],
+        "ComputationReview.ClusterTests.visits.eq_1": [],
+        "ComputationReview.ClusterTests.visits.eq_2": [],
+        "ComputationReview.ClusterTests.visits.eq_def": []
       },
       "CoefficientCounter": {
         "CoefficientCounter.all_coefficients_threshold": [
@@ -1672,6 +1816,25 @@
         "ComputationReview.EdgeReports.slackSum.eq_1": [],
         "ComputationReview.EdgeReports.weighted_moments": [
           "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "EqualityReadouts": {
+        "ComputationReview.EqualityReadouts.difference.eq_1": [],
+        "ComputationReview.EqualityReadouts.difference_two_factors": [
+          "propext"
+        ],
+        "ComputationReview.EqualityReadouts.difference_zero_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.EqualityReadouts.scaledResidue.eq_1": [],
+        "ComputationReview.EqualityReadouts.scaled_count_precision": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.EqualityReadouts.zero_test_changes_factor_budget": [
           "Quot.sound",
           "propext"
         ]
@@ -1933,9 +2096,51 @@
         "OmegaCodex.Computation.KleeneDeciders.encode.eq_8": [],
         "OmegaCodex.Computation.KleeneDeciders.encode.eq_def": []
       },
+      "LaurentPrecision": {
+        "ComputationReview.LaurentPrecision.clear.eq_1": [],
+        "ComputationReview.LaurentPrecision.clear_and_anchor": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LaurentPrecision.clear_eq_iff_offset": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LaurentPrecision.multiply.eq_1": [],
+        "ComputationReview.LaurentPrecision.multiply.eq_2": [],
+        "ComputationReview.LaurentPrecision.multiply.eq_def": [],
+        "ComputationReview.LaurentPrecision.multiply_spike": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LaurentPrecision.opposite_expansions": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LaurentPrecision.pole_precision": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LaurentPrecision.preserves_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LaurentPrecision.spike.eq_1": [],
+        "ComputationReview.LaurentPrecision.weightAt.eq_1": [],
+        "ComputationReview.LaurentPrecision.weightAt.eq_2": [],
+        "ComputationReview.LaurentPrecision.weightAt.eq_def": []
+      },
       "LeafMultiplicity": {
         "ComputationReview.LeafMultiplicity.equal_totals_can_hide_a_missing_assignment": [],
+        "ComputationReview.LeafMultiplicity.full_layer": [
+          "Quot.sound",
+          "propext"
+        ],
         "ComputationReview.LeafMultiplicity.guarded_partition": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LeafMultiplicity.layer_budget_iff": [
           "Quot.sound",
           "propext"
         ],
@@ -1943,6 +2148,10 @@
           "Quot.sound",
           "propext"
         ],
+        "ComputationReview.LeafMultiplicity.signedSubsets.eq_1": [],
+        "ComputationReview.LeafMultiplicity.signedSubsets.eq_2": [],
+        "ComputationReview.LeafMultiplicity.signedSubsets.eq_3": [],
+        "ComputationReview.LeafMultiplicity.signedSubsets.eq_def": [],
         "ComputationReview.LeafMultiplicity.singleton_tests": [
           "Quot.sound",
           "propext"
@@ -1973,6 +2182,33 @@
           "Quot.sound",
           "propext"
         ]
+      },
+      "LookupGate": {
+        "ComputationReview.LookupGate.describes_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LookupGate.reachable_width_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LookupGate.samples_suffice_iff": [
+          "propext"
+        ]
+      },
+      "MatchedTapeClock": {
+        "ComputationReview.MatchedTapeClock.emitted.eq_1": [],
+        "ComputationReview.MatchedTapeClock.stable_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.MatchedTapeClock.sufficient_ticks_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.MatchedTapeClock.through.eq_1": [],
+        "ComputationReview.MatchedTapeClock.through.eq_2": [],
+        "ComputationReview.MatchedTapeClock.through.eq_def": []
       },
       "NamedBudget": {
         "ComputationReview.NamedBudget.Bt.brecOn.eq": [],
@@ -2092,6 +2328,26 @@
           "propext"
         ]
       },
+      "OccupationCutoff": {
+        "ComputationReview.OccupationCutoff.agrees_on_all_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.OccupationCutoff.commutator.eq_1": [],
+        "ComputationReview.OccupationCutoff.create.eq_1": [],
+        "ComputationReview.OccupationCutoff.create.eq_2": [],
+        "ComputationReview.OccupationCutoff.cut.eq_1": [],
+        "ComputationReview.OccupationCutoff.cutoff_commutator": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.OccupationCutoff.full_commutator": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.OccupationCutoff.lower.eq_1": [],
+        "ComputationReview.OccupationCutoff.truncated.eq_1": []
+      },
       "OpenTwins": {
         "ComputationReview.OpenTwins.adjacency_on_classes": [],
         "ComputationReview.OpenTwins.deleting_one_twin": [],
@@ -2122,6 +2378,16 @@
         "ComputationReview.OracleCosts.transcriptCost.eq_2": [],
         "ComputationReview.OracleCosts.transcriptCost.eq_def": [],
         "ComputationReview.OracleCosts.transcript_cost_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.OracleCosts.triangleAddresses.eq_1": [
+          "propext"
+        ],
+        "ComputationReview.OracleCosts.triangleQueries.eq_1": [
+          "propext"
+        ],
+        "ComputationReview.OracleCosts.triangle_query_charge": [
           "Quot.sound",
           "propext"
         ],
@@ -2455,6 +2721,12 @@
           "Quot.sound",
           "propext"
         ]
+      },
+      "QuadraticWords": {
+        "ComputationReview.QuadraticWords.all_nonzero_have_inverse_iff": [],
+        "ComputationReview.QuadraticWords.field_pair_recovers_slope": [],
+        "ComputationReview.QuadraticWords.reducible_pair_collision": [],
+        "ComputationReview.QuadraticWords.same_bits_different_square": []
       },
       "ReachWitness": {
         "ComputationReview.ReachWitness.bounded_moves": [
@@ -3156,6 +3428,20 @@
         "TwoPulseProjection.next_marginals_differ": [],
         "TwoPulseProjection.same_marginals_after_one": []
       },
+      "UnaryTapeCost": {
+        "ComputationReview.UnaryTapeCost.cost_from_blank": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.UnaryTapeCost.three_marks_exceed_four": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.UnaryTapeCost.writer_attains": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
       "WeightProfile": {
         "ComputationReview.Weight.bucket.eq_1": [],
         "ComputationReview.Weight.bucket_step": [
@@ -3264,6 +3550,21 @@
           "propext"
         ],
         "ComputationReview.WidthWeights.triangle_needs_extra": []
+      },
+      "WindowWords": {
+        "ComputationReview.WindowWords.disjoint_windows_commute": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.WindowWords.shear.eq_1": [],
+        "ComputationReview.WindowWords.shear_commutes_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.WindowWords.words_commute_iff": [
+          "Quot.sound",
+          "propext"
+        ]
       },
       "WitnessMarks": {
         "ComputationReview.WitnessMarks.bothEnds.eq_1": [],
@@ -3522,6 +3823,8 @@
     },
     "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
     "rust_tests": [
+      "affine_rotation::energy_depends_on_the_supplied_arithmetic",
+      "affine_rotation::slope_pairs_count_common_incidents",
       "algebraic_queries::tests::every_f3_zero_query_record_has_exactly_the_predicted_boolean_tables",
       "algebraic_queries::tests::two_f5_off_cube_values_recover_both_boolean_values",
       "alphabet_readouts::compare_both_chain_observations",
@@ -3534,6 +3837,7 @@
       "blind_square::tests::leaking_the_hidden_root_can_remove_every_split",
       "boundary_counts::every_boundary_count_matches_the_formula",
       "boundary_counts::support_loses_count_and_pins_recover_entries",
+      "boundary_labels::matching_labels_for_two_weight_one_components",
       "bundle_values::classical_control_has_unit_raw_defect",
       "bundle_values::enumerate_every_fair_pair_table",
       "bundle_values::reports_determine_exactly_affine_bundle_values",
@@ -3546,13 +3850,20 @@
       "catalog_projection::repair_gain_and_arrivals",
       "certificate_verifier::tests::cubic_budget_and_u32_length_refuse_overflow_instead_of_wrapping",
       "certificate_verifier::tests::swap3_fixture_and_composition_token",
+      "channel_agreement::four_role_reports_force_exactly_the_component_equalities",
+      "channel_agreement::relay_pins_expose_a_failed_comparison_even_in_characteristic_two",
+      "channel_agreement::two_lossy_parallel_channels_can_recover_a_two_bit_label",
       "check_search_cost::tests::checked_cost_and_u32_rule_count_bounds",
       "check_search_cost::tests::counted_checker_agrees_and_stays_in_budget",
       "check_search_cost::tests::lean_fixtures",
       "check_search_cost::tests::search_tries_bounded_and_refusal_exhaustive",
+      "choice_reports::last_visible_write_counts_every_history",
+      "choice_reports::overwrites_duplicates_and_hidden_writes_have_distinct_effects",
       "circuit_lengths::all_single_gate_normalizations",
       "circuit_lengths::empty_length_exception",
       "circuit_lengths::witness_width_and_suffix",
+      "cluster_tests::ordered_occurrences_match_cluster_support_and_model_counts",
+      "cluster_tests::same_unit_clauses_have_different_network_totals",
       "coefficient_counter::agreeing_decisions_can_hide_a_counting_error",
       "coefficient_counter::each_target_has_its_own_threshold",
       "coefficient_counter::signed_cancellation_and_boundary_alias",
@@ -3583,6 +3894,9 @@
       "edge_reports::constant_grouping_passes_the_weak_bound_and_can_fail_as_a_tag",
       "edge_reports::path_reconstruction_and_cycle_closure",
       "edge_reports::weighted_cuts_preserve_the_two_moment_formulas",
+      "equality_readouts::a_nonnegative_mismatch_count_also_decodes_equality_at_zero",
+      "equality_readouts::low_bits_of_the_scaled_count_separate_the_full_closed_count_range",
+      "equality_readouts::signed_table_and_indicator_answer_the_same_equality_query",
       "erased_line_boundary::two_removed_lines_determine_equality_or_inequality_with_multiplicity",
       "eth_free_code::tests::every_small_valid_code_ends_before_its_random_suffix",
       "eth_free_code::tests::width_zero_formulas_have_distinct_words_and_answers",
@@ -3625,21 +3939,33 @@
       "kleene_interpreter::constructors_and_nonzero_search_start",
       "kleene_interpreter::depth_and_total_calls_price_different_resources",
       "kleene_interpreter::numerical_pairs_cover_square_boundaries",
+      "laurent_precision::an_anchor_recovers_every_signed_word_from_its_interior_differences",
+      "laurent_precision::every_visible_input_class_has_one_output_exactly_at_the_predicted_precision",
+      "laurent_precision::opposite_expansions_leave_the_truncation_error_at_opposite_ends",
+      "laurent_precision::squaring_a_pole_moves_a_hidden_term_into_the_constant_coefficient",
+      "leaf_multiplicity::a_mark_budget_needs_to_cover_the_violations_that_survive_later_layers",
       "leaf_multiplicity::all_leaf_pairs_on_eight_assignments",
       "leaf_multiplicity::missed_and_doubled_assignments_cancel_in_one_total",
       "leaf_multiplicity::omitted_side_clause_and_unused_variable",
       "leaf_multiplicity::width_zero_hides_an_empty_clause",
       "local_tableau::tests::local_tableau_gate_count_and_width",
       "local_tableau::tests::local_tableau_one_machine_clock_at_most_two",
+      "lookup_gate::restriction_cost_on_every_binary_operand_relation",
+      "lookup_gate::two_diagonal_addresses_exhaust_one_bit_readers",
       "machine_boundary::empty_output_and_timeout_have_different_results",
       "machine_boundary::halting_domain_and_clock_do_not_determine_output",
       "machine_boundary::irreducible_word_must_represent_the_start",
+      "matched_tape_clock::matched_words_first_appear_at_their_emission_cost",
+      "matched_tape_clock::opposite_tape_values_can_hide_long_matched_runs",
       "named_budget::tests::exact_use_matches_multiplicity",
       "named_budget::tests::failed_debit_preserves_digits_and_topology",
       "named_budget::tests::framed_names_recover_overlapping_raw_names",
+      "occupation_cutoff::intermediate_cutoff_changes_exactly_the_top_diagonal_for_nonzero_scale",
+      "occupation_cutoff::two_particles_in_mode_two_lose_the_intermediate_third_particle",
       "open_twins::open_twin_quotient_omits_class_sizes",
       "oracle_costs::all_inputs_through_twelve_bits",
       "oracle_costs::default_zero_and_strict_entry_limit",
+      "oracle_costs::priced_triangle_counts_repeated_reads_in_every_signed_table",
       "oracle_costs::transcript_budget_is_attained",
       "ordered_search::all_ordered_shapes_and_labels_through_six_leaves",
       "ordered_search::equal_leaf_answers_can_hide_different_work_and_counts",
@@ -3659,6 +3985,8 @@
       "phase_count::five_modular_faces_have_three_extensions_after_each_deletion",
       "phase_count::phase_flip_preserves_every_squared_output_but_the_probe_reads_zeros",
       "phase_count::unique_auxiliary_bits_preserve_count_and_dilute_a_uniform_probe",
+      "pointer_read::each_check_has_a_separate_counterexample",
+      "pointer_read::full_record_membership_and_age_recover_sequential_reads",
       "prediction_and_history::changing_either_endpoint_changes_the_dyadic_answer",
       "prediction_and_history::eight_cell_ring_needs_zero_queries_at_four",
       "prediction_and_history::endpoint_and_label_counts_can_agree_while_costs_differ",
@@ -3668,6 +3996,9 @@
       "prefix_budget::reachable_output_changes_without_changing_short_count",
       "projection::tests::tm_projection_census_counts",
       "projection::tests::tm_projection_outside_rows_are_not_counted",
+      "quadratic_words::inverse_search_matches_proper_factor_search",
+      "quadratic_words::the_same_two_bits_have_different_squares",
+      "quadratic_words::two_point_reports_depend_on_the_modulus",
       "quantum_readout::interference_and_cancelling_cross_terms",
       "quantum_readout::one_site_readout_loses_relative_phase",
       "quantum_readout::two_query_bits_all_truth_tables",
@@ -3736,6 +4067,8 @@
       "transition_coverage::counts_by_orbits",
       "transition_coverage::fourth_configuration_changes_uniqueness",
       "two_pulse_projection::identical_local_states_give_different_next_readouts",
+      "unary_tape_cost::descending_controller_places_each_mark_at_the_claimed_cost",
+      "unary_tape_cost::shortest_tapes_from_blank",
       "vp_clause_sum::complemented_grid_weights_count_boolean_models",
       "vp_clause_sum::squarefree_coefficient_and_ryser_agree_on_three_by_three_inputs",
       "weight_profile::affine_plane_patch_weights",
@@ -3748,6 +4081,8 @@
       "width_regime::width_and_level_thresholds_include_equality",
       "width_weights::a_triangle_excludes_every_expanded_assignment_of_weight_three",
       "width_weights::every_original_assignment_has_its_predicted_extensions",
+      "window_words::all_window_pairs_through_four_bits",
+      "window_words::shared_coordinate_carries_the_bit",
       "witness_marks::all_pairs_of_ordered_three_port_reports",
       "witness_marks::deduplicating_side_units_preserves_every_assignment_on_the_declared_domain",
       "witness_marks::repeated_row_keeps_readouts_and_multiplies_histories",

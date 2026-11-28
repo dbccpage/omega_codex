@@ -12,11 +12,15 @@ Jeremy H. Carroll’s projection paper gives the DAG a test at every proposed st
 
 | Retained record | Next question | Checked example |
 | --- | --- | --- |
+| Every record from the finished trace | Did the record exist when the machine read it? | [Pointer reads and fresh addresses](derivations/pointer_read.md) |
+| Polynomial coefficients through degree N | Does cutting after each operation preserve the final coefficient? | [Exact top-degree error](derivations/occupation_cutoff.md) |
 | All pairwise edge distributions | Can every edge have differently tagged ends? | [Path and triangle](derivations/edge_reports.md) |
 | Two grid bandwidths | Which network is cheaper? What is the signed term? | [Equal costs, opposite signs](derivations/grid_patterns.md) |
 | Payload after witness removal | Does it determine the verifier answer and the original wire length? | [Witness framing and erasure](derivations/witness_payload.md) |
 | One visible pole bit | Which sign did the original completion have? | [Five legal Fano completions](derivations/fano_section.md) |
 | A set of three clauses | How many equality tests touch the middle position on the tape? | [Twelve formula spellings](derivations/network_encodings.md) |
+| The signed difference of two word labels | Can two separated integer products answer equality for any pair of words? What if the output must be the whole exact table? | [Equality scores and table costs](derivations/equality_readouts.md) |
+| The 248 incident triples compiled from the unit clause \(x\) | How many full colorings exist when the source also declares an unused input? | [Carrier, orientation and exact counts](derivations/sparse_counting_carrier.md) |
 
 An earlier-wire rule leaves no legal first gate on the empty input. This single length changes whether the constant-true language has an all-length linear circuit bound. [Source terms, proof and two package entry points](derivations/circuit_lengths.md)
 
@@ -38,13 +42,29 @@ Checking for a mark among all eight three-bit oracle addresses costs at least 32
 
 Look up a local computation node in the frozen master DAG with the [typed source links](derivations/guide_routes.md). The [counting and phase derivation](derivations/phase_count.md) follows one of those links through its actual Lean statements. The [witness-mark derivation](derivations/witness_marks.md) follows a clocked reduction and counts exactly what happens when the compiler repeats a report.
 
+For a direct Lean import, the [guide comparison](derivations/native_guide_edges.md) identifies its registered supplier and the corresponding incoming edge. The [lookup-gate derivation](derivations/lookup_gate.md) gives the exact description width for a gate on the operand pairs a program can reach.
+
 The [OpenAI overview review](derivations/openai_overview.md) maps all 375 families and 730 manuscript links against both earlier lists. The [searchable table](derivations/openai_overview.tsv) exposes 117 families absent from both. Nine selected manuscripts connect to specific local questions about naming, termination, observation, witness recovery, randomness, quantum queries and physical readout.
 
 The [114-row paper index review](derivations/paper_routing.md) links its recommendations to local nodes, credited manuscripts and pinned OpenAI scope documents. All 161 source files inventoried under the original computation directory now have full readings. The [dated package comparison](derivations/computation_package_versions.md) also reviews the eleven changed versions. The later [Google collection](derivations/google_cogentic_review.md) keeps its own page-by-page coverage.
 
 [source_inventory.jsonl](source_inventory.jsonl) covers the seven requested source roots, the 248 local computation-catalog entries, the separate 248 OpenAI formalization scope documents, and the foundational and schema sources. Each record binds the local bytes and records its source revision where available. Cite modified and untracked files by their recorded hash. The inventory uses repository names and relative paths. A recovery Git blob records a way to recover the captured bytes. It leaves the original intake revision and reading status intact. The source viewer and validator resolve each entry against the provided checkout and a SHA-256 cache. Restored blobs must also match the recorded revision and tree path.
 
-Full semantic reading remains pending. Inventorying or displaying a file does not mark it reviewed. Each review needs full-file coverage, exact statement spans, imports, counterexamples and unresolved questions. Binary artifacts need format-specific inspection. Generated artifacts stay in the queue because the request covers every file.
+The seven original directories and both named catalogs cover **2,466 distinct source records** after accounting for overlap. Every one has a complete reading at its captured version. Text entries record line ranges, PDFs record pages, and compiled objects record their byte extent and the format-specific inspection. Each graph node names its terms, evidence and open mathematical task. The separate master DAG guide was indexed structurally in full. Its semantic reading covers selected sections. It is the only partial record in the 2,529-row inventory. [Source inventory](source_inventory.jsonl) · [Master-guide comparisons](derivations/guide_routes.md)
+
+| Requested source set | Full readings |
+| --- | ---: |
+| Computation experiment | 161 |
+| `z_jhc` | 406 |
+| VP/VNP paper dissection | 12 |
+| ETH paper dissection | 10 |
+| Anthropic formal-math VP/VNP | 333 |
+| Anthropic formal-math ETH | 1,062 |
+| Omega Codex Lean computation | 68 |
+| Local computation catalog | 248 |
+| OpenAI formalization scope documents | 248 |
+
+The 37 supplemental versions have 36 full readings and one newline-only equivalent. The later checkout ledger covers 528 distinct contents. At research revision `7e2bb81d` all 1,140 visible files under the seven roots match a reviewed path and digest. `review_corpus.py queue` lists the remaining partial master guide. [Coverage, revisions and manuscript readings](derivations/checkout_sources.md)
 
 External author, license and notice records accompany each imported result. Preserve their wording and credit and record reconstructed changes separately. All source claims and local claims carry AuthorityEffect None throughout this investigation.
 
@@ -65,11 +85,20 @@ The [foundation review](derivations/foundation_terms.md) records the terms for r
 
 ## Order of work
 
+| Question | Terms and open obligation |
+| --- | --- |
+| How do two ends acquire binary names? | Supply the carrier and a related pair, use global irreflexivity to distinguish its ends, then account for coverage and the choice of reference. [Supplied U0](derivations/cmp-001.md) · [Witnessed relation](derivations/cmp-002.md) · [Binary naming](derivations/cmp-004.md) |
+| What makes the interpreter universal? | Specify the program encoding and simulated evaluation. Transferring halting to a fixed machine and recovering a returned value have different requirements. [Tape](derivations/cmp-010.md) · [Universal interpreter](derivations/cmp-011.md) |
+| What do P and NP measure? | Fix the machine, input and pair encodings, clock, and certificate bound. The class question quantifies over all input lengths. [P](derivations/cmp-014.md) · [NP](derivations/cmp-015.md) · [P versus NP](derivations/cmp-017.md) |
+| When is a history hard to predict? | Name the observation, competing predictors and their costs. The Ruliad comparison also needs a rule language, seeds, and a coverage claim. [Irreducibility](derivations/cmp-019.md) · [Multiway histories](derivations/cmp-020.md) · [Ruliad](derivations/cmp-021.md) |
+| When does a quantum calculation describe a device? | Account for the gate encoding, uniform generator, preparation, readout and error bound. Relating the formal result to a physical observation requires calibration. [States and gates](derivations/cmp-023.md) · [QFT](derivations/cmp-024.md) · [Bounded error](derivations/cmp-025.md) · [Physical realization](derivations/cmp-026.md) |
+| What can this program safely continue? | Bind the engine's live states, declared actions, report and cost to an actual implementation. [Finite continuations](derivations/cmp-008.md) · [Engine](derivations/cmp-027.md) |
+
 Begin with CMP-000 through CMP-004. Read U0, relation laws and pointing extraction together. Record all uses of carrier supply, single-orbit coverage, decidability and Prop-to-Type extraction. Continue through gates, supply, rewriting and continuation before machines and complexity.
 
 The VP/VNP and ETH branches require separate model and import reviews. CMP-021 requires a precise Ruliad definition. CMP-026 requires a calibrated physical interpretation and performed observations. CMP-027 specifies engine continuation and completion.
 
-Use pinned root toolchains for eventual formal/code checks. Rust research belongs in code here, with source/parity receipts linked on the cards. The dedicated computation crate and its integration remain design work for the relevant slice.
+Use pinned root toolchains for eventual formal/code checks. Rust research belongs in code here, with source/parity receipts linked on the cards. The local [Rust crate](rust/Cargo.toml) runs the finite computation witnesses. Integrating them with the engine requires the terms on [CMP-027](derivations/cmp-027.md).
 
 ## Google Cogentic papers
 
