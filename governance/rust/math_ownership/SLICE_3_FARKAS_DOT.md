@@ -25,11 +25,13 @@ earlier pending state. The separate hosted record preserves the test names,
 counts and raw-log hashes. [Pre-CI receipt](slice3_farkas_dot_receipt.json) ·
 [Hosted verification](slice3_farkas_dot_hosted_verification.json)
 
-Integration retained the Farkas, exact inner-product, canonical word-root, and
-empty-RREF CI groups. The solver and dot provider have the reviewed bytes.
-Changes from main include the lockfile and a linear-algebra module. Both
-focused Cargo selections therefore ran again against the combined source,
-offline and locked, with one job in the existing shared cache. All ten selected
-tests passed. The regenerated ownership ledger resolves this finding.
-Per-file unit-only coverage remains unmeasured.
+Integration retained the Farkas, exact inner-product, canonical word-root,
+empty-RREF, and exact-probability test groups. The solver and dot provider
+match the reviewed source. After the lockfile and a linear-algebra module
+changed on main, both focused Cargo selections passed on `099bb92f5`.
+The next merge changed one Rust source file, in the finite-probability
+crate. Locked Cargo metadata places that crate outside both test targets'
+dependency graphs. Both test binaries ran again on `f89b67358`. One provider
+unit and nine solver units passed. The ownership ledger resolves the Farkas
+finding. Per-file unit-only coverage remains unmeasured.
 [Integrated source and checks](slice3_farkas_dot_integration_verification.json)
