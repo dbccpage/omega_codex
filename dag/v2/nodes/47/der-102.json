@@ -39,6 +39,18 @@
       ]
     },
     {
+      "content_sha256": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -72,6 +84,30 @@
       "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8a9c9cc9ec46bb3f542202ecdcf269084f5015cafb24e9af8928509e67d11145",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d1322a3823cf9a4b633b0288a07cdc3528cc472974fdc4ad4624b625da742404",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8215bb462bee6a4c1612d9f673d316208c674fd5ca768e145fd987e347da802d",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "4dd18e9e179829cfd3e5ca1a7b39a15de0ae0b57a2c7f67487c0f234bc588d2c",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
       "role": "document_reference"
     }
   ],

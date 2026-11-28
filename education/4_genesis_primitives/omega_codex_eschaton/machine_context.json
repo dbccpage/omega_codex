@@ -85,6 +85,16 @@
       "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "sha256_lf": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
       "origin": "maintained_omega_codex"
+    },
+    "PointedOccurrence.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "sha256_lf": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
+      "origin": "maintained_omega_codex"
+    },
+    "PointedOccurrenceCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "sha256_lf": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -159,6 +169,14 @@
     "primitive_witness_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
       "sha256_lf": "0e79ffc30e0a2ca67e04d576193011302de0f47d416ad4a005f7bde266457b1f"
+    },
+    "pointed_occurrence_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+      "sha256_lf": "8215bb462bee6a4c1612d9f673d316208c674fd5ca768e145fd987e347da802d"
+    },
+    "pointed_occurrence_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
+      "sha256_lf": "4dd18e9e179829cfd3e5ca1a7b39a15de0ae0b57a2c7f67487c0f234bc588d2c"
     }
   },
   "sealed_source_inventory": {
@@ -420,6 +438,24 @@
       ],
       "finite_checks": [
         "primitive_witness"
+      ]
+    },
+    {
+      "id": "s2_2",
+      "title": "What does one arrow account for?",
+      "lesson": "Pointed_Occurrence.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.PointedOccurrence.ends_iff",
+        "OmegaCodexEschaton.PointedOccurrence.empty_flip",
+        "OmegaCodexEschaton.PointedOccurrence.four_two_cycles",
+        "OmegaCodexEschaton.PointedOccurrence.supported_one_iff",
+        "OmegaCodexEschaton.PointedOccurrence.initial_with_no_boolean_licence",
+        "OmegaCodexEschaton.PointedOccurrence.triangle_supported_without_coloring",
+        "OmegaCodexEschaton.PointedOccurrenceCompat.initial_iff",
+        "OmegaCodexEschaton.PointedOccurrenceCompat.distinct_recorded_ends_require_token"
+      ],
+      "finite_checks": [
+        "pointed_occurrence"
       ]
     }
   ]
