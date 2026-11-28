@@ -7529,6 +7529,715 @@
       "dag": [
         "DER-24263"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "git_blob": "e84457b6010bc22c47d5391d73ebfb55a472f7e0",
+      "sha256_lf": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+      "imports": [
+        "Derivation.PrimitiveContact",
+        "Derivation.ContactKernel",
+        "Derivation.StableContent",
+        "Derivation.GraphGenesis",
+        "Derivation.Horizon"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace": {
+          "line": 12,
+          "source_signature": "inductive PassageTrace : PState → Nat → PState → Prop"
+        },
+        "OmegaCodexEschaton.PassageAttachment.graph_growth_exact": {
+          "line": 21,
+          "source_signature": "theorem graph_growth_exact {s t : PState} {k} (h : PassageTrace s k t) :\n    t.occ.length = s.occ.length + k ∧ t.asserted.length = s.asserted.length + k ∧\n    t.wit.length = s.wit.length + k ∧ t.prot.length = s.prot.length + k"
+        },
+        "OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero": {
+          "line": 35,
+          "source_signature": "theorem stores_fixed_of_zero {s t : PState} {k} (h : PassageTrace s k t) :\n    k = 0 → GraphStoresFixed s t"
+        },
+        "OmegaCodexEschaton.PassageAttachment.stores_fixed_iff": {
+          "line": 46,
+          "source_signature": "theorem stores_fixed_iff {s t : PState} {k} (h : PassageTrace s k t) :\n    GraphStoresFixed s t ↔ k = 0"
+        },
+        "OmegaCodexEschaton.PassageAttachment.passage_gates": {
+          "line": 55,
+          "source_signature": "theorem passage_gates (s : PState) (i j : Nat) :\n    obstP s i j = (retainedP s i j && protectedP s i j && declaredP s && zeroDeclP s i j) ∧\n    (declaredP s || zeroDeclP s i j) = true"
+        },
+        "OmegaCodexEschaton.PassageAttachment.two_internal_repairs": {
+          "line": 62,
+          "source_signature": "theorem two_internal_repairs :\n    obstP blindPair 0 1 = true ∧ (nextFamilyP blindPair).length = 2 ∧\n    ∀ b ∈ nextFamilyP blindPair,\n      obstP (replayP b blindPair) 0 1 = false ∧ GraphStoresFixed blindPair (replayP b blindPair)"
+        },
+        "OmegaCodexEschaton.PassageAttachment.represented_stages": {
+          "line": 70,
+          "source_signature": "theorem represented_stages (k : Nat) :\n    Represented.WF (Represented.worldAt k) ∧ Represented.quiescentB (Represented.worldAt k) = true"
+        }
+      },
+      "holds_on": [
+        "menu membership in current state or live bounded-parent attachment",
+        "replay from that state"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "model_specialization",
+      "decision": "Counts four store lengths on every mixed trace and characterizes exact store preservation. Constructors are also individually compiler-audited.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ],
+      "evidence": "verification/passage_attachment.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PrimitiveContact.lean",
+      "git_blob": "adef7dde2386b3b5323aa607c0fb2a0759b8241c",
+      "sha256_lf": "448bd29d6e5db6b3a615aa02b28d704f8604c0163e611cebe50860ee87acc23f",
+      "imports": [
+        "Derivation.PrimitiveCore",
+        "Derivation.PrimitiveCats",
+        "Derivation.ContactBridge"
+      ],
+      "declarations": {
+        "PrimitiveContact.native_interface_not_representable": {
+          "line": 137,
+          "source_signature": "theorem native_interface_not_representable :\n    ¬ ∃ (R : Type) (O : DiffInterface.DiffObs Bool R),\n        ∀ x y, ContactBridge.obsApart O x y ↔ PrimDiff.D2 x y"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Directed D2 cannot equal an observer complement.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimitiveContact.lean",
+      "git_blob": "adef7dde2386b3b5323aa607c0fb2a0759b8241c",
+      "sha256_lf": "448bd29d6e5db6b3a615aa02b28d704f8604c0163e611cebe50860ee87acc23f",
+      "imports": [
+        "Derivation.PrimitiveCore",
+        "Derivation.PrimitiveCats",
+        "Derivation.ContactBridge"
+      ],
+      "declarations": {
+        "PrimitiveContact.native_interface_not_representable": {
+          "line": 137,
+          "source_signature": "theorem native_interface_not_representable :\n    ¬ ∃ (R : Type) (O : DiffInterface.DiffObs Bool R),\n        ∀ x y, ContactBridge.obsApart O x y ↔ PrimDiff.D2 x y"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Directed D2 cannot equal an observer complement.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PrimitivePassage.lean",
+      "git_blob": "80563edc5922c64b193fbb86c88fb5546f22777d",
+      "sha256_lf": "e14ca1a035e90e2d28cce2aca46f92425bf6e9304c8d274fbd2a21add09bd8a8",
+      "imports": [
+        "Derivation.PrimDiff",
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "PrimitivePassage.obstP": {
+          "line": 147,
+          "source_signature": "def obstP (s : PState) (i j : Nat) : Bool"
+        },
+        "PrimitivePassage.zeroDeclP": {
+          "line": 184,
+          "source_signature": "def zeroDeclP (s : PState) (i j : Nat) : Bool"
+        },
+        "PrimitivePassage.obstP_factors": {
+          "line": 218,
+          "source_signature": "theorem obstP_factors (s : PState) (i j : Nat) :\n    obstP s i j =\n      (retainedP s i j && protectedP s i j && declaredP s\n        && zeroDeclP s i j)"
+        },
+        "PrimitivePassage.obs_gates_not_both_false": {
+          "line": 281,
+          "source_signature": "theorem obs_gates_not_both_false (s : PState) (i j : Nat) :\n    (declaredP s || zeroDeclP s i j) = true"
+        },
+        "PrimitivePassage.obst_conditions_independent": {
+          "line": 476,
+          "source_signature": "theorem obst_conditions_independent :\n    -- gate 4 omitted: retained, protected, declared, but the\n    -- declared observation separates the pair\n    (retainedP gateWitnessNoZero 0 1 = true\n      ∧ protectedP gateWitnessNoZero 0 1 = true\n      ∧ declaredP gateWitnessNoZero = true\n      ∧ zeroDeclP gateWitnessNoZero 0 1 = false\n      ∧ obstP gateWitnessNoZero 0 1 = false) ∧\n    -- gate 3 omitted: retained, protected, vacuously zero, but no\n    -- observation is declared\n    (retainedP gateWitnessNoDeclaration 0 1 = true\n      ∧ protectedP gateWitnessNoDeclaration 0 1 = true\n      ∧ declaredP gateWitnessNoDeclaration = false\n      ∧ zeroDeclP gateWitnessNoDeclaration 0 1 = true\n      ∧ obstP gateWitnessNoDeclaration 0 1 = false) ∧\n    -- gate 2 omitted: retained, declared, zero, but not protected\n    (retainedP gateWitnessNoProtection 0 1 = true\n      ∧ protectedP gateWitnessNoProtection 0 1 = false\n      ∧ declaredP gateWitnessNoProtection = true\n      ∧ zeroDeclP gateWitnessNoProtection 0 1 = true\n      ∧ obstP gateWitnessNoProtection 0 1 = false) ∧\n    -- gate 1 omitted: protected, declared, zero, but not retained\n    (retainedP gateWitnessNoRetention 0 1 = false\n      ∧ protectedP gateWitnessNoRetention 0 1 = true\n      ∧ declaredP gateWitnessNoRetention = true\n      ∧ zeroDeclP gateWitnessNoRetention 0 1 = true\n      ∧ obstP gateWitnessNoRetention 0 1 = false) ∧\n    -- all four gates: obstructed\n    (retainedP gateWitnessAll 0 1 = true\n      ∧ protectedP gateWitnessAll 0 1 = true\n      ∧ declaredP gateWitnessAll = true\n      ∧ zeroDeclP gateWitnessAll 0 1 = true\n      ∧ obstP gateWitnessAll 0 1 = true)"
+        },
+        "PrimitivePassage.replayP": {
+          "line": 678,
+          "source_signature": "def replayP (h : List PEvent) (s : PState) : PState"
+        },
+        "PrimitivePassage.nextFamilyP": {
+          "line": 1227,
+          "source_signature": "def nextFamilyP (s : PState) : List (List PEvent)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Four gates each carry a separate omission witness; the observation gates share a field.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimitivePassage.lean",
+      "git_blob": "80563edc5922c64b193fbb86c88fb5546f22777d",
+      "sha256_lf": "e14ca1a035e90e2d28cce2aca46f92425bf6e9304c8d274fbd2a21add09bd8a8",
+      "imports": [
+        "Derivation.PrimDiff",
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "PrimitivePassage.obstP": {
+          "line": 147,
+          "source_signature": "def obstP (s : PState) (i j : Nat) : Bool"
+        },
+        "PrimitivePassage.zeroDeclP": {
+          "line": 184,
+          "source_signature": "def zeroDeclP (s : PState) (i j : Nat) : Bool"
+        },
+        "PrimitivePassage.obstP_factors": {
+          "line": 218,
+          "source_signature": "theorem obstP_factors (s : PState) (i j : Nat) :\n    obstP s i j =\n      (retainedP s i j && protectedP s i j && declaredP s\n        && zeroDeclP s i j)"
+        },
+        "PrimitivePassage.obs_gates_not_both_false": {
+          "line": 281,
+          "source_signature": "theorem obs_gates_not_both_false (s : PState) (i j : Nat) :\n    (declaredP s || zeroDeclP s i j) = true"
+        },
+        "PrimitivePassage.obst_conditions_independent": {
+          "line": 476,
+          "source_signature": "theorem obst_conditions_independent :\n    -- gate 4 omitted: retained, protected, declared, but the\n    -- declared observation separates the pair\n    (retainedP gateWitnessNoZero 0 1 = true\n      ∧ protectedP gateWitnessNoZero 0 1 = true\n      ∧ declaredP gateWitnessNoZero = true\n      ∧ zeroDeclP gateWitnessNoZero 0 1 = false\n      ∧ obstP gateWitnessNoZero 0 1 = false) ∧\n    -- gate 3 omitted: retained, protected, vacuously zero, but no\n    -- observation is declared\n    (retainedP gateWitnessNoDeclaration 0 1 = true\n      ∧ protectedP gateWitnessNoDeclaration 0 1 = true\n      ∧ declaredP gateWitnessNoDeclaration = false\n      ∧ zeroDeclP gateWitnessNoDeclaration 0 1 = true\n      ∧ obstP gateWitnessNoDeclaration 0 1 = false) ∧\n    -- gate 2 omitted: retained, declared, zero, but not protected\n    (retainedP gateWitnessNoProtection 0 1 = true\n      ∧ protectedP gateWitnessNoProtection 0 1 = false\n      ∧ declaredP gateWitnessNoProtection = true\n      ∧ zeroDeclP gateWitnessNoProtection 0 1 = true\n      ∧ obstP gateWitnessNoProtection 0 1 = false) ∧\n    -- gate 1 omitted: protected, declared, zero, but not retained\n    (retainedP gateWitnessNoRetention 0 1 = false\n      ∧ protectedP gateWitnessNoRetention 0 1 = true\n      ∧ declaredP gateWitnessNoRetention = true\n      ∧ zeroDeclP gateWitnessNoRetention 0 1 = true\n      ∧ obstP gateWitnessNoRetention 0 1 = false) ∧\n    -- all four gates: obstructed\n    (retainedP gateWitnessAll 0 1 = true\n      ∧ protectedP gateWitnessAll 0 1 = true\n      ∧ declaredP gateWitnessAll = true\n      ∧ zeroDeclP gateWitnessAll 0 1 = true\n      ∧ obstP gateWitnessAll 0 1 = true)"
+        },
+        "PrimitivePassage.replayP": {
+          "line": 678,
+          "source_signature": "def replayP (h : List PEvent) (s : PState) : PState"
+        },
+        "PrimitivePassage.nextFamilyP": {
+          "line": 1227,
+          "source_signature": "def nextFamilyP (s : PState) : List (List PEvent)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Four gates each carry a separate omission witness; the observation gates share a field.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ContactBridge.lean",
+      "git_blob": "c4d84670901963893cf8b30a49cc793c3eb9cd3e",
+      "sha256_lf": "1b23a9e7f1b730ab41f6c55bd9f82fb43ef8eefdcebeded9888a507ae2ecc54c",
+      "imports": [
+        "Derivation.ObsDescent",
+        "Derivation.PrimitiveCore",
+        "Derivation.PrimitiveCats",
+        "Derivation.Apartness",
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "ContactBridge.declared_zero_as_view": {
+          "line": 628,
+          "source_signature": "theorem declared_zero_as_view (cols : List (List Nat)) (i j : Nat) :\n    PrimitivePassage.zeroP cols i j = true ↔\n      ZeroRel (kernelObs (colView cols)) i j"
+        },
+        "ContactBridge.pair_blocked_iff_collapse_collision": {
+          "line": 701,
+          "source_signature": "theorem pair_blocked_iff_collapse_collision {Z : Type}\n    (O : DiffObs X R) (ψ : X → Z) :\n    (∃ x y, ZeroRel O x y ∧ ψ x ≠ ψ y) ↔\n      PrimDiff.CollapseCollision (fun u v => ψ u ≠ ψ v)\n        (ObsQuotient.mk O)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Identifies column zero with a declared view and a blocked readout with its quotient collision.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ContactBridge.lean",
+      "git_blob": "c4d84670901963893cf8b30a49cc793c3eb9cd3e",
+      "sha256_lf": "1b23a9e7f1b730ab41f6c55bd9f82fb43ef8eefdcebeded9888a507ae2ecc54c",
+      "imports": [
+        "Derivation.ObsDescent",
+        "Derivation.PrimitiveCore",
+        "Derivation.PrimitiveCats",
+        "Derivation.Apartness",
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "ContactBridge.declared_zero_as_view": {
+          "line": 628,
+          "source_signature": "theorem declared_zero_as_view (cols : List (List Nat)) (i j : Nat) :\n    PrimitivePassage.zeroP cols i j = true ↔\n      ZeroRel (kernelObs (colView cols)) i j"
+        },
+        "ContactBridge.pair_blocked_iff_collapse_collision": {
+          "line": 701,
+          "source_signature": "theorem pair_blocked_iff_collapse_collision {Z : Type}\n    (O : DiffObs X R) (ψ : X → Z) :\n    (∃ x y, ZeroRel O x y ∧ ψ x ≠ ψ y) ↔\n      PrimDiff.CollapseCollision (fun u v => ψ u ≠ ψ v)\n        (ObsQuotient.mk O)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Identifies column zero with a declared view and a blocked readout with its quotient collision.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ContactKernel.lean",
+      "git_blob": "04c923534f67c99889677186d42a9657d051e096",
+      "sha256_lf": "ccd296f84f091ef7f9ba6a4de589a04feaf8e13db583f262ee1112a2c13ee2d7",
+      "imports": [
+        "Derivation.ContactBridge",
+        "Derivation.PrimitiveContact",
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "ContactKernel.kernel_licenses_entry": {
+          "line": 921,
+          "source_signature": "theorem kernel_licenses_entry (K : WitnessedDiff X R) :\n    K.a ≠ K.b ∧\n      PrimitiveCore.A\n        (PrimitivePassage.inducedSetting\n          PrimitivePassage.preRetained 0 1) ∧\n      PrimitivePassage.preRetained.wit = []"
+        },
+        "ContactKernel.kernel_no_terminal_collector": {
+          "line": 890,
+          "source_signature": "theorem kernel_no_terminal_collector :\n    ¬ ∃ (X' R' : Type) (K' : WitnessedDiff X' R'),\n        ∀ (X R : Type) (K : WitnessedDiff X R),\n          ∃ h : PrimitiveCats.Hom (apartObj K) (apartObj K'),\n            ∀ h', h' = h"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "A witnessed difference licenses the entry. The pre-retention state has an empty retained store.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ContactKernel.lean",
+      "git_blob": "04c923534f67c99889677186d42a9657d051e096",
+      "sha256_lf": "ccd296f84f091ef7f9ba6a4de589a04feaf8e13db583f262ee1112a2c13ee2d7",
+      "imports": [
+        "Derivation.ContactBridge",
+        "Derivation.PrimitiveContact",
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "ContactKernel.kernel_licenses_entry": {
+          "line": 921,
+          "source_signature": "theorem kernel_licenses_entry (K : WitnessedDiff X R) :\n    K.a ≠ K.b ∧\n      PrimitiveCore.A\n        (PrimitivePassage.inducedSetting\n          PrimitivePassage.preRetained 0 1) ∧\n      PrimitivePassage.preRetained.wit = []"
+        },
+        "ContactKernel.kernel_no_terminal_collector": {
+          "line": 890,
+          "source_signature": "theorem kernel_no_terminal_collector :\n    ¬ ∃ (X' R' : Type) (K' : WitnessedDiff X' R'),\n        ∀ (X R : Type) (K : WitnessedDiff X R),\n          ∃ h : PrimitiveCats.Hom (apartObj K) (apartObj K'),\n            ∀ h', h' = h"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "A witnessed difference licenses the entry. The pre-retention state has an empty retained store.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/StableContent.lean",
+      "git_blob": "53961d3ff90d9947e1339eade21f4627d168a529",
+      "sha256_lf": "ab6ab867cbed308b4f907d10a6741f4d08583ffdb5198fd1f10b40adc705d0af",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "StableContent.TraceStableSep": {
+          "line": 77,
+          "source_signature": "def TraceStableSep (s : PState) (i j : Nat) : Prop"
+        },
+        "StableContent.quiescent_iff_protected_separated": {
+          "line": 515,
+          "source_signature": "theorem quiescent_iff_protected_separated (s : PState)\n    (cols : List (List Nat)) (hobs : s.obs = some cols) :\n    quiescentP s ↔\n      (∀ pr, pr ∈ s.prot → pr ∈ s.wit →\n        sepP cols pr.1 pr.2 = true)"
+        },
+        "StableContent.quiescent_retained_protected_trace_stable": {
+          "line": 573,
+          "source_signature": "theorem quiescent_retained_protected_trace_stable (s : PState)\n    (cols : List (List Nat)) (hobs : s.obs = some cols)\n    (hq : quiescentP s) :\n    ∀ pr, pr ∈ s.prot → pr ∈ s.wit →\n      TraceStableSep s pr.1 pr.2"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "On a declared quiescent state, protected retained pairs stay separated under every finite trace.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/StableContent.lean",
+      "git_blob": "53961d3ff90d9947e1339eade21f4627d168a529",
+      "sha256_lf": "ab6ab867cbed308b4f907d10a6741f4d08583ffdb5198fd1f10b40adc705d0af",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "StableContent.TraceStableSep": {
+          "line": 77,
+          "source_signature": "def TraceStableSep (s : PState) (i j : Nat) : Prop"
+        },
+        "StableContent.quiescent_iff_protected_separated": {
+          "line": 515,
+          "source_signature": "theorem quiescent_iff_protected_separated (s : PState)\n    (cols : List (List Nat)) (hobs : s.obs = some cols) :\n    quiescentP s ↔\n      (∀ pr, pr ∈ s.prot → pr ∈ s.wit →\n        sepP cols pr.1 pr.2 = true)"
+        },
+        "StableContent.quiescent_retained_protected_trace_stable": {
+          "line": 573,
+          "source_signature": "theorem quiescent_retained_protected_trace_stable (s : PState)\n    (cols : List (List Nat)) (hobs : s.obs = some cols)\n    (hq : quiescentP s) :\n    ∀ pr, pr ∈ s.prot → pr ∈ s.wit →\n      TraceStableSep s pr.1 pr.2"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "On a declared quiescent state, protected retained pairs stay separated under every finite trace.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Attachment.lean",
+      "git_blob": "3f407aff648d9d18ab2526aae2d31fed36302d0d",
+      "sha256_lf": "39f7001b5e1b1fbe299517fe01f0b56629928af23b907ee2e0a05171de55798c",
+      "imports": [
+        "Derivation.HigherStructure"
+      ],
+      "declarations": {
+        "Attachment.upBlock": {
+          "line": 138,
+          "source_signature": "def upBlock (s : PState) (p : Nat) : List PEvent"
+        },
+        "Attachment.upFamily": {
+          "line": 144,
+          "source_signature": "def upFamily (s : PState) : List (List PEvent)"
+        },
+        "Attachment.LegalOneEdgeExtension": {
+          "line": 148,
+          "source_signature": "def LegalOneEdgeExtension (s : PState) (b : List PEvent) : Prop"
+        },
+        "Attachment.equal_cost_non_isomorphic_extensions": {
+          "line": 1160,
+          "source_signature": "theorem equal_cost_non_isomorphic_extensions :\n    (upBlock (treeAt pathPolL 2) 1 ∈ upFamily (treeAt pathPolL 2)) ∧\n    (upBlock (treeAt pathPolL 2) 2 ∈ upFamily (treeAt pathPolL 2)) ∧\n    ((upBlock (treeAt pathPolL 2) 1).length\n      = (upBlock (treeAt pathPolL 2) 2).length) ∧\n    ((tuples4.all fun t => !(isoMatch t\n        (replayP (upBlock (treeAt pathPolL 2) 1)\n          (treeAt pathPolL 2)).wit\n        (replayP (upBlock (treeAt pathPolL 2) 2)\n          (treeAt pathPolL 2)).wit)) = true)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Existing parent plus live well-formed state suffices for the supplied four-event block. Equal event counts admit distinct tree shapes.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Attachment.lean",
+      "git_blob": "3f407aff648d9d18ab2526aae2d31fed36302d0d",
+      "sha256_lf": "39f7001b5e1b1fbe299517fe01f0b56629928af23b907ee2e0a05171de55798c",
+      "imports": [
+        "Derivation.HigherStructure"
+      ],
+      "declarations": {
+        "Attachment.upBlock": {
+          "line": 138,
+          "source_signature": "def upBlock (s : PState) (p : Nat) : List PEvent"
+        },
+        "Attachment.upFamily": {
+          "line": 144,
+          "source_signature": "def upFamily (s : PState) : List (List PEvent)"
+        },
+        "Attachment.LegalOneEdgeExtension": {
+          "line": 148,
+          "source_signature": "def LegalOneEdgeExtension (s : PState) (b : List PEvent) : Prop"
+        },
+        "Attachment.equal_cost_non_isomorphic_extensions": {
+          "line": 1160,
+          "source_signature": "theorem equal_cost_non_isomorphic_extensions :\n    (upBlock (treeAt pathPolL 2) 1 ∈ upFamily (treeAt pathPolL 2)) ∧\n    (upBlock (treeAt pathPolL 2) 2 ∈ upFamily (treeAt pathPolL 2)) ∧\n    ((upBlock (treeAt pathPolL 2) 1).length\n      = (upBlock (treeAt pathPolL 2) 2).length) ∧\n    ((tuples4.all fun t => !(isoMatch t\n        (replayP (upBlock (treeAt pathPolL 2) 1)\n          (treeAt pathPolL 2)).wit\n        (replayP (upBlock (treeAt pathPolL 2) 2)\n          (treeAt pathPolL 2)).wit)) = true)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Existing parent plus live well-formed state suffices for the supplied four-event block. Equal event counts admit distinct tree shapes.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/GraphGenesis.lean",
+      "git_blob": "01a860af4ca3eeb7c659b03301566f7c500c3293",
+      "sha256_lf": "75e547b8685e9514bbb6584535a39ccb1726fd62b1383af0b0adc9a2b6d54e09",
+      "imports": [
+        "Derivation.Attachment"
+      ],
+      "declarations": {
+        "GraphGenesis.GraphStoresFixed": {
+          "line": 244,
+          "source_signature": "def GraphStoresFixed (s t : PState) : Prop"
+        },
+        "GraphGenesis.nextFamilyP_block_fixes_graph": {
+          "line": 317,
+          "source_signature": "theorem nextFamilyP_block_fixes_graph (s : PState) (b : List PEvent)\n    (hb : b ∈ nextFamilyP s) : GraphStoresFixed s (replayP b s)"
+        },
+        "GraphGenesis.graph_growth_is_supplied": {
+          "line": 340,
+          "source_signature": "theorem graph_growth_is_supplied (s : PState) (hwf : WFStores s)\n    (hh : s.halted = false) (p : Nat) (hp : p < s.occ.length) :\n    (∀ b ∈ nextFamilyP s, GraphStoresFixed s (replayP b s)) ∧\n    (replayP (upBlock s p) s).occ.length = s.occ.length + 1 ∧\n    (replayP (upBlock s p) s).asserted.length = s.asserted.length + 1 ∧\n    (replayP (upBlock s p) s).wit.length = s.wit.length + 1 ∧\n    (replayP (upBlock s p) s).prot.length = s.prot.length + 1"
+        },
+        "GraphGenesis.proposal_confers_no_execution": {
+          "line": 441,
+          "source_signature": "theorem proposal_confers_no_execution (s : PState)\n    (P : ProposalRecord s) (h : s.halted = true) :\n    replayP P.block s = s"
+        },
+        "GraphGenesis.growth_demand_not_obstruction_consequence": {
+          "line": 693,
+          "source_signature": "theorem growth_demand_not_obstruction_consequence :\n    obstP blindPair 0 1 = true ∧\n    nextFamilyP blindPair\n      = [[PEvent.setBudget 1, PEvent.addCol [0]],\n         [PEvent.setBudget 1, PEvent.addCol [1]]] ∧\n    (∀ b ∈ nextFamilyP blindPair,\n      obstP (replayP b blindPair) 0 1 = false) ∧\n    (∀ b ∈ nextFamilyP blindPair,\n      GraphStoresFixed blindPair (replayP b blindPair)) ∧\n    (∀ s : PState, ¬ FamilyGrowsCarrier s)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Observation-only funded blocks preserve four lists. A halted proposal does nothing; both blind-pair repairs preserve the carrier.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/GraphGenesis.lean",
+      "git_blob": "01a860af4ca3eeb7c659b03301566f7c500c3293",
+      "sha256_lf": "75e547b8685e9514bbb6584535a39ccb1726fd62b1383af0b0adc9a2b6d54e09",
+      "imports": [
+        "Derivation.Attachment"
+      ],
+      "declarations": {
+        "GraphGenesis.GraphStoresFixed": {
+          "line": 244,
+          "source_signature": "def GraphStoresFixed (s t : PState) : Prop"
+        },
+        "GraphGenesis.nextFamilyP_block_fixes_graph": {
+          "line": 317,
+          "source_signature": "theorem nextFamilyP_block_fixes_graph (s : PState) (b : List PEvent)\n    (hb : b ∈ nextFamilyP s) : GraphStoresFixed s (replayP b s)"
+        },
+        "GraphGenesis.graph_growth_is_supplied": {
+          "line": 340,
+          "source_signature": "theorem graph_growth_is_supplied (s : PState) (hwf : WFStores s)\n    (hh : s.halted = false) (p : Nat) (hp : p < s.occ.length) :\n    (∀ b ∈ nextFamilyP s, GraphStoresFixed s (replayP b s)) ∧\n    (replayP (upBlock s p) s).occ.length = s.occ.length + 1 ∧\n    (replayP (upBlock s p) s).asserted.length = s.asserted.length + 1 ∧\n    (replayP (upBlock s p) s).wit.length = s.wit.length + 1 ∧\n    (replayP (upBlock s p) s).prot.length = s.prot.length + 1"
+        },
+        "GraphGenesis.proposal_confers_no_execution": {
+          "line": 441,
+          "source_signature": "theorem proposal_confers_no_execution (s : PState)\n    (P : ProposalRecord s) (h : s.halted = true) :\n    replayP P.block s = s"
+        },
+        "GraphGenesis.growth_demand_not_obstruction_consequence": {
+          "line": 693,
+          "source_signature": "theorem growth_demand_not_obstruction_consequence :\n    obstP blindPair 0 1 = true ∧\n    nextFamilyP blindPair\n      = [[PEvent.setBudget 1, PEvent.addCol [0]],\n         [PEvent.setBudget 1, PEvent.addCol [1]]] ∧\n    (∀ b ∈ nextFamilyP blindPair,\n      obstP (replayP b blindPair) 0 1 = false) ∧\n    (∀ b ∈ nextFamilyP blindPair,\n      GraphStoresFixed blindPair (replayP b blindPair)) ∧\n    (∀ s : PState, ¬ FamilyGrowsCarrier s)"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "Observation-only funded blocks preserve four lists. A halted proposal does nothing; both blind-pair repairs preserve the carrier.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Horizon.lean",
+      "git_blob": "7de9a9b64e4fbc092eb9e27984b85720067f1d8d",
+      "sha256_lf": "8251fc44d369e71637d95c1d5b6cd6061835c0bfd27aeadf8dd3956ecaac328a",
+      "imports": [
+        "Derivation.Initiality"
+      ],
+      "declarations": {
+        "Horizon.worldAt_spec": {
+          "line": 236,
+          "source_signature": "theorem worldAt_spec (k : Nat) : worldAt k = specWorld k"
+        },
+        "Horizon.worldAt_quiescent": {
+          "line": 261,
+          "source_signature": "theorem worldAt_quiescent (k : Nat) :\n    quiescentB (worldAt k) = true"
+        },
+        "Horizon.worldAt_wf": {
+          "line": 275,
+          "source_signature": "theorem worldAt_wf (k : Nat) : WF (worldAt k)"
+        },
+        "Horizon.block_all_accepted": {
+          "line": 294,
+          "source_signature": "theorem block_all_accepted (k : Nat) :\n    step (worldAt k) (.setBudget 1) ≠ worldAt k ∧\n    step (w1 k) (.admitTok (k + 1)) ≠ w1 k ∧\n    step (w2 k) (.require 0 (k + 1)) ≠ w2 k ∧\n    step (w3 k) (.addView [k + 1]) ≠ w3 k ∧\n    step (w3 k) (.addView [k + 1]) = worldAt (k + 1)"
+        },
+        "Horizon.budget_saturation_noop": {
+          "line": 411,
+          "source_signature": "theorem budget_saturation_noop :\n    interpStep\n      { kernelDesc with guardAccept"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "All-stage acceptance and quiescence belong to the separately programmed represented generator.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "3c6ae91a088ceac01da4fb58bf5018c20cbadc7f",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Horizon.lean",
+      "git_blob": "7de9a9b64e4fbc092eb9e27984b85720067f1d8d",
+      "sha256_lf": "8251fc44d369e71637d95c1d5b6cd6061835c0bfd27aeadf8dd3956ecaac328a",
+      "imports": [
+        "Derivation.Initiality"
+      ],
+      "declarations": {
+        "Horizon.worldAt_spec": {
+          "line": 236,
+          "source_signature": "theorem worldAt_spec (k : Nat) : worldAt k = specWorld k"
+        },
+        "Horizon.worldAt_quiescent": {
+          "line": 261,
+          "source_signature": "theorem worldAt_quiescent (k : Nat) :\n    quiescentB (worldAt k) = true"
+        },
+        "Horizon.worldAt_wf": {
+          "line": 275,
+          "source_signature": "theorem worldAt_wf (k : Nat) : WF (worldAt k)"
+        },
+        "Horizon.block_all_accepted": {
+          "line": 294,
+          "source_signature": "theorem block_all_accepted (k : Nat) :\n    step (worldAt k) (.setBudget 1) ≠ worldAt k ∧\n    step (w1 k) (.admitTok (k + 1)) ≠ w1 k ∧\n    step (w2 k) (.require 0 (k + 1)) ≠ w2 k ∧\n    step (w3 k) (.addView [k + 1]) ≠ w3 k ∧\n    step (w3 k) (.addView [k + 1]) = worldAt (k + 1)"
+        },
+        "Horizon.budget_saturation_noop": {
+          "line": 411,
+          "source_signature": "theorem budget_saturation_noop :\n    interpStep\n      { kernelDesc with guardAccept"
+        }
+      },
+      "holds_on": [
+        "declared states, stores, observation convention and indicated source hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PassageAttachment.lean",
+      "correspondence": "specialization",
+      "decision": "All-stage acceptance and quiescence belong to the separately programmed represented generator.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Passage_Attachment.md",
+      "story": "S5.1",
+      "dag": [
+        "DER-17119"
+      ]
     }
   ],
   "later_queue": {

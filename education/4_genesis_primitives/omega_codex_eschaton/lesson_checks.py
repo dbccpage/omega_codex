@@ -658,6 +658,31 @@ def check_window_capacity() -> dict[str, object]:
             "two_colour_radius_one_chains": counts[1]}
 
 
+def check_passage_attachment() -> dict[str, object]:
+    gates = set()
+    for retained, protected, columns in product((False, True), (False, True),
+                                               (None, (), ((0,),))):
+        declared = columns is not None
+        zero = not declared or all((0 in col) == (1 in col) for col in columns)
+        gates.add((retained, protected, declared, zero))
+    assert len(gates) == 12
+    assert (True,) * 4 in gates
+    for drop in range(4):
+        assert tuple(i != drop for i in range(4)) in gates
+    assert all(declared or zero for _, _, declared, zero in gates)
+    for col in ((0,), (1,)):
+        assert (0 in col) != (1 in col)
+
+    def degrees(edges):
+        return sorted(sum(x in edge for edge in edges) for x in range(4))
+
+    path = [(0, 1), (1, 2)]
+    shapes = [degrees([*path, (p, 3)]) for p in range(3)]
+    assert shapes == [[1, 1, 2, 2], [1, 1, 1, 3], [1, 1, 2, 2]]
+    return {"check": "passage_attachment", "status": "PASS",
+            "realizable_gate_rows": len(gates), "four_vertex_parent_choices": len(shapes)}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -722,6 +747,7 @@ def run_all_checks() -> dict[str, object]:
         check_supply_and_demand(),
         check_response_prices(),
         check_window_capacity(),
+        check_passage_attachment(),
         check_source_and_receipt_hashes(),
     ]
     return {
