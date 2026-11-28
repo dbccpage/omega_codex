@@ -22,7 +22,8 @@ python education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py gen
 ## 2. Working Notebook & Runnable Companion Packet
 
 - **[Genesis_Reconstruction.md](Genesis_Reconstruction.md)** — Working notebook (Edition 0.2: Lessons 000–002 + worked 3-point map-preservation extension + verification scope).
-- **[lesson_checks.py](lesson_checks.py)** — Python 3 standard-library check suite (9 checks covering raw vs. zero comparison, non-equivalence counterexamples, unary & transition descent, `DeltaConstant` vs. cross-observer congruence, compression quantifier gap, 3-gate `ActiveObstruction`, positive-rational scale quotient, exhaustive $2^9 = 512$ relation enumeration on `Fin 3`, and SHA-256 packet audit).
+- **[Primitive witness lesson](Primitive_Witness.md)** — Test which terms force two different ends, then try to realize the three-card relation with piles.
+- **[Classroom checks](lesson_checks.py)** — Run the finite examples and packet hash audit. The [committed report](verification/local_python.json) lists each check and its result.
 - **[machine_context.json](machine_context.json)** — Pinned source/receipt SHA-256 digests, 75-file `Derivation/` census (62 umbrella + `LocalStrategy` + 12 `ParkedAudit`), and lesson declaration map.
 - **[verification/local_python.json](verification/local_python.json)** — Deterministic output of `python lesson_checks.py`.
 

@@ -374,6 +374,33 @@ def check_relative_compression() -> dict[str, object]:
             "reports_checked": len(reports), "one_question_partitions_differ": True}
 
 
+def check_primitive_witness() -> dict[str, object]:
+    cards = (0, 1, 2)
+    pairs = set(product(cards, repeat=2))
+    edge = {(0, 1), (1, 0)}
+    same = pairs - edge
+    assert (0, 2) in same and (2, 1) in same and (0, 1) not in same
+    assert all(a != b for a, b in edge) and is_symmetric(cards, edge)
+    assert not is_transitive(cards, same)
+    # Three possible pile labels suffice to represent every partition of three cards.
+    labels = list(product(cards, repeat=3))
+    assert all(any(((a, b) in edge) != (piles[a] != piles[b]) for a, b in pairs)
+               for piles in labels)
+
+    one_way = {(0, 1)}
+    for outputs in product(range(2), repeat=2):
+        def collides(arrows: set[tuple[int, int]]) -> bool:
+            return any(outputs[a] == outputs[b] for a, b in arrows)
+        assert collides(one_way) == collides(edge)
+    assert (1, 0) in edge - one_way
+    return {
+        "check": "primitive_witness",
+        "status": "PASS",
+        "partition_labelings_rejected": len(labels),
+        "binary_output_maps_compared": 4,
+    }
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -429,6 +456,7 @@ def run_all_checks() -> dict[str, object]:
         check_factor_domains(),
         check_pair_and_update_domains(),
         check_relative_compression(),
+        check_primitive_witness(),
         check_source_and_receipt_hashes(),
     ]
     return {
