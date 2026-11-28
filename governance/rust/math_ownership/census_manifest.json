@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "f9dd68332db364f9445daac5b3d9449171edf97e4436939a0a66e109fc37251d"
+      "sha256": "6b2efb7a10a596a40269af3293bbffbb67a1f24c5ccc42bbf76f12544ce728b7"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -46,9 +46,9 @@
   },
   "inputs": [
     {
-      "bytes": 86607,
+      "bytes": 86632,
       "path": "code/rust/Cargo.lock",
-      "sha256": "1143ca080765e9f529354f27ac8b2391bb256405f1229aad38eb70a3a585e747"
+      "sha256": "0a223012df80098146a00ec03f751f5c44cf9bb633dd496c58ccac1acc189b76"
     },
     {
       "bytes": 5933,
@@ -8311,9 +8311,9 @@
       "sha256": "7ae8c12f2f72ee4fe6f6e23dc5cec164e3fcc8e1911a7ea62967f7f5c8cdeaee"
     },
     {
-      "bytes": 3443,
+      "bytes": 3519,
       "path": "code/rust/core/omega_codex_kernels/Cargo.toml",
-      "sha256": "6d14cd30cb8683b012afff1b40f1173dc9636a71896af49352b92d13d5bc19be"
+      "sha256": "079d8c32e6939856e6b6597d56c56e02edec1144fdabed7200a319b21f539bb1"
     },
     {
       "bytes": 1333,
@@ -13051,9 +13051,9 @@
       "sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89"
     },
     {
-      "bytes": 12013,
+      "bytes": 10288,
       "path": "code/rust/po/core_types.rs",
-      "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
+      "sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d"
     },
     {
       "bytes": 9084,
@@ -21641,9 +21641,9 @@
       "sha256": "f367c7f34f8def985f48989caeb2965521422d099ead7e3db97911357c9d8e7b"
     },
     {
-      "bytes": 21489,
+      "bytes": 22044,
       "path": "code/rust/tests/port/po/unit.rs",
-      "sha256": "57522aaf741d0298cce26292b3d642c13315a35e6c091f3496ea432587dec54a"
+      "sha256": "05ae6b14ba529a9f618ed2fd4551d807a736c7334c43e2431d6d5ce8ea3a38ab"
     },
     {
       "bytes": 39497,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "679b26095976287f8c4b586aa687aa05b32760e9",
+  "source_revision": "c4827b0229fb5f6c6782594f6a402057be1b6915",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [

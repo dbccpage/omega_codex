@@ -60,6 +60,13 @@ Its [receipt](gcd_post_weyl_integration.json) distinguishes unchanged provider
 and test bodies from the pending complete combined-head native checks. The
 earlier batch receipts remain frozen at their original tested snapshots.
 
+The [PO Gaussian retirement](SLICE_3_PO_GAUSSIAN.md) removes a duplicate
+public scalar and migrates its sole syntactic consumer directly to number
+theory. All three PO core findings have [concrete routines](slice3_po_core_routines.jsonl);
+only Gaussian retirement is implemented here. The matrix and L1 routines stay
+proposed/open, and no compatibility carrier or forwarding facade is introduced.
+Its [receipt](slice3_po_gaussian_receipt.json) records pending focused execution.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 

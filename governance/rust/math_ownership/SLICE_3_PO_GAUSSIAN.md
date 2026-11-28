@@ -3,7 +3,8 @@
 The [routines](slice3_po_core_routines.jsonl) bind all three PO core findings
 before editing the dirty file. Only `PO-CORE-001` is ready for implementation;
 the matrix and L1 routines are concrete proposed follow-ups and remain open.
-The [consumer inventory](po_gaussian_consumers.json) inspects syntactic imports,
+The frozen [pre-edit consumer inventory](po_gaussian_consumers.json) records
+syntactic imports at that revision,
 alias/glob routes and qualified names across all 4,718 census paths. Its only
 PO Gaussian import is the existing port-unit test. Compilation remains required;
 this inventory is not a proof about arbitrary macro expansion or external users.
