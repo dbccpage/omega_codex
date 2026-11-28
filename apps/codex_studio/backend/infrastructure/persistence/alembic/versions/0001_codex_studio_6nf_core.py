@@ -533,4 +533,3 @@ def upgrade() -> None:
 def downgrade() -> None:
     """Drop the codex_studio schema."""
     op.execute("DROP SCHEMA IF EXISTS codex_studio CASCADE;")
-

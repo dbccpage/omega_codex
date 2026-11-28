@@ -142,6 +142,16 @@ class PostgresCorpusIngestRepository:
                         )
                     )
 
+                raw_conn = sa_conn.connection.dbapi_connection
+                if raw_conn is None:
+                    return Err(
+                        Refusal(
+                            StudioErrorCode.PERSISTENCE_ERROR,
+                            "No DBAPI connection available for COPY staging",
+                            subject=snapshot.snapshot_sha256.value,
+                        )
+                    )
+
                 parent_rev_seq = int(latest_row.max_rev)
                 rev_seq = int(
                     sa_conn.execute(
@@ -160,8 +170,6 @@ class PostgresCorpusIngestRepository:
                     ).scalar_one()
                 )
 
-                raw_conn = sa_conn.connection.dbapi_connection
-                assert raw_conn is not None
                 with raw_conn.cursor() as raw_cur:
                     _load_temp_table(
                         raw_cur,

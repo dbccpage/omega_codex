@@ -108,14 +108,21 @@ def test_live_repo_corpus_mapping_determinism_and_counts() -> None:
     raw = source.load_raw_dag().unwrap()
     atlas = source.list_atlas_files().unwrap()
 
-    assert len(atlas) == 25
+    expected_atlas = sorted(p.name for p in (REPO_ROOT / "atlas").iterdir() if p.is_file())
+    assert sorted(doc.rel_path.removeprefix("atlas/") for doc in atlas) == expected_atlas
     assert any(doc.rel_path == "atlas/external_lean_sources.md" for doc in atlas)
+
+    raw_nodes = raw["nodes"]
+    raw_edges = raw["edges"]
+    raw_terms = raw["terms_catalog"]
+    assert isinstance(raw_nodes, list) and isinstance(raw_edges, list) and isinstance(raw_terms, dict)
+    expected_edge_keys = {(e["from"], e["to"], e["kind"]) for e in raw_edges}
 
     snap1 = build_corpus_snapshot(raw, atlas, TOOLCHAIN_SHA).unwrap()
     snap2 = build_corpus_snapshot(raw, atlas, TOOLCHAIN_SHA).unwrap()
 
     assert snap1.snapshot_sha256 == snap2.snapshot_sha256
-    assert len(snap1.nodes) == 4802
-    assert len(snap1.edges) == 11231
-    assert len(snap1.terms) == 120
-    assert len(snap1.atlas_documents) == 25
+    assert {n.dag_id for n in snap1.nodes} == {n["id"] for n in raw_nodes}
+    assert {(e.parent_dag_id, e.child_dag_id, e.edge_kind.value) for e in snap1.edges} == expected_edge_keys
+    assert {t.term_id for t in snap1.terms} == set(raw_terms)
+    assert len(snap1.atlas_documents) == len(expected_atlas)

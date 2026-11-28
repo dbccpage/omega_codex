@@ -156,4 +156,3 @@ def sequence(results: Iterable[Result[T, E]]) -> Result[tuple[T, ...], E]:
 def traverse(items: Iterable[T], fn: Callable[[T], Result[U, E]]) -> Result[tuple[U, ...], E]:
     """Apply fn to every item and collect values, halting on the first Err."""
     return sequence(fn(item) for item in items)
-

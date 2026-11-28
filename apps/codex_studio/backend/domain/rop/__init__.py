@@ -19,4 +19,3 @@ __all__ = [
     "sequence",
     "traverse",
 ]
-

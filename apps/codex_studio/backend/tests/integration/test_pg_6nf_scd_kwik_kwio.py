@@ -461,4 +461,3 @@ def test_transitive_staleness_partitioned_receipts_as_of_fts_and_pgvector(
     assert historical["stage9.born_measure"].readiness_color is ReadinessColor.GREEN
     assert historical["stage9.born_measure"].fresh_receipt_count == 1
     assert historical["stage9.born_measure"].stale_receipt_count == 0
-

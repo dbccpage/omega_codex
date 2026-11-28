@@ -25,4 +25,3 @@ $env:PYTHONPATH = "$PWD"
 py -3.12 -m ruff check apps/codex_studio
 py -3.12 -m pytest --basetemp=.tmp_verify apps/codex_studio/backend/tests -v
 ```
-

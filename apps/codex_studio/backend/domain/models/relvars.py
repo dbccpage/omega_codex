@@ -250,4 +250,3 @@ class SchemaInvariantReport:
         _require_strict_nonneg_int(self.partition_count, "partition_count")
         if type(self.passed) is not bool:
             raise TypeError(f"passed must be bool, got {type(self.passed).__name__}")
-

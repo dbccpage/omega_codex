@@ -94,4 +94,3 @@ def compute_transitive_closures(
         )
 
     return Ok(digests)
-

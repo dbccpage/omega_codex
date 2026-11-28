@@ -274,4 +274,3 @@ class PostgresStudioRepository:
                 for r in rows
             )
         )
-

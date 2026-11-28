@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections import Counter
 import copy
 import hashlib
 from pathlib import Path
@@ -41,6 +42,16 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
     t2 = "2026-11-28T01:00:00+00:00"
 
     source = LocalRepoCorpusSource(REPO_ROOT)
+    raw_expected = source.load_raw_dag().unwrap()
+    exp_nodes = raw_expected["nodes"]
+    exp_edges = raw_expected["edges"]
+    exp_terms = raw_expected["terms_catalog"]
+    assert isinstance(exp_nodes, list) and isinstance(exp_edges, list) and isinstance(exp_terms, dict)
+    exp_node_count = len(exp_nodes)
+    exp_edge_count = len({(e["from"], e["to"], e["kind"]) for e in exp_edges})
+    exp_bucket = Counter(str(n["bucket"]) for n in exp_nodes)
+    exp_atlas_count = sum(1 for p in (REPO_ROOT / "atlas").iterdir() if p.is_file())
+
     receipt1 = IngestCorpusSnapshotUseCase(
         source_port=source,
         repository_port=corpus_ingest_repo,
@@ -48,19 +59,19 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
     ).run(t1).unwrap()
 
     assert receipt1.reused_existing_rev is False
-    assert receipt1.node_count == 4802
-    assert receipt1.edge_count == 11231
-    assert receipt1.term_count == 120
-    assert receipt1.atlas_file_count == 25
+    assert receipt1.node_count == exp_node_count
+    assert receipt1.edge_count == exp_edge_count
+    assert receipt1.term_count == len(exp_terms)
+    assert receipt1.atlas_file_count == exp_atlas_count
 
     parity = corpus_ingest_repo.get_parity_summary().unwrap()
-    assert parity.node_count == 4802
-    assert parity.edge_count == 11231
-    assert parity.term_count == 120
-    assert parity.atlas_file_count == 25
-    assert parity.derived_count == 2096
-    assert parity.owed_count == 2696
-    assert parity.imagined_count == 10
+    assert parity.node_count == exp_node_count
+    assert parity.edge_count == exp_edge_count
+    assert parity.term_count == len(exp_terms)
+    assert parity.atlas_file_count == exp_atlas_count
+    assert parity.derived_count == exp_bucket["DERIVED"]
+    assert parity.owed_count == exp_bucket["OWED"]
+    assert parity.imagined_count == exp_bucket["IMAGINED"]
 
     with pg_corpus_engine.connect() as conn:
         ext_doc = conn.execute(
@@ -90,7 +101,7 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
         kwik_total = int(
             conn.execute(text("SELECT COUNT(*) FROM codex_studio.v_kwik_node_knowledge")).scalar_one()
         )
-        assert kwik_total == 4802
+        assert kwik_total == exp_node_count
 
         long_rect_rows = int(
             conn.execute(
@@ -139,7 +150,7 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
         stmt_total = int(
             conn.execute(text("SELECT COUNT(*) FROM codex_studio.node_statement")).scalar_one()
         )
-        assert stmt_total == 4803
+        assert stmt_total == exp_node_count + 1
 
         art_closed = int(
             conn.execute(

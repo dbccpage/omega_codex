@@ -149,4 +149,3 @@ class ReceiptRow(StudioBase):
     toolchain_sha256: Mapped[str] = mapped_column(Text, nullable=False)
     command_line: Mapped[str] = mapped_column(Text, nullable=False)
     exit_code: Mapped[int] = mapped_column(Integer, nullable=False)
-

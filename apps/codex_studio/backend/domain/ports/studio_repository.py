@@ -39,4 +39,3 @@ class StudioReadWritePort(Protocol):
     def query_kwik_kwio_as_of(self, as_of_iso: str) -> Result[tuple[KwikNodeView, ...], Refusal]:
         """Execute time-travel projection via kwik_kwio_as_of(TIMESTAMPTZ)."""
         ...
-
