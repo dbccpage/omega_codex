@@ -79,14 +79,7 @@ impl std::fmt::Display for GravityFlowError {
 
 impl std::error::Error for GravityFlowError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 impl GravityFlowWitness {
     pub fn try_for_model(
@@ -103,7 +96,7 @@ impl GravityFlowWitness {
             .checked_mul(mass_i)
             .and_then(|value| value.checked_mul(mass_j))
             .ok_or(GravityFlowError::Overflow)?;
-        let divisor = gcd_u64(numerator, distance);
+        let divisor = engine_number_theory::rational::gcd_u64(numerator, distance).max(1);
         Ok(Self {
             numerator: numerator.checked_div(divisor).ok_or(GravityFlowError::Overflow)?,
             denominator: distance.checked_div(divisor).ok_or(GravityFlowError::Overflow)?,
@@ -112,5 +105,18 @@ impl GravityFlowWitness {
 
     pub fn flow(&self) -> (u64, u64) {
         (self.numerator, self.denominator)
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let model = GravityModel::new(12, "flow");
+        assert_eq!(GravityFlowWitness::try_for_model(&model, 6, 5, 2).unwrap().flow(), (5, 1));
+        assert_eq!(GravityFlowWitness::try_for_model(&model, 0, 5, 2).unwrap().flow(), (0, 1));
+        assert!(matches!(GravityFlowWitness::try_for_model(&GravityModel::new(0, "zero"), u64::MAX, u64::MAX, 2), Err(GravityFlowError::ZeroDistance)));
     }
 }

@@ -83,14 +83,7 @@ impl std::fmt::Display for CobbDouglasError {
 
 impl std::error::Error for CobbDouglasError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 impl CobbDouglasWitness {
     pub fn try_for_utility(
@@ -119,10 +112,23 @@ impl CobbDouglasWitness {
     pub fn marginal_rate(&self) -> Result<(u64, u64), CobbDouglasError> {
         let numerator = self.alpha.checked_mul(self.good_y).ok_or(CobbDouglasError::Overflow)?;
         let denominator = self.beta.checked_mul(self.good_x).ok_or(CobbDouglasError::Overflow)?;
-        let divisor = gcd_u64(numerator, denominator);
+        let divisor = engine_number_theory::rational::gcd_u64(numerator, denominator).max(1);
         Ok((
             numerator.checked_div(divisor).ok_or(CobbDouglasError::Overflow)?,
             denominator.checked_div(divisor).ok_or(CobbDouglasError::Overflow)?,
         ))
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let utility = UtilityFunction::new(3, "utility");
+        assert_eq!(CobbDouglasWitness::try_for_utility(&utility, 2, 1, 6, 9).unwrap().marginal_rate(), Ok((3, 1)));
+        assert_eq!(CobbDouglasWitness::try_for_utility(&utility, 2, 1, 1, u64::MAX).unwrap().marginal_rate(), Err(CobbDouglasError::Overflow));
+        assert!(matches!(CobbDouglasWitness::try_for_utility(&utility, 0, 1, 1, 1), Err(CobbDouglasError::ZeroExponent)));
     }
 }

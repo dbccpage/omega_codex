@@ -80,14 +80,7 @@ impl std::fmt::Display for HarmonicBondError {
 
 impl std::error::Error for HarmonicBondError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 impl HarmonicBondWitness {
     pub fn try_for_field(
@@ -107,7 +100,7 @@ impl HarmonicBondWitness {
             let term = stiffness.checked_mul(squared).ok_or(HarmonicBondError::Overflow)?;
             numerator = numerator.checked_add(term).ok_or(HarmonicBondError::Overflow)?;
         }
-        let divisor = gcd_u64(numerator, 2);
+        let divisor = engine_number_theory::rational::gcd_u64(numerator, 2).max(1);
         let bond_count = u64::try_from(bonds.len()).map_err(|_| HarmonicBondError::Overflow)?;
         Ok(Self {
             energy_numerator: numerator.checked_div(divisor).ok_or(HarmonicBondError::Overflow)?,
@@ -122,5 +115,18 @@ impl HarmonicBondWitness {
 
     pub fn bond_count(&self) -> u64 {
         self.bond_count
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let field = ForceField::new(1, "harmonic");
+        assert_eq!(HarmonicBondWitness::try_for_field(&field, &[(3, 5, 2)]).unwrap().energy(), (27, 2));
+        assert_eq!(HarmonicBondWitness::try_for_field(&field, &[(3, 2, 2)]).unwrap().energy(), (0, 1));
+        assert!(matches!(HarmonicBondWitness::try_for_field(&field, &[(u64::MAX, 2, 0)]), Err(HarmonicBondError::Overflow)));
     }
 }
