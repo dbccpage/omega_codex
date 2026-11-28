@@ -345,3 +345,94 @@ def test_repo_load_proposals_from_dir_skips_symlinks_and_invalid_ids(tmp_path: P
         res_sub = repo.get_proposal("PROP-SUB-SECRET")
         assert res_sub.is_err()
         assert res_sub.error.http_status == 404
+
+
+def test_p1_4_http_ingest_preserves_rights_disclosure_unplaced_and_fails_closed(tmp_path: Path) -> None:
+    """P1 #4: HTTP /api/v2/ingest/source preserves rights_policy, disclosure_terms, work/edition/result, allow_unplaced."""
+    ws = tmp_path / "ws_p1_4"
+    for sub in ("nodes", "edges", "terms_docs", "proposals", "receipts"):
+        (ws / "dag" / "v2" / sub).mkdir(parents=True, exist_ok=True)
+    preview = ws / "preview"
+    preview.mkdir()
+    (preview / "manifest.json").write_text(
+        json.dumps({"git_revision": "rev-0001", "node_count": 0, "open_obligation_count": 0}),
+        encoding="utf-8",
+    )
+    (preview / "claims.json").write_text("[]", encoding="utf-8")
+    (preview / "atlas_sections.json").write_text("[]", encoding="utf-8")
+    dotenv = ws / ".env"
+    dotenv.write_text("", encoding="utf-8")
+    (ws / "dag" / "v2" / "manifest.json").write_text(
+        json.dumps({"schema_version": "2.0.0", "snapshot_seq": 1, "snapshot_revision": "rev-0001"}),
+        encoding="utf-8",
+    )
+
+    srv = create_server("127.0.0.1", _free_port(), preview, dotenv, workspace_root=ws, scratch_dir=tmp_path)
+    port = srv.server_address[1]
+    t = threading.Thread(target=srv.serve_forever, daemon=True)
+    t.start()
+    try:
+        base = f"http://127.0.0.1:{port}"
+        secret_body = "CONFIDENTIAL_RESTRICTED_DRAFT_BODY\n"
+        st1, p1 = _http(
+            f"{base}/api/v2/ingest/source",
+            {
+                "allow_unplaced": True,
+                "scheme": "url",
+                "identifier": "priv-work-1",
+                "uri": "https://example.org/priv-1",
+                "filename": "priv.md",
+                "content": secret_body,
+                "rights_policy": {
+                    "prose_rights": "OPEN_LICENSE",
+                    "code_rights": "OPEN_LICENSE",
+                    "data_rights": "OPEN_LICENSE",
+                    "disclosure_terms": "RESTRICTED",
+                },
+                "external_work": {
+                    "work_id": "W-PRIV-1",
+                    "title": "Private Draft",
+                    "original_creators": ["Bob Author"],
+                },
+                "external_edition": {"edition_id": "ED-1", "version_or_commit": "v1"},
+                "external_result": {
+                    "result_id": "RES-1",
+                    "pinpoint_citation": "Sec 2",
+                    "result_creators": ["Bob Author"],
+                    "title": "Private Result",
+                },
+                "local_contribution": {"role": "compares", "contributors": ["Reviewer A"]},
+            },
+        )
+        assert st1 == 201, p1
+        assert p1["storage_object"]["metadata_only"] is True
+        node1 = p1["new_nodes"][0]
+        assert "CONFIDENTIAL_RESTRICTED_DRAFT_BODY" not in node1["statement"]
+        assert node1["rights_policy"]["disclosure_terms"] == "RESTRICTED"
+        assert node1["external_attribution"]["work_id"] == "W-PRIV-1"
+        assert node1["external_attribution"]["local_contribution_role"] == "compares"
+        cas1 = (ws / p1["storage_object"]["storage_key"]).read_text(encoding="utf-8")
+        assert "CONFIDENTIAL_RESTRICTED_DRAFT_BODY" not in cas1
+
+        # Omitted rights_policy defaults fail-closed to metadata_only=True
+        secret_default = "OMITTED_RIGHTS_MUST_BE_METADATA_ONLY\n"
+        st2, p2 = _http(
+            f"{base}/api/v2/ingest/source",
+            {
+                "allow_unplaced": True,
+                "scheme": "url",
+                "identifier": "omit-rights-1",
+                "uri": "https://example.org/omit-1",
+                "filename": "omit.md",
+                "content": secret_default,
+            },
+        )
+        assert st2 == 201, p2
+        assert p2["storage_object"]["metadata_only"] is True
+        assert "OMITTED_RIGHTS_MUST_BE_METADATA_ONLY" not in p2["new_nodes"][0]["statement"]
+        cas2 = (ws / p2["storage_object"]["storage_key"]).read_text(encoding="utf-8")
+        assert "OMITTED_RIGHTS_MUST_BE_METADATA_ONLY" not in cas2
+    finally:
+        srv.shutdown()
+        srv.server_close()
+        t.join(timeout=2.0)

@@ -2,6 +2,16 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-27 (Capstone Contract & `F02`/`F03`/Index Recertification, `chalmers-capstone-contract-and-recertification`)
+
+Reconciled `experiments/chalmers/` and `experiments/chalmers_gr_sr_qm_qualia_review/` under one eight-gate finite capstone acceptance contract ([`docs/capstone_contract.md`][doc-capstone]) and manifest ([`capstone_manifest.json`][cap-manifest]) pinned to `e62b834471eaa85453fb23fa0e4a9fc5ec48e070` (`UNRESOLVED`, zero new physical or consciousness claims):
+
+- **Surgical `F02` / `F03` Scope Recertification ([`paper_claim_ledger.md`][ledger], [`paper.md`][paper], [`lean4/README.md`][lean-readme], [`sustained_witnessed_difference_program.md`][doc-sd], [`Chalmers_condensed.md`](docs/Chalmers_condensed.md)):** Included `FlatBoard` (zero plaquette cell holonomy via `thomas_wigner_flat_holonomy_factors_as_pure_coboundary`) in [`SD-08B`](paper_claim_ledger.md#sd-08b); bounded [`SD-02A`](paper_claim_ledger.md#sd-02a) (`EnactedProcessCalculus.clock_record_visibility_exact_angles`) to the `4` Gaussian-integer phases `{1, -i, -1, i}` while keeping all `6` exact angles under `EXACT_PY_CHECKED` [`SD-02B`](paper_claim_ledger.md#sd-02b); and separated Lean fixed `twoBreidbartOp` attainment (`hidden_cut_clock_hierarchy`) from the analytic Helstrom general cut-blind POVM upper bound in [`CH-03`](paper_claim_ledger.md#ch-03).
+- **Obligation & Index Alignment ([`README.md`](README.md), [`code/rust/README.md`](code/rust/README.md), [`reviews/README.md`](reviews/README.md), [`monograph_completion_plan.md`][doc-plan], [`qualia_three_way_verdict.md`][doc-m4], [`Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md`](../chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md)):** Disambiguated `OWE-117` (SelD external-witness side branch `DER-337`) from `OWE-11005` (constitutive-presence / Fork-C obligation), updated active counts (`308` theorems across `13` modules, `81` Core parity decls, `68` antibodies, `16` AST zero-float scripts), indexed mainline nodes `DER-16570`, `DER-16571`, `DER-16573`–`DER-16579` and flattened `code/rust/checks/` suites (PR `#599`), updated Slice 3 status to merged (`PR #598`), and split Slice 4 into `S4a` (narrow residual promotion if consumed) and `S4b` (shared-complex Regge+matter variation on `OWE-10711` / `OWE-10710`).
+- **Capstone Recertification Verifier & Custody ([`verify_capstone_recertification.py`][py-capstone], [`capstone_recertification_receipt.json`][rcpt-capstone], [`check_unified_package.py`][py-gate]):** Added zero-float semantic-quantifier, anti-drift, and integer defeating-control verifier wired into `check_unified_package.py` (`20` Python suites, `16` AST zero-float verifiers, `13` Lean `4.33.0` modules / `308` theorems, `81` Core parity decls, `68` antibodies).
+
+---
+
 ## 2026-11-24 (Wave 11: Wave-1 Audit, Wave-2 Compression & Wave-3A/3B Soundness Synthesis)
 
 Executed Waves 1–3B audit remediation, lossless documentation compression, and Four-Shadow synthesis across `experiments/chalmers/` while keeping [`CH-11`][ch11], [`UM-07`][um07], [`SD-08A`][sd08a], [`SD-08C`][sd08c], and [`SD-08D`][sd08d] at `OPEN_BRIDGE` and [`CH-01`][ch01], [`QP-03`][qp03], [`SD-04B`][sd04b], and [`GR-08`][gr08] at `EMPIRICAL_HYPOTHESIS` (`0` live trials):
@@ -173,8 +183,10 @@ Relocated `7` files of `experiments/qm_path_integral_projection` (`cb6c5f298`) v
 [doc-m3]: docs/many_shadows_one_primitive_model.md
 [doc-m4]: docs/qualia_three_way_verdict.md
 [doc-plan]: docs/monograph_completion_plan.md
+[doc-capstone]: docs/capstone_contract.md
 [doc-paths]: docs/five_omega_codex_unification_paths.md
 [doc-ab]: docs/antibody_catalog.md
+[cap-manifest]: capstone_manifest.json
 [lean-readme]: lean4/README.md
 [lean-core]: lean4/ChalmersCore.lean
 [lean-epc]: lean4/EnactedProcessCalculus.lean
@@ -201,6 +213,7 @@ Relocated `7` files of `experiments/qm_path_integral_projection` (`cb6c5f298`) v
 [py-swarm]: code/python/run_chalmers_derivation_swarm.py
 [py-promote]: code/python/promote_verified_swarm_packets.py
 [py-gate]: code/python/check_unified_package.py
+[py-capstone]: code/python/verify_capstone_recertification.py
 [rcpt-sd]: evidence/sustained_difference_calculus_receipt.json
 [rcpt-prop2]: evidence/prop2_dark_copy_audit_receipt.json
 [rcpt-prop2-swarm]: evidence/prop2_dark_copy_swarm_receipt.json
@@ -217,6 +230,7 @@ Relocated `7` files of `experiments/qm_path_integral_projection` (`cb6c5f298`) v
 [rcpt-m4-swarm]: evidence/m4_dark_copy_fork_swarm_receipt.json
 [rcpt-lean]: evidence/unified_lean4_receipt.json
 [rcpt-pkg]: evidence/unified_package_receipt.json
+[rcpt-capstone]: evidence/capstone_recertification_receipt.json
 [bndl-w1]: evidence/wave1_swarm_runs_bundle.tar.gz
 [bndl-m3]: evidence/m3_swarm_runs_bundle.tar.gz
 [bndl-m4]: evidence/m4_swarm_runs_bundle.tar.gz

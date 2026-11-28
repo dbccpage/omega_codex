@@ -71,7 +71,57 @@ class DeterministicSourceParser(SourceParserPort):
         uri_hint: str | None = None,
     ) -> ParsedSourceDecomposition:
         ext = Path(filename).suffix.lower() if filename else ""
-        is_pdf = ext == ".pdf" or "pdf" in media_type.lower() or raw_bytes.startswith(b"%PDF-")
+        media = media_type.strip().lower().split(";", 1)[0].strip()
+        ext_modality_map = {
+            ".lean": ("lean", "code"),
+            ".rs": ("rust", "code"),
+            ".py": ("python", "code"),
+            ".js": ("code", "code"),
+            ".ts": ("code", "code"),
+            ".sh": ("code", "code"),
+            ".sql": ("code", "code"),
+            ".csv": ("csv", "data"),
+            ".tsv": ("tsv", "data"),
+            ".json": ("json", "data"),
+            ".jsonl": ("data", "data"),
+            ".yaml": ("yaml", "data"),
+            ".yml": ("yaml", "data"),
+            ".toml": ("data", "data"),
+            ".xml": ("data", "data"),
+            ".tex": ("arxiv_tex", "prose"),
+            ".md": ("markdown", "prose"),
+            ".markdown": ("markdown", "prose"),
+            ".rst": ("prose", "prose"),
+            ".pdf": ("pdf", "prose"),
+            ".txt": ("text", "prose"),
+        }
+        media_modality_map = {
+            "text/x-lean": ("lean", "code"),
+            "text/x-rust": ("rust", "code"),
+            "text/x-python": ("python", "code"),
+            "application/x-python": ("python", "code"),
+            "text/csv": ("csv", "data"),
+            "application/csv": ("csv", "data"),
+            "text/tab-separated-values": ("tsv", "data"),
+            "application/json": ("json", "data"),
+            "text/json": ("json", "data"),
+            "application/yaml": ("yaml", "data"),
+            "text/yaml": ("yaml", "data"),
+            "application/x-yaml": ("yaml", "data"),
+            "application/x-tex": ("arxiv_tex", "prose"),
+            "text/x-tex": ("arxiv_tex", "prose"),
+            "text/markdown": ("markdown", "prose"),
+            "application/pdf": ("pdf", "prose"),
+        }
+        ext_info = ext_modality_map.get(ext)
+        media_info = media_modality_map.get(media)
+        if media and media not in ("text/plain", "application/octet-stream") and media_info is None:
+            for mkey, minfo in media_modality_map.items():
+                if mkey in media:
+                    media_info = minfo
+                    break
+
+        is_pdf = ext == ".pdf" or "pdf" in media or raw_bytes.startswith(b"%PDF-")
         text = _extract_pdf_text(raw_bytes) if is_pdf else raw_bytes.decode("utf-8", errors="replace")
         norm_text = text.replace("\r\n", "\n").strip()
         emb_sha = hashlib.sha256(norm_text.encode("utf-8")).hexdigest()
@@ -83,24 +133,74 @@ class DeterministicSourceParser(SourceParserPort):
         lean_module = ""
         source_kind = "text"
 
-        is_lean = ext == ".lean" or (
-            ext in ("", ".txt")
-            and bool(
-                re.search(
-                    r"(?m)^\s*(?:(?:@\[[^\]]*\]|private|protected|noncomputable|unsafe)\s+)*(?:namespace|theorem|lemma|axiom)\s+",
-                    text,
-                )
-                or re.search(
-                    r"(?m)^\s*(?:(?:@\[[^\]]*\]|private|protected|noncomputable|unsafe)\s+)*constant\s+[^\s:({]+\s*:",
-                    text,
+        is_numeric_ext = bool(re.fullmatch(r"\.[0-9]+", ext))
+        unknown_ext = bool(ext) and not is_numeric_ext and ext_info is None
+        unknown_media = bool(media) and media not in ("text/plain",) and media_info is None
+        has_binary_nul = b"\x00" in raw_bytes and not is_pdf
+        modality_conflict = bool(ext_info and media_info and ext_info[1] != media_info[1])
+        pdf_header_conflict = bool(ext_info and ext_info[1] != "prose" and raw_bytes.startswith(b"%PDF-"))
+
+        is_python = (not modality_conflict and not pdf_header_conflict) and (
+            ext == ".py" or (media_info is not None and media_info[0] == "python")
+        )
+        is_code_ext = (not modality_conflict and not pdf_header_conflict and not is_python) and (
+            ext in (".js", ".ts", ".sh", ".sql")
+        )
+        is_data = (not modality_conflict and not pdf_header_conflict) and (
+            (ext_info is not None and ext_info[1] == "data")
+            or (media_info is not None and media_info[1] == "data")
+        )
+        is_lean = (not modality_conflict and not pdf_header_conflict and not is_python and not is_code_ext and not is_data) and (
+            ext == ".lean"
+            or (
+                (ext in ("", ".txt") or is_numeric_ext)
+                and bool(
+                    re.search(
+                        r"(?m)^\s*(?:(?:@\[[^\]]*\]|private|protected|noncomputable|unsafe)\s+)*(?:namespace|theorem|lemma|axiom)\s+",
+                        text,
+                    )
+                    or re.search(
+                        r"(?m)^\s*(?:(?:@\[[^\]]*\]|private|protected|noncomputable|unsafe)\s+)*constant\s+[^\s:({]+\s*:",
+                        text,
+                    )
                 )
             )
         )
-        is_rust = ext == ".rs" or "#[test]" in text or "fn " in text and "assert" in text
-        is_tex = ext == ".tex" or "\\title{" in text or "\\begin{abstract}" in text or "\\section{" in text
-        is_md = ext in (".md", ".markdown") or text.lstrip().startswith("#")
+        is_rust = (not modality_conflict and not pdf_header_conflict and not is_python and not is_code_ext and not is_data and not is_lean) and (
+            ext == ".rs"
+            or ((ext in ("", ".txt") or is_numeric_ext) and ("#[test]" in text or ("fn " in text and "assert" in text)))
+        )
+        is_tex = (not modality_conflict and not is_python and not is_code_ext and not is_data) and (
+            ext == ".tex" or "\\title{" in text or "\\begin{abstract}" in text or "\\section{" in text
+        )
+        is_md = (not modality_conflict and not is_python and not is_code_ext and not is_data) and (
+            ext in (".md", ".markdown", ".rst") or text.lstrip().startswith("#")
+        )
 
-        if is_lean:
+        if modality_conflict or pdf_header_conflict or unknown_ext or unknown_media or has_binary_nul:
+            source_kind = "conflict" if (modality_conflict or pdf_header_conflict) else "unknown"
+            if modality_conflict or pdf_header_conflict:
+                defect_notes.append("DEFECT_NOTE: Conflicting filename extension and media_type/header modality")
+            title = filename or f"Unknown Source {sha_short}"
+            summary = f"Unrecognized or ambiguous modality artifact ({filename or media or 'binary'})."
+        elif is_python:
+            source_kind = "python"
+            title = f"Python Module {filename or sha_short}"
+            summary = f"Extracted Python source {filename or sha_short}."
+        elif is_code_ext:
+            source_kind = "code"
+            title = f"Code Artifact {filename or sha_short}"
+            summary = f"Extracted code artifact from {filename or sha_short}."
+        elif is_data:
+            if ext_info and ext_info[1] == "data":
+                source_kind = ext_info[0]
+            elif media_info and media_info[1] == "data":
+                source_kind = media_info[0]
+            else:
+                source_kind = "data"
+            title = f"Data Artifact {filename or sha_short}"
+            summary = f"Extracted structured data artifact ({source_kind}) from {filename or sha_short}."
+        elif is_lean:
             source_kind = "lean"
             ns_match = re.search(r"(?m)^\s*namespace\s+([A-Za-z0-9_.]+)", text)
             stem = Path(filename).stem if filename else f"External_{sha_short}"

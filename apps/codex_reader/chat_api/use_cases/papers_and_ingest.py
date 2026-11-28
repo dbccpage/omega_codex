@@ -54,11 +54,12 @@ class IngestExternalSourceUseCase:
         self._repo = proposal_repo
 
     def execute(self, req: IngestSourceRequest) -> Result[dict[str, object], ApiError]:
-        if not req.attach_to.strip():
+        attach_to = (req.attach_to or "").strip() if req.attach_to is not None else ""
+        if not attach_to and not req.allow_unplaced:
             return Err(
                 ApiError(
                     ApiErrorCode.VALIDATION_ERROR,
-                    "attach_to DAG node ID is required",
+                    "attach_to DAG node ID is required (or set allow_unplaced=True)",
                     400,
                 )
             )

@@ -79,6 +79,10 @@ class CreateNodeProposalUseCase:
 
         if "taxonomy_review" in raw and raw["taxonomy_review"] is not None and not isinstance(raw["taxonomy_review"], dict):
             return Err(ApiError(ApiErrorCode.VALIDATION_ERROR, "node.taxonomy_review must be a JSON object", 400))
+        if "claim_alignment" in raw and raw["claim_alignment"] is not None and not isinstance(raw["claim_alignment"], dict):
+            return Err(ApiError(ApiErrorCode.VALIDATION_ERROR, "node.claim_alignment must be a JSON object", 400))
+        if "discrepancy_record" in raw and raw["discrepancy_record"] is not None and not isinstance(raw["discrepancy_record"], dict):
+            return Err(ApiError(ApiErrorCode.VALIDATION_ERROR, "node.discrepancy_record must be a JSON object", 400))
 
         stmt_sha = str(raw.get("statement_sha256") or hashlib.sha256(stmt.encode("utf-8")).hexdigest())
         holds_on_val = list_fields["holds_on"] if list_fields["holds_on"] else ["S0_lean_core_host"]
@@ -104,6 +108,10 @@ class CreateNodeProposalUseCase:
         }
         if isinstance(raw.get("taxonomy_review"), dict):
             staged_node["taxonomy_review"] = raw["taxonomy_review"]
+        if isinstance(raw.get("claim_alignment"), dict):
+            staged_node["claim_alignment"] = raw["claim_alignment"]
+        if isinstance(raw.get("discrepancy_record"), dict):
+            staged_node["discrepancy_record"] = raw["discrepancy_record"]
 
         proposal_id = f"PROP-NODE-{nid}-{uuid.uuid4().hex[:8]}"
         payload: dict[str, object] = {
@@ -168,6 +176,9 @@ class CreateEdgeProposalUseCase:
         premise_groups_res = parse_optional_list(raw_edge.get("premise_group_ids"), "edge.premise_group_ids")
         if premise_groups_res.is_err():
             return Err(premise_groups_res.error)
+        discharged_terms_res = parse_optional_list(raw_edge.get("discharged_terms"), "edge.discharged_terms")
+        if discharged_terms_res.is_err():
+            return Err(discharged_terms_res.error)
 
         for idx, d in enumerate(req.terms_docs):
             if not isinstance(d, dict):
@@ -246,6 +257,8 @@ class CreateEdgeProposalUseCase:
         }
         if premise_groups_res.value is not None:
             staged_edge["premise_group_ids"] = premise_groups_res.value
+        if discharged_terms_res.value is not None:
+            staged_edge["discharged_terms"] = discharged_terms_res.value
 
         proposal_id = f"PROP-EDGE-{uuid.uuid4().hex[:10]}"
         payload: dict[str, object] = {

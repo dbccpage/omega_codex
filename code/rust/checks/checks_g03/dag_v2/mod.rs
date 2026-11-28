@@ -1,6 +1,7 @@
 //! Sovereign fail-closed DAG v2 verification engine (`checks_g03::dag_v2`).
 
 pub mod gate;
+mod terms_supply;
 pub mod hash;
 pub mod locators;
 pub mod model;

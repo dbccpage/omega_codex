@@ -27,7 +27,10 @@ from ..domain.v2_models import (
     Ok,
     PrerequisiteChainResult,
     Result,
-    estimate_tokens,
+)
+from .packet_budget import (
+    assemble_context_packet,
+    fetch_omission_manifest_record,
 )
 
 
@@ -83,6 +86,7 @@ class ShardedDagV2ReadAdapter:
         self._receipts_by_target: dict[tuple[str, str], dict[str, Any]] = {}
         self._subject_systems: list[dict[str, Any]] = []
         self._terms_catalog: dict[str, Any] = {}
+        self._omission_manifests: dict[str, tuple[str, tuple[dict[str, Any], ...]]] = {}
 
     def _ensure_loaded(self) -> None:
         if self._loaded:
@@ -449,126 +453,21 @@ class ShardedDagV2ReadAdapter:
             )
         )
 
+    def fetch_omission_manifest(
+        self,
+        handle: str,
+        *,
+        expected_snapshot_revision: str | None = None,
+    ) -> Result[tuple[dict[str, Any], ...], ApiError]:
+        return fetch_omission_manifest_record(
+            self,
+            handle,
+            expected_snapshot_revision=expected_snapshot_revision,
+        )
+
     def build_context_packet(self, req: ContextPacketRequest) -> Result[ContextPacketResult, ApiError]:
-        search_res = self.search_hybrid(
-            HybridSearchRequest(
-                query=req.question,
-                snapshot_revision=req.snapshot_revision,
-                subject_filter=req.subject_filter,
-                limit=16,
-            )
-        )
-        if search_res.is_err():
-            return Err(search_res.error)
+        return assemble_context_packet(self, req)
 
-        hits = search_res.value.hits
-        included_nodes: list[dict[str, Any]] = []
-        included_edges: list[dict[str, Any]] = []
-        included_docs: list[dict[str, Any]] = []
-        seen_edge_ids: set[str] = set()
-        seen_doc_ids: set[str] = set()
-        omitted_by_budget: list[dict[str, Any]] = []
-        omitted_count = 0
-
-        used_tokens = 48  # Base envelope overhead
-        for hit in hits:
-            node = self._nodes.get(str(hit["id"]))
-            if node is None:
-                continue
-            compact_node = {
-                "id": node["id"],
-                "title": node.get("title", ""),
-                "bucket": node.get("bucket", ""),
-                "status_detail": node.get("status_detail", ""),
-                "gate_status": node.get("gate_status", ""),
-                "holds_on": node.get("holds_on", []),
-                "statement": str(node.get("statement", ""))[:800],
-            }
-            cand_edges: list[dict[str, Any]] = []
-            cand_docs: list[dict[str, Any]] = []
-            for eid in (node.get("incoming_edge_ids") or [])[:4]:
-                if eid in self._edges and eid not in seen_edge_ids:
-                    e = self._edges[eid]
-                    cand_edges.append(
-                        {
-                            "edge_id": e["edge_id"],
-                            "from_id": e["from_id"],
-                            "to_id": e["to_id"],
-                            "kind": e["kind"],
-                            "gate_status": e.get("gate_status", ""),
-                        }
-                    )
-                    for d in self._resolve_edge_docs(e):
-                        if d["doc_id"] not in seen_doc_ids:
-                            cand_docs.append(d)
-
-            cost = estimate_tokens(json.dumps({"node": compact_node, "edges": cand_edges, "docs": cand_docs}))
-            if used_tokens + cost <= req.token_budget:
-                used_tokens += cost
-                included_nodes.append(compact_node)
-                for ce in cand_edges:
-                    seen_edge_ids.add(str(ce["edge_id"]))
-                    included_edges.append(ce)
-                for cd in cand_docs:
-                    seen_doc_ids.add(str(cd["doc_id"]))
-                    included_docs.append(cd)
-            else:
-                omitted_count += 1
-                omitted_by_budget.append({"id": node["id"], "estimated_tokens": cost})
-
-        if omitted_count == 0:
-            budget_status = "COMPLETE_WITHIN_BUDGET"
-        elif included_nodes:
-            budget_status = "PARTIAL_BUDGET_TRUNCATED"
-        else:
-            budget_status = "INSUFFICIENT_CONTEXT_BUDGET"
-
-        term_defs: dict[str, list[dict[str, object]]] = {}
-        for inc_n in included_nodes:
-            for term in inc_n.get("holds_on") or []:
-                tname = str(term).strip()
-                if not tname or tname in term_defs:
-                    continue
-                entries: list[dict[str, object]] = []
-                cat_val = self._terms_catalog.get(tname)
-                supplier_ids: list[str] = []
-                if isinstance(cat_val, str) and cat_val.strip():
-                    supplier_ids.append(cat_val.strip())
-                elif isinstance(cat_val, list):
-                    supplier_ids.extend(str(x).strip() for x in cat_val if str(x).strip())
-                for cand_n in self._nodes.values():
-                    if tname in (cand_n.get("defines_terms") or []) and str(cand_n["id"]) not in supplier_ids:
-                        supplier_ids.append(str(cand_n["id"]))
-                for sid in supplier_ids:
-                    sup = self._nodes.get(sid)
-                    entries.append(
-                        {
-                            "supplier_id": sid,
-                            "status_detail": sup.get("status_detail", "SUPPLIED_HOST_TERMS") if sup else "SUPPLIED_HOST_TERMS",
-                            "statement": str(sup.get("statement", ""))[:400] if sup else "",
-                        }
-                    )
-                if not entries:
-                    entries.append({"supplier_id": "", "status_detail": "DECLARED_TERM", "statement": ""})
-                term_defs[tname] = entries
-
-        return Ok(
-            ContextPacketResult(
-                snapshot_seq=self._snapshot_seq,
-                question=req.question,
-                token_budget=req.token_budget,
-                estimated_tokens_used=used_tokens,
-                token_estimate_method="max_words_x1.35_and_utf8_bytes_div4",
-                budget_status=budget_status,
-                included_nodes=tuple(included_nodes),
-                included_edges=tuple(included_edges),
-                included_terms_docs=tuple(included_docs),
-                omitted_count=omitted_count,
-                omitted_by_budget=tuple(omitted_by_budget),
-                snapshot_revision=self._snapshot_version,
-                included_term_definitions=term_defs,
-            )
-        )
 
     def _resolve_contained_path(self, raw_path: object) -> Path | None:
         if not isinstance(raw_path, str):

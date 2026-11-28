@@ -2,12 +2,12 @@
 
 use checks_g03::dag_v2::hash::{compute_doc_sha256, fs_stem, shard_prefix};
 use checks_g03::dag_v2::{
-    sha256_hex, verify_proposal, verify_store, ArtifactLocator, Bucket, ClaimHygieneScope,
-    DagNodeV2, DocApprovalStatus, EdgeGateStatus, EdgeKind, EdgeTermsDoc, EdgeTermsDocEntry,
-    EdgeTransitionV2, ExternalScheme, GateCheckId, GateStatus, ManifestCounts, ManifestV2,
-    MemoryStoreReader, NodeGateStatus, ProposalV2, ShardingSpec, SubjectRef, SubjectRole,
-    SubjectSystemDef, TargetKind, TaxonomyReview, VerifyMode, VerifyOptions, VocabularyEntry,
-    DAG_V2_SCHEMA_VERSION,
+    sha256_hex, verify_proposal, verify_store, ArtifactLocator, Bucket, ClaimAlignment,
+    ClaimHygieneScope, DagNodeV2, DiscrepancyRecord, DocApprovalStatus, EdgeGateStatus, EdgeKind,
+    EdgeTermsDoc, EdgeTermsDocEntry, EdgeTransitionV2, ExternalScheme, GateCheckId, GateStatus,
+    ManifestCounts, ManifestV2, MemoryStoreReader, NodeGateStatus, ProposalV2, ShardingSpec,
+    SubjectRef, SubjectRole, SubjectSystemDef, TargetKind, TaxonomyReview, VerifyMode,
+    VerifyOptions, VocabularyEntry, DAG_V2_SCHEMA_VERSION,
 };
 use std::collections::BTreeMap;
 use std::path::PathBuf;
@@ -239,6 +239,7 @@ fn base_memory_fixture() -> (MemoryStoreReader, VerifyOptions) {
             content_sha256: Some(lean_src_sha.clone()),
             symbol: None,
             note: None,
+            correspondence_status: None,
         }],
     );
     put_doc(&mut mem, &doc);
@@ -271,6 +272,7 @@ fn base_memory_fixture() -> (MemoryStoreReader, VerifyOptions) {
             receipt_path: Some("dag/derivations/med_step_rec.json".to_string()),
             allowed_axioms: Some(vec!["propext".to_string()]),
             source_sha256: Some(lean_src_sha),
+            correspondence_status: None,
         }],
         NodeGateStatus::Approved,
     );
@@ -285,6 +287,7 @@ fn base_memory_fixture() -> (MemoryStoreReader, VerifyOptions) {
         is_deductive: true,
         premise_group_ids: vec!["GRP-1".to_string()],
         terms_applied: vec!["MED_T1".to_string()],
+        discharged_terms: vec![],
         edge_terms_docs: vec![EdgeTermsDocEntry::Ref("DOC-MED-1".to_string())],
         gate_status: EdgeGateStatus::Approved,
         gate_receipt_sha256: None,
@@ -392,6 +395,7 @@ fn deductive_cycle_fails_while_motivates_bridge_cycle_is_allowed() {
         is_deductive: false,
         premise_group_ids: vec![],
         terms_applied: vec![],
+        discharged_terms: vec![],
         edge_terms_docs: vec![],
         gate_status: EdgeGateStatus::Approved,
         gate_receipt_sha256: None,
@@ -413,6 +417,7 @@ fn deductive_cycle_fails_while_motivates_bridge_cycle_is_allowed() {
             content_sha256: None,
             symbol: None,
             note: None,
+            correspondence_status: None,
         },
     ]);
     put_doc(&mut mem, &doc);
@@ -443,6 +448,7 @@ fn pending_or_missing_edge_doc_fails_strict_but_migrated_baseline_flags_legacy()
             content_sha256: None,
             symbol: None,
             note: None,
+            correspondence_status: None,
         }],
     );
     put_doc(&mut mem, &doc);
@@ -540,6 +546,7 @@ fn rust_receipt_accepts_v2_and_relocated_topic_v1_but_rejects_python_v1_and_stal
         file: Some("code/rust/src/checks/checks_g03/tests/test_med.rs".to_string()),
         receipt_path: Some("dag/derivations/med_rust_v2.json".to_string()),
         bound_sha256: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
     assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
@@ -589,6 +596,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             line_start: None,
             line_end: None,
             symbol: None,
+            correspondence_status: None,
         },
         ArtifactLocator::VectorStore {
             role: "vec".to_string(),
@@ -597,6 +605,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             file_id: "f1".to_string(),
             chunk_id: Some("c1".to_string()),
             embedding_text_sha256: Some(sha256_hex(b"embed")),
+            correspondence_status: None,
         },
         ArtifactLocator::PostgresPgvector {
             role: "pg".to_string(),
@@ -605,12 +614,14 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             table: "claims".to_string(),
             primary_key: "MED-002".to_string(),
             snapshot_revision: Some(1),
+            correspondence_status: None,
         },
         ArtifactLocator::GraphDb {
             role: "graph".to_string(),
             engine: "neo4j".to_string(),
             node_uri: "dag://MED-002".to_string(),
             query: None,
+            correspondence_status: None,
         },
         ArtifactLocator::ObjectStorage {
             role: "cas".to_string(),
@@ -619,6 +630,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             storage_key: "ab/med-002.pdf".to_string(),
             content_sha256: sha256_hex(b"pdf"),
             byte_size: Some(3),
+            correspondence_status: None,
         },
         ArtifactLocator::ExternalUri {
             role: "zenodo".to_string(),
@@ -627,6 +639,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             identifier: "10.5281/zenodo.1".to_string(),
             cached_cas_sha256: Some(sha256_hex(b"z")),
             triage_disposition: Some("REVIEWED".to_string()),
+            correspondence_status: None,
         },
     ]);
     put_node(&mut mem, &n2);
@@ -654,6 +667,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             content_sha256: Some(step_sha.clone()),
             symbol: None,
             note: None,
+            correspondence_status: None,
         }],
     );
     let edge_id = "EDGE::MED-002::derives::ENG-001".to_string();
@@ -691,6 +705,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             receipt_path: Some("dag/derivations/med_step_rec.json".to_string()),
             allowed_axioms: None,
             source_sha256: None,
+            correspondence_status: None,
         }],
         NodeGateStatus::Approved,
     );
@@ -709,6 +724,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
             content_sha256: Some(step_sha),
             symbol: None,
             note: None,
+            correspondence_status: None,
         }],
     );
 
@@ -730,6 +746,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
                 is_deductive: true,
                 premise_group_ids: vec![],
                 terms_applied: vec!["MED_T1".to_string()],
+                discharged_terms: vec![],
                 edge_terms_docs: vec![EdgeTermsDocEntry::Inline(sup_doc)],
                 gate_status: EdgeGateStatus::Approved,
                 gate_receipt_sha256: None,
@@ -745,6 +762,7 @@ fn all_9_artifact_locators_and_stale_statement_sha_and_proposal_gate() {
                 is_deductive: true,
                 premise_group_ids: vec![],
                 terms_applied: vec!["MED_T1".to_string()],
+                discharged_terms: vec![],
                 edge_terms_docs: vec![EdgeTermsDocEntry::Inline(prop_doc)],
                 gate_status: EdgeGateStatus::Approved,
                 gate_receipt_sha256: None,
@@ -780,6 +798,7 @@ fn rust_check_without_receipt_path_and_without_omega_test_fails_strict() {
         file: Some("code/rust/src/checks/checks_g03/tests/plain.rs".to_string()),
         receipt_path: None,
         bound_sha256: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
 
@@ -797,6 +816,7 @@ fn rust_check_without_receipt_path_and_without_omega_test_fails_strict() {
         file: None,
         receipt_path: None,
         bound_sha256: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
     let r_no_file = verify_store(&mem, &opts);
@@ -842,6 +862,7 @@ fn rust_check_with_unrelated_receipt_omitting_locator_file_fails_strict() {
         file: Some("code/rust/src/checks/checks_g03/tests/target_mod.rs".to_string()),
         receipt_path: Some("dag/derivations/unrelated_v2.json".to_string()),
         bound_sha256: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
     let r = verify_store(&mem, &opts);
@@ -858,6 +879,7 @@ fn rust_check_with_unrelated_receipt_omitting_locator_file_fails_strict() {
         file: None,
         receipt_path: Some("dag/derivations/unrelated_v2.json".to_string()),
         bound_sha256: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
     let r_mismatch = verify_store(&mem, &opts);
@@ -874,6 +896,7 @@ fn rust_check_with_unrelated_receipt_omitting_locator_file_fails_strict() {
         file: None,
         receipt_path: Some("dag/derivations/unrelated_v2.json".to_string()),
         bound_sha256: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
     assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
@@ -1032,6 +1055,7 @@ fn domain_id_owed_approved_canonical_edge_id_and_terms_catalog_bijection_fail_cl
             content_sha256: None,
             symbol: None,
             note: None,
+            correspondence_status: None,
         }],
     );
     put_doc(&mut mem5, &doc_no_hash);
@@ -1050,6 +1074,7 @@ fn domain_id_owed_approved_canonical_edge_id_and_terms_catalog_bijection_fail_cl
             content_sha256: None,
             symbol: None,
             note: None,
+            correspondence_status: None,
         }],
     );
     put_doc(&mut mem5, &doc_legacy_no_hash);
@@ -1089,6 +1114,7 @@ fn git_blob_and_object_storage_cas_locator_verification() {
         storage_key: "ab/payload.txt".to_string(),
         content_sha256: blob_sha.clone(),
         byte_size: Some(blob_bytes.len() as u64),
+        correspondence_status: None,
     });
     n2.artifacts.push(ArtifactLocator::GitBlob {
         role: "pin".to_string(),
@@ -1099,6 +1125,7 @@ fn git_blob_and_object_storage_cas_locator_verification() {
         line_start: None,
         line_end: None,
         symbol: None,
+        correspondence_status: None,
     });
     put_node(&mut mem, &n2);
     let r_missing_blob = verify_store(&mem, &opts);
@@ -1144,4 +1171,703 @@ fn unparseable_proposal_with_json_emits_quarantined_gate_receipt() {
     assert_eq!(receipt.status, GateStatus::Quarantined);
     assert_eq!(receipt.target_kind, TargetKind::Proposal);
     assert!(check_failed(&receipt, GateCheckId::SchemaValid));
+}
+
+#[test]
+fn g1_claim_evidence_correspondence_negative_and_positive_controls() {
+    let (mut mem, opts) = base_memory_fixture();
+    let n2_rel = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let orig_n2: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n2_rel]).unwrap();
+
+    // 1. claim_alignment.status = MISMATCH fails Strict even with valid Lean receipt & matching SHA-256
+    let mut n2_mis = orig_n2.clone();
+    n2_mis.claim_alignment = Some(ClaimAlignment {
+        status: "MISMATCH".to_string(),
+        reviewed: Some("2026-11-26".to_string()),
+        note: Some("DER-49 class: broad statement vs narrow finite cases.".to_string()),
+        reviewed_statement_sha256: Some(orig_n2.statement_sha256.clone()),
+    });
+    put_node(&mut mem, &n2_mis);
+    let r_mis = verify_store(&mem, &opts);
+    assert_eq!(r_mis.status, GateStatus::Blocked);
+    assert!(check_failed(&r_mis, GateCheckId::TaxonomyReviewCurrent));
+    assert_eq!(r_mis.summary.get("claim_alignment_mismatches"), Some(&1));
+
+    // 2. MigratedBaseline on LEGACY_UNATTESTED node with MISMATCH passes with warning & summary count
+    let mut n2_leg_mis = n2_mis.clone();
+    n2_leg_mis.gate_status = NodeGateStatus::LegacyUnattested;
+    put_node(&mut mem, &n2_leg_mis);
+    let mut base_opts = opts.clone();
+    base_opts.mode = VerifyMode::MigratedBaseline;
+    let r_leg = verify_store(&mem, &base_opts);
+    assert_eq!(r_leg.status, GateStatus::Pass, "checks: {:?}", r_leg.checks);
+    assert_eq!(r_leg.summary.get("claim_alignment_mismatches"), Some(&1));
+    assert!(r_leg
+        .checks
+        .iter()
+        .find(|c| c.id == GateCheckId::TaxonomyReviewCurrent)
+        .is_some_and(|c| !c.warnings.is_empty()));
+
+    // 3. Stale OR explicitly blank claim_alignment.reviewed_statement_sha256 fails closed
+    let mut n2_stale = orig_n2.clone();
+    n2_stale.claim_alignment = Some(ClaimAlignment {
+        status: "MATCHED".to_string(),
+        reviewed: Some("2026-11-26".to_string()),
+        note: Some("Reviewed earlier statement.".to_string()),
+        reviewed_statement_sha256: Some("0".repeat(64)),
+    });
+    put_node(&mut mem, &n2_stale);
+    let r_stale = verify_store(&mem, &opts);
+    assert_eq!(r_stale.status, GateStatus::Blocked);
+    assert!(check_failed(&r_stale, GateCheckId::TaxonomyReviewCurrent));
+
+    let mut n2_blank_sha = orig_n2.clone();
+    n2_blank_sha.claim_alignment = Some(ClaimAlignment {
+        status: "MATCHED".to_string(),
+        reviewed: Some("2026-11-26".to_string()),
+        note: Some("Blank reviewed sha must not bypass stale check.".to_string()),
+        reviewed_statement_sha256: Some("   ".to_string()),
+    });
+    put_node(&mut mem, &n2_blank_sha);
+    let r_blank = verify_store(&mem, &opts);
+    assert_eq!(r_blank.status, GateStatus::Blocked);
+    assert!(check_failed(&r_blank, GateCheckId::TaxonomyReviewCurrent));
+
+    // 4. Unresolved discrepancy_record without MATCHED claim_alignment fails Strict, warns in MigratedBaseline legacy
+    let mut n2_disc = orig_n2.clone();
+    n2_disc.discrepancy_record = Some(DiscrepancyRecord {
+        recorded: "2026-11-26".to_string(),
+        previous_statement: "Broad statement.".to_string(),
+        finding: "Formalization checks narrower finite cases.".to_string(),
+    });
+    put_node(&mut mem, &n2_disc);
+    let r_disc = verify_store(&mem, &opts);
+    assert_eq!(r_disc.status, GateStatus::Blocked);
+    assert!(check_failed(&r_disc, GateCheckId::TaxonomyReviewCurrent));
+    assert_eq!(r_disc.summary.get("unresolved_discrepancy_records"), Some(&1));
+
+    n2_disc.gate_status = NodeGateStatus::LegacyUnattested;
+    put_node(&mut mem, &n2_disc);
+    let r_disc_base = verify_store(&mem, &base_opts);
+    assert_eq!(r_disc_base.status, GateStatus::Pass, "checks: {:?}", r_disc_base.checks);
+    assert_eq!(r_disc_base.summary.get("unresolved_discrepancy_records"), Some(&1));
+
+    // Resolving discrepancy_record with current MATCHED claim_alignment passes Strict
+    let mut n2_resolved = orig_n2.clone();
+    n2_resolved.discrepancy_record = n2_disc.discrepancy_record.clone();
+    n2_resolved.claim_alignment = Some(ClaimAlignment {
+        status: "MATCHED".to_string(),
+        reviewed: Some("2026-11-26".to_string()),
+        note: Some("Restated to match formal theorems.".to_string()),
+        reviewed_statement_sha256: Some(orig_n2.statement_sha256.clone()),
+    });
+    put_node(&mut mem, &n2_resolved);
+    assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
+
+    // 5. Locator-level non-MATCHED correspondence_status fails LocatorHashValid in Strict
+    let mut n2_loc_mis = orig_n2.clone();
+    if let ArtifactLocator::LeanDecl {
+        correspondence_status,
+        ..
+    } = &mut n2_loc_mis.artifacts[0]
+    {
+        *correspondence_status = Some("MISMATCH".to_string());
+    }
+    put_node(&mut mem, &n2_loc_mis);
+    let r_loc = verify_store(&mem, &opts);
+    assert_eq!(r_loc.status, GateStatus::Blocked);
+    assert!(check_failed(&r_loc, GateCheckId::LocatorHashValid));
+
+    // Setting locator correspondence_status = MATCHED passes Strict
+    if let ArtifactLocator::LeanDecl {
+        correspondence_status,
+        ..
+    } = &mut n2_loc_mis.artifacts[0]
+    {
+        *correspondence_status = Some("MATCHED".to_string());
+    }
+    put_node(&mut mem, &n2_loc_mis);
+    assert_eq!(verify_store(&mem, &opts).status, GateStatus::Pass);
+
+    // 6. require_explicit_correspondence refuses unreviewed DERIVED node with Lean artifact, accepts MATCHED
+    put_node(&mut mem, &orig_n2);
+    let mut explicit_opts = opts.clone();
+    explicit_opts.require_explicit_correspondence = true;
+    let r_unrev = verify_store(&mem, &explicit_opts);
+    assert_eq!(r_unrev.status, GateStatus::Blocked);
+    assert!(check_failed(&r_unrev, GateCheckId::TaxonomyReviewCurrent));
+
+    put_node(&mut mem, &n2_resolved);
+    assert_eq!(verify_store(&mem, &explicit_opts).status, GateStatus::Pass);
+}
+
+#[test]
+fn g1_terms_supplied_per_route_premise_groups_discharged_terms_and_no_catalog_bypass() {
+    let (mut mem, opts) = base_memory_fixture();
+    let step_sha = sha256_hex(mem.repo_files["lean4/MedStep.lean"].as_slice());
+    let mesh_sub = SubjectRef {
+        system: "MeSH".to_string(),
+        code: "D004813".to_string(),
+        key: Some("clinical-epidemiology".to_string()),
+        label: Some("Epidemiology".to_string()),
+        role: Some(SubjectRole::Primary),
+        statement_sha256: None,
+        review_slug: None,
+    };
+
+    // Add second provider MED-ALT defining MED_T2, and catalog-only provider MED-CAT defining T_CAT_ONLY
+    let mut cat: BTreeMap<String, String> =
+        serde_json::from_slice(&mem.v2_files["indexes/terms_catalog.json"]).unwrap();
+    cat.insert("MED_T2".to_string(), "MED-ALT".to_string());
+    cat.insert("T_CAT_ONLY".to_string(), "MED-CAT".to_string());
+    mem.insert_v2_text("indexes/terms_catalog.json", serde_json::to_string(&cat).unwrap());
+
+    let n_cat = make_node(
+        "MED-CAT",
+        "MED-CAT-BASE",
+        Bucket::Owed,
+        vec!["T_CAT_ONLY"],
+        vec!["T_CAT_ONLY"],
+        vec![mesh_sub.clone()],
+        vec![],
+        NodeGateStatus::Owed,
+    );
+    put_node(&mut mem, &n_cat);
+
+    // 1. Negative control: catalog membership does NOT supply T_CAT_ONLY to DERIVED node MED-002
+    let n2_rel = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let orig_n2: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n2_rel]).unwrap();
+    let mut n2_bypass = orig_n2.clone();
+    n2_bypass.holds_on = vec!["MED_T1".to_string(), "T_CAT_ONLY".to_string()];
+    put_node(&mut mem, &n2_bypass);
+    let r_bypass = verify_store(&mem, &opts);
+    assert_eq!(r_bypass.status, GateStatus::Blocked);
+    assert!(check_failed(&r_bypass, GateCheckId::TermsSupplied));
+
+    // 2. Cross-group term-borrowing negative control:
+    //    GRP-1 supplies only MED_T1; GRP-2 supplies only MED_T2; MED-002 demanding BOTH must FAIL!
+    let alt_eid = "EDGE::MED-ALT::supplies_terms::MED-002".to_string();
+    let mut n_alt = make_node(
+        "MED-ALT",
+        "MED-ALT-BASE",
+        Bucket::Owed,
+        vec!["MED_T2"],
+        vec!["MED_T2"],
+        vec![mesh_sub.clone()],
+        vec![],
+        NodeGateStatus::Owed,
+    );
+    n_alt.outgoing_edge_ids.push(alt_eid.clone());
+    put_node(&mut mem, &n_alt);
+
+    let mut alt_doc = make_doc(
+        "DOC-MED-ALT",
+        DocApprovalStatus::Approved,
+        Some("reviewer-1"),
+        vec![ArtifactLocator::LocalDisk {
+            role: "witness".to_string(),
+            path: "lean4/MedStep.lean".to_string(),
+            line_start: Some(1),
+            line_end: Some(2),
+            content_sha256: Some(step_sha.clone()),
+            symbol: None,
+            note: None,
+            correspondence_status: None,
+        }],
+    );
+    alt_doc.terms_applied = vec!["MED_T2".to_string()];
+    alt_doc.doc_sha256 = compute_doc_sha256(&alt_doc).unwrap();
+    put_doc(&mut mem, &alt_doc);
+
+    let alt_edge = EdgeTransitionV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        edge_id: alt_eid.clone(),
+        from_id: "MED-ALT".to_string(),
+        to_id: "MED-002".to_string(),
+        kind: EdgeKind::SuppliesTerms,
+        is_deductive: true,
+        premise_group_ids: vec!["GRP-2".to_string()],
+        terms_applied: vec!["MED_T2".to_string()],
+        discharged_terms: vec![],
+        edge_terms_docs: vec![EdgeTermsDocEntry::Ref("DOC-MED-ALT".to_string())],
+        gate_status: EdgeGateStatus::Approved,
+        gate_receipt_sha256: None,
+        note: "Alternative route GRP-2 supplies MED_T2.".to_string(),
+        note_sha256: None,
+    };
+    put_edge(&mut mem, &alt_edge);
+
+    let mut n2_cross = orig_n2.clone();
+    n2_cross.incoming_edge_ids.push(alt_eid.clone());
+    n2_cross.holds_on = vec!["MED_T1".to_string(), "MED_T2".to_string()];
+    put_node(&mut mem, &n2_cross);
+    let r_cross = verify_store(&mem, &opts);
+    assert_eq!(r_cross.status, GateStatus::Blocked);
+    assert!(check_failed(&r_cross, GateCheckId::TermsSupplied));
+
+    // 3. Valid alternative route: MED-002 requiring only MED_T1 passes via GRP-1 (GRP-2 stays isolated)
+    let mut n2_alt_ok = orig_n2.clone();
+    n2_alt_ok.incoming_edge_ids.push(alt_eid.clone());
+    n2_alt_ok.holds_on = vec!["MED_T1".to_string()];
+    put_node(&mut mem, &n2_alt_ok);
+    let r_alt_ok = verify_store(&mem, &opts);
+    assert_eq!(r_alt_ok.status, GateStatus::Pass, "checks: {:?}", r_alt_ok.checks);
+
+    // 4. Discharged temporary hypothesis positive & downstream-leak negative control
+    let (mut mem_d, opts_d) = base_memory_fixture();
+    let step_sha_d = sha256_hex(mem_d.repo_files["lean4/MedStep.lean"].as_slice());
+    let mut cat_d: BTreeMap<String, String> =
+        serde_json::from_slice(&mem_d.v2_files["indexes/terms_catalog.json"]).unwrap();
+    cat_d.insert("T_TEMP".to_string(), "MED-TEMP".to_string());
+    mem_d.insert_v2_text(
+        "indexes/terms_catalog.json",
+        serde_json::to_string(&cat_d).unwrap(),
+    );
+
+    let e_temp = "EDGE::MED-TEMP::supplies_terms::MED-002".to_string();
+    let e_disch = "EDGE::MED-002::derives::MED-FINAL".to_string();
+    let e_leak = "EDGE::MED-FINAL::derives::MED-LEAK".to_string();
+
+    let mut n_temp = make_node(
+        "MED-TEMP",
+        "MED-TEMP-HYP",
+        Bucket::Owed,
+        vec!["T_TEMP"],
+        vec!["T_TEMP"],
+        vec![mesh_sub.clone()],
+        vec![],
+        NodeGateStatus::Owed,
+    );
+    n_temp.outgoing_edge_ids.push(e_temp.clone());
+    put_node(&mut mem_d, &n_temp);
+
+    let mut n2_d: DagNodeV2 = serde_json::from_slice(&mem_d.v2_files[&n2_rel]).unwrap();
+    n2_d.holds_on = vec!["MED_T1".to_string(), "T_TEMP".to_string()];
+    n2_d.incoming_edge_ids.push(e_temp.clone());
+    n2_d.outgoing_edge_ids.push(e_disch.clone());
+    put_node(&mut mem_d, &n2_d);
+
+    let mut n_final = make_node(
+        "MED-FINAL",
+        "MED-FINAL-THM",
+        Bucket::Derived,
+        vec!["MED_T1"],
+        vec![],
+        vec![mesh_sub.clone()],
+        vec![ArtifactLocator::LeanDecl {
+            role: "primary_lean_proof".to_string(),
+            module: "MedStep".to_string(),
+            file: "lean4/MedStep.lean".to_string(),
+            theorems: vec!["med_step".to_string()],
+            receipt_path: Some("dag/derivations/med_step_rec.json".to_string()),
+            allowed_axioms: Some(vec!["propext".to_string()]),
+            source_sha256: Some(step_sha_d.clone()),
+            correspondence_status: None,
+        }],
+        NodeGateStatus::Approved,
+    );
+    n_final.incoming_edge_ids.push(e_disch.clone());
+    put_node(&mut mem_d, &n_final);
+
+    let mut temp_doc = make_doc(
+        "DOC-TEMP",
+        DocApprovalStatus::Approved,
+        Some("reviewer-1"),
+        vec![ArtifactLocator::LocalDisk {
+            role: "witness".to_string(),
+            path: "lean4/MedStep.lean".to_string(),
+            line_start: Some(1),
+            line_end: Some(2),
+            content_sha256: Some(step_sha_d.clone()),
+            symbol: None,
+            note: None,
+            correspondence_status: None,
+        }],
+    );
+    temp_doc.terms_applied = vec!["T_TEMP".to_string()];
+    temp_doc.doc_sha256 = compute_doc_sha256(&temp_doc).unwrap();
+    put_doc(&mut mem_d, &temp_doc);
+
+    let disch_doc = make_doc(
+        "DOC-DISCH",
+        DocApprovalStatus::Approved,
+        Some("reviewer-1"),
+        vec![ArtifactLocator::LocalDisk {
+            role: "witness".to_string(),
+            path: "lean4/MedStep.lean".to_string(),
+            line_start: Some(1),
+            line_end: Some(2),
+            content_sha256: Some(step_sha_d.clone()),
+            symbol: None,
+            note: None,
+            correspondence_status: None,
+        }],
+    );
+    put_doc(&mut mem_d, &disch_doc);
+
+    put_edge(
+        &mut mem_d,
+        &EdgeTransitionV2 {
+            schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+            edge_id: e_temp,
+            from_id: "MED-TEMP".to_string(),
+            to_id: "MED-002".to_string(),
+            kind: EdgeKind::SuppliesTerms,
+            is_deductive: true,
+            premise_group_ids: vec!["GRP-1".to_string()],
+            terms_applied: vec!["T_TEMP".to_string()],
+            discharged_terms: vec![],
+            edge_terms_docs: vec![EdgeTermsDocEntry::Ref("DOC-TEMP".to_string())],
+            gate_status: EdgeGateStatus::Approved,
+            gate_receipt_sha256: None,
+            note: "Temporary hypothesis T_TEMP.".to_string(),
+            note_sha256: None,
+        },
+    );
+    put_edge(
+        &mut mem_d,
+        &EdgeTransitionV2 {
+            schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+            edge_id: e_disch,
+            from_id: "MED-002".to_string(),
+            to_id: "MED-FINAL".to_string(),
+            kind: EdgeKind::Derives,
+            is_deductive: true,
+            premise_group_ids: vec![],
+            terms_applied: vec!["MED_T1".to_string()],
+            discharged_terms: vec!["T_TEMP".to_string()],
+            edge_terms_docs: vec![EdgeTermsDocEntry::Ref("DOC-DISCH".to_string())],
+            gate_status: EdgeGateStatus::Approved,
+            gate_receipt_sha256: None,
+            note: "Discharges local hypothesis T_TEMP.".to_string(),
+            note_sha256: None,
+        },
+    );
+
+    // Discharged T_TEMP cleanly produces MED-FINAL holding only on MED_T1 -> PASS
+    let r_disch = verify_store(&mem_d, &opts_d);
+    assert_eq!(r_disch.status, GateStatus::Pass, "checks: {:?}", r_disch.checks);
+
+    // Downstream MED-LEAK attempting to use discharged T_TEMP through MED-FINAL -> MUST FAIL
+    n_final.outgoing_edge_ids.push(e_leak.clone());
+    put_node(&mut mem_d, &n_final);
+    let mut n_leak = make_node(
+        "MED-LEAK",
+        "MED-LEAK-THM",
+        Bucket::Derived,
+        vec!["MED_T1", "T_TEMP"],
+        vec![],
+        vec![mesh_sub],
+        vec![ArtifactLocator::LeanDecl {
+            role: "primary_lean_proof".to_string(),
+            module: "MedStep".to_string(),
+            file: "lean4/MedStep.lean".to_string(),
+            theorems: vec!["med_step".to_string()],
+            receipt_path: Some("dag/derivations/med_step_rec.json".to_string()),
+            allowed_axioms: Some(vec!["propext".to_string()]),
+            source_sha256: Some(step_sha_d),
+            correspondence_status: None,
+        }],
+        NodeGateStatus::Approved,
+    );
+    n_leak.incoming_edge_ids.push(e_leak.clone());
+    put_node(&mut mem_d, &n_leak);
+    put_edge(
+        &mut mem_d,
+        &EdgeTransitionV2 {
+            schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+            edge_id: e_leak,
+            from_id: "MED-FINAL".to_string(),
+            to_id: "MED-LEAK".to_string(),
+            kind: EdgeKind::Derives,
+            is_deductive: true,
+            premise_group_ids: vec![],
+            terms_applied: vec!["MED_T1".to_string()],
+            discharged_terms: vec![],
+            edge_terms_docs: vec![EdgeTermsDocEntry::Ref("DOC-DISCH".to_string())],
+            gate_status: EdgeGateStatus::Approved,
+            gate_receipt_sha256: None,
+            note: "Attempts to use discharged T_TEMP downstream.".to_string(),
+            note_sha256: None,
+        },
+    );
+    let r_leak = verify_store(&mem_d, &opts_d);
+    assert_eq!(r_leak.status, GateStatus::Blocked);
+    assert!(check_failed(&r_leak, GateCheckId::TermsSupplied));
+}
+
+#[test]
+fn g1_verify_proposal_enforces_correspondence_discharged_terms_and_premise_groups() {
+    let (mem, opts) = base_memory_fixture();
+    let n2_rel = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let orig_n2: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n2_rel]).unwrap();
+    let step_sha = sha256_hex(mem.repo_files["lean4/MedStep.lean"].as_slice());
+
+    // 1. Proposal with claim_alignment.status = MISMATCH fails closed even if opts.mode is MigratedBaseline
+    let mut base_opts = opts.clone();
+    base_opts.mode = VerifyMode::MigratedBaseline;
+    let mut n2_mis = orig_n2.clone();
+    n2_mis.claim_alignment = Some(ClaimAlignment {
+        status: "MISMATCH".to_string(),
+        reviewed: Some("2026-11-27".to_string()),
+        note: Some("Proposal mismatch control.".to_string()),
+        reviewed_statement_sha256: Some(orig_n2.statement_sha256.clone()),
+    });
+    let prop_mis = ProposalV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        proposal_id: "PROP-G1-MISMATCH".to_string(),
+        snapshot_revision: 1,
+        actor_ref: Some("reviewer-1".to_string()),
+        target_kind: TargetKind::Proposal,
+        gate_status: "QUARANTINED_UNVERIFIED".to_string(),
+        nodes: vec![n2_mis],
+        edges: vec![],
+        terms_docs: vec![],
+        created_at_utc: None,
+    };
+    let r_mis = verify_proposal(&mem, &prop_mis, &base_opts);
+    assert_eq!(r_mis.status, GateStatus::Blocked);
+    assert!(check_failed(&r_mis, GateCheckId::TaxonomyReviewCurrent));
+
+    // 2. Proposal with blank reviewed_statement_sha256 fails closed
+    let mut n2_blank = orig_n2.clone();
+    n2_blank.claim_alignment = Some(ClaimAlignment {
+        status: "MATCHED".to_string(),
+        reviewed: Some("2026-11-27".to_string()),
+        note: Some("Blank sha.".to_string()),
+        reviewed_statement_sha256: Some("".to_string()),
+    });
+    let prop_blank = ProposalV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        proposal_id: "PROP-G1-BLANK-SHA".to_string(),
+        snapshot_revision: 1,
+        actor_ref: Some("reviewer-1".to_string()),
+        target_kind: TargetKind::Proposal,
+        gate_status: "QUARANTINED_UNVERIFIED".to_string(),
+        nodes: vec![n2_blank],
+        edges: vec![],
+        terms_docs: vec![],
+        created_at_utc: None,
+    };
+    let r_blank = verify_proposal(&mem, &prop_blank, &base_opts);
+    assert_eq!(r_blank.status, GateStatus::Blocked);
+    assert!(check_failed(&r_blank, GateCheckId::TaxonomyReviewCurrent));
+
+    // 3. Proposal edge discharging MED_T1 into MED-003 (which still holds on MED_T1) -> BLOCKED (TERMS_SUPPLIED)
+    let e_disch_bad = "EDGE::MED-002::derives::MED-003".to_string();
+    let mut n2_out = orig_n2.clone();
+    n2_out.outgoing_edge_ids.push(e_disch_bad.clone());
+    let mut n3 = orig_n2.clone();
+    n3.id = "MED-003".to_string();
+    n3.code = "MED-003-CODE".to_string();
+    n3.incoming_edge_ids = vec![e_disch_bad.clone()];
+    n3.outgoing_edge_ids = vec![];
+    n3.holds_on = vec!["MED_T1".to_string()];
+
+    let disch_doc = make_doc(
+        "DOC-PROP-DISCH",
+        DocApprovalStatus::Approved,
+        Some("reviewer-1"),
+        vec![ArtifactLocator::LocalDisk {
+            role: "witness".to_string(),
+            path: "lean4/MedStep.lean".to_string(),
+            line_start: Some(1),
+            line_end: Some(2),
+            content_sha256: Some(step_sha),
+            symbol: None,
+            note: None,
+            correspondence_status: None,
+        }],
+    );
+    let edge_disch = EdgeTransitionV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        edge_id: e_disch_bad,
+        from_id: "MED-002".to_string(),
+        to_id: "MED-003".to_string(),
+        kind: EdgeKind::Derives,
+        is_deductive: true,
+        premise_group_ids: vec!["GRP-A".to_string()],
+        terms_applied: vec!["MED_T1".to_string()],
+        discharged_terms: vec!["MED_T1".to_string()],
+        edge_terms_docs: vec![EdgeTermsDocEntry::Ref("DOC-PROP-DISCH".to_string())],
+        gate_status: EdgeGateStatus::Approved,
+        gate_receipt_sha256: None,
+        note: "Discharges MED_T1 while MED-003 still claims MED_T1.".to_string(),
+        note_sha256: None,
+    };
+    let prop_disch = ProposalV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        proposal_id: "PROP-G1-DISCH".to_string(),
+        snapshot_revision: 1,
+        actor_ref: Some("reviewer-1".to_string()),
+        target_kind: TargetKind::Proposal,
+        gate_status: "QUARANTINED_UNVERIFIED".to_string(),
+        nodes: vec![n2_out, n3],
+        edges: vec![edge_disch],
+        terms_docs: vec![disch_doc],
+        created_at_utc: None,
+    };
+    let r_disch = verify_proposal(&mem, &prop_disch, &opts);
+    assert_eq!(r_disch.status, GateStatus::Blocked);
+    assert!(check_failed(&r_disch, GateCheckId::TermsSupplied));
+}
+
+#[test]
+fn p1_2_and_p2_6_matched_requires_sha256_and_7_joint_parents_pass() {
+    let (mut mem, opts) = base_memory_fixture();
+    let n2_rel = format!("nodes/{}/{}.json", shard_prefix("MED-002"), fs_stem("MED-002"));
+    let orig_n2: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n2_rel]).unwrap();
+
+    // P1 #2: MATCHED claim_alignment with reviewed_statement_sha256 = None fails closed in both verify_store and verify_proposal
+    let mut n2_none = orig_n2.clone();
+    n2_none.claim_alignment = Some(ClaimAlignment {
+        status: "MATCHED".to_string(),
+        reviewed: Some("2026-11-27".to_string()),
+        note: Some("Omitted sha256.".to_string()),
+        reviewed_statement_sha256: None,
+    });
+    let mut mem_none = mem.clone();
+    put_node(&mut mem_none, &n2_none);
+    let r_none_store = verify_store(&mem_none, &opts);
+    assert_eq!(r_none_store.status, GateStatus::Blocked);
+    assert!(check_failed(&r_none_store, GateCheckId::TaxonomyReviewCurrent));
+
+    let mut base_opts = opts.clone();
+    base_opts.mode = VerifyMode::MigratedBaseline;
+    let prop_none = ProposalV2 {
+        schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+        proposal_id: "PROP-P1-2-NONE-SHA".to_string(),
+        snapshot_revision: 1,
+        actor_ref: Some("reviewer-1".to_string()),
+        target_kind: TargetKind::Proposal,
+        gate_status: "QUARANTINED_UNVERIFIED".to_string(),
+        nodes: vec![n2_none],
+        edges: vec![],
+        terms_docs: vec![],
+        created_at_utc: None,
+    };
+    let r_none_prop = verify_proposal(&mem, &prop_none, &base_opts);
+    assert_eq!(r_none_prop.status, GateStatus::Blocked);
+    assert!(check_failed(&r_none_prop, GateCheckId::TaxonomyReviewCurrent));
+
+    // P2 #6: 7 joint parents with 2 routes each (2^7 = 128 > 64) passes verify_store
+    let step_sha = sha256_hex(mem.repo_files["lean4/MedStep.lean"].as_slice());
+    let mut terms_cat: BTreeMap<String, String> =
+        serde_json::from_slice(&mem.v2_files["indexes/terms_catalog.json"]).unwrap();
+    let n1_rel = format!("nodes/{}/{}.json", shard_prefix("MED-001"), fs_stem("MED-001"));
+    let mut med1: DagNodeV2 = serde_json::from_slice(&mem.v2_files[&n1_rel]).unwrap();
+
+    let mk_edge_doc = |doc_id: &str, terms: Vec<String>| {
+        let mut d = make_doc(
+            doc_id,
+            DocApprovalStatus::Approved,
+            Some("reviewer-1"),
+            vec![ArtifactLocator::LocalDisk {
+                role: "witness".to_string(),
+                path: "lean4/MedStep.lean".to_string(),
+                line_start: Some(1),
+                line_end: Some(2),
+                content_sha256: Some(step_sha.clone()),
+                symbol: None,
+                note: None,
+                correspondence_status: None,
+            }],
+        );
+        d.terms_applied = terms;
+        d.doc_sha256 = compute_doc_sha256(&d).unwrap();
+        d
+    };
+
+    let mut join_in = Vec::new();
+    for k in 0..7 {
+        let a_id = format!("J7-A-{k}");
+        let b_id = format!("J7-B-{k}");
+        let p_id = format!("J7-P-{k}");
+        let alt_t = format!("J7_ALT_{k}");
+        let req_t = format!("J7_REQ_{k}");
+        terms_cat.insert(alt_t.clone(), a_id.clone());
+        terms_cat.insert(req_t.clone(), b_id.clone());
+
+        let ea = format!("EDGE::{a_id}::derives::{p_id}");
+        let eb = format!("EDGE::{b_id}::derives::{p_id}");
+        let es = format!("EDGE::MED-001::supplies_terms::{p_id}");
+        let et = format!("EDGE::{p_id}::derives::J7-JOIN");
+        med1.outgoing_edge_ids.push(es.clone());
+
+        for (nid, term, eid) in [(&a_id, alt_t.clone(), &ea), (&b_id, req_t.clone(), &eb)] {
+            let mut n = orig_n2.clone();
+            n.id = nid.clone();
+            n.code = nid.clone();
+            n.bucket = Bucket::Owed;
+            n.gate_status = NodeGateStatus::Owed;
+            n.status_detail = "SUPPLIED_HOST_TERMS".to_string();
+            n.holds_on = vec![term.clone()];
+            n.defines_terms = vec![term];
+            n.incoming_edge_ids = vec![];
+            n.outgoing_edge_ids = vec![eid.clone()];
+            n.artifacts = vec![];
+            n.claim_alignment = None;
+            n.discrepancy_record = None;
+            put_node(&mut mem, &n);
+        }
+        let mut pk = orig_n2.clone();
+        pk.id = p_id.clone();
+        pk.code = p_id.clone();
+        pk.holds_on = vec!["MED_T1".to_string()];
+        pk.defines_terms = vec![];
+        pk.incoming_edge_ids = vec![ea.clone(), eb.clone(), es.clone()];
+        pk.outgoing_edge_ids = vec![et.clone()];
+        put_node(&mut mem, &pk);
+
+        for (eid, frm, to, pg_list, ta, kind) in [
+            (&ea, &a_id, &p_id, vec!["G_ALT".to_string()], vec![alt_t], EdgeKind::Derives),
+            (&eb, &b_id, &p_id, vec!["G_REQ".to_string()], vec![req_t], EdgeKind::Derives),
+            (&es, &"MED-001".to_string(), &p_id, vec![], vec!["MED_T1".to_string()], EdgeKind::SuppliesTerms),
+            (&et, &p_id, &"J7-JOIN".to_string(), vec!["G_JOIN".to_string()], vec![], EdgeKind::Derives),
+        ] {
+            let doc_terms = if ta.is_empty() {
+                vec!["MED_T1".to_string()]
+            } else {
+                ta.clone()
+            };
+            let edoc = mk_edge_doc(&format!("DOC-{eid}"), doc_terms);
+            let edge = EdgeTransitionV2 {
+                schema_version: DAG_V2_SCHEMA_VERSION.to_string(),
+                edge_id: eid.clone(),
+                from_id: frm.clone(),
+                to_id: to.clone(),
+                kind,
+                is_deductive: true,
+                premise_group_ids: pg_list,
+                terms_applied: ta,
+                discharged_terms: vec![],
+                edge_terms_docs: vec![EdgeTermsDocEntry::Inline(edoc)],
+                gate_status: EdgeGateStatus::Approved,
+                gate_receipt_sha256: None,
+                note: "Joint parent test edge.".to_string(),
+                note_sha256: None,
+            };
+            put_edge(&mut mem, &edge);
+        }
+        join_in.push(et);
+    }
+    put_node(&mut mem, &med1);
+    mem.insert_v2_text(
+        "indexes/terms_catalog.json",
+        serde_json::to_string(&terms_cat).unwrap(),
+    );
+
+    let mut join7 = orig_n2.clone();
+    join7.id = "J7-JOIN".to_string();
+    join7.code = "J7-JOIN".to_string();
+    let mut join_holds = vec!["MED_T1".to_string()];
+    join_holds.extend((0..7).map(|k| format!("J7_REQ_{k}")));
+    join7.holds_on = join_holds;
+    join7.defines_terms = vec![];
+    join7.incoming_edge_ids = join_in;
+    join7.outgoing_edge_ids = vec![];
+    put_node(&mut mem, &join7);
+
+    let r_7p = verify_store(&mem, &opts);
+    assert_eq!(r_7p.status, GateStatus::Pass, "7-parent check failed: {:?}", r_7p.checks);
 }

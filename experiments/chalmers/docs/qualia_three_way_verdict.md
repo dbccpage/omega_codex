@@ -1,7 +1,7 @@
 # Three-Way Qualia / Dark-Copy Verdict on `Π` (`CH-12`, `UM-09`, `UM-06`, Wave-2 Slice `M4`)
 
-**AuthorityEffect:** None. · **Lean `4.33.0`:** [`../lean4/QualiaThreeWayVerdict.lean`](../lean4/QualiaThreeWayVerdict.lean) (`import Init`, `import ChalmersCore`, `26` theorems: `10 []`, `15 [propext]`, `1 [propext, Quot.sound]`, `0 Classical.choice`, `0 sorryAx`, plus `5` in [`../lean4/ChalmersCore.lean`](../lean4/ChalmersCore.lean))
-**Python & Receipt:** [`../code/python/qualia_three_way_verdict_audit.py`](../code/python/qualia_three_way_verdict_audit.py) (`7` gen + `2` replay = `9/9`, `0` floats) · [`../evidence/qualia_three_way_verdict_receipt.json`](../evidence/qualia_three_way_verdict_receipt.json)
+**AuthorityEffect:** None. · **Lean `4.33.0`:** [`../lean4/QualiaThreeWayVerdict.lean`](../lean4/QualiaThreeWayVerdict.lean) (`import Init`, `import ChalmersCore`, `31` theorems: `12 []`, `18 [propext]`, `1 [propext, Quot.sound]`, `0 Classical.choice`, `0 sorryAx`, plus `6` in [`../lean4/ChalmersCore.lean`](../lean4/ChalmersCore.lean))
+**Python & Receipt:** [`../code/python/qualia_three_way_verdict_audit.py`](../code/python/qualia_three_way_verdict_audit.py) (`8` gen + `2` replay = `10/10`, `0` floats) · [`../evidence/qualia_three_way_verdict_receipt.json`](../evidence/qualia_three_way_verdict_receipt.json)
 **Swarm (`5/5` `VERIFIED`):** [`../manifests/m4_dark_copy_fork_manifest.json`](../manifests/m4_dark_copy_fork_manifest.json) · [`../evidence/m4_dark_copy_fork_swarm_receipt.json`](../evidence/m4_dark_copy_fork_swarm_receipt.json) · [`../evidence/m4_swarm_runs_bundle.tar.gz`](../evidence/m4_swarm_runs_bundle.tar.gz)
 
 **Scope & Open Bridges:** Every formal result holds strictly **on terms** (`Terms`, `supplies_terms`, `holds_on`) over `ChalmersCore.lean` and `QualiaThreeWayVerdict.lean`. `M4` adds [`CH-12`](../paper_claim_ledger.md#ch-12) and [`UM-09`](../paper_claim_ledger.md#um-09) at `LEAN4_CHECKED` and promotes [`UM-06`](../paper_claim_ledger.md#um-06) to `LEAN4_CHECKED` on external `FirstPersonEncounterTerms`, while [`CH-11`](../paper_claim_ledger.md#ch-11), [`UM-07`](../paper_claim_ledger.md#um-07), [`SD-08A`](../paper_claim_ledger.md#sd-08a), [`SD-08C`](../paper_claim_ledger.md#sd-08c), and [`SD-08D`](../paper_claim_ledger.md#sd-08d) remain `OPEN_BRIDGE`.
@@ -18,7 +18,7 @@
 
 ---
 
-## 1. Fork A, Fork B, and Adversarial Mechanisms (`26` Theorems in `QualiaThreeWayVerdict.lean`)
+## 1. Fork A, Fork B, and Adversarial Mechanisms (`31` Theorems in `QualiaThreeWayVerdict.lean`)
 
 ### 1.1 Fork A — Constitutive Bridge Gates, Non-Self-Referential `HasForkAOnPi` & `N`-Step Replacement
 
@@ -43,7 +43,7 @@ For any `U` and `P : U × Bool -> Prop`, `(SeparatingPredicate P /\ RelabelInvar
 
 ### 2.1 Deterministic Python Audit (`qualia_three_way_verdict_audit.py`)
 
-Verified via [`qualia_three_way_verdict_audit.py`](../code/python/qualia_three_way_verdict_audit.py) (`zero_float_ast_verified: true`, `int`/`bool`/`Fraction` only) and [`qualia_three_way_verdict_receipt.json`](../evidence/qualia_three_way_verdict_receipt.json) (`7/7` gen + `2` replay = `9/9`):
+Verified via [`qualia_three_way_verdict_audit.py`](../code/python/qualia_three_way_verdict_audit.py) (`zero_float_ast_verified: true`, `int`/`bool`/`Fraction` only) and [`qualia_three_way_verdict_receipt.json`](../evidence/qualia_three_way_verdict_receipt.json) (`8/8` gen + `2` replay = `10/10`):
 
 | Method (`qualia_three_way_verdict_audit.py`) | Verified Finite Scope | Recorded Receipt Metric |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ Executed via [`run_chalmers_derivation_swarm.py`](../code/python/run_chalmers_de
 
 ## 3. Four-Point Claim Hygiene Summary
 
-1. **Supports:** Within [`ChalmersCore.lean`](../lean4/ChalmersCore.lean) and [`QualiaThreeWayVerdict.lean`](../lean4/QualiaThreeWayVerdict.lean), Lean `4.33.0` (`26` theorems, `0 Classical.choice`, `0 sorryAx`) and Python (`9/9`) check pairwise exclusivity and `QualiaVerdictCertificate`-conditional exhaustion across Forks A/B/C (`CH-12`), public-trace stalk independence (`UM-09`), `AB-PHEN-08` relabeling/external-terms equivalence, `FiniteFiberBivalence` (`24` at `n=4`, `0` overlaps across `1,554` models), `AB-PHEN-17`/`18` bundle deck/section limits, `¬ ReflectiveBivalence E` vs `StrongBlock`, wrong-`stepU` projectability, and `UM-06` on external `FirstPersonEncounterTerms`.
+1. **Supports:** Within [`ChalmersCore.lean`](../lean4/ChalmersCore.lean) and [`QualiaThreeWayVerdict.lean`](../lean4/QualiaThreeWayVerdict.lean), Lean `4.33.0` (`31` theorems in `QualiaThreeWayVerdict.lean` + `6` in `ChalmersCore.lean`, `0 Classical.choice`, `0 sorryAx`) and Python (`10/10`) check pairwise exclusivity and `QualiaVerdictCertificate`-conditional exhaustion across Forks A/B/C (`CH-12`), public-trace stalk independence (`UM-09`), `AB-PHEN-08` relabeling/external-terms equivalence, `FiniteFiberBivalence` (`24` at `n=4`, `0` overlaps across `1,554` models), `AB-PHEN-17`/`18` bundle deck/section limits, `¬ ReflectiveBivalence E` vs `StrongBlock`, wrong-`stepU` projectability, and `UM-06` on external `FirstPersonEncounterTerms`.
 2. **Does not support:** Metaphysical selection among Forks A/B/C ([`CH-11`](../paper_claim_ledger.md#ch-11), [`UM-07`](../paper_claim_ledger.md#um-07), [`SD-08A`](../paper_claim_ledger.md#sd-08a) stay `OPEN_BRIDGE`), geometry-derived transport/phase ([`SD-08D`](../paper_claim_ledger.md#sd-08d)), `3+1D` continuum gravity/QFT ([`SD-08C`](../paper_claim_ledger.md#sd-08c)), `OWE-10704`, `OWE-51`, or live trials (`0` executed across `CH-01`, `QP-03`, `SD-04B`, `GR-08`).
 3. **Narrowest claim:** On the declared finite `EnactedCarrierPi`, `ConstitutiveBridgeCandidate`, `IntrinsicBundleLift`, `FiniteCarrierBase`, and `FirstPersonEncounterTerms` types, `HasForkAOnPi E`, `HasForkBOnPi E`, and `ReflectiveBivalence E` are mutually exclusive; every certified `QualiaVerdictCertificate E` lands in A, B (with supplied `¬ ReflectiveBivalence E`), or C; public traces alone do not fix `enactedStalkPresent`; and `closedEncounterTerms` closes all four `UM-06` projections on `piStarFlat` while excluding comparators.
 4. **Next test needed:** Delete `experiments/chalmers/runs/` and run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` and `py -3.12 experiments/chalmers/code/python/run_chalmers_derivation_swarm.py --mode verify` across all five receipts (`m1b`, `m2`, `m5`, `m3`, `m4`) offline.
