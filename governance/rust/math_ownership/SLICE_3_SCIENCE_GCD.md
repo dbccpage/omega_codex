@@ -35,5 +35,8 @@ prior CI groups; no local native build resumes after the disk stop.
 Regenerate the census after committing production source, bind the current
 provider file without resealing historical receipts, re-review every changed
 source and verify all manifest inputs against Git objects. Keep findings open
-until the actual provider and consumer commands pass. These scoped tests do not
+until the actual provider and consumer commands pass. At reviewed head
+`32e221db0`, both provider tests and all 41 selected consumer units passed, with
+zero selected failures or ignores. All 14 findings now have verified routines
+and are resolved. These scoped tests do not
 measure the outstanding per-file 85 percent unit-only coverage floor.

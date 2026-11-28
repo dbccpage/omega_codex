@@ -63,8 +63,9 @@ earlier batch receipts remain frozen at their original tested snapshots.
 The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
 Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
 [routines](slice3_science_gcd_routines.jsonl) precede edits. The
-[receipt](slice3_science_gcd_receipt.json) records 16 new unit methods and pending
-execution of 43 selected provider/domain tests. All 14 findings remain open.
+[receipt](slice3_science_gcd_receipt.json) records 43 passing selected unit
+methods, including both provider units and all 14 new domain regressions. All
+14 findings have verified remediation and are resolved.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
