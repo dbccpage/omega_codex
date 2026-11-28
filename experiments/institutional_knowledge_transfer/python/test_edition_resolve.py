@@ -1,7 +1,8 @@
 """Relocation passes; a changed digest, a missing object, and a stale import do not."""
 import json
 
-from editions import BASE, ROOT, accepts, failure_kind, resolve_at, sha
+from current_audit import PR589_FAILURES, current_report
+from editions import BASE, OUT, ROOT, accepts, failure_kind, resolve_at, sha
 
 RECEIPT = "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json"
 
@@ -26,6 +27,28 @@ def main():
     print("PASS relocation; changed digest, missing object, and stale import rejected")
     print(f"relocated {RECEIPT} -> {moved['path']}")
     print(f"stale import {source}")
+    manifest = json.loads((OUT / "source_manifest.json").read_text(encoding="utf-8"))
+    row = next(item for item in manifest["file_hashes"] if item["path"] == "AGENTS.md")
+    at_head = resolve_at("HEAD", row["path"], row["sha256"])
+    at_base = resolve_at(BASE, row["path"], row["sha256"])
+    if at_head["status"] != "changed" or at_head["revision"] != "HEAD" or at_base["status"] != "exact":
+        raise SystemExit("AGENTS.md no longer separates HEAD from the historical base")
+    report = current_report("HEAD")
+    if report["revision"] != "HEAD" or report["edition_report_written"] is not False:
+        raise SystemExit("current report is not an unwritten HEAD audit")
+    if report["historical_failures_from_pr_589"] != list(PR589_FAILURES):
+        raise SystemExit("the three #589 failures were dropped")
+    got = next((item for item in report["changed_bytes"] if item["path"] == row["path"]), None)
+    expected = {"path": row["path"], "recorded_sha256": row["sha256"], "live_sha256": at_head["sha256"],
+                "bytes": len(at_head["data"]), "revision": "HEAD"}
+    if got != expected:
+        raise SystemExit(f"HEAD manifest row was not resolved in HEAD: {got}")
+    historical = resolve_at(BASE, RECEIPT, sha(live))
+    listed = [item for item in report["moved_paths"] if item["path"] == RECEIPT]
+    if historical["status"] != "relocated" or listed != [{
+            "path": RECEIPT, "resolved_path": historical["path"], "sha256": sha(live), "revision": BASE}]:
+        raise SystemExit(f"historical relocation was replaced: {listed}")
+    print("PASS current HEAD audit resolves manifest rows in HEAD")
 
 
 if __name__ == "__main__":
