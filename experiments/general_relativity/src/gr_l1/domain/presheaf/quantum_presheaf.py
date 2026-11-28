@@ -26,6 +26,7 @@ from gr_l1.domain.presheaf.density import (
     try_schatten1_distance,
 )
 from gr_l1.domain.result import DomainError, Err, Ok, Result
+from gr_l1.domain.solvers.exact_lp import ExactL1Result, solve_exact_l1_quotient_checked
 
 StateCarrier = DensityMatrix | DensityMatrixCandidate
 _VALID_METRICS = ("schatten1", "hilbert_schmidt_sq", "entrywise_l1")
@@ -126,7 +127,17 @@ def try_observer_pairing(
     if isinstance(state_res, Err):
         return state_res
     rho = state_res.value
-    if not isinstance(effect, BasicMatrix) or effect.shape() != (rho.dim, rho.dim):
+    if not isinstance(effect, BasicMatrix) or not all(
+        isinstance(entry, GaussianRational) for entry in effect.as_slice()
+    ):
+        return Err(
+            DomainError(
+                "INVALID_EFFECT",
+                "Observer effect must be a BasicMatrix of GaussianRational entries",
+            ),
+            refusal=True,
+        )
+    if effect.shape() != (rho.dim, rho.dim):
         return Err(
             DomainError(
                 "SHAPE_MISMATCH",
@@ -273,6 +284,11 @@ class QuantumPresheaf:
     def get_state(self, event: CausalEvent) -> StateCarrier | None:
         """Return local state carrier at event, or None if unassigned."""
         return dict(self.states).get(event.label)
+
+    def assigned_events(self) -> tuple[CausalEvent, ...]:
+        """Return causal events that currently carry an assigned local state."""
+        assigned_labels = {lbl for lbl, _ in self.states}
+        return tuple(ev for ev in self.causal_set.events if ev.label in assigned_labels)
 
     def restriction(
         self, x: CausalEvent, y: CausalEvent
@@ -665,6 +681,28 @@ class CechCohomology:
             d0[row_i][v_idx[a]] = Fraction(-1)
             d0[row_i][v_idx[b]] = Fraction(1)
         return Ok(_is_in_column_space_q(d0, g_vec))
+
+    def try_cochain_l1_obstruction(
+        self, edge_values: Mapping[tuple[int, int], int | Fraction]
+    ) -> Result[ExactL1Result, DomainError]:
+        """Compute exact rational L1 quotient norm of a 1-cochain on the poset skeleton."""
+        if not isinstance(edge_values, Mapping):
+            return Err(
+                DomainError("INVALID_COCHAIN", "edge_values must be a Mapping"),
+                refusal=True,
+            )
+        parsed = self._parse_edge_cochain(edge_values)
+        if isinstance(parsed, Err):
+            return parsed
+        verts, edges, _, g_vec = parsed.value
+        if not edges:
+            return solve_exact_l1_quotient_checked([], [])
+        v_idx = {v: i for i, v in enumerate(verts)}
+        d0 = [[Fraction(0) for _ in verts] for _ in edges]
+        for row_i, (a, b) in enumerate(edges):
+            d0[row_i][v_idx[a]] = Fraction(-1)
+            d0[row_i][v_idx[b]] = Fraction(1)
+        return solve_exact_l1_quotient_checked(g_vec, d0)
 
     def try_defect_report(self) -> Result[CechDefectReport, DomainError]:
         """Report completeness, delta^0 restriction defects, and Cech H^1 Betti rank."""

@@ -5,8 +5,8 @@ import GR002
 
 Not imported by `GR002.lean` so `lake build` output stays clean.
 Run `lake env lean GR002/AxiomAudit.lean` inside
-`experiments/general_relativity/lean4/` to verify that all 420 declared theorems
-across all 16 `GR002.*` modules use only standard Core Lean 4 axioms
+`experiments/general_relativity/lean4/` to verify that all 539 audited theorems
+across all 21 `GR002.*` modules use only standard Core Lean 4 axioms
 (`propext`, `Classical.choice`, `Quot.sound`) and zero `sorryAx` or custom axioms.
 -/
 
@@ -465,3 +465,132 @@ across all 16 `GR002.*` modules use only standard Core Lean 4 axioms
 #print axioms GR002.HodgeComplexGeneral.quadForm_lap1_nonneg
 #print axioms GR002.HodgeComplexGeneral.hodge_kernel_iff_harmonic
 #print axioms GR002.HodgeComplexGeneral.hodge_intertwining
+
+-- GR002.IntrinsicLorentzianRegge (35 key theorems / 106 total)
+#print axioms GR002.IntrinsicLorentzianRegge.det_eq_det4
+#print axioms GR002.IntrinsicLorentzianRegge.det_mul
+#print axioms GR002.IntrinsicLorentzianRegge.gramMat_symm
+#print axioms GR002.IntrinsicLorentzianRegge.gramMat_scaleSqTable
+#print axioms GR002.IntrinsicLorentzianRegge.det_cmMat_eq
+#print axioms GR002.IntrinsicLorentzianRegge.cayley_menger_d4
+#print axioms GR002.IntrinsicLorentzianRegge.reindex_gramMat_eq
+#print axioms GR002.IntrinsicLorentzianRegge.det_gramMat_swapVertex0
+#print axioms GR002.IntrinsicLorentzianRegge.det_cmMat_swapVertex0
+#print axioms GR002.IntrinsicLorentzianRegge.cmMinors_eq_gramMinors
+#print axioms GR002.IntrinsicLorentzianRegge.lorentzian_det_cm_pos
+#print axioms GR002.IntrinsicLorentzianRegge.negateSqTable_swaps_31_and_13
+#print axioms GR002.IntrinsicLorentzianRegge.isLorentzian31TableB_negate_eq_13
+#print axioms GR002.IntrinsicLorentzianRegge.isLorentzian13TableB_negate_eq_31
+#print axioms GR002.IntrinsicLorentzianRegge.scaleSqTable_preserves_causal_and_31
+#print axioms GR002.IntrinsicLorentzianRegge.sylvesterInertia4_pos_smul
+#print axioms GR002.IntrinsicLorentzianRegge.scaleSqTable_preserves_31TableB
+#print axioms GR002.IntrinsicLorentzianRegge.So13Q.inv_mul
+#print axioms GR002.IntrinsicLorentzianRegge.So13Q.mul_inv
+#print axioms GR002.IntrinsicLorentzianRegge.So13Q.trace_conj
+#print axioms GR002.IntrinsicLorentzianRegge.So13Q.conj_ne_id_of_ne_id
+#print axioms GR002.IntrinsicLorentzianRegge.planeBoost03_mul
+#print axioms GR002.IntrinsicLorentzianRegge.schurNormalEntry_scale
+#print axioms GR002.IntrinsicLorentzianRegge.schurNormalRatio_scale_invariant
+#print axioms GR002.IntrinsicLorentzianRegge.inducedStarHolonomy_eq_planeBoost
+#print axioms GR002.IntrinsicLorentzianRegge.deficit_zero_iff_doppler_one
+#print axioms GR002.IntrinsicLorentzianRegge.canonLorentz4Simplex_witness
+#print axioms GR002.IntrinsicLorentzianRegge.canonNullFace4Simplex_witness
+#print axioms GR002.IntrinsicLorentzianRegge.boost345Sector_values
+#print axioms GR002.IntrinsicLorentzianRegge.flatBoostReturnStar_flat
+#print axioms GR002.IntrinsicLorentzianRegge.curvedBoostStar_nontrivial
+#print axioms GR002.IntrinsicLorentzianRegge.euclidean4Simplex_rejected
+#print axioms GR002.IntrinsicLorentzianRegge.tampered22Simplex_rejected
+#print axioms GR002.IntrinsicLorentzianRegge.ceTable_is_lorentzian
+#print axioms GR002.IntrinsicLorentzianRegge.allNullFrom0Table_is_lorentzian
+
+-- GR002.StrongLPDuality (11 / all 11 public theorems)
+#print axioms GR002.StrongLPDuality.fm_feasibility_of_eliminated
+#print axioms GR002.StrongLPDuality.farkas_core
+#print axioms GR002.StrongLPDuality.farkas
+#print axioms GR002.StrongLPDuality.lp_weak_duality
+#print axioms GR002.StrongLPDuality.lp_strong_duality
+#print axioms GR002.StrongLPDuality.lp_strong_duality_exists
+#print axioms GR002.StrongLPDuality.weighted_l1_strong_duality_exists
+#print axioms GR002.StrongLPDuality.unit_l1_strong_duality_exists
+#print axioms GR002.StrongLPDuality.ratWitness_strong_duality_check
+#print axioms GR002.StrongLPDuality.cyc_strong_duality_check
+#print axioms GR002.StrongLPDuality.zero_dim_strong_duality_check
+
+-- GR002.ObserverCovariantPairing (18 key theorems / 32 total)
+#print axioms GR002.ObserverCovariantPairing.isMetricObserverTerm_actObserver
+#print axioms GR002.ObserverCovariantPairing.evalInFrame_joint_invariant
+#print axioms GR002.ObserverCovariantPairing.phiObserver_joint_invariant
+#print axioms GR002.ObserverCovariantPairing.phiObserver_covariant_on_terms
+#print axioms GR002.ObserverCovariantPairing.phiObserver_nonneg
+#print axioms GR002.ObserverCovariantPairing.phiObserver_eq_zero_iff
+#print axioms GR002.ObserverCovariantPairing.phiObserver_smul
+#print axioms GR002.ObserverCovariantPairing.phiObserver_pos_homog
+#print axioms GR002.ObserverCovariantPairing.phiObserver_triangle
+#print axioms GR002.ObserverCovariantPairing.phiObserver_so13_converse
+#print axioms GR002.ObserverCovariantPairing.missingTermsDiscrepancy_eq_transport_gap
+#print axioms GR002.ObserverCovariantPairing.R3_so3_is_proper_rotation
+#print axioms GR002.ObserverCovariantPairing.B4Param_mul_inv
+#print axioms GR002.ObserverCovariantPairing.B4Param_inv_mul
+#print axioms GR002.ObserverCovariantPairing.so3_rotation_missing_terms_discrepancy_eq
+#print axioms GR002.ObserverCovariantPairing.boost3_missing_terms_discrepancy_eq
+#print axioms GR002.ObserverCovariantPairing.boost4_param_scaling_and_discrepancy
+#print axioms GR002.ObserverCovariantPairing.missing_terms_discrepancy_eq
+
+-- GR002.PatchGluingHorizon (23 key theorems / 44 total)
+#print axioms GR002.PatchGluingHorizon.overlapTermsMismatchNorm_nonneg
+#print axioms GR002.PatchGluingHorizon.overlapTermsMismatchNorm_eq_zero_iff
+#print axioms GR002.PatchGluingHorizon.phiGlue_nonneg
+#print axioms GR002.PatchGluingHorizon.phiGlue_weak_duality
+#print axioms GR002.PatchGluingHorizon.phiGlue_eq_zero_iff_coboundary
+#print axioms GR002.PatchGluingHorizon.glue_weak_lp_duality
+#print axioms GR002.PatchGluingHorizon.glue_inf_ge_dual
+#print axioms GR002.PatchGluingHorizon.glue_zero_iff_coboundary
+#print axioms GR002.PatchGluingHorizon.glue_obstructed_of_dual_witness
+#print axioms GR002.PatchGluingHorizon.marginal_lp_dual_lower_bound
+#print axioms GR002.PatchGluingHorizon.no_global_joint_state_of_dual_gap
+#print axioms GR002.PatchGluingHorizon.three_patch_pairwise_compatible_globally_obstructed
+#print axioms GR002.PatchGluingHorizon.descendsThrough_iff_fiberConstant
+#print axioms GR002.PatchGluingHorizon.connected_obs_descends_iff_schur_kernel
+#print axioms GR002.PatchGluingHorizon.schur_zero_iff_all_connected_descend
+#print axioms GR002.PatchGluingHorizon.schur_nonzero_yields_descent_blocker
+#print axioms GR002.PatchGluingHorizon.exists_nontrivial_kernel_of_lt
+#print axioms GR002.PatchGluingHorizon.supplies_terms_rank_capacity_bound
+#print axioms GR002.PatchGluingHorizon.supplies_terms_restores_descent
+#print axioms GR002.PatchGluingHorizon.finite_channel_capacity_lower_bound
+#print axioms GR002.PatchGluingHorizon.schur_nonzero_refutes_finite_channel
+#print axioms GR002.PatchGluingHorizon.c12b_incomplete_vs_complete_witness
+#print axioms GR002.PatchGluingHorizon.c12_descent_deficit_witness
+
+-- GR002.ConformalScaleDescent (32 key theorems / 70 total)
+#print axioms GR002.ConformalScaleDescent.q_archimedean_nat
+#print axioms GR002.ConformalScaleDescent.q_inv_nat_lt
+#print axioms GR002.ConformalScaleDescent.descend_exists_iff
+#print axioms GR002.ConformalScaleDescent.descend_unique
+#print axioms GR002.ConformalScaleDescent.classConstant_iff_no_activeObstruction
+#print axioms GR002.ConformalScaleDescent.descend_blocked_of_activeObstruction
+#print axioms GR002.ConformalScaleDescent.suppliesTermsB_eq_true_iff
+#print axioms GR002.ConformalScaleDescent.conformalTerms_not_supplies_metricTerms
+#print axioms GR002.ConformalScaleDescent.externalScale_supplies_metricTerms
+#print axioms GR002.ConformalScaleDescent.externalScale_with_mass_supplies_clockMassTerms
+#print axioms GR002.ConformalScaleDescent.dim_LT_cannot_span_action_or_gravity
+#print axioms GR002.ConformalScaleDescent.pi_eq_iff
+#print axioms GR002.ConformalScaleDescent.conformalEquiv_iff_sign_and_crossRatio
+#print axioms GR002.ConformalScaleDescent.causalSignObs_classConstant
+#print axioms GR002.ConformalScaleDescent.causalConeObs_classConstant
+#print axioms GR002.ConformalScaleDescent.edgeRatioObs_classConstant
+#print axioms GR002.ConformalScaleDescent.dihedralCosSq4_classConstant
+#print axioms GR002.ConformalScaleDescent.weylAnisotropyRatio4_classConstant
+#print axioms GR002.ConformalScaleDescent.nullFocusingSign_classConstant
+#print axioms GR002.ConformalScaleDescent.scaleFree_observables_descend
+#print axioms GR002.ConformalScaleDescent.calibratedObs_refines
+#print axioms GR002.ConformalScaleDescent.calibratedObs_collapses_of_nonnull
+#print axioms GR002.ConformalScaleDescent.calibratedObs_descends_all
+#print axioms GR002.ConformalScaleDescent.calibratedObs_null_fails
+#print axioms GR002.ConformalScaleDescent.kasnerAnisoBase_properties
+#print axioms GR002.ConformalScaleDescent.scaleDependent_observables_obstructed
+#print axioms GR002.ConformalScaleDescent.kasner_exponents_vacuum
+#print axioms GR002.ConformalScaleDescent.kasnerPinch_pi_eq
+#print axioms GR002.ConformalScaleDescent.kasnerPinch_scaleFree_constant
+#print axioms GR002.ConformalScaleDescent.kasnerPinch_degenerates
+#print axioms GR002.ConformalScaleDescent.kasnerPinch_kretschmann_blowup
+#print axioms GR002.ConformalScaleDescent.kasnerPinch_obstruction_and_discharge

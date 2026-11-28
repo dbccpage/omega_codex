@@ -31,6 +31,11 @@ roots = [
   "GR002.QuotientL1Duality",
   "GR002.SimplicialComplex",
   "GR002.HodgeComplexGeneral",
+  "GR002.IntrinsicLorentzianRegge",
+  "GR002.StrongLPDuality",
+  "GR002.ObserverCovariantPairing",
+  "GR002.PatchGluingHorizon",
+  "GR002.ConformalScaleDescent",
 ]
 
 [[lean_lib]]
