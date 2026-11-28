@@ -2,7 +2,8 @@
 
 Covers parity with code/rust/src/linear_algebra/src/backend/basic_matrix.rs,
 code/rust/src/linear_algebra/src/exact_field/{involution,ordered}.rs, and
-code/rust/src/linear_algebra/src/linear_algebra/density.rs.
+code/rust/src/linear_algebra/src/linear_algebra/density.rs, plus regressions for
+PR #591 matrix/density review findings 1-4.
 
 AuthorityEffect: None.
 """
@@ -20,11 +21,15 @@ import pytest
 from gr_l1.domain.presheaf import (
     BasicMatrix,
     CausalEvent,
+    CausalSet,
+    CechCohomology,
+    DecoherenceFunctional,
     DensityMatrix,
     DensityMatrixCandidate,
     DensityMatrixValidationReport,
     GaussianRational,
     OperationLimits,
+    QuantumPresheaf,
     adjoint,
     entrywise_l1_distance,
     hermitian_form,
@@ -141,7 +146,6 @@ def test_basic_matrix_algebra_transpose_and_operation_limits() -> None:
     assert mv_res.is_ok()
     assert mv_res.value == (Fraction(-2), Fraction(-2))
 
-    # Budget boundary: 2x2 * 2x2 uses 4 output elements and 4 * 2 * 2 = 16 scalar ops
     m2 = BasicMatrix.identity(2, Fraction(0), Fraction(1)).value
     assert m2.checked_mul_with_limits(m2, Fraction(0), OperationLimits(4, 16)).is_ok()
     op_err = m2.checked_mul_with_limits(m2, Fraction(0), OperationLimits(4, 15))
@@ -168,12 +172,10 @@ def test_gaussian_rational_pauli_algebra_and_hermitian_ldl_witnesses() -> None:
         assert p_mat.mul(p_mat, GaussianRational.zero()).value == eye2
         assert trace_gaussian(p_mat).value == GaussianRational.zero()
 
-    # XY == iZ
     xy = pauli_x.mul(pauli_y, GaussianRational.zero()).value
     iz = pauli_z.map(lambda z: GaussianRational.imag_unit() * z).value
     assert xy == iz
 
-    # Strictly positive definite Hermitian matrix over Q(i): [[2, 1 - i], [1 + i, 3]]
     pos_herm = _gmat([[(2, 0), (1, -1)], [(1, 1), (3, 0)]])
     ldl_pos = hermitian_ldl(pos_herm)
     assert ldl_pos.is_ok()
@@ -181,7 +183,6 @@ def test_gaussian_rational_pauli_algebra_and_hermitian_ldl_witnesses() -> None:
     assert ldl_pos.value.pivots == (Fraction(2, 1), Fraction(2, 1))
     assert ldl_pos.value.reconstruct().value == pos_herm
 
-    # Zero-pivot-with-nonzero-column indefinite Hermitian matrix: Pauli Y
     ldl_y = hermitian_ldl(pauli_y)
     assert ldl_y.is_ok()
     assert ldl_y.value.is_positive_semidefinite() is False
@@ -189,7 +190,6 @@ def test_gaussian_rational_pauli_algebra_and_hermitian_ldl_witnesses() -> None:
     form_y = hermitian_form(pauli_y, ldl_y.value.witness)
     assert form_y.is_ok() and form_y.value == _gi(-1, 0)
 
-    # Negative-pivot indefinite Hermitian matrix: [[1, 2], [2, 1]] -> pivots (1, -3)
     indef = _gmat([[(1, 0), (2, 0)], [(2, 0), (1, 0)]])
     ldl_indef = hermitian_ldl(indef)
     assert ldl_indef.is_ok()
@@ -201,7 +201,6 @@ def test_gaussian_rational_pauli_algebra_and_hermitian_ldl_witnesses() -> None:
 
 def test_density_matrix_validation_forgery_protection_partial_traces_and_mixture() -> None:
     """Verify separate DensityMatrixCandidate vs DensityMatrix, partial traces, and mixtures."""
-    # Complex pure state |psi> = (3/5)|0> + (4i/5)|1> in Q(i)^2
     psi = (GaussianRational.new(Fraction(3, 5), 0), GaussianRational.new(0, Fraction(4, 5)))
     rho_pure = DensityMatrix.from_amplitudes(psi)
     assert rho_pure.is_pure() is True
@@ -210,7 +209,6 @@ def test_density_matrix_validation_forgery_protection_partial_traces_and_mixture
     assert rho_pure.entry(0, 1) == GaussianRational.new(0, Fraction(-12, 25))
     assert rho_pure.entry(1, 0) == GaussianRational.new(0, Fraction(12, 25))
 
-    # Direct constructor forgery attempt with fake report must fail closed
     bad_mat = _gmat([[(2, 0), (0, 0)], [(0, 0), (-1, 0)]])
     forged_report = DensityMatrixValidationReport(
         trace=Fraction(1, 1),
@@ -225,7 +223,6 @@ def test_density_matrix_validation_forgery_protection_partial_traces_and_mixture
     assert non_herm_cand.is_hermitian() is False
     assert non_herm_cand.validate().error.code == "INVALID_DENSITY_MATRIX"
 
-    # Exact Bell-type entangled state: (3/5)|00> + (4/5)|11> on H_A(2) tensor H_B(2)
     entangled = DensityMatrix.from_amplitudes(
         (Fraction(3, 5), Fraction(0, 1), Fraction(0, 1), Fraction(4, 5))
     )
@@ -237,7 +234,6 @@ def test_density_matrix_validation_forgery_protection_partial_traces_and_mixture
     assert red_b.value == expected_reduced
     assert try_partial_trace(entangled, keep_dim=2).value == expected_reduced
 
-    # Convex mixture and exact distance checks (including irrational singular-value refusal)
     mixed2 = DensityMatrix.maximally_mixed(2)
     blend = rho_pure.try_mixture(Fraction(1, 3), mixed2)
     assert blend.is_ok()
@@ -245,7 +241,6 @@ def test_density_matrix_validation_forgery_protection_partial_traces_and_mixture
     assert Fraction(1, 2) < blend.value.purity() < Fraction(1, 1)
     assert rho_pure.try_mixture(Fraction(3, 2), mixed2).error.code == "INVALID_WEIGHT"
 
-    # Plus state |+><+| = [[1/2, 1/2], [1/2, 1/2]] vs |0><0| has eigenvalues +-1/sqrt(2)
     plus_state = DensityMatrix.from_raw(
         2, (Fraction(1, 2), Fraction(1, 2), Fraction(1, 2), Fraction(1, 2))
     )
@@ -256,9 +251,158 @@ def test_density_matrix_validation_forgery_protection_partial_traces_and_mixture
     assert irrat_s1.is_err() and irrat_s1.is_refusal()
     assert irrat_s1.error.code == "IRRATIONAL_SPECTRUM"
 
-    # Rank-2 orthogonal states in d=3 have rational Schatten-1 distance == 1
     ket0_d3 = DensityMatrix.pure_state((1, 0, 0))
     ket2_d3 = DensityMatrix.pure_state((0, 0, 1))
     assert hs_inner(ket0_d3.matrix, ket2_d3.matrix).value == GaussianRational.zero()
     assert schatten1_distance(ket0_d3, ket2_d3) == Fraction(1, 1)
     assert outer_product((_gi(1, 0),), (_gi(1, 0),)).is_ok()
+
+
+def test_review_finding1_direct_constructor_freezes_mutable_sequence_storage() -> None:
+    """Finding 1 [P2]: Mutating caller list after BasicMatrix(2, 2, entries) cannot alter rho."""
+    entries = [
+        GaussianRational.one(),
+        GaussianRational.zero(),
+        GaussianRational.zero(),
+        GaussianRational.zero(),
+    ]
+    matrix = BasicMatrix(2, 2, entries)  # type: ignore[arg-type]
+    rho = DensityMatrixCandidate(matrix).validate().value
+    entries[0] = GaussianRational.new(-1)
+
+    assert type(matrix.as_slice()) is tuple
+    assert matrix.entry(0, 0) == GaussianRational.one()
+    assert trace_gaussian(rho.matrix).value == GaussianRational.one()
+    assert rho.trace() == Fraction(1, 1)
+    assert hash(matrix) == hash(rho.matrix)
+
+    e0 = CausalEvent(0)
+    cs = CausalSet.from_relations((e0,), ())
+    mutable_states = [(0, rho)]
+    qp = QuantumPresheaf(cs, states=mutable_states)  # type: ignore[arg-type]
+    mutable_states.clear()
+    assert qp.get_state(e0) == rho
+
+    eye2 = BasicMatrix.identity(2, GaussianRational.zero(), GaussianRational.one()).value
+    op_eval = DecoherenceFunctional(qp, rho).evaluate_operators(eye2, eye2)
+    assert op_eval.is_ok() and op_eval.value == GaussianRational.one()
+
+
+def test_review_finding2_ldl_reconstruct_refuses_stopped_factorizations() -> None:
+    """Finding 2 [P2]: reconstruct() refuses NEGATIVE_PIVOT and ZERO_PIVOT early stops."""
+    neg_diag = _gmat([[(-1, 0), (0, 0)], [(0, 0), (1, 0)]])
+    ldl_neg = hermitian_ldl(neg_diag).value
+    assert ldl_neg.outcome_kind == "NEGATIVE_PIVOT"
+    rec_neg = ldl_neg.reconstruct()
+    assert rec_neg.is_err() and rec_neg.is_refusal()
+    assert rec_neg.error.code == "INCOMPLETE_FACTORIZATION"
+
+    pauli_x = _gmat([[(0, 0), (1, 0)], [(1, 0), (0, 0)]])
+    ldl_zero = hermitian_ldl(pauli_x).value
+    assert ldl_zero.outcome_kind == "ZERO_PIVOT_WITH_NONZERO_COLUMN"
+    rec_zero = ldl_zero.reconstruct()
+    assert rec_zero.is_err() and rec_zero.is_refusal()
+    assert rec_zero.error.code == "INCOMPLETE_FACTORIZATION"
+
+
+def test_review_finding3_block_involutive_and_general_rational_schatten1_spectra() -> None:
+    """Finding 3 [P2]: 4x4 block +-I_2 states return exact 1; cubic non-rational is UNSUPPORTED."""
+    q = Fraction(1, 4)
+    z = Fraction(0, 1)
+    rho_plus = DensityMatrix.from_raw(
+        4,
+        (
+            q, z, q, z,
+            z, q, z, q,
+            q, z, q, z,
+            z, q, z, q,
+        ),
+    )
+    rho_minus = DensityMatrix.from_raw(
+        4,
+        (
+            q, z, -q, z,
+            z, q, z, -q,
+            -q, z, q, z,
+            z, -q, z, q,
+        ),
+    )
+    s1_res = try_schatten1_distance(rho_plus, rho_minus)
+    assert s1_res.is_ok()
+    assert s1_res.value == Fraction(1, 1)
+
+    e0, e1 = CausalEvent(0), CausalEvent(1)
+    cs = CausalSet.from_relations((e0, e1), ((0, 1),))
+    qp = QuantumPresheaf(cs).assign_state(e0, rho_plus).assign_state(e1, rho_minus)
+    coh = CechCohomology(qp)
+    assert coh.try_coboundary_norm().value == Fraction(1, 1)
+    assert coh.try_h1_obstruction().value == Fraction(1, 1)
+
+    # Non-diagonal 3x3 difference with distinct rational eigenvalues (1/2, -1/3, -1/6)
+    # rotated by Pythagorean unitary U = (1/5)[[3, -4, 0], [4, 3, 0], [0, 0, 5]]
+    u_rot = BasicMatrix.from_rows(
+        [
+            [GaussianRational.new(Fraction(3, 5)), GaussianRational.new(Fraction(-4, 5)), _gi(0)],
+            [GaussianRational.new(Fraction(4, 5)), GaussianRational.new(Fraction(3, 5)), _gi(0)],
+            [_gi(0), _gi(0), _gi(1)],
+        ]
+    ).value
+    diag_a = DensityMatrix.from_diagonal_probs((Fraction(3, 4), Fraction(1, 6), Fraction(1, 12)))
+    diag_b = DensityMatrix.from_diagonal_probs((Fraction(1, 4), Fraction(1, 2), Fraction(1, 4)))
+    u_adj = adjoint(u_rot).value
+    rot_a_mat = u_rot.mul(diag_a.matrix, _gi(0)).value.mul(u_adj, _gi(0)).value
+    rot_b_mat = u_rot.mul(diag_b.matrix, _gi(0)).value.mul(u_adj, _gi(0)).value
+    rot_a = DensityMatrixCandidate(rot_a_mat).validate().value
+    rot_b = DensityMatrixCandidate(rot_b_mat).validate().value
+    assert schatten1_distance(rot_a, rot_b) == Fraction(1, 2)
+
+    # 3x3 difference with charpoly x*(x^2 - 3)/144 (rem_deg == 2, b0 < 0): IRRATIONAL_SPECTRUM
+    third = Fraction(1, 3)
+    twelfth = Fraction(1, 12)
+    sqrt3_a = DensityMatrix.from_raw(
+        3,
+        (
+            third + twelfth, twelfth, z,
+            twelfth, third, twelfth,
+            z, twelfth, third - twelfth,
+        ),
+    )
+    mixed3 = DensityMatrix.maximally_mixed(3)
+    sqrt3_res = try_schatten1_distance(sqrt3_a, mixed3)
+    assert sqrt3_res.is_err() and sqrt3_res.is_refusal()
+    assert sqrt3_res.error.code == "IRRATIONAL_SPECTRUM"
+
+    # Irreducible cubic factor (rem_deg == 3): UNSUPPORTED_SPECTRUM, not IRRATIONAL_SPECTRUM
+    # M = [[1, 1, 1], [1, 0, 0], [1, 0, -1]] has charpoly(M) = x^3 - 3x - 1 (irreducible over Q)
+    cubic_a = DensityMatrix.from_raw(
+        3,
+        (
+            third + twelfth, twelfth, twelfth,
+            twelfth, third, z,
+            twelfth, z, third - twelfth,
+        ),
+    )
+    cubic_res = try_schatten1_distance(cubic_a, mixed3)
+    assert cubic_res.is_err() and cubic_res.is_refusal()
+    assert cubic_res.error.code == "UNSUPPORTED_SPECTRUM"
+
+
+def test_review_finding4_mul_vec_and_seeds_reject_float_accumulators() -> None:
+    """Finding 4 [P2]: Floating-point zero_val/one_val seeds are refused before arithmetic."""
+    tiny = Fraction(1, 10**400)
+    mat = BasicMatrix.from_rows([[tiny]]).value
+
+    bad_mv = mat.mul_vec((Fraction(1),), 0.0)  # type: ignore[arg-type]
+    assert bad_mv.is_err() and bad_mv.is_refusal()
+    assert bad_mv.error.code == "FLOAT_FORBIDDEN"
+
+    good_mv = mat.mul_vec((Fraction(1),), Fraction(0))
+    assert good_mv.is_ok()
+    assert good_mv.value == (tiny,)
+    assert good_mv.value[0] > 0
+
+    bad_mul = mat.mul(mat, 0.0)  # type: ignore[arg-type]
+    assert bad_mul.is_err() and bad_mul.error.code == "FLOAT_FORBIDDEN"
+    assert BasicMatrix.zero(0, 0, 0.0).error.code == "FLOAT_FORBIDDEN"
+    assert BasicMatrix.identity(1, 0.0, Fraction(1)).error.code == "FLOAT_FORBIDDEN"
+    assert BasicMatrix.identity(1, Fraction(0), 1.0).error.code == "FLOAT_FORBIDDEN"

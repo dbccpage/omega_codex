@@ -121,6 +121,12 @@ class DecoherenceFunctional:
     initial_factors: tuple[int, ...] | None = None
     link_phases: tuple[tuple[tuple[int, int], GaussianRational], ...] = ()
 
+    def __post_init__(self) -> None:
+        if self.initial_factors is not None:
+            object.__setattr__(self, "initial_factors", tuple(self.initial_factors))
+        frozen_phases = tuple(((pair[0], pair[1]), ph) for pair, ph in self.link_phases)
+        object.__setattr__(self, "link_phases", frozen_phases)
+
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, DecoherenceFunctional):
             return False
