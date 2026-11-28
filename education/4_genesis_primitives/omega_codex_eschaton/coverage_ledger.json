@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "repositories": {
     "19L57G1": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
     "omega_codex": "369cd5687409cb43a963a875f172703cc5c26d65"
@@ -178,6 +178,13 @@
       "path": "dag/derivations/08_succession",
       "git_object": "6feb425b96f6122a9f8090fb10821feab478e109",
       "files": 126
+    },
+    {
+      "repo": "omega_codex",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems",
+      "git_object": "f374fbbba307f9a42764ba2fbfb6b6196fa3ce39",
+      "files": 72,
+      "lean_files": 34
     }
   ],
   "existing_indexes": {
@@ -238,6 +245,18 @@
         "DiffInterface.ObsQuotient": {
           "line": 72,
           "source_signature": "def ObsQuotient (O : DiffObs X R) : Type"
+        },
+        "DiffInterface.kernelObs": {
+          "line": 54,
+          "source_signature": "def kernelObs (view : X → V) : DiffObs X (V × V)"
+        },
+        "DiffInterface.kernel_zeroRel": {
+          "line": 61,
+          "source_signature": "theorem kernel_zeroRel (view : X → V) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "DiffInterface.ObsQuotient.mk": {
+          "line": 74,
+          "source_signature": "def ObsQuotient.mk (O : DiffObs X R) (x : X) : ObsQuotient O"
         }
       },
       "holds_on": [
@@ -252,7 +271,7 @@
       "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "model_specialization",
       "decision": "Repackage the five observer fields at Type 0.",
-      "disposition": "verified",
+      "disposition": "correspondence_verified",
       "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
     },
     {
@@ -278,6 +297,18 @@
         "DiffInterface.ObsQuotient": {
           "line": 72,
           "source_signature": "def ObsQuotient (O : DiffObs X R) : Type"
+        },
+        "DiffInterface.kernelObs": {
+          "line": 54,
+          "source_signature": "def kernelObs (view : X → V) : DiffObs X (V × V)"
+        },
+        "DiffInterface.kernel_zeroRel": {
+          "line": 61,
+          "source_signature": "theorem kernel_zeroRel (view : X → V) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "DiffInterface.ObsQuotient.mk": {
+          "line": 74,
+          "source_signature": "def ObsQuotient.mk (O : DiffObs X R) (x : X) : ObsQuotient O"
         }
       },
       "holds_on": [
@@ -292,7 +323,7 @@
       "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "source_equality",
       "decision": "Identical source after LF normalization. Raw Git blob identities recorded separately.",
-      "disposition": "verified",
+      "disposition": "correspondence_verified",
       "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
     },
     {
@@ -321,6 +352,10 @@
         "ObsDescent.descend_unique": {
           "line": 134,
           "source_signature": "theorem descend_unique (O : DiffObs X R) (f : X → Y)\n    (F G : ObsQuotient O → Y)\n    (hF : ∀ x, F (ObsQuotient.mk O x) = f x)\n    (hG : ∀ x, G (ObsQuotient.mk O x) = f x) : F = G"
+        },
+        "ObsDescent.descend_mk": {
+          "line": 113,
+          "source_signature": "theorem descend_mk (O : DiffObs X R) (f : X → Y)\n    (hf : ClassConstant O f) (x : X) :\n    descend O f hf (ObsQuotient.mk O x) = f x"
         }
       },
       "holds_on": [
@@ -335,7 +370,7 @@
       "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Use the same quotient and question. Factor uniqueness also identifies the two lifts.",
-      "disposition": "verified",
+      "disposition": "correspondence_verified",
       "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
     },
     {
@@ -364,6 +399,10 @@
         "ObsDescent.descend_unique": {
           "line": 134,
           "source_signature": "theorem descend_unique (O : DiffObs X R) (f : X → Y)\n    (F G : ObsQuotient O → Y)\n    (hF : ∀ x, F (ObsQuotient.mk O x) = f x)\n    (hG : ∀ x, G (ObsQuotient.mk O x) = f x) : F = G"
+        },
+        "ObsDescent.descend_mk": {
+          "line": 113,
+          "source_signature": "theorem descend_mk (O : DiffObs X R) (f : X → Y)\n    (hf : ClassConstant O f) (x : X) :\n    descend O f hf (ObsQuotient.mk O x) = f x"
         }
       },
       "holds_on": [
@@ -378,7 +417,7 @@
       "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
       "correspondence": "source_equality",
       "decision": "Identical source after LF normalization. Raw Git blob identities recorded separately.",
-      "disposition": "verified",
+      "disposition": "correspondence_verified",
       "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
     },
     {
@@ -426,7 +465,7 @@
       "omega_owner": "lean4/ZeroEquivalence.lean",
       "correspondence": "model_specialization",
       "decision": "Instantiate the generic setoid theorems directly.",
-      "disposition": "reconstructed_or_reused",
+      "disposition": "maintained_owner_reused",
       "ambient_binders": "{α : Type u} {β : Type v} {γ : Type w}; Kernel takes explicit types; Bool fixtures are closed"
     },
     {
@@ -450,7 +489,7 @@
       "omega_owner": "lean4/ZeroEquivalence.lean",
       "correspondence": "counterexample",
       "decision": "Reuse the existing Boolean control.",
-      "disposition": "verified",
+      "disposition": "maintained_owner_reused",
       "ambient_binders": "{α : Type u} {β : Type v} {γ : Type w}; Kernel takes explicit types; Bool fixtures are closed"
     },
     {
@@ -505,14 +544,238 @@
       "omega_owner": "lean4/ZeroEquivalence.lean",
       "correspondence": "theorem_equivalence",
       "decision": "Compiler-checked bridge to the frozen statements.",
-      "disposition": "verified",
+      "disposition": "correspondence_verified",
       "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "ba90e1b6f05001fe6905ec5cdd494f296fb8a014",
+      "path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "git_blob": "ef4f06cf4c055d471aba9d2b8809e51046b4cb65",
+      "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+      "imports": [
+        "ZeroEquivalence"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.Observation.Observer": {
+          "line": 13,
+          "source_signature": "structure Observer (X : Type u) (R : Type v) where\n  delta : X → X → R\n  Zero : R → Prop\n  zero_refl : ∀ x, Zero (delta x x)\n  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)\n  zero_trans : ∀ {x y z}, Zero (delta x y) → Zero (delta y z) → Zero (delta x z)"
+        },
+        "OmegaCodexEschaton.Observation.ZeroRel": {
+          "line": 20,
+          "source_signature": "def ZeroRel (O : Observer X R) (x y : X) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.obsSetoid": {
+          "line": 22,
+          "source_signature": "def obsSetoid (O : Observer X R) : Setoid X"
+        },
+        "OmegaCodexEschaton.Observation.ObsQuotient": {
+          "line": 26,
+          "source_signature": "def ObsQuotient (O : Observer X R)",
+          "disposition": "maintained_owner_reused",
+          "owner": "Quotient"
+        },
+        "OmegaCodexEschaton.Observation.project": {
+          "line": 28,
+          "source_signature": "def project (O : Observer X R) (x : X) : ObsQuotient O",
+          "disposition": "maintained_owner_reused",
+          "owner": "Quotient.mk"
+        },
+        "OmegaCodexEschaton.Observation.ClassConstant": {
+          "line": 30,
+          "source_signature": "def ClassConstant (O : Observer X R) (f : X → Y) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.descend": {
+          "line": 33,
+          "source_signature": "def descend (O : Observer X R) (f : X → Y) (h : ClassConstant O f) : ObsQuotient O → Y",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ZeroEquivalence.unaryFactor"
+        },
+        "OmegaCodexEschaton.Observation.descend_project": {
+          "line": 36,
+          "source_signature": "theorem descend_project (O : Observer X R) (f : X → Y) (h : ClassConstant O f) (x : X) :\n    descend O f h (project O x) = f x"
+        },
+        "OmegaCodexEschaton.Observation.descends_iff": {
+          "line": 39,
+          "source_signature": "theorem descends_iff (O : Observer X R) (f : X → Y) :\n    (∃ F : ObsQuotient O → Y, ∀ x, F (project O x) = f x) ↔ ClassConstant O f",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ZeroEquivalence.unary_descends_iff"
+        },
+        "OmegaCodexEschaton.Observation.factor_unique": {
+          "line": 43,
+          "source_signature": "theorem factor_unique (O : Observer X R) (f : X → Y) (h : ClassConstant O f)\n    (F : ObsQuotient O → Y) (hF : ∀ x, F (project O x) = f x) : F = descend O f h",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ZeroEquivalence.unaryFactor_unique"
+        },
+        "OmegaCodexEschaton.Observation.kernelObs": {
+          "line": 47,
+          "source_signature": "def kernelObs (view : X → R) : Observer X (R × R)"
+        },
+        "OmegaCodexEschaton.Observation.kernel_zeroRel": {
+          "line": 54,
+          "source_signature": "theorem kernel_zeroRel (view : X → R) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "OmegaCodexEschaton.Observation.SameProfile": {
+          "line": 62,
+          "source_signature": "def SameProfile (observe : ∀ i, X → V i) (a b : X) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.profileObs": {
+          "line": 65,
+          "source_signature": "def profileObs (observe : ∀ i, X → V i) : Observer X Prop"
+        },
+        "OmegaCodexEschaton.Observation.task_descent_iff": {
+          "line": 75,
+          "source_signature": "theorem task_descent_iff (observe : ∀ i, X → V i) (task : X → A) :\n    (∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x) ↔\n      ∀ x y, SameProfile observe x y → task x = task y"
+        },
+        "OmegaCodexEschaton.Observation.task_descent_unique": {
+          "line": 80,
+          "source_signature": "theorem task_descent_unique (observe : ∀ i, X → V i) (task : X → A)\n    (F G : ObsQuotient (profileObs observe) → A)\n    (hF : ∀ x, F (project _ x) = task x) (hG : ∀ x, G (project _ x) = task x) : F = G"
+        },
+        "OmegaCodexEschaton.Observation.collapsed_quotient_barrier": {
+          "line": 86,
+          "source_signature": "theorem collapsed_quotient_barrier (observe : ∀ i, X → V i) (task : X → A) (a b : X)\n    (same : SameProfile observe a b) (different : task a ≠ task b) :\n    ¬ ∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x"
+        }
+      },
+      "holds_on": [
+        "comparison and zero predicate",
+        "three zero-equivalence laws",
+        "specified unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Recreate the selected observer interface and reporting constructor. The class type and projection wrap Lean core. The lift wraps unaryFactor and the two general proof steps specialize maintained ZeroEquivalence theorems. Recover pointwise profile equality from PreMssn. Repackage it as an observer and specialize native unary descent for indexed tasks.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "{X : Type u} {R : Type v} {Y : Type w}; indexed profiles use {I : Type v} {V : I → Type w} and independent task answers {A : Type s}.",
+      "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
+      "evidence": "verification/observation.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "035a70c87fe99ca5ad90b78598eaf83493ae7535",
+      "path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "git_blob": "537eca83a62813a3b31c53c013f1baa839d0f6e2",
+      "sha256_lf": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+      "imports": [
+        "OmegaCodexEschaton.Observation",
+        "Derivation.ObsDescent"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ObservationCompat.ofFrozen": {
+          "line": 12,
+          "source_signature": "def ofFrozen (O : DiffInterface.DiffObs X R) : Observer X R"
+        },
+        "OmegaCodexEschaton.ObservationCompat.toFrozen": {
+          "line": 15,
+          "source_signature": "def toFrozen (O : Observer X R) : DiffInterface.DiffObs X R"
+        },
+        "OmegaCodexEschaton.ObservationCompat.frozen_roundtrip": {
+          "line": 18,
+          "source_signature": "theorem frozen_roundtrip (O : DiffInterface.DiffObs X R) : toFrozen (ofFrozen O) = O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.native_roundtrip": {
+          "line": 20,
+          "source_signature": "theorem native_roundtrip (O : Observer X R) : ofFrozen (toFrozen O) = O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.zeroRel_iff": {
+          "line": 22,
+          "source_signature": "theorem zeroRel_iff (O : DiffInterface.DiffObs X R) (x y : X) :\n    ZeroRel (ofFrozen O) x y ↔ DiffInterface.ZeroRel O x y"
+        },
+        "OmegaCodexEschaton.ObservationCompat.setoid_eq": {
+          "line": 25,
+          "source_signature": "theorem setoid_eq (O : DiffInterface.DiffObs X R) :\n    obsSetoid (ofFrozen O) = DiffInterface.obsSetoid O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.quotient_eq": {
+          "line": 28,
+          "source_signature": "theorem quotient_eq (O : DiffInterface.DiffObs X R) :\n    ObsQuotient (ofFrozen O) = DiffInterface.ObsQuotient O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.project_eq": {
+          "line": 31,
+          "source_signature": "theorem project_eq (O : DiffInterface.DiffObs X R) :\n    project (ofFrozen O) = DiffInterface.ObsQuotient.mk O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.classConstant_iff": {
+          "line": 34,
+          "source_signature": "theorem classConstant_iff (O : DiffInterface.DiffObs X R) (f : X → Y) :\n    ClassConstant (ofFrozen O) f ↔ ObsDescent.ClassConstant O f"
+        },
+        "OmegaCodexEschaton.ObservationCompat.descend_eq": {
+          "line": 37,
+          "source_signature": "theorem descend_eq (O : DiffInterface.DiffObs X R) (f : X → Y) (h : ObsDescent.ClassConstant O f) :\n    descend (ofFrozen O) f h = ObsDescent.descend O f h"
+        },
+        "OmegaCodexEschaton.ObservationCompat.kernelObs_eq": {
+          "line": 40,
+          "source_signature": "theorem kernelObs_eq (view : X → R) :\n    ofFrozen (DiffInterface.kernelObs view) = kernelObs view"
+        }
+      },
+      "holds_on": [
+        "comparison and zero predicate",
+        "three zero-equivalence laws",
+        "specified unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Check both translations and identify the setoid, projections, constancy, quotient lift and reporting constructor on frozen universes.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0}",
+      "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
+      "evidence": "verification/observation_compat.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "13ddfcd35f68b350af528a77ce3a2f2431b28e2c",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Observation.lean",
+      "git_blob": "ea3f3261e1b30dcec81016bc60d5420a4f0afe33",
+      "sha256_lf": "729b3a6f64cde47e4fb3ccb6da95f9574c0700072807fc4e42e153e3e715f28c",
+      "imports": [
+        "Paper"
+      ],
+      "declarations": {
+        "PreMssn.Observation.SameProfile": {
+          "line": 10,
+          "source_signature": "def SameProfile {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) (a b : A) : Prop"
+        },
+        "PreMssn.Observation.profileSetoid": {
+          "line": 13,
+          "source_signature": "def profileSetoid {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) : Setoid A"
+        },
+        "PreMssn.Observation.Observed": {
+          "line": 19,
+          "source_signature": "def Observed {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i)"
+        },
+        "PreMssn.Observation.profileClass": {
+          "line": 22,
+          "source_signature": "def profileClass {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) (a : A) : Observed observe"
+        },
+        "PreMssn.Observation.task_descent_iff": {
+          "line": 38,
+          "source_signature": "theorem task_descent_iff {A : Type u} {I : Type v} {V : I → Type w} {S : Type s}\n    (observe : ∀ i, A → V i) (task : A → S) :\n    (∃ f : Observed observe → S, ∀ a, f (profileClass observe a) = task a) ↔\n    (∀ a b, SameProfile observe a b → task a = task b)"
+        },
+        "PreMssn.Observation.task_descent_unique": {
+          "line": 48,
+          "source_signature": "theorem task_descent_unique {A : Type u} {I : Type v} {V : I → Type w} {S : Type s}\n    (observe : ∀ i, A → V i) (task : A → S) (f g : Observed observe → S)\n    (hf : ∀ a, f (profileClass observe a) = task a)\n    (hg : ∀ a, g (profileClass observe a) = task a) : f = g"
+        },
+        "PreMssn.Observation.collapsed_quotient_barrier": {
+          "line": 56,
+          "source_signature": "theorem collapsed_quotient_barrier {A : Type u} {I : Type v} {V : I → Type w}\n    {S : Type s} (observe : ∀ i, A → V i) (task : A → S) (a b : A)\n    (same : SameProfile observe a b) (different : task a ≠ task b) :\n    ¬∃ f : Observed observe → S, ∀ x, f (profileClass observe x) = task x"
+        }
+      },
+      "holds_on": [
+        "indexed family of reports with index-dependent codomains",
+        "named task",
+        "two representatives for the collision control"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Capture SameProfile and the three task statements. The archived setoid, class type and projection correspond by reduction to the native constructions at profileObs. Remaining declarations, including pointed maps, are queued.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{A : Type u} {I : Type v} {V : I → Type w} {S : Type s}",
+      "comparison_verifier": "verify_archived_profiles.py",
+      "lesson": "Genesis_Reconstruction.md#what-the-archive-already-proved"
     }
   ],
   "later_queue": {
-    "S1.2": "Compression.factor_unique_on_image, factor_not_unique_off_image and OmegaCodex.ReadoutDescent; compare LGGR root registration.",
+    "S1.2": "Compression.factor_unique_on_image, factor_not_unique_off_image and OmegaCodex.ReadoutDescent; compare LGGR root registration. Compare PreMssn.history_report_criterion in archived Paper.lean (its image construction uses Classical.choose).",
     "S2-S5": "All other sealed declaration families, including ParkedAudit, according to the charter.",
-    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora."
+    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora.",
+    "WordRecovery": "Archived WordRecovery.lean remains in the inventory for the later encoding and recovery lesson."
   },
   "offline_archives": [
     {
@@ -523,5 +786,11 @@
     }
   ],
   "genesis_root_tree": "17a3c22a8ceed7704f8a30095bb1246c491ec324",
-  "recovered_root": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+  "recovered_root": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4",
+  "dispositions": {
+    "inventoried": "Pinned file in the baseline population. Content review may still be pending.",
+    "correspondence_verified": "Checked agreement of the named representations.",
+    "maintained_owner_reused": "Existing maintained implementation or proof used for the stated task.",
+    "reconstructed_in_omega": "Selected native interface implemented, taught and compiler-checked independently of recovered modules."
+  }
 }

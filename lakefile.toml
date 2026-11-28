@@ -1415,3 +1415,13 @@ roots = [
 name = "EschatonObsDescent"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ObsDescentBridge"]
+
+[[lean_lib]]
+name = "EschatonObservation"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.Observation"]
+
+[[lean_lib]]
+name = "EschatonObservationCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObservationCompat"]

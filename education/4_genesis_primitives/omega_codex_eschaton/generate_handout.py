@@ -782,33 +782,30 @@ def _inspect_pdf(pdf_path: Path, expected_pages: int = EXPECTED_PDF_PAGES) -> di
     try:
         import fitz
 
-        uri_count = 0
-        with fitz.open(pdf_path) as doc:
-            page_count = len(doc)
-            if page_count != expected_pages:
-                raise AssertionError(
-                    f"{pdf_path.name} page count mismatch: expected {expected_pages}, got {page_count}."
-                )
-            for page in doc:
-                for link in page.get_links():
-                    file_target = str(link.get("file", "") or "")
-                    uri_target = str(link.get("uri", "") or "")
-                    if file_target or uri_target.startswith("file:"):
-                        raise AssertionError(
-                            f"{pdf_path.name} contains non-portable local file link: {link}"
-                        )
-                    if uri_target:
-                        uri_count += 1
-        return {"page_count": page_count, "uri_count": uri_count}
-    except ImportError:
-        pages = len(re.findall(rb"/Type\s*/Page\b", raw))
-        if pages != expected_pages:
+    except ImportError as exc:
+        raise RuntimeError(
+            "PDF verification requires PyMuPDF. Install it in the Python environment "
+            "running generate_handout.py (python -m pip install PyMuPDF)."
+        ) from exc
+
+    uri_count = 0
+    with fitz.open(pdf_path) as doc:
+        page_count = len(doc)
+        if page_count != expected_pages:
             raise AssertionError(
-                f"{pdf_path.name} page object count mismatch: expected {expected_pages}, got {pages}."
+                f"{pdf_path.name} page count mismatch: expected {expected_pages}, got {page_count}."
             )
-        if b"file:///" in raw:
-            raise AssertionError(f"{pdf_path.name} contains non-portable file:/// URI.")
-        return {"page_count": pages, "uri_count": 0}
+        for page in doc:
+            for link in page.get_links():
+                file_target = str(link.get("file", "") or "")
+                uri_target = str(link.get("uri", "") or "")
+                if file_target or uri_target.startswith("file:"):
+                    raise AssertionError(
+                        f"{pdf_path.name} contains non-portable local file link: {link}"
+                    )
+                if uri_target:
+                    uri_count += 1
+    return {"page_count": page_count, "uri_count": uri_count}
 
 
 def _build_handout_receipt(
