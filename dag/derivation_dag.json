@@ -11670,9 +11670,14 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md"
+          "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Interpreter_Limits.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json"
         ],
-        "lean_module": "InternalMetatheory"
+        "lean_module": "InternalMetatheory",
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/InterpreterLimits.lean"
+        ]
       },
       "holds_on": [
         "S0_lean_core_host"
@@ -30484,7 +30489,13 @@
           "code/rust/src/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/der_91_eschaton_boundary_weights.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Boundary_Weights.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/BoundaryWeights.lean"
         ]
       }
     },
@@ -33749,10 +33760,16 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md"
+          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/rung_counts.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/SuccessionDuration.lean"
         ]
       }
     },
@@ -109412,8 +109429,8 @@
       "bucket": "OWED",
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Open: every valid two-item response on R2F is isomorphic to one of the five named representatives (Lean …",
-      "statement": "Recovered claim (low value): Open: every valid two-item response on R2F is isomorphic to one of the five named representatives (Lean completeness of the mu1 catalog). Legacy source: research/f_class_distinctness/CLAIMS.md:CL-FCD-CATALOG. Listed in the legacy claim map legacy_2026-11-09/L57-research-06.map.json as L57-research-06/fcd-catalog-completeness-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Completeness of the two-item Reading F repair catalog with new-form arity at most two",
+      "statement": "The archived unrestricted two-item question on R2F has a counterexample. The valid two-item ternary response has a single form of arity 3, which excludes isomorphism with each of the five named unary or binary outputs (ReadingFClasses.catalog_not_exhaustive). The remaining Lean question is whether every valid length-two response whose new forms have arity at most two yields an output isomorphic to one of MarkF, DiagF, LinkF, OutF and InF. The original intake is recorded in research/f_class_distinctness/CLAIMS.md at CL-FCD-CATALOG.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109427,7 +109444,14 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/owe_6191_reading_f_catalog.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_1.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ReadingFClasses.lean"
         ]
       }
     },
@@ -151185,7 +151209,16 @@
         "doc_refs": [
           "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
           "lean4/DerivationSources/Integration/Parallel5043054354/Statements.lean",
-          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean"
+          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+          "lean4/OmegaCodexEschaton/ReadingFClasses.lean"
         ]
       }
     },
@@ -152729,7 +152762,13 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent3_grade_one/RESULTS.md",
-          "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean"
+          "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+          "dag/derivations/integration/agent3_grade_one/der_24263_shared_window_capacity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/WindowCapacity.lean"
         ]
       }
     },
@@ -163220,7 +163259,13 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_source_readouts/results.tsv",
           "dag/derivations/integration/agent4_source_readouts/README.md",
-          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean"
+          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean",
+          "dag/derivations/integration/agent4_source_readouts/der_17119_passage_attachment.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/PassageAttachment.lean"
         ]
       }
     },

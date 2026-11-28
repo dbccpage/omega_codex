@@ -1,0 +1,76 @@
+{
+  "target": "EschatonReadingFClasses",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonReadingFClasses"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/ReadingFClasses.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/ReadingFClasses.lean": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
+    "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean": "0684cd59bce9932f688b965c540c9961dd163f97b638cc2ea2fdca8b30a8c324",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Minimality.lean": "647e56fee0f00f27e60fbe70bc8296083f075c48b40009979064c443744bc778",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/MinimalityF.lean": "04ce2ef3fb6b036f885e1595322824ceeaea03123bd29e36817c33af50c05fc6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Mention.lean": "68722b804252dd95129d8619db0b2e11ac36d4245747aab1acddea52172f6f03",
+    "lean4/OmegaCodexEschaton/ResponsePrices.lean": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RuleBridge.lean": "909ac832299f4b2fe9fa3dc9c10ec74503fb390180d6d38657dde5cd8cae634d",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Progress.lean": "9f49ca4646b68a93c966b324402d33a033fedb143dc7eea98ec8c8c4c455e3f5",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean": "5ac8d7c851033bbe43b7f2aa990aaccf6f676a903afd6f9f16e0481f97d3da29",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/CountTransport.lean": "42834f932042070c8ddcce677ada42a032297243f376227b50063bec6a11d2c1",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Rounds.lean": "f81985bbff91318e4cab5073c7f2adb9c22d3c719cffb586f50549d7ef2e918d",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Counting.lean": "6db7f0d5a8528eadae7678c447fb7d27083ce1ce9ca910ab83cd4524d1ddd5aa"
+  },
+  "lakefile_sha256_lf": "24a540daf0f11392cc83f822f9833dc5c2409f1b8849cfd666c2e475058721fd",
+  "compiler_output": [
+    "'OmegaCodexEschaton.ReadingFClasses.ternaryDelta' does not depend on any axioms",
+    "'OmegaCodexEschaton.ReadingFClasses.ternaryResult' does not depend on any axioms",
+    "'OmegaCodexEschaton.ReadingFClasses.ternary_applies' depends on axioms: [propext]",
+    "'OmegaCodexEschaton.ReadingFClasses.ternary_valid' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ReadingFClasses.catalog' does not depend on any axioms",
+    "'OmegaCodexEschaton.ReadingFClasses.catalog_arities' depends on axioms: [propext]",
+    "'OmegaCodexEschaton.ReadingFClasses.ternary_outside' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive' depends on axioms: [propext, Quot.sound]"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.ReadingFClasses.ternaryDelta": [],
+    "OmegaCodexEschaton.ReadingFClasses.ternaryResult": [],
+    "OmegaCodexEschaton.ReadingFClasses.ternary_applies": [
+      "propext"
+    ],
+    "OmegaCodexEschaton.ReadingFClasses.ternary_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ReadingFClasses.catalog": [],
+    "OmegaCodexEschaton.ReadingFClasses.catalog_arities": [
+      "propext"
+    ],
+    "OmegaCodexEschaton.ReadingFClasses.ternary_outside": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

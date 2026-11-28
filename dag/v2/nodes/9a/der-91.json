@@ -41,6 +41,12 @@
       ]
     },
     {
+      "content_sha256": "83839058f58818e1c1f1027d9e5565c13cd5a5e26d68fc7049415becbcf7d9ca",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -60,6 +66,24 @@
       "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "16840476ada9cc6fb654944e210c94648a45af8d137ff23707eb84e592b6197f",
+      "kind": "local_disk",
+      "path": "dag/derivations/01_pregenesis/der_91_eschaton_boundary_weights.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ad3c77fe8bda6688572d8d6d98f6de2bc9873935974c10a0f4827c04ee956c5a",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Boundary_Weights.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "53fda9bb50bb113b5f82fa02a95132575448b78ae1159d206f2fc1f044db4fa7",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json",
       "role": "document_reference"
     }
   ],

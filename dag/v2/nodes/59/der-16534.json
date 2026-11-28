@@ -17,6 +17,18 @@
       ]
     },
     {
+      "content_sha256": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ResponsePrices.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "kind": "local_disk",
+      "role": "secondary_lean_source",
+      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d"
+    },
+    {
       "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
@@ -33,6 +45,36 @@
       "kind": "local_disk",
       "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean",
       "role": "document_reference"
+    },
+    {
+      "content_sha256": "dd1ab9bedc889674db8932d6982b12606387b1aba20e1ce857aee032d2c854c8",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7d1af7a3e872520f6b58381731cb2d0703083cc710e8fcdbb9296b38fca38359",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Response_Prices.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "53743ce3603225443f5dc0a7aeb70241e9160029f67b5ee25e230759436a6cf4",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
+      "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+      "content_sha256": "66e489644798f558359e01e9c323f7b8b3d1c5531681585cd6bd8a942169b5f2"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
     }
   ],
   "bucket": "DERIVED",

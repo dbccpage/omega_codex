@@ -606,6 +606,210 @@ def check_supply_and_demand() -> dict[str, object]:
     return {"check": "supply_and_demand", "status": "PASS", "status_budget_fuel_cases": count}
 
 
+def check_response_prices() -> dict[str, object]:
+    from itertools import permutations
+
+    results = []
+    for size, pair in [(2, (0, 1)), (3, (1, 2))]:
+        renamings = [p for p in permutations(range(size))
+                     if {p[x] for x in pair} == set(pair)]
+        accepted = []
+        classes = set()
+        for arity in (1, 2):
+            contexts = [c for c in product([None, *range(size)], repeat=arity) if None in c]
+            for args in product(range(size), repeat=arity):
+                def report(datum):
+                    return tuple(tuple(datum if x is None else x for x in c) == args
+                                 for c in contexts)
+                if report(pair[0]) != report(pair[1]):
+                    accepted.append(args)
+                    classes.add(min(tuple(p[x] for x in args) for p in renamings))
+        unary = {args for args in accepted if len(args) == 1}
+        assert unary == {(pair[0],), (pair[1],)}
+        assert (pair[1], pair[1]) in accepted
+        assert len({args for args in classes if len(args) == 1}) == 1
+        results.append((len(accepted), len(classes)))
+    assert results == [(6, 3), (10, 5)]
+    return {"check": "response_prices", "status": "PASS",
+            "L_valid": 6, "L_classes": 3, "F_valid": 10, "F_classes": 5}
+
+
+def check_window_capacity() -> dict[str, object]:
+    counts = []
+    for radius, chain in [(0, 4), (1, 12)]:
+        positions = list(range(radius + 1, chain - radius))
+        cases = 0
+        # The union of all deep windows is 1 through chain - 1.
+        for interior in product((0, 1), repeat=chain - 1):
+            colours = (0, *interior)
+            windows = [colours[i - radius:i + radius + 1] for i in positions]
+            collision = next((i, j) for i in range(len(windows))
+                             for j in range(i + 1, len(windows)) if windows[i] == windows[j])
+            a, b = (windows[i] for i in collision)
+            assert all(reader(a) == reader(b) for reader in (sum, tuple, lambda w: w[0]))
+            assert positions[collision[0]] != positions[collision[1]]
+            cases += 1
+        counts.append(cases)
+    # Two deep positions at n=3, d=0 can have different local windows.
+    assert len({(i % 2,) for i in range(1, 3)}) == 2
+    assert counts == [8, 2048]
+    return {"check": "window_capacity", "status": "PASS",
+            "two_colour_radius_zero_chains": counts[0],
+            "two_colour_radius_one_chains": counts[1]}
+
+
+def check_passage_attachment() -> dict[str, object]:
+    gates = set()
+    for retained, protected, columns in product((False, True), (False, True),
+                                               (None, (), ((0,),))):
+        declared = columns is not None
+        zero = not declared or all((0 in col) == (1 in col) for col in columns)
+        gates.add((retained, protected, declared, zero))
+    assert len(gates) == 12
+    assert (True,) * 4 in gates
+    for drop in range(4):
+        assert tuple(i != drop for i in range(4)) in gates
+    assert all(declared or zero for _, _, declared, zero in gates)
+    for col in ((0,), (1,)):
+        assert (0 in col) != (1 in col)
+
+    def degrees(edges):
+        return sorted(sum(x in edge for edge in edges) for x in range(4))
+
+    path = [(0, 1), (1, 2)]
+    shapes = [degrees([*path, (p, 3)]) for p in range(3)]
+    assert shapes == [[1, 1, 2, 2], [1, 1, 1, 3], [1, 1, 2, 2]]
+    return {"check": "passage_attachment", "status": "PASS",
+            "realizable_gate_rows": len(gates), "four_vertex_parent_choices": len(shapes)}
+
+
+def check_boundary_weights() -> dict[str, object]:
+    from collections import Counter
+
+    def twice(cell, signed):
+        total = Counter()
+        for i in range(len(cell)):
+            edge = cell[:i] + cell[i + 1:]
+            for j in range(len(edge)):
+                face = edge[:j] + edge[j + 1:]
+                total[face] += (-1) ** (i + j) if signed else 1
+        return total
+
+    count = 0
+    for size in range(6):
+        for cell in product(range(3), repeat=size):
+            assert all(v == 0 for v in twice(cell, True).values())
+            count += 1
+    assert twice((0, 1, 2), False) == {(0,): 2, (1,): 2, (2,): 2}
+    assert twice((0, 0, 1), False)[(0,)] == 4
+    assert {(x + y) ** 2 for x, y in [(1, 1), (1, -1)]} == {0, 4}
+    # Hold the first potential at zero. All residuals use differences.
+    for c in range(-2, 3):
+        candidates = []
+        for u, v, w in product(range(-4, 5), repeat=3):
+            residual = (4*c-u, u-v, v, u-w, w)
+            candidates.append(sum(abs(x) for x in residual))
+        assert min(candidates) == 4 * abs(c)
+        assert 6 * abs(c) - min(candidates) == 2 * abs(c)
+    return {"check": "boundary_weights", "status": "PASS", "signed_lists": count,
+            "sampled_shared_edge_potentials": 5 * 9**3}
+
+
+def check_interpreter_limits() -> dict[str, object]:
+    # Bits give the number of notes output on each of three indexed sheets.
+    rows = list(product((0, 1), repeat=3))
+    ordered_tables = 0
+    for table in product(rows, repeat=3):
+        diagonal = tuple(table[i][i] + 1 for i in range(3))
+        assert all(diagonal[i] != row[i] for i, row in enumerate(table))
+        assert diagonal not in table
+        ordinary = dict(enumerate(table))
+        first = {**ordinary, None: table[0]}
+        second = {**ordinary, None: diagonal}
+        assert all(first[i] == second[i] for i in ordinary)
+        assert first[None] != second[None]
+        ordered_tables += 1
+    assert ordered_tables == 512
+    return {"check": "interpreter_limits", "status": "PASS",
+            "ordered_three_code_tables_including_duplicates": ordered_tables}
+
+
+def check_reading_f_classes() -> dict[str, object]:
+    swap = {0: 0, 1: 2, 2: 1}
+    counts = []
+    named = {(1,), (1, 1), (1, 2), (1, 0), (0, 1)}
+
+    def canonical(row):
+        return min(row, tuple(swap[x] for x in row))
+
+    for arity in (1, 2, 3):
+        questions = [q for q in product((None, 0, 1, 2), repeat=arity) if None in q]
+        valid = []
+        for row in product(range(3), repeat=arity):
+            def matches(question, value):
+                return tuple(value if x is None else x for x in question) == row
+            if any(matches(q, 1) != matches(q, 2) for q in questions):
+                valid.append(row)
+        classes = {canonical(row) for row in valid}
+        counts.append((len(valid), len(classes)))
+        if arity <= 2:
+            assert classes == {canonical(row) for row in named if len(row) == arity}
+        else:
+            assert (1, 1, 1) in classes and (1, 1, 1) not in named
+    assert counts == [(2, 1), (8, 4), (26, 13)]
+    return {"check": "reading_f_classes", "status": "PASS",
+            "valid_placements_by_arity": [n for n, _ in counts],
+            "output_classes_by_arity": [n for _, n in counts]}
+
+
+def check_succession_duration() -> dict[str, object]:
+    # D adds a datum, F adds a unary form, Q imposes (0,1), S supplies a token.
+    def replay(events):
+        data = forms = 0
+        requirement = False
+        gaps = []
+        tail = 0
+        for event in events:
+            if event == "D":
+                gaps.append(tail)
+                tail = 0
+                data += 1
+            elif event == "F":
+                forms += 1
+                tail += 1
+            elif event == "Q":
+                if data < 2:
+                    return None
+                if not requirement:
+                    requirement = True
+                    tail += 1
+        return (data, forms, requirement), (tuple(gaps), tail)
+
+    before = replay("DFD")
+    after = replay("DDF")
+    assert before == ((2, 1, False), ((0, 1), 0))
+    assert after == ((2, 1, False), ((0, 0), 1))
+    assert replay("DQD") is None
+    assert replay("DDQ") == replay("SDDQQ")
+    accepted = refused = pinned = 0
+    for length in range(6):
+        for events in product("DFQS", repeat=length):
+            run = replay(events)
+            if run is None:
+                refused += 1
+                continue
+            accepted += 1
+            (data, forms, requirement), (gaps, tail) = run
+            assert len(gaps) == data
+            assert sum(gaps) + tail == forms + int(requirement)
+            if (data, forms, requirement) == (2, 0, True):
+                pinned += 1
+                assert (gaps, tail) == ((0, 0), 1)
+    assert accepted + refused == 1365 and pinned > 0
+    return {"check": "succession_duration", "status": "PASS", "successful": accepted,
+            "refused": refused, "ending_with_only_two_data_and_request": pinned}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -668,6 +872,13 @@ def run_all_checks() -> dict[str, object]:
         check_closure_continuation(),
         check_network_fidelity(),
         check_supply_and_demand(),
+        check_response_prices(),
+        check_window_capacity(),
+        check_passage_attachment(),
+        check_boundary_weights(),
+        check_interpreter_limits(),
+        check_reading_f_classes(),
+        check_succession_duration(),
         check_source_and_receipt_hashes(),
     ]
     return {

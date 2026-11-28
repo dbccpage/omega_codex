@@ -31,7 +31,17 @@ TARGETS = {
     "continuation": ("EschatonClosureContinuation", "ClosureContinuation", "closure_continuation.json"),
     "fidelity": ("EschatonNetworkFidelity", "NetworkFidelity", "network_fidelity.json"),
     "supply": ("EschatonSupplyAndDemand", "SupplyAndDemand", "supply_and_demand.json"),
+    "prices": ("EschatonResponsePrices", "ResponsePrices", "response_prices.json"),
+    "capacity": ("EschatonWindowCapacity", "WindowCapacity", "window_capacity.json"),
+    "passage": ("EschatonPassageAttachment", "PassageAttachment", "passage_attachment.json"),
+    "boundary": ("EschatonBoundaryWeights", "BoundaryWeights", "boundary_weights.json"),
+    "interpreters": ("EschatonInterpreterLimits", "InterpreterLimits", "interpreter_limits.json"),
+    "f-classes": ("EschatonReadingFClasses", "ReadingFClasses", "reading_f_classes.json"),
+    "succession": ("EschatonSuccessionDuration", "SuccessionDuration", "succession_duration.json"),
 }
+INTERPRETER_MODULES = ("InterpreterBoundary", "LocalStrategy", "G1Class")
+BOUNDARY_MODULES = ("LadderGeneral", "BoundaryCancellation", "RenamingStructure", "WeightProfile")
+WINDOW_MODULES = ("Quot", "Pigeonhole", "CapacityBound", "ObserverInventory")
 SUPPLY_DEPENDENCIES = {
     "EschatonFrozenMention": ("Derivation.Mention", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
     "EschatonFrozenTraceAlgebra": ("Derivation.TraceAlgebra", "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"),
@@ -93,6 +103,8 @@ def collect(mode):
     if mode == "native":
         names.extend("Observer." + field for field in
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
+    if mode == "passage":
+        names.extend(("PassageTrace", "PassageTrace.idle", "PassageTrace.respond", "PassageTrace.attach"))
     if mode == "stage":
         names.extend("Stage." + field for field in ("mk", "live", "retained", "guarded", "obs"))
     expected = {namespace + name for name in names}
@@ -104,7 +116,7 @@ def collect(mode):
             expected.update("DiffInterface." + group + "." + name for name in public)
     if set(audit) != expected or not expected:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity", "passage", "boundary", "interpreters", "f-classes", "succession") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
@@ -152,6 +164,18 @@ if __name__ == "__main__":
                     ))
                 if name == "EschatonSupplyAndDemand":
                     registrations.extend((lib, info[0]) for lib, info in SUPPLY_DEPENDENCIES.items())
+                if name == "EschatonResponsePrices":
+                    registrations.append(("EschatonFrozenMinimalityF", "Derivation.MinimalityF"))
+                if name == "EschatonWindowCapacity":
+                    registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in WINDOW_MODULES)
+                if name == "EschatonPassageAttachment":
+                    registrations.append(("EschatonFrozenHorizon", "Derivation.Horizon"))
+                if name == "EschatonBoundaryWeights":
+                    registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in BOUNDARY_MODULES)
+                if name == "EschatonInterpreterLimits":
+                    registrations.extend(("EschatonFrozen" + m, "Derivation." + m) for m in INTERPRETER_MODULES)
+                if name == "EschatonReadingFClasses":
+                    registrations.append(("EschatonResearchFClass", "FClassDistinctness"))
                 registrations.append((name, "OmegaCodexEschaton." + leaf))
             for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
@@ -160,9 +184,12 @@ if __name__ == "__main__":
                     expected = []
                     for lib, root in registrations[i:]:
                         source_dir = "lean4"
-                        if lib in ("EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
-                                   "EschatonFrozenFidelityGenerator"):
+                        if lib in tuple("EschatonFrozen" + m for m in WINDOW_MODULES + BOUNDARY_MODULES + INTERPRETER_MODULES) + (
+                                   "EschatonFrozenSeparationCapacity", "EschatonFrozenNoOutsideFidelity",
+                                   "EschatonFrozenFidelityGenerator", "EschatonFrozenMinimalityF", "EschatonFrozenHorizon"):
                             source_dir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+                        if lib == "EschatonResearchFClass":
+                            source_dir = "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean"
                         if lib in SUPPLY_DEPENDENCIES:
                             source_dir = SUPPLY_DEPENDENCIES[lib][1]
                         expected.append({"name": lib, "srcDir": source_dir, "roots": [root]})

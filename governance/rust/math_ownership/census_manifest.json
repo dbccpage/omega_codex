@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "565cfc08b77dac34128bbc518e0e4ee82e048677fdbcad9e8d0f51bb8792b580"
+      "sha256": "ec28a43e39e5c1af9da71d981125f8704cec70359a0dbd247af7c12dfd4027f3"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -46,9 +46,9 @@
   },
   "inputs": [
     {
-      "bytes": 86789,
+      "bytes": 86681,
       "path": "code/rust/Cargo.lock",
-      "sha256": "5c3bacfd25923fd22e22be1ba6a09d79c2c584bd3ce6a704cf48902f816ea808"
+      "sha256": "7b72f8b4717f3059fa3a8c6887f467ac5528d57ca9e5ea6826e397048ff30978"
     },
     {
       "bytes": 5933,
@@ -8311,9 +8311,9 @@
       "sha256": "7ae8c12f2f72ee4fe6f6e23dc5cec164e3fcc8e1911a7ea62967f7f5c8cdeaee"
     },
     {
-      "bytes": 3499,
+      "bytes": 3565,
       "path": "code/rust/core/omega_codex_kernels/Cargo.toml",
-      "sha256": "c64225e1c993626d7c74811a9a956c9bc42e7b47bb38d389c195c7ef32232bfb"
+      "sha256": "da760071eab9f014bdde7d89a3590c4709cf64f1fae9fd9f073dee7ebeeb10a3"
     },
     {
       "bytes": 1333,
@@ -10336,9 +10336,9 @@
       "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
     },
     {
-      "bytes": 27840,
+      "bytes": 29485,
       "path": "code/rust/finite_probability/simplex.rs",
-      "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+      "sha256": "7ec36e1597ec7ed93b551bf3ad822de26a793cad20be24548eb54fd92a7b8229"
     },
     {
       "bytes": 6288,
@@ -12821,9 +12821,9 @@
       "sha256": "1e4a653cd8f90e3028796f3ce1c5d9cef32f28cf1d4ac76670bd7424611e5115"
     },
     {
-      "bytes": 25367,
+      "bytes": 24075,
       "path": "code/rust/number_theory/rational.rs",
-      "sha256": "c9caf470a4d84ed8531a9a5a14f62e62c4dff9df6c6e1df0a96a3189cec2f8ec"
+      "sha256": "3b1b47a31d30828d2cc880d49cdde44a65c40f7e0444312d9ac4d4ce21c339e3"
     },
     {
       "bytes": 3354,
@@ -15516,14 +15516,14 @@
       "sha256": "1d4a2ff24549dcecbcf225523a4d23cef2e28ce540e233883263d1bb14c41788"
     },
     {
-      "bytes": 437,
+      "bytes": 381,
       "path": "code/rust/sciences/biology/Cargo.toml",
-      "sha256": "a86d881a1f2962395d720bd76dd8c0511c082bc2c46df9f332e05c8549c21dc8"
+      "sha256": "fd20bd2c015c137b66869f4713fc4cfa0028c3c4ca98a9e6669f32138cb161ad"
     },
     {
-      "bytes": 5511,
+      "bytes": 5107,
       "path": "code/rust/sciences/biology/biodiversity.rs",
-      "sha256": "b1d51e48724db4bf104ff288f5ad6d2e05c992d2d60d1ec3368fc1f7444fcaf1"
+      "sha256": "4ab1c35f0a72ebccb998ec1b80009b80bd7ee385c1ff8a42661eecd7d7be5344"
     },
     {
       "bytes": 5652,
@@ -15571,9 +15571,9 @@
       "sha256": "8add417f88c956110bc7a34cfae051f1da9d1a19ba54f11afde7446e24cb7094"
     },
     {
-      "bytes": 4901,
+      "bytes": 4478,
       "path": "code/rust/sciences/biology/gene_expression.rs",
-      "sha256": "90809c4849f068dfcdba7da45e22ed08bee12c84837872f243f8d723841b4803"
+      "sha256": "58076294526af36983dcbaf6b21af12ad87793b417fe4ac720ffbe37b6a07128"
     },
     {
       "bytes": 4664,
@@ -15621,9 +15621,9 @@
       "sha256": "e988339162729c616fb2ecc5017920b12f265616643ddf4f2f49d56578e9a3cf"
     },
     {
-      "bytes": 4713,
+      "bytes": 4376,
       "path": "code/rust/sciences/biology/metabolic_pathway.rs",
-      "sha256": "a1b1f8359eacb97cf671e193af9388f988024fc695b498599cc74b31d1b162ff"
+      "sha256": "aa73e92fd450fd27dcf4523adcbc5249d169f9f5fdc5447b05bc76c7b0e3567e"
     },
     {
       "bytes": 4809,
@@ -15646,9 +15646,9 @@
       "sha256": "410a2868591b8c646961f0c179fe11ceb4fdf640b27b9353256ad7856dcdab5f"
     },
     {
-      "bytes": 4816,
+      "bytes": 4407,
       "path": "code/rust/sciences/biology/niche.rs",
-      "sha256": "3854646f570038b65752a33b8bc37540616feb24e0020dd701aecec0fc239d96"
+      "sha256": "fe01eac46b2fa4bed5a5a67573a800b12808932d05415740503c2c2c4c24b3ca"
     },
     {
       "bytes": 3196,
@@ -15761,9 +15761,9 @@
       "sha256": "d31df9880702354c118f118ba391abf138446efaf7e71e4d415643342fffd934"
     },
     {
-      "bytes": 461,
+      "bytes": 405,
       "path": "code/rust/sciences/chemistry/Cargo.toml",
-      "sha256": "2429ef1ee06e0319bb49b1c356ac680101d500497e08d24b5651f978fc2e1124"
+      "sha256": "38e69f8531890334dbd0a6e29f2cf961ea610027be6296b833c068cd30987891"
     },
     {
       "bytes": 3724,
@@ -15781,14 +15781,14 @@
       "sha256": "31c9dd8e0cdcf28e191bde7ccde0d9e5e316ee2edc80944d4e65459e92a2bf57"
     },
     {
-      "bytes": 5546,
+      "bytes": 5085,
       "path": "code/rust/sciences/chemistry/bond.rs",
-      "sha256": "1c561f19111148722fe613431e78312e03226bd18ab45e55aafafe0264e82584"
+      "sha256": "1ba3078c1b8b85fb330a2f2fad8a3b672a243221586d7cfa96290dd7726fb5cb"
     },
     {
-      "bytes": 4396,
+      "bytes": 3939,
       "path": "code/rust/sciences/chemistry/catalysis.rs",
-      "sha256": "d6cff36cb49b279ed7c6406d0f29cccbc74beae301805d698f289cf47695ed3a"
+      "sha256": "2ff804f9f3dffeab1dfa02258068838e9bfff8ad1f057dd432b494b2e7963d09"
     },
     {
       "bytes": 3902,
@@ -15826,9 +15826,9 @@
       "sha256": "0409584be25718450aec763e5195a0758153ffce846f030ded572233dee9c762"
     },
     {
-      "bytes": 4577,
+      "bytes": 4161,
       "path": "code/rust/sciences/chemistry/force_field.rs",
-      "sha256": "9972b68177b07048909a3ef01d622b904c0c0daac241a99d9c1775fd5f2ceab0"
+      "sha256": "14acf1f9cc17e4288519f38f361572747bcb1f458517498f6b4d71fc25a2fb85"
     },
     {
       "bytes": 6749,
@@ -15866,9 +15866,9 @@
       "sha256": "c7dd3e4e926bd5b621d4c2ea49fd97739d6a3846e706093be9b529fa96f69583"
     },
     {
-      "bytes": 4072,
+      "bytes": 3740,
       "path": "code/rust/sciences/chemistry/mass_spectrometry.rs",
-      "sha256": "03ab2bb234343709c7e55e8932702cf2e5fab2a232e70329167349c6066ea7f2"
+      "sha256": "3b202281ff36ca75d4ea099a52e1425c8f2c21e674ec92d549ed00aed09afc90"
     },
     {
       "bytes": 4820,
@@ -16011,9 +16011,9 @@
       "sha256": "798178b935decfc38c4431940a664ce7fc92f508821f016c6135ed33972a0ca2"
     },
     {
-      "bytes": 8405,
+      "bytes": 8097,
       "path": "code/rust/sciences/chemistry/surface_science.rs",
-      "sha256": "56296f014ef79a35247cd4164b3daf14411a75fcec3beb01728b9215377c9ec2"
+      "sha256": "4f48167ca3011f7d1de153a232f5c42b3f8d1f9fab95bbbb2b512fd056b31ca0"
     },
     {
       "bytes": 5348,
@@ -16036,9 +16036,9 @@
       "sha256": "5b59c0bcb5e948a6e2067691dff467bd60ce94286575bd9ecc43f291d5414ad3"
     },
     {
-      "bytes": 397,
+      "bytes": 341,
       "path": "code/rust/sciences/economics/Cargo.toml",
-      "sha256": "b84f6809480de15342a3897bc409da24abd424e491cba3dc8fcb6b45ccd2f5d2"
+      "sha256": "8aaa3e208313d28c5b36bcefd3d607b2165276279b88176b5b909b24bfd3f23c"
     },
     {
       "bytes": 10314,
@@ -16131,9 +16131,9 @@
       "sha256": "3df76b3d1d5483bab508162c8eda70aa8fac02392a8b25a8a364314551abf8d8"
     },
     {
-      "bytes": 5348,
+      "bytes": 4955,
       "path": "code/rust/sciences/economics/development_economics.rs",
-      "sha256": "e743a035f8d49281d7708e1ed68de1f29c0547d9eb1a7ed2a502051da22655a5"
+      "sha256": "ba36e56ea23a02bdddbf30707992e64680de243a5efa1e9fdaf95fabf0354c8f"
     },
     {
       "bytes": 3493,
@@ -16181,9 +16181,9 @@
       "sha256": "60c89b38e7ddbdfda513c6816b44ee93b4cfb6484d9f47d9a54b38a8f0c7e300"
     },
     {
-      "bytes": 4088,
+      "bytes": 3663,
       "path": "code/rust/sciences/economics/gravity_model.rs",
-      "sha256": "ec624a8cfe7b134cabce758ef476abd6c223d9771ffb188308baf0dfd44f7e6f"
+      "sha256": "9572acc97bedbb4097f87f67956383b6e4e79fba6eff4e4f661b4bdd01c45ce7"
     },
     {
       "bytes": 3581,
@@ -16271,9 +16271,9 @@
       "sha256": "22740f1d12cddec372b0c18dd58942dcf87da2dd0fe982fdfdd461f6d73d2f0f"
     },
     {
-      "bytes": 3849,
+      "bytes": 3552,
       "path": "code/rust/sciences/economics/poverty_measure.rs",
-      "sha256": "a42bda281c7878e00204f2d3717c3b2aeda6ad871697fa0f3c45bccd5a3cac9e"
+      "sha256": "d7340784a180dc81a4556b98ff3ec58b12a4ae813012d607de2a5f919b66efc8"
     },
     {
       "bytes": 7107,
@@ -16336,9 +16336,9 @@
       "sha256": "d237719732fcf8647134a026e79e556ba55966007f8b7c31c0260d64185c9fb9"
     },
     {
-      "bytes": 4622,
+      "bytes": 4152,
       "path": "code/rust/sciences/economics/utility_function.rs",
-      "sha256": "1cd00757a092322e8ef55ecfbc1e6e8ef8ebcd2d537b10ebb09a1b885f83efc4"
+      "sha256": "6e2cfe5e17baa1f2acdff83b681e026efb9657f66d8a61369dde0c751aebe342"
     },
     {
       "bytes": 4357,
@@ -16361,9 +16361,9 @@
       "sha256": "5ac881d2ecb9654f481441384349350e6f3ae217c9eb9accadd2fc766e0cd1b6"
     },
     {
-      "bytes": 411,
+      "bytes": 355,
       "path": "code/rust/sciences/machine_learning/Cargo.toml",
-      "sha256": "13f8a2682d38d7b9a50571a7ff26cdaa7e2424574f263703b0cd7da108cffff4"
+      "sha256": "105c472f589d81900657df1f279919609bb0e85e5fa8e564b9b11ba42bd92c07"
     },
     {
       "bytes": 7992,
@@ -16406,9 +16406,9 @@
       "sha256": "7bc3f211eeedd0f61adb6979836d29539e2d0e62dda5b232a28d875dfb8a0be8"
     },
     {
-      "bytes": 4518,
+      "bytes": 4064,
       "path": "code/rust/sciences/machine_learning/diffusion_model.rs",
-      "sha256": "6dc7cb4816963fe7fff2cca262428890381d9d2ad0d9266ec9646053a683a856"
+      "sha256": "1b39928003c2e01e3f60c8c23bda266f2c775ce419d4bdf813118fe364dda62f"
     },
     {
       "bytes": 3563,
@@ -17211,9 +17211,9 @@
       "sha256": "729706350f34eb9b56ccd57ba1f0d9b789e5308ba5d6904d3e39f0c877abf8c4"
     },
     {
-      "bytes": 4193,
+      "bytes": 8099,
       "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs003_observer_geometries.rs",
-      "sha256": "d05a74f2cffcf5a36b46e445d5ee9ff844b23827ea8e117e970644711e13a07c"
+      "sha256": "d50948372f8bd96e92d97dcbf2f99c9b3bc72d9321267c74ab6b6c6225234691"
     },
     {
       "bytes": 526,
@@ -20081,9 +20081,9 @@
       "sha256": "55f62e18a01c97fb7c6b9b39a74cc192e8da456a435c14570071f06e674fc0bb"
     },
     {
-      "bytes": 12995,
+      "bytes": 15734,
       "path": "code/rust/solvers/solver_convex_farkas_feasibility.rs",
-      "sha256": "a55578086b795588f9eaf3e231c37e37605c78d55e5842f992b920095d253515"
+      "sha256": "400f6411bbe2713248f2ac4ee8384a15305a49ec888539fe19550d33f0df6639"
     },
     {
       "bytes": 19239,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "d42227601101dc0ec22bf27ca9923121d2c41b07",
+  "source_revision": "3829568de79869eed33230c8f1080ef008190e96",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [

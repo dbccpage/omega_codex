@@ -70,6 +70,43 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. Two new
+caller units join a seven-unit selection. Its original
+[receipt](slice3_canonical_word_root_receipt.json) preserves the publication
+state; the [local verification](canonical_word_root_local_verification.json)
+records all seven units passing and closes the finding.
+
+The [empty-RREF prerequisite](SLICE_3_EMPTY_RREF.md) has 30 passing local unit
+methods, including extreme zero-area shapes. It leaves PO matrix remediation
+open and uses the existing sealed rational reduction implementation.
+
+The [probability-moment power batch](SLICE_3_PROBABILITY_POWER.md) retires the
+simplex module's private scalar exponentiation and uses the canonical Rational
+constructor and actual unsigned power trait. It preserves the full u32 exponent
+range and reduces accepted raw fractions before powering. Three new unit methods
+join the 22-method simplex group. Its original
+[receipt](slice3_probability_power_receipt.json) preserves the publication state;
+the [local verification](probability_power_local_verification.json) records all
+22 units passing and closes the finding.
+
+The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
+product for both feasibility and certificate bounds. One provider unit and nine
+solver units passed on the reviewed branch and again on the integrated source.
+The solver finding is resolved. The [pre-CI receipt](slice3_farkas_dot_receipt.json),
+[hosted results](slice3_farkas_dot_hosted_verification.json) and
+[integration results](slice3_farkas_dot_integration_verification.json)
+identify the source and checks for each stage.
+
+The [diagonal-state probability batch](SLICE_3_DIAGONAL_PROBABILITY.md) replaces
+GS-003's private simplex validation and half-L1 distance with the existing exact
+finite-probability APIs. Five new caller unit methods, three existing provider
+unit methods and five port integration methods passed locally. The original
+[receipt](slice3_diagonal_probability_receipt.json) preserves publication state;
+the [local verification](diagonal_probability_local_verification.json) closes
+the finding. Physical interpretation remains in quantum physics.
+
 The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
 Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
 [routines](slice3_science_gcd_routines.jsonl) precede edits. The
@@ -83,18 +120,7 @@ joins verified parents without changing their mathematical source bodies. Its
 bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
 records PR #641's repeated 39-test pass and observed merge.
 
-The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
-private u128 root search and uses the actual checked number-theory API directly.
-It preserves all inverse checks and the upper-shell overflow refusal. The [initial receipt](slice3_canonical_word_root_receipt.json) records the new dependency.
-The [local verification](canonical_word_root_local_verification.json) records three
-provider and four caller unit passes at `215af7e10` and closes the root finding.
-
-At the reconciled source `d42227601`, the three CI groups passed locally with
-43 science GCD, seven canonical-root, and 30 empty-RREF unit methods. All
-4,842 census inputs match Git at that revision. The ownership view contains
-47 resolved findings, 1,536 open findings and 28 providers across 4,718
-reviewed files. Per-file unit coverage remains unmeasured. [Commands, named
-methods and artifact hashes](science_gcd_reconciliation_verification.json)
+The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The current integration record separately states which unchanged dependency closures permit reuse.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
@@ -243,20 +269,11 @@ Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
 
-The combined science run at `60a86481b` passed all 209 selected methods. The
-[actual target-kind verification](science_post_inner_products_verification.json)
-corrects the historical forecast: 63 are unit methods and 146 are integration
-methods, classified from the tested Cargo commands. Rust, governance and Lean
-passed on that revision. Original verified
-receipts and the pre-CI forecast remain frozen. No unit-only coverage result is
-inferred from these method counts.
-
 The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
 sealed rational API over canonical matrix storage for later PO comparison.
 Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
-and a bounded extreme-empty-shape regression. The [local RREF verification](empty_rref_local_verification.json)
-records the subsequent execution and its tested revision.
+and a bounded extreme-empty-shape regression; native execution remains unrun.
 The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
-failed jobs on the cited science and functional publications had no start time
+failed jobs on the latest science/functional publications had no start time
 and the explicit free-plan-no-credits-available reason. Billing and runner
 choices remain with the user. No PO finding or coverage requirement closes.

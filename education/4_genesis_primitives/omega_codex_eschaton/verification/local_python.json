@@ -1,7 +1,7 @@
 {
   "schema": "omega_codex_eschaton_local_python_v1",
   "status": "PASS",
-  "check_count": 19,
+  "check_count": 26,
   "checks": [
     {
       "check": "lesson_000_raw_delta_vs_zero",
@@ -164,9 +164,61 @@
       "status_budget_fuel_cases": 210
     },
     {
+      "check": "response_prices",
+      "status": "PASS",
+      "L_valid": 6,
+      "L_classes": 3,
+      "F_valid": 10,
+      "F_classes": 5
+    },
+    {
+      "check": "window_capacity",
+      "status": "PASS",
+      "two_colour_radius_zero_chains": 8,
+      "two_colour_radius_one_chains": 2048
+    },
+    {
+      "check": "passage_attachment",
+      "status": "PASS",
+      "realizable_gate_rows": 12,
+      "four_vertex_parent_choices": 3
+    },
+    {
+      "check": "boundary_weights",
+      "status": "PASS",
+      "signed_lists": 364,
+      "sampled_shared_edge_potentials": 3645
+    },
+    {
+      "check": "interpreter_limits",
+      "status": "PASS",
+      "ordered_three_code_tables_including_duplicates": 512
+    },
+    {
+      "check": "reading_f_classes",
+      "status": "PASS",
+      "valid_placements_by_arity": [
+        2,
+        8,
+        26
+      ],
+      "output_classes_by_arity": [
+        1,
+        4,
+        13
+      ]
+    },
+    {
+      "check": "succession_duration",
+      "status": "PASS",
+      "successful": 453,
+      "refused": 912,
+      "ending_with_only_two_data_and_request": 22
+    },
+    {
       "check": "source_and_receipt_hash_audit",
       "status": "PASS",
-      "verified_files_count": 48,
+      "verified_files_count": 55,
       "derivation_census_counts_consistent": "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 (metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
     }
   ]
