@@ -10,6 +10,7 @@ import json
 from typing import Any
 
 from .e2e_common import (
+    EXTERNAL_LEAN_SOURCES_SKIP_HREFS,
     PINNED_REVIEW_BRIDGES_RECEIPT_DIGEST,
     PINNED_SIGNED_SUM_COUNT_BYTES,
     PINNED_SIGNED_SUM_COUNT_SHA256,
@@ -33,6 +34,7 @@ from .e2e_common import (
     require,
     require_eq,
     require_int,
+    resolve_git_comparison_base,
     run_cmd,
     run_lean_collect_axioms_probe,
     run_scratch_omega_memory_check_card,
@@ -272,7 +274,10 @@ def _t1_fi02_05(ctx: E2EContext) -> dict[str, Any]:
     edges_dir = ctx.repo_root.joinpath("dag", "v2", "edges")
     require(dag_json.is_file(), f"Missing {dag_json}")
     require(edges_dir.is_dir(), f"Missing {edges_dir}")
-    require(len(list(edges_dir.glob("*.json"))) >= 1, "dag/v2/edges must contain >= 1 JSON file")
+    require(
+        next(edges_dir.rglob("*.json"), None) is not None,
+        "dag/v2/edges must contain >= 1 JSON file",
+    )
 
     st = run_cmd(
         ctx,
@@ -282,9 +287,11 @@ def _t1_fi02_05(ctx: E2EContext) -> dict[str, Any]:
     require_eq(st.returncode, 0, "git status on dag/v2/edges")
     require_eq(st.stdout.strip(), "", "dag/v2/edges and derivation_dag.json must be clean")
 
+    _ref_base, inherited_ref, _has_head = resolve_git_comparison_base(ctx)
+    diff_base = inherited_ref if inherited_ref is not None else ctx.base_commit
     df = run_cmd(
         ctx,
-        ["git", "diff", "--name-only", ctx.base_commit, "--", "dag/v2/edges"],
+        ["git", "diff", "--name-only", diff_base, "--", "dag/v2/edges"],
         cache_key="git_diff_dag_edges",
     )
     require_eq(df.returncode, 0, "git diff on dag/v2/edges")
@@ -1273,7 +1280,7 @@ def _t1_fi15_01(ctx: E2EContext) -> dict[str, Any]:
     link_errs = validate_markdown_relative_links(
         ctx.repo_root,
         ext_md,
-        skip_href_substrings=("../code/rust/src/checks/checks_g02/",),
+        skip_href_substrings=EXTERNAL_LEAN_SOURCES_SKIP_HREFS,
     )
     require_eq(link_errs, [], "external_lean_sources.md new relative links")
     return {"external_quarantine_recorded": True}

@@ -6,7 +6,7 @@ Supports:
 - --tier {1,2,3,4,5,all}
 - --json (deterministic UTF-8 LF-only float-free JSON output)
 - --dry-run (inventory of all 198 tests and FI-01..FI-16 counts with zero live builds)
-- --self-test (AST/hygiene audit + Oracles A-E + empty-repo 0/198 + mock_pass & mock_alt 198/198 + 44/44 kills)
+- --self-test (AST/hygiene audit + Oracles A-E + empty-repo 0/198 + mock_pass & mock_alt 198/198 + 45/45 kills)
 - --repo-root, --scratch-dir, --lean-bin-dir, --cargo-bin-dir, --expected-branch, --base-commit
 """
 
@@ -89,7 +89,7 @@ def _build_parser(common_mod: Any) -> argparse.ArgumentParser:
     parser.add_argument(
         "--self-test",
         action="store_true",
-        help="Run hermetic AST/hygiene audit, Oracles A-E, empty-repo 0/198, mock_pass/alt 198/198, and 44 kills.",
+        help="Run hermetic AST/hygiene audit, Oracles A-E, empty-repo 0/198, mock_pass/alt 198/198, and 45 kills.",
     )
     parser.add_argument(
         "--repo-root",

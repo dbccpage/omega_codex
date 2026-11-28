@@ -15,7 +15,7 @@ Requirement-driven opaque-box end-to-end test suite (`FI-17`) covering features 
 | [`tier2_boundary_corner.py`](tier2_boundary_corner.py) | Tier 2 boundary, corner-case, and negative-control checks (`5` per feature across `FI-01..FI-16`) | `80` |
 | [`tier3_cross_feature.py`](tier3_cross_feature.py) | Tier 3 pairwise cross-feature interaction tests (`T3-CF-01..28`) | `28` |
 | [`tier4_real_world_scenarios.py`](tier4_real_world_scenarios.py) | Tier 4 multi-step end-to-end workload scenarios (`T4-RW-01..10`) | `10` |
-| [`e2e_selftest_mocks.py`](e2e_selftest_mocks.py) | Hermetic `--self-test` 3-gate verifier: dual empty-repo `0/198` gate, `198/198 PASS` on `mock_pass` and `mock_alt_compliant`, and `44/44` corruption kills | - |
+| [`e2e_selftest_mocks.py`](e2e_selftest_mocks.py) | Hermetic `--self-test` 3-gate verifier: dual empty-repo `0/198` gate, `198/198 PASS` on `mock_pass` and `mock_alt_compliant`, untouched `origin/main` PR `#611` check, and `45/45` corruption kills | - |
 | [`run_e2e.py`](run_e2e.py) | Primary CLI runner (`--tier`, `--json`, `--dry-run`, `--self-test`, `--scratch-dir`, `--enforce-build-lock`) | **`198`** |
 
 ## Exactness, Terminology, and Scratch Invariants
@@ -23,9 +23,9 @@ Requirement-driven opaque-box end-to-end test suite (`FI-17`) covering features 
 1. **Zero floats and zero `ast.Div`**: Every `.py` module in this directory uses exact `int` and `fractions.Fraction` arithmetic, `Path.joinpath(...)`, `//`, and `>>` with zero float/complex/Decimal literals or calls and zero `/` operators.
 2. **Zero `assert` statements**: All runtime checks use `require(...)` and `require_eq(...)` raising `E2EFailure(AssertionError)`, remaining active under `python3 -O`.
 3. **Zero banned imports**: Standard library modules only, excluding `cmath`, `decimal`, `math`, `numpy`, `pandas`, `random`, `scipy`, and `statistics`.
-4. **Claim Hygiene, `terms` wording, and PR `#611` path fence**: Complies with the 21 + 9 Claim Hygiene rules, uses `"terms"` wording throughout, and enforces zero collisions with open PR `#611`'s 9 fenced paths.
+4. **Claim Hygiene, `terms` wording, and PR `#611` path fence**: Complies with the 21 + 9 Claim Hygiene rules, uses `"terms"` wording throughout, and enforces zero uninherited touches, gitignored entries, staged changes, or branch diffs relative to `origin/main` (or `--base-commit`) across PR `#611`'s 9 fenced paths.
 5. **Child-scratch isolation**: Temporary staging during `--self-test` and negative tamper checks validates `--scratch-dir` inside `/home/antigravity/.gemini/jetski/scratch/`, allocates a fresh child run directory `e2e_{mode}_{pid}_{ns}`, and removes only that child directory in `finally:` blocks (never touching `/tmp`, caller sibling files, or tracked repository files).
-6. **Single-heavy-build lock**: Live mode checks active `cargo`, `rustc`, `lake`, `lean`, and `leanc` processes via `ps -eo pid=,comm=` before invoking live Lake or Cargo builds, while bypassing global polling for hermetic scratch shims unless `--enforce-build-lock` or `--lock-timeout-sec 0` is specified.
+6. **Zombie-aware single-heavy-build lock**: Live mode checks active `cargo`, `rustc`, `lake`, `lean`, and `leanc` processes via `ps -eo pid=,state=,comm=` (ignoring defunct `Z`, `X`, and `<defunct>` zombie entries) before invoking live Lake or Cargo builds, while bypassing global polling for hermetic scratch shims unless `--enforce-build-lock` or `--lock-timeout-sec 0` is specified.
 
 ## CLI Usage
 
@@ -33,7 +33,7 @@ Requirement-driven opaque-box end-to-end test suite (`FI-17`) covering features 
 # 1. Print full 198-test inventory and per-feature coverage without invoking compilers
 PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/computation/e2e_reframing_suite/run_e2e.py --dry-run
 
-# 2. Run hermetic 3-gate self-test (AST/hygiene audit, Oracles A-E, 0/198 empty, 198/198 pass+alt, 44/44 kills)
+# 2. Run hermetic 3-gate self-test (AST/hygiene audit, Oracles A-E, 0/198 empty, 198/198 pass+alt, 45/45 kills)
 PYTHONDONTWRITEBYTECODE=1 python3 -B experiments/computation/e2e_reframing_suite/run_e2e.py --self-test
 
 # 3. Run hermetic self-test under optimized bytecode (-O) with deterministic LF JSON output

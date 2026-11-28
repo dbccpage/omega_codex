@@ -138,6 +138,11 @@ M5_ALL_MARKDOWN_TARGETS: tuple[str, ...] = (
     *M5_DIFF_SCOPED_MARKDOWN_TARGETS,
 )
 
+EXTERNAL_LEAN_SOURCES_SKIP_HREFS: tuple[str, ...] = (
+    "../code/rust/src/checks/checks_g02/",
+    "../code/rust/checks/checks_g02/",
+)
+
 
 class E2EFailure(AssertionError):
     """Typed check failure active under both standard and -O Python execution."""
@@ -454,18 +459,64 @@ def scan_text_legacy_terms(text: str) -> list[dict[str, Any]]:
     return violations
 
 
+def resolve_git_comparison_base(ctx: E2EContext) -> tuple[str | None, str | None, bool]:
+    """Resolve (ref_base, inherited_tree_ref, has_head) preferring origin/main over ctx.base_commit."""
+    if not ctx.repo_root.joinpath(".git").exists():
+        return (None, None, False)
+    head_chk = run_cmd(
+        ctx,
+        ["git", "rev-parse", "--verify", "--quiet", "HEAD^{commit}"],
+        cwd=ctx.repo_root,
+    )
+    has_head = head_chk.returncode == 0 and bool(head_chk.stdout.strip())
+    om_chk = run_cmd(
+        ctx,
+        ["git", "rev-parse", "--verify", "--quiet", "origin/main^{commit}"],
+        cwd=ctx.repo_root,
+    )
+    if om_chk.returncode == 0 and bool(om_chk.stdout.strip()):
+        if has_head:
+            mb_om = run_cmd(
+                ctx,
+                ["git", "merge-base", "origin/main", "HEAD"],
+                cwd=ctx.repo_root,
+            )
+            if mb_om.returncode == 0 and bool(mb_om.stdout.strip()):
+                return ("origin/main", mb_om.stdout.strip(), True)
+        else:
+            return ("origin/main", om_chk.stdout.strip(), False)
+    bc_chk = run_cmd(
+        ctx,
+        ["git", "rev-parse", "--verify", "--quiet", f"{ctx.base_commit}^{{commit}}"],
+        cwd=ctx.repo_root,
+    )
+    if bc_chk.returncode == 0 and bool(bc_chk.stdout.strip()):
+        if has_head:
+            mb_bc = run_cmd(
+                ctx,
+                ["git", "merge-base", ctx.base_commit, "HEAD"],
+                cwd=ctx.repo_root,
+            )
+            if mb_bc.returncode == 0 and bool(mb_bc.stdout.strip()):
+                return (ctx.base_commit, mb_bc.stdout.strip(), True)
+        return (ctx.base_commit, bc_chk.stdout.strip(), has_head)
+    return (None, None, has_head)
+
+
 def scan_git_diff_added_lines_claim_hygiene(ctx: E2EContext, rel_path: str) -> list[dict[str, Any]]:
     target = ctx.repo_root.joinpath(*rel_path.split("/"))
     require(target.is_file(), f"Missing target file for diff hygiene check: {target}")
+    _ref_base, inherited_ref, _has_head = resolve_git_comparison_base(ctx)
+    diff_base = inherited_ref if inherited_ref is not None else ctx.base_commit
     diff_res = run_cmd(
         ctx,
-        ["git", "diff", "--no-ext-diff", "--unified=0", ctx.base_commit, "--", rel_path],
+        ["git", "diff", "--no-ext-diff", "--unified=0", diff_base, "--", rel_path],
         cwd=ctx.repo_root,
     )
     require_eq(
         diff_res.returncode,
         0,
-        f"git diff against {ctx.base_commit} failed on {rel_path}: {diff_res.stderr}",
+        f"git diff against {diff_base} failed on {rel_path}: {diff_res.stderr}",
     )
     added_lines: list[str] = []
     for raw_line in diff_res.stdout.splitlines():
@@ -519,7 +570,7 @@ def detect_active_heavy_builds(
     own_pid = os.getpid() if self_pid is None else self_pid
     if ps_output is None:
         proc = subprocess.run(
-            ["ps", "-eo", "pid=,comm="],
+            ["ps", "-eo", "pid=,state=,comm="],
             capture_output=True,
             text=True,
             check=False,
@@ -530,16 +581,30 @@ def detect_active_heavy_builds(
         stripped = raw_line.strip()
         if not stripped:
             continue
-        parts = stripped.split(None, 1)
-        if len(parts) < 2:
+        if "<defunct>" in stripped.lower():
+            continue
+        tokens = stripped.split()
+        if len(tokens) < 2:
             continue
         try:
-            pid = int(parts[0])
+            pid = int(tokens[0])
         except ValueError:
             continue
         if pid == own_pid:
             continue
-        comm = Path(parts[1].strip()).name
+        if (
+            len(tokens) >= 3
+            and "/" not in tokens[1]
+            and Path(tokens[1]).name not in HEAVY_BUILD_COMMS
+        ):
+            state_tok = tokens[1]
+            comm_tok = tokens[2]
+        else:
+            state_tok = ""
+            comm_tok = tokens[1]
+        if state_tok and state_tok.upper().startswith(("Z", "X")):
+            continue
+        comm = Path(comm_tok.strip()).name
         if comm in HEAVY_BUILD_COMMS:
             active.append((pid, comm))
     return active
@@ -4124,38 +4189,170 @@ def scan_pr611_prose_non_duplication(
     return violations
 
 
+def _append_unique_violation(violations: list[str], item: str) -> None:
+    if item and item not in violations:
+        violations.append(item)
+
+
 def verify_pr611_zero_conflict_fence(ctx: E2EContext) -> list[str]:
-    """Verify zero on-disk, gitignored, staged, or committed entries touch PR #611's 9 fenced paths."""
-    rel_fences = [chr(47).join(segs) for segs in PR611_FORBIDDEN_SEGMENT_TUPLES]
+    """Verify zero uninherited on-disk, gitignored, staged, or branch-modified PR #611 paths."""
+    slash = chr(47)
+    rel_fences = [slash.join(segs) for segs in PR611_FORBIDDEN_SEGMENT_TUPLES]
     violations: list[str] = []
+
+    if not ctx.repo_root.joinpath(".git").exists():
+        for segs in PR611_FORBIDDEN_SEGMENT_TUPLES:
+            cand = ctx.repo_root.joinpath(*segs)
+            if cand.exists() or cand.is_symlink():
+                _append_unique_violation(violations, slash.join(segs))
+        require_eq(
+            violations,
+            [],
+            f"PR #611 zero-conflict path fence violated in {ctx.repo_root}: {violations}",
+        )
+        return rel_fences
+
+    ref_base, inherited_ref, has_head = resolve_git_comparison_base(ctx)
+
+    # (a) Branch diff relative to <ref_base> (and direct tree diff when <ref_base> is ancestor of HEAD)
+    if ref_base is not None and has_head:
+        df_sym = run_cmd(
+            ctx,
+            ["git", "diff", "--name-only", f"{ref_base}...HEAD", "--", *rel_fences],
+            cwd=ctx.repo_root,
+        )
+        require_eq(df_sym.returncode, 0, f"git diff {ref_base}...HEAD on PR #611 fenced paths")
+        for ln in df_sym.stdout.splitlines():
+            _append_unique_violation(violations, ln.strip())
+
+        anc_chk = run_cmd(
+            ctx,
+            ["git", "merge-base", "--is-ancestor", ref_base, "HEAD"],
+            cwd=ctx.repo_root,
+        )
+        if anc_chk.returncode == 0:
+            df_anc = run_cmd(
+                ctx,
+                ["git", "diff", "--name-only", ref_base, "HEAD", "--", *rel_fences],
+                cwd=ctx.repo_root,
+            )
+            require_eq(df_anc.returncode, 0, f"git diff {ref_base} HEAD on PR #611 fenced paths")
+            for ln in df_anc.stdout.splitlines():
+                _append_unique_violation(violations, ln.strip())
+
+    # (b) Working-tree and staged index checks (including unborn HEAD index-only staged entries)
+    df_cached = run_cmd(
+        ctx,
+        ["git", "diff", "--cached", "--name-only", "--", *rel_fences],
+        cwd=ctx.repo_root,
+    )
+    require_eq(df_cached.returncode, 0, "git diff --cached on PR #611 fenced paths")
+    for ln in df_cached.stdout.splitlines():
+        _append_unique_violation(violations, ln.strip())
+
+    if has_head:
+        df_head = run_cmd(
+            ctx,
+            ["git", "diff", "--name-only", "HEAD", "--", *rel_fences],
+            cwd=ctx.repo_root,
+        )
+        require_eq(df_head.returncode, 0, "git diff HEAD on PR #611 fenced paths")
+        for ln in df_head.stdout.splitlines():
+            _append_unique_violation(violations, ln.strip())
+        if ref_base is None:
+            ls_head = run_cmd(
+                ctx,
+                ["git", "ls-tree", "-r", "--name-only", "HEAD", "--", *rel_fences],
+                cwd=ctx.repo_root,
+            )
+            require_eq(ls_head.returncode, 0, "git ls-tree HEAD on PR #611 fenced paths")
+            for ln in ls_head.stdout.splitlines():
+                _append_unique_violation(violations, ln.strip())
+
+    # (c) Untracked and gitignored status check
+    st = run_cmd(
+        ctx,
+        ["git", "status", "--porcelain", "--ignored", "-uall", "--", *rel_fences],
+        cwd=ctx.repo_root,
+    )
+    require_eq(st.returncode, 0, "git status on PR #611 fenced paths")
+    for ln in st.stdout.splitlines():
+        _append_unique_violation(violations, ln.strip())
+
+    # (d) On-disk existence / symlink / exclude / empty-directory check reconciled against <ref_base>
+    tracked_rel_files: set[str] = set()
+    tracked_ancestor_dirs: set[str] = set()
+    if inherited_ref is not None:
+        ls_ref = run_cmd(
+            ctx,
+            ["git", "ls-tree", "-r", "--name-only", inherited_ref, "--", *rel_fences],
+            cwd=ctx.repo_root,
+        )
+        require_eq(ls_ref.returncode, 0, f"git ls-tree {inherited_ref} on PR #611 fenced paths")
+        for ln in ls_ref.stdout.splitlines():
+            s_ln = ln.strip()
+            if s_ln:
+                tracked_rel_files.add(s_ln)
+                pts = s_ln.split(slash)
+                for k_idx in range(1, len(pts)):
+                    tracked_ancestor_dirs.add(slash.join(pts[:k_idx]))
+        df_wt = run_cmd(
+            ctx,
+            ["git", "diff", "--name-only", inherited_ref, "--", *rel_fences],
+            cwd=ctx.repo_root,
+        )
+        if df_wt.returncode == 0:
+            for ln in df_wt.stdout.splitlines():
+                _append_unique_violation(violations, ln.strip())
+
     for segs in PR611_FORBIDDEN_SEGMENT_TUPLES:
+        fenced_rel = slash.join(segs)
         cand = ctx.repo_root.joinpath(*segs)
-        if cand.exists() or cand.is_symlink():
-            rel_hit = chr(47).join(segs)
-            if rel_hit not in violations:
-                violations.append(rel_hit)
-    if ctx.repo_root.joinpath(".git").exists():
-        st = run_cmd(
-            ctx,
-            ["git", "status", "--porcelain", "--ignored", "--", *rel_fences],
-            cwd=ctx.repo_root,
+        fenced_has_tracked = (fenced_rel in tracked_rel_files) or (
+            fenced_rel in tracked_ancestor_dirs
         )
-        require_eq(st.returncode, 0, "git status on PR #611 fenced paths")
-        if st.stdout.strip():
-            for ln in st.stdout.splitlines():
-                s_ln = ln.strip()
-                if s_ln and s_ln not in violations:
-                    violations.append(s_ln)
-        df = run_cmd(
-            ctx,
-            ["git", "diff", "--name-only", ctx.base_commit, "--", *rel_fences],
-            cwd=ctx.repo_root,
-        )
-        if df.returncode == 0 and df.stdout.strip():
-            for ln in df.stdout.splitlines():
-                s_ln = ln.strip()
-                if s_ln and s_ln not in violations:
-                    violations.append(s_ln)
+        if not fenced_has_tracked:
+            if cand.exists() or cand.is_symlink():
+                _append_unique_violation(violations, fenced_rel)
+            continue
+
+        fenced_prefix = fenced_rel + slash
+        for tf in sorted(tracked_rel_files):
+            if tf == fenced_rel or tf.startswith(fenced_prefix):
+                tp = ctx.repo_root.joinpath(*tf.split(slash))
+                if not tp.exists() or (tp.is_dir() and not tp.is_symlink()):
+                    _append_unique_violation(violations, tf)
+
+        if cand.is_symlink():
+            if fenced_rel not in tracked_rel_files or not cand.exists():
+                _append_unique_violation(violations, fenced_rel)
+        elif cand.is_file():
+            if fenced_rel not in tracked_rel_files:
+                _append_unique_violation(violations, fenced_rel)
+        elif cand.is_dir():
+            if fenced_rel not in tracked_ancestor_dirs:
+                _append_unique_violation(violations, fenced_rel)
+            for dirpath, dirnames, filenames in os.walk(cand, followlinks=False):
+                dir_p = Path(dirpath)
+                dir_rel = dir_p.relative_to(ctx.repo_root).as_posix()
+                if dir_rel not in tracked_ancestor_dirs:
+                    _append_unique_violation(violations, dir_rel)
+                for dname in dirnames:
+                    sub_p = dir_p.joinpath(dname)
+                    sub_rel = sub_p.relative_to(ctx.repo_root).as_posix()
+                    if sub_p.is_symlink():
+                        if sub_rel not in tracked_rel_files or not sub_p.exists():
+                            _append_unique_violation(violations, sub_rel)
+                    elif sub_rel not in tracked_ancestor_dirs:
+                        _append_unique_violation(violations, sub_rel)
+                for fname in filenames:
+                    file_p = dir_p.joinpath(fname)
+                    file_rel = file_p.relative_to(ctx.repo_root).as_posix()
+                    if file_rel not in tracked_rel_files:
+                        _append_unique_violation(violations, file_rel)
+                    elif file_p.is_symlink() and not file_p.exists():
+                        _append_unique_violation(violations, file_rel)
+
     require_eq(
         violations,
         [],
@@ -4195,7 +4392,7 @@ def audit_estate_ast_hygiene_and_links(ctx: E2EContext) -> dict[str, Any]:
             f"Pseudometric separation fence on {rel_md}",
         )
         skips = (
-            ("../code/rust/src/checks/checks_g02/",)
+            EXTERNAL_LEAN_SOURCES_SKIP_HREFS
             if rel_md == "atlas/external_lean_sources.md"
             else ()
         )
@@ -4217,7 +4414,7 @@ def audit_estate_ast_hygiene_and_links(ctx: E2EContext) -> dict[str, Any]:
         require_eq(
             scan_git_diff_added_lines_claim_hygiene(ctx, rel_diff),
             [],
-            f"Added-line Claim Hygiene diff against {ctx.base_commit} on {rel_diff}",
+            f"Added-line Claim Hygiene diff on {rel_diff}",
         )
 
     load_committed_receipt_json(ctx)

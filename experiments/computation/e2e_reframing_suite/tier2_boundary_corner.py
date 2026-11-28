@@ -21,16 +21,17 @@ from __future__ import annotations
 
 from fractions import Fraction
 import json
-import os
 from pathlib import Path
 import re
 import shutil
 from typing import Any
 
 from .e2e_common import (
+    EXTERNAL_LEAN_SOURCES_SKIP_HREFS,
     HEAVY_BUILD_COMMS,
     M5_ALL_MARKDOWN_TARGETS,
     PINNED_SIGNED_SUM_COUNT_SHA256,
+    PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
     E2EFailure,
     TestSpec,
@@ -99,8 +100,9 @@ from .e2e_oracles import (
 
 
 def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
-    """Copy minimal computation subtree into scratch so tamper tests never touch repo."""
+    """Copy computation subtree and transitive Markdown link targets into scratch without symlinks."""
     scratch_dir = allocate_scratch_subdir(ctx, label)
+    repo_resolved = ctx.repo_root.resolve()
     src_u0 = ctx.repo_root.joinpath("experiments", "computation", "from_u0_to_computation")
     require(src_u0.is_dir(), f"Missing {src_u0}")
     dst_u0 = scratch_dir.joinpath("experiments", "computation", "from_u0_to_computation")
@@ -113,7 +115,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
                 dst_u0.joinpath(sub_name),
                 ignore=shutil.ignore_patterns("__pycache__", "*.pyc", ".lake", "build"),
             )
-    for md_name in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md"):
+    for md_name in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "README.md"):
         s_md = src_u0.joinpath(md_name)
         if s_md.is_file():
             shutil.copy2(s_md, dst_u0.joinpath(md_name))
@@ -130,7 +132,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
                     dst_wde.joinpath(w_sub),
                     ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
                 )
-        for w_md in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md"):
+        for w_md in ("paper.md", "paper_claim_ledger.md", "paper_change_log.md", "README.md"):
             swm = src_wde.joinpath(w_md)
             if swm.is_file():
                 shutil.copy2(swm, dst_wde.joinpath(w_md))
@@ -139,6 +141,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
         "lean-toolchain",
         "lakefile.toml",
         "lake-manifest.json",
+        "experiments/README.md",
         "experiments/computation/COMPUTATION_REVIEW.md",
         "experiments/computation/COMPUTATION_EVIDENCE_INDEX.md",
         "experiments/computation/p_vs_np_and_eth_from_genesis.md",
@@ -147,8 +150,13 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
         "experiments/computation/tier1_lean_spec_spotcheck_receipt.json",
         "lean4/Computation/SignedSumCount.lean",
         "lean4/Computation/SignedTensorCrossing.lean",
+        "lean4/Computation/CountDerivLowerBounds.lean",
         "lean4/Computation/StandardTapeClasses.lean",
+        "lean4/WitnessedDifference/ConstructiveRationalHost.lean",
         "lean4/OmegaCodex/WitnessedPackageComposition.lean",
+        "code/rust/spine/signed_tensor_crossing.rs",
+        "code/rust/checks/checks_g07/tests/test_signed_tensor_crossing.rs",
+        "code/rust/checks/checks_g09/tests/test_signed_tensor_crossing_mutations.rs",
         "dag/derivation_dag.json",
         "dag/v2/nodes/dd/der-193.json",
         "dag/v2/nodes/a4/owe-51.json",
@@ -157,6 +165,7 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
         "dag/derivations/29_computation/der_192_tag_colouring.md",
         "dag/derivations/29_computation/der_193_signed_sum_count.md",
         "atlas/external_lean_sources.md",
+        "atlas/atlas_claim_ledger.md",
         "experiments/chalmers/paper.md",
     ):
         s_ex = ctx.repo_root.joinpath(*extra_rel.split("/"))
@@ -165,11 +174,67 @@ def _stage_u0_mini_tree_in_scratch(ctx: E2EContext, label: str) -> Path:
             d_ex.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(s_ex, d_ex)
 
-    s_acl = ctx.repo_root.joinpath("atlas", "atlas_claim_ledger.md")
-    if s_acl.is_file():
-        d_acl = scratch_dir.joinpath("atlas", "atlas_claim_ledger.md")
-        d_acl.parent.mkdir(parents=True, exist_ok=True)
-        os.symlink(s_acl.resolve(), d_acl)
+    slash = chr(47)
+    fenced_prefixes = tuple(slash.join(segs) for segs in PR611_FORBIDDEN_SEGMENT_TUPLES)
+
+    def _is_pr611_path(rel_posix: str) -> bool:
+        return any(
+            rel_posix == fp or rel_posix.startswith(fp + slash)
+            for fp in fenced_prefixes
+        )
+
+    def _skip_md_expansion(rel_posix: str) -> bool:
+        return rel_posix == "atlas/atlas_claim_ledger.md" or rel_posix.startswith(
+            "experiments/computation/from_u0_to_computation/sources/"
+        )
+
+    link_re = re.compile(
+        r"(?<!!)\[(?:\[[^\]]*\]|[^\[\]])+\]\(([^)\s#]+)(?:#[^)\s]*)?(?:\s+\"[^\"]*\")?\)"
+    )
+    visited_md: set[str] = set()
+    md_queue: list[str] = [
+        p.relative_to(scratch_dir).as_posix()
+        for p in sorted(scratch_dir.rglob("*.md"))
+        if not _skip_md_expansion(p.relative_to(scratch_dir).as_posix())
+    ]
+    while md_queue:
+        rel_md = md_queue.pop(0)
+        if rel_md in visited_md or _skip_md_expansion(rel_md):
+            continue
+        visited_md.add(rel_md)
+        src_md = ctx.repo_root.joinpath(*rel_md.split("/"))
+        if not src_md.is_file() or src_md.is_symlink():
+            continue
+        prose = markdown_prose_preserving_lines(src_md.read_text(encoding="utf-8"))
+        for m in link_re.finditer(prose):
+            rel_part = m.group(1).strip()
+            if not rel_part or rel_part.startswith(("http://", "https://", "mailto:")):
+                continue
+            if rel_md == "atlas/external_lean_sources.md" and any(
+                sk in rel_part for sk in EXTERNAL_LEAN_SOURCES_SKIP_HREFS
+            ):
+                continue
+            tgt = src_md.parent.joinpath(rel_part).resolve()
+            try:
+                tgt_rel = tgt.relative_to(repo_resolved).as_posix()
+            except ValueError:
+                continue
+            if _is_pr611_path(tgt_rel):
+                continue
+            dst_tgt = scratch_dir.joinpath(*tgt_rel.split("/"))
+            if tgt.is_file() and not tgt.is_symlink():
+                if not dst_tgt.exists():
+                    dst_tgt.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(tgt, dst_tgt)
+                if (
+                    tgt.suffix.lower() == ".md"
+                    and tgt_rel not in visited_md
+                    and not _skip_md_expansion(tgt_rel)
+                ):
+                    md_queue.append(tgt_rel)
+            elif tgt.is_dir() and not tgt.is_symlink():
+                dst_tgt.mkdir(parents=True, exist_ok=True)
+
     return scratch_dir
 
 
@@ -296,12 +361,27 @@ def _t2_fi01_04(ctx: E2EContext) -> dict[str, Any]:
         " 4243 /home/antigravity/.local/lean-4.33.0/bin/lean\n"
         " 4244 /home/antigravity/.local/lean-4.33.0/bin/leanc\n"
         " 4245 /usr/bin/lean_helper\n"
+        " 4246 Z /opt/cargo/bin/cargo\n"
+        " 4247 Z+ lean <defunct>\n"
+        " 4248 X rustc\n"
     )
     detected = detect_active_heavy_builds(ps_output=fake_ps, self_pid=101)
     require_eq(
         detected,
         [(4240, "cargo"), (4241, "rustc"), (4242, "lake"), (4243, "lean"), (4244, "leanc")],
-        "Single-build lock detects all 5 compiler process names and ignores non-matches",
+        "Single-build lock detects all 5 compiler process names and ignores zombies and non-matches",
+    )
+    fake_ps_3col = (
+        "  101 S  bash\n"
+        " 5101 R+ /opt/cargo/bin/cargo\n"
+        " 5102 S  /home/antigravity/.local/lean-4.33.0/bin/lean\n"
+        " 5103 Z  /opt/cargo/bin/cargo\n"
+        " 5104 Zs lake <defunct>\n"
+    )
+    require_eq(
+        detect_active_heavy_builds(ps_output=fake_ps_3col, self_pid=101),
+        [(5101, "cargo"), (5102, "lean")],
+        "3-column ps state output keeps active compilers and filters Z/<defunct> zombies",
     )
     require_eq(
         detect_active_heavy_builds(ps_output=" 4240 cargo\n", self_pid=4240),
@@ -449,7 +529,7 @@ def _t2_fi02_04(ctx: E2EContext) -> dict[str, Any]:
 def _t2_fi02_05(ctx: E2EContext) -> dict[str, Any]:
     edges_dir = ctx.repo_root.joinpath("dag", "v2", "edges")
     require(edges_dir.is_dir(), f"Missing {edges_dir}")
-    edge_files = sorted(edges_dir.glob("*.json"))
+    edge_files = sorted(edges_dir.rglob("*.json"))
     require(len(edge_files) >= 1, "dag/v2/edges must contain >= 1 JSON file")
     escaped_files: list[str] = []
     has_raw_utf8 = False
@@ -458,7 +538,7 @@ def _t2_fi02_05(ctx: E2EContext) -> dict[str, Any]:
         parse_json_strict_no_floats(raw_b)
         txt = raw_b.decode("utf-8")
         if "\\u2013" in txt or "\\u2080" in txt or "\\u00d7" in txt:
-            escaped_files.append(jf.name)
+            escaped_files.append(jf.relative_to(edges_dir).as_posix())
         if any(ord(ch) > 127 for ch in txt):
             has_raw_utf8 = True
     require_eq(escaped_files, [], "dag/v2/edges/*.json must preserve raw UTF-8 without \\uXXXX")

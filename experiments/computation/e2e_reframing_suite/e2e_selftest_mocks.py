@@ -5,7 +5,7 @@ child directory under /home/antigravity/.gemini/jetski/scratch/teamwork_tmp/ (cl
 finally: without touching caller parent scratch directories), and verifies:
 - Gate A: Dual empty-repo zero-pass gate (0/198 on non-git empty dir and 0/198 on git-init empty dir)
 - Gate B: 198/198 PASS on canonical mock_pass AND 198/198 PASS on mock_alt_compliant
-- Gate C: 44/44 (100% PASS -> FAIL) targeted & adversarial corruption kills across Tiers 1-4
+- Gate C: 45/45 (100% PASS -> FAIL) targeted & adversarial corruption kills across Tiers 1-4
 
 Zero real cargo or lake invocations occur during --self-test.
 """
@@ -26,7 +26,9 @@ from typing import Any
 from .e2e_common import (
     DEFAULT_EXPECTED_BRANCH,
     DEFAULT_SCRATCH_PARENT,
+    PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
+    E2EFailure,
     TestResult,
     TestSpec,
     require,
@@ -41,6 +43,7 @@ from .e2e_common import (
     validate_markdown_relative_links,
     validate_scratch_parent,
     verify_frozen_sources_manifests,
+    verify_pr611_zero_conflict_fence,
 )
 from .e2e_oracles import (
     oracle_a_crossing3_summary,
@@ -686,6 +689,8 @@ def _stage_mock_pass_repo(
         "experiments/computation/p_vs_np_and_eth_from_genesis.md",
         "experiments/computation/from_first_mark_to_quantum_computing.md",
         "experiments/computation/computation_proofs.md",
+        "experiments/computation/tier1_lean_spec_spotcheck.py",
+        "experiments/computation/tier1_lean_spec_spotcheck_2026-11-26.md",
         "experiments/computation/tier1_lean_spec_spotcheck_receipt.json",
         "atlas/external_lean_sources.md",
         "experiments/computation/witnessed_difference_erasure/paper_change_log.md",
@@ -753,7 +758,7 @@ def _stage_mock_pass_repo(
         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"),
     )
 
-    edge_sample = mock_repo.joinpath("dag", "v2", "edges", "edge_00.json")
+    edge_sample = mock_repo.joinpath("dag", "v2", "edges", "00", "edge_00.json")
     edge_sample.parent.mkdir(parents=True, exist_ok=True)
     edge_sample.write_text('{"note": "U₀ – S×T clean UTF-8"}\n', encoding="utf-8", newline="\n")
     mock_repo.joinpath("dag", "derivation_dag.json").write_text(
@@ -1067,7 +1072,7 @@ def _stage_mock_pass_repo(
         "        tgt = paper.parent.joinpath(rel_p).resolve() if rel_p else paper.resolve()\n"
         "        if not tgt.exists():\n"
         "            raise SystemExit(1)\n"
-        "        if frag:\n"
+        "        if frag and not re.match(r'^L\\d+(?:-L\\d+)?$', frag):\n"
         "            t_txt = tgt.read_text(encoding='utf-8')\n"
         "            slugs = {re.sub(r'[^\\w -]', '', h.lower()).replace(' ', '-') for h in re.findall(r'^#+\\s+(.+)$', t_txt, re.M)}\n"
         "            if frag not in slugs:\n"
@@ -1666,7 +1671,7 @@ def run_hermetic_selftest(
     execute_spec_fn: Callable[[TestSpec, E2EContext], TestResult],
     scratch_override: Path | None = None,
 ) -> dict[str, Any]:
-    """Run AST/hygiene self-scan, Oracles A-E, Gate A (0/198 empty), Gate B (198/198 pass+alt), and Gate C (44/44 kills)."""
+    """Run AST/hygiene self-scan, Oracles A-E, Gate A (0/198 empty), Gate B (198/198 pass+alt), and Gate C (45/45 kills)."""
     # 1. Self-audit AST + Claim Hygiene + Terms + PR #611 non-duplication + README links on e2e_reframing_suite/
     suite_dir = Path(__file__).resolve().parent
     suite_py = sorted(p for p in suite_dir.rglob("*.py") if "__pycache__" not in p.parts)
@@ -1832,7 +1837,7 @@ def run_hermetic_selftest(
         shutil.rmtree(alt_repo, ignore_errors=True)
 
         # -------------------------------------------------------------------
-        # GATE C: 44-Corruption Kill Suite (44 / 44 PASS -> FAIL)
+        # GATE C: 45-Corruption Kill Suite (45 / 45 PASS -> FAIL)
         # -------------------------------------------------------------------
         spec_by_id = {s.test_id: s for s in all_specs}
 
@@ -1872,11 +1877,11 @@ def run_hermetic_selftest(
         finally:
             ssc_mock.write_bytes(orig_ssc)
 
-        # 2. M_FI02: Shrink Atlas packet below 2500 tokens & inject ASCII escape into dag/v2/edges
+        # 2. M_FI02: Shrink Atlas packet below 2500 tokens & inject ASCII escape into sharded dag/v2/edges/00
         pkt_mock = mock_repo.joinpath(
             "experiments", "computation", "from_u0_to_computation", "evidence", "atlas_packet_der193_reframing.json"
         )
-        edge_mock = mock_repo.joinpath("dag", "v2", "edges", "edge_00.json")
+        edge_mock = mock_repo.joinpath("dag", "v2", "edges", "00", "edge_00.json")
         orig_pkt = pkt_mock.read_bytes()
         orig_edge = edge_mock.read_bytes()
         try:
@@ -2549,7 +2554,176 @@ def run_hermetic_selftest(
         finally:
             _restore_mock_replay_both(mock_repo, saved)
 
-        require_eq(len(kill_ledger), 44, "Expected 44 corruption gates in Gate C")
+        # 45. M_ADV_R34_ORIGIN_MAIN_PR611_MODIFIED: post-merge origin/main PR #611 pass + fail-closed kills
+        om_repo = scratch_base.joinpath("mock_origin_main_pr611")
+        shutil.copytree(mock_repo, om_repo)
+        try:
+            om_ctx = E2EContext(
+                repo_root=om_repo,
+                scratch_root=scratch_base,
+                lean_bin_dir=bins_dir,
+                cargo_bin_dir=bins_dir,
+                expected_branch=DEFAULT_EXPECTED_BRANCH,
+                base_commit=mock_ctx.base_commit,
+                real_codex_root=None,
+                skip_build_lock=True,
+            )
+            run_cmd(
+                om_ctx,
+                ["git", "checkout", "-q", "-b", "sim_origin_main", mock_ctx.base_commit],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+            for segs in PR611_FORBIDDEN_SEGMENT_TUPLES:
+                if "." in segs[-1]:
+                    fp_om = om_repo.joinpath(*segs)
+                    fp_om.parent.mkdir(parents=True, exist_ok=True)
+                    fp_om.write_text('{"upstream": 1}\n', encoding="utf-8", newline="\n")
+                else:
+                    dp_om = om_repo.joinpath(*segs, "upstream_tracked.txt")
+                    dp_om.parent.mkdir(parents=True, exist_ok=True)
+                    dp_om.write_text("upstream pr611 entry\n", encoding="utf-8", newline="\n")
+            run_cmd(om_ctx, ["git", "add", "."], cwd=om_repo, extra_env=git_env)
+            run_cmd(
+                om_ctx,
+                ["git", "commit", "-q", "-m", "simulate PR #611 merged into origin/main"],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+            om_sha = run_cmd(om_ctx, ["git", "rev-parse", "HEAD"], cwd=om_repo).stdout.strip()
+            run_cmd(
+                om_ctx,
+                ["git", "update-ref", "refs/remotes/origin/main", om_sha],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+            run_cmd(
+                om_ctx,
+                ["git", "checkout", "-q", DEFAULT_EXPECTED_BRANCH],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+            run_cmd(
+                om_ctx,
+                [
+                    "git",
+                    "merge",
+                    "-q",
+                    "--no-ff",
+                    "refs/remotes/origin/main",
+                    "-m",
+                    "Merge origin/main",
+                ],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+            run_cmd(
+                om_ctx,
+                ["git", "branch", "-q", "-D", "sim_origin_main"],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+
+            # Untouched origin/main-inherited PR #611 files MUST pass fence and all PR #611 E2E specs
+            om_ctx._cache.clear()
+            require_eq(
+                len(verify_pr611_zero_conflict_fence(om_ctx)),
+                9,
+                "Untouched origin/main PR #611 fence must pass",
+            )
+            for ok_tid in ("T1-FI01-01", "T1-FI15-03", "T2-FI01-05", "T3-CF-26"):
+                om_ok_res = execute_spec_fn(spec_by_id[ok_tid], om_ctx)
+                require_eq(
+                    om_ok_res.status,
+                    "PASS",
+                    f"Untouched origin/main PR #611 must pass {ok_tid}: {om_ok_res.detail}",
+                )
+
+            # Unit-level fail-closed checks on added file, gitignored/excluded file, empty subdir, and deleted file
+            om_code_dir = om_repo.joinpath("experiments", "computation", "code")
+            om_cat_file = om_repo.joinpath(*PR611_FORBIDDEN_SEGMENT_TUPLES[0])
+            orig_om_cat = om_cat_file.read_bytes()
+
+            rogue_add = om_code_dir.joinpath("rogue_added.txt")
+            rogue_add.write_text("added\n", encoding="utf-8", newline="\n")
+            caught_add = False
+            try:
+                verify_pr611_zero_conflict_fence(om_ctx)
+            except E2EFailure:
+                caught_add = True
+            finally:
+                rogue_add.unlink(missing_ok=True)
+            require(caught_add, "origin/main PR #611 fence must reject added untracked file")
+
+            om_excl = om_repo.joinpath(".git", "info", "exclude")
+            orig_om_excl = om_excl.read_bytes() if om_excl.is_file() else None
+            rogue_ign = om_code_dir.joinpath("rogue_excluded.txt")
+            caught_ign = False
+            try:
+                om_excl.parent.mkdir(parents=True, exist_ok=True)
+                om_excl.write_bytes((orig_om_excl or b"") + b"rogue_excluded.txt\n")
+                rogue_ign.write_text("excluded\n", encoding="utf-8", newline="\n")
+                verify_pr611_zero_conflict_fence(om_ctx)
+            except E2EFailure:
+                caught_ign = True
+            finally:
+                rogue_ign.unlink(missing_ok=True)
+                if orig_om_excl is None:
+                    om_excl.unlink(missing_ok=True)
+                else:
+                    om_excl.write_bytes(orig_om_excl)
+            require(caught_ign, "origin/main PR #611 fence must reject .git/info/exclude file")
+
+            rogue_empty_sub = om_code_dir.joinpath("rogue_empty_subdir")
+            rogue_empty_sub.mkdir(parents=True, exist_ok=True)
+            caught_empty_sub = False
+            try:
+                verify_pr611_zero_conflict_fence(om_ctx)
+            except E2EFailure:
+                caught_empty_sub = True
+            finally:
+                rogue_empty_sub.rmdir()
+            require(
+                caught_empty_sub,
+                "origin/main PR #611 fence must reject untracked empty subdirectory",
+            )
+
+            om_cat_file.unlink()
+            caught_del = False
+            try:
+                verify_pr611_zero_conflict_fence(om_ctx)
+            except E2EFailure:
+                caught_del = True
+            finally:
+                om_cat_file.write_bytes(orig_om_cat)
+            require(caught_del, "origin/main PR #611 fence must reject deleted tracked file")
+
+            # Commit feature-branch modification to origin/main-tracked PR #611 file and verify Tier 1 + Tier 2+ kills
+            om_cat_file.write_text('{"upstream": 2}\n', encoding="utf-8", newline="\n")
+            run_cmd(om_ctx, ["git", "add", "."], cwd=om_repo, extra_env=git_env)
+            run_cmd(
+                om_ctx,
+                ["git", "commit", "-q", "-m", "rogue feature edit to PR #611 file"],
+                cwd=om_repo,
+                extra_env=git_env,
+            )
+            om_ctx._cache.clear()
+            r34_killed: list[str] = []
+            r34_tiers: set[int] = set()
+            for r34_tid in ("T1-FI15-03", "T2-FI01-05", "T3-CF-26"):
+                r34_sp = spec_by_id[r34_tid]
+                if execute_spec_fn(r34_sp, om_ctx).status == "FAIL":
+                    r34_killed.append(r34_tid)
+                    r34_tiers.add(r34_sp.tier)
+            require(
+                1 in r34_tiers and any(t >= 2 for t in r34_tiers),
+                f"M_ADV_R34_ORIGIN_MAIN_PR611_MODIFIED must be killed in Tier 1 and Tier 2+, got {r34_killed}",
+            )
+            kill_ledger["M_ADV_R34_ORIGIN_MAIN_PR611_MODIFIED"] = r34_killed
+        finally:
+            shutil.rmtree(om_repo, ignore_errors=True)
+
+        require_eq(len(kill_ledger), 45, "Expected 45 corruption gates in Gate C")
         return {
             "ast_files_scanned": len(suite_py),
             "baseline_frozen_files": manifests_info["checked_count"],
