@@ -939,7 +939,7 @@
     "code/custody.py": "bd1629e1788d4001440487885aa72e01849f4f419cf7b03722ed65cb0606fae7",
     "code/graph_checks.py": "f3bd58fb4649d2733dd21f605a9cf53d9b92f0c4ba8dcf6dc751905c525b88af",
     "code/native_replay.py": "1de1c2c36e6e29bdb1c36159b6b414e3043c207551f49843f7b32c2fe15655e3",
-    "code/native_sources.json": "a2378a881ba8b3bfca349a829afe6897b6901ceecd8eee8facfb77f96c9aecb0",
+    "code/native_sources.json": "5d3a112b9417fe6e6d56fbae5a8c820c2f0ea81e3c2881905c262eaece038f94",
     "code/prepare_native.py": "5efaf0cf9f0b4ecd861c1986f958c7a054bb1c34df0957c4bf6f91435134b19c",
     "code/published.py": "56326e73493f8ead5c493744c4abfa1e7be24add6c125e655cc5b7b2511ee991",
     "code/registry.py": "8da4b6d09c5c4c81952284365e08b2db073c3f3a1c7c04b8b4124b257bbc37b8",
@@ -995,6 +995,7 @@
     "lean/ComputationReview/IsingCycle.lean": "9d822d8a35e9e6c1e290fb86b07b9c2bccc91e913d106b91b2729a31e683809b",
     "lean/ComputationReview/KleeneInterpreter.lean": "cf48cf2700dca1947553185c54979446ce18282ff4910e68646b77c574c5a2c0",
     "lean/ComputationReview/LeafMultiplicity.lean": "4c7505da93a36b351056323fb93c4ec3ca8259fc685b8af7189328c6a0631b92",
+    "lean/ComputationReview/LiveQuotientContinuation.lean": "14b7e769c0c0cb28a48a973014a784143eb0510ad9838d850646d702133a96af",
     "lean/ComputationReview/NamedBudget.lean": "ea6d8234a1aad8b4f40b5ddd8d8e5c32e0ee8102db16adc2873c701aae6286ca",
     "lean/ComputationReview/OpenTwins.lean": "c7755b4b8e58fcf4d26f05d9ce8bbdc3c442cf4c6302c25d8627aa144a814504",
     "lean/ComputationReview/OracleCosts.lean": "f2854c64070a69f1eb2c9e6d5df00ddd3a741a9e59821c75af5c52027aa66b91",
@@ -1037,7 +1038,7 @@
     "lean/ComputationReview/WitnessQueries.lean": "e1d1cbe53685c7eea0e29d4a3f9566ee21a61080c9d24a58194fee29dcd95aec",
     "lean/ComputationReview/WordCode.lean": "0856c683cedc7bb48198bfaa06da7dc1c40b58aca0644bfb94ef29a9f2330b4a",
     "lean/lake-manifest.json": "3da0d78c9267b10904a004e4c62529f606cba6dda7f52f1e0e6b4889131a9760",
-    "lean/lakefile.toml": "a677a1cc156326b4aef203fd7ec67629cba3ebd61fe2f030ea7e98c16f371353",
+    "lean/lakefile.toml": "9552ad716d389a52e74a0253c2d2e41dc1e47d80620c0361067e25f940afd757",
     "lean/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "rust/Cargo.lock": "2d75ad70a8c6c950cfeeece513e5eb63bbdc93f6b6f63827f8984d4225dc5c6d",
     "rust/Cargo.toml": "63eb76e875f21fc2e10c9dfa42bd4f3a3b524d82abf16a6570d35e036bbdf49e",
@@ -1954,6 +1955,24 @@
         "ComputationReview.LeafMultiplicity.tally.eq_1": [],
         "ComputationReview.LeafMultiplicity.tally.eq_2": [],
         "ComputationReview.LeafMultiplicity.tally.eq_def": []
+      },
+      "LiveQuotientContinuation": {
+        "ComputationReview.LiveQuotientContinuation.ThreePointControl.equal_reports_do_not_suffice": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LiveQuotientContinuation.ThreePointControl.singleton_distinguishes": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LiveQuotientContinuation.preservesMaps_iff_equal_futures": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.LiveQuotientContinuation.report_eq_iff": [
+          "Quot.sound",
+          "propext"
+        ]
       },
       "NamedBudget": {
         "ComputationReview.NamedBudget.Bt.brecOn.eq": [],
