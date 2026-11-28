@@ -33,6 +33,7 @@ use num_traits::{One, Signed, Zero};
 use super::q;
 use super::*;
 
+#[path = "page_wootters_tsirelson_wigner/cyclotomic_rings.rs"]
 pub(crate) mod cyclotomic_rings;
 use cyclotomic_rings::*;
 pub use cyclotomic_rings::{Cyclo3, Cyclo8};

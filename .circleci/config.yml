@@ -38,6 +38,7 @@ jobs:
           command: |
             cargo build --locked --manifest-path code/rust/Cargo.toml
             cargo build --locked --manifest-path code/rust/Cargo.toml -p governance --bin governance-check
+            cargo check --locked --manifest-path code/rust/Cargo.toml -p engine_quantum_physics --lib
       - save_cache:
           key: cargo-v1-{{ checksum "code/rust/Cargo.lock" }}
           paths:
