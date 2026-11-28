@@ -2,8 +2,8 @@
 
 The [routines](slice3_lp_verifier_routines.jsonl) bind both current Core
 findings before editing. The planning base is PR #641's verified-source
-publication `1643e2d52`; this local follow-up will target main only after that
-PR merges. Its original dot receipt and pre-edit routines stay frozen.
+publication `1643e2d52`, now merged as `a6a64bc71`. Its original dot receipt
+and pre-edit routines stay frozen.
 
 Create the missing max-form primal/dual pair-verification capability in the
 existing `engine_solvers` math crate before changing Core. The math function
@@ -32,3 +32,22 @@ complete seven-test Core group and canonical provider test. Re-review all
 changed source, inspect dependency direction, regenerate census/ownership and
 verify raw Git input bytes. No local native build resumes after the disk stop;
 per-file 85 percent unit-only coverage remains outstanding.
+
+Source revision `16d40cde4` contains the real math API before its caller change,
+then the Core delegation and merged prerequisite. All other 32 Core function
+bodies, its public signature/conversions and certificate construction bytes are
+unchanged. Full offline locked Cargo metadata resolves 369 packages and 92
+workspace members, with no normal/build dependency path from solvers back to
+certifiers in the resolved current graph. No all-feature or future graph claim
+is made.
+
+The actual standard-form verifier was also compared: it minimizes `c.x` under
+`A x = b`, allows unrestricted dual signs, uses `A^T y <= c` and validates raw
+scalar encodings differently. Those terms are not a drop-in substitute. Its
+private generic `dot` is nonetheless a duplicate primitive; this review adds a
+separate open finding without changing that source or claiming it remediated.
+
+The new hosted selection expects 14 unit methods: six math, seven retained Core
+and one primitive-provider method. Existing CI groups stay enabled. The LP
+finding remains open until those checks execute. The [receipt](slice3_lp_verifier_receipt.json)
+records source/artifact bindings and actual verification state.

@@ -4020,6 +4020,7 @@
 {"git_status":"tracked","path":"code/rust/solvers/solver_hodge_rational_decomp.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_lp_bounded_candidate.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_lp_exact_simplex.rs"}
+{"git_status":"tracked","path":"code/rust/solvers/solver_lp_max_form_certificate.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_lp_phi1_boundary.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_lp_phi1_quotient.rs"}
 {"git_status":"tracked","path":"code/rust/solvers/solver_lp_standard_form.rs"}

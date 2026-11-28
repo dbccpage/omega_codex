@@ -216,3 +216,9 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The next [max-form LP extraction](SLICE_3_LP_VERIFIER.md) moves generic candidate
+verification from the certificate adapter into math solvers, using the existing
+exact dot primitive. Its [receipt](slice3_lp_verifier_receipt.json) records the
+pending native checks. A newly identified standard-form dot duplicate remains
+open for a separate routine; whole-LP contract differences are preserved.

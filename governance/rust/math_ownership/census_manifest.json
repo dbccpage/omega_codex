@@ -1,20 +1,20 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 750527,
-      "sha256": "b5ca038f56de68dd3506dd6dbeaf10581c674254c5ac69c0f7b360c087e29829"
+      "bytes": 750719,
+      "sha256": "6e65962aa7054835d92531fe61629f7ed859e41c1b7e24205518fd458e8b81c4"
     },
     "cargo_targets.jsonl": {
       "bytes": 300884,
       "sha256": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555"
     },
     "files.jsonl": {
-      "bytes": 3613046,
-      "sha256": "c8f7f83ab4a0edcb71e1625f40a22b63cb4cff509120aded7eceac5857c64cb9"
+      "bytes": 3613799,
+      "sha256": "cbd0ebe26a4d03b356522c89c133bb3e599716fdb9e9f4e3d4294e7afeabcd0f"
     },
     "git_census.jsonl": {
-      "bytes": 428939,
-      "sha256": "14cfc8dca8075c92add6935d5bbf134043073c48df571ecdc21d6bfa4f507938"
+      "bytes": 429025,
+      "sha256": "897ec930d8c542da4a87ddd7cea0c0888070232cca096dce082f8b3d818cfb60"
     },
     "membership_issues.jsonl": {
       "bytes": 17183,
@@ -34,10 +34,10 @@
     "encountered_roots": [],
     "policy_sha256": "922338d80979f2122ad8e158b541dd376b119c0135a27451ac88b04b6d6e4471"
   },
-  "file_count": 4718,
+  "file_count": 4719,
   "independent_census": {
     "counts": {
-      "tracked": 4718
+      "tracked": 4719
     },
     "excluded_git_paths": [],
     "filesystem_only": [],
@@ -48,7 +48,7 @@
     {
       "bytes": 86626,
       "path": "code/rust/Cargo.lock",
-      "sha256": "db0b04f13b791177f397e72e44a111c99e92dd888013159d6e2d4d628e9e451f"
+      "sha256": "138c7a0b967b08bce473902e5c0aac3002d4b833e1b7d13c85559c7f5c99fe75"
     },
     {
       "bytes": 5933,
@@ -7606,9 +7606,9 @@
       "sha256": "be7da7f8c3fd8ed3a4d59e8d35c5e8cff08c311bc49b14de05aa010966724415"
     },
     {
-      "bytes": 821,
+      "bytes": 814,
       "path": "code/rust/core/certifiers/Cargo.toml",
-      "sha256": "70e5c8b85628827ca3d7c4cb631d48760720553ccd95490d78be5fddec039710"
+      "sha256": "7aca64e2de3106bc5114538bca605a1162444a34361ac0781cfb007b308bb5fe"
     },
     {
       "bytes": 4064,
@@ -7666,9 +7666,9 @@
       "sha256": "00677696676abbdeb02f2dc070c4c0dc439482a1fda170cfd973c7b2c7d662bf"
     },
     {
-      "bytes": 20914,
+      "bytes": 19386,
       "path": "code/rust/core/certifiers/phi1_certifier.rs",
-      "sha256": "94de461d2c2218eae6dfec08d48e902f6887f465f8d7188f8080d2ed7d06a43d"
+      "sha256": "a71d47edd92761afecd98fa97e48c48b3255da87ee58002e73fe5d18868f3c0e"
     },
     {
       "bytes": 306,
@@ -20036,9 +20036,9 @@
       "sha256": "e35d40bccb03b5152b52d732573e7d452d8f36c05291c20ab54e36d68bbe6ca2"
     },
     {
-      "bytes": 6282,
+      "bytes": 6322,
       "path": "code/rust/solvers/lib.rs",
-      "sha256": "b868c914e5faaa4f552af732cb28e19bca15e9940d22368d31159920fc2487c2"
+      "sha256": "3407334f39b48203743f16afe3611c013ab424c516a1ae1cd4b0ed5cabf75795"
     },
     {
       "bytes": 16585,
@@ -20154,6 +20154,11 @@
       "bytes": 54966,
       "path": "code/rust/solvers/solver_lp_exact_simplex.rs",
       "sha256": "332e93ed17f47b23a7abd675710b7ee4fdd633f7e61bd277e42101009df50169"
+    },
+    {
+      "bytes": 7151,
+      "path": "code/rust/solvers/solver_lp_max_form_certificate.rs",
+      "sha256": "0db6215526370ba04ac6fa2129e36b4c40bb7ae86b00fefc8d2d11ba301ba99f"
     },
     {
       "bytes": 15416,
@@ -24270,8 +24275,8 @@
   "membership": {
     "declared_roots": 1310,
     "issues": 130,
-    "reference_edges": 3585,
-    "referenced_files": 4633,
+    "reference_edges": 3586,
+    "referenced_files": 4634,
     "without_target_reference": 85
   },
   "package_count": 92,
@@ -24279,14 +24284,14 @@
     "benchmark": 1,
     "build_hook": 21,
     "example": 68,
-    "implementation": 3402,
+    "implementation": 3403,
     "integration_test": 960,
     "unknown": 266
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "13e050e502e30ab215362f194c60c55c4da2f860",
+  "source_revision": "16d40cde44a910065d6a5335a4e0344dce192441",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [
