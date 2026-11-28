@@ -9937,6 +9937,131 @@
       "dag": [
         "DER-134"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
+      "path": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "git_blob": "5b0ba9d3bd1fd33686f7c1971864d1df81790cfe",
+      "sha256_lf": "f3a219241a7f0b0e315d0ce62e97693e436ccb93744c249badcd7d9ef58c2ba6",
+      "imports": [
+        "WitnessedDifference.ChordSquareRepairPrice",
+        "LGGR.PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.TransportObstruction.hasSection": {
+          "line": 13,
+          "source_signature": "def hasSection (w : E5 → G) : Prop"
+        },
+        "OmegaCodexEschaton.TransportObstruction.outerObserver": {
+          "line": 17,
+          "source_signature": "def outerObserver : PrimitiveDifference (E5 → G) Prop"
+        },
+        "OmegaCodexEschaton.TransportObstruction.face_report_factors": {
+          "line": 25,
+          "source_signature": "theorem face_report_factors :\n    ∃ F : G × G → Prop, ∀ w : E5 → G, F (flux1 P w, flux2 P w) ↔ hasSection P w"
+        },
+        "OmegaCodexEschaton.TransportObstruction.boundary_pair_obstruction": {
+          "line": 30,
+          "source_signature": "theorem boundary_pair_obstruction (Φ : G) (hΦ : Φ ≠ P.e) :\n    fluxOuter P (wCtr P P.e) = fluxOuter P (wCtr P Φ) ∧\n    (fluxOuter P (wCtr P P.e), hasSection P (wCtr P P.e)) ≠\n      (fluxOuter P (wCtr P Φ), hasSection P (wCtr P Φ)) ∧\n    (∃ F : (outerObserver P).ResidualQuotient → G,\n      ∀ w, F ((outerObserver P).classOf w) = fluxOuter P w) ∧\n    ¬ (∃ F : (outerObserver P).ResidualQuotient → G × Prop,\n      ∀ w, F ((outerObserver P).classOf w) = (fluxOuter P w, hasSection P w))"
+        },
+        "OmegaCodexEschaton.TransportObstruction.minimum_one_of_outer_flat_obstruction": {
+          "line": 46,
+          "source_signature": "theorem minimum_one_of_outer_flat_obstruction [DecidableEq G] (w : E5 → G)\n    (hOuter : fluxOuter P w = P.e) (hNo : ¬ hasSection P w) :\n    (∃ θ : V4 → G, suppMass P (residual P w θ) = 1) ∧\n    (∀ θ : V4 → G, 1 ≤ suppMass P (residual P w θ))"
+        }
+      },
+      "holds_on": [
+        "five directed edges and four vertices with group-valued transports",
+        "equality of outer products defines the observation classes",
+        "one edge per nonidentity residual for each four-vertex potential"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/TransportObstruction.lean",
+      "correspondence": "extension",
+      "decision": "Outer classes carry the boundary reading. Opposite face defects obstruct a combined section verdict. On the obstructed neutral-boundary class the least edge support is exactly one.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Transport_and_Obstruction.md",
+      "story": "S6.3",
+      "dag": [
+        "DER-133"
+      ],
+      "evidence": "verification/transport_obstruction.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
+      "path": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "git_blob": "f383b3a405889bf39bb7ca67da92f8c5723a4b26",
+      "sha256_lf": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+      "imports": [
+        "WitnessedDifference.NaturalSectionHolonomy"
+      ],
+      "declarations": {
+        "WitnessedDifference.ChordSquareRepairPrice.section_iff_faces_flat": {
+          "line": 374,
+          "source_signature": "theorem section_iff_faces_flat :\n    (∃ s : HSec (family (chord P w)), HIsNatural (family (chord P w)) s) ↔\n      (flux1 P w = P.e ∧ flux2 P w = P.e)"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.outer_zero_but_obstructed": {
+          "line": 398,
+          "source_signature": "theorem outer_zero_but_obstructed (Φ : G) (hΦ : Φ ≠ P.e) :\n    fluxOuter P (wCtr P Φ) = P.e ∧\n      ¬ ∃ s : HSec (family (chord P (wCtr P Φ))), HIsNatural (family (chord P (wCtr P Φ))) s"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.ctr_identity_has_section": {
+          "line": 407,
+          "source_signature": "theorem ctr_identity_has_section :\n    ∃ s : HSec (family (chord P (wCtr P P.e))), HIsNatural (family (chord P (wCtr P P.e))) s"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.repair_mass_zero_iff_section": {
+          "line": 572,
+          "source_signature": "theorem repair_mass_zero_iff_section :\n    (∃ θ : V4 → G, suppMass P (residual P w θ) = 0) ↔\n      (∃ s : HSec (family (chord P w)), HIsNatural (family (chord P w)) s)"
+        },
+        "WitnessedDifference.ChordSquareRepairPrice.repair_mass_le_one_iff": {
+          "line": 705,
+          "source_signature": "theorem repair_mass_le_one_iff :\n    (∃ θ : V4 → G, suppMass P (residual P w θ) ≤ 1) ↔\n      (flux1 P w = P.e ∨ flux2 P w = P.e ∨ flux2 P w = P.inv (flux1 P w))"
+        }
+      },
+      "holds_on": [
+        "five directed edges and four vertices with group-valued transports",
+        "equality of outer products defines the observation classes",
+        "one edge per nonidentity residual for each four-vertex potential"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ChordSquareRepairPrice.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The maintained five-edge family supplies the two sections tests and the sharp repair criteria.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Transport_and_Obstruction.md",
+      "story": "S6.3",
+      "dag": [
+        "DER-133"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "67e8fc671a101753e49f590dd898937d8f13388c",
+      "path": "lean4/LGGR/PrimitiveDifference.lean",
+      "git_blob": "0a7a28933a985850992c4c739cec87d79f4e5a55",
+      "sha256_lf": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "imports": [],
+      "declarations": {
+        "OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_witness_and_obstruction": {
+          "line": 460,
+          "source_signature": "theorem localGreenGlobalRed_pair_witness_and_obstruction\n    (P : PrimitiveDifference α β) (φ : α → γ) (ψ : α → η)\n    (hφ : P.InvariantCongruent φ)\n    {x y : α} (hxy : P.ZeroRel x y) (hne : ψ x ≠ ψ y) :\n    φ x = φ y ∧\n      (φ x, ψ x) ≠ (φ y, ψ y) ∧\n      (∃ F : P.ResidualQuotient → γ,\n        ∀ x : α, F (P.classOf x) = φ x) ∧\n      ¬ (∃ F : P.ResidualQuotient → γ × η,\n        ∀ x : α, F (P.classOf x) = (φ x, ψ x))"
+        }
+      },
+      "holds_on": [
+        "five directed edges and four vertices with group-valued transports",
+        "equality of outer products defines the observation classes",
+        "one edge per nonidentity residual for each four-vertex potential"
+      ],
+      "omega_owner": "lean4/LGGR/PrimitiveDifference.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "A separating pair in one observation class precludes a quotient decoder for the paired report.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Transport_and_Obstruction.md",
+      "story": "S6.3",
+      "dag": [
+        "DER-133"
+      ]
     }
   ],
   "later_queue": {
@@ -10155,6 +10280,31 @@
         "research/standing_commitment",
         "research/target_a_execution",
         "research/unboundedness"
+      ]
+    },
+    {
+      "story": "S6.3",
+      "file": "research_readings/s6_3.json",
+      "directories": [
+        "research/balance_carrier",
+        "research/closed_family",
+        "research/concurrency",
+        "research/conservation_ladder",
+        "research/convention_price",
+        "research/exchange_coefficients",
+        "research/family_embedding",
+        "research/fresh_characters",
+        "research/m109_obstruction_homology",
+        "research/m114_solver_adapter",
+        "research/natural_sections",
+        "research/oriented_boundary",
+        "research/path_dependent_cost",
+        "research/reach_additivity",
+        "research/reach_measure",
+        "research/redheffer",
+        "research/seventh_constructor",
+        "research/sign_tower",
+        "research/twin_pricing"
       ]
     }
   ]

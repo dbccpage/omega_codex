@@ -33673,7 +33673,14 @@
           "code/rust/src/checks/checks_g09/tests/test_chord_square_repair_price_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/03_finite_obstruction/der_133_chord_square_transport.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_3.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/transport_obstruction.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/TransportObstruction.lean"
         ]
       }
     },

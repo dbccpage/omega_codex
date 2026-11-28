@@ -810,6 +810,30 @@ def check_succession_duration() -> dict[str, object]:
             "refused": refused, "ending_with_only_two_data_and_request": pinned}
 
 
+def check_transport_obstruction() -> dict[str, object]:
+    # Edge order is 01, 13, 03, 32, 20. A potential labels the four vertices.
+    edges = ((0, 1), (1, 3), (0, 3), (3, 2), (2, 0))
+    gradients = [tuple((u[b] - u[a]) % 3 for a, b in edges)
+                 for u in product(range(3), repeat=4)]
+    prices = [0, 0, 0]
+    neutral = [0, 0]
+    for w in product(range(3), repeat=5):
+        a, b, chord, c, d = w
+        first, second = (a + b - chord) % 3, (chord + c + d) % 3
+        outer = (a + b + c + d) % 3
+        assert (first + second) % 3 == outer
+        price = min(sum(x != y for x, y in zip(w, gradient)) for gradient in gradients)
+        assert (price == 0) == (first == second == 0)
+        assert price == (0 if w in gradients else 1 if 0 in (first, second, outer) else 2)
+        prices[price] += 1
+        if outer == 0:
+            neutral[price] += 1
+    assert prices == [27, 162, 54] and neutral == [27, 54]
+    return {"check": "transport_obstruction", "status": "PASS",
+            "assignments": sum(prices), "potentials_per_assignment": len(gradients),
+            "assignments_by_minimum_support": prices, "outer_neutral_by_minimum_support": neutral}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -879,6 +903,7 @@ def run_all_checks() -> dict[str, object]:
         check_interpreter_limits(),
         check_reading_f_classes(),
         check_succession_duration(),
+        check_transport_obstruction(),
         check_source_and_receipt_hashes(),
     ]
     return {
