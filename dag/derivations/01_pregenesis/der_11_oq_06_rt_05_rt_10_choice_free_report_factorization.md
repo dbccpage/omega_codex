@@ -36,6 +36,16 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-11: Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)
 
+- **Statement** For a question and a report on a supplied list, a total decoder agrees with the question on that list exactly when equal reports there give equal answers. Two correct decoders agree on every report attained on the list. On the whole carrier the corresponding quotient and realized image each support a unique factor for a question constant on report fibers.
+
+- **Holds On (Terms)** The registered term is `S0_lean_core_host`. Supply a carrier, report and question. The finite-list construction takes decidable equality on reports and a fallback answer. Its input types may be infinite. A section over the entire report type supplies a representative for every report and a proof that it reports back to that value. The archived construction on the realized image selects a preimage using `Classical.choice`.
+
+- **Discharges / Extends** The finite-list theorem reuses `RetentionAndRefusal.oq06_history_report_criterion_fin`. S1.2 adds the domain comparison, the correspondence with the frozen list declarations, and replay of the archived image proofs at their original signatures. The section gives the explicit decoder `f ∘ s`; its right-inverse law fixes the answer at every report. The typed parents are OWE-01 and DER-05.
+
+- **Counterexamples / Excluded Scope** countermodel: Let the list be `[0]` and both report and question be identity on the natural numbers. One total decoder is identity. Another sends 5 to 6 and agrees with identity everywhere else. Both satisfy every list constraint. obstructs: Correctness on a list cannot establish equality of total decoders at unobserved values. A section for the whole report type needs a preimage even for reports outside the list. Actual witnessing and a rule for succession require further terms.
+
+- **Lean / Rust / Receipt Pointers** [Finite-list owner](../../../lean4/RetentionAndRefusal.lean) · [Native proofs](../../../lean4/OmegaCodexEschaton/FactorDomains.lean) · [Frozen comparison](../../../lean4/OmegaCodexEschaton/FactorDomainsCompat.lean) · [Native compiler audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json) · [Compatibility audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json) · [Lesson](../../../education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
@@ -46,7 +56,7 @@ Over any finite history list H : List Hist with DecidableEq V, state factors thr
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
-- **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `RetentionAndRefusal`.
+- **Carrier Domain**: The Lean finite-list theorem accepts arbitrary types in its declared universe. The executable examples use finite data.
 
 ### 1.4 Governing Obligation
 Establish and check the invariant declarations in `RetentionAndRefusal` (`lean4/RetentionAndRefusal.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/sameness_and_refinement.py`.

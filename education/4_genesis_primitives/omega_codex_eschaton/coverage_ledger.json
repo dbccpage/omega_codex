@@ -769,10 +769,283 @@
       "ambient_binders": "{A : Type u} {I : Type v} {V : I → Type w} {S : Type s}",
       "comparison_verifier": "verify_archived_profiles.py",
       "lesson": "Genesis_Reconstruction.md#what-the-archive-already-proved"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "git_blob": "41bf7405c538cdf7297b8d7aa680689671283ebe",
+      "sha256_lf": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
+      "imports": [
+        "OmegaCodexEschaton.Observation",
+        "OmegaCodex.ReadoutDescent",
+        "RetentionAndRefusal"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.FactorDomains.ReportImage": {
+          "line": 13,
+          "source_signature": "def ReportImage (p : X → Q)"
+        },
+        "OmegaCodexEschaton.FactorDomains.inImage": {
+          "line": 15,
+          "source_signature": "def inImage (p : X → Q) (x : X) : ReportImage p"
+        },
+        "OmegaCodexEschaton.FactorDomains.quotient_factor_iff": {
+          "line": 17,
+          "source_signature": "theorem quotient_factor_iff (p : X → Q) (f : X → Y) :\n    (∃ F : ObsQuotient (kernelObs p) → Y, ∀ x, F (project _ x) = f x) ↔\n      OmegaCodex.ReadoutDescent.Descends p f",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodexEschaton.Observation.descends_iff"
+        },
+        "OmegaCodexEschaton.FactorDomains.image_factor_iff": {
+          "line": 23,
+          "source_signature": "theorem image_factor_iff (p : X → Q) (f : X → Y) :\n    (∃ F : ReportImage p → Y, ∀ x, F (inImage p x) = f x) ↔\n      OmegaCodex.ReadoutDescent.Descends p f"
+        },
+        "OmegaCodexEschaton.FactorDomains.image_factor_unique": {
+          "line": 33,
+          "source_signature": "theorem image_factor_unique (p : X → Q) (f : X → Y) (F G : ReportImage p → Y)\n    (hF : ∀ x, F (inImage p x) = f x) (hG : ∀ x, G (inImage p x) = f x) : F = G"
+        },
+        "OmegaCodexEschaton.FactorDomains.section_factor": {
+          "line": 39,
+          "source_signature": "theorem section_factor (p : X → Q) (f : X → Y) (s : Q → X) (hs : ∀ q, p (s q) = q)\n    (h : OmegaCodex.ReadoutDescent.Descends p f) : ∀ x, f (s (p x)) = f x",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ReadoutDescent.factor_of_descends"
+        },
+        "OmegaCodexEschaton.FactorDomains.section_factor_unique": {
+          "line": 43,
+          "source_signature": "theorem section_factor_unique (p : X → Q) (f : X → Y) (s : Q → X) (hs : ∀ q, p (s q) = q)\n    (F : Q → Y) (hF : ∀ x, F (p x) = f x) : F = f ∘ s"
+        },
+        "OmegaCodexEschaton.FactorDomains.list_factor_iff": {
+          "line": 49,
+          "source_signature": "theorem list_factor_iff {H V S : Type} [DecidableEq V]\n    (D : List H) (p : H → V) (f : H → S) (fallback : S) :\n    (∃ g : V → S, ∀ x ∈ D, g (p x) = f x) ↔\n      ∀ x ∈ D, ∀ y ∈ D, p x = p y → f x = f y",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin"
+        },
+        "OmegaCodexEschaton.FactorDomains.factor_unique_on_image": {
+          "line": 55,
+          "source_signature": "theorem factor_unique_on_image (D : List X) (p : X → Q) (f : X → Y) (F G : Q → Y)\n    (hF : ∀ x ∈ D, F (p x) = f x) (hG : ∀ x ∈ D, G (p x) = f x) :\n    ∀ x ∈ D, F (p x) = G (p x)"
+        },
+        "OmegaCodexEschaton.FactorDomains.factor_not_unique_off_image": {
+          "line": 60,
+          "source_signature": "theorem factor_not_unique_off_image :\n    ∃ (D : List Nat) (p f F G : Nat → Nat),\n      (∀ x ∈ D, F (p x) = f x) ∧ (∀ x ∈ D, G (p x) = f x) ∧ F ≠ G"
+        }
+      },
+      "holds_on": [
+        "report and readout",
+        "domain of decoder as named",
+        "finite list or supplied section where required"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Reconstruct the specified decoder domains and controls.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ],
+      "evidence": "verification/factor_domains.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "git_blob": "1ed304e85ebcc9e2103c0139a8f4e321e35ae2e9",
+      "sha256_lf": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
+      "imports": [
+        "OmegaCodexEschaton.FactorDomains",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.FactorDomainsCompat.list_criterion": {
+          "line": 9,
+          "source_signature": "theorem list_criterion (D : List Nat) (p f : Nat → Nat) :\n    Compression.FactorsOn D p f ↔ Compression.FiberConstant D p f"
+        },
+        "OmegaCodexEschaton.FactorDomainsCompat.list_uniqueness": {
+          "line": 13,
+          "source_signature": "theorem list_uniqueness (D : List Nat) (p f F G : Nat → Nat)\n    (hF : ∀ x, x ∈ D → F (p x) = f x) (hG : ∀ x, x ∈ D → G (p x) = f x) :\n    ∀ x, x ∈ D → F (p x) = G (p x)"
+        },
+        "OmegaCodexEschaton.FactorDomainsCompat.off_image_control": {
+          "line": 18,
+          "source_signature": "theorem off_image_control :\n    ∃ (D : List Nat) (p f F G : Nat → Nat),\n      (∀ x, x ∈ D → F (p x) = f x) ∧ (∀ x, x ∈ D → G (p x) = f x) ∧ F ≠ G"
+        }
+      },
+      "holds_on": [
+        "report and readout",
+        "domain of decoder as named",
+        "finite list or supplied section where required"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Instantiate maintained results at the frozen Nat/list signatures.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ],
+      "evidence": "verification/factor_domains_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Compression.lean",
+      "git_blob": "a51bc626e668adf22a9298829f500ddaf9c800d2",
+      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "imports": [
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "Compression.FiberConstant": {
+          "line": 100,
+          "source_signature": "def FiberConstant (D : List Nat) (p q : Nat → Nat) : Prop"
+        },
+        "Compression.FactorsOn": {
+          "line": 104,
+          "source_signature": "def FactorsOn (D : List Nat) (p q : Nat → Nat) : Prop"
+        },
+        "Compression.factors_iff_fiberConstant": {
+          "line": 171,
+          "source_signature": "theorem factors_iff_fiberConstant (D : List Nat) (p q : Nat → Nat) :\n    FactorsOn D p q ↔ FiberConstant D p q"
+        },
+        "Compression.factor_unique_on_image": {
+          "line": 192,
+          "source_signature": "theorem factor_unique_on_image (D : List Nat) (p q g g' : Nat → Nat)\n    (h : ∀ x, x ∈ D → g (p x) = q x)\n    (h' : ∀ x, x ∈ D → g' (p x) = q x) :\n    ∀ x, x ∈ D → g (p x) = g' (p x)"
+        },
+        "Compression.factor_not_unique_off_image": {
+          "line": 200,
+          "source_signature": "theorem factor_not_unique_off_image :\n    ∃ (D : List Nat) (p q g g' : Nat → Nat),\n      (∀ x, x ∈ D → g (p x) = q x) ∧\n      (∀ x, x ∈ D → g' (p x) = q x) ∧ g ≠ g'"
+        }
+      },
+      "holds_on": [
+        "report and readout",
+        "domain of decoder as named",
+        "finite list or supplied section where required"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Compare the finite-list criterion and on/off-image controls in Nat; list order and the all-list criterion have separate stories.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "13ddfcd35f68b350af528a77ce3a2f2431b28e2c",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "git_blob": "202b1a1758cf67806699183de7bb8ad5e9f9a1d0",
+      "sha256_lf": "b0f6365df8b146d3b8e798b7f2c21dd59ca5f60a37cde258942f6ace9d3ff8e7",
+      "imports": [],
+      "declarations": {
+        "PreMssn.ReportImage": {
+          "line": 7,
+          "source_signature": "def ReportImage {H V : Type} (report : H → V)"
+        },
+        "PreMssn.history_report_criterion": {
+          "line": 10,
+          "source_signature": "theorem history_report_criterion {H V S : Type}\n    (report : H → V) (answer : H → S) :\n    (∃ factor : ReportImage report → S,\n      ∀ h, factor ⟨report h, ⟨h, rfl⟩⟩ = answer h) ↔\n    (∀ h h', report h = report h' → answer h = answer h')"
+        },
+        "PreMssn.history_factor_unique": {
+          "line": 26,
+          "source_signature": "theorem history_factor_unique {H V S : Type}\n    (report : H → V) (answer : H → S)\n    (a b : ReportImage report → S)\n    (ha : ∀ h, a ⟨report h, ⟨h, rfl⟩⟩ = answer h)\n    (hb : ∀ h, b ⟨report h, ⟨h, rfl⟩⟩ = answer h) : a = b"
+        }
+      },
+      "holds_on": [
+        "arbitrary report image",
+        "source membership witnesses",
+        "Classical.choose in construction"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Recovered the arbitrary-image construction with its explicit choice and its separate uniqueness proof.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/RetentionAndRefusal.lean",
+      "git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
+      "sha256_lf": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "imports": [
+        "TorsorAndOperations",
+        "ZeroEquivalence"
+      ],
+      "declarations": {
+        "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin": {
+          "line": 263,
+          "source_signature": "theorem oq06_history_report_criterion_fin {Hist V S : Type} [DecidableEq V]\n    (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S) :\n    (∃ decode : V → S, ∀ h ∈ H, decode (report h) = state h) ↔\n    (∀ h1 ∈ H, ∀ h2 ∈ H, report h1 = report h2 → state h1 = state h2)"
+        }
+      },
+      "holds_on": [
+        "DecidableEq on report type",
+        "finite list",
+        "fallback"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Supply the constructive finite-list existence theorem.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "git_blob": "facff9e7acd2a156bd0dbd0a418e939317d27f3f",
+      "sha256_lf": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "imports": [
+        "OmegaCodex.Presentation"
+      ],
+      "declarations": {
+        "OmegaCodex.ReadoutDescent.Descends": {
+          "line": 58,
+          "source_signature": "def Descends (q : X → Q) (r : X → R) : Prop"
+        },
+        "OmegaCodex.ReadoutDescent.factor_of_descends": {
+          "line": 71,
+          "source_signature": "theorem factor_of_descends (q : X → Q) (r : X → R) (s : Q → X)\n    (hs : ∀ a, q (s a) = a) (h : Descends q r) : ∀ x, r x = r (s (q x))"
+        }
+      },
+      "holds_on": [
+        "report",
+        "readout",
+        "right inverse of report"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Supply the section-constructed factor and descend predicate.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
     }
   ],
   "later_queue": {
-    "S1.2": "Compression.factor_unique_on_image, factor_not_unique_off_image and OmegaCodex.ReadoutDescent; compare LGGR root registration. Compare PreMssn.history_report_criterion in archived Paper.lean (its image construction uses Classical.choose).",
     "S2-S5": "All other sealed declaration families, including ParkedAudit, according to the charter.",
     "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora.",
     "WordRecovery": "Archived WordRecovery.lean remains in the inventory for the later encoding and recovery lesson."
