@@ -11,7 +11,7 @@ fn cmd(args: &[&str]) -> std::process::Output {
 fn public_cli_prepares_exact_context_and_never_relabels_saved_replay_as_live() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
-        .nth(5)
+        .nth(4)
         .unwrap();
     let dir = root.join(format!(
         ".lake/s4/cli-{}-{}",
