@@ -124,6 +124,12 @@ The [science reconciliation](science_gcd_reconciliation_verification.json) recor
 separately proves the unchanged dependency closures and reuses the 43 science
 unit passes.
 
+The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) replaces one private u64
+Euclidean loop in exact Smith-form class counts with the actual number-theory
+API. Two new consumer unit methods join two existing provider units. Native
+execution is pending and the finding remains open. The pre-edit routine binds
+the scalar contract and the fifty-four unchanged original function bodies.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
