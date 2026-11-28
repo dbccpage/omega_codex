@@ -110,13 +110,9 @@ pub fn canonical_parts(text: &str) -> Option<(BigUint, BigUint)> {
             if canonical_natural(n) && canonical_natural(d) && n != "0" && d != "0" && d != "1" =>
         {
             let (n, d): (BigUint, BigUint) = (n.parse().ok()?, d.parse().ok()?);
-            let (mut a, mut b) = (n.clone(), d.clone());
-            while !b.is_zero() {
-                let r = &a % &b;
-                a = b;
-                b = r;
-            }
-            a.is_one().then_some((n, d))
+            let normalized = num_rational::BigRational::new(n.clone().into(), d.clone().into());
+            (normalized.numer().magnitude() == &n && normalized.denom().magnitude() == &d)
+                .then_some((n, d))
         }
         _ => None,
     }
@@ -273,5 +269,53 @@ mod tests {
             BigRational::from_integer(BigInt::from(3)) * r("1/50331648"),
             sum
         );
+    }
+}
+
+#[cfg(test)]
+mod rational_normalization_ownership {
+    use super::*;
+
+    #[test]
+    fn canonical_text_keeps_original_parts_and_refuses_unreduced_pairs() {
+        for (text, n, d) in [("0", 0u8, 1u8), ("17", 17, 1), ("7/3", 7, 3), ("3/7", 3, 7)] {
+            assert_eq!(
+                canonical_parts(text),
+                Some((BigUint::from(n), BigUint::from(d)))
+            );
+        }
+        for bad in [
+            "2/4", "3/3", "0/7", "1/1", "1/0", "-1/3", "1/-3", "01/3", "1/03", "1/3/5", " 1/3",
+            "1.5", "1e3", "１/3",
+        ] {
+            assert_eq!(canonical_parts(bad), None, "{bad}");
+        }
+        let huge = BigUint::one() << 300usize;
+        assert_eq!(
+            canonical_parts(&format!("{}/{}", &huge * 3u8, &huge * 7u8)),
+            None
+        );
+        let numerator = &huge + 1u8;
+        let text = format!("{numerator}/{huge}");
+        assert_eq!(canonical_parts(&text), Some((numerator, huge)));
+    }
+
+    #[test]
+    fn byte_cap_and_input_domain_refusal_order_stay_distinct() {
+        assert!(canonical_parts(&"9".repeat(MAX_RATIONAL_TEXT)).is_some());
+        assert_eq!(canonical_parts(&"9".repeat(MAX_RATIONAL_TEXT + 1)), None);
+        assert!(matches!(
+            INSTRUMENT_COST.check_text("2/4"),
+            Err(DomainError::NotCanonical { .. })
+        ));
+        assert!(matches!(
+            INSTRUMENT_COST.check_text("1/16777216"),
+            Err(DomainError::FloatShaped { .. })
+        ));
+        let text = format!("1/{}", BigUint::one() << 300usize);
+        assert!(matches!(
+            INSTRUMENT_COST.check_text(&text),
+            Err(DomainError::OutOfDomain { .. })
+        ));
     }
 }

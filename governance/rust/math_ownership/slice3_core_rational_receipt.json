@@ -1,0 +1,70 @@
+{
+  "bindings": {
+    "code/rust/Cargo.lock": "3bde236638af36adaf02cd49507a5c31868791407768a2b371095f201f2bb6d2",
+    "code/rust/Cargo.toml": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8",
+    "code/rust/core/kernel/Cargo.toml": "ec035d5c38675db86f007ce5e2e153996e3ffdc6246af1fd349f66e8bb66474c",
+    "code/rust/core/kernel/evidence.rs": "3ff0b6c7a54d9de0075b571d8c6b3bef41ff3a615d000551785818a011a20f6b",
+    "code/rust/core/types/Cargo.toml": "08867d047733252666032986a3eaf76e9174423166bccba09e02ef73759e5ed9",
+    "code/rust/core/types/context_outcome.rs": "393a1b69a374149c2527bb70db8e74c7c729fc7f26bfcf5786e94753ba7e070e",
+    "code/rust/core/types/exact_domain.rs": "693a0645fe6edda4562496a7151d894503bfebc14c201d03e704419895506605",
+    "code/rust/number_theory/rational.rs": "c9caf470a4d84ed8531a9a5a14f62e62c4dff9df6c6e1df0a96a3189cec2f8ec",
+    "governance/rust/math_ownership/PHASE_1.md": "837fea41e54f9740818b8295fca89a1d5c89a50e00c9fd5321f2dd945a692447",
+    "governance/rust/math_ownership/README.md": "c8b38a3990060cb763343be74e2581bd58166fea8ad3e3e14224733ab4369def",
+    "governance/rust/math_ownership/SLICE_3_CORE_RATIONAL_NORMALIZATION.md": "e4d0974011053ed710eb29777bdb5a9c01ef9c86cbaba8cc6cc22bb48f0025c6",
+    "governance/rust/math_ownership/cargo_references.jsonl": "4cb6fc7cc4f29de37b34b4c18e3445628ece4d1c29dcecdd719b37c1d5067902",
+    "governance/rust/math_ownership/cargo_targets.jsonl": "5f8d55933fc6b6dce60078b06b09ccd752afa38a8df40e15808733a3568ae470",
+    "governance/rust/math_ownership/census_manifest.json": "4874a918e5476f8fbc0ece2ed3c5bc2d332819b82ed3446c863c7bdfc6fc47b2",
+    "governance/rust/math_ownership/core_rational_pre_edit.json": "b293bea17d9325b078e981c1c7bac31e82de70178bbf011bcc468f12edfbdbf8",
+    "governance/rust/math_ownership/core_rational_source_preservation.json": "b97819b8fc2b605ad6f3505ad047d123d3662b82d83caa2148fc68a1c0b4b3e9",
+    "governance/rust/math_ownership/files.jsonl": "34c5723d6011b1f63d9344a142d44c2381ca47e32265c6985178163c2d3588a7",
+    "governance/rust/math_ownership/git_census.jsonl": "274a5b2a9ae25cd593ee203c67ed8f62dcd1ab85764674390db3e17d8d19e178",
+    "governance/rust/math_ownership/membership_issues.jsonl": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2",
+    "governance/rust/math_ownership/ownership.jsonl": "12613d42617c6c8eeeab6e6e030de37303ace81f36a5dd27cc5f0f68a735653a",
+    "governance/rust/math_ownership/providers.jsonl": "d9b691ccf22265c797807e0cbf27db8db0b2bf0e3877aa4369a618f4522a4ae0",
+    "governance/rust/math_ownership/review_progress.json": "0e9a62f34fbcf418aef22a985550cd06a740ad99303009463c27055c3751ded4",
+    "governance/rust/math_ownership/reviews.jsonl": "b276e3a1908ba97aa188f941c2c5514ff674b43b936ad8396b35d07a8d5a6e72",
+    "governance/rust/math_ownership/slice3_core_rational_routines.jsonl": "719a86bc39d86c5eb190b924e5a18ddcefe179148ddc5502926210c5abbd026f"
+  },
+  "checks": {
+    "census_generation_and_check": "PASS",
+    "complete_ownership_generation_and_check": "PASS",
+    "modified_document_markdownlint": "PASS",
+    "native_execution": "UNRUN",
+    "syntax_and_original_body_preservation": "PASS"
+  },
+  "commands": [
+    [
+      "-p",
+      "engine_kernel",
+      "--lib",
+      "evidence::"
+    ],
+    [
+      "-p",
+      "engine_types",
+      "--lib",
+      "exact_domain::"
+    ],
+    [
+      "-p",
+      "engine_types",
+      "--lib",
+      "context_outcome::rational_normalization_ownership"
+    ]
+  ],
+  "expected_unit_methods": 16,
+  "limits": [
+    "All three findings stay open and dirty until actual native execution.",
+    "No new scalar/carrier/dependency, full workspace or Lean build, mathematical theorem, authority effect or unit-only coverage claim."
+  ],
+  "pre_edit_revision": "5b78bd7a9261afad4ca52229612d87e7ce132dfd",
+  "schema": "omega.rust-math-ownership.core-rational-source-publication/v1",
+  "selected_findings": [
+    "SYSTEMS-SYSTEMS-KERNEL-EVIDENCE-GCD",
+    "SYSTEMS-CONTEXT-PRICE-GCD-001",
+    "SYSTEMS-EXACT-DOMAIN-EUCLID-001"
+  ],
+  "source_review": "Only three planned function bodies change; two private helpers retire; 57 other original bodies and all dependency files are byte-identical. Six new unit methods; the constructor/policy terms are recorded before editing.",
+  "source_revision": "f0b7a29669d94b9eb0e8eb4666c8509aa4f418a6",
+  "status": "pending_local_execution"
+}

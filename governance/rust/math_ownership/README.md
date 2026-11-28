@@ -10,7 +10,7 @@ no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,637 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `55dbdb065`, not every checkout. The earlier
+describe source revision `f0b7a2966`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -186,6 +186,15 @@ unit and 0 integration methods passed, with zero failed or ignored. Its [local
 verification](standard_lp_dot_local_verification.json) records the exact source
 and raw logs, preserves original publication/hosted evidence, and verifies the
 selected remediation. Per-file unit-only coverage remains unmeasured.
+
+The [Core rational batch](SLICE_3_CORE_RATIONAL_NORMALIZATION.md) retires three
+private reduction/GCD loops using the actual existing canonical rational
+constructor. Sixteen local unit methods passed, zero failed or ignored,
+including six new regressions. Its [local
+verification](core_rational_local_verification.json) records the exact source
+and raw logs while the pre-edit routines and source publication remain frozen.
+Fifty-seven other original function bodies and all dependency files are
+unchanged. Per-file unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
