@@ -1,0 +1,199 @@
+{
+  "added": [
+    "code/rust/checks/checks_g02/comparator/lean_driver.rs",
+    "code/rust/checks/checks_g02/comparator/mod.rs",
+    "code/rust/checks/checks_g03/dag_v2/terms_supply.rs"
+  ],
+  "changed": [
+    "code/rust/checks/checks_g02/bin/omega_comparator.rs",
+    "code/rust/checks/checks_g02/tests/test_omega_comparator.rs",
+    "code/rust/checks/checks_g03/bin/dag_v2_gate.rs",
+    "code/rust/checks/checks_g03/dag_v2/gate.rs",
+    "code/rust/checks/checks_g03/dag_v2/locators.rs",
+    "code/rust/checks/checks_g03/dag_v2/mod.rs",
+    "code/rust/checks/checks_g03/dag_v2/model.rs",
+    "code/rust/checks/checks_g03/tests/test_dag_v2_gate.rs"
+  ],
+  "old_source_revision": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
+  "previous_decisions_requiring_reinspection": [
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:c505b178-0ad4-50e9-a3f8-300c88d74ac8",
+      "findings": [],
+      "path": "code/rust/checks/checks_g02/bin/omega_comparator.rs",
+      "review": {
+        "actual_behavior": "Reads selected Lean challenge/configuration sources, delegates bypass scanning/comparator checks, and renders configuration/axiom/hazard metadata.",
+        "evidence": [
+          {
+            "end_line": 159,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "ad581bca8e07457399988552c01853f06d710a05d8351dff6ffefd72e4838f02",
+        "status": "complete"
+      },
+      "sha256": "ad581bca8e07457399988552c01853f06d710a05d8351dff6ffefd72e4838f02"
+    },
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:e00e075c-3115-56e3-accc-d786926ebc80",
+      "findings": [],
+      "path": "code/rust/checks/checks_g02/comparator.rs",
+      "review": {
+        "actual_behavior": "Parses comparator policies, scans Lean source hazards, generates Lean metadata/type/value/nonvacuity checks using Lean Meta APIs, runs scoped comparisons and mutation/determinism/test-quality audits. Embedded Lean implements declaration/environment inspection, not a mathematical model. Ownership review used the full AST declaration/call inventory and focused executable bodies; it is not an exhaustive correctness audit.",
+        "evidence": [
+          {
+            "end_line": 802,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "44f90faf98f94d4ca2be15471f1d40e446cd60f8adce8789856b86a33783c614",
+        "status": "complete"
+      },
+      "sha256": "44f90faf98f94d4ca2be15471f1d40e446cd60f8adce8789856b86a33783c614"
+    },
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:040e2ae5-537f-5b98-bf86-2c0e407181dd",
+      "findings": [],
+      "path": "code/rust/checks/checks_g02/tests/test_omega_comparator.rs",
+      "review": {
+        "actual_behavior": "Tests comparator-policy parsing, Lean bypass scanning, generated comparator reports, nonce/axiom spoof refusal, mutation sensitivity and live source scans; embedded Lean snippets are deliberately invalid hazard fixtures. Ownership evidence is the full AST declaration/call inventory with focused implementation and caller bodies; correctness is not exhaustively audited.",
+        "evidence": [
+          {
+            "end_line": 138,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "bec53e3fd487751dd5ef4c23ad27139495d06b6c013d4aeaad51d94fc7d5f5f2",
+        "status": "complete"
+      },
+      "sha256": "bec53e3fd487751dd5ef4c23ad27139495d06b6c013d4aeaad51d94fc7d5f5f2"
+    },
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:af828e16-c1c0-5a71-b152-72de54e157a9",
+      "findings": [],
+      "path": "code/rust/checks/checks_g03/bin/dag_v2_gate.rs",
+      "review": {
+        "actual_behavior": "Parses DAG-v2 gate command options, loads proposal/store JSON, delegates verification, writes optional receipt JSON and renders status diagnostics. Reviewed whole-file AST declarations/calls and focused ownership-relevant executable bodies, not exhaustive algorithm correctness.",
+        "evidence": [
+          {
+            "end_line": 236,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "fcfcb450dab7c32c59cd6fe00f7a0f3b8ddd68caab5c6b2f02cb822f9be3ec88",
+        "status": "complete"
+      },
+      "sha256": "fcfcb450dab7c32c59cd6fe00f7a0f3b8ddd68caab5c6b2f02cb822f9be3ec88"
+    },
+    {
+      "classification": "non_math",
+      "dirty": true,
+      "file_id": "rust:237cb118-cdd9-5ea8-a2f0-cadf31503840",
+      "findings": [
+        {
+          "canonical_provider": null,
+          "capability": "directed graph topological cycle detection",
+          "evidence": {
+            "end_line": 519,
+            "start_line": 462,
+            "symbol": "in_deg"
+          },
+          "finding_id": "CHECKS-BODY-f269724068c4",
+          "reason": "The inspected helper implements a reusable mathematical capability locally outside its math owner instead of calling a math provider. Whole-file AST declarations/calls establish the surrounding ownership context; canonical API equivalence is not established. Receipt-specific selection of deductive edges is domain policy; indegree construction and queue-based topological traversal are generic graph math and remain an open extraction/reuse candidate.",
+          "remediation": null,
+          "status": "open"
+        }
+      ],
+      "path": "code/rust/checks/checks_g03/dag_v2/gate.rs",
+      "review": {
+        "actual_behavior": "Validates loaded DAG-v2 schemas, links, terms, artifacts, receipts and taxonomy policy, with an inline indegree/queue topological cycle detector over selected deductive edges. Reviewed whole-file AST declarations/calls and focused ownership-relevant executable bodies, not exhaustive algorithm correctness.",
+        "evidence": [
+          {
+            "end_line": 1205,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "f269724068c48f63c847762d4c40780463d090ff023a80e24db85acf5f592f0a",
+        "status": "complete"
+      },
+      "sha256": "f269724068c48f63c847762d4c40780463d090ff023a80e24db85acf5f592f0a"
+    },
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:768e31a5-7c96-56ef-bf1f-07145d79f433",
+      "findings": [],
+      "path": "code/rust/checks/checks_g03/dag_v2/locators.rs",
+      "review": {
+        "actual_behavior": "Caches source hashes/JSON/imports, validates artifact locators and Lean/Rust receipt source/command bindings, follows module-source closure and handles recorded source relocations. Reviewed whole-file AST declarations/calls and focused ownership-relevant executable bodies, not exhaustive algorithm correctness.",
+        "evidence": [
+          {
+            "end_line": 981,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "411fcc0471e240b84570ae34f50bf9657d97109b2e21eba509451787bd289c96",
+        "status": "complete"
+      },
+      "sha256": "411fcc0471e240b84570ae34f50bf9657d97109b2e21eba509451787bd289c96"
+    },
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:d2699fef-389e-5095-bb6c-d4fa170493d5",
+      "findings": [],
+      "path": "code/rust/checks/checks_g03/dag_v2/mod.rs",
+      "review": {
+        "actual_behavior": "Declares DAG-v2 modules and reexports storage, gate, model and hash interfaces.",
+        "evidence": [
+          {
+            "end_line": 19,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "7613caad9ea611f4475f877158b9b78175e475e10dee78d51e73da373f8caa09",
+        "status": "complete"
+      },
+      "sha256": "7613caad9ea611f4475f877158b9b78175e475e10dee78d51e73da373f8caa09"
+    },
+    {
+      "classification": "non_math",
+      "dirty": false,
+      "file_id": "rust:9aaf6f1e-1eb8-5ac6-9fb6-08ba84563c15",
+      "findings": [],
+      "path": "code/rust/checks/checks_g03/dag_v2/model.rs",
+      "review": {
+        "actual_behavior": "Defines serialized DAG-v2 manifests, claims, terms, links, artifact locators, proposals, verification options and receipt/status enums, with fixed string mappings and edge-policy flags. Reviewed whole-file AST declarations/calls and focused ownership-relevant executable bodies, not exhaustive algorithm correctness.",
+        "evidence": [
+          {
+            "end_line": 577,
+            "start_line": 1,
+            "symbol": null
+          }
+        ],
+        "reviewed_sha256": "cf995049b9baf5e7550802fc2c595de4dd0679ca63d41ac3579d41b1859e1565",
+        "status": "complete"
+      },
+      "sha256": "cf995049b9baf5e7550802fc2c595de4dd0679ca63d41ac3579d41b1859e1565"
+    }
+  ],
+  "reason": "PR609 externally received a main merge; preserve it and revisit affected Rust source only.",
+  "removed": [
+    "code/rust/checks/checks_g02/comparator.rs"
+  ],
+  "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a"
+}

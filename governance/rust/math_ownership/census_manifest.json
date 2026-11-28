@@ -1,20 +1,20 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 734275,
-      "sha256": "eb93c75bd4f5d020ff60354d04f0ab5c6617af511869efec0cd1060ad7b436be"
+      "bytes": 735360,
+      "sha256": "6a124123d97e102b095b78e8eddbe4b6f9e3e2fafb1135a79932804b8efd0d83"
     },
     "cargo_targets.jsonl": {
-      "bytes": 300417,
-      "sha256": "a2844d5df8f84e923869aff4da68cf62b9c80a5216578d84d05acadb70ac48a3"
+      "bytes": 300648,
+      "sha256": "5023d44eef6ab1beaa1233fbf183e6053897b53ec765b11f4c4ca3231f8d9cb5"
     },
     "files.jsonl": {
-      "bytes": 3600401,
-      "sha256": "bff6fef0f3c39246ed13f5827f8edee7df88170514a8ab118e981879739ad45d"
+      "bytes": 3604919,
+      "sha256": "bced805077cae88fb340a40b28356c5a9dc495cf8bc892bf8abe1748fbbd51e1"
     },
     "git_census.jsonl": {
-      "bytes": 428287,
-      "sha256": "04808a3536a8984761d335b47ae4803bf21813e2f7c978498b1a4da838ca7639"
+      "bytes": 428841,
+      "sha256": "86fcb376734c590bde7227a8fe8a6b6f0a0d547e1dae474fd0cdd2cf1da6a773"
     },
     "membership_issues.jsonl": {
       "bytes": 21788,
@@ -34,10 +34,10 @@
     "encountered_roots": [],
     "policy_sha256": "922338d80979f2122ad8e158b541dd376b119c0135a27451ac88b04b6d6e4471"
   },
-  "file_count": 4711,
+  "file_count": 4717,
   "independent_census": {
     "counts": {
-      "tracked": 4711
+      "tracked": 4717
     },
     "excluded_git_paths": [],
     "filesystem_only": [],
@@ -1786,9 +1786,9 @@
       "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
     },
     {
-      "bytes": 7082,
+      "bytes": 7679,
       "path": "code/rust/checks/checks_g02/bin/omega_comparator.rs",
-      "sha256": "ad581bca8e07457399988552c01853f06d710a05d8351dff6ffefd72e4838f02"
+      "sha256": "0dddb0f8cf59fa32ebe41aa8a33eb6ecc67847f491e79783fc420e2b801e1e02"
     },
     {
       "bytes": 529,
@@ -1801,9 +1801,14 @@
       "sha256": "814943e408f96a26d99dbc96b576c252a5663b26f6b7c96fc1c69fbed83ca377"
     },
     {
-      "bytes": 33920,
-      "path": "code/rust/checks/checks_g02/comparator.rs",
-      "sha256": "44f90faf98f94d4ca2be15471f1d40e446cd60f8adce8789856b86a33783c614"
+      "bytes": 9862,
+      "path": "code/rust/checks/checks_g02/comparator/lean_driver.rs",
+      "sha256": "f8ba4a74a5d495bf68b49255cc4d55546aeacf379b06bccfdf7c9bd777d86de1"
+    },
+    {
+      "bytes": 34865,
+      "path": "code/rust/checks/checks_g02/comparator/mod.rs",
+      "sha256": "78bf6b2679d2790b42741f927c1915b1c3d4e24b1d8cb7a5517aa608800452f7"
     },
     {
       "bytes": 2156,
@@ -1946,9 +1951,9 @@
       "sha256": "b1fae05891d47de1f5ea0661a5741c8daf7849ecf3cf3d2731272ca837eea24b"
     },
     {
-      "bytes": 5688,
+      "bytes": 12924,
       "path": "code/rust/checks/checks_g02/tests/test_omega_comparator.rs",
-      "sha256": "bec53e3fd487751dd5ef4c23ad27139495d06b6c013d4aeaad51d94fc7d5f5f2"
+      "sha256": "c292c9d7cc037e3c23185841152745f8c3a4c0d0e86b9cbf0a73767ab733a466"
     },
     {
       "bytes": 235,
@@ -2061,9 +2066,9 @@
       "sha256": "793913420da4d7dcc96affb40d5acd26170654bb190f3b73b937c8c0cff59b5e"
     },
     {
-      "bytes": 8298,
+      "bytes": 8642,
       "path": "code/rust/checks/checks_g03/bin/dag_v2_gate.rs",
-      "sha256": "fcfcb450dab7c32c59cd6fe00f7a0f3b8ddd68caab5c6b2f02cb822f9be3ec88"
+      "sha256": "0c151ba416bf070847ddfb8e49798c41ecd0feeefa5b8b5c85c4312759b4a666"
     },
     {
       "bytes": 2825,
@@ -2116,9 +2121,9 @@
       "sha256": "959d0b2e77adce6edff4ac7f497f7a59e0852669536bfc666b80ce4957a167de"
     },
     {
-      "bytes": 45499,
+      "bytes": 47994,
       "path": "code/rust/checks/checks_g03/dag_v2/gate.rs",
-      "sha256": "f269724068c48f63c847762d4c40780463d090ff023a80e24db85acf5f592f0a"
+      "sha256": "7734f8edc351729966745284f4b206fea577b9b0f347e6ef08108140011f6555"
     },
     {
       "bytes": 5266,
@@ -2126,24 +2131,29 @@
       "sha256": "0fae705c7fd8794261cfc708672d30592825525c7d639742de6312247479e41a"
     },
     {
-      "bytes": 37366,
+      "bytes": 37829,
       "path": "code/rust/checks/checks_g03/dag_v2/locators.rs",
-      "sha256": "411fcc0471e240b84570ae34f50bf9657d97109b2e21eba509451787bd289c96"
+      "sha256": "1569137a98a8bed2f44b324503507bdb3b576df040228949b6e85d668653e12a"
     },
     {
-      "bytes": 1001,
+      "bytes": 1019,
       "path": "code/rust/checks/checks_g03/dag_v2/mod.rs",
-      "sha256": "7613caad9ea611f4475f877158b9b78175e475e10dee78d51e73da373f8caa09"
+      "sha256": "13f62e12f0113be8afa648c55750585bba6115f5203c5970e7b1dfdd190393dc"
     },
     {
-      "bytes": 18320,
+      "bytes": 20495,
       "path": "code/rust/checks/checks_g03/dag_v2/model.rs",
-      "sha256": "cf995049b9baf5e7550802fc2c595de4dd0679ca63d41ac3579d41b1859e1565"
+      "sha256": "15ceb17108f4c84a6cd4ded6fdf83144628105dee85565d4e380415f8cf0ab60"
     },
     {
       "bytes": 17550,
       "path": "code/rust/checks/checks_g03/dag_v2/store.rs",
       "sha256": "00274bc2932ff0bd9187a26dbde10f88067fcaa46c4ae5054d38e580d50022fd"
+    },
+    {
+      "bytes": 14619,
+      "path": "code/rust/checks/checks_g03/dag_v2/terms_supply.rs",
+      "sha256": "0c5c5cedaba0acbe4ae833804b99fca23a61bf68c713ea7129f1155f90523cce"
     },
     {
       "bytes": 7824,
@@ -2251,9 +2261,9 @@
       "sha256": "13753dc327a2f5889b6f988011323377996fcd3968ea53f062479b652260ebd6"
     },
     {
-      "bytes": 44951,
+      "bytes": 75106,
       "path": "code/rust/checks/checks_g03/tests/test_dag_v2_gate.rs",
-      "sha256": "e679bd70a8f651c33a38224bc725bdb6e14d874ec03244c8d7e343033b866fdd"
+      "sha256": "dba72331d451826bb8357966ac04035b2199eb3c10eb6f0941ba3d1b98aff05d"
     },
     {
       "bytes": 62840,
@@ -6751,9 +6761,9 @@
       "sha256": "aa8104bb07aa35b1d1f78853d270b08723b10dd580748e2bf3720b949556392e"
     },
     {
-      "bytes": 3364,
+      "bytes": 3367,
       "path": "code/rust/cognitive_warfare/bin/finite_decisions_demo.rs",
-      "sha256": "01545a92139c62ccc9461a21e7d9b38113fdd5a6a567d47d5289c6ef7603412d"
+      "sha256": "139cee18b38840ccfcf4db5cfa9ca4e759a2f57652b47358ea0d279a9b50d99a"
     },
     {
       "bytes": 1717,
@@ -6826,9 +6836,24 @@
       "sha256": "179fc367229e1c96fc40f342223af35bd8519fd322ce9a840bd0b13d613f0aaa"
     },
     {
-      "bytes": 70822,
+      "bytes": 69659,
       "path": "code/rust/cognitive_warfare/blind_source.rs",
-      "sha256": "c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c"
+      "sha256": "818e2ef8740b82f4971fcdf8e545fc66e265652843f3b5690ce06f45bd7e2e97"
+    },
+    {
+      "bytes": 15511,
+      "path": "code/rust/cognitive_warfare/blind_source/ast06_competitor.rs",
+      "sha256": "df716cdb22485ea4318472421fa72854b32f24c2a2b067b401afed8535da04cc"
+    },
+    {
+      "bytes": 20106,
+      "path": "code/rust/cognitive_warfare/blind_source/sandboxed_ci.rs",
+      "sha256": "727e239e43ab8dfca7db0bd56b329226ea67f5dd21142ba533d152b2296ecdff"
+    },
+    {
+      "bytes": 27172,
+      "path": "code/rust/cognitive_warfare/blind_source/sandboxed_ci_corpus.rs",
+      "sha256": "bb017327f8dc79841c76c8c2d0a44c92b142f0e6b8b2f5f52defd52a8b97c34b"
     },
     {
       "bytes": 11119,
@@ -6971,6 +6996,11 @@
       "sha256": "821f2b5628991b86ee7dc86b8268416db035aae9821438001d897aae324a84fc"
     },
     {
+      "bytes": 740,
+      "path": "code/rust/cognitive_warfare/examples/promotion_evidence.rs",
+      "sha256": "24f7dbdc103e274ec75e4e49ea4ccf6480ebb90fd7111ee6d921727e82c22742"
+    },
+    {
       "bytes": 3147,
       "path": "code/rust/cognitive_warfare/fiber_minimax.rs",
       "sha256": "1db7f8bc623895bf92cc1edde27f738eb9c778f1216670d737e4742b0d925549"
@@ -7011,9 +7041,9 @@
       "sha256": "62c1b97f4930ec7f4f962364d69596965ea3ef22ad3e9d5d8324164a8344d46a"
     },
     {
-      "bytes": 24797,
+      "bytes": 24887,
       "path": "code/rust/cognitive_warfare/institution.rs",
-      "sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47"
+      "sha256": "01bce8b59a3227c73fba2e95421e8b8ed8785e49f2dc6a228fe640569404de1a"
     },
     {
       "bytes": 8196,
@@ -7021,9 +7051,9 @@
       "sha256": "45243b12bfe4c03e6c0e5d79c146dede47cd5603e4d9481a4f90aa22e8a935ad"
     },
     {
-      "bytes": 36083,
+      "bytes": 63149,
       "path": "code/rust/cognitive_warfare/institutional_dark_age.rs",
-      "sha256": "517d3b26bd3298f55809a61a6566af4180085ac922db573398444d64083da17b"
+      "sha256": "4f7152bd46263d98699851aef8ca11e628438542c2454320287cad38ac8215bb"
     },
     {
       "bytes": 48273,
@@ -7326,9 +7356,9 @@
       "sha256": "70b71575d669369f9464982a6d979ee78a34976140f52d7fa92bb9afdd013cd0"
     },
     {
-      "bytes": 50012,
+      "bytes": 71291,
       "path": "code/rust/cognitive_warfare/tests/institutional_dark_age.rs",
-      "sha256": "83cd09e88434642374fa1c5e86af2b6920eb2537c504601103b5c699f38a9ed3"
+      "sha256": "5ac3a9067453e51a43ddef13426a70f1a73e894f8324315ce5ce93fa30f4b7d7"
     },
     {
       "bytes": 9203,
@@ -7446,9 +7476,9 @@
       "sha256": "cbe53985fd13dac625fdd8f10135358fae5ba5a80f0a81e67b81acd8a8610b99"
     },
     {
-      "bytes": 36603,
+      "bytes": 40525,
       "path": "code/rust/cognitive_warfare/tests/papers_009_011.rs",
-      "sha256": "dcbad36277b5a308f6914a0443f92319bbce7ba8098b0ea8aeca7ca383ca2841"
+      "sha256": "9fb4dfc649a06886a2273c1e51fa43a8191122c880b48eb5897fef9a9a2d6f43"
     },
     {
       "bytes": 2143,
@@ -24233,27 +24263,27 @@
   ],
   "links": [],
   "membership": {
-    "declared_roots": 1308,
+    "declared_roots": 1309,
     "issues": 163,
-    "reference_edges": 3520,
-    "referenced_files": 4591,
+    "reference_edges": 3525,
+    "referenced_files": 4597,
     "without_target_reference": 120
   },
   "package_count": 92,
   "roles": {
     "benchmark": 1,
     "build_hook": 21,
-    "example": 67,
-    "implementation": 3363,
+    "example": 68,
+    "implementation": 3368,
     "integration_test": 959,
     "unknown": 300
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "645a753dd08336ad945ac7ceddf6cd7cca753a89",
+  "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a",
   "status": "complete",
-  "target_count": 1308,
+  "target_count": 1309,
   "tool_inputs": [
     {
       "path": "governance/rust/math_ownership/census.py",

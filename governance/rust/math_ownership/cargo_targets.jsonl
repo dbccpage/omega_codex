@@ -901,6 +901,7 @@
 {"kind":["bin"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/bin/replay_papers_007_008/main.rs","required_features":[],"target":"bin:replay_papers_007_008"}
 {"kind":["bin"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/bin/replay_papers_009_011.rs","required_features":[],"target":"bin:replay_papers_009_011"}
 {"kind":["bin"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/bin/replay_reserve_obligations.rs","required_features":[],"target":"bin:replay_reserve_obligations"}
+{"kind":["example"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/examples/promotion_evidence.rs","required_features":[],"target":"example:promotion_evidence"}
 {"kind":["lib"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/lib.rs","required_features":[],"target":"lib:inquiry_boundary"}
 {"kind":["test"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/tests/actor_records.rs","required_features":[],"target":"test:actor_records"}
 {"kind":["test"],"manifest":"code/rust/cognitive_warfare/Cargo.toml","package":"inquiry-boundary","path":"code/rust/cognitive_warfare/tests/adaptive_queries.rs","required_features":[],"target":"test:adaptive_queries"}
