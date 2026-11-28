@@ -505,6 +505,31 @@ def check_stage_refinement() -> dict[str, object]:
             "two_sided": invertible}
 
 
+def check_closure_continuation() -> dict[str, object]:
+    # Label each class by the index of its first card; this lists each partition once.
+    cards = range(4)
+    partitions = {tuple(labels.index(label) for label in labels)
+                  for labels in product(cards, repeat=4)}
+    assert len(partitions) == 15
+    tested = 0
+    old_collision_preserved = 0
+    equality_repairs = 0
+    for labels, fourth_image in product(partitions, cards):
+        update = (0, 2, 1, fourth_image)
+        preserves = all(labels[a] != labels[b] or labels[update[a]] == labels[update[b]]
+                        for a, b in product(cards, repeat=2))
+        if labels[0] == labels[1] and labels[0] != labels[2]:
+            assert not preserves
+            old_collision_preserved += 1
+        if len(set(labels)) == 4:
+            assert preserves and labels[1] != labels[2]
+            equality_repairs += 1
+        tested += 1
+    assert (tested, old_collision_preserved, equality_repairs) == (60, 12, 4)
+    return {"check": "closure_continuation", "status": "PASS", "four_card_cases": tested,
+            "old_collision_cases": old_collision_preserved, "equality_repairs": equality_repairs}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -564,6 +589,7 @@ def run_all_checks() -> dict[str, object]:
         check_pointed_occurrence(),
         check_report_collision(),
         check_stage_refinement(),
+        check_closure_continuation(),
         check_source_and_receipt_hashes(),
     ]
     return {
