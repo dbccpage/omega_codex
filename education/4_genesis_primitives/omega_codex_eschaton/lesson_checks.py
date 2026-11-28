@@ -857,6 +857,50 @@ def check_observer_visibility() -> dict[str, object]:
             "joint_coordinate_examples": 25, "owner_theorems_in_receipt": receipt["theorems_checked"]}
 
 
+def check_witness_erasure() -> dict[str, object]:
+    rows = ((0, 3, 4), (0, 5, 6), (1, 3, 5), (1, 4, 6), (2, 3, 6), (2, 4, 5))
+    fibres = {}
+    for tape in product((0, 1), repeat=7):
+        if all(len({tape[a], tape[b], tape[c]}) == 2 for a, b, c in rows):
+            fibres.setdefault(tape[:3], []).append(tape)
+    assert set(fibres) == {(0, 0, 0), (1, 1, 1)}
+    left, right = fibres[(0, 0, 0)], fibres[(1, 1, 1)]
+    flip = lambda t: tuple(1 - x for x in t)
+    assert len(left) == len(right) == 5
+    assert all(flip(t) != t for t in left + right)
+    sections = list(product(left, right))
+    assert len(sections) == 25 and sum(flip(a) == b for a, b in sections) == 5
+    # For each outside predicate on the eight boundary triples, count full lifts independently.
+    boundaries = list(product((0, 1), repeat=3))
+    for mask in range(256):
+        outside = {b for i, b in enumerate(boundaries) if mask & (1 << i)}
+        count = sum(t[:3] in outside for t in left + right)
+        assert count == 5 * len(set(fibres) & outside)
+    for a, b, c in boundaries:
+        assert ((a != b or a != c) == (len({a, b, c}) == 2))
+    # Repeated multiplication is the credit update performed at each fixed exponent.
+    for size, coefficient, degree in product(range(5), range(4), range(4)):
+        credits = coefficient
+        for _ in range(degree):
+            credits *= size + 1
+        assert credits == coefficient * (size + 1) ** degree
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+    checked = 0
+    for label in ("difference_erasure_receipt", "occurrence_cost_receipt", "unary_budget_receipt"):
+        meta = ctx["verification_artifacts"][label]
+        r = json.loads((REPO_ROOT / meta["repo_path"]).read_text(encoding="utf-8"))
+        assert r["verified"] and r["toolchain"] == "leanprover/lean4:v4.33.0"
+        assert len(r["dependencies"]) == r["theorems_checked"]
+        for path, digest in [(r["source"], r["source_sha256"]), *r["direct_imports"].items(),
+                             *r["import_closure"].items()]:
+            assert sha256_lf(REPO_ROOT / path) == digest
+        checked += len(r["dependencies"])
+    return {"check": "witness_erasure", "status": "PASS", "colourings": 128,
+            "six_report_solutions": 10, "seven_report_solutions": 0, "boundary_predicates": 256,
+            "ordinary_sections": 25, "equivariant_sections": 5, "credit_examples": 80,
+            "declarations_in_retained_receipts": checked}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -928,6 +972,7 @@ def run_all_checks() -> dict[str, object]:
         check_succession_duration(),
         check_transport_obstruction(),
         check_observer_visibility(),
+        check_witness_erasure(),
         check_source_and_receipt_hashes(),
     ]
     return {

@@ -255,6 +255,18 @@
     "observer_visibility_receipt": {
       "repo_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_observer_visibility_verification.json",
       "sha256_lf": "510993dd6bd12840432fba5322ce2561485e69be643e449d9e97b9e71935e3c0"
+    },
+    "difference_erasure_receipt": {
+      "repo_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+      "sha256_lf": "39eed2cde9995b6c430c6e0bcaef88e028079771fb21e82d73e4af6a5d58480f"
+    },
+    "occurrence_cost_receipt": {
+      "repo_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+      "sha256_lf": "5b0da0e36f42a8c20bde2336cb313f494be8a99a0887823a8d2251514a06221b"
+    },
+    "unary_budget_receipt": {
+      "repo_path": "dag/derivations/08_spine/obligation_derivations/evidence/UnaryWitnessBudget.json",
+      "sha256_lf": "a02de47403ef245c47bf99be778b7c994c6c72d7272768d68c2541063791b681"
     }
   },
   "sealed_source_inventory": {
@@ -785,6 +797,29 @@
       ],
       "finite_checks": [
         "observer_visibility"
+      ]
+    },
+    {
+      "id": "s6_5",
+      "title": "Which end did you erase?",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "lean_declarations": [
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.forget_marks",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.boundary_iff",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.extension_count",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.seven_impossible",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.countModels_fano_compression",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.marked_sat_iff_two_colourable",
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.local_machine_iff_monotone_mixed",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.pequalsnp_iff_second_end_erasure",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.grammar_vs_output_length_charge_separation",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.shared_first_end_two_targets",
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.fano_boundary_projection_equivariant_sections",
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_done",
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_poly"
+      ],
+      "finite_checks": [
+        "witness_erasure"
       ]
     }
   ]

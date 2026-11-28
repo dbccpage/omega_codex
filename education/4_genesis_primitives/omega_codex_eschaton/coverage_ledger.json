@@ -10106,6 +10106,138 @@
       "dag": [
         "DER-110"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "357ea887b1bd8142ef8ba08e50b0d30b6e236414",
+      "path": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "git_blob": "bb51fe7e1594676e5107eeb86293a9c96e68dc6d",
+      "sha256_lf": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+      "imports": [
+        "Computation.TagColouring",
+        "Computation.SATGraphGadgets"
+      ],
+      "declarations": {
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.forget_marks": {
+          "line": 59,
+          "source_signature": "theorem forget_marks {α : Type} {n : Nat} (rows : Fin n → Report α) :\n    (∃ readout : α → Bool, ∀ i, Mixed readout (rows i)) ↔\n      ∃ mark : Fin n → Bool, ∃ readout : α → Bool, ∀ i, Marked readout (rows i) (mark i)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.boundary_iff": {
+          "line": 98,
+          "source_signature": "theorem boundary_iff (a b c : Bool) :\n    (∃ u v w z : Bool, six a b c u v w z = true) ↔ a = b ∧ b = c"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.extension_count": {
+          "line": 128,
+          "source_signature": "theorem extension_count (a b c : Bool) :\n    extensionCount a b c = (if a = b ∧ b = c then 5 else 0)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.seven_impossible": {
+          "line": 116,
+          "source_signature": "theorem seven_impossible (a b c u v w z : Bool) :\n    ¬ (six a b c u v w z = true ∧ mixedBit a b c = true)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.countModels_fano_compression": {
+          "line": 354,
+          "source_signature": "theorem countModels_fano_compression (n a b c : Nat) (outside : List (Report Nat))\n    (ha : a < n) (hb : b < n) (hc : c < n)\n    (hout : ∀ r ∈ outside, r.anchor < n ∧ r.left < n ∧ r.right < n) :\n    countModels (n + 4) (fanoPatch a b c n (n + 1) (n + 2) (n + 3) ++ outside) =\n      5 * ((allBits n).filter fun env =>\n        checkAllMixed env outside &&\n        (evalList env a == evalList env b) &&\n        (evalList env b == evalList env c)).length"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.marked_sat_iff_two_colourable": {
+          "line": 462,
+          "source_signature": "theorem marked_sat_iff_two_colourable (n : Nat) (pairs : List (Report Nat × Bool))\n    (hwf : TagColouring.WF n (markedEdges pairs)) :\n    (∃ readout : Nat → Bool, ∀ p ∈ pairs, Marked readout p.1 p.2) ↔\n      TagColouring.Colourable n 2 (markedEdges pairs)"
+        },
+        "OmegaCodex.Computation.WitnessedDifferenceErasure.local_machine_iff_monotone_mixed": {
+          "line": 606,
+          "source_signature": "theorem local_machine_iff_monotone_mixed {w : Nat} (m : LocalTableau.Machine w)\n    (s : Fin w → Bool) (t : Nat) :\n    (∃ choices, LocalTableau.run m s choices t m.accept = true) ↔\n      ∃ r : MonoPort (SATGraphGadgets.Wire (LocalTableau.Var w)) → Bool,\n        AllMixed r (signedToMonotone (SATGraphGadgets.clauses (LocalTableau.formula m s t)))"
+        }
+      },
+      "holds_on": [
+        "two Boolean poles and finite triples",
+        "fresh interior ports in the attached six-report patch"
+      ],
+      "omega_owner": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "A marked pair witnesses a difference. Six rows force equal boundary poles with five lifts, and a seventh mixed boundary row is inconsistent.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "story": "S6.5",
+      "dag": [
+        "DER-44977"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "357ea887b1bd8142ef8ba08e50b0d30b6e236414",
+      "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "git_blob": "4db69d8feedc39c8f0df94bc7f64967d95c74c15",
+      "sha256_lf": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+      "imports": [
+        "Computation.CostModelIndependence"
+      ],
+      "declarations": {
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.pequalsnp_iff_second_end_erasure": {
+          "line": 103,
+          "source_signature": "theorem pequalsnp_iff_second_end_erasure (M : CostModel) (pair : Word → Word → Word) :\n    PEqualsNP M pair ↔\n      ∀ (R : Word → Word → Prop), PolyCheckableRel M pair R →\n        ∀ c k : Nat, InP M (EraseRelSecondEnd c k R)"
+        },
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.grammar_vs_output_length_charge_separation": {
+          "line": 330,
+          "source_signature": "theorem grammar_vs_output_length_charge_separation :\n    (Nonempty (PairLen tpair) ∧\n     Nonempty (Projection fnModel tpair) ∧\n     Nonempty (PairTransport fnModel tpair) ∧\n     SameRunChargeAsOutputLength fnModel ∧\n     PEqualsNP fnModel tpair ∧\n     (∀ L : Word → Prop,\n       (InP fnModel L ↔ Nonempty (DecidablePred L)) ∧\n       (NP fnModel tpair L ↔ Nonempty (DecidablePred L)))) ∧\n    (Nonempty (PairLen tpair) ∧\n     Nonempty (Projection (oOutLenModel diagOracle) tpair) ∧\n     Nonempty (PairTransport (oOutLenModel diagOracle) tpair) ∧\n     SameRunChargeAsOutputLength (oOutLenModel diagOracle) ∧\n     NP (oOutLenModel diagOracle) tpair (searchLang diagOracle) ∧\n     ¬ InP (oOutLenModel diagOracle) (searchLang diagOracle) ∧\n     ¬ PEqualsNP (oOutLenModel diagOracle) tpair)"
+        },
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.shared_first_end_two_targets": {
+          "line": 443,
+          "source_signature": "theorem shared_first_end_two_targets (P : SmallestSharedFirstEnd) :\n    (∃ s : P.X → P.Occ, IsSection P.fst s) ∧\n    (¬ ∃ s : P.X → P.Occ, IsSection P.fst s ∧ RespectsSwap P.fst P.swap s) ∧\n    (¬ ∃ s : P.X → P.Occ, IsSection P.fst s ∧ FixesSectionOnBase P.swap s)"
+        },
+        "OmegaCodex.Computation.WitnessedOccurrenceCost.fano_boundary_projection_equivariant_sections": {
+          "line": 552,
+          "source_signature": "theorem fano_boundary_projection_equivariant_sections :\n    legalFanoTuples7.length = 10 ∧\n    (legalFanoTuples7.filter fun t => decide (flipFanoTuple7 t = t)).length = 0 ∧\n    allFanoBoundarySections.length = 25 ∧\n    equivariantFanoBoundarySections.length = 5 ∧\n    ∃ s : Bool → FanoTuple7,\n      (∀ pole : Bool, fanoTupleHolds (s pole) = true) ∧\n      IsEquivariantSection (fun t : FanoTuple7 => t.1) flipFanoTuple7 Bool.not s"
+        }
+      },
+      "holds_on": [
+        "supplied cost model, word pairing, polynomial bound and grammar",
+        "specified base and total-space actions for equivariance"
+      ],
+      "omega_owner": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The paired relation and cost grammar control erasure. The true Fano boundary has 25 ordinary and five flip-equivariant sections.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "story": "S6.5",
+      "dag": [
+        "DER-44985"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "357ea887b1bd8142ef8ba08e50b0d30b6e236414",
+      "path": "lean4/Computation/UnaryWitnessBudget.lean",
+      "git_blob": "4cbcbd70195562f426b5b64f5e04f6cc24076b66",
+      "sha256_lf": "579e8cfd822747c4811da5172ccf4afc559ba7b21f9a08632bd5b8e7f08ed95e",
+      "imports": [
+        "Computation.StackCounting",
+        "Computation.TapePairMap"
+      ],
+      "declarations": {
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_done": {
+          "line": 86,
+          "source_signature": "theorem prepare_done (c d : Nat) (x y : Word) :\n    (prepare c d).Done (layout x [] [] [] y [] [])\n      (layout x [] (tokens (c*(x.length+1)^d)) (tokens (x.length+1)) y [] [])\n      (prepareTicks c d x.length)"
+        },
+        "OmegaCodex.Computation.UnaryWitnessBudget.prepare_poly": {
+          "line": 98,
+          "source_signature": "theorem prepare_poly (c d : Nat) : PolyBounded (prepareTicks c d)"
+        }
+      },
+      "holds_on": [
+        "seven-slot machine with unit stack instructions",
+        "supplied coefficient c and fixed exponent d"
+      ],
+      "omega_owner": "lean4/Computation/UnaryWitnessBudget.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The existing stack routine prepares exactly the supplied polynomial number of unary credits and has polynomial instruction count for fixed parameters.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Witness_Erasure_and_Budget.md",
+      "story": "S6.5",
+      "dag": [
+        "DER-16238"
+      ]
     }
   ],
   "later_queue": {

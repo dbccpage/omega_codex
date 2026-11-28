@@ -37,7 +37,7 @@
       ]
     },
     {
-      "content_sha256": "cc973ea0d133a25eb2f14f31ae3c5dc3bf5706938edfefcadb6ca190b11db97b",
+      "content_sha256": "39279918e9dba577b0f2cb2b32f474af30fc67766bb6cf566a62f6098957607f",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
       "role": "document_reference"
@@ -47,6 +47,12 @@
       "kind": "local_disk",
       "path": "experiments/computation/witnessed_difference_erasure/paper.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "content_sha256": "74eb7bddaf76c5459fa036dede40a50d443243c0eda3dcf5d2d1fdbf293cdfeb"
     }
   ],
   "bucket": "DERIVED",
