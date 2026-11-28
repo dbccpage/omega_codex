@@ -126,7 +126,7 @@ unit passes.
 
 The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64 Euclidean loop in exact Smith-form class counts and calls the actual number-theory API. Two provider and two consumer unit methods passed locally. The [local verification](holonomy_gcd_local_verification.json) closes the finding while preserving the original routine and publication receipt. All fifty-four other original function bodies remain unchanged.
 
-The [functional-sum batch](SLICE_3_FUNCTIONAL_SUM.md) stores the witness in real Rational64 and normalizes with the canonical checked number-theory GCD. Public parts, bounded arithmetic, ordered refusal and root exports remain. Seven focused local units on the combined source are pending; original plans and publication receipt remain frozen.
+The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) uses the actual canonical math owner while preserving its recorded caller contracts. 7 local unit and 0 integration methods passed, with zero failed or ignored. Its [local verification](functional_sum_local_verification.json) records the exact source and raw logs, preserves original publication/hosted evidence, and verifies the selected remediation. Per-file unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

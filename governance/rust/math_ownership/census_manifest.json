@@ -2,7 +2,7 @@
   "artifacts": {
     "cargo_references.jsonl": {
       "bytes": 750527,
-      "sha256": "b5ca038f56de68dd3506dd6dbeaf10581c674254c5ac69c0f7b360c087e29829"
+      "sha256": "3732bceceaa0198158d3c9412db6e371089130e6d65ae06aeaced19e683c087a"
     },
     "cargo_targets.jsonl": {
       "bytes": 300884,
@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "eda520d24a241e8283997d9ae3f48f6d86b3b5a68a5683d2027a917e13c35f42"
+      "sha256": "26709fa3e1453b561bd322a583fe58793a760917310c93246e8c68acf37c26da"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -10436,9 +10436,9 @@
       "sha256": "dd68913228ef4121cbdd770c974c8c9b839b932edd00f4ce9b1a0d5232d1ad7c"
     },
     {
-      "bytes": 4553,
+      "bytes": 6438,
       "path": "code/rust/functional/lib.rs",
-      "sha256": "9cc65e9fdb49a79b5a194f4cc5d2db82d05006c7c54a5e6caebb42783c320ecf"
+      "sha256": "67afeac2e994be36fec7877ba5fc21a6f43c0710271953d8d8e61bb28fc21941"
     },
     {
       "bytes": 7368,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "634d6f58f0a620da8c3d3ff7834c0e7cd8c74626",
+  "source_revision": "b2d440d7127d0b0388278d58203b7ab4f6cd6f02",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [
