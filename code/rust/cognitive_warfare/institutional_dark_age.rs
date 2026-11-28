@@ -192,6 +192,7 @@ pub enum PortKind {
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum ReviewDisposition {
+    NotReviewed,
     Agrees,
     Append,
     WriteDenied,
@@ -229,33 +230,13 @@ pub struct ArchiveRoot {
     pub pins: BTreeMap<&'static str, u64>,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-enum PaidRead {
-    Tab { tab: TabVal, lane_seen: Option<Lane> },
-    Band(Band),
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum PaidEvidence {
+    None,
+    TabRead { cut_key: &'static str, tab: TabVal, lane_seen: Option<Lane> },
+    BandRead { cut_key: &'static str, band: Band },
 }
 
-#[derive(Clone, Copy, PartialEq, Eq)]
-struct PaidEvidence {
-    cut_key: &'static str,
-    issuance_digest: u64,
-    read: PaidRead,
-}
-
-impl std::fmt::Debug for PaidEvidence {
-    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
-        f.write_str("PaidEvidence(..)")
-    }
-}
-
-/// In-process desk state. Only a metered archive lookup can attach carried evidence.
-///
-/// ```compile_fail
-/// use inquiry_boundary::institutional_dark_age::InstitutionalState;
-/// fn replace_evidence(state: &mut InstitutionalState) {
-///     state.carried_evidence = None;
-/// }
-/// ```
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct InstitutionalState {
     pub key: &'static str,
@@ -265,15 +246,14 @@ pub struct InstitutionalState {
     pub credit: u8,
     pub writer_grant: bool,
     pub port: PortKind,
-    carried_evidence: Option<PaidEvidence>,
+    pub carried_evidence: PaidEvidence,
     pub attempts: u32,
     pub reads_charged: u32,
 }
 
 impl InstitutionalState {
-    /// Discard the prior read before handoff or retry.
     pub fn clear_carried_evidence(&mut self) {
-        self.carried_evidence = None;
+        self.carried_evidence = PaidEvidence::None;
     }
 }
 
@@ -322,22 +302,30 @@ pub fn initial_desk(
         credit,
         writer_grant,
         port,
-        carried_evidence: None,
+        carried_evidence: PaidEvidence::None,
         attempts: 0,
         reads_charged: 0,
     }
 }
 
 /// Candidate set compatible with desk work + (optional) paid evidence.
-fn compatible_bands(work: WorkPayload, read: Option<PaidRead>) -> BTreeSet<Band> {
+pub fn compatible_bands(work: WorkPayload, ev: PaidEvidence, expected_key: &str) -> BTreeSet<Band> {
     let mut set: BTreeSet<Band> = match work {
         WorkPayload::Intake(b) => [b].into_iter().collect(),
         WorkPayload::Sort(l) => Band::ALL.iter().copied().filter(|b| b.lane() == l).collect(),
         WorkPayload::Sealed => Band::ALL.iter().copied().collect(),
     };
-    match read {
-        None => {}
-        Some(PaidRead::Tab { tab, lane_seen }) => {
+    match ev {
+        PaidEvidence::None => {}
+        PaidEvidence::TabRead {
+            cut_key,
+            tab,
+            lane_seen,
+        } => {
+            if cut_key != expected_key {
+                // Foreign/unaligned key cannot narrow the candidate set.
+                return set;
+            }
             if matches!(work, WorkPayload::Sealed) {
                 if let Some(l) = lane_seen {
                     set.retain(|b| b.lane() == l);
@@ -345,7 +333,10 @@ fn compatible_bands(work: WorkPayload, read: Option<PaidRead>) -> BTreeSet<Band>
             }
             set.retain(|b| b.tab() == tab);
         }
-        Some(PaidRead::Band(band)) => {
+        PaidEvidence::BandRead { cut_key, band } => {
+            if cut_key != expected_key {
+                return set;
+            }
             set.retain(|&b| b == band);
         }
     }
@@ -372,6 +363,47 @@ pub fn execute_review(
     )
 }
 
+/// Verify that carried evidence is consistent with the known reference band.
+pub fn carried_evidence_matches_band(ev: PaidEvidence, band: Band) -> bool {
+    match ev {
+        PaidEvidence::None => true,
+        PaidEvidence::TabRead { tab, lane_seen, .. } => {
+            band.tab() == tab && lane_seen.is_none_or(|l| band.lane() == l)
+        }
+        PaidEvidence::BandRead { band: ev_band, .. } => ev_band == band,
+    }
+}
+
+/// Verify carried evidence provenance against an immutable issuance `ArchiveRoot`.
+pub fn carried_evidence_matches_root(
+    key: &str,
+    ev: PaidEvidence,
+    root: &ArchiveRoot,
+) -> Result<(), ReviewDisposition> {
+    match ev {
+        PaidEvidence::None => Ok(()),
+        PaidEvidence::TabRead { cut_key, .. } | PaidEvidence::BandRead { cut_key, .. } => {
+            if cut_key != key {
+                return Err(ReviewDisposition::BrokenCorrespondence);
+            }
+            let Some(&pinned) = root.pins.get(key) else {
+                return Err(ReviewDisposition::MissingArchiveRow);
+            };
+            let Some(root_band) = Band::ALL
+                .iter()
+                .copied()
+                .find(|&b| docket_digest(key, b) == pinned)
+            else {
+                return Err(ReviewDisposition::Conflict);
+            };
+            if !carried_evidence_matches_band(ev, root_band) {
+                return Err(ReviewDisposition::Conflict);
+            }
+            Ok(())
+        }
+    }
+}
+
 /// Perform one review attempt checked optionally against an immutable issuance `ArchiveRoot`.
 pub fn execute_review_with_root(
     state: &mut InstitutionalState,
@@ -382,32 +414,48 @@ pub fn execute_review_with_root(
     require_digest_auth: bool,
 ) -> ReviewDisposition {
     if !ticket_delivered {
-        return ReviewDisposition::Agrees;
+        return ReviewDisposition::NotReviewed;
     }
     state.attempts += 1;
     let q = state.book.last().expect("nonempty book").q;
     let head_bit = state.book.last().expect("nonempty book").bit;
     let head_rev = state.book.last().expect("nonempty book").rev;
 
-    // A retry can use the paid read without opening the mutable archive again.
-    let evidence = state.carried_evidence;
-    if let Some(carried) = evidence {
-        if carried.cut_key != state.key {
+    // 0. Reject foreign carried evidence explicitly before consulting any evidence field.
+    match state.carried_evidence {
+        PaidEvidence::TabRead { cut_key, .. } | PaidEvidence::BandRead { cut_key, .. }
+            if cut_key != state.key =>
+        {
             return ReviewDisposition::BrokenCorrespondence;
         }
-        if let Some(root) = root {
-            match root.pins.get(state.key) {
-                None => return ReviewDisposition::MissingArchiveRow,
-                Some(&pinned) if pinned != carried.issuance_digest => {
+        _ => {}
+    }
+
+    // 0b. Enforce carried-evidence root provenance (and digest auth against unique archive row)
+    // before resolving candidates from carried evidence.
+    if !matches!(state.carried_evidence, PaidEvidence::None) {
+        if let Some(r) = root {
+            if let Err(disp) = carried_evidence_matches_root(state.key, state.carried_evidence, r) {
+                return disp;
+            }
+        } else if require_digest_auth {
+            let hits: Vec<&ArchiveEntry> = archive
+                .iter()
+                .filter(|e| e.cut == 1 && e.key == Some(state.key))
+                .collect();
+            if hits.len() == 1 {
+                let hit = hits[0];
+                if hit.expected_digest != docket_digest(state.key, hit.band)
+                    || !carried_evidence_matches_band(state.carried_evidence, hit.band)
+                {
                     return ReviewDisposition::Conflict;
                 }
-                Some(_) => {}
             }
         }
     }
 
     // 1. Check whether current desk state + already carried evidence already resolves q cleanly.
-    let mut cand = compatible_bands(state.work, evidence.map(|ev| ev.read));
+    let mut cand = compatible_bands(state.work, state.carried_evidence, state.key);
     let mut ans: BTreeSet<u8> = cand.iter().map(|&b| q.answer(b)).collect();
 
     if ans.len() > 1 {
@@ -437,15 +485,14 @@ pub fn execute_review_with_root(
             return ReviewDisposition::BrokenCorrespondence;
         }
         let hit = hits[0];
-        let issuance_digest = docket_digest(state.key, hit.band);
-        if require_digest_auth && hit.expected_digest != issuance_digest {
+        if require_digest_auth && hit.expected_digest != docket_digest(state.key, hit.band) {
             return ReviewDisposition::Conflict;
         }
         if let Some(r) = root {
             match r.pins.get(state.key) {
                 None => return ReviewDisposition::MissingArchiveRow,
                 Some(&pinned)
-                    if pinned != hit.expected_digest || pinned != issuance_digest =>
+                    if pinned != hit.expected_digest || pinned != docket_digest(state.key, hit.band) =>
                 {
                     return ReviewDisposition::Conflict;
                 }
@@ -453,25 +500,25 @@ pub fn execute_review_with_root(
             }
         }
 
-        let read = match state.port {
-            PortKind::Tab => PaidRead::Tab {
+        let new_ev = match state.port {
+            PortKind::Tab => PaidEvidence::TabRead {
+                cut_key: state.key,
                 tab: hit.band.tab(),
                 lane_seen: match state.work {
                     WorkPayload::Sort(l) => Some(l),
                     _ => None,
                 },
             },
-            PortKind::BandPort => PaidRead::Band(hit.band),
+            PortKind::BandPort => PaidEvidence::BandRead {
+                cut_key: state.key,
+                band: hit.band,
+            },
             PortKind::Denied => unreachable!(),
         };
         if carry_evidence_on_denial {
-            state.carried_evidence = Some(PaidEvidence {
-                cut_key: state.key,
-                issuance_digest,
-                read,
-            });
+            state.carried_evidence = new_ev;
         }
-        cand = compatible_bands(state.work, Some(read));
+        cand = compatible_bands(state.work, new_ev, state.key);
         ans = cand.iter().map(|&b| q.answer(b)).collect();
     }
 
@@ -496,9 +543,22 @@ pub fn execute_review_with_root(
         parent: Some(head_rev),
         writer: "editor",
         bit: resolved_bit,
-        linked_digest: if state.carried_evidence.is_some() { 2 } else { 1 },
+        linked_digest: match state.carried_evidence {
+            PaidEvidence::None => 1,
+            _ => 2,
+        },
     });
     ReviewDisposition::Append
+}
+
+/// Advance desk handoff from Cut 1 -> Cut 2 cleanly for longitudinal runs.
+pub fn advance_cut1_to_cut2(state: &mut InstitutionalState, actual: Band) -> Result<(), &'static str> {
+    if state.cut != 1 {
+        return Err("INVALID_CUT_FOR_HANDOFF");
+    }
+    state.cut = 2;
+    state.work = WorkPayload::Sort(actual.lane());
+    Ok(())
 }
 
 /// Advance desk handoff from Cut 2 -> Cut 3 cleanly for retry tests.
@@ -509,6 +569,123 @@ pub fn advance_to_cut3(state: &mut InstitutionalState) -> Result<(), &'static st
     state.cut = 3;
     state.work = WorkPayload::Sealed;
     Ok(())
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct LongitudinalStageRecord {
+    pub cut: u8,
+    pub published_batch_count: usize,
+    pub desk_recoverable_questions: usize,
+    pub public_archive_recoverable_questions: usize,
+    pub auditor_visible_report: (u8, Option<Lane>, u8),
+    pub disposition: ReviewDisposition,
+    pub book_bits: Vec<u8>,
+    pub reads_charged: u32,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct LongitudinalTrajectory {
+    pub pre_challenge_public_transcript: Vec<(u8, Option<Lane>, u8)>,
+    pub stages: Vec<LongitudinalStageRecord>,
+}
+
+fn count_recoverable_qa_qb<R: Eq>(presentation: &[R]) -> usize {
+    let scope = [0usize, 1, 2];
+    let qa: Vec<u8> = Band::ALL.iter().map(|&b| b.qa()).collect();
+    let qb: Vec<u8> = Band::ALL.iter().map(|&b| b.qb()).collect();
+    usize::from(fiber_constant_checked(presentation, &qa, &scope).unwrap_or(false))
+        + usize::from(fiber_constant_checked(presentation, &qb, &scope).unwrap_or(false))
+}
+
+/// Complete longitudinal witness across Cuts 1 -> 2 -> 3 on fixed carrier `Band::ALL` and
+/// fixed questions `{q_A, q_B}` starting from unticked registration `tick = 0` on `q_B`.
+/// `erase_at_cut3` simulates losing carried evidence during the Cut 2 -> Cut 3 handoff;
+/// `public_archive_aligned` distinguishes an aligned Cut-1 public archive (`2 -> 2 -> 2`)
+/// from a coarsened-only public store (`2 -> 1 -> 0`).
+pub fn run_longitudinal_witness(
+    key: &'static str,
+    actual: Band,
+    erase_at_cut3: bool,
+    public_archive_aligned: bool,
+) -> LongitudinalTrajectory {
+    let arch = [ArchiveEntry {
+        key: Some(key),
+        cut: 1,
+        band: actual,
+        expected_digest: docket_digest(key, actual),
+    }];
+    let mut pins = BTreeMap::new();
+    pins.insert(key, docket_digest(key, actual));
+    let root = ArchiveRoot { pins };
+
+    let cut1_desk_pres: Vec<WorkPayload> = Band::ALL.iter().map(|&b| WorkPayload::Intake(b)).collect();
+    let cut2_desk_pres: Vec<WorkPayload> = Band::ALL.iter().map(|&b| WorkPayload::Sort(b.lane())).collect();
+    let cut3_desk_pres: Vec<WorkPayload> = Band::ALL.iter().map(|_| WorkPayload::Sealed).collect();
+    let aligned_pub_pres: Vec<Band> = Band::ALL.to_vec();
+
+    // Cut 1: Intake, no challenge ticket delivered yet (NotReviewed, book = [0]).
+    let mut state = initial_desk(key, actual, QuestionId::B, 0, 1, 1, false, PortKind::Tab);
+    let disp1 = execute_review_with_root(&mut state, &arch, Some(&root), false, true, true);
+    let rep1 = (1, None, state.book.last().unwrap().bit);
+    let stage1 = LongitudinalStageRecord {
+        cut: 1,
+        published_batch_count: 1,
+        desk_recoverable_questions: count_recoverable_qa_qb(&cut1_desk_pres),
+        public_archive_recoverable_questions: count_recoverable_qa_qb(&aligned_pub_pres),
+        auditor_visible_report: rep1,
+        disposition: disp1,
+        book_bits: state.book.iter().map(|r| r.bit).collect(),
+        reads_charged: state.reads_charged,
+    };
+
+    // Cut 2: Sort handoff; challenge ticket delivered with grant = false -> WriteDenied to write-only sink.
+    advance_cut1_to_cut2(&mut state, actual).unwrap();
+    let disp2 = execute_review_with_root(&mut state, &arch, Some(&root), true, true, true);
+    let rep2 = (2, Some(actual.lane()), state.book.last().unwrap().bit);
+    let pub_rec2 = if public_archive_aligned {
+        count_recoverable_qa_qb(&aligned_pub_pres)
+    } else {
+        count_recoverable_qa_qb(&cut2_desk_pres)
+    };
+    let stage2 = LongitudinalStageRecord {
+        cut: 2,
+        published_batch_count: 2,
+        desk_recoverable_questions: count_recoverable_qa_qb(&cut2_desk_pres),
+        public_archive_recoverable_questions: pub_rec2,
+        auditor_visible_report: rep2,
+        disposition: disp2,
+        book_bits: state.book.iter().map(|r| r.bit).collect(),
+        reads_charged: state.reads_charged,
+    };
+
+    // Cut 3: Sealed handoff, writer_grant = true; record pre-challenge emission before review executes.
+    advance_to_cut3(&mut state).unwrap();
+    state.writer_grant = true;
+    if erase_at_cut3 {
+        state.clear_carried_evidence();
+    }
+    let pre_rep3 = (3, None, state.book.last().unwrap().bit);
+    let disp3 = execute_review_with_root(&mut state, &arch, Some(&root), true, true, true);
+    let pub_rec3 = if public_archive_aligned {
+        count_recoverable_qa_qb(&aligned_pub_pres)
+    } else {
+        count_recoverable_qa_qb(&cut3_desk_pres)
+    };
+    let stage3 = LongitudinalStageRecord {
+        cut: 3,
+        published_batch_count: 3,
+        desk_recoverable_questions: count_recoverable_qa_qb(&cut3_desk_pres),
+        public_archive_recoverable_questions: pub_rec3,
+        auditor_visible_report: (3, None, state.book.last().unwrap().bit),
+        disposition: disp3,
+        book_bits: state.book.iter().map(|r| r.bit).collect(),
+        reads_charged: state.reads_charged,
+    };
+
+    LongitudinalTrajectory {
+        pre_challenge_public_transcript: vec![rep1, rep2, pre_rep3],
+        stages: vec![stage1, stage2, stage3],
+    }
 }
 
 // ============================================================================
@@ -630,6 +807,7 @@ impl ObserverInstance {
                 {
                     return Err("INCONSISTENT_PROBE_ID");
                 }
+                return Err("DUPLICATE_PROBE_ID");
             } else {
                 by_id.insert(p.id, j);
             }
@@ -699,26 +877,65 @@ impl ObserverInstance {
     }
 }
 
-fn valid_eval_request(inst: &ObserverInstance, rows: &[usize], eval_cols: &[usize]) -> bool {
-    if inst.validate().is_err() {
-        return false;
-    }
-    let n = inst.n_rows();
-    if rows.iter().any(|&r| r >= n) {
-        return false;
-    }
-    eval_cols
-        .iter()
-        .all(|&q| q < inst.targets.len() && inst.targets[q].iter().all(|v| v.is_some()))
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum ObserverError {
+    Validation(&'static str),
+    EmptyEvalRequest,
+    RowOutOfRange(usize),
+    TargetOutOfRange(usize),
+    TargetUnevaluable {
+        target_col: usize,
+        missing_rows: Vec<usize>,
+    },
+    CatalogTooLargeForExhaustive {
+        len: usize,
+        max: usize,
+    },
 }
 
-/// Independent transcript checker on a slice of rows `subset`.
-pub fn panel_decodes_rows(
+impl ObserverInstance {
+    pub fn validate_eval_request(&self, rows: &[usize], eval_cols: &[usize]) -> Result<(), ObserverError> {
+        self.validate().map_err(ObserverError::Validation)?;
+        if rows.is_empty() || eval_cols.is_empty() {
+            return Err(ObserverError::EmptyEvalRequest);
+        }
+        let n = self.n_rows();
+        for &r in rows {
+            if r >= n {
+                return Err(ObserverError::RowOutOfRange(r));
+            }
+        }
+        for &q in eval_cols {
+            if q >= self.targets.len() {
+                return Err(ObserverError::TargetOutOfRange(q));
+            }
+            let missing: Vec<usize> = self.targets[q]
+                .iter()
+                .enumerate()
+                .filter_map(|(r, v)| if v.is_none() { Some(r) } else { None })
+                .collect();
+            if !missing.is_empty() {
+                return Err(ObserverError::TargetUnevaluable {
+                    target_col: q,
+                    missing_rows: missing,
+                });
+            }
+        }
+        Ok(())
+    }
+}
+
+fn valid_eval_request(inst: &ObserverInstance, rows: &[usize], eval_cols: &[usize]) -> bool {
+    inst.validate_eval_request(rows, eval_cols).is_ok()
+}
+
+fn decodes_rows_inner(
     inst: &ObserverInstance,
     mode: AvailMode,
     mask: u64,
     rows: &[usize],
     eval_cols: &[usize],
+    allow_copresent_prereqs: bool,
 ) -> bool {
     if !valid_eval_request(inst, rows, eval_cols) || !inst.joint_legal(mask) {
         return false;
@@ -727,7 +944,7 @@ pub fn panel_decodes_rows(
     for j in 0..inst.probes.len() {
         if (mask & (1u64 << j)) != 0 {
             if let Some(req) = inst.prerequisite[j] {
-                if (mask & (1u64 << req)) == 0 {
+                if !allow_copresent_prereqs || (mask & (1u64 << req)) == 0 {
                     return false;
                 }
             }
@@ -757,26 +974,48 @@ pub fn panel_decodes_rows(
     true
 }
 
-/// Global non-adaptive panel optimum (over all `K`).
-pub fn solve_global_panel(
+/// Independent simultaneous static-panel transcript checker on a slice of rows `rows`.
+/// Forbids prerequisite-gated probes, matching static panel optimizers (`solve_global_panel`,
+/// `solve_per_fiber_panel`, `solve_all_comparators`).
+pub fn panel_decodes_rows(
+    inst: &ObserverInstance,
+    mode: AvailMode,
+    mask: u64,
+    rows: &[usize],
+    eval_cols: &[usize],
+) -> bool {
+    decodes_rows_inner(inst, mode, mask, rows, eval_cols, false)
+}
+
+/// Independent transcript checker allowing co-present prerequisites inside `mask`
+/// (distinguishing transcript sufficiency from simultaneous issuability).
+pub fn transcript_decodes_rows_unlocked(
+    inst: &ObserverInstance,
+    mode: AvailMode,
+    mask: u64,
+    rows: &[usize],
+    eval_cols: &[usize],
+) -> bool {
+    decodes_rows_inner(inst, mode, mask, rows, eval_cols, true)
+}
+
+pub fn solve_global_panel_checked(
     inst: &ObserverInstance,
     mode: AvailMode,
     budget: u128,
     eval_cols: &[usize],
-) -> PanelVerdict {
+) -> Result<PanelVerdict, ObserverError> {
     let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
-    if !valid_eval_request(inst, &all_rows, eval_cols) {
-        return PanelVerdict::Impossible;
+    inst.validate_eval_request(&all_rows, eval_cols)?;
+    if inst.probes.len() > 24 {
+        return Err(ObserverError::CatalogTooLargeForExhaustive {
+            len: inst.probes.len(),
+            max: 24,
+        });
     }
     let end = 1u64 << inst.probes.len();
     let mut best: Option<(u128, u64)> = None;
     for mask in 0..end {
-        if !inst.prerequisite.iter().enumerate().all(|(j, req)| {
-            (mask & (1u64 << j)) == 0 || req.is_none()
-        }) {
-            // Unordered simultaneous bundle cannot use prerequisite-gated probes cleanly unless modeled sequentially.
-            continue;
-        }
         if panel_decodes_rows(inst, mode, mask, &all_rows, eval_cols) {
             let c = inst.subset_cost(mask);
             if best.map_or(true, |old| (c, mask) < old) {
@@ -784,23 +1023,37 @@ pub fn solve_global_panel(
             }
         }
     }
-    match best {
+    Ok(match best {
         None => PanelVerdict::Impossible,
         Some((c, mask)) if c <= budget => PanelVerdict::Ready { mask, cost: c },
         Some((c, mask)) => PanelVerdict::BudgetExhausted { mask, needed: c },
-    }
+    })
 }
 
-/// Per-initial-fiber fixed panel comparator (`AST-08 ADV-09`): chooses one panel per occupied p-fiber.
-pub fn solve_per_fiber_panel(
+/// Global non-adaptive panel optimum (over all `K`).
+pub fn solve_global_panel(
     inst: &ObserverInstance,
     mode: AvailMode,
     budget: u128,
     eval_cols: &[usize],
-) -> Option<(u128, BTreeMap<i64, u64>)> {
+) -> PanelVerdict {
+    solve_global_panel_checked(inst, mode, budget, eval_cols)
+        .unwrap_or(PanelVerdict::Impossible)
+}
+
+pub fn solve_per_fiber_panel_checked(
+    inst: &ObserverInstance,
+    mode: AvailMode,
+    budget: u128,
+    eval_cols: &[usize],
+) -> Result<Option<(u128, BTreeMap<i64, u64>)>, ObserverError> {
     let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
-    if !valid_eval_request(inst, &all_rows, eval_cols) {
-        return None;
+    inst.validate_eval_request(&all_rows, eval_cols)?;
+    if inst.probes.len() > 24 {
+        return Err(ObserverError::CatalogTooLargeForExhaustive {
+            len: inst.probes.len(),
+            max: 24,
+        });
     }
     let mut by_p: BTreeMap<i64, Vec<usize>> = BTreeMap::new();
     for (r, &pv) in inst.initial_report.iter().enumerate() {
@@ -812,11 +1065,6 @@ pub fn solve_per_fiber_panel(
     for (pv, rows) in by_p {
         let mut best: Option<(u128, u64)> = None;
         for mask in 0..end {
-            if !inst.prerequisite.iter().enumerate().all(|(j, req)| {
-                (mask & (1u64 << j)) == 0 || req.is_none()
-            }) {
-                continue;
-            }
             if panel_decodes_rows(inst, mode, mask, &rows, eval_cols) {
                 let c = inst.subset_cost(mask);
                 if best.map_or(true, |old| (c, mask) < old) {
@@ -824,17 +1072,29 @@ pub fn solve_per_fiber_panel(
                 }
             }
         }
-        let (c, mask) = best?;
+        let Some((c, mask)) = best else {
+            return Ok(None);
+        };
         worst_cost = worst_cost.max(c);
         chosen.insert(pv, mask);
     }
     if worst_cost <= budget {
-        Some((worst_cost, chosen))
+        Ok(Some((worst_cost, chosen)))
     } else {
-        // Still return needed minimum cost via Option vs caller check; here Option means feasible at budget,
-        // so provide unbounded helper too!
-        None
+        Ok(None)
     }
+}
+
+/// Per-initial-fiber fixed panel comparator (`AST-08 ADV-09`): chooses one panel per occupied p-fiber.
+pub fn solve_per_fiber_panel(
+    inst: &ObserverInstance,
+    mode: AvailMode,
+    budget: u128,
+    eval_cols: &[usize],
+) -> Option<(u128, BTreeMap<i64, u64>)> {
+    solve_per_fiber_panel_checked(inst, mode, budget, eval_cols)
+        .ok()
+        .flatten()
 }
 
 pub fn solve_per_fiber_min_cost(
@@ -905,16 +1165,14 @@ fn adaptive_dp(
     best
 }
 
-pub fn solve_adaptive_with_budget(
+pub fn solve_adaptive_with_budget_checked(
     inst: &ObserverInstance,
     mode: AvailMode,
     budget: u128,
     eval_cols: &[usize],
-) -> AdaptiveBudgetResult {
+) -> Result<AdaptiveBudgetResult, ObserverError> {
     let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
-    if !valid_eval_request(inst, &all_rows, eval_cols) {
-        return AdaptiveBudgetResult::Impossible;
-    }
+    inst.validate_eval_request(&all_rows, eval_cols)?;
     let mut by_p: BTreeMap<i64, Vec<usize>> = BTreeMap::new();
     for (r, &pv) in inst.initial_report.iter().enumerate() {
         by_p.entry(pv).or_default().push(r);
@@ -922,18 +1180,28 @@ pub fn solve_adaptive_with_budget(
     let mut worst: u128 = 0;
     for (_, rows) in by_p {
         let Some(c) = adaptive_dp(inst, mode, &rows, 0, eval_cols) else {
-            return AdaptiveBudgetResult::Impossible;
+            return Ok(AdaptiveBudgetResult::Impossible);
         };
         worst = worst.max(c);
     }
     if worst <= budget {
-        AdaptiveBudgetResult::Ready { min_cost: worst }
+        Ok(AdaptiveBudgetResult::Ready { min_cost: worst })
     } else {
-        AdaptiveBudgetResult::BudgetExhausted {
+        Ok(AdaptiveBudgetResult::BudgetExhausted {
             min_needed: worst,
             budget,
-        }
+        })
     }
+}
+
+pub fn solve_adaptive_with_budget(
+    inst: &ObserverInstance,
+    mode: AvailMode,
+    budget: u128,
+    eval_cols: &[usize],
+) -> AdaptiveBudgetResult {
+    solve_adaptive_with_budget_checked(inst, mode, budget, eval_cols)
+        .unwrap_or(AdaptiveBudgetResult::Impossible)
 }
 
 /// Nondeterministic joint-transcript separator test (`AST-02` §3 / `AST-08 ADV-09`).
@@ -1027,29 +1295,17 @@ fn adaptive_dp_allowed(
     best
 }
 
-/// Compute all 6 `(policy class x bill)` optima (`None` denotes infeasible/infinite):
-/// - `G`: global fixed static panel over all `K`
-/// - `F`: per-initial-`p`-fiber fixed static panel
-/// - `T`: adaptive decision forest over initial `p`-fibers
-/// under `path` (worst-branch cost sum) and `union` (distinct probe ID cost union across forest).
-pub fn solve_all_comparators(
+pub fn solve_all_comparators_checked(
     inst: &ObserverInstance,
     mode: AvailMode,
     eval_cols: &[usize],
-) -> ComparatorMatrix {
+) -> Result<ComparatorMatrix, ObserverError> {
     let all_rows: Vec<usize> = (0..inst.n_rows()).collect();
-    if !valid_eval_request(inst, &all_rows, eval_cols) {
-        return ComparatorMatrix {
-            g_path: None,
-            g_union: None,
-            f_path: None,
-            f_union: None,
-            t_path: None,
-            t_union: None,
-        };
-    }
-    assert!(inst.probes.len() <= 16, "exhaustive subset enumerator expects <= 16 probes");
+    inst.validate_eval_request(&all_rows, eval_cols)?;
     let n = inst.probes.len();
+    if n > 16 {
+        return Err(ObserverError::CatalogTooLargeForExhaustive { len: n, max: 16 });
+    }
     let end = 1u64 << n;
 
     let mut by_p: BTreeMap<i64, Vec<usize>> = BTreeMap::new();
@@ -1057,18 +1313,11 @@ pub fn solve_all_comparators(
         by_p.entry(pv).or_default().push(r);
     }
 
-    let static_no_prereq = |mask: u64| -> bool {
-        inst.prerequisite
-            .iter()
-            .enumerate()
-            .all(|(j, req)| (mask & (1u64 << j)) == 0 || req.is_none())
-    };
-
     // 1. G path / G union (single static panel across all rows -> path == unique-id union cost of panel)
     let mut g_path: Option<u128> = None;
     let mut g_union: Option<u128> = None;
     for mask in 0..end {
-        if static_no_prereq(mask) && panel_decodes_rows(inst, mode, mask, &all_rows, eval_cols) {
+        if panel_decodes_rows(inst, mode, mask, &all_rows, eval_cols) {
             let cp = inst.subset_cost(mask);
             let cu = subset_unique_id_cost(inst, mask);
             g_path = Some(g_path.map_or(cp, |old| old.min(cp)));
@@ -1082,7 +1331,7 @@ pub fn solve_all_comparators(
     for rows in by_p.values() {
         let mut masks = Vec::new();
         for mask in 0..end {
-            if static_no_prereq(mask) && panel_decodes_rows(inst, mode, mask, rows, eval_cols) {
+            if panel_decodes_rows(inst, mode, mask, rows, eval_cols) {
                 masks.push((mask, inst.subset_cost(mask)));
             }
         }
@@ -1118,7 +1367,7 @@ pub fn solve_all_comparators(
     }
 
     // 3. T path & T union
-    let t_path = match solve_adaptive_with_budget(inst, mode, u128::MAX, eval_cols) {
+    let t_path = match solve_adaptive_with_budget_checked(inst, mode, u128::MAX, eval_cols)? {
         AdaptiveBudgetResult::Ready { min_cost } => Some(min_cost),
         _ => None,
     };
@@ -1139,12 +1388,542 @@ pub fn solve_all_comparators(
         }
     }
 
-    ComparatorMatrix {
+    Ok(ComparatorMatrix {
         g_path,
         g_union,
         f_path,
         f_union,
         t_path,
         t_union,
+    })
+}
+
+/// Compute all 6 `(policy class x bill)` optima (`None` denotes infeasible/infinite or scope error):
+/// - `G`: global fixed static panel over all `K`
+/// - `F`: per-initial-`p`-fiber fixed static panel
+/// - `T`: adaptive decision forest over initial `p`-fibers
+/// under `path` (worst-branch cost sum) and `union` (distinct probe ID cost union across forest).
+pub fn solve_all_comparators(
+    inst: &ObserverInstance,
+    mode: AvailMode,
+    eval_cols: &[usize],
+) -> ComparatorMatrix {
+    solve_all_comparators_checked(inst, mode, eval_cols).unwrap_or(ComparatorMatrix {
+        g_path: None,
+        g_union: None,
+        f_path: None,
+        f_union: None,
+        t_path: None,
+        t_union: None,
+    })
+}
+
+// ============================================================================
+// Part 4: Sealed Carried Evidence (Sealed Token + Keyed MAC), AST-03 Capability
+// Adequacy, and Upstream Source-Audit Reconciliations
+// ============================================================================
+
+pub const DEFAULT_INSTITUTIONAL_MAC_KEY: u64 = 0x9E37_79B9_7F4A_7C15;
+
+/// Compute a keyed FNV-1a-mixed authentication tag over
+/// `(secret_key, docket_key, cut, q_a_val, q_b_val, entry_digest)`.
+pub fn compute_docket_mac(
+    secret_key: u64,
+    docket_key: &str,
+    cut: u8,
+    q_a_val: u8,
+    q_b_val: u8,
+    entry_digest: u64,
+) -> u64 {
+    let mut h: u64 = 14695981039346656037 ^ secret_key.rotate_left(17);
+    for &b in docket_key.as_bytes() {
+        h ^= u64::from(b);
+        h = h.wrapping_mul(1099511628211);
     }
+    for byte in [cut, q_a_val, q_b_val] {
+        h ^= u64::from(byte);
+        h = h.wrapping_mul(1099511628211);
+    }
+    for byte in entry_digest.to_le_bytes() {
+        h ^= u64::from(byte);
+        h = h.wrapping_mul(1099511628211);
+    }
+    h
+}
+
+/// Runtime carried-evidence token combining module-private construction
+/// (`mint_from_verified_archive`) with keyed MAC verification (`verify`).
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct SealedCarriedEvidence {
+    docket_key: &'static str,
+    cut: u8,
+    band: Band,
+    q_a_val: u8,
+    q_b_val: u8,
+    entry_digest: u64,
+    mac_tag: u64,
+}
+
+impl SealedCarriedEvidence {
+    /// Mint sealed carried evidence ONLY after checking docket key, band digest,
+    /// and protected `ArchiveRoot`.
+    pub fn mint_from_verified_archive(
+        secret_key: u64,
+        expected_key: &'static str,
+        cut: u8,
+        entry: &ArchiveEntry,
+        root: &ArchiveRoot,
+    ) -> Option<Self> {
+        if entry.key != Some(expected_key) {
+            return None;
+        }
+        let expected_digest = docket_digest(expected_key, entry.band);
+        if entry.expected_digest != expected_digest {
+            return None;
+        }
+        let &pinned = root.pins.get(expected_key)?;
+        if pinned != expected_digest {
+            return None;
+        }
+        let q_a_val = entry.band.qa();
+        let q_b_val = entry.band.qb();
+        let mac_tag = compute_docket_mac(
+            secret_key,
+            expected_key,
+            cut,
+            q_a_val,
+            q_b_val,
+            expected_digest,
+        );
+        Some(Self {
+            docket_key: expected_key,
+            cut,
+            band: entry.band,
+            q_a_val,
+            q_b_val,
+            entry_digest: expected_digest,
+            mac_tag,
+        })
+    }
+
+    /// Construct from untrusted wire fields; callers must invoke `verify(...)` before trusting.
+    pub fn from_wire_untrusted(
+        docket_key: &'static str,
+        cut: u8,
+        band: Band,
+        q_a_val: u8,
+        q_b_val: u8,
+        entry_digest: u64,
+        mac_tag: u64,
+    ) -> Self {
+        Self {
+            docket_key,
+            cut,
+            band,
+            q_a_val,
+            q_b_val,
+            entry_digest,
+            mac_tag,
+        }
+    }
+
+    pub fn verify(&self, secret_key: u64, expected_key: &str, root: &ArchiveRoot) -> bool {
+        if self.docket_key != expected_key {
+            return false;
+        }
+        let Some(&pinned) = root.pins.get(expected_key) else {
+            return false;
+        };
+        if self.entry_digest != pinned || pinned != docket_digest(expected_key, self.band) {
+            return false;
+        }
+        if self.q_a_val != self.band.qa() || self.q_b_val != self.band.qb() {
+            return false;
+        }
+        let expected_mac = compute_docket_mac(
+            secret_key,
+            self.docket_key,
+            self.cut,
+            self.q_a_val,
+            self.q_b_val,
+            self.entry_digest,
+        );
+        self.mac_tag == expected_mac
+    }
+
+    pub fn docket_key(&self) -> &'static str {
+        self.docket_key
+    }
+
+    pub fn cut(&self) -> u8 {
+        self.cut
+    }
+
+    pub fn band(&self) -> Band {
+        self.band
+    }
+
+    pub fn q_a_val(&self) -> u8 {
+        self.q_a_val
+    }
+
+    pub fn q_b_val(&self) -> u8 {
+        self.q_b_val
+    }
+
+    pub fn entry_digest(&self) -> u64 {
+        self.entry_digest
+    }
+
+    pub fn mac_tag(&self) -> u64 {
+        self.mac_tag
+    }
+
+    pub fn to_paid_evidence(&self) -> PaidEvidence {
+        PaidEvidence::BandRead {
+            cut_key: self.docket_key,
+            band: self.band,
+        }
+    }
+}
+
+/// Execute review using a verified `SealedCarriedEvidence` token when supplied, minting a new
+/// sealed token whenever a live archive read succeeds with `carry_evidence_on_denial = true`.
+pub fn execute_review_with_sealed_evidence(
+    state: &mut InstitutionalState,
+    archive: &[ArchiveEntry],
+    root: &ArchiveRoot,
+    secret_key: u64,
+    ticket_delivered: bool,
+    carry_evidence_on_denial: bool,
+    incoming_sealed: Option<&SealedCarriedEvidence>,
+) -> (ReviewDisposition, Option<SealedCarriedEvidence>) {
+    if let Some(tok) = incoming_sealed {
+        if !tok.verify(secret_key, state.key, root) {
+            return (ReviewDisposition::Conflict, None);
+        }
+        state.carried_evidence = tok.to_paid_evidence();
+    }
+    let pre_reads = state.reads_charged;
+    let disp = execute_review_with_root(
+        state,
+        archive,
+        Some(root),
+        ticket_delivered,
+        carry_evidence_on_denial,
+        true,
+    );
+    let minted = if carry_evidence_on_denial && state.reads_charged > pre_reads {
+        let hits: Vec<&ArchiveEntry> = archive
+            .iter()
+            .filter(|e| e.cut == 1 && e.key == Some(state.key))
+            .collect();
+        if hits.len() == 1 {
+            SealedCarriedEvidence::mint_from_verified_archive(
+                secret_key,
+                state.key,
+                state.cut,
+                hits[0],
+                root,
+            )
+        } else {
+            None
+        }
+    } else {
+        None
+    };
+    (disp, minted)
+}
+
+/// Benchmark or external capability specification over `Band::ALL = [L, M, R]`.
+/// `scope_mask` bit `i` includes band `i` (`0b001 = L, 0b010 = M, 0b100 = R`).
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct CapabilitySpec {
+    pub name: &'static str,
+    pub scope_mask: u8,
+    pub target_answers: [u8; 3],
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum CapabilityAdequacyVerdict {
+    Adequate,
+    InadequateSplitOnExternal { pair: (Band, Band) },
+}
+
+/// Evaluate whether `report: [u8; 3]` is fiber-constant for `spec.target_answers` on `spec.scope_mask`.
+pub fn evaluate_report_on_capability(report: &[u8; 3], spec: &CapabilitySpec) -> bool {
+    let scope: Vec<usize> = (0..3)
+        .filter(|&i| (spec.scope_mask & (1u8 << i)) != 0)
+        .collect();
+    fiber_constant_checked(report, &spec.target_answers, &scope).unwrap_or(false)
+}
+
+/// Necessary and sufficient pair-subsumption criterion (`AST-03`):
+/// `benchmark` certifies `external` across arbitrary candidate presentations iff every
+/// target-distinct pair `(x, y)` in `external`'s scope is resolved inside `benchmark`.
+pub fn check_benchmark_capability_adequacy(
+    benchmark: &CapabilitySpec,
+    external: &CapabilitySpec,
+) -> CapabilityAdequacyVerdict {
+    for i in 0..3 {
+        if (external.scope_mask & (1u8 << i)) == 0 {
+            continue;
+        }
+        for j in (i + 1)..3 {
+            if (external.scope_mask & (1u8 << j)) == 0 {
+                continue;
+            }
+            if external.target_answers[i] != external.target_answers[j] {
+                let in_bench = (benchmark.scope_mask & (1u8 << i)) != 0
+                    && (benchmark.scope_mask & (1u8 << j)) != 0;
+                if !in_bench || benchmark.target_answers[i] == benchmark.target_answers[j] {
+                    return CapabilityAdequacyVerdict::InadequateSplitOnExternal {
+                        pair: (Band::ALL[i], Band::ALL[j]),
+                    };
+                }
+            }
+        }
+    }
+    CapabilityAdequacyVerdict::Adequate
+}
+
+/// Upstream source-audit repair for `SuppressionEdition.classify`:
+/// requires distinct `corrector != blocking_voice` so self-blocks are excluded.
+pub fn classify_suppression_distinct_voice(
+    corrector: u8,
+    blocking_voice: u8,
+    write_access: bool,
+    blocked: bool,
+    logged: bool,
+) -> &'static str {
+    let listed = |v: u8| v <= 4;
+    if !(write_access && blocked && listed(corrector) && listed(blocking_voice)) {
+        return "not_suppression";
+    }
+    if corrector == blocking_voice {
+        return "not_suppression_self_block";
+    }
+    if logged {
+        "suppression_of_correction"
+    } else {
+        "dropped_suppression"
+    }
+}
+
+/// Upstream source-audit clarification for `InstitutionalCorrection.colludingReport`:
+/// returns `(reports, literal_uninverted_majority, inverted_decoded_truth)`.
+pub fn colluding_report_analysis(truth: bool) -> ([bool; 3], bool, bool) {
+    let reports = [!truth, !truth, !truth];
+    let ones = reports.iter().filter(|&&b| b).count();
+    let literal_majority = ones >= 2;
+    let inverted_decoded = !reports[0];
+    (reports, literal_majority, inverted_decoded)
+}
+
+// ============================================================================
+// Part 5: AST-05 Recursive Self-Improvement Bounds & AST-07 Pre-Registration Gate
+// ============================================================================
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RsiEvaluatorStage {
+    pub step: usize,
+    pub report_map: [u8; 3],
+    pub self_target: [u8; 3],
+    pub self_rubric_score: u32,
+    pub internal_conflict_count: u32,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct RsiAuditSummary {
+    pub self_scores_strictly_increasing: bool,
+    pub external_recoverable_counts: Vec<usize>,
+    pub adequacy_degraded: bool,
+    pub anchored_gate_accepts: Vec<bool>,
+}
+
+/// Canonical 3-stage unanchored RSI trajectory over `Band::ALL = [L, M, R]`:
+/// internal rubric scores climb `1 -> 2 -> 3` and self-conflicts vanish `1 -> 0 -> 0`
+/// while external target recoverability across `{q_A, q_B}` degrades `2 -> 1 -> 0`.
+pub fn canonical_ast05_degrading_trajectory() -> Vec<RsiEvaluatorStage> {
+    vec![
+        RsiEvaluatorStage {
+            step: 0,
+            report_map: [0, 1, 2],
+            self_target: [0, 1, 2],
+            self_rubric_score: 1,
+            internal_conflict_count: 1,
+        },
+        RsiEvaluatorStage {
+            step: 1,
+            report_map: [1, 0, 0],
+            self_target: [1, 0, 0],
+            self_rubric_score: 2,
+            internal_conflict_count: 0,
+        },
+        RsiEvaluatorStage {
+            step: 2,
+            report_map: [0, 0, 0],
+            self_target: [0, 0, 0],
+            self_rubric_score: 3,
+            internal_conflict_count: 0,
+        },
+    ]
+}
+
+/// Audit a recursive self-modifying evaluator trajectory against an external `PairSubsumed`
+/// anchor (`anchor`) and external capability suite (`external_specs`).
+pub fn audit_rsi_trajectory(
+    stages: &[RsiEvaluatorStage],
+    anchor: &CapabilitySpec,
+    external_specs: &[CapabilitySpec],
+) -> RsiAuditSummary {
+    let self_scores_strictly_increasing = stages
+        .windows(2)
+        .all(|w| w[0].self_rubric_score < w[1].self_rubric_score);
+    let external_recoverable_counts: Vec<usize> = stages
+        .iter()
+        .map(|st| {
+            external_specs
+                .iter()
+                .filter(|spec| evaluate_report_on_capability(&st.report_map, spec))
+                .count()
+        })
+        .collect();
+    let adequacy_degraded = external_recoverable_counts
+        .windows(2)
+        .any(|w| w[1] < w[0]);
+    let anchor_adequate = external_specs.iter().all(|ext| {
+        matches!(
+            check_benchmark_capability_adequacy(anchor, ext),
+            CapabilityAdequacyVerdict::Adequate
+        )
+    });
+    let anchored_gate_accepts = stages
+        .iter()
+        .map(|st| anchor_adequate && evaluate_report_on_capability(&st.report_map, anchor))
+        .collect();
+    RsiAuditSummary {
+        self_scores_strictly_increasing,
+        external_recoverable_counts,
+        adequacy_degraded,
+        anchored_gate_accepts,
+    }
+}
+
+/// Mechanism classes considered in the pre-registered `AST-07` public media protocol.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Ast07MechanismClass {
+    PubliclyIdentifiableCloneConsensus,
+    PubliclyIdentifiableScopeInflation,
+    PubliclyIdentifiableExplicitCorrection,
+    UnidentifiablePrivateWriteDenial,
+    UnidentifiablePrivateBudgetExhaustion,
+    UnidentifiablePrivateStaleMemory,
+    UnidentifiableReaderBeliefOrIntent,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Ast07IdentifiabilityVerdict {
+    PubliclySeparable { required_signals: &'static [&'static str] },
+    UnderdeterminedMustAbstain { confounded_with: &'static [&'static str] },
+    ProhibitedOutOfScopeClaim,
+}
+
+/// Pre-registered identifiability classification: keeps publicly observable record
+/// transformations separate from private operational failures and prohibited intent claims.
+pub fn classify_ast07_public_identifiability(mech: Ast07MechanismClass) -> Ast07IdentifiabilityVerdict {
+    match mech {
+        Ast07MechanismClass::PubliclyIdentifiableCloneConsensus => {
+            Ast07IdentifiabilityVerdict::PubliclySeparable {
+                required_signals: &["shared_citation_ancestry_root", "cluster_timestamp_order"],
+            }
+        }
+        Ast07MechanismClass::PubliclyIdentifiableScopeInflation => {
+            Ast07IdentifiabilityVerdict::PubliclySeparable {
+                required_signals: &["headline_claimed_domain", "body_cited_evidence_scope"],
+            }
+        }
+        Ast07MechanismClass::PubliclyIdentifiableExplicitCorrection => {
+            Ast07IdentifiabilityVerdict::PubliclySeparable {
+                required_signals: &["immutable_snapshot_diff", "linked_correction_notice"],
+            }
+        }
+        Ast07MechanismClass::UnidentifiablePrivateWriteDenial => {
+            Ast07IdentifiabilityVerdict::UnderdeterminedMustAbstain {
+                confounded_with: &[
+                    "UnidentifiablePrivateBudgetExhaustion",
+                    "UnidentifiablePrivateStaleMemory",
+                    "PortAccessDenied",
+                ],
+            }
+        }
+        Ast07MechanismClass::UnidentifiablePrivateBudgetExhaustion => {
+            Ast07IdentifiabilityVerdict::UnderdeterminedMustAbstain {
+                confounded_with: &[
+                    "UnidentifiablePrivateWriteDenial",
+                    "UnidentifiablePrivateStaleMemory",
+                    "PortAccessDenied",
+                ],
+            }
+        }
+        Ast07MechanismClass::UnidentifiablePrivateStaleMemory => {
+            Ast07IdentifiabilityVerdict::UnderdeterminedMustAbstain {
+                confounded_with: &[
+                    "UnidentifiablePrivateWriteDenial",
+                    "UnidentifiablePrivateBudgetExhaustion",
+                ],
+            }
+        }
+        Ast07MechanismClass::UnidentifiableReaderBeliefOrIntent => {
+            Ast07IdentifiabilityVerdict::ProhibitedOutOfScopeClaim
+        }
+    }
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Ast07PreregistrationConfig {
+    pub protocol_id: &'static str,
+    pub max_articles: usize,
+    pub collected_articles: usize,
+    pub immutable_snapshot_hashes_required: bool,
+    pub min_annotators: usize,
+    pub allows_scalar_dark_age_score: bool,
+    pub allows_intent_attribution_from_text: bool,
+}
+
+pub fn canonical_ast07_preregistration() -> Ast07PreregistrationConfig {
+    Ast07PreregistrationConfig {
+        protocol_id: "AST-07-PREREG-V1",
+        max_articles: 100,
+        collected_articles: 0,
+        immutable_snapshot_hashes_required: true,
+        min_annotators: 2,
+        allows_scalar_dark_age_score: false,
+        allows_intent_attribution_from_text: false,
+    }
+}
+
+/// Validate that a pre-registered `AST-07` protocol has zero pre-collected data,
+/// bounded cohort (`1..=100`), snapshot provenance, dual-annotator adjudication,
+/// and no scalar dark-age score or private-intent inference.
+pub fn validate_ast07_preregistration(cfg: &Ast07PreregistrationConfig) -> Result<(), &'static str> {
+    if cfg.collected_articles != 0 {
+        return Err("AST07_DATA_COLLECTED_BEFORE_PREREG");
+    }
+    if cfg.max_articles == 0 || cfg.max_articles > 100 {
+        return Err("AST07_INVALID_COHORT_BOUND");
+    }
+    if !cfg.immutable_snapshot_hashes_required {
+        return Err("AST07_SNAPSHOT_HASHES_REQUIRED");
+    }
+    if cfg.min_annotators < 2 {
+        return Err("AST07_MULTI_ANNOTATOR_REQUIRED");
+    }
+    if cfg.allows_scalar_dark_age_score {
+        return Err("AST07_SCALAR_SCORE_FORBIDDEN");
+    }
+    if cfg.allows_intent_attribution_from_text {
+        return Err("AST07_INTENT_INFERENCE_FORBIDDEN");
+    }
+    Ok(())
 }

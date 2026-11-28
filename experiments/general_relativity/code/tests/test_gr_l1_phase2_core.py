@@ -66,7 +66,7 @@ def test_exact_lp_gauge_invariance_and_strong_duality_triangle(
 ) -> None:
     omega_q = [Fraction(x) for x in omega]
     shift = [sum(row[j] * Fraction(alpha[j]) for j in range(3)) for row in TRIANGLE_D0]
-    shifted_q = [w + s for w, s in zip(omega_q, shift)]
+    shifted_q = [w + s for w, s in zip(omega_q, shift, strict=True)]
 
     base = exact_rational_l1_quotient(omega_q, TRIANGLE_D0)
     shifted = exact_rational_l1_quotient(shifted_q, TRIANGLE_D0)
@@ -90,7 +90,7 @@ def test_exact_lp_gauge_invariance_and_strong_duality_diamond(
 ) -> None:
     omega_q = [Fraction(x) for x in omega]
     shift = [sum(row[j] * Fraction(alpha[j]) for j in range(4)) for row in DIAMOND_D0]
-    shifted_q = [w + s for w, s in zip(omega_q, shift)]
+    shifted_q = [w + s for w, s in zip(omega_q, shift, strict=True)]
 
     base = exact_rational_l1_quotient(omega_q, DIAMOND_D0)
     shifted = exact_rational_l1_quotient(shifted_q, DIAMOND_D0)

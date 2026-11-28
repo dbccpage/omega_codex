@@ -36,6 +36,10 @@ from ..domain.ports.dag_v2_reader_port import (
 )
 from ..domain.ports.render_export_port import RenderExportPort
 from ..domain.rop import Err, Ok, Result
+from .route_term_evaluation import (
+    evaluate_routes_terms_and_owed,
+    verify_claim_correspondence,
+)
 
 REQUIRED_GATE_CHECKS: Tuple[str, ...] = (
     "SCHEMA_VALID",
@@ -283,6 +287,14 @@ class PaperFromDagCompiler:
                             details={"node_id": nid},
                         )
                     )
+            corr_err = verify_claim_correspondence(
+                nid=nid,
+                node=node,
+                expected_sha=expected_sha,
+                require_explicit=req.require_explicit_correspondence,
+            )
+            if corr_err is not None:
+                return Err(corr_err)
 
         # E4 & EDGE_DOCS_COMPLETE: 100% approved edge_terms_docs on every deductive edge
         for bridge in context_bridges:
@@ -446,8 +458,17 @@ class PaperFromDagCompiler:
                         )
                     found_axioms.update(rec_axioms)
 
-        # OWED dependency propagation
-        has_owed_map = self._compute_owed_dependencies(active_ids, deductive_edges, store)
+        # Joint per-route TERMS_SUPPLIED, OWED propagation, and transitive holds_on
+        route_eval_res = evaluate_routes_terms_and_owed(
+            active_ids,
+            deductive_edges,
+            store,
+            require_explicit=req.require_explicit_correspondence,
+        )
+        if route_eval_res.is_err:
+            return Err(route_eval_res.unwrap_err())
+        has_owed_map, transitive_holds_map = route_eval_res.unwrap()
+
         unresolved_owed_nodes = [nid for nid, is_owed in has_owed_map.items() if is_owed]
         if unresolved_owed_nodes and not req.allow_conditional:
             return Err(
@@ -461,12 +482,6 @@ class PaperFromDagCompiler:
                     details={"owed_nodes": unresolved_owed_nodes},
                 )
             )
-
-        # Transitive holds_on, TERMS_SUPPLIED check, and 5-field claim cards
-        transitive_holds_map = self._compute_transitive_holds_on(active_ids, deductive_edges, store)
-        terms_err = self._verify_terms_supplied(active_ids, deductive_edges, transitive_holds_map, store)
-        if terms_err is not None:
-            return Err(terms_err)
         cards: List[CompiledClaimCard] = []
         for nid in active_ids:
             node = store.nodes[nid]
@@ -482,11 +497,12 @@ class PaperFromDagCompiler:
                 strength = ClaimStrength.ESTABLISHED.value
 
             countermodel = self._extract_countermodel(nid, deductive_edges, store, transitive_holds_map[nid])
+            statement_text = self._safe_export_statement(node)
             cards.append(
                 CompiledClaimCard(
                     claim_id=nid,
                     title=str(node.get("title", nid)),
-                    statement=str(node.get("statement", "")),
+                    statement=statement_text,
                     bucket=bucket,
                     claim_strength=strength,
                     has_owed_dependency=has_owed_dep,
@@ -510,7 +526,7 @@ class PaperFromDagCompiler:
         version = _DEFAULT_VERSION
         pub_date = _DEFAULT_PUB_DATE
 
-        references_md, bibtex = self._render_references(active_ids, locator_results)
+        references_md, bibtex = self._render_references(active_ids, locator_results, store=store)
         sections = self._build_six_sections(
             active_ids=active_ids,
             cards=cards,
@@ -547,15 +563,7 @@ class PaperFromDagCompiler:
             ClaimRecord(
                 claim_id=card.claim_id,
                 statement=card.statement,
-                status=(
-                    ClaimStatus.FORMAL_LEAN4
-                    if any(a.get("kind") == "lean_decl" for a in card.artifacts)
-                    else (
-                        ClaimStatus.EXACT_SOLVER
-                        if any(a.get("kind") == "rust_check" for a in card.artifacts)
-                        else ClaimStatus.UNVERIFIED_CONJECTURE
-                    )
-                ),
+                status=self._classify_claim_status(card, store.nodes.get(card.claim_id, {})),
             )
             for card in cards
         )
@@ -582,7 +590,7 @@ class PaperFromDagCompiler:
             "SCHEMA_VALID": (True, "Active DAG v2 nodes and edges validated."),
             "BIDIRECTIONAL_LINK_INTACT": (True, "Verified bidirectional outgoing/incoming edge indices."),
             "ACYCLIC_DEDUCTIVE": (True, "Verified topological acyclicity of deductive closure."),
-            "TERMS_SUPPLIED": (True, "Verified non-empty holds_on and upstream/catalog term supply."),
+            "TERMS_SUPPLIED": (True, "Verified non-empty holds_on and actual upstream term supply (catalog membership excluded)."),
             "EDGE_DOCS_COMPLETE": (True, "Verified APPROVED gate_status and non-empty APPROVED edge_terms_docs."),
             "LOCATOR_HASH_VALID": (True, "Verified federated ArtifactLocator existence and SHA-256 digests."),
             "LEAN_AXIOM_AND_RECEIPT_VALID": (True, "Verified Lean core axioms, zero sorry, and witness receipts."),
@@ -628,6 +636,7 @@ class PaperFromDagCompiler:
             cards=cards,
             compile_output=compile_output,
             zip_name=zip_name,
+            store=store,
         )
 
         final_output = PaperCompileOutput(
@@ -780,125 +789,15 @@ class PaperFromDagCompiler:
         context_bridges.sort(key=lambda e: str(e.get("edge_id", "")))
         return Ok((ordered, deductive_edges, context_bridges))
 
-    def _verify_terms_supplied(
-        self,
-        ordered_ids: List[str],
-        deductive_edges: List[Dict[str, Any]],
-        transitive_holds_map: Dict[str, List[str]],
-        store: DagV2StoreSnapshot,
-    ) -> DagCompileError | None:
-        ancestors: Dict[str, Set[str]] = {nid: set() for nid in ordered_ids}
-        parents_by_child: Dict[str, List[Dict[str, Any]]] = {nid: [] for nid in ordered_ids}
-        for edge in deductive_edges:
-            to_id = str(edge.get("to_id", ""))
-            if to_id in parents_by_child:
-                parents_by_child[to_id].append(edge)
-        for nid in ordered_ids:
-            for edge in parents_by_child[nid]:
-                parent = str(edge.get("from_id", ""))
-                if parent in ancestors:
-                    ancestors[nid].add(parent)
-                    ancestors[nid].update(ancestors[parent])
-
-        catalog_terms = set(store.terms_catalog.keys())
-        for nid in ordered_ids:
-            node = store.nodes[nid]
-            if str(node.get("bucket", "")) != "DERIVED":
-                continue
-            if not transitive_holds_map.get(nid):
-                return DagCompileError(
-                    code="TERMS_SUPPLIED_VIOLATION",
-                    message=f"DERIVED node {nid} has empty holds_on closure.",
-                    http_status=422,
-                    details={"node_id": nid},
-                )
-            incoming_ded = parents_by_child[nid]
-            if incoming_ded or catalog_terms:
-                supplied: Set[str] = set(catalog_terms)
-                for anc_id in ancestors[nid]:
-                    anc_node = store.nodes[anc_id]
-                    for t in anc_node.get("defines_terms") or []:
-                        if str(t).strip():
-                            supplied.add(str(t).strip())
-                    for t in anc_node.get("holds_on") or []:
-                        if str(t).strip():
-                            supplied.add(str(t).strip())
-                required_terms: List[str] = []
-                for t in node.get("holds_on") or []:
-                    ts = str(t).strip()
-                    if ts and ts not in required_terms:
-                        required_terms.append(ts)
-                for edge in incoming_ded:
-                    for t in edge.get("terms_applied") or []:
-                        ts = str(t).strip()
-                        if ts and ts not in required_terms:
-                            required_terms.append(ts)
-                missing = [t for t in required_terms if t not in supplied]
-                if missing:
-                    return DagCompileError(
-                        code="TERMS_SUPPLIED_VIOLATION",
-                        message=f"DERIVED node {nid} uses un-supplied term(s): {', '.join(missing)}.",
-                        http_status=422,
-                        details={"node_id": nid, "missing_terms": missing},
-                    )
-        return None
-
-    def _compute_owed_dependencies(
-        self,
-        ordered_ids: List[str],
-        deductive_edges: List[Dict[str, Any]],
-        store: DagV2StoreSnapshot,
-    ) -> Dict[str, bool]:
-        owed_map: Dict[str, bool] = {}
-        for nid in ordered_ids:
-            node = store.nodes[nid]
-            bucket = str(node.get("bucket", ""))
-            status_detail = str(node.get("status_detail", ""))
-            gate_status = str(node.get("gate_status", ""))
-            owed_map[nid] = (
-                (bucket == "OWED" and status_detail != "SUPPLIED_HOST_TERMS")
-                or (bucket == "DERIVED" and gate_status == "OWED")
-            )
-        parents_by_child: Dict[str, List[str]] = {nid: [] for nid in ordered_ids}
-        for edge in deductive_edges:
-            from_id = str(edge.get("from_id", ""))
-            to_id = str(edge.get("to_id", ""))
-            if from_id in owed_map and to_id in parents_by_child:
-                parents_by_child[to_id].append(from_id)
-        changed = True
-        while changed:
-            changed = False
-            for nid in ordered_ids:
-                if not owed_map[nid] and any(owed_map[p] for p in parents_by_child[nid]):
-                    owed_map[nid] = True
-                    changed = True
-        return owed_map
-
-    def _compute_transitive_holds_on(
-        self,
-        ordered_ids: List[str],
-        deductive_edges: List[Dict[str, Any]],
-        store: DagV2StoreSnapshot,
-    ) -> Dict[str, List[str]]:
-        holds_map: Dict[str, List[str]] = {}
-        parents_by_child: Dict[str, List[str]] = {nid: [] for nid in ordered_ids}
-        for edge in deductive_edges:
-            from_id = str(edge.get("from_id", ""))
-            to_id = str(edge.get("to_id", ""))
-            if from_id in parents_by_child and to_id in parents_by_child:
-                parents_by_child[to_id].append(from_id)
-        for nid in ordered_ids:
-            terms: List[str] = []
-            for p in parents_by_child[nid]:
-                for t in holds_map.get(p, []):
-                    if t not in terms:
-                        terms.append(t)
-            for t in store.nodes[nid].get("holds_on") or []:
-                ts = str(t).strip()
-                if ts and ts not in terms:
-                    terms.append(ts)
-            holds_map[nid] = terms
-        return holds_map
+    def _classify_claim_status(self, card: CompiledClaimCard, node: Dict[str, Any]) -> ClaimStatus:
+        evidence_class = str(node.get("evidence_class", "")).strip()
+        if evidence_class == "LEAN_ANCHORED_COMPUTATIONAL_CHECK":
+            return ClaimStatus.EXACT_SOLVER
+        if any(a.get("kind") == "lean_decl" for a in card.artifacts):
+            return ClaimStatus.FORMAL_LEAN4
+        if any(a.get("kind") == "rust_check" for a in card.artifacts):
+            return ClaimStatus.EXACT_SOLVER
+        return ClaimStatus.UNVERIFIED_CONJECTURE
 
     def _extract_countermodel(
         self,
@@ -923,18 +822,78 @@ class PaperFromDagCompiler:
         terms_text = ", ".join(holds_on) if holds_on else "declared host terms"
         return f"Excluded outside declared operational terms ({terms_text})."
 
+    @staticmethod
+    def _is_metadata_only_node(node: Dict[str, Any]) -> bool:
+        rights = node.get("rights_policy")
+        if isinstance(rights, dict):
+            disclosure = str(rights.get("disclosure_terms", "PUBLIC")).upper()
+            if disclosure in ("RESTRICTED", "PRIVATE_IDEA"):
+                return True
+            if rights.get("public_export_allowed") is False:
+                return True
+            if "metadata_only" in rights:
+                return bool(rights["metadata_only"])
+            prose_r = str(rights.get("prose_rights", "")).upper()
+            code_r = str(rights.get("code_rights", "")).upper()
+            data_r = str(rights.get("data_rights", "")).upper()
+            if prose_r in ("UNKNOWN", "METADATA_ONLY") or code_r in ("UNKNOWN", "METADATA_ONLY") or data_r in ("UNKNOWN", "METADATA_ONLY"):
+                return True
+        return False
+
+    def _safe_export_statement(self, node: Dict[str, Any]) -> str:
+        if not self._is_metadata_only_node(node):
+            return str(node.get("statement", ""))
+        attr = node.get("external_attribution") if isinstance(node.get("external_attribution"), dict) else {}
+        work_title = str(attr.get("work_title") or node.get("title") or node.get("id") or "External reference")
+        pinpoint = str(attr.get("pinpoint_citation") or "unspecified section")
+        creators = ", ".join(str(c) for c in (attr.get("original_creators") or []) if str(c).strip()) or "unspecified creators"
+        return (
+            f"Metadata-only citation record for {work_title} ({creators}; {pinpoint}). "
+            "Protected prose/code omitted pending explicit reuse rights."
+        )
+
     def _render_references(
         self,
         active_ids: List[str],
         locator_results: Dict[str, List[LocatorCheckResult]],
+        *,
+        store: DagV2StoreSnapshot | None = None,
     ) -> Tuple[str, str]:
         ref_lines: List[str] = ["# Federated Provenance & References", ""]
         bib_entries: List[str] = []
         for nid in active_ids:
             ref_lines.append(f"## {nid}")
             ref_lines.append("")
+            node = store.nodes.get(nid, {}) if store is not None else {}
+            attr = node.get("external_attribution") if isinstance(node.get("external_attribution"), dict) else None
+            if attr:
+                creators = [str(c).strip() for c in (attr.get("original_creators") or []) if str(c).strip()]
+                creators_str = " and ".join(creators) if creators else "Unknown Creator"
+                work_id = str(attr.get("work_id", "")).strip()
+                edition_id = str(attr.get("edition_id", "")).strip()
+                result_id = str(attr.get("result_id", nid)).strip()
+                pinpoint = str(attr.get("pinpoint_citation", "")).strip()
+                local_role = str(attr.get("local_contribution_role", "cites")).strip()
+                work_title = str(attr.get("work_title") or node.get("title") or nid).strip()
+                pref_credit = str(attr.get("preferred_credit", "")).strip()
+                ref_lines.append(
+                    f"- External Credit: `{creators_str}` — *{work_title}* "
+                    f"(work=`{work_id}`, edition=`{edition_id}`, result=`{result_id}`, "
+                    f"pinpoint=`{pinpoint}`, local_role=`{local_role}`"
+                    + (f", preferred_credit=`{pref_credit}`" if pref_credit else "")
+                    + ")"
+                )
+                bib_key = re.sub(r"[^A-Za-z0-9_]+", "_", f"ext_{work_id}_{result_id}").strip("_") or f"ext_{nid}"
+                bib_entries.append(
+                    f"@misc{{{bib_key},\n"
+                    f"  author = {{{creators_str}}},\n"
+                    f"  title = {{{work_title}}},\n"
+                    f"  note = {{Work: {work_id}; Edition: {edition_id}; Result: {result_id}; "
+                    f"Pinpoint: {pinpoint}; Local role: {local_role}}}\n"
+                    f"}}"
+                )
             results = locator_results.get(nid, [])
-            if not results:
+            if not results and not attr:
                 ref_lines.append("- No external artifact locators attached.")
             for chk in results:
                 ref_lines.append(chk.provenance_line)
@@ -1070,6 +1029,7 @@ class PaperFromDagCompiler:
         cards: List[CompiledClaimCard],
         compile_output: PaperCompileOutput,
         zip_name: str,
+        store: DagV2StoreSnapshot | None = None,
     ) -> str:
         monograph_filename = f"{slug}_monograph.md"
         tex_filename = f"{slug}_monograph.tex"
@@ -1130,7 +1090,29 @@ class PaperFromDagCompiler:
             "- `claim_ledger.yaml`: Machine-readable YAML claim ledger.\n"
             "- `references.md`: Federated provenance across all ArtifactLocator kinds.\n"
         )
-        zenodo_meta = {
+        external_contributors: List[Dict[str, Any]] = []
+        if store is not None:
+            for card in cards:
+                node = store.nodes.get(card.claim_id, {})
+                attr = node.get("external_attribution")
+                if isinstance(attr, dict):
+                    local_role = str(attr.get("local_contribution_role", "cites"))
+                    work_id = str(attr.get("work_id", ""))
+                    result_id = str(attr.get("result_id", card.claim_id))
+                    for creator in attr.get("original_creators") or []:
+                        cname = str(creator).strip()
+                        if cname:
+                            external_contributors.append(
+                                {
+                                    "name": cname,
+                                    "type": "Other",
+                                    "attribution_role": "external_source_author",
+                                    "local_contribution_role": local_role,
+                                    "work_id": work_id,
+                                    "result_id": result_id,
+                                }
+                            )
+        zenodo_meta: Dict[str, Any] = {
             "title": title,
             "version": version,
             "publication_date": pub_date,
@@ -1142,6 +1124,8 @@ class PaperFromDagCompiler:
             "license": "cc-by-4.0",
             "keywords": ["CODA", "DAG-v2", "Terms", "Exact-Witnesses"],
         }
+        if external_contributors:
+            zenodo_meta["contributors"] = external_contributors
 
         payload_files: Dict[str, bytes] = {
             "LICENSE": b"Creative Commons Attribution 4.0 International (CC-BY-4.0)\n",

@@ -7,7 +7,12 @@ from enum import Enum
 import hashlib
 import json
 import math
-from typing import Callable, Generic, TypeVar, Union
+from typing import Any, Callable, Generic, Mapping, TypeVar, Union
+
+
+def serialize_canonical_json(payload: Mapping[str, Any]) -> str:
+    """Serialize envelope dicts with deterministic compact JSON used by both budget accounting and HTTP."""
+    return json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
 
 T = TypeVar("T")
 U = TypeVar("U")
@@ -410,6 +415,7 @@ class ContextPacketResult:
     omitted_by_budget: tuple[dict[str, object], ...]
     snapshot_revision: str = ""
     included_term_definitions: dict[str, list[dict[str, object]]] = field(default_factory=dict)
+    omission_manifest_handle: str | None = None
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other):
@@ -428,6 +434,7 @@ class ContextPacketResult:
             self.omitted_by_budget,
             self.snapshot_revision,
             self.included_term_definitions,
+            self.omission_manifest_handle,
         ) == (
             other.snapshot_seq,
             other.question,
@@ -442,6 +449,7 @@ class ContextPacketResult:
             other.omitted_by_budget,
             other.snapshot_revision,
             other.included_term_definitions,
+            other.omission_manifest_handle,
         )
 
 
@@ -662,7 +670,7 @@ class PaperCompileRequest:
 
 @dataclass(frozen=True)
 class IngestSourceRequest:
-    attach_to: str
+    attach_to: str | None = None
     scheme: str | None = None
     identifier: str | None = None
     uri: str | None = None
@@ -675,6 +683,13 @@ class IngestSourceRequest:
     authority_effect: str = "None"
     requested_bucket: str | None = None
     requested_gate_status: str | None = None
+    allow_unplaced: bool = False
+    rights_policy: dict[str, object] | None = None
+    external_work: dict[str, object] | None = None
+    external_edition: dict[str, object] | None = None
+    external_result: dict[str, object] | None = None
+    local_contribution_role: str = "cites"
+    local_contributors: tuple[str, ...] = ()
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other):
@@ -693,6 +708,13 @@ class IngestSourceRequest:
             self.authority_effect,
             self.requested_bucket,
             self.requested_gate_status,
+            self.allow_unplaced,
+            self.rights_policy,
+            self.external_work,
+            self.external_edition,
+            self.external_result,
+            self.local_contribution_role,
+            self.local_contributors,
         ) == (
             other.attach_to,
             other.scheme,
@@ -707,4 +729,11 @@ class IngestSourceRequest:
             other.authority_effect,
             other.requested_bucket,
             other.requested_gate_status,
+            other.allow_unplaced,
+            other.rights_policy,
+            other.external_work,
+            other.external_edition,
+            other.external_result,
+            other.local_contribution_role,
+            other.local_contributors,
         )

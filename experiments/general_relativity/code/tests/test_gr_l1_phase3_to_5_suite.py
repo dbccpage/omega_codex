@@ -21,6 +21,7 @@ from gr_l1.domain.cochain.dual_certificate import (
     PhiCertificate,
 )
 from gr_l1.domain.cochain.holonomy import (
+    _random_u3,
     evaluate_su2_triangle_holonomy,
     verify_u3_gauge_d_invariance,
 )
@@ -32,15 +33,19 @@ from gr_l1.domain.geometry.simplex import (
     tetrahedron_dihedral_angle,
 )
 from gr_l1.domain.presheaf import (
+    BasicMatrix,
     CausalEvent,
     CausalSet,
     CechCohomology,
     DecoherenceFunctional,
     DensityMatrix,
     DensityMatrixCandidate,
+    GaussianRational,
     QuantumPresheaf,
     entrywise_l1_distance,
     schatten1_distance,
+    try_observer_pairing,
+    try_partial_trace_qubits,
 )
 from gr_l1.domain.regge.cauchy_sandwich import CauchySandwich4Complex
 from gr_l1.infrastructure.rust_bridge.regge_4d_receipt import (
@@ -74,18 +79,92 @@ def test_quantum_presheaf_sorkin_i3_live_initial_state_and_refusals() -> None:
     assert order_refusal.is_err() and order_refusal.is_refusal()
     assert order_refusal.error.code == "ORDER_VIOLATION"
 
-    df_pure = DecoherenceFunctional(qp, DensityMatrix.pure_state((1, 0)))
-    df_mixed = DecoherenceFunctional(qp, DensityMatrix.maximally_mixed(2))
-    val_pure = df_pure.evaluate((e0, e1), (e0, e1))
+    df_mismatch = DecoherenceFunctional(qp, DensityMatrix.pure_state((1, 0)))
+    mismatch_res = df_mismatch.evaluate((e0, e1), (e0, e1))
+    assert mismatch_res.is_err() and mismatch_res.is_refusal()
+    assert mismatch_res.error.code == "INCOMPATIBLE_DIMENSION"
+
+    proj0 = DensityMatrix.pure_state((1, 0))
+    qp_matched = QuantumPresheaf(cs).assign_state(e0, proj0).assign_state(e1, proj0)
+    df_zero = DecoherenceFunctional(qp_matched, DensityMatrix.pure_state((1, 0)))
+    df_one = DecoherenceFunctional(qp_matched, DensityMatrix.pure_state((0, 1)))
+    df_mixed = DecoherenceFunctional(qp_matched, DensityMatrix.maximally_mixed(2))
+    val_zero = df_zero.evaluate((e0, e1), (e0, e1))
+    val_one = df_one.evaluate((e0, e1), (e0, e1))
     val_mixed = df_mixed.evaluate((e0, e1), (e0, e1))
-    assert val_pure.is_ok() and val_mixed.is_ok()
-    assert val_pure.value != val_mixed.value
-    assert df_pure.sorkin_third_order((e0, e1), (e0,), (e1,)) == Fraction(0, 1)
+    assert val_zero.is_ok() and val_one.is_ok() and val_mixed.is_ok()
+    assert val_zero.value == GaussianRational.one()
+    assert val_one.value == GaussianRational.zero()
+    assert val_mixed.value == GaussianRational(Fraction(1, 2), Fraction(0, 1))
+    sorkin_rec = df_zero.try_sorkin_third_order((e0, e1), (e0,), (e1,))
+    assert sorkin_rec.is_ok()
+    assert sorkin_rec.value.i3_value == Fraction(0, 1)
+    assert sorkin_rec.value.born_rule_postulated is True
+    assert sorkin_rec.value.born_rule_derived is False
+    assert df_zero.sorkin_third_order((e0, e1), (e0,), (e1,)) == Fraction(0, 1)
 
     unnorm = DensityMatrixCandidate.from_raw(dim=2, entries=(1, 0, 0, 1))
     unnorm_res = DecoherenceFunctional(qp, unnorm).evaluate((e0,), (e0,))
     assert unnorm_res.is_err() and unnorm_res.is_refusal()
     assert unnorm_res.error.code == "UNNORMALIZED_STATE"
+
+
+def test_presheaf_unbounded_past_noncontiguous_trace_overlap_and_cech_h1() -> None:
+    """Verify dim >= 16, non-contiguous qubit partial trace, overlap check, and Cech H^1."""
+    events = tuple(CausalEvent(i) for i in range(4))
+    chain_cs = CausalSet.from_relations(events, ((0, 1), (1, 2), (2, 3)))
+    qp_chain = QuantumPresheaf(chain_cs, event_indexed_qubits=True)
+    assert qp_chain.local_dimension(events[3]) == 16
+
+    # Non-contiguous trace on 3-qubit state (0, 1, 2) -> keep (0, 2)
+    ket_010 = DensityMatrix.pure_state((0, 0, 1, 0, 0, 0, 0, 0))
+    traced_02 = try_partial_trace_qubits(ket_010, (0, 1, 2), (0, 2))
+    assert traced_02.is_ok()
+    assert traced_02.value == DensityMatrix.pure_state((1, 0, 0, 0))
+    traced_1 = try_partial_trace_qubits(ket_010, (0, 1, 2), (1,))
+    assert traced_1.is_ok()
+    assert traced_1.value == DensityMatrix.pure_state((0, 1))
+
+    # Hasse-compatible-but-overlap-infeasible on V-poset 0 -> 1, 0 -> 2
+    v_events = (CausalEvent(0), CausalEvent(1), CausalEvent(2))
+    v_cs = CausalSet.from_relations(v_events, ((0, 1), (0, 2)))
+    ket_00 = DensityMatrix.pure_state((1, 0, 0, 0))
+    ket_10 = DensityMatrix.pure_state((0, 0, 1, 0))
+    qp_incompat = (
+        QuantumPresheaf(v_cs, event_indexed_qubits=True)
+        .assign_state(v_events[1], ket_00)
+        .assign_state(v_events[2], ket_10)
+    )
+    overlap_res = qp_incompat.try_overlap_compatibility()
+    assert overlap_res.is_ok() and overlap_res.value.is_compatible is False
+    report_incomp = CechCohomology(qp_incompat).try_defect_report()
+    assert report_incomp.is_ok()
+    assert report_incomp.value.completeness_status == "INCOMPLETE_ASSIGNMENT"
+
+    # Cech H^1 = 1 on hollow 4-crown {0<2, 0<3, 1<2, 1<3} vs 0 on 3-chain
+    crown = tuple(CausalEvent(i) for i in range(4))
+    crown_cs = CausalSet.from_relations(crown, ((0, 2), (0, 3), (1, 2), (1, 3)))
+    coh_crown = CechCohomology(QuantumPresheaf(crown_cs), metric="hilbert_schmidt_sq")
+    h1_dim = coh_crown.try_cech_h1_dimension()
+    assert h1_dim.is_ok() and h1_dim.value == 1
+    non_cobound = {(0, 2): 1, (0, 3): 0, (1, 2): 0, (1, 3): 0}
+    assert coh_crown.try_is_1_cocycle(non_cobound).value is True
+    assert coh_crown.try_is_1_coboundary(non_cobound).value is False
+
+    coh_chain = CechCohomology(qp_chain)
+    assert coh_chain.try_cech_h1_dimension().value == 0
+    bad_cocycle = {(0, 1): 1, (1, 2): 1, (2, 3): 1, (0, 2): 0, (1, 3): 0, (0, 3): 0}
+    assert coh_chain.try_is_1_cocycle(bad_cocycle).value is False
+
+    eff_res = BasicMatrix.from_rows(
+        [
+            [GaussianRational.one(), GaussianRational.zero()],
+            [GaussianRational.zero(), GaussianRational.zero()],
+        ]
+    )
+    assert eff_res.is_ok()
+    pairing = try_observer_pairing(eff_res.value, DensityMatrix.pure_state((1, 0)))
+    assert pairing.is_ok() and pairing.value.expectation == GaussianRational.one()
 
 
 def test_presheaf_schatten1_vs_entrywise_l1_norms() -> None:
@@ -107,15 +186,43 @@ def test_presheaf_schatten1_vs_entrywise_l1_norms() -> None:
 
 
 def test_salvaged_holonomy_and_u3_gauge_invariance() -> None:
-    """Verify SU(2) triangle holonomy and seeded U(3) gauge D-invariance."""
+    """Verify SU(2) triangle holonomy, 9-DOF Haar U(3) sampling, and non-commuting invariance."""
     hol = evaluate_su2_triangle_holonomy()
     assert abs(hol.trace_loop) <= 2.0 + 1e-12
     assert 0.0 <= hol.alpha_eff <= np.pi
+    assert hol.alpha_provenance_note == "external_arc_average_not_derived"
+
+    rng = np.random.default_rng(7)
+    u = _random_u3(rng)
+    assert u.shape == (3, 3)
+    assert np.linalg.norm(u.conj().T @ u - np.eye(3), ord="fro") < 1e-12
+    assert abs(abs(np.linalg.det(u)) - 1.0) < 1e-12
+    assert np.any(np.abs(np.imag(u - np.diag(np.diag(u)))) > 1e-3)
 
     inv = verify_u3_gauge_d_invariance(seed=17)
     assert inv.invariant_within_tol is True
     assert inv.difference < 1e-12
+    assert inv.sampler_dof == 9
+    assert inv.max_unitarity_err < 1e-12
+    assert inv.alpha_provenance_note == "external_arc_average_not_derived"
     assert inv.authority_effect == "None"
+
+    non_commuting = np.array(
+        [
+            [0.8 + 0.1j, 0.2 - 0.15j, 0.05j],
+            [0.1 + 0.2j, 0.6 - 0.1j, 0.25],
+            [-0.1j, 0.15 + 0.05j, 0.7 + 0.2j],
+        ],
+        dtype=complex,
+    )
+    inv_nc = verify_u3_gauge_d_invariance(seed=29, link_matrix=non_commuting)
+    assert inv_nc.invariant_within_tol is True
+    assert inv_nc.difference < 1e-12
+
+    alpha_arc = 3.0 / math.pi
+    assert abs((1.0 - alpha_arc**6) - (1.0 - alpha_arc**2)) > 0.04
+    with pytest.raises(ValueError, match="not bool"):
+        verify_u3_gauge_d_invariance(seed=True)
 
 
 def test_router_level2_exact_l1_and_stateless_tape() -> None:

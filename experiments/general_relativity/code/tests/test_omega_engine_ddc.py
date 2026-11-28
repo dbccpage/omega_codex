@@ -6,6 +6,7 @@ AuthorityEffect: None.
 import os
 
 import numpy as np
+import pytest
 
 from gr_l1.application.ddc.cascade_solver import CascadeSolver, SolverCascadeReceipt
 from gr_l1.application.ddc.router import DdcCascadeRouter
@@ -68,5 +69,5 @@ def test_cascade_solver_execution():
     assert isinstance(receipt, SolverCascadeReceipt)
     assert receipt.terminal_status == "Exact"
     assert receipt.is_solved() is True
-    assert receipt.final_residual_size < 1e-6
+    assert receipt.final_residual_size == pytest.approx(0.0, abs=1e-6)
     assert receipt.authority_effect == "None"

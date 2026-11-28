@@ -13,27 +13,38 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 from fractions import Fraction
+
 import numpy as np
 import pytest
 
+from gr_l1.application.solvers.phi_l1_lp import solve_phi
+from gr_l1.domain.geometry.finite_cochain_complex import FiniteCochainComplex
 from gr_l1.domain.solvers.finite_obstruction import (
     Verdict,
-    analyze_finite_cochain,
-    self_check as finite_cochain_self_check,
     _matvec,
+    analyze_finite_cochain,
 )
-from gr_l1.application.solvers.phi_l1_lp import solve_phi
+from gr_l1.domain.solvers.finite_obstruction import (
+    self_check as finite_cochain_self_check,
+)
+from gr_l1.domain.solvers.hodge_primal_dual import (
+    SpectralHodgeInput,
+    Topology,
+    chambolle_pock_l1_hodge,
+    compute_l2_hodge_graph,
+    compute_l2_hodge_independent,
+    irreducible_l1_obstruction,
+    irreducible_representative,
+    quotient_decomposition,
+    solve_l1_hodge,
+    solve_l1_hodge_primal_dual,
+    solve_spectral_hodge,
+)
 from gr_l1.domain.solvers.network_simplex import (
     Boundary1,
     BoundaryEdge,
     solve_l1_boundary,
 )
-from gr_l1.domain.solvers.hodge_primal_dual import (
-    Topology,
-    quotient_decomposition,
-    solve_l1_hodge,
-)
-from gr_l1.domain.geometry.finite_cochain_complex import FiniteCochainComplex
 
 
 class TestFiniteCochainObstructionSolver:
@@ -133,15 +144,39 @@ class TestPhi1IntegerBoundarySolver:
 
 
 class TestHodgePrimalDualArchivedBoundary:
-    """Test architectural boundary: deprecated heuristic float L2 Hodge solver raises NotImplementedError."""
+    """Test architectural boundary: deprecated float L2 Hodge solvers fail closed via Result."""
 
     def test_topology_independent(self):
         topo = Topology.independent(6)
         assert topo.num_edges() == 6
+        with pytest.raises(ValueError, match="not bool"):
+            Topology.independent(True)
 
-    def test_deprecated_solver_raises_not_implemented(self):
-        with pytest.raises(NotImplementedError, match="Heuristic float-based solvers are deprecated"):
-            quotient_decomposition(Topology.independent(3), [1.0, 0.0, 0.0])
+    def test_deprecated_solver_returns_fail_closed_refusal(self):
+        topo = Topology.independent(3)
+        tau = [1.0, 0.0, 0.0]
+        calls = (
+            quotient_decomposition(topo, tau),
+            irreducible_representative(topo, tau),
+            irreducible_l1_obstruction(None, tau, None),
+            compute_l2_hodge_graph(None, tau),
+            compute_l2_hodge_independent(topo, tau),
+            chambolle_pock_l1_hodge(topo, tau, 10, 1e-6),
+            solve_l1_hodge_primal_dual(topo, tau, 10, 1e-6),
+            solve_l1_hodge(topo, tau),
+        )
+        for res in calls:
+            assert res.is_err() and res.is_refusal()
+            assert res.error.code == "DEPRECATED_HEURISTIC_SOLVER"
+            assert "Heuristic float-based solvers are deprecated" in res.error.message
 
-        with pytest.raises(NotImplementedError, match="Heuristic float-based solvers are deprecated"):
-            solve_l1_hodge(Topology.independent(3), [1.0, 0.0, 0.0])
+    def test_spectral_hodge_solver_runs_on_exact_q_input(self):
+        inp = SpectralHodgeInput(
+            d0=((-1.0, 1.0), (1.0, -1.0)),
+            d1=None,
+            defect_potential=((0.0, 0.0), (0.0, 0.0)),
+        )
+        res = solve_spectral_hodge(inp)
+        assert res.diagnostics.converged is True
+        assert res.value.dim == 2
+        assert len(res.value.eigenvalues) == 2

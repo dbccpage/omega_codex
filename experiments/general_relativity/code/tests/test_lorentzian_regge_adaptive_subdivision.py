@@ -1,14 +1,15 @@
-"""Tests for Dual Witness Certification on 4D Lorentzian Regge Triangulations under Adaptive Subdivision.
+"""Tests for Dual Witness Certification on 4D Lorentzian Regge Triangulations.
 
 Strict invariant verification:
-1. Minkowski metric eta = diag(-1, 1, 1, 1) and Lorentzian interval s_e^2 = -(Delta t)^2 + |Delta x|^2.
+1. Minkowski metric eta = diag(-1, 1, 1, 1) and interval s_e^2 = -(Delta t)^2 + |Delta x|^2.
 2. Edge signature classification: spacelike (s^2 > 0), timelike (s^2 < 0), null (s^2 = 0).
-3. 1-to-5 stellar Pachner subdivision preserves boundary tetrahedra, Euler characteristic, and operator nilpotency (partial^2 = 0, d^2 = 0) across refinement levels 0, 1, 2.
-4. Discrete simplicial Bianchi identity d_2 o d_1 == 0 on 4D triangulations across all refinement levels.
-5. Exact strong duality for degree-2 cochains: Phi([omega]) == Psi(omega) with zero duality gap (< 1e-10).
-6. Dual witness w* is an exact divergence-free 2-cycle (partial_2 w* = 0) bounded by ||w*||_inf <= 1.
+3. 1-to-5 stellar Pachner subdivision preserves boundary tetrahedra, Euler characteristic,
+   and operator nilpotency (partial^2 = 0, d^2 = 0) across refinement levels 0, 1, 2.
+4. Discrete simplicial Bianchi identity d_2 o d_1 == 0 on 4D triangulations across all levels.
+5. Exact strong duality for degree-2 cochains: Phi([omega]) == Psi(omega) with gap < 1e-10.
+6. Dual witness w* is an exact divergence-free 2-cycle (partial_2 w* = 0) with ||w*||_inf <= 1.
 7. Subgradient saturation / complementary slackness <w*, r*> == ||r*||_1.
-8. 1-gauge transformation invariance: Phi([omega + d_1 beta]) == Phi([omega]) for all beta in C^1.
+8. 1-gauge transformation invariance: Phi([omega + d_1 beta]) == Phi([omega]) for all beta.
 9. Multi-level adaptive refinement (Levels 0, 1, 2) and edge bisection consistency.
 
 AuthorityEffect: None.
@@ -19,14 +20,14 @@ from __future__ import annotations
 import numpy as np
 import pytest
 
+from gr_l1.application.solvers.degree2_dual_witness import (
+    Degree2DualCertifiedL1Solver,
+    compute_degree2_l1_quotient_with_dual_witness,
+)
 from gr_l1.domain.regge.lorentzian_regge import (
     Lorentzian4Complex,
     build_canonical_lorentzian_4simplex,
     build_two_adjacent_lorentzian_4simplices,
-)
-from gr_l1.application.solvers.degree2_dual_witness import (
-    Degree2DualCertifiedL1Solver,
-    compute_degree2_l1_quotient_with_dual_witness,
 )
 
 
@@ -34,7 +35,7 @@ class TestLorentzianMinkowskiGeometry:
     """Rigorous tests of Minkowski geometry and edge signature classification."""
 
     def test_canonical_4simplex_edge_signatures(self):
-        """Verify that the canonical 4-simplex in R^{1,3} contains both timelike and spacelike edges."""
+        """Verify canonical 4-simplex in R^{1,3} contains both timelike and spacelike edges."""
         c4 = build_canonical_lorentzian_4simplex(t_span=2.0, spatial_scale=1.0)
 
         assert c4.num_vertices == 5
@@ -133,7 +134,7 @@ class TestAdaptiveSubdivisionTopologicalInvariants:
             assert c.verify_nilpotency(k) is True
 
     def test_edge_bisection_topological_integrity(self):
-        """Simplicial edge bisection splits incident simplices and preserves boundary and nilpotency."""
+        """Simplicial edge bisection splits incident simplices and preserves nilpotency."""
         c = build_two_adjacent_lorentzian_4simplices()
         b_init = c.boundary_tetrahedra()
         assert len(b_init) > 0
@@ -223,7 +224,7 @@ class TestDegree2DualCertifiedL1Solver:
                 c.stellar_subdivide(0)
 
     def test_gauge_invariance_under_arbitrary_shifts(self):
-        """The degree-2 L1 quotient is strictly gauge invariant: Phi([omega + d_1 beta]) == Phi([omega])."""
+        """Degree-2 L1 quotient is gauge invariant: Phi([omega + d_1 beta]) == Phi([omega])."""
         c = build_canonical_lorentzian_4simplex()
         c.stellar_subdivide(0)
 

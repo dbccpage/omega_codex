@@ -17,6 +17,9 @@ from gr_l1.domain.regge.alpha_wall import (
     hex_wall_report,
     l1_unity,
     observer_series_D_over_n_nplus1,
+    phase_closure_counterexample,
+    refinement_diagnostic,
+    rhombus_wall,
     three_cycle_D,
     transform_248_to_137,
     triangles_at,
@@ -54,6 +57,10 @@ from gr_l1.domain.regge.deficit_hexwall import (
     turning_angle_2d,
     verify_linear_divergence,
 )
+from gr_l1.domain.regge.kasner import (
+    curved_vacuum_test,
+    evaluate_kasner_vacuum_jet,
+)
 from gr_l1.domain.regge.lorentzian_regge import (
     Lorentzian4Complex,
     build_canonical_lorentzian_4simplex,
@@ -89,8 +96,11 @@ from gr_l1.domain.regge.path_kernel_lift import (
 from gr_l1.domain.regge.ponzano_regge import (
     PonzanoReggeAsymptotics,
     compute_l1_phase_envelope,
+    evaluate_ponzano_regge_asymptotic,
+    evaluate_roberts_exterior_convention,
     evaluate_schlafli_path_bound,
     evaluate_semiclassical_regge_phase,
+    ponzano_regge_convention,
     verify_regge_action_lipschitz_bound,
 )
 from gr_l1.domain.regge.ponzano_regge_6j import (
@@ -98,6 +108,11 @@ from gr_l1.domain.regge.ponzano_regge_6j import (
     triangle_valid,
     verify_regular_tetrahedron,
     wigner_6j_exact,
+    wigner_6j_float,
+)
+from gr_l1.domain.regge.regge_residual import (
+    ReggeEquationStepResult,
+    evaluate_regge_equation_step,
 )
 from gr_l1.domain.regge.walk import (
     Rung,
@@ -119,6 +134,7 @@ __all__ = [
     "CauchySandwich4Complex",
     "Lorentzian4Complex",
     "PonzanoReggeAsymptotics",
+    "ReggeEquationStepResult",
     "ReggeMonteCarloSolverAdapter",
     "Rung",
     "SolverCertificate",
@@ -142,14 +158,20 @@ __all__ = [
     "compute_l1_phase_envelope",
     "contracted_bianchi_vertex_flux_3d",
     "count_admissible_tetras",
+    "curved_vacuum_test",
     "declared_face_two_site_fixture",
     "deficit_angle_2d",
     "deficit_units",
     "delta_eval",
     "diamond_composition",
     "eight_pi_cubed",
+    "evaluate_kasner_vacuum_jet",
+    "evaluate_ponzano_regge_asymptotic",
+    "evaluate_regge_equation_step",
+    "evaluate_roberts_exterior_convention",
     "evaluate_schlafli_path_bound",
     "evaluate_semiclassical_regge_phase",
+    "ponzano_regge_convention",
     "face_holonomy_add",
     "face_inertia",
     "four_pi_cubed",
@@ -170,9 +192,12 @@ __all__ = [
     "observer_series_D_over_n_nplus1",
     "one_local_stays_chi1",
     "path_kernel",
+    "phase_closure_counterexample",
     "q_is_odd",
     "q_squares_to_laplacian",
+    "refinement_diagnostic",
     "regge_deficit_2d",
+    "rhombus_wall",
     "run_regge_monte_carlo_simulation",
     "run_walk",
     "rung0_two_points",
@@ -203,4 +228,5 @@ __all__ = [
     "w_obstruction_removal",
     "walk_is_consistent",
     "wigner_6j_exact",
+    "wigner_6j_float",
 ]

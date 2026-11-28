@@ -5,25 +5,27 @@ AuthorityEffect: None.
 
 import math
 from fractions import Fraction
+
 import numpy as np
 import pytest
 
-from gr_l1.domain.regge.bianchi import verify_contracted_bianchi_3d
-from gr_l1.domain.regge.cauchy_sandwich import (
-    CauchySandwich4Complex,
-    build_canonical_3simplex_sandwich,
+from gr_l1.application.regge.wdw_constraint import (
+    build_hamiltonian_scalar_constraint,
+    build_joint_constraint_system,
+    build_total_constraint_cochain,
+    compute_barycentric_dual_volumes,
+    compute_covariant_momentum_divergence,
+    dewitt_supermetric_tetrahedron,
+    evaluate_coupled_wdw_system,
+    solve_exact_wdw_quotient_checked,
+    solve_joint_wdw_constraints,
 )
 from gr_l1.application.solvers.degree2_dual_witness import Degree2DualCertifiedL1Solver
 from gr_l1.application.solvers.dual_witness import DualCertifiedL1Solver
-from gr_l1.domain.solvers.exact_lp import exact_rational_l1_quotient
 from gr_l1.domain.fences.high_energy import (
     falsify_alpha_fine_structure_wall,
     falsify_dark_sector_analogy,
     falsify_susy_saturation_scale,
-)
-from gr_l1.domain.regge.ponzano_regge import (
-    compute_l1_phase_envelope,
-    evaluate_semiclassical_regge_phase,
 )
 from gr_l1.domain.geometry.simplex import (
     cayley_menger_volume_sq,
@@ -32,12 +34,16 @@ from gr_l1.domain.geometry.simplex import (
     regular_simplex_dihedral_angle,
     tetrahedron_dihedral_angle,
 )
-from gr_l1.application.regge.wdw_constraint import (
-    build_hamiltonian_scalar_constraint,
-    build_joint_constraint_system,
-    build_total_constraint_cochain,
-    solve_joint_wdw_constraints,
+from gr_l1.domain.regge.bianchi import verify_contracted_bianchi_3d
+from gr_l1.domain.regge.cauchy_sandwich import (
+    CauchySandwich4Complex,
+    build_canonical_3simplex_sandwich,
 )
+from gr_l1.domain.regge.ponzano_regge import (
+    compute_l1_phase_envelope,
+    evaluate_semiclassical_regge_phase,
+)
+from gr_l1.domain.solvers.exact_lp import exact_rational_l1_quotient
 
 
 class TestItem1HamiltonianBlindSpot:
@@ -47,7 +53,8 @@ class TestItem1HamiltonianBlindSpot:
         """Reviewer reproduced example:
         On regular boundary of 4-simplex (3-sphere), all edge lengths 1, zero momentum:
         Each edge belongs to 3 regular tetrahedra, deficit is approx 2.590307.
-        The Hamiltonian builder returns approx -20.722456 at every vertex.
+        The Hamiltonian builder returns approx -10.361228 at every vertex
+        (||H_perp||_1 approx 51.806141 across 5 vertices after removing the 2x double-counting).
         In the naive encoding omega = p + d0 H, Phi_{d0}(omega) = 0 because d0 H is in im(d0).
         In the joint direct-sum system C^1 + C^0, Phi_joint = Phi(p) + ||H||_1 > 0.
         """
@@ -76,7 +83,7 @@ class TestItem1HamiltonianBlindSpot:
             dual_vertex_volume=1.0,
         )
         for v in vertices:
-            assert abs(H_vertex[v] - (-20.7224564413)) < 1e-6
+            assert abs(H_vertex[v] - (-10.3612282206)) < 1e-6
 
         naive_cochain, d0_matrix = build_total_constraint_cochain(
             vertices, edges, p_edge, H_vertex
@@ -89,13 +96,46 @@ class TestItem1HamiltonianBlindSpot:
         omega_joint, D_joint, H_l1_norm = build_joint_constraint_system(
             vertices, edges, p_edge, H_vertex
         )
-        assert abs(H_l1_norm - 5.0 * 20.7224564413) < 1e-4
+        assert abs(H_l1_norm - 5.0 * 10.3612282206) < 1e-4
         joint_result = solve_joint_wdw_constraints(
             vertices, edges, p_edge, H_vertex, tol=1e-8
         )
         assert joint_result["is_closed"] is False
-        assert joint_result["hamiltonian_l1_violation"] > 100.0
-        assert abs(joint_result["joint_quotient_distance"] - joint_result["hamiltonian_l1_violation"]) < 1e-6
+        assert joint_result["hamiltonian_l1_violation"] > 50.0
+        assert abs(
+            joint_result["joint_quotient_distance"] - joint_result["hamiltonian_l1_violation"]
+        ) < 1e-6
+
+    def test_adm_dewitt_supermetric_barycentric_volumes_and_exact_wdw(self):
+        from gr_l1.domain.geometry.complex import SimplicialComplex
+
+        edges = [(i, j) for i in range(4) for j in range(i + 1, 4)]
+        unit_lens = {e: 1.0 for e in edges}
+        scaled_lens = {e: 2.0 for e in edges}
+        v_unit = compute_barycentric_dual_volumes([(0, 1, 2, 3)], unit_lens)
+        v_scaled = compute_barycentric_dual_volumes([(0, 1, 2, 3)], scaled_lens)
+        assert v_unit.is_ok() and v_scaled.is_ok()
+        assert v_scaled.value[0] == pytest.approx(8.0 * v_unit.value[0], rel=1e-12)
+
+        dm = dewitt_supermetric_tetrahedron(unit_lens)
+        assert dm.is_ok()
+        assert dm.value.signature == (1, 5)
+        assert dm.value.has_conformal_negative_mode is True
+
+        s3 = SimplicialComplex(max_dim=3, cells={3: [(0, 1, 2, 3)]})
+        mom = {(0, 1, 2, 3): np.diag([1.0, -0.5, 0.25])}
+        div_res = compute_covariant_momentum_divergence(s3, unit_lens, mom)
+        assert div_res.is_ok() and np.any(div_res.value > 0.0)
+        coupled = evaluate_coupled_wdw_system(
+            s3, unit_lens, mom, {e: 0.1 for e in edges}
+        )
+        assert coupled.is_ok() and coupled.value.dirac_bracket_residual >= 0.0
+
+        exact_res = solve_exact_wdw_quotient_checked(
+            [Fraction(0), Fraction(0), Fraction(0), Fraction(2), Fraction(-1), Fraction(4)],
+            [[-1, 1, 0], [0, -1, 1], [1, 0, -1], [0, 0, 0], [0, 0, 0], [0, 0, 0]],
+        )
+        assert exact_res.is_ok() and exact_res.value.primal_obj == Fraction(7)
 
     def test_solve_joint_wdw_constraints_legacy_solver_interface(self, monkeypatch):
         """Older solver versions lacking 'is_certified' attribute must not cause AttributeError."""
@@ -132,7 +172,7 @@ class TestItem2BianchiDiagnostics:
     """Item 2: Withdraw unrestricted scalar 4D Bianchi theorem and enforce NaN rejection."""
 
     def test_verify_contracted_bianchi_nan_rejection(self):
-        """verify_contracted_bianchi_3d must return is_satisfied=False when input deficits contain NaN."""
+        """verify_contracted_bianchi_3d must return is_satisfied=False on NaN deficits."""
         vertex_coords = {
             0: np.array([0.0, 0.0, 0.0]),
             1: np.array([1.0, 0.0, 0.0]),
@@ -176,7 +216,12 @@ class TestItem2BianchiDiagnostics:
         d2_eps: dict[tuple[int, int, int, int], float] = {}
         for tau in tetrahedra:
             v0, v1, v2, v3 = tau
-            val = deficits[(v1, v2, v3)] - deficits[(v0, v2, v3)] + deficits[(v0, v1, v3)] - deficits[(v0, v1, v2)]
+            val = (
+                deficits[(v1, v2, v3)]
+                - deficits[(v0, v2, v3)]
+                + deficits[(v0, v1, v3)]
+                - deficits[(v0, v1, v2)]
+            )
             d2_eps[tau] = val
 
         l1_flux = sum(abs(v) for v in d2_eps.values())
@@ -354,8 +399,10 @@ class TestItem6SimplexGeometryValidation:
         for scale in [1e-8, 1.0, 1e8]:
             edge_lengths = {e: scale for e in all_edges}
             dihedrals = compute_simplex_dihedral_angles(tuple(range(5)), edge_lengths, dim=4)
-            for hinge, th in dihedrals.items():
-                assert abs(th - expected_theta) < 1e-8, f"Failed at scale {scale}: got {th}, expected {expected_theta}"
+            for _hinge, th in dihedrals.items():
+                assert abs(th - expected_theta) < 1e-8, (
+                    f"Failed at scale {scale}: got {th}, expected {expected_theta}"
+                )
 
     def test_cayley_menger_negative_volume_raises_value_error(self):
         """Negative Cayley-Menger squared volume must raise ValueError instead of clipping to 0."""
@@ -367,6 +414,54 @@ class TestItem6SimplexGeometryValidation:
         ])
         with pytest.raises(ValueError, match="Cayley-Menger squared volume is negative"):
             cayley_menger_volume_sq(mat)
+
+    def test_cayley_menger_nonfinite_raises_value_error(self):
+        """Non-finite (NaN/Inf) entries must raise ValueError instead of clipping to 0.0."""
+        for bad_scalar in (float("nan"), float("inf"), -float("inf")):
+            mat_2 = np.array([[0.0, bad_scalar], [bad_scalar, 0.0]])
+            with pytest.raises(ValueError, match="finite"):
+                cayley_menger_volume_sq(mat_2)
+            mat_1 = np.array([[bad_scalar]])
+            with pytest.raises(ValueError, match="finite"):
+                cayley_menger_volume_sq(mat_1)
+
+    def test_cayley_menger_non_2d_or_non_square_raises_value_error(self):
+        """0D, 1D, non-square 2D, 0x0, and bool inputs must raise ValueError; 1x1 returns 0.0."""
+        assert cayley_menger_volume_sq(np.array([[0.0]])) == 0.0
+        for bad_arr in (
+            np.array(1.0),
+            np.array([1.0, 2.0]),
+            np.zeros((2, 3)),
+            np.zeros((0, 0)),
+        ):
+            with pytest.raises(ValueError, match="2D square matrix"):
+                cayley_menger_volume_sq(bad_arr)
+        for bool_arr in (
+            np.array([[False, True], [True, False]]),
+            np.array([[True]]),
+        ):
+            with pytest.raises(ValueError, match="not bool"):
+                cayley_menger_volume_sq(bool_arr)
+
+    def test_tetrahedron_dihedral_angle_rejects_bool_squared_lengths(self):
+        """_normalize_tetrahedron_sq_lengths and tetrahedron_dihedral_angle reject bool."""
+        from gr_l1.domain.geometry.simplex import _normalize_tetrahedron_sq_lengths
+
+        base = {
+            (0, 1): 1.0,
+            (0, 2): 1.0,
+            (0, 3): 1.0,
+            (1, 2): 1.0,
+            (1, 3): 1.0,
+            (2, 3): 1.0,
+        }
+        for bad_val in (True, False, np.bool_(True), np.bool_(False)):
+            bad_s = dict(base)
+            bad_s[(0, 1)] = bad_val  # type: ignore[assignment]
+            with pytest.raises(ValueError, match="not bool"):
+                _normalize_tetrahedron_sq_lengths(bad_s)
+            with pytest.raises(ValueError, match="not bool"):
+                tetrahedron_dihedral_angle(bad_s, (0, 1))
 
 
 class TestItem7CauchySandwichFoliation:
@@ -478,24 +573,24 @@ class TestItem12DegreeLiftingAndCoexactUpdate:
 
     def test_c2_to_c3_lift_cell_arities_and_boundary(self):
         """Reviewer reproduced component example:
-        On a valid 4-simplex carrier, put value 1 on triangle (0,1,2) and zero on other faces.
-        Higher cells for C^2 -> C^3 lift must be tetrahedra (4 vertices), not 4-simplices (5 vertices).
+        On a valid 4-simplex carrier, put value 1 on triangle (0,1,2) and zero on others.
+        Higher cells for C^2 -> C^3 lift must be tetrahedra (4 vertices), not 4-simplices.
         Boundary sum on tetrahedra yields raw L1 norm 2.0.
         """
         from gr_l1.domain.geometry.higher_simplex_assembly import (
             SimplexComplex,
-            discover_higher_cells_for_lift,
             boundary_sum,
+            discover_higher_cells_for_lift,
         )
         vertices = tuple(range(5))
         edges = [(i, j) for i in range(5) for j in range(i + 1, 5)]
         faces = [(i, j, k) for i in range(5) for j in range(i + 1, 5) for k in range(j + 1, 5)]
         tetrahedra = [
-            (i, j, k, l)
+            (i, j, k, m)
             for i in range(5)
             for j in range(i + 1, 5)
             for k in range(j + 1, 5)
-            for l in range(k + 1, 5)
+            for m in range(k + 1, 5)
         ]
         four_simplices = [(0, 1, 2, 3, 4)]
 
@@ -546,14 +641,16 @@ class TestItem12DegreeLiftingAndCoexactUpdate:
         assert step_cert.loss_ledger["curl_mass_canceled"] == 0.0
 
     def test_lp_failure_upper_bound_propagation(self):
-        """When the LP solver fails, evaluate_residual flags result as an uncertified upper bound."""
+        """When LP solver fails, evaluate_residual flags result as an uncertified upper bound."""
         from gr_l1.application.solvers.degree_generic_residual import (
             _solve_l1_linear_system,
             evaluate_residual,
         )
         from gr_l1.domain.geometry.higher_simplex_assembly import SimplexComplex
 
-        x, res, norm, success = _solve_l1_linear_system(np.zeros((3, 0)), np.array([1.0, 2.0, 3.0]))
+        x, res, norm, success = _solve_l1_linear_system(
+            np.zeros((3, 0)), np.array([1.0, 2.0, 3.0])
+        )
         assert success is True
         assert abs(norm - 6.0) < 1e-9
 
@@ -561,6 +658,272 @@ class TestItem12DegreeLiftingAndCoexactUpdate:
         report = evaluate_residual(sc, degree=1, cochain={(0, 1): 1.5})
         assert report.is_certified is False
         assert report.lp_success is True
+
+    def test_evaluate_residual_rejects_unknown_method(self):
+        """evaluate_residual and wrappers must reject unknown methods on any complex."""
+        from gr_l1.application.solvers.degree_generic_residual import (
+            evaluate_residual,
+            evaluate_residual_on_network,
+            residual_triple_for_lift,
+        )
+        from gr_l1.domain.cochain.network import Network
+        from gr_l1.domain.geometry.higher_simplex_assembly import SimplexComplex
+
+        sc_nonempty = SimplexComplex(
+            vertices=[0, 1, 2],
+            cells={0: [(0,), (1,), (2,)], 1: [(0, 1), (1, 2), (0, 2)]},
+        )
+        sc_empty = SimplexComplex(vertices=[], cells={0: [], 1: []})
+        net = Network(nodes=(0, 1, 2), edges=((0, 1), (1, 2), (0, 2)))
+        cochain = {(0, 1): 1.0, (1, 2): -1.0, (0, 2): 0.0}
+
+        for bad_method in ("l1", "bogus"):
+            with pytest.raises(ValueError, match="Unknown method"):
+                evaluate_residual(sc_nonempty, degree=1, cochain=cochain, method=bad_method)
+            with pytest.raises(ValueError, match="Unknown method"):
+                evaluate_residual(sc_empty, degree=1, cochain={}, method=bad_method)
+            with pytest.raises(ValueError, match="Unknown method"):
+                evaluate_residual_on_network(
+                    net, degree=1, cochain_values=cochain, method=bad_method
+                )
+            with pytest.raises(ValueError, match="Unknown method"):
+                residual_triple_for_lift(net, degree=1, cochain_values=cochain, method=bad_method)
+
+    def test_evaluate_residual_rejects_nonfinite_and_bool_cochains(self):
+        """Non-finite (NaN/Inf) and bool cochain values must fail closed across all degrees."""
+        from gr_l1.application.solvers.degree_generic_residual import (
+            _solve_l1_linear_system,
+            evaluate_residual,
+            evaluate_residual_on_network,
+            residual_triple_for_lift,
+        )
+        from gr_l1.domain.cochain.network import Network
+        from gr_l1.domain.geometry.higher_simplex_assembly import SimplexComplex
+
+        sc_nonempty = SimplexComplex(
+            vertices=[0, 1, 2],
+            cells={0: [(0,), (1,), (2,)], 1: [(0, 1), (1, 2), (0, 2)]},
+        )
+        sc_empty = SimplexComplex(vertices=[], cells={0: [], 1: []})
+        net_nonempty = Network(nodes=(0, 1, 2), edges=((0, 1), (1, 2), (0, 2)))
+        net_empty = Network(nodes=(), edges=())
+
+        for bad_val in (float("nan"), float("inf"), -float("inf"), True, False):
+            with pytest.raises(ValueError, match="finite"):
+                evaluate_residual(sc_nonempty, degree=0, cochain={(0,): bad_val})
+            with pytest.raises(ValueError, match="finite"):
+                evaluate_residual(sc_nonempty, degree=1, cochain={(0, 1): bad_val})
+            with pytest.raises(ValueError, match="finite"):
+                evaluate_residual(sc_empty, degree=1, cochain={(0, 1): bad_val})
+            for net in (net_nonempty, net_empty):
+                with pytest.raises(ValueError, match="finite"):
+                    evaluate_residual_on_network(net, degree=0, cochain_values={(0,): bad_val})
+                with pytest.raises(ValueError, match="finite"):
+                    evaluate_residual_on_network(net, degree=1, cochain_values={(0, 1): bad_val})
+                with pytest.raises(ValueError, match="finite"):
+                    residual_triple_for_lift(net, degree=1, cochain_values={(0, 1): bad_val})
+
+        for bad_a, bad_b in (
+            (np.zeros((2, 0)), np.array([float("nan"), 1.0])),
+            (np.zeros((0, 2)), np.array([float("inf")])),
+            (np.array([[float("nan")]]), np.array([1.0])),
+            (np.zeros((1, 0)), np.array([True])),
+        ):
+            with pytest.raises(ValueError, match="finite"):
+                _solve_l1_linear_system(bad_a, bad_b)
+
+        for bad_tol in (
+            float("nan"),
+            float("inf"),
+            -float("inf"),
+            -1e-6,
+            True,
+            False,
+            np.bool_(True),
+        ):
+            with pytest.raises(ValueError, match="tol"):
+                evaluate_residual(sc_nonempty, degree=1, cochain={(0, 1): 1.0}, tol=bad_tol)
+            with pytest.raises(ValueError, match="tol"):
+                evaluate_residual_on_network(
+                    net_nonempty, degree=1, cochain_values={(0, 1): 1.0}, tol=bad_tol
+                )
+
+    def test_solve_phi_rejects_bool_and_handles_empty_complex(self):
+        """phi_l1_lp.solve_phi must reject bool/nonfinite arrays and certify m == 0 cleanly."""
+        from gr_l1.application.solvers.phi_l1_lp import solve_phi
+
+        B_ok = np.array([[1.0], [-1.0]])
+        omega_ok = np.array([1.0, -1.0])
+        for bad_b in (
+            np.array([[True], [False]]),
+            np.array([[True], [1.0]], dtype=object),
+            np.array([[np.bool_(False)], [1.0]], dtype=object),
+            np.array([[float("nan")], [1.0]]),
+        ):
+            with pytest.raises(ValueError, match="finite"):
+                solve_phi(bad_b, omega_ok)
+        for bad_omega in (
+            np.array([True, False]),
+            np.array([True, 1.0], dtype=object),
+            np.array([np.bool_(True), 1.0], dtype=object),
+            np.array([float("inf"), 1.0]),
+        ):
+            with pytest.raises(ValueError, match="finite"):
+                solve_phi(B_ok, bad_omega)
+        for bad_w in (
+            np.array([True, False]),
+            np.array([np.bool_(True), 1.0], dtype=object),
+            np.array([float("nan"), 1.0]),
+            np.array([-1.0, 1.0]),
+        ):
+            with pytest.raises(ValueError, match="finite"):
+                solve_phi(B_ok, omega_ok, weights=bad_w)
+
+        for cols, w in ((0, None), (3, None), (2, np.zeros(0, dtype=float))):
+            f_star, h1, cert = solve_phi(np.zeros((0, cols)), np.zeros(0), weights=w)
+            assert f_star.shape == (cols,)
+            assert np.all(f_star == 0.0)
+            assert h1.shape == (0,)
+            assert cert.phi1 == 0.0
+            assert cert.dual_value == 0.0
+            assert cert.verify() is True
+
+    def test_solve_dual_rejects_bool_nonfinite_negative_weights_and_handles_empty(self):
+        """phi_l1_lp.solve_dual must enforce _validate_phi_inputs and return empty for m == 0."""
+        from gr_l1.application.solvers.phi_l1_lp import solve_dual
+
+        B_ok = np.array([[1.0], [-1.0]])
+        h1_ok = np.array([1.0, 1.0])
+        for bad_b in (
+            np.array([[True], [False]]),
+            np.array([[True], [1.0]], dtype=object),
+            np.array([[np.bool_(False)], [1.0]], dtype=object),
+            [True, False],
+            np.array([[float("nan")], [1.0]]),
+        ):
+            with pytest.raises(ValueError):
+                solve_dual(bad_b, h1_ok)  # type: ignore[arg-type]
+        for bad_h1 in (
+            np.array([True, False]),
+            np.array([True, 1.0], dtype=object),
+            np.array([np.bool_(True), 1.0], dtype=object),
+            [True, 1.0],
+            np.array([float("inf"), 1.0]),
+            np.array([float("-inf"), 1.0]),
+        ):
+            with pytest.raises(ValueError):
+                solve_dual(B_ok, bad_h1)  # type: ignore[arg-type]
+        for bad_w in (
+            np.array([True, False]),
+            np.array([np.bool_(True), 1.0], dtype=object),
+            np.array([float("nan"), 1.0]),
+            np.array([-1.0, 1.0]),
+        ):
+            with pytest.raises(ValueError):
+                solve_dual(B_ok, h1_ok, weights=bad_w)
+
+        for cols, w in ((0, None), (2, None), (2, np.zeros(0, dtype=float))):
+            phi = solve_dual(np.zeros((0, cols)), np.zeros(0), weights=w)
+            assert phi.shape == (0,)
+            assert phi.dtype == np.float64
+
+        phi_ok = solve_dual(B_ok, h1_ok)
+        assert phi_ok.shape == (2,)
+        assert np.allclose(B_ok.T @ phi_ok, 0.0, atol=1e-9)
+
+    def test_dual_witness_and_certificate_reject_bool_tolerances_and_arrays(self):
+        """Dual witness solvers and DivergenceFreeDual/PhiCertificate reject np.bool_."""
+        from gr_l1.application.solvers.degree2_dual_witness import (
+            compute_degree2_l1_quotient_with_dual_witness,
+            verify_degree2_primal_dual_witness,
+        )
+        from gr_l1.application.solvers.dual_witness import (
+            compute_l1_quotient_with_dual_witness,
+            verify_primal_dual_witness,
+        )
+        from gr_l1.application.solvers.phi_l1_lp import solve_phi
+        from gr_l1.domain.cochain.dual_certificate import (
+            DivergenceFreeDual,
+            verify_exact_dual_witness,
+        )
+        from gr_l1.domain.result import Err
+
+        d_mat = np.array([[1.0], [-1.0]])
+        omega_unclosed = np.array([1.0, 0.0])
+        alpha_ok = np.array([0.5])
+        w_ok = np.array([0.5, 0.5])
+
+        for bad_tol in (True, False, np.bool_(True), np.bool_(False)):
+            with pytest.raises(ValueError, match="tol"):
+                compute_l1_quotient_with_dual_witness(omega_unclosed, d_mat, tol=bad_tol)
+            with pytest.raises(ValueError, match="tol"):
+                compute_degree2_l1_quotient_with_dual_witness(
+                    omega_unclosed, d_mat, tol=bad_tol
+                )
+            assert (
+                verify_primal_dual_witness(omega_unclosed, d_mat, alpha_ok, w_ok, tol=bad_tol)
+                is False
+            )
+            assert (
+                verify_degree2_primal_dual_witness(
+                    omega_unclosed, d_mat, alpha_ok, w_ok, tol=bad_tol
+                )
+                is False
+            )
+            res = DivergenceFreeDual.try_create(d_mat, w_ok, tol=bad_tol)
+            assert isinstance(res, Err) and res.is_refusal()
+            assert res.error.code == "INVALID_TOLERANCE"
+
+        dual_ok = DivergenceFreeDual.create(d_mat, w_ok)
+        assert dual_ok.is_feasible(d_mat, tol=np.bool_(True)) is False  # type: ignore[arg-type]
+        assert dual_ok.is_feasible(np.array([[True], [False]])) is False
+
+        _, _, cert = solve_phi(d_mat, omega_unclosed)
+        assert cert.verify(tol=np.bool_(True)) is False  # type: ignore[arg-type]
+        assert cert.verify(tol=np.bool_(False)) is False  # type: ignore[arg-type]
+
+        for bad_arr in (
+            np.array([True, False]),
+            np.array([np.bool_(True), False]),
+            np.array([True, 1.0], dtype=object),
+            np.array([np.bool_(True), 1.0], dtype=object),
+            [True, 1.0],
+        ):
+            with pytest.raises(ValueError, match="not bool"):
+                compute_l1_quotient_with_dual_witness(bad_arr, d_mat)  # type: ignore[arg-type]
+            with pytest.raises(ValueError, match="not bool"):
+                compute_degree2_l1_quotient_with_dual_witness(
+                    bad_arr, d_mat  # type: ignore[arg-type]
+                )
+            with pytest.raises(ValueError, match="not bool"):
+                compute_l1_quotient_with_dual_witness(
+                    omega_unclosed, d_mat, weights=bad_arr  # type: ignore[arg-type]
+                )
+            assert (
+                verify_primal_dual_witness(
+                    bad_arr, d_mat, alpha_ok, w_ok  # type: ignore[arg-type]
+                )
+                is False
+            )
+            res_arr = DivergenceFreeDual.try_create(d_mat, bad_arr)  # type: ignore[arg-type]
+            assert isinstance(res_arr, Err) and res_arr.is_refusal()
+            res_w = DivergenceFreeDual.try_create(
+                d_mat, w_ok, weights=bad_arr  # type: ignore[arg-type]
+            )
+            assert isinstance(res_w, Err) and res_w.is_refusal()
+
+        for bad_b in (
+            np.array([[True], [False]]),
+            np.array([[np.bool_(True)], [1.0]], dtype=object),
+        ):
+            with pytest.raises(ValueError, match="not bool"):
+                compute_l1_quotient_with_dual_witness(omega_unclosed, bad_b)
+            res_b = DivergenceFreeDual.try_create(bad_b, w_ok)
+            assert isinstance(res_b, Err) and res_b.is_refusal()
+
+        ex_res = verify_exact_dual_witness([[1], [-1]], [np.bool_(True), 0])
+        assert isinstance(ex_res, Err) and ex_res.is_refusal()
+        assert ex_res.error.code == "BOOLEAN_SCALAR"
 
     def test_solver_cascade_receipt_is_solved_consistency_checks(self):
         """Reviewer reproduced issue:

@@ -6,7 +6,12 @@ AuthorityEffect: None. Stdlib only (math).
 from __future__ import annotations
 
 import math
+from collections import Counter
+from fractions import Fraction
+from itertools import combinations
 from typing import Any
+
+from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 PI = math.pi
 QED_ALPHA_INV = 137.035999177
@@ -174,6 +179,92 @@ def l1_unity(n_max: int = 10_000) -> dict[str, Any]:
     }
 
 
+def rhombus_wall(n: int) -> Result[dict[str, object], DomainError]:
+    """Compute exact Gauss-Bonnet intrinsic vs boundary turning deficits on n x n rhombus."""
+    if isinstance(n, bool) or not isinstance(n, int) or n < 1:
+        return Err(
+            DomainError("INVALID_RHOMBUS_SIZE", f"n must be integer >= 1, got {n!r}"),
+            refusal=True,
+        )
+    faces = []
+    for i in range(n):
+        for j in range(n):
+            a, b, c, d = (i, j), (i + 1, j), (i, j + 1), (i + 1, j + 1)
+            faces.extend([(a, b, c), (b, d, c)])
+    edge_uses = Counter(
+        (min(e[0], e[1]), max(e[0], e[1])) for f in faces for e in combinations(f, 2)
+    )
+    incidence = Counter(v for f in faces for v in f)
+    boundary = {v for e, uses in edge_uses.items() if uses == 1 for v in e}
+    interior = set(incidence) - boundary
+    intrinsic = {v: Fraction(2) - Fraction(incidence[v], 3) for v in interior}
+    turning = {v: Fraction(1) - Fraction(incidence[v], 3) for v in boundary}
+    naive_all = sum((Fraction(2) - Fraction(k, 3) for k in incidence.values()), Fraction(0))
+    correct = sum(intrinsic.values(), Fraction(0)) + sum(turning.values(), Fraction(0))
+    chi = len(incidence) - len(edge_uses) + len(faces)
+    if chi != 1 or any(x != 0 for x in intrinsic.values()) or correct != 2 * chi:
+        raise RuntimeError("Rhombus wall Gauss-Bonnet invariant mismatch")
+    return Ok(
+        {
+            "n": n,
+            "vertices": len(incidence),
+            "edges": len(edge_uses),
+            "faces": len(faces),
+            "boundary_vertices": len(boundary),
+            "euler_characteristic": chi,
+            "intrinsic_deficit_over_pi": str(sum(intrinsic.values(), Fraction(0))),
+            "correct_total_with_boundary_over_pi": str(correct),
+            "naive_2pi_at_every_vertex_total_over_pi": str(naive_all),
+            "spurious_boundary_total_over_pi": str(naive_all - correct),
+            "authority_effect": "None",
+        }
+    )
+
+
+def refinement_diagnostic() -> dict[str, object]:
+    """Verify area-weighted hinge splitting keeps total invariant vs unweighted doubling."""
+    deficit_in_pi = Fraction(1, 3)
+    area = Fraction(1)
+    split_areas = [Fraction(1, 4), Fraction(3, 4)]
+    unweighted_before = abs(deficit_in_pi)
+    unweighted_after = sum((abs(deficit_in_pi) for _ in split_areas), Fraction(0))
+    weighted_before = area * abs(deficit_in_pi)
+    weighted_after = sum((a * abs(deficit_in_pi) for a in split_areas), Fraction(0))
+    if weighted_after != weighted_before or unweighted_after != 2 * unweighted_before:
+        raise RuntimeError("Hinge refinement invariant mismatch")
+    return {
+        "type": "algebraic_hinge_partition_fixture_not_full_retriangulation",
+        "deficit_over_pi": str(deficit_in_pi),
+        "hinge_areas_before_after": [[str(area)], [str(a) for a in split_areas]],
+        "unweighted_before_after_over_pi": [str(unweighted_before), str(unweighted_after)],
+        "area_weighted_before_after_over_pi": [str(weighted_before), str(weighted_after)],
+        "authority_effect": "None",
+    }
+
+
+def phase_closure_counterexample() -> dict[str, object]:
+    """Demonstrate fixed phase closure sum(q)*theta/(2*pi) in Z does not imply sum(q)=0."""
+    charges = [1, 1, 1]
+    theta_over_2pi = Fraction(1, 3)
+    total_charge = sum(charges)
+    phase_turns = theta_over_2pi * total_charge
+    if phase_turns.denominator != 1 or total_charge == 0:
+        raise RuntimeError("Phase closure counterexample invariant failed")
+    return {
+        "charges": charges,
+        "theta_over_2pi": str(theta_over_2pi),
+        "product_phase_turns": str(phase_turns),
+        "product_of_phases": 1,
+        "sum_charges": total_charge,
+        "verdict": "fixed_theta_closure_does_not_imply_zero_total_charge",
+        "repair": (
+            "require closure for every theta in an interval, "
+            "or use an appropriate injectivity assumption"
+        ),
+        "authority_effect": "None",
+    }
+
+
 __all__ = [
     "PI",
     "QED_ALPHA_INV",
@@ -189,6 +280,9 @@ __all__ = [
     "hex_wall_report",
     "l1_unity",
     "observer_series_D_over_n_nplus1",
+    "phase_closure_counterexample",
+    "refinement_diagnostic",
+    "rhombus_wall",
     "three_cycle_D",
     "transform_248_to_137",
     "triangles_at",

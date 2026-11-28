@@ -5,6 +5,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import math
 from collections.abc import Mapping
 from dataclasses import dataclass
 from types import MappingProxyType
@@ -87,6 +88,13 @@ def _solve_l1_linear_system(
     atol: float = 1e-9,
 ) -> tuple[np.ndarray, np.ndarray, float, bool]:
     del atol
+    if (
+        np.issubdtype(A.dtype, np.bool_)
+        or np.issubdtype(b.dtype, np.bool_)
+        or not np.all(np.isfinite(A))
+        or not np.all(np.isfinite(b))
+    ):
+        raise ValueError("Linear system matrix A and vector b must contain finite values")
     n_rows, n_cols = A.shape
     if n_cols == 0 or n_rows == 0:
         return np.zeros(n_cols), b.copy(), float(np.sum(np.abs(b))), True
@@ -112,6 +120,12 @@ def simplex_permutation_sign(cell: tuple[Any, ...]) -> tuple[tuple[Any, ...], in
         return tuple(sorted(cell)), 0
     inversions = sum(1 for i in range(n) for j in range(i + 1, n) if cell[i] > cell[j])
     return tuple(sorted(cell)), (-1 if inversions % 2 != 0 else 1)
+
+
+def _validate_cochain_values(cochain: Mapping[tuple[Any, ...], float]) -> None:
+    for val in cochain.values():
+        if isinstance(val, (bool, np.bool_)) or not math.isfinite(float(val)):
+            raise ValueError("cochain values must be finite real numbers")
 
 
 def _extract_cochain_vector(
@@ -140,6 +154,11 @@ def evaluate_residual(
     tol: float = 1e-6,
 ) -> ResidualReport:
     """Core degree-generic residual evaluation engine operating on a SimplexComplex."""
+    if method not in ("l1_gauge", "l1_joint"):
+        raise ValueError(f"Unknown method: {method!r}; expected 'l1_gauge' or 'l1_joint'")
+    if isinstance(tol, (bool, np.bool_)) or not math.isfinite(float(tol)) or float(tol) < 0.0:
+        raise ValueError(f"tol must be finite and non-negative, got {tol!r}")
+    _validate_cochain_values(cochain)
     cells_k = complex_obj.cells.get(degree, [])
     n_k = len(cells_k)
     cell_counts = {dim: len(c) for dim, c in complex_obj.cells.items()}
@@ -187,8 +206,7 @@ def evaluate_residual(
         potentials_dict = {cells_km1[i]: float(alpha[i]) for i in range(len(cells_km1))}
         coexact_dict = {cells_kp1[i]: float(beta[i]) for i in range(len(cells_kp1))}
     else:
-        res_vec = w_vec.copy()
-        phi = float(np.sum(np.abs(res_vec)))
+        raise ValueError(f"Unknown method: {method!r}; expected 'l1_gauge' or 'l1_joint'")
 
     gamma = float(np.sum(np.abs(D_k @ res_vec))) if D_k.shape[0] > 0 else 0.0
     phi_total = phi + unrecognized_mass
@@ -221,6 +239,9 @@ def evaluate_residual_on_network(
     tol: float = 1e-6,
 ) -> ResidualReport:
     """Assemble SimplexComplex from Network and evaluate residual."""
+    if method not in ("l1_gauge", "l1_joint"):
+        raise ValueError(f"Unknown method: {method!r}; expected 'l1_gauge' or 'l1_joint'")
+    _validate_cochain_values(cochain_values)
     target_dim = max(degree + 1, max_dim if max_dim is not None else 0)
     complex_obj = assemble_from_network(network, max_dim=target_dim)
     return evaluate_residual(complex_obj, degree, cochain_values, method=method, tol=tol)

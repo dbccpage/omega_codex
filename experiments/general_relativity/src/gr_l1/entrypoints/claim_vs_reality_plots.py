@@ -5,17 +5,43 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
-from typing import Any
+from collections.abc import Mapping, Sequence
+from typing import Any, cast
 
 import numpy as np
 
+from gr_l1.application.pipelines.higgs_certificate import compute_higgs_certificate_data
+from gr_l1.application.pipelines.pure_diagnostics import main as run_pure_diagnostics
+from gr_l1.domain.fences.high_energy import (
+    FalsificationReceipt,
+    HighEnergyQuarantineRegister,
+)
 
-def plot_higgs_potential_comparison(ax: Any) -> None:
-    """Plot Higgs potential energy landscape fit comparison."""
+
+def _as_mapping(val: object, name: str) -> Mapping[str, Any]:
+    """Narrow an opaque diagnostic payload entry to a string-keyed Mapping."""
+    if not isinstance(val, Mapping):
+        raise TypeError(f"{name} must be a Mapping")
+    return cast(Mapping[str, Any], val)
+
+
+def plot_higgs_potential_comparison(
+    ax: Any,
+    higgs_cert: Mapping[str, Any] | None = None,
+) -> None:
+    """Plot Higgs potential energy landscape fit comparison from live certificate data."""
+    cert = compute_higgs_certificate_data() if higgs_cert is None else higgs_cert
+    r2_scores = cert["r2_scores"]
+    reality = [
+        float(r2_scores["r2_linear"]),
+        float(r2_scores["r2_quadratic"]),
+        float(r2_scores["r2_quartic"]),
+    ]
+    claimed = [0.0, 0.0, 1.0]
+    ray_class = str(cert.get("ray_classification", "nontrivial_homogeneous_ray"))
+
     ax.set_title("Test 1: Higgs Potential Energy Landscape", fontsize=14, fontweight="bold")
     categories = ["Linear\nFit", "Quadratic\nFit", "Quartic\nFit\n(Mexican Hat)"]
-    claimed = [0.0, 0.0, 1.0]
-    reality = [1.0, 1.0, 0.9856]
 
     x = np.arange(len(categories))
     width = 0.35
@@ -59,11 +85,14 @@ def plot_higgs_potential_comparison(ax: Any) -> None:
             fontweight="bold",
         )
 
+    verdict_msg = (
+        f"VERDICT ({ray_class}): R^2_linear={reality[0]:.4f}, R^2_quartic={reality[2]:.4f}\n"
+        "Quartic double-well requires manual polynomial injection"
+    )
     ax.text(
         0.5,
         0.05,
-        "VERDICT: Energy along fixed ray is LINEAR (R^2=1.0), not quartic\n"
-        "Quartic double-well requires manual polynomial injection",
+        verdict_msg,
         transform=ax.transAxes,
         fontsize=10,
         ha="center",
@@ -71,23 +100,46 @@ def plot_higgs_potential_comparison(ax: Any) -> None:
     )
 
 
-def plot_ewsb_scale_comparison(ax: Any) -> None:
-    """Plot EWSB energy scale comparison."""
+def plot_ewsb_scale_comparison(
+    ax: Any,
+    diagnostics: Mapping[str, Any] | None = None,
+) -> None:
+    """Plot EWSB energy scale comparison from live diagnostics."""
+    diag = run_pure_diagnostics() if diagnostics is None else diagnostics
+    ewsb = _as_mapping(diag["ewsb"], "diag['ewsb']")
+    natural_scale = float(ewsb["natural_scale_gev"])
+    sm_scale = float(ewsb["sm_scale_gev"])
+    injected_scale = float(ewsb.get("injected_vev_gev") or sm_scale)
+
     ax.set_title("Test 2: Electroweak Symmetry Breaking Scale", fontsize=14, fontweight="bold")
-    scales = ["Claimed VEV\n(Target)", "Lattice Unit\n(Dimensionless)", "Hardcoded\n(In Code)"]
-    values = [246.0, 1.0, 246.0]
+    scales = ["Claimed VEV\n(Target)", "Lattice Unit\n(Dimensionless)", "Injected\n(In Code)"]
+    values = [sm_scale, natural_scale, injected_scale]
     colors = ["lightgreen", "lightcoral", "yellow"]
     edge_colors = ["green", "red", "orange"]
 
     bars = ax.bar(scales, values, color=colors, alpha=0.7, edgecolor=edge_colors, linewidth=2)
     ax.set_ylabel("Scale (arbitrary unit / GeV)", fontsize=12)
     ax.set_yscale("log")
-    ax.set_ylim([0.5, 500])
-    ax.axhline(246.0, color="red", linestyle="--", alpha=0.5, linewidth=2, label="SM VEV (246 GeV)")
+    upper = max(500.0, max(values) * 2.0)
+    lower = min(0.5, min(values) * 0.5)
+    ax.set_ylim([lower, upper])
+    ax.axhline(
+        sm_scale,
+        color="red",
+        linestyle="--",
+        alpha=0.5,
+        linewidth=2,
+        label=f"SM VEV ({sm_scale:.1f} GeV)",
+    )
     ax.legend(fontsize=11)
     ax.grid(axis="y", alpha=0.3, which="both")
 
-    for bar, lbl in zip(bars, ("246.0 GeV", "1.0 (arbitrary)", "246.0 GeV"), strict=True):
+    labels = (
+        f"{sm_scale:.1f} GeV",
+        f"{natural_scale:.1f} (dimensionless)",
+        f"{injected_scale:.1f} GeV",
+    )
+    for bar, lbl in zip(bars, labels, strict=True):
         ax.text(
             bar.get_x() + bar.get_width() / 2.0,
             bar.get_height() * 1.15,
@@ -101,8 +153,9 @@ def plot_ewsb_scale_comparison(ax: Any) -> None:
     ax.text(
         0.5,
         0.05,
-        "VERDICT: Physical scale not determined by dimensionless lattice\n"
-        "246 GeV threshold manually injected",
+        f"VERDICT ({ewsb.get('status', 'KILLED')}): deviation={float(ewsb['deviation_pct']):.2f}%\n"
+        f"{sm_scale:.1f} GeV threshold manually injected "
+        f"({ewsb.get('quarantine_verdict', 'QUARANTINED')})",
         transform=ax.transAxes,
         fontsize=10,
         ha="center",
@@ -110,19 +163,42 @@ def plot_ewsb_scale_comparison(ax: Any) -> None:
     )
 
 
-def plot_free_parameters_comparison(ax: Any) -> None:
-    """Plot free parameter count comparison."""
-    ax.set_title("Test 3: Free Parameter Count", fontsize=14, fontweight="bold")
-    param_categories = ["Claimed", "Yukawa\nSector", "Total\nMeasured", "Standard\nModel"]
-    param_counts = [0, 9, 12, 19]
-    colors = ["lightgreen", "lightcoral", "lightcoral", "lightblue"]
-    edge_colors = ["green", "red", "red", "blue"]
+def plot_free_parameters_comparison(
+    ax: Any,
+    diagnostics: Mapping[str, Any] | None = None,
+    quarantine_receipts: Sequence[FalsificationReceipt] | None = None,
+) -> None:
+    """Plot free parameter and quarantined claim counts from live diagnostics."""
+    diag = run_pure_diagnostics() if diagnostics is None else diagnostics
+    receipts = (
+        HighEnergyQuarantineRegister.get_all_receipts()
+        if quarantine_receipts is None
+        else list(quarantine_receipts)
+    )
+    fermion = _as_mapping(diag["fermion"], "diag['fermion']")
+    ewsb = _as_mapping(diag["ewsb"], "diag['ewsb']")
+    raw_gaps = fermion.get("raw_residual_mass_gaps", ())
+    n_modes = len(raw_gaps)
+    n_quarantined = sum(1 for r in receipts if r.verdict == "QUARANTINED_FALSIFIED")
+    claimed_free = 0 if not fermion.get("is_pure_topological_derivation", False) else n_modes
+    measured_free = n_modes + n_quarantined + (1 if ewsb.get("injected_vev_gev") else 0)
+
+    ax.set_title("Test 3: Free Parameters & Quarantined Claims", fontsize=14, fontweight="bold")
+    param_categories = [
+        "Claimed\n(Derived)",
+        "LGGR\nModes",
+        "Quarantined\nReceipts",
+        "Measured\nInputs",
+    ]
+    param_counts = [claimed_free, n_modes, n_quarantined, measured_free]
+    colors = ["lightgreen", "lightcoral", "orange", "lightblue"]
+    edge_colors = ["green", "red", "darkorange", "blue"]
 
     bars = ax.bar(
         param_categories, param_counts, color=colors, alpha=0.7, edgecolor=edge_colors, linewidth=2
     )
-    ax.set_ylabel("Number of Free Parameters", fontsize=12)
-    ax.set_ylim([0, 22])
+    ax.set_ylabel("Count (Live Diagnostics)", fontsize=12)
+    ax.set_ylim([0, max(12, max(param_counts) + 3)])
     ax.grid(axis="y", alpha=0.3)
 
     for bar, val in zip(bars, param_counts, strict=True):
@@ -139,8 +215,8 @@ def plot_free_parameters_comparison(ax: Any) -> None:
     ax.text(
         0.5,
         0.05,
-        "VERDICT: 12+ free parameters (9 Yukawa + 3 other)\n"
-        'Claim of "zero free parameters" is false',
+        f"VERDICT: {measured_free} live un-derived inputs/claims "
+        f"({n_quarantined} quarantined, {n_modes} LGGR modes)",
         transform=ax.transAxes,
         fontsize=10,
         ha="center",
@@ -148,22 +224,41 @@ def plot_free_parameters_comparison(ax: Any) -> None:
     )
 
 
-def plot_quantum_numbers_comparison(ax: Any) -> None:
-    """Plot fermion quantum numbers emergence vs hardcoded values."""
-    ax.set_title("Test 4: Fermion Quantum Numbers Origin", fontsize=14, fontweight="bold")
-    quantum_aspects = [
-        "SU(3)\nColor",
-        "SU(2)\nWeak",
-        "Hyper-\ncharge",
-        "Lepton\nChirality",
-        "Three\nGens",
-    ]
+def plot_quantum_numbers_comparison(
+    ax: Any,
+    diagnostics: Mapping[str, Any] | None = None,
+    quarantine_receipts: Sequence[FalsificationReceipt] | None = None,
+) -> None:
+    """Plot fermion quantum numbers & high-energy quarantine status from live receipts."""
+    diag = run_pure_diagnostics() if diagnostics is None else diagnostics
+    receipts = (
+        HighEnergyQuarantineRegister.get_all_receipts()
+        if quarantine_receipts is None
+        else list(quarantine_receipts)
+    )
+    fermion = _as_mapping(diag["fermion"], "diag['fermion']")
+    derived_flag = 1 if fermion.get("is_pure_topological_derivation", False) else 0
+
+    quantum_aspects = [r.claim_name.replace(" ", "\n", 1) for r in receipts]
+    if not quantum_aspects:
+        quantum_aspects = ["Hypercharge\nExtraction"]
+    claimed_vals = [1 for _ in quantum_aspects]
+    reality_vals = (
+        [
+            0 if r.verdict == "QUARANTINED_FALSIFIED" else derived_flag
+            for r in receipts
+        ]
+        if receipts
+        else [derived_flag]
+    )
+
+    ax.set_title("Test 4: Quarantined High-Energy Claims Status", fontsize=14, fontweight="bold")
     x = np.arange(len(quantum_aspects))
     width = 0.35
 
     bars1 = ax.bar(
         x - width / 2,
-        [1, 1, 1, 1, 1],
+        claimed_vals,
         width,
         label="Claimed (Emergent)",
         color="lightgreen",
@@ -173,28 +268,28 @@ def plot_quantum_numbers_comparison(ax: Any) -> None:
     )
     bars2 = ax.bar(
         x + width / 2,
-        [0, 0, 0, 0, 0],
+        reality_vals,
         width,
-        label="Reality (Hardcoded)",
+        label="Reality (Quarantined=0)",
         color="lightcoral",
         alpha=0.7,
         edgecolor="red",
         linewidth=2,
     )
 
-    ax.set_ylabel("Status (1=Emergent, 0=Hardcoded)", fontsize=12)
+    ax.set_ylabel("Status (1=Derived, 0=Quarantined/Injected)", fontsize=12)
     ax.set_xticks(x)
-    ax.set_xticklabels(quantum_aspects)
+    ax.set_xticklabels(quantum_aspects, fontsize=9)
     ax.set_ylim([-0.2, 1.5])
     ax.set_yticks([0, 1])
-    ax.set_yticklabels(["Hardcoded\n(Injected)", "Emergent\n(Derived)"])
+    ax.set_yticklabels(["Quarantined\n(Injected)", "Emergent\n(Derived)"])
     ax.legend(fontsize=11, loc="upper right")
     ax.grid(axis="y", alpha=0.3)
 
-    for bar in bars1:
+    for bar, val in zip(bars1, claimed_vals, strict=True):
         ax.text(
             bar.get_x() + bar.get_width() / 2.0,
-            1.05,
+            val + 0.05,
             "Claimed",
             ha="center",
             va="bottom",
@@ -202,13 +297,13 @@ def plot_quantum_numbers_comparison(ax: Any) -> None:
             color="green",
             fontweight="bold",
         )
-    for bar in bars2:
+    for bar, val in zip(bars2, reality_vals, strict=True):
         ax.text(
             bar.get_x() + bar.get_width() / 2.0,
-            -0.05,
-            "Hardcoded",
+            val - 0.05 if val == 0 else val + 0.05,
+            "Quarantined" if val == 0 else "Derived",
             ha="center",
-            va="top",
+            va="top" if val == 0 else "bottom",
             fontsize=9,
             color="red",
             fontweight="bold",
@@ -217,7 +312,8 @@ def plot_quantum_numbers_comparison(ax: Any) -> None:
     ax.text(
         0.5,
         0.25,
-        "VERDICT: All 5 quantum number types are INJECTED\nSM values hardcoded by convention",
+        f"VERDICT: {sum(1 for v in reality_vals if v == 0)}/{len(reality_vals)} claims "
+        f"quarantined; hypercharge={fermion.get('extracted_hypercharge', 0.0)}",
         transform=ax.transAxes,
         fontsize=10,
         ha="center",
