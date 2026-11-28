@@ -1,5 +1,6 @@
 """Replay the declared Lake modules, Cargo tests and separate document controls."""
 from importlib import import_module
+from pathlib import Path
 import json
 import os
 import re
@@ -28,7 +29,8 @@ def package_inputs(root):
     inputs = {}
     paths = [root / "code" / name for name in (
         "review_corpus.py", "registry.py", "custody.py", "graph_checks.py", "published.py",
-        "native_replay.py", "prepare_native.py", "native_sources.json", "bytecode.py")]
+        "native_replay.py", "prepare_native.py", "native_sources.json", "bytecode.py", "checkout_sources.py",
+        "native_imports.py")]
     for folder in ("code/claims", "code/support", "lean/ComputationReview", "rust/src"):
         paths.extend(sorted(p for p in (root / folder).glob("*") if p.is_file()))
     paths.extend(root / name for name in ("lean/lean-toolchain", "lean/Audit.lean", "lean/lakefile.toml",
@@ -130,26 +132,39 @@ def historical_matches(native, claims):
 
 
 def historical_rust_tests(native, claims):
-    """Bind the individual test names already credited by the published receipts."""
+    """Bind each local Cargo test credited in the different published receipt formats."""
     actual = native["rust_tests"]
     matches = {}
 
-    def visit(value, found, module):
+    def collect(names, found, candidates, module=None):
+        require(isinstance(names, list), "expected a list of published Rust tests")
+        for name in names:
+            require(isinstance(name, str) and name, "expected a published Rust test name")
+            hits = [test for test in candidates if test == name or test.endswith("::" + name)]
+            if len(hits) > 1 and module:
+                hits = [test for test in hits if test.startswith(module + "::")]
+            require(len(hits) == 1, f"missing or ambiguous published Rust test {name}: {hits}")
+            found.add(hits[0])
+
+    def visit(value, found, module, path=()):
         if isinstance(value, list):
             for item in value:
-                visit(item, found, module)
+                visit(item, found, module, path)
         elif isinstance(value, dict):
             for key, item in value.items():
-                if key == "rust_tests" and isinstance(item, list):
-                    for name in item:
-                        if isinstance(name, str):
-                            hits = [test for test in actual if test == name or test.endswith("::" + name)]
-                            if len(hits) > 1 and module:
-                                hits = [test for test in hits if test.startswith(module + "::")]
-                            require(len(hits) == 1, f"missing or ambiguous published Rust test {name}: {hits}")
-                            found.add(hits[0])
+                field = (*path, key)
+                if key == "rust_tests" and isinstance(item, dict):
+                    for filename, names in item.items():
+                        require(filename.endswith(".rs") and isinstance(names, list),
+                                f"invalid Rust test group {filename}")
+                        prefix = Path(filename).stem + "::"
+                        collect(names, found, [test for test in actual if test.startswith(prefix)])
+                elif key == "rust_tests" or field in {
+                    ("native", "tests"), ("native", "rust_checks"), ("rust_controls",)
+                }:
+                    collect(item, found, actual, module)
                 else:
-                    visit(item, found, module)
+                    visit(item, found, module, field)
 
     for path, claim in claims.items():
         if "record" in claim:

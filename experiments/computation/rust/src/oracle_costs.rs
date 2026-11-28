@@ -42,8 +42,11 @@ fn instruction(state: u8, cell: Option<bool>) -> Option<Instruction> {
 }
 
 fn run(input: &[bool], oracle: impl Fn(&[bool]) -> bool) -> (u8, usize, Vec<Vec<bool>>) {
-    let mut tape: BTreeMap<isize, bool> = input.iter().enumerate()
-        .map(|(i, &b)| (i as isize + 1, b)).collect();
+    let mut tape: BTreeMap<isize, bool> = input
+        .iter()
+        .enumerate()
+        .map(|(i, &b)| (i as isize + 1, b))
+        .collect();
     let (mut head, mut state) = (0, 0);
     let (mut pending, mut queries) = (Vec::new(), Vec::new());
     for steps in 0..=10 * (input.len() + 1).pow(2) {
@@ -95,10 +98,16 @@ fn all_inputs_through_twelve_bits() {
                 let oracle = |w: &[bool]| w.iter().fold(polarity, |acc, &b| acc ^ b);
                 let (state, steps, queries) = run(&input, oracle);
                 assert_eq!(state == 18, expected.is_some_and(oracle));
-                assert_eq!(queries, expected.into_iter().map(<[bool]>::to_vec).collect::<Vec<_>>());
+                assert_eq!(
+                    queries,
+                    expected
+                        .into_iter()
+                        .map(<[bool]>::to_vec)
+                        .collect::<Vec<_>>()
+                );
                 if let Some(word) = expected {
                     let n = word.len();
-                    assert_eq!(steps, 3*n*n + 17*n + 11);
+                    assert_eq!(steps, 3 * n * n + 17 * n + 11);
                 }
                 count += 1;
             }
@@ -126,7 +135,11 @@ fn transcript_budget_is_attained() {
             }
         }
         assert_eq!(marked, table != 0);
-        let words_read = if table == 0 { 8 } else { table.trailing_zeros() + 1 };
+        let words_read = if table == 0 {
+            8
+        } else {
+            table.trailing_zeros() + 1
+        };
         assert_eq!(ticks, 4 * words_read);
     }
     // Each fixed three-bit query starts with a fresh tape. Test the zero table
@@ -156,20 +169,61 @@ fn transcript_budget_is_attained() {
         assert_eq!(visited.len(), stop);
         for (number, bits) in visited.iter().enumerate() {
             assert_eq!(bits.len(), 3);
-            assert_eq!(bits.iter().fold(0, |x, &b| 2*x + usize::from(b)), number);
+            assert_eq!(bits.iter().fold(0, |x, &b| 2 * x + usize::from(b)), number);
         }
-        assert_eq!(actions.len(), 4*stop);
+        assert_eq!(actions.len(), 4 * stop);
     }
 }
 
 #[test]
 fn default_zero_and_strict_entry_limit() {
-    assert_eq!(None::<i32>.unwrap_or_default(), Some(0i32).unwrap_or_default());
+    assert_eq!(
+        None::<i32>.unwrap_or_default(),
+        Some(0i32).unwrap_or_default()
+    );
     for b in 0..15 {
         let endpoint: i32 = 1 << b;
         for z in -endpoint..=endpoint {
             assert!(z.unsigned_abs() < 1u32 << (b + 1));
             assert_eq!(z.unsigned_abs() < endpoint as u32, z.abs() != endpoint);
         }
+    }
+}
+
+#[test]
+fn priced_triangle_counts_repeated_reads_in_every_signed_table() {
+    let mut trace = Vec::new();
+    for a in 0..2 {
+        for b in 0..2 {
+            for c in 0..2 {
+                trace.push([2 * a + b, 4 + 2 * a + c, 8 + 2 * b + c]);
+            }
+        }
+    }
+    let mut visits = [0; 12];
+    for &q in trace.iter().flatten() {
+        visits[q] += 1;
+    }
+    assert_eq!(visits, [2; 12]);
+    for price in [1, 3] {
+        let charge: usize = trace.iter().map(|reads| 4 + price * reads.len()).sum();
+        assert_eq!(charge, 32 + 24 * price);
+    }
+    for table in 0_u16..4096 {
+        let entry = |q: usize| if table & (1 << q) == 0 { 1_i32 } else { -1 };
+        let enumerated: i32 = trace
+            .iter()
+            .map(|qs| qs.iter().map(|&q| entry(q)).product::<i32>())
+            .sum();
+        let mut grouped = 0;
+        for b in 0..2 {
+            for c in 0..2 {
+                let shared_edge_sum: i32 = (0..2)
+                    .map(|a| entry(2 * a + b) * entry(4 + 2 * a + c))
+                    .sum();
+                grouped += shared_edge_sum * entry(8 + 2 * b + c);
+            }
+        }
+        assert_eq!(enumerated, grouped, "table {table}");
     }
 }
