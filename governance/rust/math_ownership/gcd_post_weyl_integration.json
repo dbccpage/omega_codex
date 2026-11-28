@@ -1,0 +1,45 @@
+{
+  "base_revision": "c715ec519a6a13eff01e028f329143cd172c6326",
+  "bindings": {},
+  "historical_receipts": {
+    "governance/rust/math_ownership/slice3_gcd_receipt.json": {
+      "sha256": "16cba64b0ae7ba90894e0833bbd141f83b5b953989e59815c46af4e83c581fed",
+      "state": "Frozen original tested snapshot; no resealing."
+    },
+    "governance/rust/math_ownership/slice3_weyl_receipt.json": {
+      "sha256": "10377eb246795898645f208ea906bfbebcc9c52bc5f49d6d55f5c880ba0b64ce",
+      "state": "Frozen original tested snapshot; no resealing."
+    }
+  },
+  "limits": [
+    "Existing ownership resolutions are preserved on unchanged math/consumer bodies and separately recorded parent execution; no complete combined-head pass is inferred.",
+    "Historical scores and receipts retain their original source bindings.",
+    "Per-file unit-only coverage and remaining ownership findings stay outstanding."
+  ],
+  "native_verification": {
+    "local_builds": "No local native build resumed.",
+    "merge_condition": "All current-head checks pass; no actionable source or integration finding remains.",
+    "required_groups": [
+      "WDP source bindings",
+      "checked GCD provider and all 114 consumers",
+      "unsigned GCD boundary, Weyl unit group and CLI target"
+    ],
+    "result": "pending_hosted_ci"
+  },
+  "prior_gcd_head": "c4ae76be5f125ce7109a935d92014cfcf30ddb7f",
+  "prior_gcd_tested_head": "a62853222c4fa1f3301f4aa6d502ad6b8038fd42",
+  "prior_weyl_head": "d035b81424a6bcd2565e21f18c18736eadda49b2",
+  "schema": "omega.rust-math-ownership.integration/v1",
+  "source_review": {
+    "classifications_and_existing_resolutions_preserved": true,
+    "exact_parent_function_body_union": true,
+    "only_rational_difference_from_gcd_parent": "One 14-line insertion: existing unsigned-GCD boundary unit test. No modified/deleted prior line.",
+    "rational_combined_function_count": 51,
+    "rational_parent_function_counts": [
+      50,
+      47
+    ]
+  },
+  "source_revision": null,
+  "status": "in_progress"
+}

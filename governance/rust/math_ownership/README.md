@@ -47,6 +47,19 @@ snapshot. The [hosted verification](wdp_source_bindings_verification.json)
 records the passing runtime compilation and filesystem-backed binding test
 at PR #628's exact reviewed head. No math finding is closed by that prerequisite.
 
+The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
+with the existing number-theory API and retires an unused CLI-test copy.
+Its [receipt](slice3_weyl_receipt.json) records three source re-reviews and
+nine passing focused tests: one provider unit test, four Weyl unit tests and
+four CLI integration tests. Both selected findings are resolved through verified
+routines; per-file unit-only line coverage remains unmeasured.
+
+The [post-Weyl GCD integration](GCD_POST_WEYL.md) joins the two verified
+parents, preserves all 29 resolutions and refreshes the combined source audit.
+Its [receipt](gcd_post_weyl_integration.json) distinguishes unchanged provider
+and test bodies from the pending complete combined-head native checks. The
+earlier batch receipts remain frozen at their original tested snapshots.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
