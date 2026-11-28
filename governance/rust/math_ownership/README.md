@@ -220,5 +220,16 @@ are not outcomes of this slice.
 The next [max-form LP extraction](SLICE_3_LP_VERIFIER.md) moves generic candidate
 verification from the certificate adapter into math solvers, using the existing
 exact dot primitive. Its [receipt](slice3_lp_verifier_receipt.json) records the
-pending native checks. A newly identified standard-form dot duplicate remains
+14-method native pass and the separately failed Vercel merge check. A newly
+identified standard-form dot duplicate remains
 open for a separate routine; whole-LP contract differences are preserved.
+
+Hosted verification at `c8f8eec9b` passed all 14 focused unit methods: six new
+math, seven retained Core and one canonical dot. Retained groups also passed;
+there are 180 selected executions, including eight repeated methods across
+commands, rather than 180 distinct methods. No failures or ignores occurred.
+The LP finding is resolved and Core's adapter is now clean; the separate
+standard-form primitive finding remains open. Rust, governance and Lean passed,
+while Vercel's daily deployment quota still prevents merge. This verifies the
+mathematical extraction, not an all-four-green merge decision. The original
+inner-product receipt and both pre-edit routine records remain frozen.

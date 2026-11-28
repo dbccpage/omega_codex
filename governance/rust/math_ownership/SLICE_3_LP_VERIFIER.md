@@ -51,3 +51,13 @@ The new hosted selection expects 14 unit methods: six math, seven retained Core
 and one primitive-provider method. Existing CI groups stay enabled. The LP
 finding remains open until those checks execute. The [receipt](slice3_lp_verifier_receipt.json)
 records source/artifact bindings and actual verification state.
+
+Hosted verification at `c8f8eec9b` passed all 14 focused unit methods: six new
+math, seven retained Core and one canonical dot. Retained groups also passed;
+there are 180 selected executions, including eight repeated methods across
+commands, rather than 180 distinct methods. No failures or ignores occurred.
+The LP finding is resolved and Core's adapter is now clean; the separate
+standard-form primitive finding remains open. Rust, governance and Lean passed,
+while Vercel's daily deployment quota still prevents merge. This verifies the
+mathematical extraction, not an all-four-green merge decision. The original
+inner-product receipt and both pre-edit routine records remain frozen.
