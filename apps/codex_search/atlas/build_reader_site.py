@@ -1,0 +1,103 @@
+"""Build an edition-bound static reader from committed DAG and Atlas files."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import subprocess
+import tarfile
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from apps.codex_search.atlas.domain.services import render_thin_heatmap_html
+from apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
+    BuildDagV2ThinReaderUseCase,
+)
+from apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
+
+PILOT_MANIFEST = "plans/dag_v2/pilot_source_manifest.json"
+
+
+def _git(repo: Path, *args: str) -> bytes:
+    return subprocess.check_output(["git", "-C", str(repo), *args])
+
+
+def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool = False) -> Path:
+    """Build a new directory with the map, pilot exports and Atlas originals."""
+    commit = _git(repo, "rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}").decode().strip()
+    target = out if site_root else out / commit
+    if target.exists():
+        raise FileExistsError(f"Edition already exists: {target}")
+    target.parent.mkdir(parents=True, exist_ok=True)
+
+    atlas_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas").decode().split("\0")
+    atlas_files = []
+    for entry in atlas_entries:
+        mode, _, name = entry.partition("\t")
+        if mode.startswith("100"):
+            atlas_files.append(f"atlas/{name}")
+    manifest = json.loads(_git(repo, "show", f"{commit}:{PILOT_MANIFEST}"))
+    paths = {"dag/v2/nodes", "dag/v2/edges", PILOT_MANIFEST, *atlas_files}
+    for page in manifest["pages"]:
+        for source in page["sources"]:
+            path = source["path"]
+            if _git(repo, "ls-tree", commit, "--", path).startswith(b"100"):
+                paths.add(path)
+
+    with TemporaryDirectory(prefix=".reader-", dir=target.parent) as scratch:
+        staging = Path(scratch)
+        snapshot = staging / "snapshot"
+        snapshot.mkdir()
+        with subprocess.Popen(
+            ["git", "-C", str(repo), "archive", "--format=tar", commit, "--", *sorted(paths)],
+            stdout=subprocess.PIPE,
+        ) as archive:
+            if archive.stdout is None:
+                raise RuntimeError("Git archive output unavailable")
+            with tarfile.open(fileobj=archive.stdout, mode="r|") as stream:
+                for member in stream:
+                    if not (member.isfile() or member.isdir()):
+                        raise ValueError(f"Unexpected member in reader snapshot: {member.name}")
+                    stream.extract(member, snapshot, filter="data")
+            if archive.wait() != 0:
+                raise RuntimeError("Git archive failed")
+
+        model, _ = BuildDagV2ThinReaderUseCase().execute(
+            workspace_root=snapshot, edition_revision=commit, atlas_base_href="./atlas/",
+        ).unwrap()
+        if not model["node_count"] or not model["edge_count"]:
+            raise ValueError("The reader requires both nodes and edges at the selected revision")
+
+        publish = staging / "site"
+        publish.mkdir()
+        pilot = RenderPilotPagesUseCase().execute(
+            workspace_root=snapshot, manifest_path=snapshot / PILOT_MANIFEST,
+            out_root=publish / "pilot", edition_label=commit,
+        ).unwrap()
+        model["source_base_href"] = f"https://github.com/dbccpage/omega_codex/blob/{commit}/"
+        model["pilot_pages"] = [
+            {"id": claim, "href": f"./pilot/editions/{commit}/{claim.lower().replace('-', '_')}.html"}
+            for claim in pilot.pages
+        ]
+        shutil.move(snapshot / "atlas", publish / "atlas")
+        (publish / "index.html").write_text(render_thin_heatmap_html(model), encoding="utf-8", newline="\n")
+        publish.rename(target)
+    return target
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--revision", default="HEAD", help="Git commit, branch or tag")
+    parser.add_argument("--out", required=True, type=Path, help="Directory for immutable site editions")
+    parser.add_argument(
+        "--site-root", action="store_true", help="Write the site's index and assets directly under --out"
+    )
+    args = parser.parse_args()
+    repo = Path(__file__).resolve().parents[3]
+    print(build_reader_site(repo, args.revision, args.out.resolve(), site_root=args.site_root))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

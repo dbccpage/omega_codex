@@ -2,6 +2,35 @@
 
 No secrets belong in this file or anywhere in Git.
 
+## Build the edition-bound Derivation Atlas
+
+The static reader uses committed DAG v2 records. The output includes the
+horizontal heat map, source links pinned to the selected commit, the three
+pilot readings with their exports, and the 25 immediate Atlas originals.
+The full commit names the output directory. Choose a new output root to
+rebuild the same edition.
+
+From the repository root:
+
+```powershell
+py -3.12 -m apps.codex_search.atlas.build_reader_site --revision HEAD --out .reader-site
+py -3.12 -m http.server 4174 --bind 127.0.0.1 --directory .reader-site
+```
+
+Open the commit directory printed by the build. A claim deep link appends
+its ID as the URL fragment, for example `#DER-52`. Atlas files are
+served in their native formats. Git source links use the repository's
+existing access controls. Host the generated directory only where readers
+are authorized to see its contents.
+
+### Protected Vercel preview
+
+The Git-connected Omega Codex project builds from the repository root.
+`vercel.json` builds the checked-out commit with Python 3.12 and serves
+`dist/derivation-atlas` at the preview root. The rendered edition badge
+and source links identify that commit. Access to all generated files is
+through the project's Vercel Authentication.
+
 ## Configured Supabase Project
 
 - **Project ref:** `kywihvntpgkxmrinanxh`
