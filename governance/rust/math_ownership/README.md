@@ -230,3 +230,11 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The combined science run at `60a86481b` passed all 209 selected methods. The
+[actual target-kind verification](science_post_inner_products_verification.json)
+corrects the historical forecast: 63 are unit methods and 146 are integration
+methods, classified from the tested Cargo commands. Rust, governance and Lean
+passed; Vercel's daily deployment cap still prevents merge. Original verified
+receipts and the pre-CI forecast remain frozen. No unit-only coverage result is
+inferred from these method counts.

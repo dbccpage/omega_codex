@@ -19,8 +19,18 @@ dot findings and all 14 science findings. The remaining generic LP finding stays
 open. Regenerate discovery/ownership at the combined source revision.
 
 The [integration receipt](science_post_inner_products_integration.json) records
-current source/artifact bindings and the pre-CI publication snapshot. Current
-combined-head native execution is pending: parent passes do not imply that run.
-All retained groups must pass before the exact publication head merges. Do not
+current source/artifact bindings and the frozen pre-CI publication snapshot.
+Actual combined-head execution passed at `60a86481b`; see the separate
+[verification and count correction](science_post_inner_products_verification.json).
+All retained groups passed. Vercel still prevents merge. Do not
 reseal the earlier verified receipts. No local native build resumes, and no
 per-file 85 percent unit-only coverage or theorem result is inferred.
+
+The executed target breakdown is 63 unit methods and 146 integration methods,
+209 total, with zero failures or ignores. The earlier forecast counted 119
+WDP/runtime-consumer/CLI integration methods as unit methods. The actual record
+classifies each result block using its exact tested Cargo --lib/--test command.
+The original forecast receipt is preserved unchanged as a historical snapshot;
+this correction supersedes only its expected unit/integration breakdown. It
+does not change source, commands, closures or the total number of passes.
+Unit-only executable-line coverage remains unmeasured.
