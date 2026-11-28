@@ -6,8 +6,8 @@
     "historical_receipts_unchanged": true,
     "new_catalog_capabilities": 5,
     "only_two_selected_review_rows_changed": true,
-    "ownership_check": "PASS",
-    "ownership_generation": "PASS",
+    "ownership_check": "PASS after actual native checks",
+    "ownership_generation": "PASS after actual native checks",
     "raw_git_inputs": 4842,
     "unique_blob_objects": 4819
   },
@@ -55,12 +55,12 @@
       "sha256": "05ae6b14ba529a9f618ed2fd4551d807a736c7334c43e2431d6d5ce8ea3a38ab"
     },
     "governance/rust/math_ownership/README.md": {
-      "bytes": 12747,
-      "sha256": "2f9cfee483186d218f925a0e7517404749ca7b919af63e7df4d67843b41114c6"
+      "bytes": 13380,
+      "sha256": "a909d7ee97ecb7ded283fd54ae8cbe1cbcb487cf26306f85a607d2496e5bf01a"
     },
     "governance/rust/math_ownership/SLICE_3_PO_GAUSSIAN.md": {
-      "bytes": 2078,
-      "sha256": "d6cd8a0df9dc2044d5d714f7267fb6062aa726922b2e6dada7a81c915d5895a6"
+      "bytes": 2711,
+      "sha256": "07f8cede69792d2abe02a6da888c0f0a321899c41c75d38d724be11cb0bb082b"
     },
     "governance/rust/math_ownership/census_manifest.json": {
       "bytes": 919070,
@@ -79,24 +79,24 @@
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
     },
     "governance/rust/math_ownership/ownership.jsonl": {
-      "bytes": 6318719,
-      "sha256": "abb701550834f9467c0765206c137cf10942d9cc1bd4ecd5b5a02f833e82a48c"
+      "bytes": 6318991,
+      "sha256": "4c17619d9572c813074a969893e629739c09dbf9582f0fea971bdd728aeb6265"
     },
     "governance/rust/math_ownership/po_gaussian_consumers.json": {
       "bytes": 12547,
       "sha256": "c43f2a1e27f71e1e901b9cc661bff883316ab42cfdd1ae520f78b495d883cc06"
     },
     "governance/rust/math_ownership/providers.jsonl": {
-      "bytes": 37447,
-      "sha256": "c6f5c4860e686a91fb9df1d982583171d065fceb544bf4471cea5229876b9dae"
+      "bytes": 37764,
+      "sha256": "20520327cb66cf40199047eb2b7989afdb54267cff4e86e8136af110ef69be2a"
     },
     "governance/rust/math_ownership/review_progress.json": {
       "bytes": 1069,
-      "sha256": "a4ddec57d69f4b9ad117fad97daadff11541ef92ca1d3005a825780c6de608a9"
+      "sha256": "1209bb22d32500bd337870cb74b955fa1bca7381a538040262bcbb037cc6e238"
     },
     "governance/rust/math_ownership/reviews.jsonl": {
-      "bytes": 4463184,
-      "sha256": "09f99f0f9d47e549666670c6ee0e3bdc24c14fb0936ab42a38ec312ab4549987"
+      "bytes": 4463456,
+      "sha256": "3879048c2862bde99412b13be53930105703e01f31825598fb2f2fa0b13079ed"
     },
     "governance/rust/math_ownership/slice3_po_core_routines.jsonl": {
       "bytes": 6953,
@@ -108,7 +108,7 @@
     "catalog_entries": 31,
     "dirty": 1543,
     "non_math": 3045,
-    "open_findings": 1552,
+    "open_findings": 1551,
     "pending": 0,
     "pure_math": 1673,
     "reviewed": 4718,
@@ -121,11 +121,12 @@
   ],
   "limits": [
     "The consumer inventory is frozen pre-edit syntactic evidence. Native compilation is required; arbitrary macro expansion and external consumers are not proven absent.",
-    "All three core findings remain open before actual native verification. The file stays dirty for the two unimplemented matrix/L1 routines even after Gaussian verification.",
+    "PO-CORE-001 is resolved after all five actual focused passes. The core file remains dirty for the two unimplemented matrix/L1 routines; neither is promoted by scalar retirement.",
     "The five new catalog rows record inspected real APIs, not completion of the proposed matrix/L1 migrations or immunity of their provider files.",
     "No theorem, full-workspace test, engineering-score promotion or per-file 85 percent unit-only coverage result is claimed."
   ],
   "native_verification": {
+    "all_four_checks": "success",
     "commands": [
       "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib cyclotomic::tests::test_gaussian",
       "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib scalar::tests::gaussian_rationals_form_a_field",
@@ -134,15 +135,133 @@
     "expected_port_fixture_methods": 2,
     "expected_provider_methods": 3,
     "expected_selected_methods": 5,
+    "failed": 0,
+    "ignored": 0,
+    "integration_methods": 2,
+    "job": "a5145481-9715-4a0d-b295-091760a99646",
     "local_builds": "No local native build resumed after the disk stop.",
     "merge_condition": "All three focused commands actually pass, current-head checks are green, and final review has no actionable findings.",
-    "result": "pending_hosted_ci"
+    "output_bindings": [
+      {
+        "bytes": 5549,
+        "head": "bb72b7a406f2d3cc7c49300733fe7d5e7af3f1d1",
+        "job": "a5145481-9715-4a0d-b295-091760a99646",
+        "results": [
+          [
+            2,
+            0,
+            0,
+            0,
+            270
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            271
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            87
+          ]
+        ],
+        "sha256": "7712b942db54658357e052534bf5fedc9bc7bdde5106fac11022de6b4129c926",
+        "step": 109,
+        "test_names": [
+          "cyclotomic::tests::test_gaussian_rational_field_element",
+          "cyclotomic::tests::test_gaussian_rationals",
+          "scalar::tests::gaussian_rationals_form_a_field",
+          "unit::gaussian_canonical_fractional_field_values",
+          "unit::gaussian_rational_arithmetic"
+        ],
+        "workflow": "bce86b4f-99f8-4ad7-811e-0148a1ce222b"
+      }
+    ],
+    "result": "PASS",
+    "retained_output_bindings": [
+      {
+        "bytes": 339152,
+        "results": [
+          [
+            1,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "sha256": "d617821e5a36e6b5dea03f35d7047c48cda3a865343ff4f9bd1e4bb57b5aff94",
+        "step": 106
+      },
+      {
+        "bytes": 352843,
+        "results": [
+          [
+            3,
+            0,
+            0,
+            0,
+            269
+          ],
+          [
+            114,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sha256": "b78e4887268d53b683047e9c4ed27a479494f3abf8bce5e883d66041f700d6c1",
+        "step": 107
+      },
+      {
+        "bytes": 517360,
+        "results": [
+          [
+            1,
+            0,
+            0,
+            0,
+            271
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            1206
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sha256": "8e3e6a919702db76ac73178ce2a67a62715a7f531e5317e87aa4813a534166b8",
+        "step": 108
+      }
+    ],
+    "retained_selected_methods": 127,
+    "selected_methods": 5,
+    "tested_head": "bb72b7a406f2d3cc7c49300733fe7d5e7af3f1d1",
+    "unit_methods": 3,
+    "url": "https://app.circleci.com/workflow/bce86b4f-99f8-4ad7-811e-0148a1ce222b/job/a5145481-9715-4a0d-b295-091760a99646",
+    "workflow": "bce86b4f-99f8-4ad7-811e-0148a1ce222b"
   },
+  "reviewed_head": "bb72b7a406f2d3cc7c49300733fe7d5e7af3f1d1",
   "routines": "governance/rust/math_ownership/slice3_po_core_routines.jsonl",
   "schema": "omega.rust-math-ownership.remediation/v1",
   "scope": "Retire the unused public PO Gaussian rational carrier and its ten methods; migrate its sole syntactic port-test consumer directly to canonical number-theory APIs. Matrix and L1 remain open with proposed concrete routines.",
   "source_review": {
+    "actionable_review_findings": 0,
     "canonical_division": "engine_number_theory::scalar::divide, not GaussianRat::inv",
+    "gaussian_finding_resolved_after_actual_tests": true,
     "intentional_public_api_change": "The unused PO GaussianRational type/API is removed. Its test consumer uses canonical re/im fields and observes ScalarError::ZeroInverse instead of the removed Refused result. External callers are not claimed compatible.",
     "locked_offline_full_dependency_metadata": "PASS: 369 resolved packages, 92 workspace members; only a dev dependency was added, no native build.",
     "migrated_existing_test_methods": 1,
@@ -158,8 +277,11 @@
     "provider_evidence": "Qualified method spans were matched to exact impl owners; similarly named test trait methods are excluded.",
     "retired_methods": 10,
     "retired_public_scalar_carriers": 1,
+    "review_submissions": 0,
+    "review_threads": 0,
     "rust_and_yaml_parse": "PASS"
   },
   "source_revision": "c4827b0229fb5f6c6782594f6a402057be1b6915",
-  "status": "in_progress"
+  "status": "verified",
+  "tested_head": "bb72b7a406f2d3cc7c49300733fe7d5e7af3f1d1"
 }

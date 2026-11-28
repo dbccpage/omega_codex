@@ -1,8 +1,8 @@
 {
   "bindings": {
     "census_manifest": "af270de31824ad6ab3c75b8d9bc8324af0ea40cc06dc4618c46e8d50adc5094f",
-    "providers": "c6f5c4860e686a91fb9df1d982583171d065fceb544bf4471cea5229876b9dae",
-    "reviews": "09f99f0f9d47e549666670c6ee0e3bdc24c14fb0936ab42a38ec312ab4549987",
+    "providers": "20520327cb66cf40199047eb2b7989afdb54267cff4e86e8136af110ef69be2a",
+    "reviews": "3879048c2862bde99412b13be53930105703e01f31825598fb2f2fa0b13079ed",
     "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
     "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
   },
@@ -11,8 +11,8 @@
   "dirty": 1543,
   "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
   "non_math": 3045,
-  "open_findings": 1552,
-  "ownership_sha256": "abb701550834f9467c0765206c137cf10942d9cc1bd4ecd5b5a02f833e82a48c",
+  "open_findings": 1551,
+  "ownership_sha256": "4c17619d9572c813074a969893e629739c09dbf9582f0fea971bdd728aeb6265",
   "pending": 0,
   "pending_by_directory": {},
   "provider_catalog": "partial_capability_inspection",

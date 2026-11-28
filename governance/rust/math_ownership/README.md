@@ -213,3 +213,12 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+Hosted source verification at `bb72b7a40` passed all five Gaussian methods:
+three provider unit methods and two port-fixture methods, with zero failures or
+ignores. All 127 retained selected methods also passed and all four checks were
+green. The Gaussian finding is now resolved; `core_types.rs` remains dirty for
+the open matrix and L1 findings. The [verified receipt](slice3_po_gaussian_receipt.json)
+records the exact log hashes and executed names. Original routines and the
+pre-edit consumer inventory remain frozen. A later integration publication must
+preserve this tested snapshot and record its combined checks separately.
