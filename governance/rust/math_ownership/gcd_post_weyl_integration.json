@@ -1,6 +1,103 @@
 {
+  "audit_verification": {
+    "discovery_check": "PASS: census.py --check",
+    "discovery_regeneration": "PASS",
+    "existing_resolutions_preserved": 30,
+    "ownership_check": "PASS: inspection --check --require-complete",
+    "ownership_regeneration": "PASS",
+    "source_reviews_and_catalog_current": true
+  },
   "base_revision": "c715ec519a6a13eff01e028f329143cd172c6326",
-  "bindings": {},
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 5070,
+      "sha256": "9a27410d7b11a8ef5c14a67d4cf9c31838aa744b91fcb1657bf2d5ee764dda59"
+    },
+    "code/rust/number_theory/rational.rs": {
+      "bytes": 24075,
+      "sha256": "3b1b47a31d30828d2cc880d49cdde44a65c40f7e0444312d9ac4d4ce21c339e3"
+    },
+    "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_weyl.rs": {
+      "bytes": 12494,
+      "sha256": "2a7bb6e8204ffbde767d6251fff0f0e598350d04088eade8718d540809130094"
+    },
+    "code/rust/sciences/physics/quantum_physics/tests/cli_review.rs": {
+      "bytes": 6786,
+      "sha256": "e65a8fcd5ad7e3e4487a37367113e2624d8454a1287f89f53a37b72db5a9d38e"
+    },
+    "governance/rust/math_ownership/GCD_POST_WEYL.md": {
+      "bytes": 1634,
+      "sha256": "3a75f9fdd336361c4660d22d8b3611ff17ac82f8e93947b4875583e106f3ef45"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 12267,
+      "sha256": "57c4f1ddc2bb387e99b51b2896ca73f97ba854ada6b98dea281e53418b4d7b77"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "0a77e131aa0c398c7c2b3b39faba99cf0503f9d06f241d7e96f583e7885ff926"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "f9dd68332db364f9445daac5b3d9449171edf97e4436939a0a66e109fc37251d"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6313590,
+      "sha256": "5a42dd61e0c86fd3d5b56ab3cfb7ca06cf217b186b39d47a78b423f54860fe82"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 31229,
+      "sha256": "ce22a0a80f5cdfb167978f8ce0307890bba8edf736efe9cbfda5f3e68dd92401"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "c7cd8cb8a6c8e6714f5330c0784da93356c2483d6c3dec85bb364beb644911e5"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4457995,
+      "sha256": "99e5947ce0952f2c343b9429f81b208d12e1a1a887158f4cfed6f8c742234d3d"
+    },
+    "governance/rust/math_ownership/slice3_gcd_receipt.json": {
+      "bytes": 11764,
+      "sha256": "16cba64b0ae7ba90894e0833bbd141f83b5b953989e59815c46af4e83c581fed"
+    },
+    "governance/rust/math_ownership/slice3_weyl_receipt.json": {
+      "bytes": 7085,
+      "sha256": "10377eb246795898645f208ea906bfbebcc9c52bc5f49d6d55f5c880ba0b64ce"
+    }
+  },
+  "counts": {
+    "catalog_entries": 26,
+    "dirty": 1543,
+    "non_math": 3045,
+    "open_findings": 1552,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4718,
+    "total_files": 4718
+  },
+  "gcd_parent_final_recheck": {
+    "all_four_checks": "success",
+    "consumer_failed": 0,
+    "consumer_filtered": 0,
+    "consumer_ignored": 0,
+    "consumer_passed": 114,
+    "head": "c4ae76be5f125ce7109a935d92014cfcf30ddb7f",
+    "job": "749209ff-8cae-4b2b-9d4f-40e2328bf734",
+    "log_bytes": 352843,
+    "log_sha256": "baa6f76c9dcb09fd5639dfba01c5709c53d24efba2cc9236b92f8bb7b5828d05",
+    "provider_filtered": 268,
+    "provider_passed": 3,
+    "result": "PASS",
+    "scope": "Original signed-GCD source snapshot; not the new combined source.",
+    "step": 107
+  },
+  "git_source_verification": {
+    "method": "One ls-tree snapshot and one cat-file --batch raw-byte read; verify worktree equality and each manifest SHA-256.",
+    "result": "PASS",
+    "unique_blob_objects": 4819,
+    "verified_inputs": 4842
+  },
   "historical_receipts": {
     "governance/rust/math_ownership/slice3_gcd_receipt.json": {
       "sha256": "16cba64b0ae7ba90894e0833bbd141f83b5b953989e59815c46af4e83c581fed",
@@ -32,14 +129,17 @@
   "schema": "omega.rust-math-ownership.integration/v1",
   "source_review": {
     "classifications_and_existing_resolutions_preserved": true,
+    "current_rational_sha256": "3b1b47a31d30828d2cc880d49cdde44a65c40f7e0444312d9ac4d4ce21c339e3",
     "exact_parent_function_body_union": true,
     "only_rational_difference_from_gcd_parent": "One 14-line insertion: existing unsigned-GCD boundary unit test. No modified/deleted prior line.",
+    "prior_resolved_findings_preserved": 30,
+    "provider_catalog_bindings_refreshed": 3,
     "rational_combined_function_count": 51,
     "rational_parent_function_counts": [
       50,
       47
     ]
   },
-  "source_revision": null,
+  "source_revision": "679b26095976287f8c4b586aa687aa05b32760e9",
   "status": "in_progress"
 }
