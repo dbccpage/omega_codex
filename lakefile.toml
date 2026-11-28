@@ -1600,3 +1600,13 @@ roots = ["Derivation.ObserverInventory"]
 name = "EschatonWindowCapacity"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.WindowCapacity"]
+
+[[lean_lib]]
+name = "EschatonFrozenHorizon"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Horizon"]
+
+[[lean_lib]]
+name = "EschatonPassageAttachment"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PassageAttachment"]
