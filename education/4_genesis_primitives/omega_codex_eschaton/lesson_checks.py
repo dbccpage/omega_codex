@@ -578,6 +578,34 @@ def check_network_fidelity() -> dict[str, object]:
             "two_and_four_label_sections": section_counts}
 
 
+def check_supply_and_demand() -> dict[str, object]:
+    def step(state, status, budget):
+        if status == "active":
+            return "refusal", state, status, budget
+        if status in ("pending", "reopened") and budget > 0:
+            return ("transition", tuple(x + 1 for x in state),
+                    "reopened" if budget > 1 else "discharged", budget - 1)
+        return "quiescent", state, status, budget
+
+    start = (4, 3, 7)
+    count = 0
+    for status, budget, fuel in product((None, "pending", "reopened", "active", "discharged"),
+                                        range(6), range(7)):
+        state, remaining, current = start, budget, status
+        for _ in range(fuel):
+            outcome, state, current, remaining = step(state, current, remaining)
+            if outcome != "transition":
+                break
+        calls = min(fuel, budget) if status in ("pending", "reopened") else 0
+        assert state == tuple(x + calls for x in start) and remaining == budget - calls
+        if calls:
+            assert current == ("reopened" if remaining else "discharged")
+        count += 1
+    assert step(start, "active", 2) == ("refusal", start, "active", 2)
+    assert step(start, None, 0) == ("quiescent", start, None, 0)
+    return {"check": "supply_and_demand", "status": "PASS", "status_budget_fuel_cases": count}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -639,6 +667,7 @@ def run_all_checks() -> dict[str, object]:
         check_stage_refinement(),
         check_closure_continuation(),
         check_network_fidelity(),
+        check_supply_and_demand(),
         check_source_and_receipt_hashes(),
     ]
     return {

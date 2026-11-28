@@ -66,6 +66,18 @@ def audit(tree_file, emit):
     indexed_lean = {p for repo, p in inventory if repo == "19L57G1" and p.endswith(".lean")}
     require(indexed_lean == set(source_index), "Frozen Lean coverage drift")
     require(all(genesis[p]["sha"] == r["git_blob"] for p, r in source_index.items()), "Index blob drift")
+    # A research module can keep its upstream import name and original bytes.
+    research_root = ROOT / ledger["research_source_root"]
+    research_paths = set()
+    for row in ledger["reviewed_research_sources"]:
+        path = row["path"]
+        require(path.startswith("research/") and path not in research_paths, path)
+        data = (research_root / path).read_bytes()
+        blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        require(blob == row["git_blob"] == genesis[path]["sha"], f"Research source drift: {path}")
+        require(row["revision"] == revisions["19L57G1"] and row["decision"].strip(), path)
+        research_paths.add(path)
+
     recovered = ROOT / ledger["recovered_root"]
     for family in ledger["reviewed_declaration_families"]:
         require(family["disposition"] in ledger["dispositions"], "Unknown family disposition")
@@ -80,7 +92,11 @@ def audit(tree_file, emit):
             require(set(family["declarations"]) <= evidence["axioms"].keys(), "Missing declaration audit")
         if family["repository"] == "19L57G1":
             obj = genesis[path]["sha"]
-            data = (recovered / path.removeprefix("lean4/")).read_bytes()
+            if path.startswith("research/"):
+                require(path in research_paths, f"Unregistered research source: {path}")
+                data = (research_root / path).read_bytes()
+            else:
+                data = (recovered / path.removeprefix("lean4/")).read_bytes()
         else:
             revpath = family["revision"] + ":" + path
             obj = git("rev-parse", revpath).decode().strip()
