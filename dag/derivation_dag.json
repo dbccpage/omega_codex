@@ -30484,7 +30484,13 @@
           "code/rust/src/checks/checks_g10/tests/test_general_boundary_cancellation_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/der_91_eschaton_boundary_weights.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Boundary_Weights.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/BoundaryWeights.lean"
         ]
       }
     },

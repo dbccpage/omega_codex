@@ -1610,3 +1610,28 @@ roots = ["Derivation.Horizon"]
 name = "EschatonPassageAttachment"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.PassageAttachment"]
+
+[[lean_lib]]
+name = "EschatonFrozenLadderGeneral"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.LadderGeneral"]
+
+[[lean_lib]]
+name = "EschatonFrozenBoundaryCancellation"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.BoundaryCancellation"]
+
+[[lean_lib]]
+name = "EschatonFrozenRenamingStructure"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.RenamingStructure"]
+
+[[lean_lib]]
+name = "EschatonFrozenWeightProfile"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.WeightProfile"]
+
+[[lean_lib]]
+name = "EschatonBoundaryWeights"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.BoundaryWeights"]
