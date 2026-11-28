@@ -204,6 +204,67 @@ class InspectionTests(unittest.TestCase):
             with self.assertRaisesRegex(c.CensusError, "Sources differ"):
                 i.collect(root)
 
+    def resolved_reuse(self):
+        provider = {"package": "fixture", "path": "code/rust/b.rs", "symbol": "beta",
+                    "sha256": c.digest(self.inputs["code/rust/b.rs"]),
+                    "evidence": [{"symbol": "beta", "start_line": 1, "end_line": 1}],
+                    "contract": "Empty fixture function.", "limits": "No mathematical contract."}
+        finding = self.finding()
+        finding.update(status="resolved", canonical_provider={
+            "package": provider["package"], "path": provider["path"], "symbol": provider["symbol"],
+            "status": "existing_verified", "contract_comparison": "Fixture contract comparison."},
+            remediation={"action": "reuse_provider", "status": "verified",
+                         "destination": provider["path"], "callers": ["alpha"],
+                         "preserved_contracts": ["Empty body."], "tests": ["fixture test command"]})
+        self.decision["findings"] = [finding]
+        return provider, finding
+
+    def test_resolved_reuse_retains_finding_and_current_provider_evidence(self):
+        provider, finding = self.resolved_reuse()
+        row = self.view(providers=[provider])[0]
+        self.assertFalse(row["dirty"])
+        self.assertEqual(row["findings"][0], finding)
+        provider["sha256"] = "0" * 64
+        with self.assertRaisesRegex(c.CensusError, "Stale provider"):
+            self.view(providers=[provider])
+
+    def test_resolved_reuse_requires_complete_verified_routine_and_provider(self):
+        provider, original = self.resolved_reuse()
+        for field, value in (("status", "proposed"), ("destination", None),
+                             ("destination", "code/rust/a.rs"), ("callers", []),
+                             ("preserved_contracts", []), ("tests", []), ("tests", [" "])):
+            with self.subTest(field=field, value=value):
+                changed = copy.deepcopy(original)
+                changed["remediation"][field] = value
+                self.decision["findings"] = [changed]
+                with self.assertRaises(c.CensusError):
+                    self.view(providers=[provider])
+        for replacement in (None, dict(original["canonical_provider"], status="candidate")):
+            with self.subTest(provider=replacement):
+                changed = copy.deepcopy(original)
+                changed["canonical_provider"] = replacement
+                self.decision["findings"] = [changed]
+                with self.assertRaises(c.CensusError):
+                    self.view(providers=[provider])
+        self.decision["findings"] = [dict(original, remediation=None)]
+        with self.assertRaises(c.CensusError):
+            self.view(providers=[provider])
+
+    def test_proposed_routine_keeps_finding_open_and_dirty(self):
+        provider, finding = self.resolved_reuse()
+        finding["status"] = "open"
+        finding["canonical_provider"]["status"] = "candidate"
+        finding["remediation"]["status"] = "proposed"
+        self.decision["dirty"] = True
+        self.assertTrue(self.view(providers=[provider])[0]["dirty"])
+        finding["remediation"]["status"] = "verified"
+        with self.assertRaises(c.CensusError):
+            self.view(providers=[provider])
+        finding["remediation"]["status"] = "proposed"
+        finding["canonical_provider"]["status"] = "existing_verified"
+        with self.assertRaises(c.CensusError):
+            self.view(providers=[provider])
+
 
 if __name__ == "__main__":
     unittest.main()
