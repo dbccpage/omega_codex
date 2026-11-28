@@ -23,6 +23,12 @@
       "role": "secondary_lean_source"
     },
     {
+      "kind": "local_disk",
+      "role": "secondary_lean_source",
+      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d"
+    },
+    {
       "content_sha256": "c7e4ff5af8466d7fad099542fa937f4e50c86c0be593fffbe7ee4e0d5a2b9f0b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
@@ -41,7 +47,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b876d0e886c5534d3e253ea701f045d8ad6d2b35bb15266fff938e83a45c7f3",
+      "content_sha256": "dd1ab9bedc889674db8932d6982b12606387b1aba20e1ce857aee032d2c854c8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
       "role": "document_reference"
@@ -57,6 +63,18 @@
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Reading_F_Classes.md",
+      "content_sha256": "66e489644798f558359e01e9c323f7b8b3d1c5531681585cd6bd8a942169b5f2"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
     }
   ],
   "bucket": "DERIVED",
