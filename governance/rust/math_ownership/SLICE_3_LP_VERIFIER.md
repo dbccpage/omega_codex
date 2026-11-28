@@ -49,7 +49,8 @@ separate open finding without changing that source or claiming it remediated.
 
 The new hosted selection expects 14 unit methods: six math, seven retained Core
 and one primitive-provider method. Existing CI groups stay enabled. The LP
-finding remains open until those checks execute. The [receipt](slice3_lp_verifier_receipt.json)
+finding remains open until those checks execute. The
+[receipt](slice3_lp_verifier_receipt.json)
 records source/artifact bindings and actual verification state.
 
 Hosted verification at `c8f8eec9b` passed all 14 focused unit methods: six new
@@ -61,3 +62,17 @@ standard-form primitive finding remains open. Rust, governance and Lean passed,
 while Vercel's daily deployment quota still prevents merge. This verifies the
 mathematical extraction, not an all-four-green merge decision. The original
 inner-product receipt and both pre-edit routine records remain frozen.
+
+Current focused local verification
+
+Local verification at dceb496db57cbf2ca5e874d371596e055901ec1c: 14 unit and 0
+integration methods passed, zero failed or ignored. The actual --lib/--test
+commands and reversible raw logs are recorded in
+lp_verifier_local_verification.json. Per-file unit-only coverage remains
+unmeasured.
+
+The [local integration record](lp_verifier_local_verification.json) binds the
+current ownership artifacts and verifies the original receipt at its own
+historical revision. Original plans and published evidence remain frozen. The
+user authorizes local Rust tests and review as the merge gate, ignoring CircleCI
+credit failures and app goal status.

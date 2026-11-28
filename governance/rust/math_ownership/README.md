@@ -4,13 +4,13 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,721 Rust files** and **1,312 Cargo targets**
-across **92 workspace packages**. All 4,721 Rust paths are tracked; there were
+The current census contains **4,722 Rust files** and **1,312 Cargo targets**
+across **92 workspace packages**. All 4,722 Rust paths are tracked; there were
 no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,636 files, with 85 files
+encountered. The graph records target routes for 4,637 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `041a68c570`, not every checkout. The earlier
+describe source revision `dceb496db`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -171,9 +171,14 @@ records two port methods rerun after PR #622 added kernel source, with three
 unchanged provider units retained under an exact dependency comparison. The
 [upstream ownership refresh](po_gaussian_upstream_source_review.json) inspects
 19 changed files and three additions, leaving six new generic-math findings
-open. All 4,721 files have current ownership decisions.
+open. All 4,722 files have current ownership decisions.
 
-The [max-form LP verifier batch](SLICE_3_LP_VERIFIER.md) moves feasibility and primal/dual equality verification into the actual solver crate while the certifier keeps its typed domain policy and witness metadata. Original publication and hosted evidence remain separate; focused local verification on the combined source is pending.
+The [max-form LP verifier batch](SLICE_3_LP_VERIFIER.md) uses the actual
+canonical math owner while preserving its recorded caller contracts. 14 local
+unit and 0 integration methods passed, with zero failed or ignored. Its [local
+verification](lp_verifier_local_verification.json) records the exact source and
+raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
