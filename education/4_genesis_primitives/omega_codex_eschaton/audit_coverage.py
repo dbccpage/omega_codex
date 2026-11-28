@@ -79,6 +79,22 @@ def audit(tree_file, emit):
         research_paths.add(path)
 
     recovered = ROOT / ledger["recovered_root"]
+    parked = ledger["parked_audit_review"]
+    root_blob = genesis["lean4/ParkedAudit.lean"]["sha"]
+    root_text = git("cat-file", "blob", root_blob).decode("utf-8")
+    required = [line.split(".")[1] for line in root_text.splitlines()
+                if line.startswith("import Derivation.")]
+    require([row["module"] for row in parked] == required, "Parked module census drift")
+    for row in parked:
+        module = row["module"]
+        path = f"lean4/Derivation/{module}.lean"
+        require(row["git_blob"] == genesis[path]["sha"], path)
+        require(row["disposition"] in {"reuse", "counterexample", "historical_probe"}, module)
+        require(row["decision"].strip(), module)
+        text = (recovered / "Derivation" / (module + ".lean")).read_text(encoding="utf-8")
+        historical = git("cat-file", "blob", row["git_blob"]).replace(b"\r\n", b"\n")
+        require(historical == text.encode() and hashlib.sha256(historical).hexdigest() == row["sha256_lf"],
+                path)
     for family in ledger["reviewed_declaration_families"]:
         require(family["disposition"] in ledger["dispositions"], "Unknown family disposition")
         for decl in family["declarations"].values():

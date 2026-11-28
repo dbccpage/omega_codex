@@ -142,6 +142,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S4.2 lesson](Response_Prices.md) compares item-only and arity prices on the two supplied separation tasks.
 
+[The S4.3 lesson](Window_Capacity.md) counts common windows and records the disposition of all twelve parked files.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

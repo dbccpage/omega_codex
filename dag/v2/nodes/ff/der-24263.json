@@ -16,6 +16,12 @@
       ]
     },
     {
+      "content_sha256": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/WindowCapacity.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
@@ -25,6 +31,24 @@
       "content_sha256": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
       "kind": "local_disk",
       "path": "lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "fd203f15185a0037e2b2b9fcfa3237411a1b7f3cfa08ee88ac982e46ebdeba70",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/agent3_grade_one/der_24263_shared_window_capacity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "f78874e60e629464860d140d6d9e805a4ad6d42d3db36c995501332b6eb3c993",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Window_Capacity.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9277d490355d54f648e154c64d5694158de2d0560f39b89dfa6500c502008542",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json",
       "role": "document_reference"
     }
   ],
