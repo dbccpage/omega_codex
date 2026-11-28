@@ -25,3 +25,17 @@ GCD declarations and validate both audit views. Keep findings open until their
 actual focused tests pass. Existing engineering-score and historical receipts
 retain their original source bindings. These finite tests establish neither
 the listed theorem obligations nor the per-file 85 percent unit-only floor.
+
+## Verification result
+
+At tested head `47dee071ad494ecdcfc98ca9f59891bb862e7ce0`, CircleCI job
+`80582c6e-dfb1-43ed-9b56-059d1a393ca5`, step 107 passed all three commands:
+one provider unit test (268 filtered out), four Weyl unit tests (1,206 filtered
+out), and all four CLI integration tests (none filtered). Each result reports
+zero failures and zero ignored tests. All four PR checks were green. Source
+review found no actionable issue; no submitted review or inline thread remained.
+
+The receipt binds the exact job/log and tested source. Both findings now have
+verified routines; only these two ownership dispositions change. The original
+pre-edit routines remain frozen. No Rust/Cargo input changes accompany this
+verification publication, and no local native build was started.

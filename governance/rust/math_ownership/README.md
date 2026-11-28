@@ -41,8 +41,9 @@ check and filesystem-backed binding regression. No math finding is closed.
 The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
 with the existing number-theory API and retires an unused CLI-test copy.
 Its [receipt](slice3_weyl_receipt.json) records three source re-reviews and
-pending focused provider, Weyl-unit and CLI execution. Both findings remain
-open until those actual tests pass.
+nine passing focused tests: one provider unit test, four Weyl unit tests and
+four CLI integration tests. Both selected findings are resolved through verified
+routines; per-file unit-only line coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
