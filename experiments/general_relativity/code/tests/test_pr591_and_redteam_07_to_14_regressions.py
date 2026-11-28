@@ -386,6 +386,8 @@ def test_pr591_round3_finding1_small_nonzero_rational_ray_is_not_zero_coboundary
     assert underflow_cert["exact_unit_quotient"] == str(Fraction(1, 10**400))
     assert underflow_cert["ray_classification"] == "nontrivial_homogeneous_ray"
     assert underflow_cert["r2_scores"]["r2_linear"] == pytest.approx(1.0, abs=1e-6)
+    assert underflow_cert["fits"]["scaled_by_exact_unit_quotient"] is True
+    assert underflow_cert["fits"]["linear_coeffs"][0] == pytest.approx(1.0, abs=1e-6)
     assert "exact coboundary" not in underflow_cert["verdict"]
 
 
@@ -656,3 +658,9 @@ def test_network_lp_sibling_solvers_reject_nonfinite_bool_and_handle_zero_dim() 
         assert zero_res["is_pure_gauge"] is True
         assert all(arr.shape == (0,) for arr in zero_res["residual"].values())
         assert all(arr.shape == (0,) for arr in zero_res["potentials"].values())
+
+
+def test_default_notebook_path_is_shipped() -> None:
+    """PR #593: Default reviewer notebook path resolves to a shipped file."""
+    path = run_notebook.default_notebook_path()
+    assert path.is_file()

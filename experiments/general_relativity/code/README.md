@@ -44,7 +44,7 @@ Both are regenerated deterministically apart from trace timestamps.
 
 ## Notebook note
 
-No `.ipynb` notebook is checked in under `experiments/general_relativity/`. Running `py -3.12 -m gr_l1.entrypoints.run_notebook` (or `code/run_notebook.ps1`) targets the default path `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb` and exits `1` with `ERROR [MISSING_NOTEBOOK]` when absent (the module entrypoint does not currently accept a CLI path argument).
+The shipped reviewer notebook resides at `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb`. Running `py -3.12 -m gr_l1.entrypoints.run_notebook` (or `code/run_notebook.ps1`) targets `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb` by default (an optional notebook path argument may be passed directly to `py -3.12 -m gr_l1.entrypoints.run_notebook <path>`) and exits `1` with `ERROR [MISSING_NOTEBOOK]` if absent.
 
 ## Quarantine
 
@@ -55,7 +55,14 @@ Historical SUSY/Higgs derivation scripts reside under `src/gr_l1/infrastructure/
 From `experiments/general_relativity/`, run with Python 3.12 (`requires-python >= 3.12` in `../pyproject.toml`):
 
 ```powershell
+# 1. Ordinary unit/integration acceptance suite (configured via norecursedirs to exclude open target e2e/):
 py -3.12 -m pytest code/tests -p no:cacheprovider --basetemp="<scratch_tmp>"
+
+# 2. Lean 4 kernel acceptance suite (must pass 13/13):
+py -3.12 -m pytest code/tests/e2e/test_e2e_gr_lean4.py -p no:cacheprovider --basetemp="<scratch_tmp>"
+
+# 3. Full E2E target specification suite (tracks open F4/F5/F6 obligations OMC-GR-2026-11-27-15..17; not gating unit CI):
+py -3.12 -m pytest code/tests/e2e -p no:cacheprovider --basetemp="<scratch_tmp>"
 ```
 
 ## Non-claims

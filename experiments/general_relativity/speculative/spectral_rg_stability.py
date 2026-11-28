@@ -426,6 +426,7 @@ class ObserverStabilityReceipt:
     linf_corrections: int
     shared_threshold_l1_triggers_earliest_or_equal: bool
     post_repair_l1_within_bound: bool
+    stability_bound: float = 0.5
     uses_exact_initial_reference_reset: bool = True
     establishes_norm_uniqueness_under_rescaled_thresholds: bool = False
     establishes_four_axiom_necessity: bool = False
@@ -452,6 +453,7 @@ class ObserverStabilityReceipt:
             self.linf_corrections,
             self.shared_threshold_l1_triggers_earliest_or_equal,
             self.post_repair_l1_within_bound,
+            self.stability_bound,
             self.uses_exact_initial_reference_reset,
             self.establishes_norm_uniqueness_under_rescaled_thresholds,
             self.establishes_four_axiom_necessity,
@@ -474,6 +476,7 @@ class ObserverStabilityReceipt:
             other.linf_corrections,
             other.shared_threshold_l1_triggers_earliest_or_equal,
             other.post_repair_l1_within_bound,
+            other.stability_bound,
             other.uses_exact_initial_reference_reset,
             other.establishes_norm_uniqueness_under_rescaled_thresholds,
             other.establishes_four_axiom_necessity,
@@ -677,6 +680,7 @@ def evaluate_observer_stability(
             linf_corrections=c_linf,
             shared_threshold_l1_triggers_earliest_or_equal=earliest_ok,
             post_repair_l1_within_bound=(post_l1 <= sb),
+            stability_bound=sb,
         )
     )
 
@@ -726,6 +730,7 @@ def landau_spectral_rg_receipt(
         and not rgn.preserves_normality_universally
         and obs.shared_threshold_l1_triggers_earliest_or_equal
         and obs.post_repair_l1_within_bound
+        and obs.l1_post_repair_max_drift <= obs.stability_bound
         and not obs.establishes_norm_uniqueness_under_rescaled_thresholds
         and rgc.all_frustrated_tv_positive
         and not rgc.tv_agreement_implies_state_commutativity
@@ -754,11 +759,11 @@ def landau_spectral_rg_receipt(
         passed=(status == "PASS"),
         observations_checked=len(rgn.dimensions) + len(rgc.ring_sizes) + 3,
         observed_value=obs.l1_post_repair_max_drift,
-        tolerance=0.5,
+        tolerance=obs.stability_bound,
         evidence_kind="numerical_evaluation",
         input_summary=(
             f"rg_n={rgn.n_initial}->dim={rgn.dimensions[-1]}, "
-            f"thresholds={obs.thresholds_l1_l2_linf}"
+            f"thresholds={obs.thresholds_l1_l2_linf}, stability_bound={obs.stability_bound}"
         ),
         assumptions=(
             "Controller reset median(curr, init, init) uses exact saved initial reference",

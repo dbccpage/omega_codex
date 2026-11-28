@@ -156,15 +156,41 @@ class TestPonzanoRegge6j:
         asymp = evaluate_ponzano_regge_asymptotic([20, 20, 20, 20, 20, 20])
         assert asymp["exterior_abs_error"] < 1e-5
 
+        # PR #601 Finding 2: Wigner column swap (j1,j2,j3; j4,j5,j6) -> (j2,j1,j3; j5,j4,j6)
+        # must preserve exact tetrahedral volume and exterior asymptotic formula.
+        a6j = evaluate_ponzano_regge_asymptotic((10, 12, 14, 16, 18, 20))
+        b6j = evaluate_ponzano_regge_asymptotic((12, 10, 14, 18, 16, 20))
+        assert a6j["exact_6j"] == pytest.approx(b6j["exact_6j"], abs=1e-15)
+        assert a6j["volume"] == pytest.approx(323.898243690244, rel=1e-9)
+        assert b6j["volume"] == pytest.approx(a6j["volume"], rel=1e-12)
+        assert a6j["exterior_asymptotic"] == pytest.approx(-0.004807916170284, abs=1e-11)
+        assert b6j["exterior_asymptotic"] == pytest.approx(
+            a6j["exterior_asymptotic"], abs=1e-12
+        )
+
     def test_schlafli_cone_and_geometric_varying_angles(self):
         good1 = [2.5, 2.5, 2.5, 2.5, 2.5, 2.5]
         good2 = [3.5, 2.5, 2.5, 2.5, 2.5, 2.5]
         ok = evaluate_schlafli_path_bound(good1, good2, math.pi)
         assert ok["positive_volume_cone_verified"] is True
+        assert ok["path_verification_method"] == "exact_rational_sturm_certificate"
 
         degenerate = [10.0, 1.0, 1.0, 1.0, 1.0, 1.0]
         with pytest.raises(ValueError):
             evaluate_schlafli_path_bound(good1, degenerate, math.pi)
+
+        # PR #601 Finding 1a: endpoints + {0.25, 0.5, 0.75} pass, but t=0.1 exits cone.
+        path_a = [1.14872, 1.40144, 2.70031, 0.54217, 1.94487, 1.42184]
+        path_b = [3.05627, 3.09641, 3.17985, 3.06379, 3.6268, 0.62703]
+        with pytest.raises(ValueError, match="leaves the Euclidean positive-volume cone"):
+            evaluate_schlafli_path_bound(path_a, path_b, math.pi)
+
+        # PR #601 Finding 1b: lexicographic squared lengths (4, 15, 35, 3, 15, 2) give
+        # positive Cayley-Menger determinant yet violate Euclidean face triangle inequality.
+        bad_sq = [4.0, 15.0, 35.0, 3.0, 15.0, 2.0]
+        bad_len = [math.sqrt(s) for s in bad_sq]
+        with pytest.raises(ValueError, match="triangle inequality|Euclidean Gram"):
+            evaluate_schlafli_path_bound(bad_len, good2, math.pi)
 
         lip = verify_regge_action_lipschitz_bound(
             [2, 2, 2, 2, 2, 2],

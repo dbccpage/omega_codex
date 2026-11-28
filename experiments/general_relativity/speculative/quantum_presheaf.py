@@ -825,7 +825,13 @@ class DecoherenceFunctional:
         rho_a = self.quantum_presheaf.get_state(a)
         rho_b = self.quantum_presheaf.get_state(b)
         if rho_a is None or rho_b is None:
-            return Ok((phase / math.sqrt(2.0)) * np.eye(d0, dtype=complex))
+            return Err(
+                DomainError(
+                    "INCOMPLETE_STATE_ASSIGNMENT",
+                    f"Missing assigned state along causal link ({a.label} -> {b.label})",
+                ),
+                refusal=True,
+            )
         proj_a = self._restrict_to_initial_carrier(a, rho_a, target_factors)
         if isinstance(proj_a, Err):
             return Err(proj_a.error, refusal=True)
@@ -839,6 +845,20 @@ class DecoherenceFunctional:
         valid_init = self.initial_state.validate_physical_state()
         if isinstance(valid_init, Err):
             return Err(valid_init.error, refusal=True)
+        if not chain:
+            return Err(
+                DomainError("EMPTY_CHAIN", "Decoherence chain must be non-empty"),
+                refusal=True,
+            )
+        for ev in chain:
+            if self.quantum_presheaf.get_state(ev) is None:
+                return Err(
+                    DomainError(
+                        "INCOMPLETE_STATE_ASSIGNMENT",
+                        f"Causal event {ev.label} lacks an assigned physical state",
+                    ),
+                    refusal=True,
+                )
         fac_res = self._resolve_target_factors(chain)
         if isinstance(fac_res, Err):
             return fac_res
@@ -1063,6 +1083,16 @@ def run_presheaf_measure_audit(
     if isinstance(qp_res, Err):
         return qp_res
     qp = qp_res.value
+    missing_events = tuple(ev.label for ev in cs.events if qp.get_state(ev) is None)
+    if missing_events:
+        return Err(
+            DomainError(
+                "INCOMPLETE_STATE_ASSIGNMENT",
+                f"Cannot evaluate global section or chain weights with unassigned event(s): "
+                f"{missing_events}",
+            ),
+            refusal=True,
+        )
 
     df = DecoherenceFunctional(
         quantum_presheaf=qp,

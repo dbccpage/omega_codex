@@ -80,7 +80,15 @@ def build_typed_payload(dag: dict, receipt: dict | None = None) -> dict:
         "reading": "contract",
         "lean": "theorem",
     }
-    id_to_uuid = {c["id"]: uuid.uuid5(NS, f"claim:{c['id']}") for c in dag["claims"]}
+    id_to_uuid: dict[str, uuid.UUID] = {}
+    for c in dag["claims"]:
+        raw_id = c.get("id")
+        if not isinstance(raw_id, str) or not raw_id:
+            raise ValueError(f"Claim entry has invalid id: {raw_id!r}")
+        if raw_id in id_to_uuid:
+            raise ValueError(f"Duplicate claim id in DAG: {raw_id!r}")
+        id_to_uuid[raw_id] = uuid.uuid5(NS, f"claim:{raw_id}")
+
     receipt_ok = is_valid_execution_receipt(receipt, checks_sha, lean_sha, pdf_sha)
     claim_checks = receipt["claim_checks"] if receipt_ok and isinstance(receipt, dict) else {}
 
@@ -88,7 +96,15 @@ def build_typed_payload(dag: dict, receipt: dict | None = None) -> dict:
     claim_reviews: list[ClaimReview] = []
     for c in dag["claims"]:
         cid = id_to_uuid[c["id"]]
-        deps = tuple(id_to_uuid[dep] for dep in c.get("depends_on", []) if dep in id_to_uuid)
+        raw_deps = c.get("depends_on", [])
+        if not isinstance(raw_deps, list) or any(not isinstance(dep, str) for dep in raw_deps):
+            raise ValueError(f"Claim {c['id']!r} must declare depends_on as a list of strings")
+        unknown_deps = [dep for dep in raw_deps if dep not in id_to_uuid]
+        if unknown_deps:
+            raise ValueError(
+                f"Claim {c['id']!r} declares unknown depends_on ID(s): {unknown_deps}"
+            )
+        deps = tuple(id_to_uuid[dep] for dep in raw_deps)
         raw_assumptions = c.get("assumptions")
         assumptions = (
             tuple(str(a) for a in raw_assumptions)

@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import copy
 from fractions import Fraction
 import hashlib
@@ -903,15 +904,24 @@ def reference_ledger_bidirectional(
 
     occ_join_ok = True
     expected_rev: dict[int, list[str]] = {n: [] for n in range(1, 85)}
+    seen_cids: set[str] = set()
+    ledger_occs: Counter[tuple[str, int, str, tuple[int, ...]]] = Counter()
     for occ in occs:
         cid = occ.get("id")
         suid = occ.get("source_unit_id")
         ptxt = occ.get("printed_text")
         tnums = occ.get("target_numbers")
         pno = occ.get("page_number")
-        if not isinstance(cid, str) or not isinstance(suid, str) or suid not in unit_by_id:
+        if (
+            not isinstance(cid, str)
+            or not cid
+            or cid in seen_cids
+            or not isinstance(suid, str)
+            or suid not in unit_by_id
+        ):
             occ_join_ok = False
             continue
+        seen_cids.add(cid)
         unit = unit_by_id[suid]
         if unit.get("page_number") != pno or not isinstance(ptxt, str) or ptxt not in unit.get("text", ""):
             occ_join_ok = False
@@ -926,25 +936,29 @@ def reference_ledger_bidirectional(
         if parse_citation_numbers(m_br.group(1)) != tnums:
             occ_join_ok = False
             continue
+        ledger_occs[(suid, pno, ptxt, tuple(tnums))] += 1
         for n in tnums:
             expected_rev[n].append(cid)
 
-    rescanned_count = 0
+    rescanned_occs: Counter[tuple[str, int, str, tuple[int, ...]]] = Counter()
     for u in u_rows:
         if u["page_number"] == 80 and "References" in u["text"]:
             break
         if u["page_number"] > 80:
             break
         for m in CITATION_BRACKET_RE.finditer(u["text"]):
-            if parse_citation_numbers(m.group(1)):
-                rescanned_count += 1
+            nums = parse_citation_numbers(m.group(1))
+            if nums:
+                rescanned_occs[(u["id"], u["page_number"], m.group(0), tuple(nums))] += 1
 
+    rescanned_count = sum(rescanned_occs.values())
     rev_match_ok = ref_nums_ok and all(r.get("citation_ids") == expected_rev[r["number"]] for r in refs)
     unref = [r["number"] for r in refs if not r.get("citation_ids")]
+    multiset_ok = ledger_occs == rescanned_occs and len(seen_cids) == len(occs)
     counts_ok = len(occs) == rescanned_count == cov["citation_occurrence_count"] == 141 and cov["all_citation_occurrences_resolved"] is True
     return [
         (ref_nums_ok and rev_match_ok and not unref, f"all 84 references match reconstructed reverse citation_ids (unref={unref})"),
-        (occ_join_ok and counts_ok, f"all {len(occs)} in-text citation occurrences join to source_units.jsonl with valid targets 1..84"),
+        (occ_join_ok and multiset_ok and counts_ok, f"all {len(occs)} in-text citation occurrences match source_units.jsonl multiset with unique IDs and targets 1..84"),
         (all(r["support_review"]["state"] == "unverified" for r in refs), "pointer resolution kept separate from primary-source support"),
     ]
 
@@ -1017,13 +1031,18 @@ _VERIFY_DISK_REVIEWS = True
 
 
 @check
-def pydantic_typing_and_staleness():
-    unrev_payload = build_typed_payload(DAG, receipt=None)
+def pydantic_typing_and_staleness(dag_data: dict | None = None):
+    active_dag = DAG if dag_data is None else dag_data
+    try:
+        unrev_payload = build_typed_payload(active_dag, receipt=None)
+    except ValueError:
+        unrev_payload = None
     unrev_ok = (
-        len(unrev_payload["claims"]) == len(DAG["claims"])
+        unrev_payload is not None
+        and len(unrev_payload["claims"]) == len(active_dag["claims"])
         and len(unrev_payload["reviews"]) == 0
         and unrev_payload["summary"]["counts"]["supported"] == 0
-        and unrev_payload["summary"]["counts"]["unreviewed"] == len(DAG["claims"])
+        and unrev_payload["summary"]["counts"]["unreviewed"] == len(active_dag["claims"])
         and any(c.get("depends_on") for c in unrev_payload["claims"])
     )
     trans_ok = check_transitive_assumption_invalidation()
@@ -1033,7 +1052,7 @@ def pydantic_typing_and_staleness():
             (trans_ok, "A -> B -> C + D assumption mutation flips A to STALE, ungrounds A/B/C, and preserves D"),
         ]
 
-    artifact, claims, reviews, summary = validate_pydantic_records(mutate_claim=False)
+    artifact, saved_claims, reviews, saved_summary = validate_pydantic_records(mutate_claim=False)
     _, _, _, mut_summary = validate_pydantic_records(mutate_claim=True)
     receipt_path = HERE / "records" / "check_execution_receipt.json"
     rec_data = json.loads(receipt_path.read_text(encoding="utf-8")) if receipt_path.is_file() else None
@@ -1043,19 +1062,35 @@ def pydantic_typing_and_staleness():
         full_sha256(HERE / "8_proofs.lean"),
         full_sha256(HERE / "3_paper.pdf"),
     )
-    disk_ok = (
-        rec_valid
-        and len(claims) == len(DAG["claims"])
-        and len(reviews) == len(claims)
-        and summary["counts"]["stale"] == 0
-        and summary["counts"]["unreviewed"] == 0
-        and summary["counts"]["supported"] == len(claims)
-        and summary["critical_blockers"] == []
-        and any(tc.depends_on for tc in claims)
-    )
+    disk_ok = False
+    if unrev_payload is not None:
+        active_claims = tuple(
+            TypedClaim(**{k: v for k, v in raw.items() if k != "content_sha256"})
+            for raw in unrev_payload["claims"]
+        )
+        active_summary = review_summary(active_claims, reviews)
+        saved_matches_active = [
+            (tc.claim_id, tc.content_sha256) for tc in saved_claims
+        ] == [
+            (tc.claim_id, tc.content_sha256) for tc in active_claims
+        ]
+        rebuilt_receipt_payload = build_typed_payload(active_dag, receipt=rec_data)
+        disk_ok = (
+            rec_valid
+            and saved_matches_active
+            and len(active_claims) == len(active_dag["claims"])
+            and len(reviews) == len(active_claims)
+            and saved_summary["counts"]["stale"] == 0
+            and active_summary["counts"]["stale"] == 0
+            and active_summary["counts"]["unreviewed"] == 0
+            and active_summary["counts"]["supported"] == len(active_claims)
+            and active_summary["critical_blockers"] == []
+            and rebuilt_receipt_payload["summary"] == active_summary
+            and any(tc.depends_on for tc in active_claims)
+        )
     return [
         (artifact.sha256 == full_sha256(HERE / "3_paper.pdf"), "PaperArtifact matches 3_paper.pdf SHA-256"),
-        (disk_ok, f"all {len(claims)} TypedClaim reviews earned from valid check_execution_receipt.json with non-empty depends_on"),
+        (disk_ok, f"all {len(saved_claims)} active DAG TypedClaim reviews earned from valid check_execution_receipt.json with non-empty depends_on"),
         (mut_summary["counts"]["stale"] == 1 and unrev_ok and trans_ok, "unreceipted inventory is unreviewed-only and assumption/statement mutations propagate STALE & ungrounding"),
     ]
 
@@ -1352,12 +1387,22 @@ def selftest() -> list[tuple[bool, str]]:
     led_bad_unit["citation_occurrences"][0]["source_unit_id"] = "page_999_line_999"
     led_bad_rev = copy.deepcopy(base_ledger)
     led_bad_rev["references"][0]["citation_ids"] = ["cit_9999"]
+    led_swap_occ = copy.deepcopy(base_ledger)
+    for occ in led_swap_occ["citation_occurrences"]:
+        if occ.get("id") == "cit_0084":
+            occ["source_unit_id"] = "page_002_line_088"
+            occ["page_number"] = 2
+            break
+    led_dup_cid = copy.deepcopy(base_ledger)
+    led_dup_cid["citation_occurrences"][1]["id"] = led_dup_cid["citation_occurrences"][0]["id"]
     ref_corrupt_caught = (
         any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_999, units_rows=base_units))
         and any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_bad_unit, units_rows=base_units))
         and any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_bad_rev, units_rows=base_units))
+        and any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_swap_occ, units_rows=base_units))
+        and any(not ok for ok, _ in reference_ledger_bidirectional(ledger_data=led_dup_cid, units_rows=base_units))
     )
-    res.append((ref_corrupt_caught, "selftest 9 (reference_ledger target 999, bad source_unit_id, & forged citation_ids): caught"))
+    res.append((ref_corrupt_caught, "selftest 9 (reference_ledger target 999, bad source_unit_id, swapped occ, dup cid, & forged citation_ids): caught"))
 
     # 10. Appending false arithmetic equality 106/45 = 999, missing eq tag, or forbidden hype word caught
     auth_base = (HERE / "6_review_for_the_authors.md").read_text(encoding="utf-8")
@@ -1378,7 +1423,7 @@ def selftest() -> list[tuple[bool, str]]:
     )
     res.append((smear_trap_ok, "selftest 11 (non-kernel smearing rejected & non-commuting S(ker L)<=ker L distinguished): caught"))
 
-    # 12. Unreceipted build_records emits 0 supported reviews & post-receipt DAG edit marks only edited claim STALE
+    # 12. Unreceipted build_records emits 0 supported reviews, active-DAG edits fail pydantic_typing_and_staleness, & unknown depends_on raises
     unrev = build_typed_payload(DAG, receipt=None)
     rec_path = HERE / "records" / "check_execution_receipt.json"
     rec_now = json.loads(rec_path.read_text(encoding="utf-8"))
@@ -1389,7 +1434,18 @@ def selftest() -> list[tuple[bool, str]]:
         edited_payload["summary"]["counts"]["stale"] == 1
         and edited_payload["summary"]["counts"]["supported"] == len(DAG["claims"]) - 1
     )
-    res.append((unrev["summary"]["counts"]["supported"] == 0 and unrev["summary"]["counts"]["unreviewed"] == len(DAG["claims"]) and stale_only_edited, "selftest 12 (unreceipted 0-support inventory & post-receipt edit marks claim STALE): caught"))
+    active_gate_caught = any(not ok for ok, _ in pydantic_typing_and_staleness(dag_data=dag_edited)) if _VERIFY_DISK_REVIEWS else True
+    dag_unknown_dep = copy.deepcopy(DAG)
+    for cl in dag_unknown_dep["claims"]:
+        if cl["id"] == "C7b":
+            cl["depends_on"] = list(cl.get("depends_on", [])) + ["C999_unproved_new_term"]
+            break
+    unknown_dep_rejected = False
+    try:
+        build_typed_payload(dag_unknown_dep, receipt=rec_now)
+    except ValueError:
+        unknown_dep_rejected = True
+    res.append((unrev["summary"]["counts"]["supported"] == 0 and unrev["summary"]["counts"]["unreviewed"] == len(DAG["claims"]) and stale_only_edited and active_gate_caught and unknown_dep_rejected, "selftest 12 (unreceipted 0-support inventory, active-DAG edit fails gate, & unknown depends_on rejected): caught"))
     return res
 
 

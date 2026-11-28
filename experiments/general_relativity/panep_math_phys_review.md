@@ -1,445 +1,528 @@
 # Multi-Lens Technical, Physics, and Architecture Review: `experiments/general_relativity/`
 
-**AuthorityEffect:** `None` (Read-only analytical audit; no code, Lean, Rust, or test artifacts modified)  
-**Date:** 2026-11-26  
-**Audited Scope:**
+**AuthorityEffect:** `None` (Read-only analytical audit inside `panep_math_phys_review.md`; code/Lean verification recorded from executed M3/M4 checks)  
+**Date:** `2026-11-27`  
+**Branch / Base:** `feat/gr-math-phys-review` off `5add6bb4b` + M3 remediations & M4 polish  
+**Audited Scope (5 Directories + Rust Parity Reference):**
 
-- `experiments/general_relativity/speculative/` (`6` Python scripts)
-- `experiments/general_relativity/src/gr_l1/` (`91` Python files; `724` functions)
-- `experiments/general_relativity/code/` (`4` non-test files + `26` test modules in `code/tests/`)
-- `experiments/general_relativity/lean4/` (`7` Lean 4 files)
-- `experiments/general_relativity/pyproject.toml` and `experiments/general_relativity/gr_py_refactor.md`
-- Rust parity reference: `code/rust/src/omega_general_relativity/` (`48` `.rs` files + `fixtures/regge_4d_receipt.json`)
+1. `experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/` (`28` files: `12` root, `13` `records/`, `3` `scripts/`, `8_proofs.lean` with `18` `#print axioms`-audited `NullConeAudit.*` theorems across `60` total `theorem` declarations)
+2. `experiments/general_relativity/code/` (`30` `test_*.py` unit/integration suites alongside `conftest.py` passing `390/390`; `code/tests/e2e/` `8` suites with `137` tests at `78 passed, 59 failed`; `README.md`, `run_notebook.ps1`, `higgs_pure_linear_certificate.json`, `latest_ddc_trace.json`)
+3. `experiments/general_relativity/src/gr_l1/` (`97` Python files, `1016` functions, `168` `Result`-returning functions, `294` `raise` statements, `0` `assert` statements, `228` public `Any` occurrences, `98` top-level `dict[...]`/`Dict[...]` returns, `0` Pydantic v2 wire DTOs)
+4. `experiments/general_relativity/speculative/` (`9` Python modules + `speculative/llm.txt`; `12/12` `pytest`, `mypy --strict` `0` across `9` files, `ruff` `0`)
+5. `experiments/general_relativity/lean4/` (`GR002.lean` + `16` audited `GR002.*` modules + `GR002/AxiomAudit.lean` + `6` root forwarding shims = `24` `.lean` files; `420` audited declarations, `0` `sorryAx`)
+6. **Rust Parity Reference:** `code/rust/sciences/physics/relativity/general_relativity/` (`48` `.rs` files, crate `omega_general_relativity`, + `fixtures/regge_4d_receipt.json`; `0` PyO3 / `extern "C"` FFI exports; note legacy path `code/rust/src/omega_general_relativity/` is absent in this checkout)
 
-**Fixed Point (`/code-review`):** `origin/main` (`35edeff58136b1f9ec29797c020443b10e668858`) vs `feat/gr-l1-python-refactor` (`1724386abe464af1789e65ae080b897d35003b5a`; `121` files, `+20,254` lines)
+**Quantitative & Tooling Snapshot (`feat/gr-math-phys-review`, M4 Verified Baseline):**
 
-**Quantitative Snapshot (`src/gr_l1/`, `speculative/`, `lean4/`, Rust):**
-
-- `src/gr_l1/`: `91` files, `724` functions (`33` returning `Result`, `186` `raise` statements, `112` public functions annotated with `Any`, `46` functions returning untyped `dict[str, Any]`/`dict[str, object]`, `0` Pydantic v2 wire DTOs).
-- Tooling availability & gates: `importlinter` installed = `False`; `speculative/` anti-pattern scan = `4` `AP_PY_002` `MAJOR` findings (`quantum_presheaf.py:185,187,319,579`); `lean4/*.lean` = `0` `sorry`/`axiom`/`admit`/`unsafe` tokens; `code/rust/src/omega_general_relativity/` = `48` `.rs` files (`0` PyO3 / `extern "C"` FFI exports).
+- `ruff check src code/tests speculative`: **PASS** (exit `0`).
+- `mypy src/gr_l1/domain src/gr_l1/application src/gr_l1/entrypoints/claim_vs_reality_plots.py`: **PASS** (exit `0`, `84` source files).
+- `mypy --strict speculative`: **PASS** (exit `0`, `9` source files).
+- `importlinter`: **NOT INSTALLED** (exit `1`; `pyproject.toml:70-76` also omits `sympy` from `gr_l1.domain` forbidden modules).
+- `pytest code/tests --ignore=code/tests/e2e`: **PASS** (`390 passed`, `30` `test_*.py` modules).
+- `pytest speculative/test_speculative_physics.py`: **PASS** (`12 passed`).
+- `pytest code/tests/e2e/test_e2e_gr_lean4.py`: **PASS** (`13 passed`).
+- `pytest code/tests/e2e` (unfiltered): **78 passed, 59 failed** (`137` total; breakdown in §2.4).
+- `lake build` & `lake env lean GR002/AxiomAudit.lean` (in `lean4/`): **PASS** (`31` jobs, `420` audited declarations across `16` `GR002.*` modules, `0` `sorryAx`).
+- `lean 8_proofs.lean` & `scripts/gram_audit.py records/gram_example.json` (in `null_cone/`): **PASS** (exit `0`; `18` audited main theorems, `0` `sorryAx`).
+- `8_checks.py` (`--selftest`, `--emit-receipt`) & `7_paper_rewritten_checks.py` (in `null_cone/`): **PASS** (`26/26` claims, `6/6` goals, `12/12` selftest traps, exit `0`; `32/32` rewritten checks, exit `0`; `records/check_execution_receipt.json`, `records/typed_claim_reviews.json` [`26/26`], `records/claim_dag.json`, and `records/claim_dag_validation_receipt.json` refreshed).
 
 ---
 
 ## Part I — `/panep-math-and-physics-prof`: Physics & Mathematics Review (KWIK / KWIO)
 
-### 1.1 Landau Theoretical Minimum Gate
+### 1.1 Landau Theoretical Minimum Gate (5 Directories)
 
 | Claim Area | 1. INVARIANT (What Actually Holds) | 2. BOUNDARY (Declared Hypotheses & Carrier) | 3. WITNESS (Exact Certificate / Check) | 4. FALSIFIER (Counterexample / Obstruction) |
 | --- | --- | --- | --- | --- |
-| **Exact Quotient $L^1$ Repair** (`exact_lp.py`, `finite_obstruction.py`) | For finite complex $d_0$ over $\mathbb{Q}$, $\min_\alpha \|\omega - d_0\alpha\|_1 = \max\{\langle \omega, w \rangle : d_0^T w = 0, \|w\|_\infty \le 1\}$ | Finite incidence matrix over exact `Fraction`; bounded feasible LP | Primal $\alpha \in \mathbb{Q}^n$, residual $r = \omega - d_0\alpha$, dual $w$ with $d_0^T w = 0$, $\|w\|_\infty \le 1$, zero gap | Float inputs (`inf`/`nan`), missing dual witness, or $d_1 d_0 \neq 0$ |
-| **Lean 4 Leaf Modules** (`lean4/*.lean`) | Elementary identities on $\mathbb{R}^3$, $\mathbb{Q}$, and $\mathbb{N}$ scalars/triples | Hardcoded 3-tuples or scalars; no Mathlib general complex | Lean kernel normalization via `ring` / `norm_num` (`0` `sorry`, `0` custom axioms) | General $n$-simplex complexes, general $k$-forms, arbitrary $6j$ symbols, or $\inf_\alpha \|\omega - d_0\alpha\|_1$ |
-| **Hex Lattice Regge Wall** (`alpha_wall.py`, `deficit_hexwall.py`) | On planar hex disk of radius $R \ge 1$, $\sum (6 - k_v) = 6 + 18R$ with interior angle defect; boundary turning sum $= 2\pi$ | Planar equilateral triangle tiling $\{3,6\}$ in $\mathbb{R}^2$ | Explicit hex vertex/triangle enumeration; Gauss-Bonnet closure check | Boundary turning angle $\pi - k\pi/3$ removes linear $18R$ growth; 3D/4D regular simplices do not tile flat space |
-| **Wigner $6j$** (`ponzano_regge_6j.py`) | Exact rational Racah evaluation for integer spins with rational prefactor square (`{1 1 1; 1 1 1} = 1/6`) | Integer spins only, rational $\sqrt{\Delta}$ product | Exact `Fraction` single-sum arithmetic (`wigner_6j_exact`) | Half-integer spins or non-square Racah prefactors raise `ValueError`; large-$j$ cosine asymptotics unimplemented |
-| **Gauge/SM Exclusion** (`l1_sm_susy_proximity.py`, `high_energy.py`) | Zero triples in enumerated 10-group catalog attain $L^1$ target residual $0$ | Bounded finite 10-group menu; fixed feature weights | Exhaustive `10^3 = 1000` census (`is_sm=False`, `is_susy=False`) | Out-of-menu Lie groups, chiral anomaly cancellation, and experimental fermion masses are unmodeled |
-| **Regge-SM / Cosmology** (`speculative/*.py`, `l1_topological_defects.py`) | No continuum GR, QM, or SM invariant is established | Hardcoded constants or 2D / 1-site toy equations | Internal failures documented in §1.3–§1.4 below | `h` off by $5.3 \times 10^4$, `G` off by $1.4 \times 10^{-54}$, circular RGE fit, backwards $U(3)$ loop order |
+| **Exact Quotient $L^1$ Repair** (`exact_lp.py`, `finite_obstruction.py`, `QuotientL1Duality.lean`) | For finite complex $d_0$ over $\mathbb{Q}$, $\min_\alpha \|\omega - d_0\alpha\|_1 \ge \langle \omega, w \rangle$ for all duals with $d_0^T w = 0, \|w\|_\infty \le 1$; Python Bland simplex certifies equality | Finite matrices over `Fraction` / `ExactRat.Q`; bounded feasible LP (`ExactL1Result`) | `exact_lp.py:324-493`; `QuotientL1Duality.lean:1-345` (`weak_lp_duality`, `zero_gap_optimality_sufficient`) | `bool`/non-finite inputs (`Err`), unbounded pivot loop (`max_iterations`), or unformalized strong LP duality existence in Lean 4 |
+| **Simplicial Complex & Hodge** (`SimplicialComplex.lean`, `HodgeComplexGeneral.lean`, `HodgeSplitC3.lean`) | $\partial_{k-1}\partial_k = 0$, $\delta^1 \delta^0 = 0$, symmetric PSD Laplacians `lap0`/`lap1`/`lap2`, harmonic $\iff$ closed+coclosed, global $C_3$ split ratio $\le 7/3$ on $\mathbb{Q}^3\setminus\{0\}$ | Finite face-closed `FC V` and arbitrary $(m,n,k)$ `ExactRat.Q` matrices; $C_3$ fixed-cycle split bound | `ring3_h1_nontrivial` vs `tri3_h1_trivial`; `quadForm_lap1_decomp`; `hodge_split_global_ratio_le` | Rank-nullity, simplicial incidence binding inside `HodgeComplexGeneral`, orthogonal Hodge direct-sum existence, and general $C_n$ inflation remain unformalized |
+| **Wigner $6j$ & Schläfli Cone** (`ponzano_regge_6j.py`, `ponzano_regge.py`, `PonzanoRegge6j.lean`) | Exact `Fraction` Racah sum; $S_4$ symmetries on integer `Admissible6j`; Roberts exterior $\cos(S_R + \pi/4)/\sqrt{12\pi V}$; 2-step discrete Schläfli path variation | Integer spins (exact) / half-integer log-factorial; strictly positive Cayley-Menger volume cone $V^2 > 0$ | `wigner_6j_exact`, `wigner_6j_float`, `evaluate_schlafli_path_bound`; `PonzanoRegge6j.lean` (`racahZTerm_swap_cols_12`) | `V^2 <= 0` or `bool`/`NaN`/`inf` (`ValueError`); full Racah $6j$ orthogonality / Biedenharn-Elliott pentagon identity and analytic $j^{-5/2}$ error bound unproved |
+| **Exact Quantum Presheaf & $U(3)$** (`domain/presheaf/`, `holonomy.py`, `speculative/quantum_presheaf.py`) | Zero-float `BasicMatrix[GaussianRational]` causal presheaf with unbounded `1 << max(1, past)` dimension, $\mathbb{Q}$-rank $\check{H}^1$, unitary decoherence $\operatorname{Tr}(K_\beta \rho K_\alpha^\dagger)$, and forward 9-DOF Haar $U(3)$ loop product | Finite acyclic posets; Hermitian PSD trace-1 $\rho$ (`speculative/` uses float64/complex128 `numpy`); Born rule postulated | `try_overlap_compatibility`, `try_cech_h1_dimension`, `decoherence.py:296-343`, `holonomy.py:151-195` | Hasse-compatible states with marginal trace distance $1$ (`evaluate_overlap_compatibility`); `born_rule_derived=False`; non-Born Sorkin $I_3 \neq 0$ |
+| **Null-Cone Area-Clock, $106/45$, UV, AdS & Schur** (`null_cone/8_proofs.lean`, `scripts/gram_audit.py`) | Discrete weighted Cauchy-Schwarz, conditional $A \propto \ell^2$, cleared-denominator `106/45` & `x^2=257/347`, finite-carrier `spectral_markov_rank_bound`, `L1` product factorization, `Fin d -> Int` Schur orthogonal residual | Finite `Nat`/`Int`/`Fraction` carriers and PSD Gram matrices; classical Schwarzschild saddle `(5.66)` | `8_proofs.lean:74-1023` (`18` audited main theorems); `gram_audit.py` on `records/gram_example.json` | `[P_clock, P_Q] != 0`, non-uniform `f_N(L) = N/(L+N)`, paired zero vs negative AdS subrows, partial-sample Schur bias, and continuum `O1`–`O6` obligations |
+| **Hex Wall, Gauge/SM Exclusion & Speculative Controls** (`alpha_wall.py`, `l1_sm_susy_proximity.py`, `speculative/*.py`) | Planar $\{3,6\}$ interior sum $6+18R$ vs boundary turning sum $2\pi$; zero 3-2-1 matches in 10-group catalog; explicit round-trip flags for $(c,\hbar,G)$ and RGE fits | Planar equilateral tiling; 10/20-group finite menus; `default_si_comparison_is_round_trip=True` | `high_energy.py`, `l1_sm_susy_proximity.py`, `speculative/test_speculative_physics.py` (`12/12`) | Regular 3D/4D simplices do not tile $\mathbb{R}^3/\mathbb{R}^4$; `independently_determines_si_constants=False`; `h, G, alpha, gamma_BI, v, Lambda` not derived |
 
-### 1.2 KWIK — Know What It Knows (Verified Finite Results)
+### 1.2 KWIK — Know What It Knows (Verified Finite Results Across 5 Directories)
 
-#### A. Lean 4 Formalizations (`experiments/general_relativity/lean4/*.lean`)
+#### A. Lean 4 Formalizations (`experiments/general_relativity/lean4/` & `null_cone/8_proofs.lean`)
 
-All 7 Lean 4 files formalize small, axiom-clean (`0` `sorry`/`axiom`/`admit`/`unsafe`) arithmetic facts on fixed $\mathbb{R}^3$, $\mathbb{Q}$, or $\mathbb{N}$ objects—no general manifolds, simplicial complexes, Lie groups, or asymptotics:
+Toolchain: `leanprover/lean4:v4.33.0`, zero external dependencies (zero `Mathlib`, zero `Std`).
 
-| File | Theorems Established | Actual Carrier & Narrow Scope |
+- **`lean4/` (`GR002` package, `24` `.lean` files):** `lake env lean GR002/AxiomAudit.lean` (`467` lines) checks **`420`** declarations across all **`16`** `GR002.*` modules with **`0`** `sorryAx` and only Core Lean 4 axioms (`propext`, `Classical.choice`, `Quot.sound`):
+
+| Module (`lean4/GR002/`) | Lines / Audited | Theorems & Verified Scope (Finite / Exact Carrier) |
 | --- | --- | --- |
-| [`GR002.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/GR002.lean#L1-L7) | Module aggregator (`6` imports) | None |
-| [`HodgeDiracSUSY.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/HodgeDiracSUSY.lean#L10-L38) | `d1_d0_nilpotent` ($d_1(d_0(\alpha)) = 0$); `delta1_is_3_identity` ($\Delta_1 w = 3w$) | Hardcoded linear maps on $\mathbb{R} \times \mathbb{R} \times \mathbb{R}$ (`K_3` triangle) via `ring`. No spacetime SUSY or Dirac operator. |
-| [`HodgeSplitC3.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/HodgeSplitC3.lean#L12-L47) | `e0_split_inflation`, `e1_split_inflation`, `e2_split_inflation` ($R_{\text{split}} = 7/3$ at basis vectors); `nonzero_equal_ratio` | Hardcoded $\mathbb{R}^3$ formulas; `d0` (`L12`) is unused; $7/3$ is checked only at the 3 standard basis points via `norm_num`, not shown to be a supremum over $\mathbb{R}^3 \setminus \{0\}$. |
-| [`LinearEnergy.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/LinearEnergy.lean#L10-L54) | Absolute scaling of $\|\cdot\|_1$ on $\mathbb{R}^3$ and unique zero at $t=0$ for $\lvert t \rvert \Phi$ ($\Phi > 0$) | Does not formalize the quotient infimum $\inf_\alpha \|\omega - d_0\alpha\|_1$. |
-| [`PonzanoRegge6j.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/PonzanoRegge6j.lean#L10-L24) | `racah_sum_is_96` ($-24 + 120 = 96$); `regular_fixture_arithmetic_equals_one_sixth` ($\frac{1}{576}\cdot 96 = \frac{1}{6}$) | Hardcoded constants `z3_term := -24`, `z4_term := 120`, `prefactor := 1/576`. No factorials, Racah summation, triangle rules, or asymptotics. |
-| [`ReggeDeficit.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/ReggeDeficit.lean#L15-L40) | `total_units_formula` ($24 + 18(R-1) = 6 + 18R$ for $R \ge 1$); monotonicity; `(6 + 18R)·π/3` | Natural-number arithmetic; no planar hex mesh vertices/triangles, dihedral angles, or Gauss-Bonnet. |
-| [`TopDimensionVanishing.lean`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/lean4/TopDimensionVanishing.lean#L10-L22) | `cochain_dim_zero_above_top` (`k > D -> (if k <= D then 1 else 0) = 0`) | Tautological `if`-unfolding on $\mathbb{N}$; no cochain modules $C^k(K)$. |
+| `ExactRat.lean` | `1292` / `185` | Ordered-field arithmetic and `iabs`/`qabs` lemmas over `ExactRat.Q` (`qabs_zero`, `qabs_of_nonneg`, `qabs_of_nonpos`, `int_sq_nonneg`, `int_eq_of_pos_mul_eq`, etc.). |
+| `QuotientL1Duality.lean` | `345` / `20` | Arbitrary `(m n : Nat)` over `ExactRat.Q`: `weak_lp_duality`, `quotient_inf_ge_dual_pairing`, `gauge_pairing_invariant`, `isRepairInf_gauge_invariant`, `zero_gap_optimality_sufficient`, `complementary_slackness_implies_zero_gap`, weighted `List E` counterparts, `concrete_rational_dual_witness`. |
+| `SimplicialComplex.lean` | `542` / `54` | Arbitrary finite face-closed complexes `FC V`, `dd` ($\partial^2 = 0$), `delta_sq` ($\delta^2 = 0$), quotient `H1 K`, decidable `deltaDec`, `ring3_h1_nontrivial` vs `tri3_h1_trivial`. |
+| `HodgeComplexGeneral.lean` | `177` / `21` | Arbitrary `(m n k : Nat)` exact-rational matrix Laplacians `lap0`/`lap1`/`lap2` (`lap1_symmetric`, `quadForm_lap1_decomp`, `quadForm_lap1_nonneg`, `hodge_kernel_iff_harmonic`, `hodge_intertwining`). |
+| `HodgeSplitC3.lean` | `187` / `9` | Upgraded from basis points to global `hodge_split_global_l1_bound`, `hodge_split_global_ratio_le` ($\le 7/3$ on `Rat^3 \ {0}`), and `hodge_split_global_supremum_attained`. |
+| `HodgeDiracSUSY.lean` | `55` / `3` | `d1_d0_nilpotent`, `delta1_is_3_identity`, `delta0_is_3_minus_sum` on `Rat^3` (`K_3` triangle linear algebra only). |
+| `PonzanoRegge6j.lean` | `511` / `40` | `racah_111_111_prefactor_sq_and_sum` (`1/6`), `roberts_exterior_plus_interior_eq_pi_sum`, `roberts_exterior_ne_interior_when_nonorthogonal`, 2-step Schläfli variation (`discrete_path_action_bound_two_step`, `coordinate_monotone_two_step_eq_endpoint`, `nonmonotone_path_variation_exceeds_endpoint`), general integer `AdmissibleTriad`/`Admissible6j`/`triadDeltaSq`/`racahZTerm` + `S_4` symmetries. |
+| `LinearEnergy.lean` | `140` / `13` | `norm_scal_homogeneity`, `linear_energy_scaling`, unique zero at `t = 0` for $\lvert t \rvert \Phi$ ($\Phi > 0$). |
+| `ReggeDeficit.lean` | `107` / `11` | `hex_disk_interior_deficit_vanishes`, `hex_disk_total_turning_eq_two_pi`, `rhombus_wall_turning_eq_two_pi`, `naive_2pi_boundary_artifact_units_formula` ($24 + 18(R-1) = 6 + 18R$), `naive_minus_turning_spurious_excess`. |
+| `TopDimensionVanishing.lean` | `43` / `3` | `cochain_dim_zero_above_top`, `dim_3_cochains_vanish_on_2_complex`, `complex_simplices_empty_above_top`. |
+| `RestrictionContractivity.lean` | `344` / `11` | `isRepairInf_of_isRepairMin`, `sumOver_map_le_of_nonneg`, finite restriction contractivity over `ExactRat.Q`. |
+| `LossCocycle.lean` | `104` / `5` | `loss_cocycle_additivity`, `cochain_map_contractive_transport`, `coarseSum2_contractive`, `coarse_loss_cocycle_witness`. |
+| `LorentzNormObstruction.lean` | `416` / `17` | `basis3_signature_2_1`, `N3_witness_properties`, `B3_conjugates_N3_to_two_N3`, `basis4_signature_3_1`, `N4_witness_properties` (boost/signature obstruction to entrywise $L^1$ invariance). |
+| `NonlinearL1Bound.lean` | `196` / `11` | `dotVec_le_l1Norm_of_linf_le_one`, `conditional_nonlinear_l1_lower_bound_of_ball_rem` (ball remainder lower bound). |
+| `GramSchurCompleteness.lean` | `629` / `14` | Finite rational Gram Schur complement completeness and non-negativity identities (`sumFin_id_left`, etc.). |
+| `PhaseClosureCounterexample.lean` | `148` / `3` | `fixed_rational_turn_phase_closure_counterexample` (`(1,1,1)` at $2\pi/3$), `unit_turn_phase_closure_iff_dvd`, `interval_phase_closure_implies_zero_charge`. |
 
-#### B. Disciplined / Salvaged Core in `src/gr_l1/`
+- **`algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean` (`1044` lines):** Compiles directly via `lean 8_proofs.lean` (exit `0`, `0` `sorryAx`), auditing **`18`** main `NullConeAudit.*` theorems (`L1027-1044`) across **`60`** total `theorem` declarations:
+  - Area-clock & boost: `weighted_cauchy_schwarz` (`L74`), `cauchy_schwarz_area_clock_bound` (`L112`), `cycle_variance_bound_and_sign_obstruction` (`L156`).
+  - Sen `106/45` & Footnote 23: `sen_log_coefficient_and_fn23_consistency` (`L140`).
+  - UV modes & spectral Markov: `angularMultSum_closed` (`L201`), `zero_point_angular_sum_diverges` (`L215`), `second_arg_invariant_pred_unbounded_and_penalty_bound` (`L234`), `two_cutoff_mode_cost_bounds` (`L260`), `infinite_mean_finite_cutoff_mass` (`L276`), `bessel_orth_ineq` (`L555`), `spectral_markov_rank_bound` (`L645`), `spectral_markov_rank_bound_le` (`L795`).
+  - Rank-1 projector & disjoint cut: `given_rank_one_projector_sandwich` (`L814`), `rank_one_projector_idempotent_of_unit` (`L826`), `nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below` (`L842`), `disjoint_product_l1_sum_factorizes` (`L900`), `disjoint_cut_paired_zero_vs_neg_subset` (`L917`).
+  - Schur Gram completeness: `int_additive_defect_vanishes_iff_zero` (`L928`), `gram_orthogonal_residual_iff_in_span` (`L943`), `gram_example_schur_witness` (`L1009`).
 
-Modules that accurately report their finite boundaries and explicit non-claims (`AuthorityEffect: None`):
+#### B. Remediated & Disciplined Core in `src/gr_l1/`
 
-- **Exact finite solvers:** [`exact_lp.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/exact_lp.py#L176-L368) runs pure-`Fraction` Bland simplex emitting dual witness $w$ with $d_0^T w = 0$, $\|w\|_\infty \le 1$, and zero duality gap; [`finite_obstruction.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/finite_obstruction.py#L195-L269) executes exact `Fraction` Gauss-Jordan classification with a dual period witness; [`network_simplex/boundary.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/network_simplex/boundary.py#L107-L140) solves exact integer min-cost flow for $\Phi_1$.
-- **Exact combinatorics & epistemic fences:** [`alpha_wall.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/alpha_wall.py#L57-L85) builds axial hex disks and verifies $\sum(6-k_v) = 6 + 18R$ while explicitly setting `is_qed_theorem: False`, `formula_selected_post_hoc: True`, `wall_selects_formula: False`, `born_rule_derived: False` (`L127-129, 170-173`). [`path_kernel_lift.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/path_kernel_lift.py#L118-L166) counts exact hex shortest paths $\binom{n}{\min(|x|,|y|,|z|)}$ and flags `born_derived_here: False`, `physical_identifications_proved: False`. [`ponzano_regge_6j.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge_6j.py#L30-L67) evaluates exact `Fraction` Racah sums for rational-prefactor integer spins (`{1 1 1; 1 1 1} = 1/6`). [`climb.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/climb.py#L50-L211) enumerates `SU(2)` triads and verifies $Q^2 = (d_0^* d_0, d_0 d_0^*)$ on $C_3$ with `physical_susy_identification: False`. [`walk.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/walk.py#L92-L344) records a 5-rung toy arithmetic ledger with explicit `lifts_not_taken`.
-- **Simplicial & presheaf mechanics:** [`lorentzian_regge.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py#L40-L183) builds downward-closed 4-complexes, integer $\partial_k$ / $\partial_{k-1}\partial_k = 0$, and combinatorial 1->5 Pachner refinement. [`causal_set.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/presheaf/causal_set.py#L60-L90) enforces poset acyclicity and transitive closure; [`density_matrix.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/presheaf/density_matrix.py#L89-L130) implements checked trailing-qubit partial trace and trace/entrywise $L^1$ distances.
-- **Honest quarantine fences:** [`high_energy.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/high_energy.py#L46-L149) quarantines 5 high-energy numerological claims as `QUARANTINED_FALSIFIED`; [`cosmological_ads.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/cosmological_ads.py#L15-L75) rejects unsigned $|\Phi|$ as dark energy; [`horizon_boundary.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/horizon_boundary.py#L13-L90) shows $\dim H^1 = 0$ on contractible wheel disks; [`l1_sm_susy_proximity.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/l1_sm_susy_proximity.py#L109-L135) rejects 3-2-1 uniqueness over a 10-group finite menu (`is_sm=False, is_susy=False`).
+Modules operating cleanly within their declared finite carrier hypotheses and explicit non-claims (`AuthorityEffect: None`):
+
+- **Exact finite solvers (`domain/solvers/`):** `exact_lp.py:89-99, 125-163, 324-493` rejects `bool`/non-finite floats via `_to_fraction`, bounds simplex pivot loops (`max_iterations`), and emits `Result[ExactL1Result, DomainError]`; `evidence.py:147-170` enforces witness validation in `SolverResult.try_new_certified`; `finite_obstruction.py:196-260` classifies cochains with SHA-256 bindings and dual period witnesses; `hodge_primal_dual.py:146-206` retires all 8 stubs behind `_deprecated_heuristic_refusal()` (`Err(..., refusal=True)`); `network_simplex/boundary.py:107-140` computes integer min-cost flow for $\Phi_1$.
+- **Exact quantum presheaf & $U(3)$ holonomy:** `domain/presheaf/{basic_matrix,causal_set,density,density_matrix,quantum_presheaf,decoherence}.py` contains zero float/complex/numpy/scipy/cmath imports or literals (enforced by `test_presheaf_package_contains_zero_float_or_numpy_imports_and_literals`); `quantum_presheaf.py:170-177, 282-324, 534-555` removes the $2^3$ cap (`1 << max(1, past)`), checks shared-past marginal compatibility (`try_overlap_compatibility`), computes $\mathbb{Q}$-rank `try_cech_h1_dimension`, and propagates `Err` in `try_coboundary_norm`; `decoherence.py:296-428` computes exact $\operatorname{Tr}(K(\beta)\rho_{\mathrm{init}} K(\alpha)^\dagger)$ over `BasicMatrix[GaussianRational]` while flagging `born_rule_postulated=True, born_rule_derived=False`; `domain/cochain/holonomy.py:151-217` restores forward `t12_p @ t23_p @ t31_p` multiplication (`L195`), samples 9-DOF Haar $U(3)$ via Ginibre QR (`_random_u3`), and tags `alpha_provenance_note="external_arc_average_not_derived"`.
+- **Regge, 6j, Schläfli & WdW (`domain/regge/`, `application/regge/`):** `ponzano_regge_6j.py:58-181` adds `wigner_6j_float` with `bool` guard alongside exact `wigner_6j_exact`; `ponzano_regge.py:66-149, 151-225, 246-340` adds `evaluate_ponzano_regge_asymptotic`, `evaluate_roberts_exterior_convention`, `evaluate_schlafli_path_bound` inside $V^2 > 0$, plus M4 `_validate_real_seq` (`L115-134`) rejecting `bool`/`NaN`/`inf` (`test_ponzano_regge_rejects_bool_and_nonfinite_inputs` at `test_regge_deficit_and_6j.py:165-209`); `l1_regge.py:968-1049, 1117-1194` converts fixed-valency checks into explicit 0-DOF tables (`evaluate_fixed_3d_valency_table`, `evaluate_fixed_4d_valency_table`) and adds `solve_rational_affine_l1_ball_step`; `wdw_constraint.py:32-44, 79-115, 445-773` fixes `(min, max)` edge lookup, `1 / dual_volume` scalar curvature (`L110`), `compute_barycentric_dual_volumes`, `(1,5)` `dewitt_supermetric_tetrahedron`, `evaluate_dirac_bracket_residual`, `evaluate_coupled_wdw_system`, and `solve_exact_wdw_quotient_checked`.
+- **Pipelines, fences, quarantine & Rust receipt bridge:** `higgs_certificate.py:46-189` and `l1_topological_defects.py:93-150, 212-343` call live `solve_exact_l1_quotient_checked`, drop fabricated `lean4_proof_witness` strings, and set `is_pure_topological_derivation=False`, `is_dark_energy_derived=False`; `entrypoints/run_notebook.py:31-123` uses `nbclient`/`nbformat` with ROP `Result`; `entrypoints/claim_vs_reality_plots.py:21-25, 109, 178-184, 239` narrows `Mapping` types cleanly (`mypy` `0` errors); `infrastructure/rust_bridge/regge_4d_receipt.py:129-250, 381-461` enforces exact `type(v) is bool/int/str` guards, `closed_s4`, `refinement`, `holonomy_identity`, and `Fraction(1, 576)` Cayley-Menger parity; `infrastructure/legacy_quarantine/*.py` enforce `is_valid=False` and `authority_effect="None"` fail-closed.
+
+#### C. Repaired Speculative Suite (`experiments/general_relativity/speculative/`)
+
+All 6 historical monoliths (originally 26,433 lines) have been decomposed into 9 ROP Python modules + `speculative/llm.txt` (`12/12` `pytest`, `mypy --strict` `0`, `ruff` `0`):
+
+- `core.py`: `_exact_typed_equal` array-safe `Ok`/`Err`, `guard_int`/`guard_finite_float`/`guard_nonnegative_float`/`guard_positive_float`, and 3-state `LandauReceipt` (`PASS | FAIL | NOT_RUN`).
+- `dimensional_reduction.py`: overflow/underflow-safe scaling flagging default SI values via `default_si_comparison_is_round_trip=True`, `independently_determines_si_constants=False`.
+- `quantum_presheaf.py` (`1241` lines): float64/complex128 `DensityMatrix` validation, axis-permuted `partial_trace_qubits`, `initial_factors`-bound `DecoherenceFunctional`, `CechCohomology` unassigned-edge `Err` propagation, `evaluate_overlap_compatibility` counterexample, and `sorkin_status="NOT_RUN"` guard (`born_rule_postulated=True, born_rule_derived=False`).
+- `l1_defect_combinatorics.py` (`810` lines), `spectral_rg_stability.py`, `transport_holonomy_tiling.py`, `gauge_selection_rge.py`, `__init__.py`, `test_speculative_physics.py`: midpoint `d_out` fix, exact integer Laurent $\sum_k N_k^2$ cross-checked against `Fraction`, Cholesky PSD warning on non-orthogonal eigenvectors, $C_5$ TV vs cluster-carrier $L^\infty$ state discrepancy (`0.25`), Taylor $1 - \operatorname{sinc}(h)^2$, full $U(3)$ matrix covariance $\|W'_{\text{fwd}} - V_1 W_{\text{fwd}} V_1^\dagger\|_F$, and explicit $\alpha_i \le 0.5$ / `signal_lower_bound` separation.
+
+#### D. Null-Cone Dissection Bundle (`experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/`)
+
+Contains `28` files (`12` root: `1_README.md`, `2_dag.json` [`6` goals, `26` claims, `8` withdrawn], `3_paper.pdf` [83 pp., SHA-256 `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af`], `3_paper.md`, `4_replies.md`, `5_dissection.{md,pdf}`, `6_review_for_the_authors.md`, `7_paper_rewritten.md`, `7_paper_rewritten_checks.py`, `8_checks.py`, `8_proofs.lean`; `13` files in `records/`; `3` scripts in `scripts/`). Verified passing artifacts: `lean 8_proofs.lean` (`0` exit, `18` audited main theorems, `0` `sorryAx`), `8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps, exit `0`), `7_paper_rewritten_checks.py` (`32/32`, exit `0`), `scripts/gram_audit.py records/gram_example.json` (`0` exit, matching `gram_example_schur_witness`), `3_paper.pdf` & `5_dissection.{md,pdf}` SHA-256 custody, and `records/claim_dag_validation_receipt.json` (`3/3` negative controls `true`).
 
 ### 1.3 Hardcoded / Imported Physical Constants & Structural Assumptions
 
-| Imported Constant / Assumption | Source Locations | How Treated / Misrepresented |
+| Imported Constant / Assumption | Source Locations (Worktree) | Current Treatment & Epistemic Status |
 | --- | --- | --- |
-| `H_SI`, `C_SI`, `G_SI`, `L_PLANCK`, `T_PLANCK = L_PLANCK/C_SI`, `ALPHA_EM = 1/137.036` | [`03_bounty_602_dimensional_reduction.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/03_bounty_602_dimensional_reduction.py#L34-L41) | Circularly reused to recover `C_SI = L_PLANCK/T_PLANCK` while claiming to derive `h, c, G` |
-| `QED_ALPHA_INV = 137.035999177` | [`alpha_wall.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/alpha_wall.py#L12), [`walk.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/walk.py#L156) | Explicit NIST 2022 reference constant (`is_qed_theorem: False`) |
-| `ALPHA_EM_INV_MZ = 127.9`, `alpha_s(M_Z) = 0.118`, `M_Z = 91.2`, `M_PLANCK = 1.22e19` | [`master_l1_derivation.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/master_l1_derivation.py#L7331-L7579) (and duplicate `Topological Constraint...py`) | Both `alpha_em(M_Z)` and `alpha_s(M_Z)` are fit targets solved for `(M_SUSY, M_GUT)`, then printed as `"DERIVED PREDICTIONS"` (`L7572-7579`) |
-| `M_GUT = 1.7e16`, `M_SUSY = 800`, `M_Z = 91.1876`, `delta_running = 9.0`, `v = 246` | [`gut_l1_derivation.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/gut_l1_derivation.py#L756-L1283), [`Constraint-Based Selection...py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/Constraint-Based%20Selection%20of%20Gauge%20Structure%20from%20L1%20Topology.py#L978-L1993) | Scan-tuned mass scales + hardcoded `+9.0` IR offset to match `137.0` |
-| SM/MSSM 1-loop $\beta$-coeffs (`33/5, 1, -3`; `41/10, -19/6, -7`) & $SU(5)$ `k = 5/3` | `gut_l1_derivation.py:766-1178`, `Constraint-Based Selection...py:988-1883`, `master_l1_derivation.py:7348-7858` | Imported from $SU(5)$ GUT / QFT while claiming $SU(5)$ is falsified (`execute_39`) |
-| `immirzi_gamma = 0.274066` | [`monte_carlo.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/monte_carlo.py#L151), [`l1_regge.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/regge/l1_regge.py#L78), [`l1_topological_defects.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py#L194) | Imported LQG black-hole entropy parameter; un-derived |
-| `d = 4`, signature `(-,+,+,+)` | [`lorentzian_regge.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py#L114-L277), [`cauchy_sandwich.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/cauchy_sandwich.py#L75) | Hardcoded ambient $\mathbb{R}^{1,3}$ embedding and `eta = [-1,1,1,1]` |
-| `Lambda ~ 1e-122`, $4\pi^3 + \pi^2 + \pi$ | `master_l1_derivation.py:10506-10510`, `alpha_wall.py:30-32` | Explicit comment placeholder (`Lambda`) and flagged post-hoc numerology (`alpha`) |
+| `l_P`, `t_P`, `m_P`, `c = l/t`, `hbar = m*l*c`, `G = (l/m)*c^2` | `speculative/dimensional_reduction.py` | **Repaired:** explicit `default_si_comparison_is_round_trip=True`, `independently_determines_si_constants=False` (retires old `h` `5.3e4x` / `G` `1.4e-54x` false claims) |
+| `QED_ALPHA_INV = 137.035999177`, `4*pi^3 + pi^2 + pi` | `src/gr_l1/domain/regge/alpha_wall.py:12,30-32`, `walk.py:156` | Explicitly tagged NIST 2022 reference (`is_qed_theorem: False`, `formula_selected_post_hoc: True`) |
+| `ALPHA_EM_INV_MZ = 127.9`, `alpha_s(M_Z) = 0.118`, `M_GUT`, `M_SUSY`, `M_Z`, `v = 246`, SM/MSSM $\beta$-coeffs | `speculative/gauge_selection_rge.py`, `src/gr_l1/application/pipelines/pure_diagnostics.py:83-90` | **Separated:** `gauge_selection_rge.py` separates conditional 20-group filter & $\alpha_i \le 0.5$ perturbativity from microcausality; `pure_diagnostics.py:89` falls back to `natural_scale = 1.0` when unscaled |
+| `immirzi_gamma = 0.274066` | `src/gr_l1/domain/regge/monte_carlo.py:211`, `application/regge/l1_regge.py:78,1009-1035`, `domain/fences/barbero_immirzi.py:12`, `cosmological_ads.py:12` | Imported LQG black-hole entropy parameter; `l1_regge.py` isolates optional `ExternalBarberoImmirzi` ansatz diagnostic from classical action |
+| `d = 4`, signature `(-,+,+,+)` / ambient $\mathbb{R}^{1,3}, \mathbb{R}^3$ | `src/gr_l1/domain/regge/lorentzian_regge.py:114-277`, `cauchy_sandwich.py:75`, `bianchi.py:15-53` | **Undischarged:** ambient $\mathbb{R}^{1,3}$ / $\mathbb{R}^3$ coordinate containers and `eta = [-1,1,1,1]` remain un-derived |
+| `x^2 = 257/347` (Sen `106/45`), `Z_beta < infinity` | `null_cone/7_paper_rewritten.md`, `8_proofs.lean:140,842`, `3_paper.md` (p.47) | Pinning conflict in `3_paper.md` p.47 (`l(D)/r_h` free vs fn. 23 pinned `x`); `Z_beta < infinity` assumed as an unproved term in disjoint-cut `(5.44)` |
 
-### 1.4 Failures, Circularities & Hand-Waved Derivations
+### 1.4 Failures, Circularities & Repairs (Discharged vs Partially Discharged vs Undischarged)
 
-#### A. All 6 Files in `experiments/general_relativity/speculative/`
+#### A. `experiments/general_relativity/speculative/` — **DISCHARGED**
 
-1. **[`03_bounty_602_dimensional_reduction.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/03_bounty_602_dimensional_reduction.py#L61-L225):**
-   - *Dimensional & magnitude failures (`L63-80`):* `h = alpha * lattice_spacing**2 / tick_duration` has dimensions $L^2 T^{-1}$ (missing mass $M$), returning `3.5359e-29` vs `H_SI = 6.6261e-34` (off by factor `5.336e4`). `G = alpha * lattice_spacing**2 * c / (2*pi)` has dimensions $L^3 T^{-1}$ (off by $M^{-1} T^{-1}$), returning `9.0955e-65` vs `G_SI = 6.6743e-11` (off by `1.363e-54`—54 orders of magnitude).
-   - *Tautology (`L83-107, 207-225`):* Never checks `h == H_SI` or `G == G_SI`; `c = L_PLANCK/T_PLANCK` holds because `L39` sets `T_PLANCK = L_PLANCK/C_SI`; `check_planck_consistency` evaluates the algebraic identity $1 = 1$; claims `"2 DOF (one scale + one alpha)"` while taking 3 inputs `(l, t, alpha)`.
-2. **[`master_l1_derivation.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/master_l1_derivation.py) (`10,643` lines) & [`Topological Constraint on the Electromagnetic Coupling Scale from a Discrete L1 Obstruction.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/Topological%20Constraint%20on%20the%20Electromagnetic%20Coupling%20Scale%20from%20a%20Discrete%20L1%20Obstruction.py) (`10,649` lines):**
-   - *Byte-duplicate pair:* Identical except for a 6-line disclaimer docstring at `L8-13` of the second file.
-   - *Dead-code indentation bug (`L14-7286`):* In 26 of the 36 `execute_*` functions (`execute_00_01_wave_sim` through `execute_25_01_observer_stability`, excepting `execute_00_paper_000_single_obstruction` at `L52`), the call invoking the inner driver (`simulate_l1_advanced()`, `run_experiment()`, `main()`) is indented 8 spaces inside the nested function itself (`L48, 168, ..., 7286`). Running the script prints 26 banners while executing zero computation or checks for the first 7,286 lines.
-   - *Circular RGE selection (`execute_26`, `L7289-7633`):* Fits `ln(M_SUSY/M_Z)` directly to experimental `alpha_s(M_Z) = 0.118` (`L7558`), sets `scale_defect = 0.0` for all SM survivors (`L7430`), hardcodes `if r[0] == "SUSY-G3H2D0"` (`L7525`), prints fit targets back as `"DERIVED PREDICTIONS"`, and misstates $D = 1 - 9/\pi^2 \approx 0.088109$ as `0.08883` (`L7322-7323`).
-   - *Beta discrepancy (`execute_30`, `L7846-7858`):* Prints 1-Higgs SM `(4.1, -19/6, -7.0)` then calculates 2HDM `(4.2, -3.0)` with arithmetic comment error `# = -19/6 + 4 + 1/3` (which would be `+7/6`).
-   - *`a = 3/pi` hand-wave & contradiction (`execute_32`, `L7970-10034`):* Restricts `S^1` to `[-pi/6, pi/6]` by dividing a DFT eigenvalue cell `[-pi/3, pi/3]` by vertex degree `2` (conflating spectral domain with spatial graph degree, `L8083-8110`), picks `cos(theta)` ad hoc (`L8174-8185`), and applies Haar invariance on a non-subgroup arc. Lines `8270-8310` show $a(N) = \operatorname{sinc}(\pi/(2N))$ is strictly *increasing* in $N$, yet `L8359` asserts `N=3 = argmax a(N)`.
-   - *Reversed $U(3)$ loop product & wrong $D$ (`execute_33`, `L10037-10128`):* Evaluates `T31' @ T23' @ T12' = (V3 L V1†)(V2 L V3†)(V1 L V2†)` (wrong order; passes only because `L = a*I_3` commutes; a non-scalar diagonal `L` gives discrepancy `0.1517`), samples 6-DOF `SO(3)*T^3` instead of 9-DOF $U(3)$ (`L10059-10070`), and equates $1 - (3/\pi)^6 = 0.241722$ with `1 - (3/pi)^2` (`L10126`).
-   - *2D plane vs 3+1D cosmology (`execute_34`, `L10130-10599`):* Extrapolates flat planar $\{3,6\}$ triangulation to 3+1D flatness, inflation, dark matter, and placeholder $\Lambda \sim 10^{-122}$ (`L10507`), failing in 3D/4D where regular simplices cannot tile flat Euclidean space ($2\pi/\arccos(1/3) \approx 5.104$, $2\pi/\arccos(1/4) \approx 4.767$).
-3. **[`gut_l1_derivation.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/gut_l1_derivation.py) (`1,424` lines) & [`Constraint-Based Selection of Gauge Structure from L1 Topology.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/Constraint-Based%20Selection%20of%20Gauge%20Structure%20from%20L1%20Topology.py) (`2,562` lines):**
-   - *Cross-file contradiction on $a(N)$:* `execute_36` (`gut_l1_derivation.py:179-233`, `Constraint-Based Selection...py:365-420`) defines $a(N) = \operatorname{sinc}(\pi(N-2)/(2N))$ (the interior half-angle explicitly rejected in `master_l1_derivation.py:8137-8141`) to force $a(5) < a(3)$ and reject $SU(5)/SO(10)/E_6$ (`execute_39`).
-   - *Group-theory & axiom errors (`execute_35, 37, 38`):* `Constraint-Based Selection...py:223-256` imposes mutually inconsistent axioms `(A1)/(A3)/(A4)` (`Z(S) = U(1)^3` is abelian), then swaps in a table filter `center == "Z_3" and simple and dim == 3` (`L311-315`); `L525, 626, 678-679` misidentifies $U(N)/U(1)$ as $SU(N)$ rather than $PSU(N) = SU(N)/\mathbb{Z}_N$. `gut_l1_derivation.py:71` falsely asserts abelian gauge fields have zero holonomy; `L76-85` asserts tracelessness implies $\det(T) = 1$; `L376-400` falsely claims $\det(U) \neq 1$ breaks $|\psi_L|^2 + |\psi_R|^2$.
-   - *Coupling, formatting, and arithmetic defects (`execute_40..48`):* `execute_40` discards discrepant $1/\alpha_2 = 30.265 \neq 1/\alpha_3 = 25.536$ (`L662-715`) and equates them by fiat; `execute_41` prints unprefixed `{alpha_em_inv:.4f}` strings (`L1063-1113`) and conflicts with `execute_43e` (`N_h=1` vs `N_h=2` beta coefficients); `execute_43b/c/d` substitute prose for Dirac Brillouin-zone checks and conflate one $SU(2)$ doublet's `(H^+, H^0)` with MSSM's `H_u, H_d`; `execute_44` (`L1878-1881`) miscomputes `Tr(Y^2) = 10/3` (actually `3`) and `Tr(T_3^2) = 2` (actually `3/2`); `execute_47/48` relabels $1/\alpha_i > 0$ at 3 scales as causal-set consistency.
-4. **[`quantum_presheaf.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/speculative/quantum_presheaf.py) (`914` lines):**
-   - Imports missing `anomalon_kernel.*` (`L53-58`); circularly hardcodes Born weights $|T|^2$ (`L394`) and Sorkin $I_3 = 0$ identity (`L429-434, 875`); computes $\|\delta^0\|$ instead of Čech $H^1$ (`L484-546`); caps local Hilbert dimension at $2^3 = 8$ (`L207`) and truncates top-left $d \times d$ blocks using `Tr(rho_a rho_b)` as amplitude (`L804-808`).
+- All 6 historical monoliths (including the `10,643`/`10,649`-line duplicate pair, `03_bounty_602_dimensional_reduction.py`, `gut_l1_derivation.py`, `Constraint-Based Selection...py`, and old `quantum_presheaf.py`) have been decomposed and repaired into 9 strict-typed modules (`core.py`, `dimensional_reduction.py`, `quantum_presheaf.py`, `l1_defect_combinatorics.py`, `spectral_rg_stability.py`, `transport_holonomy_tiling.py`, `gauge_selection_rge.py`, `__init__.py`, `test_speculative_physics.py`) + `speculative/llm.txt`.
+- Verified: `pytest speculative/test_speculative_physics.py` (`12/12`), `mypy --strict speculative` (`0` errors across `9` files), `ruff check speculative` (`0` errors).
+- Remaining bounded scope note: `speculative/quantum_presheaf.py` intentionally operates on float64/complex128 `numpy` matrices (unlike `src/gr_l1/domain/presheaf/`'s exact `Fraction`/`GaussianRational`) and stays decoupled from `exact_lp.py` (`speculative/llm.txt:5,34`).
 
-#### B. Defects in `src/gr_l1/`
+#### B. `experiments/general_relativity/src/gr_l1/` — **MIXED (Discharged vs Partially Discharged vs Undischarged)**
 
-- **Regge & Wheeler-DeWitt (`domain/regge/`, `application/regge/`):**
-  - [`l1_regge.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/regge/l1_regge.py#L37-L101): Uses `A_eq = I` in `linprog` (`L53-58`), pinning $x = |\epsilon|$ with zero optimization freedom; applies `"hinge_areas"` to 3D Regge calculus where hinges are 1D edges; uses un-derived scalar $A(\epsilon + \gamma^{-1}\sin\epsilon)$.
-  - [`monte_carlo.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/monte_carlo.py#L182-L293): Samples decoupled 1-site integers $k_i \in \{3..8\}$ without triangulation topology, then marks `status = "SOLVED"` and `certificate.is_valid = True` once `n_steps >= 3*n_hinges` despite setting `equilibrium_assertion = "NOT_CERTIFIED_BUDGET_HEURISTIC_ONLY"` (`L241`).
-  - [`wdw_constraint.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py#L57-L303): Uses positive-definite `sum(p_e^2) - R(v)` omitting $1/\sqrt{q}$ and the conformal trace term $-(\mathrm{Tr}\,\pi)^2/2$ (`L123-127, 208-209`); sets momentum constraint to raw $p_e$ quotiented by $\mathrm{im}(d_0)$ (`L99-106, 214-222`) instead of covariant divergence $D_j \pi^j_i = 0$; decouples `d_joint = [d_0; 0]` (`L146, 263`); double-counts `2 * sum(eps * l)` across vertex stars (`L57-84`) with hardcoded `dual_volume = 1.0`; lacks Poisson/Dirac constraint algebra.
-  - [`lorentzian_regge.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/lorentzian_regge.py#L194-L277) & [`cauchy_sandwich.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/cauchy_sandwich.py#L170-L223): Embedded in global flat Minkowski $\mathbb{R}^{1,3}$; omits Lorentzian dihedral/boost angles and Regge equations of motion; uses scalar `d_2 omega = 0` proxy for $SO(3,1)$ Bianchi; `apply_lapse_shift_variation` returns `d_1 beta` (in $\mathrm{im}(d_1)$ by construction); `build_sandwich_wdw_constraint_cochain` injects constants `(0.5, -0.25)`.
-  - [`bianchi.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/bianchi.py#L15-L53): Requires ambient flat $\mathbb{R}^3$ coordinates and evaluates linearized abelian $\sum \epsilon_e \hat{e} = 0$ rather than exact $SO(3)/SO(3,1)$ holonomy closure $\prod R_e = I$.
-  - [`ponzano_regge.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge.py#L92-L143): Never implements $\cos(S_R + \pi/4)/\sqrt{12\pi V}$ asymptotics; `verify_regge_action_lipschitz_bound` holds angles fixed (evaluating Holder's inequality, not Schläfli's variation inside the Cayley-Menger positive-volume cone).
-  - [`deficit_hexwall.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/regge/deficit_hexwall.py#L27-L58): Applies interior $2\pi - k\pi/3$ formula to boundary vertices, manufacturing linear defect growth that collapses to $2\pi$ under boundary turning angle $\pi - k\pi/3$.
-- **Presheaf & Holonomy (`domain/presheaf/`, `domain/cochain/holonomy.py`):**
-  - [`density_matrix.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/presheaf/density_matrix.py#L23-L27) omits $\rho = \rho^\dagger \ge 0$, $\mathrm{Tr}(\rho)=1$ checks; [`quantum_presheaf.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/presheaf/quantum_presheaf.py#L49,L153-L172) keeps the $2^3$ cap, equates $H^1$ with $\|\delta^0\|$, and swallows restriction `Err` as `0.0` (`L161-163`); [`decoherence.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/presheaf/decoherence.py#L46-L114) scales amplitude pairs by `initial_state.entry(0, 0)` (vanishing on $|1\rangle\langle 1|$), truncates subblocks, and retains the circular Sorkin $I_3 = 0$ test.
-  - [`holonomy.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/cochain/holonomy.py#L128-L164): Inherits reversed product `t31_p @ t23_p @ t12_p`, 6-DOF `SO(3)*T^3` sampler, and `1 - alpha^6` mismatch from `master_l1_derivation.py`.
-- **Fences, Pipelines, Solvers & DDA:**
-  - [`l1_topological_defects.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py#L55-L227): Hardcodes `phi_1 = 1.0` (`L55`) inside `evaluate_c3_hodge_split_inflation`; runs uncertified float LP to claim `"is_pure_topological_derivation": True`, `"Z_3 spectral mode L1 defect hierarchy"`, and `"Dark energy as irreducible mean L1 residual"` (`L173-221`) with unverified `lean4_proof_witness` strings—contradicting [`cosmological_ads.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/cosmological_ads.py#L29).
-  - [`l1_sm_susy_proximity.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/l1_sm_susy_proximity.py#L190-L199) sets triangle `even_dim=3, odd_dim=3` (hollow $C^0 \oplus C^1$), conflicting with [`hodge_dirac_susy.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/hodge_dirac_susy.py#L94-L115) (`n_even=4, n_edge=3`, Witten index `1`).
-  - [`causal_regge_cdt.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/causal_regge_cdt.py#L23-L111) injects synthetic potential $\lambda(k-6)^2$ rather than a foliation transfer matrix.
-  - [`higgs_certificate.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/pipelines/higgs_certificate.py#L22-L73), [`pure_diagnostics.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/pipelines/pure_diagnostics.py#L14-L56), [`linear_energy_obstruction.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/fences/linear_energy_obstruction.py#L66-L67), and [`claim_vs_reality_plots.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/entrypoints/claim_vs_reality_plots.py#L18-L176) fit `|phi|` to `linspace(0.1, 5.0, 50)` or plot hardcoded constants (`[1.0, 1.0, 0.9856]`, `[246.0, 1.0, 246.0]`) without running any cochain/LP pipeline.
-  - [`cascade_solver.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/dda/cascade_solver.py#L177-L338) rebinds `self.network` in `attach_normal_cell` without updating `self.dda_engine.network`; [`engine.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/dda/engine.py#L256-L355) uses stale sequential curls and mutates `self.network` back out of sync; [`router.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/dda/router.py#L48-L74) omits $d_1 d_0 = 0$ checks; [`growth_iterator.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/dda/growth_iterator.py#L98-L144) applies norm-preserving midpoint subdivision (`|u-m|+|m-v|=|u-v|`) and reports `steps=1000` on early break.
+##### 1. Discharged in `src/gr_l1/`
 
-### 1.5 KWIO — Know What It Owes Mathematics and Physics
+- `domain/solvers/exact_lp.py:89-99, 125-163, 324-493`: `bool`/non-finite guards (`_to_fraction`), bounded simplex pivots (`max_iterations`), `Err(DomainError)` instead of `OverflowError`/`RuntimeError` (`test_omc_08_exact_lp_rejects_nonfinite_and_bounds_iterations`).
+- `domain/solvers/evidence.py:147-170` & `hodge_primal_dual.py:146-206` & `finite_obstruction.py:196-260`: `try_new_certified` checks convergence/witness/gap; 8 `NotImplementedError` stubs retired behind `_deprecated_heuristic_refusal()`; `AssertionError` replaced by `RuntimeError` (`test_deprecated_solver_returns_fail_closed_refusal`).
+- `domain/presheaf/` (`basic_matrix.py`, `causal_set.py`, `density.py`, `density_matrix.py`, `quantum_presheaf.py:170-177,282-324,534-555`, `decoherence.py:296-428`): zero-float `GaussianRational` carrier, unbounded `1 << max(1, past)` local Hilbert dim, `try_overlap_compatibility`, $\mathbb{Q}$-rank `try_cech_h1_dimension`, propagated `Err`, and $\operatorname{Tr}(K(\beta)\rho K(\alpha)^\dagger)$ (`test_presheaf_unbounded_past_noncontiguous_trace_overlap_and_cech_h1`, `test_quantum_presheaf_sorkin_i3_live_initial_state_and_refusals`).
+- `domain/cochain/holonomy.py:151-217`: forward `t12_p @ t23_p @ t31_p` (`L195`), 9-DOF Haar $U(3)$ Ginibre QR (`_random_u3`), and `alpha_provenance_note` (`test_omc_06_u3_gauge_invariance_nonscalar_diagonal_link`).
+- `domain/regge/ponzano_regge_6j.py:126-181` & `ponzano_regge.py:66-149, 151-225, 246-340`: `wigner_6j_float`, Roberts exterior asymptotics, $V^2 > 0$ Schläfli variation, and M4 `_validate_real_seq` `bool`/finiteness guards (`test_wigner_6j_float_half_integer_and_asymptotic_roberts_convention`, `test_schlafli_cone_and_geometric_varying_angles`, `test_ponzano_regge_rejects_bool_and_nonfinite_inputs`).
+- `domain/fences/barbero_immirzi.py:73` & `domain/geometry/simplex.py:144-162, 259-268`: `k` clamped into `[k_min, k_max]` (no `KeyError: 6`) and `bool` guard on edge lengths.
+- `application/fences/l1_topological_defects.py:93-150, 212-343` & `application/pipelines/higgs_certificate.py:46-189` & `entrypoints/run_notebook.py:31-123` & `entrypoints/claim_vs_reality_plots.py:21-25,109,178-184,239`: live `solve_exact_l1_quotient_checked` calls, stripped `lean4_proof_witness`, honest `is_dark_energy_derived=False`, `nbclient` notebook runner, and `mypy`-clean `_as_mapping` narrowing (`test_omc_01_c3_hodge_split_inflation_and_signed_regge_action`, `test_omc_04_higgs_certificate_live_cochain_coupling`, `test_pr591_round3_finding4_notebook_missing_kernel_and_trivial_execution`).
+- `application/ddc/cascade_solver.py:95, 113-117, 167-208` & `engine.py:76-85, 121-129, 303`: `_sync_network` keeps `CascadeSolver.network` and `ddc_engine.network` synchronized; `DDCStepCert.is_valid` checks scalars & `_VALID_DDC_MOVES`; `step_ddc` rejects unknown `move_type` (`test_omc_02_hollow_3cycle_attach_normal_cell_syncs_ddc_engine`).
+- `application/solvers/dual_witness.py:95-165` & `phi_l1_lp.py:144-149` & `infrastructure/legacy_quarantine/*.py`: strict caller `tol`, removed `DivergenceFreeDual` silent bypass, fail-closed `BaseSolver.verify_output` (`authority_effect="None"`).
 
-#### What the Code Still Owes Mathematics
+##### 2. Partially Discharged in `src/gr_l1/`
 
-1. **Non-trivial Lean 4 formalization:** Formalize arbitrary finite simplicial complexes $(C_\bullet, \partial_\bullet)$, exact quotient norm $\Phi_1([\omega]) = \inf_{\alpha} \|\omega - d_0\alpha\|_1$, general Racah $6j$ symmetry/identities, planar vs boundary Gauss-Bonnet, and Čech $H^1 = \ker(\delta^1)/\mathrm{im}(\delta^0)$—replacing the current 3-tuple/scalar arithmetic files.
-2. **Intrinsic simplicial geometry & holonomy:** Compute exact Cayley-Menger areas/volumes, Euclidean and Lorentzian dihedral/boost angles inside non-degenerate simplex cones, exact non-abelian $SO(3)/SO(3,1)$ holonomy closure $\prod R_e = I$ (`O(epsilon^2)` included), and explicit Ponzano-Regge large-$j$ asymptotic error bounds.
-3. **Presheaf & cohomological repair:** Index tensor factors by causal-past event subsets (removing the $2^3$ cap), enforce $\rho = \rho^\dagger \ge 0$ and $\mathrm{Tr}(\rho)=1$, compute true $\check{H}^1$ without swallowing `Err`, replace rank-1 `rho[0,0]` weighting with $\mathrm{Tr}(C_a \rho_{\mathrm{init}} C_b^\dagger)$, and fix the reversed $U(3)$ product in `holonomy.py`.
-4. **Consistent Dual-Witness Certification & Bug Repair:** Wire [`exact_lp.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/exact_lp.py) into `DualCertifiedL1Solver`, `DdaCascadeRouter`, and `l1_topological_defects.py`; remove the vacuous `A_eq = I` LP in `l1_regge.py`; remove the hardcoded `phi_1 = 1.0` in `l1_topological_defects.py:55`; fix `CascadeSolver`/`DDAEngine` state desync and `growth_iterator.py` step accounting.
+- `application/regge/l1_regge.py:825-904, 968-1049, 1117-1194`: `A_eq=I` converted to explicit 0-DOF valency tables + exact `solve_rational_affine_l1_ball_step`, **but** `solve_regge_l1_step` (`L825-904`) still computes a float64 finite-difference Jacobian + SciPy `linprog`.
+- `application/regge/wdw_constraint.py:32-115, 116-295, 445-773`: coupled `evaluate_coupled_wdw_system`, `(1,5)` `dewitt_supermetric_tetrahedron`, and `evaluate_dirac_bracket_residual` added, **but** legacy `build_hamiltonian_scalar_constraint` / `solve_joint_wdw_constraints` (`L116-305`) remain and `_accumulate_tet_divergence` (`L587-605`, line `602`) assigns synthetic modulo axes `dir_vec[(b - a) % 3] = 1.0 / length`.
+- `domain/regge/monte_carlo.py:207-409`: `equilibrium_certified=False`, `model_scope="uncoupled_1site_k_in_3_to_8_not_4d_simplicial_mc"` added, **but** physics remains an uncoupled 1-site `k in {3..8}` sampler rather than 4D simplicial Monte Carlo.
+- `application/ddc/router.py:14-37, 56-78`, `growth_iterator.py:66-147`, `application/solvers/network_lp.py:91-312`, `phi_l1_lp.py:74-185`: `StopIteration` on `{}` fixed in `network_lp.py:267-273` and `steps=step+1` fixed in `growth_iterator.py:129`, **but** `_phi1_exact_matrix`, `_solve_l1_lp`, `solve_phi` still run float64 SciPy `linprog` and `raise` exceptions; `router.py:56` skips post-init `d1 @ d0 == 0` re-check; `growth_iterator.py:101` midpoint subdivision still cannot lower graph 0-cochain $\ell^1$ norm.
+- `infrastructure/rust_bridge/regge_4d_receipt.py:129-250, 381-461`: exact `Fraction(1, 576)` & strict JSON type guards added, **but** still reads static `fixtures/regge_4d_receipt.json` without executing live Rust / PyO3 FFI.
 
-#### What the Code Still Owes Physics
+##### 3. Undischarged in `src/gr_l1/`
 
-1. **Ab-initio constants & unification scales:** Every dimensional or SM/QFT quantity (`h, c, G`, `alpha = 1/137.036`, `gamma_BI`, `M_GUT`, `M_SUSY`, `M_Z`, `v = 246 GeV`, $\beta$-coefficients, $\Lambda$) is imported, circularly inverted, or fit-tuned. None is derived from $L^1$ combinatorics.
-2. **Genuine GR constraint dynamics & continuum limit:** Missing exact 4D Lorentzian Regge equations of motion, indefinite DeWitt supermetric $G_{ijkl}$, covariant divergence momentum constraint, Dirac hypersurface deformation algebra $\{H_\perp, H_\perp\} = D$, and triangulation-refinement convergence bounds toward smooth spacetime.
-3. **Quantum & Standard Model structure:** The Born rule ($|T|^2$, Sorkin $I_3 = 0$), chiral SM gauge representations, anomaly cancellation, $N_g = 3$ generations, and Higgs electroweak symmetry breaking are assumed, tautologically checked, or conflated in prose—not derived.
-4. **Observer Quarantine & No-Container Relativity:** `bianchi.py`, `lorentzian_regge.py`, `cauchy_sandwich.py`, and `presheaf/` depend on global $\mathbb{R}^3$ / $\mathbb{R}^{1,3}$ coordinate containers and unindexed global Hilbert/state assignments rather than observer-indexed pairings $\langle E, \rho \rangle_O$ and intrinsic edge-length relations.
+- `domain/regge/{lorentzian_regge,cauchy_sandwich,bianchi}.py`: retain global ambient $\mathbb{R}^{1,3}$ / $\mathbb{R}^3$ coordinates, scalar `d_2 omega_R`, and injected `(0.5, -0.25)` cochain constants; `49` E2E tests in `code/tests/e2e/` fail on missing F4/F5/F6 symbols (`freudenthal_bianchi`, `ordered_dual_cell_bianchi_word`, `exact_metric_returns`, `spin_lift_test`, `lorentz_norm`, `gram_audit`, `relative_extension`, `kasner`, `rhombus_wall`, `five_triangle_fan_descent`).
+- `application/pipelines/pure_diagnostics.py:89`: `natural_scale = 1.0` fallback when `scaled_masses_gev is None`; `code/higgs_pure_linear_certificate.json` checked-in file lacks the 4 new M3 live-evaluation keys.
+- `domain/ports.py:19-26`: `ExactQuotientPort` uses `-> Any` and has `0` implementers; `pyproject.toml:70-76` omits `sympy` from `domain` forbidden modules (`presentation.py:13` imports `sympy`).
+
+#### C. `null_cone/`, `lean4/`, and `code/` — Newly Discovered & Remediated Defects
+
+1. **`null_cone/8_checks.py` — REMEDIATED (`algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:237-682`, `algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:1090-1204`):** Implemented all `8` missing `2_dag.json` checks (`uv_angular_multiplicity_and_spectral_mass`, `uv_cutoff_heuristic_and_nonuniform_limit`, `spectral_markov_and_projector_lemmas`, `bounded_area_trace_iff_finite_dim`, `disjoint_factorization_and_2p_identity`, `horizon_residue_integral_and_wick`, `gram_schur_finite_completeness_lemma`, `second_variation_and_kernel_vs_commutator`), expanded `selftest` to `12` traps, and added `--emit-receipt` (`26/26` claims, `6/6` goals, `12/12` selftest traps pass, exit `0`).
+2. **`null_cone/7_paper_rewritten_checks.py` — REMEDIATED (`algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py:135-145`):** `run_checks` now evaluates the `P7` alternating geometric derivative series via positive symbol `r_pole` (`sp.summation` then substitution `exp(-a_pos)`) and passes `32/32` checks (exit `0`).
+3. **`null_cone/records/` & `scripts/build_records.py` — REMEDIATED (`algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_records.py:34-115`):** `is_valid_execution_receipt` and `build_typed_payload` now gate supported claim-review emission on `records/check_execution_receipt.json` (emitting `0` supported / `26` unreviewed when absent) and populate dependency edges; regenerated `typed_claim_reviews.json` (`26/26` supported, `0` stale), `claim_dag.json`, and `claim_dag_validation_receipt.json` (SHA-256 prefix 0cc618c79ff8).
+4. **`code/tests/e2e/` & `REGGE_WALK.md` — OPEN:** `49` missing F4/F5/F6 Python API surfaces, `test_e2e_null_cone_bundle.py:184-191` (expecting removed `sources/` PDF) plus `cargo run ... validate_claim_dag` `120.0s` timeouts without prebuilt binary, `test_e2e_tier3_cross_feature.py:251` (`18` vs `26` claims), and `test_f1_t2_ledger_to_file_links_resolve` (`5` broken Rust links in `REGGE_WALK.md`).
+
+### 1.5 KWIO — Know What It Owes Mathematics and Physics (All 5 Directories)
+
+1. **Lean 4 Mathematical Obligations (`lean4/`):** Still owes (i) **strong LP duality existence** (Farkas/Motzkin/simplex termination) in `QuotientL1Duality.lean`; (ii) finite-dimensional **rank-nullity / Betti** and subdivision-invariance theorems in `SimplicialComplex.lean`; (iii) binding `d0`/`d1` to `FC V` incidence matrices and proving **orthogonal Hodge direct-sum existence** $C^1 = \mathrm{im}\, d_0 \oplus \ker \Delta_1 \oplus \mathrm{im}\, d_1^*$ in `HodgeComplexGeneral.lean`; (iv) general $C_n$ split bound beyond $C_3$ in `HodgeSplitC3.lean`; and (v) full **Racah $6j$ orthogonality / Biedenharn-Elliott pentagon identity** and large-$j$ asymptotic remainder bounds in `PonzanoRegge6j.lean`.
+2. **Intrinsic Simplicial Geometry & Non-Abelian Holonomy (`src/gr_l1/domain/regge/`):** Still owes intrinsic edge-length / Cayley-Menger Lorentzian geometry (`lorentzian_regge.py`, `cauchy_sandwich.py`, `bianchi.py` free of ambient $\mathbb{R}^{1,3}/\mathbb{R}^3$ containers), framed non-abelian $SO(3)/SO(3,1)$ dual-cell Bianchi products $\prod_h T_h U_h^{\sigma_h} T_h^{-1} = I$ (and the missing `freudenthal_bianchi`, `lorentz_norm`, `gram_audit`, `relative_extension`, `kasner`, `rhombus_wall`, `five_triangle_fan_descent` E2E modules), and coupled 4D simplicial Monte Carlo.
+3. **Presheaf, Dual-Witness & Exact LP Integration (`src/gr_l1/`, `speculative/`):** Still owes `ExactQuotientPort` wiring into `router.py`, `network_lp.py`, `phi_l1_lp.py`, and `l1_regge.py` (replacing float64 LP/FD steps), unified `CascadeAggregate`, exact `Fraction`/`GaussianRational` global joint-state feasibility LPs for `evaluate_overlap_compatibility`, and replacement of `_accumulate_tet_divergence:602` synthetic modulo axes.
+4. **Ab-Initio Physics, Quantum Foundations & Continuum Limits:** Still owes ab-initio derivations of $(c,\hbar,G,\alpha,\gamma_{\mathrm{BI}},v,M_{\mathrm{SUSY}},M_{\mathrm{GUT}},\Lambda)$ (all currently imported or circular round trips), Born-rule derivation beyond postulation (`decoherence.py`), SM chiral anomaly / $N_g=3$ selection, genuine 4D Lorentzian Regge EoMs + Dirac bracket closure under refinement, and triangulation-refinement convergence bounds.
+5. **Observer-Indexed $\langle E, \rho \rangle_O$ Quarantine & Null-Cone `O1`–`O6`:** `null_cone/` still owes `O1` (concrete unitary rep of `(4.2d)–(4.2e)` & pure-extension $\omega$ tracking fn. 20), `O2` (closed limiting clock operator $\widehat{\bar{u}}_*$ on $\mathcal{H}_\omega$ & uniform `(L,K)` resolvent beyond fn. 18), `O3` (joint `[P_clock, P_Q] != 0` bound & boost-cut commutativity without assuming `Tr(e^{-s}) < infinity` as an unproved term), `O4` (AdS `Z_beta < infinity` without circular `(5.44)`), `O5` + Schur (dynamic $\Delta_{\mathrm{BU}}$ beyond finite PSD Gram samples & Lorentzian `(5.71)` derivation), `O6` (renormalized `(6.13)` tensor Hadamard subtraction + `S(ker E^(1)) <= ker E^(1)`), Sen p.47 `l(D)/r_h` vs fn. 23 `x = sqrt(257/347)` reconciliation, and explicit $\langle E, \rho \rangle_O$ / `AuthorityEffect: None` framing in `7_paper_rewritten.md` and `1_README.md`.
+
+### 1.6 M1/M2 Opponent API Dispatch Outcome (`debates_manifest.json`)
+
+Verified against `C:\Users\a343o\.gemini\antigravity\scratch\teamwork_tmp\debates\debates_manifest.json` (`updated_at_utc: 2026-11-27T07:35:30Z`, `AuthorityEffect: None`) and all `48` `<issue_id>.json` receipts:
+
+- **Aggregate Outcome (`48` issues = `16` M1 [`1.5-Math-1..4`, `1.5-Phys-1..4`, `1.3-1..8`] + `13` `1.4A` [`1.4A-1a..4`] + `19` `1.4B` [`1.4B-Regge-1..7`, `Presheaf-1..3`, `Holonomy-1`, `Fence-1..3`, `Pipeline-1`, `DDA-1..4`]):** **`0 SETTLED` / `0 UNSETTLED` / `48 API_FAILED`**.
+- **Sakana `fugu-ultra-v2.0` (`https://api.sakana.ai/v1/responses`, `effort: xhigh`, `stream: true`, `background: false`):** Returned HTTP `429` (`usage_limit_reached`: `"Subscription weekly limit is exhausted. ... Try again after 2026-11-30T00:00:00+00:00"`, `resets_at: 1795996800`) on all **`4`** live Round-1 probe calls (`1.5-Math-1`, `1.3-1`, `1.4A-1a`, `1.4B-Regge-1`). The remaining **`44`** issues (`14` M1 + `30` M2) were circuit-broken (`rounds_executed: 0`, `rounds: []`).
+- **OpenAI `gpt-6.2-astra` (`https://api.openai.com/v1/responses`, `effort: xhigh`, `background: true`):** Completed all **`4`** live Round-1 probes with `parse_error: null` and `verdict: "PROPOSE"`:
+  1. `1.5-Math-1` (`resp_08a61527b586c37c006b08f9ebf99887d2a4a0ed5c160e08db`, `435.06s`): proposed `KWIO15` (`FC V` ranked simplex complex, `dd`, `delta_sq`, Čech $H^1$) + `Fraction` Fourier-Motzkin solver.
+  2. `1.3-1` (`resp_02a4088f385a1c14006b08fe85df3c87d28418973e01a4c680`, `261.00s`): proposed `ScalingAudit` `[L,M,T]` determinant `2` & `(c, s*hbar, G/s)` non-identifiability witness.
+  3. `1.4A-1a` (`resp_004326834b9a442c006b092fd0876487d2b636509660bef015`, `311.74s`): proposed `ScaleAudit` `three_not_fit` & `scaling_core.py` dimension-tuple propagation catching `h*c` at `c=1`.
+  4. `1.4B-Regge-1` (`resp_086eb75a768b450c006b093111803c87d2883b2be5897d3670`, `417.81s`): proposed `ReggeTable` + `lift_ball` exact rational affine $\ell^1$ ball reduction.
+- **Why None Dual-Settled:** Fugu HTTP `429` blocked Round 1 opposing replies and Rounds 2–3 convergence on every probe, and Astra's draft Lean proposals imported `Std`/`Lean` rather than zero-dependency Core Lean 4 (`v4.33.0`). M3 independently adapted the pure Core `FC V` complex (`GR002/SimplicialComplex.lean`) and rational affine ball step (`l1_regge.py`).
 
 ---
 
 ## Part II — `/techne-code-python-principal-developer`: Architecture, Engineering, Rust Parity & Extensions
 
-### 2.1 What Is Wrong (Contract, Architecture, ROP & Parity Gaps)
+### 2.1 Contract, Architecture, ROP & Parity Status (Post-M3/M4)
 
 1. **Anemic Dicts & Missing Wire DTOs (`RULE_DDD_PROFESSIONAL_STANDARDS_001`):**
-   - `46` functions return raw `dict[str, Any]` / `dict[str, object]` across `domain/fences/`, `application/fences/`, `application/pipelines/`, and `application/solvers/network_lp.py`.
-   - `0` Pydantic v2 schemas (`BaseModel` with `ConfigDict(strict=True, extra="forbid", frozen=True)`) exist. JSON deserializers in [`regge_4d_receipt.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py#L158-L178) cast raw fields with `bool(...)` and `int(...)`, coercing string `"false"` to `True` and boolean `True` to `1`.
+   - **Remediated in part:** `regge_4d_receipt.py:129-250, 381-461` now enforces exact `type(v) is bool/int/str` checks (rejecting `"false"` / `True` coercions) and `Fraction(1, 576)` parity; `claim_vs_reality_plots.py:21-25` narrows `diag` via `_as_mapping`.
+   - **Still open:** `98` functions have top-level `dict[...]` / `Dict[...]` returns (`107` total return annotations referencing `dict`/`Dict`, `228` public `Any` occurrences across `97` files / `1016` functions in `src/gr_l1/`), and `0` Pydantic v2 DTOs exist.
 2. **Clean Architecture & Aggregate Boundaries (`RULE_CLEAN_ARCH_INWARD_001`):**
-   - [`domain/ports.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/ports.py#L13-L29) (`TraceSink`, `ExactQuotientPort`) has `0` implementers or callers (`ExactQuotientPort` returns `-> Any`).
-   - [`pyproject.toml`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/pyproject.toml#L45-L58) omits `sympy` from `domain` forbidden modules (`presentation.py:13` imports `sympy` in `domain/`) and omits `application -> infrastructure/entrypoints` contracts; `importlinter` is not installed.
-   - `domain/fences/` lacks `__init__.py` (implicit namespace package).
-   - No `CascadeAggregate`: `CascadeSolver` and `DDAEngine` hold un-synchronized mutable `network` references (`cascade_solver.py:177` vs `engine.py:355`).
-   - Dead exports & duplication: [`hodge_primal_dual.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/hodge_primal_dual.py#L145-L186) exports 8 `NotImplementedError` stubs; `dual_witness.py` and `degree2_dual_witness.py` share ~95% duplicated code; `legacy_quarantine/solver.py:199,224` maintains an unused import-time `_SOLVER_REGISTRY`.
-3. **Partial ROP & Unhandled Failure Paths (`RULE_ROP_RESULT_MONAD_001`):**
-   - Only `33` of `724` functions return `Result` (`8` modules import `gr_l1.domain.result`), vs `186` `raise` statements, `4` production `raise AssertionError` calls ([`finite_obstruction.py:214-236`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/finite_obstruction.py#L214-L236)), `float("nan")` sentinels (`hodge_split_c3.py:44,63`), and silent LP failures (`network_lp.py:90-101`).
-   - [`exact_lp.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/domain/solvers/exact_lp.py#L71-L105,L276-L283) accepts floats, lets `Fraction(float("inf"))` raise uncaught `OverflowError`, runs an unbounded `while True:` simplex loop, and raises `RuntimeError` inside `solve_exact_l1_quotient_checked`.
-   - [`phi_l1_lp.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/application/solvers/phi_l1_lp.py#L80-L85) catches `ValueError` from `DivergenceFreeDual.create(...)` and silently bypasses validation via direct constructor instantiation.
-4. **Rust PROD Parity & FFI Seam (`RULE_FFI_RESULT_PARITY_001`, `RULE_FFI_SEAM_ISOLATION_001`):**
-   - [`code/rust/src/omega_general_relativity/`](file:///C:/Users/a343o/source/repos/omega_codex/code/rust/src/omega_general_relativity/src/lib.rs) contains `48` `.rs` files (`exact_regge/` over `BigRational`, `cayley_menger`, `certified_dihedral`, `hamiltonian_constraint`, `spin_foam`, etc., plus `src/bin/regge_4d.rs`), yet `Cargo.toml` defines `0` `pyo3` / `cdylib` / `extern "C"` exports.
-   - [`regge_4d_receipt.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py#L189-L207) reads one static checked-in JSON fixture, casts `Fraction(1, 576)` to `float` (`tol=1e-12`), and ignores `closed_s4`, `refinement`, `holonomy_identity`, and `manufactured_bound_*` checks. (Rust also retains dead scaffold symbols `BoundaryError_c462cb37` in `lib.rs:18-20` and `BoundaryRecordf0704ae3` in `bin/regge_4d.rs:369-450`.)
+   - **Remediated in part:** `domain/fences/__init__.py` exists; `hodge_primal_dual.py:146-206` retired its 8 `NotImplementedError` stubs; `CascadeSolver._sync_network` (`cascade_solver.py:113-117, 167-208`) synchronizes `ddc_engine.network`; `dual_witness.py` and `degree2_dual_witness.py` share `_dual_witness_core.py`.
+   - **Still open:** `domain/ports.py:19-26` (`ExactQuotientPort`) still returns `-> Any` with `0` implementers (`TraceSink` is implemented by `DDCTraceRecorder.emit` at `trace_recorder.py:100`); `pyproject.toml:70-76` omits `sympy` from `domain` forbidden modules (`domain/cochain/presentation.py:13` imports `sympy`); `importlinter` is not installed (`exit 1`); `CascadeSolver` and `DDCEngine` still do not share a single `CascadeAggregate`.
+3. **ROP Convergence & Failure Paths (`RULE_ROP_RESULT_MONAD_001`):**
+   - **Remediated in part:** `Result`-returning functions increased to `168` (`0` `assert` in `src/`); `exact_lp.py`, `evidence.py`, `finite_obstruction.py`, `domain/presheaf/`, `l1_regge.py` (new functions), and `entrypoints/run_notebook.py` (`nbclient` replacing raw `exec()`) convert key failure paths to `Result` or explicit errors.
+   - **Still open:** `294` `raise` statements remain (`application/solvers/network_lp.py`, `phi_l1_lp.py`, `application/ddc/router.py`, `l1_regge.py:825-904` float64 FD+LP); `trace_recorder.py:125` uses wall-clock `time.time()` with no injectable clock and keeps `_global_recorder` (`L156`).
+4. **Rust PROD Parity & FFI Seam (`RULE_FFI_RESULT_PARITY_001`):**
+   - `code/rust/sciences/physics/relativity/general_relativity/` holds `48` `.rs` files (`omega_general_relativity` crate, `exact_regge/`, `bin/regge_4d.rs`, `fixtures/regge_4d_receipt.json`) with `0` PyO3 / `cdylib` exports; `regge_4d_receipt.py` still validates a static JSON fixture rather than invoking a live Rust binary or PyO3 FFI boundary.
 5. **Packaging, Entrypoints & Artifact Hygiene:**
-   - [`pyproject.toml`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/pyproject.toml#L10) declares only `numpy` (omitting runtime dependencies `scipy`, `sympy`, `matplotlib`) and has no `uv.lock`.
-   - [`code/run_notebook.ps1`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/code/run_notebook.ps1#L4) invokes nonexistent `code/run_notebook.py`; [`entrypoints/run_notebook.py`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/src/gr_l1/entrypoints/run_notebook.py#L16-L36) targets nonexistent `jupyter_notebooks/reviewer_constraint_closure_l1.ipynb` via `exec()` + `except Exception`; [`code/README.md`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/code/README.md) documents deleted flat files; `code/higgs_pure_linear_certificate.json` and `code/latest_dda_trace.json` remain as untracked artifacts; [`archive/speculative_frozen/README.md`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/archive/speculative_frozen/README.md#L9-L12) cites 4 nonexistent filenames.
+   - **Remediated:** `pyproject.toml:10-15` now declares `numpy`, `scipy`, `sympy`, plus `[plots]`, `[notebooks]`, `[dev]`; `code/README.md` & `code/run_notebook.ps1` match `gr_l1.entrypoints.run_notebook`; `speculative/` monoliths decomposed with `speculative/llm.txt`; `experiments/general_relativity/llm.txt` updated for `30` test suites / `390` unit tests / `16` audited `GR002.*` modules; `null_cone/8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps), `7_paper_rewritten_checks.py` (`32/32`), and `null_cone/records/` receipts pass.
+   - **Still open:** `code/higgs_pure_linear_certificate.json:1-29` is stale against `compute_higgs_certificate_data()`; `REGGE_WALK.md` has `5` broken relative links into retired `code/rust/src/...`; `infrastructure/legacy_quarantine/*.py` omit `QUARANTINED_HISTORICAL = True`; under `OMC-GR-2026-11-27-15`, `code/tests/e2e/test_e2e_null_cone_bundle.py:184-191` (expecting removed `sources/` PDF) and `code/tests/e2e/test_e2e_tier3_cross_feature.py:251` (expecting `18` vs `26` claims) remain unaligned.
 
-### 2.2 What Can Be Improved & Extended
+### 2.2 Priority Engineering & Math Roadmap
 
 | Priority | Improvement / Extension | Concrete Engineering & Math Action |
 | --- | --- | --- |
-| **P0** | **Wire exact rational dual verification everywhere** | Implement `ExactQuotientPort` in `exact_lp.py`; route `DualCertifiedL1Solver`, `DdaCascadeRouter`, and `l1_topological_defects.py` through exact `Fraction` polish/verification; delete duplicated `degree2_dual_witness.py`; remove `phi_l1_lp.py` validation bypass. |
-| **P0** | **Synchronize DDA state via `CascadeAggregate`** | Replace split mutable `network` state across `CascadeSolver` and `DDAEngine` with one `CascadeAggregate` returning `Result` transitions; validate `move_type`; enforce monotone `gamma2` descent; fix `growth_iterator.py` step count. |
-| **P0** | **Replace fake certificates & broken fences** | Rewire `higgs_certificate.py`, `pure_diagnostics.py`, and `claim_vs_reality_plots.py` to evaluate actual `solve_exact_l1_quotient_checked` trajectories; remove `phi_1 = 1.0` hardcoding and bogus `lean4_proof_witness` / `"Dark energy"` labels in `l1_topological_defects.py`. |
-| **P1** | **Add Pydantic v2 DTOs & converge on ROP** | Introduce strict Pydantic v2 DTOs at `regge_4d_receipt.py` and `trace_recorder.py` (`TraceSink.emit`, atomic temp+rename, injectable clock); convert `AssertionError`/`RuntimeError` and `dict[str, Any]` returns into frozen Value Objects + `Result[T, DomainError]`; reject floats and bound iterations in `exact_lp.py`. |
-| **P1** | **Establish live Rust `exact_regge` parity** | Build a PyO3 crate (`omega_gr_py`) or typed CLI runner over `cargo run --bin regge_4d` verifying all fields (`orthogonal_pentatope`, `closed_s4`, `refinement`, `holonomy_identity`) in exact `Fraction` arithmetic. |
-| **P2** | **Clean packaging & archive hygiene** | Declare `scipy`/`sympy`/`matplotlib` (or extras) in `pyproject.toml`, generate `uv.lock`, install/run `import-linter`, add `domain/fences/__init__.py`, remove `NotImplementedError` stubs in `hodge_primal_dual.py`, repair `archive/speculative_frozen/README.md` + `code/README.md`, replace `run_notebook.py` with `nbclient` or remove broken scripts. |
-| **P2** | **Physics & Lean extensions** | Add intrinsic 4D Lorentzian Cayley-Menger dihedral/boost solver, exact $SO(3)/SO(3,1)$ matrix holonomy closure, event-indexed presheaf restrictions + true Čech $H^1$, and non-trivial Lean 4 finite simplicial complex proofs. |
+| **P0** | **Align `code/tests/e2e/` `null_cone` expectations & `REGGE_WALK.md` links** | `null_cone/` (`8_checks.py`, `7_paper_rewritten_checks.py`, `scripts/build_records.py`, `records/`) is repaired; remaining P0 gaps are aligning `test_e2e_null_cone_bundle.py:184-191` (`sources/`), updating `test_e2e_tier3_cross_feature.py:251` (`26` claims), and fixing the `5` Rust links in `REGGE_WALK.md`. |
+| **P0** | **Implement missing F4/F5/F6 physics modules & clean `higgs` receipt** | Deliver intrinsic `freudenthal_bianchi`, `ordered_dual_cell_bianchi_word`, `exact_metric_returns`, `spin_lift_test`, `lorentz_norm`, `gram_audit`, `relative_extension`, `kasner`, `rhombus_wall`, `five_triangle_fan_descent` (`49` E2E failures); regenerate `code/higgs_pure_linear_certificate.json`. |
+| **P0** | **Wire `ExactQuotientPort` & replace `wdw` modulo axes** | Implement `ExactQuotientPort` in `exact_lp.py`; migrate `router.py`, `network_lp.py`, `phi_l1_lp.py`, and `l1_regge.py:825-904` off float64 LP/FD; replace `_accumulate_tet_divergence:602` synthetic `(b - a) % 3` axes with 3-metric / Cayley-Menger edge unit vectors; remove `pure_diagnostics.py:89` `1.0` fallback. |
+| **P1** | **Add Pydantic v2 DTOs, `CascadeAggregate` & live Rust FFI** | Add strict Pydantic v2 DTOs at `regge_4d_receipt.py` & `trace_recorder.py` (with injectable clock), unify `CascadeSolver`/`DDCEngine` into `CascadeAggregate`, and build a PyO3 or live `cargo run --bin regge_4d` bridge. |
+| **P2** | **Enforce packaging/quarantine & Lean 4 extensions** | Install `import-linter`, ban `sympy` in `domain` (`pyproject.toml:70-76`), add `QUARANTINED_HISTORICAL = True` in `legacy_quarantine/*.py`, and advance Lean 4 (`QuotientL1Duality` strong LP duality, `HodgeComplexGeneral` direct sum, `PonzanoRegge6j` Racah orthogonality). |
 
 ### 2.3 Principal-Developer `EvidenceReceipt` Summary
 
 ```text
 authority_effect:      "None"
-sys_executable:        py -3.12 (Python 3.12.10, win32)
-packaging_root:        experiments/general_relativity/pyproject.toml
-git_head_reviewed:     1724386abe464af1789e65ae080b897d35003b5a (clean worktree feat/gr-l1-python-refactor)
-gates_run_prior_step:  ruff(src)=PASS, ruff(tests)=PASS, mypy(91 files)=PASS, exact_eq=PASS, ap_audit=0, tqg=26/0, pytest=314/314
-gates_run_this_audit:  ast_metrics=PASS(91 files/724 funcs/33 Result/186 raise/112 Any), speculative_ap=4 MAJOR, lean4_scan=0 sorry/axiom
-unavailable_gates:     importlinter (not installed), markdownlint-cli (check status in Step 2), live cargo test omega_general_relativity (not executed here)
-open_obligations:      [unverified_claim, missing_oracle, type_precision_loss, anti_pattern_detected, packaging_mismatch, architectural_smell, invariant_not_reexecutable]
+sys_executable:        py -3.12 (win32)
+worktree_branch_base:  feat/gr-math-phys-review off 5add6bb4b (+ M3 & M4 edits)
+gates_passed_m4:       ruff(src,code/tests,speculative)=0, mypy(domain+app+plots, 84 files)=0,
+                       mypy(--strict speculative, 9 files)=0, pytest_unit=390/390,
+                       pytest_speculative=12/12, pytest_e2e_lean4=13/13,
+                       lake_build=0 (31 jobs), AxiomAudit=0 (420 decls, 0 sorryAx),
+                       lean_8_proofs=0 (18 audited main thms, 0 sorryAx), gram_audit=0,
+                       null_cone_8_checks=0 (26/26 claims, 6/6 goals, 12/12 selftest traps),
+                       null_cone_7_rewritten_checks=0 (32/32), validate_claim_dag=0
+gates_failed_m4:       pytest_e2e_unfiltered=78/137 (59 failed at M4 baseline; null_cone/ now fixed),
+                       importlinter=1 (not installed)
+open_obligations:      [missing_e2e_physics_modules, code_tests_e2e_sources_and_t3_09_alignment,
+                       stale_higgs_json, float64_lp_and_wdw_modulo_axes, zero_pydantic_dtos,
+                       no_live_rust_ffi, lean4_strong_duality_and_racah_orthogonality,
+                       m1_m2_fugu_429_unsettled]
 ```
+
+### 2.4 Unfiltered `code/tests/e2e/` Failure Breakdown (`78 passed, 59 failed` / `137` total)
+
+| E2E Suite File | Passed | Failed | Total | Verified Root Causes |
+| --- | ---: | ---: | ---: | --- |
+| `test_e2e_gr_lean4.py` | `13` | `0` | `13` | All pass (`leanprover/lean4:v4.33.0`, `0` `sorryAx`, Core axioms). |
+| `test_e2e_prose_and_ledgers.py` | `19` | `1` | `20` | `test_f1_t2_ledger_to_file_links_resolve` fails on `5` broken `../../code/rust/src/{quantum_physics,omega_general_relativity}/...` links in `REGGE_WALK.md`. |
+| `test_e2e_nonlinear_and_dual.py` | `13` | `1` | `14` | Missing `five_triangle_fan_descent` / `fan_descent_fixture` / `check_fan_descent`. |
+| `test_e2e_bianchi_returns_lorentz.py` | `2` | `12` | `14` | Missing `freudenthal_bianchi`, `ordered_dual_cell_bianchi_word`, `exact_metric_returns`, `compare_metric_return_reversal`, `spin_lift_test`, `lorentz_norm`. |
+| `test_e2e_gram_relative_kasner_wall.py` | `0` | `22` | `22` | Missing `gram_audit.gram_residual` (`9`), `relative_extension` (`6`), `kasner.curved_vacuum_test` (`2`), `alpha_wall` (`5`: `rhombus_wall`, `phase_closure_counterexample`, `refinement_diagnostic`). |
+| `test_e2e_null_cone_bundle.py` | `12` | `8` | `20` | M4 baseline had `8` failures; M5 T1 fixed `8_checks.py` (`26/26` + `12` selftest traps), `7_paper_rewritten_checks.py` (`32/32`), and `records/` (`validate_claim_dag.exe` passes); `sources/` PDF expectation (`L184-191`) & `cargo run` `120.0s` timeouts without prebuilt binary remain open in `code/tests/e2e/`. |
+| `test_e2e_tier3_cross_feature.py` | `5` | `11` | `16` | `10` missing F5/F6 symbols (`t3_02..05, 08, 11, 12, 14..16`); `1` `t3_09` DAG claim count mismatch (`26` in `2_dag.json` & `typed_claim_reviews.json` vs `18` expected at `L251`). |
+| `test_e2e_tier4_workflows.py` | `4` | `4` | `8` | `t4_w2, w3, w4` missing F5/F6 symbols (`t4_w5` underlying `8_checks.py --selftest` now passes `12/12`); `t4_w1, w6, w7, w8` pass at M4 baseline. |
 
 ---
 
 ## Part III — `/omega-old-man-red-team`: Adversarial Audit (`AuditFindingV1`)
 
-### 3.1 Refined Dual-Witness & Seven Science Gates Snapshot
+### 3.1 Dual-Witness & Seven Science Gates Snapshot
 
-- **Primal-only float64 LPs with zero dual witness:** `application/dda/router.py:14-37,72-74` (misnamed `phi1_exact`), `application/solvers/degree_generic_residual.py:84-105,207-209`, `application/solvers/network_lp.py:90-101`, `application/fences/l1_topological_defects.py:132-141`, `infrastructure/legacy_quarantine/regge_susy_saturation_solver.py:38-46`.
-- **Float64 dual LPs with loose/tautological checks:** `application/solvers/dual_witness.py:141-170` & `degree2_dual_witness.py:142-170` (`res_ok` checks `residual` against its own defining expression; `check_atol = max(1e-7, self.tol * 10)` admits $5 \times 10^4\times$ tolerance violations); `application/solvers/phi_l1_lp.py:80-85` bypasses `DivergenceFreeDual.create`.
-- **Exact rational dual-certified modules:** `domain/solvers/exact_lp.py` (unused by `application/`!), `domain/solvers/finite_obstruction.py`, `domain/solvers/network_simplex/boundary.py` (integer flow without post-solve verification).
+- **Exact rational dual-certified modules:** `domain/solvers/exact_lp.py`, `domain/solvers/finite_obstruction.py`, `domain/solvers/network_simplex/boundary.py`, `application/solvers/dual_witness.py` & `degree2_dual_witness.py` (via `_dual_witness_core.py`, strict caller `tol` enforced), `application/fences/l1_topological_defects.py`, `application/pipelines/higgs_certificate.py`, and `application/regge/l1_regge.py:1117-1194` (`solve_rational_affine_l1_ball_step`).
+- **Remaining float64 LP paths:** `application/ddc/router.py:14-37, 80-83` (`_phi1_exact_matrix`), `application/solvers/network_lp.py:125-139`, `application/solvers/phi_l1_lp.py:74-185` (now enforces `DivergenceFreeDual.try_create` at `L144-149`), `application/solvers/degree_generic_residual.py`, and `application/regge/l1_regge.py:825-904` (FD Jacobian + SciPy `linprog`).
 
-### 3.2 `AuditFindingV1` Records
+### 3.2 `AuditFindingV1` Records (`OMC-GR-2026-11-26-01..14` + `OMC-GR-2026-11-27-15..20`)
 
 ```yaml
 - finding_id: "OMC-GR-2026-11-26-01"
+  status: "DISCHARGED"
   gate: "claim_to_code_parity"
   severity: "BLOCKER"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py:55-58"
-    - "experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py:121-227"
-    - "experiments/general_relativity/src/gr_l1/domain/fences/cosmological_ads.py:29"
-  counterexample: "evaluate_c3_hodge_split_inflation([0.0, 2.0, 0.0]) returns hardcoded phi_1=1.0; derive_cosmological_constant_residual([6,6,6,6]) flips negative eps_6/s_6 via abs() and emits 'Dark energy' with unverified lean4_proof_witness."
-  reproducer: "py -3.12 -c \"from gr_l1.application.fences.l1_topological_defects import evaluate_c3_hodge_split_inflation; print(evaluate_c3_hodge_split_inflation([0.0, 2.0, 0.0]))\""
-  required_repair: "Compute phi_1 via solve_exact_l1_quotient_checked, remove fabricated lean4_proof_witness literals, and align dark-energy claims with cosmological_ads.py."
+    - "experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py:93-150"
+    - "experiments/general_relativity/src/gr_l1/application/fences/l1_topological_defects.py:212-343"
+  resolution: "evaluate_c3_hodge_split_inflation computes live solve_exact_l1_quotient_checked; fabricated lean4_proof_witness removed; is_pure_topological_derivation=False and is_dark_energy_derived=False enforced. Verified by test_fermion_and_cosmological_constant_derivations.py and test_l1_topological_defects_exactness_and_no_scipy_ast."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-02"
+  status: "DISCHARGED"
   gate: "algorithmic_state_integrity"
   severity: "BLOCKER"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/dda/cascade_solver.py:177-182"
-    - "experiments/general_relativity/src/gr_l1/application/dda/cascade_solver.py:329-338"
-    - "experiments/general_relativity/src/gr_l1/application/dda/engine.py:355"
-  counterexample: "attach_normal_cell rebinds self.network with the new 2-cell while self.dda_engine.network keeps the hollow network; step_dda('multi_cycle_l1') on a hollow 3-cycle still sees phi1=3.0 instead of 0.0."
-  reproducer: "Construct CascadeSolver on hollow 3-cycle K3 with omega=(1,1,1) and inspect cascade_solver.dda_engine.network.faces after attach_normal_cell."
-  required_repair: "Unify network state in one CascadeAggregate shared by CascadeSolver and DDAEngine and add a regression assertion checking dda_engine.network.faces parity."
+    - "experiments/general_relativity/src/gr_l1/application/ddc/cascade_solver.py:113-117"
+    - "experiments/general_relativity/src/gr_l1/application/ddc/cascade_solver.py:167-208"
+  resolution: "CascadeSolver._sync_network binds self.network and self.ddc_engine.network together on attach_normal_cell (note: shared CascadeAggregate wrapper still recommended). Verified by test_omc_02_hollow_3cycle_attach_normal_cell_syncs_ddc_engine and test_pr591_finding1_cell_attachment_syncs_ddc_engine_network."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-03"
+  status: "DISCHARGED"
   gate: "dual_witness_certification"
   severity: "BLOCKER"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/solvers/dual_witness.py:141-170"
-    - "experiments/general_relativity/src/gr_l1/application/solvers/degree2_dual_witness.py:142-170"
-    - "experiments/general_relativity/src/gr_l1/application/solvers/exact_lp.py"
-  counterexample: "res_ok compares residual against omega_vec - d0 @ alpha_opt (its defining line); check_atol=max(1e-7, tol*10) certifies is_certified=True when caller requested tol=1e-12 and ||d^T w||_inf = 5e-8."
-  reproducer: "Call DualCertifiedL1Solver(tol=1e-12) on an ill-conditioned system with dual divergence 5e-8."
-  required_repair: "Enforce caller tol strictly, remove tautological res_ok, and route exact rational problems through exact_lp.py + verify_exact_dual_witness."
+    - "experiments/general_relativity/src/gr_l1/application/solvers/_dual_witness_core.py"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/dual_witness.py:95-165"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/degree2_dual_witness.py:15-166"
+  resolution: "Shared _dual_witness_core.py enforces caller tol strictly without 1e-7 relaxation or tautological res_ok (degree2_dual_witness.py kept as thin wrapper). Verified by test_omc_03_dual_certified_solver_strict_tol_failure and test_dual_certificate_float_nan_inf_and_strict_tol_guards."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-04"
+  status: "PARTIALLY DISCHARGED"
   gate: "synthetic_curve_detection"
-  severity: "BLOCKER"
+  severity: "MAJOR"
   blocking: true
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/pipelines/higgs_certificate.py:22-73"
-    - "experiments/general_relativity/src/gr_l1/application/pipelines/pure_diagnostics.py:14-56"
-    - "experiments/general_relativity/src/gr_l1/entrypoints/claim_vs_reality_plots.py:18-176"
-  counterexample: "Even if pure_l1_energy is mutated to phi**4 - phi**2, generate_certificate() and claim_vs_reality_plots.py still report r2_linear=1.0 and hardcoded '[1.0, 1.0, 0.9856]'."
-  reproducer: "Inspect lines 22-38 of higgs_certificate.py: energies_pure = np.abs(np.linspace(0.1, 5.0, 50))."
-  required_repair: "Evaluate energy rays via solve_exact_l1_quotient_checked(t * omega_0, d0) and pass measured data to plotting entrypoints."
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/higgs_certificate.py:46-189"
+    - "experiments/general_relativity/src/gr_l1/entrypoints/claim_vs_reality_plots.py:21-25,109,178-184,239"
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/pure_diagnostics.py:89"
+    - "experiments/general_relativity/code/higgs_pure_linear_certificate.json:1-29"
+  resolution: "higgs_certificate.py now calls live solve_exact_l1_quotient_checked over rational grids and claim_vs_reality_plots.py passes mypy (0 errors via _as_mapping). Remaining defects tracked in OMC-GR-2026-11-27-18 (stale JSON artifact) and OMC-GR-2026-11-27-20 (natural_scale=1.0 fallback)."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-05"
+  status: "DISCHARGED"
   gate: "fail_closed_attestation"
   severity: "BLOCKER"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/infrastructure/legacy_quarantine/regge_susy_saturation_solver.py:155-171"
-    - "experiments/general_relativity/src/gr_l1/infrastructure/legacy_quarantine/solver.py:178-196"
-  counterexample: "SolverOutput(status='OBSTRUCTED', certificate=SolverCertificate(..., is_valid=True, certificate_hash='bad')) passes BaseSolver.verify_output and receives authority_effect='FactOnly'."
-  reproducer: "Pass tampered SolverOutput to BaseSolver().verify_output(output)."
-  required_repair: "Recompute SHA-256 witness digests fail-closed, deny validity when status != 'SOLVED', and set authority_effect='None'."
+    - "experiments/general_relativity/src/gr_l1/infrastructure/legacy_quarantine/solver.py:178-203"
+    - "experiments/general_relativity/src/gr_l1/infrastructure/legacy_quarantine/regge_susy_saturation_solver.py"
+  resolution: "BaseSolver.verify_output recomputes SHA-256 witness digests fail-closed, requires status=='SOLVED', and emits authority_effect='None'. Verified by test_omc_05_quarantine_verifier_fail_closed and test_all_five_quarantine_receipts_present_and_falsified (QUARANTINED_HISTORICAL module constant remains a minor gap)."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-06"
+  status: "DISCHARGED"
   gate: "dimensional_and_mathematical_soundness"
   severity: "BLOCKER"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/speculative/03_bounty_602_dimensional_reduction.py:63-80"
-    - "experiments/general_relativity/speculative/master_l1_derivation.py:14-7286,7331-7579,10099-10128"
-    - "experiments/general_relativity/src/gr_l1/domain/cochain/holonomy.py:159-164"
-  counterexample: "03_bounty_602 yields h=3.54e-29 (5.3e4x error) and G=9.10e-65 (1.4e-54x error); holonomy.py applies reversed loop product t31_p @ t23_p @ t12_p (non-scalar error 0.1517); master_l1_derivation skips 26/36 execute_* bodies."
-  reproducer: "py -3.12 experiments/general_relativity/speculative/03_bounty_602_dimensional_reduction.py"
-  required_repair: "Archive/remove broken speculative scripts with honest readme tags; fix U(3) matrix multiplication order in holonomy.py to t12_p @ t23_p @ t31_p and add diagonal-link nonabelian test."
+    - "experiments/general_relativity/speculative/dimensional_reduction.py"
+    - "experiments/general_relativity/speculative/transport_holonomy_tiling.py"
+    - "experiments/general_relativity/src/gr_l1/domain/cochain/holonomy.py:151-217"
+  resolution: "speculative/ monoliths decomposed into 9 ROP modules (12/12 pytest, mypy --strict 0, ruff 0) with explicit round-trip flags; holonomy.py fixes forward t12_p @ t23_p @ t31_p product and 9-DOF Haar U(3) Ginibre QR sampler. Verified by test_omc_06_u3_gauge_invariance_nonscalar_diagonal_link."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-07"
+  status: "PARTIALLY DISCHARGED"
   gate: "carrier_and_type_hygiene"
   severity: "MAJOR"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py:158-207"
-  counterexample: "JSON string 'false' for closure/volume_conserved coerces via bool('false') -> True; JSON true for vertices coerces via int(True) -> 1; parity compares float casts on 1 scalar only."
-  reproducer: "Pass {'closure': 'false', ...} to load_and_verify_regge_4d_receipt."
-  required_repair: "Validate JSON via strict Pydantic v2 schema or exact type(v) is bool/int guards; compare exact Fraction Cayley-Menger determinant and invoke live Rust binary/PyO3."
+    - "experiments/general_relativity/src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py:129-250,381-461"
+    - "code/rust/sciences/physics/relativity/general_relativity/fixtures/regge_4d_receipt.json"
+  resolution: "Strict type(v) is bool/int/str guards, closed_s4/refinement/holonomy_identity checks, and exact Fraction(1, 576) parity discharged (test_pr591_finding5_receipt_rejects_coercions_and_violated_invariants). Live Rust binary / PyO3 FFI execution and Pydantic v2 DTOs remain open."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-08"
+  status: "DISCHARGED"
   gate: "exact_vs_float_and_rop_totality"
   severity: "MAJOR"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/domain/solvers/exact_lp.py:71-106,276-283"
-  counterexample: "solve_exact_l1_quotient_checked([float('inf')], [[1]]) raises uncaught OverflowError bypassing Result[ExactL1Result, DomainError]."
-  reproducer: "py -3.12 -c \"from gr_l1.domain.solvers.exact_lp import solve_exact_l1_quotient_checked; solve_exact_l1_quotient_checked([float('inf')], [[1]])\""
-  required_repair: "Reject float inputs or convert non-finite floats into Err(DomainError), bound simplex iterations, and convert RuntimeError at L282 to Err."
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/exact_lp.py:89-163,324-493"
+  resolution: "_to_fraction rejects bool/nan/inf and _exact_l1_simplex_q bounds pivots via max_iterations returning Err(DomainError). Verified by test_omc_08_exact_lp_rejects_nonfinite_and_bounds_iterations and test_exact_lp_checked_refusals_negative_controls."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-09"
+  status: "PARTIALLY DISCHARGED"
   gate: "silent_failure_and_validation_bypass"
   severity: "MAJOR"
-  blocking: true
+  blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/solvers/network_lp.py:90-101,199,211"
-    - "experiments/general_relativity/src/gr_l1/application/solvers/phi_l1_lp.py:80-85"
-    - "experiments/general_relativity/src/gr_l1/domain/presheaf/quantum_presheaf.py:161-163"
-    - "experiments/general_relativity/src/gr_l1/domain/presheaf/decoherence.py:70-84"
-  counterexample: "_solve_l1_lp returns zero potentials on failure; vector_residual_after_gauge_fix raises StopIteration on {}; phi_l1_lp bypasses DivergenceFreeDual validation; coboundary_norm skips Err edges; decoherence vanishes on |1><1|."
-  reproducer: "vector_residual_after_gauge_fix(net, {}) or decoherence.interference on initial_state=|1><1|."
-  required_repair: "Propagate Err(DomainError) on LP/restriction failures, remove DivergenceFreeDual bypass, and compute Tr(C_a rho C_b^dagger) in decoherence.py."
+    - "experiments/general_relativity/src/gr_l1/domain/presheaf/quantum_presheaf.py:170-177,282-324,534-555"
+    - "experiments/general_relativity/src/gr_l1/domain/presheaf/decoherence.py:296-428"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/phi_l1_lp.py:144-149"
+    - "experiments/general_relativity/src/gr_l1/application/solvers/network_lp.py:91-312"
+  resolution: "presheaf/ and decoherence.py fixed in exact GaussianRational arithmetic and phi_l1_lp.py enforces DivergenceFreeDual.try_create; network_lp.py:267-273 fixes empty StopIteration. Remaining gap: network_lp._solve_l1_lp and phi_l1_lp.solve_phi still use float64 SciPy linprog and raise."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-10"
+  status: "PARTIALLY DISCHARGED"
   gate: "adm_and_lp_model_fidelity"
   severity: "MAJOR"
   blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/regge/l1_regge.py:53-58"
-    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:57-127,208-263"
-    - "experiments/general_relativity/src/gr_l1/domain/regge/monte_carlo.py:182-293"
-    - "experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge.py:92-122"
-  counterexample: "l1_regge uses A_eq=I (0-DOF feasible point); wdw_constraint omits conformal -Tr(pi)^2/2, double-counts vertex curvature, and leaves H_perp decoupled from alpha; monte_carlo sets status='SOLVED' at 3*n_hinges."
-  reproducer: "Inspect l1_regge.py:53-58 and wdw_constraint.py:146,263."
-  required_repair: "Rename/quarantine heuristic placeholders accurately, enforce genuine constraint equations, and rename MCMC status when convergence diagnostics are absent."
+    - "experiments/general_relativity/src/gr_l1/application/regge/l1_regge.py:825-1194"
+    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:32-115,445-773"
+    - "experiments/general_relativity/src/gr_l1/domain/regge/monte_carlo.py:207-409"
+    - "experiments/general_relativity/src/gr_l1/domain/regge/ponzano_regge.py:66-340"
+  resolution: "ponzano_regge bool/finite/Schlafli fixes (with M4 _validate_real_seq + test_ponzano_regge_rejects_bool_and_nonfinite_inputs), 0-DOF valency tables + solve_rational_affine_l1_ball_step, coupled WdW system, and honest monte_carlo scope flags discharged. Remaining: l1_regge float64 FD+LP (L825-904), uncoupled 1-site MC, legacy WdW proxy, and synthetic modulo axes in OMC-GR-2026-11-27-19."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-11"
+  status: "PARTIALLY DISCHARGED"
   gate: "dda_and_boundary_invariants"
   severity: "MAJOR"
   blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/application/dda/engine.py:256-310"
-    - "experiments/general_relativity/src/gr_l1/application/dda/growth_iterator.py:98-144"
-    - "experiments/general_relativity/src/gr_l1/application/dda/router.py:48-74"
-  counterexample: "step_dda(move_type='bogus') returns valid DDAStepCert; midpoint subdivision leaves L1 norm constant yet returns steps=max_steps on early exit; compute_hodge_components skips d1 @ d0 == 0."
-  reproducer: "CellGrowthIterator().iterate(triangle_poset, np.array([1.0, 0.0, -1.0]))"
-  required_repair: "Reject invalid move_type, fix steps=step+1, assert d1 @ d0 == 0, and guard curl descent monotonicity."
+    - "experiments/general_relativity/src/gr_l1/application/ddc/engine.py:76-129,303"
+    - "experiments/general_relativity/src/gr_l1/application/ddc/growth_iterator.py:66-147"
+    - "experiments/general_relativity/src/gr_l1/application/ddc/router.py:14-83"
+  resolution: "step_ddc rejects unknown move_type, DDCStepCert.is_valid checks scalars & moves, and growth_iterator.py:129 tracks steps_executed = step + 1. Remaining: router._phi1_exact_matrix uses float64 linprog, router.py:56 omits post-init d1 @ d0 == 0 re-check, and midpoint subdivision leaves graph L1 norm invariant."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-12"
+  status: "PARTIALLY DISCHARGED"
   gate: "packaging_and_entrypoint_hygiene"
   severity: "MAJOR"
   blocking: false
   evidence_refs:
-    - "experiments/general_relativity/pyproject.toml:10"
-    - "experiments/general_relativity/src/gr_l1/entrypoints/run_notebook.py:16-36"
-    - "experiments/general_relativity/code/run_notebook.ps1:4"
-    - "experiments/general_relativity/archive/speculative_frozen/README.md:9-12"
-  counterexample: "pyproject.toml omits scipy/sympy/matplotlib; run_notebook.ps1 targets missing code/run_notebook.py; run_notebook.py runs raw exec() on a missing notebook; archive README lists 4 nonexistent files; barbero_immirzi.py:69 raises KeyError when 6 not in k_range."
-  reproducer: "mcmc_valency_demo(k_range=(10, 15)) -> KeyError: 6."
-  required_repair: "Declare all dependencies + lockfile, validate k_range bounds, fix archive/README manifests, and retire raw exec() runner."
+    - "experiments/general_relativity/pyproject.toml:10-85"
+    - "experiments/general_relativity/src/gr_l1/entrypoints/run_notebook.py:31-123"
+    - "experiments/general_relativity/src/gr_l1/domain/fences/barbero_immirzi.py:60-97"
+    - "experiments/general_relativity/code/run_notebook.ps1:1-35"
+  resolution: "pyproject.toml declares scipy/sympy/extras; run_notebook.py uses nbclient/nbformat with ROP Result; barbero_immirzi.py:73 clamps k_range; code/README.md & run_notebook.ps1 align; old speculative monoliths decomposed. Remaining: importlinter not installed and sympy not in domain forbidden_modules (pyproject.toml:70-76)."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-13"
+  status: "PARTIALLY DISCHARGED"
   gate: "lean4_vs_python_parity"
   severity: "MINOR"
   blocking: false
   evidence_refs:
-    - "experiments/general_relativity/lean4/PonzanoRegge6j.lean:10-24"
-    - "experiments/general_relativity/lean4/HodgeSplitC3.lean:12-47"
-    - "experiments/general_relativity/lean4/HodgeDiracSUSY.lean:10-38"
-    - "experiments/general_relativity/src/gr_l1/domain/fences/l1_sm_susy_proximity.py:190-199"
-  counterexample: "Lean files establish fixed-number/R^3 arithmetic rather than general simplicial complexes or Racah sums; hollow vs filled triangle grading disagrees between l1_sm_susy_proximity.py (3,3) and hodge_dirac_susy.py (4,3)."
-  reproducer: "Compare triangle_grading() in l1_sm_susy_proximity.py vs evaluate_hodge_dirac_c3() in hodge_dirac_susy.py."
-  required_repair: "Bound prose references to Lean theorems strictly to R^3/scalar scope and align hollow vs filled C3 labels."
+    - "experiments/general_relativity/lean4/GR002/AxiomAudit.lean:1-467"
+    - "experiments/general_relativity/llm.txt:91-105"
+    - "experiments/general_relativity/src/gr_l1/domain/fences/l1_sm_susy_proximity.py:190-200"
+    - "experiments/general_relativity/src/gr_l1/domain/fences/hodge_dirac_susy.py:86-145"
+  resolution: "GR002 expanded to 420 audited declarations across 16 modules (QuotientL1Duality, SimplicialComplex, HodgeComplexGeneral, global HodgeSplitC3, S_4 PonzanoRegge6j); llm.txt §5 & AxiomAudit.lean header synced in M4. Remaining: strong LP duality existence, Hodge direct-sum existence, Racah orthogonality, and hollow vs filled C_3 parity."
   authority_effect: "None"
 
 - finding_id: "OMC-GR-2026-11-26-14"
+  status: "DISCHARGED"
   gate: "evidence_builder_and_trace_custody"
   severity: "MINOR"
   blocking: false
   evidence_refs:
-    - "experiments/general_relativity/src/gr_l1/domain/solvers/evidence.py:65,144-149"
-    - "experiments/general_relativity/src/gr_l1/domain/solvers/finite_obstruction.py:214-236"
-    - "experiments/general_relativity/src/gr_l1/domain/solvers/hodge_primal_dual.py:145-186"
-    - "experiments/general_relativity/src/gr_l1/infrastructure/trace_recorder.py:60-131"
-  counterexample: "SolverResult.new_certified() runs no check and aliases new_with_diagnostics(); finite_obstruction.py raises AssertionError; trace_recorder.py swallows OSError and ignores TraceSink."
-  reproducer: "Call SolverResult.new_certified(object(), _DummyCert()) without verifying witness."
-  required_repair: "Enforce witness verification in new_certified(), return Err instead of AssertionError, remove dead NotImplementedError stubs, and write traces atomically via TraceSink."
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/evidence.py:147-170"
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/finite_obstruction.py:196-260"
+    - "experiments/general_relativity/src/gr_l1/domain/solvers/hodge_primal_dual.py:146-206"
+    - "experiments/general_relativity/src/gr_l1/infrastructure/trace_recorder.py:24-158"
+  resolution: "try_new_certified enforces witness checks, finite_obstruction removes AssertionError, hodge_primal_dual retires stubs, and DDCTraceRecorder implements TraceSink.emit with _atomic_write_json (injectable clock for time.time() at L125 remains minor)."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-15"
+  status: "PARTIALLY DISCHARGED"
+  gate: "null_cone_bundle_parity_and_custody"
+  severity: "BLOCKER"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:237-682"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py:1090-1204"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py:135-145"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/2_dag.json:85-409"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/build_records.py:34-115"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/check_execution_receipt.json"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/typed_claim_reviews.json"
+    - "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/records/claim_dag_validation_receipt.json"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_null_cone_bundle.py:184-191"
+  resolution: "Implemented C7a..C13a checks, --emit-receipt, and 12 selftest traps in 8_checks.py (26/26 claims, 6/6 goals, 12/12 selftest traps, exit 0); evaluated P7 via r_pole in 7_paper_rewritten_checks.py (32/32, exit 0); gated build_records.py on check_execution_receipt.json and refreshed typed_claim_reviews.json (26 claims/reviews), claim_dag.json, and claim_dag_validation_receipt.json (0cc618c79ff8). Remaining open in code/tests/e2e/: test_e2e_null_cone_bundle.py:184-191 expects removed sources/ PDF and test_e2e_tier3_cross_feature.py:251 expects 18 claims."
+  required_repair: "Align test_e2e_null_cone_bundle.py:184-191 with pinned 3_paper.pdf and update test_e2e_tier3_cross_feature.py:251 to 26 claims."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-16"
+  status: "OPEN"
+  gate: "e2e_surface_implementation_parity"
+  severity: "BLOCKER"
+  blocking: true
+  evidence_refs:
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_bianchi_returns_lorentz.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_gram_relative_kasner_wall.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_nonlinear_and_dual.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_tier3_cross_feature.py"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_tier4_workflows.py"
+  counterexample: "49 E2E tests fail because expected F4/F5/F6 modules/functions (freudenthal_bianchi, ordered_dual_cell_bianchi_word, exact_metric_returns, spin_lift_test, lorentz_norm, gram_audit, relative_extension, kasner, rhombus_wall, five_triangle_fan_descent) do not exist in src/gr_l1/, alongside 3 cargo run 120s timeouts."
+  reproducer: "py -3.12 -m pytest code/tests/e2e -m 'not f2 and not f3' -q"
+  required_repair: "Implement the intrinsic F4/F5/F6 physics modules in src/gr_l1/ (per Seq 2, 4, 6, 8) and ensure bounded offline Rust validation."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-17"
+  status: "OPEN"
+  gate: "ledger_link_integrity"
+  severity: "MAJOR"
+  blocking: true
+  evidence_refs:
+    - "experiments/general_relativity/REGGE_WALK.md"
+    - "experiments/general_relativity/code/tests/e2e/test_e2e_prose_and_ledgers.py:464-480"
+  counterexample: "test_f1_t2_ledger_to_file_links_resolve fails on 5 relative links in REGGE_WALK.md targeting ../../code/rust/src/{quantum_physics,omega_general_relativity}/... instead of ../../code/rust/sciences/physics/..."
+  reproducer: "py -3.12 -m pytest code/tests/e2e/test_e2e_prose_and_ledgers.py -k test_f1_t2_ledger_to_file_links_resolve"
+  required_repair: "Update the 5 relative Rust links in REGGE_WALK.md to point to existing paths under code/rust/sciences/physics/."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-18"
+  status: "OPEN"
+  gate: "generated_artifact_custody"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/code/higgs_pure_linear_certificate.json:1-29"
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/higgs_certificate.py:113-173"
+  counterexample: "Checked-in code/higgs_pure_linear_certificate.json lacks exact_unit_quotient, live_quotient_evaluated, ray_classification, and ray_grid_basis produced by compute_higgs_certificate_data()."
+  reproducer: "Compare json.loads(Path('code/higgs_pure_linear_certificate.json').read_text()).keys() against compute_higgs_certificate_data().keys()."
+  required_repair: "Regenerate code/higgs_pure_linear_certificate.json from compute_higgs_certificate_data()."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-19"
+  status: "OPEN"
+  gate: "simplicial_geometry_fidelity"
+  severity: "MAJOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:116-305"
+    - "experiments/general_relativity/src/gr_l1/application/regge/wdw_constraint.py:587-605"
+  counterexample: "_accumulate_tet_divergence at L602 assigns synthetic coordinate axes dir_vec[(b - a) % 3] = 1.0 / length independent of tetrahedron 3-metric geometry, while legacy build_hamiltonian_scalar_constraint / solve_joint_wdw_constraints remain uncoupled."
+  reproducer: "Inspect wdw_constraint.py:587-605; permute vertex labels (0,1,2,3) and observe non-covariant axis assignment."
+  required_repair: "Compute edge unit vectors from intrinsic 3-metric / Cayley-Menger Cholesky embedding of each tetrahedron and retire or fence legacy diagonal_kinetic_proxy_uncoupled_h_perp paths."
+  authority_effect: "None"
+
+- finding_id: "OMC-GR-2026-11-27-20"
+  status: "OPEN"
+  gate: "synthetic_scale_fallback"
+  severity: "MINOR"
+  blocking: false
+  evidence_refs:
+    - "experiments/general_relativity/src/gr_l1/application/pipelines/pure_diagnostics.py:85-90"
+  counterexample: "run_ewsb_pure_diagnostic overwrites natural_scale = 1.0 at L89 whenever lggr_unscaled['scaled_masses_gev'] is None, ignoring computed phi_l1_primitive_difference."
+  reproducer: "Inspect pure_diagnostics.py:85-90."
+  required_repair: "Propagate computed dimensionless primitive difference or explicit None/unscaled status instead of hardcoded 1.0."
   authority_effect: "None"
 ```
 
 ---
 
-## Part IV — `/code-review`: Two-Axis Review (`origin/main` vs `feat/gr-l1-python-refactor`)
+## Part IV — `/code-review`: Two-Axis Standards & Spec Status (Post-M3/M4)
 
-- **Fixed point:** `git diff 35edeff58136b1f9ec29797c020443b10e668858...1724386abe464af1789e65ae080b897d35003b5a` (`1` commit: `1724386ab`)
-- **Spec source:** [`gr_py_refactor.md`](file:///C:/Users/a343o/source/repos/omega_codex/experiments/general_relativity/gr_py_refactor.md)
-- **Standards sources:** `AGENTS.md`, `CONTRIBUTING.md`, `experiments/general_relativity/pyproject.toml`, `.agents/AGENTS.md` + Fowler baseline smells
-- **Issue tracker note:** `docs/agents/issue-tracker.md` is missing in this repository (per `/code-review`, run `/setup-matt-pocock-skills` if GitHub issue-tracker integration is desired).
+### Standards Status
 
-### Standards
+- **Discharged Hard Violations:** Caller-minted validity in `legacy_quarantine/solver.py:178-203` & `engine.py:76-129`; fabricated archive filenames (old monoliths decomposed into `speculative/` with `speculative/llm.txt`); `bool` guards in `simplex.py:144-162, 259-268`, `cascade_solver.py:95`, `ponzano_regge.py:115-134`, `regge_4d_receipt.py`; raw `exec()` in `run_notebook.py` (`nbclient` ROP runner); `pyproject.toml:10` missing dependencies (`scipy`/`sympy` declared); `claim_vs_reality_plots.py` `mypy` errors (`0`).
+- **Remaining Standard & Smell Gaps:** `pyproject.toml:70-76` omits `sympy` from `domain` forbidden modules (`presentation.py:13` imports `sympy`) and `importlinter` is not installed; `0` Pydantic v2 DTOs (`98` top-level `dict`/`Dict` returns, `228` public `Any` occurrences, `294` `raise` statements); `domain/ports.py:19-26` (`ExactQuotientPort`) has `0` implementers and returns `-> Any`; `trace_recorder.py:125,156` keeps `time.time()` and `_global_recorder`; `legacy_quarantine/*.py` omit `QUARANTINED_HISTORICAL = True`; `CascadeSolver` and `DDCEngine` still lack a unified `CascadeAggregate`.
 
-#### (a) Documented Standard Violations
+### Spec Status (`gr_py_refactor.md` & `TEST_INFRA.md` F8–F10)
 
-##### Hard violations
-
-1. **Caller-minted certificate validity** (`.agents/AGENTS.md` — Exact Verification & Witness Integrity): `src/gr_l1/infrastructure/legacy_quarantine/solver.py:178-196` trusts `output.certificate.is_valid` without recomputing a witness and sets `authority_effect="FactOnly"`; `src/gr_l1/application/dda/engine.py:68-70, 105-110` (`FoundationCert.is_valid`, `DDAStepCert.is_valid`) checks only `len(...) == 64`.
-2. **Fabricated provenance filenames** (`AGENTS.md` — Preservation & Claim Hygiene): `archive/speculative_frozen/README.md:9-12` lists 4 nonexistent files instead of the actual filenames in `speculative/`.
-3. **Missing `bool` guard on numeric contracts** (`.agents/AGENTS.md` — Python Contracts): `domain/geometry/simplex.py:223` (`isinstance(length, (int, float))`) and `application/dda/cascade_solver.py:94` (`isinstance(obl, (int, float))`) accept `bool`.
-4. **Incomplete packaging & layer gate** (`.agents/AGENTS.md` — Code-first gates; `pyproject.toml`): `pyproject.toml:10` omits runtime imports `scipy`, `sympy`, `matplotlib`; `L47-57` omits `sympy` from `domain` forbidden modules and leaves `application -> infrastructure/entrypoints` unguarded.
-5. **Raw `exec()` + broad `except Exception`** (`.agents/AGENTS.md` — ROP / silent-failure discipline): `entrypoints/run_notebook.py:32-36` executes notebook cells via `exec(compile(...))` under `except Exception`.
-
-##### Judgement-call standard gaps
-
-- **Partial ROP & mutable certs** (`.agents/AGENTS.md`): Only `12/89` checked modules (`8` importing `domain.result`) adopt `Result`, while `42` modules contain `186` `raise`s and `27` dataclasses remain mutable (`FoundationCert`, `DDAStepCert`, `SolverCascadeReceipt`, `DDAOperationRecord`).
-- **Stale test docstring:** `code/tests/conftest.py:3` cites `code` in `pythonpath`, whereas `pyproject.toml:16` sets `["src"]` only.
-- **Clean checks:** `0` Claim Hygiene hype words in `src/gr_l1/`; legacy `"admission"` in `domain/regge/walk.py:1` is exempt under `AGENTS.md`; `0` cross-layer import violations observed.
-
-#### (b) Baseline Smells (Judgement Calls)
-
-1. **Speculative Generality:** `domain/ports.py:13-26` defines `TraceSink` and `ExactQuotientPort` with zero implementers or callers outside `domain/__init__.py`.
-2. **Duplicated Code:** `application/solvers/dual_witness.py:16-201` vs `degree2_dual_witness.py:16-202` (~95% identical); `application/dda/router.py:14-37` (`_phi1_exact_matrix`) duplicates HiGHS LP in `phi_l1_lp.py:47-63`; `domain/geometry/finite_cochain_complex.py:19-32` duplicates `_scalar`/`coerce_vector` from `finite_obstruction.py:33-44`.
-3. **Middle Man:** Legacy aliases `router.py:123` (`QuotientDescentRouter`), `trace_recorder.py:134-135`, and `engine.py:147-149` (`num_tetrahedra`).
-4. **Primitive Obsession:** Untyped string statuses (`"Exact"`, `"FAILED"`, `"KILLED"`) and `dict[str, object]` bags in `cascade_solver.py:30-39,83` and `pure_diagnostics.py:14-66`.
-
-### Spec
-
-#### (a) Missing or Partial Requirements
-
-1. **Unarchived/un-deduplicated `speculative/`** (`gr_py_refactor.md` §1.1–1.3 `L58, 74, 169-170`): `archive/speculative_frozen/` contains only `README.md`; duplicate scripts remain in `speculative/`.
-2. **Missing layout & tooling pieces** (§1.2–1.3 `L101, 157, 161-168`; §6.2–6.3 `L1047, 1062-1063, 1088`): Missing `domain/spectral/` (`execute_07..25`), `infrastructure/receipt_io.py` (Pydantic v2), `entrypoints/cli.py`, `entrypoints/plots/`, `domain/fences/__init__.py`, `code/rust/src/gr_py_bridge` PyO3 crate, and split `tests/{unit,property,integration,architecture}/` (`pyproject.toml:17-18` keeps flat `code/tests` and omits `pytest-cov`/`xdist`/`timeout`).
-3. **Unmerged duplicates & unwired ports** (§1.1 `L79`, §1.3 `L116, 141, 176`, §3.1 `L557`): `dual_witness.py` vs `degree2_dual_witness.py` and `sm_susy_proximity.py` vs `l1_sm_susy_proximity.py` stay separate; `domain/ports.py` has zero implementers; `trace_recorder.py:68-78,123-131` retains `.write_probe` and `_global_recorder`.
-4. **Missing tests & monkeypatch retention** (§2.2 `L498`, §4 `L681-757, 924-947`): Hypothesis tests for `network_simplex` and `q_obstruction` are absent (`q_obstruction.py`, `evidence.py`, `entrypoints/*` have `0` tests); `test_gr_l1_phase1_foundation.py:84-89` checks 2 symbols rather than `pkgutil.walk_packages`; `test_computational_remediations.py:125` retains `monkeypatch.setattr`. (Note: in clean worktree commit `1724386ab`, `ruff` on `code/tests` passes for `F401/F821/F841`, though full-rule `ruff` without `--select` flags pre-existing test formatting/style issues.)
-5. **Unmarked quarantine** (§1.3 `L178`): `infrastructure/legacy_quarantine/*.py` omit `QUARANTINED_HISTORICAL`.
-
-#### (b) Unrequested Behaviour (Scope Creep)
-
-1. **Kept legacy `solver.py`** (§1.3 `L159, 178`; §5.2 `L971` asked for `solver_evidence.py`): Added `infrastructure/legacy_quarantine/solver.py`.
-2. **Extra subpackages & static JSON bridge** (§1.3 `L108-171`; §6.2 `L1042-1047`): Added `application/fences/`, `application/regge/`, and static JSON reader `regge_4d_receipt.py` instead of the requested PyO3 exact-rational bridge.
-3. **Extra `Result` combinators** (§1.4 `L206-229`): `domain/result.py:50-58, 82-91` adds `map`/`and_then`/`map_err` and renames `is_refusal` attribute to `refusal` + method `is_refusal()`.
-
-#### (c) Implemented-Looking but Wrong
-
-1. **Fabricated archive filenames** (§1.2 `L95-104`): `archive/speculative_frozen/README.md:9-12` lists 4 nonexistent files.
-2. **Notebook runner still uses `exec()`** (§1.1 `L87-89`; §5.3 `L996-1005`): `entrypoints/run_notebook.py:33-36` still calls raw `exec()`, catches `Exception`, and returns `int`.
-3. **Weak certificate validation & caller-minted `is_valid`** (§1.1 `L48-52`): `engine.py:68-69, 105-110` checks only `len == 64`; `legacy_quarantine/solver.py:178-196` trusts caller `is_valid`.
-4. **Reversed $U(3)$ contraction** (§1.2 `L102`): `domain/cochain/holonomy.py:154-164` multiplies links as `t31_p @ t23_p @ t12_p` (masked by `link = (3/pi)*I`), omits `execute_28..29`, and has no Rust cross-check.
-
-**Axis Summary:** **Standards:** `5` hard violations, `2` judgement-call gaps, `4` baseline smells (worst: caller-minted certificate validity & `"FactOnly"` promotion in `legacy_quarantine/solver.py:178-196`). **Spec:** `5` missing/partial items, `3` scope-creep items, `4` wrong implementations (worst: missing PyO3/archive moves while keeping broken `exec()` runner and reversed `holonomy.py` loop contraction).
+- **Delivered:** `speculative/` decomposition (`9` modules + `speculative/llm.txt`); `domain/fences/__init__.py`; `GR002` Lean 4 expansion (`420` audited declarations, `0` `sorryAx`); `TraceSink.emit` implemented on `DDCTraceRecorder`; `390/390` unit + `12/12` speculative + `13/13` Lean E2E passing; `null_cone/8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps) + `7_paper_rewritten_checks.py` (`32/32`) + `records/` (`check_execution_receipt.json`, `typed_claim_reviews.json`, `claim_dag_validation_receipt.json`) passing.
+- **Remaining Spec & E2E Gaps:** PyO3 Rust bridge (`omega_general_relativity` under `code/rust/sciences/physics/relativity/general_relativity/` has `0` FFI exports); `code/tests/e2e/` missing F4/F5/F6 Python APIs (`49`), `sources/` PDF conflict (`test_e2e_null_cone_bundle.py:184-191`), `t3_09` `26 != 18` claim count (`test_e2e_tier3_cross_feature.py:251`), and `REGGE_WALK.md` broken Rust links; `code/higgs_pure_linear_certificate.json` stale keys; `48/48` `API_FAILED` opponent debates due to Sakana HTTP `429`.
 
 ---
 
-## Part V — Claim Hygiene Summary
+## Part V — Claim Hygiene Summary (Unified `OMC-GR-*` IDs)
 
-1. **What this review supports:** Line-cited evidence across all audited Python, Lean 4, JSON, and Rust reference files in `experiments/general_relativity/` and `code/rust/src/omega_general_relativity/` distinguishing verified finite combinatorics/exact LP checks (`exact_lp.py`, `finite_obstruction.py`, `alpha_wall.py`, `high_energy.py`, `lean4/*.lean`) from circular fits, dimensional failures (`h`, `G`), hardcoded fake certificates, reversed nonabelian products, Lean-vs-Python overclaims, and OOP/ROP/FFI engineering gaps.
-2. **What it does not support:** This static multi-lens audit did not run live Rust `cargo test` in `code/rust`, re-run `lake build`, or execute the mutated negative reproducers for `AF-GR-001`..`AF-GR-014` as newly added regression tests.
-3. **Narrowest defensible claim:** On revision `1724386ab` (`speculative/`, `src/gr_l1/`, `code/`, `lean4/`), only finite carrier identities, bounded group-menu exclusions, and standalone exact-rational primal-dual $L^1$ solvers (`exact_lp.py`, `finite_obstruction.py`) hold within their stated finite hypotheses, while claimed derivations of fundamental constants, GR constraint dynamics, SM/MSSM spectra, and dark energy fail or rely on imported/hardcoded values and uncertified float approximations.
-4. **Next test / action needed:** Remediate the 6 blocking findings (`AF-GR-001`..`AF-GR-006`) starting with adding executable negative controls that fail before repair and pass after (e.g., diagonal-link $U(3)$ holonomy test, hollow-3-cycle `CascadeSolver` attachment test, strict `DualCertifiedL1Solver` tolerance test, live `solve_exact_l1_quotient_checked` test for `l1_topological_defects.py` and `higgs_certificate.py`, and fail-closed `regge_4d_receipt` + quarantine checks).
+1. **What this review supports:** Verified file/line evidence and executed command results across all `5` directories (`algebraic_quantization_of_gravity_from_the_null_cone/`, `code/`, `src/gr_l1/`, `speculative/`, `lean4/`) confirming that M3/M4/M5-T1 discharged `OMC-GR-2026-11-26-01, 02, 03, 05, 06, 08, 14` (and partially discharged `04, 07, 09, 10, 11, 12, 13` plus `OMC-GR-2026-11-27-15`), `ruff` (`0`), `mypy` (`84` + `9` files `0`), `pytest` unit (`390/390`), `speculative` (`12/12`), `test_e2e_gr_lean4.py` (`13/13`), `GR002/AxiomAudit.lean` (`420` declarations, `0` `sorryAx`), `null_cone/8_proofs.lean` (`18` audited main theorems, `0` `sorryAx`), `null_cone/8_checks.py` (`26/26` claims, `6/6` goals, `12/12` selftest traps), and `null_cone/7_paper_rewritten_checks.py` (`32/32`), while recording `OMC-GR-2026-11-27-16..20` and the exact `48/48` `API_FAILED` outcome in `debates_manifest.json`.
+2. **What this review does not support:** Does not support any settled M1/M2 opponent agreement (`0 SETTLED`, Sakana HTTP `429` until `2026-11-30T00:00:00+00:00`), does not support passing status for `code/tests/e2e/` unfiltered (`59/137` failed at M4 baseline; `test_e2e_null_cone_bundle.py:184-191` `sources/` PDF conflict and `test_e2e_tier3_cross_feature.py:251` `18`-claim expectation remain open), does not execute live Rust `cargo test` in `code/rust/sciences/physics/relativity/general_relativity/`, and does not derive continuum GR, SM, GUT, Born rule, or ab-initio physical constants.
+3. **Narrowest defensible claim:** On `feat/gr-math-phys-review` (`5add6bb4b` + M3/M4/M5-T1 repairs) with `AuthorityEffect: None`, Core Lean 4 finite identities/complexes (`GR002` `420` declarations; `null_cone/8_proofs.lean` `18` audited main theorems), `null_cone/` executable checks (`8_checks.py` `26/26` + `12` selftest traps; `7_paper_rewritten_checks.py` `32/32`), standalone exact-rational primal-dual solvers (`exact_lp.py`, `finite_obstruction.py`, `domain/presheaf/`), and decomposed speculative negative controls (`speculative/`) hold within their declared finite carriers and explicit round-trip flags, whereas `OMC-GR-2026-11-27-16..20`, `code/tests/e2e/` alignment on `OMC-GR-2026-11-27-15`, partial float64 LP/modulo-axis paths (`09..12`), Lean strong-duality/Hodge-decomposition/Racah-orthogonality gaps (`13`), and missing F4/F5/F6 physics modules remain open.
+4. **Next test / action needed:** Remediate `OMC-GR-2026-11-27-16..20` (`REGGE_WALK.md` Rust links, `code/higgs_pure_linear_certificate.json`, `wdw_constraint.py:602` intrinsic edge vectors, `pure_diagnostics.py:89`), align `test_e2e_null_cone_bundle.py:184-191` and `test_e2e_tier3_cross_feature.py:251`, execute the `10` progressive opponent sequences in `experiments/general_relativity/progressive_prompt_sequences.md` once Sakana `fugu-ultra-v2.0` quota resets (`2026-11-30T00:00:00+00:00`), and re-run `code/tests/e2e/` alongside `e2e_suite/` M5 acceptance checks.

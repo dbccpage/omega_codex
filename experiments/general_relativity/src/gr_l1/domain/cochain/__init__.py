@@ -39,6 +39,16 @@ from gr_l1.domain.cochain.presentation import (
     QuotientDistanceCertificate,
     exact_equal,
 )
+from gr_l1.domain.cochain.relative_extension import (
+    coarse_loss,
+    finite_propagation,
+    integral_extensions,
+    lattice_anisotropy,
+    snf_invariants_2x2,
+    tensor_sign,
+    triangle_attachment,
+    verify_restriction_contractivity_and_loss,
+)
 
 __all__ = [
     "AdmittedComplexV1",
@@ -54,17 +64,25 @@ __all__ = [
     "build_face_boundary",
     "build_incidence",
     "build_tetrahedron_boundary",
+    "coarse_loss",
     "curl",
     "detect_tetrahedra",
     "evaluate_forgetful_functor_l1_l2",
     "evaluate_su2_triangle_holonomy",
     "exact_equal",
+    "finite_propagation",
     "five_simplex_boundary_sum",
     "four_simplex_boundary_sum",
     "gradient",
+    "integral_extensions",
+    "lattice_anisotropy",
     "six_simplex_boundary_sum",
+    "snf_invariants_2x2",
+    "tensor_sign",
     "tetrahedral_boundary_sum",
+    "triangle_attachment",
     "verify_exact_dual_witness",
     "verify_exact_primal_dual_certificate",
+    "verify_restriction_contractivity_and_loss",
     "verify_u3_gauge_d_invariance",
 ]

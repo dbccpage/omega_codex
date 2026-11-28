@@ -53,7 +53,7 @@ def _call_kasner_checked(
     except TypeError:
         _, v_fn = e2e.require_module_any(
             ["gr_l1.domain.regge.kasner", "gr_l1.domain.regge.lorentzian_regge"],
-            ["evaluate_kasner_jet", "validate_kasner_exponents"],
+            ["evaluate_kasner_vacuum_jet"],
         )
         return v_fn(exponents, t)
 
