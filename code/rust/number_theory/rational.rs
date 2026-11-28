@@ -484,6 +484,20 @@ mod tests {
         assert_eq!(checked_lcm_usize(usize::MAX, usize::MAX - 1), None);
     }
 
+    #[test]
+    fn gcd_usize_boundary_contract() {
+        for (left, right, expected) in [
+            (0, 0, 0),
+            (0, usize::MAX, usize::MAX),
+            (usize::MAX, 0, usize::MAX),
+            (usize::MAX, usize::MAX, usize::MAX),
+            (usize::MAX, usize::MAX - 1, 1),
+            (48, 18, 6),
+        ] {
+            assert_eq!(gcd_usize(left, right), expected);
+        }
+    }
+
     /// Whether `m` has no square divisor above 1, by the naive definition.
     fn naive_squarefree(m: &BigInt) -> bool {
         let m = m.abs();
