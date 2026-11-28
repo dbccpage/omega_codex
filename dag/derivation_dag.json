@@ -23643,7 +23643,8 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md"
+          "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
         ]
       }
     },
@@ -30634,7 +30635,9 @@
           "code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+          "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md"
         ]
       }
     },
@@ -32310,7 +32313,8 @@
           "code/rust/src/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md"
         ]
       }
     },

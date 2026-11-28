@@ -950,6 +950,27 @@ def check_clock_calibration() -> dict[str, object]:
             "verified_lean_declarations": len(cited)}
 
 
+def check_finite_quantum_tables() -> dict[str, object]:
+    rows = ((0, 3, 8, 17), (0, 7, 9, 14), (1, 2, 8, 15), (1, 5, 10, 14),
+            (2, 4, 10, 13), (3, 4, 9, 11), (5, 7, 12, 16), (6, 11, 13, 16),
+            (6, 12, 15, 17))
+    assert [sum(ray in row for row in rows) for ray in range(18)] == [2] * 18
+    marks = {9, 10, 15, 16, 17}
+    assert [len(marks.intersection(row)) for row in rows] == [1] * 8 + [2]
+    masks = [sum(1 << ray for ray in row) for row in rows]
+    assert not any(all((assignment & mask).bit_count() == 1 for mask in masks)
+                   for assignment in range(1 << 18))
+
+    def third(a, b, c, weight):
+        return (weight(a + b + c) - weight(a + b) - weight(a + c) - weight(b + c)
+                + weight(a) + weight(b) + weight(c))
+    for a, b, c in product(range(-2, 3), repeat=3):
+        assert third(a, b, c, lambda x: x * x) == 0
+    assert third(1, 1, 1, lambda x: x ** 3) == 6
+    return {"check": "finite_quantum_tables", "status": "PASS", "binary_assignments": 262144,
+            "amplitude_triples": 125, "cubic_residual": 6}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -1023,6 +1044,7 @@ def run_all_checks() -> dict[str, object]:
         check_observer_visibility(),
         check_witness_erasure(),
         check_clock_calibration(),
+        check_finite_quantum_tables(),
         check_source_and_receipt_hashes(),
     ]
     return {

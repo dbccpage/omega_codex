@@ -52,6 +52,12 @@
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "content_sha256": "88431aa11c4e858d813d6be0e081574ecc0bf7e292919111738e3415c13e028e"
     }
   ],
   "bucket": "DERIVED",

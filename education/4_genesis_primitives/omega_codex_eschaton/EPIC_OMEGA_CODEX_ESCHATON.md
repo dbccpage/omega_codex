@@ -162,6 +162,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S7.1 lesson](Clock_and_Cone.md) synchronize three clocks and compare two rules that agree on the null cone.
 
+[The S7.2 lesson](Finite_Quantum_Fixtures.md) test a shared assignment on nine rows and compare quadratic and cubic three-path readings.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

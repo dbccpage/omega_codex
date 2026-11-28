@@ -49,6 +49,12 @@
       "kind": "local_disk",
       "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
       "role": "tfq_primary_rust_module"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "content_sha256": "88431aa11c4e858d813d6be0e081574ecc0bf7e292919111738e3415c13e028e"
     }
   ],
   "bucket": "DERIVED",
