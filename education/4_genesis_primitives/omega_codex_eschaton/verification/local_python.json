@@ -1,7 +1,7 @@
 {
   "schema": "omega_codex_eschaton_local_python_v1",
   "status": "PASS",
-  "check_count": 11,
+  "check_count": 25,
   "checks": [
     {
       "check": "lesson_000_raw_delta_vs_zero",
@@ -97,9 +97,121 @@
       "global_factors": 0
     },
     {
+      "check": "relative_compression",
+      "status": "PASS",
+      "strict_chain_class_counts": [
+        1,
+        2,
+        3
+      ],
+      "reports_checked": 27,
+      "one_question_partitions_differ": true
+    },
+    {
+      "check": "primitive_witness",
+      "status": "PASS",
+      "partition_labelings_rejected": 27,
+      "binary_output_maps_compared": 4
+    },
+    {
+      "check": "pointed_occurrence",
+      "status": "PASS",
+      "pointed_boolean_targets": 32,
+      "involution_carrier_sizes": [
+        0,
+        2,
+        4
+      ],
+      "triangle_colorings_rejected": 8
+    },
+    {
+      "check": "report_collision",
+      "status": "PASS",
+      "chain_radius_cases": 85,
+      "silent_history_lengths": [
+        1,
+        2
+      ]
+    },
+    {
+      "check": "stage_refinement",
+      "status": "PASS",
+      "partitions": 5,
+      "observer_pairs": 25,
+      "refinements": 12,
+      "two_sided": 5
+    },
+    {
+      "check": "closure_continuation",
+      "status": "PASS",
+      "four_card_cases": 60,
+      "old_collision_cases": 12,
+      "equality_repairs": 4
+    },
+    {
+      "check": "network_fidelity",
+      "status": "PASS",
+      "configurations": 6,
+      "directed_edges": 16,
+      "two_and_four_label_sections": [
+        0,
+        2
+      ]
+    },
+    {
+      "check": "supply_and_demand",
+      "status": "PASS",
+      "status_budget_fuel_cases": 210
+    },
+    {
+      "check": "response_prices",
+      "status": "PASS",
+      "L_valid": 6,
+      "L_classes": 3,
+      "F_valid": 10,
+      "F_classes": 5
+    },
+    {
+      "check": "window_capacity",
+      "status": "PASS",
+      "two_colour_radius_zero_chains": 8,
+      "two_colour_radius_one_chains": 2048
+    },
+    {
+      "check": "passage_attachment",
+      "status": "PASS",
+      "realizable_gate_rows": 12,
+      "four_vertex_parent_choices": 3
+    },
+    {
+      "check": "boundary_weights",
+      "status": "PASS",
+      "signed_lists": 364,
+      "sampled_shared_edge_potentials": 3645
+    },
+    {
+      "check": "interpreter_limits",
+      "status": "PASS",
+      "ordered_three_code_tables_including_duplicates": 512
+    },
+    {
+      "check": "reading_f_classes",
+      "status": "PASS",
+      "valid_placements_by_arity": [
+        2,
+        8,
+        26
+      ],
+      "output_classes_by_arity": [
+        1,
+        4,
+        13
+      ]
+    },
+    {
       "check": "source_and_receipt_hash_audit",
       "status": "PASS",
-      "verified_files_count": 26,
+      "verified_files_count": 54,
       "derivation_census_counts_consistent": "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 (metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
     }
   ]

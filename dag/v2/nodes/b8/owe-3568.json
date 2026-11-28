@@ -1,9 +1,45 @@
 {
   "artifacts": [
     {
+      "content_sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "content_sha256": "90d53b795bc89dedd5ecb4616663b75b4459a6ceeaa50dfc94b22b0939c2d627",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "c2df7688f3999f33eff9809d0ed60b69665270bb18fd3f9e7503fccf219d7aa7",
+      "kind": "local_disk",
+      "path": "atlas/eschaton/owe_3568_relative_compression.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a5427d9d4ffbd01b5c8e8932fdaa35d39ee7f672b894932ae4af2ce9f9524bd0",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Relative_Compression.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9700b90e834035e73853f412f3581488320cd2df97f43e61fb84bb42b555cf88",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
       "role": "document_reference"
     }
   ],

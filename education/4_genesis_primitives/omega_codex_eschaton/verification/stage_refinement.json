@@ -1,0 +1,90 @@
+{
+  "target": "EschatonStageRefinement",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonStageRefinement"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/StageRefinement.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/StageRefinement.lean": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
+    "lean4/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+    "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+    "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+  },
+  "lakefile_sha256_lf": "48d6c601c94a2000d3f9df5baca6f182d0a71dabe7596227b7b26337ab2dd33f",
+  "compiler_output": [
+    "'OmegaCodexEschaton.StageRefinement.Stage' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.ActiveObstruction' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.Refines' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.refinement_preserves_distinction' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.obstruction_after_refinement' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.dormant_diagonal_obstruction' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.coarsenMap' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.StageRefinement.coarsen_project' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.StageRefinement.coarsen_onto' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.StageRefinement.two_sided_iff_reverse' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.StageRefinement.full' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.blind' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.forgets' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.chosen_section' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.StageRefinement.sections_differ' depends on axioms: [propext]",
+    "'OmegaCodexEschaton.StageRefinement.cannot_restore' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.StageRefinement.Stage.mk' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.Stage.live' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.Stage.retained' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.Stage.guarded' does not depend on any axioms",
+    "'OmegaCodexEschaton.StageRefinement.Stage.obs' does not depend on any axioms"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.StageRefinement.Stage": [],
+    "OmegaCodexEschaton.StageRefinement.ActiveObstruction": [],
+    "OmegaCodexEschaton.StageRefinement.Refines": [],
+    "OmegaCodexEschaton.StageRefinement.refinement_preserves_distinction": [],
+    "OmegaCodexEschaton.StageRefinement.obstruction_after_refinement": [],
+    "OmegaCodexEschaton.StageRefinement.dormant_diagonal_obstruction": [],
+    "OmegaCodexEschaton.StageRefinement.coarsenMap": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.StageRefinement.coarsen_project": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.StageRefinement.coarsen_onto": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.StageRefinement.two_sided_iff_reverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.StageRefinement.full": [],
+    "OmegaCodexEschaton.StageRefinement.blind": [],
+    "OmegaCodexEschaton.StageRefinement.forgets": [],
+    "OmegaCodexEschaton.StageRefinement.chosen_section": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.StageRefinement.sections_differ": [
+      "propext"
+    ],
+    "OmegaCodexEschaton.StageRefinement.cannot_restore": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.StageRefinement.Stage.mk": [],
+    "OmegaCodexEschaton.StageRefinement.Stage.live": [],
+    "OmegaCodexEschaton.StageRefinement.Stage.retained": [],
+    "OmegaCodexEschaton.StageRefinement.Stage.guarded": [],
+    "OmegaCodexEschaton.StageRefinement.Stage.obs": []
+  }
+}

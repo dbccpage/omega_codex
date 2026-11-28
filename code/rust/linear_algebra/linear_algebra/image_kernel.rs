@@ -211,6 +211,9 @@ impl<T: CheckedExactField> ExactRowReduction<T> for BasicMatrix<T> {
         let mut pivot_columns = Vec::new();
 
         for col in 0..m.cols() {
+            if pivot_row == m.rows() {
+                break;
+            }
             let Some(swap_row) = find_nonzero_pivot_row(&m, pivot_row, col)? else {
                 continue;
             };
@@ -220,9 +223,6 @@ impl<T: CheckedExactField> ExactRowReduction<T> for BasicMatrix<T> {
             pivot_columns.push(col);
             pivot_row += 1;
 
-            if pivot_row == m.rows() {
-                break;
-            }
         }
 
         Ok(RankRref {
@@ -1057,5 +1057,39 @@ mod tests {
         assert_eq!(first, second);
         assert_eq!(m.image_basis().unwrap(), m.image_basis().unwrap());
         assert_eq!(m.kernel_basis().unwrap(), m.kernel_basis().unwrap());
+    }
+}
+
+#[cfg(test)]
+mod empty_rref_ownership_regression {
+    use super::ExactRowReduction;
+    use crate::backend::basic_matrix::BasicMatrix;
+    use crate::scalars::CheckedExactField;
+    use num_rational::{BigRational, Rational64};
+    use std::{sync::mpsc, thread, time::Duration};
+
+    fn check_empty<T: CheckedExactField>(rows: usize, cols: usize) {
+        let matrix = BasicMatrix::<T>::from_row_major(rows, cols, vec![]).unwrap();
+        let reduction = matrix.rank_and_rref().unwrap();
+        assert_eq!(reduction.rank(), 0);
+        assert_eq!(reduction.rref().shape(), (rows, cols));
+        assert!(reduction.rref().as_slice().is_empty());
+        assert!(reduction.pivot_columns().is_empty());
+        assert_eq!(matrix.rank().unwrap(), 0);
+    }
+
+    #[test]
+    fn extreme_empty_shapes_finish_without_scanning_the_column_range() {
+        let (tx, rx) = mpsc::channel();
+        let worker = thread::spawn(move || {
+            for (rows, cols) in [(0, usize::MAX), (usize::MAX, 0), (0, 0)] {
+                check_empty::<BigRational>(rows, cols);
+                check_empty::<Rational64>(rows, cols);
+            }
+            tx.send(()).unwrap();
+        });
+        rx.recv_timeout(Duration::from_secs(5))
+            .expect("zero-area RREF and rank must finish without scanning a huge empty range");
+        worker.join().unwrap();
     }
 }

@@ -1,0 +1,11 @@
+# DER-16822: Bare supply and the histories that change a regime
+
+- **Statement** Every supply-only history returns exactly its input regime. No instance is derivable at the empty regime. Both a single bare supply and a productive five-event ignition block replay from that regime. The productive block changes it. In the separate G015 state type, feeding each returned eligible ticket back for its entire initial budget produces exactly the archived budget-recursion state.
+
+- **Holds On (Terms)** The registered term is `S0_lean_core_host`. The sheet supplies the event grammar, list representation and replay function. Fresh-datum collapse uses well-formedness and an empty rule table. Token erasure is relative to the current token list. G015 supplies a state, one optional ticket, status, budget and a policy for resubmission.
+
+- **Discharges / Extends** The S4.1 bridge uses the original ignition and demand-step definitions. It proves a statement about two possible histories from the same empty regime, transports mention across extensional agreement of instance membership and follows duplicate-token erasure. For a pending or reopened ticket the finite driver and `run_budget` agree on the entire state. For a pending ticket of budget b the step and resource counters each increase by b.
+
+- **Counterexamples / Excluded Scope** countermodel: The empty sheet can stay exactly as it is for any finite sequence of supplies, while the supplied ignition block reaches a different sheet from the same start. A missing G015 ticket stays quiescent at any fuel. obstructs: Legality of a productive history does not establish its occurrence, and a counter of completed steps cannot select the first demand or a physical clock. OWE-3948 retains its separate open proof obligation.
+
+- **Lean / Rust / Receipt Pointers** [Supply and demand proof](../../../../../lean4/OmegaCodexEschaton/SupplyAndDemand.lean) · [Compiler audit](../../../../../education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json) · [Empty-sheet lesson](../../../../../education/4_genesis_primitives/omega_codex_eschaton/Supply_and_Demand.md) · [Primary receipt](GradeOneRetained.replay-2026-11-24.json). The starting Atlas packet reports the legacy Rust path and lacks current native execution evidence for this node.

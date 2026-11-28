@@ -65,6 +65,46 @@
       "repo_path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
       "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
       "origin": "maintained_omega_codex"
+    },
+    "RelativeCompression.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "sha256_lf": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+      "origin": "maintained_omega_codex"
+    },
+    "RelativeCompressionCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "sha256_lf": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
+      "origin": "maintained_omega_codex"
+    },
+    "PrimitiveWitness.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "sha256_lf": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "origin": "maintained_omega_codex"
+    },
+    "PrimitiveWitnessCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "sha256_lf": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
+      "origin": "maintained_omega_codex"
+    },
+    "PointedOccurrence.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "sha256_lf": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
+      "origin": "maintained_omega_codex"
+    },
+    "PointedOccurrenceCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "sha256_lf": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
+      "origin": "maintained_omega_codex"
+    },
+    "ReportCollision.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "sha256_lf": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
+      "origin": "maintained_omega_codex"
+    },
+    "ReportCollisionCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "sha256_lf": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -123,6 +163,86 @@
     "observer_pairs_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
       "sha256_lf": "b6cf84b0e265350d5464d97968cae9f509dfca59774ffff566205d686ece5411"
+    },
+    "relative_compression_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+      "sha256_lf": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39"
+    },
+    "relative_compression_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
+      "sha256_lf": "9700b90e834035e73853f412f3581488320cd2df97f43e61fb84bb42b555cf88"
+    },
+    "primitive_witness_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
+      "sha256_lf": "7d56a104c4ea34743fae31d7972b732fd4432db83d5b33024c03f96414bedd8d"
+    },
+    "primitive_witness_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
+      "sha256_lf": "0e79ffc30e0a2ca67e04d576193011302de0f47d416ad4a005f7bde266457b1f"
+    },
+    "pointed_occurrence_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+      "sha256_lf": "8215bb462bee6a4c1612d9f673d316208c674fd5ca768e145fd987e347da802d"
+    },
+    "pointed_occurrence_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
+      "sha256_lf": "4dd18e9e179829cfd3e5ca1a7b39a15de0ae0b57a2c7f67487c0f234bc588d2c"
+    },
+    "report_collision_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json",
+      "sha256_lf": "37e034759baf9e330c54ad8c81b418e1fd8b4e950b1c72d122e14c4829f963d8"
+    },
+    "report_collision_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json",
+      "sha256_lf": "956477be4b69cc34850066e6b7357af0e0ed23d994ebbedf2f3187be738e468c"
+    },
+    "stage_refinement_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement.json",
+      "sha256_lf": "9dea1e7f7edcc0ed443e78221cec8411ece4209628609ff9c6e5f36217b2cbb4"
+    },
+    "stage_refinement_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json",
+      "sha256_lf": "6712b764332ca7d0c621556002fb3528b9d6fbb8daa59100745e9ba940a36303"
+    },
+    "three_point_map_invalidation_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+      "sha256_lf": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85"
+    },
+    "closure_continuation_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json",
+      "sha256_lf": "885451b0b977519db41ff70231af6bec92189a296596aec472ac30d3bc2a88d3"
+    },
+    "network_fidelity_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json",
+      "sha256_lf": "323c8857b460ccdf32df739bf1a31e1b1fb123af7fabb378fa7c6f3a463e44e5"
+    },
+    "supply_and_demand_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json",
+      "sha256_lf": "175ef985609688d8d26a792f8ce1f4bc10f74eda067563b0e423de602a4dbb76"
+    },
+    "response_prices_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
+      "sha256_lf": "53743ce3603225443f5dc0a7aeb70241e9160029f67b5ee25e230759436a6cf4"
+    },
+    "window_capacity_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json",
+      "sha256_lf": "9277d490355d54f648e154c64d5694158de2d0560f39b89dfa6500c502008542"
+    },
+    "passage_attachment_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
+      "sha256_lf": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58"
+    },
+    "boundary_weights_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json",
+      "sha256_lf": "53fda9bb50bb113b5f82fa02a95132575448b78ae1159d206f2fc1f044db4fa7"
+    },
+    "interpreter_limits_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json",
+      "sha256_lf": "47188bc077b569cf4d0802227064a889ae3f2246ac406dbd224dec729808e3d4"
+    },
+    "reading_f_classes_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "sha256_lf": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
     }
   },
   "sealed_source_inventory": {
@@ -345,6 +465,271 @@
       "finite_checks": [
         "lesson_001_delta_constant_vs_cross_observer",
         "pair_and_update_domains"
+      ]
+    },
+    {
+      "id": "s1_4",
+      "title": "How many piles does your question need?",
+      "lesson": "Relative_Compression.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.RelativeCompression.pQ_exact",
+        "OmegaCodexEschaton.RelativeCompression.pQ_adequate",
+        "OmegaCodexEschaton.RelativeCompression.pQ_coarsest",
+        "OmegaCodexEschaton.RelativeCompression.descent_witness",
+        "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective",
+        "OmegaCodexEschaton.RelativeCompression.dup_no_refine",
+        "OmegaCodexEschaton.RelativeCompression.postcompose_no_refine",
+        "OmegaCodexEschaton.RelativeCompression.refinement_not_unique",
+        "OmegaCodexEschaton.RelativeCompression.refinement_tie",
+        "OmegaCodexEschaton.RelativeCompression.chain_bounded",
+        "OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all"
+      ],
+      "finite_checks": [
+        "relative_compression"
+      ]
+    },
+    {
+      "id": "s2_1",
+      "title": "When does a mark give you two?",
+      "lesson": "Primitive_Witness.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.PrimitiveWitness.irrefl_witness_ne",
+        "OmegaCodexEschaton.PrimitiveWitness.selfdiff_consistent",
+        "OmegaCodexEschaton.PrimitiveWitness.meta_diff_without_assertion",
+        "OmegaCodexEschaton.PrimitiveWitness.D2_S2_collapse_equiv",
+        "OmegaCodexEschaton.PrimitiveWitness.apart_complement_equivalence",
+        "OmegaCodexEschaton.PrimitiveWitness.isolated_edge_boundary",
+        "OmegaCodexEschaton.PrimitiveWitness.isolated_edge_iff",
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.candidate_noncollapse"
+      ],
+      "finite_checks": [
+        "primitive_witness"
+      ]
+    },
+    {
+      "id": "s2_2",
+      "title": "What does one arrow account for?",
+      "lesson": "Pointed_Occurrence.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.PointedOccurrence.ends_iff",
+        "OmegaCodexEschaton.PointedOccurrence.empty_flip",
+        "OmegaCodexEschaton.PointedOccurrence.four_two_cycles",
+        "OmegaCodexEschaton.PointedOccurrence.supported_one_iff",
+        "OmegaCodexEschaton.PointedOccurrence.initial_with_no_boolean_licence",
+        "OmegaCodexEschaton.PointedOccurrence.triangle_supported_without_coloring",
+        "OmegaCodexEschaton.PointedOccurrenceCompat.initial_iff",
+        "OmegaCodexEschaton.PointedOccurrenceCompat.distinct_recorded_ends_require_token"
+      ],
+      "finite_checks": [
+        "pointed_occurrence"
+      ]
+    },
+    {
+      "id": "s2_3",
+      "title": "Can the record tell you how many times you tried?",
+      "lesson": "Report_Collision.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ReportCollision.pair_criterion",
+        "OmegaCodexEschaton.ReportCollision.pair_decoder",
+        "OmegaCodexEschaton.ReportCollision.no_decoder_of_collision",
+        "OmegaCodexEschaton.ReportCollision.supplied_factor_agrees",
+        "OmegaCodexEschaton.ReportCollision.two_deep_positions_iff",
+        "OmegaCodexEschaton.ReportCollisionCompat.silent_cannot_count",
+        "OmegaCodexEschaton.ReportCollisionCompat.counted_pair_has_decoder",
+        "OmegaCodexEschaton.ReportCollisionCompat.sealed_radius_one_collision",
+        "OmegaCodexEschaton.ReportCollisionCompat.depth_cannot_recover_position"
+      ],
+      "finite_checks": [
+        "report_collision"
+      ]
+    },
+    {
+      "id": "s3_1",
+      "title": "Which card did you start with?",
+      "lesson": "Stage_Refinement.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.StageRefinement.dormant_diagonal_obstruction",
+        "OmegaCodexEschaton.StageRefinement.obstruction_after_refinement",
+        "OmegaCodexEschaton.StageRefinement.coarsen_onto",
+        "OmegaCodexEschaton.StageRefinement.two_sided_iff_reverse",
+        "OmegaCodexEschaton.StageRefinement.chosen_section",
+        "OmegaCodexEschaton.StageRefinement.cannot_restore",
+        "OmegaCodexEschaton.StageRefinementCompat.demanded_pair",
+        "OmegaCodexEschaton.StageRefinementCompat.frozen_coarsen"
+      ],
+      "finite_checks": [
+        "stage_refinement"
+      ]
+    },
+    {
+      "id": "s3_2",
+      "title": "Can you still use yesterday’s move?",
+      "lesson": "Closure_Continuation.md",
+      "lean_declarations": [
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
+        "DiffInterface.ThreePoint.no_active_after",
+        "DiffInterface.ThreePoint.no_same_list_stageMaps",
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates",
+        "OmegaCodexEschaton.ClosureContinuation.repair_carries_list",
+        "OmegaCodexEschaton.ClosureContinuation.repair_splits_old_class",
+        "OmegaCodexEschaton.ClosureContinuation.symmetry_break",
+        "OmegaCodexEschaton.ClosureContinuation.repair_closes_current",
+        "OmegaCodexEschaton.ClosureContinuation.transported_pair_blocks"
+      ],
+      "finite_checks": [
+        "extension_three_point_map_invalidation",
+        "closure_continuation"
+      ]
+    },
+    {
+      "id": "s3_3",
+      "title": "What comes back after a trip around the square?",
+      "lesson": "Network_Fidelity.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.NetworkFidelity.edge_coherent",
+        "OmegaCodexEschaton.NetworkFidelity.walk_action",
+        "OmegaCodexEschaton.NetworkFidelity.moved_loop_blocks",
+        "OmegaCodexEschaton.NetworkFidelity.four_label_boundary",
+        "OmegaCodexEschaton.NetworkFidelity.notes_split_report",
+        "OmegaCodexEschaton.NetworkFidelity.support_fidelity_boundary",
+        "OmegaCodexEschaton.NetworkFidelity.operational_notes",
+        "OmegaCodexEschaton.NetworkFidelity.projection_cannot_read_leftover"
+      ],
+      "finite_checks": [
+        "network_fidelity"
+      ]
+    },
+    {
+      "id": "s4_1",
+      "title": "What makes the empty sheet change?",
+      "lesson": "Supply_and_Demand.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.SupplyAndDemand.supply_history",
+        "OmegaCodexEschaton.SupplyAndDemand.empty_results",
+        "OmegaCodexEschaton.SupplyAndDemand.empty_schedules",
+        "OmegaCodexEschaton.SupplyAndDemand.new_datum_criterion",
+        "OmegaCodexEschaton.SupplyAndDemand.duplicate_erases",
+        "OmegaCodexEschaton.SupplyAndDemand.mention_ext",
+        "OmegaCodexEschaton.SupplyAndDemand.drive",
+        "OmegaCodexEschaton.SupplyAndDemand.no_ticket",
+        "OmegaCodexEschaton.SupplyAndDemand.drive_budget",
+        "OmegaCodexEschaton.SupplyAndDemand.scheduled_counts"
+      ],
+      "finite_checks": [
+        "supply_and_demand"
+      ]
+    },
+    {
+      "id": "s4_2",
+      "title": "What does it cost to tell two data apart?",
+      "lesson": "Response_Prices.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ResponsePrices.zero_arity_stores",
+        "OmegaCodexEschaton.ResponsePrices.price_floor",
+        "OmegaCodexEschaton.ResponsePrices.both_attain",
+        "OmegaCodexEschaton.ResponsePrices.item_ties",
+        "OmegaCodexEschaton.ResponsePrices.minimum_classes",
+        "OmegaCodexEschaton.ResponsePrices.outside_fails",
+        "OmegaCodexEschaton.ResponsePrices.cheaper_without_rules",
+        "OmegaCodexEschaton.ResponsePrices.fresh_response",
+        "OmegaCodexEschaton.ResponsePrices.closed_capacity"
+      ],
+      "finite_checks": [
+        "response_prices"
+      ]
+    },
+    {
+      "id": "s4_3",
+      "title": "When do all local readers miss the same distinction?",
+      "lesson": "Window_Capacity.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.WindowCapacity.window_agreement",
+        "OmegaCodexEschaton.WindowCapacity.restrict_local",
+        "OmegaCodexEschaton.WindowCapacity.shared_blind_pair",
+        "OmegaCodexEschaton.WindowCapacity.below_threshold",
+        "OmegaCodexEschaton.WindowCapacity.postprocess_seed",
+        "OmegaCodexEschaton.WindowCapacity.bounded_samples",
+        "OmegaCodexEschaton.WindowCapacity.iso_preserves_reports",
+        "OmegaCodexEschaton.WindowCapacity.transport_controls",
+        "OmegaCodexEschaton.WindowCapacity.inventory_choices"
+      ],
+      "finite_checks": [
+        "window_capacity"
+      ]
+    },
+    {
+      "id": "s5_1",
+      "title": "Can repairing a view add a vertex?",
+      "lesson": "Passage_Attachment.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace",
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace.idle",
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace.respond",
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace.attach",
+        "OmegaCodexEschaton.PassageAttachment.graph_growth_exact",
+        "OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero",
+        "OmegaCodexEschaton.PassageAttachment.stores_fixed_iff",
+        "OmegaCodexEschaton.PassageAttachment.passage_gates",
+        "OmegaCodexEschaton.PassageAttachment.two_internal_repairs",
+        "OmegaCodexEschaton.PassageAttachment.represented_stages"
+      ],
+      "finite_checks": [
+        "passage_attachment"
+      ]
+    },
+    {
+      "id": "s5_2",
+      "title": "Why do the corners cancel?",
+      "lesson": "Boundary_Weights.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.BoundaryWeights.twice",
+        "OmegaCodexEschaton.BoundaryWeights.same_coefficient",
+        "OmegaCodexEschaton.BoundaryWeights.weightedTwice",
+        "OmegaCodexEschaton.BoundaryWeights.weighted_cancellation",
+        "OmegaCodexEschaton.BoundaryWeights.triangle_sign_control",
+        "OmegaCodexEschaton.BoundaryWeights.sign_blind_iff",
+        "OmegaCodexEschaton.BoundaryWeights.shared_edge_gap",
+        "OmegaCodexEschaton.BoundaryWeights.triangle_optimum",
+        "OmegaCodexEschaton.BoundaryWeights.normalized_replay",
+        "OmegaCodexEschaton.BoundaryWeights.equal_replay_distinct_forms"
+      ],
+      "finite_checks": [
+        "boundary_weights"
+      ]
+    },
+    {
+      "id": "s5_3",
+      "title": "What can a table of interpreters describe?",
+      "lesson": "Interpreter_Limits.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.InterpreterLimits.coded_replay",
+        "OmegaCodexEschaton.InterpreterLimits.declared_class",
+        "OmegaCodexEschaton.InterpreterLimits.extensions_disagree",
+        "OmegaCodexEschaton.InterpreterLimits.scheduled_tower",
+        "OmegaCodexEschaton.InterpreterLimits.reachable_agreement",
+        "OmegaCodexEschaton.InterpreterLimits.finite_class"
+      ],
+      "finite_checks": [
+        "interpreter_limits"
+      ]
+    },
+    {
+      "id": "s6_1",
+      "title": "How many ways can two entries tell 1 from 2?",
+      "lesson": "Reading_F_Classes.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ReadingFClasses.ternaryDelta",
+        "OmegaCodexEschaton.ReadingFClasses.ternaryResult",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_applies",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_valid",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum",
+        "OmegaCodexEschaton.ReadingFClasses.catalog",
+        "OmegaCodexEschaton.ReadingFClasses.catalog_arities",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_outside",
+        "OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive"
+      ],
+      "finite_checks": [
+        "reading_f_classes"
       ]
     }
   ]
