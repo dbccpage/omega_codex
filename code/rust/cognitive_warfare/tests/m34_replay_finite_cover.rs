@@ -7,7 +7,7 @@ use std::fs;
 use std::path::Path;
 
 const DOC: &str =
-    include_str!("../../../dag/derivations/cw_migration/der_10585_replay_finite_cover.md");
+    include_str!("../../../../dag/derivations/cw_migration/der_10585_replay_finite_cover.md");
 const ROOT: &str =
     "../../../dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay";
 const FILES: [&str; 3] = ["manuscript.md", "positive.json", "negative.json"];

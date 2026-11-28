@@ -508,7 +508,7 @@ fn authority_checks_context_offer_origin_and_single_issue() {
 fn lean_census_agrees_with_independent_oracle_and_reads_including_zero_prices() {
     let repo = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
-        .nth(5)
+        .nth(4)
         .unwrap();
     let build = std::process::Command::new("lake")
         .args(["build", "AutoPHiddenChordCensus"])

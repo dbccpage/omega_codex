@@ -7,7 +7,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 const DOC: &str =
-    include_str!("../../../dag/derivations/cw_migration/der_10584_replay_situated_practice.md");
+    include_str!("../../../../dag/derivations/cw_migration/der_10584_replay_situated_practice.md");
 const BASE: &str = "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay";
 const FILES: [&str; 3] = ["manuscript.md", "positive.json", "negative.json"];
 

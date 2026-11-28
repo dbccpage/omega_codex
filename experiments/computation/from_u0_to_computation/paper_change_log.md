@@ -1,5 +1,9 @@
 # Paper Change Log: From U0 to Computation
 
+## v0.10 — 2026-11-28
+
+Added §4.9 and `U0C-41`. The signed crossing now has a worked cancellation, directional ranks, winning and losing cost examples, the conditional counting interface, and links to the two primary manuscripts. The external complexity claims retain their reported status.
+
 ## v0.9 — 2026-11-24 (PR #559 Review Remediations: `CommAddMonoid` vs Ordered-List Pushforward Separation in `U0C-40` & §4.8, Synchronized `witnessed_difference_erasure` `v0.6`, and Updated Census)
 
 - **Ordered-list vs `CommAddMonoid` pushforward remediation (`P2`, `FromU0ToComputation.BoundaryProjectionBridge`, `+2` public theorems -> `11` public theorems, `3` zero-axiom `[]`, `413` lines; `paper.md` §4.8, `U0C-40`):**

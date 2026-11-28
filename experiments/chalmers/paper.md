@@ -7,6 +7,8 @@
 
 ---
 
+For the computation/readout leg of `CS-01` (`DER-16579`), the signed crossing gives a finite example. Two nonzero contributions disappear in the scalar after they are added. Recovering their separate values requires a finer record. The shared matter–geometry dynamics of SD-08D require additional terms. [Worked crossing](../computation/from_u0_to_computation/paper.md#49-signed-tensor-reframing)
+
 ## Abstract
 
 Two entangled spin-clock memories $(Q_A, Q_B)$ on circular Schwarzschild geodesics ($r_A = 16m, r_B = 8m > 6m$) accumulate differential proper time across beacon gate $T$, shifting relative phase $\delta = \omega T G$ (`G > G_N > F`); spacelike spin latches $(k_A, k_B)$ (with fair missed-click fallback $\xi_i \in \{\pm 1\}$ under outcome-independent efficiencies $(\eta_A, \eta_B)$) drive buffered push-pull colour pads $c_i(u) = h_i H + b_i L u$ explored at polar station $O$ (`M-ORB-PAD`, §4.2). Under four-case counterphase matched-movie randomization of $(h_i, b_i, d_i) \in \{\pm 1\}^3$, pre-push change prediction scores `1` jointly vs `1/2` motor-only and `1/2` frames-only; independent booth switches $(\ell_A, \ell_B)$ hold the raw pair ballot at $P(D = \mathrm{SAME} \mid x, y, \delta) = 51/100$ across all $\delta$, while joining $D$ to $(\ell_A, \ell_B)$ recovers $C_D(\eta_A, \eta_B) = \eta_A \eta_B \cdot 2\sqrt{2}\,W V \cos(\delta - \delta_*)$ (`2.351246` at $\eta = 1$, `1.904509 > 2|W| = 1.696512` at $\eta = 9/10$, `0` on flat $F$), paired with separate pre-review sealed testimony (`DER-16571`).
