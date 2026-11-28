@@ -219,6 +219,10 @@
     "supply_and_demand_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json",
       "sha256_lf": "175ef985609688d8d26a792f8ce1f4bc10f74eda067563b0e423de602a4dbb76"
+    },
+    "response_prices_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/response_prices.json",
+      "sha256_lf": "53743ce3603225443f5dc0a7aeb70241e9160029f67b5ee25e230759436a6cf4"
     }
   },
   "sealed_source_inventory": {
@@ -593,6 +597,25 @@
       ],
       "finite_checks": [
         "supply_and_demand"
+      ]
+    },
+    {
+      "id": "s4_2",
+      "title": "What does it cost to tell two data apart?",
+      "lesson": "Response_Prices.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ResponsePrices.zero_arity_stores",
+        "OmegaCodexEschaton.ResponsePrices.price_floor",
+        "OmegaCodexEschaton.ResponsePrices.both_attain",
+        "OmegaCodexEschaton.ResponsePrices.item_ties",
+        "OmegaCodexEschaton.ResponsePrices.minimum_classes",
+        "OmegaCodexEschaton.ResponsePrices.outside_fails",
+        "OmegaCodexEschaton.ResponsePrices.cheaper_without_rules",
+        "OmegaCodexEschaton.ResponsePrices.fresh_response",
+        "OmegaCodexEschaton.ResponsePrices.closed_capacity"
+      ],
+      "finite_checks": [
+        "response_prices"
       ]
     }
   ]
