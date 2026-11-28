@@ -143,4 +143,22 @@ theorem default_zero_loses_completion :
   change completed 0 = true at zero
   exact Bool.noConfusion (empty.symm.trans zero)
 
+/-- At each vertex the local table sees the bits on the two incident edges. -/
+def triangleQueries : List (Fin 3 × Bool × Bool) :=
+  [false, true].flatMap fun edge01 =>
+    [false, true].flatMap fun edge02 =>
+      [false, true].flatMap fun edge12 =>
+        [(0, edge01, edge02), (1, edge01, edge12), (2, edge02, edge12)]
+
+def triangleAddresses : List (Fin 3 × Bool × Bool) :=
+  [0, 1, 2].flatMap fun vertex =>
+    [false, true].flatMap fun x => [false, true].map fun y => (vertex, x, y)
+
+/-- Each address is used once for each setting of the edge unseen by its vertex. -/
+theorem triangle_query_charge (price : Fin 3 × Bool × Bool → Nat) :
+    (triangleQueries.map price).sum = 2 * (triangleAddresses.map price).sum := by
+  simp only [triangleQueries, triangleAddresses, List.flatMap_cons, List.flatMap_nil,
+    List.cons_append, List.nil_append, List.map_cons, List.map_nil, List.sum_cons, List.sum_nil]
+  omega
+
 end ComputationReview.OracleCosts

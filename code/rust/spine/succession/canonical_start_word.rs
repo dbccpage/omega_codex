@@ -48,6 +48,8 @@
 //! Cost: 259 checked rows. The bound 32 is the largest canonical argument. It
 //! is not a bound on every intermediate pair code.
 
+use num_traits::ToPrimitive;
+
 /// Largest canonical argument. `n` from 0 through 32.
 pub const CANONICAL_MAX: u128 = 32;
 
@@ -160,26 +162,10 @@ fn pair(a: u128, b: u128) -> Option<u128> {
     }
 }
 
-/// Floor of the square root. The next square is the exclusive shell bound.
-fn isqrt(n: u128) -> u128 {
-    if n == 0 {
-        return 0;
-    }
-    let mut lo = 1u128;
-    let mut hi = n.min(1u128 << 64);
-    while lo + 1 < hi {
-        let mid = lo + (hi - lo) / 2;
-        match mid.checked_mul(mid) {
-            Some(square) if square <= n => lo = mid,
-            _ => hi = mid,
-        }
-    }
-    lo
-}
-
 /// Square-shell inverse of [`pair`]. Not a second pairing census.
 fn unpair(n: u128) -> Option<(u128, u128)> {
-    let max = isqrt(n);
+    let max = engine_number_theory::rational::checked_integer_sqrt(&num_bigint::BigInt::from(n))?
+        .to_u128()?;
     let square = max.checked_mul(max)?;
     let next = max.checked_add(1)?;
     let next_square = next.checked_mul(next)?;
@@ -584,4 +570,30 @@ mod tests {
         assert_eq!(census.cost, COST);
         assert_ne!(census.cost, 0);
     }
+
+    #[test]
+    fn canonical_root_preserves_literal_small_shell_boundaries() {
+        for (code, expected) in [
+            (0, (0, 0)), (1, (0, 1)), (2, (1, 0)), (3, (1, 1)),
+            (4, (0, 2)), (8, (2, 2)), (9, (0, 3)), (15, (3, 3)), (16, (0, 4)),
+        ] {
+            assert_eq!(unpair(code), Some(expected));
+        }
+    }
+
+    #[test]
+    fn canonical_root_keeps_wide_inputs_and_checked_upper_shell_refusal() {
+        let root = 1u128 << 63;
+        let square = 1u128 << 126;
+        assert_eq!(unpair(square - 1), Some((root - 1, root - 1)));
+        assert_eq!(unpair(square), Some((0, root)));
+        assert_eq!(unpair(square + root), Some((root, 0)));
+        assert_eq!(unpair(square + 2 * root), Some((root, root)));
+        let last_root = u128::from(u64::MAX);
+        let last_square = last_root * last_root;
+        assert_eq!(unpair(last_square - 1), Some((last_root - 1, last_root - 1)));
+        assert_eq!(unpair(last_square), None);
+        assert_eq!(unpair(u128::MAX), None);
+    }
+
 }

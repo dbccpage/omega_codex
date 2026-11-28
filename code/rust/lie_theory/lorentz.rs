@@ -90,10 +90,6 @@ fn element(m: &QMatrix, r: usize, c: usize) -> &BigRational {
     &m.as_slice()[r * m.cols() + c]
 }
 
-fn dot(u: &[BigRational], v: &[BigRational]) -> BigRational {
-    u.iter().zip(v).fold(ri(0), |acc, (a, b)| acc + a * b)
-}
-
 /// `eta = diag(1, -1, .., -1)` on `1 + d` coordinates.
 pub fn minkowski_form(space_dim: usize) -> Result<QMatrix, LorentzError> {
     check_space_dimension(space_dim)?;
@@ -159,7 +155,7 @@ pub fn boost_from_point(point: &[BigRational]) -> Result<QMatrix, LorentzError> 
     check_space_dimension(d)?;
     let gamma = &point[0];
     let w = &point[1..];
-    if *gamma < ri(1) || gamma * gamma - dot(w, w) != ri(1) {
+    if *gamma < ri(1) || gamma * gamma - mx::dot(w, w)? != ri(1) {
         return Err(LorentzError::OffHyperboloid);
     }
     let denominator = gamma + ri(1);
@@ -186,7 +182,7 @@ pub fn boost(
     if !ratio.is_positive() {
         return Err(LorentzError::NonPositiveRatio);
     }
-    if direction.len() != space_dim || dot(direction, direction) != ri(1) {
+    if direction.len() != space_dim || mx::dot(direction, direction)? != ri(1) {
         return Err(LorentzError::Direction {
             expected: space_dim,
         });
@@ -334,7 +330,7 @@ pub fn composed_gamma(p1: &[BigRational], p2: &[BigRational]) -> Result<BigRatio
     if p1.len() != p2.len() || p1.len() < 2 {
         return Err(LorentzError::OffHyperboloid);
     }
-    Ok(&p1[0] * &p2[0] + dot(&p1[1..], &p2[1..]))
+    Ok(&p1[0] * &p2[0] + mx::dot(&p1[1..], &p2[1..])?)
 }
 
 /// `(1 + gamma + gamma_1 + gamma_2)^2 / ((1 + gamma)(1 + gamma_1)(1 + gamma_2)) - 1`, the
@@ -589,7 +585,7 @@ pub fn standard_plane_directions() -> [[BigRational; 2]; 5] {
 /// `e^eta = gamma + |w|` of a hyperboloid point `(gamma, w)`, when the speed `|w|` is rational.
 pub fn rapidity_ratio(point: &[BigRational]) -> Option<BigRational> {
     let w = point.get(1..)?;
-    Some(point.first()? + sqrt_exact(&dot(w, w))?)
+    Some(point.first()? + sqrt_exact(&mx::dot(w, w).ok()?)?)
 }
 
 // Origin: code/rust/src/engine/engine_lie_theory/src/lorentz.rs
@@ -606,5 +602,39 @@ mod l4_mutation_checks_bc422684 {
         let invalid: Result<u64, &'static str> = Err("invalid boundary mutant");
         assert!(valid.is_ok());
         assert!(invalid.is_err());
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_dot_regressions {
+    use super::*;
+
+    #[test]
+    fn literal_boost_and_composed_gamma_keep_exact_values() {
+        let point = [rq(5, 3), rq(4, 3)];
+        let matrix = boost_from_point(&point).unwrap();
+        assert_eq!(matrix.as_slice(), &[rq(5, 3), rq(4, 3), rq(4, 3), rq(5, 3)]);
+        assert_eq!(composed_gamma(&point, &point), Ok(rq(41, 9)));
+        assert_eq!(rapidity_ratio(&point), Some(ri(3)));
+    }
+
+    #[test]
+    fn domain_refusals_keep_their_precedence() {
+        assert_eq!(boost(0, &ri(0), &[]), Err(LorentzError::SpaceDimension(0)));
+        assert_eq!(boost(2, &ri(0), &[]), Err(LorentzError::NonPositiveRatio));
+        assert_eq!(boost(2, &ri(1), &[]), Err(LorentzError::Direction { expected: 2 }));
+        assert_eq!(boost_from_point(&[]), Err(LorentzError::SpaceDimension(0)));
+        assert_eq!(boost_from_point(&[ri(0), ri(0)]), Err(LorentzError::OffHyperboloid));
+        assert_eq!(composed_gamma(&[], &[]), Err(LorentzError::OffHyperboloid));
+        assert_eq!(composed_gamma(&[ri(1)], &[ri(1)]), Err(LorentzError::OffHyperboloid));
+        assert_eq!(composed_gamma(&[ri(1), ri(0)], &[ri(1), ri(0), ri(0)]), Err(LorentzError::OffHyperboloid));
+    }
+
+    #[test]
+    fn helper_small_shapes_and_nonsquare_speed_are_preserved() {
+        assert_eq!(rapidity_ratio(&[]), None);
+        assert_eq!(rapidity_ratio(&[ri(7)]), Some(ri(7)));
+        assert_eq!(rapidity_ratio(&[ri(2), ri(1), ri(1)]), None);
+        assert_eq!(composed_gamma(&[ri(2), ri(0)], &[ri(3), ri(0)]), Ok(ri(6)));
     }
 }

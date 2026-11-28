@@ -15,12 +15,20 @@ body changes. Other Rust sources are unchanged from the corresponding parent.
 Preserve the 27 signed-GCD and two physics findings as resolved. Re-review the
 combined rational file, refresh its three catalog source bindings, and regenerate
 discovery and ownership. Classifications and every other finding remain intact.
-The [integration receipt](gcd_post_weyl_integration.json) supplies current
-artifact bindings and combined-head native status. Earlier batch receipts stay
-frozen at their original tested source/artifact snapshots.
+The [integration receipt](gcd_post_weyl_integration.json) is the frozen
+pre-CI publication snapshot. Earlier batch receipts stay frozen at their
+original tested source/artifact snapshots.
 
 Parent executions and unchanged function bodies preserve their recorded scopes;
 they do not establish a complete combined-head execution. Hosted CI must pass
 all retained groups at the final integration head before merge. No local native
 build resumes, no historical engineering score is promoted, and no unit-only
 coverage measurement or theorem result is inferred.
+
+The [completed verification](gcd_post_weyl_verification.json) records actual
+execution at reviewed head `8f3cfe594`: all four checks passed. The retained
+groups passed 1 WDP binding test, 3 signed-provider tests, all 114 consumer
+tests, 1 unsigned-provider test, 4 Weyl tests and 4 CLI tests, with no selected
+failures or ignored tests. PR #627 merged at `eda9fbe6d`; ancestry and the
+scoped merge tree were independently verified. The original pre-CI snapshot
+remains unchanged.

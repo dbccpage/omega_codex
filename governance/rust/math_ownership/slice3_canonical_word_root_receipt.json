@@ -1,0 +1,271 @@
+{
+  "audit_verification": {
+    "catalog_changes": 0,
+    "complete_ownership_check": "PASS",
+    "complete_ownership_regeneration": "PASS",
+    "discovery_check": "PASS",
+    "discovery_regeneration": "PASS",
+    "findings_closed": 0,
+    "prepublication_binding_repair": "A guessed succession/mod.rs binding was rejected before the receipt was written; actual route spine/mod.rs -> spine/succession.rs -> succession/canonical_start_word.rs was inspected and bound. No implementation or test-filter change.",
+    "raw_git_custody": {
+      "all_five_artifacts": "PASS",
+      "native_tests": "UNRUN",
+      "pre_edit_plan": "frozen at 0376a511122b561416393d42c8661abe02a32eaa",
+      "provider_catalog": "byte-identical",
+      "raw_git_bytes": "PASS",
+      "source_revision": "2f4fe023242e36c132640ba186faf8a14fb316e8",
+      "unique_blob_objects": 4819,
+      "unrelated_review_rows": "byte-identical",
+      "verified_inputs": 4842
+    },
+    "review_rows_changed": 1,
+    "unchanged_historical_receipts_and_pre_edit_plans": [
+      "slice3_dot_receipt.json",
+      "slice3_gcd_receipt.json",
+      "slice3_weyl_receipt.json",
+      "slice3_inner_product_receipt.json",
+      "wdp_source_bindings_receipt.json",
+      "wdp_source_bindings_verification.json",
+      "quantum_module_routes_receipt.json",
+      "slice3_inner_product_routines.jsonl",
+      "slice3_canonical_word_root_routine.json"
+    ]
+  },
+  "base_revision": "a6a64bc71adb5b74dc6511b4c9bb77020e42383f",
+  "batch": "slice3-canonical-word-root",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 6040,
+      "sha256": "4bc6bb7be57f20d66a09c34e831b3161704f8c9539ff778298ab82a8c2a9a9e3"
+    },
+    "code/rust/Cargo.lock": {
+      "bytes": 86651,
+      "sha256": "910cf4ba77fd0ef78d0a7af5e70f65bfec1713ff529924bd9392d7e38ed31ede"
+    },
+    "code/rust/Cargo.toml": {
+      "bytes": 5933,
+      "sha256": "2997b883d7544270f0cc048015e1f4f729955faacf3a0f542c918552cf3334e8"
+    },
+    "code/rust/core/omega_codex_kernels/Cargo.toml": {
+      "bytes": 3499,
+      "sha256": "c64225e1c993626d7c74811a9a956c9bc42e7b47bb38d389c195c7ef32232bfb"
+    },
+    "code/rust/lib.rs": {
+      "bytes": 18997,
+      "sha256": "4e32233f8856ab26cad78a04c5257144974a8a9e74ca0738e7355f85a9aa454f"
+    },
+    "code/rust/number_theory/Cargo.toml": {
+      "bytes": 1166,
+      "sha256": "becb2ff5aa8921fad385967cf3bd1e5b23e18db8aa05832884011d81add4f7a0"
+    },
+    "code/rust/number_theory/lib.rs": {
+      "bytes": 6067,
+      "sha256": "c982782eedccca1b5b388328f892a957cb5b91543fe1226bc7ea1bb5a418f1f3"
+    },
+    "code/rust/number_theory/rational.rs": {
+      "bytes": 24075,
+      "sha256": "3b1b47a31d30828d2cc880d49cdde44a65c40f7e0444312d9ac4d4ce21c339e3"
+    },
+    "code/rust/spine/mod.rs": {
+      "bytes": 585,
+      "sha256": "7d9a8f077469747b68eda2ca9bc026833a25ea9b4619ff190438347c4a00cf81"
+    },
+    "code/rust/spine/succession.rs": {
+      "bytes": 2200,
+      "sha256": "c621b3e7a7ec216ee297fb9ce12177288ee912f7d6e04a5dd167a0e21535c311"
+    },
+    "code/rust/spine/succession/canonical_start_word.rs": {
+      "bytes": 19685,
+      "sha256": "b339641095f6b82d3be4b55c8728bd6764b895cf62c301d9155183c517c165d0"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 13352,
+      "sha256": "d6912d437dc8776874b8621c582305cb140ede9199d4c8a291fba2d915f95dc1"
+    },
+    "governance/rust/math_ownership/SLICE_3_CANONICAL_WORD_ROOT.md": {
+      "bytes": 3287,
+      "sha256": "4449ba70ca44c18fb0db540b1fbc2fc917b9fbe0740036d02009ed6f62a9fd90"
+    },
+    "governance/rust/math_ownership/cargo_references.jsonl": {
+      "bytes": 750527,
+      "sha256": "b5ca038f56de68dd3506dd6dbeaf10581c674254c5ac69c0f7b360c087e29829"
+    },
+    "governance/rust/math_ownership/cargo_targets.jsonl": {
+      "bytes": 300884,
+      "sha256": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555"
+    },
+    "governance/rust/math_ownership/census.py": {
+      "bytes": 26542,
+      "sha256": "989b60840c101610e3fa9388097e13210dfa96c23481f32f11c98760d193bc62"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "f5871102f4256af1690c370cbb74f4478dd0c29c8b3ad803b3abc6c0bb676f82"
+    },
+    "governance/rust/math_ownership/file_record.schema.json": {
+      "bytes": 9108,
+      "sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "0fd27107485e58953b070c588006c2af8dfe43066a3783894800bc1d077da77d"
+    },
+    "governance/rust/math_ownership/git_census.jsonl": {
+      "bytes": 428939,
+      "sha256": "14cfc8dca8075c92add6935d5bbf134043073c48df571ecdc21d6bfa4f507938"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
+      "bytes": 14656,
+      "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/membership_issues.jsonl": {
+      "bytes": 17183,
+      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6320547,
+      "sha256": "fdd1fbd0901af25d1697fb6626ac7b614b745e99ea3f4a975e4f747db888583e"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 31438,
+      "sha256": "e5680ee3a58c862b096b8c44b749b94040fced371535fd9bfc8d9adb2cc4a7e6"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "8518f0790b8ba12f9668dce99ae2fa1121374c51f24e7c7f808861ab00308071"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4465045,
+      "sha256": "3c97acd86c1a12413951a2e677bddd525af663b914c6394f3b3fcb8b69b4b13b"
+    },
+    "governance/rust/math_ownership/slice3_canonical_word_root_routine.json": {
+      "bytes": 5708,
+      "sha256": "8e2b6838f9b70ebbad8d236550c28a662c1dbf770b659fcb68aa604a866825f4"
+    }
+  },
+  "captured_at_utc": "2026-11-28T15:23:29.808645+00:00",
+  "counts": {
+    "catalog_entries": 26,
+    "dirty": 1542,
+    "non_math": 3045,
+    "open_findings": 1551,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4718,
+    "total_files": 4718
+  },
+  "finding": {
+    "current_sha256": "b339641095f6b82d3be4b55c8728bd6764b895cf62c301d9155183c517c165d0",
+    "dirty": true,
+    "id": "MATH-FILE-rust:192859bc-7de3-509e-9833-5acedcfaac72",
+    "original_sha256": "c6ae5e43045a5695672634168aeb122096bef2744eeb14267d11079f331820db",
+    "path": "code/rust/spine/succession/canonical_start_word.rs",
+    "remediation_status": "in_progress",
+    "status": "open"
+  },
+  "limits": [
+    "Existing canonical checked integer-root API is reused directly. No new root backend, scalar family, export or forwarding facade.",
+    "Lossless u128-to-BigInt and checked root conversion preserve the scalar range. The pre-existing next-square overflow refusal is unchanged; input size is bounded but allocation-free behavior is not claimed.",
+    "Finite Python test-expectation checks, parsing and metadata do not establish native Rust compilation or passing tests.",
+    "All seven selected unit executions remain unrun. The finding stays open and dirty pending native verification.",
+    "The fixed census body, row/cost terms, claim prose and Lean files are unchanged; no general computation theorem or authority promotion.",
+    "Per-file 85% unit-only executable-line coverage remains unmeasured. Other open remediation PRs are separate snapshots.",
+    "Historical receipts, pre-edit plans and mutation metadata stay frozen. No local native build, billing/runner change, retry loop or check bypass."
+  ],
+  "native_verification": {
+    "all_four_checks_green": false,
+    "availability_evidence": {
+      "already_published_pr": 661,
+      "head": "5fcea3ba88152934cafc5c83b6ff5d9a7c38912f",
+      "meaning": "Those three published jobs were blocked before startup. No execution is claimed yet for this locally prepared branch; CI-route choice remains pending.",
+      "reason": "free-plan-no-credits-available",
+      "workflow": "60cdd3b2-fe52-4a5a-8133-2ba3709c5dd5"
+    },
+    "commands": [
+      {
+        "command": "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib rational::tests::integer_sqrt_",
+        "kind": "unit"
+      },
+      {
+        "command": "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --lib spine::succession::canonical_start_word::",
+        "kind": "unit"
+      }
+    ],
+    "current_publication_workflow": null,
+    "expected_selected_executions": {
+      "caller_unit": 4,
+      "integration": 0,
+      "provider_unit": 3,
+      "total": 7
+    },
+    "failed": null,
+    "ignored": null,
+    "local_native_builds": "None resumed after the recorded disk stop.",
+    "passed": null,
+    "status": "UNRUN"
+  },
+  "pre_edit_plan_revision": "0376a511122b561416393d42c8661abe02a32eaa",
+  "schema": "omega.rust-math-ownership.canonical-word-root-receipt/v1",
+  "source_revision": "2f4fe023242e36c132640ba186faf8a14fb316e8",
+  "source_verification": {
+    "changed_functions": [
+      "unpair"
+    ],
+    "expected_selected_tests": {
+      "caller_unit": 4,
+      "integration": 0,
+      "provider_unit": 3,
+      "total": 7
+    },
+    "finite_expectation_preflight": {
+      "accepted_literal_cases": 14,
+      "checked_overflow_refusal_cases": 2,
+      "method": "Python math.isqrt plus square-shell definition, bounded test expectations only; no Rust execution."
+    },
+    "helper_inventory": {
+      "limits": "Names in other modules are not conflated with the private selected helper; no macro expansion or constructed-name proof.",
+      "other_modules_with_isqrt_substring": 16,
+      "rust_paths_scanned": 4718,
+      "selected_identifier_occurrences": [
+        {
+          "line": 182,
+          "parent_kind": "call_expression",
+          "path": "code/rust/spine/succession/canonical_start_word.rs"
+        },
+        {
+          "line": 164,
+          "parent_kind": "function_item",
+          "path": "code/rust/spine/succession/canonical_start_word.rs"
+        }
+      ]
+    },
+    "inversion_body_except_root_call": "byte-identical",
+    "metadata": {
+      "normal_build_return_path": false,
+      "normal_dependency_kind_confirmed": true,
+      "packages": 369,
+      "status": "PASS; resolution only",
+      "workspace_members": 92
+    },
+    "native_tests": "UNRUN",
+    "new_ci_commands": [
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib rational::tests::integer_sqrt_",
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --lib spine::succession::canonical_start_word::"
+    ],
+    "new_unit_methods": 2,
+    "original_function_bodies_unchanged": 26,
+    "original_functions": 28,
+    "prior_ci_commands_retained": 15,
+    "provider_source": "byte-identical",
+    "retired_private_functions": [
+      "isqrt"
+    ],
+    "source_sha256": "b339641095f6b82d3be4b55c8728bd6764b895cf62c301d9155183c517c165d0",
+    "syntax": "Rust/YAML PASS; no compilation"
+  },
+  "status": "in_progress"
+}
