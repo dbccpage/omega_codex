@@ -1,0 +1,223 @@
+{
+  "after": {
+    "classification": "pure_math",
+    "dirty": false,
+    "evidence": {
+      "end_line": 227,
+      "start_line": 213,
+      "symbol": "evaluate"
+    },
+    "sha256": "203abb14b49a3dddf913b7cd79d831964104a2df3e662cac5d22ead935751d8d",
+    "status": "resolved"
+  },
+  "base_revision": "13ddfcd35f68b350af528a77ce3a2f2431b28e2c",
+  "batch": "slice3-rational-dot-1",
+  "before": {
+    "classification": "pure_math",
+    "dirty": true,
+    "evidence": {
+      "end_line": 89,
+      "start_line": 87,
+      "symbol": "dot"
+    },
+    "sha256": "bd612e60d30dc5213442996c2c9d3c8c9fc04b0586b2b3b2b9b17b398df30c74",
+    "status": "open"
+  },
+  "bindings": {
+    "code/rust/linear_algebra/exact_field/matrix.rs": {
+      "bytes": 58939,
+      "sha256": "3457bc72f5c8e3da790e3e90d281ed1827320832891e8ad1ef732292d0cfbb09"
+    },
+    "code/rust/linear_algebra/scalars.rs": {
+      "bytes": 10935,
+      "sha256": "861c74e17b84a5641b1e199246148be5d02f23e8304f6e046421ef0a2c5f14e8"
+    },
+    "code/rust/solvers/solver_convex_finite_hull.rs": {
+      "bytes": 19239,
+      "sha256": "203abb14b49a3dddf913b7cd79d831964104a2df3e662cac5d22ead935751d8d"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 10225,
+      "sha256": "c4e78383f900b30f4e527437794ed34c07611d532bdac6e1f8da9980778543db"
+    },
+    "governance/rust/math_ownership/SLICE_3_DOT.md": {
+      "bytes": 3192,
+      "sha256": "70bb40ac793890913448de4cc9d9a48709754d7afe04a948d375afe62705b3aa"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 918873,
+      "sha256": "1494a87b4dd383d1c65713589ab525f837d1706e4fbac1b044c75e1b08f73eb5"
+    },
+    "governance/rust/math_ownership/file_record.schema.json": {
+      "bytes": 9108,
+      "sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3604919,
+      "sha256": "cbdb53ccb8008506380a3688ec1522feeaffed4d105efb995eec353da329d70f"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
+      "bytes": 14656,
+      "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6276566,
+      "sha256": "f99e76a71754c99d624c72601a4d7e8faa0728e4290329866bd742e48189d945"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 28726,
+      "sha256": "6dd3dcee566e45804b3c942f8f9a5a7932cc320391f5fa45eedaa659010e057c"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "a82e9c8d3761dde7d3ab3c1163d6b0a46a43ed4694eb6ad01273920b99361391"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4428255,
+      "sha256": "f75dbdb87a25de478e593a6fa5b243699afaf7c231080193a81a48195b0cffe4"
+    }
+  },
+  "counts": {
+    "catalog_entries": 24,
+    "dirty": 1572,
+    "non_math": 3044,
+    "open_findings": 1581,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4717,
+    "total_files": 4717
+  },
+  "file_id": "rust:fbb6659e-86a1-5219-b546-a9730f0a6611",
+  "finding_id": "MATH-FILE-rust:fbb6659e-86a1-5219-b546-a9730f0a6611",
+  "independent_integrity_checks": {
+    "all_classifications_unchanged": true,
+    "all_other_review_decisions_unchanged": true,
+    "changed_manifest_inputs": [
+      "code/rust/solvers/solver_convex_finite_hull.rs"
+    ],
+    "changed_review_rows": [
+      "code/rust/solvers/solver_convex_finite_hull.rs"
+    ],
+    "duplicate_rescan": {
+      "canonical_call_line": 226,
+      "canonical_matrix_dot_calls": 1,
+      "local_function_declarations_named_dot": 0,
+      "method": "Tree-sitter Rust function_item and call_expression nodes, excluding comments and string contents",
+      "scope": "code/rust/solvers/solver_convex_finite_hull.rs"
+    },
+    "historical_slice2_checkpoint_unchanged": true,
+    "new_provider_entries": 1,
+    "old_23_provider_records_preserved_byte_for_byte": true,
+    "unique_file_ids": 4717
+  },
+  "limits": [
+    "Only the selected finding is resolved; 1581 findings remain open.",
+    "Current finding evidence refers to the replacement caller; original helper evidence refers to the before hash and base revision.",
+    "Historical Slice 2 receipts are unchanged; this receipt records this batch only.",
+    "Hosted CI status is checked on the PR and is not inferred from local tests.",
+    "Full workspace tests, provider-wide tests and per-file coverage were not run; the 85 percent coverage floor remains Slice 4."
+  ],
+  "previous_publication": {
+    "checkpoint_sha256": "98e0697d774cbdfb4cb2578876a810def1d1d2a597941fab6360b36f507025ad",
+    "dirty": 1573,
+    "open_findings": 1582,
+    "ownership_sha256": "7d89a93fe5c77941115130ea92df9da3a078081ee0df2dcb8d9a9710d106648e",
+    "reviews_sha256": "d744b33b4037f36b41c63f37bea3f4c7161cb79eebbd6935c201c5cc6158e90e",
+    "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a"
+  },
+  "provider": {
+    "contract_comparison": "Both compute exact ordered rational bilinear sums without conjugation. The old helper truncated unequal lengths, but its sole caller already rejects those inputs; those public Dimension refusals and prior InvalidRational checks remain. Empty equal slices return zero. Focused independent expectations cover cancellation, large integers and separation. No representation conversion or new dependency.",
+    "package": "linear_algebra",
+    "path": "code/rust/linear_algebra/exact_field/matrix.rs",
+    "status": "existing_verified",
+    "symbol": "dot"
+  },
+  "remediation": {
+    "action": "reuse_provider",
+    "callers": [
+      "engine_solvers::solver_convex_finite_hull::SeparatingWitness::evaluate (direct)",
+      "SeparatingWitness::verify (through evaluate)",
+      "SeparatingWitness::value_on_decomposition (through evaluate)"
+    ],
+    "destination": "code/rust/linear_algebra/exact_field/matrix.rs",
+    "preserved_contracts": [
+      "Exact arbitrary-precision signed rational bilinear sum; no conjugation or scalar conversion.",
+      "Zero denominators in functional, input or threshold are refused before unequal lengths.",
+      "Unequal lengths retain ConvexHullError::Dimension; empty equal vectors return zero.",
+      "Existing family limits, convex normalization, strict separation and transport replay remain."
+    ],
+    "status": "verified",
+    "tests": [
+      "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --target-dir C:/Users/a343o/source/repos/omega_codex/code/rust/target -j 1 -p engine_solvers --lib solver_convex_finite_hull::tests (4 passed)"
+    ]
+  },
+  "routine_document": "governance/rust/math_ownership/SLICE_3_DOT.md",
+  "rust_tree": "7b4b28aaaa63699d3f255fd1560e6e211eb121cf",
+  "schema": "omega.rust-math-ownership.remediation/v1",
+  "scope": "One existing ownership finding in one Rust implementation. No math provider implementation or Cargo dependency changes.",
+  "source_path": "code/rust/solvers/solver_convex_finite_hull.rs",
+  "source_revision": "02de69bb96323dabc9381a169b0677fab59b09e0",
+  "verification": {
+    "before_publisher_change": {
+      "result": "Both fixtures rejected by the Slice 2 implementation; both pass after the Slice 3 publisher change.",
+      "tests": [
+        "test_resolved_reuse_retains_finding_and_current_provider_evidence",
+        "test_proposed_routine_keeps_finding_open_and_dirty"
+      ]
+    },
+    "discovery_check": {
+      "command": "py -3.12 -X utf8 -u governance/rust/math_ownership/census.py --check",
+      "result": "PASS"
+    },
+    "initial_refresh_attempt": "An inspection run started before census refresh completion refused stale inputs. Publication and both reproducibility checks passed after discovery completed.",
+    "inspection_check": {
+      "command": "py -3.12 -X utf8 -u -m governance.rust.math_ownership.inspection --check --require-complete",
+      "result": "PASS"
+    },
+    "inspection_regeneration": {
+      "command": "py -3.12 -X utf8 -u -m governance.rust.math_ownership.inspection --require-complete",
+      "result": "PASS"
+    },
+    "inspection_tests": {
+      "command": "py -3.12 -X utf8 -u -m unittest discover -s governance/rust/math_ownership/inspection_tests -p 'test*.py' -v",
+      "elapsed_seconds": 2.701,
+      "passed": 15,
+      "result": "PASS"
+    },
+    "legacy_skill_gate": {
+      "command": "py -3.12 -m omega_engine_operations.use_cases.cicd.republication_checklist_gate",
+      "result": "UNAVAILABLE: ModuleNotFoundError for omega_engine_operations in this repository. This is an external legacy paper-republication gate; no manuscript/publication files are changed."
+    },
+    "markdown": {
+      "command": "markdownlint governance/rust/math_ownership/README.md governance/rust/math_ownership/SLICE_3_DOT.md",
+      "result": "PASS; no diagnostics"
+    },
+    "python_antipatterns": {
+      "command": "py -3.12 .agents/skills/techne-code-python-code-reviewer/scripts/python_antipattern_scanner.py governance/rust/math_ownership/inspection.py governance/rust/math_ownership/inspection_tests/test_inspection.py",
+      "result": "One pre-existing EXPLICIT_BOOLEAN_COMPARISON diagnostic for dirty is True, retained to distinguish unreviewed null from explicit false; no new diagnostic."
+    },
+    "python_test_quality": {
+      "command": "py -3.12 .agents/skills/techne-code-python-tester/scripts/test_quality_gate.py governance/rust/math_ownership/inspection_tests/test_inspection.py",
+      "result": "files_scanned=1 findings=0"
+    },
+    "rust": {
+      "build_elapsed": "3m 12s",
+      "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml --target-dir C:/Users/a343o/source/repos/omega_codex/code/rust/target -j 1 -p engine_solvers --lib solver_convex_finite_hull::tests",
+      "failed": 0,
+      "filtered_out": 206,
+      "ignored": 0,
+      "notes": "Existing shared target cache reused; one local build job after checking active builds. Dependency dead-code and missing-companion governance warnings were emitted. These are focused caller tests, not a workspace test or coverage measurement.",
+      "passed": 4,
+      "result": "PASS",
+      "source_bytes_match_source_revision": true,
+      "toolchain": {
+        "cargo": "1.99.0 (5f94df478 2026-08-27)",
+        "rustc": "1.99.0 (b940084d7 2026-09-28)"
+      }
+    }
+  }
+}

@@ -9,13 +9,27 @@ across **92 workspace packages**. All 4,717 Rust paths are tracked; there were n
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,597 files, with 120 files
 without a discovered route and 163 explicit membership issues. These counts
-describe source revision `1982d6f7e`, not every checkout. The earlier merged-main
+describe source revision `02de69bb9`, not every checkout. The earlier merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
 subsequent source changes without discarding historical decisions.
 
-Slice 2 has completed its [file-level source inspection](INSPECTION.md). Its classifications and
-dirty flags are in [ownership.jsonl](ownership.jsonl); reviews stay separate
+Slice 2 has completed its [file-level source inspection](INSPECTION.md).
+Its classifications and dirty flags are in [ownership.jsonl](ownership.jsonl);
+reviews stay separate
 from discovery so unreviewed files cannot become implicitly clean.
+
+Slice 3 has begun with [one rational dot-product routine](SLICE_3_DOT.md).
+The [batch receipt](slice3_dot_receipt.json) records the original source and
+finding, the replacement caller, checks and artifact hashes. Resolved findings
+retain their IDs and current source evidence in the ownership ledger. Proposed
+routines leave findings open and files dirty; a resolved finding requires a
+verified routine. Provider reuse also requires a current catalog entry, a
+contract comparison and a verified provider matching the routine destination.
+These publication checks validate records; recorded commands and labels alone
+do not establish mathematical correctness or coverage.
+
+The Slice 2 checkpoint and repair receipts remain historical snapshots.
+[review_progress.json](review_progress.json) gives current aggregate counts.
 
 ## Files
 

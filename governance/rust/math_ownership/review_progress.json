@@ -1,25 +1,25 @@
 {
   "bindings": {
-    "census_manifest": "db2f34285f97330dc0cc31c321fb5b92d0552eb2f87c8ad191c55bdd450fc7cb",
-    "providers": "fb3d821fef8802ae950d62b669b89d3afde5cef826519baa7756f9f9595e45c8",
-    "reviews": "d744b33b4037f36b41c63f37bea3f4c7161cb79eebbd6935c201c5cc6158e90e",
-    "tests": "b3d681e15cc1174ed3958163b47fb268f2fdc86c6dbd06d41949cbc2340ed584",
-    "tool": "003933afbd459652e01ce73c38cd9f0f1e5005684f4997930bdaa281b90eece4"
+    "census_manifest": "1494a87b4dd383d1c65713589ab525f837d1706e4fbac1b044c75e1b08f73eb5",
+    "providers": "6dd3dcee566e45804b3c942f8f9a5a7932cc320391f5fa45eedaa659010e057c",
+    "reviews": "f75dbdb87a25de478e593a6fa5b243699afaf7c231080193a81a48195b0cffe4",
+    "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
+    "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
   },
-  "catalog_entries": 23,
+  "catalog_entries": 24,
   "census_pr_merge": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
-  "dirty": 1573,
+  "dirty": 1572,
   "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
   "non_math": 3044,
-  "open_findings": 1582,
-  "ownership_sha256": "7d89a93fe5c77941115130ea92df9da3a078081ee0df2dcb8d9a9710d106648e",
+  "open_findings": 1581,
+  "ownership_sha256": "f99e76a71754c99d624c72601a4d7e8faa0728e4290329866bd742e48189d945",
   "pending": 0,
   "pending_by_directory": {},
   "provider_catalog": "partial_capability_inspection",
   "pure_math": 1673,
   "reviewed": 4717,
   "schema": "omega.rust-math-ownership.inspection/v1",
-  "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a",
+  "source_revision": "02de69bb96323dabc9381a169b0677fab59b09e0",
   "status": "complete",
   "total_files": 4717
 }
