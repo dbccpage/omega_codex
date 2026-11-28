@@ -1,0 +1,182 @@
+{
+  "base_revision": "582fcc28b9c34b811338b1a9b45472a05c930401",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 3541,
+      "sha256": "8e302c5d59c829af74b23c6423e98a61557948591cd96865d588c30724a939a7"
+    },
+    "code/rust/sciences/physics/quantum_physics/gravity/regge_walk.rs": {
+      "bytes": 6809,
+      "sha256": "516160d79e87e92f72a2c8e3672ce050a58d7acf1cf473cf2b6d736b5900c754"
+    },
+    "code/rust/sciences/physics/quantum_physics/representations/mub.rs": {
+      "bytes": 20431,
+      "sha256": "612960f024887c3b30b07f2c26ce7280da5dcd7c44be1144b38ad6a35c78f4bc"
+    },
+    "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs": {
+      "bytes": 144114,
+      "sha256": "4cac4f3debd65e19f1eddeb5d03e7cc1f64a2382adfcd91cb3c12bb0ca4210d4"
+    },
+    "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs": {
+      "bytes": 27922,
+      "sha256": "2c793d85c2756226f9a386df54124fa17172a3ba0aad1e9e19797dfa7726608c"
+    },
+    "governance/rust/math_ownership/QM_MODULE_ROUTES.md": {
+      "bytes": 2774,
+      "sha256": "67dd42f203acaef9bb208acc3c6c108790178e85c44bd28b3381a637d395f6ae"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 10521,
+      "sha256": "a0865d8d2ad03c8582ceee6512e30d5c01bff72b2d2a22c0c67582f11e475e0a"
+    },
+    "governance/rust/math_ownership/cargo_references.jsonl": {
+      "bytes": 744546,
+      "sha256": "e899fd4f123151a0724507e073ae0a914ccb543c26276eeca7d010ad044cbcff"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 918872,
+      "sha256": "0f9cca20d5bc10a18a495ae6d2d49f6be1c297ea8ea56fb0632adf7dad50d42f"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3608387,
+      "sha256": "bdfd4ef93d8315985cb1f92e8f8f47c11ebd52b68b3d9dbb14ff2b78a9d46acd"
+    },
+    "governance/rust/math_ownership/membership_issues.jsonl": {
+      "bytes": 17183,
+      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6280522,
+      "sha256": "4f015ab9033bf24af7b21603f1afe00203948996225e6fee05b2d297d79226cd"
+    },
+    "governance/rust/math_ownership/quantum_module_routes.json": {
+      "bytes": 9867,
+      "sha256": "693239e8eb4eff44165c6bb0ad826138a1dc2078b334de8da73434e00d6cd33f"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "0f7d84a936c72ac7ac21483e7a4693da2fe2c3b20f3f6706a680b14b725ba6d4"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4428743,
+      "sha256": "17e2a357bc5a94ee3731597b6fba68855bb460275e9c40fc09b02ca728777277"
+    }
+  },
+  "checks": [
+    {
+      "command": "py -3.12 -X utf8 -u governance/rust/math_ownership/census.py --check",
+      "result": "PASS"
+    },
+    {
+      "command": "py -3.12 -X utf8 -u -m governance.rust.math_ownership.inspection --require-complete",
+      "result": "PASS"
+    },
+    {
+      "command": "py -3.12 -X utf8 -u -m governance.rust.math_ownership.inspection --check --require-complete",
+      "result": "PASS"
+    },
+    {
+      "command": "markdownlint governance/rust/math_ownership/README.md governance/rust/math_ownership/QM_MODULE_ROUTES.md",
+      "result": "PASS; no diagnostics"
+    },
+    {
+      "command": "yaml.safe_load(.circleci/config.yml), assert the quantum-library command is present in the Rust job",
+      "result": "PASS"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "graph_after": {
+    "declared_roots": 1309,
+    "issues": 130,
+    "reference_edges": 3558,
+    "referenced_files": 4631,
+    "without_target_reference": 86
+  },
+  "graph_before": {
+    "declared_roots": 1309,
+    "issues": 163,
+    "reference_edges": 3525,
+    "referenced_files": 4597,
+    "without_target_reference": 120
+  },
+  "limits": [
+    "The four existing ownership findings remain open and dirty; no mathematical remediation is claimed by this prerequisite.",
+    "This is a library type-check result, not passing unit tests, a workspace-wide build or a coverage measurement.",
+    "The pending GCD batch must resume its actual consumer tests after this repair.",
+    "Historical audit and engineering-score receipts remain unchanged and do not certify the new bytes.",
+    "Hosted CI must pass at the final PR head before merge."
+  ],
+  "local_build_log_bindings": {
+    "omega-qm-module-routes-check-v2.log": {
+      "bytes": 251089,
+      "sha256": "35177567efc5ed7defc2df6e9d886a7fcd658b57faad93b138a996d6d2f0be94"
+    },
+    "omega-qm-module-routes-check.log": {
+      "bytes": 421518,
+      "sha256": "8486dcea582f1aa34311411f16d604cc08abcf5881d824c47192840ba676e86e"
+    },
+    "omega-slice3-gcd-consumers.log": {
+      "bytes": 404081,
+      "sha256": "0b3f13d569d68c0ad5e4b535418e85698260020a376198ab3eb8a7833fef8393"
+    }
+  },
+  "native_verification": {
+    "command": "cargo check --offline --locked --manifest-path code/rust/Cargo.toml --target-dir C:/Users/a343o/source/repos/omega_codex/code/rust/target -j 1 -p engine_quantum_physics --lib",
+    "diagnostics": "15 Rust library warnings plus existing governance observations; no claim that all governance scores pass.",
+    "elapsed": "1m 18s",
+    "result": "PASS",
+    "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28), x86_64-pc-windows-msvc"
+  },
+  "observed_failures": [
+    {
+      "result": "The pending GCD consumer build failed with 33 E0583 missing-module errors in three unchanged parent files. Their bytes match the base revision.",
+      "source_revision": "9770c63af"
+    },
+    {
+      "result": "After repairing those 33 routes, the library check exposed one nested E0583 and 151 consequent E0425 errors. Adding the nested cyclotomic module path cleared these errors."
+    }
+  ],
+  "ownership_counts": {
+    "dirty": 1572,
+    "non_math": 3044,
+    "open_findings": 1581,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4717,
+    "total_files": 4717
+  },
+  "pending_gcd_batch_revision": "9770c63af",
+  "schema": "omega.rust-math-ownership.compilation-prerequisite/v1",
+  "scope": "Only 34 explicit module-path attributes in four Rust files, plus a hosted quantum-library check and current census/review publication. No function bodies or math finding dispositions change.",
+  "source_comparison": {
+    "all_destinations_exist": true,
+    "all_non_attribute_top_level_rust_items_byte_identical": true,
+    "all_other_review_rows_byte_identical": true,
+    "changed_census_input_paths": [
+      "code/rust/sciences/physics/quantum_physics/gravity/regge_walk.rs",
+      "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"
+    ],
+    "changed_review_rows": [
+      "code/rust/sciences/physics/quantum_physics/gravity/regge_walk.rs",
+      "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"
+    ],
+    "changed_rust_parents": [
+      "code/rust/sciences/physics/quantum_physics/gravity/regge_walk.rs",
+      "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"
+    ],
+    "classifications_dirty_flags_finding_ids_and_statuses_unchanged": true,
+    "historical_checkpoint_byte_identical": true,
+    "provider_catalog_byte_identical": true,
+    "route_count": 34
+  },
+  "source_revision": "8ff995268292b5f83303fc5fc024025741fe020d"
+}
