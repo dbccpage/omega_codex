@@ -54,6 +54,40 @@ def kernelObs (view : X → R) : Observer X (R × R) where
 theorem kernel_zeroRel (view : X → R) (x y : X) :
     ZeroRel (kernelObs view) x y ↔ view x = view y := Iff.rfl
 
+/-! Indexed reports from the archived PreMssn observation model. Each index
+may return a different type. Its quotient and factor proofs use the observer above. -/
+
+variable {I : Type v} {V : I → Type w}
+
+def SameProfile (observe : ∀ i, X → V i) (a b : X) : Prop :=
+  ∀ i, observe i a = observe i b
+
+def profileObs (observe : ∀ i, X → V i) : Observer X Prop where
+  delta := SameProfile observe
+  Zero p := p
+  zero_refl _ _ := rfl
+  zero_symm h i := (h i).symm
+  zero_trans h k i := (h i).trans (k i)
+
+universe s
+variable {A : Type s}
+
+theorem task_descent_iff (observe : ∀ i, X → V i) (task : X → A) :
+    (∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x) ↔
+      ∀ x y, SameProfile observe x y → task x = task y :=
+  descends_iff (profileObs observe) task
+
+theorem task_descent_unique (observe : ∀ i, X → V i) (task : X → A)
+    (F G : ObsQuotient (profileObs observe) → A)
+    (hF : ∀ x, F (project _ x) = task x) (hG : ∀ x, G (project _ x) = task x) : F = G := by
+  have h := (task_descent_iff observe task).mp ⟨F, hF⟩
+  exact (factor_unique (profileObs observe) task h F hF).trans (factor_unique (profileObs observe) task h G hG).symm
+
+theorem collapsed_quotient_barrier (observe : ∀ i, X → V i) (task : X → A) (a b : X)
+    (same : SameProfile observe a b) (different : task a ≠ task b) :
+    ¬ ∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x :=
+  fun factor => different ((task_descent_iff observe task).mp factor a b same)
+
 #print axioms Observer
 #print axioms Observer.mk
 #print axioms Observer.delta
@@ -72,5 +106,10 @@ theorem kernel_zeroRel (view : X → R) (x y : X) :
 #print axioms factor_unique
 #print axioms kernelObs
 #print axioms kernel_zeroRel
+#print axioms SameProfile
+#print axioms profileObs
+#print axioms task_descent_iff
+#print axioms task_descent_unique
+#print axioms collapsed_quotient_barrier
 
 end OmegaCodexEschaton.Observation

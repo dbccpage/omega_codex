@@ -19,7 +19,7 @@
     0
   ],
   "sources_sha256_lf": {
-    "lean4/OmegaCodexEschaton/Observation.lean": "a2dfcf3935a0522aa1c5e6fb994790d8f3f88b15b16da5d8774d7a73e00797a4",
+    "lean4/OmegaCodexEschaton/Observation.lean": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
     "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
   },
@@ -42,7 +42,12 @@
     "'OmegaCodexEschaton.Observation.descends_iff' depends on axioms: [Quot.sound]",
     "'OmegaCodexEschaton.Observation.factor_unique' depends on axioms: [Quot.sound]",
     "'OmegaCodexEschaton.Observation.kernelObs' does not depend on any axioms",
-    "'OmegaCodexEschaton.Observation.kernel_zeroRel' does not depend on any axioms"
+    "'OmegaCodexEschaton.Observation.kernel_zeroRel' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.SameProfile' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.profileObs' does not depend on any axioms",
+    "'OmegaCodexEschaton.Observation.task_descent_iff' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.Observation.task_descent_unique' depends on axioms: [Quot.sound]",
+    "'OmegaCodexEschaton.Observation.collapsed_quotient_barrier' depends on axioms: [Quot.sound]"
   ],
   "axioms": {
     "OmegaCodexEschaton.Observation.Observer": [],
@@ -66,6 +71,17 @@
       "Quot.sound"
     ],
     "OmegaCodexEschaton.Observation.kernelObs": [],
-    "OmegaCodexEschaton.Observation.kernel_zeroRel": []
+    "OmegaCodexEschaton.Observation.kernel_zeroRel": [],
+    "OmegaCodexEschaton.Observation.SameProfile": [],
+    "OmegaCodexEschaton.Observation.profileObs": [],
+    "OmegaCodexEschaton.Observation.task_descent_iff": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.Observation.task_descent_unique": [
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.Observation.collapsed_quotient_barrier": [
+      "Quot.sound"
+    ]
   }
 }
