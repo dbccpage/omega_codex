@@ -23,3 +23,8 @@ bytes. Keep the finding open until actual focused checks pass. Historical
 receipts stay frozen; no local native build resumes after the disk stop.
 These tests do not establish the outstanding per-file 85 percent unit-only
 coverage floor or a fresh theorem result.
+
+Hosted execution at reviewed head `466914e91` passed the provider unit and all
+nine solver units, including all four new regressions, with no selected failures
+or ignores. The finding now has verified remediation and is resolved. The
+receipt binds actual log bytes and every selected test name to that head.

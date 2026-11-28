@@ -63,9 +63,9 @@ earlier batch receipts remain frozen at their original tested snapshots.
 The [Farkas-pairing batch](SLICE_3_FARKAS_DOT.md) replaces one private rational
 dot kernel with two direct canonical calls. Its
 [routine](slice3_farkas_dot_routine.jsonl) precedes edits; the
-[receipt](slice3_farkas_dot_receipt.json) records four new solver unit tests and
-pending execution of ten selected provider/solver methods. The finding remains
-open until actual focused checks pass.
+[receipt](slice3_farkas_dot_receipt.json) records ten passing selected unit
+methods, including all four new solver regressions. The finding has verified
+remediation and is resolved.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
