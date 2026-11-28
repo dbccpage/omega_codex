@@ -5,9 +5,9 @@ d158bc5b1b43e1e82a5d959fa6387a44b9440a84 after governance, Rust, Lean and Vercel
 checks passed on its exact head, 8d4e792dc72fc560bfb7d5240f3b72941d9d8209.
 
 The current census has **4,717 Rust files**. The published checkpoint contains
-**2,683 source inspections: 877 pure_math and 1,806 non_math**, with **750 dirty
-files and 756 open findings**. **2,034 files remain unreviewed.** The provider
-catalog is a partial set of 16 inspected API capabilities, not a completed
+**4,282 source inspections: 1,527 pure_math and 2,755 non_math**, with **1,408 dirty
+files and 1,414 open findings**. **435 files remain unreviewed.** The provider
+catalog is a partial set of 19 inspected API capabilities, not a completed
 provider audit. Worker batches continue separately; these counts describe only
 the validated decisions in reviews.jsonl and ownership.jsonl.
 
@@ -145,7 +145,7 @@ candidate-provider references. Ten focused inspection integrity tests passed,
 including a Rust-parser regression for LF row coordinates when control or
 Unicode separators occur inside a source row. The source set is unchanged by
 this audit.
-The require-complete condition remains unsatisfied while 2,034 rows are pending.
+The require-complete condition remains unsatisfied while 435 rows are pending.
 
 ## Remaining work
 

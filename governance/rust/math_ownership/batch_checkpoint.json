@@ -1,47 +1,44 @@
 {
   "batch_snapshots": [
     {
-      "accepted": 791,
+      "accepted": 1181,
       "batch": "checks.jsonl",
-      "sha256": "9f7f9904e512dc340b973b03ed1bd0ce541f8373b776b8fce73c16ac6731ee65",
-      "total": 791
+      "sha256": "ee66b34411a663bdf552ef8812560d8ab3da90ebe40eb511b5ba172ec5ada5f3",
+      "total": 1181
     },
     {
-      "accepted": 510,
+      "accepted": 900,
       "batch": "mathematics.jsonl",
-      "sha256": "8c7ee4932e48b30bc1ec94161adf9d54d17e0770bcfdfcea03654dd2a2a1e85a",
-      "total": 510
+      "sha256": "aff42d309c20e1b74be68310b58ff8df0713365700eb67c0c076fc1ba4a5ac41",
+      "total": 900
     },
     {
-      "accepted": 629,
+      "accepted": 974,
       "batch": "sciences.jsonl",
-      "sha256": "550443ba9c8a53d603fb1e6837b6ae558f1730b83bd60e36e31416cf39801bfd",
-      "total": 629
+      "sha256": "a04057403065b5922bea27844d2633ca31235fc67bdb054a84b64f769986e627",
+      "total": 974
     },
     {
-      "accepted": 747,
+      "accepted": 1221,
       "batch": "systems.jsonl",
-      "sha256": "cfe352a104bfac7fd789d30780f08a328c6b267f7e6644448de1a29ff5bafeb5",
-      "total": 747
+      "sha256": "b3d8bbc73d72330869455b802c5169f0f50eef60ba26c0ef2ab9c16eb94d717c",
+      "total": 1221
     }
   ],
-  "dirty": 750,
-  "pending": 2034,
-  "previous_checkpoint": "4acc66403ef42fbde2c004e580a7afd2d6640d08",
-  "reviewed": 2683,
+  "dirty": 1408,
+  "integrity_tests": {
+    "command": "py -3.12 -X utf8 -u -m unittest discover -s governance/rust/math_ownership/inspection_tests -p 'test*.py' -v",
+    "elapsed_seconds": 7.016,
+    "passed": 10,
+    "result": "OK"
+  },
+  "pending": 435,
+  "previous_checkpoint": "a404cbb9cdc7e703b400ac93fd4a8a79eb1eafcc",
+  "reviewed": 4282,
   "rust_tree": "138d0d2fdedeecc425dd1d9b6426f4ca8bc0be99",
   "source_changes_by_this_checkpoint": [],
   "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a",
-  "stale_decisions_excluded": [
-    "code/rust/checks/checks_g02/bin/omega_comparator.rs",
-    "code/rust/checks/checks_g02/comparator.rs",
-    "code/rust/checks/checks_g02/tests/test_omega_comparator.rs",
-    "code/rust/checks/checks_g03/bin/dag_v2_gate.rs",
-    "code/rust/checks/checks_g03/dag_v2/gate.rs",
-    "code/rust/checks/checks_g03/dag_v2/locators.rs",
-    "code/rust/checks/checks_g03/dag_v2/mod.rs",
-    "code/rust/checks/checks_g03/dag_v2/model.rs"
-  ],
-  "validation": "inspection.build_view passed against every frozen Rust/Cargo blob, LF evidence coordinates and unique scope assignment; ten focused integrity tests passed; on-disk collection regenerated ownership/progress with census artifact, tooling, source and provider bindings",
+  "stale_decisions_excluded": [],
+  "validation": "inspection.build_view passed against every frozen Rust/Cargo blob, LF evidence coordinates and unique scope assignment; ten focused integrity tests passed; on-disk collection regenerated ownership/progress with census artifact, tooling, source and provider bindings; artifact counts, LF, links and unchanged Rust tree verified",
   "workflow_note": "The legacy paper republication checklist command is absent in this repository; its external read-only validator reports CODEX_RESEARCH_PACKAGE_ABSENT for the retired atlas/research layout. No paper/checklist files are changed; Rust ownership integrity tests and source-bound collection are the applicable checks."
 }
