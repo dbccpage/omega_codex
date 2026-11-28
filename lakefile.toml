@@ -1460,3 +1460,13 @@ roots = ["OmegaCodexEschaton.RelativeCompression"]
 name = "EschatonRelativeCompressionCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.RelativeCompressionCompat"]
+
+[[lean_lib]]
+name = "EschatonPrimitiveWitness"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PrimitiveWitness"]
+
+[[lean_lib]]
+name = "EschatonPrimitiveWitnessCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PrimitiveWitnessCompat"]
