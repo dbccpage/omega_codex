@@ -11670,9 +11670,14 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
-          "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md"
+          "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Interpreter_Limits.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json"
         ],
-        "lean_module": "InternalMetatheory"
+        "lean_module": "InternalMetatheory",
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/InterpreterLimits.lean"
+        ]
       },
       "holds_on": [
         "S0_lean_core_host"

@@ -235,6 +235,10 @@
     "boundary_weights_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json",
       "sha256_lf": "53fda9bb50bb113b5f82fa02a95132575448b78ae1159d206f2fc1f044db4fa7"
+    },
+    "interpreter_limits_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json",
+      "sha256_lf": "47188bc077b569cf4d0802227064a889ae3f2246ac406dbd224dec729808e3d4"
     }
   },
   "sealed_source_inventory": {
@@ -687,6 +691,22 @@
       ],
       "finite_checks": [
         "boundary_weights"
+      ]
+    },
+    {
+      "id": "s5_3",
+      "title": "What can a table of interpreters describe?",
+      "lesson": "Interpreter_Limits.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.InterpreterLimits.coded_replay",
+        "OmegaCodexEschaton.InterpreterLimits.declared_class",
+        "OmegaCodexEschaton.InterpreterLimits.extensions_disagree",
+        "OmegaCodexEschaton.InterpreterLimits.scheduled_tower",
+        "OmegaCodexEschaton.InterpreterLimits.reachable_agreement",
+        "OmegaCodexEschaton.InterpreterLimits.finite_class"
+      ],
+      "finite_checks": [
+        "interpreter_limits"
       ]
     }
   ]

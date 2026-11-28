@@ -1635,3 +1635,23 @@ roots = ["Derivation.WeightProfile"]
 name = "EschatonBoundaryWeights"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.BoundaryWeights"]
+
+[[lean_lib]]
+name = "EschatonFrozenInterpreterBoundary"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.InterpreterBoundary"]
+
+[[lean_lib]]
+name = "EschatonFrozenLocalStrategy"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.LocalStrategy"]
+
+[[lean_lib]]
+name = "EschatonFrozenG1Class"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.G1Class"]
+
+[[lean_lib]]
+name = "EschatonInterpreterLimits"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.InterpreterLimits"]
