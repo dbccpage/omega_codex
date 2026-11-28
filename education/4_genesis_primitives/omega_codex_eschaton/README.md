@@ -9,6 +9,16 @@ Canonical educational packet and campaign coordination home paired with [`../../
 - **[EPIC_OMEGA_CODEX_ESCHATON.md](EPIC_OMEGA_CODEX_ESCHATON.md)** — Five-member operating agreement (**Jeremy**, **ChatGPT**, **Codex**, **Gemini**, **Grok**), anti-mess git/worktree/build fences, 6-part slice Definition of Done, and Sagas `S0`–`S7`.
 - **[Codex_Eschaton_Reconstruction_Prompt.md](../../../_ow/oc_eschaton/Codex_Eschaton_Reconstruction_Prompt.md)** — Ready-to-send operational prompt for Codex aligned with the repaired PR #610 seed and Story `S1.1`.
 
+The [coverage ledger](coverage_ledger.json) records the source populations and declaration-level decisions. [Lesson 001](Genesis_Reconstruction.md#read-the-bridge-in-lean) follows the first compiled correspondence.
+
+To resolve the ledger's pinned subtrees into individual paths and Git blobs, run these commands at the repository root. The checker verifies the recursive Genesis tree against its Merkle root, reconciles the 560 frozen Lean files with the existing source index and checks each reviewed declaration against pinned source. Add `--list` for the baseline TSV. Content dispositions apply only to named declarations.
+
+```sh
+gh api 'repos/dbccpage/19L57G1/git/trees/17a3c22a8ceed7704f8a30095bb1246c491ec324?recursive=1' > genesis-tree.json
+python education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py genesis-tree.json
+```
+
+
 ## 2. Working Notebook & Runnable Companion Packet
 
 - **[Genesis_Reconstruction.md](Genesis_Reconstruction.md)** — Working notebook (Edition 0.2: Lessons 000–002 + worked 3-point map-preservation extension + verification scope).

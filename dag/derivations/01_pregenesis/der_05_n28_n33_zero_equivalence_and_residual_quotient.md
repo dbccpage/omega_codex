@@ -104,6 +104,16 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-05: Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination
 
+- **Statement** S1.1 specializes unary descent on the quotient by the frozen observer's zero relation. A question factors exactly when it is constant on each class. The factor equals the frozen quotient lift everywhere.
+
+- **Holds On (Terms)** The registered node holds on `S0_lean_core_host` and `M2_indexed_context_family`. This specialization takes a single `DiffObs X R`, its supplied zero-equivalence proofs, and a named `f : X → Y` at `Type 0`. The proof uses Lean equality and quotient elimination. No indexed family, selected representatives, finite carrier or decision procedure appears as an extra argument.
+
+- **Discharges / Extends** Adds correspondence evidence to DER-05. The proof specializes `unary_descends_iff` and `unaryFactor_unique` at `DiffInterface.obsSetoid O`. The adapter reuses the comparison and zero predicate. The existing typed parents OWE-01 and OWE-04, status and mathematical dependencies carry forward. S1.3 and S3.2 cover subsequent questions about updates. The authorization, L1, spine, succession and continuum obligations remain open on their own terms.
+
+- **Counterexamples / Excluded Scope** countermodel: Two red cards agree in the observer quotient and disagree on “is A?”. The Boolean kernels in `same_zeroRel_different_descent` have identical zero relations and different raw-comparator descent verdicts. obstructs: Neither a question separating zero-related inputs nor arbitrary raw comparison values can be recovered merely by forming the quotient. Unused report values also escape quotient-wide uniqueness.
+
+- **Lean / Rust / Receipt Pointers** [Bridge](../../../lean4/OmegaCodexEschaton/ObsDescentBridge.lean) · [Compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json) · [Owner receipt](lean_receipts/zero_equivalence_verification.json) · [Rust owner checker](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Lesson 001](../../../education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md#read-the-bridge-in-lean)
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
