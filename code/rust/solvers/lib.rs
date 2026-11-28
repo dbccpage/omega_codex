@@ -59,6 +59,7 @@ pub use router_structure_extension::{
     propose_question_family_extension, CheckedQuestionExtensionV1, ExtensionProposalReceiptV1,
 };
 
+pub mod solver_lp_max_form_certificate;
 pub mod solver_lp_standard_form;
 
 pub mod data_computation_carrier;
