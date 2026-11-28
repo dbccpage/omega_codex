@@ -9826,6 +9826,117 @@
       "dag": [
         "OWE-6191"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
+      "path": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "git_blob": "02990664d90e7f97633774dcd5d7514a44085ad2",
+      "sha256_lf": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978",
+      "imports": [
+        "WitnessedDifference.RungRoundCounts"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.SuccessionDuration.segment_counts": {
+          "line": 42,
+          "source_signature": "theorem segment_counts (h : List RungEvent) {b r : RungRegime}\n    (hr : replayRung h b = some r) :\n    ∃ ss t, durationSegments b h = some (ss, t) ∧\n      ss.length = growths b h ∧ ss.sum + t = rest b h"
+        },
+        "OmegaCodexEschaton.SuccessionDuration.endpoint_totals": {
+          "line": 72,
+          "source_signature": "theorem endpoint_totals (h : List RungEvent) {b r : RungRegime}\n    (hr : replayRung h b = some r) :\n    ∃ ss t, durationSegments b h = some (ss, t) ∧\n      ss.length = growthCountFromState b r ∧ ss.sum + t = restSumFromState b r"
+        },
+        "OmegaCodexEschaton.SuccessionDuration.no_duration_decoder": {
+          "line": 81,
+          "source_signature": "theorem no_duration_decoder :\n    ¬ ∃ f : RungRegime → List Nat × Nat, ∀ h r, replayRung h genesisRegime = some r →\n      durationSegments genesisRegime h = some (f r)"
+        }
+      },
+      "holds_on": [
+        "successful finite native replay from the given base",
+        "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/SuccessionDuration.lean",
+      "correspondence": "extension",
+      "decision": "The segment vector realizes the two endpoint totals. Its entries and tail can vary at fixed endpoints.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Succession_and_Duration.md",
+      "story": "S6.2",
+      "dag": [
+        "DER-134"
+      ],
+      "evidence": "verification/succession_duration.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
+      "path": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "git_blob": "67514e6b49f1cefa14caf8ddffdfba73a18b4055",
+      "sha256_lf": "7b644095f591290f3c94a728363ac4dd8010321969059df42a4e7664ee13f0f8",
+      "imports": [
+        "WitnessedDifference.RungIso"
+      ],
+      "declarations": {
+        "WitnessedDifference.RungRoundCounts.step_kinds": {
+          "line": 221,
+          "source_signature": "theorem step_kinds {r r' : RungRegime} {e : RungEvent} (h : stepRung r e = some r') :\n    (r' = r ∧ growthW r r' = 0 ∧ restW r r' = 0 ∧ changeW r r' = 0 ∧\n      ∀ t, afterW t r r' = 0) ∨\n    (r'.data = r.data + 1 ∧ rungElems r' = rungElems r + 1 ∧ growthW r r' = 1 ∧\n      restW r r' = 0 ∧ changeW r r' = 1 ∧ ∀ t, afterW t r r' = 0) ∨\n    (r'.data = r.data ∧ rungElems r' = rungElems r + 1 ∧ growthW r r' = 0 ∧\n      restW r r' = 1 ∧ changeW r r' = 1 ∧\n      ∀ t, afterW t r r' = if t < r.data then 1 else 0)"
+        },
+        "WitnessedDifference.RungRoundCounts.growths_rest_from_regimes": {
+          "line": 376,
+          "source_signature": "theorem growths_rest_from_regimes (h : List RungEvent) {b r : RungRegime}\n    (hr : replayRung h b = some r) :\n    growths b h = WitnessedDifference.WdpBatch11.growthCountFromState b r ∧\n      rest b h = WitnessedDifference.WdpBatch11.restSumFromState b r"
+        },
+        "WitnessedDifference.RungRoundCounts.pinned_by_requirement": {
+          "line": 660,
+          "source_signature": "theorem pinned_by_requirement (h : List RungEvent)\n    (hr : replayRung h genesisRegime = some baseR2L) :\n    rest genesisRegime h = 1 ∧ after 1 genesisRegime h = 1"
+        }
+      },
+      "holds_on": [
+        "successful finite native replay from the given base",
+        "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/RungRoundCounts.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Counts changing rounds and proves that a request for the two existing data can force the entire rest count into the tail.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Succession_and_Duration.md",
+      "story": "S6.2",
+      "dag": [
+        "DER-134"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14a47b71cb5a5c8374e305d08777224c9441e08d",
+      "path": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "git_blob": "1cc93f16c93b39a31bb40ad055752b00e93abf9f",
+      "sha256_lf": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+      "imports": [
+        "WitnessedDifference.WdpBatch10"
+      ],
+      "declarations": {
+        "WitnessedDifference.WdpBatch11.durationSegments": {
+          "line": 103,
+          "source_signature": "def durationSegments (base : RungRegime) (h : List RungEvent) : Option (List Nat × Nat)"
+        },
+        "WitnessedDifference.WdpBatch11.rung7_duration_under_changing_and_gap_countermodels": {
+          "line": 127,
+          "source_signature": "theorem rung7_duration_under_changing_and_gap_countermodels :\n    (∀ base r : RungRegime,\n      rungElems base + (r.data - base.data) ≤ rungElems r →\n      growthCountFromState base r + restSumFromState base r = rungElems r - rungElems base) ∧\n    replayRung durHistoryGapBeforeSecondGrowth genesisRegime =\n      replayRung durHistoryGapAfterSecondGrowth genesisRegime ∧\n    (replayRung durHistoryGapBeforeSecondGrowth genesisRegime).isSome = true ∧\n    durationSegments genesisRegime durHistoryGapBeforeSecondGrowth = some ([0, 1], 0) ∧\n    durationSegments genesisRegime durHistoryGapAfterSecondGrowth = some ([0, 0], 1)"
+        }
+      },
+      "holds_on": [
+        "successful finite native replay from the given base",
+        "the CHANGING round reading, integer counts in Nat, and data-increasing growths"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/WdpBatch11.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The native gap fold and two successful histories with unequal gap vectors provide the counterexample.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Succession_and_Duration.md",
+      "story": "S6.2",
+      "dag": [
+        "DER-134"
+      ]
     }
   ],
   "later_queue": {
@@ -10003,6 +10114,47 @@
         "research/symmetry_floor",
         "research/typed_translation",
         "research/uncollapse"
+      ]
+    },
+    {
+      "story": "S6.2",
+      "file": "research_readings/s6_2.json",
+      "directories": [
+        "research/alpha_engine",
+        "research/boundary_seed",
+        "research/described_replay",
+        "research/endogenous_demand",
+        "research/g001_target_charter",
+        "research/g011_finitary_substrate",
+        "research/g013_trace_calculus",
+        "research/g015_autonomous_stepping",
+        "research/g018_self_hosting",
+        "research/ignition",
+        "research/instance_demand",
+        "research/interpreter_verdict",
+        "research/local_reuse",
+        "research/magnification",
+        "research/multi_depth",
+        "research/native_bridge",
+        "research/native_structure",
+        "research/reachable",
+        "research/record_reading",
+        "research/represented_execution",
+        "research/second_class",
+        "research/second_duration",
+        "research/second_engine",
+        "research/second_index",
+        "research/second_iso",
+        "research/second_nofirst",
+        "research/second_profile",
+        "research/second_response",
+        "research/second_run",
+        "research/second_succession",
+        "research/second_symmetry",
+        "research/self_interpreter",
+        "research/standing_commitment",
+        "research/target_a_execution",
+        "research/unboundedness"
       ]
     }
   ]

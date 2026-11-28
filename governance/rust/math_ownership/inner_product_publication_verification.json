@@ -1,0 +1,81 @@
+{
+  "batch": "inner-product-publication",
+  "captured_at_utc": "2026-11-28T12:34:18.413159+00:00",
+  "ci": {
+    "all_four_checks": "success",
+    "failures": 0,
+    "ignored": 0,
+    "integration_methods": 27,
+    "job": "f9e695d5-55e4-4c86-8674-4af6b9f9061e",
+    "selected_methods": 39,
+    "step109": {
+      "bytes": 62332,
+      "head": "1643e2d528548b092cef7762651ba823da23c2ae",
+      "job": "f9e695d5-55e4-4c86-8674-4af6b9f9061e",
+      "results": [
+        [
+          1,
+          0,
+          0,
+          0,
+          616
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          114
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          39
+        ],
+        [
+          18,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "sha256": "6838681ba42ec3798e99673dfda43630fada0f1e548a6677e19c46c70e8a47fc",
+      "step": 109
+    },
+    "unit_methods": 12,
+    "url": "https://app.circleci.com/workflow/a3ceeb17-346d-4c95-b19c-31a05490b23a/job/f9e695d5-55e4-4c86-8674-4af6b9f9061e",
+    "workflow": "a3ceeb17-346d-4c95-b19c-31a05490b23a"
+  },
+  "limits": [
+    "The original verified inner-product receipt remains frozen at its first source pass, head 056668fb3. This separate record adds the final-publication pass and observed merge.",
+    "No theorem, full-workspace test, engineering-score or per-file unit-only coverage result is inferred."
+  ],
+  "merge_revision": "a6a64bc71adb5b74dc6511b4c9bb77020e42383f",
+  "merge_verification": {
+    "reviewed_head_is_ancestor": true,
+    "scoped_tree_byte_identical": true,
+    "scopes": [
+      ".circleci",
+      "code/rust",
+      "governance/rust/math_ownership"
+    ]
+  },
+  "review": {
+    "actionable_findings": 0,
+    "review_submissions": 0,
+    "review_threads": 0
+  },
+  "reviewed_head": "1643e2d528548b092cef7762651ba823da23c2ae",
+  "schema": "omega.rust-math-ownership.hosted-verification/v1",
+  "status": "verified"
+}

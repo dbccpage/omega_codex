@@ -33760,10 +33760,16 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md"
+          "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_2.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/succession/rung_counts.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/SuccessionDuration.lean"
         ]
       }
     },

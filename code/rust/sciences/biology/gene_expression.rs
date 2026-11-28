@@ -95,7 +95,7 @@ impl ExpressionSteadyState {
         }
         let numer = k_tx.checked_mul(k_tl).ok_or(ExpressionSteadyError::Overflow)?;
         let denom = d_mrna.checked_mul(d_protein).ok_or(ExpressionSteadyError::Overflow)?;
-        let g = gcd_u64(numer, denom);
+        let g = engine_number_theory::rational::gcd_u64(numer, denom);
         let protein_numer = numer / g;
         let protein_denom = denom / g;
         let left = triple_product_u128(protein_numer, d_mrna, d_protein)?;
@@ -111,14 +111,7 @@ impl ExpressionSteadyState {
     }
 }
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    a
-}
+
 
 #[cfg(test)]
 mod expression_steady_checks {
@@ -136,5 +129,18 @@ mod expression_steady_checks {
             ExpressionSteadyState::try_new(1, 0, 1, 1),
             Err(ExpressionSteadyError::NonPositiveRate)
         ));
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let state = ExpressionSteadyState::try_new(u64::MAX, u64::MAX, 1, 1).unwrap();
+        assert_eq!(state.protein_ratio(), (1, 1));
+        assert!(matches!(ExpressionSteadyState::try_new(0, 1, 1, 1), Err(ExpressionSteadyError::NonPositiveRate)));
+        assert!(matches!(ExpressionSteadyState::try_new(u64::MAX, 1, 2, 1), Err(ExpressionSteadyError::Overflow)));
     }
 }

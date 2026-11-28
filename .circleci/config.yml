@@ -70,6 +70,24 @@ jobs:
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_lie_theory --lib lorentz::
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_lie_theory --test lorentz --test lorentz_boost_tests
       - run:
+          name: Test science unsigned GCD ownership
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib unsigned_gcd_u64_tests
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib biodiversity::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib gene_expression::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib metabolic_pathway::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_biology --lib niche::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib bond::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib catalysis::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib force_field::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib mass_spectrometry::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_chemistry --lib surface_science::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib development_economics::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib gravity_model::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib poverty_measure::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_economics --lib utility_function::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_machine_learning --lib diffusion_model::
+      - run:
           name: Test canonical integer roots in word inversion
           command: |
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib rational::tests::integer_sqrt_

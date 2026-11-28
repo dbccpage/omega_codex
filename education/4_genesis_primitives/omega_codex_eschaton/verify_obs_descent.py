@@ -37,6 +37,7 @@ TARGETS = {
     "boundary": ("EschatonBoundaryWeights", "BoundaryWeights", "boundary_weights.json"),
     "interpreters": ("EschatonInterpreterLimits", "InterpreterLimits", "interpreter_limits.json"),
     "f-classes": ("EschatonReadingFClasses", "ReadingFClasses", "reading_f_classes.json"),
+    "succession": ("EschatonSuccessionDuration", "SuccessionDuration", "succession_duration.json"),
 }
 INTERPRETER_MODULES = ("InterpreterBoundary", "LocalStrategy", "G1Class")
 BOUNDARY_MODULES = ("LadderGeneral", "BoundaryCancellation", "RenamingStructure", "WeightProfile")
@@ -115,7 +116,7 @@ def collect(mode):
             expected.update("DiffInterface." + group + "." + name for name in public)
     if set(audit) != expected or not expected:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity", "passage", "boundary", "interpreters", "f-classes") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation", "fidelity", "supply", "prices", "capacity", "passage", "boundary", "interpreters", "f-classes", "succession") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
