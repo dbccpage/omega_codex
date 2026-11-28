@@ -128,7 +128,7 @@ assert recover_on_classes(lambda x: view[x] == "red") == {"red": True, "blue": F
 assert recover_on_classes(lambda x: x == "A") is None
 ```
 
-Pinned source: [`ObsDescent.lean#L81-L146`](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean#L81-L146); maintained counterpart: `OmegaCodex.ZeroEquivalence.unary_descends_iff` in `lean4/ZeroEquivalence.lean`.
+Pinned source: [`ObsDescent.lean#L81-L146`](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean#L81-L146); [Compiled bridge](https://github.com/dbccpage/omega_codex/blob/e1ac7ec990a62ed953c1c547dc8fd2e7405623cc/lean4/OmegaCodexEschaton/ObsDescentBridge.lean#L24-L36). `descends_iff` uses the observer setoid directly. `factor_unique` covers every class because each has a representative. An unused report value would leave a free answer.
 
 ---
 

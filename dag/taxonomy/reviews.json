@@ -52,7 +52,7 @@
   {
     "dag_id": "DER-05",
     "code": "N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT",
-    "statement_sha256": "d815821858162886778d2c6f895f63ff565f08a2af82a36a6dfb5f402191c77b",
+    "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",
     "primary": "relational-structures",
     "secondary": [
       "universal-algebra"

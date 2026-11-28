@@ -39,6 +39,13 @@ passed; consumer execution is pending in hosted CI. Its
 [receipt](slice3_gcd_receipt.json) records the actual verification state.
 All 27 selected findings remain open until consumer checks pass.
 
+The [WDP source-binding prerequisite](WDP_SOURCE_BINDINGS.md) repairs the
+workspace lockfile include and names current files in its digest map. The
+[publication receipt](wdp_source_bindings_receipt.json) is its frozen pre-CI
+snapshot. The [hosted verification](wdp_source_bindings_verification.json)
+records the passing runtime compilation and filesystem-backed binding test
+at PR #628's exact reviewed head. No math finding is closed by that prerequisite.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 

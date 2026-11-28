@@ -64,10 +64,20 @@ exhaustion; it supplies no passing consumer result. No local native build is
 continued after that stop.
 
 The hosted Rust job now runs both focused commands. Its consumer command uses
-the same two package debug-information reductions. Source-reviewed findings
+zero debug information for quantum, WDP and runtime packages. The WDP
+setting reuses the prerequisite test build; assertions and overflow checks remain
+enabled. Source-reviewed findings
 stay open with routines in progress until the actual consumer run passes.
 No historical score or coverage result is promoted to cover changed source.
 
 Source review also caught and repaired a new import preceding the measurement
 module inner documentation. Rustfmt reproduced E0753 before the repair and
 parsed the corrected source successfully; the documentation bytes are preserved.
+
+The first hosted consumer attempt failed before tests on the missing WDP lock
+include. Its three provider tests passed. PR #628 repaired that prerequisite
+and verified runtime compilation plus the binding regression before merge.
+The [failure](wdp_source_bindings_failure.json) and
+[passing prerequisite](wdp_source_bindings_verification.json) preserve both
+outcomes. The current consumer run remains pending; none of the 27 findings
+is closed by prerequisite compilation alone.

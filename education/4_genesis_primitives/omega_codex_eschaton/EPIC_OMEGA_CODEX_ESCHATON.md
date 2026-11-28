@@ -94,6 +94,18 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 ---
 
+[S1.2 lesson and proof map](Factor_Domains.md) compares the quotient, realized image, finite list and section. The [S1.3 lesson](Observer_Pairs.md) tests two questions on one pile and an update on the live subset. Its [independent review question](Live_Transition_Handoff.md) gives the pinned stage example.
+
+### Maintained reconstruction after S1.1
+
+Jeremy accepted the frozen-to-maintained correspondence in PR #616. For the rest of the campaign, completion of a reconstruction requires a maintained implementation of the selected Genesis primitives in `OmegaCodexEschaton`, the paired lesson, and a source-bound check. Record existing Omega owners and aliases as reuse. Keep frozen imports in separately compiled compatibility modules and check the transitive local sources of the native target.
+
+The [native observer](../../../lean4/OmegaCodexEschaton/Observation.lean) completes the selected unary interface through `kernelObs`. Its [compatibility target](../../../lean4/OmegaCodexEschaton/ObservationCompat.lean) compares it at the frozen universes. Binary descent, transition compatibility and closure remain later work. S1.2 next compares quotient, realized image and a report type with a supplied section.
+
+For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](Genesis_Reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
+
+Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-52 Rust path. For DER-9704, locate an actual owner check or record the missing binding as open. Regenerate the affected registries, compare the before/after failure lists, and run all three estate gates before reporting a repair.
+
 ### Saga 2 — Primitive Difference, First Distinction & Authorization Boundaries
 *Goal: Reconstruct and cross-link the foundational distinction, involution/categorical initiality, and report-collision families while protecting open authorization boundaries.* (~25–30 PRs)
 
@@ -167,6 +179,5 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
-3. **Narrowest defensible claim:** PR #610's seed reproducibility, teaching-packet, rendering/receipt, provenance, optional-mode replay, build-status, and Penrose-corpus findings are repaired and merged on `main`, and Story `S1.1` (`ObsDescentBridge` + canonical Coverage Ledger) is ready for Codex to execute in an isolated worktree off `main`.
-4. **Next test needed:** Codex opening the `S1.1` PR off `main` with narrow Lean `v4.33.0` compilation, `#print axioms`, `lesson_checks.py`, `build_dag --check`, Atlas snapshot checks, and explicit answers to ChatGPT's four `S1.1` review questions.
-
+3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
+4. **Next review.** Inspect the native import closure and the round-trip and factor proofs before advancing to S1.2.

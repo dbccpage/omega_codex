@@ -1,0 +1,1438 @@
+{
+  "schema": 2,
+  "repositories": {
+    "19L57G1": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+    "omega_codex": "369cd5687409cb43a963a875f172703cc5c26d65"
+  },
+  "resolution": "Each inventory entry denotes all pinned Git blobs in its subtree. Enumerate with git ls-tree -r REV -- PATH in the named repository. Declaration-level dispositions override inventoried only for their named declarations. Unlisted declarations remain queued.",
+  "inventory_status": "inventoried",
+  "inventory": [
+    {
+      "repo": "19L57G1",
+      "path": "lean4/Derivation",
+      "git_object": "df9365891b7bbcb02bc8010db2c5db7b1a43beef",
+      "files": 75,
+      "lean_files": 75
+    },
+    {
+      "repo": "19L57G1",
+      "path": "lean4/Derivation.lean",
+      "git_object": "e28e855bd17460b86b08eacb169e0c00e4f9de08",
+      "files": 1,
+      "lean_files": 1
+    },
+    {
+      "repo": "19L57G1",
+      "path": "lean4/ParkedAudit.lean",
+      "git_object": "3735c97277b16bd3251703202410c30c51190b28",
+      "files": 1,
+      "lean_files": 1
+    },
+    {
+      "repo": "19L57G1",
+      "path": "research",
+      "git_object": "575be1c49d10525bedebdce56c498d4d46b9c334",
+      "files": 2915,
+      "lean_files": 483
+    },
+    {
+      "repo": "omega_codex",
+      "path": "education",
+      "git_object": "f5ddb4ee8330b4d5fc60cc25bfaa1d69f02626fa",
+      "files": 2581
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/DerivationSources",
+      "git_object": "b396b2f68eeb957978c29899e3791d2cdcde997d",
+      "files": 553
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/OmegaCodex",
+      "git_object": "a67e086975c935955767377c33e3900615d5177b",
+      "files": 7
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/OmegaCodexEschaton",
+      "git_object": "bb734e592a7ba6c31b245d075cc924ffbb7e929b",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/WitnessedDifference",
+      "git_object": "73d76af7ab04cccf55bb7e3a8f2a9df02cbe1b65",
+      "files": 559
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/ProjectionObstruction",
+      "git_object": "d834e88cc1f8f284f2a0e839b47296e27364e55f",
+      "files": 42
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/LGGR",
+      "git_object": "d5aa0daebbce7cf672cec30bc0116c7cfe9b079a",
+      "files": 10
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/FiniteToContinuum",
+      "git_object": "f9498451c651e776fb594243e97df085518b7434",
+      "files": 15
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/PrimitiveDifference.lean",
+      "git_object": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/MirrorNonIdentification.lean",
+      "git_object": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/ZeroEquivalence.lean",
+      "git_object": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "git_object": "bb51fe7e1594676e5107eeb86293a9c96e68dc6d",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "git_object": "4db69d8feedc39c8f0df94bc7f64967d95c74c15",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "lean4/Computation/UnaryWitnessBudget.lean",
+      "git_object": "4cbcbd70195562f426b5b64f5e04f6cc24076b66",
+      "files": 1
+    },
+    {
+      "repo": "omega_codex",
+      "path": "_ow/oc_eschaton",
+      "git_object": "76ced4a199d41277010c6732a11acb94bbcc5e94",
+      "files": 29
+    },
+    {
+      "repo": "omega_codex",
+      "path": "_ow/penrose",
+      "git_object": "5e35bf142f28b5a4302cfdb5febc0fb0366ee267",
+      "files": 17
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/01_pregenesis",
+      "git_object": "d84ba99fc4f415337b9b2ebafbab88ace8c22121",
+      "files": 326
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/02_genesis",
+      "git_object": "188f9deeb85065f289ee088f0d02327a28367a0b",
+      "files": 120
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/04_authorization",
+      "git_object": "5aa88e8d6b257b8ea8a77e0e56e955afb92ca21a",
+      "files": 15
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/05_mssn_sn",
+      "git_object": "d32506e2ff9f88125f051991cbacd1b9d5a42deb",
+      "files": 36
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/06_wdp",
+      "git_object": "678710763e3e9f0f6ad4161d4953c662a5042237",
+      "files": 641
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/07_l1_emergence",
+      "git_object": "d9ac38a571f3729628013410a6da8134ba83c6cb",
+      "files": 13
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/08_spine",
+      "git_object": "81297af4e815367c370aef43f4db0ec30cc5ff77",
+      "files": 309
+    },
+    {
+      "repo": "omega_codex",
+      "path": "dag/derivations/08_succession",
+      "git_object": "6feb425b96f6122a9f8090fb10821feab478e109",
+      "files": 126
+    },
+    {
+      "repo": "omega_codex",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems",
+      "git_object": "f374fbbba307f9a42764ba2fbfb6b6196fa3ce39",
+      "files": 72,
+      "lean_files": 34
+    }
+  ],
+  "existing_indexes": {
+    "frozen_file_blob_and_direct_imports": "../cosmology/source-index.tsv",
+    "umbrella_transitive_parked": "machine_context.json#sealed_source_inventory",
+    "research_projects": "../cosmology/research-projects.md"
+  },
+  "reconciled_genesis": {
+    "umbrella": 62,
+    "transitive_only": [
+      "Derivation.LocalStrategy"
+    ],
+    "parked": 12,
+    "research_dirs": 127,
+    "lean_bearing_dirs": 102,
+    "research_files_at_root": 6
+  },
+  "review_defaults": {
+    "story": "S1.1",
+    "dag": [
+      "DER-05"
+    ],
+    "lesson": "Genesis_Reconstruction.md#read-the-bridge-in-lean",
+    "evidence": "verification/obs_descent_bridge.json",
+    "owner_control_receipt": "../../../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
+    "teaching_prerequisites": [
+      "Lesson 000",
+      "zero equivalence",
+      "quotient classes"
+    ],
+    "open": [
+      "S1.2 image and section comparison",
+      "S1.3 update compatibility",
+      "S3.2 closure preserving maps"
+    ]
+  },
+  "reviewed_declaration_families": [
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/DiffInterface.lean",
+      "git_blob": "450b434f09d922fe117e3bbf72fa454d6b3dbeda",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports": [],
+      "declarations": {
+        "DiffInterface.DiffObs": {
+          "line": 33,
+          "source_signature": "structure DiffObs (X R : Type) where\n  delta : X → X → R\n  Zero : R → Prop\n  zero_refl : ∀ x, Zero (delta x x)\n  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)\n  zero_trans : ∀ {x y z},\n    Zero (delta x y) → Zero (delta y z) → Zero (delta x z)"
+        },
+        "DiffInterface.ZeroRel": {
+          "line": 42,
+          "source_signature": "def ZeroRel (O : DiffObs X R) (x y : X) : Prop"
+        },
+        "DiffInterface.obsSetoid": {
+          "line": 69,
+          "source_signature": "def obsSetoid (O : DiffObs X R) : Setoid X"
+        },
+        "DiffInterface.ObsQuotient": {
+          "line": 72,
+          "source_signature": "def ObsQuotient (O : DiffObs X R) : Type"
+        },
+        "DiffInterface.kernelObs": {
+          "line": 54,
+          "source_signature": "def kernelObs (view : X → V) : DiffObs X (V × V)"
+        },
+        "DiffInterface.kernel_zeroRel": {
+          "line": 61,
+          "source_signature": "theorem kernel_zeroRel (view : X → V) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "DiffInterface.ObsQuotient.mk": {
+          "line": 74,
+          "source_signature": "def ObsQuotient.mk (O : DiffObs X R) (x : X) : ObsQuotient O"
+        }
+      },
+      "holds_on": [
+        "X R Y : Type 0",
+        "delta",
+        "Zero",
+        "zero_refl",
+        "zero_symm",
+        "zero_trans",
+        "named unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "correspondence": "model_specialization",
+      "decision": "Repackage the five observer fields at Type 0.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/DiffInterface.lean",
+      "git_blob": "1ae2bf6d95be80a9d864950644e063aa8e7a070e",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports": [],
+      "declarations": {
+        "DiffInterface.DiffObs": {
+          "line": 33,
+          "source_signature": "structure DiffObs (X R : Type) where\n  delta : X → X → R\n  Zero : R → Prop\n  zero_refl : ∀ x, Zero (delta x x)\n  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)\n  zero_trans : ∀ {x y z},\n    Zero (delta x y) → Zero (delta y z) → Zero (delta x z)"
+        },
+        "DiffInterface.ZeroRel": {
+          "line": 42,
+          "source_signature": "def ZeroRel (O : DiffObs X R) (x y : X) : Prop"
+        },
+        "DiffInterface.obsSetoid": {
+          "line": 69,
+          "source_signature": "def obsSetoid (O : DiffObs X R) : Setoid X"
+        },
+        "DiffInterface.ObsQuotient": {
+          "line": 72,
+          "source_signature": "def ObsQuotient (O : DiffObs X R) : Type"
+        },
+        "DiffInterface.kernelObs": {
+          "line": 54,
+          "source_signature": "def kernelObs (view : X → V) : DiffObs X (V × V)"
+        },
+        "DiffInterface.kernel_zeroRel": {
+          "line": 61,
+          "source_signature": "theorem kernel_zeroRel (view : X → V) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "DiffInterface.ObsQuotient.mk": {
+          "line": 74,
+          "source_signature": "def ObsQuotient.mk (O : DiffObs X R) (x : X) : ObsQuotient O"
+        }
+      },
+      "holds_on": [
+        "X R Y : Type 0",
+        "delta",
+        "Zero",
+        "zero_refl",
+        "zero_symm",
+        "zero_trans",
+        "named unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "correspondence": "source_equality",
+      "decision": "Identical source after LF normalization. Raw Git blob identities recorded separately.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.ClassConstant": {
+          "line": 104,
+          "source_signature": "def ClassConstant (O : DiffObs X R) (f : X → Y) : Prop"
+        },
+        "ObsDescent.descend": {
+          "line": 108,
+          "source_signature": "def descend (O : DiffObs X R) (f : X → Y)\n    (hf : ClassConstant O f) : ObsQuotient O → Y"
+        },
+        "ObsDescent.descend_exists_iff": {
+          "line": 119,
+          "source_signature": "theorem descend_exists_iff (O : DiffObs X R) (f : X → Y) :\n    (∃ F : ObsQuotient O → Y, ∀ x, F (ObsQuotient.mk O x) = f x) ↔\n      ClassConstant O f"
+        },
+        "ObsDescent.descend_unique": {
+          "line": 134,
+          "source_signature": "theorem descend_unique (O : DiffObs X R) (f : X → Y)\n    (F G : ObsQuotient O → Y)\n    (hF : ∀ x, F (ObsQuotient.mk O x) = f x)\n    (hG : ∀ x, G (ObsQuotient.mk O x) = f x) : F = G"
+        },
+        "ObsDescent.descend_mk": {
+          "line": 113,
+          "source_signature": "theorem descend_mk (O : DiffObs X R) (f : X → Y)\n    (hf : ClassConstant O f) (x : X) :\n    descend O f hf (ObsQuotient.mk O x) = f x"
+        }
+      },
+      "holds_on": [
+        "X R Y : Type 0",
+        "delta",
+        "Zero",
+        "zero_refl",
+        "zero_symm",
+        "zero_trans",
+        "named unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Use the same quotient and question. Factor uniqueness also identifies the two lifts.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean",
+      "git_blob": "35dca546fdddb5164baf3ece1e95f03b368c202a",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.ClassConstant": {
+          "line": 104,
+          "source_signature": "def ClassConstant (O : DiffObs X R) (f : X → Y) : Prop"
+        },
+        "ObsDescent.descend": {
+          "line": 108,
+          "source_signature": "def descend (O : DiffObs X R) (f : X → Y)\n    (hf : ClassConstant O f) : ObsQuotient O → Y"
+        },
+        "ObsDescent.descend_exists_iff": {
+          "line": 119,
+          "source_signature": "theorem descend_exists_iff (O : DiffObs X R) (f : X → Y) :\n    (∃ F : ObsQuotient O → Y, ∀ x, F (ObsQuotient.mk O x) = f x) ↔\n      ClassConstant O f"
+        },
+        "ObsDescent.descend_unique": {
+          "line": 134,
+          "source_signature": "theorem descend_unique (O : DiffObs X R) (f : X → Y)\n    (F G : ObsQuotient O → Y)\n    (hF : ∀ x, F (ObsQuotient.mk O x) = f x)\n    (hG : ∀ x, G (ObsQuotient.mk O x) = f x) : F = G"
+        },
+        "ObsDescent.descend_mk": {
+          "line": 113,
+          "source_signature": "theorem descend_mk (O : DiffObs X R) (f : X → Y)\n    (hf : ClassConstant O f) (x : X) :\n    descend O f hf (ObsQuotient.mk O x) = f x"
+        }
+      },
+      "holds_on": [
+        "X R Y : Type 0",
+        "delta",
+        "Zero",
+        "zero_refl",
+        "zero_symm",
+        "zero_trans",
+        "named unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "correspondence": "source_equality",
+      "decision": "Identical source after LF normalization. Raw Git blob identities recorded separately.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "lean4/ZeroEquivalence.lean",
+      "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "imports": [
+        "PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodex.ZeroEquivalence.Kernel": {
+          "line": 14,
+          "source_signature": "structure Kernel (α : Type u) (β : Type v) where\n  δ : α → α → β\n  Zero : β → Prop\n  zero_refl : ∀ x, Zero (δ x x)\n  zero_symm : ∀ x y, Zero (δ x y) → Zero (δ y x)\n  zero_trans : ∀ x y z, Zero (δ x y) → Zero (δ y z) → Zero (δ x z)"
+        },
+        "OmegaCodex.ZeroEquivalence.zeroSetoid": {
+          "line": 25,
+          "source_signature": "def zeroSetoid (K : Kernel α β) : Setoid α"
+        },
+        "OmegaCodex.ZeroEquivalence.UnaryDescends": {
+          "line": 91,
+          "source_signature": "def UnaryDescends (S : Setoid α) (φ : α → γ) : Prop"
+        },
+        "OmegaCodex.ZeroEquivalence.UnaryCongruent": {
+          "line": 88,
+          "source_signature": "def UnaryCongruent (S : Setoid α) (φ : α → γ) : Prop"
+        },
+        "OmegaCodex.ZeroEquivalence.unary_descends_iff": {
+          "line": 101,
+          "source_signature": "theorem unary_descends_iff (S : Setoid α) (φ : α → γ) :\n    UnaryDescends S φ ↔ UnaryCongruent S φ"
+        },
+        "OmegaCodex.ZeroEquivalence.unaryFactor_unique": {
+          "line": 112,
+          "source_signature": "theorem unaryFactor_unique (S : Setoid α) (φ : α → γ)\n    (h : UnaryCongruent S φ) (F : Quotient S → γ)\n    (hF : ∀ x, F (Quotient.mk S x) = φ x) : F = unaryFactor S φ h"
+        }
+      },
+      "holds_on": [
+        "α : Type u",
+        "β : Type v",
+        "γ : Type w",
+        "S : Setoid α",
+        "φ : α → γ"
+      ],
+      "omega_owner": "lean4/ZeroEquivalence.lean",
+      "correspondence": "model_specialization",
+      "decision": "Instantiate the generic setoid theorems directly.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "{α : Type u} {β : Type v} {γ : Type w}; Kernel takes explicit types; Bool fixtures are closed"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "lean4/ZeroEquivalence.lean",
+      "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "imports": [
+        "PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodex.ZeroEquivalence.same_zeroRel_different_descent": {
+          "line": 385,
+          "source_signature": "theorem same_zeroRel_different_descent :\n    (∀ x y, ZeroRel constantAllZero x y ↔ ZeroRel nonconstantAllZero x y) ∧\n    BinaryDescends (zeroSetoid constantAllZero) constantAllZero.δ ∧\n    ¬ BinaryDescends (zeroSetoid nonconstantAllZero) nonconstantAllZero.δ"
+        }
+      },
+      "holds_on": [
+        "two specified Boolean kernels"
+      ],
+      "omega_owner": "lean4/ZeroEquivalence.lean",
+      "correspondence": "counterexample",
+      "decision": "Reuse the existing Boolean control.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "{α : Type u} {β : Type v} {γ : Type w}; Kernel takes explicit types; Bool fixtures are closed"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1ac7ec990a62ed953c1c547dc8fd2e7405623cc",
+      "path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "git_blob": "57044308ff2dae0a89ef5027a8f7d636824229ce",
+      "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
+      "imports": [
+        "Derivation.ObsDescent",
+        "ZeroEquivalence"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ObsDescentBridge.toKernel": {
+          "line": 11,
+          "source_signature": "def toKernel (O : DiffInterface.DiffObs X R) : Kernel X R"
+        },
+        "OmegaCodexEschaton.ObsDescentBridge.delta_eq": {
+          "line": 18,
+          "source_signature": "theorem delta_eq (O : DiffInterface.DiffObs X R) : (toKernel O).δ = O.delta"
+        },
+        "OmegaCodexEschaton.ObsDescentBridge.zero_eq": {
+          "line": 20,
+          "source_signature": "theorem zero_eq (O : DiffInterface.DiffObs X R) : (toKernel O).Zero = O.Zero"
+        },
+        "OmegaCodexEschaton.ObsDescentBridge.zeroRel_iff": {
+          "line": 22,
+          "source_signature": "theorem zeroRel_iff (O : DiffInterface.DiffObs X R) (x y : X) :\n    ZeroRel (toKernel O) x y ↔ DiffInterface.ZeroRel O x y"
+        },
+        "OmegaCodexEschaton.ObsDescentBridge.classConstant_iff": {
+          "line": 25,
+          "source_signature": "theorem classConstant_iff (O : DiffInterface.DiffObs X R) (f : X → Y) :\n    ObsDescent.ClassConstant O f ↔ UnaryCongruent (DiffInterface.obsSetoid O) f"
+        },
+        "OmegaCodexEschaton.ObsDescentBridge.descends_iff": {
+          "line": 28,
+          "source_signature": "theorem descends_iff (O : DiffInterface.DiffObs X R) (f : X → Y) :\n    UnaryDescends (DiffInterface.obsSetoid O) f ↔ ObsDescent.ClassConstant O f"
+        },
+        "OmegaCodexEschaton.ObsDescentBridge.factor_unique": {
+          "line": 32,
+          "source_signature": "theorem factor_unique (O : DiffInterface.DiffObs X R) (f : X → Y)\n    (h : ObsDescent.ClassConstant O f) (F : DiffInterface.ObsQuotient O → Y)\n    (hF : ∀ x, F (DiffInterface.ObsQuotient.mk O x) = f x) :\n    F = ObsDescent.descend O f h"
+        }
+      },
+      "holds_on": [
+        "X R Y : Type 0",
+        "delta",
+        "Zero",
+        "zero_refl",
+        "zero_symm",
+        "zero_trans",
+        "named unary question"
+      ],
+      "omega_owner": "lean4/ZeroEquivalence.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Compiler-checked bridge to the frozen statements.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0} as used; DiffObs takes explicit types"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "ba90e1b6f05001fe6905ec5cdd494f296fb8a014",
+      "path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "git_blob": "ef4f06cf4c055d471aba9d2b8809e51046b4cb65",
+      "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+      "imports": [
+        "ZeroEquivalence"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.Observation.Observer": {
+          "line": 13,
+          "source_signature": "structure Observer (X : Type u) (R : Type v) where\n  delta : X → X → R\n  Zero : R → Prop\n  zero_refl : ∀ x, Zero (delta x x)\n  zero_symm : ∀ {x y}, Zero (delta x y) → Zero (delta y x)\n  zero_trans : ∀ {x y z}, Zero (delta x y) → Zero (delta y z) → Zero (delta x z)"
+        },
+        "OmegaCodexEschaton.Observation.ZeroRel": {
+          "line": 20,
+          "source_signature": "def ZeroRel (O : Observer X R) (x y : X) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.obsSetoid": {
+          "line": 22,
+          "source_signature": "def obsSetoid (O : Observer X R) : Setoid X"
+        },
+        "OmegaCodexEschaton.Observation.ObsQuotient": {
+          "line": 26,
+          "source_signature": "def ObsQuotient (O : Observer X R)",
+          "disposition": "maintained_owner_reused",
+          "owner": "Quotient"
+        },
+        "OmegaCodexEschaton.Observation.project": {
+          "line": 28,
+          "source_signature": "def project (O : Observer X R) (x : X) : ObsQuotient O",
+          "disposition": "maintained_owner_reused",
+          "owner": "Quotient.mk"
+        },
+        "OmegaCodexEschaton.Observation.ClassConstant": {
+          "line": 30,
+          "source_signature": "def ClassConstant (O : Observer X R) (f : X → Y) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.descend": {
+          "line": 33,
+          "source_signature": "def descend (O : Observer X R) (f : X → Y) (h : ClassConstant O f) : ObsQuotient O → Y",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ZeroEquivalence.unaryFactor"
+        },
+        "OmegaCodexEschaton.Observation.descend_project": {
+          "line": 36,
+          "source_signature": "theorem descend_project (O : Observer X R) (f : X → Y) (h : ClassConstant O f) (x : X) :\n    descend O f h (project O x) = f x"
+        },
+        "OmegaCodexEschaton.Observation.descends_iff": {
+          "line": 39,
+          "source_signature": "theorem descends_iff (O : Observer X R) (f : X → Y) :\n    (∃ F : ObsQuotient O → Y, ∀ x, F (project O x) = f x) ↔ ClassConstant O f",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ZeroEquivalence.unary_descends_iff"
+        },
+        "OmegaCodexEschaton.Observation.factor_unique": {
+          "line": 43,
+          "source_signature": "theorem factor_unique (O : Observer X R) (f : X → Y) (h : ClassConstant O f)\n    (F : ObsQuotient O → Y) (hF : ∀ x, F (project O x) = f x) : F = descend O f h",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ZeroEquivalence.unaryFactor_unique"
+        },
+        "OmegaCodexEschaton.Observation.kernelObs": {
+          "line": 47,
+          "source_signature": "def kernelObs (view : X → R) : Observer X (R × R)"
+        },
+        "OmegaCodexEschaton.Observation.kernel_zeroRel": {
+          "line": 54,
+          "source_signature": "theorem kernel_zeroRel (view : X → R) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "OmegaCodexEschaton.Observation.SameProfile": {
+          "line": 62,
+          "source_signature": "def SameProfile (observe : ∀ i, X → V i) (a b : X) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.profileObs": {
+          "line": 65,
+          "source_signature": "def profileObs (observe : ∀ i, X → V i) : Observer X Prop"
+        },
+        "OmegaCodexEschaton.Observation.task_descent_iff": {
+          "line": 75,
+          "source_signature": "theorem task_descent_iff (observe : ∀ i, X → V i) (task : X → A) :\n    (∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x) ↔\n      ∀ x y, SameProfile observe x y → task x = task y"
+        },
+        "OmegaCodexEschaton.Observation.task_descent_unique": {
+          "line": 80,
+          "source_signature": "theorem task_descent_unique (observe : ∀ i, X → V i) (task : X → A)\n    (F G : ObsQuotient (profileObs observe) → A)\n    (hF : ∀ x, F (project _ x) = task x) (hG : ∀ x, G (project _ x) = task x) : F = G"
+        },
+        "OmegaCodexEschaton.Observation.collapsed_quotient_barrier": {
+          "line": 86,
+          "source_signature": "theorem collapsed_quotient_barrier (observe : ∀ i, X → V i) (task : X → A) (a b : X)\n    (same : SameProfile observe a b) (different : task a ≠ task b) :\n    ¬ ∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x"
+        }
+      },
+      "holds_on": [
+        "comparison and zero predicate",
+        "three zero-equivalence laws",
+        "specified unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Recreate the selected observer interface and reporting constructor. The class type and projection wrap Lean core. The lift wraps unaryFactor and the two general proof steps specialize maintained ZeroEquivalence theorems. Recover pointwise profile equality from PreMssn. Repackage it as an observer and specialize native unary descent for indexed tasks.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "{X : Type u} {R : Type v} {Y : Type w}; indexed profiles use {I : Type v} {V : I → Type w} and independent task answers {A : Type s}.",
+      "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
+      "evidence": "verification/observation.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "035a70c87fe99ca5ad90b78598eaf83493ae7535",
+      "path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "git_blob": "537eca83a62813a3b31c53c013f1baa839d0f6e2",
+      "sha256_lf": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+      "imports": [
+        "OmegaCodexEschaton.Observation",
+        "Derivation.ObsDescent"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ObservationCompat.ofFrozen": {
+          "line": 12,
+          "source_signature": "def ofFrozen (O : DiffInterface.DiffObs X R) : Observer X R"
+        },
+        "OmegaCodexEschaton.ObservationCompat.toFrozen": {
+          "line": 15,
+          "source_signature": "def toFrozen (O : Observer X R) : DiffInterface.DiffObs X R"
+        },
+        "OmegaCodexEschaton.ObservationCompat.frozen_roundtrip": {
+          "line": 18,
+          "source_signature": "theorem frozen_roundtrip (O : DiffInterface.DiffObs X R) : toFrozen (ofFrozen O) = O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.native_roundtrip": {
+          "line": 20,
+          "source_signature": "theorem native_roundtrip (O : Observer X R) : ofFrozen (toFrozen O) = O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.zeroRel_iff": {
+          "line": 22,
+          "source_signature": "theorem zeroRel_iff (O : DiffInterface.DiffObs X R) (x y : X) :\n    ZeroRel (ofFrozen O) x y ↔ DiffInterface.ZeroRel O x y"
+        },
+        "OmegaCodexEschaton.ObservationCompat.setoid_eq": {
+          "line": 25,
+          "source_signature": "theorem setoid_eq (O : DiffInterface.DiffObs X R) :\n    obsSetoid (ofFrozen O) = DiffInterface.obsSetoid O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.quotient_eq": {
+          "line": 28,
+          "source_signature": "theorem quotient_eq (O : DiffInterface.DiffObs X R) :\n    ObsQuotient (ofFrozen O) = DiffInterface.ObsQuotient O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.project_eq": {
+          "line": 31,
+          "source_signature": "theorem project_eq (O : DiffInterface.DiffObs X R) :\n    project (ofFrozen O) = DiffInterface.ObsQuotient.mk O"
+        },
+        "OmegaCodexEschaton.ObservationCompat.classConstant_iff": {
+          "line": 34,
+          "source_signature": "theorem classConstant_iff (O : DiffInterface.DiffObs X R) (f : X → Y) :\n    ClassConstant (ofFrozen O) f ↔ ObsDescent.ClassConstant O f"
+        },
+        "OmegaCodexEschaton.ObservationCompat.descend_eq": {
+          "line": 37,
+          "source_signature": "theorem descend_eq (O : DiffInterface.DiffObs X R) (f : X → Y) (h : ObsDescent.ClassConstant O f) :\n    descend (ofFrozen O) f h = ObsDescent.descend O f h"
+        },
+        "OmegaCodexEschaton.ObservationCompat.kernelObs_eq": {
+          "line": 40,
+          "source_signature": "theorem kernelObs_eq (view : X → R) :\n    ofFrozen (DiffInterface.kernelObs view) = kernelObs view"
+        }
+      },
+      "holds_on": [
+        "comparison and zero predicate",
+        "three zero-equivalence laws",
+        "specified unary question"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Check both translations and identify the setoid, projections, constancy, quotient lift and reporting constructor on frozen universes.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{X R Y : Type 0}",
+      "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
+      "evidence": "verification/observation_compat.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "13ddfcd35f68b350af528a77ce3a2f2431b28e2c",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Observation.lean",
+      "git_blob": "ea3f3261e1b30dcec81016bc60d5420a4f0afe33",
+      "sha256_lf": "729b3a6f64cde47e4fb3ccb6da95f9574c0700072807fc4e42e153e3e715f28c",
+      "imports": [
+        "Paper"
+      ],
+      "declarations": {
+        "PreMssn.Observation.SameProfile": {
+          "line": 10,
+          "source_signature": "def SameProfile {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) (a b : A) : Prop"
+        },
+        "PreMssn.Observation.profileSetoid": {
+          "line": 13,
+          "source_signature": "def profileSetoid {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) : Setoid A"
+        },
+        "PreMssn.Observation.Observed": {
+          "line": 19,
+          "source_signature": "def Observed {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i)"
+        },
+        "PreMssn.Observation.profileClass": {
+          "line": 22,
+          "source_signature": "def profileClass {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) (a : A) : Observed observe"
+        },
+        "PreMssn.Observation.task_descent_iff": {
+          "line": 38,
+          "source_signature": "theorem task_descent_iff {A : Type u} {I : Type v} {V : I → Type w} {S : Type s}\n    (observe : ∀ i, A → V i) (task : A → S) :\n    (∃ f : Observed observe → S, ∀ a, f (profileClass observe a) = task a) ↔\n    (∀ a b, SameProfile observe a b → task a = task b)"
+        },
+        "PreMssn.Observation.task_descent_unique": {
+          "line": 48,
+          "source_signature": "theorem task_descent_unique {A : Type u} {I : Type v} {V : I → Type w} {S : Type s}\n    (observe : ∀ i, A → V i) (task : A → S) (f g : Observed observe → S)\n    (hf : ∀ a, f (profileClass observe a) = task a)\n    (hg : ∀ a, g (profileClass observe a) = task a) : f = g"
+        },
+        "PreMssn.Observation.collapsed_quotient_barrier": {
+          "line": 56,
+          "source_signature": "theorem collapsed_quotient_barrier {A : Type u} {I : Type v} {V : I → Type w}\n    {S : Type s} (observe : ∀ i, A → V i) (task : A → S) (a b : A)\n    (same : SameProfile observe a b) (different : task a ≠ task b) :\n    ¬∃ f : Observed observe → S, ∀ x, f (profileClass observe x) = task x"
+        }
+      },
+      "holds_on": [
+        "indexed family of reports with index-dependent codomains",
+        "named task",
+        "two representatives for the collision control"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Capture SameProfile and the three task statements. The archived setoid, class type and projection correspond by reduction to the native constructions at profileObs. Remaining declarations, including pointed maps, are queued.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{A : Type u} {I : Type v} {V : I → Type w} {S : Type s}",
+      "comparison_verifier": "verify_archived_profiles.py",
+      "lesson": "Genesis_Reconstruction.md#what-the-archive-already-proved"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "git_blob": "41bf7405c538cdf7297b8d7aa680689671283ebe",
+      "sha256_lf": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
+      "imports": [
+        "OmegaCodexEschaton.Observation",
+        "OmegaCodex.ReadoutDescent",
+        "RetentionAndRefusal"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.FactorDomains.ReportImage": {
+          "line": 13,
+          "source_signature": "def ReportImage (p : X → Q)"
+        },
+        "OmegaCodexEschaton.FactorDomains.inImage": {
+          "line": 15,
+          "source_signature": "def inImage (p : X → Q) (x : X) : ReportImage p"
+        },
+        "OmegaCodexEschaton.FactorDomains.quotient_factor_iff": {
+          "line": 17,
+          "source_signature": "theorem quotient_factor_iff (p : X → Q) (f : X → Y) :\n    (∃ F : ObsQuotient (kernelObs p) → Y, ∀ x, F (project _ x) = f x) ↔\n      OmegaCodex.ReadoutDescent.Descends p f",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodexEschaton.Observation.descends_iff"
+        },
+        "OmegaCodexEschaton.FactorDomains.image_factor_iff": {
+          "line": 23,
+          "source_signature": "theorem image_factor_iff (p : X → Q) (f : X → Y) :\n    (∃ F : ReportImage p → Y, ∀ x, F (inImage p x) = f x) ↔\n      OmegaCodex.ReadoutDescent.Descends p f"
+        },
+        "OmegaCodexEschaton.FactorDomains.image_factor_unique": {
+          "line": 33,
+          "source_signature": "theorem image_factor_unique (p : X → Q) (f : X → Y) (F G : ReportImage p → Y)\n    (hF : ∀ x, F (inImage p x) = f x) (hG : ∀ x, G (inImage p x) = f x) : F = G"
+        },
+        "OmegaCodexEschaton.FactorDomains.section_factor": {
+          "line": 39,
+          "source_signature": "theorem section_factor (p : X → Q) (f : X → Y) (s : Q → X) (hs : ∀ q, p (s q) = q)\n    (h : OmegaCodex.ReadoutDescent.Descends p f) : ∀ x, f (s (p x)) = f x",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.ReadoutDescent.factor_of_descends"
+        },
+        "OmegaCodexEschaton.FactorDomains.section_factor_unique": {
+          "line": 43,
+          "source_signature": "theorem section_factor_unique (p : X → Q) (f : X → Y) (s : Q → X) (hs : ∀ q, p (s q) = q)\n    (F : Q → Y) (hF : ∀ x, F (p x) = f x) : F = f ∘ s"
+        },
+        "OmegaCodexEschaton.FactorDomains.list_factor_iff": {
+          "line": 49,
+          "source_signature": "theorem list_factor_iff {H V S : Type} [DecidableEq V]\n    (D : List H) (p : H → V) (f : H → S) (fallback : S) :\n    (∃ g : V → S, ∀ x ∈ D, g (p x) = f x) ↔\n      ∀ x ∈ D, ∀ y ∈ D, p x = p y → f x = f y",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin"
+        },
+        "OmegaCodexEschaton.FactorDomains.factor_unique_on_image": {
+          "line": 55,
+          "source_signature": "theorem factor_unique_on_image (D : List X) (p : X → Q) (f : X → Y) (F G : Q → Y)\n    (hF : ∀ x ∈ D, F (p x) = f x) (hG : ∀ x ∈ D, G (p x) = f x) :\n    ∀ x ∈ D, F (p x) = G (p x)"
+        },
+        "OmegaCodexEschaton.FactorDomains.factor_not_unique_off_image": {
+          "line": 60,
+          "source_signature": "theorem factor_not_unique_off_image :\n    ∃ (D : List Nat) (p f F G : Nat → Nat),\n      (∀ x ∈ D, F (p x) = f x) ∧ (∀ x ∈ D, G (p x) = f x) ∧ F ≠ G"
+        }
+      },
+      "holds_on": [
+        "report and readout",
+        "domain of decoder as named",
+        "finite list or supplied section where required"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Reconstruct the specified decoder domains and controls.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ],
+      "evidence": "verification/factor_domains.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "git_blob": "1ed304e85ebcc9e2103c0139a8f4e321e35ae2e9",
+      "sha256_lf": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
+      "imports": [
+        "OmegaCodexEschaton.FactorDomains",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.FactorDomainsCompat.list_criterion": {
+          "line": 9,
+          "source_signature": "theorem list_criterion (D : List Nat) (p f : Nat → Nat) :\n    Compression.FactorsOn D p f ↔ Compression.FiberConstant D p f"
+        },
+        "OmegaCodexEschaton.FactorDomainsCompat.list_uniqueness": {
+          "line": 13,
+          "source_signature": "theorem list_uniqueness (D : List Nat) (p f F G : Nat → Nat)\n    (hF : ∀ x, x ∈ D → F (p x) = f x) (hG : ∀ x, x ∈ D → G (p x) = f x) :\n    ∀ x, x ∈ D → F (p x) = G (p x)"
+        },
+        "OmegaCodexEschaton.FactorDomainsCompat.off_image_control": {
+          "line": 18,
+          "source_signature": "theorem off_image_control :\n    ∃ (D : List Nat) (p f F G : Nat → Nat),\n      (∀ x, x ∈ D → F (p x) = f x) ∧ (∀ x, x ∈ D → G (p x) = f x) ∧ F ≠ G"
+        }
+      },
+      "holds_on": [
+        "report and readout",
+        "domain of decoder as named",
+        "finite list or supplied section where required"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Instantiate maintained results at the frozen Nat/list signatures.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ],
+      "evidence": "verification/factor_domains_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Compression.lean",
+      "git_blob": "a51bc626e668adf22a9298829f500ddaf9c800d2",
+      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "imports": [
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "Compression.FiberConstant": {
+          "line": 100,
+          "source_signature": "def FiberConstant (D : List Nat) (p q : Nat → Nat) : Prop"
+        },
+        "Compression.FactorsOn": {
+          "line": 104,
+          "source_signature": "def FactorsOn (D : List Nat) (p q : Nat → Nat) : Prop"
+        },
+        "Compression.factors_iff_fiberConstant": {
+          "line": 171,
+          "source_signature": "theorem factors_iff_fiberConstant (D : List Nat) (p q : Nat → Nat) :\n    FactorsOn D p q ↔ FiberConstant D p q"
+        },
+        "Compression.factor_unique_on_image": {
+          "line": 192,
+          "source_signature": "theorem factor_unique_on_image (D : List Nat) (p q g g' : Nat → Nat)\n    (h : ∀ x, x ∈ D → g (p x) = q x)\n    (h' : ∀ x, x ∈ D → g' (p x) = q x) :\n    ∀ x, x ∈ D → g (p x) = g' (p x)"
+        },
+        "Compression.factor_not_unique_off_image": {
+          "line": 200,
+          "source_signature": "theorem factor_not_unique_off_image :\n    ∃ (D : List Nat) (p q g g' : Nat → Nat),\n      (∀ x, x ∈ D → g (p x) = q x) ∧\n      (∀ x, x ∈ D → g' (p x) = q x) ∧ g ≠ g'"
+        }
+      },
+      "holds_on": [
+        "report and readout",
+        "domain of decoder as named",
+        "finite list or supplied section where required"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Compare the finite-list criterion and on/off-image controls in Nat; list order and the all-list criterion have separate stories.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "13ddfcd35f68b350af528a77ce3a2f2431b28e2c",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean",
+      "git_blob": "202b1a1758cf67806699183de7bb8ad5e9f9a1d0",
+      "sha256_lf": "b0f6365df8b146d3b8e798b7f2c21dd59ca5f60a37cde258942f6ace9d3ff8e7",
+      "imports": [],
+      "declarations": {
+        "PreMssn.ReportImage": {
+          "line": 7,
+          "source_signature": "def ReportImage {H V : Type} (report : H → V)"
+        },
+        "PreMssn.history_report_criterion": {
+          "line": 10,
+          "source_signature": "theorem history_report_criterion {H V S : Type}\n    (report : H → V) (answer : H → S) :\n    (∃ factor : ReportImage report → S,\n      ∀ h, factor ⟨report h, ⟨h, rfl⟩⟩ = answer h) ↔\n    (∀ h h', report h = report h' → answer h = answer h')"
+        },
+        "PreMssn.history_factor_unique": {
+          "line": 26,
+          "source_signature": "theorem history_factor_unique {H V S : Type}\n    (report : H → V) (answer : H → S)\n    (a b : ReportImage report → S)\n    (ha : ∀ h, a ⟨report h, ⟨h, rfl⟩⟩ = answer h)\n    (hb : ∀ h, b ⟨report h, ⟨h, rfl⟩⟩ = answer h) : a = b"
+        }
+      },
+      "holds_on": [
+        "arbitrary report image",
+        "source membership witnesses",
+        "Classical.choose in construction"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Recovered the arbitrary-image construction with its explicit choice and its separate uniqueness proof.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/RetentionAndRefusal.lean",
+      "git_blob": "7a8b2fde22669823100689d47fdc4a06bb740623",
+      "sha256_lf": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",
+      "imports": [
+        "TorsorAndOperations",
+        "ZeroEquivalence"
+      ],
+      "declarations": {
+        "OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin": {
+          "line": 263,
+          "source_signature": "theorem oq06_history_report_criterion_fin {Hist V S : Type} [DecidableEq V]\n    (H : List Hist) (report : Hist → V) (state : Hist → S) (defaultS : S) :\n    (∃ decode : V → S, ∀ h ∈ H, decode (report h) = state h) ↔\n    (∀ h1 ∈ H, ∀ h2 ∈ H, report h1 = report h2 → state h1 = state h2)"
+        }
+      },
+      "holds_on": [
+        "DecidableEq on report type",
+        "finite list",
+        "fallback"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Supply the constructive finite-list existence theorem.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "1624258a10b6f0e21c8c82af8e6abb2a2f7ff3b2",
+      "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "git_blob": "facff9e7acd2a156bd0dbd0a418e939317d27f3f",
+      "sha256_lf": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "imports": [
+        "OmegaCodex.Presentation"
+      ],
+      "declarations": {
+        "OmegaCodex.ReadoutDescent.Descends": {
+          "line": 58,
+          "source_signature": "def Descends (q : X → Q) (r : X → R) : Prop"
+        },
+        "OmegaCodex.ReadoutDescent.factor_of_descends": {
+          "line": 71,
+          "source_signature": "theorem factor_of_descends (q : X → Q) (r : X → R) (s : Q → X)\n    (hs : ∀ a, q (s a) = a) (h : Descends q r) : ∀ x, r x = r (s (q x))"
+        }
+      },
+      "holds_on": [
+        "report",
+        "readout",
+        "right inverse of report"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Supply the section-constructed factor and descend predicate.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Factor_Domains.md",
+      "story": "S1.2",
+      "dag": [
+        "DER-11",
+        "DER-12200"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "39e0088002f6df43205f412ab00167b8ba8831f1",
+      "path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "git_blob": "70773cbab40b49ec4b0d0a84c5d812310beea2a5",
+      "sha256_lf": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
+      "imports": [
+        "OmegaCodexEschaton.Observation"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ObserverPairs.descendMod_exists_iff": {
+          "line": 12,
+          "source_signature": "theorem descendMod_exists_iff (O : Observer X R) (f : X → Y) (S : Setoid Y) :\n    UnaryDescends (obsSetoid O) (fun x => Quotient.mk S (f x)) ↔\n      ∀ x y, ZeroRel O x y → S.r (f x) (f y)"
+        },
+        "OmegaCodexEschaton.ObserverPairs.pair_descend_exists_iff": {
+          "line": 19,
+          "source_signature": "theorem pair_descend_exists_iff (O : Observer X R) (f : X → Y) (g : X → Z) :\n    UnaryDescends (obsSetoid O) (fun x => (f x, g x)) ↔\n      UnaryDescends (obsSetoid O) f ∧ UnaryDescends (obsSetoid O) g"
+        },
+        "OmegaCodexEschaton.ObserverPairs.view_descends_pair_blocked": {
+          "line": 24,
+          "source_signature": "theorem view_descends_pair_blocked (O : Observer X R) (f : X → Y) (g : X → Z)\n    (hf : ClassConstant O f) {x y : X} (hxy : ZeroRel O x y) (hg : g x ≠ g y) :\n    UnaryDescends (obsSetoid O) f ∧ ¬ UnaryDescends (obsSetoid O) (fun x => (f x, g x))"
+        },
+        "OmegaCodexEschaton.ObserverPairs.DeltaConstant": {
+          "line": 29,
+          "source_signature": "def DeltaConstant (O : Observer X R)"
+        },
+        "OmegaCodexEschaton.ObserverPairs.cross_delta_iff": {
+          "line": 31,
+          "source_signature": "theorem cross_delta_iff (O : Observer X R) (P : Observer X Y) :\n    BinaryDescends (obsSetoid O) P.delta ↔ BinaryCongruent (obsSetoid O) P.delta"
+        },
+        "OmegaCodexEschaton.ObserverPairs.deltaDescendMod_exists_iff": {
+          "line": 35,
+          "source_signature": "theorem deltaDescendMod_exists_iff (O : Observer X R) (S : Setoid R) :\n    BinaryDescends (obsSetoid O) (fun x y => Quotient.mk S (O.delta x y)) ↔\n      ∀ a b c d, ZeroRel O a b → ZeroRel O c d → S.r (O.delta a c) (O.delta b d)"
+        },
+        "OmegaCodexEschaton.ObserverPairs.collapseAllObs": {
+          "line": 42,
+          "source_signature": "def collapseAllObs : Observer Bool Bool"
+        },
+        "OmegaCodexEschaton.ObserverPairs.collapse_no_delta": {
+          "line": 49,
+          "source_signature": "theorem collapse_no_delta : ¬ BinaryDescends (obsSetoid collapseAllObs) collapseAllObs.delta"
+        },
+        "OmegaCodexEschaton.ObserverPairs.collapse_no_identity": {
+          "line": 52,
+          "source_signature": "theorem collapse_no_identity : ¬ UnaryDescends (obsSetoid collapseAllObs) (id : Bool → Bool)"
+        },
+        "OmegaCodexEschaton.ObserverPairs.own_does_not_imply_cross": {
+          "line": 55,
+          "source_signature": "theorem own_does_not_imply_cross :\n    DeltaConstant (kernelObs (id : Bool → Bool)) ∧\n      ¬ BinaryCongruent (obsSetoid collapseAllObs) (kernelObs (id : Bool → Bool)).delta"
+        },
+        "OmegaCodexEschaton.ObserverPairs.subsingleton_delta_constant": {
+          "line": 64,
+          "source_signature": "theorem subsingleton_delta_constant [Subsingleton X] (O : Observer X R) : DeltaConstant O"
+        },
+        "OmegaCodexEschaton.ObserverPairs.subsingleton_view_constant": {
+          "line": 70,
+          "source_signature": "theorem subsingleton_view_constant [Subsingleton X] (O : Observer X R) (f : X → Y) :\n    ClassConstant O f"
+        }
+      },
+      "holds_on": [
+        "input observer",
+        "answer setoid for modular descent",
+        "four input representatives for binary congruence"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Specializes the maintained unary, binary and pairing criteria. Pulls the Boolean collapse fixture from the Genesis archive, formalizes its subsingleton bound and demonstrates the own versus cross distinction.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "See the universe and variable declarations above the named proofs; the frozen observer takes Type 0 arguments.",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ],
+      "evidence": "verification/observer_pairs.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "39e0088002f6df43205f412ab00167b8ba8831f1",
+      "path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "git_blob": "9b29db8f341c4ab2a7d5412d1c9a03c789bec087",
+      "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
+      "imports": [
+        "OmegaCodexEschaton.ObserverPairs",
+        "OmegaCodexEschaton.ObservationCompat"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ObserverPairsCompat.frozen_mod": {
+          "line": 11,
+          "source_signature": "theorem frozen_mod : type_of% @ObsDescent.descendMod_exists_iff"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.frozen_pair": {
+          "line": 14,
+          "source_signature": "theorem frozen_pair : type_of% @ObsDescent.pair_descend_exists_iff"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.frozen_pair_blocked": {
+          "line": 17,
+          "source_signature": "theorem frozen_pair_blocked : type_of% @ObsDescent.view_descends_pair_blocked"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.frozen_delta_mod": {
+          "line": 21,
+          "source_signature": "theorem frozen_delta_mod : type_of% @ObsDescent.deltaDescendMod_exists_iff"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.frozen_collapse": {
+          "line": 24,
+          "source_signature": "theorem frozen_collapse : ofFrozen ObsDescent.collapseAllObs = collapseAllObs"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.frozen_own": {
+          "line": 26,
+          "source_signature": "theorem frozen_own {X R : Type} (O : DiffInterface.DiffObs X R) :\n    ObsDescent.DeltaConstant O ↔ DeltaConstant (ofFrozen O)"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.report": {
+          "line": 31,
+          "source_signature": "def report : Option Bool → Bool"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.update": {
+          "line": 33,
+          "source_signature": "def update : Option Bool → Option Bool\n  | none => none\n  | some _ => some true\n\ndef stage : DiffInterface.Stage (Option Bool) (Bool × Bool)"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.stage": {
+          "line": 37,
+          "source_signature": "def stage : DiffInterface.Stage (Option Bool) (Bool × Bool)"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.maps": {
+          "line": 43,
+          "source_signature": "def maps : DiffInterface.StageMaps stage"
+        },
+        "OmegaCodexEschaton.ObserverPairsCompat.live_preservation_without_global_factor": {
+          "line": 62,
+          "source_signature": "theorem live_preservation_without_global_factor :\n    update ∈ maps.maps ∧\n    ¬ ∃ F : DiffInterface.ObsQuotient stage.obs → DiffInterface.ObsQuotient stage.obs,\n        ∀ x, F (DiffInterface.ObsQuotient.mk stage.obs x) =\n          DiffInterface.ObsQuotient.mk stage.obs (update x)"
+        }
+      },
+      "holds_on": [
+        "frozen Type 0 observer",
+        "zero preservation on live pairs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Instantiates four literal frozen signatures and constructs the three-card StageMaps counterexample with an inhabited live subset.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "See the universe and variable declarations above the named proofs; the frozen observer takes Type 0 arguments.",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ],
+      "evidence": "verification/observer_pairs_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.descendMod_exists_iff": {
+          "line": 284,
+          "source_signature": "theorem descendMod_exists_iff (O : DiffObs X R) (f : X → Y)\n    (S : Setoid Y) :\n    (∃ F : ObsQuotient O → Quotient S,\n        ∀ x, F (ObsQuotient.mk O x) = Quotient.mk S (f x)) ↔\n      ∀ x y, ZeroRel O x y → S.r (f x) (f y)"
+        },
+        "ObsDescent.pair_descend_exists_iff": {
+          "line": 225,
+          "source_signature": "theorem pair_descend_exists_iff (O : DiffObs X R) (f : X → Y)\n    (g : X → Z) :\n    (∃ F : ObsQuotient O → Y × Z,\n        ∀ x, F (ObsQuotient.mk O x) = (f x, g x)) ↔\n      (∃ Fy : ObsQuotient O → Y,\n          ∀ x, Fy (ObsQuotient.mk O x) = f x) ∧\n        (∃ Fz : ObsQuotient O → Z,\n            ∀ x, Fz (ObsQuotient.mk O x) = g x)"
+        },
+        "ObsDescent.view_descends_pair_blocked": {
+          "line": 248,
+          "source_signature": "theorem view_descends_pair_blocked (O : DiffObs X R) (f : X → Y)\n    (g : X → Z) (hf : ClassConstant O f) {x y : X}\n    (hxy : ZeroRel O x y) (hg : g x ≠ g y) :\n    (∃ F : ObsQuotient O → Y, ∀ z, F (ObsQuotient.mk O z) = f z) ∧\n      ¬ ∃ F : ObsQuotient O → Y × Z,\n          ∀ z, F (ObsQuotient.mk O z) = (f z, g z)"
+        },
+        "ObsDescent.deltaDescendMod_exists_iff": {
+          "line": 293,
+          "source_signature": "theorem deltaDescendMod_exists_iff (O : DiffObs X R) (S : Setoid R) :\n    (∃ F : ObsQuotient O → ObsQuotient O → Quotient S,\n        ∀ x y, F (ObsQuotient.mk O x) (ObsQuotient.mk O y) =\n          Quotient.mk S (O.delta x y)) ↔\n      ∀ x x' y y', ZeroRel O x x' → ZeroRel O y y' →\n        S.r (O.delta x y) (O.delta x' y')"
+        },
+        "ObsDescent.DeltaConstant": {
+          "line": 151,
+          "source_signature": "def DeltaConstant (O : DiffObs X R) : Prop"
+        },
+        "ObsDescent.collapseAllObs": {
+          "line": 437,
+          "source_signature": "def collapseAllObs : DiffObs Bool Bool"
+        },
+        "ObsDescent.collapseAllObs_no_delta_descend": {
+          "line": 458,
+          "source_signature": "theorem collapseAllObs_no_delta_descend :\n    ¬ ∃ F : ObsQuotient collapseAllObs →\n        ObsQuotient collapseAllObs → Bool,\n        ∀ x y, F (ObsQuotient.mk collapseAllObs x)\n          (ObsQuotient.mk collapseAllObs y) =\n            collapseAllObs.delta x y"
+        },
+        "ObsDescent.collapseAllObs_no_view_descend": {
+          "line": 476,
+          "source_signature": "theorem collapseAllObs_no_view_descend :\n    ¬ ∃ F : ObsQuotient collapseAllObs → Bool,\n        ∀ x, F (ObsQuotient.mk collapseAllObs x) = x"
+        }
+      },
+      "holds_on": [
+        "small types",
+        "supplied observer",
+        "supplied output setoid where used"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Checked the archived comparison and four factorization statements at their literal signatures. Both copies have the same LF-normalized source digest.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "variable {X R Y Z : Type}; open DiffInterface",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "100e33f6562d6303f8a2d4d6b7b0cc74f4b0fe8d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.descendMod_exists_iff": {
+          "line": 284,
+          "source_signature": "theorem descendMod_exists_iff (O : DiffObs X R) (f : X → Y)\n    (S : Setoid Y) :\n    (∃ F : ObsQuotient O → Quotient S,\n        ∀ x, F (ObsQuotient.mk O x) = Quotient.mk S (f x)) ↔\n      ∀ x y, ZeroRel O x y → S.r (f x) (f y)"
+        },
+        "ObsDescent.pair_descend_exists_iff": {
+          "line": 225,
+          "source_signature": "theorem pair_descend_exists_iff (O : DiffObs X R) (f : X → Y)\n    (g : X → Z) :\n    (∃ F : ObsQuotient O → Y × Z,\n        ∀ x, F (ObsQuotient.mk O x) = (f x, g x)) ↔\n      (∃ Fy : ObsQuotient O → Y,\n          ∀ x, Fy (ObsQuotient.mk O x) = f x) ∧\n        (∃ Fz : ObsQuotient O → Z,\n            ∀ x, Fz (ObsQuotient.mk O x) = g x)"
+        },
+        "ObsDescent.view_descends_pair_blocked": {
+          "line": 248,
+          "source_signature": "theorem view_descends_pair_blocked (O : DiffObs X R) (f : X → Y)\n    (g : X → Z) (hf : ClassConstant O f) {x y : X}\n    (hxy : ZeroRel O x y) (hg : g x ≠ g y) :\n    (∃ F : ObsQuotient O → Y, ∀ z, F (ObsQuotient.mk O z) = f z) ∧\n      ¬ ∃ F : ObsQuotient O → Y × Z,\n          ∀ z, F (ObsQuotient.mk O z) = (f z, g z)"
+        },
+        "ObsDescent.deltaDescendMod_exists_iff": {
+          "line": 293,
+          "source_signature": "theorem deltaDescendMod_exists_iff (O : DiffObs X R) (S : Setoid R) :\n    (∃ F : ObsQuotient O → ObsQuotient O → Quotient S,\n        ∀ x y, F (ObsQuotient.mk O x) (ObsQuotient.mk O y) =\n          Quotient.mk S (O.delta x y)) ↔\n      ∀ x x' y y', ZeroRel O x x' → ZeroRel O y y' →\n        S.r (O.delta x y) (O.delta x' y')"
+        },
+        "ObsDescent.DeltaConstant": {
+          "line": 151,
+          "source_signature": "def DeltaConstant (O : DiffObs X R) : Prop"
+        },
+        "ObsDescent.collapseAllObs": {
+          "line": 437,
+          "source_signature": "def collapseAllObs : DiffObs Bool Bool"
+        },
+        "ObsDescent.collapseAllObs_no_delta_descend": {
+          "line": 458,
+          "source_signature": "theorem collapseAllObs_no_delta_descend :\n    ¬ ∃ F : ObsQuotient collapseAllObs →\n        ObsQuotient collapseAllObs → Bool,\n        ∀ x y, F (ObsQuotient.mk collapseAllObs x)\n          (ObsQuotient.mk collapseAllObs y) =\n            collapseAllObs.delta x y"
+        },
+        "ObsDescent.collapseAllObs_no_view_descend": {
+          "line": 476,
+          "source_signature": "theorem collapseAllObs_no_view_descend :\n    ¬ ∃ F : ObsQuotient collapseAllObs → Bool,\n        ∀ x, F (ObsQuotient.mk collapseAllObs x) = x"
+        }
+      },
+      "holds_on": [
+        "small types",
+        "supplied observer",
+        "supplied output setoid where used"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Checked the archived comparison and four factorization statements at their literal signatures. Both copies have the same LF-normalized source digest.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "variable {X R Y Z : Type}; open DiffInterface",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/DiffInterface.lean",
+      "git_blob": "450b434f09d922fe117e3bbf72fa454d6b3dbeda",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports": [],
+      "declarations": {
+        "DiffInterface.StageMaps": {
+          "line": 184,
+          "source_signature": "structure StageMaps (S : Stage X R)"
+        }
+      },
+      "holds_on": [
+        "frozen stage",
+        "map list including identity"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Constructed the public StageMaps type with every field, including live-restricted zero_pres, in the compatibility target.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "variable {X R : Type}; StageMaps is a structure over an existing stage.",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "100e33f6562d6303f8a2d4d6b7b0cc74f4b0fe8d",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/DiffInterface.lean",
+      "git_blob": "450b434f09d922fe117e3bbf72fa454d6b3dbeda",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports": [],
+      "declarations": {
+        "DiffInterface.StageMaps": {
+          "line": 184,
+          "source_signature": "structure StageMaps (S : Stage X R)"
+        }
+      },
+      "holds_on": [
+        "frozen stage",
+        "map list including identity"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Constructed the public StageMaps type with every field, including live-restricted zero_pres, in the compatibility target.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "variable {X R : Type}; StageMaps is a structure over an existing stage.",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "39e0088002f6df43205f412ab00167b8ba8831f1",
+      "path": "lean4/ZeroEquivalence.lean",
+      "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "imports": [
+        "PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodex.ZeroEquivalence.binary_descends_iff": {
+          "line": 139,
+          "source_signature": "theorem binary_descends_iff (S : Setoid α) (d : α → α → β) :\n    BinaryDescends S d ↔ BinaryCongruent S d"
+        },
+        "OmegaCodex.ZeroEquivalence.pair_descends_iff": {
+          "line": 198,
+          "source_signature": "theorem pair_descends_iff (S : Setoid α) (φ : α → γ) (ψ : α → η) :\n    UnaryDescends S (fun x => (φ x, ψ x)) ↔\n      UnaryDescends S φ ∧ UnaryDescends S ψ"
+        },
+        "OmegaCodex.ZeroEquivalence.localGreenGlobalRed_pair_obstruction": {
+          "line": 209,
+          "source_signature": "theorem localGreenGlobalRed_pair_obstruction (S : Setoid α)\n    (φ : α → γ) (ψ : α → η) (hφ : UnaryCongruent S φ)\n    {x y : α} (hxy : S.r x y) (hne : ψ x ≠ ψ y) :\n    UnaryDescends S φ ∧ ¬ UnaryDescends S (fun x => (φ x, ψ x))"
+        }
+      },
+      "holds_on": [
+        "source setoid",
+        "two component questions or a binary readout"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "correspondence": "specialization",
+      "decision": "Specialized each named proof at obsSetoid O.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "variable {α : Type u} {β : Type v} {γ : Type w} {η : Type z}",
+      "lesson": "Observer_Pairs.md",
+      "story": "S1.3",
+      "dag": [
+        "DER-16400",
+        "DER-05"
+      ]
+    }
+  ],
+  "later_queue": {
+    "S2-S5": "All other sealed declaration families, including ParkedAudit, according to the charter.",
+    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora.",
+    "WordRecovery": "Archived WordRecovery.lean remains in the inventory for the later encoding and recovery lesson."
+  },
+  "offline_archives": [
+    {
+      "provider": "Jeremy",
+      "disposition": "pending_intake",
+      "story": "S7.4",
+      "provenance": null
+    }
+  ],
+  "genesis_root_tree": "17a3c22a8ceed7704f8a30095bb1246c491ec324",
+  "recovered_root": "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4",
+  "dispositions": {
+    "inventoried": "Pinned file in the baseline population. Content review may still be pending.",
+    "correspondence_verified": "Checked agreement of the named representations.",
+    "maintained_owner_reused": "Existing maintained implementation or proof used for the stated task.",
+    "reconstructed_in_omega": "Selected native interface implemented, taught and compiler-checked independently of recovered modules."
+  }
+}
