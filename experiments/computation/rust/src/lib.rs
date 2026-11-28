@@ -25,6 +25,9 @@ mod genesis_tm;
 mod projection;
 
 #[cfg(test)]
+mod affine_rotation;
+
+#[cfg(test)]
 mod algebraic_queries;
 
 #[cfg(test)]
@@ -43,6 +46,9 @@ mod blind_square;
 mod boundary_counts;
 
 #[cfg(test)]
+mod boundary_labels;
+
+#[cfg(test)]
 mod bundle_values;
 
 #[cfg(test)]
@@ -52,7 +58,16 @@ mod catalog_limits;
 mod catalog_projection;
 
 #[cfg(test)]
+mod channel_agreement;
+
+#[cfg(test)]
 mod circuit_lengths;
+
+#[cfg(test)]
+mod choice_reports;
+
+#[cfg(test)]
+mod cluster_tests;
 
 #[cfg(test)]
 mod coefficient_counter;
@@ -85,6 +100,9 @@ mod cut_words;
 mod edge_reports;
 
 #[cfg(test)]
+mod equality_readouts;
+
+#[cfg(test)]
 mod erased_line_boundary;
 
 #[cfg(test)]
@@ -113,6 +131,21 @@ mod ising_cycle;
 
 #[cfg(test)]
 mod kleene_interpreter;
+
+#[cfg(test)]
+mod laurent_precision;
+
+#[cfg(test)]
+mod lookup_gate;
+
+#[cfg(test)]
+mod occupation_cutoff;
+
+#[cfg(test)]
+mod pointer_read;
+
+#[cfg(test)]
+mod matched_tape_clock;
 
 #[cfg(test)]
 mod leaf_multiplicity;
@@ -149,6 +182,9 @@ mod quantum_readout;
 
 #[cfg(test)]
 mod reach_witness;
+
+#[cfg(test)]
+mod quadratic_words;
 
 #[cfg(test)]
 mod relabeling;
@@ -211,6 +247,9 @@ mod transition_coverage;
 mod two_pulse_projection;
 
 #[cfg(test)]
+mod unary_tape_cost;
+
+#[cfg(test)]
 mod vp_clause_sum;
 
 #[cfg(test)]
@@ -221,6 +260,9 @@ mod width_regime;
 
 #[cfg(test)]
 mod width_weights;
+
+#[cfg(test)]
+mod window_words;
 
 #[cfg(test)]
 mod witness_marks;

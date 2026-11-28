@@ -67697,7 +67697,15 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "atlas/eschaton/owe_3568_relative_compression.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Relative_Compression.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+          "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean"
         ]
       }
     },

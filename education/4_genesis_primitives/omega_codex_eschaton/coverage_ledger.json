@@ -1162,7 +1162,7 @@
         },
         "OmegaCodexEschaton.ObserverPairsCompat.update": {
           "line": 33,
-          "source_signature": "def update : Option Bool → Option Bool\n  | none => none\n  | some _ => some true\n\ndef stage : DiffInterface.Stage (Option Bool) (Bool × Bool)"
+          "source_signature": "def update : Option Bool → Option Bool"
         },
         "OmegaCodexEschaton.ObserverPairsCompat.stage": {
           "line": 37,
@@ -1411,6 +1411,567 @@
       "dag": [
         "DER-16400",
         "DER-05"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1",
+      "path": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "git_blob": "039b929197852ff761f65e0022af8e56d516aaa3",
+      "sha256_lf": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+      "imports": [
+        "Reasoning.ObserverResolution",
+        "OmegaCodexEschaton.FactorDomains"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.RelativeCompression.SigEq": {
+          "line": 11,
+          "source_signature": "abbrev SigEq",
+          "disposition": "maintained_owner_reused",
+          "owner": "Reasoning.ObserverResolution.SigEq"
+        },
+        "OmegaCodexEschaton.RelativeCompression.Adequate": {
+          "line": 13,
+          "source_signature": "def Adequate (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) : Prop"
+        },
+        "OmegaCodexEschaton.RelativeCompression.FiberConstant": {
+          "line": 17,
+          "source_signature": "def FiberConstant (D : List Nat) (p q : Nat → Nat) : Prop"
+        },
+        "OmegaCodexEschaton.RelativeCompression.FactorsOn": {
+          "line": 20,
+          "source_signature": "def FactorsOn (D : List Nat) (p q : Nat → Nat) : Prop"
+        },
+        "OmegaCodexEschaton.RelativeCompression.factors_iff_fiberConstant": {
+          "line": 23,
+          "source_signature": "theorem factors_iff_fiberConstant (D : List Nat) (p q : Nat → Nat) :\n    FactorsOn D p q ↔ FiberConstant D p q",
+          "disposition": "maintained_owner_reused",
+          "owner": "OmegaCodexEschaton.FactorDomains.list_factor_iff"
+        },
+        "OmegaCodexEschaton.RelativeCompression.pQ": {
+          "line": 27,
+          "source_signature": "abbrev pQ",
+          "disposition": "maintained_owner_reused",
+          "owner": "Reasoning.ObserverResolution.pQ"
+        },
+        "OmegaCodexEschaton.RelativeCompression.pQ_exact": {
+          "line": 29,
+          "source_signature": "theorem pQ_exact (D : List Nat) (Q : List (Nat → Nat)) :\n    ∀ x, x ∈ D → ∀ x', x' ∈ D →\n      (pQ D Q x = pQ D Q x' ↔ SigEq Q x x')",
+          "disposition": "maintained_owner_reused",
+          "owner": "Reasoning.ObserverResolution.pQ_exact"
+        },
+        "OmegaCodexEschaton.RelativeCompression.pQ_adequate": {
+          "line": 34,
+          "source_signature": "theorem pQ_adequate (D : List Nat) (Q : List (Nat → Nat)) :\n    Adequate D Q (pQ D Q)"
+        },
+        "OmegaCodexEschaton.RelativeCompression.pQ_coarsest": {
+          "line": 38,
+          "source_signature": "theorem pQ_coarsest (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) (hp : Adequate D Q p) :\n    FactorsOn D p (pQ D Q)"
+        },
+        "OmegaCodexEschaton.RelativeCompression.sigEq_decompose": {
+          "line": 45,
+          "source_signature": "theorem sigEq_decompose (q : Nat → Nat) (T : List (Nat → Nat))\n    (x x' : Nat) (h : ¬ SigEq (q :: T) x x') :\n    q x ≠ q x' ∨ ¬ SigEq T x x'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.exists_separator_of_not_sigEq": {
+          "line": 57,
+          "source_signature": "theorem exists_separator_of_not_sigEq (Q : List (Nat → Nat))\n    (x x' : Nat) (h : ¬ SigEq Q x x') :\n    ∃ q, q ∈ Q ∧ q x ≠ q x'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.descent_witness": {
+          "line": 69,
+          "source_signature": "theorem descent_witness (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) (x x' : Nat) (hx : x ∈ D) (hx' : x' ∈ D)\n    (hp : p x = p x') (hne : ¬ SigEq Q x x') :\n    ∃ q, q ∈ Q ∧ q x ≠ q x' ∧ ¬ FiberConstant D p q"
+        },
+        "OmegaCodexEschaton.RelativeCompression.enlarge_refines": {
+          "line": 76,
+          "source_signature": "theorem enlarge_refines (Q Q' : List (Nat → Nat))\n    (hsub : ∀ q, q ∈ Q → q ∈ Q') (x x' : Nat) :\n    SigEq Q' x x' → SigEq Q x x'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.SplitsAt": {
+          "line": 81,
+          "source_signature": "def SplitsAt (D : List Nat) (Q Q' : List (Nat → Nat))\n    (x : Nat) : Prop"
+        },
+        "OmegaCodexEschaton.RelativeCompression.absolute_adequacy_iff_injective": {
+          "line": 85,
+          "source_signature": "theorem absolute_adequacy_iff_injective (D : List Nat)\n    (p : Nat → Nat) :\n    (∀ Q : List (Nat → Nat), Adequate D Q p) ↔\n      (∀ x, x ∈ D → ∀ x', x' ∈ D → p x = p x' → x = x')"
+        },
+        "OmegaCodexEschaton.RelativeCompression.dup_no_refine": {
+          "line": 105,
+          "source_signature": "theorem dup_no_refine (Q : List (Nat → Nat)) (x x' : Nat) :\n    SigEq (Q ++ Q) x x' ↔ SigEq Q x x'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.postcompose_no_refine": {
+          "line": 115,
+          "source_signature": "theorem postcompose_no_refine (Q : List (Nat → Nat))\n    (f : List Nat → Nat) (x x' : Nat) :\n    SigEq (Q ++ [fun z => f (sigList Q z)]) x x' ↔\n      SigEq Q x x'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.ind": {
+          "line": 132,
+          "source_signature": "def ind (a : Nat) : Nat → Nat"
+        },
+        "OmegaCodexEschaton.RelativeCompression.refinement_not_unique": {
+          "line": 135,
+          "source_signature": "theorem refinement_not_unique :\n    ∃ (D : List Nat) (Q Q1 Q2 : List (Nat → Nat)) (x : Nat),\n      x ∈ D ∧ (∀ q, q ∈ Q → q ∈ Q1) ∧ (∀ q, q ∈ Q → q ∈ Q2) ∧\n      SplitsAt D Q Q1 x ∧ SplitsAt D Q Q2 x ∧\n      ∃ y, y ∈ D ∧ ∃ y', y' ∈ D ∧\n        SigEq Q1 y y' ∧ ¬ SigEq Q2 y y'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.refinement_tie": {
+          "line": 163,
+          "source_signature": "theorem refinement_tie :\n    ∃ (D : List Nat) (Q Q1 Q2 : List (Nat → Nat)) (x : Nat),\n      Q1.length = Q2.length ∧ x ∈ D ∧\n      SplitsAt D Q Q1 x ∧ SplitsAt D Q Q2 x ∧\n      ¬ (∀ y, y ∈ D → ∀ y', y' ∈ D →\n          (SigEq Q1 y y' ↔ SigEq Q2 y y'))"
+        },
+        "OmegaCodexEschaton.RelativeCompression.length_dedupL_le": {
+          "line": 191,
+          "source_signature": "theorem length_dedupL_le (l : List (List Nat)) :\n    (dedupL l).length ≤ l.length"
+        },
+        "OmegaCodexEschaton.RelativeCompression.dedupL_ne_nil": {
+          "line": 201,
+          "source_signature": "theorem dedupL_ne_nil (l : List (List Nat)) :\n    l ≠ [] → dedupL l ≠ []"
+        },
+        "OmegaCodexEschaton.RelativeCompression.memG_of_memF": {
+          "line": 216,
+          "source_signature": "theorem memG_of_memF {F G : Nat → List Nat} {d : Nat} {t : List Nat}\n    (h : ∀ a, a ∈ d :: t → ∀ b, b ∈ d :: t → F a = F b → G a = G b)\n    (hm : memB (F d) (t.map F) = true) :\n    memB (G d) (t.map G) = true"
+        },
+        "OmegaCodexEschaton.RelativeCompression.count_le_of_determines": {
+          "line": 225,
+          "source_signature": "theorem count_le_of_determines (F G : Nat → List Nat) :\n    ∀ D : List Nat,\n      (∀ a, a ∈ D → ∀ b, b ∈ D → F a = F b → G a = G b) →\n      (dedupL (D.map G)).length ≤ (dedupL (D.map F)).length"
+        },
+        "OmegaCodexEschaton.RelativeCompression.count_lt_of_split": {
+          "line": 250,
+          "source_signature": "theorem count_lt_of_split (F G : Nat → List Nat) :\n    ∀ D : List Nat,\n      (∀ a, a ∈ D → ∀ b, b ∈ D → F a = F b → G a = G b) →\n      ∀ x y, x ∈ D → y ∈ D → G x = G y → F x ≠ F y →\n        (dedupL (D.map G)).length < (dedupL (D.map F)).length"
+        },
+        "OmegaCodexEschaton.RelativeCompression.refine_bounded": {
+          "line": 311,
+          "source_signature": "theorem refine_bounded (D : List Nat) (Q : List (Nat → Nat)) :\n    classCount D Q ≤ D.length"
+        },
+        "OmegaCodexEschaton.RelativeCompression.classCount_pos": {
+          "line": 318,
+          "source_signature": "theorem classCount_pos (D : List Nat) (Q : List (Nat → Nat))\n    (hD : D ≠ []) : 1 ≤ classCount D Q"
+        },
+        "OmegaCodexEschaton.RelativeCompression.strict_split_increases": {
+          "line": 330,
+          "source_signature": "theorem strict_split_increases (D : List Nat)\n    (Q Q' : List (Nat → Nat)) (hsub : ∀ q, q ∈ Q → q ∈ Q')\n    (x : Nat) (hx : x ∈ D) (hs : SplitsAt D Q Q' x) :\n    classCount D Q < classCount D Q'"
+        },
+        "OmegaCodexEschaton.RelativeCompression.StrictRefine": {
+          "line": 345,
+          "source_signature": "def StrictRefine (D : List Nat) (Q Q' : List (Nat → Nat)) : Prop"
+        },
+        "OmegaCodexEschaton.RelativeCompression.StrictChain": {
+          "line": 348,
+          "source_signature": "def StrictChain (D : List Nat) : List (List (Nat → Nat)) → Prop"
+        },
+        "OmegaCodexEschaton.RelativeCompression.chain_count": {
+          "line": 353,
+          "source_signature": "theorem chain_count (D : List Nat) :\n    ∀ (t : List (List (Nat → Nat))) (Q : List (Nat → Nat)),\n      StrictChain D (Q :: t) →\n      classCount D Q + t.length ≤ D.length"
+        },
+        "OmegaCodexEschaton.RelativeCompression.chain_bounded": {
+          "line": 369,
+          "source_signature": "theorem chain_bounded (D : List Nat) (hD : D ≠ [])\n    (L : List (List (Nat → Nat))) (hc : StrictChain D L) :\n    L.length ≤ D.length"
+        },
+        "OmegaCodexEschaton.RelativeCompression.classConstant_iff_fiberConstant_all": {
+          "line": 380,
+          "source_signature": "theorem classConstant_iff_fiberConstant_all (p q : Nat → Nat) :\n    ClassConstant (kernelObs p) q ↔\n      ∀ D : List Nat, FiberConstant D p q"
+        },
+        "OmegaCodexEschaton.RelativeCompression.descend_iff_factorsOn_all": {
+          "line": 390,
+          "source_signature": "theorem descend_iff_factorsOn_all (p q : Nat → Nat) :\n    (∃ F : ObsQuotient (kernelObs p) → Nat,\n        ∀ x, F (project (kernelObs p) x) = q x) ↔\n      ∀ D : List Nat, FactorsOn D p q"
+        },
+        "OmegaCodexEschaton.RelativeCompression.fiberConstant_fixed_D_not_classConstant": {
+          "line": 401,
+          "source_signature": "theorem fiberConstant_fixed_D_not_classConstant :\n    FiberConstant [] (fun _ => 0) (fun x => x) ∧\n      ¬ ClassConstant (kernelObs fun _ : Nat => 0) (fun x => x)"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Reuses the signature owner and finite decoder, recovers missing archive proofs, and checks the named frozen signatures and function equality.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "All binders appear in the per-declaration signatures.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
+      ],
+      "evidence": "verification/relative_compression.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1",
+      "path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "git_blob": "48a3541114b16f671b566953f792626e013c938b",
+      "sha256_lf": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
+      "imports": [
+        "Derivation.ObsDescent",
+        "OmegaCodexEschaton.RelativeCompression"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.RelativeCompressionCompat.signature_eq": {
+          "line": 7,
+          "source_signature": "theorem signature_eq : RelativeCompression.SigEq = Compression.SigEq"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.pick_eq": {
+          "line": 9,
+          "source_signature": "theorem pick_eq (D : List Nat) (P : Nat → Bool) :\n    Reasoning.ObserverResolution.pick D P = Compression.pick D P"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.representative_eq": {
+          "line": 15,
+          "source_signature": "theorem representative_eq : RelativeCompression.pQ = Compression.pQ"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.pQ_exact": {
+          "line": 21,
+          "source_signature": "theorem pQ_exact : type_of% @Compression.pQ_exact"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.pQ_adequate": {
+          "line": 25,
+          "source_signature": "theorem pQ_adequate : type_of% @Compression.pQ_adequate"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.pQ_coarsest": {
+          "line": 29,
+          "source_signature": "theorem pQ_coarsest : type_of% @Compression.pQ_coarsest"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.descent_witness": {
+          "line": 33,
+          "source_signature": "theorem descent_witness : type_of% @Compression.descent_witness"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.absolute_adequacy_iff_injective": {
+          "line": 36,
+          "source_signature": "theorem absolute_adequacy_iff_injective : type_of% @Compression.absolute_adequacy_iff_injective"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.dup_no_refine": {
+          "line": 39,
+          "source_signature": "theorem dup_no_refine : type_of% @Compression.dup_no_refine"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.postcompose_no_refine": {
+          "line": 42,
+          "source_signature": "theorem postcompose_no_refine : type_of% @Compression.postcompose_no_refine"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.refinement_not_unique": {
+          "line": 45,
+          "source_signature": "theorem refinement_not_unique : type_of% @Compression.refinement_not_unique"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.refinement_tie": {
+          "line": 48,
+          "source_signature": "theorem refinement_tie : type_of% @Compression.refinement_tie"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.strictChain_iff": {
+          "line": 51,
+          "source_signature": "theorem strictChain_iff (D : List Nat) :\n    ∀ L, RelativeCompression.StrictChain D L ↔ Compression.StrictChain D L"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.chain_bounded": {
+          "line": 57,
+          "source_signature": "theorem chain_bounded : type_of% @Compression.chain_bounded"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.classConstant_iff_fiberConstant_all": {
+          "line": 60,
+          "source_signature": "theorem classConstant_iff_fiberConstant_all : type_of% @ObsDescent.classConstant_iff_fiberConstant_all"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.descend_iff_factorsOn_all": {
+          "line": 63,
+          "source_signature": "theorem descend_iff_factorsOn_all : type_of% @ObsDescent.descend_iff_factorsOn_all"
+        },
+        "OmegaCodexEschaton.RelativeCompressionCompat.fiberConstant_fixed_D_not_classConstant": {
+          "line": 66,
+          "source_signature": "theorem fiberConstant_fixed_D_not_classConstant : type_of% @ObsDescent.fiberConstant_fixed_D_not_classConstant"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Reuses the signature owner and finite decoder, recovers missing archive proofs, and checks the named frozen signatures and function equality.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "All binders appear in the per-declaration signatures.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
+      ],
+      "evidence": "verification/relative_compression_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Compression.lean",
+      "git_blob": "a51bc626e668adf22a9298829f500ddaf9c800d2",
+      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "imports": [
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "Compression.SigEq": {
+          "line": 71,
+          "source_signature": "def SigEq (Q : List (Nat → Nat)) (x x' : Nat) : Prop"
+        },
+        "Compression.pQ": {
+          "line": 223,
+          "source_signature": "def pQ (D : List Nat) (Q : List (Nat → Nat)) : Nat → Nat"
+        },
+        "Compression.pQ_exact": {
+          "line": 248,
+          "source_signature": "theorem pQ_exact (D : List Nat) (Q : List (Nat → Nat)) :\n    ∀ x, x ∈ D → ∀ x', x' ∈ D →\n      (pQ D Q x = pQ D Q x' ↔ SigEq Q x x')"
+        },
+        "Compression.pQ_adequate": {
+          "line": 267,
+          "source_signature": "theorem pQ_adequate (D : List Nat) (Q : List (Nat → Nat)) :\n    Adequate D Q (pQ D Q)"
+        },
+        "Compression.pQ_coarsest": {
+          "line": 275,
+          "source_signature": "theorem pQ_coarsest (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) (hp : Adequate D Q p) :\n    FactorsOn D p (pQ D Q)"
+        },
+        "Compression.descent_witness": {
+          "line": 328,
+          "source_signature": "theorem descent_witness (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) (x x' : Nat) (hx : x ∈ D) (hx' : x' ∈ D)\n    (hp : p x = p x') (hne : ¬ SigEq Q x x') :\n    ∃ q, q ∈ Q ∧ q x ≠ q x' ∧ ¬ FiberConstant D p q"
+        },
+        "Compression.absolute_adequacy_iff_injective": {
+          "line": 375,
+          "source_signature": "theorem absolute_adequacy_iff_injective (D : List Nat)\n    (p : Nat → Nat) :\n    (∀ Q : List (Nat → Nat), Adequate D Q p) ↔\n      (∀ x, x ∈ D → ∀ x', x' ∈ D → p x = p x' → x = x')"
+        },
+        "Compression.dup_no_refine": {
+          "line": 398,
+          "source_signature": "theorem dup_no_refine (Q : List (Nat → Nat)) (x x' : Nat) :\n    SigEq (Q ++ Q) x x' ↔ SigEq Q x x'"
+        },
+        "Compression.postcompose_no_refine": {
+          "line": 410,
+          "source_signature": "theorem postcompose_no_refine (Q : List (Nat → Nat))\n    (f : List Nat → Nat) (x x' : Nat) :\n    SigEq (Q ++ [fun z => f (sigList Q z)]) x x' ↔\n      SigEq Q x x'"
+        },
+        "Compression.refinement_not_unique": {
+          "line": 455,
+          "source_signature": "theorem refinement_not_unique :\n    ∃ (D : List Nat) (Q Q1 Q2 : List (Nat → Nat)) (x : Nat),\n      x ∈ D ∧ (∀ q, q ∈ Q → q ∈ Q1) ∧ (∀ q, q ∈ Q → q ∈ Q2) ∧\n      SplitsAt D Q Q1 x ∧ SplitsAt D Q Q2 x ∧\n      ∃ y, y ∈ D ∧ ∃ y', y' ∈ D ∧\n        SigEq Q1 y y' ∧ ¬ SigEq Q2 y y'"
+        },
+        "Compression.refinement_tie": {
+          "line": 487,
+          "source_signature": "theorem refinement_tie :\n    ∃ (D : List Nat) (Q Q1 Q2 : List (Nat → Nat)) (x : Nat),\n      Q1.length = Q2.length ∧ x ∈ D ∧\n      SplitsAt D Q Q1 x ∧ SplitsAt D Q Q2 x ∧\n      ¬ (∀ y, y ∈ D → ∀ y', y' ∈ D →\n          (SigEq Q1 y y' ↔ SigEq Q2 y y'))"
+        },
+        "Compression.chain_bounded": {
+          "line": 766,
+          "source_signature": "theorem chain_bounded (D : List Nat) (hD : D ≠ [])\n    (L : List (List (Nat → Nat))) (hc : StrictChain D L) :\n    L.length ≤ D.length"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "63e15abc7df59c24123e65dd938f36221fc894ce",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Compression.lean",
+      "git_blob": "a51bc626e668adf22a9298829f500ddaf9c800d2",
+      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "imports": [
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "Compression.SigEq": {
+          "line": 71,
+          "source_signature": "def SigEq (Q : List (Nat → Nat)) (x x' : Nat) : Prop"
+        },
+        "Compression.pQ": {
+          "line": 223,
+          "source_signature": "def pQ (D : List Nat) (Q : List (Nat → Nat)) : Nat → Nat"
+        },
+        "Compression.pQ_exact": {
+          "line": 248,
+          "source_signature": "theorem pQ_exact (D : List Nat) (Q : List (Nat → Nat)) :\n    ∀ x, x ∈ D → ∀ x', x' ∈ D →\n      (pQ D Q x = pQ D Q x' ↔ SigEq Q x x')"
+        },
+        "Compression.pQ_adequate": {
+          "line": 267,
+          "source_signature": "theorem pQ_adequate (D : List Nat) (Q : List (Nat → Nat)) :\n    Adequate D Q (pQ D Q)"
+        },
+        "Compression.pQ_coarsest": {
+          "line": 275,
+          "source_signature": "theorem pQ_coarsest (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) (hp : Adequate D Q p) :\n    FactorsOn D p (pQ D Q)"
+        },
+        "Compression.descent_witness": {
+          "line": 328,
+          "source_signature": "theorem descent_witness (D : List Nat) (Q : List (Nat → Nat))\n    (p : Nat → Nat) (x x' : Nat) (hx : x ∈ D) (hx' : x' ∈ D)\n    (hp : p x = p x') (hne : ¬ SigEq Q x x') :\n    ∃ q, q ∈ Q ∧ q x ≠ q x' ∧ ¬ FiberConstant D p q"
+        },
+        "Compression.absolute_adequacy_iff_injective": {
+          "line": 375,
+          "source_signature": "theorem absolute_adequacy_iff_injective (D : List Nat)\n    (p : Nat → Nat) :\n    (∀ Q : List (Nat → Nat), Adequate D Q p) ↔\n      (∀ x, x ∈ D → ∀ x', x' ∈ D → p x = p x' → x = x')"
+        },
+        "Compression.dup_no_refine": {
+          "line": 398,
+          "source_signature": "theorem dup_no_refine (Q : List (Nat → Nat)) (x x' : Nat) :\n    SigEq (Q ++ Q) x x' ↔ SigEq Q x x'"
+        },
+        "Compression.postcompose_no_refine": {
+          "line": 410,
+          "source_signature": "theorem postcompose_no_refine (Q : List (Nat → Nat))\n    (f : List Nat → Nat) (x x' : Nat) :\n    SigEq (Q ++ [fun z => f (sigList Q z)]) x x' ↔\n      SigEq Q x x'"
+        },
+        "Compression.refinement_not_unique": {
+          "line": 455,
+          "source_signature": "theorem refinement_not_unique :\n    ∃ (D : List Nat) (Q Q1 Q2 : List (Nat → Nat)) (x : Nat),\n      x ∈ D ∧ (∀ q, q ∈ Q → q ∈ Q1) ∧ (∀ q, q ∈ Q → q ∈ Q2) ∧\n      SplitsAt D Q Q1 x ∧ SplitsAt D Q Q2 x ∧\n      ∃ y, y ∈ D ∧ ∃ y', y' ∈ D ∧\n        SigEq Q1 y y' ∧ ¬ SigEq Q2 y y'"
+        },
+        "Compression.refinement_tie": {
+          "line": 487,
+          "source_signature": "theorem refinement_tie :\n    ∃ (D : List Nat) (Q Q1 Q2 : List (Nat → Nat)) (x : Nat),\n      Q1.length = Q2.length ∧ x ∈ D ∧\n      SplitsAt D Q Q1 x ∧ SplitsAt D Q Q2 x ∧\n      ¬ (∀ y, y ∈ D → ∀ y', y' ∈ D →\n          (SigEq Q1 y y' ↔ SigEq Q2 y y'))"
+        },
+        "Compression.chain_bounded": {
+          "line": 766,
+          "source_signature": "theorem chain_bounded (D : List Nat) (hD : D ≠ [])\n    (L : List (List (Nat → Nat))) (hc : StrictChain D L) :\n    L.length ≤ D.length"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.classConstant_iff_fiberConstant_all": {
+          "line": 494,
+          "source_signature": "theorem classConstant_iff_fiberConstant_all (p q : Nat → Nat) :\n    ClassConstant (kernelObs p) q ↔\n      ∀ D : List Nat, Compression.FiberConstant D p q"
+        },
+        "ObsDescent.descend_iff_factorsOn_all": {
+          "line": 507,
+          "source_signature": "theorem descend_iff_factorsOn_all (p q : Nat → Nat) :\n    (∃ F : ObsQuotient (kernelObs p) → Nat,\n        ∀ x, F (ObsQuotient.mk (kernelObs p) x) = q x) ↔\n      ∀ D : List Nat, Compression.FactorsOn D p q"
+        },
+        "ObsDescent.fiberConstant_fixed_D_not_classConstant": {
+          "line": 523,
+          "source_signature": "theorem fiberConstant_fixed_D_not_classConstant :\n    Compression.FiberConstant [] (fun _ => 0) (fun x => x) ∧\n      ¬ ClassConstant (kernelObs fun _ : Nat => 0) (fun x => x)"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "63e15abc7df59c24123e65dd938f36221fc894ce",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.classConstant_iff_fiberConstant_all": {
+          "line": 494,
+          "source_signature": "theorem classConstant_iff_fiberConstant_all (p q : Nat → Nat) :\n    ClassConstant (kernelObs p) q ↔\n      ∀ D : List Nat, Compression.FiberConstant D p q"
+        },
+        "ObsDescent.descend_iff_factorsOn_all": {
+          "line": 507,
+          "source_signature": "theorem descend_iff_factorsOn_all (p q : Nat → Nat) :\n    (∃ F : ObsQuotient (kernelObs p) → Nat,\n        ∀ x, F (ObsQuotient.mk (kernelObs p) x) = q x) ↔\n      ∀ D : List Nat, Compression.FactorsOn D p q"
+        },
+        "ObsDescent.fiberConstant_fixed_D_not_classConstant": {
+          "line": 523,
+          "source_signature": "theorem fiberConstant_fixed_D_not_classConstant :\n    Compression.FiberConstant [] (fun _ => 0) (fun x => x) ∧\n      ¬ ClassConstant (kernelObs fun _ : Nat => 0) (fun x => x)"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2e862ae1363f3c3aef0e2e8a25e2ce5688ec66a1",
+      "path": "lean4/Reasoning/ObserverResolution.lean",
+      "git_blob": "ce7b44d1e804525c3f876a6c86f32c249e65efc0",
+      "sha256_lf": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
+      "imports": [],
+      "declarations": {
+        "Reasoning.ObserverResolution.sigList": {
+          "line": 17,
+          "source_signature": "def sigList (Q : List (Nat → Nat)) (x : Nat) : List Nat"
+        },
+        "Reasoning.ObserverResolution.SigEq": {
+          "line": 20,
+          "source_signature": "def SigEq (Q : List (Nat → Nat)) (x x' : Nat) : Prop"
+        },
+        "Reasoning.ObserverResolution.pQ": {
+          "line": 95,
+          "source_signature": "def pQ (D : List Nat) (Q : List (Nat → Nat)) : Nat → Nat"
+        },
+        "Reasoning.ObserverResolution.pQ_exact": {
+          "line": 117,
+          "source_signature": "theorem pQ_exact (D : List Nat) (Q : List (Nat → Nat)) :\n    ∀ x, x ∈ D → ∀ x', x' ∈ D →\n      (pQ D Q x = pQ D Q x' ↔ SigEq Q x x')"
+        },
+        "Reasoning.ObserverResolution.classCount": {
+          "line": 172,
+          "source_signature": "def classCount (D : List Nat) (Q : List (Nat → Nat)) : Nat"
+        },
+        "Reasoning.ObserverResolution.pick_cons": {
+          "line": 45,
+          "source_signature": "theorem pick_cons (a : Nat) (t : List Nat) (P : Nat → Bool) :\n    pick (a :: t) P = if P a then some a else pick t P"
+        },
+        "Reasoning.ObserverResolution.dedupL": {
+          "line": 164,
+          "source_signature": "def dedupL : List (List Nat) → List (List Nat)"
+        },
+        "Reasoning.ObserverResolution.memB_iff": {
+          "line": 142,
+          "source_signature": "theorem memB_iff (s : List Nat) (l : List (List Nat)) :\n    memB s l = true ↔ s ∈ l"
+        }
+      },
+      "holds_on": [
+        "represented natural-number domain list",
+        "declared list of questions",
+        "agreement on list members"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Reused the registered signature owner in an opt-in Lake library and checked the representative function on all inputs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the per-declaration source signatures.",
+      "lesson": "Relative_Compression.md",
+      "story": "S1.4",
+      "dag": [
+        "OWE-3568"
       ]
     }
   ],

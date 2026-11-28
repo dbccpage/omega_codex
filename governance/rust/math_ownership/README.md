@@ -70,6 +70,13 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. Two new
+caller units join a seven-unit selection, all unrun at publication. Its
+[receipt](slice3_canonical_word_root_receipt.json) keeps the finding open and
+records the new normal dependency and unchanged provider source.
+
 The [probability-moment power batch](SLICE_3_PROBABILITY_POWER.md) retires the
 simplex module's private scalar exponentiation and uses the canonical Rational
 constructor and actual unsigned power trait. It preserves the full u32 exponent
@@ -223,3 +230,12 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
+sealed rational API over canonical matrix storage for later PO comparison.
+Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
+and a bounded extreme-empty-shape regression; native execution remains unrun.
+The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
+failed jobs on the latest science/functional publications had no start time
+and the explicit free-plan-no-credits-available reason. Billing and runner
+choices remain with the user. No PO finding or coverage requirement closes.
