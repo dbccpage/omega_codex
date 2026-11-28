@@ -195,6 +195,14 @@
     "report_collision_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json",
       "sha256_lf": "956477be4b69cc34850066e6b7357af0e0ed23d994ebbedf2f3187be738e468c"
+    },
+    "stage_refinement_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement.json",
+      "sha256_lf": "9dea1e7f7edcc0ed443e78221cec8411ece4209628609ff9c6e5f36217b2cbb4"
+    },
+    "stage_refinement_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json",
+      "sha256_lf": "6712b764332ca7d0c621556002fb3528b9d6fbb8daa59100745e9ba940a36303"
     }
   },
   "sealed_source_inventory": {
@@ -493,6 +501,24 @@
       ],
       "finite_checks": [
         "report_collision"
+      ]
+    },
+    {
+      "id": "s3_1",
+      "title": "Which card did you start with?",
+      "lesson": "Stage_Refinement.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.StageRefinement.dormant_diagonal_obstruction",
+        "OmegaCodexEschaton.StageRefinement.obstruction_after_refinement",
+        "OmegaCodexEschaton.StageRefinement.coarsen_onto",
+        "OmegaCodexEschaton.StageRefinement.two_sided_iff_reverse",
+        "OmegaCodexEschaton.StageRefinement.chosen_section",
+        "OmegaCodexEschaton.StageRefinement.cannot_restore",
+        "OmegaCodexEschaton.StageRefinementCompat.demanded_pair",
+        "OmegaCodexEschaton.StageRefinementCompat.frozen_coarsen"
+      ],
+      "finite_checks": [
+        "stage_refinement"
       ]
     }
   ]

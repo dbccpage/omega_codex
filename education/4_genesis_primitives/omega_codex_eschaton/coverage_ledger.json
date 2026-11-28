@@ -3644,6 +3644,300 @@
       "dag": [
         "DER-04"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "885ffc4ed21781d9dae43dbadf487b6b889b5472",
+      "path": "lean4/OmegaCodexEschaton/StageRefinement.lean",
+      "git_blob": "58779ad8e326d494dbb4b3a0c0d6b9e8e0ec6a5e",
+      "sha256_lf": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
+      "imports": [
+        "OmegaCodexEschaton.Observation"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.StageRefinement.Stage": {
+          "line": 11,
+          "source_signature": "structure Stage (X : Type u) (R : Type v)"
+        },
+        "OmegaCodexEschaton.StageRefinement.ActiveObstruction": {
+          "line": 17,
+          "source_signature": "def ActiveObstruction (S : Stage X R) (x y : X) : Prop"
+        },
+        "OmegaCodexEschaton.StageRefinement.Refines": {
+          "line": 20,
+          "source_signature": "def Refines (fine : Observer X R) (coarse : Observer X V) : Prop"
+        },
+        "OmegaCodexEschaton.StageRefinement.refinement_preserves_distinction": {
+          "line": 23,
+          "source_signature": "theorem refinement_preserves_distinction {fine : Observer X R} {coarse : Observer X V}\n    (h : Refines fine coarse) {x y : X} (apart : ¬ ZeroRel coarse x y) :\n    ¬ ZeroRel fine x y"
+        },
+        "OmegaCodexEschaton.StageRefinement.obstruction_after_refinement": {
+          "line": 27,
+          "source_signature": "theorem obstruction_after_refinement (S : Stage X R) (fine : Observer X R)\n    (h : Refines fine S.obs) (x y : X) :\n    ActiveObstruction { S with obs"
+        },
+        "OmegaCodexEschaton.StageRefinement.dormant_diagonal_obstruction": {
+          "line": 33,
+          "source_signature": "theorem dormant_diagonal_obstruction :\n    ∃ S : Stage Unit (Unit × Unit), ∃ x, ¬ S.live x ∧ ActiveObstruction S x x"
+        },
+        "OmegaCodexEschaton.StageRefinement.coarsenMap": {
+          "line": 39,
+          "source_signature": "def coarsenMap (fine : Observer X R) (coarse : Observer X V) (h : Refines fine coarse) :\n    ObsQuotient fine → ObsQuotient coarse"
+        },
+        "OmegaCodexEschaton.StageRefinement.coarsen_project": {
+          "line": 43,
+          "source_signature": "theorem coarsen_project (fine : Observer X R) (coarse : Observer X V) (h : Refines fine coarse)\n    (x : X) : coarsenMap fine coarse h (project fine x) = project coarse x"
+        },
+        "OmegaCodexEschaton.StageRefinement.coarsen_onto": {
+          "line": 46,
+          "source_signature": "theorem coarsen_onto (fine : Observer X R) (coarse : Observer X V) (h : Refines fine coarse)\n    (q : ObsQuotient coarse) : ∃ p, coarsenMap fine coarse h p = q"
+        },
+        "OmegaCodexEschaton.StageRefinement.two_sided_iff_reverse": {
+          "line": 50,
+          "source_signature": "theorem two_sided_iff_reverse (fine : Observer X R) (coarse : Observer X V)\n    (h : Refines fine coarse) :\n    (∃ s : ObsQuotient coarse → ObsQuotient fine,\n      (∀ q, coarsenMap fine coarse h (s q) = q) ∧\n      (∀ p, s (coarsenMap fine coarse h p) = p)) ↔ Refines coarse fine"
+        },
+        "OmegaCodexEschaton.StageRefinement.full": {
+          "line": 65,
+          "source_signature": "def full"
+        },
+        "OmegaCodexEschaton.StageRefinement.blind": {
+          "line": 66,
+          "source_signature": "def blind"
+        },
+        "OmegaCodexEschaton.StageRefinement.forgets": {
+          "line": 67,
+          "source_signature": "theorem forgets : Refines full blind"
+        },
+        "OmegaCodexEschaton.StageRefinement.chosen_section": {
+          "line": 70,
+          "source_signature": "theorem chosen_section (b : Bool) (q : ObsQuotient blind) :\n    coarsenMap full blind forgets (project full b) = q"
+        },
+        "OmegaCodexEschaton.StageRefinement.sections_differ": {
+          "line": 74,
+          "source_signature": "theorem sections_differ : project full false ≠ project full true"
+        },
+        "OmegaCodexEschaton.StageRefinement.cannot_restore": {
+          "line": 77,
+          "source_signature": "theorem cannot_restore :\n    ¬ ∃ s : ObsQuotient blind → ObsQuotient full,\n      (∀ q, coarsenMap full blind forgets (s q) = q) ∧\n      (∀ p, s (coarsenMap full blind forgets p) = p)"
+        }
+      },
+      "holds_on": [
+        "supplied observers on one carrier",
+        "inclusion of fine zero pairs in coarse zero pairs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinement.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Proves surjectivity, the exact reverse-refinement requirement and a two-section countermodel.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Stage_Refinement.md",
+      "story": "S3.1",
+      "dag": [
+        "DER-05"
+      ],
+      "evidence": "verification/stage_refinement.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "885ffc4ed21781d9dae43dbadf487b6b889b5472",
+      "path": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "git_blob": "9a7de7772e0e2db72c0d73398a87c97a1d7bb44f",
+      "sha256_lf": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
+      "imports": [
+        "OmegaCodexEschaton.StageRefinement",
+        "OmegaCodexEschaton.ObservationCompat"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.StageRefinementCompat.stageOf": {
+          "line": 12,
+          "source_signature": "def stageOf (S : DiffInterface.Stage X R) : Stage X R"
+        },
+        "OmegaCodexEschaton.StageRefinementCompat.active_iff": {
+          "line": 15,
+          "source_signature": "theorem active_iff (S : DiffInterface.Stage X R) (x y : X) :\n    ActiveObstruction (stageOf S) x y ↔ DiffInterface.ActiveObstruction S x y"
+        },
+        "OmegaCodexEschaton.StageRefinementCompat.refines_iff": {
+          "line": 18,
+          "source_signature": "theorem refines_iff (fine coarse : DiffInterface.DiffObs X R) :\n    Refines (ofFrozen fine) (ofFrozen coarse) ↔ DiffInterface.Refines fine coarse"
+        },
+        "OmegaCodexEschaton.StageRefinementCompat.demanded_pair": {
+          "line": 21,
+          "source_signature": "theorem demanded_pair {S : DiffInterface.Stage X R} {G : DiffInterface.StageMaps S}\n    (step : DiffInterface.ClosureStep S G) {x y : X} (d : step.D x y) :\n    x ≠ y ∧ ActiveObstruction (stageOf S) x y"
+        },
+        "OmegaCodexEschaton.StageRefinementCompat.frozen_coarsen": {
+          "line": 26,
+          "source_signature": "theorem frozen_coarsen (fine coarse : DiffInterface.DiffObs X R)\n    (h : DiffInterface.Refines fine coarse) (q : DiffInterface.ObsQuotient fine) :\n    coarsenMap (ofFrozen fine) (ofFrozen coarse) h q =\n      ObsDescent.coarsenMap (DiffInterface.obsSetoid fine) (DiffInterface.obsSetoid coarse) h q"
+        }
+      },
+      "holds_on": [
+        "literal frozen Stage, ClosureStep and setoids"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Compares the three gates, demanded pairs and quotient transport at the sealed signatures.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Stage_Refinement.md",
+      "story": "S3.1",
+      "dag": [
+        "DER-05"
+      ],
+      "evidence": "verification/stage_refinement_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/DiffInterface.lean",
+      "git_blob": "450b434f09d922fe117e3bbf72fa454d6b3dbeda",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports": [],
+      "declarations": {
+        "DiffInterface.Stage": {
+          "line": 92,
+          "source_signature": "structure Stage (X R : Type)"
+        },
+        "DiffInterface.ActiveObstruction": {
+          "line": 101,
+          "source_signature": "def ActiveObstruction (S : Stage X R) (x y : X) : Prop"
+        },
+        "DiffInterface.Refines": {
+          "line": 166,
+          "source_signature": "def Refines (O₂ O₁ : DiffObs X R) : Prop"
+        },
+        "DiffInterface.refines_preserves_distinctions": {
+          "line": 171,
+          "source_signature": "theorem refines_preserves_distinctions {O₂ O₁ : DiffObs X R}\n    (h : Refines O₂ O₁) :\n    ∀ x y, ¬ ZeroRel O₁ x y → ¬ ZeroRel O₂ x y"
+        },
+        "DiffInterface.ClosureStep": {
+          "line": 203,
+          "source_signature": "structure ClosureStep (S : Stage X R) (G : StageMaps S)"
+        }
+      },
+      "holds_on": [
+        "supplied stage and observer",
+        "demand, activity and off-diagonal fields when a closure step is supplied"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "correspondence": "specialization",
+      "decision": "The stage adapter retains every field; demand obtains its two conclusions from separate fields.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Stage_Refinement.md",
+      "story": "S3.1",
+      "dag": [
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "885ffc4ed21781d9dae43dbadf487b6b889b5472",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/DiffInterface.lean",
+      "git_blob": "450b434f09d922fe117e3bbf72fa454d6b3dbeda",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "imports": [],
+      "declarations": {
+        "DiffInterface.Stage": {
+          "line": 92,
+          "source_signature": "structure Stage (X R : Type)"
+        },
+        "DiffInterface.ActiveObstruction": {
+          "line": 101,
+          "source_signature": "def ActiveObstruction (S : Stage X R) (x y : X) : Prop"
+        },
+        "DiffInterface.Refines": {
+          "line": 166,
+          "source_signature": "def Refines (O₂ O₁ : DiffObs X R) : Prop"
+        },
+        "DiffInterface.refines_preserves_distinctions": {
+          "line": 171,
+          "source_signature": "theorem refines_preserves_distinctions {O₂ O₁ : DiffObs X R}\n    (h : Refines O₂ O₁) :\n    ∀ x y, ¬ ZeroRel O₁ x y → ¬ ZeroRel O₂ x y"
+        },
+        "DiffInterface.ClosureStep": {
+          "line": 203,
+          "source_signature": "structure ClosureStep (S : Stage X R) (G : StageMaps S)"
+        }
+      },
+      "holds_on": [
+        "supplied stage and observer",
+        "demand, activity and off-diagonal fields when a closure step is supplied"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "correspondence": "specialization",
+      "decision": "The stage adapter retains every field; demand obtains its two conclusions from separate fields.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Stage_Refinement.md",
+      "story": "S3.1",
+      "dag": [
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.coarsenMap": {
+          "line": 261,
+          "source_signature": "def coarsenMap (S T : Setoid Y)\n    (h : ∀ a b, S.r a b → T.r a b) : Quotient S → Quotient T"
+        },
+        "ObsDescent.coarsenMap_mk": {
+          "line": 267,
+          "source_signature": "theorem coarsenMap_mk (S T : Setoid Y)\n    (h : ∀ a b, S.r a b → T.r a b) (a : Y) :\n    coarsenMap S T h (Quotient.mk S a) = Quotient.mk T a"
+        }
+      },
+      "holds_on": [
+        "one carrier with nested setoid relations"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Compares the maintained observer transport to the original setoid transport on each quotient class.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Stage_Refinement.md",
+      "story": "S3.1",
+      "dag": [
+        "DER-05"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "885ffc4ed21781d9dae43dbadf487b6b889b5472",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean",
+      "git_blob": "378464ebd08adbcb6445f189a35de05c541f6647",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "imports": [
+        "Derivation.DiffInterface",
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "ObsDescent.coarsenMap": {
+          "line": 261,
+          "source_signature": "def coarsenMap (S T : Setoid Y)\n    (h : ∀ a b, S.r a b → T.r a b) : Quotient S → Quotient T"
+        },
+        "ObsDescent.coarsenMap_mk": {
+          "line": 267,
+          "source_signature": "theorem coarsenMap_mk (S T : Setoid Y)\n    (h : ∀ a b, S.r a b → T.r a b) (a : Y) :\n    coarsenMap S T h (Quotient.mk S a) = Quotient.mk T a"
+        }
+      },
+      "holds_on": [
+        "one carrier with nested setoid relations"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Compares the maintained observer transport to the original setoid transport on each quotient class.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Stage_Refinement.md",
+      "story": "S3.1",
+      "dag": [
+        "DER-05"
+      ]
     }
   ],
   "later_queue": {
