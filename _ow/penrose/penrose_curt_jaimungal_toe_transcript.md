@@ -2,7 +2,7 @@
 
 > **Provenance Notice (`RAW_CAPTION_CAPTURE`)**
 > - **Source:** YouTube English caption track and video description/chapters (`https://www.youtube.com/watch?v=iO03t21xhdk`, run range `00:00`–`01:55:27`, without speaker labels).
-> - **Usage Scope:** Preserved as a raw caption capture. Captioning still contains occasional spoken-word omissions or phonetic glitches (for example, `"Swarov"` at `[00:28]`, and `"conformal structure of space"` where `"space-time"` was spoken at `[02:47]`/`[05:43]`). Cross-check any cited interval against the primary recording and rely on the peer-reviewed / arXiv papers in this directory for technical CCC equations.
+> - **Usage Scope:** Preserved as a raw caption capture; audio verification is not recorded here. Caption text contains suspected transcription glitches and wording differences compared with [`penrose_curt_jaimungal_toe_diarized_transcript.md`](penrose_curt_jaimungal_toe_diarized_transcript.md) (for example, `"Swarov"` at `[00:28]`, and `"conformal structure of space"` at `[02:47]`/`[05:43]` where the Metacast-associated copy reads `"conformal structure of space-time"`). Cross-check any cited interval against the primary recording and rely on the peer-reviewed / arXiv papers in this directory for technical CCC equations.
 
 - **Podcast:** *Theories of Everything with Curt Jaimungal*
 - **Guest:** Sir Roger Penrose

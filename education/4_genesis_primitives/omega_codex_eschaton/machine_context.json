@@ -52,6 +52,14 @@
     "reproducible_lean_replay_receipt": {
       "repo_path": "_ow/oc_eschaton/verification/lean_replay_receipt.json",
       "sha256_lf": "b09a32de2bf2c74883e14c870e0d54bb9b650ed6bb19d69d6eaa1f5dd487460a"
+    },
+    "handout_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
+      "sha256_lf": "9b9c90010c845efe4dd892bfc75897e53415155e1f6d33bf46a089e7d1ba3002"
+    },
+    "lean_replay_execution_evidence": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_replay_execution_evidence.json",
+      "sha256_lf": "baf2f8c5a1237fb5f1c4fa75e4db5145a236a5faeb6e5a7a7c73256aa1fd4183"
     }
   },
   "sealed_source_inventory": {
@@ -150,9 +158,18 @@
   "teaching_prerequisites": {
     "note": "Pedagogical lesson sequence only; distinct from Lean declaration dependency edges.",
     "lesson_000": [],
-    "lesson_001": ["lesson_000"],
-    "lesson_002": ["lesson_000", "lesson_001"],
-    "extension_three_point": ["lesson_000", "lesson_001", "lesson_002"]
+    "lesson_001": [
+      "lesson_000"
+    ],
+    "lesson_002": [
+      "lesson_000",
+      "lesson_001"
+    ],
+    "extension_three_point": [
+      "lesson_000",
+      "lesson_001",
+      "lesson_002"
+    ]
   },
   "lessons": [
     {
@@ -224,11 +241,22 @@
       ],
       "reported_axioms": {
         "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps": [],
-        "DiffInterface.ThreePoint.no_active_after": ["propext"],
-        "DiffInterface.ThreePoint.g_zero_pres_counterexample": ["propext"],
-        "DiffInterface.ThreePoint.not_preservesMaps": ["propext"],
-        "DiffInterface.ThreePoint.no_same_list_stageMaps": ["propext"],
-        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": ["propext", "Quot.sound"]
+        "DiffInterface.ThreePoint.no_active_after": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.not_preservesMaps": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.no_same_list_stageMaps": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": [
+          "propext",
+          "Quot.sound"
+        ]
       },
       "finite_checks": [
         "extension_three_point_map_invalidation"

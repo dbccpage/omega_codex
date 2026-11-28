@@ -22,29 +22,27 @@ Jeremy's planning target is 14 days and approximately 250 small PRs. Use this to
 
 ---
 
-## 1. Refresh the Exact Starting State (PR #610 Seed Repairs Applied)
+## 1. Refresh the Exact Starting State (PR #610 Finalized & Merged)
 
-An initial review inspected PR #610 (`feat/omega-codex-eschaton-seed`) at `27f89173efe4a2d98ce0ec48a618f0800595de30` (base `d7fe5050d3b2cd8465ce808c4bf46515c9532276`). **Before sending you this prompt, Gemini and Jeremy applied all requested Saga 0 (`S0.1`–`S0.5`) seed repairs directly on PR #610:**
+Two review passes inspected PR #610 (`feat/omega-codex-eschaton-seed`, base `d7fe5050d3b2cd8465ce808c4bf46515c9532276`, prior heads `27f89173e` and `0e6a8ed55`) before Jeremy authorized merging the completed Saga 0 baseline into `main`:
 
-- **S0.1 (Reproducible Lean `v4.33.0` replay):** Committed standalone sandbox configuration `_ow/oc_eschaton/replay/` (`lean-toolchain`, `lakefile.toml`), worktree-aware replay script `_ow/oc_eschaton/replay_three_point.py`, and `_ow/oc_eschaton/verification/lean_replay_receipt.json`, while keeping historical `_ow/oc_eschaton/verification/lean_verification_receipt.json` byte-for-byte untouched.
-- **S0.2 (Complete runnable teaching packet):** Restored canonical `lesson_checks.py` (9 Python 3 stdlib checks + SHA-256 packet audit), `machine_context.json` (75-file `Derivation/` census + LF digests), and `verification/local_python.json` in `education/4_genesis_primitives/omega_codex_eschaton/`, updated `Genesis_Reconstruction.md` (Edition 0.2) to reflect the supplied audit/replay files, and replaced `_ow/oc_eschaton/Genesis_Reconstruction.md` with a clean pointer to avoid duplicate-copy drift.
-- **S0.3 (Single-source GFM handout + 5 mathematical corrections + visual PDF check):** Added `education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py` generating sequential GFM `projection_quotient_descent.md` (zero fenced code blocks inside pipe-table cells) and synchronized two-column `.html`/`.pdf` (all 3 PDF pages visually inspected via PyMuPDF PNG renders), applying all five mathematical corrections (`Zero : R → Prop` specifies a condition without a general `Decidable` procedure; `retained : X → X → Prop` designates pairs separately from unary `live : X → Prop`; `(∀ x, q(x) = q̄(π(x))) ↔ q = q̄ ∘ π`; `v(a,b) = a/b` restricted to $\mathbb{Q}_{>0} \times \mathbb{Q}_{>0}$ modulo positive rational rescalings; projection/quotient omits identity in the report without deleting the source).
-- **S0.4 (Explicit build-status boundary):** Updated `lean4/OmegaCodexEschaton/README.md` distinguishing CircleCI root Lean targets (`PrimitiveDifference`, `MirrorNonIdentification`, `ZeroEquivalence`) from `_ow/oc_eschaton/` opt-in reproducible experiments and replacing blanket all-model / every-dropped-term rules with targeted independent review and countermodel-backed minimality scope.
-- **S0.5 (Cleaned Penrose CCC corpus):** Added `_ow/penrose/build_clean_reading_copies.py`, regenerated GFM-clean `meissner_penrose_2025_physics_of_ccc.md` and `markwell_stevens_2023_toward_fixing_framework_ccc.md` from `.tex` with abstracts, Figure 1 diagram, numbered equation anchors, protected inline math derivatives, and complete `[1]`–`[N]` bibliographies, preserved raw Substack HTML under `_ow/penrose/raw/`, stripped page chrome from `penrose_curt_jaimungal_substack_companion.md`, and marked `penrose_curt_jaimungal_toe_diarized_transcript.md` as an unverified ASR/diarization derivative with documented speaker, timestamp, terminology, and negation discrepancies.
+- **S0.1 (Reproducible Lean `v4.33.0` replay + optional-mode guards):** Committed standalone sandbox configuration `_ow/oc_eschaton/replay/` (`lean-toolchain`, `lakefile.toml`), worktree-aware replay script `_ow/oc_eschaton/replay_three_point.py`, deterministic comparison receipt `_ow/oc_eschaton/verification/lean_replay_receipt.json`, and host compiler execution evidence `_ow/oc_eschaton/verification/lean_replay_execution_evidence.json` (while preserving historical `_ow/oc_eschaton/verification/lean_verification_receipt.json` byte-for-byte untouched). The replay script refuses repo/protected/non-owned `--stage-dir` targets before writes, separates `--write-receipt` from `--verify-receipt`, and parses `lean --version` strictly.
+- **S0.2 (Complete runnable teaching packet):** Restored canonical `lesson_checks.py` (9 Python 3 stdlib checks + SHA-256 packet audit + modest `derivation_census_counts_consistent` scope), `machine_context.json` (75-file `Derivation/` census + LF digests), and `verification/local_python.json` in `education/4_genesis_primitives/omega_codex_eschaton/`, updated `Genesis_Reconstruction.md` (Edition 0.2), and replaced `_ow/oc_eschaton/Genesis_Reconstruction.md` with a pointer.
+- **S0.3 (Single-source GFM handout + receipt + 5 math fixes + visual PDF check):** Added `education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py` generating sequential GFM `projection_quotient_descent.md` and synchronized two-column `.html`/`.pdf` with portable HTTPS links and `verification/handout_receipt.json` (binding generator/Markdown/HTML/PDF SHA-256 digests, `%PDF-`/`%%EOF` + PyMuPDF parse, 3-page count, and zero local `file://` links, while keeping visual layout inspection separate).
+- **S0.4 (Explicit build-status boundary):** Updated `lean4/OmegaCodexEschaton/README.md` distinguishing CircleCI root Lean targets (`PrimitiveDifference`, `MirrorNonIdentification`, `ZeroEquivalence`) from `_ow/oc_eschaton/` opt-in reproducible experiments.
+- **S0.5 (Cleaned Penrose CCC corpus + source-faithful extraction):** Added `_ow/penrose/build_clean_reading_copies.py`, regenerated GFM-clean `meissner_penrose_2025_physics_of_ccc.md` and `markwell_stevens_2023_toward_fixing_framework_ccc.md` from `.tex`, mechanically extracted Curt Jaimungal's raw Substack post body into `penrose_curt_jaimungal_substack_companion.md` with zero added editorial commentary (preserving `_ow/penrose/raw/` untouched), and used neutral acquisition/comparison provenance notices in both transcript files.
 
 ### Your Immediate Step 1 Check
 
 ```text
-PR #610: https://github.com/dbccpage/omega_codex/pull/610
-Prior reviewed seed head: 27f89173efe4a2d98ce0ec48a618f0800595de30
-Base at seed review: d7fe5050d3b2cd8465ce808c4bf46515c9532276
-Updated PR #610 head: refresh via `gh pr view 610 --json headRefOid,state` and `git fetch origin`
+Seed PR #610: https://github.com/dbccpage/omega_codex/pull/610 (MERGED into `main` via `--merge`)
+Refresh `origin/main` first via `git fetch origin` and `gh pr view 610 --json state,mergeCommit`
 Genesis pin (read-only): f7bc4af97ed616c9f03c791dc038ae65146bd9ff (https://github.com/dbccpage/19L57G1)
 Lean toolchain: leanprover/lean4:v4.33.0
 ```
 
-1. Refresh PR #610 state (`MERGED` into `main` or `OPEN` at its updated `S0` head), current head/base, branch ownership, worktree status, and applicable instructions. Read `AGENTS.md`, `CONTRIBUTING.md`, `apps/codex_search/atlas/README.md`, and `education/4_genesis_primitives/omega_codex_eschaton/EPIC_OMEGA_CODEX_ESCHATON.md`.
-2. **Use an isolated git worktree** (`git worktree add ...`) on a dedicated branch (`feat/eschaton-s1-1-obs-descent-bridge`), basing off `main` if PR #610 is already merged, or explicitly stacking on PR #610's updated head if PR #610 is still open (declaring the base in your PR body). Preserve other agents' uncommitted work in the main checkout (such as `experiments/general_relativity/**`), and stage **only** explicit file paths (`git add -- <paths>`).
+1. Fetch `origin`, verify PR #610 is merged into `main`, and read `AGENTS.md`, `CONTRIBUTING.md`, `apps/codex_search/atlas/README.md`, and `education/4_genesis_primitives/omega_codex_eschaton/EPIC_OMEGA_CODEX_ESCHATON.md`.
+2. **Use an isolated git worktree** (`git worktree add ...`) on a dedicated branch (`feat/eschaton-s1-1-obs-descent-bridge`) based directly off `origin/main`. Do not touch any uncommitted files in another checkout/worktree, and stage **only** explicit file paths (`git add -- <paths>`).
 3. Run the four fast Saga 0 baseline verifiers (`python _ow/oc_eschaton/replay_three_point.py`, `python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py`, `python education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py --check`, `python _ow/penrose/build_clean_reading_copies.py --check-only`) to confirm the seed is green—**do not re-do Saga 0 unless a check fails**—and proceed directly into **Saga 1 / Story `S1.1`**.
 
 Keep Genesis read-only at the explicit pin `f7bc4af97ed616c9f03c791dc038ae65146bd9ff`; a moving `main` link is navigation, not a reproducible source identity. Do not bulk-copy the legacy repository into `omega_codex` or rewrite historical receipts. Record source and target revisions separately; existing receipts may bind a different host, source layout, toolchain, or line-ending convention.
@@ -197,7 +195,13 @@ Aim for one coherent claim family per PR (~300–600 handwritten lines as a revi
 
 After review, resolve comments with source-level evidence, update the same claim/lesson/DAG records, and record rejected interpretations or falsified bridges (with their counterexamples) so later models do not resurrect them. Track reviewed files/declarations, accepted claim families, checked correspondences, repaired educational gaps, and open obligations alongside PR count.
 
-In your `S1.1` PR body and completion report, answer ChatGPT's eight checkpoint questions explicitly:
+In your `S1.1` PR body and completion report, answer ChatGPT's four core `S1.1` review questions upfront together with the eight-point checklist below:
+
+- **Core `S1.1` Questions:**
+  1. **Exact correspondence & terms:** Show full signatures (including universes, binders, and supplied `holds_on` terms) for frozen `DiffInterface.DiffObs` / `ObsDescent.ClassConstant` and maintained `OmegaCodex.ZeroEquivalence.Kernel` / `unary_descends_iff`, and state any strengthening or restriction introduced by an adapter.
+  2. **Factorization uniqueness:** Explain why uniqueness holds on every class of the quotient (`Quot (DiffInterface.obsSetoid O).r`), and contrast that with a decoder on a larger report codomain (whose off-image values stay unconstrained) or `ReadoutDescent` with a supplied section.
+  3. **Compiled declarations & CI coverage:** Name the exact Lake target, show full `#print axioms` output for exported declarations, and state whether CircleCI root targets or a separate recorded check covers it.
+  4. **DAG change & open boundaries:** State the exact DAG claim ID that gained evidence, whether any dependency edge changed, and which neighboring obligations (`tfq_0332`, `tfq_0355`, `S1.3`/`S3.2` continuation, `FiniteToContinuum`) remain open.
 
 1. Which definition and theorem are the canonical maintained owners, and what exact correspondence connects them to frozen `19L57G1`?
 2. Which claim IDs and typed DAG edges did this slice read and update, and what remains open?

@@ -6,7 +6,14 @@ Maintains one canonical structured lesson source and generates:
                                         with zero multiline code blocks inside pipe tables).
   2. projection_quotient_descent.html — Print-styled two-column visual companion.
   3. projection_quotient_descent.pdf  — Typeset PDF printed from the HTML companion via headless Edge
-                                        (when --render-pdf is passed or msedge/chromium is available).
+                                        (when --render-pdf is passed or msedge/chromium is available),
+                                        recorded alongside verification/handout_receipt.json.
+
+Check scope (`--check`):
+    Verifies Markdown/HTML sync against this generator, embedded Python examples,
+    PDF header/EOF & page-tree validity, expected page count (3), zero local `file://`
+    or `LINK_LAUNCH` links, and exact SHA-256 bindings in `verification/handout_receipt.json`.
+    Visual layout inspection (typography, wrapping, math glyphs) remains a separate check.
 
 Usage:
     python education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py --render-pdf
@@ -16,8 +23,11 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
+import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -29,6 +39,9 @@ HERE = Path(__file__).resolve().parent
 MD_PATH = HERE / "projection_quotient_descent.md"
 HTML_PATH = HERE / "projection_quotient_descent.html"
 PDF_PATH = HERE / "projection_quotient_descent.pdf"
+RECEIPT_PATH = HERE / "verification" / "handout_receipt.json"
+EXPECTED_PDF_PAGES = 3
+PENROSE_CORPUS_URL = "https://github.com/dbccpage/omega_codex/blob/main/_ow/penrose/README.md"
 
 
 @dataclass(frozen=True)
@@ -380,7 +393,7 @@ assert (p1[0] == 2) != (p2[0] == 2)</pre>
 <pre class="diagram">(2, 1) ──┐
          ├── π (ratio a/b on Q_{&gt;0} &times; Q_{&gt;0}) ──► Class [a/b = 2]
 (6, 3) ──┘</pre>
-<p><strong>Our question motivated by <a href="../../../_ow/penrose/README.md">[Penrose&rsquo;s CCC corpus]</a></strong> <em>(our question, not a proved physical bridge)</em>:<br>
+<p><strong>Our question motivated by <a href="https://github.com/dbccpage/omega_codex/blob/main/_ow/penrose/README.md">[Penrose&rsquo;s CCC corpus]</a></strong> <em>(our question, not a proved physical bridge)</em>:<br>
 <em>Which specified continuation questions satisfy (&forall; <i>x</i>, <i>q</i>(<i>x</i>) = <i>q&#x0304;</i>(<i>&pi;</i>(<i>x</i>))) on the retained classes, and which require additional scale data?</em></p>""",
     ),
 )
@@ -749,11 +762,110 @@ def verify_markdown_structure_and_code(md_text: str) -> None:
     assert "omits" in md_text and "unchanged" in md_text
 
 
+def _sha256_lf(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def _sha256_raw(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _inspect_pdf(pdf_path: Path, expected_pages: int = EXPECTED_PDF_PAGES) -> dict[str, int]:
+    """Validate PDF structure, expected page count, and absence of local file links."""
+    if not pdf_path.is_file():
+        raise FileNotFoundError(f"Missing PDF file: {pdf_path}")
+    raw = pdf_path.read_bytes()
+    if not raw.startswith(b"%PDF-") or b"%%EOF" not in raw[-1024:]:
+        raise AssertionError(
+            f"{pdf_path.name} is not a valid PDF document (missing %PDF- header or %%EOF trailer)."
+        )
+    try:
+        import fitz
+
+        uri_count = 0
+        with fitz.open(pdf_path) as doc:
+            page_count = len(doc)
+            if page_count != expected_pages:
+                raise AssertionError(
+                    f"{pdf_path.name} page count mismatch: expected {expected_pages}, got {page_count}."
+                )
+            for page in doc:
+                for link in page.get_links():
+                    file_target = str(link.get("file", "") or "")
+                    uri_target = str(link.get("uri", "") or "")
+                    if file_target or uri_target.startswith("file:"):
+                        raise AssertionError(
+                            f"{pdf_path.name} contains non-portable local file link: {link}"
+                        )
+                    if uri_target:
+                        uri_count += 1
+        return {"page_count": page_count, "uri_count": uri_count}
+    except ImportError:
+        pages = len(re.findall(rb"/Type\s*/Page\b", raw))
+        if pages != expected_pages:
+            raise AssertionError(
+                f"{pdf_path.name} page object count mismatch: expected {expected_pages}, got {pages}."
+            )
+        if b"file:///" in raw:
+            raise AssertionError(f"{pdf_path.name} contains non-portable file:/// URI.")
+        return {"page_count": pages, "uri_count": 0}
+
+
+def _build_handout_receipt(
+    generator_path: Path,
+    md_path: Path,
+    html_path: Path,
+    pdf_path: Path,
+    pdf_info: dict[str, int],
+) -> dict[str, object]:
+    return {
+        "schema": "eschaton_handout_generation_receipt_v1",
+        "generator": "education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py",
+        "generator_sha256_lf": _sha256_lf(generator_path),
+        "markdown": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.md",
+        "markdown_sha256_lf": _sha256_lf(md_path),
+        "html": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.html",
+        "html_sha256_lf": _sha256_lf(html_path),
+        "pdf": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.pdf",
+        "pdf_sha256": _sha256_raw(pdf_path),
+        "pdf_page_count": pdf_info["page_count"],
+        "pdf_uri_count": pdf_info["uri_count"],
+        "automated_check_scope": (
+            "Checks generator/Markdown/HTML sync, generation-receipt SHA-256 bindings "
+            "(generator/Markdown/HTML to PDF), PDF header/EOF and page-tree parse validity, "
+            "expected 3-page count, and absence of local file links. "
+            "Visual layout inspection is separate."
+        ),
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Verify committed .md/.html/.pdf without rewriting.")
-    parser.add_argument("--render-pdf", action="store_true", help="Regenerate projection_quotient_descent.pdf via headless browser.")
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Verify committed .md/.html/.pdf and generation receipt without rewriting.",
+    )
+    parser.add_argument(
+        "--render-pdf",
+        action="store_true",
+        help="Regenerate projection_quotient_descent.pdf via headless browser and write receipt.",
+    )
+    parser.add_argument(
+        "--pdf-path",
+        default=str(PDF_PATH),
+        help="Optional PDF path override (primarily for isolated verification checks).",
+    )
+    parser.add_argument(
+        "--receipt-path",
+        default=str(RECEIPT_PATH),
+        help="Optional generation receipt path override.",
+    )
     args = parser.parse_args(argv)
+
+    pdf_target = Path(args.pdf_path)
+    receipt_target = Path(args.receipt_path)
+    generator_path = Path(__file__).resolve()
 
     expected_md = render_markdown()
     expected_html = render_html()
@@ -766,9 +878,23 @@ def main(argv: list[str] | None = None) -> int:
             raise AssertionError("projection_quotient_descent.md is out of sync with generate_handout.py")
         if actual_html != expected_html:
             raise AssertionError("projection_quotient_descent.html is out of sync with generate_handout.py")
-        if not PDF_PATH.is_file() or PDF_PATH.stat().st_size < 1024:
-            raise AssertionError("projection_quotient_descent.pdf is missing or empty.")
-        print("HANDOUT_CHECK=PASS")
+        pdf_info = _inspect_pdf(pdf_target)
+        if not receipt_target.is_file():
+            raise FileNotFoundError(
+                f"Missing handout generation receipt {receipt_target}; run with --render-pdf first."
+            )
+        recorded_receipt = json.loads(receipt_target.read_text(encoding="utf-8"))
+        expected_receipt = _build_handout_receipt(generator_path, MD_PATH, HTML_PATH, pdf_target, pdf_info)
+        if recorded_receipt != expected_receipt:
+            raise AssertionError(
+                f"Handout receipt mismatch against {receipt_target}.\n"
+                f"Recorded:\n{json.dumps(recorded_receipt, indent=2)}\n"
+                f"Expected:\n{json.dumps(expected_receipt, indent=2)}"
+            )
+        print(
+            f"HANDOUT_CHECK=PASS (md_html_sync=ok, receipt_hashes=ok, pdf_parse=ok, "
+            f"pages={pdf_info['page_count']}, local_file_links=0; visual_inspection=separate)"
+        )
         return 0
 
     MD_PATH.write_text(expected_md, encoding="utf-8", newline="\n")
@@ -776,8 +902,13 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Wrote {MD_PATH.name} and {HTML_PATH.name}")
 
     if args.render_pdf:
-        render_pdf_from_html(HTML_PATH, PDF_PATH)
-        print(f"Rendered {PDF_PATH.name} ({PDF_PATH.stat().st_size} bytes)")
+        render_pdf_from_html(HTML_PATH, pdf_target)
+        pdf_info = _inspect_pdf(pdf_target)
+        receipt = _build_handout_receipt(generator_path, MD_PATH, HTML_PATH, pdf_target, pdf_info)
+        receipt_target.parent.mkdir(parents=True, exist_ok=True)
+        receipt_target.write_text(json.dumps(receipt, indent=2, sort_keys=False) + "\n", encoding="utf-8", newline="\n")
+        print(f"Rendered {pdf_target.name} ({pdf_target.stat().st_size} bytes, {pdf_info['page_count']} pages)")
+        print(f"Wrote {receipt_target}")
 
     print("HANDOUT_GENERATE=PASS")
     return 0

@@ -17,6 +17,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -24,10 +25,28 @@ import tempfile
 from pathlib import Path
 
 OC_ESCHATON_DIR = Path(__file__).resolve().parent
+REPO_ROOT = OC_ESCHATON_DIR.parent.parent.resolve()
 REPLAY_CONFIG_DIR = OC_ESCHATON_DIR / "replay"
 VERIFICATION_DIR = OC_ESCHATON_DIR / "verification"
 HISTORICAL_RECEIPT_PATH = VERIFICATION_DIR / "lean_verification_receipt.json"
 DEFAULT_REPLAY_RECEIPT_PATH = VERIFICATION_DIR / "lean_replay_receipt.json"
+STAGE_OWNER_MARKER = ".oc_eschaton_replay_stage"
+STAGE_OWNER_CONTENT = "owned_by=_ow/oc_eschaton/replay_three_point.py\n"
+PROTECTED_REPO_DIRS = (
+    "_ow",
+    "lean4",
+    "code",
+    "dag",
+    "education",
+    "apps",
+    "experiments",
+    "fugu",
+    ".git",
+    ".agents",
+    ".github",
+    ".circleci",
+)
+LEAN_VERSION_RE = re.compile(r"^Lean \(version (?P<semver>\d+\.\d+\.\d+)(?:,\s*(?P<detail>[^)]+))?\)\Z")
 
 EXPECTED_AXIOM_LINES = [
     "'DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps' does not depend on any axioms",
@@ -156,7 +175,59 @@ def verify_historical_receipt() -> None:
         raise AssertionError("Historical receipt axiom_audit_lines differ from expected census.")
 
 
-def run_replay(lake_bin: Path, stage_root: Path) -> dict[str, object]:
+def parse_and_check_lean_version(version_output: str) -> tuple[str, str, str]:
+    """Parse `lean --version` strictly and require exact semver 4.33.0."""
+    lines = [ln.strip() for ln in version_output.splitlines() if ln.strip()]
+    if not lines:
+        raise AssertionError("`lean --version` returned empty output.")
+    first_line = lines[0]
+    match = LEAN_VERSION_RE.match(first_line)
+    if match is None or match.group("semver") != "4.33.0":
+        raise AssertionError(f"Expected exact Lean 4.33.0 version header, got: {first_line!r}")
+    return first_line, match.group("semver"), (match.group("detail") or "")
+
+
+def validate_stage_dir(stage_root: Path) -> Path:
+    """Refuse unsafe or non-owned staging destinations before any write occurs."""
+    resolved = stage_root.resolve()
+    if resolved == REPO_ROOT or resolved in REPO_ROOT.parents or REPO_ROOT in resolved.parents:
+        raise ValueError(
+            f"Refusing to stage replay files into, above, or inside repository root: {resolved}"
+        )
+    for name in PROTECTED_REPO_DIRS:
+        protected = (REPO_ROOT / name).resolve()
+        if resolved == protected or protected in resolved.parents or resolved in protected.parents:
+            raise ValueError(f"Refusing to stage replay files into protected repository path: {resolved}")
+    if resolved.exists():
+        if not resolved.is_dir():
+            raise ValueError(f"Staging path exists and is not a directory: {resolved}")
+        entries = list(resolved.iterdir())
+        marker = resolved / STAGE_OWNER_MARKER
+        marker_ok = marker.is_file() and marker.read_text(encoding="utf-8", errors="replace") == STAGE_OWNER_CONTENT
+        if entries and not marker_ok:
+            raise ValueError(
+                f"Refusing to write into non-empty staging directory without valid ownership marker "
+                f"({STAGE_OWNER_MARKER}): {resolved}"
+            )
+    return resolved
+
+
+def resolve_receipt_modes(write_arg: str | None, verify_arg: str | None) -> tuple[Path | None, Path | None]:
+    """Separate receipt recording from verification and reject identical resolved paths."""
+    if write_arg is None and verify_arg is None:
+        return None, DEFAULT_REPLAY_RECEIPT_PATH.resolve()
+    write_path = Path(write_arg).resolve() if write_arg else None
+    verify_path = Path(verify_arg).resolve() if verify_arg else None
+    if write_path is not None and verify_path is not None and write_path == verify_path:
+        raise ValueError(f"--write-receipt and --verify-receipt cannot resolve to the same file: {write_path}")
+    return write_path, verify_path
+
+
+def run_replay(lake_bin: Path, stage_root: Path) -> tuple[dict[str, object], dict[str, object]]:
+    stage_root = validate_stage_dir(stage_root)
+    stage_root.mkdir(parents=True, exist_ok=True)
+    (stage_root / STAGE_OWNER_MARKER).write_text(STAGE_OWNER_CONTENT, encoding="utf-8", newline="\n")
+
     for _, (rel_dest, src_path) in STAGED_SOURCES.items():
         if not src_path.is_file():
             raise FileNotFoundError(f"Missing required source file: {src_path}")
@@ -182,9 +253,7 @@ def run_replay(lake_bin: Path, stage_root: Path) -> dict[str, object]:
     )
     if version_proc.returncode != 0:
         raise RuntimeError(f"`lean --version` failed ({version_proc.returncode}): {version_proc.stderr}")
-    lean_version_line = version_proc.stdout.strip().splitlines()[0]
-    if "4.33.0" not in lean_version_line:
-        raise AssertionError(f"Expected Lean 4.33.0 toolchain, got: {lean_version_line}")
+    observed_line, semver, detail = parse_and_check_lean_version(version_proc.stdout)
 
     build_cmd = [str(lake_bin), "build", "--rehash", "Derivation.ThreePointMapInvalidation"]
     build_proc = subprocess.run(
@@ -232,14 +301,14 @@ def run_replay(lake_bin: Path, stage_root: Path) -> dict[str, object]:
         for _, (staged_rel, _) in STAGED_SOURCES.items()
     }
 
-    return {
+    comparison_receipt: dict[str, object] = {
         "schema": "oc_eschaton_lean_replay_receipt_v1",
         "status": "PASS",
         "source_repo": "dbccpage/19L57G1",
         "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
         "replay_procedure": "python _ow/oc_eschaton/replay_three_point.py",
         "lean_toolchain": "leanprover/lean4:v4.33.0",
-        "lean_version_header": "Lean (version 4.33.0)",
+        "lean_version_header": f"Lean (version {semver})",
         "build_command": "lake build --rehash Derivation.ThreePointMapInvalidation",
         "build_exit_code": build_proc.returncode,
         "audit_command": "lake env lean Derivation/AuditThreePoint.lean",
@@ -249,6 +318,30 @@ def run_replay(lake_bin: Path, stage_root: Path) -> dict[str, object]:
         "staged_sandbox_sha256": staged_sha256,
         "historical_receipt_preserved": "_ow/oc_eschaton/verification/lean_verification_receipt.json",
     }
+    rendered_comparison = json.dumps(comparison_receipt, indent=2, sort_keys=False) + "\n"
+    execution_evidence: dict[str, object] = {
+        "schema": "oc_eschaton_lean_execution_evidence_v1",
+        "status": "PASS",
+        "observed_lean_version": observed_line,
+        "parsed_lean_semver": semver,
+        "parsed_lean_target_detail": detail,
+        "build_command": "lake build --rehash Derivation.ThreePointMapInvalidation",
+        "build_exit_code": build_proc.returncode,
+        "audit_command": "lake env lean Derivation/AuditThreePoint.lean",
+        "audit_exit_code": audit_proc.returncode,
+        "axiom_audit_lines": axiom_lines,
+        "comparison_receipt_sha256_lf": sha256_bytes(rendered_comparison.encode("utf-8")),
+    }
+    return comparison_receipt, execution_evidence
+
+
+def verify_receipt_data(actual_receipt: dict[str, object], expected_receipt: dict[str, object], verify_path: Path) -> None:
+    if expected_receipt != actual_receipt:
+        rendered = json.dumps(actual_receipt, indent=2, sort_keys=False) + "\n"
+        raise AssertionError(
+            f"Replay receipt mismatch against {verify_path}.\nExpected:\n"
+            f"{json.dumps(expected_receipt, indent=2)}\nActual:\n{rendered}"
+        )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -257,49 +350,62 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--stage-dir",
         default=None,
-        help="Optional directory for staged replay workspace (defaults to an ephemeral temp directory).",
+        help="Optional empty or tool-owned directory outside repo for staged replay workspace.",
     )
     parser.add_argument(
         "--write-receipt",
         default=None,
-        help="Write the deterministic replay receipt JSON to this path.",
+        help="Record the platform-independent comparison receipt JSON to this path (disables default auto-verify unless --verify-receipt is separately provided).",
     )
     parser.add_argument(
         "--verify-receipt",
-        default=str(DEFAULT_REPLAY_RECEIPT_PATH),
-        help="Verify that the replay matches this committed receipt JSON.",
+        default=None,
+        help="Compare against this existing receipt JSON (defaults to verification/lean_replay_receipt.json when --write-receipt is omitted).",
+    )
+    parser.add_argument(
+        "--write-evidence",
+        default=None,
+        help="Optional path to record host execution evidence including observed `lean --version`.",
     )
     args = parser.parse_args(argv)
+
+    write_path, verify_path = resolve_receipt_modes(args.write_receipt, args.verify_receipt)
+    stage_override = validate_stage_dir(Path(args.stage_dir)) if args.stage_dir else None
+
+    expected_before: dict[str, object] | None = None
+    if verify_path is not None:
+        if not verify_path.is_file():
+            raise FileNotFoundError(
+                f"Expected replay receipt not found at {verify_path}; pass --write-receipt to record a new receipt."
+            )
+        expected_before = json.loads(verify_path.read_text(encoding="utf-8"))
 
     verify_historical_receipt()
     lake_bin = resolve_lake_binary(args.lake)
 
-    if args.stage_dir:
-        stage_path = Path(args.stage_dir).resolve()
-        stage_path.mkdir(parents=True, exist_ok=True)
-        receipt = run_replay(lake_bin, stage_path)
+    if stage_override is not None:
+        receipt, evidence = run_replay(lake_bin, stage_override)
     else:
         with tempfile.TemporaryDirectory(prefix="oc_eschaton_replay_") as tmp:
-            receipt = run_replay(lake_bin, Path(tmp))
+            receipt, evidence = run_replay(lake_bin, Path(tmp))
 
+    print(f"OBSERVED_LEAN_VERSION={evidence['observed_lean_version']}")
     rendered = json.dumps(receipt, indent=2, sort_keys=False) + "\n"
 
-    if args.write_receipt:
-        out_path = Path(args.write_receipt)
-        out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(rendered, encoding="utf-8", newline="\n")
-        print(f"Wrote replay receipt: {out_path}")
+    if verify_path is not None and expected_before is not None:
+        verify_receipt_data(receipt, expected_before, verify_path)
+        print(f"MATCHED_EXISTING_RECEIPT={verify_path}")
 
-    verify_path = Path(args.verify_receipt) if args.verify_receipt else None
-    if verify_path and verify_path.is_file():
-        expected = json.loads(verify_path.read_text(encoding="utf-8"))
-        if expected != receipt:
-            raise AssertionError(
-                f"Replay receipt mismatch against {verify_path}.\nExpected:\n{json.dumps(expected, indent=2)}\nActual:\n{rendered}"
-            )
-        print(f"Verified replay receipt: {verify_path}")
-    elif not args.write_receipt and verify_path:
-        raise FileNotFoundError(f"Replay receipt not found at {verify_path}; run with --write-receipt first.")
+    if write_path is not None:
+        write_path.parent.mkdir(parents=True, exist_ok=True)
+        write_path.write_text(rendered, encoding="utf-8", newline="\n")
+        print(f"RECORDED_NEW_RECEIPT={write_path}")
+
+    if args.write_evidence:
+        evidence_path = Path(args.write_evidence)
+        evidence_path.parent.mkdir(parents=True, exist_ok=True)
+        evidence_path.write_text(json.dumps(evidence, indent=2, sort_keys=False) + "\n", encoding="utf-8", newline="\n")
+        print(f"RECORDED_EXECUTION_EVIDENCE={evidence_path}")
 
     print("REPLAY_STATUS=PASS")
     return 0

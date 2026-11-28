@@ -78,7 +78,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **S0.3** | Build single-source `generate_handout.py`, replace pipe-table code fences in `projection_quotient_descent.md` with sequential GFM sections, apply all 5 mathematical prose corrections, regenerate `.html`/`.pdf`, and visually inspect all 3 rendered PDF pages. | Gemini + Jeremy | `generate_handout.py --check` + `fitz` PNG inspection | ChatGPT + Jeremy | **DONE (PR #610)** |
 | **S0.4** | Clarify CI vs. opt-in build status and targeted review discipline in `lean4/OmegaCodexEschaton/README.md`. | Gemini + Jeremy | Repo link & hygiene check | ChatGPT + Jeremy | **DONE (PR #610)** |
 | **S0.5** | Repair `_ow/penrose/` reading copies via deterministic `.tex` converter (`build_clean_reading_copies.py`), preserve raw Substack scrape under `raw/`, and mark ASR/diarized transcript discrepancies. | Gemini + Jeremy | Grok (follow-up CCC cross-check) | ChatGPT + Jeremy | **DONE (PR #610)** |
-| **S0.6** | Review updated PR #610 head, sign off on Team Charter + Updated Codex Prompt, and merge seed baseline when Jeremy instructs. | Jeremy | ChatGPT | Jeremy (sole merge authority) | **READY FOR REVIEW** |
+| **S0.6** | Complete PR #610 second-review cleanup pass (mechanical Substack extraction, neutral transcript provenance, `handout_receipt.json` + portable GitHub PDF link, replay optional-mode guards + `lean_replay_execution_evidence.json`, and modest census label) and merge PR #610 (`--merge`) as campaign baseline. | Gemini + Jeremy | ChatGPT + CI | Jeremy (sole merge authority) | **DONE / MERGED (PR #610)** |
 
 ---
 
@@ -167,6 +167,6 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, `_ow/penrose/`, and pending offline archives.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
-3. **Narrowest defensible claim:** PR #610's seed reproducibility, teaching-packet, rendering, prose, build-status, and Penrose-corpus findings are addressed on branch `feat/omega-codex-eschaton-seed`, and Story `S1.1` (`ObsDescentBridge` + canonical Coverage Ledger) is ready for Codex to execute in an isolated slice.
-4. **Next test needed:** Review and sign-off by Jeremy and ChatGPT on the updated PR #610 head, followed by Codex opening the `S1.1` draft PR with narrow Lean `v4.33.0` compilation, `#print axioms`, `lesson_checks.py`, `build_dag --check`, and Atlas snapshot checks.
+3. **Narrowest defensible claim:** PR #610's seed reproducibility, teaching-packet, rendering/receipt, provenance, optional-mode replay, build-status, and Penrose-corpus findings are repaired and merged on `main`, and Story `S1.1` (`ObsDescentBridge` + canonical Coverage Ledger) is ready for Codex to execute in an isolated worktree off `main`.
+4. **Next test needed:** Codex opening the `S1.1` PR off `main` with narrow Lean `v4.33.0` compilation, `#print axioms`, `lesson_checks.py`, `build_dag --check`, Atlas snapshot checks, and explicit answers to ChatGPT's four `S1.1` review questions.
 

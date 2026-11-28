@@ -338,7 +338,10 @@ def check_source_and_receipt_hashes() -> dict[str, object]:
         "check": "source_and_receipt_hash_audit",
         "status": "PASS",
         "verified_files_count": verified_count,
-        "derivation_census_verified": "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75",
+        "derivation_census_counts_consistent": (
+            "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 "
+            "(metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
+        ),
     }
 
 
