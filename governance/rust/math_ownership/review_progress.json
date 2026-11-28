@@ -1,8 +1,8 @@
 {
   "bindings": {
-    "census_manifest": "ffae94711bb56205e632aa67f4aad4eddb737456f230ea553d33a7e290db32a5",
+    "census_manifest": "f5871102f4256af1690c370cbb74f4478dd0c29c8b3ad803b3abc6c0bb676f82",
     "providers": "e5680ee3a58c862b096b8c44b749b94040fced371535fd9bfc8d9adb2cc4a7e6",
-    "reviews": "208c5bfef79af482b358b1f374d61297efb2e13db60741c08cb2d03176e83a2f",
+    "reviews": "3c97acd86c1a12413951a2e677bddd525af663b914c6394f3b3fcb8b69b4b13b",
     "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
     "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
   },
@@ -12,14 +12,14 @@
   "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
   "non_math": 3045,
   "open_findings": 1551,
-  "ownership_sha256": "47ae16cb2f5a435a3c39f360079767560f340c58556f3983b30520c2e22d26ff",
+  "ownership_sha256": "fdd1fbd0901af25d1697fb6626ac7b614b745e99ea3f4a975e4f747db888583e",
   "pending": 0,
   "pending_by_directory": {},
   "provider_catalog": "partial_capability_inspection",
   "pure_math": 1673,
   "reviewed": 4718,
   "schema": "omega.rust-math-ownership.inspection/v1",
-  "source_revision": "13e050e502e30ab215362f194c60c55c4da2f860",
+  "source_revision": "2f4fe023242e36c132640ba186faf8a14fb316e8",
   "status": "complete",
   "total_files": 4718
 }
