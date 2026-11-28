@@ -4415,6 +4415,771 @@
       "dag": [
         "DER-16405"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "git_blob": "2611596d95f58260d7d9541226ad4374f00cd0ea",
+      "sha256_lf": "6d884accf00f046666638f9b3b7149ce393a988706f74f924e7173467d6309e3",
+      "imports": [
+        "Derivation.NoOutsideFidelity",
+        "Derivation.EndogenousFidelityGenerator",
+        "WitnessedDifference.NaturalSectionHolonomy",
+        "ProjectionObstruction.Factorization.ProjectionFactor"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.NetworkFidelity.pairNetwork": {
+          "line": 12,
+          "source_signature": "def pairNetwork (D : HFamily) : TranslationNetwork"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.edgeRealization": {
+          "line": 20,
+          "source_signature": "def edgeRealization {D : HFamily} {i j : D.Obj} (h : D.Hom i j) :\n    Totalization ((pairNetwork D).pair h)"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.edge_coherent": {
+          "line": 24,
+          "source_signature": "theorem edge_coherent {D : HFamily} {i j : D.Obj} (h : D.Hom i j) :\n    RoundTripCoherent (edgeRealization (D"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.edge_reachable": {
+          "line": 28,
+          "source_signature": "theorem edge_reachable {D : HFamily} {i j : D.Obj} (h : D.Hom i j) :\n    FidelityRel (pairNetwork D) i j"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.edgePath": {
+          "line": 33,
+          "source_signature": "def edgePath {D : HFamily} {i j : D.Obj} (h : D.Hom i j) :\n    FidelityPath (pairNetwork D) i j"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.walkPath": {
+          "line": 37,
+          "source_signature": "def walkPath {D : HFamily} : {i j : D.Obj} → Walk D i j → FidelityPath (pairNetwork D) i j\n  | _, _, .nil a => FidelityPath.refl (N"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.walk_action": {
+          "line": 42,
+          "source_signature": "theorem walk_action {D : HFamily} {i j : D.Obj} (w : Walk D i j)\n    (x : NonZeroPair (D.obs i)) : (walkPath w).toBij.fwd x = w.transport x"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.moved_loop_blocks": {
+          "line": 49,
+          "source_signature": "theorem moved_loop_blocks {D : HFamily} {i : D.Obj} (w : Walk D i i)\n    (x : NonZeroPair (D.obs i)) (moved : w.transport x ≠ x) :\n    ¬ Nonempty (FaithfulNetworkDescent (pairNetwork D))"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.four_label_boundary": {
+          "line": 55,
+          "source_signature": "theorem four_label_boundary :\n    (∃ s : HSec fourFamily, HIsNatural fourFamily s) ∧\n      ¬ Nonempty (FaithfulNetworkDescent (pairNetwork fourFamily))"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.notes_split_report": {
+          "line": 63,
+          "source_signature": "theorem notes_split_report :\n    ∃ w w' : Represented.World, Represented.supp w = Represented.supp w' ∧\n      PresentationRelativity.supportNotesView w ≠ PresentationRelativity.supportNotesView w'"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.support_fidelity_boundary": {
+          "line": 70,
+          "source_signature": "theorem support_fidelity_boundary (back : Represented.Supp → Represented.World) :\n    ¬ Nonempty (FaithfulCommonDescent (NoOutsideFidelity.supportTotalization back))"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.operational_notes": {
+          "line": 74,
+          "source_signature": "theorem operational_notes : type_of% @NoOutsideFidelity.notes_fiber_has_no_operational_authority"
+        },
+        "OmegaCodexEschaton.NetworkFidelity.projection_cannot_read_leftover": {
+          "line": 78,
+          "source_signature": "theorem projection_cannot_read_leftover :\n    ¬ ∃ read : State → Bool, ∀ s, read (retract s) = s.leftover"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "model_specialization",
+      "decision": "Binds each walk to the exact path action and compares section existence with faithful network descent.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ],
+      "evidence": "verification/network_fidelity.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "lean4/WitnessedDifference/NaturalSectionHolonomy.lean",
+      "git_blob": "893289c14032f1fb5f6372564a01638bd42f1c3c",
+      "sha256_lf": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+      "imports": [
+        "WitnessedDifference.FamilyClosureNaturality"
+      ],
+      "declarations": {
+        "WitnessedDifference.NaturalSectionHolonomy.Walk.transport": {
+          "line": 108,
+          "source_signature": "def Walk.transport : {a m : D.Obj} → Walk D a m →\n    NonZeroPair (D.obs a) → NonZeroPair (D.obs m)\n  | _, _, .nil _, p => p\n  | _, _, .fwd h w, p => w.transport ((D.iso _ _ h).mapPair p)\n  | _, _, .bwd h w, p => w.transport ((D.iso _ _ h).symm.mapPair p)"
+        },
+        "WitnessedDifference.NaturalSectionHolonomy.squareWalk": {
+          "line": 494,
+          "source_signature": "def squareWalk {X R : Type} (O : DiffObs X R) (σ : PresIso O O) :\n    Walk (flipFamily O σ squareAdj) .c01 .c01"
+        },
+        "WitnessedDifference.NaturalSectionHolonomy.fourWalk_moves_pair01": {
+          "line": 627,
+          "source_signature": "theorem fourWalk_moves_pair01 :\n    (squareWalk (eqObs (Fin 4)) swapLowIso).transport pair01 ≠ pair01"
+        },
+        "WitnessedDifference.NaturalSectionHolonomy.constant23_natural": {
+          "line": 634,
+          "source_signature": "theorem constant23_natural : HIsNatural fourFamily (fun _ => pair23)"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "model_specialization",
+      "decision": "Uses the specific four-label square walk and its moved and fixed ordered pairs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "git_blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+      "sha256_lf": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.FamilyClosureNaturality.PresIso.mapPair": {
+          "line": 148,
+          "source_signature": "def PresIso.mapPair {P : DiffObs X R} {Q : DiffObs X' R'}\n    (K : PresIso P Q) (u : NonZeroPair P) : NonZeroPair Q"
+        },
+        "WitnessedDifference.FamilyClosureNaturality.mapPair_symm_left": {
+          "line": 165,
+          "source_signature": "theorem mapPair_symm_left {P : DiffObs X R} {Q : DiffObs X' R'}\n    (K : PresIso P Q) (u : NonZeroPair P) :\n    K.symm.mapPair (K.mapPair u) = u"
+        },
+        "WitnessedDifference.FamilyClosureNaturality.mapPair_symm_right": {
+          "line": 173,
+          "source_signature": "theorem mapPair_symm_right {P : DiffObs X R} {Q : DiffObs X' R'}\n    (K : PresIso P Q) (v : NonZeroPair Q) :\n    K.mapPair (K.symm.mapPair v) = v"
+        },
+        "WitnessedDifference.FamilyClosureNaturality.HFamily": {
+          "line": 200,
+          "source_signature": "structure HFamily"
+        },
+        "WitnessedDifference.FamilyClosureNaturality.HSec": {
+          "line": 209,
+          "source_signature": "def HSec (E : HFamily) : Type"
+        },
+        "WitnessedDifference.FamilyClosureNaturality.HIsNatural": {
+          "line": 212,
+          "source_signature": "def HIsNatural (E : HFamily) (σ : HSec E) : Prop"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "model_specialization",
+      "decision": "Realizes both pair-map inverse equations at the frozen totalization signature.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "git_blob": "8812fd78e2c0d95ba2fb713e4906f777b6d60caf",
+      "sha256_lf": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
+      "imports": [],
+      "declarations": {
+        "ProjectionObstruction.Factorization.State": {
+          "line": 9,
+          "source_signature": "structure State"
+        },
+        "ProjectionObstruction.Factorization.onSlice": {
+          "line": 14,
+          "source_signature": "def onSlice (s : State) : Prop"
+        },
+        "ProjectionObstruction.Factorization.retract": {
+          "line": 16,
+          "source_signature": "def retract (s : State) : State"
+        },
+        "ProjectionObstruction.Factorization.ambientStep": {
+          "line": 23,
+          "source_signature": "def ambientStep (s : State) : State"
+        },
+        "ProjectionObstruction.Factorization.leftover_with_still_picture": {
+          "line": 41,
+          "source_signature": "theorem leftover_with_still_picture (s : State) (h : onSlice s) :\n    ¬ onSlice (ambientStep s) ∧ retract (ambientStep s) = s"
+        }
+      },
+      "holds_on": [
+        "chart bit",
+        "leftover bit",
+        "specified projection and step"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "model_specialization",
+      "decision": "Exhibits equal projections with different leftover bits to obstruct a total decoder.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/NoOutside.lean",
+      "git_blob": "06cf53b29a7002bceebb93dd47e728a39c9b1cb1",
+      "sha256_lf": "8da63ea963fcabe5a2fcbc9ec950d937621f1a2bef6468b1c0a63253b151e630",
+      "imports": [
+        "Derivation.Represented"
+      ],
+      "declarations": {
+        "NoOutside.support_replay": {
+          "line": 32,
+          "source_signature": "theorem support_replay (h : List Event) :\n    ∀ {w w' : World}, supp w = supp w' →\n      supp (replay h w) = supp (replay h w')"
+        },
+        "NoOutside.support_repairFamily": {
+          "line": 43,
+          "source_signature": "theorem support_repairFamily (w w' : World) (h : supp w = supp w')\n    (r : Req) : repairFamily w r = repairFamily w' r"
+        },
+        "NoOutside.support_quiescent": {
+          "line": 56,
+          "source_signature": "theorem support_quiescent (w w' : World) (h : supp w = supp w') :\n    quiescentB w = quiescentB w'"
+        },
+        "NoOutside.support_obstructed": {
+          "line": 68,
+          "source_signature": "theorem support_obstructed (w w' : World) (h : supp w = supp w')\n    (r : Req) : obstructedB w r = obstructedB w' r"
+        }
+      },
+      "holds_on": [
+        "specified World schema and common event history"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "The four named operational results factor through support for the given history.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/NoOutside.lean",
+      "git_blob": "06cf53b29a7002bceebb93dd47e728a39c9b1cb1",
+      "sha256_lf": "8da63ea963fcabe5a2fcbc9ec950d937621f1a2bef6468b1c0a63253b151e630",
+      "imports": [
+        "Derivation.Represented"
+      ],
+      "declarations": {
+        "NoOutside.support_replay": {
+          "line": 32,
+          "source_signature": "theorem support_replay (h : List Event) :\n    ∀ {w w' : World}, supp w = supp w' →\n      supp (replay h w) = supp (replay h w')"
+        },
+        "NoOutside.support_repairFamily": {
+          "line": 43,
+          "source_signature": "theorem support_repairFamily (w w' : World) (h : supp w = supp w')\n    (r : Req) : repairFamily w r = repairFamily w' r"
+        },
+        "NoOutside.support_quiescent": {
+          "line": 56,
+          "source_signature": "theorem support_quiescent (w w' : World) (h : supp w = supp w') :\n    quiescentB w = quiescentB w'"
+        },
+        "NoOutside.support_obstructed": {
+          "line": 68,
+          "source_signature": "theorem support_obstructed (w w' : World) (h : supp w = supp w')\n    (r : Req) : obstructedB w r = obstructedB w' r"
+        }
+      },
+      "holds_on": [
+        "specified World schema and common event history"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "The four named operational results factor through support for the given history.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/NoOutsideFidelity.lean",
+      "git_blob": "0e23dd3cf7837d2053b70d75c0e17565ff4de20b",
+      "sha256_lf": "421e14d82f9619e6647d364117eafa3e387e2e945710b3248b19c5782c7ea546",
+      "imports": [
+        "Derivation.FidelityClosure",
+        "Derivation.PresentationRelativity"
+      ],
+      "declarations": {
+        "NoOutsideFidelity.support_fiber_contains_distinct_notes": {
+          "line": 30,
+          "source_signature": "theorem support_fiber_contains_distinct_notes :\n    exists w w' : World,\n      supp w = supp w' ∧ w.notes ≠ w'.notes ∧ w ≠ w'"
+        },
+        "NoOutsideFidelity.support_translation_never_faithfully_erases_index": {
+          "line": 75,
+          "source_signature": "theorem support_translation_never_faithfully_erases_index\n    (backward : Supp -> World) :\n    Not (Nonempty\n      (FaithfulCommonDescent (supportTotalization backward)))"
+        },
+        "NoOutsideFidelity.notes_fiber_has_no_operational_authority": {
+          "line": 92,
+          "source_signature": "theorem notes_fiber_has_no_operational_authority\n    (w : World) (newNotes : List Nat)\n    (history : List Event) (requirement : Req) :\n    supp (replay history { w with notes"
+        }
+      },
+      "holds_on": [
+        "specified World schema and support projection"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Distinguishes loss of the notes field from preservation of the four operational outputs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/NoOutsideFidelity.lean",
+      "git_blob": "0e23dd3cf7837d2053b70d75c0e17565ff4de20b",
+      "sha256_lf": "421e14d82f9619e6647d364117eafa3e387e2e945710b3248b19c5782c7ea546",
+      "imports": [
+        "Derivation.FidelityClosure",
+        "Derivation.PresentationRelativity"
+      ],
+      "declarations": {
+        "NoOutsideFidelity.support_fiber_contains_distinct_notes": {
+          "line": 30,
+          "source_signature": "theorem support_fiber_contains_distinct_notes :\n    exists w w' : World,\n      supp w = supp w' ∧ w.notes ≠ w'.notes ∧ w ≠ w'"
+        },
+        "NoOutsideFidelity.support_translation_never_faithfully_erases_index": {
+          "line": 75,
+          "source_signature": "theorem support_translation_never_faithfully_erases_index\n    (backward : Supp -> World) :\n    Not (Nonempty\n      (FaithfulCommonDescent (supportTotalization backward)))"
+        },
+        "NoOutsideFidelity.notes_fiber_has_no_operational_authority": {
+          "line": 92,
+          "source_signature": "theorem notes_fiber_has_no_operational_authority\n    (w : World) (newNotes : List Nat)\n    (history : List Event) (requirement : Req) :\n    supp (replay history { w with notes"
+        }
+      },
+      "holds_on": [
+        "specified World schema and support projection"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Distinguishes loss of the notes field from preservation of the four operational outputs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PresentationRelativity.lean",
+      "git_blob": "acbe89b0161443d58e9dec45548ca1c04a22f946",
+      "sha256_lf": "862da7363a07b257db7536088d74b5586cb0e0e5631065672655e32529e4aac9",
+      "imports": [
+        "Derivation.Compression",
+        "Derivation.NoOutside",
+        "Derivation.Generator"
+      ],
+      "declarations": {
+        "PresentationRelativity.supportNotesView": {
+          "line": 427,
+          "source_signature": "def supportNotesView (w : World) : Supp × List Nat"
+        },
+        "PresentationRelativity.support_identifies_while_supportNotes_separates": {
+          "line": 455,
+          "source_signature": "theorem support_identifies_while_supportNotes_separates\n    {w w' : World}\n    (hs : supp w = supp w') (hn : w.notes ≠ w'.notes) :\n    ViewIdentifies supp w w' ∧\n      ViewSeparates supportNotesView w w'"
+        }
+      },
+      "holds_on": [
+        "two worlds agreeing on support with distinct notes"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "The enlarged support-and-notes report separates the pair.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PresentationRelativity.lean",
+      "git_blob": "acbe89b0161443d58e9dec45548ca1c04a22f946",
+      "sha256_lf": "862da7363a07b257db7536088d74b5586cb0e0e5631065672655e32529e4aac9",
+      "imports": [
+        "Derivation.Compression",
+        "Derivation.NoOutside",
+        "Derivation.Generator"
+      ],
+      "declarations": {
+        "PresentationRelativity.supportNotesView": {
+          "line": 427,
+          "source_signature": "def supportNotesView (w : World) : Supp × List Nat"
+        },
+        "PresentationRelativity.support_identifies_while_supportNotes_separates": {
+          "line": 455,
+          "source_signature": "theorem support_identifies_while_supportNotes_separates\n    {w w' : World}\n    (hs : supp w = supp w') (hn : w.notes ≠ w'.notes) :\n    ViewIdentifies supp w w' ∧\n      ViewSeparates supportNotesView w w'"
+        }
+      },
+      "holds_on": [
+        "two worlds agreeing on support with distinct notes"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "The enlarged support-and-notes report separates the pair.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PresentationNaturality.lean",
+      "git_blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+      "sha256_lf": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+      "imports": [
+        "Derivation.ContactKernel"
+      ],
+      "declarations": {
+        "PresentationNaturality.Bij": {
+          "line": 82,
+          "source_signature": "structure Bij (A B : Type)"
+        },
+        "PresentationNaturality.Bij.trans": {
+          "line": 100,
+          "source_signature": "def Bij.trans (f : Bij A B) (g : Bij B C) : Bij A C"
+        },
+        "PresentationNaturality.Bij.symm": {
+          "line": 94,
+          "source_signature": "def Bij.symm (f : Bij A B) : Bij B A"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Fidelity path action uses the sealed bijections under composition and reversal.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PresentationNaturality.lean",
+      "git_blob": "ef4d76c7a07d38966150923691d1a0bba65bde68",
+      "sha256_lf": "9ceaf49adcd21ca01fbf52c06b39e9816f00a505dc4ac63277bc9cded6d28ca7",
+      "imports": [
+        "Derivation.ContactKernel"
+      ],
+      "declarations": {
+        "PresentationNaturality.Bij": {
+          "line": 82,
+          "source_signature": "structure Bij (A B : Type)"
+        },
+        "PresentationNaturality.Bij.trans": {
+          "line": 100,
+          "source_signature": "def Bij.trans (f : Bij A B) (g : Bij B C) : Bij A C"
+        },
+        "PresentationNaturality.Bij.symm": {
+          "line": 94,
+          "source_signature": "def Bij.symm (f : Bij A B) : Bij B A"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Fidelity path action uses the sealed bijections under composition and reversal.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PresentationDescent.lean",
+      "git_blob": "97acb1364ae8889f4d9a0db4201a55644236509a",
+      "sha256_lf": "ee3c6c5f79ef419fae9c7d3524ca2743dfe877eb202a19a87ad07b382d668227",
+      "imports": [
+        "Derivation.PresentationNaturality"
+      ],
+      "declarations": {
+        "PresentationDescent.TranslationAttempt": {
+          "line": 41,
+          "source_signature": "structure TranslationAttempt (P Q : Type)"
+        },
+        "PresentationDescent.Totalization": {
+          "line": 48,
+          "source_signature": "structure Totalization {P Q : Type} (t : TranslationAttempt P Q)"
+        },
+        "PresentationDescent.RoundTripCoherent": {
+          "line": 83,
+          "source_signature": "structure RoundTripCoherent\n    {P Q : Type} {t : TranslationAttempt P Q}\n    (u : Totalization t) : Prop"
+        },
+        "PresentationDescent.coherent_to_bij": {
+          "line": 108,
+          "source_signature": "def coherent_to_bij\n    {P Q : Type} {t : TranslationAttempt P Q}\n    {u : Totalization t} (h : RoundTripCoherent u) : Bij P Q"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Constructs the exact scoped arrows and their two inverse proofs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PresentationDescent.lean",
+      "git_blob": "97acb1364ae8889f4d9a0db4201a55644236509a",
+      "sha256_lf": "ee3c6c5f79ef419fae9c7d3524ca2743dfe877eb202a19a87ad07b382d668227",
+      "imports": [
+        "Derivation.PresentationNaturality"
+      ],
+      "declarations": {
+        "PresentationDescent.TranslationAttempt": {
+          "line": 41,
+          "source_signature": "structure TranslationAttempt (P Q : Type)"
+        },
+        "PresentationDescent.Totalization": {
+          "line": 48,
+          "source_signature": "structure Totalization {P Q : Type} (t : TranslationAttempt P Q)"
+        },
+        "PresentationDescent.RoundTripCoherent": {
+          "line": 83,
+          "source_signature": "structure RoundTripCoherent\n    {P Q : Type} {t : TranslationAttempt P Q}\n    (u : Totalization t) : Prop"
+        },
+        "PresentationDescent.coherent_to_bij": {
+          "line": 108,
+          "source_signature": "def coherent_to_bij\n    {P Q : Type} {t : TranslationAttempt P Q}\n    {u : Totalization t} (h : RoundTripCoherent u) : Bij P Q"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Constructs the exact scoped arrows and their two inverse proofs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/FidelityClosure.lean",
+      "git_blob": "a9e80c20c45c4872c9886f1e946c1a3c3ae48b1c",
+      "sha256_lf": "188743dd2ed847608f388612627040ef8ecb2a28d75fbb255a738368ca5dbd7c",
+      "imports": [
+        "Derivation.QuotientRetention"
+      ],
+      "declarations": {
+        "FidelityClosure.TranslationNetwork": {
+          "line": 43,
+          "source_signature": "structure TranslationNetwork"
+        },
+        "FidelityClosure.FidelityPath.toBij": {
+          "line": 65,
+          "source_signature": "def FidelityPath.toBij {N : TranslationNetwork} {i j : N.Index}\n    (path : FidelityPath N i j) : Bij (N.Carrier i) (N.Carrier j)"
+        },
+        "FidelityClosure.HolonomyResidual": {
+          "line": 149,
+          "source_signature": "structure HolonomyResidual (N : TranslationNetwork)"
+        },
+        "FidelityClosure.FaithfulNetworkDescent": {
+          "line": 158,
+          "source_signature": "structure FaithfulNetworkDescent (N : TranslationNetwork)"
+        },
+        "FidelityClosure.holonomy_residual_refuses_faithful_network_descent": {
+          "line": 167,
+          "source_signature": "theorem holonomy_residual_refuses_faithful_network_descent\n    {N : TranslationNetwork} (residual : HolonomyResidual N) :\n    Not (Nonempty (FaithfulNetworkDescent N))"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Transports a moved ordered pair into the archived obstruction to an injective network descent.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/FidelityClosure.lean",
+      "git_blob": "a9e80c20c45c4872c9886f1e946c1a3c3ae48b1c",
+      "sha256_lf": "188743dd2ed847608f388612627040ef8ecb2a28d75fbb255a738368ca5dbd7c",
+      "imports": [
+        "Derivation.QuotientRetention"
+      ],
+      "declarations": {
+        "FidelityClosure.TranslationNetwork": {
+          "line": 43,
+          "source_signature": "structure TranslationNetwork"
+        },
+        "FidelityClosure.FidelityPath.toBij": {
+          "line": 65,
+          "source_signature": "def FidelityPath.toBij {N : TranslationNetwork} {i j : N.Index}\n    (path : FidelityPath N i j) : Bij (N.Carrier i) (N.Carrier j)"
+        },
+        "FidelityClosure.HolonomyResidual": {
+          "line": 149,
+          "source_signature": "structure HolonomyResidual (N : TranslationNetwork)"
+        },
+        "FidelityClosure.FaithfulNetworkDescent": {
+          "line": 158,
+          "source_signature": "structure FaithfulNetworkDescent (N : TranslationNetwork)"
+        },
+        "FidelityClosure.holonomy_residual_refuses_faithful_network_descent": {
+          "line": 167,
+          "source_signature": "theorem holonomy_residual_refuses_faithful_network_descent\n    {N : TranslationNetwork} (residual : HolonomyResidual N) :\n    Not (Nonempty (FaithfulNetworkDescent N))"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Transports a moved ordered pair into the archived obstruction to an injective network descent.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/EndogenousFidelityGenerator.lean",
+      "git_blob": "8a86eab45af265a5e9702d6016f03f442b708f54",
+      "sha256_lf": "da23fec966aee7fbdefe171c190748972c7ee12b56fe1ac76a861a4b88026433",
+      "imports": [
+        "Derivation.FidelityClosure"
+      ],
+      "declarations": {
+        "EndogenousFidelityGenerator.AdmittedStep": {
+          "line": 33,
+          "source_signature": "def AdmittedStep (N : TranslationNetwork) (i j : N.Index) : Prop"
+        },
+        "EndogenousFidelityGenerator.admitted_step_has_fidelity_path": {
+          "line": 37,
+          "source_signature": "theorem admitted_step_has_fidelity_path\n    {N : TranslationNetwork} {i j : N.Index}\n    (h : AdmittedStep N i j) : FidelityRel N i j"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Each supplied observer edge gives a step in the generated index relation.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e701d49dffa26a215af4c092a0a7e6e7f1bd90a1",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/EndogenousFidelityGenerator.lean",
+      "git_blob": "8a86eab45af265a5e9702d6016f03f442b708f54",
+      "sha256_lf": "da23fec966aee7fbdefe171c190748972c7ee12b56fe1ac76a861a4b88026433",
+      "imports": [
+        "Derivation.FidelityClosure"
+      ],
+      "declarations": {
+        "EndogenousFidelityGenerator.AdmittedStep": {
+          "line": 33,
+          "source_signature": "def AdmittedStep (N : TranslationNetwork) (i j : N.Index) : Prop"
+        },
+        "EndogenousFidelityGenerator.admitted_step_has_fidelity_path": {
+          "line": 37,
+          "source_signature": "theorem admitted_step_has_fidelity_path\n    {N : TranslationNetwork} {i j : N.Index}\n    (h : AdmittedStep N i j) : FidelityRel N i j"
+        }
+      },
+      "holds_on": [
+        "declared heterogeneous observer family",
+        "invertible pair transport on each declared edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/NetworkFidelity.lean",
+      "correspondence": "specialization",
+      "decision": "Each supplied observer edge gives a step in the generated index relation.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
+      "lesson": "Network_Fidelity.md",
+      "story": "S3.3",
+      "dag": [
+        "DER-132"
+      ]
     }
   ],
   "later_queue": {
