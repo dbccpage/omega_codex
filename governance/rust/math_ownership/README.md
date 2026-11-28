@@ -10,7 +10,7 @@ no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,637 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `dceb496db`, not every checkout. The earlier
+describe source revision `55dbdb065`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -180,7 +180,12 @@ verification](lp_verifier_local_verification.json) records the exact source and
 raw logs, preserves original publication/hosted evidence, and verifies the
 selected remediation. Per-file unit-only coverage remains unmeasured.
 
-The [standard-form LP dot batch](SLICE_3_STANDARD_LP_DOT.md) replaces its private pairings with the actual exact linear-algebra dot API, preserving equality/minimization, free-sign dual variables and ordered boolean refusals. Original publication and hosted evidence remain separate; current focused local verification is pending.
+The [standard-form LP dot batch](SLICE_3_STANDARD_LP_DOT.md) uses the actual
+canonical math owner while preserving its recorded caller contracts. 8 local
+unit and 0 integration methods passed, with zero failed or ignored. Its [local
+verification](standard_lp_dot_local_verification.json) records the exact source
+and raw logs, preserves original publication/hosted evidence, and verifies the
+selected remediation. Per-file unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

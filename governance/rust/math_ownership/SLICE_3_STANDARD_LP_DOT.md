@@ -24,7 +24,8 @@ canonical dot method. The finding stays open until those methods actually run.
 The [receipt](slice3_standard_lp_dot_receipt.json) records source, artifact and
 execution bindings. Regenerate/check discovery and complete ownership, verify
 raw Git inputs, and keep all original verified receipts frozen. No local
-native build resumes; per-file 85 percent unit-only coverage remains outstanding.
+native build resumes; per-file 85 percent unit-only coverage remains
+outstanding.
 
 Hosted execution at `1d8968eb9` passed all eight selected unit methods: seven
 solver methods, including the four new regressions, and one canonical dot.
@@ -35,3 +36,17 @@ The standard-form primitive finding is resolved and its file is clean. Rust,
 governance and Lean passed; the separate Vercel quota failure still holds the
 PR from merge. Original receipts and the pre-edit routine remain frozen, and
 per-file unit-only coverage remains unmeasured.
+
+Current focused local verification
+
+Local verification at 55dbdb0653fc6a233706b3cd3023fe64e79b0c59: 8 unit and 0
+integration methods passed, zero failed or ignored. The actual --lib/--test
+commands and reversible raw logs are recorded in
+standard_lp_dot_local_verification.json. Per-file unit-only coverage remains
+unmeasured.
+
+The [local integration record](standard_lp_dot_local_verification.json) binds
+the current ownership artifacts and verifies the original receipt at its own
+historical revision. Original plans and published evidence remain frozen. The
+user authorizes local Rust tests and review as the merge gate, ignoring CircleCI
+credit failures and app goal status.
