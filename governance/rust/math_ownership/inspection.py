@@ -36,6 +36,15 @@ def source_lines(data):
 
 
 def check_span(span, data):
+    """Check LF coordinates, or the explicit file-level empty-source marker.
+
+    A zero-byte source has no rows. Its sole evidence marker is a null symbol
+    at 1..1; it records inspection of the empty file, not an existing row.
+    """
+    if not data:
+        if span != {"symbol": None, "start_line": 1, "end_line": 1}:
+            raise c.CensusError("Empty source requires null-symbol file evidence at 1..1")
+        return
     lines = source_lines(data)
     start, end = span["start_line"], span["end_line"]
     if not (1 <= start <= end <= len(lines)):

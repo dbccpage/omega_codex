@@ -1,18 +1,18 @@
 {
   "bindings": {
     "census_manifest": "db2f34285f97330dc0cc31c321fb5b92d0552eb2f87c8ad191c55bdd450fc7cb",
-    "providers": "dff118b7c0ecc6db274abd4c4453aae6fedd5aee02386dc6d9237fce9ad0aad2",
-    "reviews": "0e267826de0263b45ee6bf42e46031270b6f067df50140c833ff8825e9378653",
-    "tests": "9e40cefa7676ea20e41d2557c0fa1c6582ce877e5a42b8d6e3e9424d4499a117",
-    "tool": "2286504ac0f7424e7ae95f0050d4a0182a2ffe846300fa3a44ca12be7b6cd677"
+    "providers": "fb3d821fef8802ae950d62b669b89d3afde5cef826519baa7756f9f9595e45c8",
+    "reviews": "d744b33b4037f36b41c63f37bea3f4c7161cb79eebbd6935c201c5cc6158e90e",
+    "tests": "b3d681e15cc1174ed3958163b47fb268f2fdc86c6dbd06d41949cbc2340ed584",
+    "tool": "003933afbd459652e01ce73c38cd9f0f1e5005684f4997930bdaa281b90eece4"
   },
-  "catalog_entries": 19,
+  "catalog_entries": 23,
   "census_pr_merge": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
-  "dirty": 1572,
+  "dirty": 1573,
   "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
   "non_math": 3044,
-  "open_findings": 1578,
-  "ownership_sha256": "fbfa084e5afc249ce94defee1f38cba9927822392439abaac22a2b703e4afb26",
+  "open_findings": 1582,
+  "ownership_sha256": "7d89a93fe5c77941115130ea92df9da3a078081ee0df2dcb8d9a9710d106648e",
   "pending": 0,
   "pending_by_directory": {},
   "provider_catalog": "partial_capability_inspection",

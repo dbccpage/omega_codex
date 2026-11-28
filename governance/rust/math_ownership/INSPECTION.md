@@ -5,9 +5,9 @@ d158bc5b1b43e1e82a5d959fa6387a44b9440a84 after governance, Rust, Lean and Vercel
 checks passed on its exact head, 8d4e792dc72fc560bfb7d5240f3b72941d9d8209.
 
 The current census has **4,717 Rust files**, and all have current source-bound
-inspections: **1,673 pure_math and 3,044 non_math**, with **1,572 dirty files and
-1,578 open findings**. **No files remain unreviewed.** The provider catalog is a
-partial set of 19 inspected API capabilities, not a completed provider audit.
+inspections: **1,673 pure_math and 3,044 non_math**, with **1,573 dirty files and
+1,582 open findings**. **No files remain unreviewed.** The provider catalog is a
+partial set of 23 inspected API capabilities, not a completed provider audit.
 These counts describe the validated decisions in reviews.jsonl and
 ownership.jsonl; classification does not depend on discovered Cargo membership.
 
@@ -35,6 +35,12 @@ Read classification and dirty flags from ownership.jsonl. A missing decision
 leaves classification and dirty null and review not_reviewed. No folder,
 filename, comment, lexical match, or absence of findings automatically produces
 a classification or a clean result.
+
+A zero-byte Rust source uses the following file-level evidence marker:
+`symbol: null`, `start_line: 1`, `end_line: 1`. This records inspection of the
+empty file and does not assert that a source row or declaration exists. Empty
+evidence lists, other coordinates and non-null symbols remain invalid for a
+completed empty-file review. Nonempty files retain normal LF row validation.
 
 Keeping the discovery census separate lets the reviewed Slice 1 generator
 continue refusing to overwrite reviews. The inspection join reuses its schema,
@@ -98,9 +104,11 @@ deduplicate and reorder the basis, whereas PO checks supplied closure and
 preserves ordering and repeated simplex entries. Signed labels, resource limits
 and wire validation also differ. No provider equivalence is asserted.
 
-The full body and symbol-level findings are in the JSONL decisions. A catalog API inspection alone does not complete the file-level review; consult
-the matching ownership row for its current status. Catalog gaps mean not yet located, not proven absent. Caller leads
-recorded in the findings still require estate-wide reconciliation.
+The full body and symbol-level findings are in the JSONL decisions. A catalog
+API inspection alone does not complete the file-level review; consult the
+matching ownership row for its current status. Catalog gaps mean not yet
+located, not proven absent. Caller leads recorded in the findings still
+require estate-wide reconciliation.
 
 ## Commands and gates
 
@@ -149,13 +157,25 @@ The join passed against every Rust/Cargo blob at the refreshed source revision,
 then regenerated ownership.jsonl with the existing on-disk collection checks.
 Those checks validate the census artifact/tool bindings, every current source
 hash, review IDs, evidence spans, classifications, dirty/open consistency and
-candidate-provider references. Ten focused inspection integrity tests passed,
+candidate-provider references. Twelve focused inspection integrity tests passed,
 including a Rust-parser regression for LF row coordinates when control or
 Unicode separators occur inside a source row. The source set is unchanged by
 this audit.
 The final `--check --require-complete` command passed with 4,717 current
 reviews and zero pending rows. On-disk regeneration with `--require-complete`
-also passed. The ten focused tests passed in 7.486 seconds.
+also passed. The twelve focused tests passed in 1.284 seconds, including two new
+empty-file regressions. Both new tests failed against the pre-repair validator.
+The integration regression collects a real temporary Git/census fixture containing
+a zero-byte module and a one-LF module, then regenerates and checks it through
+`--require-complete` and `--check --require-complete`.
+
+The review repair also records parallel BigInt Smith-form and sparse-column
+matrix families in both algebraic_fields/smith_form.rs and
+linear_algebra/smith_normal_form.rs. Four candidate capability entries describe
+their common representations and different workspace/output limits, allocation
+and refusal contracts. One formerly clean file is now dirty; four ownership
+findings were added without changing source bytes, IDs or classifications. No
+canonical implementation is selected by this inspection correction.
 
 ## Handoff to Slice 3
 

@@ -3,6 +3,7 @@ import copy
 import json
 from pathlib import Path
 import shutil
+import sys
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -92,6 +93,59 @@ class InspectionTests(unittest.TestCase):
                 i.check_span({"symbol": "alpha", "start_line": 2, "end_line": 2}, data)
                 with self.assertRaises(c.CensusError):
                     i.check_span({"symbol": "alpha", "start_line": 3, "end_line": 3}, data)
+
+    def test_empty_source_requires_the_explicit_file_evidence_span(self):
+        i.check_span({"symbol": None, "start_line": 1, "end_line": 1}, b"")
+        for span in ({"symbol": "alpha", "start_line": 1, "end_line": 1},
+                     {"symbol": "", "start_line": 1, "end_line": 1},
+                     {"symbol": None, "start_line": 1, "end_line": 2},
+                     {"symbol": None, "start_line": 0, "end_line": 0}):
+            with self.subTest(span=span):
+                with self.assertRaises(c.CensusError):
+                    i.check_span(span, b"")
+
+    def test_empty_file_review_survives_collection_and_completion_check(self):
+        inputs = {"code/rust/empty.rs": b"", "code/rust/blank.rs": b"\n"}
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name).resolve()
+            out = root / "governance/rust/math_ownership"
+            out.mkdir(parents=True)
+            for file in ("census.py", "requirements.txt", "file_record.schema.json", "exclusions.json", "inspection.py"):
+                shutil.copyfile(i.HERE / file, out / file)
+            (out / "inspection_tests").mkdir()
+            shutil.copyfile(Path(__file__), out / "inspection_tests/test_inspection.py")
+            for path, data in inputs.items():
+                source = root / path
+                source.parent.mkdir(parents=True, exist_ok=True)
+                source.write_bytes(data)
+            c.run(root, "git", "init", "-q")
+            with patch.object(c, "HERE", out), patch.object(c, "cargo_targets", return_value=[]):
+                artifacts = c.collect(root, out, "fixture", "fixture")
+            c.publish(out, artifacts, None)
+            decisions = []
+            for row in i.rows(out / "files.jsonl"):
+                decision = {key: copy.deepcopy(row[key]) for key in i.REVIEW_KEYS}
+                decision.update(classification="non_math", dirty=False)
+                decision["review"] = {
+                    "status": "complete", "reviewed_sha256": row["sha256"],
+                    "actual_behavior": "Declares no Rust items or executable mathematics.",
+                    "evidence": [{"symbol": None, "start_line": 1, "end_line": 1}],
+                }
+                decisions.append(decision)
+            (out / "reviews.jsonl").write_bytes(b"".join(c.encode(row) for row in decisions))
+            (out / "providers.jsonl").write_bytes(b"")
+            with patch.object(i, "HERE", out):
+                with patch.object(sys, "argv", ["inspection", "--require-complete"]):
+                    i.main()
+                with patch.object(sys, "argv", ["inspection", "--check", "--require-complete"]):
+                    i.main()
+            progress = json.loads((out / "review_progress.json").read_bytes())
+            self.assertEqual((progress["status"], progress["reviewed"], progress["pending"]),
+                             ("complete", 2, 0))
+            empty = next(row for row in i.rows(out / "ownership.jsonl") if row["path"].endswith("/empty.rs"))
+            self.assertEqual(empty["bytes"], 0)
+            self.assertEqual(empty["review"]["evidence"],
+                             [{"symbol": None, "start_line": 1, "end_line": 1}])
 
     def test_only_the_two_classifications_are_accepted(self):
         self.decision["classification"] = "mixed"
