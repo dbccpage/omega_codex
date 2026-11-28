@@ -188,11 +188,13 @@ and raw logs, preserves original publication/hosted evidence, and verifies the
 selected remediation. Per-file unit-only coverage remains unmeasured.
 
 The [Core rational batch](SLICE_3_CORE_RATIONAL_NORMALIZATION.md) retires three
-private reduction loops beneath evidence and price boundaries by using the
-actual existing canonical rational constructor. All public fields, text rules,
-refusal order and dependency files remain unchanged. Its source-bound routines
-precede edits; focused local execution is pending and all three findings remain
-open.
+private reduction/GCD loops using the actual existing canonical rational
+constructor. Sixteen local unit methods passed, zero failed or ignored,
+including six new regressions. Its [local
+verification](core_rational_local_verification.json) records the exact source
+and raw logs while the pre-edit routines and source publication remain frozen.
+Fifty-seven other original function bodies and all dependency files are
+unchanged. Per-file unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
