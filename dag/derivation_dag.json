@@ -11074,11 +11074,17 @@
           "dag/derivations/09_information/lggr_carrier_recovery/README.md",
           "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
           "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
-          "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean"
+          "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json"
         ],
         "lean_module": "ZeroEquivalence",
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ObsDescentBridge.lean"
         ]
       },
       "holds_on": [

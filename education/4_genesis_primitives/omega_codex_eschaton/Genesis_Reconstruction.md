@@ -201,6 +201,32 @@ Why necessary? Equal classes are the same input to `q̄`, so their answers must 
 > provided every question you keep  
 > agrees within its pile.
 
+### Read the bridge in Lean
+
+Cover the card letters and leave the colors visible. Predict the answer to “red?” for A and B. Then try “A?” on the same two cards. The two questions use exactly the same piles.
+
+| Symbol | Type or meaning | Supplied or constructed |
+| --- | --- | --- |
+| `X, R, Y` | card, comparison value, answer types | supplied at `Type 0` in the frozen interface |
+| `O.delta, O.Zero` | `X → X → R`, `R → Prop` | supplied, with proofs of reflexivity, symmetry and transitivity for zero comparison |
+| `S, π` | `obsSetoid O`, sending a card to its class | constructed from those fields |
+| `f, h` | question `X → Y`, proof that it agrees on zero pairs | supply the question. For a factor to exist, establish the agreement |
+| `F` | answer function on classes | constructed by quotient elimination, unique on the whole quotient |
+
+`ObsDescentBridge.toKernel` reuses all five fields. The maintained `Kernel` allows independent type universes. Its symmetry and transitivity fields take the endpoints explicitly. The adapter passes them to the frozen proofs implicitly. The raw comparison, zero predicate and induced relation agree by reduction.
+
+1. `classConstant_iff` unfolds both terms to the same claim about every zero pair.
+2. `descends_iff` specializes `unary_descends_iff` at the frozen setoid itself. If the factor exists, A and B have the same input class and must get the same answer. Conversely agreement permits defining the answer on a class by any representative.
+3. `factor_unique` applies `unaryFactor_unique`. Quotient induction reduces equality on an arbitrary class to equality on its card. The frozen `descend` and maintained `unaryFactor` compute the same function. For an empty carrier the quotient is empty, and uniqueness still holds. On a larger report type, an unused color can receive different answers. A section giving a card for every report is extra data.
+
+countermodel: “A?” gives opposite answers for the two red cards. A second control, `same_zeroRel_different_descent`, uses two Boolean kernels with the same single class. Only the constant raw comparator factors through it.
+
+obstructs: Agreement on the zero pairs alone cannot determine whether the raw comparator descends. No rule for how cards evolve has entered this argument.
+
+**Try it.** From the repository root run `python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py`. The three-card check recovers red ↦ true and blue ↦ false for “red?” and rejects “A?”. Teach it back by explaining why no chosen card per pile is needed in the Lean proof. Lesson 002 supplies a retained demand before asking about repair.
+
+[Compiled bridge](../../../lean4/OmegaCodexEschaton/ObsDescentBridge.lean) · [Compiler receipt](verification/obs_descent_bridge.json) · [DER-05 dossier](../../../dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md) · [DAG node](../../../dag/v2/nodes/3a/der-05.json) · [Coverage ledger](coverage_ledger.json)
+
 ### Three different compatibility questions
 
 | Intended operation | Exact requirement |

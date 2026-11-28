@@ -77,6 +77,12 @@
       ]
     },
     {
+      "content_sha256": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -119,7 +125,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "96e8d437ef093040da24e628f2b5765c570dc534c42a9ce96bd5cbe9ee04c293",
+      "content_sha256": "cedc89dc43d6a14c859409bd12b21b81c709948460bcbd97f392e32749e89fde",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
       "role": "document_reference"
@@ -146,6 +152,24 @@
       "content_sha256": "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604",
       "kind": "local_disk",
       "path": "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "a80992804073280ba21b89a06b4f1c11a7ac348977d73caaf5a8cdb1bc7aebf4",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "824d1ec156aee496d30ebcbeb7db6b1e893fbcab29f2fe08a322dcef370ace7f",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "b96eaf3dbace652de648fdec4017905200030efe31d2ea90cf58fc675a86d185",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
       "role": "document_reference"
     },
     {
