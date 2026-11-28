@@ -10,11 +10,6 @@ from typing import Any, Dict, List, Optional, Sequence, Tuple
 import numpy as np
 
 from gr_l1.domain.geometry.complex import SimplicialComplex
-from gr_l1.domain.regge.freudenthal_bianchi import (
-    check_freudenthal_spd_interval,
-    four_torus_linearized_scalar_bianchi,
-    ordered_dual_cell_bianchi_word,
-)
 
 
 def contracted_bianchi_vertex_flux_3d(
@@ -129,10 +124,7 @@ def verify_closed_bianchi_flux(
 
 
 __all__ = [
-    "check_freudenthal_spd_interval",
     "contracted_bianchi_vertex_flux_3d",
-    "four_torus_linearized_scalar_bianchi",
-    "ordered_dual_cell_bianchi_word",
     "simplicial_bianchi_boundary_flux",
     "verify_closed_bianchi_flux",
     "verify_contracted_bianchi_3d",

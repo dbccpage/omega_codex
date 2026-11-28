@@ -175,18 +175,26 @@ def test_t4_w2_freudenthal_bianchi_metric_walk_spin2_and_lorentz_workflow(e2e: A
     run_walk = e2e.require_public_api("gr_l1.domain.regge.walk", ["run_walk"])
     walk_ok = e2e.require_public_api("gr_l1.domain.regge.walk", ["walk_is_consistent"])
     _, bianchi_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.bianchi", "gr_l1.domain.regge.freudenthal_bianchi"],
+        ["gr_l1.domain.regge.freudenthal_bianchi", "gr_l1.domain.regge.bianchi"],
         [
             "four_torus_linearized_scalar_bianchi",
             "freudenthal_linearized_scalar_bianchi_counterexample",
         ],
     )
     _, word_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.bianchi", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.freudenthal_bianchi",
+            "gr_l1.domain.regge.bianchi",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         ["ordered_dual_cell_bianchi_word", "evaluate_dual_cell_bianchi_word"],
     )
     _, spin_fn = e2e.require_module_any(
-        ["gr_l1.domain.regge.walk", "gr_l1.domain.cochain.holonomy"],
+        [
+            "gr_l1.domain.regge.metric_returns",
+            "gr_l1.domain.regge.walk",
+            "gr_l1.domain.cochain.holonomy",
+        ],
         ["spin_lift_test", "verify_spin2_lift"],
     )
     _, lorentz_fn = e2e.require_module_any(

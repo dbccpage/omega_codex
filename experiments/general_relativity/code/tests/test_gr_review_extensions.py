@@ -22,7 +22,7 @@ from gr_l1.domain.regge.alpha_wall import (
     refinement_diagnostic,
     rhombus_wall,
 )
-from gr_l1.domain.regge.bianchi import (
+from gr_l1.domain.regge.freudenthal_bianchi import (
     check_freudenthal_spd_interval,
     four_torus_linearized_scalar_bianchi,
     ordered_dual_cell_bianchi_word,
@@ -35,7 +35,7 @@ from gr_l1.domain.regge.lorentz_norm import (
     validate_lorentz_norm_contract,
     verify_so3_frame_matrix,
 )
-from gr_l1.domain.regge.walk import (
+from gr_l1.domain.regge.metric_returns import (
     compare_metric_return_reversal,
     exact_metric_returns,
     spin_lift_test,
