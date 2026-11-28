@@ -341,6 +341,475 @@ def check_factor_domains() -> dict[str, object]:
             "unused_green_outputs": [decoder["green"] for decoder in decoders]}
 
 
+def check_relative_compression() -> dict[str, object]:
+    domain = (0, 1, 2)
+    questions = (lambda x: int(x == 0), lambda x: int(x == 1))
+
+    def signature(family, x):
+        return tuple(q(x) for q in family)
+
+    def labels(order, family):
+        return [next(y for y in order if signature(family, y) == signature(family, x)) for x in domain]
+
+    def partition(family):
+        return {(x, y) for x, y in product(domain, repeat=2) if signature(family, x) == signature(family, y)}
+
+    first, second = questions[:1], questions[1:]
+    assert labels(domain, first) == [0, 1, 1]
+    assert labels(domain[::-1], first) == [0, 2, 2]
+    assert partition(first) != partition(second)
+    assert partition(first) == partition(first + first)
+    assert partition(first) == partition(first + (lambda x: 9 + sum(signature(first, x)),))
+    counts = [len(set(labels(domain, family))) for family in ((), first, questions)]
+    assert counts == [1, 2, 3]
+
+    # Each singleton indicator can expose a collision. Check every total report
+    # from the three cards to three possible labels.
+    reports = list(product(domain, repeat=len(domain)))
+    for report in reports:
+        adequate = all(report[x] != report[y] or (x == z) == (y == z)
+                       for x, y, z in product(domain, repeat=3))
+        assert adequate == (len(set(report)) == len(domain))
+    return {"check": "relative_compression", "status": "PASS", "strict_chain_class_counts": counts,
+            "reports_checked": len(reports), "one_question_partitions_differ": True}
+
+
+def check_primitive_witness() -> dict[str, object]:
+    cards = (0, 1, 2)
+    pairs = set(product(cards, repeat=2))
+    edge = {(0, 1), (1, 0)}
+    same = pairs - edge
+    assert (0, 2) in same and (2, 1) in same and (0, 1) not in same
+    assert all(a != b for a, b in edge) and is_symmetric(cards, edge)
+    assert not is_transitive(cards, same)
+    # Three possible pile labels suffice to represent every partition of three cards.
+    labels = list(product(cards, repeat=3))
+    assert all(any(((a, b) in edge) != (piles[a] != piles[b]) for a, b in pairs)
+               for piles in labels)
+
+    one_way = {(0, 1)}
+    for outputs in product(range(2), repeat=2):
+        def collides(arrows: set[tuple[int, int]]) -> bool:
+            return any(outputs[a] == outputs[b] for a, b in arrows)
+        assert collides(one_way) == collides(edge)
+    assert (1, 0) in edge - one_way
+    return {
+        "check": "primitive_witness",
+        "status": "PASS",
+        "partition_labelings_rejected": len(labels),
+        "binary_output_maps_compared": 4,
+    }
+
+
+def check_pointed_occurrence() -> dict[str, object]:
+    for size, flip, occupied_orbit in [(0, (), False), (2, (1, 0), True), (4, (1, 0, 3, 2), False)]:
+        cards = range(size)
+        assert all(flip[flip[x]] == x and flip[x] != x for x in cards)
+        pairwise = all(y in (x, flip[x]) for x, y in product(cards, repeat=2))
+        covered = any(all(y in (x, flip[x]) for y in cards) for x in cards)
+        assert covered == occupied_orbit == (bool(size) and pairwise)
+
+    # Every target arrow gives one and only one point-preserving map from 0 → 1.
+    maps = tuple(product(range(2), repeat=2))
+    pairs = tuple(product(range(2), repeat=2))
+    targets = 0
+    for mask in range(1 << len(pairs)):
+        relation = {pair for bit, pair in enumerate(pairs) if mask & (1 << bit)}
+        for start, finish in relation:
+            valid = [f for f in maps if f[0] == start and f[1] == finish and (f[0], f[1]) in relation]
+            assert valid == [(start, finish)]
+            targets += 1
+
+    triangle = ((0, 1), (1, 2), (2, 0))
+    assert {v for edge in triangle for v in edge} == {0, 1, 2}
+    assert all(a != b for a, b in triangle)
+    colorings = tuple(product((False, True), repeat=3))
+    assert all(any(color[a] == color[b] for a, b in triangle) for color in colorings)
+    return {
+        "check": "pointed_occurrence",
+        "status": "PASS",
+        "pointed_boolean_targets": targets,
+        "involution_carrier_sizes": [0, 2, 4],
+        "triangle_colorings_rejected": len(colorings),
+    }
+
+
+def check_report_collision() -> dict[str, object]:
+    def replay(history: tuple[int, ...], count_refusals: bool) -> tuple[tuple[int, ...], int]:
+        data = []
+        refusals = 0
+        for token in history:
+            if token in data:
+                refusals += int(count_refusals)
+            else:
+                data.append(token)
+        return tuple(data), refusals
+
+    once, twice = (0,), (0, 0)
+    assert len(once) != len(twice) and replay(once, False) == replay(twice, False)
+    assert replay(once, True) == ((0,), 0) and replay(twice, True) == ((0,), 1)
+
+    def window(n: int, i: int, d: int) -> tuple[tuple[bool, bool, bool], ...]:
+        edges = tuple((x, x + 1) for x in range(n))
+        tags = set(range(1, n + 1))
+        return tuple((j in tags, any(y == j for _, y in edges), any(x == j for x, _ in edges))
+                     for j in range(max(0, i - d), max(0, i - d) + 2 * d + 1))
+
+    assert window(5, 2, 1) == window(5, 3, 1) == ((True, True, True),) * 3
+    assert len({window(5, i, 1) for i in (1, 2, 4)}) == 3
+    cases = 0
+    for n in range(17):
+        for d in range(5):
+            deep = [i for i in range(n + 1) if d < i and i + d < n]
+            assert (len(deep) >= 2) == (2 * d + 3 <= n)
+            if len(deep) >= 2:
+                assert len({window(n, i, d) for i in deep}) == 1
+            cases += 1
+    return {"check": "report_collision", "status": "PASS", "chain_radius_cases": cases,
+            "silent_history_lengths": [len(once), len(twice)]}
+
+
+def check_stage_refinement() -> dict[str, object]:
+    # Each labeling represents one partition of A, B and C.
+    partitions = ((0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (0, 1, 2))
+    points = range(3)
+
+    def refines(fine, coarse):
+        return all(fine[a] != fine[b] or coarse[a] == coarse[b]
+                   for a, b in product(points, repeat=2))
+
+    comparable = 0
+    invertible = 0
+    for fine, coarse in product(partitions, repeat=2):
+        if not refines(fine, coarse):
+            continue
+        comparable += 1
+        forward = dict(zip(fine, coarse))
+        coarse_classes = sorted(set(coarse))
+        fine_classes = sorted(set(fine))
+        assert set(forward.values()) == set(coarse_classes)
+        sections = []
+        for answers in product(fine_classes, repeat=len(coarse_classes)):
+            section = dict(zip(coarse_classes, answers))
+            if all(forward[section[q]] == q for q in coarse_classes):
+                sections.append(section)
+        assert sections
+        two_sided = any(all(section[forward[p]] == p for p in fine_classes)
+                        for section in sections)
+        assert two_sided == refines(coarse, fine)
+        invertible += two_sided
+
+    assert (comparable, invertible) == (12, 5)
+    return {"check": "stage_refinement", "status": "PASS", "partitions": len(partitions),
+            "observer_pairs": len(partitions) ** 2, "refinements": comparable,
+            "two_sided": invertible}
+
+
+def check_closure_continuation() -> dict[str, object]:
+    # Label each class by the index of its first card; this lists each partition once.
+    cards = range(4)
+    partitions = {tuple(labels.index(label) for label in labels)
+                  for labels in product(cards, repeat=4)}
+    assert len(partitions) == 15
+    tested = 0
+    old_collision_preserved = 0
+    equality_repairs = 0
+    for labels, fourth_image in product(partitions, cards):
+        update = (0, 2, 1, fourth_image)
+        preserves = all(labels[a] != labels[b] or labels[update[a]] == labels[update[b]]
+                        for a, b in product(cards, repeat=2))
+        if labels[0] == labels[1] and labels[0] != labels[2]:
+            assert not preserves
+            old_collision_preserved += 1
+        if len(set(labels)) == 4:
+            assert preserves and labels[1] != labels[2]
+            equality_repairs += 1
+        tested += 1
+    assert (tested, old_collision_preserved, equality_repairs) == (60, 12, 4)
+    return {"check": "closure_continuation", "status": "PASS", "four_card_cases": tested,
+            "old_collision_cases": old_collision_preserved, "equality_repairs": equality_repairs}
+
+
+def check_network_fidelity() -> dict[str, object]:
+    from itertools import combinations, permutations
+
+    neighbors = ((1, 2), (0, 3), (0, 3), (1, 2))
+    sites = tuple(combinations(range(4), 2))
+    edges = {site: {} for site in sites}
+    for site in sites:
+        for i in range(2):
+            for dest in neighbors[site[i]]:
+                if dest in site:
+                    continue
+                moved = list(site)
+                moved[i] = dest
+                edges[site][tuple(sorted(moved))] = moved[0] > moved[1]
+
+    def carry(pair, flip):
+        return tuple(1 - value if flip and value < 2 else value for value in pair)
+
+    route = ((0, 1), (0, 3), (0, 2), (1, 2), (0, 1))
+    flips = [edges[a][b] for a, b in zip(route, route[1:])]
+    assert flips == [False, False, False, True]
+    section_counts = []
+    for count in (2, 4):
+        solutions = []
+        for initial in permutations(range(count), 2):
+            assigned = {sites[0]: initial}
+            work = [sites[0]]
+            coherent = True
+            while work:
+                a = work.pop()
+                for b, flip in edges[a].items():
+                    image = carry(assigned[a], flip)
+                    assert carry(image, edges[b][a]) == assigned[a]
+                    if b in assigned:
+                        coherent &= image == assigned[b]
+                    else:
+                        assigned[b] = image
+                        work.append(b)
+            assert set(assigned) == set(sites)
+            if coherent:
+                solutions.append(initial)
+        assert set(solutions) == (set() if count == 2 else {(2, 3), (3, 2)})
+        section_counts.append(len(solutions))
+    return {"check": "network_fidelity", "status": "PASS", "configurations": len(sites),
+            "directed_edges": sum(len(row) for row in edges.values()),
+            "two_and_four_label_sections": section_counts}
+
+
+def check_supply_and_demand() -> dict[str, object]:
+    def step(state, status, budget):
+        if status == "active":
+            return "refusal", state, status, budget
+        if status in ("pending", "reopened") and budget > 0:
+            return ("transition", tuple(x + 1 for x in state),
+                    "reopened" if budget > 1 else "discharged", budget - 1)
+        return "quiescent", state, status, budget
+
+    start = (4, 3, 7)
+    count = 0
+    for status, budget, fuel in product((None, "pending", "reopened", "active", "discharged"),
+                                        range(6), range(7)):
+        state, remaining, current = start, budget, status
+        for _ in range(fuel):
+            outcome, state, current, remaining = step(state, current, remaining)
+            if outcome != "transition":
+                break
+        calls = min(fuel, budget) if status in ("pending", "reopened") else 0
+        assert state == tuple(x + calls for x in start) and remaining == budget - calls
+        if calls:
+            assert current == ("reopened" if remaining else "discharged")
+        count += 1
+    assert step(start, "active", 2) == ("refusal", start, "active", 2)
+    assert step(start, None, 0) == ("quiescent", start, None, 0)
+    return {"check": "supply_and_demand", "status": "PASS", "status_budget_fuel_cases": count}
+
+
+def check_response_prices() -> dict[str, object]:
+    from itertools import permutations
+
+    results = []
+    for size, pair in [(2, (0, 1)), (3, (1, 2))]:
+        renamings = [p for p in permutations(range(size))
+                     if {p[x] for x in pair} == set(pair)]
+        accepted = []
+        classes = set()
+        for arity in (1, 2):
+            contexts = [c for c in product([None, *range(size)], repeat=arity) if None in c]
+            for args in product(range(size), repeat=arity):
+                def report(datum):
+                    return tuple(tuple(datum if x is None else x for x in c) == args
+                                 for c in contexts)
+                if report(pair[0]) != report(pair[1]):
+                    accepted.append(args)
+                    classes.add(min(tuple(p[x] for x in args) for p in renamings))
+        unary = {args for args in accepted if len(args) == 1}
+        assert unary == {(pair[0],), (pair[1],)}
+        assert (pair[1], pair[1]) in accepted
+        assert len({args for args in classes if len(args) == 1}) == 1
+        results.append((len(accepted), len(classes)))
+    assert results == [(6, 3), (10, 5)]
+    return {"check": "response_prices", "status": "PASS",
+            "L_valid": 6, "L_classes": 3, "F_valid": 10, "F_classes": 5}
+
+
+def check_window_capacity() -> dict[str, object]:
+    counts = []
+    for radius, chain in [(0, 4), (1, 12)]:
+        positions = list(range(radius + 1, chain - radius))
+        cases = 0
+        # The union of all deep windows is 1 through chain - 1.
+        for interior in product((0, 1), repeat=chain - 1):
+            colours = (0, *interior)
+            windows = [colours[i - radius:i + radius + 1] for i in positions]
+            collision = next((i, j) for i in range(len(windows))
+                             for j in range(i + 1, len(windows)) if windows[i] == windows[j])
+            a, b = (windows[i] for i in collision)
+            assert all(reader(a) == reader(b) for reader in (sum, tuple, lambda w: w[0]))
+            assert positions[collision[0]] != positions[collision[1]]
+            cases += 1
+        counts.append(cases)
+    # Two deep positions at n=3, d=0 can have different local windows.
+    assert len({(i % 2,) for i in range(1, 3)}) == 2
+    assert counts == [8, 2048]
+    return {"check": "window_capacity", "status": "PASS",
+            "two_colour_radius_zero_chains": counts[0],
+            "two_colour_radius_one_chains": counts[1]}
+
+
+def check_passage_attachment() -> dict[str, object]:
+    gates = set()
+    for retained, protected, columns in product((False, True), (False, True),
+                                               (None, (), ((0,),))):
+        declared = columns is not None
+        zero = not declared or all((0 in col) == (1 in col) for col in columns)
+        gates.add((retained, protected, declared, zero))
+    assert len(gates) == 12
+    assert (True,) * 4 in gates
+    for drop in range(4):
+        assert tuple(i != drop for i in range(4)) in gates
+    assert all(declared or zero for _, _, declared, zero in gates)
+    for col in ((0,), (1,)):
+        assert (0 in col) != (1 in col)
+
+    def degrees(edges):
+        return sorted(sum(x in edge for edge in edges) for x in range(4))
+
+    path = [(0, 1), (1, 2)]
+    shapes = [degrees([*path, (p, 3)]) for p in range(3)]
+    assert shapes == [[1, 1, 2, 2], [1, 1, 1, 3], [1, 1, 2, 2]]
+    return {"check": "passage_attachment", "status": "PASS",
+            "realizable_gate_rows": len(gates), "four_vertex_parent_choices": len(shapes)}
+
+
+def check_boundary_weights() -> dict[str, object]:
+    from collections import Counter
+
+    def twice(cell, signed):
+        total = Counter()
+        for i in range(len(cell)):
+            edge = cell[:i] + cell[i + 1:]
+            for j in range(len(edge)):
+                face = edge[:j] + edge[j + 1:]
+                total[face] += (-1) ** (i + j) if signed else 1
+        return total
+
+    count = 0
+    for size in range(6):
+        for cell in product(range(3), repeat=size):
+            assert all(v == 0 for v in twice(cell, True).values())
+            count += 1
+    assert twice((0, 1, 2), False) == {(0,): 2, (1,): 2, (2,): 2}
+    assert twice((0, 0, 1), False)[(0,)] == 4
+    assert {(x + y) ** 2 for x, y in [(1, 1), (1, -1)]} == {0, 4}
+    # Hold the first potential at zero. All residuals use differences.
+    for c in range(-2, 3):
+        candidates = []
+        for u, v, w in product(range(-4, 5), repeat=3):
+            residual = (4*c-u, u-v, v, u-w, w)
+            candidates.append(sum(abs(x) for x in residual))
+        assert min(candidates) == 4 * abs(c)
+        assert 6 * abs(c) - min(candidates) == 2 * abs(c)
+    return {"check": "boundary_weights", "status": "PASS", "signed_lists": count,
+            "sampled_shared_edge_potentials": 5 * 9**3}
+
+
+def check_interpreter_limits() -> dict[str, object]:
+    # Bits give the number of notes output on each of three indexed sheets.
+    rows = list(product((0, 1), repeat=3))
+    ordered_tables = 0
+    for table in product(rows, repeat=3):
+        diagonal = tuple(table[i][i] + 1 for i in range(3))
+        assert all(diagonal[i] != row[i] for i, row in enumerate(table))
+        assert diagonal not in table
+        ordinary = dict(enumerate(table))
+        first = {**ordinary, None: table[0]}
+        second = {**ordinary, None: diagonal}
+        assert all(first[i] == second[i] for i in ordinary)
+        assert first[None] != second[None]
+        ordered_tables += 1
+    assert ordered_tables == 512
+    return {"check": "interpreter_limits", "status": "PASS",
+            "ordered_three_code_tables_including_duplicates": ordered_tables}
+
+
+def check_reading_f_classes() -> dict[str, object]:
+    swap = {0: 0, 1: 2, 2: 1}
+    counts = []
+    named = {(1,), (1, 1), (1, 2), (1, 0), (0, 1)}
+
+    def canonical(row):
+        return min(row, tuple(swap[x] for x in row))
+
+    for arity in (1, 2, 3):
+        questions = [q for q in product((None, 0, 1, 2), repeat=arity) if None in q]
+        valid = []
+        for row in product(range(3), repeat=arity):
+            def matches(question, value):
+                return tuple(value if x is None else x for x in question) == row
+            if any(matches(q, 1) != matches(q, 2) for q in questions):
+                valid.append(row)
+        classes = {canonical(row) for row in valid}
+        counts.append((len(valid), len(classes)))
+        if arity <= 2:
+            assert classes == {canonical(row) for row in named if len(row) == arity}
+        else:
+            assert (1, 1, 1) in classes and (1, 1, 1) not in named
+    assert counts == [(2, 1), (8, 4), (26, 13)]
+    return {"check": "reading_f_classes", "status": "PASS",
+            "valid_placements_by_arity": [n for n, _ in counts],
+            "output_classes_by_arity": [n for _, n in counts]}
+
+
+def check_succession_duration() -> dict[str, object]:
+    # D adds a datum, F adds a unary form, Q imposes (0,1), S supplies a token.
+    def replay(events):
+        data = forms = 0
+        requirement = False
+        gaps = []
+        tail = 0
+        for event in events:
+            if event == "D":
+                gaps.append(tail)
+                tail = 0
+                data += 1
+            elif event == "F":
+                forms += 1
+                tail += 1
+            elif event == "Q":
+                if data < 2:
+                    return None
+                if not requirement:
+                    requirement = True
+                    tail += 1
+        return (data, forms, requirement), (tuple(gaps), tail)
+
+    before = replay("DFD")
+    after = replay("DDF")
+    assert before == ((2, 1, False), ((0, 1), 0))
+    assert after == ((2, 1, False), ((0, 0), 1))
+    assert replay("DQD") is None
+    assert replay("DDQ") == replay("SDDQQ")
+    accepted = refused = pinned = 0
+    for length in range(6):
+        for events in product("DFQS", repeat=length):
+            run = replay(events)
+            if run is None:
+                refused += 1
+                continue
+            accepted += 1
+            (data, forms, requirement), (gaps, tail) = run
+            assert len(gaps) == data
+            assert sum(gaps) + tail == forms + int(requirement)
+            if (data, forms, requirement) == (2, 0, True):
+                pinned += 1
+                assert (gaps, tail) == ((0, 0), 1)
+    assert accepted + refused == 1365 and pinned > 0
+    return {"check": "succession_duration", "status": "PASS", "successful": accepted,
+            "refused": refused, "ending_with_only_two_data_and_request": pinned}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -395,6 +864,21 @@ def run_all_checks() -> dict[str, object]:
         check_extension_three_point_map_invalidation(),
         check_factor_domains(),
         check_pair_and_update_domains(),
+        check_relative_compression(),
+        check_primitive_witness(),
+        check_pointed_occurrence(),
+        check_report_collision(),
+        check_stage_refinement(),
+        check_closure_continuation(),
+        check_network_fidelity(),
+        check_supply_and_demand(),
+        check_response_prices(),
+        check_window_capacity(),
+        check_passage_attachment(),
+        check_boundary_weights(),
+        check_interpreter_limits(),
+        check_reading_f_classes(),
+        check_succession_duration(),
         check_source_and_receipt_hashes(),
     ]
     return {

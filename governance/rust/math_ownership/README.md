@@ -70,6 +70,62 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. Two new
+caller units join a seven-unit selection. Its original
+[receipt](slice3_canonical_word_root_receipt.json) preserves the publication
+state; the [local verification](canonical_word_root_local_verification.json)
+records all seven units passing and closes the finding.
+
+The [empty-RREF prerequisite](SLICE_3_EMPTY_RREF.md) has 30 passing local unit
+methods, including extreme zero-area shapes. It leaves PO matrix remediation
+open and uses the existing sealed rational reduction implementation.
+
+The [probability-moment power batch](SLICE_3_PROBABILITY_POWER.md) retires the
+simplex module's private scalar exponentiation and uses the canonical Rational
+constructor and actual unsigned power trait. It preserves the full u32 exponent
+range and reduces accepted raw fractions before powering. Three new unit methods
+join the 22-method simplex group. Its original
+[receipt](slice3_probability_power_receipt.json) preserves the publication state;
+the [local verification](probability_power_local_verification.json) records all
+22 units passing and closes the finding.
+
+The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
+product for both feasibility and certificate bounds. One provider unit and nine
+solver units passed on the reviewed branch and again on the integrated source.
+The solver finding is resolved. The [pre-CI receipt](slice3_farkas_dot_receipt.json),
+[hosted results](slice3_farkas_dot_hosted_verification.json) and
+[integration results](slice3_farkas_dot_integration_verification.json)
+identify the source and checks for each stage.
+
+The [diagonal-state probability batch](SLICE_3_DIAGONAL_PROBABILITY.md) replaces
+GS-003's private simplex validation and half-L1 distance with the existing exact
+finite-probability APIs. Five new caller unit methods, three existing provider
+unit methods and five port integration methods passed locally. The original
+[receipt](slice3_diagonal_probability_receipt.json) preserves publication state;
+the [local verification](diagonal_probability_local_verification.json) closes
+the finding. Physical interpretation remains in quantum physics.
+
+The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
+Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
+[routines](slice3_science_gcd_routines.jsonl) precede edits. The
+[receipt](slice3_science_gcd_receipt.json) records 43 passing selected unit
+methods, including both provider units and all 14 new domain regressions. All
+14 findings have verified remediation and are resolved.
+
+The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
+joins verified parents without changing their mathematical source bodies. Its
+[integration receipt](science_post_inner_products_integration.json) gives the
+bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
+records PR #641's repeated 39-test pass and observed merge.
+
+The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The [current integration record](science_gcd_current_integration_local_verification.json)
+separately proves the unchanged dependency closures and reuses the 43 science
+unit passes.
+
+The [standard-form LP dot batch](SLICE_3_STANDARD_LP_DOT.md) replaces the private scalar sum and column pairing loops with four calls to the actual canonical rational dot API. Shape guards, equality-form LP meaning and free-sign duals remain. Original publication and hosted results stay separate; eight focused local unit checks on the combined source are pending.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
@@ -217,19 +273,11 @@ Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
 
-The independent [standard-form LP pairing batch](SLICE_3_STANDARD_LP_DOT.md)
-retires a newly identified generic dot duplicate while preserving the solver's
-equality/minimization and unrestricted-dual contract. Its [receipt](slice3_standard_lp_dot_receipt.json)
-records the actual pass of seven solver unit methods and the existing canonical
-provider method. This is separate from the new
-max-form API and introduces no dependency.
-
-Hosted execution at `1d8968eb9` passed all eight selected unit methods: seven
-solver methods, including the four new regressions, and one canonical dot.
-All retained selected groups passed too: 174 executions, with the dot method
-repeated once across commands. The exact Cargo-target breakdown is 28 unit
-executions and 146 integration executions. Zero failures or ignores occurred.
-The standard-form primitive finding is resolved and its file is clean. Rust,
-governance and Lean passed; the separate Vercel quota failure still holds the
-PR from merge. Original receipts and the pre-edit routine remain frozen, and
-per-file unit-only coverage remains unmeasured.
+The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
+sealed rational API over canonical matrix storage for later PO comparison.
+Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
+and a bounded extreme-empty-shape regression; native execution remains unrun.
+The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
+failed jobs on the latest science/functional publications had no start time
+and the explicit free-plan-no-credits-available reason. Billing and runner
+choices remain with the user. No PO finding or coverage requirement closes.

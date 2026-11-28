@@ -1,0 +1,85 @@
+{
+  "target": "EschatonThreePointMapInvalidation",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonThreePointMapInvalidation"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469"
+  },
+  "lakefile_sha256_lf": "222703cf75d2ecc28957544692ec9758647bec53d36c48fc7a4164f2081097d3",
+  "compiler_output": [
+    "'DiffInterface.ClosureStep.PreservesMaps' does not depend on any axioms",
+    "'DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps' does not depend on any axioms",
+    "'DiffInterface.ThreePoint.oldView' does not depend on any axioms",
+    "'DiffInterface.ThreePoint.newView' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.g' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.D' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.S' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.G' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.C' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.no_active_after' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.g_mem' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.g_zero_pres_counterexample' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.not_preservesMaps' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.no_same_list_stageMaps' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.eq_of_preserves_g_and_separates' depends on axioms: [propext, Quot.sound]"
+  ],
+  "axioms": {
+    "DiffInterface.ClosureStep.PreservesMaps": [],
+    "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps": [],
+    "DiffInterface.ThreePoint.oldView": [],
+    "DiffInterface.ThreePoint.newView": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.g": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.D": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.S": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.G": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.C": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.no_active_after": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.g_mem": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.g_zero_pres_counterexample": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.not_preservesMaps": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.no_same_list_stageMaps": [
+      "propext"
+    ],
+    "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

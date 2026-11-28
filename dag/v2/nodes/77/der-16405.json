@@ -16,9 +16,45 @@
       ]
     },
     {
+      "content_sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "967a8956f296215988b8aaf7b56d0b66322e255b52317bdd09d0fc8e2a3424e5",
+      "kind": "local_disk",
+      "path": "dag/derivations/integration/shortlist_44/der_16405_common_refinement.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "9f9b58e5f67b444fbfac053fc90e92fc7ed6280eb3923572d1bba5482e2bc1fd",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Closure_Continuation.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "885451b0b977519db41ff70231af6bec92189a296596aec472ac30d3bc2a88d3",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json",
       "role": "document_reference"
     }
   ],

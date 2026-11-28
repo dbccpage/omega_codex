@@ -22,23 +22,6 @@ use engine_number_theory::rational::Rational;
 use crate::error::ClassicalShadowError;
 use crate::finite_set::{checked_size_product, FinN};
 
-/// `base^exponent` by square-and-multiply, with `base^0 = 1`.
-pub(crate) fn rational_pow(base: &Rational, exponent: u32) -> Rational {
-    let mut result = Rational::one();
-    let mut square = base.clone();
-    let mut remaining = exponent;
-    while remaining > 0 {
-        if remaining & 1 == 1 {
-            result = &result * &square;
-        }
-        remaining >>= 1;
-        if remaining > 0 {
-            square = &square * &square;
-        }
-    }
-    result
-}
-
 /// Nonnegative rational masses on `Fin n` summing exactly to one.
 ///
 /// Fields are private; [`ProbabilitySimplex::try_from_probs`], [`ProbabilitySimplex::try_new`]
@@ -329,7 +312,7 @@ impl ProbabilitySimplex {
         self.probs
             .iter()
             .filter(|p| p.is_positive())
-            .map(|p| rational_pow(p, alpha))
+            .map(|p| num_traits::Pow::pow(Rational::new(p.numer().clone(), p.denom().clone()), alpha))
             .sum()
     }
 }
@@ -738,13 +721,58 @@ mod tests {
     }
 
     #[test]
-    fn rational_pow_agrees_with_repeated_multiplication() {
+    fn rational_trait_power_agrees_with_bounded_repeated_multiplication() {
         let base = rq(-3, 5);
         let mut acc = ri(1);
         for e in 0..12u32 {
-            assert_eq!(rational_pow(&base, e), acc, "exponent {e}");
+            assert_eq!(num_traits::Pow::pow(&base, e), acc, "exponent {e}");
             acc = &acc * &base;
         }
+    }
+
+    #[test]
+    fn power_sum_accepts_the_full_u32_exponent_domain_on_bounded_outputs() {
+        let p = simplex(&[(1, 1), (0, 1), (0, 1)]);
+        for exponent in [0, 1, (1 << 20) + 1, 1 << 31, u32::MAX - 1, u32::MAX] {
+            assert_eq!(p.power_sum(exponent), ri(1));
+        }
+        assert_eq!(num_traits::Pow::pow(ri(0), 0u32), ri(1));
+        assert_eq!(num_traits::Pow::pow(ri(0), u32::MAX), ri(0));
+        assert_eq!(num_traits::Pow::pow(ri(-1), u32::MAX), ri(-1));
+        assert_eq!(num_traits::Pow::pow(ri(-1), u32::MAX - 1), ri(1));
+    }
+
+    #[test]
+    fn power_sum_keeps_exact_moments_beyond_fixed_width_denominators() {
+        let denominator = BigInt::one() << 200usize;
+        let p = ProbabilitySimplex::try_new(vec![
+            Rational::new(BigInt::one(), denominator.clone()),
+            Rational::new(&denominator - 1, denominator.clone()),
+        ]).unwrap();
+        let square = &denominator * &denominator;
+        let expected = Rational::new(&square - BigInt::from(2) * &denominator + 2, square);
+        assert_eq!(p.power_sum(0), ri(2));
+        assert_eq!(p.power_sum(1), ri(1));
+        assert_eq!(p.power_sum(2), expected);
+    }
+
+    #[test]
+    fn power_sum_reduces_admitted_raw_fractions_before_powering() {
+        let p = ProbabilitySimplex::try_new(vec![
+            Rational::new_raw(2.into(), 4.into()),
+            Rational::new_raw(3.into(), 6.into()),
+            Rational::new_raw(0.into(), 7.into()),
+        ]).unwrap();
+        assert_eq!(p.probs()[0].numer(), &BigInt::from(2));
+        assert_eq!(p.probs()[0].denom(), &BigInt::from(4));
+        assert_eq!(p.power_sum(0), ri(2));
+        assert_eq!(p.power_sum(1), ri(1));
+        assert_eq!(p.power_sum(2), rq(1, 2));
+        assert_eq!(p.power_sum(3), rq(1, 4));
+        let unit = ProbabilitySimplex::try_new(vec![Rational::new_raw(2.into(), 2.into())]).unwrap();
+        let moment = unit.power_sum(256);
+        assert_eq!(moment.numer(), &BigInt::one());
+        assert_eq!(moment.denom(), &BigInt::one());
     }
 
     #[test]
