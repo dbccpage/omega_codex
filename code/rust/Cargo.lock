@@ -2182,6 +2182,7 @@ dependencies = [
 name = "omega_codex_kernels"
 version = "0.1.0"
 dependencies = [
+ "engine_finite_probability",
  "num-bigint",
  "num-integer",
  "num-rational",
