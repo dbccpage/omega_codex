@@ -8,8 +8,10 @@ carrier or generic forwarding API is added.
 
 The [pre-edit routine](slice3_diagonal_probability_routine.json) was committed
 before implementation. The [source-bound receipt](slice3_diagonal_probability_receipt.json)
-records the actual checks and pending native execution. The ownership finding
-stays open and the file dirty until that execution verifies the migration.
+preserves the source checks and unrun publication state. It remains frozen.
+The [local verification](diagonal_probability_local_verification.json) records
+eight passing unit methods and five passing port integration methods on the
+combined source. The finding is resolved; the physics file remains non_math.
 
 The physics module retains equal-length diagonals of dimension at least two,
 the qubit restriction, diagonal-state interpretation and equal-prior Helstrom
@@ -42,10 +44,15 @@ checks do not establish Rust compilation or successful tests.
 Discovery and complete ownership artifacts are regenerated at the committed
 source revision, with all five census artifacts and raw Git input bytes checked.
 Historical receipts, pre-edit routines and mutation metadata remain frozen.
-The candidate probability provider remains dirty for its separate rational_pow
-finding; reuse of two inspected methods does not close that finding.
+Main's separate scalar-power cleanup from PR #659 is retained. The declaration,
+constructor and distance bodies were checked byte-identical before rebinding
+the provider's whole-file hash and LF coordinates to that updated source.
 
-CircleCI reported free-plan-no-credits-available for the latest already-published
-jobs, and the verification-route choice remains pending. No local native build
-resumed after the disk stop. No native pass, per-file 85% unit-only coverage,
-workspace-wide result or mathematical/physical theorem is claimed here.
+Jeremy's 2026-11-28 instruction selects local Rust verification and ignores
+exhausted CircleCI credits. All 13 selected methods passed locally, with no
+failures or ignored methods, using offline locked Cargo, one job, the retained
+shared cache, debug=0 and incremental output disabled. Earlier no-test stops
+for build activity and low disk space are retained separately. Pruning removed
+only disposable old workspace artifacts; sources and evidence remain intact.
+Per-file 85% unit-only coverage, a workspace-wide result and a general
+mathematical or physical theorem remain outside this execution evidence.

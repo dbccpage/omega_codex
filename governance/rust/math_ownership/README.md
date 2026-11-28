@@ -102,9 +102,10 @@ identify the source and checks for each stage.
 The [diagonal-state probability batch](SLICE_3_DIAGONAL_PROBABILITY.md) replaces
 GS-003's private simplex validation and half-L1 distance with the existing exact
 finite-probability APIs. Five new caller unit methods, three existing provider
-unit methods and five port integration methods are selected but unrun. Its
-[receipt](slice3_diagonal_probability_receipt.json) keeps the finding open pending
-native verification; physical interpretation remains in quantum physics.
+unit methods and five port integration methods passed locally. The original
+[receipt](slice3_diagonal_probability_receipt.json) preserves publication state;
+the [local verification](diagonal_probability_local_verification.json) closes
+the finding. Physical interpretation remains in quantum physics.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
