@@ -9,7 +9,10 @@ its existing exponent budget.
 The [pre-edit routine](slice3_probability_power_routine.json) binds the original
 source, all actual helper consumers and the dependency members inspected before
 implementation. The [publication receipt](slice3_probability_power_receipt.json)
-records the checks. The finding remains open pending native execution. The
+records the source checks and unrun publication state. It remains frozen. The
+[local verification](probability_power_local_verification.json) records all 22
+selected simplex unit methods passing on the integrated source and closes the
+finding. The
 inspected external source members match the cached crate archives, whose SHA-256
 checksums match Cargo.lock; no dependency source is copied into this repository.
 
@@ -47,10 +50,13 @@ compilation or test success.
 The audit is regenerated at the committed source revision. All five census
 artifacts and raw Git inputs are checked; the receipt binds the publication tree.
 Only the selected review and one real scalar catalog entry change. The file stays
-pure_math and dirty until native verification. Other remediation PRs are separate
+pure_math and is clean for this finding after local verification. Other PRs are
+separate
 source snapshots; this batch does not reseal their receipts.
 
-CircleCI reports exhausted free-plan credits for current published jobs. The
-CI-route choice remains pending and no local native build resumed after the disk
-stop. Per-file 85% unit-only executable-line coverage remains unmeasured; no full
+Jeremy's 2026-11-28 instruction selects local Rust verification and directs us
+to ignore exhausted CircleCI free-plan builds. On the integrated source, all 22
+selected unit methods passed locally with zero failed or ignored, using offline
+locked Cargo, one job, the shared cache, debug=0 and incremental output disabled.
+Per-file 85% unit-only executable-line coverage remains unmeasured; no full
 workspace, mathematical theorem or authority result is claimed.
