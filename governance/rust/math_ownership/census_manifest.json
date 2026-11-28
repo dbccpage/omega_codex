@@ -1,24 +1,24 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 735360,
-      "sha256": "6a124123d97e102b095b78e8eddbe4b6f9e3e2fafb1135a79932804b8efd0d83"
+      "bytes": 744546,
+      "sha256": "e899fd4f123151a0724507e073ae0a914ccb543c26276eeca7d010ad044cbcff"
     },
     "cargo_targets.jsonl": {
       "bytes": 300648,
       "sha256": "5023d44eef6ab1beaa1233fbf183e6053897b53ec765b11f4c4ca3231f8d9cb5"
     },
     "files.jsonl": {
-      "bytes": 3604919,
-      "sha256": "cbdb53ccb8008506380a3688ec1522feeaffed4d105efb995eec353da329d70f"
+      "bytes": 3608387,
+      "sha256": "bdfd4ef93d8315985cb1f92e8f8f47c11ebd52b68b3d9dbb14ff2b78a9d46acd"
     },
     "git_census.jsonl": {
       "bytes": 428841,
       "sha256": "86fcb376734c590bde7227a8fe8a6b6f0a0d547e1dae474fd0cdd2cf1da6a773"
     },
     "membership_issues.jsonl": {
-      "bytes": 21788,
-      "sha256": "48f0642d5cf8ccd0e98d002fbe28931aed5d727972500150620c7fc99677f552"
+      "bytes": 17183,
+      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
     }
   },
   "commands": [
@@ -17341,9 +17341,9 @@
       "sha256": "85adc3f10b06102976976a9045a48143953e6a9569d0c939366c0c7427087e0a"
     },
     {
-      "bytes": 6769,
+      "bytes": 6809,
       "path": "code/rust/sciences/physics/quantum_physics/gravity/regge_walk.rs",
-      "sha256": "64d2c6254d7b54742ce93b96c08b5c6683550bda50dddf15ea6a127e226a32ce"
+      "sha256": "516160d79e87e92f72a2c8e3672ce050a58d7acf1cf473cf2b6d736b5900c754"
     },
     {
       "bytes": 5192,
@@ -18481,9 +18481,9 @@
       "sha256": "d60210264172e5702c7e11c6d289f84d1ef38402f023f1d56bd8eb2216648df3"
     },
     {
-      "bytes": 19460,
+      "bytes": 20431,
       "path": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
-      "sha256": "a2bedb5cf397050ff96c0fac13b50019b2ca7988e64da4224efff5ea0e227e4f"
+      "sha256": "612960f024887c3b30b07f2c26ce7280da5dcd7c44be1144b38ad6a35c78f4bc"
     },
     {
       "bytes": 11551,
@@ -19486,9 +19486,9 @@
       "sha256": "4180fa24b5bbeee5e96b540d5f8b85328be0e3bb0cb0a8488fac948df9404ae6"
     },
     {
-      "bytes": 143585,
+      "bytes": 144114,
       "path": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
-      "sha256": "f96aca4c65e4f3b9cdbb5ff59aa6a3a213714111170338281597077c708ba765"
+      "sha256": "4cac4f3debd65e19f1eddeb5d03e7cc1f64a2382adfcd91cb3c12bb0ca4210d4"
     },
     {
       "bytes": 26231,
@@ -19511,9 +19511,9 @@
       "sha256": "27260190a20d8d60fb4d4bc64a13f0bd7f0d647d788fe5eba134f4b702c26ab2"
     },
     {
-      "bytes": 27859,
+      "bytes": 27922,
       "path": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
-      "sha256": "15ade5808bc978e4059594311e3163da924dc049d2021854dab59a34e0134d67"
+      "sha256": "2c793d85c2756226f9a386df54124fa17172a3ba0aad1e9e19797dfa7726608c"
     },
     {
       "bytes": 16149,
@@ -24264,24 +24264,24 @@
   "links": [],
   "membership": {
     "declared_roots": 1309,
-    "issues": 163,
-    "reference_edges": 3525,
-    "referenced_files": 4597,
-    "without_target_reference": 120
+    "issues": 130,
+    "reference_edges": 3558,
+    "referenced_files": 4631,
+    "without_target_reference": 86
   },
   "package_count": 92,
   "roles": {
     "benchmark": 1,
     "build_hook": 21,
     "example": 68,
-    "implementation": 3368,
+    "implementation": 3402,
     "integration_test": 959,
-    "unknown": 300
+    "unknown": 266
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "02de69bb96323dabc9381a169b0677fab59b09e0",
+  "source_revision": "8ff995268292b5f83303fc5fc024025741fe020d",
   "status": "complete",
   "target_count": 1309,
   "tool_inputs": [
