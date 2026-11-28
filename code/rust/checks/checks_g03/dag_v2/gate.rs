@@ -9,6 +9,7 @@ use crate::dag_v2::model::{
     DAG_V2_SCHEMA_VERSION, GATE_RECEIPT_SCHEMA_VERSION,
 };
 use crate::dag_v2::store::{load_store, LoadedStore, StoreReader};
+use super::terms_supply::evaluate_terms_supplied_per_route;
 use crate::textscan::forbidden_term;
 use regex::Regex;
 use std::collections::{BTreeMap, BTreeSet, VecDeque};
@@ -519,7 +520,7 @@ fn evaluate_loaded(
     }
     checks.push(make_check(GateCheckId::AcyclicDeductive, cycle_fail, Vec::new()));
 
-    // 4. TERMS_SUPPLIED
+    // 4. TERMS_SUPPLIED (catalog bijection + per-route premise_group_ids & discharged_terms, no catalog bypass)
     let mut terms_fail = Vec::new();
     for (term, provider_id) in &store.terms_catalog {
         if term.trim().is_empty() {
@@ -559,7 +560,6 @@ fn evaluate_loaded(
             }
         }
     }
-    let mut expected_supplies: BTreeSet<(String, String)> = BTreeSet::new();
     for (nid, (_, node)) in &store.nodes {
         if node.holds_on.is_empty() {
             terms_fail.push(format!("Node {nid}: holds_on must be non-empty"));
@@ -587,34 +587,25 @@ fn evaluate_loaded(
                     "Node {nid}: non-IMAGINED node cannot hold on IMAGINED term '{term}' from '{provider_id}'"
                 ));
             }
-            if provider_id != nid {
-                expected_supplies.insert((provider_id.clone(), nid.clone()));
-            }
         }
     }
-    let mut actual_supplies: BTreeSet<(String, String)> = BTreeSet::new();
     for (eid, (_, edge)) in &store.edges {
         for term in &edge.terms_applied {
-            if !store.terms_catalog.contains_key(term) {
+            if term.trim().is_empty() || !store.terms_catalog.contains_key(term) {
                 terms_fail.push(format!(
-                    "Edge {eid}: terms_applied references unknown term '{term}'"
+                    "Edge {eid}: terms_applied references unknown or empty term '{term}'"
                 ));
             }
         }
-        if matches!(edge.kind, crate::dag_v2::model::EdgeKind::SuppliesTerms) {
-            actual_supplies.insert((edge.from_id.clone(), edge.to_id.clone()));
+        for term in &edge.discharged_terms {
+            if term.trim().is_empty() || !store.terms_catalog.contains_key(term) {
+                terms_fail.push(format!(
+                    "Edge {eid}: discharged_terms references unknown or empty term '{term}'"
+                ));
+            }
         }
     }
-    for (p, t) in expected_supplies.difference(&actual_supplies) {
-        terms_fail.push(format!(
-            "MISSING_SUPPLIES_TERMS_EDGE: '{p}' supplies holds_on term to '{t}' without supplies_terms edge"
-        ));
-    }
-    for (p, t) in actual_supplies.difference(&expected_supplies) {
-        terms_fail.push(format!(
-            "SPURIOUS_SUPPLIES_TERMS_EDGE: '{p} -> {t}' has supplies_terms edge not matched by holds_on"
-        ));
-    }
+    evaluate_terms_supplied_per_route(store, &mut terms_fail);
     checks.push(make_check(GateCheckId::TermsSupplied, terms_fail, Vec::new()));
 
     // 5. EDGE_DOCS_COMPLETE
@@ -967,12 +958,71 @@ fn evaluate_loaded(
         rust_warn,
     ));
 
-    // 9. TAXONOMY_REVIEW_CURRENT
+    // 9. TAXONOMY_REVIEW_CURRENT (includes G1 claim/evidence correspondence checks)
     let mut tax_fail = Vec::new();
     let mut tax_warn = Vec::new();
+    let mut claim_alignment_mismatches = 0usize;
+    let mut unresolved_discrepancy_records = 0usize;
     for (nid, (_, node)) in &store.nodes {
         if !is_node_in_scope(nid, &scope_nodes, &scope_edges, &store.edges) {
             continue;
+        }
+        let strict_corr = opts.mode == VerifyMode::Strict
+            || matches!(node.gate_status, NodeGateStatus::Approved)
+            || proposal_scope.is_some();
+        let mut alignment_matched = false;
+        if let Some(ref ca) = node.claim_alignment {
+            let st = ca.status.trim();
+            if st != "MATCHED" {
+                claim_alignment_mismatches += 1;
+                let msg = format!(
+                    "CLAIM_CORRESPONDENCE_MISMATCH: node '{nid}' claim_alignment.status is '{st}' (requires MATCHED)"
+                );
+                if strict_corr {
+                    tax_fail.push(msg);
+                } else {
+                    tax_warn.push(msg);
+                }
+            } else {
+                let stale_or_missing_sha = !matches!(
+                    ca.reviewed_statement_sha256.as_deref().map(str::trim),
+                    Some(rsha) if !rsha.is_empty() && rsha == node.statement_sha256.as_str()
+                );
+                if stale_or_missing_sha {
+                    claim_alignment_mismatches += 1;
+                    tax_fail.push(format!(
+                        "STALE_CLAIM_ALIGNMENT: node '{nid}' claim_alignment.reviewed_statement_sha256 is missing or != statement_sha256 ({})",
+                        node.statement_sha256
+                    ));
+                } else {
+                    alignment_matched = true;
+                }
+            }
+        }
+        if node.discrepancy_record.is_some() && !alignment_matched {
+            unresolved_discrepancy_records += 1;
+            let msg = format!(
+                "UNRESOLVED_DISCREPANCY_RECORD: node '{nid}' carries unresolved discrepancy_record without current MATCHED claim_alignment"
+            );
+            if strict_corr {
+                tax_fail.push(msg);
+            } else {
+                tax_warn.push(msg);
+            }
+        }
+        if opts.require_explicit_correspondence
+            && matches!(node.bucket, Bucket::Derived)
+            && node.artifacts.iter().any(|a| {
+                matches!(
+                    a,
+                    ArtifactLocator::LeanDecl { .. } | ArtifactLocator::RustCheck { .. }
+                )
+            })
+            && !alignment_matched
+        {
+            tax_fail.push(format!(
+                "CLAIM_CORRESPONDENCE_UNREVIEWED: DERIVED node '{nid}' has formal/check artifacts without explicit MATCHED claim_alignment"
+            ));
         }
         if let Some(ref rev) = node.taxonomy_review {
             if let Some(ref rsha) = rev.reviewed_statement_sha256 {
@@ -1053,6 +1103,14 @@ fn evaluate_loaded(
             }
         }
     }
+    summary.insert(
+        "claim_alignment_mismatches".to_string(),
+        claim_alignment_mismatches,
+    );
+    summary.insert(
+        "unresolved_discrepancy_records".to_string(),
+        unresolved_discrepancy_records,
+    );
     checks.push(make_check(
         GateCheckId::TaxonomyReviewCurrent,
         tax_fail,
@@ -1085,6 +1143,7 @@ fn evaluate_loaded(
     receipt.receipt_sha256 = compute_receipt_sha256(&receipt).unwrap_or_default();
     receipt
 }
+
 
 fn make_check(id: GateCheckId, failures: Vec<String>, warnings: Vec<String>) -> GateCheck {
     let passed = failures.is_empty();

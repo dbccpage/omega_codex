@@ -67,6 +67,7 @@ pub struct VerifyOptions {
     pub run_checks: bool,
     pub fail_on_skips: bool,
     pub offline_only: bool,
+    pub require_explicit_correspondence: bool,
 }
 
 impl VerifyOptions {
@@ -81,6 +82,7 @@ impl VerifyOptions {
             run_checks: false,
             fail_on_skips: false,
             offline_only: true,
+            require_explicit_correspondence: false,
         }
     }
 }
@@ -218,6 +220,8 @@ pub enum ArtifactLocator {
         symbol: Option<String>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         note: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     GitBlob {
         role: String,
@@ -232,6 +236,8 @@ pub enum ArtifactLocator {
         line_end: Option<u64>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         symbol: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     LeanDecl {
         role: String,
@@ -244,6 +250,8 @@ pub enum ArtifactLocator {
         allowed_axioms: Option<Vec<String>>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         source_sha256: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     RustCheck {
         role: String,
@@ -258,6 +266,8 @@ pub enum ArtifactLocator {
         receipt_path: Option<String>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         bound_sha256: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     VectorStore {
         role: String,
@@ -268,6 +278,8 @@ pub enum ArtifactLocator {
         chunk_id: Option<String>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         embedding_text_sha256: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     PostgresPgvector {
         role: String,
@@ -277,6 +289,8 @@ pub enum ArtifactLocator {
         primary_key: String,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         snapshot_revision: Option<u64>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     GraphDb {
         role: String,
@@ -284,6 +298,8 @@ pub enum ArtifactLocator {
         node_uri: String,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         query: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     ObjectStorage {
         role: String,
@@ -293,6 +309,8 @@ pub enum ArtifactLocator {
         content_sha256: String,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         byte_size: Option<u64>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
     ExternalUri {
         role: String,
@@ -303,7 +321,27 @@ pub enum ArtifactLocator {
         cached_cas_sha256: Option<String>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         triage_disposition: Option<String>,
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        correspondence_status: Option<String>,
     },
+}
+
+impl ArtifactLocator {
+    pub fn correspondence_status(&self) -> Option<&str> {
+        match self {
+            ArtifactLocator::LocalDisk { correspondence_status, .. }
+            | ArtifactLocator::GitBlob { correspondence_status, .. }
+            | ArtifactLocator::LeanDecl { correspondence_status, .. }
+            | ArtifactLocator::RustCheck { correspondence_status, .. }
+            | ArtifactLocator::VectorStore { correspondence_status, .. }
+            | ArtifactLocator::PostgresPgvector { correspondence_status, .. }
+            | ArtifactLocator::GraphDb { correspondence_status, .. }
+            | ArtifactLocator::ObjectStorage { correspondence_status, .. }
+            | ArtifactLocator::ExternalUri { correspondence_status, .. } => {
+                correspondence_status.as_deref()
+            }
+        }
+    }
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -319,6 +357,8 @@ pub struct ClaimAlignment {
     pub reviewed: Option<String>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub note: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub reviewed_statement_sha256: Option<String>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -409,6 +449,8 @@ pub struct EdgeTransitionV2 {
     pub premise_group_ids: Vec<String>,
     #[serde(default)]
     pub terms_applied: Vec<String>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub discharged_terms: Vec<String>,
     #[serde(default)]
     pub edge_terms_docs: Vec<EdgeTermsDocEntry>,
     pub gate_status: EdgeGateStatus,

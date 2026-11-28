@@ -6,7 +6,15 @@ from pathlib import Path
 import tempfile
 
 from apps.codex_papers.domain.models.dag_compile import PaperCompileRequest as PapersCompileReq
-from apps.codex_papers.domain.models.external_ingest import IngestSourceRequest as PapersIngestReq
+from apps.codex_papers.domain.models.external_ingest import (
+    DisclosureTerms,
+    ExternalEdition,
+    ExternalResult,
+    ExternalWork,
+    IngestSourceRequest as PapersIngestReq,
+    ModalityRightsStatus,
+    RightsPolicy,
+)
 from apps.codex_papers.infrastructure.persistence.cas_ingest_store import CasIngestStore
 from apps.codex_papers.infrastructure.persistence.dag_v2_fs_reader import DagV2FsReader
 from apps.codex_papers.infrastructure.persistence.deposit_envelope_builder import DepositEnvelopeBuilder
@@ -178,6 +186,74 @@ class CodexPapersAdapter:
                     400,
                 )
             )
+        rights_obj: RightsPolicy | None = None
+        if req.rights_policy is not None:
+            rp = req.rights_policy
+            for key in ("prose_rights", "code_rights", "data_rights", "disclosure_terms", "license_note"):
+                if key in rp and rp[key] is not None and not isinstance(rp[key], str):
+                    return Err(
+                        ApiError(ApiErrorCode.VALIDATION_ERROR, f"rights_policy.{key} must be a string", 400)
+                    )
+            rights_obj = RightsPolicy(
+                prose_rights=str(rp.get("prose_rights") or ModalityRightsStatus.UNKNOWN.value),
+                code_rights=str(rp.get("code_rights") or ModalityRightsStatus.UNKNOWN.value),
+                data_rights=str(rp.get("data_rights") or ModalityRightsStatus.UNKNOWN.value),
+                disclosure_terms=str(rp.get("disclosure_terms") or DisclosureTerms.PUBLIC.value),
+                license_note=str(rp.get("license_note") or ""),
+            )
+
+        work_obj: ExternalWork | None = None
+        if req.external_work is not None:
+            ew = req.external_work
+            creators = ew.get("original_creators") or ()
+            if not isinstance(creators, (list, tuple)) or any(not isinstance(c, str) for c in creators):
+                return Err(
+                    ApiError(
+                        ApiErrorCode.VALIDATION_ERROR,
+                        "external_work.original_creators must be a list of strings",
+                        400,
+                    )
+                )
+            work_obj = ExternalWork(
+                work_id=str(ew.get("work_id") or ""),
+                title=str(ew.get("title") or ""),
+                original_creators=tuple(str(c) for c in creators),
+                preferred_credit=str(ew.get("preferred_credit") or ""),
+                canonical_uri=str(ew.get("canonical_uri") or ""),
+            )
+
+        edition_obj: ExternalEdition | None = None
+        if req.external_edition is not None:
+            ee = req.external_edition
+            edition_obj = ExternalEdition(
+                edition_id=str(ee.get("edition_id") or ""),
+                work_id=str(ee.get("work_id") or (work_obj.work_id if work_obj else "")),
+                version_or_commit=str(ee.get("version_or_commit") or ""),
+                source_sha256=str(ee.get("source_sha256") or ""),
+            )
+
+        result_obj: ExternalResult | None = None
+        if req.external_result is not None:
+            er = req.external_result
+            r_creators = er.get("result_creators") or ()
+            if not isinstance(r_creators, (list, tuple)) or any(not isinstance(c, str) for c in r_creators):
+                return Err(
+                    ApiError(
+                        ApiErrorCode.VALIDATION_ERROR,
+                        "external_result.result_creators must be a list of strings",
+                        400,
+                    )
+                )
+            result_obj = ExternalResult(
+                result_id=str(er.get("result_id") or ""),
+                work_id=str(er.get("work_id") or (work_obj.work_id if work_obj else "")),
+                edition_id=str(er.get("edition_id") or (edition_obj.edition_id if edition_obj else "")),
+                pinpoint_citation=str(er.get("pinpoint_citation") or ""),
+                result_creators=tuple(str(c) for c in r_creators),
+                title=str(er.get("title") or ""),
+                local_contribution_role=str(er.get("local_contribution_role") or req.local_contribution_role),
+            )
+
         res = self._ingest_pipeline.ingest(
             PapersIngestReq(
                 attach_to=req.attach_to,
@@ -194,6 +270,13 @@ class CodexPapersAdapter:
                 requested_bucket=req.requested_bucket,
                 requested_gate_status=req.requested_gate_status,
                 workspace_root=str(self._workspace_root),
+                allow_unplaced=req.allow_unplaced,
+                external_work=work_obj,
+                external_edition=edition_obj,
+                external_result=result_obj,
+                rights_policy=rights_obj,
+                local_contribution_role=req.local_contribution_role,
+                local_contributors=req.local_contributors,
             )
         )
         if res.is_err:

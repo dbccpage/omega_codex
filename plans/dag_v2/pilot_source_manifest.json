@@ -1,0 +1,206 @@
+{
+  "schema_version": "omega_codex.dag_v2_pilot_source_manifest/1",
+  "authority_effect": "None",
+  "edition_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
+  "historical_investigation_pin": "c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e",
+  "packaging_base": "35edeff58136b1f9ec29797c020443b10e668858",
+  "pilot_scope": "strictly_three_pages",
+  "attribution": {
+    "design_inspiration": "Algebrica editorial approach (https://github.com/antoniolupetti/algebrica/blob/99760425a5c06dcf8c47f8d30300d3811930c275/README.md)",
+    "copied_algebrica_content": false,
+    "exposition_authorship": "Original Omega Codex prose and figures derived from canonical derivation Markdown and DAG v2 records."
+  },
+  "evaluation_status": {
+    "T7_CMP": "NOT_RUN",
+    "T7_COR_LIVE": "NOT_RUN",
+    "T7_COR_FIXTURE_UNIT": "IMPLEMENTED_IN_G0_G1_TESTS"
+  },
+  "pages": [
+    {
+      "claim_id": "DER-52",
+      "title": "When local agreement fails globally",
+      "page_mode": "scoped_exposition",
+      "correspondence_status": "SCOPED_DISTINCTION_REQUIRED",
+      "required_scope_distinctions": [
+        "Lean establishes individual window satisfiability, three-window parity obstruction (three_window_frustrated_parity_obstruction), and necessary overlap agreement of a global section.",
+        "Rust checks joint satisfiability of each pair of windows (three_window_frustration fixture).",
+        "Does not support a general gluing theorem or all-length cycle / noncontextual-fraction claims (L035-B11)."
+      ],
+      "sources": [
+        {
+          "source_id": "der52_dag_node",
+          "kind": "dag_node",
+          "path": "dag/v2/nodes/b2/der-52.json",
+          "sha256": "4661e078352041640d57fed4e45676402bfce7737e9169928a058c6214c9e940",
+          "change_impact": "semantic_scope"
+        },
+        {
+          "source_id": "der52_canonical_prose",
+          "kind": "canonical_prose",
+          "path": "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md",
+          "line_span": "1-120",
+          "sha256": "1b56ddf4571f67c75959e76b055f278184b5e1f45df3a5d45dce3e581c0e1a5f",
+          "change_impact": "semantic_scope"
+        },
+        {
+          "source_id": "der52_lean",
+          "kind": "lean_decl",
+          "path": "lean4/WitnessedDifference/LocalCompatibility.lean",
+          "sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
+          "change_impact": "formal_witness"
+        },
+        {
+          "source_id": "der52_rust_impl",
+          "kind": "rust_implementation",
+          "path": "code/rust/spine/information/local_observation.rs",
+          "sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
+          "change_impact": "formal_witness"
+        },
+        {
+          "source_id": "der52_rust_check",
+          "kind": "rust_check",
+          "path": "code/rust/tests/spine/information.rs",
+          "sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+          "change_impact": "formal_witness"
+        }
+      ],
+      "outputs": [
+        {
+          "output_id": "der52_intro_example",
+          "kind": "example_paragraph",
+          "depends_on_sources": ["der52_canonical_prose", "der52_lean", "der52_rust_check"]
+        },
+        {
+          "output_id": "der52_parity_figure_and_caption",
+          "kind": "figure_and_caption",
+          "depends_on_sources": ["der52_canonical_prose", "der52_lean", "der52_rust_check"]
+        },
+        {
+          "output_id": "der52_evidence_panel",
+          "kind": "status_panel",
+          "depends_on_sources": ["der52_dag_node", "der52_lean", "der52_rust_impl", "der52_rust_check"]
+        },
+        {
+          "output_id": "der52_export_bundle",
+          "kind": "export",
+          "depends_on_sources": ["der52_dag_node", "der52_canonical_prose", "der52_lean", "der52_rust_impl", "der52_rust_check"]
+        }
+      ]
+    },
+    {
+      "claim_id": "DER-49",
+      "title": "What these checks actually establish",
+      "page_mode": "discrepancy_audit",
+      "correspondence_status": "UNRESOLVED",
+      "required_scope_distinctions": [
+        "Manuscript and DAG statement assert general 3x3 integer/ring matrix word cyclic and reversal laws.",
+        "Registered Lean file checks recorded fractions, dimensions, and multiplicities in three supplied cases (m1, m2, m3).",
+        "Registered Rust source executes finite rational trace and transpose checks.",
+        "Valid locators and SHA-256 digests do not establish claim-to-proof correspondence; correspondence remains unresolved."
+      ],
+      "sources": [
+        {
+          "source_id": "der49_dag_node",
+          "kind": "dag_node",
+          "path": "dag/v2/nodes/b8/der-49.json",
+          "sha256": "3f1c401d17c9678a73c65b08230e356cb404786065c34f82671202ba00e912b1",
+          "change_impact": "semantic_scope"
+        },
+        {
+          "source_id": "der49_canonical_prose",
+          "kind": "canonical_prose",
+          "path": "dag/derivations/06_wdp/der_49_wdp_trotter_char_poly_spectral_invariance.md",
+          "line_span": "1-120",
+          "sha256": "4c77a0aa7916be959239142c92a93e462f7a85106390f2df438e1a7ea712f2d8",
+          "change_impact": "semantic_scope"
+        },
+        {
+          "source_id": "der49_lean",
+          "kind": "lean_decl",
+          "path": "lean4/WitnessedDifference/TrotterCharPoly.lean",
+          "sha256": "81c3376af11eca130e706463bb040e441d5c850ab83dafc7b3d347853c13a0d2",
+          "change_impact": "formal_witness"
+        },
+        {
+          "source_id": "der49_rust_check",
+          "kind": "rust_check",
+          "path": "code/rust/checks/checks_g02/tests/test_trotter_characteristic_polynomials.rs",
+          "sha256": "1057ebceab05b7f3da234153c92b7912281410367040920e475263eb029678ed",
+          "change_impact": "formal_witness"
+        }
+      ],
+      "outputs": [
+        {
+          "output_id": "der49_discrepancy_comparison",
+          "kind": "example_paragraph",
+          "depends_on_sources": ["der49_dag_node", "der49_canonical_prose", "der49_lean"]
+        },
+        {
+          "output_id": "der49_scope_table_caption",
+          "kind": "figure_and_caption",
+          "depends_on_sources": ["der49_canonical_prose", "der49_lean", "der49_rust_check"]
+        },
+        {
+          "output_id": "der49_audit_status_panel",
+          "kind": "status_panel",
+          "depends_on_sources": ["der49_dag_node", "der49_lean", "der49_rust_check"]
+        },
+        {
+          "output_id": "der49_export_bundle",
+          "kind": "export",
+          "depends_on_sources": ["der49_dag_node", "der49_canonical_prose", "der49_lean", "der49_rust_check"]
+        }
+      ]
+    },
+    {
+      "claim_id": "OWE-3665",
+      "title": "A counterexample and the bridge still owed",
+      "page_mode": "negative_result_and_remainder",
+      "correspondence_status": "CRITERION_SENSITIVE_CLOSURE",
+      "required_scope_distinctions": [
+        "Adding 100 maps scores (0,1) to (100,101), preserving order while changing the model threshold outcome under bound 2.",
+        "This decisively refutes shift-invariant coincidence with the threshold criterion.",
+        "It does not supply a positive report-grounded dominance bridge; the residual bridge obligation and its terms remain separate."
+      ],
+      "sources": [
+        {
+          "source_id": "owe3665_dag_node",
+          "kind": "dag_node",
+          "path": "dag/v2/nodes/a4/owe-3665.json",
+          "sha256": "d1968a7c9a5be7649e0f7f360e4eef588a674d25193cd14cea4b4870a661db88",
+          "change_impact": "semantic_scope"
+        },
+        {
+          "source_id": "owe3665_canonical_prose",
+          "kind": "canonical_prose",
+          "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
+          "line_span": "1-60",
+          "sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+          "change_impact": "semantic_scope"
+        }
+      ],
+      "outputs": [
+        {
+          "output_id": "owe3665_score_shift_example",
+          "kind": "example_paragraph",
+          "depends_on_sources": ["owe3665_dag_node", "owe3665_canonical_prose"]
+        },
+        {
+          "output_id": "owe3665_counterexample_figure_caption",
+          "kind": "figure_and_caption",
+          "depends_on_sources": ["owe3665_canonical_prose"]
+        },
+        {
+          "output_id": "owe3665_remainder_panel",
+          "kind": "status_panel",
+          "depends_on_sources": ["owe3665_dag_node", "owe3665_canonical_prose"]
+        },
+        {
+          "output_id": "owe3665_export_bundle",
+          "kind": "export",
+          "depends_on_sources": ["owe3665_dag_node", "owe3665_canonical_prose"]
+        }
+      ]
+    }
+  ]
+}

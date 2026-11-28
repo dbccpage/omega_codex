@@ -18,13 +18,14 @@ struct CliConfig {
     json: bool,
     run_checks: bool,
     fail_on_skips: bool,
+    require_explicit_correspondence: bool,
 }
 
 fn print_usage() {
     eprintln!(
         "Usage: dag_v2_gate verify --root <dag/v2> [--repo-root <path>] [--mode strict|migrated-baseline] \
          [--proposal <proposal.json>] [--target-node <id>] [--target-edge <id>] \
-         [--receipt-out <path>] [--json] [--run-checks] [--fail-on-skips]"
+         [--receipt-out <path>] [--json] [--run-checks] [--fail-on-skips] [--require-explicit-correspondence]"
     );
 }
 
@@ -44,6 +45,7 @@ fn parse_args() -> Result<CliConfig, String> {
     let mut json = false;
     let mut run_checks = false;
     let mut fail_on_skips = false;
+    let mut require_explicit_correspondence = false;
 
     let mut i = 1;
     while i < args.len() {
@@ -90,6 +92,7 @@ fn parse_args() -> Result<CliConfig, String> {
             "--json" => json = true,
             "--run-checks" => run_checks = true,
             "--fail-on-skips" => fail_on_skips = true,
+            "--require-explicit-correspondence" => require_explicit_correspondence = true,
             "-h" | "--help" => return Err("help".to_string()),
             other => return Err(format!("Unknown argument: {other}")),
         }
@@ -115,6 +118,7 @@ fn parse_args() -> Result<CliConfig, String> {
         json,
         run_checks,
         fail_on_skips,
+        require_explicit_correspondence,
     })
 }
 
@@ -146,6 +150,7 @@ fn main() -> ExitCode {
     opts.target_edge = cfg.target_edge;
     opts.run_checks = cfg.run_checks;
     opts.fail_on_skips = cfg.fail_on_skips;
+    opts.require_explicit_correspondence = cfg.require_explicit_correspondence;
 
     let receipt = if let Some(prop_path) = &cfg.proposal {
         let abs = if prop_path.is_absolute() {
