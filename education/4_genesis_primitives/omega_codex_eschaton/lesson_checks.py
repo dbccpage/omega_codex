@@ -834,6 +834,29 @@ def check_transport_obstruction() -> dict[str, object]:
             "assignments_by_minimum_support": prices, "outer_neutral_by_minimum_support": neutral}
 
 
+def check_observer_visibility() -> dict[str, object]:
+    edges = ((3, 0), (3, 1), (4, 1), (4, 2), (5, 2), (5, 0))
+    for scale in (-5, -1, 0, 1, 2, 4, 100):
+        values = [(0, 0)] * 3 + [(0, scale)] * 3
+        differences = [(values[b][0] - values[a][0], values[b][1] - values[a][1])
+                       for a, b in edges]
+        assert differences == [(0, -scale)] * 6
+        assert sum(abs(x) for x, _ in differences) == 0
+        assert sum(abs(x) + abs(y) for x, y in differences) == 6 * abs(scale)
+    for x, y in product(range(-2, 3), repeat=2):
+        assert ((x == 0 and y == 0) == (abs(x) + abs(y) == 0))
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+    binding = ctx["verification_artifacts"]["observer_visibility_receipt"]
+    receipt = json.loads((REPO_ROOT / binding["repo_path"]).read_text(encoding="utf-8"))
+    assert receipt["verified"] and receipt["toolchain"] == "leanprover/lean4:v4.33.0"
+    assert sha256_lf(REPO_ROOT / receipt["source"]) == receipt["source_sha256"]
+    assert receipt["direct_imports"] == {} and receipt["import_closure"] == {}
+    assert receipt["dependencies"]["no_recovery_modulus"] == ["propext", "Quot.sound"]
+    assert receipt["dependencies"]["trivial_kernel_sound"] == []
+    return {"check": "observer_visibility", "status": "PASS", "scaled_examples": 7,
+            "joint_coordinate_examples": 25, "owner_theorems_in_receipt": receipt["theorems_checked"]}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -904,6 +927,7 @@ def run_all_checks() -> dict[str, object]:
         check_reading_f_classes(),
         check_succession_duration(),
         check_transport_obstruction(),
+        check_observer_visibility(),
         check_source_and_receipt_hashes(),
     ]
     return {

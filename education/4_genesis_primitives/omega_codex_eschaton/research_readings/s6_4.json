@@ -1,0 +1,1115 @@
+{
+  "story": "S6.4",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "owner_revision": "5cabc3b0af27c014ba83501fbcb241f73a84c90c",
+  "projects": [
+    {
+      "directory": "research/actor_institution",
+      "dag": [
+        "DER-101",
+        "DER-122",
+        "DER-123"
+      ],
+      "finding": "A family of reports can determine a claim no single member determines. Aggregation can hide that distinction; the policy can return a pair the reports identify but the claim separates.",
+      "scope": "The reports, target claim, probe budget and authorization policy are supplied. Determination of the claim and its truth use different terms.",
+      "files": [
+        {
+          "path": "research/actor_institution/lean/ResearchActorInstitution.lean",
+          "git_blob": "56ce5db415d55d3d4737e40789223e33c205dc14",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ResearchActorInstitution.Institution"
+        },
+        {
+          "path": "research/actor_institution/lean/ResearchActorInstitution/Acquisition.lean",
+          "git_blob": "f51b84fce99c5c80853d911944626e34381a1986",
+          "role": "proof",
+          "line": 707,
+          "anchor": "proposal_count_two"
+        },
+        {
+          "path": "research/actor_institution/lean/ResearchActorInstitution/AxiomReport.lean",
+          "git_blob": "34909ff9f79d5eb4b24534339acf0d84c0ba6b6c",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms ResearchActorInstitution.Inst.sigEq_single"
+        },
+        {
+          "path": "research/actor_institution/lean/ResearchActorInstitution/Chain.lean",
+          "git_blob": "b0f0b190aa4dbff76dde609f84b97105a94caf38",
+          "role": "proof",
+          "line": 182,
+          "anchor": "agreement_known_of_admitted"
+        },
+        {
+          "path": "research/actor_institution/lean/ResearchActorInstitution/Institution.lean",
+          "git_blob": "172d9aba6f8b64521d64d4b2da21724aceb84fca",
+          "role": "proof",
+          "line": 356,
+          "anchor": "consensus_after_loss"
+        },
+        {
+          "path": "research/actor_institution/lean/ResearchActorInstitution/Policy.lean",
+          "git_blob": "5885e3531b73393b8e40c955a5f2cffa530e556d",
+          "role": "proof",
+          "line": 391,
+          "anchor": "scoped_identity_not_absolute"
+        }
+      ]
+    },
+    {
+      "directory": "research/coherent_process_limits",
+      "dag": [
+        "DER-126"
+      ],
+      "finding": "Compatible finite prefixes correspond to sequences. A deterministic finite controller repeats an active state with period bounded by its carrier over its available fuel. A branching fixture defeats the single-runner reading.",
+      "scope": "Prefix compatibility and the transition law specify distinct classes of histories. A formal limit does not select the dynamics.",
+      "files": [
+        {
+          "path": "research/coherent_process_limits/lean/Chain.lean",
+          "git_blob": "d1b2aa6ec76f864d00982d429dabda04bcf1026e",
+          "role": "proof",
+          "line": 206,
+          "anchor": "iter_graph"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Cycle.lean",
+          "git_blob": "4dc91a14a1903e7ef66949031bd4de6cbb2418e4",
+          "role": "proof",
+          "line": 205,
+          "anchor": "forever_run_bound"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Fork.lean",
+          "git_blob": "2595aeef8b09be8b57365875445e00c34cc8a5e4",
+          "role": "proof",
+          "line": 140,
+          "anchor": "fork_runner_not_in_the_family"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Inventory.lean",
+          "git_blob": "5c0bb805a6143158f9b013a6390500bda1733c2c",
+          "role": "audit",
+          "line": 12,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Limits.lean",
+          "git_blob": "42c8776ec75f9c637b378932c8d7c27f654b6204",
+          "role": "proof",
+          "line": 241,
+          "anchor": "threads_are_sequences"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Observe.lean",
+          "git_blob": "e6a0c46ed9b1775f25c1817a28e3998c14dc7bb8",
+          "role": "proof",
+          "line": 56,
+          "anchor": "obs_prefix_is_generic"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Periodic.lean",
+          "git_blob": "b588c4b7267e057163d85bcf75efd3cc64716913",
+          "role": "proof",
+          "line": 231,
+          "anchor": "obs_last_repeats"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/Steps.lean",
+          "git_blob": "690062e8cf149b8b2fb8cd9aa00cb75efec3c0f8",
+          "role": "proof",
+          "line": 310,
+          "anchor": "obs_fuel_eq"
+        },
+        {
+          "path": "research/coherent_process_limits/lean/TwoLoci.lean",
+          "git_blob": "155e61e64790c3408ccbbd58f013f1cb19ff73a4",
+          "role": "proof",
+          "line": 101,
+          "anchor": "pair_obs"
+        }
+      ]
+    },
+    {
+      "directory": "research/domain_adapters",
+      "dag": [
+        "DER-127"
+      ],
+      "finding": "A supplied simulation and a commuting observation map carry a whole path replay and its final report into the passage host. A reversible step preserves the encoded core.",
+      "scope": "The adapter supplies the encoding, action translation and readout relation.",
+      "files": [
+        {
+          "path": "research/domain_adapters/lean/ResearchDomainAdapters.lean",
+          "git_blob": "d3212b52c8627b453fd0e18ec4f09728ed29ffea",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ResearchDomainAdapters.Adapter"
+        },
+        {
+          "path": "research/domain_adapters/lean/ResearchDomainAdapters/Adapter.lean",
+          "git_blob": "b1fc4a940b1ba75e5ada9d8601232bd81bd666c7",
+          "role": "proof",
+          "line": 59,
+          "anchor": "swap_core"
+        },
+        {
+          "path": "research/domain_adapters/lean/ResearchDomainAdapters/AxiomReport.lean",
+          "git_blob": "6d904c653022ee2b7d9a2dbcc85a2a21c6ef56c1",
+          "role": "audit",
+          "line": 4,
+          "anchor": "#print axioms ResearchDomainAdapters.Sim.comp"
+        },
+        {
+          "path": "research/domain_adapters/lean/ResearchDomainAdapters/Domains.lean",
+          "git_blob": "56cfad158f472794e5ed51becff9a45f61b0d86a",
+          "role": "proof",
+          "line": 144,
+          "anchor": "apply_needs_budget"
+        }
+      ]
+    },
+    {
+      "directory": "research/endogenous_continuum",
+      "dag": [
+        "OWE-6178",
+        "OWE-6179"
+      ],
+      "finding": "The archive proves path bounds from supplied dual potentials, and identifies interval equivalence with joinability for the confluent interval contraction.",
+      "scope": "A scale, potential or contraction system is already present in each theorem. A continuum of physical events is a further construction.",
+      "files": [
+        {
+          "path": "research/endogenous_continuum/lean/AdaptiveBudget.lean",
+          "git_blob": "0e639929822b81be1eef49d68d0f030fbb731e20",
+          "role": "proof",
+          "line": 135,
+          "anchor": "finite_exploration_bound"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/DissipativeCycle.lean",
+          "git_blob": "f20bf7f70c9fdd6cf3a2762c3815a525316f0d93",
+          "role": "proof",
+          "line": 320,
+          "anchor": "conservative_cycle_preserves_start"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/DualCertificate.lean",
+          "git_blob": "aeb0315f8ae39e1d329e2ae048ca6a5e8dc6de28",
+          "role": "proof",
+          "line": 183,
+          "anchor": "hierarchical_refusal_soundness"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/EndogenousContinuum.lean",
+          "git_blob": "ea08cb8cbd3d42eac7034a0397c875f1589230ca",
+          "role": "proof",
+          "line": 130,
+          "anchor": "reflTrans_refl"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/HypothesisTree.lean",
+          "git_blob": "6312d20afd9f179a21fb984f991514d38f5c462a",
+          "role": "proof",
+          "line": 277,
+          "anchor": "prune_list_absent_unchanged"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/InternalQuotienting.lean",
+          "git_blob": "3dbd155e2099bac0ab24ba2871fa7b339a93f9f2",
+          "role": "proof",
+          "line": 239,
+          "anchor": "external_minimizer_subsumption"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/IntervalDomain.lean",
+          "git_blob": "6b20a1b6d71db80c96597f9ff55d2a75d2e11736",
+          "role": "proof",
+          "line": 383,
+          "anchor": "interval_equivalence_iff_joinable"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/IntervalMovegraph.lean",
+          "git_blob": "3fa87e5ddc0439fea3076a8127a70ca125551cca",
+          "role": "proof",
+          "line": 177,
+          "anchor": "coveringNumber_growth_bound"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/Inventory.lean",
+          "git_blob": "a14446ed1df39a5e803abe26eb4db9b77f346a5d",
+          "role": "audit",
+          "line": 38,
+          "anchor": "#print axioms ObserverEnclosure.init_carrier_invariant"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/ObserverEnclosure.lean",
+          "git_blob": "5c53aca9717020e84144587f8cc448715d318df8",
+          "role": "proof",
+          "line": 348,
+          "anchor": "local_evaluation_prefix_independent"
+        },
+        {
+          "path": "research/endogenous_continuum/lean/ProjectiveSystem.lean",
+          "git_blob": "47fb2623b494e6e2dffc908088b11ad5d120a0f8",
+          "role": "proof",
+          "line": 294,
+          "anchor": "project_operationalPricing",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/ProjectiveSystem.lean"
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "research/evidence_graph",
+      "dag": [
+        "DER-05"
+      ],
+      "finding": "A dependency path following strictly decreasing natural ranks cannot return to its start.",
+      "scope": "Rank is supplied for every vertex. DER-05 is a starting proof that can be cited by a graph; acyclicity certifies no statement in it.",
+      "files": [
+        {
+          "path": "research/evidence_graph/lean/ResearchEvidenceGraph.lean",
+          "git_blob": "2cca93fe9c8571486aaac5df21c00f7e55d00d4d",
+          "role": "proof",
+          "line": 13,
+          "anchor": "no_self_dependency"
+        },
+        {
+          "path": "research/evidence_graph/lean/ResearchEvidenceGraph/AxiomReport.lean",
+          "git_blob": "99999ec8127d30722a8a6365d0b34964291d235f",
+          "role": "audit",
+          "line": 4,
+          "anchor": "#print axioms ResearchEvidenceGraph.rank_decreases"
+        }
+      ]
+    },
+    {
+      "directory": "research/institution_forces",
+      "dag": [
+        "DER-109",
+        "DER-101"
+      ],
+      "finding": "On four inputs, parity and the half indicator jointly distinguish inputs. Duplicating the two seats changes how many deletions can be tolerated.",
+      "scope": "The result depends on whether seats are counted with multiplicity and on the rule for losing seats.",
+      "files": [
+        {
+          "path": "research/institution_forces/lean/ResearchInstitutionForces.lean",
+          "git_blob": "e5a7171bd1f6bcb8f6936575306d4724f345dd1d",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ResearchInstitutionForces.Joint"
+        },
+        {
+          "path": "research/institution_forces/lean/ResearchInstitutionForces/AxiomReport.lean",
+          "git_blob": "52f2aae9ecf91c850726b5b1cf36d89b66422c5e",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms ResearchInstitutionForces.Joint.knows_family_iff_joint"
+        },
+        {
+          "path": "research/institution_forces/lean/ResearchInstitutionForces/Ballot.lean",
+          "git_blob": "c615837720e6127f9f7a3e2cdd9eb5bc934df348",
+          "role": "proof",
+          "line": 174,
+          "anchor": "injective_ballot_keeps"
+        },
+        {
+          "path": "research/institution_forces/lean/ResearchInstitutionForces/Joint.lean",
+          "git_blob": "d72655e38a4b61490773f11430648c594dc36c09",
+          "role": "proof",
+          "line": 183,
+          "anchor": "duplicate_knows_inert"
+        },
+        {
+          "path": "research/institution_forces/lean/ResearchInstitutionForces/Robust.lean",
+          "git_blob": "5525e66fa2333d9c7ad068b92ddd5fb5538e22ea",
+          "role": "proof",
+          "line": 287,
+          "anchor": "robust_parity_half"
+        },
+        {
+          "path": "research/institution_forces/lean/ResearchInstitutionForces/Staleness.lean",
+          "git_blob": "19960422298156c2b945a765ce3c2ae0bbd002ec",
+          "role": "proof",
+          "line": 179,
+          "anchor": "decision_holds_target_fails"
+        }
+      ]
+    },
+    {
+      "directory": "research/internal_syntax_logic",
+      "dag": [
+        "DER-123"
+      ],
+      "finding": "The syntax implements capture-aware renaming and substitution. The proof system derives identity and tensor introduction in the listed contexts. A refusal reason can exist while falsity is underivable from the empty context.",
+      "scope": "The language, rule constructors and resource prices are given. Compare the separate policy for refusing an unsupported assertion in DER-123.",
+      "files": [
+        {
+          "path": "research/internal_syntax_logic/lean/Connectives.lean",
+          "git_blob": "3b39a52cd5e276e05890313bf9f3fb7663831061",
+          "role": "proof",
+          "line": 185,
+          "anchor": "refusal_distinct_from_logical_falsity"
+        },
+        {
+          "path": "research/internal_syntax_logic/lean/Inventory.lean",
+          "git_blob": "54a86ac1d8bce4e8ac3708a369299733bfed9476",
+          "role": "audit",
+          "line": 17,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/internal_syntax_logic/lean/Logic.lean",
+          "git_blob": "9bcf82679ecf327a031d687119612edb8ef429f0",
+          "role": "proof",
+          "line": 331,
+          "anchor": "scoped_completeness_tensor"
+        },
+        {
+          "path": "research/internal_syntax_logic/lean/Pricing.lean",
+          "git_blob": "ce72c5b8a3c4e4d7e54b765f8c56eed2f9a37edd",
+          "role": "proof",
+          "line": 146,
+          "anchor": "k_contractions_cost"
+        },
+        {
+          "path": "research/internal_syntax_logic/lean/Syntax.lean",
+          "git_blob": "e1cf81cb510da570e216dcf1312b5841b60cf10e",
+          "role": "proof",
+          "line": 283,
+          "anchor": "endogenous_substitution_guarantee"
+        }
+      ]
+    },
+    {
+      "directory": "research/limit_and_observer",
+      "dag": [
+        "DER-100"
+      ],
+      "finding": "Equal behavior tables for binary readers imply equal separation decisions at each of the stated coverage and input choices.",
+      "scope": "The finite signature and its coverage bit determine which queries the comparison covers.",
+      "files": [
+        {
+          "path": "research/limit_and_observer/lean/LimitObserver.lean",
+          "git_blob": "bfc814d062bca0a17892be9f9fb7ba961307d105",
+          "role": "proof",
+          "line": 307,
+          "anchor": "behaviour_determines_separation"
+        },
+        {
+          "path": "research/limit_and_observer/lean/LimitObserver/AxiomReport.lean",
+          "git_blob": "6335dbfa1f68b57971ead371213c00b03b7bd805",
+          "role": "audit",
+          "line": 81,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/limit_and_observer/lean/lakefile.lean",
+          "git_blob": "8fa1dcd7dd1100847930b2f972131c2cc8685bfd",
+          "role": "build",
+          "line": 4,
+          "anchor": "package limit_observer"
+        }
+      ]
+    },
+    {
+      "directory": "research/m105_number_tower",
+      "dag": [
+        "OWE-01"
+      ],
+      "finding": "Two supplied natural-number objects admit mutually inverse structure-preserving maps. The archive constructs integers and rationals and proves injectivity for the indicated embeddings.",
+      "scope": "The host already supplies Lean types and quotient reasoning. OWE-01 records the continuing dependence on the host.",
+      "files": [
+        {
+          "path": "research/m105_number_tower/lean/IntZ.lean",
+          "git_blob": "3b792aa129cea87084451df0c0924272ab4bced0",
+          "role": "proof",
+          "line": 378,
+          "anchor": "zeroZ_ne_oneZ"
+        },
+        {
+          "path": "research/m105_number_tower/lean/Inventory.lean",
+          "git_blob": "9087f01287e89d31982869a4c1c070467fe8551e",
+          "role": "audit",
+          "line": 16,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/m105_number_tower/lean/NNO.lean",
+          "git_blob": "471a3e08207b17fd1bf233a6ad820897d1ffae3e",
+          "role": "proof",
+          "line": 181,
+          "anchor": "nno_induction"
+        },
+        {
+          "path": "research/m105_number_tower/lean/RatQ.lean",
+          "git_blob": "1124387e7576c6cf468d1a149d16efadfad98237",
+          "role": "proof",
+          "line": 401,
+          "anchor": "embedNatRat_nonneg"
+        }
+      ]
+    },
+    {
+      "directory": "research/m108_internal_algebra",
+      "dag": [
+        "DER-05"
+      ],
+      "finding": "A multiplicative map that respects a monoid congruence factors uniquely, pointwise, through the quotient.",
+      "scope": "The monoids, congruence, homomorphism and respect of the relation are given. Compare DER-05 for the underlying factorization question.",
+      "files": [
+        {
+          "path": "research/m108_internal_algebra/lean/InternalAlgebra.lean",
+          "git_blob": "abaa38612fd749aa6b15184c4fefa29e16721527",
+          "role": "proof",
+          "line": 358,
+          "anchor": "factorHom_unique"
+        },
+        {
+          "path": "research/m108_internal_algebra/lean/Inventory.lean",
+          "git_blob": "b10be976fe427488661dec94eaa89a511c3968a4",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms eval_subst"
+        }
+      ]
+    },
+    {
+      "directory": "research/observer_visibility",
+      "dag": [
+        "DER-110"
+      ],
+      "finding": "A coordinate watcher reports zero on every one of six edges while the full mass reaches 6 times the absolute scale. Choosing the scale beats any proposed finite bound.",
+      "scope": "The edge list, gauge, watcher and scaling family are supplied. A watcher with trivial zero kernel gives a positive recovery result.",
+      "files": [
+        {
+          "path": "research/observer_visibility/lean/ObserverVisibility.lean",
+          "git_blob": "f020fbb870e824edfe2cff1c0f52a937c0f99698",
+          "role": "proof",
+          "line": 354,
+          "anchor": "no_recovery_modulus_unbounded"
+        },
+        {
+          "path": "research/observer_visibility/lean/ObserverVisibility/AxiomReport.lean",
+          "git_blob": "f2358227d81b6d009e60e6c74ba5b93f05b5ccaf",
+          "role": "audit",
+          "line": 3,
+          "anchor": "#print axioms ObserverVisibility.AbGroup.add_zero"
+        },
+        {
+          "path": "research/observer_visibility/lean/lakefile.lean",
+          "git_blob": "5f936a0497f31a156ff39af8f5f43ebb82d36afd",
+          "role": "build",
+          "line": 4,
+          "anchor": "package observer_visibility"
+        }
+      ]
+    },
+    {
+      "directory": "research/p200_operational_protocols",
+      "dag": [
+        "DER-128"
+      ],
+      "finding": "Disjoint readouts commute, and the specified local operations leave the other marginal unchanged. The source contrasts a disturbing readout and a causal update.",
+      "scope": "Two registers, readouts and locality definitions enter as data. S7.1 takes up their clock and cone interpretation.",
+      "files": [
+        {
+          "path": "research/p200_operational_protocols/lean/Commutation.lean",
+          "git_blob": "95497bdf9d9dc83f3ff0f16b0b38371a24cda9ed",
+          "role": "proof",
+          "line": 95,
+          "anchor": "disturbing_readout_fails_commute"
+        },
+        {
+          "path": "research/p200_operational_protocols/lean/Inventory.lean",
+          "git_blob": "4aa9392698790314af9b578df1fff5bee163229a",
+          "role": "audit",
+          "line": 19,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/p200_operational_protocols/lean/NonSignaling.lean",
+          "git_blob": "99bf0380ae9389b1a68ee0ecfa7fb73bde9c3288",
+          "role": "proof",
+          "line": 62,
+          "anchor": "causal_signaling_divergence"
+        },
+        {
+          "path": "research/p200_operational_protocols/lean/Observers.lean",
+          "git_blob": "51f8088df37dbf37f5d8dd9b284611e6d9d7fcb3",
+          "role": "proof",
+          "line": 82,
+          "anchor": "asymmetric_observation_divergence"
+        },
+        {
+          "path": "research/p200_operational_protocols/lean/Protocol.lean",
+          "git_blob": "548fd513372b0abe76b8ca63be1316843d34ad59",
+          "role": "proof",
+          "line": 161,
+          "anchor": "coincidence_iff"
+        }
+      ]
+    },
+    {
+      "directory": "research/p201_relational_spacetime",
+      "dag": [
+        "DER-384"
+      ],
+      "finding": "After k steps the difference on the specified fast clock is twice the difference on the slow clock.",
+      "scope": "The step law installs the rate ratio. DER-384 treats synchronization around a network as a separate calibration task.",
+      "files": [
+        {
+          "path": "research/p201_relational_spacetime/lean/Inventory.lean",
+          "git_blob": "ef1fb3d35fa0439fb9dd3ca2dd40dcb3a5fc3ca0",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms dimensionless_ratio_invariant"
+        },
+        {
+          "path": "research/p201_relational_spacetime/lean/RelationalSpacetime.lean",
+          "git_blob": "6e9f8a9bf94b2603de34f5a87975a084599d86bc",
+          "role": "proof",
+          "line": 135,
+          "anchor": "relational_clock_ratio"
+        }
+      ]
+    },
+    {
+      "directory": "research/p203_composite_systems",
+      "dag": [
+        "DER-128"
+      ],
+      "finding": "Rebracketing the supplied triple has inverse maps and preserves the component projections. Readout equivariance depends on how the observer transforms under a swap.",
+      "scope": "The product carrier and projections are supplied. The boundary example reads a Boolean bridge flag.",
+      "files": [
+        {
+          "path": "research/p203_composite_systems/lean/CompositeSystems.lean",
+          "git_blob": "84b513fd5f5e8f6d66c0c417105f2f38f3559f42",
+          "role": "proof",
+          "line": 312,
+          "anchor": "connected_cut_with_bridge"
+        },
+        {
+          "path": "research/p203_composite_systems/lean/Inventory.lean",
+          "git_blob": "9501e202f3b545afedfac7c0b02f89ad724946c5",
+          "role": "audit",
+          "line": 16,
+          "anchor": "run_cmd do"
+        }
+      ]
+    },
+    {
+      "directory": "research/p204_operational_valuations",
+      "dag": [
+        "DER-128"
+      ],
+      "finding": "Summing the two normalized local choices on the given four-entry natural-number state recovers the remote marginal valuation.",
+      "scope": "It is a finite distributive identity with explicit normalization. Relating this valuation to a physical probability rule needs more terms.",
+      "files": [
+        {
+          "path": "research/p204_operational_valuations/lean/Inventory.lean",
+          "git_blob": "8e6394ec3e7160ad3c8451a0f03be297f181b424",
+          "role": "audit",
+          "line": 16,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/p204_operational_valuations/lean/OperationalValuations.lean",
+          "git_blob": "63304f1811bbb26c9214c166238ef5c5b0824e1d",
+          "role": "proof",
+          "line": 288,
+          "anchor": "operational_non_signaling_symmetric"
+        }
+      ]
+    },
+    {
+      "directory": "research/p208a_path_interference",
+      "dag": [
+        "OWE-6244"
+      ],
+      "finding": "The three-path inclusion–exclusion expression vanishes for the specified Gaussian-integer quadratic readout.",
+      "scope": "Addition of paths and the quadratic valuation are supplied. The quantifiers range over amplitudes in this algebra.",
+      "files": [
+        {
+          "path": "research/p208a_path_interference/lean/Inventory.lean",
+          "git_blob": "63db08c0b1d897690cd2ce626ee3aff7fb23b87c",
+          "role": "audit",
+          "line": 16,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/p208a_path_interference/lean/PathInterference.lean",
+          "git_blob": "168ebfa41bf02b9bea2aa246a5ab3137e85cbbc6",
+          "role": "proof",
+          "line": 184,
+          "anchor": "gauss_quadratic_valuation_I3_zero"
+        }
+      ]
+    },
+    {
+      "directory": "research/p208b_contextuality_nonlocality",
+      "dag": [
+        "DER-94"
+      ],
+      "finding": "A single global table would have to reconcile nine odd row contributions with twice an integer. The parity equations disagree.",
+      "scope": "The incidence data and the use of one shared assignment are essential. Changing answers between contexts changes the task.",
+      "files": [
+        {
+          "path": "research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean",
+          "git_blob": "9fdd0da707c2331399d22d62e0f708145aa45f51",
+          "role": "proof",
+          "line": 241,
+          "anchor": "cech_cochain_obstruction_nonzero"
+        },
+        {
+          "path": "research/p208b_contextuality_nonlocality/lean/Inventory.lean",
+          "git_blob": "5c290eac105d9d85793725aef9109483a8d867ef",
+          "role": "audit",
+          "line": 15,
+          "anchor": "run_cmd do"
+        }
+      ]
+    },
+    {
+      "directory": "research/p208c_commutator_tomography",
+      "dag": [
+        "DER-113"
+      ],
+      "finding": "The trace of a finite matrix commutator vanishes in the specified arithmetic. The archive also checks unbiasedness of named pairs of bases.",
+      "scope": "The matrix arithmetic and fixtures are declared. The trace obstruction supplies no general reconstruction algorithm.",
+      "files": [
+        {
+          "path": "research/p208c_commutator_tomography/lean/CommutatorTomography.lean",
+          "git_blob": "fcea483253250ce13a7d20510f6f4375fad1a8b6",
+          "role": "proof",
+          "line": 530,
+          "anchor": "mub4_3_4_unbiased"
+        },
+        {
+          "path": "research/p208c_commutator_tomography/lean/Inventory.lean",
+          "git_blob": "7d22b15e3ec4a399e807c5c1a9dd10fdb54a6c31",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        }
+      ]
+    },
+    {
+      "directory": "research/p209a_wigner_phase_space",
+      "dag": [
+        "DER-111"
+      ],
+      "finding": "Explicit order-three matrices verify the indicated phase-space covariance identities, including conjugation of Z by the given parity matrix.",
+      "scope": "Finite matrix equalities depend on the chosen representation. Compare the separate finite involution readout in DER-111.",
+      "files": [
+        {
+          "path": "research/p209a_wigner_phase_space/lean/Inventory.lean",
+          "git_blob": "6dd1056858179ea3d9276a30d141975e29b39a62",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/p209a_wigner_phase_space/lean/WignerPhaseSpace.lean",
+          "git_blob": "f0fa17df63314ad697c36064a41305e99a30c8c8",
+          "role": "proof",
+          "line": 277,
+          "anchor": "P3_gross_covariance_Z"
+        }
+      ]
+    },
+    {
+      "directory": "research/p209b_clifford_symplectic",
+      "dag": [
+        "DER-9802"
+      ],
+      "finding": "The matrices generated by the declared H and S operations stay in the stated finite symplectic set.",
+      "scope": "The theorem whose name mentions Eastin–Knill proves closure in this model. It does not quantify over quantum codes.",
+      "files": [
+        {
+          "path": "research/p209b_clifford_symplectic/lean/CliffordSymplectic.lean",
+          "git_blob": "54d66cc911026b1d10e094dc500d70cb3c57fe92",
+          "role": "proof",
+          "line": 244,
+          "anchor": "eastin_knill_finite_quotient_obstruction"
+        },
+        {
+          "path": "research/p209b_clifford_symplectic/lean/Inventory.lean",
+          "git_blob": "b24e73896a311bc450f0c3a3333e2e5a71c553ad",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        }
+      ]
+    },
+    {
+      "directory": "research/p209c_stabilizer_codes",
+      "dag": [
+        "DER-9822"
+      ],
+      "finding": "The archive evaluates syndrome columns for the stated Steane single-X errors and commutation checks in a finite torus fixture.",
+      "scope": "The stabilizers and error table are supplied. DER-9822 concerns a different stabilizer-state weight calculation.",
+      "files": [
+        {
+          "path": "research/p209c_stabilizer_codes/lean/Inventory.lean",
+          "git_blob": "b1cc9f3b598a9110411490bd2576425d01643b90",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/p209c_stabilizer_codes/lean/StabilizerCodes.lean",
+          "git_blob": "3e14ec288d1ea032ddf7703f5b3da62a69795ce9",
+          "role": "proof",
+          "line": 289,
+          "anchor": "steane_syn_x6"
+        }
+      ]
+    },
+    {
+      "directory": "research/p209d_nonclassical_horizons",
+      "dag": [
+        "DER-9803"
+      ],
+      "finding": "At ten branches of the specified doubling construction the declared count is 1,024, greater than 100. The file also gives the five-step comparison.",
+      "scope": "These are counts for the declared construction; an algorithm-independent complexity separation would require a lower bound for a comparison class.",
+      "files": [
+        {
+          "path": "research/p209d_nonclassical_horizons/lean/Inventory.lean",
+          "git_blob": "e028bf9e8ea8e2916612b18f8625aff675907446",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/p209d_nonclassical_horizons/lean/NonclassicalHorizons.lean",
+          "git_blob": "af675824d4f60505c736b0b54573ff5259bea225",
+          "role": "proof",
+          "line": 367,
+          "anchor": "gottesman_knill_separation"
+        }
+      ]
+    },
+    {
+      "directory": "research/qm_bridge",
+      "dag": [
+        "DER-111",
+        "DER-94"
+      ],
+      "finding": "The archive compares reversal-invariant amplitude readouts and gives a contextual parity example where independent answers succeed but a shared choice fails.",
+      "scope": "The reversal, value map, constraints and allowable assignments are inputs.",
+      "files": [
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge.lean",
+          "git_blob": "80c3d9ab58d5ab905ade607e00f783f866a97ecc",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ResearchQmBridge.Residual"
+        },
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge/AxiomReport.lean",
+          "git_blob": "27698ef5c1e7864028fc0def44b2d345cf97abd1",
+          "role": "audit",
+          "line": 4,
+          "anchor": "#print axioms ResearchQmBridge.Residual.challenge_iff_not_knows"
+        },
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge/Gauss.lean",
+          "git_blob": "41f6f4956fba69338ffda9e2bab9e1e02488f2b9",
+          "role": "proof",
+          "line": 113,
+          "anchor": "mu4_readout_values",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/ResearchQmBridge/Gauss.lean"
+          ]
+        },
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge/Instance.lean",
+          "git_blob": "d54bf17c4f6d6298c16b66e4154d9b67e173458f",
+          "role": "proof",
+          "line": 42,
+          "anchor": "instance_challenge"
+        },
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge/Multiplicity.lean",
+          "git_blob": "5adda8346fc864cb3a7df04e8d7e7c3612aafb66",
+          "role": "proof",
+          "line": 212,
+          "anchor": "finite_order_suffices"
+        },
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge/Parity.lean",
+          "git_blob": "4a9a353de5ff33f9c6c7f92a6eae6a13f7647730",
+          "role": "proof",
+          "line": 310,
+          "anchor": "contextValue_breaks_one"
+        },
+        {
+          "path": "research/qm_bridge/lean/ResearchQmBridge/Residual.lean",
+          "git_blob": "4cc9822ceefc400afa595b766f52136663950f75",
+          "role": "proof",
+          "line": 48,
+          "anchor": "challenge_or_knows"
+        }
+      ]
+    },
+    {
+      "directory": "research/target_b_dynamics",
+      "dag": [
+        "DER-126"
+      ],
+      "finding": "The archive separates two dyadic threads at a finite level and bounds runs for a specified cycle. Fuel starvation and a shift give separate obstructions.",
+      "scope": "A compatible thread and a thread generated by the specified update are different obligations.",
+      "files": [
+        {
+          "path": "research/target_b_dynamics/lean/Commute.lean",
+          "git_blob": "265bf898555c6dd516691c7f0cfa63ef0ad2b78d",
+          "role": "proof",
+          "line": 84,
+          "anchor": "shift_not_local_refusal"
+        },
+        {
+          "path": "research/target_b_dynamics/lean/Inventory.lean",
+          "git_blob": "96d164c661a9234634b9fd8ffdf75a5ef426a90e",
+          "role": "audit",
+          "line": 18,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/target_b_dynamics/lean/Limits.lean",
+          "git_blob": "e113f0805f0719111392eb2dd9b7d4462a751c61",
+          "role": "proof",
+          "line": 187,
+          "anchor": "threads_are_sequences"
+        },
+        {
+          "path": "research/target_b_dynamics/lean/Observe.lean",
+          "git_blob": "ced54d5bacd45ce14ff92c69a086d4fb04a25ae7",
+          "role": "proof",
+          "line": 359,
+          "anchor": "lost_fuel"
+        },
+        {
+          "path": "research/target_b_dynamics/lean/RationalBounds.lean",
+          "git_blob": "1ecc3c93c154d90e42aabb1af43593252d883535",
+          "role": "proof",
+          "line": 204,
+          "anchor": "dyadic_twins_separated"
+        }
+      ]
+    },
+    {
+      "directory": "research/two_theorems",
+      "dag": [
+        "DER-101",
+        "DER-142"
+      ],
+      "finding": "The archive derives finite-window capacity thresholds, sharp-observer factorization and a support-constrained diagonal escape criterion.",
+      "scope": "Each result uses a declared data set, observer or allowed support. The meaning of an absolute observer depends on which questions count.",
+      "files": [
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems.lean",
+          "git_blob": "404873378324ddf6e5b270aef3b09d54a448b5fc",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import ResearchTwoTheorems.Observer"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/AxiomReport.lean",
+          "git_blob": "221ba4d698de07c172d47e86d3f297055ec6ab10",
+          "role": "audit",
+          "line": 9,
+          "anchor": "#print axioms ResearchTwoTheorems.verdictB_false_iff_sigEq"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Capacity.lean",
+          "git_blob": "3989669cf67606bc3593ed7c64b66dfab5095213",
+          "role": "proof",
+          "line": 130,
+          "anchor": "exact_threshold"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Correspondence.lean",
+          "git_blob": "04e456c79b5170e829861f9e1fee9d9f97019e3e",
+          "role": "proof",
+          "line": 165,
+          "anchor": "sharp_identity_pullback"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean",
+          "git_blob": "db7e3068ee2ad9341778961ae5650390b1acd58d",
+          "role": "proof",
+          "line": 194,
+          "anchor": "lawful_no_escape"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/FiniteQuestions.lean",
+          "git_blob": "026e73b0fd1664e3616cc23b218b28eb610776cb",
+          "role": "proof",
+          "line": 159,
+          "anchor": "encoding_faithful"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Institution.lean",
+          "git_blob": "53dba6e412fec391221b8de77181c6c545644685",
+          "role": "proof",
+          "line": 507,
+          "anchor": "wise_of_represented"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Observer.lean",
+          "git_blob": "1c4c1b800bfd46ba8e794d79170ae6c3be1f53a1",
+          "role": "proof",
+          "line": 568,
+          "anchor": "absolute_observer_two_points",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/ResearchTwoTheorems/Observer.lean"
+          ]
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Reading.lean",
+          "git_blob": "3636229d75e3ec067feec81d5ee87e995cfa4c70",
+          "role": "proof",
+          "line": 534,
+          "anchor": "guess_witness"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/RegimeBridge.lean",
+          "git_blob": "b44674f39bbeafeeb35c36f221ac04ccab221af8",
+          "role": "proof",
+          "line": 297,
+          "anchor": "recollapse_witness_changes_views"
+        },
+        {
+          "path": "research/two_theorems/lean/ResearchTwoTheorems/Sufficiency.lean",
+          "git_blob": "2fac301342b55bd72fe845761754dc1573ca0f14",
+          "role": "proof",
+          "line": 213,
+          "anchor": "sharpObserver_congr"
+        }
+      ]
+    },
+    {
+      "directory": "research/x300_observer_information",
+      "dag": [
+        "DER-05"
+      ],
+      "finding": "Erasing every element of a finite carrier to zero gives the same image for every input. The archive contrasts this with reversible reports.",
+      "scope": "The finite carrier and erasing function are explicit. A many-to-one report alone cannot select its input.",
+      "files": [
+        {
+          "path": "research/x300_observer_information/lean/Inventory.lean",
+          "git_blob": "23c587d19c3b88679f9d0d1f7fb7c8837618cb8a",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms channel_compose_assoc"
+        },
+        {
+          "path": "research/x300_observer_information/lean/ObserverInformation.lean",
+          "git_blob": "c7773932c64636912e028c6e40441989cfa81eb4",
+          "role": "proof",
+          "line": 242,
+          "anchor": "erasure_image_singleton"
+        }
+      ]
+    },
+    {
+      "directory": "research/x301_formal_semantics",
+      "dag": [
+        "OWE-3714",
+        "DER-123"
+      ],
+      "finding": "The grounding rule refuses a declared panel illusion and records its reason; the refusal preserves the modeled state.",
+      "scope": "Truth in the model, reference under allowed interventions, and what a panel authorizes are distinct checks.",
+      "files": [
+        {
+          "path": "research/x301_formal_semantics/lean/FormalSemantics.lean",
+          "git_blob": "542280ba703099ea964d27e887759f79b2fbfa90",
+          "role": "proof",
+          "line": 662,
+          "anchor": "refusal_preserves_state"
+        },
+        {
+          "path": "research/x301_formal_semantics/lean/Inventory.lean",
+          "git_blob": "8450d177ac2b47d896e88a59ff59a28d931f1c43",
+          "role": "audit",
+          "line": 6,
+          "anchor": "#print axioms truth_val_le_refl"
+        }
+      ]
+    },
+    {
+      "directory": "research/x302_operational_reasoning",
+      "dag": [
+        "OWE-3718"
+      ],
+      "finding": "A derivation tree gives a true conclusion under every valuation satisfying its axioms and the hypotheses used by that tree.",
+      "scope": "Soundness quantifies over models satisfying those inputs. Retractions use the supplied support list.",
+      "files": [
+        {
+          "path": "research/x302_operational_reasoning/lean/Inventory.lean",
+          "git_blob": "3adb7345bfc750a4f03ebf2c34eed6b5e0e8eebf",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms axiom_leaf_support_empty"
+        },
+        {
+          "path": "research/x302_operational_reasoning/lean/OperationalReasoning.lean",
+          "git_blob": "263bfeebbee91ceded5adafba411e316f5b44f3d",
+          "role": "proof",
+          "line": 305,
+          "anchor": "retraction_restores_consistency"
+        }
+      ]
+    },
+    {
+      "directory": "research/x303_bounded_agency",
+      "dag": [
+        "DER-123"
+      ],
+      "finding": "A licensed action preserves the supplied viability condition. Refused actions preserve state, and the model proves monotonic fuel accounting.",
+      "scope": "The viability envelope, licenses, action prices and fuel are inputs.",
+      "files": [
+        {
+          "path": "research/x303_bounded_agency/lean/BoundedAgency.lean",
+          "git_blob": "9731f390463ced09d8eec276a50d2b8141c29fa3",
+          "role": "proof",
+          "line": 553,
+          "anchor": "pareto_dominance_asymmetric"
+        },
+        {
+          "path": "research/x303_bounded_agency/lean/Inventory.lean",
+          "git_blob": "4b659c20af97832274f8b73fe1d2a0adceb8ea3c",
+          "role": "audit",
+          "line": 6,
+          "anchor": "#print axioms viability_preservation"
+        }
+      ]
+    },
+    {
+      "directory": "research/x310_vertical_integration",
+      "dag": [
+        "DER-128",
+        "DER-123"
+      ],
+      "finding": "Disjoint local readouts commute in the combined substrate. The Boolean viability premise directly gives the corresponding proposition.",
+      "scope": "The integration supplies its own substrate and rule interfaces. Named layers still require matched types and evidence for uses outside this model.",
+      "files": [
+        {
+          "path": "research/x310_vertical_integration/lean/Inventory.lean",
+          "git_blob": "ec84454e6dea2f1e17780edcb0a06ce7daf77785",
+          "role": "audit",
+          "line": 6,
+          "anchor": "#print axioms end_to_end_commutation"
+        },
+        {
+          "path": "research/x310_vertical_integration/lean/VerticalIntegration.lean",
+          "git_blob": "8e7ce14feb2e8e4666f30d16927b8c8b21b2d15f",
+          "role": "proof",
+          "line": 797,
+          "anchor": "readout1_readout2_comm"
+        }
+      ]
+    }
+  ]
+}

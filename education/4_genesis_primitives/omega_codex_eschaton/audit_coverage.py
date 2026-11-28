@@ -38,6 +38,38 @@ def genesis_objects(tree_file, root_id):
     return objects
 
 
+def audit_research_partition(ledger, genesis, reviewed_dirs, source_dir, nodes):
+    support = json.loads((HERE / ledger["research_support_review"]).read_text(encoding="utf-8"))
+    require(support["story"] == "S6.4" and support["source_revision"] == ledger["repositories"]["19L57G1"],
+            "Research support review revision")
+    require(support["research_tree"] == genesis["research"]["sha"], "Research tree differs")
+    leaves = {p for p, obj in genesis.items() if p.startswith("research/") and obj["type"] == "blob"}
+    directories = {"/".join(p.split("/")[:2]) for p in leaves if p.count("/") >= 2}
+    lean_dirs = {"/".join(p.split("/")[:2]) for p in leaves if p.endswith(".lean")}
+    require(reviewed_dirs == lean_dirs, "Unreviewed Lean research project")
+    projects = support["projects"]
+    remaining = [row["directory"] for row in projects]
+    require(len(remaining) == len(set(remaining)) and set(remaining) == directories - lean_dirs,
+            "Research support directories differ")
+    for row in projects:
+        directory = row["directory"]
+        require(row["git_tree"] == genesis[directory]["sha"], directory)
+        require(row["files"] == sum(p.startswith(directory + "/") for p in leaves), directory)
+        require(row["dag"] and set(row["dag"]) <= nodes and row["finding"].strip() and row["disposition"].strip(), directory)
+        source = row["source"]
+        require(source.startswith(directory + "/") and row["git_blob"] == genesis[source]["sha"], source)
+        require(row["line"] >= 1 and row["anchor"].strip(), source)
+        if source_dir is not None:
+            data = (source_dir / source).read_bytes()
+            digest = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+            require(digest == row["git_blob"] and data.decode("utf-8").splitlines()[row["line"] - 1].strip() == row["anchor"], source)
+    roots = support["root_files"]
+    require(roots == [{"path": p, "git_blob": genesis[p]["sha"]} for p in sorted(leaves) if p.count("/") == 1],
+            "Research root files differ")
+    require(len(leaves) == support["tracked_files"] and sum(p.endswith(".lean") for p in leaves) == support["lean_files"],
+            "Research file counts differ")
+
+
 def audit_content_reviews(ledger, genesis, source_dir):
     results = []
     seen = set()
@@ -77,6 +109,7 @@ def audit_content_reviews(ledger, genesis, source_dir):
                             f"Source anchor mismatch: {path}")
             count += len(files)
         results.append((scope["story"], len(projects), count))
+    audit_research_partition(ledger, genesis, seen, source_dir, nodes)
     return results
 
 

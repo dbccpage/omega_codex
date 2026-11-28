@@ -37,6 +37,7 @@ python education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py gen
 - **[How many ways can two entries tell 1 from 2?](Reading_F_Classes.md)** — Tests the arity bound behind five Reading F repairs and maps 18 research directories.
 - **[What can the last page of a history tell you?](Succession_and_Duration.md)** — Replays the same ending with different gaps and maps the 35 execution and succession projects.
 - **[Can you read the inside from the boundary?](Transport_and_Obstruction.md)** — Compares the outer loop with its two faces and traces the 19 transport, parity and cost projects.
+- **[What does a zero report let you conclude?](Observer_Visibility.md)** — Tests how large a difference a zero report can hide and completes the pinned research inventory.
 - **[Classroom checks](lesson_checks.py)** — Run the finite examples and packet hash audit. The [committed report](verification/local_python.json) lists each check and its result.
 - **[machine_context.json](machine_context.json)** — Pinned source/receipt SHA-256 digests, 75-file `Derivation/` census (62 umbrella + `LocalStrategy` + 12 `ParkedAudit`), and lesson declaration map.
 - **[verification/local_python.json](verification/local_python.json)** — Deterministic output of `python lesson_checks.py`.

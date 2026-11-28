@@ -32134,7 +32134,10 @@
         ],
         "doc_refs": [
           "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md"
+          "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Observer_Visibility.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4_support.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/information/observer_coverage.rs"
