@@ -1,5 +1,6 @@
 {
   "audit_verification": {
+    "all_five_manifest_artifacts_match_committed_git_bytes": true,
     "census_check": "PASS",
     "census_generation": "PASS",
     "changed_review_rows": 1,
@@ -29,12 +30,20 @@
       "sha256": "4d42dd4c2e61fe95c0733a0715debf3c47f938a3952563f3982c32ae9cc0809c"
     },
     "governance/rust/math_ownership/README.md": {
-      "bytes": 13360,
-      "sha256": "f1276b4b34b1789c37c8355eea32d865ff8762280a5decf667bf0928decfc3a8"
+      "bytes": 13999,
+      "sha256": "74be962c9983ae080fec50c7026c2d15c527bb31d465df4f55de3f06d893b3f4"
     },
     "governance/rust/math_ownership/SLICE_3_STANDARD_LP_DOT.md": {
-      "bytes": 1668,
-      "sha256": "85391492f82948f828724966d23d3b4bbba23d9fd74d87e342131175013dbbcf"
+      "bytes": 2332,
+      "sha256": "84af186c43d8a0b74dd7d881dd3f9d139fc0f09e9523cd72f7f43f471ef99d90"
+    },
+    "governance/rust/math_ownership/cargo_references.jsonl": {
+      "bytes": 750527,
+      "sha256": "b5ca038f56de68dd3506dd6dbeaf10581c674254c5ac69c0f7b360c087e29829"
+    },
+    "governance/rust/math_ownership/cargo_targets.jsonl": {
+      "bytes": 300884,
+      "sha256": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555"
     },
     "governance/rust/math_ownership/census.py": {
       "bytes": 26542,
@@ -52,6 +61,10 @@
       "bytes": 3613046,
       "sha256": "8f834a744c70d8ee3c7dd276985ab7e4f9b5d192a7fb18f4393a8deeb60449d5"
     },
+    "governance/rust/math_ownership/git_census.jsonl": {
+      "bytes": 428939,
+      "sha256": "14cfc8dca8075c92add6935d5bbf134043073c48df571ecdc21d6bfa4f507938"
+    },
     "governance/rust/math_ownership/inspection.py": {
       "bytes": 12372,
       "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
@@ -60,13 +73,17 @@
       "bytes": 14656,
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
     },
+    "governance/rust/math_ownership/membership_issues.jsonl": {
+      "bytes": 17183,
+      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
+    },
     "governance/rust/math_ownership/ownership.jsonl": {
-      "bytes": 6322663,
-      "sha256": "8d2fbedb746427dfba6d2bd1baabccfcbfdaffd23a2ce4b13c55bc7656878e4e"
+      "bytes": 6322758,
+      "sha256": "87bbd87a9df4b6103eb05429186121f5070cbebefbd575bdb2dd10e3152afee8"
     },
     "governance/rust/math_ownership/providers.jsonl": {
-      "bytes": 31610,
-      "sha256": "8f77253a6f04a52c64689387776d81cb9a43828f1b3550924ac538c0ce8f42a1"
+      "bytes": 31612,
+      "sha256": "0c0bcebc5ef72dd2fc11b22d5b289fd9911a78b0b725816fc02c98cbe6572173"
     },
     "governance/rust/math_ownership/requirements.txt": {
       "bytes": 64,
@@ -74,11 +91,11 @@
     },
     "governance/rust/math_ownership/review_progress.json": {
       "bytes": 1069,
-      "sha256": "25bd636638c84dc36a0b95faeeec7f4876afba28adfca5f0568a6137bfe1d6b6"
+      "sha256": "2dda8ea61ecfbbc0e6544cc8185497410546153e9cc1c9169ea6a302e8d8df77"
     },
     "governance/rust/math_ownership/reviews.jsonl": {
-      "bytes": 4467190,
-      "sha256": "011b4f6941f195f30f7524839ed2894c86e361698f83531a00e8eb3d971a2b2d"
+      "bytes": 4467285,
+      "sha256": "1b9fa07db496742dded2c01136bbd3ad06c609c7b007f9b6ab58cceb992617a4"
     },
     "governance/rust/math_ownership/slice3_inner_product_receipt.json": {
       "bytes": 21812,
@@ -115,21 +132,29 @@
   },
   "counts": {
     "catalog_entries": 26,
-    "dirty": 1543,
+    "dirty": 1542,
     "non_math": 3045,
-    "open_findings": 1552,
+    "open_findings": 1551,
     "pending": 0,
     "pure_math": 1673,
     "reviewed": 4718,
     "total_files": 4718
   },
   "limits": [
-    "The merged audit row previously missed this primitive duplicate. It is now explicitly recorded with a concrete pre-edit routine; the finding stays open until actual focused execution passes.",
+    "The newly identified finding is resolved after all eight actual focused unit passes. The mathematical source is verified; Vercel remains a separate failed merge check. The original pre-edit routine and prior verified receipts remain frozen.",
     "Standard form keeps minimization/equality constraints, unrestricted dual signs and existing scalar/candidate refusals. It is not substituted with the new max-form inequality verifier.",
     "The column conversion temporarily clones one rational per matrix row for each column; no allocation budget or bounded-memory claim is introduced. Provider length errors are unreachable under private shapes/candidate guards and map to the existing false refusal.",
     "Historical mutation/authority metadata and verified receipts remain frozen; no fresh execution of their complete campaigns is inferred. No theorem, full-workspace test or per-file 85 percent unit-only coverage result is claimed."
   ],
   "native_verification": {
+    "all_four_checks_green": false,
+    "canonical_provider_unit_methods": 1,
+    "ci_statuses": {
+      "Vercel": "failure: daily deployment quota",
+      "governance-audit": "success",
+      "lean": "success",
+      "rust": "success"
+    },
     "commands": [
       "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_solvers --lib solver_lp_standard_form::",
       "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths"
@@ -138,10 +163,360 @@
     "expected_canonical_provider_unit_methods": 1,
     "expected_selected_unit_methods": 8,
     "expected_solver_unit_methods": 7,
-    "failed": null,
-    "ignored": null,
+    "failed": 0,
+    "focused_unit_methods": 8,
+    "ignored": 0,
+    "job": "11ef96ac-4311-4c4f-9a81-09c5122da031",
     "local_builds": "No local native build resumed after the disk stop.",
-    "result": "pending_hosted_ci"
+    "merge_state": "pending; no merge or check bypass while required checks fail",
+    "new_consumer_unit_methods": 4,
+    "output_bindings": [
+      {
+        "bytes": 339152,
+        "result_target_kinds": [
+          "integration"
+        ],
+        "results": [
+          [
+            1,
+            0,
+            0,
+            0,
+            9
+          ]
+        ],
+        "sha256": "9aca6520e1e7ce03c54247026411aa8a3e9179f561303423eeb979dd4c5f8ce0",
+        "step": 106,
+        "test_names": [
+          "compiled_source_bindings_match_current_workspace"
+        ]
+      },
+      {
+        "bytes": 352843,
+        "result_target_kinds": [
+          "unit",
+          "integration"
+        ],
+        "results": [
+          [
+            3,
+            0,
+            0,
+            0,
+            269
+          ],
+          [
+            114,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sha256": "b3a86d09dc460a0a3669b78f270218ea0ea5252f7c7a281cd4b58570a80c664e",
+        "step": 107,
+        "test_names": [
+          "rational::checked_gcd_tests::positive_gcd_preserves_signs_zeros_and_signed_range",
+          "rational::checked_gcd_tests::positive_gcd_refuses_unrepresentable_magnitudes_and_both_zero",
+          "rational::checked_gcd_tests::positive_gcd_matches_bounded_independent_divisor_search",
+          "born_normalization_lift::canonical_gcd_refusals_preserve_claim_payloads",
+          "born_normalization_lift::integration_library",
+          "born_normalization_lift::negative_refusals",
+          "born_normalization_lift::e2e_discharge",
+          "born_normalization_lift::unit_certificate",
+          "buildability_criterion_hosts::e2e_discharge",
+          "buildability_criterion_hosts::integration_library",
+          "buildability_criterion_hosts::negative_refusals",
+          "buildability_criterion_hosts::unit_certificate",
+          "causal_order_tests::negative_refusals",
+          "causal_order_tests::unit_certificate",
+          "causal_price_list_tests::canonical_gcd_refusals_preserve_claim_payloads",
+          "causal_price_list_tests::e2e_discharge",
+          "causal_order_tests::integration_library",
+          "causal_order_tests::e2e_discharge",
+          "causal_price_list_tests::integration_library",
+          "causal_price_list_tests::negative_refusals",
+          "causal_price_list_tests::unit_certificate",
+          "certified_authority_fence::e2e_discharge",
+          "certified_authority_fence::integration_library",
+          "certified_authority_fence::negative_refusals",
+          "certified_authority_fence::unit_certificate",
+          "cochain_repair_capacity::e2e_discharge",
+          "cochain_repair_capacity::integration_library",
+          "cochain_repair_capacity::negative_refusals",
+          "cochain_repair_capacity::unit_certificate",
+          "commuting_observables_tests::e2e_discharge",
+          "commuting_observables_tests::integration_library",
+          "commuting_observables_tests::negative_refusals",
+          "commuting_observables_tests::unit_certificate",
+          "contextuality_obstruction_tests::integration_library",
+          "contextuality_obstruction_tests::negative_refusals",
+          "contextuality_obstruction_tests::unit_certificate",
+          "contextuality_obstruction_tests::e2e_discharge",
+          "diagonal_residual_density::e2e_discharge",
+          "diagonal_residual_density::integration_library",
+          "diagonal_residual_density::negative_refusals",
+          "diagonal_residual_density::unit_certificate",
+          "engine_bridge_tests::canonical_gcd_refusals_preserve_claim_payloads",
+          "engine_bridge_tests::e2e_discharge",
+          "engine_bridge_tests::integration_library",
+          "engine_bridge_tests::negative_refusals",
+          "engine_bridge_tests::unit_certificate",
+          "finite_descent_interface::e2e_discharge",
+          "finite_descent_interface::integration_library",
+          "finite_descent_interface::negative_refusals",
+          "finite_descent_interface::unit_certificate",
+          "finite_hilbert_boundary_hosts::negative_refusals",
+          "finite_hilbert_boundary_hosts::unit_certificate",
+          "finite_hilbert_boundary_hosts::e2e_discharge",
+          "finite_hilbert_boundary_hosts::integration_library",
+          "finite_m2_packet::canonical_gcd_refusals_preserve_claim_payloads",
+          "finite_m2_packet::negative_refusals",
+          "finite_m2_packet::unit_certificate",
+          "finite_qm_integration_tests::e2e_discharge",
+          "finite_qm_integration_tests::integration_library",
+          "finite_qm_integration_tests::negative_refusals",
+          "finite_qm_integration_tests::unit_certificate",
+          "finite_m2_packet::integration_library",
+          "finite_m2_packet::e2e_discharge",
+          "group_parameter_tests::integration_library",
+          "import_independence::e2e_discharge",
+          "import_independence::integration_library",
+          "import_independence::negative_refusals",
+          "import_independence::unit_certificate",
+          "ingredient_ladder::e2e_discharge",
+          "ingredient_ladder::integration_library",
+          "ingredient_ladder::negative_refusals",
+          "ingredient_ladder::unit_certificate",
+          "measurement_conditioning::canonical_gcd_refusals_preserve_claim_payloads",
+          "measurement_conditioning::e2e_discharge",
+          "group_parameter_tests::unit_certificate",
+          "group_parameter_tests::negative_refusals",
+          "measurement_conditioning::negative_refusals",
+          "measurement_conditioning::unit_certificate",
+          "measurement_conditioning::integration_library",
+          "no_signalling_rivals::negative_refusals",
+          "no_signalling_rivals::unit_certificate",
+          "obstruction_management_firewall::e2e_discharge",
+          "obstruction_management_firewall::integration_library",
+          "obstruction_management_firewall::negative_refusals",
+          "obstruction_management_firewall::unit_certificate",
+          "physics_route_parity::e2e_discharge",
+          "physics_route_parity::integration_library",
+          "physics_route_parity::negative_refusals",
+          "physics_route_parity::unit_certificate",
+          "quantum_correlation_tests::canonical_gcd_refusals_preserve_claim_payloads",
+          "group_parameter_tests::e2e_discharge",
+          "quantum_correlation_tests::integration_library",
+          "quantum_correlation_tests::e2e_discharge",
+          "quantum_correlation_tests::negative_refusals",
+          "quantum_correlation_tests::unit_certificate",
+          "residual_density_boundary::e2e_discharge",
+          "residual_density_boundary::integration_library",
+          "residual_density_boundary::negative_refusals",
+          "residual_density_boundary::unit_certificate",
+          "show_the_packet_protocol::e2e_discharge",
+          "show_the_packet_protocol::integration_library",
+          "show_the_packet_protocol::negative_refusals",
+          "show_the_packet_protocol::unit_certificate",
+          "suite_report::e2e_discharge",
+          "suite_report::integration_library",
+          "suite_report::negative_refusals",
+          "suite_report::unit_certificate",
+          "toric_regression::e2e_discharge",
+          "toric_regression::integration_library",
+          "toric_regression::negative_refusals",
+          "toric_regression::unit_certificate",
+          "tower_walk_registry::e2e_discharge",
+          "tower_walk_registry::integration_library",
+          "tower_walk_registry::negative_refusals",
+          "tower_walk_registry::unit_certificate",
+          "no_signalling_rivals::integration_library",
+          "no_signalling_rivals::e2e_discharge"
+        ]
+      },
+      {
+        "bytes": 517360,
+        "result_target_kinds": [
+          "unit",
+          "unit",
+          "integration"
+        ],
+        "results": [
+          [
+            1,
+            0,
+            0,
+            0,
+            271
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            1206
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sha256": "79b71e1184d555085bf3f160bd505ec4501b8a2dd46619d28a37a829b0a4c5ad",
+        "step": 108,
+        "test_names": [
+          "rational::tests::gcd_usize_boundary_contract",
+          "mub::odd_prime_weyl::tests::canonical_gcd_keeps_literal_weyl_counts",
+          "mub::odd_prime_weyl::tests::canonical_gcd_keeps_work_budget_refusal",
+          "mub::odd_prime_weyl::tests::odd_prime_schema_rejects_non_odd_primes",
+          "mub::odd_prime_weyl::tests::odd_prime_schemas_verify_for_sample_primes",
+          "negative_refusals",
+          "unit_certificate",
+          "integration_library",
+          "e2e_discharge"
+        ]
+      },
+      {
+        "bytes": 62332,
+        "result_target_kinds": [
+          "unit",
+          "unit",
+          "unit",
+          "integration",
+          "integration"
+        ],
+        "results": [
+          [
+            1,
+            0,
+            0,
+            0,
+            616
+          ],
+          [
+            7,
+            0,
+            0,
+            0,
+            114
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            39
+          ],
+          [
+            18,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "sha256": "826e9285e58f617617755da3fdd0595ab77025338d6f41be61b3914eadebeec8",
+        "step": 109,
+        "test_names": [
+          "exact_field::matrix::tests::dot_is_the_bilinear_sum_and_checks_lengths",
+          "phi1_certifier::phi1_form_tests::canonical_dot_lp_empty_dimensions_keep_zero_objectives",
+          "phi1_certifier::phi1_form_tests::canonical_dot_lp_objectives_are_sixteen",
+          "phi1_certifier::phi1_form_tests::canonical_dot_lp_shapes_refuse_before_arithmetic",
+          "phi1_certifier::phi1_form_tests::canonical_dot_lp_preserves_feasibility_and_gap_precedence",
+          "phi1_certifier::phi1_form_tests::test_perturbed_dual_refused",
+          "phi1_certifier::phi1_form_tests::test_valid_phi1_certificate",
+          "phi1_certifier::phi1_form_tests::verify_generators_uses_the_supplied_coboundaries",
+          "lorentz::l4_mutation_checks_bc422684::rejects_invalid_boundary_mutant",
+          "lorentz::math_ownership_dot_regressions::domain_refusals_keep_their_precedence",
+          "lorentz::math_ownership_dot_regressions::helper_small_shapes_and_nonsquare_speed_are_preserved",
+          "lorentz::math_ownership_dot_regressions::literal_boost_and_composed_gamma_keep_exact_values",
+          "a_mutated_boost_that_is_not_lorentz_is_refused",
+          "boost_constructors_refuse_bad_data",
+          "l4_boundary_admits_and_refuses_9a97ad20",
+          "conjugacy_classes_and_orders_in_so21_agree_with_those_of_pgl2",
+          "collinear_boosts_compose_by_multiplying_the_rapidity_ratios",
+          "rational_unit_vectors_are_unit_and_spatial_rotations_embed",
+          "polar_decomposition_is_unique_and_recovers_its_factors",
+          "the_canonical_boost_has_gamma_five_quarters_and_is_hyperbolic",
+          "no_power_of_a_nontrivial_boost_is_the_identity",
+          "so21_is_pgl2_through_the_adjoint_action_on_trace_zero_matrices",
+          "the_general_wigner_cosine_formula_matches_the_computed_rotation_in_2_and_3_space_dimensions",
+          "the_perpendicular_thomas_wigner_rotation_has_cosine_forty_over_forty_one",
+          "the_polar_decomposition_agrees_with_the_direct_planar_formula",
+          "the_rational_hyperbola_points_give_boosts_with_the_rapidity_group_law",
+          "the_rotation_cosine_reads_the_angle_in_two_and_three_dimensions",
+          "boost_powers_have_the_closed_form_and_stay_exact_past_i128",
+          "the_census_counts_finite_order_rotations_when_they_occur",
+          "the_census_finds_a_finite_order_rotation_only_for_collinear_pairs",
+          "l4_boundary_admits_and_refuses_38b69715",
+          "operational_limits_are_refused_before_work",
+          "test_t891_cross_language_parity",
+          "test_t892_mutation_1_identity_tested_by_tolerance",
+          "test_t892_mutation_3_hyperbolic_identity_checked_in_floating_point",
+          "test_t892_mutation_4_rotation_admitted_into_boost_search",
+          "test_t892_mutation_2_power_reduced_by_factor_not_present",
+          "powers_remain_exact_beyond_the_machine_integer_carrier",
+          "test_t890_b1_properties_and_power_sequence"
+        ]
+      },
+      {
+        "bytes": 64208,
+        "result_target_kinds": [
+          "unit",
+          "unit"
+        ],
+        "results": [
+          [
+            7,
+            0,
+            0,
+            0,
+            207
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            616
+          ]
+        ],
+        "sha256": "028cdd0dde87fe40850ac0556f686728118aae76209d8317906d4f465f7c22a4",
+        "step": 110,
+        "test_names": [
+          "solver_lp_standard_form::math_ownership_dot_regressions::shape_and_scalar_guards_precede_pairings",
+          "solver_lp_standard_form::math_ownership_dot_regressions::zero_dimensions_keep_vacuous_equalities_and_dual_bounds",
+          "solver_lp_standard_form::math_ownership_dot_regressions::literal_fractional_and_arbitrary_precision_values",
+          "solver_lp_standard_form::math_ownership_dot_regressions::constraints_objectives_and_negative_duals_keep_standard_form_terms",
+          "solver_lp_standard_form::tests::infeasible_unbounded_and_budget_are_distinct",
+          "solver_lp_standard_form::tests::exact_certificate_and_forged_dual",
+          "solver_lp_standard_form::tests::redundant_negative_rows_and_empty_program",
+          "exact_field::matrix::tests::dot_is_the_bilinear_sum_and_checks_lengths"
+        ]
+      }
+    ],
+    "repeated_methods": 1,
+    "result": "PASS",
+    "retained_solver_unit_methods": 3,
+    "selected_executions_by_target_kind": {
+      "integration": 146,
+      "unit": 28
+    },
+    "selected_test_executions": 174,
+    "tested_head": "1d8968eb900e171725c9440ee44a16c15ceb676b",
+    "unique_methods": 173,
+    "url": "https://app.circleci.com/workflow/f186c5f3-a350-474c-b654-0c0d23bf1d7c/job/11ef96ac-4311-4c4f-9a81-09c5122da031",
+    "workflow": "f186c5f3-a350-474c-b654-0c0d23bf1d7c"
   },
   "routines": "governance/rust/math_ownership/slice3_standard_lp_dot_routine.jsonl",
   "schema": "omega.rust-math-ownership.remediation/v1",
@@ -149,16 +524,21 @@
   "source_review": {
     "candidate_guard_prefix_byte_identical": true,
     "canonical_dot_callsites": 4,
+    "finding_resolved_after_actual_tests": true,
     "full_locked_metadata_packages": 369,
-    "native_execution": "pending_hosted_ci",
+    "github_review_threads": 0,
+    "github_reviews": 0,
+    "native_execution": "PASS at 1d8968eb9",
     "new_dependencies": 0,
     "new_unit_methods": 4,
     "other_original_function_bodies_byte_identical": 15,
     "parse": "PASS for Rust and YAML",
     "removed_private_helpers": 1,
     "retained_unit_methods": 3,
+    "review_actionable_findings": 0,
     "workspace_members": 92
   },
   "source_revision": "aa84e406eca38e7732e6dbdfd9bc285b9ec7314d",
-  "status": "in_progress"
+  "status": "verified",
+  "tested_head": "1d8968eb900e171725c9440ee44a16c15ceb676b"
 }

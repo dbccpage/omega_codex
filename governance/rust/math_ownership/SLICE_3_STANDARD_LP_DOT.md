@@ -25,3 +25,13 @@ The [receipt](slice3_standard_lp_dot_receipt.json) records source, artifact and
 execution bindings. Regenerate/check discovery and complete ownership, verify
 raw Git inputs, and keep all original verified receipts frozen. No local
 native build resumes; per-file 85 percent unit-only coverage remains outstanding.
+
+Hosted execution at `1d8968eb9` passed all eight selected unit methods: seven
+solver methods, including the four new regressions, and one canonical dot.
+All retained selected groups passed too: 174 executions, with the dot method
+repeated once across commands. The exact Cargo-target breakdown is 28 unit
+executions and 146 integration executions. Zero failures or ignores occurred.
+The standard-form primitive finding is resolved and its file is clean. Rust,
+governance and Lean passed; the separate Vercel quota failure still holds the
+PR from merge. Original receipts and the pre-edit routine remain frozen, and
+per-file unit-only coverage remains unmeasured.

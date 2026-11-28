@@ -220,6 +220,16 @@ are not outcomes of this slice.
 The independent [standard-form LP pairing batch](SLICE_3_STANDARD_LP_DOT.md)
 retires a newly identified generic dot duplicate while preserving the solver's
 equality/minimization and unrestricted-dual contract. Its [receipt](slice3_standard_lp_dot_receipt.json)
-keeps native verification pending until the seven solver unit methods and the
-existing canonical provider method execute. This is separate from the new
+records the actual pass of seven solver unit methods and the existing canonical
+provider method. This is separate from the new
 max-form API and introduces no dependency.
+
+Hosted execution at `1d8968eb9` passed all eight selected unit methods: seven
+solver methods, including the four new regressions, and one canonical dot.
+All retained selected groups passed too: 174 executions, with the dot method
+repeated once across commands. The exact Cargo-target breakdown is 28 unit
+executions and 146 integration executions. Zero failures or ignores occurred.
+The standard-form primitive finding is resolved and its file is clean. Rust,
+governance and Lean passed; the separate Vercel quota failure still holds the
+PR from merge. Original receipts and the pre-edit routine remain frozen, and
+per-file unit-only coverage remains unmeasured.
