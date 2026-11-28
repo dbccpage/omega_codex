@@ -1435,3 +1435,13 @@ roots = ["OmegaCodexEschaton.FactorDomains"]
 name = "EschatonFactorDomainsCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.FactorDomainsCompat"]
+
+[[lean_lib]]
+name = "EschatonObserverPairs"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObserverPairs"]
+
+[[lean_lib]]
+name = "EschatonObserverPairsCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObserverPairsCompat"]
