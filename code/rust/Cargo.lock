@@ -907,6 +907,7 @@ dependencies = [
  "engine_functional",
  "engine_homology",
  "engine_kernel",
+ "engine_number_theory",
  "governance",
  "linear_algebra",
  "num-bigint",

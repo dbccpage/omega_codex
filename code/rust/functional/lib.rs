@@ -61,8 +61,7 @@ pub use xi::{DensityLift, XiBounds, XiFunctional, XiResult};
 /// Sum of three integer numerators over one positive common denominator, reduced by gcd.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct FunctionalSumWitness {
-    numerator: i64,
-    denominator: i64,
+    ratio: num_rational::Rational64,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -84,21 +83,6 @@ impl std::fmt::Display for FunctionalSumError {
 
 impl std::error::Error for FunctionalSumError {}
 
-fn gcd_i64(mut a: i64, mut b: i64) -> Result<i64, FunctionalSumError> {
-    a = a.checked_abs().ok_or(FunctionalSumError::Overflow)?;
-    b = b.checked_abs().ok_or(FunctionalSumError::Overflow)?;
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 {
-        Ok(1)
-    } else {
-        Ok(a)
-    }
-}
-
 impl FunctionalSumWitness {
     pub fn try_sum(
         first: i64,
@@ -113,7 +97,8 @@ impl FunctionalSumWitness {
             .checked_add(second)
             .and_then(|partial| partial.checked_add(third))
             .ok_or(FunctionalSumError::Overflow)?;
-        let divisor = gcd_i64(sum, denominator)?;
+        let divisor = engine_number_theory::rational::checked_positive_gcd_i64(sum, denominator)
+            .map_err(|_| FunctionalSumError::Overflow)?;
         let numerator = sum
             .checked_div(divisor)
             .ok_or(FunctionalSumError::Overflow)?;
@@ -121,13 +106,12 @@ impl FunctionalSumWitness {
             .checked_div(divisor)
             .ok_or(FunctionalSumError::Overflow)?;
         Ok(Self {
-            numerator,
-            denominator,
+            ratio: num_rational::Rational64::new_raw(numerator, denominator),
         })
     }
 
     pub fn parts(&self) -> (i64, i64) {
-        (self.numerator, self.denominator)
+        (*self.ratio.numer(), *self.ratio.denom())
     }
 }
 
@@ -147,3 +131,69 @@ mod l4_mutation_checks_36b5a1d6 {
 pub mod operator_theory;
 
 pub mod group_parameter;
+
+#[cfg(test)]
+mod functional_sum_math_ownership {
+    use super::{FunctionalSumError, FunctionalSumWitness};
+
+    #[test]
+    fn signed_sums_and_cancellation_have_canonical_parts() {
+        for (a, b, c, d, expected) in [
+            (3, 6, -3, 12, (1, 2)),
+            (-3, -6, 3, 12, (-1, 2)),
+            (9, -4, -5, 27, (0, 1)),
+            (0, 0, 0, i64::MAX, (0, 1)),
+        ] {
+            let witness = FunctionalSumWitness::try_sum(a, b, c, d).unwrap();
+            assert_eq!(witness.parts(), expected);
+            let copied = witness;
+            assert_eq!(copied, witness);
+        }
+    }
+
+    #[test]
+    fn denominator_refusal_precedes_overflow_and_keeps_display() {
+        for denominator in [0, -1, i64::MIN] {
+            assert_eq!(
+                FunctionalSumWitness::try_sum(i64::MAX, 1, 0, denominator),
+                Err(FunctionalSumError::NonPositiveDenominator)
+            );
+        }
+        assert_eq!(
+            FunctionalSumError::NonPositiveDenominator.to_string(),
+            "NonPositiveDenominator"
+        );
+        assert_eq!(FunctionalSumError::Overflow.to_string(), "Overflow");
+    }
+
+    #[test]
+    fn intermediate_addition_and_minimum_magnitude_refuse() {
+        for (a, b, c, d) in [
+            (i64::MAX, 1, -1, 1),
+            (i64::MIN, -1, 1, 1),
+            (i64::MAX, 0, 1, 1),
+            (i64::MIN, 0, 0, 1),
+            (i64::MIN, 0, 0, 2),
+        ] {
+            assert_eq!(
+                FunctionalSumWitness::try_sum(a, b, c, d),
+                Err(FunctionalSumError::Overflow)
+            );
+        }
+    }
+
+    #[test]
+    fn maximum_magnitudes_and_checked_cancellation_stay_representable() {
+        for (a, b, c, d, expected) in [
+            (i64::MAX, 0, 0, i64::MAX, (1, 1)),
+            (-i64::MAX, 0, 0, i64::MAX, (-1, 1)),
+            (i64::MAX, -i64::MAX, 1, i64::MAX, (1, i64::MAX)),
+            (i64::MIN, 1, 0, i64::MAX, (-1, 1)),
+        ] {
+            assert_eq!(
+                FunctionalSumWitness::try_sum(a, b, c, d).unwrap().parts(),
+                expected
+            );
+        }
+    }
+}

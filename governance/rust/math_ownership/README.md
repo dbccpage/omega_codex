@@ -124,6 +124,10 @@ The [science reconciliation](science_gcd_reconciliation_verification.json) recor
 separately proves the unchanged dependency closures and reuses the 43 science
 unit passes.
 
+The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64 Euclidean loop in exact Smith-form class counts and calls the actual number-theory API. Two provider and two consumer unit methods passed locally. The [local verification](holonomy_gcd_local_verification.json) closes the finding while preserving the original routine and publication receipt. All fifty-four other original function bodies remain unchanged.
+
+The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) uses the actual canonical math owner while preserving its recorded caller contracts. 7 local unit and 0 integration methods passed, with zero failed or ignored. Its [local verification](functional_sum_local_verification.json) records the exact source and raw logs, preserves original publication/hosted evidence, and verifies the selected remediation. Per-file unit-only coverage remains unmeasured.
+
 The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) retires private coefficient kernels in NMR and the H3 seed integration oracle. Both call the real combinatorics API within their checked bounds. Original plans and publication receipt remain frozen. Seven focused unit methods and one integration method await local verification on the combined source.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
