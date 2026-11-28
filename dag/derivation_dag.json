@@ -144560,7 +144560,15 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/shortlist_44/README.md"
+          "dag/derivations/integration/shortlist_44/README.md",
+          "dag/derivations/integration/shortlist_44/der_16405_common_refinement.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Closure_Continuation.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+          "lean4/OmegaCodexEschaton/ClosureContinuation.lean"
         ]
       }
     },

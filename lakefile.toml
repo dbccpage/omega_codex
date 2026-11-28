@@ -1510,3 +1510,13 @@ roots = ["OmegaCodexEschaton.StageRefinement"]
 name = "EschatonStageRefinementCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.StageRefinementCompat"]
+
+[[lean_lib]]
+name = "EschatonThreePointMapInvalidation"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ThreePointMapInvalidation"]
+
+[[lean_lib]]
+name = "EschatonClosureContinuation"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ClosureContinuation"]

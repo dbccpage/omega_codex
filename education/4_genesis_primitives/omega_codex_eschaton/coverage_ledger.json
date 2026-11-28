@@ -3938,6 +3938,483 @@
       "dag": [
         "DER-05"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
+      "git_blob": "df90b45857e6f0794e97e125c485cc45d01d1fc3",
+      "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
+      "imports": [
+        "Derivation.DiffInterface"
+      ],
+      "declarations": {
+        "DiffInterface.ClosureStep.PreservesMaps": {
+          "line": 10,
+          "source_signature": "def PreservesMaps (C : ClosureStep S G) : Prop"
+        },
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps": {
+          "line": 14,
+          "source_signature": "theorem preservesMaps_iff_exists_stageMaps (C : ClosureStep S G) :\n    C.PreservesMaps ↔ ∃ H : StageMaps C.apply, H.maps = G.maps"
+        }
+      },
+      "holds_on": [
+        "one specified stage, closure step and original list of maps",
+        "map preservation on live inputs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "correspondence": "source_equality",
+      "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "git_blob": "dd032c880a3c3e4e75a54b13aec99685950ace30",
+      "sha256_lf": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+      "imports": [
+        "Derivation.DiffInterface"
+      ],
+      "declarations": {
+        "DiffInterface.ClosureStep.PreservesMaps": {
+          "line": 10,
+          "source_signature": "def PreservesMaps (C : ClosureStep S G) : Prop"
+        },
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps": {
+          "line": 14,
+          "source_signature": "theorem preservesMaps_iff_exists_stageMaps (C : ClosureStep S G) :\n    C.PreservesMaps ↔ ∃ H : StageMaps C.apply, H.maps = G.maps"
+        }
+      },
+      "holds_on": [
+        "one specified stage, closure step and original list of maps",
+        "map preservation on live inputs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "correspondence": "source_equality",
+      "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ],
+      "evidence": "verification/three_point_map_invalidation.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
+      "git_blob": "df90b45857e6f0794e97e125c485cc45d01d1fc3",
+      "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
+      "imports": [
+        "Derivation.DiffInterface"
+      ],
+      "declarations": {
+        "DiffInterface.ThreePoint.oldView": {
+          "line": 37,
+          "source_signature": "def oldView (_ : Fin 3) : Nat"
+        },
+        "DiffInterface.ThreePoint.newView": {
+          "line": 39,
+          "source_signature": "def newView (x : Fin 3) : Nat"
+        },
+        "DiffInterface.ThreePoint.g": {
+          "line": 42,
+          "source_signature": "def g (x : Fin 3) : Fin 3"
+        },
+        "DiffInterface.ThreePoint.D": {
+          "line": 45,
+          "source_signature": "def D (x y : Fin 3) : Prop"
+        },
+        "DiffInterface.ThreePoint.S": {
+          "line": 48,
+          "source_signature": "def S : Stage (Fin 3) (Nat × Nat)"
+        },
+        "DiffInterface.ThreePoint.G": {
+          "line": 88,
+          "source_signature": "def G : StageMaps S"
+        },
+        "DiffInterface.ThreePoint.C": {
+          "line": 98,
+          "source_signature": "def C : ClosureStep S G"
+        },
+        "DiffInterface.ThreePoint.no_active_after": {
+          "line": 107,
+          "source_signature": "theorem no_active_after : ∀ x y, ¬ ActiveObstruction C.apply x y"
+        },
+        "DiffInterface.ThreePoint.g_mem": {
+          "line": 114,
+          "source_signature": "theorem g_mem : g ∈ G.maps"
+        },
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample": {
+          "line": 119,
+          "source_signature": "theorem g_zero_pres_counterexample :\n    g ∈ G.maps ∧\n    C.apply.live 0 ∧ C.apply.live 1 ∧\n    ZeroRel C.apply.obs 0 1 ∧\n    ¬ ZeroRel C.apply.obs (g 0) (g 1)"
+        },
+        "DiffInterface.ThreePoint.not_preservesMaps": {
+          "line": 129,
+          "source_signature": "theorem not_preservesMaps : ¬ C.PreservesMaps"
+        },
+        "DiffInterface.ThreePoint.no_same_list_stageMaps": {
+          "line": 134,
+          "source_signature": "theorem no_same_list_stageMaps :\n    ¬ ∃ H : StageMaps C.apply, H.maps = G.maps"
+        },
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": {
+          "line": 147,
+          "source_signature": "theorem eq_of_preserves_g_and_separates\n    (r : Fin 3 → Fin 3 → Prop) (hr : Equivalence r)\n    (hmap : ∀ x y, r x y → r (g x) (g y))\n    (h12 : ¬ r 1 2) :\n    ∀ x y, r x y ↔ x = y"
+        }
+      },
+      "holds_on": [
+        "one specified stage, closure step and original list of maps",
+        "map preservation on live inputs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "correspondence": "source_equality",
+      "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "git_blob": "dd032c880a3c3e4e75a54b13aec99685950ace30",
+      "sha256_lf": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+      "imports": [
+        "Derivation.DiffInterface"
+      ],
+      "declarations": {
+        "DiffInterface.ThreePoint.oldView": {
+          "line": 37,
+          "source_signature": "def oldView (_ : Fin 3) : Nat"
+        },
+        "DiffInterface.ThreePoint.newView": {
+          "line": 39,
+          "source_signature": "def newView (x : Fin 3) : Nat"
+        },
+        "DiffInterface.ThreePoint.g": {
+          "line": 42,
+          "source_signature": "def g (x : Fin 3) : Fin 3"
+        },
+        "DiffInterface.ThreePoint.D": {
+          "line": 45,
+          "source_signature": "def D (x y : Fin 3) : Prop"
+        },
+        "DiffInterface.ThreePoint.S": {
+          "line": 48,
+          "source_signature": "def S : Stage (Fin 3) (Nat × Nat)"
+        },
+        "DiffInterface.ThreePoint.G": {
+          "line": 88,
+          "source_signature": "def G : StageMaps S"
+        },
+        "DiffInterface.ThreePoint.C": {
+          "line": 98,
+          "source_signature": "def C : ClosureStep S G"
+        },
+        "DiffInterface.ThreePoint.no_active_after": {
+          "line": 107,
+          "source_signature": "theorem no_active_after : ∀ x y, ¬ ActiveObstruction C.apply x y"
+        },
+        "DiffInterface.ThreePoint.g_mem": {
+          "line": 114,
+          "source_signature": "theorem g_mem : g ∈ G.maps"
+        },
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample": {
+          "line": 119,
+          "source_signature": "theorem g_zero_pres_counterexample :\n    g ∈ G.maps ∧\n    C.apply.live 0 ∧ C.apply.live 1 ∧\n    ZeroRel C.apply.obs 0 1 ∧\n    ¬ ZeroRel C.apply.obs (g 0) (g 1)"
+        },
+        "DiffInterface.ThreePoint.not_preservesMaps": {
+          "line": 129,
+          "source_signature": "theorem not_preservesMaps : ¬ C.PreservesMaps"
+        },
+        "DiffInterface.ThreePoint.no_same_list_stageMaps": {
+          "line": 134,
+          "source_signature": "theorem no_same_list_stageMaps :\n    ¬ ∃ H : StageMaps C.apply, H.maps = G.maps"
+        },
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": {
+          "line": 147,
+          "source_signature": "theorem eq_of_preserves_g_and_separates\n    (r : Fin 3 → Fin 3 → Prop) (hr : Equivalence r)\n    (hmap : ∀ x y, r x y → r (g x) (g y))\n    (h12 : ¬ r 1 2) :\n    ∀ x y, r x y ↔ x = y"
+        }
+      },
+      "holds_on": [
+        "one specified stage, closure step and original list of maps",
+        "map preservation on live inputs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "correspondence": "source_equality",
+      "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ],
+      "evidence": "verification/three_point_map_invalidation.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "git_blob": "bc7c35aa57fd6cf22650351c2da09a15f072da50",
+      "sha256_lf": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
+      "imports": [
+        "OmegaCodexEschaton.ThreePointMapInvalidation",
+        "Derivation.QuotientRetention",
+        "Derivation.ResidualClosure"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ClosureContinuation.repaired": {
+          "line": 12,
+          "source_signature": "def repaired : ClosureStep S G"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.repair_carries_list": {
+          "line": 23,
+          "source_signature": "theorem repair_carries_list : ∃ H : StageMaps repaired.apply, H.maps = G.maps"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.repair_splits_old_class": {
+          "line": 28,
+          "source_signature": "theorem repair_splits_old_class :\n    ¬ Function.Injective (QuotientRetention.collapseMap\n      (fine"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.face": {
+          "line": 36,
+          "source_signature": "def face (n : Nat) : Nat"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.moved": {
+          "line": 37,
+          "source_signature": "def moved (n : Nat) : Nat"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.domain": {
+          "line": 38,
+          "source_signature": "def domain : List Nat"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.failedPair": {
+          "line": 40,
+          "source_signature": "def failedPair : DirectionalResidual domain face moved"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.symmetry_break": {
+          "line": 43,
+          "source_signature": "theorem symmetry_break : Nonempty (InternalSymmetryBreak domain face moved)"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.repair_closes_current": {
+          "line": 47,
+          "source_signature": "theorem repair_closes_current :\n    classCount domain [face] < classCount domain [id] ∧\n      ¬ Nonempty (DirectionalResidual domain id moved) ∧\n      ¬ Nonempty (InternalSymmetryBreak domain id moved)"
+        },
+        "OmegaCodexEschaton.ClosureContinuation.transported_pair_blocks": {
+          "line": 59,
+          "source_signature": "theorem transported_pair_blocks {Y : Type} {R : Type} (O : DiffObs Y R)\n    (embed : Fin 3 → Y) (act : Y → Y) (live : Y → Prop)\n    (live0 : live (embed 0)) (live1 : live (embed 1))\n    (zero01 : ZeroRel O (embed 0) (embed 1))\n    (apart02 : ¬ ZeroRel O (embed 0) (embed 2))\n    (at0 : act (embed 0) = embed (g 0)) (at1 : act (embed 1) = embed (g 1)) :\n    ¬ ∀ a b, live a → live b → ZeroRel O a b → ZeroRel O (act a) (act b)"
+        }
+      },
+      "holds_on": [
+        "one specified stage, closure step and original list of maps",
+        "map preservation on live inputs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Constructs a same-carrier repair and transports the old obstruction under the displayed live, action and observation conditions.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ],
+      "evidence": "verification/closure_continuation.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ClosureSymmetry.lean",
+      "git_blob": "72e1e90c18c5b5ad7bf57a217e71c6934b0d77f0",
+      "sha256_lf": "f1fcba4787d9b409e75185f83693eeb6d8f1c1088e60e080a31eb178230632b7",
+      "imports": [
+        "Derivation.PresentationRelativity"
+      ],
+      "declarations": {
+        "ClosureSymmetry.closure_failure_iff_internal_symmetry_break": {
+          "line": 154,
+          "source_signature": "theorem closure_failure_iff_internal_symmetry_break\n    (D : List Nat) (p q : Nat → Nat) :\n    (¬ FactorsOn D p q) ↔\n      Nonempty (InternalSymmetryBreak D p q)"
+        },
+        "ClosureSymmetry.residual_refutes_factorization": {
+          "line": 141,
+          "source_signature": "theorem residual_refutes_factorization\n    {D : List Nat} {p q : Nat → Nat}\n    (r : DirectionalResidual D p q) :\n    ¬ FactorsOn D p q"
+        }
+      },
+      "holds_on": [
+        "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Applies the named archived result to the reports before and after the three-point update.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ClosureSymmetry.lean",
+      "git_blob": "72e1e90c18c5b5ad7bf57a217e71c6934b0d77f0",
+      "sha256_lf": "f1fcba4787d9b409e75185f83693eeb6d8f1c1088e60e080a31eb178230632b7",
+      "imports": [
+        "Derivation.PresentationRelativity"
+      ],
+      "declarations": {
+        "ClosureSymmetry.closure_failure_iff_internal_symmetry_break": {
+          "line": 154,
+          "source_signature": "theorem closure_failure_iff_internal_symmetry_break\n    (D : List Nat) (p q : Nat → Nat) :\n    (¬ FactorsOn D p q) ↔\n      Nonempty (InternalSymmetryBreak D p q)"
+        },
+        "ClosureSymmetry.residual_refutes_factorization": {
+          "line": 141,
+          "source_signature": "theorem residual_refutes_factorization\n    {D : List Nat} {p q : Nat → Nat}\n    (r : DirectionalResidual D p q) :\n    ¬ FactorsOn D p q"
+        }
+      },
+      "holds_on": [
+        "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Applies the named archived result to the reports before and after the three-point update.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/QuotientRetention.lean",
+      "git_blob": "6b502471fb5d23374e7a57e2017cb13effdcfd01",
+      "sha256_lf": "fe38f8acab7ff1eaa508f8ddb2c89b0559e29d6f8b25ff213b5efe609155a4df",
+      "imports": [
+        "Derivation.PresentationDescent"
+      ],
+      "declarations": {
+        "QuotientRetention.failed_identification_makes_collapse_noninjective": {
+          "line": 83,
+          "source_signature": "theorem failed_identification_makes_collapse_noninjective\n    {I : Type} {fine coarse : Setoid I}\n    (h : RelationRefinement fine coarse)\n    {x y : I} (hcoarse : coarse.r x y)\n    (hfine : Not (fine.r x y)) :\n    Not (Function.Injective (collapseMap h))"
+        }
+      },
+      "holds_on": [
+        "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Applies the named archived result to the reports before and after the three-point update.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/QuotientRetention.lean",
+      "git_blob": "6b502471fb5d23374e7a57e2017cb13effdcfd01",
+      "sha256_lf": "fe38f8acab7ff1eaa508f8ddb2c89b0559e29d6f8b25ff213b5efe609155a4df",
+      "imports": [
+        "Derivation.PresentationDescent"
+      ],
+      "declarations": {
+        "QuotientRetention.failed_identification_makes_collapse_noninjective": {
+          "line": 83,
+          "source_signature": "theorem failed_identification_makes_collapse_noninjective\n    {I : Type} {fine coarse : Setoid I}\n    (h : RelationRefinement fine coarse)\n    {x y : I} (hcoarse : coarse.r x y)\n    (hfine : Not (fine.r x y)) :\n    Not (Function.Injective (collapseMap h))"
+        }
+      },
+      "holds_on": [
+        "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Applies the named archived result to the reports before and after the three-point update.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ResidualClosure.lean",
+      "git_blob": "8410670c39e126cc851404c54a8a6377e5865bea",
+      "sha256_lf": "c78b7dd4c854db24619b9c9180da5dff568f677b66c0303a619546588361826e",
+      "imports": [
+        "Derivation.ClosureSymmetry"
+      ],
+      "declarations": {
+        "ResidualClosure.common_refinement_closes_current_obstruction": {
+          "line": 106,
+          "source_signature": "theorem common_refinement_closes_current_obstruction\n    {D : List Nat} {p q r : Nat -> Nat}\n    (b : InternalSymmetryBreak D p q)\n    (hrp : FactorsOn D r p)\n    (hrq : FactorsOn D r q) :\n    Not (InvariantUnderOn D r b.symmetry) ∧\n      r (b.symmetry b.point) ≠ r b.point ∧\n        classCount D [p] < classCount D [r] ∧\n          Not (Nonempty (DirectionalResidual D r q)) ∧\n            Not (Nonempty (InternalSymmetryBreak D r q))"
+        }
+      },
+      "holds_on": [
+        "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Applies the named archived result to the reports before and after the three-point update.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "8683a9af324b3aa66b777c04a430ebbadafb9a61",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ResidualClosure.lean",
+      "git_blob": "8410670c39e126cc851404c54a8a6377e5865bea",
+      "sha256_lf": "c78b7dd4c854db24619b9c9180da5dff568f677b66c0303a619546588361826e",
+      "imports": [
+        "Derivation.ClosureSymmetry"
+      ],
+      "declarations": {
+        "ResidualClosure.common_refinement_closes_current_obstruction": {
+          "line": 106,
+          "source_signature": "theorem common_refinement_closes_current_obstruction\n    {D : List Nat} {p q r : Nat -> Nat}\n    (b : InternalSymmetryBreak D p q)\n    (hrp : FactorsOn D r p)\n    (hrq : FactorsOn D r q) :\n    Not (InvariantUnderOn D r b.symmetry) ∧\n      r (b.symmetry b.point) ≠ r b.point ∧\n        classCount D [p] < classCount D [r] ∧\n          Not (Nonempty (DirectionalResidual D r q)) ∧\n            Not (Nonempty (InternalSymmetryBreak D r q))"
+        }
+      },
+      "holds_on": [
+        "finite represented list for the factorization and symmetry laws, nested setoids for quotient retention"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ClosureContinuation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Applies the named archived result to the reports before and after the three-point update.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Closure_Continuation.md",
+      "story": "S3.2",
+      "dag": [
+        "DER-16405"
+      ]
     }
   ],
   "later_queue": {

@@ -203,6 +203,14 @@
     "stage_refinement_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json",
       "sha256_lf": "6712b764332ca7d0c621556002fb3528b9d6fbb8daa59100745e9ba940a36303"
+    },
+    "three_point_map_invalidation_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+      "sha256_lf": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85"
+    },
+    "closure_continuation_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json",
+      "sha256_lf": "885451b0b977519db41ff70231af6bec92189a296596aec472ac30d3bc2a88d3"
     }
   },
   "sealed_source_inventory": {
@@ -519,6 +527,26 @@
       ],
       "finite_checks": [
         "stage_refinement"
+      ]
+    },
+    {
+      "id": "s3_2",
+      "title": "Can you still use yesterday’s move?",
+      "lesson": "Closure_Continuation.md",
+      "lean_declarations": [
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
+        "DiffInterface.ThreePoint.no_active_after",
+        "DiffInterface.ThreePoint.no_same_list_stageMaps",
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates",
+        "OmegaCodexEschaton.ClosureContinuation.repair_carries_list",
+        "OmegaCodexEschaton.ClosureContinuation.repair_splits_old_class",
+        "OmegaCodexEschaton.ClosureContinuation.symmetry_break",
+        "OmegaCodexEschaton.ClosureContinuation.repair_closes_current",
+        "OmegaCodexEschaton.ClosureContinuation.transported_pair_blocks"
+      ],
+      "finite_checks": [
+        "extension_three_point_map_invalidation",
+        "closure_continuation"
       ]
     }
   ]

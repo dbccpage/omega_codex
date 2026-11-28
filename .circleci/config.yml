@@ -126,6 +126,9 @@ jobs:
       - run:
           name: Build core Lean modules
           command: lake build PrimitiveDifference MirrorNonIdentification ZeroEquivalence
+      - run:
+          name: Verify the Eschaton three-point closure and continuation
+          command: lake build EschatonThreePointMapInvalidation EschatonClosureContinuation
 
 workflows:
   main:
