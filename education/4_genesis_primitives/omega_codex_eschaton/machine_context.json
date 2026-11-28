@@ -75,6 +75,16 @@
       "repo_path": "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean",
       "sha256_lf": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
       "origin": "maintained_omega_codex"
+    },
+    "PrimitiveWitness.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "sha256_lf": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "origin": "maintained_omega_codex"
+    },
+    "PrimitiveWitnessCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "sha256_lf": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -141,6 +151,14 @@
     "relative_compression_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
       "sha256_lf": "9700b90e834035e73853f412f3581488320cd2df97f43e61fb84bb42b555cf88"
+    },
+    "primitive_witness_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
+      "sha256_lf": "7d56a104c4ea34743fae31d7972b732fd4432db83d5b33024c03f96414bedd8d"
+    },
+    "primitive_witness_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
+      "sha256_lf": "0e79ffc30e0a2ca67e04d576193011302de0f47d416ad4a005f7bde266457b1f"
     }
   },
   "sealed_source_inventory": {
@@ -384,6 +402,24 @@
       ],
       "finite_checks": [
         "relative_compression"
+      ]
+    },
+    {
+      "id": "s2_1",
+      "title": "When does a mark give you two?",
+      "lesson": "Primitive_Witness.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.PrimitiveWitness.irrefl_witness_ne",
+        "OmegaCodexEschaton.PrimitiveWitness.selfdiff_consistent",
+        "OmegaCodexEschaton.PrimitiveWitness.meta_diff_without_assertion",
+        "OmegaCodexEschaton.PrimitiveWitness.D2_S2_collapse_equiv",
+        "OmegaCodexEschaton.PrimitiveWitness.apart_complement_equivalence",
+        "OmegaCodexEschaton.PrimitiveWitness.isolated_edge_boundary",
+        "OmegaCodexEschaton.PrimitiveWitness.isolated_edge_iff",
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.candidate_noncollapse"
+      ],
+      "finite_checks": [
+        "primitive_witness"
       ]
     }
   ]
