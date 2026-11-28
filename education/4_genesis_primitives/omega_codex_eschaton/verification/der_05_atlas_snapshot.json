@@ -1,0 +1,119 @@
+{
+  "snapshot_kind": "DER-05 slice of local Atlas export at the dossier commit",
+  "scope": "The full export and SQLite index are local. The recorded revision identifies the proof, ledger, typed edges and five-field dossier.",
+  "export": {
+    "aliased_files": 294,
+    "chunks_jsonl_sha256": "87ad9e268f8e8c53cc606d3143eeb9f3ba93812151bfd2897338da6bdf4edadf",
+    "classified_subject_cards": 4796,
+    "dag_schema_version": "2.0.0",
+    "declared_input_scope": "dag_derivations_md_plus_atlas_experiments_and_dag_cited_lean_rust_python_sources",
+    "embedding_text_format": "semantic_header_v2",
+    "excluded_files": 5,
+    "exported_files": 8025,
+    "manifest_jsonl_sha256": "c83275f6e6edf6f5263f01f7dae4b58359df60ada7aa3ced94d0f8d61c455a9c",
+    "manifest_rows": 8324,
+    "max_chunk_words": 320,
+    "result_cards_jsonl_sha256": "b2cd9d7dfb0d8c97d99b44f0e3d4b3d22260e15678627fa0d7ff5a9565ea2ff2",
+    "sections_jsonl_sha256": "87376a1acae4511410b2ca7b33b64945f6d7c902f995f87ec30d14f7099f6a9b",
+    "snapshot_revision": "a3a879af83cca06631d21b106e6d800d06afd0a4",
+    "source_category_file_counts": {
+      "current_derivations": 1228,
+      "external_papers_and_sources": 1819,
+      "historical_and_superseded": 3460,
+      "lean_rust_python_source": 1001,
+      "research_experiments": 816
+    },
+    "total_exported_chunks": 119402,
+    "total_exported_sections": 85725,
+    "total_result_cards": 4802,
+    "total_target_files": 8324,
+    "v2_edge_count": 11231,
+    "v2_sha256": {
+      "artifact_locators": "918e04da52e35bf2e15ee3c1e4129aad260ab9ad02f7b07e24c3fad76b234972",
+      "edge_transitions": "ddf8ab54ea8ac579d8ffd4bf3042f4abee53fcfb533b982ae4165e69619995fb",
+      "storage_objects": "4d0519dd5bc3ddc8dbbc9c733246d332997ab18ea934f10acffeaa2a22a628d9",
+      "subject_systems": "d95ff192eab6098b4a34536daa392ac9d1a0f788b327d0f6d3ddd4d99aaca58e"
+    },
+    "v2_subject_system_count": 7,
+    "v2_terms_doc_count": 0
+  },
+  "card": {
+    "result_id": "DER-05",
+    "claim_version": "a3a879af83cca06631d21b106e6d800d06afd0a4",
+    "holds_on": [
+      "S0_lean_core_host",
+      "M2_indexed_context_family"
+    ],
+    "statement": "Every observation kernel K : alpha -> beta induces an equivalence relation zeroRel; the canonical map factors injectively through ResidualQuotient K; collapse to a subsingleton quotient holds iff all pairs are zero-related; static kernel equivalence does not determine terminal behavior under admissible extensions.",
+    "source_spans": [
+      {
+        "kind": "canonical_card",
+        "line_span": [
+          105,
+          116
+        ],
+        "source_blob_sha256": "cedc89dc43d6a14c859409bd12b21b81c709948460bcbd97f392e32749e89fde",
+        "source_path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md"
+      },
+      {
+        "kind": "dag_statement",
+        "line_span": [
+          10994,
+          10994
+        ],
+        "source_blob_sha256": "36d1506b6e4a4f3d031ce6fd33df954fb9617bfce233dbe8439c0f6c0bbe474e",
+        "source_path": "dag/derivation_dag.json"
+      }
+    ]
+  },
+  "sqlite": {
+    "snapshot_revision": "a3a879af83cca06631d21b106e6d800d06afd0a4",
+    "result_cards_indexed": 4802,
+    "sections_indexed": 85725,
+    "chunks_indexed": 119402,
+    "dag_v2_indexed": {
+      "subject_systems": 7,
+      "edges": 11231,
+      "terms_docs": 0,
+      "locators": 14340,
+      "gate_receipts": 0,
+      "storage_objects": 2521
+    }
+  },
+  "check_card": {
+    "result_id": "DER-05",
+    "snapshot_revision": "a3a879af83cca06631d21b106e6d800d06afd0a4",
+    "source_path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
+    "line_span": [
+      105,
+      116
+    ],
+    "source_blob_sha256": "cedc89dc43d6a14c859409bd12b21b81c709948460bcbd97f392e32749e89fde",
+    "fields": [
+      "Statement",
+      "Holds On (Terms)",
+      "Discharges / Extends",
+      "Counterexamples / Excluded Scope",
+      "Lean / Rust / Receipt Pointers"
+    ]
+  },
+  "embedding_delta": {
+    "previous_revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+    "snapshot_revision": "a3a879af83cca06631d21b106e6d800d06afd0a4",
+    "active_unique_texts": 76264,
+    "reused": 76262,
+    "new": 2,
+    "removed": 2,
+    "omitted_new": 0,
+    "items": [
+      {
+        "embedding_text_sha256": "bacd88da12c01064117aca05620551ae8ba66b62ccdb960fdad590ba27b53679",
+        "record_id": "chk:dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md#s0002:c001"
+      },
+      {
+        "embedding_text_sha256": "d1ffd5e0de446d2629ee7c9935221483774b082961ceb7715b1e64b22a2cd2ad",
+        "record_id": "sec:dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md#s0002"
+      }
+    ]
+  }
+}
