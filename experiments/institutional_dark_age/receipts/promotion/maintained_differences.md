@@ -12,10 +12,10 @@ The four members below have a recorded `base_sha256`. Each maintained file diffe
 
 - base sha256: `c2398ecc59c565731ccaaf9b650da2e1bc8e36779768e0c686bea455d962905c`
 - overlay sha256: `3967a18b48fe114aef33cdba574a9ea046d6005fcaf78edc0122f1f6a1838a07`
-- maintained sha256: `372a738b74084b570ce6b239782a7eedd1d16b95e5e4e2e38ad9be5f4c35323a`
+- maintained sha256: `818e2ef8740b82f4971fcdf8e545fc66e265652843f3b5690ce06f45bd7e2e97`
 - Maintained path: `code/rust/cognitive_warfare/blind_source.rs`
 
-The maintained file keeps `strong_control`, `run_strong_comparison`, the private `ProbeKind`, `recorded_queries`, and `evaluate_warrant`. The overlay deleted those and changed the outer `charge(ProbeKind)` call to `charge(units)`. Those deletions were not applied. The overlay tail from `fn string_set` through the single-turn and multi-turn producers is appended. `SandboxedCiSession` inside that tail has its own `charge(units)`.
+The maintained file keeps `strong_control`, `run_strong_comparison`, the private `ProbeKind`, `recorded_queries`, and `evaluate_warrant`. The overlay deleted those and changed the outer `charge(ProbeKind)` call to `charge(units)`. Those deletions were not applied. The overlay tail from `fn string_set` through the single-turn and multi-turn producers is not appended in this file. It lives in `blind_source/ast06_competitor.rs`, `blind_source/sandboxed_ci.rs`, and `blind_source/sandboxed_ci_corpus.rs`, and the public functions are re-exported from `blind_source`. `SandboxedCiSession` has its own `charge(units)`. This module boundary is an intentional difference. The maintained sha256 above is the parent file after that move. The source revision at the top of this note remains the commit that recorded the absent-ticket and delivered-agreement outcomes.
 
 ## code/cognitive_warfare/src/institutional_dark_age.rs
 

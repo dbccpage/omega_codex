@@ -299,14 +299,14 @@ def main() -> int:
             fail(errors, f"{member} is byte-identical to its overlay")
         if digest not in note or record["sha256"] not in note or record["base_sha256"] not in note:
             fail(errors, f"difference note does not record hashes for {member}")
-        for phrase in {
+        phrase = {
             "code/cognitive_warfare/src/blind_source.rs": "strong_control",
             "code/cognitive_warfare/src/institutional_dark_age.rs": "clear_carried_evidence",
             "code/cognitive_warfare/tests/institutional_dark_age.rs": "clear_carried_evidence",
             "code/cognitive_warfare/tests/papers_009_011.rs": "run_strong_comparison",
-        }[member]:
-            if phrase not in note:
-                fail(errors, f"difference note does not explain {member} via {phrase}")
+        }[member]
+        if phrase not in note:
+            fail(errors, f"difference note does not explain {member} via {phrase}")
 
     for receipt_name, key in (("single_turn.json", "single"), ("multi_turn.json", "multi")):
         receipt = json.loads((IDA / "receipts" / "promotion" / receipt_name).read_text(encoding="utf-8"))
