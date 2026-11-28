@@ -1973,6 +1973,520 @@
       "dag": [
         "OWE-3568"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
+      "path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "git_blob": "9bb17b59ff8690c2dff70347b7eb8a836e5afa60",
+      "sha256_lf": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "imports": [
+        "ZeroEquivalence"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.PrimitiveWitness.WitnessedIrrefl": {
+          "line": 12,
+          "source_signature": "def WitnessedIrrefl (r : X → X → Prop) (a b : X) : Prop"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.irrefl_witness_ne": {
+          "line": 14,
+          "source_signature": "theorem irrefl_witness_ne {r : X → X → Prop} {a b : X} (hi : Irrefl r) (h : r a b) :\n    a ≠ b"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.selfdiff_consistent": {
+          "line": 17,
+          "source_signature": "theorem selfdiff_consistent : ∃ r : Unit → Unit → Prop, r () ()"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.meta_diff_without_assertion": {
+          "line": 20,
+          "source_signature": "theorem meta_diff_without_assertion :\n    ∃ r : Bool → Bool → Prop, ¬ r false true ∧ false ≠ true"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.D2": {
+          "line": 24,
+          "source_signature": "def D2 (x y : Bool) : Prop"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.CollapseCollision": {
+          "line": 26,
+          "source_signature": "def CollapseCollision (r : X → X → Prop) (c : X → Y) : Prop"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.D2_S2_collapse_equiv": {
+          "line": 29,
+          "source_signature": "theorem D2_S2_collapse_equiv (c : Bool → Y) :\n    CollapseCollision D2 c ↔ CollapseCollision S2 c"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.apart_complement_equivalence": {
+          "line": 39,
+          "source_signature": "theorem apart_complement_equivalence (r : X → X → Prop) (hi : Irrefl r)\n    (hs : ∀ x y, r x y → r y x) (hc : ∀ x y, r x y → ∀ z, r x z ∨ r z y) :\n    Equivalence (fun x y => ¬ r x y)"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.isolated_edge_boundary": {
+          "line": 46,
+          "source_signature": "theorem isolated_edge_boundary :\n    Irrefl isolatedEdge ∧ (∀ x y, isolatedEdge x y → isolatedEdge y x) ∧\n      isolatedEdge .zero .one ∧\n      ¬ ∃ S : Setoid Three, ∀ x y, isolatedEdge x y ↔ ¬ S.r x y"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.triSymRel": {
+          "line": 54,
+          "source_signature": "def triSymRel (x y : Fin 3) : Prop"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.nontransitive_complement": {
+          "line": 56,
+          "source_signature": "theorem nontransitive_complement :\n    ¬ triSymRel 0 2 ∧ ¬ triSymRel 2 1 ∧ ¬ ¬ triSymRel 0 1"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.finLabel": {
+          "line": 61,
+          "source_signature": "def finLabel : Three → Fin 3"
+        },
+        "OmegaCodexEschaton.PrimitiveWitness.isolated_edge_iff": {
+          "line": 66,
+          "source_signature": "theorem isolated_edge_iff (x y : Three) : isolatedEdge x y ↔ triSymRel (finLabel x) (finLabel y)"
+        }
+      },
+      "holds_on": [
+        "a supplied type and binary relation",
+        "designated related pair and irreflexivity for the inequality",
+        "symmetry and cotransitivity for the complement result"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Reconstructs the loop, empty relation and collision controls and reuses the maintained inequality and isolated edge.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "The native carrier and output have independent universe levels. Frozen signatures retain their original sorts.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ],
+      "evidence": "verification/primitive_witness.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
+      "path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "git_blob": "8a5378ef19b2035ecaeddce1a01eee12cc259280",
+      "sha256_lf": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
+      "imports": [
+        "OmegaCodexEschaton.PrimitiveWitness",
+        "Derivation.Apartness"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.frozen_inequality": {
+          "line": 9,
+          "source_signature": "theorem frozen_inequality : type_of% @PrimDiff.irrefl_witness_ne"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.frozen_loop": {
+          "line": 14,
+          "source_signature": "theorem frozen_loop : type_of% @PrimDiff.selfdiff_consistent"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.frozen_absence": {
+          "line": 16,
+          "source_signature": "theorem frozen_absence : type_of% @PrimDiff.meta_diff_without_assertion"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.frozen_collapse": {
+          "line": 18,
+          "source_signature": "theorem frozen_collapse {Y : Type} (c : Bool → Y) :\n    PrimDiff.CollapseCollision PrimDiff.D2 c ↔ PrimDiff.CollapseCollision PrimDiff.S2 c"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.candidate_iff": {
+          "line": 29,
+          "source_signature": "theorem candidate_iff (S : PrimitiveCore.Setting) :\n    PrimitiveCore.A S ↔ WitnessedIrrefl S.r S.a S.b"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.candidate_noncollapse": {
+          "line": 32,
+          "source_signature": "theorem candidate_noncollapse : type_of% @PrimitiveCore.imp_a_d"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.frozen_equivalence": {
+          "line": 36,
+          "source_signature": "theorem frozen_equivalence : type_of% @Apartness.indist_equivalence"
+        },
+        "OmegaCodexEschaton.PrimitiveWitnessCompat.frozen_three": {
+          "line": 41,
+          "source_signature": "theorem frozen_three : type_of% @Apartness.symm_without_cotrans_breaks_trans"
+        }
+      },
+      "holds_on": [
+        "a supplied type and binary relation",
+        "designated related pair and irreflexivity for the inequality",
+        "symmetry and cotransitivity for the complement result"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Type-checks the selected legacy statements and identifies the pointed candidate and its noncollapse consequence.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The native carrier and output have independent universe levels. Frozen signatures retain their original sorts.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ],
+      "evidence": "verification/primitive_witness_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PrimDiff.lean",
+      "git_blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+      "sha256_lf": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+      "imports": [],
+      "declarations": {
+        "PrimDiff.irrefl_witness_ne": {
+          "line": 42,
+          "source_signature": "theorem irrefl_witness_ne {α : Type} {r : α → α → Prop} (hi : Irrefl r)\n    {a b : α} (h : r a b) : a ≠ b"
+        },
+        "PrimDiff.selfdiff_consistent": {
+          "line": 48,
+          "source_signature": "theorem selfdiff_consistent :\n    ∃ r : Unit → Unit → Prop, r () ()"
+        },
+        "PrimDiff.meta_diff_without_assertion": {
+          "line": 63,
+          "source_signature": "theorem meta_diff_without_assertion :\n    ∃ r : Bool → Bool → Prop,\n      ¬ r false true ∧ false ≠ true"
+        },
+        "PrimDiff.D2": {
+          "line": 89,
+          "source_signature": "def D2 : Bool → Bool → Prop"
+        },
+        "PrimDiff.S2": {
+          "line": 95,
+          "source_signature": "def S2 : Bool → Bool → Prop"
+        },
+        "PrimDiff.CollapseCollision": {
+          "line": 174,
+          "source_signature": "def CollapseCollision {α β : Type} (r : α → α → Prop) (c : α → β) :\n    Prop"
+        },
+        "PrimDiff.D2_S2_collapse_equiv": {
+          "line": 299,
+          "source_signature": "theorem D2_S2_collapse_equiv {β : Type} (c : Bool → β) :\n    CollapseCollision D2 c ↔ CollapseCollision S2 c"
+        }
+      },
+      "holds_on": [
+        "a supplied relation",
+        "a Boolean input for the orientation comparison"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Checks the pointed inequality, two independence controls and collision verdict at the frozen signature.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimDiff.lean",
+      "git_blob": "7f3f1863c6f72022f4e6011eea84e97f7ad1115a",
+      "sha256_lf": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+      "imports": [],
+      "declarations": {
+        "PrimDiff.irrefl_witness_ne": {
+          "line": 42,
+          "source_signature": "theorem irrefl_witness_ne {α : Type} {r : α → α → Prop} (hi : Irrefl r)\n    {a b : α} (h : r a b) : a ≠ b"
+        },
+        "PrimDiff.selfdiff_consistent": {
+          "line": 48,
+          "source_signature": "theorem selfdiff_consistent :\n    ∃ r : Unit → Unit → Prop, r () ()"
+        },
+        "PrimDiff.meta_diff_without_assertion": {
+          "line": 63,
+          "source_signature": "theorem meta_diff_without_assertion :\n    ∃ r : Bool → Bool → Prop,\n      ¬ r false true ∧ false ≠ true"
+        },
+        "PrimDiff.D2": {
+          "line": 89,
+          "source_signature": "def D2 : Bool → Bool → Prop"
+        },
+        "PrimDiff.S2": {
+          "line": 95,
+          "source_signature": "def S2 : Bool → Bool → Prop"
+        },
+        "PrimDiff.CollapseCollision": {
+          "line": 174,
+          "source_signature": "def CollapseCollision {α β : Type} (r : α → α → Prop) (c : α → β) :\n    Prop"
+        },
+        "PrimDiff.D2_S2_collapse_equiv": {
+          "line": 299,
+          "source_signature": "theorem D2_S2_collapse_equiv {β : Type} (c : Bool → β) :\n    CollapseCollision D2 c ↔ CollapseCollision S2 c"
+        }
+      },
+      "holds_on": [
+        "a supplied relation",
+        "a Boolean input for the orientation comparison"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Checks the pointed inequality, two independence controls and collision verdict at the frozen signature.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PrimitiveCore.lean",
+      "git_blob": "fbc044d92282529b7df423f7dc80fd66825a1472",
+      "sha256_lf": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+      "imports": [
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "PrimitiveCore.Setting": {
+          "line": 36,
+          "source_signature": "structure Setting"
+        },
+        "PrimitiveCore.A": {
+          "line": 76,
+          "source_signature": "def A (S : Setting) : Prop"
+        },
+        "PrimitiveCore.D": {
+          "line": 93,
+          "source_signature": "def D (S : Setting) : Prop"
+        },
+        "PrimitiveCore.D_iff_ne": {
+          "line": 107,
+          "source_signature": "theorem D_iff_ne : ∀ S : Setting, D S ↔ S.a ≠ S.b"
+        },
+        "PrimitiveCore.imp_a_d": {
+          "line": 553,
+          "source_signature": "theorem imp_a_d : ∀ S : Setting, A S → D S"
+        }
+      },
+      "holds_on": [
+        "a setting with two designated points",
+        "a term of A for noncollapse"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Identifies candidate A with a related pair and global irreflexivity and derives its one-point noncollapse consequence.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimitiveCore.lean",
+      "git_blob": "fbc044d92282529b7df423f7dc80fd66825a1472",
+      "sha256_lf": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+      "imports": [
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "PrimitiveCore.Setting": {
+          "line": 36,
+          "source_signature": "structure Setting"
+        },
+        "PrimitiveCore.A": {
+          "line": 76,
+          "source_signature": "def A (S : Setting) : Prop"
+        },
+        "PrimitiveCore.D": {
+          "line": 93,
+          "source_signature": "def D (S : Setting) : Prop"
+        },
+        "PrimitiveCore.D_iff_ne": {
+          "line": 107,
+          "source_signature": "theorem D_iff_ne : ∀ S : Setting, D S ↔ S.a ≠ S.b"
+        },
+        "PrimitiveCore.imp_a_d": {
+          "line": 553,
+          "source_signature": "theorem imp_a_d : ∀ S : Setting, A S → D S"
+        }
+      },
+      "holds_on": [
+        "a setting with two designated points",
+        "a term of A for noncollapse"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Identifies candidate A with a related pair and global irreflexivity and derives its one-point noncollapse consequence.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Apartness.lean",
+      "git_blob": "bb476e38b17acb672d4e6858edac4b8df6e76a85",
+      "sha256_lf": "e9af3393bbcff170ce220145182b704da34881054fd7beb97691ef04b288d684",
+      "imports": [
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "Apartness.IsApart": {
+          "line": 55,
+          "source_signature": "structure IsApart {X : Type} (r : X → X → Prop) : Prop"
+        },
+        "Apartness.Indist": {
+          "line": 63,
+          "source_signature": "def Indist {X : Type} (r : X → X → Prop) (x y : X) : Prop"
+        },
+        "Apartness.indist_equivalence": {
+          "line": 88,
+          "source_signature": "theorem indist_equivalence {X : Type} {r : X → X → Prop}\n    (h : IsApart r) :\n    (∀ x, Indist r x x) ∧\n    (∀ x y, Indist r x y → Indist r y x) ∧\n    (∀ x y z, Indist r x y → Indist r y z → Indist r x z)"
+        },
+        "Apartness.triSymRel": {
+          "line": 126,
+          "source_signature": "def triSymRel : Fin 3 → Fin 3 → Prop"
+        },
+        "Apartness.symm_without_cotrans_breaks_trans": {
+          "line": 143,
+          "source_signature": "theorem symm_without_cotrans_breaks_trans :\n    Indist triSymRel 0 2 ∧ Indist triSymRel 2 1 ∧\n      ¬ Indist triSymRel 0 1"
+        }
+      },
+      "holds_on": [
+        "irreflexivity, symmetry and cotransitivity for the positive result",
+        "the three-point isolated-edge counterexample"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Compares complement equivalence and the three-point obstruction, including all nine entries of the relation.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Apartness.lean",
+      "git_blob": "bb476e38b17acb672d4e6858edac4b8df6e76a85",
+      "sha256_lf": "e9af3393bbcff170ce220145182b704da34881054fd7beb97691ef04b288d684",
+      "imports": [
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "Apartness.IsApart": {
+          "line": 55,
+          "source_signature": "structure IsApart {X : Type} (r : X → X → Prop) : Prop"
+        },
+        "Apartness.Indist": {
+          "line": 63,
+          "source_signature": "def Indist {X : Type} (r : X → X → Prop) (x y : X) : Prop"
+        },
+        "Apartness.indist_equivalence": {
+          "line": 88,
+          "source_signature": "theorem indist_equivalence {X : Type} {r : X → X → Prop}\n    (h : IsApart r) :\n    (∀ x, Indist r x x) ∧\n    (∀ x y, Indist r x y → Indist r y x) ∧\n    (∀ x y z, Indist r x y → Indist r y z → Indist r x z)"
+        },
+        "Apartness.triSymRel": {
+          "line": 126,
+          "source_signature": "def triSymRel : Fin 3 → Fin 3 → Prop"
+        },
+        "Apartness.symm_without_cotrans_breaks_trans": {
+          "line": 143,
+          "source_signature": "theorem symm_without_cotrans_breaks_trans :\n    Indist triSymRel 0 2 ∧ Indist triSymRel 2 1 ∧\n      ¬ Indist triSymRel 0 1"
+        }
+      },
+      "holds_on": [
+        "irreflexivity, symmetry and cotransitivity for the positive result",
+        "the three-point isolated-edge counterexample"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Compares complement equivalence and the three-point obstruction, including all nine entries of the relation.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
+      "path": "lean4/PrimitiveDifference.lean",
+      "git_blob": "f566c8c2a9008fee9abb88d6762da123b569f8be",
+      "sha256_lf": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "imports": [],
+      "declarations": {
+        "OmegaCodex.PrimitiveDifference.Irrefl": {
+          "line": 16,
+          "source_signature": "def Irrefl {α : Type u} (r : α → α → Prop) : Prop"
+        },
+        "OmegaCodex.PrimitiveDifference.irrefl_witness_ne": {
+          "line": 19,
+          "source_signature": "theorem irrefl_witness_ne {α : Type u} {r : α → α → Prop}\n    (hi : Irrefl r) {a b : α} (h : r a b) : a ≠ b"
+        },
+        "OmegaCodex.PrimitiveDifference.S2": {
+          "line": 53,
+          "source_signature": "def S2 (x y : Bool) : Prop"
+        },
+        "OmegaCodex.PrimitiveDifference.S2_legacy_reading": {
+          "line": 60,
+          "source_signature": "theorem S2_legacy_reading (x y : Bool) :\n    S2 x y ↔ (x = false ∧ y = true) ∨ (y = false ∧ x = true)"
+        }
+      },
+      "holds_on": [
+        "a supplied relation and irreflexivity",
+        "Boolean off-diagonal relation"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Uses the maintained inequality and the exact characterization of the Boolean off-diagonal relation.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the named declarations and their original type binders.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2ec3ae582b6074432b0922aafc26933f24bc8826",
+      "path": "lean4/ZeroEquivalence.lean",
+      "git_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd",
+      "sha256_lf": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+      "imports": [
+        "PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodex.ZeroEquivalence.isolatedEdge": {
+          "line": 400,
+          "source_signature": "def isolatedEdge (x y : Three) : Prop"
+        },
+        "OmegaCodex.ZeroEquivalence.isolatedEdge_irrefl": {
+          "line": 403,
+          "source_signature": "theorem isolatedEdge_irrefl : OmegaCodex.PrimitiveDifference.Irrefl isolatedEdge"
+        },
+        "OmegaCodex.ZeroEquivalence.isolatedEdge_symm": {
+          "line": 407,
+          "source_signature": "theorem isolatedEdge_symm (x y : Three) : isolatedEdge x y → isolatedEdge y x"
+        },
+        "OmegaCodex.ZeroEquivalence.isolatedEdge_witness": {
+          "line": 410,
+          "source_signature": "theorem isolatedEdge_witness : isolatedEdge .zero .one"
+        },
+        "OmegaCodex.ZeroEquivalence.isolatedEdge_not_equivalence_complement": {
+          "line": 424,
+          "source_signature": "theorem isolatedEdge_not_equivalence_complement :\n    ¬ (∃ S : Setoid Three, ∀ x y, isolatedEdge x y ↔ ¬ S.r x y)"
+        }
+      },
+      "holds_on": [
+        "three-point carrier and the isolated reciprocal edge"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Uses the maintained obstruction quantifying over every setoid on this carrier.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "See the named declarations and their original type binders.",
+      "lesson": "Primitive_Witness.md",
+      "story": "S2.1",
+      "dag": [
+        "DER-01"
+      ]
     }
   ],
   "later_queue": {

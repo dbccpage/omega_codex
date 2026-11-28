@@ -10771,9 +10771,16 @@
           "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json"
         ],
-        "lean_module": "PrimitiveDifference"
+        "lean_module": "PrimitiveDifference",
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+          "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean"
+        ]
       },
       "holds_on": [
         "S0_lean_core_host",

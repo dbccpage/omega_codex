@@ -115,6 +115,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 | **S2.2** | **Pointed Initiality, Involution Two-Cycles & Occurrence Support:** Reconstruct/bridge `PrimitiveCats`, `Bridge`, `Breaking` with Omega's `Beginning`, `EdgeWithoutNodes`, `ExternalWitness`, and `OccurrenceCoverage` (including empty-carrier satisfaction of involution laws, 4-point multiple two-cycles, and 3-cycle odd-parity non-2-colorability). | **Codex** | **Gemini + Jeremy** (symmetry/initiality edge cases) | ChatGPT |
 | **S2.3** | **Report Collision, Refusal Frontier & Paper 0 Boundary:** Bridge `Refusal`, `RefusalFrontier`, `Generator`, `SeparationCapacity` with maintained `MirrorNonIdentification.lean` and `04_authorization` (`tfq_0332`), keeping decidability and finite-model terms explicit and preserving `tfq_0332`'s open Paper 0 report-erasure obligation untouched unless separately discharged. | **Codex** | **Grok** (premise & decidability audit) | ChatGPT + Jeremy |
 
+[The S2.1 lesson](Primitive_Witness.md) starts with a self-loop on one card and uses an isolated third card to test when difference can define piles.
+
 ---
 
 ### Saga 3 — Stage Obstruction, Closure, Continuation & Network Fidelity
