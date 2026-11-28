@@ -1,10 +1,10 @@
-use engine_number_theory::rational::{checked_positive_gcd_i64, PositiveGcdError};
 //! Selective sector probability, conditioning renormalization, diagonal Lüders parity,
 //! and null-sector / malformed-input refusal checks.
 //! Origin: code/rust/src/qm/campaigns/sector_conditioning.rs
 //! Claim: urn:fqm:sector-conditioning:half-mass-sector-probability
 //! AuthorityEffect: None
 
+use engine_number_theory::rational::{checked_positive_gcd_i64, PositiveGcdError};
 use engine_number_theory::rational::{ri, rq};
 use engine_quantum_physics::sector_conditioning::{luders_update, sector_projector, ConditioningError};
 use engine_quantum_physics::campaigns::residual_density::ResidualLedger;

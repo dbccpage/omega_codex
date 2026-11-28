@@ -50,7 +50,7 @@ local bodies and six direct canonical calls. Run both reproducibility checks
 and the inspection integrity suite before publication.
 
 The integration harness is not counted as unit-only coverage. The 85 percent
-per-file coverage floor remains outstanding. This batch resolves only the 27
+per-file coverage floor remains outstanding. This batch targets only the 27
 selected GCD findings; other arithmetic and physical claims retain their scope.
 
 ## Verification progress
@@ -67,3 +67,7 @@ The hosted Rust job now runs both focused commands. Its consumer command uses
 the same two package debug-information reductions. Source-reviewed findings
 stay open with routines in progress until the actual consumer run passes.
 No historical score or coverage result is promoted to cover changed source.
+
+Source review also caught and repaired a new import preceding the measurement
+module inner documentation. Rustfmt reproduced E0753 before the repair and
+parsed the corrected source successfully; the documentation bytes are preserved.
