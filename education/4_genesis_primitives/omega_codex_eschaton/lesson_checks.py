@@ -715,6 +715,25 @@ def check_boundary_weights() -> dict[str, object]:
             "sampled_shared_edge_potentials": 5 * 9**3}
 
 
+def check_interpreter_limits() -> dict[str, object]:
+    # Bits give the number of notes output on each of three indexed sheets.
+    rows = list(product((0, 1), repeat=3))
+    ordered_tables = 0
+    for table in product(rows, repeat=3):
+        diagonal = tuple(table[i][i] + 1 for i in range(3))
+        assert all(diagonal[i] != row[i] for i, row in enumerate(table))
+        assert diagonal not in table
+        ordinary = dict(enumerate(table))
+        first = {**ordinary, None: table[0]}
+        second = {**ordinary, None: diagonal}
+        assert all(first[i] == second[i] for i in ordinary)
+        assert first[None] != second[None]
+        ordered_tables += 1
+    assert ordered_tables == 512
+    return {"check": "interpreter_limits", "status": "PASS",
+            "ordered_three_code_tables_including_duplicates": ordered_tables}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -781,6 +800,7 @@ def run_all_checks() -> dict[str, object]:
         check_window_capacity(),
         check_passage_attachment(),
         check_boundary_weights(),
+        check_interpreter_limits(),
         check_source_and_receipt_hashes(),
     ]
     return {

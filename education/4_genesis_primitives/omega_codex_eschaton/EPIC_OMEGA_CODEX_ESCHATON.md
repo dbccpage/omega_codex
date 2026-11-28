@@ -148,6 +148,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S5.2 lesson](Boundary_Weights.md) traces both deletion orders and compares the balanced and least-cost residuals.
 
+[The S5.3 lesson](Interpreter_Limits.md) builds a missing row and compares two total extensions that agree on every code.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

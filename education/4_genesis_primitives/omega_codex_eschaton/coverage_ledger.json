@@ -8999,6 +8999,686 @@
       "dag": [
         "DER-91"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "git_blob": "38d7e6b95ff3307993cebe4f682070300200b73f",
+      "sha256_lf": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
+      "imports": [
+        "Derivation.ControllerCategory",
+        "Derivation.InterpreterBoundary",
+        "Derivation.Initiality",
+        "Derivation.G1Class"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.InterpreterLimits.coded_replay": {
+          "line": 11,
+          "source_signature": "theorem coded_replay (events : List Event) (w : World) :\n    events.foldl (interpStep kernelDesc) w = replay events w"
+        },
+        "OmegaCodexEschaton.InterpreterLimits.declared_class": {
+          "line": 18,
+          "source_signature": "theorem declared_class :\n    allDescs.length = 64 ∧ allDescs.filter Initiality.compliantB = [kernelDesc]"
+        },
+        "OmegaCodexEschaton.InterpreterLimits.extensions_disagree": {
+          "line": 25,
+          "source_signature": "theorem extensions_disagree :\n    ∃ I J : Option ConstitutionDesc → World → Event → World,\n      (∀ d, I (some d) = interpStep d ∧ J (some d) = interpStep d) ∧\n      I none = interpStep kernelDesc ∧ (∀ d, J none ≠ interpStep d) ∧\n      I none ≠ J none ∧ (∀ w e, InterpreterBoundary.evalOpt none w e = none)"
+        },
+        "OmegaCodexEschaton.InterpreterLimits.scheduled_tower": {
+          "line": 41,
+          "source_signature": "theorem scheduled_tower (k : Nat) :\n    (nextFamily (genWorld k)).length = 1 ∧ (genWorld k).w.data.length = k+1"
+        },
+        "OmegaCodexEschaton.InterpreterLimits.reachable_agreement": {
+          "line": 48,
+          "source_signature": "theorem reachable_agreement :\n    ∃ u v : StrictSim fullCtrl noRefCtrl, u ≠ v ∧\n      ∀ h, u.toSim.f (replayP h genesisP) = v.toSim.f (replayP h genesisP)"
+        },
+        "OmegaCodexEschaton.InterpreterLimits.finite_class": {
+          "line": 57,
+          "source_signature": "theorem finite_class {d : Nat} (S : LocalStrategy d) (k : Nat) (hf : FiniteDeclaration k S) :\n    Fires S ∧ ¬ Clears S"
+        }
+      },
+      "holds_on": [
+        "64 descriptions and their fixed evaluator",
+        "supplied event list, schedule or local strategy hypotheses"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "model_specialization",
+      "decision": "Builds two incompatible total extensions agreeing on every code and relates kernel evaluation to replay.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ],
+      "evidence": "verification/interpreter_limits.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Represented.lean",
+      "git_blob": "4c395d6d4d6ceac5f5b75ecd79ec12bc936e87de",
+      "sha256_lf": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+      "imports": [],
+      "declarations": {
+        "Represented.replay": {
+          "line": 200,
+          "source_signature": "def replay (h : List Event) (w : World) : World"
+        },
+        "Represented.repetition_not_progress": {
+          "line": 1283,
+          "source_signature": "theorem repetition_not_progress :\n    replay [.admitTok 5, .admitTok 5, .admitTok 5] genesis =\n        replay [.admitTok 5] genesis ∧\n      ([Event.admitTok 5, .admitTok 5, .admitTok 5].length ≠\n        [Event.admitTok 5].length)"
+        },
+        "Represented.refusal_needs_certificate": {
+          "line": 1338,
+          "source_signature": "theorem refusal_needs_certificate {w : World} {i j : Nat}\n    (h : step w (.refuse i j) ≠ w) :\n    obstructedB w (i, j) = true"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Replay takes a supplied event list. Repeated events can preserve the endpoint.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Represented.lean",
+      "git_blob": "4c395d6d4d6ceac5f5b75ecd79ec12bc936e87de",
+      "sha256_lf": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+      "imports": [],
+      "declarations": {
+        "Represented.replay": {
+          "line": 200,
+          "source_signature": "def replay (h : List Event) (w : World) : World"
+        },
+        "Represented.repetition_not_progress": {
+          "line": 1283,
+          "source_signature": "theorem repetition_not_progress :\n    replay [.admitTok 5, .admitTok 5, .admitTok 5] genesis =\n        replay [.admitTok 5] genesis ∧\n      ([Event.admitTok 5, .admitTok 5, .admitTok 5].length ≠\n        [Event.admitTok 5].length)"
+        },
+        "Represented.refusal_needs_certificate": {
+          "line": 1338,
+          "source_signature": "theorem refusal_needs_certificate {w : World} {i j : Nat}\n    (h : step w (.refuse i j) ≠ w) :\n    obstructedB w (i, j) = true"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Replay takes a supplied event list. Repeated events can preserve the endpoint.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Completion.lean",
+      "git_blob": "5e36bc690423af4fe328c5874c0c7d194c01167a",
+      "sha256_lf": "f1ee7fda1304d3e6ea8d65dc7b00115672fc8e26257e373fa341a25aa1cd6661",
+      "imports": [
+        "Derivation.Represented",
+        "Derivation.RefusalFrontier"
+      ],
+      "declarations": {
+        "Completion.rule1_repair_or_extension": {
+          "line": 362,
+          "source_signature": "theorem rule1_repair_or_extension {w : World} {i j : Nat} (hwf : WF w)\n    (hviol : violB w (i, j) = true) :\n    (∃ m, m ∈ repairFamily w (i, j)) ∨\n      (obstructedB w (i, j) = true ∧\n        [i] ∈ augFamily w (i, j) ∧ [j] ∈ augFamily w (i, j))"
+        },
+        "Completion.refusal_non_absorbing": {
+          "line": 428,
+          "source_signature": "theorem refusal_non_absorbing (w : World) (i j : Nat) (r : Req)\n    (v : View) (p : Nat) (c : View) :\n    satB (step w (.refuse i j)) r = satB w r ∧\n      violB (step w (.refuse i j)) r = violB w r ∧\n      markOkB (step w (.refuse i j)) v p = markOkB w v p ∧\n      augOkB (step w (.refuse i j)) c = augOkB w c"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Separates repair, extension and represented refusal.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Completion.lean",
+      "git_blob": "5e36bc690423af4fe328c5874c0c7d194c01167a",
+      "sha256_lf": "f1ee7fda1304d3e6ea8d65dc7b00115672fc8e26257e373fa341a25aa1cd6661",
+      "imports": [
+        "Derivation.Represented",
+        "Derivation.RefusalFrontier"
+      ],
+      "declarations": {
+        "Completion.rule1_repair_or_extension": {
+          "line": 362,
+          "source_signature": "theorem rule1_repair_or_extension {w : World} {i j : Nat} (hwf : WF w)\n    (hviol : violB w (i, j) = true) :\n    (∃ m, m ∈ repairFamily w (i, j)) ∨\n      (obstructedB w (i, j) = true ∧\n        [i] ∈ augFamily w (i, j) ∧ [j] ∈ augFamily w (i, j))"
+        },
+        "Completion.refusal_non_absorbing": {
+          "line": 428,
+          "source_signature": "theorem refusal_non_absorbing (w : World) (i j : Nat) (r : Req)\n    (v : View) (p : Nat) (c : View) :\n    satB (step w (.refuse i j)) r = satB w r ∧\n      violB (step w (.refuse i j)) r = violB w r ∧\n      markOkB (step w (.refuse i j)) v p = markOkB w v p ∧\n      augOkB (step w (.refuse i j)) c = augOkB w c"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Separates repair, extension and represented refusal.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Constitution.lean",
+      "git_blob": "2cb9cf9d650da07cba1eb2881dc2b51c77bd5983",
+      "sha256_lf": "c77bef4b6ec965ccc6bcc805c8a0bca64773bc2873ddd2112796e503eaa78e94",
+      "imports": [
+        "Derivation.Completion"
+      ],
+      "declarations": {
+        "Constitution.ConstitutionDesc": {
+          "line": 303,
+          "source_signature": "structure ConstitutionDesc"
+        },
+        "Constitution.allDescs": {
+          "line": 379,
+          "source_signature": "def allDescs : List ConstitutionDesc"
+        },
+        "Constitution.allDescs_complete": {
+          "line": 386,
+          "source_signature": "theorem allDescs_complete : ∀ d : ConstitutionDesc, d ∈ allDescs"
+        },
+        "Constitution.interp_describe": {
+          "line": 348,
+          "source_signature": "theorem interp_describe (w : World) (e : Event) :\n    interpStep kernelDesc w e = step w e"
+        },
+        "Constitution.tower_driver_autonomy": {
+          "line": 255,
+          "source_signature": "theorem tower_driver_autonomy :\n    (∀ k, towerGen k <+: towerGen (k + 1)) ∧\n      (∀ k, nextFamily (genWorld k) =\n        [towerBlock (genWorld k).w]) ∧\n      (∀ k, towerGen (k + 1) =\n        towerGen k ++ towerBlock (genWorld k).w) ∧\n      (∀ k, (nextFamily (genWorld k)).length = 1) ∧\n      (∀ k, (towerBlock (genWorld k).w).head? =\n        some (.setBudget 1)) ∧\n      (∀ k, (genWorld k).w.data.length <\n        (genWorld (k + 1)).w.data.length)"
+        },
+        "Constitution.gen_growth": {
+          "line": 217,
+          "source_signature": "theorem gen_growth (k : Nat) :\n    (genWorld k).w.data.length = k + 1"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "The 64 descriptions and the singleton tower policy have distinct roles.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Constitution.lean",
+      "git_blob": "2cb9cf9d650da07cba1eb2881dc2b51c77bd5983",
+      "sha256_lf": "c77bef4b6ec965ccc6bcc805c8a0bca64773bc2873ddd2112796e503eaa78e94",
+      "imports": [
+        "Derivation.Completion"
+      ],
+      "declarations": {
+        "Constitution.ConstitutionDesc": {
+          "line": 303,
+          "source_signature": "structure ConstitutionDesc"
+        },
+        "Constitution.allDescs": {
+          "line": 379,
+          "source_signature": "def allDescs : List ConstitutionDesc"
+        },
+        "Constitution.allDescs_complete": {
+          "line": 386,
+          "source_signature": "theorem allDescs_complete : ∀ d : ConstitutionDesc, d ∈ allDescs"
+        },
+        "Constitution.interp_describe": {
+          "line": 348,
+          "source_signature": "theorem interp_describe (w : World) (e : Event) :\n    interpStep kernelDesc w e = step w e"
+        },
+        "Constitution.tower_driver_autonomy": {
+          "line": 255,
+          "source_signature": "theorem tower_driver_autonomy :\n    (∀ k, towerGen k <+: towerGen (k + 1)) ∧\n      (∀ k, nextFamily (genWorld k) =\n        [towerBlock (genWorld k).w]) ∧\n      (∀ k, towerGen (k + 1) =\n        towerGen k ++ towerBlock (genWorld k).w) ∧\n      (∀ k, (nextFamily (genWorld k)).length = 1) ∧\n      (∀ k, (towerBlock (genWorld k).w).head? =\n        some (.setBudget 1)) ∧\n      (∀ k, (genWorld k).w.data.length <\n        (genWorld (k + 1)).w.data.length)"
+        },
+        "Constitution.gen_growth": {
+          "line": 217,
+          "source_signature": "theorem gen_growth (k : Nat) :\n    (genWorld k).w.data.length = k + 1"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "The 64 descriptions and the singleton tower policy have distinct roles.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/ControllerCategory.lean",
+      "git_blob": "f43baeff2fdcc24877f59c3103638664fae9cbd1",
+      "sha256_lf": "7a0fe9e452a8c1f83a867b695d1767c33390d655045b1544a6f4662ad14d1f34",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "ControllerCategory.strict_not_unique": {
+          "line": 698,
+          "source_signature": "theorem strict_not_unique :\n    ∃ u v : StrictSim fullCtrl noRefCtrl, u ≠ v"
+        },
+        "ControllerCategory.strict_agree_on_reachable": {
+          "line": 768,
+          "source_signature": "theorem strict_agree_on_reachable\n    (u v : StrictSim fullCtrl noRefCtrl) (hist : List PEvent) :\n    u.toSim.f (replayP hist genesisP)\n      = v.toSim.f (replayP hist genesisP)"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Reachable agreement permits global nonuniqueness of strict simulations.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/ControllerCategory.lean",
+      "git_blob": "f43baeff2fdcc24877f59c3103638664fae9cbd1",
+      "sha256_lf": "7a0fe9e452a8c1f83a867b695d1767c33390d655045b1544a6f4662ad14d1f34",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "ControllerCategory.strict_not_unique": {
+          "line": 698,
+          "source_signature": "theorem strict_not_unique :\n    ∃ u v : StrictSim fullCtrl noRefCtrl, u ≠ v"
+        },
+        "ControllerCategory.strict_agree_on_reachable": {
+          "line": 768,
+          "source_signature": "theorem strict_agree_on_reachable\n    (u v : StrictSim fullCtrl noRefCtrl) (hist : List PEvent) :\n    u.toSim.f (replayP hist genesisP)\n      = v.toSim.f (replayP hist genesisP)"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Reachable agreement permits global nonuniqueness of strict simulations.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/InterpreterBoundary.lean",
+      "git_blob": "ef5a42ff0f78d4f7c53badf28b4f68063aabf295",
+      "sha256_lf": "1b8ed7bccefff85f60a7a8e7f2499fa19b7a7fd260ded786976f7b455c0c8f69",
+      "imports": [
+        "Derivation.Constitution",
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "InterpreterBoundary.diag": {
+          "line": 127,
+          "source_signature": "def diag {C : Type} (cs : List C) (ev : C → World → Event → World)\n    (w : World) (e : Event) : World"
+        },
+        "InterpreterBoundary.tower_persists": {
+          "line": 156,
+          "source_signature": "theorem tower_persists {C : Type} (cs : List C)\n    (ev : C → World → Event → World) :\n    ∃ f : World → Event → World, ∀ c ∈ cs, f ≠ ev c"
+        },
+        "InterpreterBoundary.evalOpt": {
+          "line": 233,
+          "source_signature": "def evalOpt (c : Option ConstitutionDesc) (w : World) (e : Event) :\n    Option World"
+        },
+        "InterpreterBoundary.family_missed": {
+          "line": 264,
+          "source_signature": "theorem family_missed :\n    ∃ f : World → Event → World, ∀ d ∈ allDescs, f ≠ interpStep d"
+        },
+        "InterpreterBoundary.arbitrary_uncoded_assignment": {
+          "line": 356,
+          "source_signature": "theorem arbitrary_uncoded_assignment\n    (f : World → Event → World) :\n    ∃ I : Option ConstitutionDesc → (World → Event → World),\n      I none = f ∧ ∀ d, I (some d) = interpStep d"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "An indexed-world diagonal escapes a finite family; an extra optional code can take any supplied behaviour in a total interpreter.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/InterpreterBoundary.lean",
+      "git_blob": "ef5a42ff0f78d4f7c53badf28b4f68063aabf295",
+      "sha256_lf": "1b8ed7bccefff85f60a7a8e7f2499fa19b7a7fd260ded786976f7b455c0c8f69",
+      "imports": [
+        "Derivation.Constitution",
+        "Derivation.PrimitiveCore"
+      ],
+      "declarations": {
+        "InterpreterBoundary.diag": {
+          "line": 127,
+          "source_signature": "def diag {C : Type} (cs : List C) (ev : C → World → Event → World)\n    (w : World) (e : Event) : World"
+        },
+        "InterpreterBoundary.tower_persists": {
+          "line": 156,
+          "source_signature": "theorem tower_persists {C : Type} (cs : List C)\n    (ev : C → World → Event → World) :\n    ∃ f : World → Event → World, ∀ c ∈ cs, f ≠ ev c"
+        },
+        "InterpreterBoundary.evalOpt": {
+          "line": 233,
+          "source_signature": "def evalOpt (c : Option ConstitutionDesc) (w : World) (e : Event) :\n    Option World"
+        },
+        "InterpreterBoundary.family_missed": {
+          "line": 264,
+          "source_signature": "theorem family_missed :\n    ∃ f : World → Event → World, ∀ d ∈ allDescs, f ≠ interpStep d"
+        },
+        "InterpreterBoundary.arbitrary_uncoded_assignment": {
+          "line": 356,
+          "source_signature": "theorem arbitrary_uncoded_assignment\n    (f : World → Event → World) :\n    ∃ I : Option ConstitutionDesc → (World → Event → World),\n      I none = f ∧ ∀ d, I (some d) = interpStep d"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "An indexed-world diagonal escapes a finite family; an extra optional code can take any supplied behaviour in a total interpreter.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Initiality.lean",
+      "git_blob": "5cc9291bb8564c14c4e15c973c85ea47ebb0f22f",
+      "sha256_lf": "ab1c1ebd328f2c704ece2baa050a38dcabc2ce6fe3e149ae6c0172e6391cafc4",
+      "imports": [
+        "Derivation.Constitution",
+        "Derivation.NoOutside"
+      ],
+      "declarations": {
+        "Initiality.compliantB": {
+          "line": 88,
+          "source_signature": "def compliantB (d : ConstitutionDesc) : Bool"
+        },
+        "Initiality.unique_compliant": {
+          "line": 128,
+          "source_signature": "theorem unique_compliant :\n    allDescs.filter compliantB = [kernelDesc]"
+        },
+        "Initiality.minimum_unique_in_class": {
+          "line": 136,
+          "source_signature": "theorem minimum_unique_in_class :\n    ∀ d ∈ allDescs.filter compliantB, d = kernelDesc"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Six concrete probes single out one member of the declared class.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Initiality.lean",
+      "git_blob": "5cc9291bb8564c14c4e15c973c85ea47ebb0f22f",
+      "sha256_lf": "ab1c1ebd328f2c704ece2baa050a38dcabc2ce6fe3e149ae6c0172e6391cafc4",
+      "imports": [
+        "Derivation.Constitution",
+        "Derivation.NoOutside"
+      ],
+      "declarations": {
+        "Initiality.compliantB": {
+          "line": 88,
+          "source_signature": "def compliantB (d : ConstitutionDesc) : Bool"
+        },
+        "Initiality.unique_compliant": {
+          "line": 128,
+          "source_signature": "theorem unique_compliant :\n    allDescs.filter compliantB = [kernelDesc]"
+        },
+        "Initiality.minimum_unique_in_class": {
+          "line": 136,
+          "source_signature": "theorem minimum_unique_in_class :\n    ∀ d ∈ allDescs.filter compliantB, d = kernelDesc"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "Six concrete probes single out one member of the declared class.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/G1Class.lean",
+      "git_blob": "7756f8b507140acdc82542d2fcd1f04ec088624e",
+      "sha256_lf": "3b5e2a5dd75f51e91b715cc47598ea23311e59a284ebb22eb748238fa2be1d06",
+      "imports": [
+        "Derivation.LocalStrategy"
+      ],
+      "declarations": {
+        "G1Class.g1_class_exclusion": {
+          "line": 30,
+          "source_signature": "theorem g1_class_exclusion {d : Nat} (S : LocalStrategy d) (k : Nat)\n    (hfinite : FiniteDeclaration k S) :\n    Fires S ∧ ¬ Clears S ∧\n      ¬ (Fires S ∧ Clears S ∧ ¬ RecurringImport S)"
+        },
+        "G1Class.clears_does_not_imply_not_fires": {
+          "line": 41,
+          "source_signature": "theorem clears_does_not_imply_not_fires :\n    ∃ S : LocalStrategy 0, Clears S ∧ Fires S"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "A finite-alphabet local strategy cannot clear all chain lengths, and clearing is distinct from firing.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/G1Class.lean",
+      "git_blob": "7756f8b507140acdc82542d2fcd1f04ec088624e",
+      "sha256_lf": "3b5e2a5dd75f51e91b715cc47598ea23311e59a284ebb22eb748238fa2be1d06",
+      "imports": [
+        "Derivation.LocalStrategy"
+      ],
+      "declarations": {
+        "G1Class.g1_class_exclusion": {
+          "line": 30,
+          "source_signature": "theorem g1_class_exclusion {d : Nat} (S : LocalStrategy d) (k : Nat)\n    (hfinite : FiniteDeclaration k S) :\n    Fires S ∧ ¬ Clears S ∧\n      ¬ (Fires S ∧ Clears S ∧ ¬ RecurringImport S)"
+        },
+        "G1Class.clears_does_not_imply_not_fires": {
+          "line": 41,
+          "source_signature": "theorem clears_does_not_imply_not_fires :\n    ∃ S : LocalStrategy 0, Clears S ∧ Fires S"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "A finite-alphabet local strategy cannot clear all chain lengths, and clearing is distinct from firing.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/LocalStrategy.lean",
+      "git_blob": "098d9eb0dec245fcf8893abef6cf1fb3d18ac820",
+      "sha256_lf": "5802900337ffc9b03cf1ab5d727e364a017ecba832c2b60912dca894817c2a07",
+      "imports": [
+        "Derivation.CapacityBound"
+      ],
+      "declarations": {
+        "LocalFiniteAlphabet.FiniteDeclaration": {
+          "line": 35,
+          "source_signature": "def FiniteDeclaration {d : Nat} (k : Nat) (S : LocalStrategy d) : Prop"
+        },
+        "LocalFiniteAlphabet.Fires": {
+          "line": 51,
+          "source_signature": "def Fires {d : Nat} (_S : LocalStrategy d) : Prop"
+        },
+        "LocalFiniteAlphabet.Clears": {
+          "line": 60,
+          "source_signature": "def Clears {d : Nat} (S : LocalStrategy d) : Prop"
+        },
+        "LocalFiniteAlphabet.perPair_not_finite": {
+          "line": 209,
+          "source_signature": "theorem perPair_not_finite (k : Nat) :\n    ¬ FiniteDeclaration k perPairFreshMark"
+        },
+        "LocalFiniteAlphabet.class_nonvacuity": {
+          "line": 227,
+          "source_signature": "theorem class_nonvacuity :\n    Fires bare ∧ ClearsOn depthTwo 4 ∧ IdentityGrade valued"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "The finite colour bound is uniform across chain length; fresh per-pair encodings leave this class.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b2120305d171166421e6dd29715b4fcd74f37cfd",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/LocalStrategy.lean",
+      "git_blob": "098d9eb0dec245fcf8893abef6cf1fb3d18ac820",
+      "sha256_lf": "5802900337ffc9b03cf1ab5d727e364a017ecba832c2b60912dca894817c2a07",
+      "imports": [
+        "Derivation.CapacityBound"
+      ],
+      "declarations": {
+        "LocalFiniteAlphabet.FiniteDeclaration": {
+          "line": 35,
+          "source_signature": "def FiniteDeclaration {d : Nat} (k : Nat) (S : LocalStrategy d) : Prop"
+        },
+        "LocalFiniteAlphabet.Fires": {
+          "line": 51,
+          "source_signature": "def Fires {d : Nat} (_S : LocalStrategy d) : Prop"
+        },
+        "LocalFiniteAlphabet.Clears": {
+          "line": 60,
+          "source_signature": "def Clears {d : Nat} (S : LocalStrategy d) : Prop"
+        },
+        "LocalFiniteAlphabet.perPair_not_finite": {
+          "line": 209,
+          "source_signature": "theorem perPair_not_finite (k : Nat) :\n    ¬ FiniteDeclaration k perPairFreshMark"
+        },
+        "LocalFiniteAlphabet.class_nonvacuity": {
+          "line": 227,
+          "source_signature": "theorem class_nonvacuity :\n    Fires bare ∧ ClearsOn depthTwo 4 ∧ IdentityGrade valued"
+        }
+      },
+      "holds_on": [
+        "finite code class, available events, reachable states, scope of a refusal or uniform alphabet bound as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "correspondence": "specialization",
+      "decision": "The finite colour bound is uniform across chain length; fresh per-pair encodings leave this class.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Interpreter_Limits.md",
+      "story": "S5.3",
+      "dag": [
+        "DER-17"
+      ]
     }
   ],
   "later_queue": {

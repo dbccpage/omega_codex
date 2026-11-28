@@ -25,6 +25,12 @@
       ]
     },
     {
+      "content_sha256": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/InterpreterLimits.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -45,9 +51,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "05ca6b4bbca764e45789cf15bcc6fd3c94f23c2bb673db8276b8f19cde20357d",
+      "content_sha256": "075d322db499da7f700cbe40a9ab61716b73cc4c69bfa7eadb38ae759a03d8c6",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "d6b67e7037f8ce035aca70c85677942a0753135db4baa27e9a14cf9ba5d0a449",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Interpreter_Limits.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "47188bc077b569cf4d0802227064a889ae3f2246ac406dbd224dec729808e3d4",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json",
       "role": "document_reference"
     },
     {
