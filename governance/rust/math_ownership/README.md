@@ -80,9 +80,14 @@ methods, including both provider units and all 14 new domain regressions. All
 The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
 joins verified parents without changing their mathematical source bodies. Its
 [integration receipt](science_post_inner_products_integration.json) gives the
-current bindings and pending combined-head execution; earlier verified batch
-receipts remain frozen. The [final dot-publication verification](inner_product_publication_verification.json)
+bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
 records PR #641's repeated 39-test pass and observed merge.
+
+The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
+private u128 root search and uses the actual checked number-theory API directly.
+It preserves all inverse checks and the upper-shell overflow refusal. The [initial receipt](slice3_canonical_word_root_receipt.json) records the new dependency.
+The [local verification](canonical_word_root_local_verification.json) records three
+provider and four caller unit passes at `215af7e10` and closes the root finding.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
@@ -235,6 +240,16 @@ The combined science run at `60a86481b` passed all 209 selected methods. The
 [actual target-kind verification](science_post_inner_products_verification.json)
 corrects the historical forecast: 63 are unit methods and 146 are integration
 methods, classified from the tested Cargo commands. Rust, governance and Lean
-passed; Vercel's daily deployment cap still prevents merge. Original verified
+passed on that revision. Original verified
 receipts and the pre-CI forecast remain frozen. No unit-only coverage result is
 inferred from these method counts.
+
+The [empty-row RREF prerequisite](SLICE_3_EMPTY_RREF.md) selects the existing
+sealed rational API over canonical matrix storage for later PO comparison.
+Its [receipt](slice3_empty_rref_receipt.json) records a moved completion guard
+and a bounded extreme-empty-shape regression. The [local RREF verification](empty_rref_local_verification.json)
+records the subsequent execution and its tested revision.
+The [CI resource record](ci_credit_blockage_20261128.json) confirms all six
+failed jobs on the cited science and functional publications had no start time
+and the explicit free-plan-no-credits-available reason. Billing and runner
+choices remain with the user. No PO finding or coverage requirement closes.

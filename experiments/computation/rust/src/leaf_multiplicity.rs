@@ -61,3 +61,32 @@ fn width_zero_hides_an_empty_clause() {
     assert!(satisfied(empty_formula));
     assert!(!satisfied(false_formula));
 }
+
+#[test]
+fn a_mark_budget_needs_to_cover_the_violations_that_survive_later_layers() {
+    // Count marked subsets directly, independently of the Lean recurrence.
+    let tally = |violations: u32, budget: u32| -> i32 {
+        (0..1_u32 << violations)
+            .map(u32::count_ones)
+            .filter(|&weight| weight <= budget)
+            .map(|weight| if weight % 2 == 0 { 1 } else { -1 })
+            .sum()
+    };
+    for limit in 0..=10 {
+        for budget in 0..=11 {
+            let correct = (0..=limit).all(|v| tally(v, budget) == i32::from(v == 0));
+            assert_eq!(correct, limit <= budget);
+        }
+    }
+    // The marked layer contains (x) and (y). A later layer can require x to be true.
+    let mut alone = 0;
+    let mut with_later = 0;
+    for x in [false, true] {
+        for y in [false, true] {
+            let first = tally(u32::from(!x) + u32::from(!y), 1);
+            alone += first;
+            with_later += first * tally(u32::from(!x), 1);
+        }
+    }
+    assert_eq!((alone, with_later), (0, 1));
+}
