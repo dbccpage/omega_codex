@@ -89,6 +89,13 @@ It preserves all inverse checks and the upper-shell overflow refusal. The [initi
 The [local verification](canonical_word_root_local_verification.json) records three
 provider and four caller unit passes at `215af7e10` and closes the root finding.
 
+At the reconciled source `d42227601`, the three CI groups passed locally with
+43 science GCD, seven canonical-root, and 30 empty-RREF unit methods. All
+4,842 census inputs match Git at that revision. The ownership view contains
+47 resolved findings, 1,536 open findings and 28 providers across 4,718
+reviewed files. Per-file unit coverage remains unmeasured. [Commands, named
+methods and artifact hashes](science_gcd_reconciliation_verification.json)
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
