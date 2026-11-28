@@ -1,0 +1,667 @@
+"""Deterministic converter producing clean, citation-complete, equation-anchored
+Markdown reading copies for the Penrose CCC corpus in _ow/penrose/.
+
+Preserves all raw captures (*.tex, *.pdf, raw/penrose_curt_jaimungal_substack_companion_raw_capture.md)
+untouched while ensuring:
+  1. Every \\cite{...} resolves to explicit numbered citations [1], [2, 3], ... with #ref-N links.
+  2. Abstracts, metadata, figure diagrams/captions, and full Reference lists are retained.
+  3. Every \\label{...} receives an explicit HTML anchor <a id="..."></a> and sequential
+     equation/section number matching the paper, so all \\ref / \\eqref links resolve cleanly.
+  4. Substack video-player HTML chrome and unrelated episode/comment cards are stripped from
+     the clean Substack reading copy while preserving the raw capture under _ow/penrose/raw/.
+"""
+
+from __future__ import annotations
+
+import re
+import shutil
+import sys
+from pathlib import Path
+
+PENROSE_DIR = Path(__file__).resolve().parent
+RAW_DIR = PENROSE_DIR / "raw"
+
+
+def strip_tex_comments(tex: str) -> str:
+    out_lines: list[str] = []
+    for line in tex.splitlines():
+        # Strip unescaped % comments
+        m = re.search(r"(?<!\\)%", line)
+        if m:
+            kept = line[: m.start()]
+            if kept.strip() == "" and line.lstrip().startswith("%"):
+                continue
+            out_lines.append(kept)
+        else:
+            out_lines.append(line)
+    return "\n".join(out_lines)
+
+
+def slug_anchor(label: str) -> str:
+    return "lbl-" + re.sub(r"[^A-Za-z0-9_.-]+", "-", label)
+
+
+def clean_inline_latex(text: str, cite_map: dict[str, int], label_map: dict[str, tuple[str, str]]) -> str:
+    # Normalize quotes and dashes outside math
+    def replace_cite(m: re.Match[str]) -> str:
+        keys = [k.strip() for k in m.group(1).split(",") if k.strip()]
+        parts = []
+        for k in keys:
+            num = cite_map[k]
+            parts.append(f"[{num}](#ref-{num})")
+        return "[" + ", ".join(parts).replace("[", "").replace("]", "") + "]"
+
+    # Better formatted citation links: [[1]](#ref-1), [[2]](#ref-2)
+    def replace_cite_links(m: re.Match[str]) -> str:
+        keys = [k.strip() for k in m.group(1).split(",") if k.strip()]
+        links = [f"[[{cite_map[k]}]](#ref-{cite_map[k]})" for k in keys]
+        return ", ".join(links)
+
+    text = re.sub(r"\\cite\{([^}]+)\}", replace_cite_links, text)
+
+    def replace_eqref(m: re.Match[str]) -> str:
+        lbl = m.group(1).strip()
+        disp, anc = label_map[lbl]
+        return f"[({disp})](#{anc})"
+
+    def replace_ref(m: re.Match[str]) -> str:
+        lbl = m.group(1).strip()
+        disp, anc = label_map[lbl]
+        return f"[{disp}](#{anc})"
+
+    text = re.sub(r"\\eqref\{([^}]+)\}", replace_eqref, text)
+    # Handle (\ref{...}) cleanly so we don't double-wrap if desired, or keep ([N](#...))
+    text = re.sub(r"\(\\ref\{([^}]+)\}\)", replace_eqref, text)
+    text = re.sub(r"\\ref\{([^}]+)\}", replace_ref, text)
+
+    # Accents and formatting outside math
+    accents = {
+        r"{\^i}": "î",
+        r"\^i": "î",
+        r"{\'a}": "á",
+        r"\'a": "á",
+        r"{\'i}": "í",
+        r"\'i": "í",
+        r"{\'e}": "é",
+        r"\'e": "é",
+        r"{\"o}": "ö",
+        r"\"o": "ö",
+    }
+    for k, v in accents.items():
+        text = text.replace(k, v)
+
+    # {\it ...}, \emph{...}, \textit{...}, {\bf ...}, \textbf{...}
+    for _ in range(3):
+        text = re.sub(r"\{\\it\s+([^{}]+)\}", r"*\1*", text)
+        text = re.sub(r"\{\\bf\s+([^{}]+)\}", r"**\1**", text)
+        text = re.sub(r"\\emph\{([^{}]+)\}", r"*\1*", text)
+        text = re.sub(r"\\textit\{([^{}]+)\}", r"*\1*", text)
+        text = re.sub(r"\\textbf\{([^{}]+)\}", r"**\1**", text)
+
+    text = text.replace("``", "“").replace("''", "”")
+    text = re.sub(r"\\vspace\{[^}]+\}", "", text)
+    text = text.replace(r"\noindent", "")
+    text = text.replace("~", " ")
+    # Collapse excess spaces on single lines while preserving paragraph breaks
+    paragraphs = re.split(r"\n\s*\n", text.strip())
+    cleaned_paras: list[str] = []
+    for p in paragraphs:
+        if p.startswith("```") or p.startswith("<a ") or p.startswith("#") or p.startswith(">") or p.startswith("- "):
+            cleaned_paras.append(p)
+        else:
+            collapsed = re.sub(r"[ \t]+", " ", p.replace("\n", " ")).strip()
+            cleaned_paras.append(collapsed)
+    return "\n\n".join(cp for cp in cleaned_paras if cp)
+
+
+def expand_macros(tex: str, macros: dict[str, str]) -> str:
+    # Sort longest macro names first so \lambdap expands before \la, \squaref before \si, etc.
+    for cmd in sorted(macros.keys(), key=len, reverse=True):
+        repl = macros[cmd]
+        pattern = re.compile(re.escape(cmd) + r"(?![A-Za-z])")
+        tex = pattern.sub(lambda _, r=repl: r, tex)
+    return tex
+
+
+def build_meissner_penrose() -> None:
+    tex_path = PENROSE_DIR / "meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex"
+    raw_tex = strip_tex_comments(tex_path.read_text(encoding="utf-8"))
+
+    macros = {
+        r"\al": r"\alpha",
+        r"\be": r"\beta",
+        r"\ga": r"\gamma",
+        r"\Ga": r"\Gamma",
+        r"\de": r"\delta",
+        r"\De": r"\Delta",
+        r"\eps": r"\varepsilon",
+        r"\teps": r"\tilde{\varepsilon}",
+        r"\th": r"\theta",
+        r"\ka": r"\kappa",
+        r"\la": r"\lambda",
+        r"\bsi": r"\bar{\sigma}",
+        r"\si": r"\sigma",
+        r"\Si": r"\Sigma",
+        r"\om": r"\omega",
+        r"\Om": r"\Omega",
+        r"\La": r"\Lambda",
+        r"\vphi": r"\varphi",
+        r"\na": r"\nabla",
+        r"\eti": r"\eta_{\infty}",
+        r"\re": r"\mathrm{e}",
+        r"\ri": r"\mathrm{i}",
+        r"\rd": r"\mathrm{d}",
+        r"\nn": r"\nonumber",
+        r"\bR": r"\mathbf{R}",
+        r"\bC": r"\mathbf{C}",
+        r"\bE": r"\mathbf{E}",
+        r"\bS": r"\mathbf{S}",
+        r"\ra": r"\rightarrow",
+        r"\Ra": r"\Rightarrow",
+        r"\pa": r"\partial",
+        r"\Tr": r"\mathrm{Tr}",
+        r"\diag": r"\mathrm{diag}",
+    }
+
+    body = raw_tex.split(r"\begin{document}", 1)[1].split(r"\end{document}", 1)[0]
+    body = body.replace(r"\beq", r"\begin{equation}").replace(r"\eeq", r"\end{equation}")
+    body = body.replace(r"\bea", r"\begin{eqnarray}").replace(r"\eea", r"\end{eqnarray}")
+    body = body.replace(r"\bit", r"\begin{itemize}").replace(r"\eit", r"\end{itemize}")
+    body = expand_macros(body, macros)
+
+    abs_match = re.search(r"\\begin\{abstract\}(.*?)\\end\{abstract\}", body, flags=re.S)
+    assert abs_match is not None
+    abstract_raw = abs_match.group(1)
+
+    bib_match = re.search(r"\\begin\{thebibliography\}\{[^}]*\}(.*?)\\end\{thebibliography\}", body, flags=re.S)
+    assert bib_match is not None
+    bib_raw = bib_match.group(1)
+
+    main_body = body[abs_match.end() : bib_match.start()]
+    main_body = main_body.replace(r"\maketitle", "")
+    main_body = main_body.replace(r"\begin{itemize}", "\n").replace(r"\end{itemize}", "\n")
+    main_body = re.sub(r"\\item\s*", "\n\n- ", main_body)
+
+    # Parse bibliography items
+    bib_splits = re.split(r"\\bibitem\{([^}]+)\}", bib_raw)
+    cite_map: dict[str, int] = {}
+    bib_entries: list[tuple[int, str, str]] = []
+    idx = 1
+    for i in range(1, len(bib_splits), 2):
+        key = bib_splits[i].strip()
+        entry_body = bib_splits[i + 1].strip()
+        cite_map[key] = idx
+        bib_entries.append((idx, key, entry_body))
+        idx += 1
+
+    # First pass over main_body: number equations and record labels
+    eq_counter = 0
+    label_map: dict[str, tuple[str, str]] = {}
+    blocks: list[tuple[str, str]] = []
+
+    token_re = re.compile(
+        r"(\\section\{[^}]+\}|\\subsection\{[^}]+\}|\\begin\{equation\}.*?\\end\{equation\}|\\begin\{eqnarray\}.*?\\end\{eqnarray\}|\\begin\{itemize\}.*?\\end\{itemize\})",
+        flags=re.S,
+    )
+    pos = 0
+    sec_counter = 0
+    roman = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
+    for m in token_re.finditer(main_body):
+        if m.start() > pos:
+            blocks.append(("prose", main_body[pos : m.start()]))
+        tok = m.group(0)
+        if tok.startswith(r"\section{"):
+            sec_counter += 1
+            title = tok[len(r"\section{") : -1].strip()
+            sec_num = roman[sec_counter - 1] if sec_counter <= len(roman) else str(sec_counter)
+            blocks.append(("section", f"## {sec_num}. {title}"))
+        elif tok.startswith(r"\subsection{"):
+            title = tok[len(r"\subsection{") : -1].strip()
+            blocks.append(("subsection", f"### {title}"))
+        elif tok.startswith(r"\begin{itemize}"):
+            inner = tok[len(r"\begin{itemize}") : -len(r"\end{itemize}")]
+            items = [it.strip() for it in re.split(r"\\item\b", inner) if it.strip()]
+            blocks.append(("itemize", "\n".join(f"- {it}" for it in items)))
+        elif tok.startswith(r"\begin{equation}"):
+            inner = tok[len(r"\begin{equation}") : -len(r"\end{equation}")].strip()
+            lbls = re.findall(r"\\label\{([^}]+)\}", inner)
+            is_nonum = r"\nonumber" in inner
+            inner_clean = re.sub(r"\\label\{[^}]+\}", "", inner).replace(r"\nonumber", "").strip()
+            if not is_nonum:
+                eq_counter += 1
+                anc = slug_anchor(lbls[0]) if lbls else f"eq-mp-{eq_counter}"
+                for l in lbls:
+                    label_map[l] = (str(eq_counter), anc)
+                blocks.append(("eq", f'<a id="{anc}"></a>\n$$ {inner_clean} \\tag{{{eq_counter}}} $$'))
+            else:
+                anc = slug_anchor(lbls[0]) if lbls else f"eq-mp-nonum-{eq_counter}"
+                for l in lbls:
+                    label_map[l] = (str(eq_counter + 1), anc)
+                blocks.append(("eq", f'<a id="{anc}"></a>\n$$ {inner_clean} $$'))
+        elif tok.startswith(r"\begin{eqnarray}"):
+            inner = tok[len(r"\begin{eqnarray}") : -len(r"\end{eqnarray}")].strip()
+            lines = [ln.strip() for ln in inner.split(r"\\") if ln.strip()]
+            rendered_lines: list[str] = []
+            anchors: list[str] = []
+            for ln in lines:
+                is_nonum = r"\nonumber" in ln
+                lbls = re.findall(r"\\label\{([^}]+)\}", ln)
+                ln_clean = re.sub(r"\\label\{[^}]+\}", "", ln).replace(r"\nonumber", "").strip()
+                # Convert eqnarray & = & to aligned &=
+                ln_clean = re.sub(r"&\s*=\s*&", "&= ", ln_clean)
+                ln_clean = re.sub(r"&\s*\\approx\s*&", r"&\\approx ", ln_clean)
+                ln_clean = re.sub(r"&\s*\\sim\s*&", r"&\\sim ", ln_clean)
+                ln_clean = re.sub(r"&\s*\\equiv\s*&", r"&\\equiv ", ln_clean)
+                if not is_nonum:
+                    eq_counter += 1
+                    anc = slug_anchor(lbls[0]) if lbls else f"eq-mp-{eq_counter}"
+                    anchors.append(f'<a id="{anc}"></a>')
+                    for l in lbls:
+                        label_map[l] = (str(eq_counter), anc)
+                    rendered_lines.append(f"{ln_clean} \\quad ({eq_counter})")
+                else:
+                    for l in lbls:
+                        anc = slug_anchor(l)
+                        anchors.append(f'<a id="{anc}"></a>')
+                        label_map[l] = (str(eq_counter + 1), anc)
+                    rendered_lines.append(ln_clean)
+            anc_prefix = ("\n".join(dict.fromkeys(anchors)) + "\n") if anchors else ""
+            joined = " \\\\\n".join(rendered_lines)
+            blocks.append(("eq", f"{anc_prefix}$$\n\\begin{{aligned}}\n{joined}\n\\end{{aligned}}\n$$"))
+        pos = m.end()
+    if pos < len(main_body):
+        blocks.append(("prose", main_body[pos:]))
+
+    out: list[str] = [
+        "# The Physics of Conformal Cyclic Cosmology",
+        "",
+        "> **Provenance & Edition Metadata (Clean Reading Derivative)**",
+        "> - **Authors:** Krzysztof A. Meissner (University of Warsaw) and Roger Penrose (Mathematical Institute, University of Oxford)",
+        "> - **Source:** `arXiv:2503.24263v1 [gr-qc]` (LaTeX header date: `17.03.2025`)",
+        "> - **Preserved Raw Files:** [`meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex`](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex) · [`meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf`](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf)",
+        "> - **Conversion Integrity:** Generated deterministically by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) with all 27 bibliography items, inline citation markers `[[1]](#ref-1)`–`[[27]](#ref-27)`, abstract, and equation anchors intact.",
+        "",
+        "## Abstract",
+        "",
+        clean_inline_latex(abstract_raw, cite_map, label_map),
+        "",
+    ]
+
+    for kind, content in blocks:
+        if kind in ("section", "subsection", "eq"):
+            out.append(content)
+            out.append("")
+        elif kind == "itemize":
+            items_out = []
+            for line in content.splitlines():
+                items_out.append("- " + clean_inline_latex(line[2:], cite_map, label_map))
+            out.append("\n".join(items_out))
+            out.append("")
+        else:
+            cleaned = clean_inline_latex(content, cite_map, label_map)
+            if cleaned:
+                out.append(cleaned)
+                out.append("")
+
+    out.append("## References")
+    out.append("")
+    for num, key, entry in bib_entries:
+        entry_formatted = entry.replace(r"\\", "; ")
+        # Preserve display math $$...$$ inside \bibitem{Killing}
+        entry_formatted = clean_inline_latex(entry_formatted, cite_map, label_map)
+        out.append(f'<a id="ref-{num}"></a>**[{num}]** (`{key}`) {entry_formatted}')
+        out.append("")
+
+    target = PENROSE_DIR / "meissner_penrose_2025_physics_of_ccc.md"
+    target.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8", newline="\n")
+
+
+def build_markwell_stevens() -> None:
+    tex_path = PENROSE_DIR / "markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex"
+    raw_tex = strip_tex_comments(tex_path.read_text(encoding="utf-8"))
+
+    macros = {
+        r"\gf": r"\check{g}",
+        r"\gp": r"\hat{g}",
+        r"\tauf": r"\check{\tau}",
+        r"\taup": r"\hat{\tau}",
+        r"\mmf": r"\check{m}",
+        r"\mmp": r"\hat{m}",
+        r"\Mf": r"\check{M}",
+        r"\Mp": r"\hat{M}",
+        r"\kf": r"\check{k}",
+        r"\kp": r"\hat{k}",
+        r"\tf": r"\check{T}_{ab}",
+        r"\tp": r"\hat{T}_{ab}",
+        r"\ddf": r"\check{\nabla}",
+        r"\ddp": r"\hat{\nabla}",
+        r"\df": r"\check{\nabla}",
+        r"\dd": r"\nabla",
+        r"\op": r"\hat{\Omega}",
+        r"\of": r"\check{\Omega}",
+        r"\Lambdap": r"\hat{\Lambda}",
+        r"\Lambdaf": r"\check{\Lambda}",
+        r"\lambdap": r"\hat{\lambda}",
+        r"\lambdaf": r"\check{\lambda}",
+        r"\Rp": r"\hat{R}",
+        r"\Rf": r"\check{R}",
+        r"\Gp": r"\hat{G}",
+        r"\Gf": r"\check{G}",
+        r"\rhop": r"\hat{\rho}",
+        r"\rhof": r"\check{\rho}",
+        r"\pp": r"\hat{p}",
+        r"\pf": r"\check{p}",
+        r"\squarep": r"\hat{\square}",
+        r"\squaref": r"\check{\square}",
+        r"\Tp": r"\hat{T}",
+        r"\Tf": r"\check{T}",
+        r"\ap": r"\hat{a}",
+        r"\af": r"\check{a}",
+        r"\jc": r"\check{J}",
+        r"\kc": r"\check{K}",
+        r"\jh": r"\hat{J}",
+        r"\kh": r"\hat{K}",
+        r"\Uf": r"\check{U}",
+        r"\omegap": r"\hat{\omega}",
+        r"\omegaf": r"\check{\omega}",
+    }
+
+    # Exact published Springer Open Access bibliography (Gen. Relativ. Gravit. 55:93, 2023)
+    springer_bib: list[tuple[int, str, str]] = [
+        (1, "penrose2010cycles", "Penrose, R.: *Cycles of Time: An Extraordinary New View of the Universe*. Random House, Manhattan (2010)."),
+        (2, "paul2002isotropic", "Tod, K. P.: Isotropic cosmological singularities. In: *The Conformal Structure of Space-Time*, pp. 123–134. Springer, Germany (2002)."),
+        (3, "tod2003isotropic", "Tod, K. P.: Isotropic cosmological singularities: other matter models. *Class. Quantum Gravity* **20**(3), 521 (2003)."),
+        (4, "hawking1973large", "Hawking, S. W., Ellis, G. F. R.: *The Large Scale Structure of Space-Time*, vol. 1. Cambridge University Press, Cambridge (1973)."),
+        (5, "tod2010penrose", "Tod, P.: Penrose’s Weyl curvature hypothesis and conformally-cyclic cosmology. *J. Phys.: Conf. Ser.* **229**, 012013 (2010)."),
+        (6, "newman2014fundamental", "Newman, E. T.: A fundamental solution to the CCC equations. *Gen. Relativ. Gravit.* **46**(5), 1–13 (2014)."),
+        (7, "tod2015equations", "Tod, P.: The equations of conformal cyclic cosmology. *Gen. Relativ. Gravit.* **47**(3), 1–13 (2015). (`arXiv:1309.7248`)"),
+        (8, "nurowski2021poincare", "Nurowski, P.: Poincaré–Einstein approach to Penrose’s conformal cyclic cosmology. *Class. Quantum Gravity* **38**(14), 145004 (2021)."),
+        (9, "tod2021conformal", "Tod, P.: Conformal methods in general relativity with application to conformal cyclic cosmology: a minicourse given at the IXth IMLG Warsaw 2018. Preprint `arXiv:2102.02701` (2021)."),
+        (10, "penrose1984spinors2", "Penrose, R., Rindler, W.: *Spinors and Space-Time: Volume 2, Spinor and Twistor Methods in Space-Time Geometry*. Cambridge University Press, Cambridge (1984/1986)."),
+        (11, "penrose1984spinors", "Penrose, R., Rindler, W.: *Spinors and Space-Time: Volume 1, Two-Spinor Calculus and Relativistic Fields*. Cambridge University Press, Cambridge (1984)."),
+        (12, "gurzadyan2013ccc", "Gurzadyan, V. G., Penrose, R.: On CCC-predicted concentric low-variance circles in the CMB sky. *Eur. Phys. J. Plus* **128**(2), 22 (2013). (`arXiv:1302.5162`)"),
+        (13, "starobinsky37isotropization", "Starobinsky, A.: Isotropization of arbitrary cosmological expansion given an effective cosmological constant. *Sov. Phys. JETP Lett.* **37**, 66 (1983)."),
+    ]
+    cite_map = {key: num for num, key, _ in springer_bib}
+
+    body = raw_tex.split(r"\begin{document}", 1)[1].split(r"\backmatter", 1)[0]
+    body = expand_macros(body, macros)
+
+    abs_match = re.search(r"\\abstract\{(.*?)\}\s*\\keywords", body, flags=re.S)
+    assert abs_match is not None
+    abstract_raw = abs_match.group(1)
+
+    main_body = body.split(r"\maketitle", 1)[1]
+
+    label_map: dict[str, tuple[str, str]] = {"fig:crossover": ("1", slug_anchor("fig:crossover"))}
+    sec_num = 0
+    sub_num = 0
+    eq_num = 0
+    blocks: list[tuple[str, str]] = []
+
+    token_re = re.compile(
+        r"(\\section\*?\{[^\n]+|\\subsection\{[^\n]+|\\begin\{figure\}.*?\\end\{figure\}|\\begin\{subequations\}.*?\\end\{subequations\}|\\begin\{equation\*?\}.*?\\end\{equation\*?\}|\\begin\{align\*?\}.*?\\end\{align\*?\}|\\begin\{gather\}.*?\\end\{gather\})",
+        flags=re.S,
+    )
+    pos = 0
+    for m in token_re.finditer(main_body):
+        if m.start() > pos:
+            blocks.append(("prose", main_body[pos : m.start()]))
+        tok = m.group(0)
+        if tok.startswith(r"\section"):
+            lbl = None
+            head_tok = tok.strip()
+            if r"\label{" in head_tok:
+                head_tok, lbl_rest = head_tok.split(r"\label{", 1)
+                lbl = lbl_rest.split("}", 1)[0].strip()
+            starred = head_tok.startswith(r"\section*")
+            prefix = r"\section*{" if starred else r"\section{"
+            title = head_tok[len(prefix) : head_tok.rfind("}")].strip()
+            if not starred:
+                sec_num += 1
+                sub_num = 0
+                anc = slug_anchor(lbl) if lbl else f"sec-ms-{sec_num}"
+                if lbl:
+                    label_map[lbl] = (str(sec_num), anc)
+                blocks.append(("heading", f'<a id="{anc}"></a>\n## {sec_num}. {title}'))
+            else:
+                blocks.append(("heading", f"## {title}"))
+        elif tok.startswith(r"\subsection"):
+            lbl = None
+            head_tok = tok.strip()
+            if r"\label{" in head_tok:
+                head_tok, lbl_rest = head_tok.split(r"\label{", 1)
+                lbl = lbl_rest.split("}", 1)[0].strip()
+            title = head_tok[len(r"\subsection{") : head_tok.rfind("}")].strip()
+            sub_num += 1
+            disp = f"{sec_num}.{sub_num}"
+            anc = slug_anchor(lbl) if lbl else f"sec-ms-{sec_num}-{sub_num}"
+            if lbl:
+                label_map[lbl] = (disp, anc)
+            blocks.append(("heading", f'<a id="{anc}"></a>\n### {disp} {title}'))
+        elif tok.startswith(r"\begin{figure}"):
+            anc = slug_anchor("fig:crossover")
+            fig_block = "\n".join(
+                [
+                    f'<a id="{anc}"></a>',
+                    "```text",
+                    "                      ┌  - - - - - - - - - - - - - - - - - - - - - -",
+                    "                      │                ǧ = Ω̌² g   (future aeon)",
+                    "  Bandage region (g) ┤  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  Crossover surface C",
+                    "                      │                ĝ = Ω̂² g   (past aeon)",
+                    "                      └  - - - - - - - - - - - - - - - - - - - - - -",
+                    "```",
+                    "**Figure 1:** The conformally invariant neighbourhood of the crossover (reconstructed from the source TikZ diagram). A hat ($\\hat{\\cdot}$) denotes quantities in the previous aeon while a check ($\\check{\\cdot}$) denotes quantities in the future aeon.",
+                ]
+            )
+            blocks.append(("fig", fig_block))
+        elif tok.startswith(r"\begin{subequations}"):
+            eq_num += 1
+            inner = re.search(r"\\begin\{align\}(.*?)\\end\{align\}", tok, flags=re.S)
+            assert inner is not None
+            lines = [ln.strip() for ln in inner.group(1).split(r"\\") if ln.strip()]
+            anchors: list[str] = []
+            rendered: list[str] = []
+            for i_sub, ln in enumerate(lines):
+                sub_letter = chr(ord("a") + i_sub)
+                disp = f"{eq_num}{sub_letter}"
+                lbls = re.findall(r"\\label\{([^}]+)\}", ln)
+                ln_clean = re.sub(r"\\label\{[^}]+\}", "", ln).replace(r"\nonumber", "").strip()
+                anc = slug_anchor(lbls[0]) if lbls else f"eq-ms-{disp}"
+                anchors.append(f'<a id="{anc}"></a>')
+                for l in lbls:
+                    label_map[l] = (disp, anc)
+                rendered.append(f"{ln_clean} \\quad ({disp})")
+            joined = " \\\\\n".join(rendered)
+            blocks.append(("eq", "\n".join(anchors) + f"\n$$\n\\begin{{aligned}}\n{joined}\n\\end{{aligned}}\n$$"))
+        elif tok.startswith(r"\begin{equation*}"):
+            inner = tok[len(r"\begin{equation*}") : -len(r"\end{equation*}")].strip()
+            blocks.append(("eq", f"$$ {inner} $$"))
+        elif tok.startswith(r"\begin{equation}"):
+            inner = tok[len(r"\begin{equation}") : -len(r"\end{equation}")].strip()
+            lbls = re.findall(r"\\label\{([^}]+)\}", inner)
+            inner_clean = re.sub(r"\\label\{[^}]+\}", "", inner).strip()
+            if r"\tag{" in inner_clean:
+                blocks.append(("eq_retag", f"$$ {inner_clean} $$"))
+            else:
+                eq_num += 1
+                anc = slug_anchor(lbls[0]) if lbls else f"eq-ms-{eq_num}"
+                for l in lbls:
+                    label_map[l] = (str(eq_num), anc)
+                blocks.append(("eq", f'<a id="{anc}"></a>\n$$ {inner_clean} \\tag{{{eq_num}}} $$'))
+        elif tok.startswith(r"\begin{align*}"):
+            inner = tok[len(r"\begin{align*}") : -len(r"\end{align*}")].strip()
+            blocks.append(("eq", f"$$\n\\begin{{aligned}}\n{inner}\n\\end{{aligned}}\n$$"))
+        elif tok.startswith(r"\begin{align}") or tok.startswith(r"\begin{gather}"):
+            is_align = tok.startswith(r"\begin{align}")
+            env_name = "align" if is_align else "gather"
+            inner = tok[len(f"\\begin{{{env_name}}}") : -len(f"\\end{{{env_name}}}")].strip()
+            lines = [ln.strip() for ln in inner.split(r"\\") if ln.strip()]
+            anchors = []
+            rendered = []
+            for ln in lines:
+                is_nonum = r"\nonumber" in ln
+                lbls = re.findall(r"\\label\{([^}]+)\}", ln)
+                ln_clean = re.sub(r"\\label\{[^}]+\}", "", ln).replace(r"\nonumber", "").strip()
+                if not is_nonum:
+                    eq_num += 1
+                    anc = slug_anchor(lbls[0]) if lbls else f"eq-ms-{eq_num}"
+                    anchors.append(f'<a id="{anc}"></a>')
+                    for l in lbls:
+                        label_map[l] = (str(eq_num), anc)
+                    rendered.append(f"{ln_clean} \\quad ({eq_num})")
+                else:
+                    for l in lbls:
+                        anc = slug_anchor(l)
+                        anchors.append(f'<a id="{anc}"></a>')
+                        label_map[l] = (str(eq_num + 1), anc)
+                    rendered.append(ln_clean)
+            math_env = "aligned" if is_align else "gathered"
+            anc_prefix = ("\n".join(dict.fromkeys(anchors)) + "\n") if anchors else ""
+            joined = " \\\\\n".join(rendered)
+            blocks.append(("eq", f"{anc_prefix}$$\n\\begin{{{math_env}}}\n{joined}\n\\end{{{math_env}}}\n$$"))
+        pos = m.end()
+    if pos < len(main_body):
+        blocks.append(("prose", main_body[pos:]))
+
+    out: list[str] = [
+        "# Toward fixing a framework for conformal cyclic cosmology",
+        "",
+        "> **Provenance & Edition Metadata (Clean Reading Derivative)**",
+        "> - **Authors:** Oliver Markwell and Chris Stevens (Department of Mathematics and Statistics, University of Canterbury, Christchurch, New Zealand)",
+        "> - **Published Version:** *General Relativity and Gravitation* **55**, 93 (2023), DOI `10.1007/s10714-023-03142-3` (Open Access, CC BY 4.0) — [`markwell_stevens_2023_toward_fixing_framework_ccc.pdf`](markwell_stevens_2023_toward_fixing_framework_ccc.pdf)",
+        "> - **LaTeX Source:** `arXiv:2212.06914` — [`markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex`](markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex)",
+        "> - **Dedication:** *Dedicated to Peter Norman Stevens 1946–2022, who inspired.*",
+        "> - **Keywords:** Cosmology, Cyclic cosmology, Conformal infinity, FLRW",
+        "> - **Conversion Integrity:** Generated deterministically by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) with the complete abstract, TikZ crossover figure diagram, numbered equations and anchors, and all 13 Springer Open Access references (`[[1]](#ref-1)`–`[[13]](#ref-13)`). Note: in Section 7, the arXiv `.tex` source contains the minor unfinished phrase `given as a minor side-remark in, was incorrect` (copy-edited in the published Springer PDF to `given as a minor side-remark, was incorrect`).",
+        "",
+        "## Abstract",
+        "",
+        clean_inline_latex(abstract_raw, cite_map, label_map),
+        "",
+    ]
+
+    for kind, content in blocks:
+        if kind == "eq_retag":
+            resolved = re.sub(r"\\ref\{([^}]+)\}", lambda m: label_map[m.group(1).strip()][0], content)
+            out.append(resolved)
+            out.append("")
+        elif kind in ("heading", "fig", "eq"):
+            out.append(content)
+            out.append("")
+        else:
+            cleaned = clean_inline_latex(content, cite_map, label_map)
+            if cleaned:
+                out.append(cleaned)
+                out.append("")
+
+    out.extend(
+        [
+            "## Acknowledgments & Declarations",
+            "",
+            "**Acknowledgments:** The authors wish to thank N. Bishop, J. Frauendiener, A. Goodenbour and P. Tod for useful discussions.",
+            "",
+            "**Declarations:** Data sharing not applicable to this article as no datasets were generated or analysed during the current study. Open Access under Creative Commons Attribution 4.0 International License (`CC BY 4.0`).",
+            "",
+            "## References",
+            "",
+        ]
+    )
+    for num, key, ref_text in springer_bib:
+        out.append(f'<a id="ref-{num}"></a>**[{num}]** (`{key}`) {ref_text}')
+        out.append("")
+
+    target = PENROSE_DIR / "markwell_stevens_2023_toward_fixing_framework_ccc.md"
+    target.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8", newline="\n")
+
+
+def clean_substack_companion() -> None:
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    companion_path = PENROSE_DIR / "penrose_curt_jaimungal_substack_companion.md"
+    raw_backup = RAW_DIR / "penrose_curt_jaimungal_substack_companion_raw_capture.md"
+    if not raw_backup.is_file():
+        shutil.copyfile(companion_path, raw_backup)
+
+    clean_md = """# Curt Jaimungal Substack Companion Notes — *Roger Penrose: “My Crazy Idea That Explains the Universe”*
+
+> **Provenance & Scope Notice (Cleaned Companion Copy)**
+> - **Author:** Curt Jaimungal (*Theories of Everything*, Substack post accompanying the November 2025 Oxford interview with Sir Roger Penrose)
+> - **Source URL:** `https://curtjaimungal.substack.com/p/roger-penrose-why-the-big-bang-was`
+> - **Preserved Raw Capture:** [`raw/penrose_curt_jaimungal_substack_companion_raw_capture.md`](raw/penrose_curt_jaimungal_substack_companion_raw_capture.md)
+> - **Cleaning Applied:** Stripped Substack video-player DOM/SVG markup, comment-section widgets, subscription banners, and unrelated episode recommendation cards from the raw page scrape so downstream readers and LLMs only see Jaimungal's post summary and episode bibliography. Note that this post consists of the host's editorial summary and links, not verbatim remarks by Roger Penrose.
+
+---
+
+## Host Post Summary (Curt Jaimungal)
+
+2-hour in-person interview with Sir Roger Penrose filmed at Oxford's Mathematical Institute, covering:
+
+- Why the Big Bang is proposed in Conformal Cyclic Cosmology (CCC) as the conformal continuation of a previous aeon's remote future.
+- Why conformal geometry (angles / null cones without a mass-induced scale) is used to connect those asymptotic regimes.
+- Consciousness and non-computability arguments.
+- Questions from Michael Levin regarding Platonic space.
+- Predictions of the Diósi–Penrose gravitational wave-function collapse proposal (and why Penrose distinguishes his retro-causal/classical-vs-quantum-reality framing from spontaneous-heating variants).
+- Penrose's historical recollections involving Ivor Robinson, Dennis Sciama, Stephen Hawking, Eugene Wigner, Ed Witten, Richard Feynman, and Douglas Hofstadter.
+
+---
+
+## Links Mentioned in the Episode Notes
+
+### Books
+- Roger Penrose, *The Emperor's New Mind* (`ISBN 978-0192861986`)
+- Roger Penrose, *Fashion, Faith, and Fantasy in the New Physics of the Universe* (`ISBN 978-0691178530`)
+- Erwin Schrödinger, *What Is Life?* (`ISBN 978-1107604667`)
+- *Consciousness and Quantum Mechanics* (ed. Shan Gao, Oxford University Press, `ISBN 978-0197501665`)
+
+### Papers Linked by Host
+- `arXiv:hep-th/9409195`
+- Edward Witten (2003), *Perturbative Gauge Theory as a String Theory in Twistor Space*, `arXiv:hep-th/0312171`
+
+### Related Prior *Theories of Everything* Interviews Linked by Host
+- Stuart Hameroff (`https://youtu.be/0_bQwdJir1o`)
+- Rebecca Goldstein (`https://youtu.be/VkL3BcKEB6Y`)
+- Michael Levin (`https://youtu.be/Exdz2HKP7u0`)
+- Ivette Fuentes (`https://youtu.be/cUj2TcZSlZc`)
+"""
+    companion_path.write_text(clean_md, encoding="utf-8", newline="\n")
+
+
+def verify_outputs() -> None:
+    for rel in (
+        "meissner_penrose_2025_physics_of_ccc.md",
+        "markwell_stevens_2023_toward_fixing_framework_ccc.md",
+    ):
+        p = PENROSE_DIR / rel
+        t = p.read_text(encoding="utf-8")
+        leftovers = re.findall(r"\\(?:cite|ref|eqref|label|section|subsection|bibitem)\b", t)
+        if leftovers:
+            raise AssertionError(f"{rel} still contains unconverted LaTeX cross-reference macros: {leftovers}")
+        ids = set(re.findall(r'<a id="([^"]+)"', t))
+        hrefs = set(re.findall(r"\]\(#([^)]+)\)", t))
+        broken = hrefs - ids
+        if broken:
+            raise AssertionError(f"{rel} contains broken internal anchors: {sorted(broken)}")
+        if "## Abstract" not in t or "## References" not in t:
+            raise AssertionError(f"{rel} missing Abstract or References section")
+        print(f"Verified {rel}: {len(ids)} anchors, {len(hrefs)} resolved links, 0 leftover macros.")
+
+    comp = (PENROSE_DIR / "penrose_curt_jaimungal_substack_companion.md").read_text(encoding="utf-8")
+    if "shows-video-player" in comp or "SubscribeWidget" in comp or "data:image/svg+xml" in comp:
+        raise AssertionError("Substack companion still contains scraped page chrome.")
+    if not (RAW_DIR / "penrose_curt_jaimungal_substack_companion_raw_capture.md").is_file():
+        raise AssertionError("Missing preserved raw Substack capture.")
+
+
+def main() -> int:
+    if "--check-only" not in sys.argv:
+        build_meissner_penrose()
+        build_markwell_stevens()
+        clean_substack_companion()
+    verify_outputs()
+    print("PENROSE_CLEAN_BUILD=PASS")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

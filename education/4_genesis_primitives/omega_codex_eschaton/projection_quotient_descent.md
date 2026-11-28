@@ -1,37 +1,221 @@
 # Projection, Quotient, Obstruction, and Descent
 
-(Two-Column Companion: Child-Level Intuition on the Left · Strict Math, Code & Diagrams on the Right)
+> **AuthorityEffect:** None.  
+> **Provenance:** Single-source companion lesson paired with `DiffInterface.lean` and `ObsDescent.lean` (pinned `dbccpage/19L57G1` @ `f7bc4af97ed616c9f03c791dc038ae65146bd9ff`). Markdown uses sequential sections for clean GitHub rendering; the synchronized HTML and PDF editions lay the same content out side by side in two columns.  
+> **Regeneration:** `python education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py --render-pdf`
 
-| Left Column: Think Like a Child (Plain English) | Right Column: Strict Math, Code & Simple Pictures |
-| :--- | :--- |
-| **1. Projection: What did we forget?**<br><br>Imagine three cards on a table: **A** is red, **B** is red, and **C** is blue.<br><br>Now close your eyes and ask a helper to shout out only the **colors** on the table: *"red, red, blue!"*<br><br>You still know how many red cards and how many blue cards there are. But you threw away the letters on the backs of the cards. **Hearing "red" cannot tell you whether someone is holding card A or card B.** | **Table `cards(card, report)`:**<br>`A -> red`, `B -> red`, `C -> blue`<br><br>```sql
+---
+
+## 1. Projection: What does the report omit?
+
+### Plain English
+
+Imagine three cards resting face-down on a table: **A** is red, **B** is red, and **C** is blue.
+
+Close your eyes and ask a helper to read out only the **colors**: *"red, red, blue."*
+
+- The cards **A**, **B**, and **C** remain untouched on the table—the report **omits** card identity rather than destroying the cards.
+- Likewise, running `SELECT report FROM cards;` leaves the original `cards` table intact while returning an unordered multiset of color values (`red, red, blue`, keeping duplicates).
+- However, a listener who receives **only** the color `"red"` has not been given enough information to tell whether the helper looked at card **A** or card **B**.
+
+### Exact mathematics and example — Relational Projection & Report Function v
+
+Supply input carrier $X = \{A, B, C\}$, report codomain $V = \{\mathrm{red}, \mathrm{blue}\}$, and report map $v : X \to V$:
+
+$$v(A) = \mathrm{red}, \qquad v(B) = \mathrm{red}, \qquad v(C) = \mathrm{blue}.$$
+
+```sql
 SELECT report FROM cards;
--- red, red, blue (order unspecified)
-```<br>**Picture of the projection $v$:**<br>`[Card A] ──┐`<br>`├──► "red"`<br>`[Card B] ──┘`<br>`[Card C] ─────► "blue"` |
-| **2. Difference need not mean subtraction**<br><br>Usually "difference" means subtracting numbers, like $5 - 3 = 2$. Here, comparing two things just means **holding them up side by side** and writing down a comparison report $\delta(x, y)$.<br><br>Then a rule called $\operatorname{Zero}$ checks that report and says **"Same!"** (zero difference) or **"Different!"**.<br><br>When our rule only checks color:<br>• Comparing **A and B** gives `("red", "red")`. Same color $\implies$ **counts as Zero!**<br>• Comparing **C and C** gives `("blue", "blue")`. Same color $\implies$ **also counts as Zero!**<br><br>Notice that `("red", "red")` and `("blue", "blue")` are different reports, yet **both count as zero difference**.<br><br>To be a valid observer (`DiffObs`), the "same-as" rule ($\sim$) must obey three fair-play rules:<br>1. Every card agrees with itself (**Reflexivity**).<br>2. If $x$ agrees with $y$, then $y$ agrees with $x$ (**Symmetry**).<br>3. If $x$ agrees with $y$ and $y$ agrees with $z$, then $x$ agrees with $z$ (**Transitivity**). | **Typed comparison (`DiffObs`):**<br>`delta : X → X → R` *(compare two inputs)*<br>`Zero  : R → Prop` *(which results count as zero)*<br><br>$$x \sim y \iff \operatorname{Zero}(\delta(x,y))$$<br><br>**Kernel observer (`kernelObs v`):**<br>$$\delta(x,y) = (v(x), v(y)), \qquad \operatorname{Zero}(u,w) \iff u = w$$<br>$$\delta(A,B) = (\mathrm{red},\mathrm{red}), \qquad \delta(C,C) = (\mathrm{blue},\mathrm{blue})$$<br><br>**The three `DiffObs` equivalence laws (`zeroRel_equivalence`):**<br>• **Reflexivity:** $x \sim x$<br>• **Symmetry:** $x \sim y \Rightarrow y \sim x$<br>• **Transitivity:** $x \sim y \land y \sim z \Rightarrow x \sim z$<br><br>[Lean definitions (`DiffInterface.lean#L28-L80`)](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L28-L80) |
-| **3. Quotient: Put agreeing cards into piles**<br><br>Sweep all cards that agree with each other into the same rubber-banded pile:<br>• **Red Pile:** $\{A, B\}$<br>• **Blue Pile:** $\{C\}$<br><br>The collection of piles is called the **quotient**. We write $[A]$ for *"the pile containing A"*. Even though card $A$ and card $B$ are two different pieces of cardboard, **they sit in the exact same pile**, so $[A] = [B]$.<br><br>**When can a question be answered just by looking at the pile?**<br>Only when every card inside that pile gives the **exact same answer**!<br><br>Let’s name the three symbols in $q = \bar{q} \circ \pi$:<br>1. **$\pi$ (the pile-maker / projection map):** takes a card $x$ and drops it into its pile, $\pi(x) = [x]$.<br>2. **$\bar{q}$ ("$q$-bar", the pile-level answerer):** a rule that looks only at a **whole pile** $[x]$ and gives one answer.<br>3. **$\circ$ (the circle, "then" / composition):** $(\bar{q} \circ \pi)(x)$ means $\bar{q}(\pi(x))$ — **first** put card $x$ into its pile $\pi(x)$, **then** let $\bar{q}$ answer from that pile.<br><br>• *"Is the card red?"* works on piles: every card in the Red Pile says `True`, every card in the Blue Pile says `False`.<br>• *"Is this card A?"* **breaks** on the Red Pile: card A says `True`, card B says `False`, so the Red Pile cannot give one honest answer! | **Agreement classes (piles) & Quotient:**<br>$$\{A, B\}, \quad \{C\} \qquad \Longrightarrow \qquad [A] = [B], \quad [A] \neq [C]$$<br><br>**Descent criterion (`descend_exists_iff`):**<br>$$\boxed{x \sim y \Longrightarrow q(x) = q(y)}$$<br><br>**Commutative Triangle Picture ($q = \bar{q} \circ \pi$):**<br>`Card x  ────── π (put in pile) ──────►  Pile [x]`<br>`\                                       /`<br>`\  q(x)                         q̄([x])/`<br>`\   (ask card)         (ask pile)   /`<br>`▼                                 ▼`<br>`──────────►  Answer  ◄──────────`<br><br>$$q(x) = \bar{q}(\pi(x)) \quad \Longleftrightarrow \quad q = \bar{q} \circ \pi$$<br><br>```python
+-- Returns multiset: red, red, blue (order unspecified; source table `cards` is unchanged)
+```
+
+```text
+[Card A] ──┐
+           ├── v(x) (report color; omits card letter) ──► "red"
+[Card B] ──┘
+[Card C] ───── v(x) (report color; omits card letter) ──► "blue"
+```
+
+---
+
+## 2. Difference need not mean subtraction
+
+### Plain English
+
+In arithmetic, "difference" often means subtracting numbers ($5 - 3 = 2$). In `DiffInterface`, comparing two inputs $x$ and $y$ means producing a typed comparison result $\delta(x, y) : R$, paired with a condition $\operatorname{Zero} : R \to \mathrm{Prop}$ specifying **which results count as zero difference**.
+
+- **Condition vs. algorithm:** In the general Lean interface, `Zero : R → Prop` states a logical condition; it supplies **no** general decision procedure (`Decidable`). In our finite three-card color example, equality of the color strings `"red"` and `"blue"` is decidable, so Python can compute `u == w` directly.
+- **Different raw results can both satisfy `Zero`:** Under `kernelObs v`, comparing **A** and **B** yields `("red", "red")` while comparing **C** and **C** yields `("blue", "blue")`. Those two comparison pairs are unequal in $R$, yet both satisfy `Zero`.
+- **Supplied equivalence laws:** Arbitrary $\delta$ and $\operatorname{Zero}$ need not behave like agreement. An observer `DiffObs X R` must supply proofs of three laws for $x \sim y :\iff \operatorname{Zero}(\delta(x, y))$:
+  1. **Reflexivity:** Every input agrees with itself ($x \sim x$).
+  2. **Symmetry:** If $x$ agrees with $y$, then $y$ agrees with $x$ ($x \sim y \Rightarrow y \sim x$).
+  3. **Transitivity:** If $x \sim y$ and $y \sim z$, then $x \sim z$.
+
+### Exact mathematics and example — Typed Observer Interface (DiffObs)
+
+```lean
+structure DiffObs (X R : Type) where
+  delta : X → X → R
+  Zero  : R → Prop   -- condition only; no general Decidable instance assumed
+  zero_refl  : ∀ x, Zero (delta x x)
+  zero_symm  : ∀ {x y}, Zero (delta x y) → Zero (delta y x)
+  zero_trans : ∀ {x y z}, Zero (delta x y) → Zero (delta y z) → Zero (delta x z)
+```
+
+$$x \sim_O y \iff \operatorname{ZeroRel}(O, x, y) :\iff O.\operatorname{Zero}(O.\delta(x, y)).$$
+
+For `kernelObs v` ($R = V \times V$):
+
+$$\delta(x, y) = (v(x), v(y)), \qquad \operatorname{Zero}(u, w) :\iff u = w,$$
+
+$$\delta(A, B) = (\mathrm{red}, \mathrm{red}) \neq (\mathrm{blue}, \mathrm{blue}) = \delta(C, C), \quad \text{with } \operatorname{Zero}(\delta(A, B)) \land \operatorname{Zero}(\delta(C, C)).$$
+
+Pinned source: [`DiffInterface.lean#L28-L80`](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L28-L80).
+
+---
+
+## 3. Quotient & Descent: When can a pile answer a question?
+
+### Plain English
+
+Once the three equivalence laws hold, we group agreeing inputs into **agreement classes** (piles), forming the quotient $X / {\sim_O}$ without deleting $X$:
+
+- **Red Class:** $\{A, B\}$, so $[A]_O = [B]_O$.
+- **Blue Class:** $\{C\}$, so $[A]_O \neq [C]_O$.
+
+Suppose we have a question $q : X \to Y$. When does there exist a class-level rule $\bar{q} : X/{\sim_O} \to Y$ that gives the exact same answer as $q$ **at every input $x$**?
+
+Let's read each symbol in $(\forall x,\; q(x) = \bar{q}(\pi(x))) \iff q = \bar{q} \circ \pi$:
+
+1. **$\pi$ (quotient projection):** sends each input $x$ to its agreement class $\pi(x) = [x]_O$.
+2. **$\bar{q}$ ("$q$-bar", the descended map):** reads **only** the class $[x]_O$ and outputs an answer in $Y$.
+3. **$\circ$ (composition, "then"):** $(\bar{q} \circ \pi)(x)$ means $\bar{q}(\pi(x))$—first send $x$ to its class, then evaluate $\bar{q}$.
+4. **$\forall x$ (for every input):** function equality $q = \bar{q} \circ \pi$ requires agreement at **every** $x \in X$; matching at one sample card is insufficient.
+
+**Exact criterion (`ClassConstant`):** $\bar{q}$ exists (and is unique on the whole quotient) if and only if whenever $x \sim_O y$, we have $q(x) = q(y)$.
+- *"Is the card red?"* agrees across $\{A, B\}$ (`True` on both) $\implies$ **descends**.
+- *"Is the card A?"* disagrees on $A \sim_O B$ (`True` vs. `False`) $\implies$ **blocked**.
+
+### Exact mathematics and example — Quotient Classes & Exact Descent Criterion (descend_exists_iff)
+
+$$[x]_O = [y]_O \iff x \sim_O y, \qquad (\forall x \in X,\; q(x) = \bar{q}(\pi(x))) \iff q = \bar{q} \circ \pi.$$
+
+**Unary descent & global uniqueness (`ObsDescent.descend_exists_iff`, `descend_unique`):**
+
+$$\bigl(\exists!\, \bar{q} : X/{\sim_O} \to Y,\; \forall x,\; \bar{q}([x]_O) = q(x)\bigr) \iff \underbrace{\bigl(\forall x, y \in X,\; x \sim_O y \implies q(x) = q(y)\bigr)}_{\operatorname{ClassConstant}(O, q)}.$$
+
+```text
+Input x ────── π (send to class) ──────► Class [x]_O = π(x)
+   │                                           │
+   │ q(x) (ask input)                          │ q̄([x]_O) (ask class)
+   └──────────────►  Answer in Y  ◄────────────┘
+       (∀ x, q(x) = q̄(π(x)))  ⟺  q = q̄ ∘ π
+```
+
+```python
 view = {"A": "red", "B": "red", "C": "blue"}
 
-def recover(q):
-    decoder = {}
-    for card, report in view.items():
-        answer = q(card)
-        if report in decoder and decoder[report] != answer:
+def recover_on_classes(q):
+    factor = {}
+    for card, label in view.items():
+        ans = q(card)
+        if label in factor and factor[label] != ans:
             return None
-        decoder[report] = answer
-    return decoder
+        factor[label] = ans
+    return factor
 
-print(recover(lambda x: view[x] == "red"))
+assert recover_on_classes(lambda x: view[x] == "red") == {"red": True, "blue": False}
+assert recover_on_classes(lambda x: x == "A") is None
+```
 
-# {'red': True, 'blue': False}  <-- q̄ exists
+Pinned source: [`ObsDescent.lean#L81-L146`](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean#L81-L146); maintained counterpart: `OmegaCodex.ZeroEquivalence.unary_descends_iff` in `lean4/ZeroEquivalence.lean`.
 
-print(recover(lambda x: x == "A"))
+---
 
-# None  <-- blocked: F('red') cannot be both True and False
+## 4. Obstruction: When is a merged class a problem?
 
-```<br>[Lean theorem (`ObsDescent.lean#L100-L145`)](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean#L100-L145) |
-| **4. Obstruction: When is a merged pile a problem?**<br><br>Putting $A$ and $B$ into the same Red Pile is **not** a bug if you only ever ask about color!<br><br>It becomes an **Active Obstruction** only when three things happen at the same time:<br>1. **Retained:** We keep both $A$ and $B$ on the table.<br>2. **ZeroRel:** Our current observer lumps $A$ and $B$ together ($A \sim B$).<br>3. **Guarded:** Our task *requires* us to tell $A$ and $B$ apart (for example, we must answer *"Is this A?"*). | **Active Obstruction (`ActiveObstruction`):**<br>$$\operatorname{Active}(x,y) = \operatorname{Retained}(x,y) \land \operatorname{ZeroRel}(x,y) \land \operatorname{Guarded}(x,y)$$<br><br>**Three-Gate Diagram:**<br>`Pair (A, B) ──► [Retained?] ──► [ZeroRel? (A ~ B)] ──► [Guarded?] ──► ACTIVE OBSTRUCTION`<br><br>*(Note: Neither `live` nor $x \neq y$ appears inside this three-part definition.)*<br>[Lean definition (`DiffInterface.lean#L82-L109`)](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L82-L109) |
-| **5. Penrose & Cosmology: What survives losing a ruler?**<br><br>Suppose two clocks tick $(2, 1)$ and later $(6, 3)$, and our report only keeps the **ratio** (first divided by second):<br>• $2 \div 1 = 2$<br>• $6 \div 3 = 2$<br><br>Both sit in the **"Ratio = 2" pile**! From that pile alone:<br>• We **can** answer: *"Is the first reading twice the second?"* (**Yes**).<br>• We **cannot** answer: *"Was the first reading a $2$ or a $6$?"* (**Lost when we threw away overall scale**).<br><br>**Child’s Golden Rule of Quotients:**<br>> *You may forget which card it was,*<br>> *provided every question you keep*<br>> *agrees within its pile.* | **Scale-free ratio report:**<br>$$v(a,b) = \frac{a}{b}, \qquad v(2,1) = v(6,3) = 2$$<br>```python
+### Plain English
+
+Grouping $A$ and $B$ into the same Red Class is harmless if our task only ever asks about color.
+
+In `DiffInterface.Stage`, a stage supplies four separate pieces of data:
+- `live : X → Prop` — a unary predicate on **individual inputs**;
+- `retained : X → X → Prop` — a binary predicate designating **which pairs $(x, y)$ are tracked** (supplied separately from `live`);
+- `guarded : X → X → Prop` — a binary predicate designating **which pairs $(x, y)$ are required to stay separated**;
+- `obs : DiffObs X R` — the current observer.
+
+A pair $(x, y)$ is an **Active Obstruction** when three pair-level conditions hold simultaneously:
+1. **`retained x y`:** the pair $(x, y)$ is designated as retained;
+2. **`ZeroRel obs x y`:** the current observer identifies $x$ and $y$ ($x \sim_O y$);
+3. **`guarded x y`:** separating $(x, y)$ is protected by the guard.
+
+Neither `live` nor $x \neq y$ appears inside `ActiveObstruction` (off-diagonalness is supplied separately when constructing a `ClosureStep` demand).
+
+### Exact mathematics and example — Stage Terms & Active Obstruction (ActiveObstruction)
+
+```lean
+structure Stage (X R : Type) where
+  live     : X → Prop          -- unary predicate on single inputs
+  retained : X → X → Prop      -- binary predicate on pairs (separate from `live`)
+  guarded  : X → X → Prop      -- binary predicate on pairs requiring separation
+  obs      : DiffObs X R
+```
+
+$$\operatorname{ActiveObstruction}(S, x, y) :\iff S.\operatorname{retained}(x, y) \land \operatorname{ZeroRel}(S.\operatorname{obs}, x, y) \land S.\operatorname{guarded}(x, y).$$
+
+```text
+Pair (x, y) ──► [1. retained(x, y)?] ──► [2. ZeroRel(obs, x, y)?] ──► [3. guarded(x, y)?] ──► ACTIVE
+```
+
+If any one of the three pair conditions is false, `ActiveObstruction` is false (`unretained_not_active`, `distinguished_not_active`, `no_guard_no_obstruction`). Off-diagonalness (`∀ x y, D x y → x ≠ y`) and map saturation enter separately in `ClosureStep`.
+
+Pinned source: [`DiffInterface.lean#L82-L165`](https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L82-L165).
+
+---
+
+## 5. Scale Quotient & Our Question Motivated by Penrose
+
+### Plain English
+
+Take pairs of **strictly positive rational numbers** $(a, b) \in \mathbb{Q}_{>0} \times \mathbb{Q}_{>0}$ (because $b > 0$, division by $b$ is always well-defined), and suppose our report records only the **ratio** $v(a, b) = a / b$:
+
+- The pair $(2, 1)$ has ratio $2 / 1 = 2$.
+- Rescaling both entries by $k = 3 > 0$ gives $(6, 3)$, which also has ratio $6 / 3 = 2$.
+
+Forming the ratio quotient does **not** destroy the original pairs $(2, 1)$ and $(6, 3)$, just as the card report did not destroy the cards. Instead, both pairs belong to the same positive-rescaling class $[(2, 1)]_v = [(6, 3)]_v$:
+- Given **only** the ratio class, we **can** answer *"Is $a = 2b$?"* (`True` on every pair in the class).
+- Given **only** the ratio class, we **cannot** answer *"Is the first entry equal to $2$?"* (`True` on $(2, 1)$, `False` on $(6, 3)$).
+
+> *You may omit which representative was given,*  
+> *provided every question you keep*  
+> *agrees across its class.*
+
+### Exact mathematics and example — Positive Rational Ratio Quotient & Continuation Question
+
+Set carrier $P = \mathbb{Q}_{>0} \times \mathbb{Q}_{>0}$ (nonzero denominators supplied by $b > 0$) and ratio report:
+
+$$v : P \to \mathbb{Q}_{>0}, \qquad v(a, b) = \frac{a}{b}, \qquad (a, b) \sim_v (a', b') \iff \exists k \in \mathbb{Q}_{>0},\; (a', b') = (k a, k b).$$
+
+```python
 from fractions import Fraction
-assert Fraction(2, 1) == Fraction(6, 3)
-```<br>**Picture of the Scale Quotient:**<br>`(2, 1) ──┐`<br>`├─── π (keep ratio a/b) ───► Pile [ratio = 2]`<br>`(6, 3) ──┘`<br><br>**Our question to [Penrose’s CCC](https://link.springer.com/article/10.1007/s10701-013-9763-z):**<br>> *Which questions about the continuation can be answered from the surviving relations ($q = \bar{q} \circ \pi$), and which require additional scale data?* |
+
+def ratio_report(a: Fraction, b: Fraction) -> Fraction:
+    if a <= 0 or b <= 0:
+        raise ValueError("Domain is Q_{>0} x Q_{>0} (strictly positive rationals).")
+    return a / b
+
+p1 = (Fraction(2), Fraction(1))
+p2 = (Fraction(6), Fraction(3))  # (k * a, k * b) with k = 3 > 0
+assert ratio_report(*p1) == ratio_report(*p2) == Fraction(2)
+assert (p1[0] == 2 * p1[1]) == (p2[0] == 2 * p2[1]) is True   # ratio question descends
+assert (p1[0] == 2) != (p2[0] == 2)                            # raw-scale question blocked
+```
+
+```text
+(2, 1) ──┐
+         ├── π (positive-scale quotient on Q_{>0} × Q_{>0}) ──► Class [a/b = 2]
+(6, 3) ──┘
+```
+
+**Our mathematical question motivated by [Penrose's CCC corpus](../../../_ow/penrose/README.md)** *(our question, not an attributed theorem or proved physical bridge)*:
+> *Once a proposed boundary description retains only scale-free classes, which specified continuation questions and update maps satisfy $(\forall x,\; q(x) = \bar{q}(\pi(x)))$, and which require an explicit scale datum?*

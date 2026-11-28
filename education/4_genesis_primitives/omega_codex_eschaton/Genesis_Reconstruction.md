@@ -1,26 +1,27 @@
 # Genesis Reconstruction
 
-## A working notebook for Jeremy, ChatGPT, Codex, and the model collaborators
+## A working notebook for Jeremy, ChatGPT, Codex, Gemini, and Grok
 
-**Edition:** 0.1 — November 27, 2026  
+**Edition:** 0.2 — November 27, 2026 (incorporating PR #610 seed review updates over Edition 0.1)  
 **Source:** [`dbccpage/19L57G1`](https://github.com/dbccpage/19L57G1/tree/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation)  
 **Pinned revision:** `f7bc4af97ed616c9f03c791dc038ae65146bd9ff`  
 **Pinned toolchain:** `leanprover/lean4:v4.33.0`  
-**Scope of this edition:** the first comparison, agreement, quotient, and descent lessons; a reviewed extension about retaining maps after closure. The complete sealed reconstruction remains in progress.
+**Canonical packet directory:** `education/4_genesis_primitives/omega_codex_eschaton/`  
+**Scope of this edition:** the first comparison, agreement, quotient, and descent lessons; a reviewed extension about retaining maps after closure; runnable `lesson_checks.py` and `machine_context.json` companions; and links to the reproducible Lean `v4.33.0` replay (`_ow/oc_eschaton/replay_three_point.py`). The complete sealed reconstruction remains in progress.
 
 ## 1. What we are reconstructing
 
 Jeremy's motivating question is:
 
-> What must already have been admitted for something and nothing to constitute distinguishable alternatives?
+> What must already hold on terms between the parties for something and nothing to constitute distinguishable alternatives?
 
-Our mathematical work proceeds one explicit step at a time. At each step we ask: what is supplied, why is it useful, what follows from it, and which stronger conclusion remains unsupported?
+Our mathematical work proceeds one explicit step at a time. At each step we ask: what terms are supplied, why are they useful, what follows from them, and which stronger conclusion remains unsupported?
 
-“From first principles” means making the dependencies visible, including the formal language in which the argument is expressed. Lean supplies types, functions, propositions, equality, and proof rules. A particular theorem then uses particular data and hypotheses. A physical interpretation adds another claim about what those mathematical terms represent.
+Reconstructing on explicit terms means making every dependency visible, including the formal host language in which the argument is expressed. Lean supplies types, functions, propositions, equality, and proof rules. A particular theorem then uses particular data and hypotheses (`holds_on`). A physical interpretation adds another claim about what those mathematical terms represent.
 
 For example, writing `X : Type` supplies an input type for a mathematical interface. It does not establish that Cosmos is contained in an external set of already existing objects. Nor does the declaration by itself say that `X` has an inhabitant or two distinct inhabitants. We record the formal term without silently turning it into a physical assertion.
 
-The pinned `lean4/Derivation.lean` directly imports **62 modules**. That is an inventory of the sealed entry point, not a claim that the repository contains only 62 Lean files. The packet's `machine_context.json` lists those imports in their actual order. Their complete dependency graph and full educational coverage are still to be reconstructed.
+At the pinned revision, `lean4/Derivation/` contains **75 Lean files**: `lean4/Derivation.lean` directly imports **62 modules**, `G1Class` additionally imports `Derivation.LocalStrategy`, and `lean4/ParkedAudit.lean` covers **12 parked modules** (alongside **483 Lean files** across **102 Lean-bearing folders** within **127 immediate folders / 2,915 tracked files** under `research/`). Those are metadata inventory counts, not a claim of completed review. This packet's [`machine_context.json`](machine_context.json) lists all 62 umbrella imports in exact source order together with `LocalStrategy` and the 12 parked modules. Their complete dependency graph and full educational coverage are reconstructed slice by slice under [`EPIC_OMEGA_CODEX_ESCHATON.md`](EPIC_OMEGA_CODEX_ESCHATON.md).
 
 The first teaching route is a small self-contained entrance through `DiffInterface` and `ObsDescent`, which we have already discussed. Its order is pedagogical; it is not presented as the import order of the entire estate.
 
@@ -212,7 +213,7 @@ The transition criterion is an instance of `descendMod_exists_iff`, using the ob
 
 The source's `DeltaConstant O` is the third condition specifically for `k=O.delta` and the relation of that same `O`. It has no second observer parameter. In Nemotron's example, `DeltaConstant O2` is true, while recovering `O2.delta` from `O1` classes fails. The Python check makes both facts explicit.
 
-The finite-domain compression dictionary also needs care: the global theorem corresponds to factorization over **every** represented list `D`. A successful test on one list is insufficient for the universal statement. See `descend_iff_factorsOn_all` and `fiberConstant_fixed_D_not_classConstant`.
+The finite-domain compression dictionary also needs care: the global theorem corresponds to factorization over **every** represented list `D`. A successful test on one list is insufficient for the all-list statement. See `descend_iff_factorsOn_all` and `fiberConstant_fixed_D_not_classConstant`.
 
 ## 5. Lesson 002 — A demand is another term
 
@@ -257,7 +258,7 @@ Let all points be live, all pairs retained, and the guarded pairs be exactly
 D=\{(1,2),(2,1)\}.
 \]
 
-Both observers are `kernelObs`, with common result type `Nat × Nat`. The declared map list is `[id,g]`. The old agreement is universal, and `g` exchanges the two demands. The new observer refines it and distinguishes the demanded pair. Therefore these data supply the actual `Stage`, `StageMaps`, and `ClosureStep` structures.
+Both observers are `kernelObs`, with common result type `Nat × Nat`. The declared map list is `[id,g]`. The old agreement relates all nine pairs, and `g` exchanges the two demands. The new observer refines it and distinguishes the demanded pair. Therefore these data supply the actual `Stage`, `StageMaps`, and `ClosureStep` structures.
 
 After closure, the classes are `{0,1}` and `{2}`. Every active obstruction has disappeared because protection was exactly `D`. Nevertheless,
 
@@ -279,7 +280,7 @@ x\sim_{C.\mathrm{obs'}}y
 \Longrightarrow g(x)\sim_{C.\mathrm{obs'}}g(y).
 \]
 
-It proves
+It establishes
 
 \[
 C.\mathrm{PreservesMaps}
@@ -305,15 +306,19 @@ The three-class option exists with view `(0,1,2)` and the same `Nat × Nat` resu
 
 **Teaching question:** If I tell you only “the card is in `{0,1}`,” can you tell me which class it will be in after `g`? What additional distinction makes that answer possible?
 
-## 7. What the new verification record establishes
+## 7. What the verification record establishes
 
-The uploaded module agrees with the Lean block in Sol's response and Gemini's summary after newline normalization. No `sorry`, `admit`, or newly declared axiom occurs in this module.
+The committed experimental module ([`ThreePointMapInvalidation.lean`](../../../_ow/oc_eschaton/ThreePointMapInvalidation.lean)) agrees with the Lean block in Sol's response and Gemini's summary after newline normalization. No `sorry`, `admit`, or newly declared axiom occurs in this module.
 
-Gemini's host record reports a successful build on Lean 4.33.0. The pinned repository toolchain independently confirms that version. The review environment has no Lean executable, so this notebook records **reported host compilation**, not an independent recompilation here.
+In Edition 0.1, the initial review sandbox lacked a Lean executable and the separate audit/Lake files had not yet been bundled alongside the notebook. In Edition 0.2 on this branch, both the preserved original host artifacts and a standalone clean-checkout replay procedure are committed under [`../../../_ow/oc_eschaton/`](../../../_ow/oc_eschaton/README.md):
 
-The supplied Python enumeration was independently rerun successfully. It checks all 512 binary relations on the three-point carrier, finds the five equivalence relations, and finds equality to be the only one both preserved by `g` and separating 1 from 2. The packet's script also checks the earlier classroom examples.
+1. **Preserved original host evidence:** [`AuditThreePoint.lean`](../../../_ow/oc_eschaton/verification/AuditThreePoint.lean), [`lean_build_output.txt`](../../../_ow/oc_eschaton/verification/lean_build_output.txt), and [`lean_verification_receipt.json`](../../../_ow/oc_eschaton/verification/lean_verification_receipt.json).
+2. **Reproducible Lean `v4.33.0` replay:** [`replay/lakefile.toml`](../../../_ow/oc_eschaton/replay/lakefile.toml), [`replay/lean-toolchain`](../../../_ow/oc_eschaton/replay/lean-toolchain), [`replay_three_point.py`](../../../_ow/oc_eschaton/replay_three_point.py), and [`lean_replay_receipt.json`](../../../_ow/oc_eschaton/verification/lean_replay_receipt.json). Run `python _ow/oc_eschaton/replay_three_point.py` from the repository root with Lean `v4.33.0` installed to stage a clean ephemeral workspace, compile `Derivation.ThreePointMapInvalidation`, execute `#print axioms` via `Derivation/AuditThreePoint.lean`, and verify both receipts.
+3. **CI build-status boundary:** `_ow/oc_eschaton/` is an opt-in reproducible seed experiment; CircleCI's root Lean job currently builds `PrimitiveDifference`, `MirrorNonIdentification`, and `ZeroEquivalence`, so CI green status alone does not cover `_ow/oc_eschaton/` until promoted into `lean4/OmegaCodexEschaton/`.
 
-The reported axiom output is for six principal theorems:
+The finite Python checks in [`lesson_checks.py`](lesson_checks.py) (and the narrow [`check_three_point.py`](../../../_ow/oc_eschaton/check_three_point.py) script) run with the Python standard library only. Together they check the raw-comparison vs. `Zero` distinction, the three non-equivalence counterexamples, unary quotient descent and transition descent, `DeltaConstant O2` vs. cross-observer failure on `O1` classes, the fixed-list vs. all-list compression quantifier gap, the three `ActiveObstruction` gates, the positive-rational ratio quotient, and exhaustive enumeration over all $2^9 = 512$ binary relations on `Fin 3` (5 equivalence relations; equality as the unique `g`-preserving relation separating `1` and `2`).
+
+The reported `#print axioms` census for the six principal theorems is:
 
 | Declaration | Reported transitive axioms |
 |---|---|
@@ -324,9 +329,7 @@ The reported axiom output is for six principal theorems:
 | `ThreePoint.no_same_list_stageMaps` | `propext` |
 | `ThreePoint.eq_of_preserves_g_and_separates` | `propext`, `Quot.sound` |
 
-The whole module should not be labeled axiom-free. `propext` is propositional extensionality; `Quot.sound` identifies related representatives in the quotient. These belong to the logical foundation, and their reported use must remain visible. See Lean's [Axioms and Computation](https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/).
-
-For a future portable verification record, retain the actual audit file and build log with hashes of the module, imports, and configuration. Those separate host files were not included in the current upload. The model API receipt documents a model run; it is not the Lean build record.
+The whole module should not be labeled axiom-free. `propext` is propositional extensionality; `Quot.sound` identifies related representatives in the quotient. These belong to Lean's core logical foundation, and their reported use remains explicit. See Lean's [Axioms and Computation](https://lean-lang.org/theorem_proving_in_lean4/Axioms-and-Computation/). Model API receipts under `_ow/oc_eschaton/prompt_0001/` and `prompt_0002/` document model calls; they are distinct from the Lean compiler receipts above.
 
 ## 8. How we continue together
 
@@ -356,14 +359,20 @@ That is our question, not a quotation or an attributed answer. Applying the math
 
 ## 9. Packet use
 
-Run the finite checks from the extracted packet directory:
+Run the complete finite checks and SHA-256 packet audit from `education/4_genesis_primitives/omega_codex_eschaton/` (or pass the relative path from the repository root):
 
-```text
+```sh
 python lesson_checks.py
 ```
 
-The script needs only the Python standard library and makes no network calls. Its JSON output is retained in `verification/local_python.json`. It verifies the included source hashes against `machine_context.json` when that file is present.
+The script requires only the Python 3 standard library and makes no network calls. Its deterministic JSON output is committed at [`verification/local_python.json`](verification/local_python.json), and `lesson_checks.py` verifies both the finite checks and every SHA-256 digest recorded in [`machine_context.json`](machine_context.json) against the committed files on disk.
 
-The `sources` directory preserves the three supplied Genesis files and the experimental module as received. It is a source packet, not a complete Lake project: `ObsDescent` and `Compression` have imports outside this packet. For Lean compilation use the pinned repository checkout and its declared toolchain.
+The pinned Genesis reference files (`DiffInterface.lean`, `ObsDescent.lean`, `Compression.lean`, `PrimitiveCore.lean`) and the experimental module (`ThreePointMapInvalidation.lean`) live in [`../../../_ow/oc_eschaton/`](../../../_ow/oc_eschaton/README.md). To replay the Lean `v4.33.0` compilation and `#print axioms` audit in an isolated temporary Lake workspace from the repository root, run:
 
-`machine_context.json` contains precise claims, source hashes, verification scope, and the 62-module inventory. Its `teaching_prerequisites` describe the lesson sequence, not a verified graph of Lean declaration dependencies. The raw-comparison definition is marked as a teaching unpacking: the source's `ZeroRel` itself takes a completed `DiffObs` with its proof fields. Neither this inventory nor the present notebook marks any entire sealed module as fully reconstructed. The work advances one understood argument at a time.
+```sh
+python _ow/oc_eschaton/replay_three_point.py
+```
+
+Note that `ObsDescent.lean` and `Compression.lean` are reference snapshots from `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`, also registered in the root `lakefile.toml` under `RecoveryRegime`); the standalone `_ow/oc_eschaton/replay/` Lake configuration scopes specifically to `Derivation.DiffInterface` and `Derivation.ThreePointMapInvalidation`.
+
+[`machine_context.json`](machine_context.json) records claims, LF-normalized SHA-256 digests, verification scope, and the 75-file `Derivation/` inventory (62 direct umbrella imports + `LocalStrategy` + 12 `ParkedAudit` modules). Its `teaching_prerequisites` describe the pedagogical lesson order, not a graph of Lean declaration dependencies. The raw-comparison definition in Lesson 000 is marked as a teaching unpacking: `DiffInterface.ZeroRel` itself takes a completed `DiffObs` with its proof fields. Neither this inventory nor the present notebook marks any entire sealed module as reconstructed; the campaign advances one reviewed slice at a time under [`EPIC_OMEGA_CODEX_ESCHATON.md`](EPIC_OMEGA_CODEX_ESCHATON.md).

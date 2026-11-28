@@ -1,4 +1,8 @@
-# Roger Penrose: "My Crazy Idea That Explains the Universe"
+# Roger Penrose: "My Crazy Idea That Explains the Universe" (YouTube English Caption Capture)
+
+> **Provenance Notice (`RAW_CAPTION_CAPTURE`)**
+> - **Source:** YouTube English caption track and video description/chapters (`https://www.youtube.com/watch?v=iO03t21xhdk`, run range `00:00`–`01:55:27`, without speaker labels).
+> - **Usage Scope:** Preserved as a raw caption capture. Captioning still contains occasional spoken-word omissions or phonetic glitches (for example, `"Swarov"` at `[00:28]`, and `"conformal structure of space"` where `"space-time"` was spoken at `[02:47]`/`[05:43]`). Cross-check any cited interval against the primary recording and rely on the peer-reviewed / arXiv papers in this directory for technical CCC equations.
 
 - **Podcast:** *Theories of Everything with Curt Jaimungal*
 - **Guest:** Sir Roger Penrose

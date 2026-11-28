@@ -1,34 +1,41 @@
-# Sir Roger Penrose — Conformal Cyclic Cosmology (CCC) Papers & Transcripts
+# Sir Roger Penrose — Conformal Cyclic Cosmology (CCC) Corpus & Provenance Ledger
 
-This folder collects Sir Roger Penrose’s Conformal Cyclic Cosmology (CCC) papers, mathematical critiques/extensions of the crossover equations, and interview transcripts.
+**AuthorityEffect:** None.
 
----
+This directory holds reference papers and interview captures concerning Sir Roger Penrose’s Conformal Cyclic Cosmology (CCC) and mathematical analyses of the crossover equations.
 
-## 1. Interview Transcripts & Companion Notes
-
-1. **Curt Jaimungal (*Theories of Everything*) — *"Roger Penrose: My Crazy Idea That Explains The Universe"* (Nov 2025)**
-   - [penrose_curt_jaimungal_toe_diarized_transcript.md](penrose_curt_jaimungal_toe_diarized_transcript.md) — Full timestamped, speaker-labeled transcript (`Roger Penrose` / `Curt Jaimungal`, 153 speaker turns).
-   - [penrose_curt_jaimungal_toe_transcript.md](penrose_curt_jaimungal_toe_transcript.md) — Curated YouTube English caption transcript + full chapter timestamps (`00:00`–`01:55:27`).
-   - [penrose_curt_jaimungal_substack_companion.md](penrose_curt_jaimungal_substack_companion.md) — Curt Jaimungal’s Substack companion essay & detailed notes (`curtjaimungal.substack.com/p/roger-penrose-why-the-big-bang-was`).
-2. **Robyn Williams (ABC Radio National, *The Science Show*) — *Fashion, Faith and Fantasy & Conformal Cyclic Cosmology* (2016)**
-   - [penrose_robyn_williams_abc_science_show_transcript.md](penrose_robyn_williams_abc_science_show_transcript.md) — Formatted transcript of the ABC Radio National interview.
-   - [penrose_au_radio_interview.md](penrose_au_radio_interview.md) — Raw source copy.
+> **Epistemic & Claim Boundary:** These external physics papers and interviews motivate precise mathematical questions (such as which relational observables descend through a scale quotient); they **do not** supply an automatic or proved bridge between continuum conformal geometry and the finite Genesis constructions in `omega_codex`. Any formal claim in `omega_codex` stands solely on its declared Lean terms (`holds_on`) and verified DAG records.
 
 ---
 
-## 2. Primary CCC Papers & Mathematical Crossover Frameworks
+## 1. Primary CCC Papers & Reproducible Reading Derivatives
 
-1. **Krzysztof A. Meissner & Roger Penrose (2025) — *"The Physics of Conformal Cyclic Cosmology"* (`arXiv:2503.24263v1 [gr-qc]`)**
-   - [meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf) (PDF)
-   - [meissner_penrose_2025_physics_of_ccc.md](meissner_penrose_2025_physics_of_ccc.md) (Markdown converted from LaTeX)
-   - [meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex) (Original arXiv LaTeX source)
-2. **Oliver Markwell & Chris Stevens (2023) — *"Toward fixing a framework for conformal cyclic cosmology"* (*General Relativity and Gravitation* 55:93, `arXiv:2212.06914`)**
-   - [markwell_stevens_2023_toward_fixing_framework_ccc.pdf](markwell_stevens_2023_toward_fixing_framework_ccc.pdf) (Springer Open Access PDF)
-   - [markwell_stevens_2023_toward_fixing_framework_ccc.md](markwell_stevens_2023_toward_fixing_framework_ccc.md) (Markdown converted from LaTeX)
-   - [markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex](markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex) (Original arXiv LaTeX source)
-3. **Daniel An, Krzysztof A. Meissner, Paweł Nurowski & Roger Penrose (2020) — *"Apparent evidence for Hawking points in the CMB Sky"* (*MNRAS* 495(3):3403, `arXiv:1808.01740`)**
-   - [an_meissner_nurowski_penrose_2020_hawking_points_arxiv_1808.01740.pdf](an_meissner_nurowski_penrose_2020_hawking_points_arxiv_1808.01740.pdf) (PDF)
-4. **Paul Tod (2015) — *"The equations of conformal cyclic cosmology"* (*General Relativity and Gravitation* 47(3):17, `arXiv:1309.7248`)**
-   - [tod_2015_equations_of_ccc_arxiv_1309.7248.pdf](tod_2015_equations_of_ccc_arxiv_1309.7248.pdf) (PDF)
-5. **V. G. Gurzadyan & Roger Penrose (2013) — *"On CCC-predicted concentric low-variance circles in the CMB sky"* (*Eur. Phys. J. Plus* 128:22, `arXiv:1302.5162`)**
-   - [gurzadyan_penrose_2013_concentric_circles_cmb_arxiv_1302.5162.pdf](gurzadyan_penrose_2013_concentric_circles_cmb_arxiv_1302.5162.pdf) (PDF)
+Deterministic Markdown reading copies are generated from the preserved `.tex` sources by [`build_clean_reading_copies.py`](build_clean_reading_copies.py) (`python _ow/penrose/build_clean_reading_copies.py`), preserving abstracts, figure diagrams/captions, numbered equations with `#lbl-...` anchors, inline citation markers `[[1]](#ref-1)`, and complete bibliographies.
+
+| Work & Exact Version | Primary Preserved Source(s) | Clean Reading Derivative | Provenance Notes |
+|---|---|---|---|
+| **Krzysztof A. Meissner & Roger Penrose (2025)** — *"The Physics of Conformal Cyclic Cosmology"*, `arXiv:2503.24263v1 [gr-qc]` (LaTeX header date `17.03.2025`) | [PDF](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.pdf) · [LaTeX](meissner_penrose_2025_physics_of_ccc_arxiv_2503.24263.tex) | [meissner_penrose_2025_physics_of_ccc.md](meissner_penrose_2025_physics_of_ccc.md) | All 27 `\bibitem` references, abstract, and 115 numbered equation anchors preserved. |
+| **Oliver Markwell & Chris Stevens (2023)** — *"Toward fixing a framework for conformal cyclic cosmology"*, *Gen. Relativ. Gravit.* **55**:93 (`DOI: 10.1007/s10714-023-03142-3`, Open Access `CC BY 4.0`; preprint `arXiv:2212.06914`) | [Springer PDF](markwell_stevens_2023_toward_fixing_framework_ccc.pdf) · [arXiv LaTeX](markwell_stevens_2023_toward_fixing_framework_ccc_arxiv_2212.06914.tex) | [markwell_stevens_2023_toward_fixing_framework_ccc.md](markwell_stevens_2023_toward_fixing_framework_ccc.md) | Abstract, Figure 1 crossover diagram, numbered equation/section anchors, and all 13 published Springer bibliography items preserved. |
+| **Daniel An, Krzysztof A. Meissner, Paweł Nurowski & Roger Penrose (2020)** — *"Apparent evidence for Hawking points in the CMB Sky"*, *MNRAS* **495**(3):3403 (`arXiv:1808.01740`) | [PDF](an_meissner_nurowski_penrose_2020_hawking_points_arxiv_1808.01740.pdf) | *(Use PDF)* | Primary PDF retained. |
+| **Paul Tod (2015)** — *"The equations of conformal cyclic cosmology"*, *Gen. Relativ. Gravit.* **47**(3):17 (`arXiv:1309.7248`) | [PDF](tod_2015_equations_of_ccc_arxiv_1309.7248.pdf) | *(Use PDF)* | Primary PDF retained. |
+| **V. G. Gurzadyan & Roger Penrose (2013)** — *"On CCC-predicted concentric low-variance circles in the CMB sky"*, *Eur. Phys. J. Plus* **128**:22 (`arXiv:1302.5162`) | [PDF](gurzadyan_penrose_2013_concentric_circles_cmb_arxiv_1302.5162.pdf) | *(Use PDF)* | Primary PDF retained. |
+
+---
+
+## 2. Interview Captures, Companion Notes & Verification Status
+
+| Item | File(s) | Provenance Status | Verification & Usage Notes |
+|---|---|---|---|
+| **Curt Jaimungal (*Theories of Everything*, Nov 2025) — YouTube Caption Track** | [penrose_curt_jaimungal_toe_transcript.md](penrose_curt_jaimungal_toe_transcript.md) | `RAW_CAPTION_CAPTURE` | YouTube English caption track (`00:00`–`01:55:27`), without speaker labels; contains occasional caption glitches. |
+| **Curt Jaimungal (*Theories of Everything*, Nov 2025) — Metacast ASR/Diarized Copy** | [penrose_curt_jaimungal_toe_diarized_transcript.md](penrose_curt_jaimungal_toe_diarized_transcript.md) | `UNVERIFIED_ASR_DIARIZATION_DERIVATIVE` | Automated Metacast ASR + speaker-diarization capture on a different edit/timebase from YouTube. Contains known speaker-turn boundary errors (`[07:11]`, `[43:24]`, `[48:37]`–`[49:12]`) and phonetic substitutions (`"Dirichet"` for *"Diósi"*). Do not quote unverified turns as verbatim text. |
+| **Curt Jaimungal — Substack Companion Post** | Clean copy: [penrose_curt_jaimungal_substack_companion.md](penrose_curt_jaimungal_substack_companion.md)<br>Raw scrape: [raw/penrose_curt_jaimungal_substack_companion_raw_capture.md](raw/penrose_curt_jaimungal_substack_companion_raw_capture.md) | `CLEAN_COMPANION` + `RAW_HTML_CAPTURE` | Clean copy strips Substack player DOM, comment widgets, and unrelated episode cards; reflects host summary/links, not Penrose's words. |
+| **Robyn Williams (ABC Radio National, *The Science Show*, 2016)** | Formatted: [penrose_robyn_williams_abc_science_show_transcript.md](penrose_robyn_williams_abc_science_show_transcript.md)<br>Raw: [penrose_au_radio_interview.md](penrose_au_radio_interview.md) | `FORMATTED_DERIVATIVE` + `RAW_SOURCE_COPY` | Raw copy retained alongside formatted reading copy. |
+
+### Cross-Checked Interview Interval Used for Lesson Context
+
+The only interview passage referenced as conceptual context in `education/4_genesis_primitives/omega_codex_eschaton/` is Penrose's introductory explanation of why conformal geometry (light cones / angles without overall metric scale) enters CCC (`[02:07]`–`[09:00]` in the YouTube caption track; `[02:21]`–`[09:00]` in the Metacast capture). Across both captures, the shared content is:
+1. Combining $E = m c^2$ and $E = h \nu$ links rest mass with clock frequency, and hence metric scale.
+2. In CCC, rest mass is argued to become irrelevant in two asymptotic regimes (high kinetic energy near the Big Bang; asymptotic behaviour of massless photons and massive particles in the remote future).
+3. Dropping the tenth (scale) component of the 4-metric leaves the 9-component null-cone conformal structure across the crossover 3-surface.
+
+Our educational lesson poses its scale-quotient question as **our own mathematical question** inspired by this setup, without attributing unverified wording or claiming a proved physical reduction.
