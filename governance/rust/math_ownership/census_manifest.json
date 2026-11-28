@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "d99315d9b2da2fdfa4e67afad09f227d82188cc76234f46496bd217c8d5eba30"
+      "sha256": "6ed39843f63080ed408016a96655bd6e64120436aa7ff909149eb53465bc630c"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -46,9 +46,9 @@
   },
   "inputs": [
     {
-      "bytes": 86594,
+      "bytes": 86607,
       "path": "code/rust/Cargo.lock",
-      "sha256": "0467f938e8084784eb8c80556b4a4910883253db681c90d9168548c9d7872a0f"
+      "sha256": "1143ca080765e9f529354f27ac8b2391bb256405f1229aad38eb70a3a585e747"
     },
     {
       "bytes": 5933,
@@ -14806,9 +14806,9 @@
       "sha256": "3946805d8b794b5d8d83ffedbcfb078b369e13d4d6e086fba7e15d6beac549c3"
     },
     {
-      "bytes": 2149,
+      "bytes": 2233,
       "path": "code/rust/runtime/runtime/Cargo.toml",
-      "sha256": "7251b13bfc3e171a8611b23a47b524dbbe6803c16f419d789a5aadb4e961fb9e"
+      "sha256": "f2f8f658fa77d0fc30e7304c5142f4c74095f765bcfdb67cb464c86a38e0600e"
     },
     {
       "bytes": 15679,
@@ -21806,9 +21806,9 @@
       "sha256": "83eb6e0032fd22c36d4267758da547d752a3a0bfb8957d7264f18ce3997b32c5"
     },
     {
-      "bytes": 9652,
+      "bytes": 9653,
       "path": "code/rust/tests/suite_report.rs",
-      "sha256": "fc19d77c80a96cbf225b018f595177571e84c84c214c8147c2ecdc9742e1d2bb"
+      "sha256": "cdf3c73cdfac6cc25bace0bb96191129da76ba453e790a77a7e9e61ffb53d2c0"
     },
     {
       "bytes": 10286,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "a97e02ff2f34bd0d9dbf2279ff8e3007a789a79e",
+  "source_revision": "3a9f4ae86f8b3fd91db487324edf8e4639357734",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [

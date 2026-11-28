@@ -9,7 +9,7 @@ across **92 workspace packages**. All 4,718 Rust paths are tracked; there were n
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,633 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `a97e02ff2`, not every checkout. The earlier merged-main
+describe source revision `3a9f4ae86`, not every checkout. The earlier merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
 subsequent source changes without discarding historical decisions.
 

@@ -22,16 +22,16 @@
       "sha256": "b38059904666f620652a1d78477b897f8da3862bbcc24bd1931879e5a6fb6c48"
     },
     "code/rust/Cargo.lock": {
-      "bytes": 86594,
-      "sha256": "0467f938e8084784eb8c80556b4a4910883253db681c90d9168548c9d7872a0f"
+      "bytes": 86607,
+      "sha256": "1143ca080765e9f529354f27ac8b2391bb256405f1229aad38eb70a3a585e747"
     },
     "code/rust/number_theory/rational.rs": {
       "bytes": 23671,
       "sha256": "5408c0c76a03c2d631156032758abc75f722cae9b0d40b60281d81eafe68d8cc"
     },
     "code/rust/runtime/runtime/Cargo.toml": {
-      "bytes": 2149,
-      "sha256": "7251b13bfc3e171a8611b23a47b524dbbe6803c16f419d789a5aadb4e961fb9e"
+      "bytes": 2233,
+      "sha256": "f2f8f658fa77d0fc30e7304c5142f4c74095f765bcfdb67cb464c86a38e0600e"
     },
     "code/rust/runtime/runtime/tests/math_ownership_gcd_consumers.rs": {
       "bytes": 2286,
@@ -39,19 +39,19 @@
     },
     "governance/rust/math_ownership/README.md": {
       "bytes": 11326,
-      "sha256": "54721f821a2bd7a03c4641860ddae5f53733e40300e486a4560e2a4e2eaf3834"
+      "sha256": "7682f277acd2b0a2235c9bb8da9755fd17b4928aebe66d3f0b303122ce2e9cef"
     },
     "governance/rust/math_ownership/SLICE_3_GCD.md": {
-      "bytes": 4668,
-      "sha256": "0e8e30afaee2b656a71cc33379f70e084784e81d8ae8a814b96e98b2b378655b"
+      "bytes": 5399,
+      "sha256": "525ffcb0c5195b15c15c6c04bb673e2b556ec0e6ef4dc251a4c62b8a31be4d30"
     },
     "governance/rust/math_ownership/census_manifest.json": {
       "bytes": 919070,
-      "sha256": "d533383d1efefea2414f39aee60a6e03ceda26a609c844b25b14f28d5855ba04"
+      "sha256": "8faeddc48087bb9ff93a1c46808d9c361bd7226b6ee15f9debf80498d5403023"
     },
     "governance/rust/math_ownership/files.jsonl": {
       "bytes": 3613046,
-      "sha256": "d99315d9b2da2fdfa4e67afad09f227d82188cc76234f46496bd217c8d5eba30"
+      "sha256": "6ed39843f63080ed408016a96655bd6e64120436aa7ff909149eb53465bc630c"
     },
     "governance/rust/math_ownership/inspection.py": {
       "bytes": 12372,
@@ -62,8 +62,8 @@
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
     },
     "governance/rust/math_ownership/ownership.jsonl": {
-      "bytes": 6308969,
-      "sha256": "e955f9f83b4e8290baca31fc3ee594f500ddf26dc4e18656f3f7263ea84c430a"
+      "bytes": 6309176,
+      "sha256": "824e11257d44180635be29dbd759e8c711ad28bf1fabdfaf454629534a4f2f16"
     },
     "governance/rust/math_ownership/providers.jsonl": {
       "bytes": 30071,
@@ -71,11 +71,15 @@
     },
     "governance/rust/math_ownership/review_progress.json": {
       "bytes": 1069,
-      "sha256": "760b8d4b6acfbe136e02d2f9273fb84ac484cc6354efc921d2dd95e3a31c3a55"
+      "sha256": "6ff0ac4785596c1dc70327f33947d29f13de913bd7775c4e0fd142dc5ad61788"
     },
     "governance/rust/math_ownership/reviews.jsonl": {
-      "bytes": 4453337,
-      "sha256": "a679d656ed06086a39001d1509b5caa9d2e45c7d5c954f03e2e4363a93d5a3a0"
+      "bytes": 4453544,
+      "sha256": "f77b0bffad75d9d374fa5098921733e3ebff7004f22a3cba54d31cb4b145a586"
+    },
+    "governance/rust/math_ownership/slice3_gcd_consumer_failure_1c5caab98.json": {
+      "bytes": 1051,
+      "sha256": "46fdb7163c871958a6f0e9736fe0efacca709e7b76eacccfe26b5b2aace10aef"
     },
     "governance/rust/math_ownership/slice3_gcd_routines.jsonl": {
       "bytes": 28938,
@@ -99,6 +103,17 @@
         "provider_tests_passed": 3,
         "result": "FAILED_BEFORE_TESTS",
         "step": 106
+      },
+      {
+        "consumer_tests_ran": false,
+        "exit_code": 101,
+        "failure_record": "governance/rust/math_ownership/slice3_gcd_consumer_failure_1c5caab98.json",
+        "head": "1c5caab98797317ecc8319fad24de86d4f08e80f",
+        "job": "71d4146e-8306-48db-a22f-80a9fc31aeaa",
+        "provider_tests_passed": 3,
+        "result": "FAILED_BEFORE_TESTS",
+        "source_binding_step_106": "PASS",
+        "step": 107
       }
     ],
     "hosted_command": "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 --config profile.test.package.engine_wdp.debug=0 --config profile.test.package.engine_runtime.debug=0 -p engine_runtime --test math_ownership_gcd_consumers",
@@ -169,8 +184,15 @@
     "import_order_regression": "Rustfmt reproduced E0753 before moving the measurement import below unchanged inner documentation; all six active consumers now parse successfully.",
     "new_domain_refusal_test_methods": 6,
     "new_harness_role": "integration_test; not unit-only coverage",
-    "other_existing_consumer_function_bodies_byte_identical": 646
+    "other_existing_consumer_function_bodies_byte_identical": 645,
+    "suite_report_inventory_preflight": {
+      "historical_names": 93,
+      "missing": [],
+      "result": "PASS static source check, not Rust execution",
+      "successor_declared_names": 95
+    },
+    "suite_report_link_repair": "The only other changed existing body is library_agrees: omega_quantum_physics -> engine_quantum_physics; add the already-workspace tfqm_fsp as a test-only dependency."
   },
-  "source_revision": "a97e02ff2f34bd0d9dbf2279ff8e3007a789a79e",
+  "source_revision": "3a9f4ae86f8b3fd91db487324edf8e4639357734",
   "status": "in_progress"
 }
