@@ -3122,6 +3122,528 @@
       "dag": [
         "DER-102"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
+      "path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "git_blob": "74ca5df4c8fd58736ae2cb4759cacc8ba3a3de76",
+      "sha256_lf": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
+      "imports": [
+        "MirrorNonIdentification",
+        "OmegaCodex.ReadoutDescent"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ReportCollision.twoReports": {
+          "line": 12,
+          "source_signature": "def twoReports (a b : R) : Model → R"
+        },
+        "OmegaCodexEschaton.ReportCollision.pair_criterion": {
+          "line": 16,
+          "source_signature": "theorem pair_criterion (a b : R) :\n    FiberConstant (twoReports a b) ↔ a ≠ b"
+        },
+        "OmegaCodexEschaton.ReportCollision.pair_decoder": {
+          "line": 20,
+          "source_signature": "theorem pair_decoder [DecidableEq R] (a b : R) :\n    Decodes (twoReports a b) ↔ a ≠ b"
+        },
+        "OmegaCodexEschaton.ReportCollision.no_decoder_of_collision": {
+          "line": 25,
+          "source_signature": "theorem no_decoder_of_collision (report : X → R) (task : X → A) (x y : X)\n    (same : report x = report y) (different : task x ≠ task y) :\n    ¬ ∃ decoder : R → A, ∀ z, task z = decoder (report z)"
+        },
+        "OmegaCodexEschaton.ReportCollision.supplied_factor_agrees": {
+          "line": 33,
+          "source_signature": "theorem supplied_factor_agrees (report : X → R) (task : X → A) (decode : R → A)\n    (correct : ∀ z, task z = decode (report z)) {x y : X} (same : report x = report y) :\n    task x = task y"
+        },
+        "OmegaCodexEschaton.ReportCollision.mirror_extra_criterion": {
+          "line": 37,
+          "source_signature": "theorem mirror_extra_criterion [DecidableEq R] (a b : R) :\n    Decodes (MirrorNonIdentification.enhanced (twoReports a b)) ↔ a ≠ b"
+        },
+        "OmegaCodexEschaton.ReportCollision.two_deep_positions_iff": {
+          "line": 42,
+          "source_signature": "theorem two_deep_positions_iff (n d : Nat) :\n    (∃ i j : Nat, i ≠ j ∧ d < i ∧ i + d < n ∧ d < j ∧ j + d < n) ↔ 2*d + 3 ≤ n"
+        }
+      },
+      "holds_on": [
+        "equal reports and unequal task answers for a collision",
+        "decidable report equality for the constructed two-case decoder",
+        "declared history mode or chain radius for the finite instances"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "correspondence": "specialization",
+      "decision": "Specializes the maintained two-assignment decoder and general collision obstruction. Characterizes when two strictly deep indices exist.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "The two-case model labels name the two inputs being compared.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ],
+      "evidence": "verification/report_collision.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
+      "path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "git_blob": "50905f940ac09545f4e07e6f518e4f3c548c82f2",
+      "sha256_lf": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
+      "imports": [
+        "OmegaCodexEschaton.ReportCollision",
+        "Derivation.SeparationCapacity"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ReportCollisionCompat.once": {
+          "line": 10,
+          "source_signature": "def once : List Refusal.REvent"
+        },
+        "OmegaCodexEschaton.ReportCollisionCompat.twice": {
+          "line": 11,
+          "source_signature": "def twice : List Refusal.REvent"
+        },
+        "OmegaCodexEschaton.ReportCollisionCompat.silent_cannot_count": {
+          "line": 13,
+          "source_signature": "theorem silent_cannot_count :\n    ¬ ∃ decoder : Refusal.RState → Nat, ∀ h : List Refusal.REvent,\n      h.length = decoder (Refusal.replayR .silent h)"
+        },
+        "OmegaCodexEschaton.ReportCollisionCompat.silent_pair_has_no_decoder": {
+          "line": 19,
+          "source_signature": "theorem silent_pair_has_no_decoder :\n    ¬ Decodes (twoReports (Refusal.replayR .silent once) (Refusal.replayR .silent twice))"
+        },
+        "OmegaCodexEschaton.ReportCollisionCompat.counted_pair_has_decoder": {
+          "line": 23,
+          "source_signature": "theorem counted_pair_has_decoder :\n    Decodes (twoReports (Refusal.replayR .fact once) (Refusal.replayR .fact twice))"
+        },
+        "OmegaCodexEschaton.ReportCollisionCompat.sealed_radius_one_collision": {
+          "line": 27,
+          "source_signature": "theorem sealed_radius_one_collision :\n    Generator.profile2 (RefusalFrontier.reflState 5) 2 =\n        Generator.profile2 (RefusalFrontier.reflState 5) 3 ∧\n    SeparationCapacity.profileD 5 2 1 = SeparationCapacity.profileD 5 3 1"
+        },
+        "OmegaCodexEschaton.ReportCollisionCompat.depth_cannot_recover_position": {
+          "line": 34,
+          "source_signature": "theorem depth_cannot_recover_position (d n : Nat) (hn : 2*d + 3 ≤ n) :\n    ¬ ∃ decode : List (Bool × Bool × Bool) → Nat, ∀ i : Fin (n+1),\n      i.val = decode (SeparationCapacity.profileD n i.val d)"
+        }
+      },
+      "holds_on": [
+        "equal reports and unequal task answers for a collision",
+        "decidable report equality for the constructed two-case decoder",
+        "declared history mode or chain radius for the finite instances"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Binds the maintained criteria to the exact silent and counted records and the frozen chain profiles, restricting index recovery to the represented chain.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The two-case model labels name the two inputs being compared.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ],
+      "evidence": "verification/report_collision_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Refusal.lean",
+      "git_blob": "f61f43221ec173684490e5aa91eb7e851631bff8",
+      "sha256_lf": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Inertia",
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "Refusal.RState": {
+          "line": 51,
+          "source_signature": "structure RState"
+        },
+        "Refusal.stepR": {
+          "line": 65,
+          "source_signature": "def stepR (m : Mode) (s : RState) : REvent → RState"
+        },
+        "Refusal.replayR": {
+          "line": 87,
+          "source_signature": "def replayR (m : Mode) (h : List REvent) : RState"
+        }
+      },
+      "holds_on": [
+        "silent or fact replay of explicit token events"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Compares the actual complete silent records and the counted refusal discipline at the two selected histories.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Refusal.lean",
+      "git_blob": "f61f43221ec173684490e5aa91eb7e851631bff8",
+      "sha256_lf": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Inertia",
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "Refusal.RState": {
+          "line": 51,
+          "source_signature": "structure RState"
+        },
+        "Refusal.stepR": {
+          "line": 65,
+          "source_signature": "def stepR (m : Mode) (s : RState) : REvent → RState"
+        },
+        "Refusal.replayR": {
+          "line": 87,
+          "source_signature": "def replayR (m : Mode) (h : List REvent) : RState"
+        }
+      },
+      "holds_on": [
+        "silent or fact replay of explicit token events"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Compares the actual complete silent records and the counted refusal discipline at the two selected histories.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/RefusalFrontier.lean",
+      "git_blob": "3278e603630e2e6f95b68026386a457441b834b9",
+      "sha256_lf": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+      "imports": [
+        "Derivation.Refusal",
+        "Derivation.Bridge",
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "RefusalFrontier.histories_collapse": {
+          "line": 82,
+          "source_signature": "theorem histories_collapse :\n    replayR .silent [.admitTok 0, .admitTok 0] =\n      replayR .silent [.admitTok 0]"
+        },
+        "RefusalFrontier.reflState": {
+          "line": 309,
+          "source_signature": "def reflState : Nat → PState"
+        }
+      },
+      "holds_on": [
+        "one and two presentations of token zero for the silent collision",
+        "the supplied reflective chain for position reports"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Uses the exact silent collision and the represented chain state.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/RefusalFrontier.lean",
+      "git_blob": "3278e603630e2e6f95b68026386a457441b834b9",
+      "sha256_lf": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+      "imports": [
+        "Derivation.Refusal",
+        "Derivation.Bridge",
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "RefusalFrontier.histories_collapse": {
+          "line": 82,
+          "source_signature": "theorem histories_collapse :\n    replayR .silent [.admitTok 0, .admitTok 0] =\n      replayR .silent [.admitTok 0]"
+        },
+        "RefusalFrontier.reflState": {
+          "line": 309,
+          "source_signature": "def reflState : Nat → PState"
+        }
+      },
+      "holds_on": [
+        "one and two presentations of token zero for the silent collision",
+        "the supplied reflective chain for position reports"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Uses the exact silent collision and the represented chain state.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Generator.lean",
+      "git_blob": "3e7a2bd284575549890edb9ef36a9b94d0c6a95d",
+      "sha256_lf": "6834f5b4c487030b735dc76ef092c984954b98a6c4df6df94325438aef4112ff",
+      "imports": [
+        "Derivation.RefusalFrontier"
+      ],
+      "declarations": {
+        "Generator.profile1": {
+          "line": 55,
+          "source_signature": "def profile1 (s : PState) (i : Nat) : Bool × Bool × Bool"
+        },
+        "Generator.profile2": {
+          "line": 277,
+          "source_signature": "def profile2 (s : PState) (i : Nat) :\n    (Bool × Bool × Bool) × List (Bool × Bool × Bool) ×\n      List (Bool × Bool × Bool)"
+        },
+        "Generator.depth2_obstruction_n5": {
+          "line": 292,
+          "source_signature": "theorem depth2_obstruction_n5 :\n    profile2 (reflState 5) 2 = profile2 (reflState 5) 3 ∧\n      (2 : Nat) ≠ 3"
+        }
+      },
+      "holds_on": [
+        "the reflective chain numbered 0 through 5",
+        "the declared neighbor profile"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Reuses the equality of the sealed depth-two reports at positions 2 and 3.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Generator.lean",
+      "git_blob": "3e7a2bd284575549890edb9ef36a9b94d0c6a95d",
+      "sha256_lf": "6834f5b4c487030b735dc76ef092c984954b98a6c4df6df94325438aef4112ff",
+      "imports": [
+        "Derivation.RefusalFrontier"
+      ],
+      "declarations": {
+        "Generator.profile1": {
+          "line": 55,
+          "source_signature": "def profile1 (s : PState) (i : Nat) : Bool × Bool × Bool"
+        },
+        "Generator.profile2": {
+          "line": 277,
+          "source_signature": "def profile2 (s : PState) (i : Nat) :\n    (Bool × Bool × Bool) × List (Bool × Bool × Bool) ×\n      List (Bool × Bool × Bool)"
+        },
+        "Generator.depth2_obstruction_n5": {
+          "line": 292,
+          "source_signature": "theorem depth2_obstruction_n5 :\n    profile2 (reflState 5) 2 = profile2 (reflState 5) 3 ∧\n      (2 : Nat) ≠ 3"
+        }
+      },
+      "holds_on": [
+        "the reflective chain numbered 0 through 5",
+        "the declared neighbor profile"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Reuses the equality of the sealed depth-two reports at positions 2 and 3.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/SeparationCapacity.lean",
+      "git_blob": "9604260d77b1da514af90bb261794f0a9c164080",
+      "sha256_lf": "f4d2ff5b0948f2c77aba17c0b8f36c9cbfb1caec8b688812a3ba5cbf8163791b",
+      "imports": [
+        "Derivation.Generator"
+      ],
+      "declarations": {
+        "SeparationCapacity.ball": {
+          "line": 84,
+          "source_signature": "def ball (i d : Nat) : List Nat"
+        },
+        "SeparationCapacity.profileD": {
+          "line": 93,
+          "source_signature": "def profileD (n i d : Nat) : List (Bool × Bool × Bool)"
+        },
+        "SeparationCapacity.depth_d_outrun": {
+          "line": 119,
+          "source_signature": "theorem depth_d_outrun (n i j d : Nat)\n    (hi0 : d < i) (hi1 : i + d < n) (hj0 : d < j) (hj1 : j + d < n) :\n    profileD n i d = profileD n j d"
+        },
+        "SeparationCapacity.depth_d_obstruction": {
+          "line": 127,
+          "source_signature": "theorem depth_d_obstruction (d n : Nat) (hn : 2 * d + 3 ≤ n) :\n    ∃ i j, i ≠ j ∧ d < i ∧ i + d < n ∧ d < j ∧ j + d < n ∧\n      profileD n i d = profileD n j d"
+        },
+        "SeparationCapacity.radius_one_agrees_with_sealed_depth2_n5": {
+          "line": 201,
+          "source_signature": "theorem radius_one_agrees_with_sealed_depth2_n5 :\n    (∀ i ∈ [1, 2, 3, 4], ∀ j ∈ [1, 2, 3, 4],\n        (profile2 (reflState 5) i = profile2 (reflState 5) j ↔\n          profileD 5 i 1 = profileD 5 j 1))\n      ∧ profileD 5 2 1 = profileD 5 3 1 ∧ (2 : Nat) ≠ 3"
+        }
+      },
+      "holds_on": [
+        "an explicit radius d",
+        "represented positions",
+        "two strict interior margins for the obstruction"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Uses the deep-pair collision to refute every on-chain position decoder on the stated bound.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/SeparationCapacity.lean",
+      "git_blob": "9604260d77b1da514af90bb261794f0a9c164080",
+      "sha256_lf": "f4d2ff5b0948f2c77aba17c0b8f36c9cbfb1caec8b688812a3ba5cbf8163791b",
+      "imports": [
+        "Derivation.Generator"
+      ],
+      "declarations": {
+        "SeparationCapacity.ball": {
+          "line": 84,
+          "source_signature": "def ball (i d : Nat) : List Nat"
+        },
+        "SeparationCapacity.profileD": {
+          "line": 93,
+          "source_signature": "def profileD (n i d : Nat) : List (Bool × Bool × Bool)"
+        },
+        "SeparationCapacity.depth_d_outrun": {
+          "line": 119,
+          "source_signature": "theorem depth_d_outrun (n i j d : Nat)\n    (hi0 : d < i) (hi1 : i + d < n) (hj0 : d < j) (hj1 : j + d < n) :\n    profileD n i d = profileD n j d"
+        },
+        "SeparationCapacity.depth_d_obstruction": {
+          "line": 127,
+          "source_signature": "theorem depth_d_obstruction (d n : Nat) (hn : 2 * d + 3 ≤ n) :\n    ∃ i j, i ≠ j ∧ d < i ∧ i + d < n ∧ d < j ∧ j + d < n ∧\n      profileD n i d = profileD n j d"
+        },
+        "SeparationCapacity.radius_one_agrees_with_sealed_depth2_n5": {
+          "line": 201,
+          "source_signature": "theorem radius_one_agrees_with_sealed_depth2_n5 :\n    (∀ i ∈ [1, 2, 3, 4], ∀ j ∈ [1, 2, 3, 4],\n        (profile2 (reflState 5) i = profile2 (reflState 5) j ↔\n          profileD 5 i 1 = profileD 5 j 1))\n      ∧ profileD 5 2 1 = profileD 5 3 1 ∧ (2 : Nat) ≠ 3"
+        }
+      },
+      "holds_on": [
+        "an explicit radius d",
+        "represented positions",
+        "two strict interior margins for the obstruction"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "correspondence": "model_specialization",
+      "decision": "Uses the deep-pair collision to refute every on-chain position decoder on the stated bound.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
+      "path": "lean4/MirrorNonIdentification.lean",
+      "git_blob": "3915e5deb157571d94f9b2141a35f7b29ec0d797",
+      "sha256_lf": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "imports": [
+        "PrimitiveDifference"
+      ],
+      "declarations": {
+        "OmegaCodex.MirrorNonIdentification.Decodes": {
+          "line": 93,
+          "source_signature": "def Decodes {X : Type u} (o : Model → X) : Prop"
+        },
+        "OmegaCodex.MirrorNonIdentification.FiberConstant": {
+          "line": 96,
+          "source_signature": "def FiberConstant {X : Type u} (o : Model → X) : Prop"
+        },
+        "OmegaCodex.MirrorNonIdentification.fiber_constant_iff_separates": {
+          "line": 105,
+          "source_signature": "theorem fiber_constant_iff_separates {X : Type u} (o : Model → X) :\n    FiberConstant o ↔ o .oneReferent ≠ o .twoReferents"
+        },
+        "OmegaCodex.MirrorNonIdentification.decodes_iff_fiber_constant": {
+          "line": 131,
+          "source_signature": "theorem decodes_iff_fiber_constant {X : Type u} [DecidableEq X]\n    (o : Model → X) : Decodes o ↔ FiberConstant o"
+        },
+        "OmegaCodex.MirrorNonIdentification.enhanced": {
+          "line": 139,
+          "source_signature": "def enhanced {X : Type u} (extra : Model → X) (m : Model) :\n    Observation × X"
+        },
+        "OmegaCodex.MirrorNonIdentification.extra_observation_completion": {
+          "line": 153,
+          "source_signature": "theorem extra_observation_completion {X : Type u} [DecidableEq X]\n    (extra : Model → X) :\n    Decodes (enhanced extra) ↔\n      extra .oneReferent ≠ extra .twoReferents"
+        }
+      },
+      "holds_on": [
+        "a supplied observation and task",
+        "decidable equality only where the constructive decoder uses it"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the exact decidability and two-assignment terms of the mirror decoder.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The necessity proof is generic in the carrier, report and answer types.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "14ab3e4cf9186d02f56c4cd74841bb1c76d97855",
+      "path": "lean4/OmegaCodex/ReadoutDescent.lean",
+      "git_blob": "facff9e7acd2a156bd0dbd0a418e939317d27f3f",
+      "sha256_lf": "78b5d0bb0b8dcc4cf16bfbc75afbdafcf4016340f29e06bc3352511ffaea62be",
+      "imports": [
+        "OmegaCodex.Presentation"
+      ],
+      "declarations": {
+        "OmegaCodex.ReadoutDescent.Descends": {
+          "line": 58,
+          "source_signature": "def Descends (q : X → Q) (r : X → R) : Prop"
+        },
+        "OmegaCodex.ReadoutDescent.descends_of_factor": {
+          "line": 61,
+          "source_signature": "theorem descends_of_factor (q : X → Q) (r : X → R) (rbar : Q → R)\n    (h : ∀ x, r x = rbar (q x)) : Descends q r"
+        },
+        "OmegaCodex.ReadoutDescent.not_descends_of_pair": {
+          "line": 66,
+          "source_signature": "theorem not_descends_of_pair (q : X → Q) (r : X → R) (x y : X)\n    (hq : q x = q y) (hr : r x ≠ r y) : ¬ Descends q r"
+        }
+      },
+      "holds_on": [
+        "a supplied observation and task",
+        "decidable equality only where the constructive decoder uses it"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "correspondence": "specialization",
+      "decision": "Uses generic necessity to rule out deterministic factorization for colliding reports.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "The necessity proof is generic in the carrier, report and answer types.",
+      "lesson": "Report_Collision.md",
+      "story": "S2.3",
+      "dag": [
+        "DER-04"
+      ]
     }
   ],
   "later_queue": {

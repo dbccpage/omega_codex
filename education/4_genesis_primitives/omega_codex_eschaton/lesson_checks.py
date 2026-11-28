@@ -434,6 +434,41 @@ def check_pointed_occurrence() -> dict[str, object]:
     }
 
 
+def check_report_collision() -> dict[str, object]:
+    def replay(history: tuple[int, ...], count_refusals: bool) -> tuple[tuple[int, ...], int]:
+        data = []
+        refusals = 0
+        for token in history:
+            if token in data:
+                refusals += int(count_refusals)
+            else:
+                data.append(token)
+        return tuple(data), refusals
+
+    once, twice = (0,), (0, 0)
+    assert len(once) != len(twice) and replay(once, False) == replay(twice, False)
+    assert replay(once, True) == ((0,), 0) and replay(twice, True) == ((0,), 1)
+
+    def window(n: int, i: int, d: int) -> tuple[tuple[bool, bool, bool], ...]:
+        edges = tuple((x, x + 1) for x in range(n))
+        tags = set(range(1, n + 1))
+        return tuple((j in tags, any(y == j for _, y in edges), any(x == j for x, _ in edges))
+                     for j in range(max(0, i - d), max(0, i - d) + 2 * d + 1))
+
+    assert window(5, 2, 1) == window(5, 3, 1) == ((True, True, True),) * 3
+    assert len({window(5, i, 1) for i in (1, 2, 4)}) == 3
+    cases = 0
+    for n in range(17):
+        for d in range(5):
+            deep = [i for i in range(n + 1) if d < i and i + d < n]
+            assert (len(deep) >= 2) == (2 * d + 3 <= n)
+            if len(deep) >= 2:
+                assert len({window(n, i, d) for i in deep}) == 1
+            cases += 1
+    return {"check": "report_collision", "status": "PASS", "chain_radius_cases": cases,
+            "silent_history_lengths": [len(once), len(twice)]}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -491,6 +526,7 @@ def run_all_checks() -> dict[str, object]:
         check_relative_compression(),
         check_primitive_witness(),
         check_pointed_occurrence(),
+        check_report_collision(),
         check_source_and_receipt_hashes(),
     ]
     return {

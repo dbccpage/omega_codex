@@ -119,6 +119,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S2.2 lesson](Pointed_Occurrence.md) compares a pointed arrow, occupied flip orbits and the three-edge coloring obstruction.
 
+[The S2.3 lesson](Report_Collision.md) asks what a silent record can count and which positions a bounded chain report can distinguish.
+
 ---
 
 ### Saga 3 — Stage Obstruction, Closure, Continuation & Network Fidelity

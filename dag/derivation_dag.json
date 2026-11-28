@@ -10964,11 +10964,18 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
-          "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
+          "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Report_Collision.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json"
         ],
         "lean_module": "MirrorNonIdentification",
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ReportCollision.lean",
+          "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean"
         ]
       },
       "holds_on": [
