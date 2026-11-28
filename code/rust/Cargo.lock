@@ -2337,6 +2337,7 @@ dependencies = [
 name = "omega_prompt_civilization"
 version = "0.1.0"
 dependencies = [
+ "engine_number_theory",
  "engine_types",
  "hex",
  "num-bigint",
