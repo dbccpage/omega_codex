@@ -197,9 +197,13 @@ Fifty-seven other original function bodies and all dependency files are
 unchanged. Per-file unit-only coverage remains unmeasured.
 
 The [coverage and quorum GCD batch](SLICE_3_COVERAGE_QUORUM_GCD.md) retires two
-private u64 loops with direct existing number-theory calls, preserving domain
-guards and the full scalar range. Its source-bound routines precede edits;
-eleven focused local unit methods are pending and both findings remain open.
+private u64 Euclidean kernels with direct canonical number-theory calls,
+preserving domain guard order and full-width values. Eleven local unit methods
+passed, zero failed or ignored, including four new caller regressions. Its
+[local verification](coverage_quorum_gcd_local_verification.json) preserves
+source-bound plans and publication evidence. Sixteen other original function
+bodies are unchanged; only one direct existing-package dependency edge is added.
+Unit-only coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.

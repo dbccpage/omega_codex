@@ -22,3 +22,17 @@ eleven selected local unit methods. Reinspect both files, refresh discovery and
 ownership and verify every input against raw Git bytes. Findings remain open
 until execution passes. No full workspace/Lean build, theorem, authority or
 unit-only line-coverage claim follows from this batch.
+
+Current focused local verification
+
+Local verification at 0082098ab3b0c9aaa479205d57af1ba152ab88dd: 11 unit and 0
+integration methods passed, zero failed or ignored. The actual --lib/--test
+commands and reversible raw logs are recorded in
+coverage_quorum_gcd_local_verification.json. Per-file unit-only coverage remains
+unmeasured.
+
+The [local integration record](coverage_quorum_gcd_local_verification.json)
+binds the current ownership artifacts and verifies the original receipt at its
+own historical revision. Original plans and published evidence remain frozen.
+The user authorizes local Rust tests and review as the merge gate, ignoring
+CircleCI credit failures and app goal status.
