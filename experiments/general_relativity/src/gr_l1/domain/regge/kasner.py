@@ -8,6 +8,11 @@ from __future__ import annotations
 from collections.abc import Sequence
 from fractions import Fraction
 
+from gr_l1.domain.regge.conformal_descent import (
+    ConformalEdgeTable,
+    Terms,
+    kasner_pinch_continuation,
+)
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
@@ -139,9 +144,10 @@ def evaluate_kasner_vacuum_jet(
     t_sq = t_val * t_val
     ricci_scaled = [[val / t_sq for val in row] for row in ricci_unit]
     kretschmann_scaled = kretschmann_unit / (t_sq * t_sq)
+    metric_terms = ",".join(f"t^({2 * p})" for p in p_vals)
     return Ok(
         {
-            "metric": "diag(-1,t^(4/3),t^(4/3),t^(-2/3))",
+            "metric": f"diag(-1,{metric_terms})",
             "evaluation_point": f"t={t_val}",
             "kasner_exponents": [str(x) for x in p_vals],
             "ricci": [[str(x) for x in row] for row in ricci_scaled],
@@ -164,4 +170,43 @@ def curved_vacuum_test() -> dict[str, object]:
     return out
 
 
-__all__ = ["curved_vacuum_test", "evaluate_kasner_vacuum_jet"]
+def build_kasner_simplicial_table(
+    exponents: Sequence[object] = (Fraction(2, 3), Fraction(2, 3), Fraction(-1, 3)),
+    u: object = Fraction(1, 2),
+) -> Result[ConformalEdgeTable, DomainError]:
+    """Construct exact rational orthogonal Kasner 4-simplex table at t = u^D."""
+    u_res = _parse_rational(u, "u")
+    if isinstance(u_res, Err):
+        return u_res
+    if u_res.value <= 0:
+        return Err(
+            DomainError("NONPOSITIVE_TIME", f"Kasner parameter u must be > 0, got {u_res.value}"),
+            refusal=True,
+        )
+    pinch_res = kasner_pinch_continuation(exponents, (u_res.value,))
+    if isinstance(pinch_res, Err):
+        return pinch_res
+    step = pinch_res.value.steps[0]
+    jet_res = evaluate_kasner_vacuum_jet(exponents, step.proper_time_t)
+    if isinstance(jet_res, Err):
+        return jet_res
+    terms = Terms(
+        node_id="kasner_simplicial_table",
+        holds_on=("conformal_ratio_class", "causal_order", "kasner_vacuum_exponents"),
+    )
+    return Ok(
+        ConformalEdgeTable(
+            edges=step.table.edges,
+            edge_squares=step.table.edge_squares,
+            four_simplices=step.table.four_simplices,
+            terms=terms,
+        )
+    )
+
+
+__all__ = [
+    "build_kasner_simplicial_table",
+    "curved_vacuum_test",
+    "evaluate_kasner_vacuum_jet",
+    "kasner_pinch_continuation",
+]
