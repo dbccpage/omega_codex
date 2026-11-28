@@ -1410,3 +1410,8 @@ roots = [
   "CompositionalAssurance.MasterSoundness",
   "CompositionalAssurance.AgentComposition"
 ]
+
+[[lean_lib]]
+name = "EschatonObsDescent"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObsDescentBridge"]
