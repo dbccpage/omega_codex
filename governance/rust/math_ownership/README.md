@@ -91,6 +91,14 @@ join the 22-method simplex group. Its original
 the [local verification](probability_power_local_verification.json) records all
 22 units passing and closes the finding.
 
+The [Farkas solver](SLICE_3_FARKAS_DOT.md) uses the canonical rational dot
+product for both feasibility and certificate bounds. One provider unit and nine
+solver units passed on the reviewed branch and again on the integrated source.
+The solver finding is resolved. The [pre-CI receipt](slice3_farkas_dot_receipt.json),
+[hosted results](slice3_farkas_dot_hosted_verification.json) and
+[integration results](slice3_farkas_dot_integration_verification.json)
+identify the source and checks for each stage.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
