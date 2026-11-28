@@ -1,6 +1,16 @@
 {
   "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
   "lean": {
+    "Derivation.DiffInterface": {
+      "path": "_ow/oc_eschaton/DiffInterface.lean",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "sha256": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469"
+    },
+    "Derivation.ThreePointMapInvalidation": {
+      "path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "sha256": "7e125c61d241d00ff237e7ec6400abe05915c0a6592fbc1be43d57ca678a06ed"
+    },
     "Computation.AuthorizationBoundary": {
       "path": "lean4/Computation/AuthorizationBoundary.lean",
       "sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767"
