@@ -162,11 +162,13 @@ def check_lesson_001_delta_constant_vs_cross_observer() -> dict[str, object]:
     assert delta_constant_o2 is True
     assert cross_congruent_o2_on_o1 is False
 
-    # ObsDescent.collapseAllObs on Bool: Zero is always True while delta(x, y) = (x != y)
+    # The archived comparison returns its first input and declares every output zero.
     z_collapse = set(product((False, True), repeat=2))
 
-    def delta_collapse(x: bool, y: bool) -> bool:
-        return x != y
+    def delta_collapse(x: bool, _y: bool) -> bool:
+        return x
+
+    assert delta_collapse(True, True) is True
 
     delta_constant_collapse = all(
         delta_collapse(x, y) == delta_collapse(x2, y2)
@@ -303,6 +305,42 @@ def check_extension_three_point_map_invalidation() -> dict[str, object]:
     }
 
 
+def check_pair_and_update_domains() -> dict[str, object]:
+    reports = {"A": False, "B": False, "C": True}
+    update = {"A": "A", "B": "C", "C": "C"}
+    live = {"A"}
+    equal_pairs = [(a, b) for a, b in product(reports, repeat=2) if reports[a] == reports[b]]
+    split_pairs = [(a, b) for a, b in equal_pairs if reports[update[a]] != reports[update[b]]]
+    assert all(update[a] in live for a in live)
+    assert all((a, b) not in split_pairs for a, b in equal_pairs if a in live and b in live)
+    assert split_pairs == [("A", "B"), ("B", "A")]
+
+    # Try every Boolean action on report values against all original inputs.
+    candidates = list(product((False, True), repeat=2))
+    global_factors = [g for g in candidates if all(g[reports[a]] == reports[update[a]] for a in reports)]
+    assert global_factors == []
+    shapes = {"A": "star", "B": "circle"}
+    raw_pairs = {("red", shape) for shape in shapes.values()}
+    marked_pairs = {("red", "mark") for shape in shapes.values() if shape in {"star", "circle"}}
+    assert len(raw_pairs) == 2 and marked_pairs == {("red", "mark")}
+    return {"check": "pair_and_update_domains", "status": "PASS", "split_pairs": [list(x) for x in split_pairs],
+            "total_actions_checked": len(candidates), "global_factors": len(global_factors)}
+
+
+def check_factor_domains() -> dict[str, object]:
+    cards = {"A": "red", "B": "red", "C": "blue"}
+    answers = {card: color == "red" for card, color in cards.items()}
+    decoders = [{"red": True, "blue": False, "green": unused} for unused in (False, True)]
+    for decoder in decoders:
+        assert all(decoder[color] == answers[card] for card, color in cards.items())
+    assert decoders[0] != decoders[1]
+    section = {"red": "B", "blue": "C"}
+    assert all(cards[card] == color for color, card in section.items())
+    assert all(answers[section[color]] == answers[card] for card, color in cards.items())
+    return {"check": "factor_domains", "status": "PASS", "realized": sorted(section),
+            "unused_green_outputs": [decoder["green"] for decoder in decoders]}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -355,6 +393,8 @@ def run_all_checks() -> dict[str, object]:
         check_lesson_002_active_obstruction_gates(),
         check_handout_005_positive_rational_scale_quotient(),
         check_extension_three_point_map_invalidation(),
+        check_factor_domains(),
+        check_pair_and_update_domains(),
         check_source_and_receipt_hashes(),
     ]
     return {

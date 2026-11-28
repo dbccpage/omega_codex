@@ -1,6 +1,7 @@
 //! Return transport on a triangle and Regge deficits on regular simplex stars.
 //! The integer cochain, sign transport, and edge metric are separately supplied.
 
+#[path = "regge_walk/metric_return.rs"]
 pub mod metric_return;
 
 use omega_general_relativity::dihedral_angles::{

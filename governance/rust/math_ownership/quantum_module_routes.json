@@ -1,0 +1,210 @@
+{
+  "base_revision": "582fcc28b9c34b811338b1a9b45472a05c930401",
+  "routes": [
+    {
+      "module": "metric_return",
+      "original_line": 4,
+      "parent": "code/rust/sciences/physics/quantum_physics/gravity/regge_walk.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/gravity/regge_walk/metric_return.rs"
+    },
+    {
+      "module": "algebra",
+      "original_line": 8,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/algebra.rs"
+    },
+    {
+      "module": "carrier",
+      "original_line": 9,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/carrier.rs"
+    },
+    {
+      "module": "char_two",
+      "original_line": 10,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/char_two.rs"
+    },
+    {
+      "module": "char_two_weyl_board",
+      "original_line": 11,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/char_two_weyl_board.rs"
+    },
+    {
+      "module": "composite",
+      "original_line": 12,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/composite.rs"
+    },
+    {
+      "module": "composite_completion_gate",
+      "original_line": 13,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/composite_completion_gate.rs"
+    },
+    {
+      "module": "odd_prime",
+      "original_line": 14,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime.rs"
+    },
+    {
+      "module": "odd_prime_power_controls",
+      "original_line": 15,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_power_controls.rs"
+    },
+    {
+      "module": "odd_prime_power_weyl",
+      "original_line": 16,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_power_weyl.rs"
+    },
+    {
+      "module": "prime_controls",
+      "original_line": 17,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/prime_controls.rs"
+    },
+    {
+      "module": "odd_prime_weyl",
+      "original_line": 18,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_weyl.rs"
+    },
+    {
+      "module": "odd_prime_gauss_certificate_gate",
+      "original_line": 19,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_gauss_certificate_gate.rs"
+    },
+    {
+      "module": "odd_prime_power_field_theorem_gate",
+      "original_line": 20,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_power_field_theorem_gate.rs"
+    },
+    {
+      "module": "odd_prime_power_parametric_gate",
+      "original_line": 21,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/odd_prime_power_parametric_gate.rs"
+    },
+    {
+      "module": "projector_algebra",
+      "original_line": 22,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/projector_algebra.rs"
+    },
+    {
+      "module": "spectral_lift",
+      "original_line": 23,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/spectral_lift.rs"
+    },
+    {
+      "module": "hilbert_transport",
+      "original_line": 24,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/hilbert_transport.rs"
+    },
+    {
+      "module": "gtmur_projector_ledger",
+      "original_line": 25,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/gtmur_projector_ledger.rs"
+    },
+    {
+      "module": "d10_controls",
+      "original_line": 26,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/d10_controls.rs"
+    },
+    {
+      "module": "finite_projector_control",
+      "original_line": 27,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/finite_projector_control.rs"
+    },
+    {
+      "module": "dimension_stratification",
+      "original_line": 28,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/dimension_stratification.rs"
+    },
+    {
+      "module": "composite_controls",
+      "original_line": 29,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/composite_controls.rs"
+    },
+    {
+      "module": "composite_tensor_family_gate",
+      "original_line": 30,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/composite_tensor_family_gate.rs"
+    },
+    {
+      "module": "prime_power_gtmur_boundary",
+      "original_line": 31,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/prime_power_gtmur_boundary.rs"
+    },
+    {
+      "module": "non_cyclic_falser",
+      "original_line": 32,
+      "parent": "code/rust/sciences/physics/quantum_physics/representations/mub.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/representations/mub/non_cyclic_falser.rs"
+    },
+    {
+      "module": "algebraic_bound_state_spectra",
+      "original_line": 3653,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/algebraic_bound_state_spectra.rs"
+    },
+    {
+      "module": "electroweak_dfm_weinberg_control",
+      "original_line": 3654,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/electroweak_dfm_weinberg_control.rs"
+    },
+    {
+      "module": "finite_qm_expressibility_and_measurement",
+      "original_line": 3655,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/finite_qm_expressibility_and_measurement.rs"
+    },
+    {
+      "module": "foundational_derivation_closure",
+      "original_line": 3656,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/foundational_derivation_closure.rs"
+    },
+    {
+      "module": "page_wootters_tsirelson_wigner",
+      "original_line": 3657,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs"
+    },
+    {
+      "module": "qcd_beta0_wilson_confinement_control",
+      "original_line": 3658,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/qcd_beta0_wilson_confinement_control.rs"
+    },
+    {
+      "module": "ravera_dfm_finite_to_continuum",
+      "original_line": 3659,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/ravera_dfm_finite_to_continuum.rs"
+    },
+    {
+      "module": "cyclotomic_rings",
+      "original_line": 36,
+      "parent": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner.rs",
+      "target": "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps/page_wootters_tsirelson_wigner/cyclotomic_rings.rs"
+    }
+  ],
+  "scope": "Compilation prerequisite; existing ownership findings remain open. Only explicit module paths change."
+}

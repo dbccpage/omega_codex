@@ -786,6 +786,7 @@ dependencies = [
  "engine_policy",
  "engine_types",
  "hex",
+ "linear_algebra",
  "nalgebra",
  "num-bigint",
  "num-rational",
@@ -1160,6 +1161,7 @@ dependencies = [
 name = "engine_runtime"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "constants",
  "engine_functional",
  "engine_homology",
@@ -1177,6 +1179,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "tfqm_fsp",
  "thiserror",
  "tracing",
 ]

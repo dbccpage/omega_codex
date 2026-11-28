@@ -30,6 +30,41 @@
       "repo_path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
       "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
       "origin": "seed_extension_opt_in_reproducible"
+    },
+    "ObsDescentBridge.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
+      "origin": "maintained_omega_codex"
+    },
+    "Observation.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+      "origin": "maintained_omega_codex"
+    },
+    "ObservationCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "sha256_lf": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+      "origin": "maintained_omega_codex"
+    },
+    "FactorDomains.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "sha256_lf": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
+      "origin": "maintained_omega_codex"
+    },
+    "FactorDomainsCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "sha256_lf": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
+      "origin": "maintained_omega_codex"
+    },
+    "ObserverPairs.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "sha256_lf": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
+      "origin": "maintained_omega_codex"
+    },
+    "ObserverPairsCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -55,11 +90,39 @@
     },
     "handout_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
-      "sha256_lf": "9b9c90010c845efe4dd892bfc75897e53415155e1f6d33bf46a089e7d1ba3002"
+      "sha256_lf": "102842bbe63f0893233c301cf128ae3859e68c26f33433e648b4aa29407994f0"
     },
     "lean_replay_execution_evidence": {
       "repo_path": "_ow/oc_eschaton/verification/lean_replay_execution_evidence.json",
       "sha256_lf": "baf2f8c5a1237fb5f1c4fa75e4db5145a236a5faeb6e5a7a7c73256aa1fd4183"
+    },
+    "obs_descent_bridge_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+      "sha256_lf": "a80992804073280ba21b89a06b4f1c11a7ac348977d73caaf5a8cdb1bc7aebf4"
+    },
+    "observation_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
+      "sha256_lf": "d2912cfa38779f5d920ad79985fb1a668310660995fd53d53c72728cf81c5489"
+    },
+    "observation_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
+      "sha256_lf": "601b064c1038ccb98bedb344bbd56040dbe1c1590b8182a91d067d74f525c048"
+    },
+    "factor_domains_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
+      "sha256_lf": "acf8e609ab37ea5b18440e7d42d4b0376cd89f5ae145481dfc17dfd39925d9cb"
+    },
+    "factor_domains_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json",
+      "sha256_lf": "07912eae3bfbaff3d94ce117a8cac521bdc9a465e56dd9f52764ebc73365b401"
+    },
+    "observer_pairs_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
+      "sha256_lf": "2c0c75a971432fe177fe64e49749fda14ea38fbcbfafe5f40620a6afc74d7b0a"
+    },
+    "observer_pairs_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
+      "sha256_lf": "b6cf84b0e265350d5464d97968cae9f509dfca59774ffff566205d686ece5411"
     }
   },
   "sealed_source_inventory": {
@@ -209,6 +272,12 @@
         "lesson_001_delta_constant_vs_cross_observer",
         "lesson_001_compression_quantifier_gap",
         "handout_005_positive_rational_scale_quotient"
+      ],
+      "maintained_bridge": [
+        "OmegaCodexEschaton.ObsDescentBridge.toKernel",
+        "OmegaCodexEschaton.ObsDescentBridge.classConstant_iff",
+        "OmegaCodexEschaton.ObsDescentBridge.descends_iff",
+        "OmegaCodexEschaton.ObsDescentBridge.factor_unique"
       ]
     },
     {
@@ -260,6 +329,22 @@
       },
       "finite_checks": [
         "extension_three_point_map_invalidation"
+      ]
+    },
+    {
+      "id": "s1_3",
+      "title": "What can you read from a pile of cards?",
+      "lesson": "Observer_Pairs.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ObserverPairs.pair_descend_exists_iff",
+        "OmegaCodexEschaton.ObserverPairs.descendMod_exists_iff",
+        "OmegaCodexEschaton.ObserverPairs.cross_delta_iff",
+        "OmegaCodexEschaton.ObserverPairs.own_does_not_imply_cross",
+        "OmegaCodexEschaton.ObserverPairsCompat.live_preservation_without_global_factor"
+      ],
+      "finite_checks": [
+        "lesson_001_delta_constant_vs_cross_observer",
+        "pair_and_update_domains"
       ]
     }
   ]

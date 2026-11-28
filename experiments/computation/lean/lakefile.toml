@@ -7,6 +7,8 @@ name = "PinnedComputation"
 srcDir = ".lake/pinned"
 roots = [
   "Computation.ParsimoniousPatchAlgebra",
+  "Derivation.DiffInterface",
+  "Derivation.ThreePointMapInvalidation",
   "Computation.AuthorizationBoundary",
   "Computation.AuthorizationMachines",
   "Computation.BinaryCoding",
@@ -96,6 +98,7 @@ roots = [
   "CogenticProjections",
   "ColouringWitnesses",
   "Continuation",
+  "LiveQuotientContinuation",
   "CountingBridges",
   "CrossingReports",
   "CutThreshold",

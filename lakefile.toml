@@ -1411,3 +1411,38 @@ roots = [
   "CompositionalAssurance.MasterSoundness",
   "CompositionalAssurance.AgentComposition"
 ]
+
+[[lean_lib]]
+name = "EschatonObsDescent"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObsDescentBridge"]
+
+[[lean_lib]]
+name = "EschatonObservation"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.Observation"]
+
+[[lean_lib]]
+name = "EschatonObservationCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObservationCompat"]
+
+[[lean_lib]]
+name = "EschatonFactorDomains"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.FactorDomains"]
+
+[[lean_lib]]
+name = "EschatonFactorDomainsCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.FactorDomainsCompat"]
+
+[[lean_lib]]
+name = "EschatonObserverPairs"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObserverPairs"]
+
+[[lean_lib]]
+name = "EschatonObserverPairsCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ObserverPairsCompat"]
