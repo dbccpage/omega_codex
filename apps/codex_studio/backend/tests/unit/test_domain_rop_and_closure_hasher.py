@@ -127,3 +127,4 @@ def test_verify_schema_invariants_use_case_refuses_nullable_or_trigger_violation
     res = VerifySchemaInvariantsUseCase(_FakeBadPort()).run()
     assert res.is_err
     assert res.unwrap_err().code is StudioErrorCode.SCHEMA_INVARIANT_VIOLATION
+

@@ -72,6 +72,35 @@ class EdgeKind(StrEnum):
     OBSTRUCTS = "obstructs"
     NEXT_IN_SPINE = "next_in_spine"
     CITES = "cites"
+    DERIVES = "derives"
+    EXTENDS_TO = "extends_to"
+    MOTIVATES_BRIDGE = "motivates_bridge"
+
+
+class SourceBucket(StrEnum):
+    """Closed source bucket classification from derivation_dag.json."""
+
+    DERIVED = "DERIVED"
+    OWED = "OWED"
+    IMAGINED = "IMAGINED"
+
+
+class StatusDetail(StrEnum):
+    """Closed status_detail vocabulary observed across the live DAG."""
+
+    OPEN_PROOF_OBLIGATION = "OPEN_PROOF_OBLIGATION"
+    DISCHARGED_PROOF_OBLIGATION = "DISCHARGED_PROOF_OBLIGATION"
+    LEAN4_VERIFIED = "LEAN4_VERIFIED"
+    LEAN4_AND_RUST_VERIFIED = "LEAN4_AND_RUST_VERIFIED"
+    RUST_VERIFIED = "RUST_VERIFIED"
+    DERIVED_CONDITIONALLY = "DERIVED_CONDITIONALLY"
+    PRICED_PROOF_OBLIGATION = "PRICED_PROOF_OBLIGATION"
+    ARCHIVED_UNREPLAYED_PAPER = "ARCHIVED_UNREPLAYED_PAPER"
+    SUPPLIED_HOST_TERMS = "SUPPLIED_HOST_TERMS"
+    PLANNED_STAGE = "PLANNED_STAGE"
+    UNRECONSTRUCTED_EMPIRICAL_WORKFLOW = "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW"
+    LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS = "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS"
+    UNFREEZING_CHOICE = "UNFREEZING_CHOICE"
 
 
 @dataclass(frozen=True, slots=True)
@@ -221,3 +250,4 @@ class SchemaInvariantReport:
         _require_strict_nonneg_int(self.partition_count, "partition_count")
         if type(self.passed) is not bool:
             raise TypeError(f"passed must be bool, got {type(self.passed).__name__}")
+

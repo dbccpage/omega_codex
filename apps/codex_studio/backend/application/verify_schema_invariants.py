@@ -51,3 +51,4 @@ class VerifySchemaInvariantsUseCase:
                 )
             )
         return Ok(report)
+

@@ -22,3 +22,4 @@ class PersistenceConfig:
         """Read database URL from CODEX_STUDIO_DATABASE_URL or fall back to localhost."""
         raw_url = os.environ.get("CODEX_STUDIO_DATABASE_URL", DEFAULT_DATABASE_URL).strip()
         return cls(database_url=raw_url or DEFAULT_DATABASE_URL)
+

@@ -27,6 +27,12 @@ class StudioErrorCode(StrEnum):
     MISSING_DEPENDENCY = "MISSING_DEPENDENCY"
     SCHEMA_INVARIANT_VIOLATION = "SCHEMA_INVARIANT_VIOLATION"
     PERSISTENCE_ERROR = "PERSISTENCE_ERROR"
+    INVALID_CORPUS_PAYLOAD = "INVALID_CORPUS_PAYLOAD"
+    DANGLING_EDGE = "DANGLING_EDGE"
+    UNKNOWN_TERM_REFERENCE = "UNKNOWN_TERM_REFERENCE"
+    UNKNOWN_STATUS_DETAIL = "UNKNOWN_STATUS_DETAIL"
+    UNKNOWN_SOURCE_BUCKET = "UNKNOWN_SOURCE_BUCKET"
+    ATLAS_READ_ERROR = "ATLAS_READ_ERROR"
 
 
 @dataclass(frozen=True, slots=True)
@@ -150,3 +156,4 @@ def sequence(results: Iterable[Result[T, E]]) -> Result[tuple[T, ...], E]:
 def traverse(items: Iterable[T], fn: Callable[[T], Result[U, E]]) -> Result[tuple[U, ...], E]:
     """Apply fn to every item and collect values, halting on the first Err."""
     return sequence(fn(item) for item in items)
+

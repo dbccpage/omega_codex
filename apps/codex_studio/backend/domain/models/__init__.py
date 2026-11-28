@@ -1,5 +1,18 @@
 """Pure domain value objects and closed-domain relvar DTOs."""
 
+from apps.codex_studio.backend.domain.models.corpus import (
+    AtlasFileDescriptor,
+    CorpusArtifactRecord,
+    CorpusEdgeRecord,
+    CorpusNodeRecord,
+    CorpusObligationRecord,
+    CorpusParitySummary,
+    CorpusProofAnchorRecord,
+    CorpusSnapshot,
+    CorpusTermLinkRecord,
+    CorpusTermRecord,
+    IngestReceipt,
+)
 from apps.codex_studio.backend.domain.models.relvars import (
     BucketCode,
     ClosureDigest,
@@ -11,21 +24,36 @@ from apps.codex_studio.backend.domain.models.relvars import (
     ReadinessColor,
     SchemaInvariantReport,
     Sha256Digest,
+    SourceBucket,
     StageKey,
     StageRollupRow,
+    StatusDetail,
 )
 
 __all__ = [
+    "AtlasFileDescriptor",
     "BucketCode",
     "ClosureDigest",
     "ClosureInput",
+    "CorpusArtifactRecord",
+    "CorpusEdgeRecord",
+    "CorpusNodeRecord",
+    "CorpusObligationRecord",
+    "CorpusParitySummary",
+    "CorpusProofAnchorRecord",
+    "CorpusSnapshot",
+    "CorpusTermLinkRecord",
+    "CorpusTermRecord",
     "DagId",
     "EdgeKind",
+    "IngestReceipt",
     "KwikNodeView",
     "KwioNodeDeficit",
     "ReadinessColor",
     "SchemaInvariantReport",
     "Sha256Digest",
+    "SourceBucket",
     "StageKey",
     "StageRollupRow",
+    "StatusDetail",
 ]

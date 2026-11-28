@@ -28,7 +28,7 @@ def test_schema_invariants_zero_nulls_zero_arrays_zero_triggers_single_s09(
     assert report.array_column_count == 0
     assert report.trigger_count == 0
     assert report.base_table_count >= 16
-    assert report.view_count == 5
+    assert report.view_count == 6
     assert report.partition_count == 5
 
     with pg_engine.connect() as conn:
@@ -461,3 +461,4 @@ def test_transitive_staleness_partitioned_receipts_as_of_fts_and_pgvector(
     assert historical["stage9.born_measure"].readiness_color is ReadinessColor.GREEN
     assert historical["stage9.born_measure"].fresh_receipt_count == 1
     assert historical["stage9.born_measure"].stale_receipt_count == 0
+

@@ -15,6 +15,7 @@ from sqlalchemy import Engine
 
 from apps.codex_studio.backend.infrastructure.persistence import (
     PersistenceConfig,
+    PostgresCorpusIngestRepository,
     PostgresStudioRepository,
     create_session_factory,
     create_studio_engine,
@@ -120,15 +121,32 @@ def pg_database_url(tmp_path_factory: pytest.TempPathFactory) -> Generator[str, 
                 "CREATE DATABASE codex_studio;",
             ],
         )
+        _run_pg_cmd(
+            "psql.exe",
+            [
+                "-h",
+                "127.0.0.1",
+                "-p",
+                str(port),
+                "-U",
+                "postgres",
+                "-d",
+                "postgres",
+                "-c",
+                "CREATE DATABASE codex_studio_corpus;",
+            ],
+        )
 
         db_url = f"postgresql+psycopg://postgres@127.0.0.1:{port}/codex_studio"
-        alembic_cfg = AlembicConfig(str(ALEMBIC_INI_PATH))
-        alembic_cfg.set_main_option("sqlalchemy.url", db_url)
-        os.environ["CODEX_STUDIO_DATABASE_URL"] = db_url
-        try:
-            command.upgrade(alembic_cfg, "head")
-        finally:
-            os.environ.pop("CODEX_STUDIO_DATABASE_URL", None)
+        corpus_db_url = f"postgresql+psycopg://postgres@127.0.0.1:{port}/codex_studio_corpus"
+        for target_url in (db_url, corpus_db_url):
+            alembic_cfg = AlembicConfig(str(ALEMBIC_INI_PATH))
+            alembic_cfg.set_main_option("sqlalchemy.url", target_url)
+            os.environ["CODEX_STUDIO_DATABASE_URL"] = target_url
+            try:
+                command.upgrade(alembic_cfg, "head")
+            finally:
+                os.environ.pop("CODEX_STUDIO_DATABASE_URL", None)
 
         yield db_url
     finally:
@@ -159,4 +177,33 @@ def studio_repo(pg_engine: Engine) -> PostgresStudioRepository:
     return PostgresStudioRepository(
         engine=pg_engine,
         session_factory=create_session_factory(pg_engine),
+    )
+
+
+@pytest.fixture(scope="session")
+def pg_corpus_engine(pg_database_url: str) -> Generator[Engine, None, None]:
+    """Provide an isolated SQLAlchemy 2.0 Engine for Slice 2 full-corpus tests."""
+    corpus_url = pg_database_url.rsplit("/", 1)[0] + "/codex_studio_corpus"
+    engine = create_studio_engine(PersistenceConfig(database_url=corpus_url))
+    try:
+        yield engine
+    finally:
+        engine.dispose()
+
+
+@pytest.fixture(scope="session")
+def corpus_audit_repo(pg_corpus_engine: Engine) -> PostgresStudioRepository:
+    """Provide PostgresStudioRepository over the isolated codex_studio_corpus database."""
+    return PostgresStudioRepository(
+        engine=pg_corpus_engine,
+        session_factory=create_session_factory(pg_corpus_engine),
+    )
+
+
+@pytest.fixture(scope="session")
+def corpus_ingest_repo(pg_corpus_engine: Engine) -> PostgresCorpusIngestRepository:
+    """Provide PostgresCorpusIngestRepository over codex_studio_corpus."""
+    return PostgresCorpusIngestRepository(
+        engine=pg_corpus_engine,
+        session_factory=create_session_factory(pg_corpus_engine),
     )

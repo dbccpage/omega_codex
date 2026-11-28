@@ -29,3 +29,4 @@ def create_studio_engine(config: PersistenceConfig) -> Engine:
 def create_session_factory(engine: Engine) -> sessionmaker[Session]:
     """Return a configured sessionmaker with expire_on_commit=False."""
     return sessionmaker(bind=engine, autoflush=False, expire_on_commit=False)
+
