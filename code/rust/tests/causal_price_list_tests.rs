@@ -1,3 +1,4 @@
+use engine_number_theory::rational::{checked_positive_gcd_i64, PositiveGcdError};
 use engine_quantum_physics::causal_prices::build_field_extension_census;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/causal_prices.rs Claim: urn:fqm:causal-price:cyclotomic-degree-sum-nineteen AuthorityEffect: None";
 const SAMPLE: i64 = 12;
@@ -34,22 +35,13 @@ fn checked_rem(left: i64, right: i64) -> Result<i64, ClaimError> {
     left.checked_rem(right).ok_or_else(|| violated("rem", left, right))
 }
 
-fn gcd_pos(mut left: i64, mut right: i64) -> Result<i64, ClaimError> {
-    if left < 0 {
-        left = left.checked_neg().ok_or_else(|| violated("gcd sign", left, 0))?;
+impl From<PositiveGcdError> for ClaimError {
+    fn from(error: PositiveGcdError) -> Self {
+        match error {
+            PositiveGcdError::SignOverflow { value } => violated("gcd sign", value, 0),
+            PositiveGcdError::BothZero => violated("gcd", 0, 1),
+        }
     }
-    if right < 0 {
-        right = right.checked_neg().ok_or_else(|| violated("gcd sign", right, 0))?;
-    }
-    while right != 0 {
-        let next = checked_rem(left, right)?;
-        left = right;
-        right = next;
-    }
-    if left == 0 {
-        return Err(violated("gcd", 0, 1));
-    }
-    Ok(left)
 }
 
 fn dotted_token() -> String {
@@ -136,7 +128,7 @@ fn totient(n: i64) -> Result<i64, ClaimError> {
     let mut count = 0i64;
     let mut cursor = 1i64;
     while cursor <= n {
-        if gcd_pos(cursor, n)? == 1 {
+        if checked_positive_gcd_i64(cursor, n)? == 1 {
             count = checked_add(count, 1)?;
         }
         cursor = checked_add(cursor, 1)?;
@@ -213,4 +205,18 @@ fn e2e_discharge() -> Result<(), ClaimError> {
 #[test]
 fn negative_refusals() -> Result<(), ClaimError> {
     negative_cases()
+}
+
+#[test]
+fn canonical_gcd_refusals_preserve_claim_payloads() {
+    for (left, right, expected) in [
+        (i64::MIN, 1, violated("gcd sign", i64::MIN, 0)),
+        (1, i64::MIN, violated("gcd sign", i64::MIN, 0)),
+        (0, 0, violated("gcd", 0, 1)),
+    ] {
+        assert_eq!(
+            checked_positive_gcd_i64(left, right).map_err(ClaimError::from),
+            Err(expected)
+        );
+    }
 }

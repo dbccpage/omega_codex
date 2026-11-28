@@ -1,3 +1,4 @@
+use engine_number_theory::rational::{checked_positive_gcd_i64, PositiveGcdError};
 use engine_runtime::qm_engine_bridge::ENGINE_BRIDGE_FENCE;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/engine_bridge.rs Claim: urn:fqm:engine-bridge:exact-born-trace-not-a-float-lens AuthorityEffect: None";
 const SAMPLE: i64 = 2;
@@ -34,22 +35,13 @@ fn checked_rem(left: i64, right: i64) -> Result<i64, ClaimError> {
     left.checked_rem(right).ok_or_else(|| violated("rem", left, right))
 }
 
-fn gcd_pos(mut left: i64, mut right: i64) -> Result<i64, ClaimError> {
-    if left < 0 {
-        left = left.checked_neg().ok_or_else(|| violated("gcd sign", left, 0))?;
+impl From<PositiveGcdError> for ClaimError {
+    fn from(error: PositiveGcdError) -> Self {
+        match error {
+            PositiveGcdError::SignOverflow { value } => violated("gcd sign", value, 0),
+            PositiveGcdError::BothZero => violated("gcd", 0, 1),
+        }
     }
-    if right < 0 {
-        right = right.checked_neg().ok_or_else(|| violated("gcd sign", right, 0))?;
-    }
-    while right != 0 {
-        let next = checked_rem(left, right)?;
-        left = right;
-        right = next;
-    }
-    if left == 0 {
-        return Err(violated("gcd", 0, 1));
-    }
-    Ok(left)
 }
 
 fn dotted_token() -> String {
@@ -132,7 +124,7 @@ fn kills_match_record(sample: i64) -> Result<(), ClaimError> {
 fn trace_numerator() -> Result<i64, ClaimError> {
     let numer = checked_add(1, 1)?;
     let denom = 2i64;
-    let divisor = gcd_pos(numer, denom)?;
+    let divisor = checked_positive_gcd_i64(numer, denom)?;
     require(numer / divisor == 1, "trace numer", numer / divisor, 1)?;
     require(denom / divisor == 1, "trace denom", denom / divisor, 1)?;
     Ok(numer / divisor)
@@ -188,4 +180,18 @@ fn e2e_discharge() -> Result<(), ClaimError> {
 #[test]
 fn negative_refusals() -> Result<(), ClaimError> {
     negative_cases()
+}
+
+#[test]
+fn canonical_gcd_refusals_preserve_claim_payloads() {
+    for (left, right, expected) in [
+        (i64::MIN, 1, violated("gcd sign", i64::MIN, 0)),
+        (1, i64::MIN, violated("gcd sign", i64::MIN, 0)),
+        (0, 0, violated("gcd", 0, 1)),
+    ] {
+        assert_eq!(
+            checked_positive_gcd_i64(left, right).map_err(ClaimError::from),
+            Err(expected)
+        );
+    }
 }
