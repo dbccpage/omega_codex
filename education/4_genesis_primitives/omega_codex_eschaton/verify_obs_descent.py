@@ -15,6 +15,8 @@ TARGETS = {
     "compat": ("EschatonObservationCompat", "ObservationCompat", "observation_compat.json"),
     "factors": ("EschatonFactorDomains", "FactorDomains", "factor_domains.json"),
     "factors-compat": ("EschatonFactorDomainsCompat", "FactorDomainsCompat", "factor_domains_compat.json"),
+    "pairs": ("EschatonObserverPairs", "ObserverPairs", "observer_pairs.json"),
+    "pairs-compat": ("EschatonObserverPairsCompat", "ObserverPairsCompat", "observer_pairs_compat.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -45,7 +47,7 @@ def collect(mode):
     output = check("lake", "env", "lean", proof.as_posix())
     namespace = module + "."
     pattern = r"^'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])$"
-    audit = {name: deps.split(", ") if deps else []
+    audit = {name: [dep.strip() for dep in deps.split(",")] if deps else []
              for name, deps in re.findall(pattern, output, re.M) if name.startswith(namespace)}
     sources = {}
     def visit(path):
@@ -62,8 +64,8 @@ def collect(mode):
     visit(proof)
     if mode == "native" and set(sources) != NATIVE_SOURCES:
         raise ValueError(f"Unexpected native source closure: {sorted(sources)}")
-    if mode == "factors" and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
-        raise ValueError("The maintained factor comparison imports recovered sources")
+    if mode in ("factors", "pairs") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
+        raise ValueError("The maintained target imports recovered sources")
     source = (ROOT / proof).read_text(encoding="utf-8")
     names = re.findall(r"^(?:abbrev|def|structure|theorem) (\w+)", source, re.M)
     if mode == "native":
@@ -71,7 +73,7 @@ def collect(mode):
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
     if set(audit) != {namespace + name for name in names} or not names:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
