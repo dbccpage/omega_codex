@@ -21,6 +21,8 @@ TARGETS = {
     "compression-compat": ("EschatonRelativeCompressionCompat", "RelativeCompressionCompat", "relative_compression_compat.json"),
     "witness": ("EschatonPrimitiveWitness", "PrimitiveWitness", "primitive_witness.json"),
     "witness-compat": ("EschatonPrimitiveWitnessCompat", "PrimitiveWitnessCompat", "primitive_witness_compat.json"),
+    "occurrence": ("EschatonPointedOccurrence", "PointedOccurrence", "pointed_occurrence.json"),
+    "occurrence-compat": ("EschatonPointedOccurrenceCompat", "PointedOccurrenceCompat", "pointed_occurrence_compat.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -68,7 +70,7 @@ def collect(mode):
     visit(proof)
     if mode == "native" and set(sources) != NATIVE_SOURCES:
         raise ValueError(f"Unexpected native source closure: {sorted(sources)}")
-    if mode in ("factors", "pairs", "compression", "witness") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
+    if mode in ("factors", "pairs", "compression", "witness", "occurrence") and any("/Derivation/" in path or "/DerivationSources/" in path for path in sources):
         raise ValueError("The maintained target imports recovered sources")
     source = (ROOT / proof).read_text(encoding="utf-8")
     names = re.findall(r"^(?:abbrev|def|structure|theorem) (\w+)", source, re.M)
@@ -77,7 +79,7 @@ def collect(mode):
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
     if set(audit) != {namespace + name for name in names} or not names:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "compression-compat") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "compression-compat") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
@@ -114,6 +116,8 @@ if __name__ == "__main__":
             for name, leaf, _ in TARGETS.values():
                 if name == "EschatonRelativeCompression":
                     registrations.append(("EschatonSignatureOwner", "Reasoning.ObserverResolution"))
+                if name == "EschatonPointedOccurrence":
+                    registrations.append(("EschatonLocalPorts", "WitnessedDifference.EdgeWithoutNodes"))
                 registrations.append((name, "OmegaCodexEschaton." + leaf))
             for i, (name, _) in enumerate(registrations):
                 before, marker, rest = lakefile.partition(f'\n[[lean_lib]]\nname = "{name}"')
