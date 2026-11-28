@@ -1,0 +1,24 @@
+{
+  "provider": "nvidia",
+  "response_id": "chatcmpl-0771b104-dabe-438a-a135-336f974db525",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "requested_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "finish_reason": "stop",
+  "elapsed_seconds": 132.454,
+  "has_reasoning_content": true,
+  "usage": {
+    "completion_tokens": 8049,
+    "prompt_tokens": 20280,
+    "total_tokens": 28329,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 6957,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  }
+}

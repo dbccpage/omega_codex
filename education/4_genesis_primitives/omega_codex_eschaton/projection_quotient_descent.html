@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Projection, Quotient, Obstruction, and Descent — Two-Column Visual Guide</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.4in;
+  }
+  body {
+    font-family: "Georgia", "Cambria", "Times New Roman", serif;
+    font-size: 9.6pt;
+    line-height: 1.4;
+    color: #1a1a1a;
+    margin: 0;
+  }
+  h1 {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 15.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 2px 0;
+  }
+  .subtitle {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 9.2pt;
+    color: #475569;
+    border-bottom: 2px solid #0f172a;
+    padding-bottom: 5px;
+    margin-bottom: 8px;
+  }
+  table.two-col {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  table.two-col th.col-header-left {
+    width: 48%;
+    background-color: #fef3c7;
+    color: #78350f;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.6pt;
+    font-weight: 700;
+    padding: 5px 9px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+  }
+  table.two-col th.col-header-right {
+    width: 52%;
+    background-color: #e0f2fe;
+    color: #0c4a6e;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.6pt;
+    font-weight: 700;
+    padding: 5px 9px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+  }
+  table.two-col td.left-cell {
+    width: 48%;
+    vertical-align: top;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    background-color: #fffdf7;
+  }
+  table.two-col td.right-cell {
+    width: 52%;
+    vertical-align: top;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    background-color: #f8fafc;
+  }
+  .sec-title {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 5px;
+  }
+  p {
+    margin: 4px 0;
+  }
+  ul, ol {
+    margin: 4px 0 4px 16px;
+    padding: 0;
+  }
+  li {
+    margin-bottom: 3px;
+  }
+  code {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 8.5pt;
+    background-color: #e2e8f0;
+    padding: 1px 3px;
+  }
+  pre {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 7.7pt;
+    line-height: 1.3;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 5px 7px;
+    margin: 5px 0;
+    white-space: pre-wrap;
+  }
+  pre.diagram {
+    background-color: #eff6ff;
+    border: 1px solid #93c5fd;
+    color: #1e3a8a;
+    font-weight: bold;
+    font-size: 7.6pt;
+  }
+  .math-display {
+    text-align: center;
+    margin: 6px 0;
+    font-size: 10pt;
+    font-family: "Cambria Math", "Times New Roman", serif;
+  }
+  .math-box {
+    border: 1.5px solid #0f172a;
+    background-color: #ffffff;
+    padding: 4px 6px;
+    text-align: center;
+    font-family: "Cambria Math", "Times New Roman", serif;
+    font-size: 10pt;
+    margin: 5px 0;
+  }
+  table.mini-table {
+    border-collapse: collapse;
+    margin: 4px 0;
+    font-size: 8.8pt;
+  }
+  table.mini-table th, table.mini-table td {
+    border: 1px solid #94a3b8;
+    padding: 2px 8px;
+    background-color: #ffffff;
+  }
+  table.mini-table th {
+    background-color: #e2e8f0;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  blockquote {
+    margin: 5px 0;
+    padding: 5px 8px;
+    border-left: 3px solid #b45309;
+    background-color: #fef3c7;
+    color: #78350f;
+    font-style: italic;
+  }
+  a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-size: 8.5pt;
+  }
+</style>
+</head>
+<body>
+
+<h1>Projection, Quotient, Obstruction, and Descent</h1>
+<div class="subtitle">Left Column: Child-Level Intuition (Plain English) &nbsp;·&nbsp; Right Column: Strict Mathematics, Code &amp; Visual Diagrams</div>
+
+<table class="two-col">
+  <thead>
+    <tr>
+      <th class="col-header-left">LEFT: Think Like a Child (Plain English Story)</th>
+      <th class="col-header-right">RIGHT: Strict Math, Code &amp; Simple Pictures</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- SECTION 1 -->
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">1. Projection: What did we forget?</div>
+        <p>Imagine three cards on a table: <strong>A</strong> is red, <strong>B</strong> is red, and <strong>C</strong> is blue.</p>
+        <p>Now close your eyes and ask a helper to shout out only the <strong>colors</strong> on the table: <em>“red, red, blue!”</em></p>
+        <p>You still know the colors and how many of each color exist. But you threw away the letters on the cards. <strong>Hearing “red” alone cannot tell you whether someone is holding card A or card B.</strong></p>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">1. Relational Projection &amp; Report Map <i>v</i></div>
+        <table class="mini-table">
+          <tr><th>card (<i>X</i>)</th><th>report (<i>V</i>)</th></tr>
+          <tr><td>A</td><td>red</td></tr>
+          <tr><td>B</td><td>red</td></tr>
+          <tr><td>C</td><td>blue</td></tr>
+        </table>
+        <pre>SELECT report FROM cards;
+-- red, red, blue — order unspecified</pre>
+        <pre class="diagram">[Card A] ──┐
+           ├── v(x) (report color) ──► "red"
+[Card B] ──┘
+[Card C] ───── v(x) (report color) ──► "blue"</pre>
+      </td>
+    </tr>
+
+    <!-- SECTION 2 -->
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">2. Difference need not mean subtraction</div>
+        <p>Usually “difference” means subtracting numbers (5 − 3 = 2). Here, comparing two things just means <strong>holding them up side by side</strong> (<i>δ</i>) and letting a judge (Zero) say <strong>“Same!”</strong> (zero difference) or <strong>“Different!”</strong>.</p>
+        <p>When our judge only checks color:</p>
+        <ul>
+          <li>Comparing <strong>A and B</strong> gives <code>(red, red)</code> &rarr; <strong>counts as Zero!</strong></li>
+          <li>Comparing <strong>C and C</strong> gives <code>(blue, blue)</code> &rarr; <strong>also counts as Zero!</strong></li>
+        </ul>
+        <p>Those are <strong>two different comparison results that both count as zero</strong>.</p>
+        <p>To be a valid observer (<code>DiffObs</code>), agreement (<i>x</i> ∼ <i>y</i>) must obey three fair-play laws:</p>
+        <ol>
+          <li><strong>Reflexivity:</strong> Every card agrees with itself.</li>
+          <li><strong>Symmetry:</strong> If <i>x</i> agrees with <i>y</i>, then <i>y</i> agrees with <i>x</i>.</li>
+          <li><strong>Transitivity:</strong> If <i>x</i> agrees with <i>y</i> and <i>y</i> agrees with <i>z</i>, then <i>x</i> agrees with <i>z</i>.</li>
+        </ol>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">2. Typed Observer Structure (<code>DiffObs</code>)</div>
+        <pre>delta : X → X → R   -- compare two inputs
+Zero  : R → Prop    -- which results count as zero</pre>
+        <div class="math-display"><i>x</i> ∼ <i>y</i> &nbsp;⟺&nbsp; Zero(<i>δ</i>(<i>x</i>, <i>y</i>))</div>
+        <p>For <code>kernelObs v</code> (where <i>v</i> : <i>X</i> &rarr; <i>V</i> is a report function):</p>
+        <div class="math-display"><i>δ</i>(<i>x</i>, <i>y</i>) = (<i>v</i>(<i>x</i>), <i>v</i>(<i>y</i>)), &emsp; Zero(<i>u</i>, <i>w</i>) ⟺ <i>u</i> = <i>w</i></div>
+        <div class="math-display"><i>δ</i>(<i>A</i>, <i>B</i>) = (red, red), &emsp; <i>δ</i>(<i>C</i>, <i>C</i>) = (blue, blue)</div>
+        <table class="mini-table">
+          <tr><th>Law</th><th>Condition</th></tr>
+          <tr><td>Reflexivity</td><td><i>x</i> ∼ <i>x</i></td></tr>
+          <tr><td>Symmetry</td><td><i>x</i> ∼ <i>y</i> ⟹ <i>y</i> ∼ <i>x</i></td></tr>
+          <tr><td>Transitivity</td><td><i>x</i> ∼ <i>y</i> ∧ <i>y</i> ∼ <i>z</i> ⟹ <i>x</i> ∼ <i>z</i></td></tr>
+        </table>
+        <p><code>zeroRel_equivalence</code> bundles these three proofs. <a href="https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L28-L80">[Lean: DiffInterface.lean#L28-L80]</a></p>
+      </td>
+    </tr>
+
+    <!-- SECTION 3 -->
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">3. Quotient: Put agreeing cards into piles</div>
+        <p>Put all cards that agree with each other into the same rubber-banded pile:</p>
+        <ul>
+          <li><strong>Red Pile:</strong> {<i>A</i>, <i>B</i>} &nbsp;(so [<i>A</i>] = [<i>B</i>])</li>
+          <li><strong>Blue Pile:</strong> {<i>C</i>} &nbsp;(so [<i>A</i>] ≠ [<i>C</i>])</li>
+        </ul>
+        <p>The cards <i>A</i> and <i>B</i> are still two different cards, but <strong>their piles are the same pile</strong>.</p>
+        <p><strong>When can we answer a question <i>q</i> just by looking at the pile?</strong><br>
+        Only when every card inside that pile gives the <strong>exact same answer</strong>!</p>
+        <p>Here is what each symbol in <strong><i>q</i> = <i>q&#x0304;</i> ∘ <i>π</i></strong> means in plain words:</p>
+        <ul>
+          <li><strong><i>π</i> (the pile-maker):</strong> takes a single card <i>x</i> and drops it into its pile, <i>π</i>(<i>x</i>) = [<i>x</i>].</li>
+          <li><strong><i>q&#x0304;</i> (“<i>q</i>-bar”, the pile-reader):</strong> looks only at a <strong>whole pile</strong> [<i>x</i>]—never peeking at which card inside it you picked—and gives the answer for that pile.</li>
+          <li><strong>∘ (the circle, “then”):</strong> (<i>q&#x0304;</i> ∘ <i>π</i>)(<i>x</i>) means <i>q&#x0304;</i>(<i>π</i>(<i>x</i>)): <strong>first</strong> put card <i>x</i> into its pile with <i>π</i>, <strong>then</strong> let <i>q&#x0304;</i> answer from the pile.</li>
+        </ul>
+        <p>• <em>“Is it red?”</em> works on piles: every card in the Red Pile says <code>True</code>.<br>
+        • <em>“Is it card A?”</em> <strong>breaks</strong> on the Red Pile: card A says <code>True</code>, card B says <code>False</code>!</p>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">3. Quotient &amp; Descent (<code>descend_exists_iff</code>)</div>
+        <div class="math-display">Piles: {<i>A</i>, <i>B</i>}, {<i>C</i>} &emsp;⟹&emsp; [<i>A</i>] = [<i>B</i>], &nbsp; [<i>A</i>] ≠ [<i>C</i>]</div>
+        <div class="math-box"><i>x</i> ∼ <i>y</i> ⟹ <i>q</i>(<i>x</i>) = <i>q</i>(<i>y</i>)</div>
+        <pre class="diagram">Card x ──── π (drop into pile) ────► Pile [x] = π(x)
+  │                                        │
+  │ q(x) (ask card)                        │ q̄([x]) (ask pile)
+  └─────────────►  Answer  ◄───────────────┘
+       q(x) = q̄(π(x))   ──compressed──►   q = q̄ ∘ π</pre>
+        <pre>view = {"A": "red", "B": "red", "C": "blue"}
+
+def recover(q):
+    decoder = {}
+    for card, report in view.items():
+        answer = q(card)
+        if report in decoder and decoder[report] != answer:
+            return None
+        decoder[report] = answer
+    return decoder
+
+print(recover(lambda x: view[x] == "red"))
+# {'red': True, 'blue': False}  (q̄ succeeds)
+print(recover(lambda x: x == "A"))
+# None  (blocked: F(red)=True and F(red)=False)</pre>
+        <p><a href="https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean#L100-L145">[Lean: ObsDescent.lean#L100-L145]</a></p>
+      </td>
+    </tr>
+
+    <!-- SECTION 4 -->
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">4. Obstruction: When is a merged pile a problem?</div>
+        <p>Putting <i>A</i> and <i>B</i> into the same Red Pile is <strong>fine</strong> if you only ever ask about color.</p>
+        <p>It becomes an <strong>Active Obstruction</strong> only when three switches are all turned ON at once:</p>
+        <ol>
+          <li><strong>Retained:</strong> We kept both cards <i>x</i> and <i>y</i> in play.</li>
+          <li><strong>ZeroRel:</strong> Our current observer lumps them into the same pile (<i>x</i> ∼ <i>y</i>).</li>
+          <li><strong>Guarded:</strong> Our goal <em>demands</em> that we tell <i>x</i> and <i>y</i> apart (such as asking <em>“Is this A?”</em>).</li>
+        </ol>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">4. Active Obstruction (<code>ActiveObstruction</code>)</div>
+        <div class="math-box">Active(<i>x</i>, <i>y</i>) = Retained(<i>x</i>, <i>y</i>) ∧ ZeroRel(<i>x</i>, <i>y</i>) ∧ Guarded(<i>x</i>, <i>y</i>)</div>
+        <pre class="diagram">Pair (x,y) ─► [1.Retained?] ─► [2.ZeroRel?] ─► [3.Guarded?] ─► ACTIVE</pre>
+        <p>Turn off any one of the three gates and the obstruction disappears (<code>no_guard_no_obstruction</code>, <code>unretained_not_active</code>, <code>distinguished_not_active</code>). Neither <code>live</code> nor <i>x</i> ≠ <i>y</i> appears in this conjunction.</p>
+        <p><a href="https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L82-L109">[Lean: DiffInterface.lean#L82-L109]</a></p>
+      </td>
+    </tr>
+
+    <!-- SECTION 5 -->
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">5. Penrose: What survives losing a scale (ruler)?</div>
+        <p>Suppose two readings are (2, 1) and (6, 3), and our observer only writes down the <strong>ratio</strong> (first divided by second):</p>
+        <p>2 ÷ 1 = 2 &nbsp;and&nbsp; 6 ÷ 3 = 2.</p>
+        <p>Both land in the <strong>“Ratio = 2” pile</strong>! From that pile alone:</p>
+        <ul>
+          <li>We <strong>can</strong> answer: <em>“Is the first reading twice the second?”</em> (<strong>Yes!</strong>)</li>
+          <li>We <strong>cannot</strong> answer: <em>“Was the first reading 2 or 6?”</em> (<strong>Lost with the scale!</strong>)</li>
+        </ul>
+        <blockquote>
+          You may forget which card it was,<br>
+          provided every question you keep<br>
+          agrees within its pile.
+        </blockquote>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">5. Scale-Free Quotient &amp; Question to Penrose</div>
+        <div class="math-display"><i>v</i>(<i>a</i>, <i>b</i>) = <i>a</i> / <i>b</i>, &emsp;&emsp; <i>v</i>(2, 1) = <i>v</i>(6, 3) = 2</div>
+        <pre>from fractions import Fraction
+assert Fraction(2, 1) == Fraction(6, 3)</pre>
+        <pre class="diagram">(2, 1) ──┐
+         ├── π (keep ratio a/b) ──► Pile [ratio = 2]
+(6, 3) ──┘</pre>
+        <p><strong>Our question to <a href="https://link.springer.com/article/10.1007/s10701-013-9763-z">[Penrose’s CCC]</a>:</strong><br>
+        <em>Which questions about the continuation descend through the surviving scale-free relations (<i>q</i> = <i>q&#x0304;</i> ∘ <i>π</i>), and which require additional scale data?</em></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
