@@ -1,0 +1,2022 @@
+{
+  "local_sha256": {
+    "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+    "code/quantum_readout.rs": "a985074b07ab03df034082897c6bd1716cd6ba983f44980152ad21622d6d5376"
+  },
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "package": "from_u0_to_computation",
+  "checked_sources_and_artifacts": {
+    "experiments/computation/from_u0_to_computation/lean4/lake-manifest.json": {
+      "source_id": "SRC-fcf02d3ddc2e23fe",
+      "sha256": "bf537cba166637412df73b4b30b26ede11cb5609cbaa385bf55d8d9b1e10fb20"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/lakefile.toml": {
+      "source_id": "SRC-788a967e073fb42a",
+      "sha256": "69d26d37ea76e69b71fab6fbd5f0e1048ad42a2037e59ea5c8569065e9aa8db6"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/lean-toolchain": {
+      "source_id": "SRC-8cdb96acb84190c4",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    "experiments/computation/from_u0_to_computation/evidence/lean_axiom_audit.json": {
+      "source_id": "SRC-176527b65dca68a9",
+      "sha256": "045ca2e82795242caa683eabeba1e3733687282697537a1b8d26ed7658949081"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean": {
+      "source_id": "SRC-b6acda0a5afd6a78",
+      "sha256": "1b4d13ef03916a1dc0cf3a902c3a19ff48b3912b4babc584d394be110b12a071"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation.trace": {
+      "source_id": "SRC-eae411ffef7a436f",
+      "sha256": "912bb59d5d091683c2afcb3c4ed9f7687e589b8efa575bb7a609ee4c8c5fe4d6"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation.setup.json": {
+      "source_id": "SRC-f8b238326dd9c600",
+      "sha256": "4fd608864f47195c78a64e66d96e496956144d968800fad303f681b74f171386"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation.olean.hash": {
+      "source_id": "SRC-7afc8a901e091ef7",
+      "sha256": "d859ab087d2382d17d0d5be4a354136e02c6af987d61f48fd4384148ca1c1a69"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation.olean": {
+      "source_id": "SRC-8d9b38c05473856e",
+      "sha256": "c4625d843cfff78d03f578a70de9d64406793a8cbe639e399c86d4988ed79da0"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation.ilean.hash": {
+      "source_id": "SRC-5fc564434278a8d9",
+      "sha256": "b96dd88bf880de3744d25aa4a3b5baca01549f830e2fc310dac89b76c1a7bc14"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation.ilean": {
+      "source_id": "SRC-85367c956a000435",
+      "sha256": "cc015702f5e1495be90143635134abecc8fcc68627e328d54e5ead41954c1864"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation.c.hash": {
+      "source_id": "SRC-48895a085b8ef63f",
+      "sha256": "31f9264451f3a17a944eb0f68a80c6665f163764aedcba176e87a7d4852a43d5"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation.c": {
+      "source_id": "SRC-7383d9430bef7e82",
+      "sha256": "e77000a3bd08f00eb85ef06f40fe03ef3ea9751544e36bdb0f562eaa84404e55"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/MultiwayCausalInvariance.lean": {
+      "source_id": "SRC-af785a7eaa8fa972",
+      "sha256": "c826e219454c54405a857ec05ae75fd31ce6392b2c29c4adf486fdc1b539710b"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/MultiwayCausalInvariance.trace": {
+      "source_id": "SRC-e7fe425b1a1342fc",
+      "sha256": "7073da06b0b52879a6af0ffb2f3d83c174df266ccbc0ab1155a0c3a88ac8c1e9"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/MultiwayCausalInvariance.setup.json": {
+      "source_id": "SRC-16b8659bb6ebb077",
+      "sha256": "ff6c3fe488c4b0d7972c71142e4dabe49ac67f297215764f3053fb8114fc73e5"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/MultiwayCausalInvariance.olean.hash": {
+      "source_id": "SRC-fcf82d5c6ee8fd65",
+      "sha256": "0645d0e182f9c92c1ef2276bae48ffaa27da434508d330d61e57b49683877372"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/MultiwayCausalInvariance.olean": {
+      "source_id": "SRC-495e3526569b77e2",
+      "sha256": "159d6440488118e54706518225e86fd7b7ef0c7d3c43cfa92382f04c0ef95b73"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/MultiwayCausalInvariance.ilean.hash": {
+      "source_id": "SRC-5c834c160cff7464",
+      "sha256": "d2785bd6dc060c33d58766e47c739c6ddbf691fdf0d96e4edc142527e08c7745"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/MultiwayCausalInvariance.ilean": {
+      "source_id": "SRC-2c685dc4267c3256",
+      "sha256": "47911d8eef606df1d1219b28dd4c0dd39a6706ecd87dac1abb4abd23cc5bde5d"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/MultiwayCausalInvariance.c.hash": {
+      "source_id": "SRC-0f3841881ef54b7c",
+      "sha256": "3198c31565bc3d8369c67e5232625e81e48c97e2d15efbee7125924d091e18d1"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/MultiwayCausalInvariance.c": {
+      "source_id": "SRC-0c3a31a3092f74d5",
+      "sha256": "2608d579890c0ea9a6722a8cec28cd5902a77847cf4d564af562765c0e650cc6"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean": {
+      "source_id": "SRC-61105f24529761f7",
+      "sha256": "5abccfda7eb6f51813c3c1ca4fe147da30405eaeef7daf26bb1f201146a16767"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/IrreducibilityAndHierarchy.trace": {
+      "source_id": "SRC-4b103f3626feb0ee",
+      "sha256": "e2cf88c65f50e18893fce81437a25d1c8046b9df1c8769c1e9f66e940ef4c014"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/IrreducibilityAndHierarchy.setup.json": {
+      "source_id": "SRC-52c4213cac25514d",
+      "sha256": "7f3d27e69097f962ea787b9962a84d0224a4646da19cdc0feb7647cdcb01a7b1"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/IrreducibilityAndHierarchy.olean.hash": {
+      "source_id": "SRC-c5098a2ce99dd325",
+      "sha256": "dd1a44170aa7da4b12007cc22a5b228b71f4af4cb86b1e3d82613d5026c603d6"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/IrreducibilityAndHierarchy.olean": {
+      "source_id": "SRC-93042173cc4dcb03",
+      "sha256": "55f0b921a6cf4335aca9b1fc77c3b518ede97f94a292c593b2d63396777118e1"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/IrreducibilityAndHierarchy.ilean.hash": {
+      "source_id": "SRC-5abd43ddeb2bb58e",
+      "sha256": "2272c05fd893ff3525242d34b896354c49fd46ad2d49e0008fb12a720d56702a"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/IrreducibilityAndHierarchy.ilean": {
+      "source_id": "SRC-d66e60b0fdc4297b",
+      "sha256": "56eada4ba3fc54110bb6c5a0806fc026be2071f3263e1492921d3ac2322f99b8"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/IrreducibilityAndHierarchy.c.hash": {
+      "source_id": "SRC-d6b0dbd422a2859b",
+      "sha256": "392b5f8de35b5097cf9813f944e20ce914b4e70622aed14ceb89743de36fb3af"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/IrreducibilityAndHierarchy.c": {
+      "source_id": "SRC-2b46dd35749ca093",
+      "sha256": "7fc30ec7202739d34740ddfda36e2f002c581c5ae4deb416d70f17c12d824402"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean": {
+      "source_id": "SRC-85b2a5ccac273220",
+      "sha256": "9cdafe5608e2fc9ad0862d2b544ab95cbfa6b751fcdf6a02db69cc4ce6cb3616"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgorithmicComplexity.trace": {
+      "source_id": "SRC-8ee19c732579bd7b",
+      "sha256": "60ef2b264f819541db2a6485d7ccedae30762069aac5bd9e4c9343f66a625181"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgorithmicComplexity.setup.json": {
+      "source_id": "SRC-5a75d7ec54b7e1a5",
+      "sha256": "abf541810dcbf2e3022be08946c3d0b721f4325430270c1dcd2856ab0ccf033a"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgorithmicComplexity.olean.hash": {
+      "source_id": "SRC-a1620cefa522e3e2",
+      "sha256": "dc3f371a7b8aaa75157779c82ec1ee43616362da0969fb71ab8f0b987e40beda"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgorithmicComplexity.olean": {
+      "source_id": "SRC-963c397724603f78",
+      "sha256": "091e56b5057c89bab898653b243407b7ef48818ca2fb5e987fe919440f8c253f"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgorithmicComplexity.ilean.hash": {
+      "source_id": "SRC-de0066d9b43c9efa",
+      "sha256": "3bf6a040479e1cc981a35ef2f7a8b4e7a7d4f46d6f5e3d24e57e3eedba6c4c6c"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgorithmicComplexity.ilean": {
+      "source_id": "SRC-084d30ac83553e7d",
+      "sha256": "6d4b502bdeb8d90ff76428c8a2162217c8b8ca135981c4fa0af47689217383a3"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgorithmicComplexity.c.hash": {
+      "source_id": "SRC-5badb42e61443c2e",
+      "sha256": "8ff99abc2180deea8094a9701cbfef1618ea55a2cebe44ac87108c75dcfd0f40"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgorithmicComplexity.c": {
+      "source_id": "SRC-3c355e9eda09f40b",
+      "sha256": "9a852a03c0abef1768bd75efba7ef5613ae7c679074d273f946b97163bd93df5"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean": {
+      "source_id": "SRC-35da7e206a041927",
+      "sha256": "b6d8e88d3df01bea93c8eb232a34f93d72b4371b58a1157d03307efc4ad26115"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.trace": {
+      "source_id": "SRC-1e00d31bffca7942",
+      "sha256": "65a59cf6aed530048bc08aafe4e18e0f4bbc2f5c4bb71b04a7060f6b247a4530"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CombinatorAndReversibleBasis.setup.json": {
+      "source_id": "SRC-a8bbf248f2d7de17",
+      "sha256": "fbc8618ea6402111718636988ec612645c4bee4a6aa72607fe77eb5c886ac195"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.olean.hash": {
+      "source_id": "SRC-8bb9624a9889ef65",
+      "sha256": "6a01ef423ffb4f272fd4ce5197f9b2ed755ae2bfdda4a16cde1c0ccb17215e99"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.olean": {
+      "source_id": "SRC-3cf090132445197f",
+      "sha256": "00891e664451000cb39bfe5d6b7e35b60a427461129612fb2442a42c5f64d438"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.ilean.hash": {
+      "source_id": "SRC-2b012c71cd71173a",
+      "sha256": "4d447023e7b5a73213075e1b29e4575ce61924e1026f0a754d2cfe427f144e96"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.ilean": {
+      "source_id": "SRC-9f5d74ca578ecf3b",
+      "sha256": "90a1185119b22ebff8c5cd2cfda4a5c0acaae4988b1197feeb389747f89b1f3f"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CombinatorAndReversibleBasis.c.hash": {
+      "source_id": "SRC-dd7aa03e25e38f89",
+      "sha256": "5b88a31cb55477701cefb5805482670543bab07e677baa53f6381e429d599fb7"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CombinatorAndReversibleBasis.c": {
+      "source_id": "SRC-11d4a1800473b2a1",
+      "sha256": "d8fdbaf1eb93f7c9d91586052b6dcaf8e403d3fa7a7a37d23a9bc76c82c683b7"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean": {
+      "source_id": "SRC-5c5d1259db643ccc",
+      "sha256": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/QuantumCircuitBridge.trace": {
+      "source_id": "SRC-5470ed715f7cf909",
+      "sha256": "00188dc933a0718b0e1b2c7af43003a0e3f3e188dbc4caf7e1e7db951a1fbe4c"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/QuantumCircuitBridge.setup.json": {
+      "source_id": "SRC-f2aa10f44bf4986e",
+      "sha256": "7202c9e3db58d8b02da13205cec68b21c558a2d3a0ae3a974d98009820611db9"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/QuantumCircuitBridge.olean.hash": {
+      "source_id": "SRC-5457b1ef2d649ead",
+      "sha256": "a1e2c104a4c4fb41f61d643e64227d9d511c3ec4e58898b4bb0e61948e54770c"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/QuantumCircuitBridge.olean": {
+      "source_id": "SRC-be544b501035ad45",
+      "sha256": "1fb7dae2edaefb53651aaef231ab94936a1ad110e487c60fa4f4ef861ea3fbd4"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/QuantumCircuitBridge.ilean.hash": {
+      "source_id": "SRC-53556e005d4b3d7b",
+      "sha256": "b962f5a9f12774219d4fd7adc2d605686009b98a2c9f5ee22d0383e250abd1b9"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/QuantumCircuitBridge.ilean": {
+      "source_id": "SRC-485e603b1f92a85f",
+      "sha256": "86845e04d8fae04df5218bf93fd179779279f46ec25e1c031bb0e7b2eb4d9a39"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/QuantumCircuitBridge.c.hash": {
+      "source_id": "SRC-915cfb710394b7fd",
+      "sha256": "8c0f15a97cdff63fb616e70ff0f524fc870be8ea517248b997521df339bc40f7"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/QuantumCircuitBridge.c": {
+      "source_id": "SRC-d19d8721f34aaed6",
+      "sha256": "29d2a7660f306223b5acd72caf8dc534d8e7e667e10d94693357e0e987fea7e7"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean": {
+      "source_id": "SRC-c81f06e749964a7c",
+      "sha256": "b2b20a72c9b4ae34547e4d41d6ee534e95b24895e94c9f11674968f013f6e14c"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.trace": {
+      "source_id": "SRC-96daecaf07e7b08b",
+      "sha256": "18202ad43164d48ca2e6192744c432be6a7c61a416c7277c3d7b4d18a95520e3"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgebrizationQueryEvasion.setup.json": {
+      "source_id": "SRC-75b8a5b5a8b83dd2",
+      "sha256": "90dbe5c18589627a878f84241fc5323210479c4071b2a952b46b4eec4e9f4d1d"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.olean.hash": {
+      "source_id": "SRC-b920dc40a8801717",
+      "sha256": "897897a243dccc2bc6ef18646502af1d977f392349435d52bfa4ac21fb5a741b"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.olean": {
+      "source_id": "SRC-7ac93d7dd471536d",
+      "sha256": "2d1cb77eba6572c96da341282393a6bf0d008b625a6d043fe8f6fac66dbf82a7"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.ilean.hash": {
+      "source_id": "SRC-b29d382b5e395961",
+      "sha256": "dc82089a1b526ae87fe58c2c0be87df0d1e8465cecd60105a74a1bc6cf12b7cb"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.ilean": {
+      "source_id": "SRC-697801360e96208e",
+      "sha256": "c50185ca09abde3e99bbe82cbb1fe663e981dab7de7ce33a5f18211785481b7a"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgebrizationQueryEvasion.c.hash": {
+      "source_id": "SRC-ac535eef002c70a1",
+      "sha256": "f86939b1679a00cc7a6388b7a57d0088ad523a7dbb130ba50c74a2c7d39a3bb5"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgebrizationQueryEvasion.c": {
+      "source_id": "SRC-053830ca6566184d",
+      "sha256": "04340539dcb826bc65b26de5f6463a4722f44200ade601635002a3588ae93405"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean": {
+      "source_id": "SRC-5cf090ea95427477",
+      "sha256": "03df2e456cf215daa607db7e925cc1dea3c49f29726d444aac07d928d256991d"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.trace": {
+      "source_id": "SRC-07765b041e118d0e",
+      "sha256": "952f29f2e2f048c0ee7c1cb02d4569de6088d754836b7fe8e6c4d67fa83ec04d"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CyclotomicQFT.setup.json": {
+      "source_id": "SRC-ded246d1010ec7a5",
+      "sha256": "48677e6a6cd8c2714701d663d84e4256ac11eaf12485a59087f9d02e8449533b"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.olean.hash": {
+      "source_id": "SRC-f355c5429cd05f72",
+      "sha256": "d0dbf2a1e246cc29ddbc909ce4e4bf1b3165b96434e11b11e200a8e140ab4e15"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.olean": {
+      "source_id": "SRC-d433a0ef64ae177d",
+      "sha256": "f53776802964e89f4a08776eefb002d15064e1c7c331e4b05b0d960c368e96ef"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.ilean.hash": {
+      "source_id": "SRC-9f736cb3f6310263",
+      "sha256": "2385db08faf0abc3548a28a00d420fbec3b72847b9a278a85f78a503bdb84277"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.ilean": {
+      "source_id": "SRC-cef1fcbd5e5c1d2a",
+      "sha256": "1c524d1b884c5e8cc97258b892d235b3e9d1431e049c7cac778847d2e3be8803"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CyclotomicQFT.c.hash": {
+      "source_id": "SRC-611bce9762260a33",
+      "sha256": "1484efa11ced7224588b2d98e9d7894492a3529c4c0be51a8505ad69aae6f609"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CyclotomicQFT.c": {
+      "source_id": "SRC-1e4e6edad3ced321",
+      "sha256": "3f7689fc6b7189aec308f4778565e8ede5a3b4126fbacccbc24afc10f55c9a16"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean": {
+      "source_id": "SRC-29491d316afbb67f",
+      "sha256": "a251eed12c938643613f732bc451a57e2fbac3c668e2cae37c4c21a45f63dbb1"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/BoundaryProjectionBridge.trace": {
+      "source_id": "SRC-cdaec648c2ba13e1",
+      "sha256": "c7e037ccfcedb4b8755047290de95c036dcf3e12fb027914a39f61dd73070b5f"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/BoundaryProjectionBridge.setup.json": {
+      "source_id": "SRC-07805d7794ab3443",
+      "sha256": "d905ef45ccc7b63cd32cfb737db17f67aecf6875f00891e5bedd4613989de54b"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/BoundaryProjectionBridge.olean.hash": {
+      "source_id": "SRC-508b624db76b2387",
+      "sha256": "e927c57968cca5554f5aa2ddd27c8924cadfc0cfd0a52c56c5330f1534613378"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/BoundaryProjectionBridge.olean": {
+      "source_id": "SRC-9a53f22443befa05",
+      "sha256": "7ddc718b60150c456257dc8ec0f4433d0762649ee7edc2113bae193145ea913d"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/BoundaryProjectionBridge.ilean.hash": {
+      "source_id": "SRC-854da8e23a731b83",
+      "sha256": "818bd1ce6c7166d06b313cd741e4b12bafc486ffdd8c18172bd1351a7506d51c"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/BoundaryProjectionBridge.ilean": {
+      "source_id": "SRC-52d2673a7a8315d2",
+      "sha256": "59f8a97db94b42927efa7281c129925d3de9d844c7693358b9920804efd3c3a2"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/BoundaryProjectionBridge.c.hash": {
+      "source_id": "SRC-f15089a486491dd9",
+      "sha256": "1045f29e144466b05c531fb4e07daf3c877e13931bea9647325697ad4a8f89e9"
+    },
+    "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/BoundaryProjectionBridge.c": {
+      "source_id": "SRC-188d4420318fe5a1",
+      "sha256": "00f2827dea17bb9c45a0c01f45b3d8824c8c53ae00130d7ca690af7298de4742"
+    }
+  },
+  "modules": {
+    "FromU0ToComputation": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation.lean",
+      "direct_imports": [
+        "FromU0ToComputation.MultiwayCausalInvariance",
+        "FromU0ToComputation.IrreducibilityAndHierarchy",
+        "FromU0ToComputation.AlgorithmicComplexity",
+        "FromU0ToComputation.CombinatorAndReversibleBasis",
+        "FromU0ToComputation.QuantumCircuitBridge",
+        "FromU0ToComputation.AlgebrizationQueryEvasion",
+        "FromU0ToComputation.CyclotomicQFT",
+        "FromU0ToComputation.BoundaryProjectionBridge"
+      ],
+      "source_lake_hash": "4ea3834dd52ffa68",
+      "trace_dependency_hash": "9ffe4bef36f23145",
+      "declarations_indexed": 0,
+      "reference_targets": 0,
+      "use_locations": 0,
+      "transitive_imports": [
+        "FromU0ToComputation.AlgebrizationQueryEvasion",
+        "FromU0ToComputation.AlgorithmicComplexity",
+        "FromU0ToComputation.BoundaryProjectionBridge",
+        "FromU0ToComputation.CombinatorAndReversibleBasis",
+        "FromU0ToComputation.CyclotomicQFT",
+        "FromU0ToComputation.IrreducibilityAndHierarchy",
+        "FromU0ToComputation.MultiwayCausalInvariance",
+        "FromU0ToComputation.QuantumCircuitBridge"
+      ]
+    },
+    "FromU0ToComputation.MultiwayCausalInvariance": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/MultiwayCausalInvariance.lean",
+      "direct_imports": [],
+      "source_lake_hash": "92a6bacc88ac2c6f",
+      "trace_dependency_hash": "fd496ee03598de1f",
+      "declarations_indexed": 47,
+      "reference_targets": 100,
+      "use_locations": 728,
+      "transitive_imports": [],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.MultiwayCausalInvariance.MPath.append_nil": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.MPath.append_assoc": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.MPath.labels_append": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.MPath.length_append": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.historyEqv_append_right": [],
+        "FromU0ToComputation.MultiwayCausalInvariance.historyEqv_append_left": [],
+        "FromU0ToComputation.MultiwayCausalInvariance.historyEqv_append": [],
+        "FromU0ToComputation.MultiwayCausalInvariance.historyEqv_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.historyEqv_label_count": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.strip_lemma_history": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.causal_invariance_join_and_history_eqv": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.causal_invariance_isConfluent": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.mpath_from_normal_form": [],
+        "FromU0ToComputation.MultiwayCausalInvariance.causal_invariance_normal_form_and_foliation": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.causal_invariance_path_length_le_normal_form": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.word_disjoint_diamond": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.replaceAt2_orthogonal": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.replaceAt2_diamond_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2Sys_orthogonal": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2Sys_indepDiamond": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2_diamond_witness": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.collide_normal_forms_distinct": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.non_confluent_colliding_redex_countermodel": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2NatSys_orthogonal": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.swap2NatSys_indepDiamond": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.seqSys_orthogonal": [],
+        "FromU0ToComputation.MultiwayCausalInvariance.seqSys_indepDiamond": [
+          "propext"
+        ],
+        "FromU0ToComputation.MultiwayCausalInvariance.seqSys_sequential_enabling": []
+      }
+    },
+    "FromU0ToComputation.IrreducibilityAndHierarchy": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean",
+      "direct_imports": [],
+      "source_lake_hash": "b9fe7867cf5e027d",
+      "trace_dependency_hash": "5799a420e63f14a2",
+      "declarations_indexed": 80,
+      "reference_targets": 182,
+      "use_locations": 1452,
+      "transitive_imports": [],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.IrreducibilityAndHierarchy.dDbl_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.dPair_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.dDec_dPair": [
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.dDec_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.wordToNat_natToWord": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.natToWord_wordToNat": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.dtime_mono": [],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.time_hierarchy_separation": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.decodeClockSpec_encode": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.decodeCProg_encode": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.cRunSteps_mono": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.powSucc_simDominates": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.concrete_poly_hierarchy": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.concrete_linear_vs_quadratic": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.same_clock_no_separation": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.caIter_add_fn": [
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.caIter_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.caIter_congr": [
+          "Quot.sound"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.caIter_two_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90Step_eq_caStep": [],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90Stride_double": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90_dyadic_shortcut": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastAux_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90Fast_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_eq_two_pow_popcount": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.popcount_pow2": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_pow2": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.popcount_mersenne": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_mersenne": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90FastReads_7": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90_isAdditive": [],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90_iter_additive": [
+          "Quot.sound"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule110_not_additive": [],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule30_not_additive": [],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule110_breaks_dyadic_shortcut": [],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90Fin8_two": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.IrreducibilityAndHierarchy.rule90Fin8_shortcut_4": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FromU0ToComputation.AlgorithmicComplexity": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean",
+      "direct_imports": [],
+      "source_lake_hash": "3ed6c4238af88320",
+      "trace_dependency_hash": "e0fdc6d3ad8a84ef",
+      "declarations_indexed": 67,
+      "reference_targets": 163,
+      "use_locations": 1033,
+      "transitive_imports": [],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.AlgorithmicComplexity.isPrefix_refl": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.isPrefix_append": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.isPrefix_eq_of_length_eq": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.isPrefix_iff_listPrefix": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.splitUnary_tag": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.splitUnary_reconstruct": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.splitUnary_prefix": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.invariance_theorem": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.invariance_pair_left": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.invariance_pair_right": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.length_rm": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.mem_rm": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.nodup_length_le_of_subset": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.nodup_filter": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.filter_compl_sum": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.length_bitLists": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.mem_bitLists": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.nodup_bitLists": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.length_allWordsLt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.mem_allWordsLt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.length_filterMap_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.isCompressible_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.compressedStrings_length_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.compressedStrings_length_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.incompressibility_counting": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.exists_incompressible_string": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.exists_incompressible_at_full_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.mem_branch": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.prefixFree_branch": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.prefixFree_nil_mem": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.kraftSum_split": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.kraft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.prefixMachine_halting_prefixFree": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.prefixMachine_kraft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.length_le_kraftSum": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.length_lt_kraftSum_of_mem_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.prefixMachine_halting_count_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.prefixMachine_halting_count_lt_of_short": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.threeCode_kraft_decide": [],
+        "FromU0ToComputation.AlgorithmicComplexity.unaryLen_upper_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgorithmicComplexity.unaryLen_incompressible_decide": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FromU0ToComputation.CombinatorAndReversibleBasis": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean",
+      "direct_imports": [],
+      "source_lake_hash": "61588fd98315ca15",
+      "trace_dependency_hash": "eaa7eefb6ce7c93b",
+      "declarations_indexed": 73,
+      "reference_targets": 180,
+      "use_locations": 1337,
+      "transitive_imports": [],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIReach.trans": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIReach.of_plus": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIReach.cong_left": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIReach.cong_right": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIPlus.trans_reach": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIPlus.trans": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIPlus.cong_left": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.SKIPlus.cong_right": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.skk_identity": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.sk_composition_B": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.mockingbird_replicates": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.omega_self_replicates": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.omega_not_terminating": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.k_erases_distinct_arguments": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.toffoli_involutive": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.toffoli_injective": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fredkin_involutive": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fredkin_injective": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fredkin_conserves_weight": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.toffoli_simulates_nand": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fredkin_simulates_not_and": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.nand_no_two_bit_bijection": [],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.length_rm": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.mem_rm": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.nodup_length_le_of_subset": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.nodup_filter": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.nodup_map_of_inj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.finList_length": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.mem_finList": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.finList_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.listProd_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.mem_listProd": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.listProd_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.filter_eq_singleton_length": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.prod_erasure_uniform_fiber": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.pack_unpackFin": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.unpack_packFin": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.filter_length_bijection": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fin_erasure_uniform_fiber": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.erasure_not_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.landauer_k_bit_erasure_not_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.reversible_sink_cardinality_lower_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.reversible_fin_sink_lower_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.le_maxNatList": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.maxNatList_le": [
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fiberCount_le_maxFiber": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fiberRank_lt_fiberCount": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.fiberRank_lt_of_same_fiber_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.minSinkDilation_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.general_reversible_sink_fiber_lower_bound": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CombinatorAndReversibleBasis.general_reversible_sink_exact_min": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FromU0ToComputation.QuantumCircuitBridge": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean",
+      "direct_imports": [
+        "FromU0ToComputation.CombinatorAndReversibleBasis"
+      ],
+      "source_lake_hash": "d218b6c7c9a9e705",
+      "trace_dependency_hash": "62b156c4e0ce6f3e",
+      "declarations_indexed": 134,
+      "reference_targets": 198,
+      "use_locations": 1476,
+      "transitive_imports": [
+        "FromU0ToComputation.CombinatorAndReversibleBasis"
+      ],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.QuantumCircuitBridge.GI.add_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.zero_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.add_comm": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.add_assoc": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.mul_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.zero_mul": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.mul_one": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.one_mul": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.mul_comm": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.mul_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.add_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.mul_assoc": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_zero": [],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_one": [],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_conj": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_ofInt": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.conj_mul_self": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.normSq_nonneg": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.ofInt_mul": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.GI.ofInt_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_congr": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.intSum_congr": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_mul_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_mul_right": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_conj": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_swap": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_ofInt": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.intSum_mul_left": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.giSum_single": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.hermInner_diag": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dual_action": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matVec_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matMul_assoc": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matStar_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matMul_scaleEye_left": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matMul_scaleEye_right": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matMul_congr_left": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matMul_congr_right": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.scaledUnitary_compose": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.scaledUnitary_normSq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.diagPhase_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.involPerm_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matX_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matZ_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matS_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matH2_scaled_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matCNOT_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matCZ_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matH2All_scaled_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matCCZ_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.matToffoli_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.phaseOracle_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.djMatrix_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.fnOf4_eta": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.deutsch_jozsa_constant_cert": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.deutsch_jozsa_balanced_cert": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.classical_single_query_cannot_separate": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverDiffuser2_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverCircuit_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.grover_n4_one_step_all_targets": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.grover_n4_target_normSq_all": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.encodeBits3_decodeBits3": [],
+        "FromU0ToComputation.QuantumCircuitBridge.decodeBits3_encodeBits3": [],
+        "FromU0ToComputation.QuantumCircuitBridge.matToffoli_agrees_with_boolean_toffoli": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dj_python_ancilla_correspondence": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dj_python_weight_eq_two_mul_lean": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.dj_lean_and_python_total_normSq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverDiffuserPython_scaled_unitary": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverCircuitPython_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.groverDiffuser_lean_eq_two_mul_python": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.grover_lean_eq_two_mul_python": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.grover_lean_vs_python_normSq": [
+          "propext"
+        ],
+        "FromU0ToComputation.QuantumCircuitBridge.eighth_turn_squares_to_quarter_turn": []
+      }
+    },
+    "FromU0ToComputation.AlgebrizationQueryEvasion": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
+      "direct_imports": [],
+      "source_lake_hash": "4f0f5a7949c3e185",
+      "trace_dependency_hash": "cd95f13f88b14145",
+      "declarations_indexed": 125,
+      "reference_targets": 252,
+      "use_locations": 2136,
+      "transitive_imports": [],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.AlgebrizationQueryEvasion.add_right_neg": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.fSub_self": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.right_distrib": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.add_left_cancel": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.zero_mul": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_neg": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.neg_mul": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.neg_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.neg_add": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.fSub_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_fSub_left": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_fSub_right": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_inv_elim": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.eq_of_fSub_eq_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mul_eq_zero_left": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.fPow_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.allFin_length": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mem_allFin": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.allFin_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mem_eraseDec_of_ne": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.length_eraseDec_of_mem": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.nodup_length_le_of_subset": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.filter_partition_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_neg": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_fSub": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_mul_left": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_mul_right": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_append": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.sumList_single": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.prodList_one": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.prodList_eq_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.prodList_mul": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.dot_sub_smul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.dot_smul": [
+          "Quot.sound"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.dot_sumList": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.findPivotAux_none": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.freeCols_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.mem_freeCols_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.freeCols_length_add_rows_ge": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.kernelBasis_span_completeness": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsToNat_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitAt_bitsToNat": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsToNat_bitAt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsOfFin_finOfBits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.finOfBits_bitsOfFin": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.bitsOfFin_injective": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalMonom_zero": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalMonom_unit": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalMonom_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalExpanded_map_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalExpanded_flatMap_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalExpanded_expandPoly": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.expandPoly_deg_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_sumPoly": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_prodPoly": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_sumPoly_le": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_prodPoly_le_sum": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.foldr_indicator_le_one": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_cubeFac_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_cubeDelta_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeFac_eq": [
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeDelta": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degOf_cubeInterp_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeInterp_eq_dot": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evalPoly_cubeInterp_cubePt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evasionPoly_deg_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evasionPoly_vanishes_on_queries": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.evasionPoly_indicator_on_cube": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.aaronson_wigderson_query_evasion": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.algebrizing_oracle_flip_evading_queries": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.queried_cube_point_cannot_evade": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.degree_one_cannot_evade_off_cube_f3": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.f3_deg2_witness_checks": [],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.f3_n2_single_query_evasion_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.AlgebrizationQueryEvasion.f3_n2_full_cube_evasion_empty": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FromU0ToComputation.CyclotomicQFT": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean",
+      "direct_imports": [],
+      "source_lake_hash": "56d0dd8d6d337911",
+      "trace_dependency_hash": "f825cac156b28b5c",
+      "declarations_indexed": 248,
+      "reference_targets": 455,
+      "use_locations": 5028,
+      "transitive_imports": [],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.CyclotomicQFT.finList_length": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.mem_finList": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.finList_nodup": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.add_right_neg": [],
+        "FromU0ToComputation.CyclotomicQFT.rSub_self": [],
+        "FromU0ToComputation.CyclotomicQFT.right_distrib": [],
+        "FromU0ToComputation.CyclotomicQFT.add_left_cancel": [],
+        "FromU0ToComputation.CyclotomicQFT.mul_zero": [],
+        "FromU0ToComputation.CyclotomicQFT.zero_mul": [],
+        "FromU0ToComputation.CyclotomicQFT.mul_neg": [],
+        "FromU0ToComputation.CyclotomicQFT.neg_mul": [],
+        "FromU0ToComputation.CyclotomicQFT.rPow_zero": [],
+        "FromU0ToComputation.CyclotomicQFT.rPow_succ": [],
+        "FromU0ToComputation.CyclotomicQFT.rPow_one_base": [],
+        "FromU0ToComputation.CyclotomicQFT.rPow_add": [],
+        "FromU0ToComputation.CyclotomicQFT.rPow_mul": [],
+        "FromU0ToComputation.CyclotomicQFT.conj_rPow": [],
+        "FromU0ToComputation.CyclotomicQFT.omega_pow_mul_N": [],
+        "FromU0ToComputation.CyclotomicQFT.omega_pow_mod": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.conj_omega_pow_mul_self": [],
+        "FromU0ToComputation.CyclotomicQFT.conj_omega_pow_mul_le": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.conj_omega_pow_mul_ge": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSum_zero": [],
+        "FromU0ToComputation.CyclotomicQFT.rSum_const_one": [],
+        "FromU0ToComputation.CyclotomicQFT.rSum_mul_left": [],
+        "FromU0ToComputation.CyclotomicQFT.rSum_mul_right": [],
+        "FromU0ToComputation.CyclotomicQFT.rSum_add": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSum_conj": [],
+        "FromU0ToComputation.CyclotomicQFT.rSum_comm": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSum_single": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSum_map": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSumRange_shift": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSum_finList_eq_rSumRange": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.geom_telescope": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.geom_sum_omega_zero": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_symmetric": [],
+        "FromU0ToComputation.CyclotomicQFT.dft_scaled_unitary_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_scaled_unitary_right": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_innerProd_scaled": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_parseval": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_basis_image": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.comb_dft_eq_sumRange": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_period_comb_peak": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.dft_period_comb_cancel": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.binRecon_eq": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rProd_map": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rProdRange_shift": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rProd_finList_eq_rProdRange": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft_product_state_factorization": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft1_eq_hadamard": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft2_circuit_eq_dft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft2_circuit_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.sqrt2Z8_sq": [],
+        "FromU0ToComputation.CyclotomicQFT.matMul_diag_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.matMul_perm_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3NoSwap_eq_fast": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3Circuit_eq_fast": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3_circuit_eq_dft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3_circuit_scaled_unitary": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.non_primitive_root_breaks_unitarity": [],
+        "FromU0ToComputation.CyclotomicQFT.qft3_without_swap_ne_dft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3WithoutCT_eq_fast": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3_without_ct_ne_dft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qft3_period2_comb_offset1_spectrum": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.eq_neg_of_add_eq_zero": [],
+        "FromU0ToComputation.CyclotomicQFT.omega_half_eq_neg_one": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.rSum_pair": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_eq_true_iff": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_eq_false_iff": [],
+        "FromU0ToComputation.CyclotomicQFT.qBit_mod_two_pow": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.mod_two_pow_succ": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.binRecon_congr": [],
+        "FromU0ToComputation.CyclotomicQFT.binRecon_eq_mod": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.eq_of_qBit_eq": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.le_of_qBit_true": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.flipBit_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_flipBit_self": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.flipBit_mod_le": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_flipBit_ne": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.flipBit_invol": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.flipBitFin_invol": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.flipBitFin_ne_self": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.swapBits_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_swapBits": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRevAux_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRev_lt": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_bitRevAux": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_bitRev": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRev_invol": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRevAux_flipBit_low": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRevFin_invol": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuitFrom_append": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuitFrom_singleton": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.matMul_hadamard_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.matMul_cphase_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.matMul_swap_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cphaseChain_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftStageGates_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftNoSwapPrefix_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRevSwapsPrefix_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuitGates_length": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.stageMat_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.mod_eq_of_mod_succ_eq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.omega_pow_mod_shift": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.hadamard_stageMat": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuitFrom_cphaseChain": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuitFrom_qftStage": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuit_qftNoSwapPrefix": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuit_qftNoSwap": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.evalCircuitFrom_bitRevSwapsPrefix": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qBit_bitRevSwapsPerm": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRevSwapsPerm_full": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_eq_dft": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_scaled_unitary_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_scaled_unitary_right": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_parseval": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_period_comb_peak": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_period_comb_cancel": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_1_eq_hadamard1Mat": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_2_eq_qft2Circuit": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_3_eq_qft3Circuit": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.bitRev_one": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftNoSwap_ne_dft_at_one_one": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_congr": [],
+        "FromU0ToComputation.CyclotomicQFT.iSum_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_mul_left": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_mul_right": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_comm": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_single": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.iSum_involution": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.signPow_add": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.div_mod_add_div": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycInvIdx_invol": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycConjSign_inv": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycMul_comm": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycMul_left_distrib": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycMul_one_left": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycMul_assoc": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycConj_mul": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycMul_basisPow": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycPow_omega_eq_basisPow": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycConj_omega_eq_basisPow": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycMul_ofNat_two": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cyc_exists_mul_one_sub_omega_eq_two": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.cycOne_ne_cycZero": [
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftCircuit_eq_dft_Z2Pow": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.CyclotomicQFT.qftNoSwap_ne_dft_Z2Pow": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FromU0ToComputation.BoundaryProjectionBridge": {
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
+      "direct_imports": [
+        "FromU0ToComputation.MultiwayCausalInvariance",
+        "FromU0ToComputation.QuantumCircuitBridge",
+        "FromU0ToComputation.CyclotomicQFT"
+      ],
+      "source_lake_hash": "0216e925e9dc3439",
+      "trace_dependency_hash": "e2a35f2b932808fb",
+      "declarations_indexed": 79,
+      "reference_targets": 254,
+      "use_locations": 1439,
+      "transitive_imports": [
+        "FromU0ToComputation.CombinatorAndReversibleBasis",
+        "FromU0ToComputation.CyclotomicQFT",
+        "FromU0ToComputation.MultiwayCausalInvariance",
+        "FromU0ToComputation.QuantumCircuitBridge"
+      ],
+      "axioms_by_declaration": {
+        "FromU0ToComputation.BoundaryProjectionBridge.sigmaNat_add": [],
+        "FromU0ToComputation.BoundaryProjectionBridge.finSum_zero": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.finSum_congr": [],
+        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_comp": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_hom": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.support_pushforward_commutes": [
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.signed_and_gi_cancellation_break_support": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.swap2_schedule_vs_history_class_counts": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.fibre_descent_vs_fibre_aggregation": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.pathListPushforward_length_eq_nat": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.ordered_list_pushforward_noncomm_counterexample": [],
+        "FromU0ToComputation.BoundaryProjectionBridge.qcbToQftGI_ring_conj_normSq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.pushforward_qcbToQftGI": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.qftGIToZ8_ring_conj_normSq": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.qftGIToCyc2_ring_conj_bij": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.coherent_sub_separate_eq_two_cross_terms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.coherent_eq_separate_iff_cross_zero": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.coherent_vs_separate_minimal_witness": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.cross_cancel_without_pairwise_orthogonality": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.scaledUnitary_readout_normalization": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.bell_marginal_collision_nonfactorization": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.qtToZ8_eq_comp": [],
+        "FromU0ToComputation.BoundaryProjectionBridge.qt_normSq_add_phase": [
+          "Quot.sound",
+          "propext"
+        ],
+        "FromU0ToComputation.BoundaryProjectionBridge.interferometer_detector_readout_transport": []
+      }
+    }
+  },
+  "lake_hashes_recomputed": 36,
+  "archived_theorems_requeried": 484,
+  "zero_axiom_theorems": 98
+}

@@ -1,0 +1,249 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "source_bindings": {
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean": {
+        "id": "SRC-5cf090ea95427477",
+        "sha256": "03df2e456cf215daa607db7e925cc1dea3c49f29726d444aac07d928d256991d",
+        "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.olean": {
+        "id": "SRC-d433a0ef64ae177d",
+        "sha256": "f53776802964e89f4a08776eefb002d15064e1c7c331e4b05b0d960c368e96ef",
+        "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/computation/sources/google_integer_factorization/paper.pdf": {
+        "id": "SRC-76adb80e7008ddef",
+        "sha256": "9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d",
+        "revision": "4a7bc8ab0bc770e71a259b7966c500496b99010a"
+      },
+      "experiments/computation/sources/google_integer_factorization/README.md": {
+        "id": "SRC-318df084ee68f002",
+        "sha256": "01213d2cb85f4132e3e6b77882a4c4ecd620663daebc65309f1b153475f36b12",
+        "revision": "4a7bc8ab0bc770e71a259b7966c500496b99010a"
+      },
+      "experiments/computation/sources/google_integer_factorization/provenance.json": {
+        "id": "SRC-a5a6de88e837a196",
+        "sha256": "313f373b785392fc603e1964afc98dbbfef9c54bf451c9ce32ecac8bd1363173",
+        "revision": "4a7bc8ab0bc770e71a259b7966c500496b99010a"
+      },
+      "experiments/computation/sources/google_integer_factorization/paper_pages.jsonl": {
+        "id": "SRC-c373d0571d94c6d4",
+        "sha256": "b1efa9d2aa10f90751e12f17ab66458c30e2ef40a270108379ac5e94dac31041",
+        "revision": "4a7bc8ab0bc770e71a259b7966c500496b99010a"
+      },
+      "experiments/computation/sources/google_cogentic/integer_factorization/paper.pdf": {
+        "id": "SRC-172079b00d5f2d03",
+        "sha256": "9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d",
+        "revision": "90d8da31512e2945f3b4d3a04c02e4419333ad44"
+      },
+      "experiments/computation/sources/google_cogentic/integer_factorization/README.md": {
+        "id": "SRC-d24c59609ee71468",
+        "sha256": "e2a8087f532b5cb2da218b2a5a316292f6283353d791dbc2d8ff5e9dbf113104",
+        "revision": "90d8da31512e2945f3b4d3a04c02e4419333ad44"
+      }
+    },
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "qft_reading_ranges": [
+      [
+        1,
+        3496
+      ]
+    ],
+    "archived_axioms": {
+      "geom_telescope": [
+        "propext"
+      ],
+      "geom_sum_omega_zero": [
+        "Quot.sound",
+        "propext"
+      ],
+      "dft_basis_image": [
+        "Quot.sound",
+        "propext"
+      ],
+      "dft_parseval": [
+        "Quot.sound",
+        "propext"
+      ],
+      "dft_period_comb_peak": [
+        "Quot.sound",
+        "propext"
+      ],
+      "dft_period_comb_cancel": [
+        "Quot.sound",
+        "propext"
+      ],
+      "qft_product_state_factorization": [
+        "Quot.sound",
+        "propext"
+      ],
+      "cycOne_ne_cycZero": [
+        "propext"
+      ],
+      "qftCircuit_eq_dft_Z2Pow": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "transcript_page_hashes": [
+      "33e9230a107bc1b0c2356c784bb401d8049f94662db63d94d57e9cf35634a467",
+      "dac4115a788b47dd085db66db97e2c74211d26ced0224e00c06a62799aa5f9b2",
+      "cd829f23e58acd629cb093e681011126ee1f7c54936c6a828fbbc7d91ff41fe5",
+      "ee480678d9b16c3203a20da231df550ab72677fea329a294b84cda9213ff5a9a",
+      "a60df40c73c1bb3cf1b64c41057ab48e92ace1de5eace3d896ef71a82468d20b",
+      "700699e0f50828811b251c361fe07be60758a85c97c8576dee5a5f9829601ded",
+      "1b882bf7f5e04dba7ca4beadc16d3a317a950165741b276b3d6350e89601e605",
+      "287c2bc3b581abdb241cfd517778bcd92b009ffb48757c8387f08335b74f6ab1",
+      "fb6364aa82c1008bb48eb34f97031a7e2e39e87acb16640132272d9d77f0b22b",
+      "e261656f42501000a74471f8f14eace77ab27510b42a174be31c80f7c822af22",
+      "81add1cb1c85c81e5ce9e488a4d57fc574dbd74c9fa0967503785d5d1bd74f4f",
+      "d542b8261f1666fd958a46600d320c7aa4b90cd57382f9f1f9d0952c9fe244cd",
+      "78e8ada83edf5deb150d3bcd62021ee332160030e84822ec52a09b0e5f456bb7",
+      "d0478457b869973dd1255f67d381c5a0e627aa0df0d359801b04d6aa97f4c86a",
+      "b01484a5703f026b0a5eb13385ec5502baad03a105803eab2da850c964a2a91e",
+      "d6f682900736a131fb2ef82e59c2b414992543c0cdec2755aced3e298d4ecb80",
+      "6ef66c3efe1594c1a2dfd243f43e9aff5a3811c3a1052026fba5dcbb036a2667",
+      "7f7e099782f4a41da3dbbd68fc7f359de91bfeb78adf27eb5125f3f662584245",
+      "0228f003a7cc5fb25845a2a9d6ead4b87276f99a9af92842b4a6c55159f770f2",
+      "248e632bbda69ce01bcbb16f24d2da4d54219d851dbdd49a2ff67a0f2b24903e",
+      "c638ea7974a2c5c865f96ceaf257f76bc4aeca44a9cbe802a6e9acb796dbf758",
+      "7637bb85d7ec08cd22ae85fce50ccee330bd6f3c9a63b04510d7ea7c9a1c0369",
+      "5757a190eeaea9d4ba53e15347d46f5b1cc11adaab15d253299758ab45582b30",
+      "8e8df0c589b84411497bdebc897262114f2341d35cd0e9f5e27407765b28a1b8",
+      "0c6a386947ace6feb54e4802a66ce73a220380ec6f7d4efd5f15b633f67a99dd",
+      "122ef5d0edd4c75a06f2f0ebd894dfd6ed55b30361428cfc3d3810e87cb9d38a",
+      "708fde1e3ab7233c4585f2f547f22920e83881bd48101641edb3f6ba9f584cd3",
+      "5b050c3107c8bf2e082a6d1363d7d3e3767dcaebb6a6a2e7e63d3845b317e75b",
+      "fdf688e1cc969dcb4c937e5b02f5a02f77be0f33345c459b3106ed00bcdee7d2",
+      "618132c6cd87705a0e54702ded2ecaa7135dc77e8958e43a2951672cc7fe1cdb",
+      "aaefa1a06f2e69d19173c5295da79d71573b4c05624c930f5e0b95f8cd21b662",
+      "c267e4019f31e79866d1fa970579f8d41330493c8a5c3faee251d13cb0847dd9",
+      "a5dfe44253d49d531eb48712f1a1fa20c62f857a695428343afeeb19ca334de9",
+      "903c70558c6521e023eecc9db39bb21f7d582b825ebfbe9ccc2913e7cc09bb91",
+      "78761dabf975c75954fae59512cf8a097aa63b3ac0c17bdbb1353ad23a001255",
+      "f8201abcd2d817a4c8ed0ab1a11a5213c6a9f16d4285afec2440520c9f6e2270",
+      "8d6cada6687fce942d99dc77d1d4cf0288446a95f98fa30a5b59f59ed5779de8",
+      "543671a6facf1ce7c3a27b848b2d8d952198483417d85b94efe1a004fb5b5662",
+      "f4fcb6ef25653ee711b73b05510148fede73a18a7f7ec05440d1c5bba3e98086",
+      "d7966065a2f76e91cbe095656820e8d07ebeb1063ccb1dbc79e21cb60db92a97",
+      "15068647e79e9d5656d9e31f1b4adde4b5c31cde8a239a6649306c24e7cbace3",
+      "b58c5447d1741e73162e9a174109c51d45c7b40efda6fe64677ad7d9e80bcd38",
+      "83131c9c5a2662ccf4f6d2ee53ea5018cc1ee5c24918bd605b06103da059c4e1",
+      "b1ef23245c3c34cc391dbd81063e41ccb1cce442697ff19f6891e06a5a125554",
+      "a4900a5094ab1326a0d1f40d5367201049b091e0a67441fb87ee114022ce7b8d",
+      "ec93c82e2a0d2ac502b17515f13eedfa4d8d42d2a361388f254b3f9af2e4acfd",
+      "11c243827c1f9a917e45d4f82190b4567585168be8a29123b018282b7cae8e1e",
+      "da981456f85a143b3acba982de46ce6fc6f83d1cd339e8376b23483160923232",
+      "45b906ed48beeb4d22fb17bb348e81a98ee3b6dc83315522798185e7a6c621d5",
+      "16b738fd668ae877006e921785a742c34f7fdbb9b70b188bc508e5393c59bb19",
+      "3a4663b332491c475ebc50ae9bc0d111b66b7941c34d8d5e34900a5bc2de2f34",
+      "4bbcb4a316857d371cf8354f1c30954fc88e4b7cc73d13f6aa7459476f7e5b02",
+      "5bfa28636959bc4e9616e1278139922693158a1e4e662e130c27b15fb97a3ce8",
+      "8b62999a6fbe7aa5c55deefb5c913750e8e12a7c319c0e4ef308e2bdc9b5e43e"
+    ],
+    "layout_spots": [
+      30,
+      44,
+      49
+    ],
+    "local_sha256": {
+      "derivations/fourier_windows.md": "57dc0caeaf456aeaa5099cb6b789e7f3bec100caa0452351c9e8b03f59c3a9ff",
+      "derivations/google_factorization_intake.md": "869e97213e48d26bf1e1d011055a581d7eeedce044ee447c73bdda10c2eb662b",
+      "code/check_factor_and_fourier.py": "36c3a7267ced83569d6f4b07c6b3ed5fbe4b88000f02168ce1fe242e2892c070",
+      "code/FourierWindows.lean": "6eac98c0c1cb6e9e3892d0540d6ac95bace8cf584bbe4b9b7790effbf322cde0",
+      "code/fourier_windows.rs": "2cca6160eb7264fe5945876bfcca6262a3eda228209066ea7707c75238063411",
+      "code/BlindSquare.lean": "9e0e2b20b7cac0c483023c1e5cde534dc1482ce68880884ed47a501f8f853396",
+      "code/blind_square.rs": "4c40cb5ef770bb85a13abd6287ebab190fd2dc4804433cf63121c891c1c6ac69"
+    }
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "page_texts_reproduced": 54,
+    "suites": {
+      "FourierWindows": {
+        "imports": [
+          "FromU0ToComputation.CyclotomicQFT"
+        ],
+        "axioms_by_declaration": {
+          "ComputationReview.FourierReadout.window_fourier": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.geometric_zero_iff": [
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.window_zero_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.window_zero_set": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.nonzero_zero_norm": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.order_two_mod_twenty_one": [],
+          "ComputationReview.FourierReadout.no_divisor_comb_for_order_six": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.orderSix_fits": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.orderSix_exhausts_register": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.orderSix_modular_fiber": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.FourierReadout.orderSix_spectrum": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "rust_tests": [
+          "direct_dft_on_every_window_in_the_named_fields",
+          "measured_modular_function_fibers_in_a_512_slot_register",
+          "parseval_in_five_residues_permits_nonzero_zero_square_sum"
+        ]
+      },
+      "BlindSquare": {
+        "imports": [
+          "Init"
+        ],
+        "axioms_by_declaration": {
+          "ComputationReview.BlindSquare.words_length": [
+            "propext"
+          ],
+          "ComputationReview.BlindSquare.one_constant_suffix": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.BlindSquare.mixed_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ComputationReview.BlindSquare.blind_transcript_21": [],
+          "ComputationReview.BlindSquare.leaked_product_21": [
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "rust_tests": [
+          "conditional_counts_for_every_public_square_multiplier_and_root",
+          "leaking_the_hidden_root_can_remove_every_split"
+        ]
+      }
+    }
+  }
+}

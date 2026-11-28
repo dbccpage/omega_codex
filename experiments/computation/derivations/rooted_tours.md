@@ -1,0 +1,33 @@
+# What counts when a tour loses its starting point?
+
+AuthorityEffect None
+
+## Statement
+
+A directed tour on the labeled vertices 0, 1 and 2 can be written 012, 120 or 201. Each spelling contributes the same formal edge monomial \(X_{01}X_{12}X_{20}\). Erasing the start preserves the oriented cycle and the set of edges. Summing over all spellings gives that monomial coefficient three. Requiring vertex zero in the first position gives coefficient one. Over the field with three elements the unrestricted sum erases the monomial altogether. This applies Jeremy H. Carroll’s question about what a record determines to the Hamiltonian-cycle witness in the formalization credited to Claude (Anthropic). The counted tour and the coefficient test below use the external proof’s definitions. [Carroll’s paper, §§7.6–7.8](../../../atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md) · [Boolean witness and edge variables](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Hc/Vnp.lean#L97)
+
+## Holds On (Terms)
+
+The vertices are labeled. The tour is directed and visits each vertex once. Each ordered pair of vertices has its own indeterminate. For \(n>0\), choosing vertex zero distinguishes one of the \(n\) cyclic presentations. If the tail after this root is \(t\), the presentation cut at \(k\) places \(\mathrm{drop}_k(t)\) before the root and \(\mathrm{take}_k(t)\) after it. Reading from the root recovers \(t\). The length of the list after the root recovers \(k\) for \(0\le k\le |t|\). Thus every fixed tail has exactly \(|t|+1\) presentations. The zero-vertex polynomial uses the constant one by a separate convention. [Local Lean proof](../code/RootedTours.lean) · [Upstream cycle and order bijection](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Hc/Vnp.lean#L51)
+
+The distinction is between the question asked of **one tour** and the sum over **all witnesses**. The edges determine a tour up to cyclic rotation. To aggregate weighted witnesses by their edge record, add the weights of every presentation over that record. Counting one representative requires a convention or a proof of the fiber size. In characteristic dividing \(n\), division by that size cannot recover the coefficient.
+
+## Discharges / Extends
+
+| Passage in the external argument | What has to pass through it |
+| --- | --- |
+| Boolean tables → formal Hamiltonian polynomial | A position table has \(n^2\) bits. Collision tests forbid two vertices in one position or one vertex in two positions. Each row must have an entry, and position zero must contain vertex zero. The remaining factors multiply the formal edge variables along the resulting cyclic order. The stated size and total-degree bounds are each \(40(n+1)^4\). |
+| Bit incidences → weighted cycles | Each incidence contributes seven segments and ten three-vertex gadgets. The two ports of each gadget enforce one exclusive choice. Each edge then selects the weight indexed by its two endpoint bits. Surjectivity onto both bit families lets the proof distinguish the available outgoing routes for each segment. Counting the original heads and optional padding gives \(|V|+|K|+37|N|+|P|\) vertices. |
+| Projection → circuit bound | The algebraic projection here substitutes entries in a polynomial matrix. To transport a lower bound the external proof also needs the substitution size and gate overhead. In the flat-field rate argument a circuit with \(s\) gates supplies the comparison with \(5s\). The contracting-field argument uses a small circuit to construct an accelerator excluded under the stated scale hypotheses. |
+
+The finite witness sum is polynomial equality over the coefficient field. In the three-vertex example the clockwise and counterclockwise monomials each have coefficient one in the rooted sum. Evaluating every edge at one in characteristic two gives zero. Testing only that value would miss a nonzero polynomial. The constructor for membership of the Hamiltonian family in VNP keeps all edge variables formal and uses the bound above. The later separation statement also uses the external lower bound. [External membership proof](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Paper/Fields.lean#L131) · [Twelve reviewed modules, source credit, and import paths](rooted_tours.json)
+
+## Counterexamples / Excluded Scope
+
+For a single incidence with endpoint bits \(x,r\), write its four distinct formal weights as \(A,B,C,D\). Summing the valid local choices gives \(A+B+C+D\). Add a declared variable bit that occurs in no weight. Both values now contribute to every term, giving \(2(A+B+C+D)\). The incidence list alone cannot distinguish these input domains. Keeping the number of free bits restores the factor \(2^b\). The grid theorem assumes every variable and row index is used. If two gadget-free choices at a head use the same outgoing edge, the one-choice-per-cycle argument can fail. A weighted edge may still sum their weights. [Grid terms and proof](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/vp-vnp/Nc/Hc/Grid.lean#L160)
+
+Carroll’s product retraction maps a density matrix to the tensor product of its marginals. In his five-site ring example every pair record agrees for two preparations whose three-site expectations differ. A tour’s cyclic quotient, a sum over witnesses, and a substitution of polynomial variables are three different maps. Each calls for its own domain, preserved quantity and check. The local proofs here start with labeled vertices, lists, finite sums and arithmetic. Deriving those objects from the U0 primitive, implementing a general grid-to-circuit compiler on the local tape, and establishing a machine complexity separation are open obligations. [Projection review](projection_obstruction.md) · [External VP/VNP card](cmp-028.md)
+
+## Lean / Rust / Receipt Pointers
+
+Lean proves the two list round trips, uniqueness of the cut, and the multiplier for unused Boolean bits. Rust enumerates every position table through four vertices and independently tests successor permutations for a single directed cycle. It compares formal coefficients, checks characteristics two and three, and enumerates all 2,304 one-incidence selections against the ten port pairs. The local checks cover the marked-start calculation and this finite gadget. The receipt gives the source span and direct imports of each newly read external module and paths from five external entry points. [Local Lean](../code/RootedTours.lean) · [Local Rust](../code/rooted_tours.rs) · [Receipt](rooted_tours.json)

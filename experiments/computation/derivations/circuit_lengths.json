@@ -1,0 +1,2285 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "modules": {
+      "CircuitLowerBound.Defs": {
+        "id": "SRC-b29ec48a1c6b508c",
+        "path": "eth/proof/consequences/CircuitLowerBound/Defs.lean",
+        "sha256": "bc052974a9ac6921c3c09e782340425e55ade530985f41a5f9871f4344d96861",
+        "git_blob": "9c9d73a6c191a82e5045efa6c497752be4769203",
+        "lines": [
+          1,
+          168
+        ],
+        "declaration": "Phi",
+        "declaration_line": 135,
+        "reading": "Defines the packed table variables, repeated codes and chains. Phi uses successive table queries before the endpoint, flips the first query at the endpoint, and gives an empty CNF off the valid region. L0 selects a bit of the classical greedy extension.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Defs.lean#L135",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundStatement",
+            "target": "SRC-9377412f96d6c3a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": [
+            "Solution",
+            "Wrap.Main",
+            "Wrap.CodingExists",
+            "Wrap.Coding",
+            "CircuitLowerBound.Tab.Frame",
+            "CircuitLowerBound.Tab.Spec",
+            "CircuitLowerBound.Interfaces",
+            "CircuitLowerBound.Defs"
+          ],
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Main",
+            "CircuitLowerBound.Interfaces",
+            "CircuitLowerBound.Defs"
+          ]
+        }
+      },
+      "CircuitLowerBound.Interfaces": {
+        "id": "SRC-b8ea0dc025e8f671",
+        "path": "eth/proof/consequences/CircuitLowerBound/Interfaces.lean",
+        "sha256": "ef024e4308dfbc054f46a9cade262925ca8c93f4d8f8ab997090e8bf970e5256",
+        "git_blob": "a9da601b7a864c406e93db71ab013ed217245a58",
+        "lines": [
+          1,
+          58
+        ],
+        "declaration": "StAlg",
+        "declaration_line": 47,
+        "reading": "The six proof obligations separate tableau semantics, repeatable codes, chain coordinates, variable bounds, greedy assignment, and the SAT procedure. One machine is fixed after the slope c₀ and before the table e. Only the threshold m₀ can depend on e.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Interfaces.lean#L47",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Defs",
+            "target": "SRC-b29ec48a1c6b508c"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": [
+            "Solution",
+            "Wrap.Main",
+            "Wrap.CodingExists",
+            "Wrap.Coding",
+            "CircuitLowerBound.Tab.Frame",
+            "CircuitLowerBound.Tab.Spec",
+            "CircuitLowerBound.Interfaces"
+          ],
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Main",
+            "CircuitLowerBound.Interfaces"
+          ]
+        }
+      },
+      "CircuitLowerBound.InterfacesPolyT": {
+        "id": "SRC-06398b5c7a277017",
+        "path": "eth/proof/consequences/CircuitLowerBound/InterfacesPolyT.lean",
+        "sha256": "fe89570bfc4f93f74c4b7e5ecad49cdc3b1aa86c9aadbf25f07f84f166e9bb5d",
+        "git_blob": "5e270e580c6569e0a16a4988236ff431dbd0b0d3",
+        "lines": [
+          1,
+          88
+        ],
+        "declaration": "StForm",
+        "declaration_line": 60,
+        "reading": "A gate has a four-bit truth table and two arbitrary natural indices. A strict gate must read earlier wires. Normalization assumes one or more inputs. The clause and formula slopes are independent of the table, whose overhead is additive. Scheduling, padded tabulation, and the final flip require separate PolyT witnesses.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/InterfacesPolyT.lean#L60",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Interfaces",
+            "target": "SRC-b8ea0dc025e8f671"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.PolyT",
+            "target": "SRC-397d4b3fcc332c56"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "FromPrinted.GraphDefs",
+            "Consequences.Defs",
+            "SizeCircuit.CircuitDefs",
+            "SizeCircuit.Defs",
+            "CircuitLowerBound.InterfacesPolyT"
+          ]
+        }
+      },
+      "CircuitLowerBound.Small": {
+        "id": "SRC-87762261e5162f90",
+        "path": "eth/proof/consequences/CircuitLowerBound/Small.lean",
+        "sha256": "3b6db8ba2eb92f4379ef2920648f696ae76fc591131214b388aad394950c51df",
+        "git_blob": "76cb816cf37d25b4d3342da63f9962901244dba5",
+        "lines": [
+          1,
+          267
+        ],
+        "declaration": "stCode",
+        "declaration_line": 213,
+        "reading": "Greedy prefixes extend to a satisfying assignment whenever the original formula is satisfiable. Variable bit fields fit the stated width. Prefixing arbitrarily many ones produces larger codes for the same table. Valuation and odd quotient recover the two chain coordinates.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Small.lean#L213",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Interfaces",
+            "target": "SRC-b8ea0dc025e8f671"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Small"
+          ]
+        }
+      },
+      "CircuitLowerBound.Cert.Sched": {
+        "id": "SRC-752dc9258ecf60a8",
+        "path": "eth/proof/consequences/CircuitLowerBound/Cert/Sched.lean",
+        "sha256": "20ece9407a053a8a8cc2d8d55bc06c619861e686b44e048b94b61cc02e0785d2",
+        "git_blob": "24dad405891b0005a8f6714be4a63ae29610a2cd",
+        "lines": [
+          1,
+          171
+        ],
+        "declaration": "stCertSched",
+        "declaration_line": 161,
+        "reading": "The comparison with a triple power of two is computed by two binary logarithms with guards at zero. Comparing s and its predecessor distinguishes the exact endpoint. Unary input length supports the polynomial schedule and fit tests.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Cert/Sched.lean#L161",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Unary",
+            "target": "SRC-cf9f24eb4f56a4e9"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Nat2",
+            "target": "SRC-d5a1a184f2efde9a"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Nat1b",
+            "target": "SRC-fad7086399c109c8"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.List3",
+            "target": "SRC-d8947d30459a6275"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Words",
+            "target": "SRC-edd69c1a792f89b3"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Cert.TabF",
+            "CircuitLowerBound.Cert.Sched"
+          ]
+        }
+      },
+      "CircuitLowerBound.Cert.TabF": {
+        "id": "SRC-4444f239d8ae0a7c",
+        "path": "eth/proof/consequences/CircuitLowerBound/Cert/TabF.lean",
+        "sha256": "2a160815327c8583e745c5abf27c8dd5575b7322f53e903890f47ed58883d835",
+        "git_blob": "d41d1a753e665a5a2e53d88a473f9bd39125f75b",
+        "lines": [
+          1,
+          295
+        ],
+        "declaration": "stFlip",
+        "declaration_line": 293,
+        "reading": "Table parameters are clipped at L; Fits makes clipping exact. Writing every clause needs a pad at least as long as the expanded formula. Only at the terminal chain position can trying every assignment to the first table be paid for polynomially in the current unary m.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Cert/TabF.lean#L293",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Cert.Sched",
+            "target": "SRC-752dc9258ecf60a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Small",
+            "target": "SRC-87762261e5162f90"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Cert.TabF"
+          ]
+        }
+      },
+      "CircuitLowerBound.Circ.Blocks": {
+        "id": "SRC-99f0a6a599d40171",
+        "path": "eth/proof/consequences/CircuitLowerBound/Circ/Blocks.lean",
+        "sha256": "54dee15827d88efbab039fafbe25c18fd109d813562f2738850eb57463d5da35",
+        "git_blob": "4dba933fa2846745e9f27222e1badd8abea7c5d6",
+        "lines": [
+          1,
+          320
+        ],
+        "declaration": "full_adder",
+        "declaration_line": 306,
+        "reading": "Earlier-wire conditions make a completed wire vector satisfy every gate equation. Concatenated blocks preserve the address offsets. AND/OR chains and half/full adders recover the represented binary sum including the final carry.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Circ/Blocks.lean#L306",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "FromPrinted.GraphDefs",
+            "Consequences.Defs",
+            "SizeCircuit.CircuitDefs",
+            "CircuitLowerBound.Circ.Blocks"
+          ]
+        }
+      },
+      "CircuitLowerBound.Circ.Clause": {
+        "id": "SRC-8790c0859c4dac0d",
+        "path": "eth/proof/consequences/CircuitLowerBound/Circ/Clause.lean",
+        "sha256": "1477f0dd5f2b0d6d513f352e259fddf455f142759c6dba3796c479f008cce291",
+        "git_blob": "80b08f13d96cf61a454114232f6f4b4ea6b12c87",
+        "lines": [
+          1,
+          861
+        ],
+        "declaration": "stClauseCirc",
+        "declaration_line": 806,
+        "reading": "Time and position adders decode the three literals of a table clause. The selector defaults to zeroCl outside the table. Its circuit gives 3(L+1) output wires with gate bound 36(L+1)+g(e); the table-dependent selector cost is additive.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Circ/Clause.lean#L806",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Circ.Blocks",
+            "target": "SRC-99f0a6a599d40171"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Sat",
+            "target": "SRC-7801a224cdd27ff9"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Words",
+            "target": "SRC-edd69c1a792f89b3"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Circ.Clause"
+          ]
+        }
+      },
+      "CircuitLowerBound.Circ.Form": {
+        "id": "SRC-14c5220567a79399",
+        "path": "eth/proof/consequences/CircuitLowerBound/Circ/Form.lean",
+        "sha256": "495fa0818e4a7ce5672f4e0e9097a1ffd405941c8e29c2e5988cbbbb76663bbc",
+        "git_blob": "57c857805a8c8c40fa2d198ca9e7e4f3831b953f",
+        "lines": [
+          1,
+          544
+        ],
+        "declaration": "stForm_of",
+        "declaration_line": 532,
+        "reading": "Three relocated copies of the proposed assignment circuit read the three variables. Three XORs and two ANDs report simultaneous mismatch. Four Tseitin clauses per gate plus the output unit clause and deduplication express existence of a violated clause; the variable bound gains 3|C| and a table-independent slope of 37 for the supplied clause circuit.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Circ/Form.lean#L532",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Int",
+            "target": "SRC-bb03aa19931f7357"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ToTuring.Lib.List3",
+            "target": "SRC-d8947d30459a6275"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Lib.List2",
+            "target": "SRC-5a12facde4f6d610"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Unary",
+            "target": "SRC-cf9f24eb4f56a4e9"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Nat2",
+            "target": "SRC-d5a1a184f2efde9a"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Nat1b",
+            "target": "SRC-fad7086399c109c8"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Circ.Form"
+          ]
+        }
+      },
+      "CircuitLowerBound.Circ.Norm": {
+        "id": "SRC-2ca4b98966be557c",
+        "path": "eth/proof/consequences/CircuitLowerBound/Circ/Norm.lean",
+        "sha256": "80cc518c250a52126fb0a99526c8c138446742dfd3df41094522763e23e03b7e",
+        "git_blob": "2041cc0ed3da24d4650e197b5e47bd24870ad879",
+        "lines": [
+          1,
+          96
+        ],
+        "declaration": "wf_norm",
+        "declaration_line": 69,
+        "reading": "Out-of-range ports become references to wire zero and the truth table hardwires false on those arguments. All wire values and gate counts are preserved even at zero inputs. Strict well-formedness uses n≥1 for the substitute wire.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Circ/Norm.lean#L69",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Circ.Norm"
+          ]
+        }
+      },
+      "CircuitLowerBound.Alg.Parse": {
+        "id": "SRC-fdfb73a78387f93f",
+        "path": "eth/proof/consequences/CircuitLowerBound/Alg/Parse.lean",
+        "sha256": "f40ba69e62d3e3ef8917badb9955533dd5affaa097c4f7a4bcb2ac478e56b5e1",
+        "git_blob": "bf852708ff1dad4e8a7d8dc2f970a5f0490e37c6",
+        "lines": [
+          1,
+          163
+        ],
+        "declaration": "decC_encC",
+        "declaration_line": 106,
+        "reading": "The unary width prefix is followed by complete gate records of 4+2W bits. Addresses are little-endian. Full round-trip requires both references below 2^W; a trailing incomplete record is ignored. wfB checks earlier-wire validity separately.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Alg/Parse.lean#L106",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.FuelCert",
+            "target": "SRC-ac26eb573cb9eab5"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Words",
+            "target": "SRC-edd69c1a792f89b3"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "FromPrinted.GraphDefs",
+            "Consequences.Defs",
+            "CircuitLowerBound.Alg.Machine",
+            "CircuitLowerBound.Alg.Parse"
+          ]
+        }
+      },
+      "CircuitLowerBound.Alg.Machine": {
+        "id": "SRC-1a356d471e079cba",
+        "path": "eth/proof/consequences/CircuitLowerBound/Alg/Machine.lean",
+        "sha256": "6c88f07bc23efed8359e53be718ca5c0aa9450dfbba14863c7907ecdd4bfa1b2",
+        "git_blob": "734f5a7868a9fd1c6db27a6a2cff5de65ae93dfb",
+        "lines": [
+          1,
+          317
+        ],
+        "declaration": "exists_guess",
+        "declaration_line": 163,
+        "reading": "A valid guessed assignment circuit leads to a bounded violation formula. Malformed guesses in the active, fitting branch get the empty formula and are rejected by the zero-count test. The six branches separate invalid guesses, missing room and the endpoint. runs_algo counts engine steps after pre, while a separate PolyT proof covers pre and the zero test.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Alg/Machine.lean#L163",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Alg.Parse",
+            "target": "SRC-fdfb73a78387f93f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PaddedDescent.Host",
+            "target": "SRC-8e617b4bc1b73dd7"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "FromPrinted.GraphDefs",
+            "Consequences.Defs",
+            "CircuitLowerBound.Alg.Machine"
+          ]
+        }
+      },
+      "CircuitLowerBound.Alg.Time": {
+        "id": "SRC-56c44b406dfd85f6",
+        "path": "eth/proof/consequences/CircuitLowerBound/Alg/Time.lean",
+        "sha256": "d2b4973f85960223df1f013248f3f80fd57ef692d0556af7a1d0f562f412d909",
+        "git_blob": "485186047b96d5655cdd1b322b936b48f8d4ade7",
+        "lines": [
+          1,
+          122
+        ],
+        "declaration": "exists_threshold",
+        "declaration_line": 69,
+        "reading": "δ=1/(32(3c₀+a₀+1)) is chosen before the table. The host charges for the unary prefix, the guess and the engine state. For each additive G=g(e), the polynomial overhead and exponential engine factor eventually fit under 2^floor(m/8).",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Alg/Time.lean#L69",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Alg.Machine",
+            "target": "SRC-1a356d471e079cba"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Alg.Time"
+          ]
+        }
+      },
+      "CircuitLowerBound.Main": {
+        "id": "SRC-69b0f658421372d0",
+        "path": "eth/proof/consequences/CircuitLowerBound/Main.lean",
+        "sha256": "0cae572a3b561d5e79801313d65b84f66dec6ee4c84ab652d1527635c30661b8",
+        "git_blob": "d48038507776f8642cc5d5cd80990dd0b0c6b0ad",
+        "lines": [
+          1,
+          145
+        ],
+        "declaration": "no_linear_circuits",
+        "declaration_line": 76,
+        "reading": "Assuming a linear circuit family for L0 yields satisfying bits of Phi when satisfiable. Along a sufficiently late chain of one table the SAT answer propagates. Its last element imposes the opposite of its first. The contradiction uses StAlg and the other five interfaces. Membership in either oracle class enters separately.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Main.lean#L76",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Interfaces",
+            "target": "SRC-b8ea0dc025e8f671"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Main"
+          ]
+        }
+      },
+      "CircuitLowerBound.Closed": {
+        "id": "SRC-969dd744454090e6",
+        "path": "eth/proof/consequences/CircuitLowerBound/Closed.lean",
+        "sha256": "0df4870cc8f2c4e95b01cc1c413dae0a65ac494c9dc97ca5a15127b237a97039",
+        "git_blob": "3ea82627969bb4a3b05b4de75865dcbe53a69ad0",
+        "lines": [
+          1,
+          45
+        ],
+        "declaration": "stENP",
+        "declaration_line": 43,
+        "reading": "Assembles tableau completeness, the violated-clause formula and both E^NP membership forms. The SAT-engine interface StAlg is supplied independently.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Closed.lean#L43",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Main",
+            "target": "SRC-69b0f658421372d0"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Small",
+            "target": "SRC-87762261e5162f90"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Tab.Complete",
+            "target": "SRC-fda6c8037de07999"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Tab.Pack",
+            "target": "SRC-72a35e81e5d92b47"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Tab.Table",
+            "target": "SRC-90de09b3c0148f0e"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Tab.Glue",
+            "target": "SRC-9c431a1f2fd249ea"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Cert.TabF",
+            "target": "SRC-4444f239d8ae0a7c"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Circ.Clause",
+            "target": "SRC-8790c0859c4dac0d"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Circ.Norm",
+            "target": "SRC-2ca4b98966be557c"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Circ.Form",
+            "target": "SRC-14c5220567a79399"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Alg.Time",
+            "target": "SRC-56c44b406dfd85f6"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.ENP.Restart",
+            "target": "SRC-32f0fa9b86f02a19"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Oracle.Restart",
+            "target": "SRC-bc806e832965b976"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed"
+          ]
+        }
+      },
+      "CircuitLowerBound.Inf": {
+        "id": "SRC-4b2e89d201d9f645",
+        "path": "eth/proof/consequences/CircuitLowerBound/Inf.lean",
+        "sha256": "696fb5c13f74fb934fdbf773d08e725005d6be02340d92c380b9a0f3926530ac",
+        "git_blob": "ace654ce87cd7a06a69da4c5a7baa0eb2afbe6e3",
+        "lines": [
+          1,
+          148
+        ],
+        "declaration": "infinitely_often",
+        "declaration_line": 133,
+        "reading": "Classically extends circuits by projections, constants and binary branching until they realize any truth table on one fixed length, appending an output copy. A larger coefficient absorbs all finitely many exceptions, using finite realizability at every length including zero.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Inf.lean#L133",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundInfinitelyOftenStatement",
+            "target": "SRC-284e8bb4e42297f8"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Closed",
+            "target": "SRC-969dd744454090e6"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Inf"
+          ]
+        }
+      },
+      "CircuitLowerBound.ENP.Round": {
+        "id": "SRC-9c65f4d7514c12b6",
+        "path": "eth/proof/consequences/CircuitLowerBound/ENP/Round.lean",
+        "sha256": "6ab99d21c5938aac9a39309a37ab49d03533afea22f25881f1a71a8e4fe28cb2",
+        "git_blob": "671da97026825e04a9e17062ca5b935ad90576d3",
+        "lines": [
+          1,
+          382
+        ],
+        "declaration": "roundF_roundInput",
+        "declaration_line": 291,
+        "reading": "The marked input separates the word from earlier answers. Injectivity of the CNF encoding gives the intended SAT question. A pad of 2^(2m+4) suffices for the table and unary variable identifiers. One padded round is polynomial in the padded input.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/ENP/Round.lean#L291",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.Pad",
+            "target": "SRC-c74b3b493b3fd35b"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Decode",
+            "target": "SRC-b6771dd8c21215ab"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Sat",
+            "target": "SRC-7801a224cdd27ff9"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ToTuring.Lib.List3",
+            "target": "SRC-d8947d30459a6275"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Nat2",
+            "target": "SRC-d5a1a184f2efde9a"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Unary",
+            "target": "SRC-cf9f24eb4f56a4e9"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.ENP.Restart",
+            "CircuitLowerBound.ENP.Round"
+          ]
+        }
+      },
+      "CircuitLowerBound.ENP.Restart": {
+        "id": "SRC-32f0fa9b86f02a19",
+        "path": "eth/proof/consequences/CircuitLowerBound/ENP/Restart.lean",
+        "sha256": "3be39bc3917a9a01da8cee7875db8885f56e7b12998917a0218cb72e2e31409b",
+        "git_blob": "1ab1bc623561884b8304054ceb5b82f2508b546e",
+        "lines": [
+          1,
+          119
+        ],
+        "declaration": "stENP'_of_vars",
+        "declaration_line": 83,
+        "reading": "For indexed bit i the restart protocol requests satisfiability with the next guessed bit zero, i+1 times. The complement of each reply is the next greedy assignment bit. Paying to write the pad yields an exponential bound for each round.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/ENP/Restart.lean#L83",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.ENP.Round",
+            "target": "SRC-9c65f4d7514c12b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CircuitLowerBound.Small",
+            "target": "SRC-87762261e5162f90"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "CountKSatRate.Pad",
+            "target": "SRC-eb5b4dd58c139bd3"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.ENP.Restart"
+          ]
+        }
+      },
+      "CircuitLowerBound.Oracle.Machine": {
+        "id": "SRC-6db129140764d915",
+        "path": "eth/proof/consequences/CircuitLowerBound/Oracle/Machine.lean",
+        "sha256": "5354936b39d7631eb15dbde337d1c320668157b9c122db54c550364bbd50d9ce",
+        "git_blob": "a31654d8faf73001fbf1bb415b7bb75a924010fe",
+        "lines": [
+          1,
+          289
+        ],
+        "declaration": "run_lift",
+        "declaration_line": 260,
+        "reading": "The simulated machine gains input/output, answer-history and spare stacks and an optional bit register. Lifted instructions preserve step counts, redirect halt, and make the output stack the oracle query stack. At ask the oracle empties that stack and chooses the reply label.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Oracle/Machine.lean#L260",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.InterfacesPolyT",
+            "target": "SRC-06398b5c7a277017"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.TM.Run",
+            "target": "SRC-f5d3918392971312"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Oracle.Restart",
+            "CircuitLowerBound.Oracle.Runs",
+            "CircuitLowerBound.Oracle.Machine"
+          ]
+        }
+      },
+      "CircuitLowerBound.Oracle.Runs": {
+        "id": "SRC-38ffd56955c69b22",
+        "path": "eth/proof/consequences/CircuitLowerBound/Oracle/Runs.lean",
+        "sha256": "adf33654bae30fe5952d66a8a4c90cd21de9d256d4596778a7fc396776465356",
+        "git_blob": "a182de26af7f65a42fab35dd07b5bbe12b04c88c",
+        "lines": [
+          1,
+          250
+        ],
+        "declaration": "run_protocol",
+        "declaration_line": 228,
+        "reading": "Between rounds the original input and reversed answer history are restored. The build phase takes exactly 2|answers|+2|x|+5 host steps, and query plus recording the reply takes two. The whole protocol bound includes the final clean-up.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Oracle/Runs.lean#L228",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Oracle.Machine",
+            "target": "SRC-6db129140764d915"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Oracle.Restart",
+            "CircuitLowerBound.Oracle.Runs"
+          ]
+        }
+      },
+      "CircuitLowerBound.Oracle.Restart": {
+        "id": "SRC-bc806e832965b976",
+        "path": "eth/proof/consequences/CircuitLowerBound/Oracle/Restart.lean",
+        "sha256": "91bdbe22b4e3aa56b4ea458172d6da359eae1062bdbc9c587cd349adc525a23f",
+        "git_blob": "ef78c6c0f11d655b7ba6585497486bfa19323401",
+        "lines": [
+          1,
+          106
+        ],
+        "declaration": "stRestart",
+        "declaration_line": 94,
+        "reading": "Transfers a bounded restart protocol to one finite-alphabet oracle machine with a clean halt and a one-bit output. With Y=2^(c(n+1)), (Y+1)(4Y+3n+12) fits the exponent (2c+7)(n+1).",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/CircuitLowerBound/Oracle/Restart.lean#L94",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Oracle.Runs",
+            "target": "SRC-38ffd56955c69b22"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP",
+            "CircuitLowerBound.Closed",
+            "CircuitLowerBound.Oracle.Restart"
+          ]
+        }
+      },
+      "Eight.Cor.Graph": {
+        "id": "SRC-8a5b0074d8cd3f5b",
+        "path": "eth/proof/networks/Eight/Cor/Graph.lean",
+        "sha256": "0e131fa53ba39e160b4080b7dff7f77f7060131fee1b69865f50f9f96979086a",
+        "git_blob": "aa1d0123586d86857d6dfb9c63d57f8fd4d6cbe6",
+        "lines": [
+          1,
+          117
+        ],
+        "declaration": "color_counts",
+        "declaration_line": 91,
+        "reading": "A valid graph reader makes a deduplicated coloring CNF on nk variables. One engine call at width max(k,2) and exponent δ/k gives the δn exponent for k≥1. The host conversion and the identification with proper colorings are separate.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/networks/Eight/Cor/Graph.lean#L91",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "GraphProblemsStatement",
+            "target": "SRC-a506daabd3e49fd1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaperSentencesStatement",
+            "target": "SRC-eef7c50b93cc6837"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.Cor.Defs",
+            "target": "SRC-ca2c3a86554c79ef"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.Level.End",
+            "target": "SRC-7a4cdf954371ba31"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "ToTuring.PolyT",
+            "target": "SRC-397d4b3fcc332c56"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "WidthK.Top.EndLemmas",
+            "target": "SRC-3d0360b52e354f6e"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "SparsifyWidthK.DefsProg",
+            "target": "SRC-2e97e0af1c6c515d"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.BruteE",
+            "target": "SRC-946ec4e46fdb4c7b"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetProg",
+            "target": "SRC-ab6f0d89df2a7d60"
+          },
+          {
+            "line": 21,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetRun",
+            "target": "SRC-d973cd4396fb0034"
+          },
+          {
+            "line": 22,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          },
+          {
+            "line": 23,
+            "qualifier": "public",
+            "module": "StepMachines.Math.RebalanceArith",
+            "target": "SRC-fa41439742cd7d06"
+          },
+          {
+            "line": 24,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridLoop",
+            "target": "SRC-4887ac11dddf9e96"
+          },
+          {
+            "line": 25,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.SidePresents",
+            "target": "SRC-3855415aedcb0cf3"
+          },
+          {
+            "line": 26,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 27,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 28,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Semiring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 29,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecificLimits.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 30,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 31,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 32,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyCount",
+            "target": "SRC-4cf2627294e56a00"
+          },
+          {
+            "line": 33,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 34,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Polynomial.Coeff",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 35,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Spec",
+            "target": "SRC-09b1ea2ea92458f9"
+          },
+          {
+            "line": 36,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Brute",
+            "target": "SRC-f7747dbe2b7231c0"
+          },
+          {
+            "line": 37,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.NetFun",
+            "target": "SRC-c5748c77e81c1d50"
+          },
+          {
+            "line": 38,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 39,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 40,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          },
+          {
+            "line": 41,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.GridSide",
+            "target": "SRC-7764f03ed44c7ca8"
+          },
+          {
+            "line": 42,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Count",
+            "target": "SRC-53361ab0ac9bb74d"
+          },
+          {
+            "line": 43,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Sat",
+            "target": "SRC-7801a224cdd27ff9"
+          },
+          {
+            "line": 44,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          },
+          {
+            "line": 45,
+            "qualifier": "public",
+            "module": "CountKSat.EndLemmas",
+            "target": "SRC-f2d36a77650bd420"
+          },
+          {
+            "line": 46,
+            "qualifier": "public",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 47,
+            "qualifier": "public",
+            "module": "GraphProblems.Sized",
+            "target": "SRC-e5d48858e7dfdc6a"
+          },
+          {
+            "line": 48,
+            "qualifier": "public",
+            "module": "GraphProblems.ColorTM",
+            "target": "SRC-c1eaf2b32fe531ab"
+          },
+          {
+            "line": 49,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 50,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 51,
+            "qualifier": "",
+            "module": "GraphProblems.Color",
+            "target": "SRC-1b2815b6dabc6c24"
+          },
+          {
+            "line": 52,
+            "qualifier": "",
+            "module": "GraphProblems.Blocks",
+            "target": "SRC-a71d0daa2ea192cd"
+          },
+          {
+            "line": 53,
+            "qualifier": "",
+            "module": "GraphProblems.DomTree",
+            "target": "SRC-095a259afc8c51b0"
+          },
+          {
+            "line": 54,
+            "qualifier": "",
+            "module": "GraphProblems.Cert",
+            "target": "SRC-6c6e535900e946a9"
+          },
+          {
+            "line": 55,
+            "qualifier": "",
+            "module": "GraphProblems.SetTM",
+            "target": "SRC-4116c0fcd2b4b27e"
+          },
+          {
+            "line": 56,
+            "qualifier": "",
+            "module": "GraphProblems.Interfaces",
+            "target": "SRC-87cb9d5fc711ad96"
+          },
+          {
+            "line": 57,
+            "qualifier": "",
+            "module": "GraphProblems.Host",
+            "target": "SRC-97720e58aaa657d1"
+          },
+          {
+            "line": 58,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 59,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 60,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Decode",
+            "target": "SRC-d713ab5b6bce02dc"
+          },
+          {
+            "line": 61,
+            "qualifier": "all",
+            "module": "WidthK.Top.Sat",
+            "target": "SRC-a1b942f96fdaab1c"
+          },
+          {
+            "line": 62,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorGraph",
+            "Eight.Cor.Graph"
+          ]
+        }
+      },
+      "Eight.ViaGrouping.CorGraph": {
+        "id": "SRC-f513f8462bb28243",
+        "path": "eth/proof/networks/Eight/ViaGrouping/CorGraph.lean",
+        "sha256": "af25c5f34ed5dd5d1f1f7cd01a1f43740f0be26b05741a215abb0a50891caa65",
+        "git_blob": "b2a7d451e623fdc0fd525f67c9b9f4e1c76a8575",
+        "lines": [
+          1,
+          67
+        ],
+        "declaration": "COLOR_counts_of",
+        "declaration_line": 58,
+        "reading": "EngineCounts supplies a level and threshold for the requested width and exponent. The reader and coloring identity transfer the n·k+1-bit answer to the graph. stEngine_of forgets which family implementation supplied it.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/networks/Eight/ViaGrouping/CorGraph.lean#L58",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.Graph",
+            "target": "SRC-8a5b0074d8cd3f5b"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.CorDefs2",
+            "target": "SRC-5ec518f75a9e6a89"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GraphProblems.Color",
+            "target": "SRC-1b2815b6dabc6c24"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "GraphProblems.Blocks",
+            "target": "SRC-a71d0daa2ea192cd"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "GraphProblems.DomTree",
+            "target": "SRC-095a259afc8c51b0"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GraphProblems.Cert",
+            "target": "SRC-6c6e535900e946a9"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "GraphProblems.SetTM",
+            "target": "SRC-4116c0fcd2b4b27e"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "GraphProblems.Interfaces",
+            "target": "SRC-87cb9d5fc711ad96"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "GraphProblems.Host",
+            "target": "SRC-97720e58aaa657d1"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorGraph"
+          ]
+        }
+      },
+      "Eight.Cor.ENP": {
+        "id": "SRC-817e8ae4fcbc4161",
+        "path": "eth/proof/networks/Eight/Cor/ENP.lean",
+        "sha256": "b81c3c3fa3a96dfa77f4d3c430ed5048c509a12dc270a82e8f7cdf754856a5cf",
+        "git_blob": "f5c6fe7dbc194ffced459584e251b3411563bdd5",
+        "lines": [
+          1,
+          117
+        ],
+        "declaration": "stAlg_of",
+        "declaration_line": 81,
+        "reading": "Gets one width-three counting machine from StEngine after the circuit slope is known. Formula construction, normalization, schedule and flip terms are required. Soundness uses unique halted output. Completeness picks a table-dependent threshold after the machine.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/networks/Eight/Cor/ENP.lean#L81",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundStatement",
+            "target": "SRC-9377412f96d6c3a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundInfinitelyOftenStatement",
+            "target": "SRC-284e8bb4e42297f8"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PaperSentencesStatement",
+            "target": "SRC-eef7c50b93cc6837"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.Cor.Defs",
+            "target": "SRC-ca2c3a86554c79ef"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Eight.Level.End",
+            "target": "SRC-7a4cdf954371ba31"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "ToTuring.PolyT",
+            "target": "SRC-397d4b3fcc332c56"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "WidthK.Top.EndLemmas",
+            "target": "SRC-3d0360b52e354f6e"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "SparsifyWidthK.DefsProg",
+            "target": "SRC-2e97e0af1c6c515d"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.BruteE",
+            "target": "SRC-946ec4e46fdb4c7b"
+          },
+          {
+            "line": 21,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetProg",
+            "target": "SRC-ab6f0d89df2a7d60"
+          },
+          {
+            "line": 22,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetRun",
+            "target": "SRC-d973cd4396fb0034"
+          },
+          {
+            "line": 23,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          },
+          {
+            "line": 24,
+            "qualifier": "public",
+            "module": "StepMachines.Math.RebalanceArith",
+            "target": "SRC-fa41439742cd7d06"
+          },
+          {
+            "line": 25,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridLoop",
+            "target": "SRC-4887ac11dddf9e96"
+          },
+          {
+            "line": 26,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.SidePresents",
+            "target": "SRC-3855415aedcb0cf3"
+          },
+          {
+            "line": 27,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 28,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 29,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Semiring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 30,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecificLimits.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 31,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 32,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 33,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyCount",
+            "target": "SRC-4cf2627294e56a00"
+          },
+          {
+            "line": 34,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 35,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Polynomial.Coeff",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 36,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Spec",
+            "target": "SRC-09b1ea2ea92458f9"
+          },
+          {
+            "line": 37,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Brute",
+            "target": "SRC-f7747dbe2b7231c0"
+          },
+          {
+            "line": 38,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.NetFun",
+            "target": "SRC-c5748c77e81c1d50"
+          },
+          {
+            "line": 39,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 40,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 41,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          },
+          {
+            "line": 42,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.GridSide",
+            "target": "SRC-7764f03ed44c7ca8"
+          },
+          {
+            "line": 43,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Count",
+            "target": "SRC-53361ab0ac9bb74d"
+          },
+          {
+            "line": 44,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Sat",
+            "target": "SRC-7801a224cdd27ff9"
+          },
+          {
+            "line": 45,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          },
+          {
+            "line": 46,
+            "qualifier": "public",
+            "module": "CountKSat.EndLemmas",
+            "target": "SRC-f2d36a77650bd420"
+          },
+          {
+            "line": 47,
+            "qualifier": "public",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 48,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Closed",
+            "target": "SRC-969dd744454090e6"
+          },
+          {
+            "line": 49,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Inf",
+            "target": "SRC-4b2e89d201d9f645"
+          },
+          {
+            "line": 50,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 51,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP",
+            "Eight.Cor.ENP"
+          ]
+        }
+      },
+      "Eight.ViaGrouping.CorENP": {
+        "id": "SRC-42514019617fac49",
+        "path": "eth/proof/networks/Eight/ViaGrouping/CorENP.lean",
+        "sha256": "ddaa0b2f75266e4d40daaf24a562bff9e3cd6b6e5c6c49c2595766016e164b73",
+        "git_blob": "535868df10344389af4f627e77e9507e34b76797",
+        "lines": [
+          1,
+          72
+        ],
+        "declaration": "corCircuitsInf_of",
+        "declaration_line": 68,
+        "reading": "ALGO_runs_of counts only the stepped engine after input preparation. StEngine plus the proved auxiliary interfaces gives one language outside linear-size circuits under either oracle presentation, with infinitely many failing lengths for each coefficient.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/networks/Eight/ViaGrouping/CorENP.lean#L68",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.ENP",
+            "target": "SRC-817e8ae4fcbc4161"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.CorDefs2",
+            "target": "SRC-5ec518f75a9e6a89"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.CorGraph",
+            "target": "SRC-f513f8462bb28243"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "Eight.ViaGrouping.CorENP"
+          ]
+        }
+      },
+      "CircuitLowerBoundStatement": {
+        "id": "SRC-9377412f96d6c3a8",
+        "path": "eth/proof/statements/CircuitLowerBoundStatement.lean",
+        "sha256": "fcc156d20592302b0328964282e950b74b83a7986de155e84396a68efab212da",
+        "git_blob": "83aef5d13266398f7d964123f5cd001e30ee7e10",
+        "lines": [
+          1,
+          192
+        ],
+        "declaration": "HasLinearCircuits",
+        "declaration_line": 114,
+        "reading": "Previously reviewed source of the nonuniform size quantifiers, all sixteen binary gates, missing-wire default and oracle and restart models.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/statements/CircuitLowerBoundStatement.lean#L114",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Computability.TuringMachine.Computable",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": [
+            "Solution",
+            "Wrap.Main",
+            "Wrap.CodingExists",
+            "Wrap.Coding",
+            "CircuitLowerBound.Tab.Frame",
+            "CircuitLowerBound.Tab.Spec",
+            "CircuitLowerBound.Interfaces",
+            "CircuitLowerBound.Defs",
+            "CircuitLowerBoundStatement"
+          ],
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "FromPrinted.GraphDefs",
+            "Consequences.Defs",
+            "CircuitLowerBoundStatement"
+          ]
+        }
+      },
+      "CircuitLowerBoundInfinitelyOftenStatement": {
+        "id": "SRC-284e8bb4e42297f8",
+        "path": "eth/proof/statements/CircuitLowerBoundInfinitelyOftenStatement.lean",
+        "sha256": "c83d9bd473b3ff58773574cfe3ab92de777b56e9a601d4626fe41fb0d0c82e16",
+        "git_blob": "da309a48f6ebdd204d42970d780a7027801b2a0b",
+        "lines": [
+          1,
+          38
+        ],
+        "declaration": "AllDecided",
+        "declaration_line": 36,
+        "reading": "Previously reviewed source of finite realizability at each length and of the for-every-coefficient-and-cutoff conclusion.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/statements/CircuitLowerBoundInfinitelyOftenStatement.lean#L36",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundStatement",
+            "target": "SRC-9377412f96d6c3a8"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits",
+            "FromPrinted.GraphDefs",
+            "Consequences.Defs",
+            "CircuitLowerBoundInfinitelyOftenStatement"
+          ]
+        }
+      },
+      "FromPrinted.Circuits": {
+        "id": "SRC-02c614f7b15551ee",
+        "path": "eth/proof/consequences/FromPrinted/Circuits.lean",
+        "sha256": "3c50429432248df915d9a62e95613d37791edba6174df0612c1bc1d7d62d9aef",
+        "git_blob": "78761b80f8acb5bb0d2555e865432bd2ac87caa9",
+        "lines": [
+          1,
+          131
+        ],
+        "declaration": "circuits",
+        "declaration_line": 129,
+        "reading": "Previously reviewed wrapper applies circuitsFrom to stEngineCounts for ENGINEsplit and exports the three source circuit results.",
+        "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/FromPrinted/Circuits.lean#L129",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.GraphDefs",
+            "target": "SRC-749e19591c04b0a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Count",
+            "target": "SRC-d1c011877bdfca2a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FromPrinted.Sets",
+            "target": "SRC-d8a07f7927c0a64c"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "FromPrinted.Dom",
+            "target": "SRC-be1c9407d315ed8e"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Consequences.Main",
+            "target": "SRC-049cddb5cf1c0451"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.CorGraph",
+            "target": "SRC-f513f8462bb28243"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.CorENP",
+            "target": "SRC-42514019617fac49"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GraphProblems.Host",
+            "target": "SRC-97720e58aaa657d1"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "GraphProblems.SetTM",
+            "target": "SRC-4116c0fcd2b4b27e"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "SplitCount.Sizes",
+            "target": "SRC-0c1601977aec2e32"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "GraphProblems.Color",
+            "target": "SRC-1b2815b6dabc6c24"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "entry_point_paths": {
+          "Solution": null,
+          "FromPrinted.Circuits": [
+            "FromPrinted.Circuits"
+          ]
+        }
+      }
+    },
+    "routes": {
+      "CMP-006": {
+        "scope": "Gate normalization preserves all wires on positive input lengths using the sixteen binary truth tables and a false default. The strict zero-input case needs a separate source of truth values.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-2ca4b98966be557c",
+          "SRC-4b2e89d201d9f645",
+          "SRC-9377412f96d6c3a8",
+          "SRC-99f0a6a599d40171"
+        ]
+      },
+      "CMP-009": {
+        "scope": "At address widths 2 and 4 the same two-gate circuit has codes of 19 and 29 bits. At width 1 a lost address bit changes its Boolean function.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-1a356d471e079cba",
+          "SRC-2ca4b98966be557c",
+          "SRC-fdfb73a78387f93f"
+        ]
+      },
+      "CMP-013": {
+        "scope": "A size bound can absorb finitely many exceptional lengths only when each is representable. The timed machine also pays for the guess, compiler and oracle protocol.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-284e8bb4e42297f8",
+          "SRC-38ffd56955c69b22",
+          "SRC-4444f239d8ae0a7c",
+          "SRC-4b2e89d201d9f645",
+          "SRC-56c44b406dfd85f6",
+          "SRC-817e8ae4fcbc4161"
+        ]
+      },
+      "CMP-015": {
+        "scope": "One finite-alphabet verifier is fixed for each proposed circuit slope, then the table receives its threshold. The oracle and the existential circuit witness are separately supplied.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-1a356d471e079cba",
+          "SRC-32f0fa9b86f02a19",
+          "SRC-817e8ae4fcbc4161",
+          "SRC-b8ea0dc025e8f671",
+          "SRC-bc806e832965b976"
+        ]
+      },
+      "CMP-016": {
+        "scope": "The violation test uses three copies of an assignment circuit and four clauses per gate. Its positive-width earlier-wire requirement matters when realizing it in another gate model.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-06398b5c7a277017",
+          "SRC-14c5220567a79399",
+          "SRC-2ca4b98966be557c",
+          "SRC-8790c0859c4dac0d"
+        ]
+      },
+      "CMP-017": {
+        "scope": "The upstream language in E with a SAT oracle and the nonuniform O(n)-gate comparison use different terms from the local deterministic P versus NP problem.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-02c614f7b15551ee",
+          "SRC-284e8bb4e42297f8",
+          "SRC-42514019617fac49",
+          "SRC-4b2e89d201d9f645",
+          "SRC-69b0f658421372d0",
+          "SRC-9377412f96d6c3a8"
+        ]
+      },
+      "CMP-018": {
+        "scope": "Counting proper k-colorings invokes a bounded-width counting engine at exponent δ/k on nk variables. The circuit-violation reduction uses zero count to read unsatisfiability.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-1a356d471e079cba",
+          "SRC-8a5b0074d8cd3f5b",
+          "SRC-f513f8462bb28243"
+        ]
+      },
+      "CMP-029": {
+        "scope": "The printed corollary provides its counting engine explicitly. The source register follows the dependencies into table, circuit, time and oracle lemmas and records the distinct Solution import path.",
+        "authority_effect": "None",
+        "receipt": "derivations/circuit_lengths.json",
+        "review_note": "derivations/circuit_lengths.md",
+        "source_refs": [
+          "SRC-02c614f7b15551ee",
+          "SRC-06398b5c7a277017",
+          "SRC-14c5220567a79399",
+          "SRC-1a356d471e079cba",
+          "SRC-284e8bb4e42297f8",
+          "SRC-2ca4b98966be557c",
+          "SRC-32f0fa9b86f02a19",
+          "SRC-38ffd56955c69b22",
+          "SRC-42514019617fac49",
+          "SRC-4444f239d8ae0a7c",
+          "SRC-4b2e89d201d9f645",
+          "SRC-56c44b406dfd85f6",
+          "SRC-69b0f658421372d0",
+          "SRC-6db129140764d915",
+          "SRC-752dc9258ecf60a8",
+          "SRC-817e8ae4fcbc4161",
+          "SRC-87762261e5162f90",
+          "SRC-8790c0859c4dac0d",
+          "SRC-8a5b0074d8cd3f5b",
+          "SRC-9377412f96d6c3a8",
+          "SRC-969dd744454090e6",
+          "SRC-99f0a6a599d40171",
+          "SRC-9c65f4d7514c12b6",
+          "SRC-b29ec48a1c6b508c",
+          "SRC-b8ea0dc025e8f671",
+          "SRC-bc806e832965b976",
+          "SRC-f513f8462bb28243",
+          "SRC-fdfb73a78387f93f"
+        ]
+      }
+    },
+    "prior_tableau_readings": {
+      "CircuitLowerBound.Tab.Complete": "SRC-fda6c8037de07999",
+      "CircuitLowerBound.Tab.Frame": "SRC-b34c397236d312a2",
+      "CircuitLowerBound.Tab.Glue": "SRC-9c431a1f2fd249ea",
+      "CircuitLowerBound.Tab.Pack": "SRC-72a35e81e5d92b47",
+      "CircuitLowerBound.Tab.Sound": "SRC-b23dc08be4ebc106",
+      "CircuitLowerBound.Tab.Spec": "SRC-7c844778da92e43a",
+      "CircuitLowerBound.Tab.Table": "SRC-90de09b3c0148f0e"
+    },
+    "circuit_modules_by_entry_point": {
+      "Solution": [
+        "CircuitLowerBound.Defs",
+        "CircuitLowerBound.Interfaces",
+        "CircuitLowerBound.Tab.Frame",
+        "CircuitLowerBound.Tab.Sound",
+        "CircuitLowerBound.Tab.Spec"
+      ],
+      "FromPrinted.Circuits": [
+        "CircuitLowerBound.Alg.Machine",
+        "CircuitLowerBound.Alg.Parse",
+        "CircuitLowerBound.Alg.Time",
+        "CircuitLowerBound.Cert.Sched",
+        "CircuitLowerBound.Cert.TabF",
+        "CircuitLowerBound.Circ.Blocks",
+        "CircuitLowerBound.Circ.Clause",
+        "CircuitLowerBound.Circ.Form",
+        "CircuitLowerBound.Circ.Norm",
+        "CircuitLowerBound.Closed",
+        "CircuitLowerBound.Defs",
+        "CircuitLowerBound.ENP.Restart",
+        "CircuitLowerBound.ENP.Round",
+        "CircuitLowerBound.Inf",
+        "CircuitLowerBound.Interfaces",
+        "CircuitLowerBound.InterfacesPolyT",
+        "CircuitLowerBound.Main",
+        "CircuitLowerBound.Oracle.Machine",
+        "CircuitLowerBound.Oracle.Restart",
+        "CircuitLowerBound.Oracle.Runs",
+        "CircuitLowerBound.Small",
+        "CircuitLowerBound.Tab.Complete",
+        "CircuitLowerBound.Tab.Frame",
+        "CircuitLowerBound.Tab.Glue",
+        "CircuitLowerBound.Tab.Pack",
+        "CircuitLowerBound.Tab.Sound",
+        "CircuitLowerBound.Tab.Spec",
+        "CircuitLowerBound.Tab.Table"
+      ]
+    },
+    "local_sha256": {
+      "derivations/circuit_lengths.md": "a0d973324a8a76d939533c8b6eca948d3b1ccfc6f6bdc12b66e83f6c754b80a8",
+      "code/CircuitLengths.lean": "69d42bcc6fbaa4ff41bffa26c963b7841c4dc4e75e18f999ee5435aeb7086933",
+      "code/circuit_lengths.rs": "1bbb71a789ac8ad47c5cc3b798ce45d789b3e15f396258e48917284f67d895c3",
+      "code/check_circuit_lengths.py": "24706d59f590c42df2ebcffcd7376420803b92aaf031af23d9ac995c9451c183",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "derivations/stack_projection_evidence.json": "a5a38c1b4dc4e3aae008a3dbeae51f78d02b3e2b0908ec385113cea7cbfa8bc4"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.CircuitLengths.constant_accepts": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CircuitLengths.live_empty": [],
+      "ComputationReview.CircuitLengths.zero_impossible": [
+        "propext"
+      ],
+      "ComputationReview.CircuitLengths.positive_circuit": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CircuitLengths.strict_tail_only": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CircuitLengths.absorb_prefix": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CircuitLengths.infinitely_often": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "tests": [
+      "all_single_gate_normalizations",
+      "empty_length_exception",
+      "witness_width_and_suffix"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "69d42bcc6fbaa4ff41bffa26c963b7841c4dc4e75e18f999ee5435aeb7086933",
+    "rust_sha256": "1bbb71a789ac8ad47c5cc3b798ce45d789b3e15f396258e48917284f67d895c3"
+  }
+}

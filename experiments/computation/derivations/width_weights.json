@@ -1,0 +1,1906 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "external_toolchain": "leanprover/lean4:v4.33.1",
+    "package_pins": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "leansearchclient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importgraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    },
+    "modules": {
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Circuits.lean": {
+        "source_id": "SRC-02c614f7b15551ee",
+        "sha256": "3c50429432248df915d9a62e95613d37791edba6174df0612c1bc1d7d62d9aef",
+        "lines": [
+          1,
+          131
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "78761b80f8acb5bb0d2555e865432bd2ac87caa9",
+        "declaration": "circuitsFrom",
+        "scope": "A fitted binary count supports a polynomial-time output function (digits or nonzero). The circuit conclusion consumes the general counting-engine certificate; the adjacent stAlgoRuns lemma stands separately.",
+        "declaration_line": 124,
+        "module": "FromPrinted.Circuits",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.GraphDefs",
+            "target": "SRC-749e19591c04b0a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Count",
+            "target": "SRC-d1c011877bdfca2a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FromPrinted.Sets",
+            "target": "SRC-d8a07f7927c0a64c"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "FromPrinted.Dom",
+            "target": "SRC-be1c9407d315ed8e"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Consequences.Main",
+            "target": "SRC-049cddb5cf1c0451"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.CorGraph",
+            "target": "SRC-f513f8462bb28243"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.CorENP",
+            "target": "SRC-42514019617fac49"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GraphProblems.Host",
+            "target": "SRC-97720e58aaa657d1"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "GraphProblems.SetTM",
+            "target": "SRC-4116c0fcd2b4b27e"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "SplitCount.Sizes",
+            "target": "SRC-0c1601977aec2e32"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "GraphProblems.Color",
+            "target": "SRC-1b2815b6dabc6c24"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Core.lean": {
+        "source_id": "SRC-15b6fd5f3b6510b1",
+        "sha256": "0e068d8e7a40b8188fcbf77cdc4edd0befa774a7516a76871a68a97394f8d4ef",
+        "lines": [
+          1,
+          102
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "babcad3eb55c1294f62f2aa5cc96af9d337947f2",
+        "declaration": "core3_decides",
+        "scope": "Removes the reader from an encoded run; duplicate-free width-three formula codes have a polynomial size bound. Reconstructs the polynomial-time step certificate for the unwrapped core.",
+        "declaration_line": 69,
+        "module": "FromPrinted.Core",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.SatDefs",
+            "target": "SRC-313fdb5851239926"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Printed.End",
+            "target": "SRC-f8446d1b6bf2403e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Printed.Count",
+            "target": "SRC-db15058c7e832075"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Enumerate.Enumeration",
+            "target": "SRC-a0873951fd54ac01"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Exits.Poly",
+            "target": "SRC-f48be61ee052f1c9"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Count.lean": {
+        "source_id": "SRC-d1c011877bdfca2a",
+        "sha256": "af7d873aa369aff34b1e52d763c4b81d5936d81f7081b73148ac03102bdef942",
+        "lines": [
+          1,
+          184
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f0f41f412e9b7c05db99f9b09e67056b06711404",
+        "declaration": "stStepOne",
+        "scope": "Binds the priced grouping calculation and the empty-formula branch to the actual level and clique machine, then the free-variable factor. It separately proves a polynomial step bound and tape simulation.",
+        "declaration_line": 75,
+        "module": "FromPrinted.Count",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.CountDefs",
+            "target": "SRC-c2209959451b1ef9"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Printed.End",
+            "target": "SRC-f8446d1b6bf2403e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitCount.StepOne",
+            "target": "SRC-a44564ad3db83c1d"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitCount.Main",
+            "target": "SRC-eab7e66bf3261988"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitCount.Tree",
+            "target": "SRC-dea3663cd68a5ea6"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SplitCount.Suffices",
+            "target": "SRC-08991d9971549875"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SplitCount.Cert",
+            "target": "SRC-aca3718df926f2e0"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "SplitCount.Host",
+            "target": "SRC-9904fbfde66cf51d"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "CountKSat.Host",
+            "target": "SRC-c8c92a8144fe309e"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "CountKSat.EndLemmas",
+            "target": "SRC-f2d36a77650bd420"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 22,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/CountDefs.lean": {
+        "source_id": "SRC-c2209959451b1ef9",
+        "sha256": "1b0c82084dcbc1d9c8ab0e07f7547e7b1893d86508a906312b24d41d53e2601a",
+        "lines": [
+          1,
+          160
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "089a30f54b177c8635530b6b221dce25838a0f2f",
+        "declaration": "StCountIsNetworkMachine",
+        "scope": "The printed counter has an explicit empty-formula return and combines occurrence-only counts with free-variable multiplicity. It records the query unit, memory requirement and n+1-bit output.",
+        "declaration_line": 86,
+        "module": "FromPrinted.CountDefs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Dom.lean": {
+        "source_id": "SRC-be1c9407d315ed8e",
+        "sha256": "d121a71bf16d48fc6881a93dbc4b03b7342d859caf2793e9643f3f2b3b0131a5",
+        "lines": [
+          1,
+          99
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "11f574ee35205fa1e1034f68ea002aba12c17fab",
+        "declaration": "stDominatingCounted",
+        "scope": "The width cutoff and each fixed-weight leaf counter receive half the exponent. A bounded-depth stack and bounded partial sums permit the counting walk to add leaf counts exactly.",
+        "declaration_line": 41,
+        "module": "FromPrinted.Dom",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.GraphDefs",
+            "target": "SRC-749e19591c04b0a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Sets",
+            "target": "SRC-d8a07f7927c0a64c"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Consequences.Dom",
+            "target": "SRC-502ecdc6e7ca5954"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitCount.Sizes",
+            "target": "SRC-0c1601977aec2e32"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "GraphProblems.Cert",
+            "target": "SRC-6c6e535900e946a9"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GraphProblems.DomTree",
+            "target": "SRC-095a259afc8c51b0"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/FreeCode.lean": {
+        "source_id": "SRC-783ddf829aa7833b",
+        "sha256": "050c8619edfaf9d059cf3b8debb91ab7433c2f0c7014aa874b654c5b770d0e54",
+        "lines": [
+          1,
+          122
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "204aac743bd1a582108edb236fd6f52a9eab172a",
+        "declaration": "allZeroRandomized",
+        "scope": "Uses a width-independent polynomial reader for the named deterministic machines. The randomized rate comparison follows by inclusion of deterministic algorithms, for each allowed nonnegative error.",
+        "declaration_line": 117,
+        "module": "FromPrinted.FreeCode",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.SatDefs",
+            "target": "SRC-313fdb5851239926"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Core",
+            "target": "SRC-15b6fd5f3b6510b1"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FreeCode.Reader",
+            "target": "SRC-6f30a5fe721942f3"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "FreeCode.ReaderCert",
+            "target": "SRC-50637cb6002714cd"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "FreeCode.Random",
+            "target": "SRC-88067923bbb39c2f"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "FreeCode.Tied",
+            "target": "SRC-c28df9ebb3a25c5d"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "FreeCode.Main",
+            "target": "SRC-ded6e56eb46057c0"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "SplitSat.Walk",
+            "target": "SRC-18c3268c84b7e8ec"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "SplitSat.Cert",
+            "target": "SRC-962341119c38b68b"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "SplitSat.Main",
+            "target": "SRC-7d21b1df67fa7362"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Poly.Sparsify",
+            "target": "SRC-0f10177db3306f8c"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/GraphDefs.lean": {
+        "source_id": "SRC-749e19591c04b0a8",
+        "sha256": "d71856f941cae569ca8233aaf46544e14fbcc2a6642c55bf5ebb395db55aa86f",
+        "lines": [
+          1,
+          103
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "5973ad3631d752fdc9d8290685eba384f14e6095",
+        "declaration": "StColoringsCounted",
+        "scope": "Declares graph counts and postprocessing for graph decisions, including the nk+1-bit output for labeled proper colorings. The named unsatisfiability machine’s run is a separate statement beside the circuit-bound argument.",
+        "declaration_line": 57,
+        "module": "FromPrinted.GraphDefs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.CountDefs",
+            "target": "SRC-c2209959451b1ef9"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Consequences.Defs",
+            "target": "SRC-ccf2be33cc255e56"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Sat3Graph.lean": {
+        "source_id": "SRC-2baab2572750e945",
+        "sha256": "04b58a94c1e8d8fc2b215eee9092497c99cbb3dad7bd2d7d12240729e8a44173",
+        "lines": [
+          1,
+          107
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "b507f5d0b908d5c078a2afeb4dba60c83a843d46",
+        "declaration": "stWithThreeSatMachine",
+        "scope": "Chooses one 3-SAT exponent δ/(2Q) for the five graph deciders, Q=a+1+3(w−3)+2k with natural subtraction in w. Hosting spends further slack; the explicit size-gate family uses a=6.",
+        "declaration_line": 51,
+        "module": "FromPrinted.Sat3Graph",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.SatDefs",
+            "target": "SRC-313fdb5851239926"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Core",
+            "target": "SRC-15b6fd5f3b6510b1"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SizeCircuit.CircuitDefs",
+            "target": "SRC-161220ad8fdb5ac5"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Sat3Graph.Sets",
+            "target": "SRC-ddb51329347d5fe6"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Sat3Graph.Dominating",
+            "target": "SRC-2622ecb29494e995"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Sat3Graph.Coloring",
+            "target": "SRC-a8ef60cdcc581b70"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Sat3Graph.Cert",
+            "target": "SRC-0c2a906147a717c7"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Sat3Graph.Host",
+            "target": "SRC-69630042a8a9dc1b"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Sat3Graph.Main",
+            "target": "SRC-330af3bb35fcb59b"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "SizeCircuit.Circuit",
+            "target": "SRC-f68b902446ba66ec"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "SizeCircuit.Cert",
+            "target": "SRC-fb78bdb7b50047bf"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Complement.Readers",
+            "target": "SRC-3a44f3280886994e"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "GraphProblems.DomTree",
+            "target": "SRC-095a259afc8c51b0"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/SatDefs.lean": {
+        "source_id": "SRC-313fdb5851239926",
+        "sha256": "1ddae8fb3f876f9fb16fc5275d0c6a194c324ea78b3dfe6dda3bbf59439f6be0",
+        "lines": [
+          1,
+          266
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "7e570b5ce3dd8719965b52f5995ff31e05119d22",
+        "declaration": "StCore3Eq",
+        "scope": "Names the early-return Printed.SAT core, its own reader and the corresponding graph, free-code and tautology statements. The parameter τ of sparsification is distinct from a service price.",
+        "declaration_line": 59,
+        "module": "FromPrinted.SatDefs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Consequences.Defs",
+            "target": "SRC-ccf2be33cc255e56"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Sets.lean": {
+        "source_id": "SRC-d8a07f7927c0a64c",
+        "sha256": "370fa2f4dcf0085bc73884d4e0d58f17dbbac68938c099806e7d852d31ab1775",
+        "lines": [
+          1,
+          80
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ed61ed167962b6201328ef401c4012be11ec9339",
+        "declaration": "stColoringsCounted",
+        "scope": "The fixed-weight routine counts named sizes for independent sets, cliques and vertex covers. The coloring branch instead counts the satisfying assignments of the one-hot formula and returns a word of nk+1 bits.",
+        "declaration_line": 75,
+        "module": "FromPrinted.Sets",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.GraphDefs",
+            "target": "SRC-749e19591c04b0a8"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Count",
+            "target": "SRC-d1c011877bdfca2a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Consequences.Sets",
+            "target": "SRC-e8b67274578a7b6b"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SizeCircuit.Main",
+            "target": "SRC-c9f0b9afba06d7d9"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Complement.Readers",
+            "target": "SRC-3a44f3280886994e"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.CorGraph",
+            "target": "SRC-f513f8462bb28243"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "GraphProblems.Cert",
+            "target": "SRC-6c6e535900e946a9"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "GraphProblems.SetTM",
+            "target": "SRC-4116c0fcd2b4b27e"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/SplitSat.lean": {
+        "source_id": "SRC-c6a2b45610e10dd9",
+        "sha256": "575df9424aeef9db1795cc991228f00612732148b53a8f70b26f2e6b01d8c963",
+        "lines": [
+          1,
+          110
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "fc2920b219dee0d8432ebbd531a50194becca817",
+        "declaration": "eth_and_seth_false",
+        "scope": "At width three uses the printed algorithm directly and at larger widths uses the sparsification reduction. Each host proof spends positive exponent slack; the final supremum is for the package’s specified rates.",
+        "declaration_line": 106,
+        "module": "FromPrinted.SplitSat",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.SatDefs",
+            "target": "SRC-313fdb5851239926"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Core",
+            "target": "SRC-15b6fd5f3b6510b1"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Printed.End",
+            "target": "SRC-f8446d1b6bf2403e"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitSat.Simulate",
+            "target": "SRC-842247249f2a690b"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitSat.Main",
+            "target": "SRC-7d21b1df67fa7362"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "WidthK.Top.EndLemmas",
+            "target": "SRC-3d0360b52e354f6e"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FromPrinted/Verifier.lean": {
+        "source_id": "SRC-3667b91294f596f3",
+        "sha256": "45425a81f05d0666a79013a13dae1c2063c374824333af216e0be3e9018b0798",
+        "lines": [
+          1,
+          85
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "6cf8138991fbbf39fdf1c6335e1410d9a5d67042",
+        "declaration": "nsethFrom",
+        "scope": "The wrapper discards its witness and tests the complement of satisfiability on a paired code. The final implication retrieves the decider and step certificate from the tuple before applying the generic verifier theorem.",
+        "declaration_line": 72,
+        "module": "FromPrinted.Verifier",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FromPrinted.SatDefs",
+            "target": "SRC-313fdb5851239926"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FromPrinted.Core",
+            "target": "SRC-15b6fd5f3b6510b1"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FromPrinted.SplitSat",
+            "target": "SRC-c6a2b45610e10dd9"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.CorNSETH",
+            "target": "SRC-e2c52c6a448317ba"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/PrintedOrder/AddUp.lean": {
+        "source_id": "SRC-26d8e581df667284",
+        "sha256": "b6f65751302286393a343d5a7fa03799a58adf63f8a7311856dbdb68526cf52e",
+        "lines": [
+          1,
+          133
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "be47605590873df8a73623647772d4299a935f7c",
+        "declaration": "treeAddsUpFrom",
+        "scope": "Takes the disjoint union of finite sets of accepted assignments. Coverage and disjointness pass through the split and root normalization; count additivity is valid at every cut depth.",
+        "declaration_line": 100,
+        "module": "PrintedOrder.AddUp",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PrintedOrder.Defs",
+            "target": "SRC-250410142d2c1b87"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitCount.Disjoint",
+            "target": "SRC-9f35e10b9dc9d4f1"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitCount.Tree",
+            "target": "SRC-dea3663cd68a5ea6"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SparsificationLemma.One",
+            "target": "SRC-372e68dce42209b5"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/PrintedOrder/Close.lean": {
+        "source_id": "SRC-94ac505c89bd6c7c",
+        "sha256": "7029250e395b394e23408b31c0c71fe3b6734702ef1dc290bef9abf3fe03dc56",
+        "lines": [
+          1,
+          28
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "22cf6e2d10ae8c13fd290fc9681653b1f8b57980",
+        "declaration": "countRateFromBoundInN",
+        "scope": "Applies the proven Theorem D(b) bound to the Theorem C implication. The resulting 1/20 logarithmic exponent follows a different proof route from the printed appendix sketch.",
+        "declaration_line": 26,
+        "module": "PrintedOrder.Close",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PrintedOrder.Defs",
+            "target": "SRC-250410142d2c1b87"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ThmCount.Main",
+            "target": "SRC-df0503997c166b3e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "RecursionWithPieces.Forms",
+            "target": "SRC-35612440ece3a37a"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/PrintedOrder/Counting.lean": {
+        "source_id": "SRC-e0b29a1f8640f785",
+        "sha256": "d93a61a8c481b165c3101a8daeb98b7dfae2531e964f25a02236b6d638609213",
+        "lines": [
+          1,
+          133
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "b2dc49b4d63dc9e7a47e70f783f4ad06581768f4",
+        "declaration": "countingCorollary",
+        "scope": "Uses only the numerical tree bounds from one route and explicitly reinstates the sum proved from disjointness. Chooses the level, produces n+1 output bits and absorbs simulation overhead at half the exponent.",
+        "declaration_line": 131,
+        "module": "PrintedOrder.Counting",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PrintedOrder.Defs",
+            "target": "SRC-250410142d2c1b87"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "PrintedOrder.AddUp",
+            "target": "SRC-26d8e581df667284"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitCount.Main",
+            "target": "SRC-eab7e66bf3261988"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitCount.Tree",
+            "target": "SRC-dea3663cd68a5ea6"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitCount.Cert",
+            "target": "SRC-aca3718df926f2e0"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SplitCount.Host",
+            "target": "SRC-9904fbfde66cf51d"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Thresholds",
+            "target": "SRC-0d465d512c2209ce"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "CountKSat.ProgC",
+            "target": "SRC-abb8bda974ff5b29"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "CountKSat.StepCount",
+            "target": "SRC-1fbc0616eaed75b8"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "CountKSat.Host",
+            "target": "SRC-c8c92a8144fe309e"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "CountKSat.EndLemmas",
+            "target": "SRC-f2d36a77650bd420"
+          },
+          {
+            "line": 22,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Alg",
+            "target": "SRC-afff20da4a53a405"
+          },
+          {
+            "line": 23,
+            "qualifier": "",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 24,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 25,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/PrintedOrder/Deciding.lean": {
+        "source_id": "SRC-8d535446bed46e87",
+        "sha256": "bfa735ca422571f0455a3bd73f29bc677049eea6bcf5067369c737d22950c14a",
+        "lines": [
+          1,
+          90
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f4f5501f21000aa113cf510be6ecf4518d8f8cfc",
+        "declaration": "stThreeSatFamily",
+        "scope": "Uses classical choice for levels and thresholds indexed by every positive real exponent, applying the host at half the target rate. Separates width three from k greater than three in the final rate statement.",
+        "declaration_line": 41,
+        "module": "PrintedOrder.Deciding",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PrintedOrder.Defs",
+            "target": "SRC-250410142d2c1b87"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Main",
+            "target": "SRC-7d21b1df67fa7362"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Procedure",
+            "target": "SRC-642682312983d629"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitSat.Simulate",
+            "target": "SRC-842247249f2a690b"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "WidthK.Top.EndLemmas",
+            "target": "SRC-3d0360b52e354f6e"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/PrintedOrder/Defs.lean": {
+        "source_id": "SRC-250410142d2c1b87",
+        "sha256": "9b34987e51efb5f67165e6e1ff3d313fd94f9ec536d8b65827fe80184d3c4569",
+        "lines": [
+          1,
+          142
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f99709447fc0b85b752e843b9219d6ce640f6bd6",
+        "declaration": "StAddUp",
+        "scope": "Separates pairwise disjointness, coverage, root normalization and equality of counts from leaf and stack resource bounds. The decision-family, tape-host and count-rate statements name distinct obligations.",
+        "declaration_line": 63,
+        "module": "PrintedOrder.Defs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ThmCount.Defs",
+            "target": "SRC-9a13380d5e31f349"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Ask.lean": {
+        "source_id": "SRC-4c9e0d97b3b496a3",
+        "sha256": "4d81e813b7fdd6759bf89515b2f0756a1bc7c8fe541c6d34428e6666980a9ae3",
+        "lines": [
+          1,
+          78
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ca9e8a8c106544c312458ae495f161b880d6190d",
+        "declaration": "stAskSized",
+        "scope": "Adds a size-testing circuit on the original bits, deduplicates and reduces width. N ≤ (a + 1 + B)(n + 1) bounds the solver exponent. Nonzero original weight-s count is the acceptance condition.",
+        "declaration_line": 44,
+        "module": "Sat3Graph.Ask",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Sat3Graph.Split",
+            "target": "SRC-ec8d6260dc591c6a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SizeCircuit.Gamma",
+            "target": "SRC-296bbe0e49b845d9"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SizeCircuit.Sized",
+            "target": "SRC-5d0bed981e659fae"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Cert.lean": {
+        "source_id": "SRC-0c2a906147a717c7",
+        "sha256": "3686c58afec94d687df08e39766200521ba7df146c17f10075d8c2176a153a3f",
+        "lines": [
+          1,
+          74
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ed5725c54899536a06b97fc4f359166336cc230c",
+        "declaration": "stCert_of",
+        "scope": "Polynomial-time implementation of the graph and coloring readers, cardinality circuit, width conversion, and dominating-set walk composes with the solver step certificate.",
+        "declaration_line": 63,
+        "module": "Sat3Graph.Cert",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SizeCircuit.SizedCert",
+            "target": "SRC-6a93d5f7f311d4df"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GraphProblems.Cert",
+            "target": "SRC-6c6e535900e946a9"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Walk",
+            "target": "SRC-dda803184d1a5d4c"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Coloring.lean": {
+        "source_id": "SRC-a8ef60cdcc581b70",
+        "sha256": "f4bc371fa4d73e76a928492268310690b3ae11ed60d510468f9f0a5cad58f868",
+        "lines": [
+          1,
+          89
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "d980a6e6a3ce435e54619edbd9da0bb4c92cf731",
+        "declaration": "stColoring",
+        "scope": "One positive k-clause per vertex requires up to k−3 fresh variables. All other clauses are binary. For k ≥ 3, (2k−3)n variables suffice, and a decision reply tests existence of a coloring.",
+        "declaration_line": 56,
+        "module": "Sat3Graph.Coloring",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Sat3Graph.Split",
+            "target": "SRC-ec8d6260dc591c6a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GraphProblems.Color",
+            "target": "SRC-1b2815b6dabc6c24"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Defs.lean": {
+        "source_id": "SRC-ab32f751c4ec1f23",
+        "sha256": "e48e4f9200a7d6e7466a8163221de069cfa7553eabd4c0a497e9a89023945878",
+        "lines": [
+          1,
+          123
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "6e6a880ccb34b063727ccc8ad187c2c55840aa2f",
+        "declaration": "StAskSized",
+        "scope": "Separates the five graph decisions, the source solver, unary size, permissible input s ≤ n, the polynomial step certificate and the tape simulation. Initial mapIn translations consume no abstract machine step.",
+        "declaration_line": 63,
+        "module": "Sat3Graph.Defs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SizeCircuit.Defs",
+            "target": "SRC-774224cbbdfe7046"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Complement.Defs",
+            "target": "SRC-2dae4332ec825b76"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "GraphProblems.SetTM",
+            "target": "SRC-4116c0fcd2b4b27e"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "GraphProblems.ColorTM",
+            "target": "SRC-c1eaf2b32fe531ab"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Dominating.lean": {
+        "source_id": "SRC-2622ecb29494e995",
+        "sha256": "5508f3e63bb2ba584abceaa536c35ebb705f00e6405d9011a796a606f98451e1",
+        "lines": [
+          1,
+          164
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f4877025fd544887d580157e0a9afec16d92beff",
+        "declaration": "stDominating",
+        "scope": "At most 2^(δn/2) leaves of at most 3n clauses each cost O(2^(δn/2)). The walk reads existence from a nonnegative sum. It also bounds stack depth and encoded node size.",
+        "declaration_line": 75,
+        "module": "Sat3Graph.Dominating",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Sat3Graph.Ask",
+            "target": "SRC-4c9e0d97b3b496a3"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Sizes",
+            "target": "SRC-3017045f20d9df60"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Host.lean": {
+        "source_id": "SRC-69630042a8a9dc1b",
+        "sha256": "9256fc4e4e62ca127e64adf6a1351029a8625c939c6b8a799e735a925575f1ff",
+        "lines": [
+          1,
+          138
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "c265e98b603cd4917b24e4da1348edf6d9666988",
+        "declaration": "outputs_of_simulates",
+        "scope": "From code length ≤ 2(n+2)^2 and polynomial-size states the polynomial overhead in the finite-alphabet tape simulation consumes δ/2 of the exponent.",
+        "declaration_line": 67,
+        "module": "Sat3Graph.Host",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Simulate",
+            "target": "SRC-842247249f2a690b"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Main.lean": {
+        "source_id": "SRC-330af3bb35fcb59b",
+        "sha256": "ba3b66a02fda1ff17832a60dc68e693a15c41db60f3fda409f1c680a9ac6f941",
+        "lines": [
+          1,
+          48
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "25430174313c3258877de89140e3191b78532629",
+        "declaration": "stSets",
+        "scope": "Supplies the concrete complement readers and independent-set terms. The final accessor of a hosted tuple uses its finite alphabets, output and time and drops its explicit simulation component.",
+        "declaration_line": 36,
+        "module": "Sat3Graph.Main",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SizeCircuit.CircuitDefs",
+            "target": "SRC-161220ad8fdb5ac5"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Sat3Graph.Sets",
+            "target": "SRC-ddb51329347d5fe6"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Sat3Graph.Dominating",
+            "target": "SRC-2622ecb29494e995"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Sat3Graph.Coloring",
+            "target": "SRC-a8ef60cdcc581b70"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Sat3Graph.Cert",
+            "target": "SRC-0c2a906147a717c7"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Sat3Graph.Host",
+            "target": "SRC-69630042a8a9dc1b"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "SizeCircuit.Circuit",
+            "target": "SRC-f68b902446ba66ec"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "SizeCircuit.Cert",
+            "target": "SRC-fb78bdb7b50047bf"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Complement.Readers",
+            "target": "SRC-3a44f3280886994e"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "SplitSat.Procedure",
+            "target": "SRC-642682312983d629"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "GraphProblems.DomTree",
+            "target": "SRC-095a259afc8c51b0"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Sets.lean": {
+        "source_id": "SRC-ddb51329347d5fe6",
+        "sha256": "55eb1d0985cfd4cb1e8a8ad7abaef1715c994fb2403ff078e776bdb6735ceaf1",
+        "lines": [
+          1,
+          63
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "a4e144bbceab3205837deda340c62b6cd05da837",
+        "declaration": "stSets_of",
+        "scope": "Uses width-two independent-set formulas for the graph and its complement, or replaces s with n−s. Closure under subsets or supersets converts an exact-size test to the named threshold decisions.",
+        "declaration_line": 52,
+        "module": "Sat3Graph.Sets",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Sat3Graph.Ask",
+            "target": "SRC-4c9e0d97b3b496a3"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GraphProblems.Sets",
+            "target": "SRC-8ab7583211c39947"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GraphProblems.Read",
+            "target": "SRC-f486f5656c0edacf"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/Sat3Graph/Split.lean": {
+        "source_id": "SRC-ec8d6260dc591c6a",
+        "sha256": "f7e460fa98afae8595946167f68b331d8bb42e2d9de5a3d041bacaf4a7f801a3",
+        "lines": [
+          1,
+          121
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "27842e408b2c93be671a450e4517e6d8df697bab",
+        "declaration": "splitN_spec",
+        "scope": "Gives well-shaped duplicate-free output and satisfiability equivalence. Fresh counts add over concatenation and do not increase after clause deduplication. Converts linear variable growth to a changed exponential rate.",
+        "declaration_line": 38,
+        "module": "Sat3Graph.Split",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Sat3Graph.Defs",
+            "target": "SRC-ab32f751c4ec1f23"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SizeCircuit.General",
+            "target": "SRC-8e929d8a47c0dcd5"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/SplitCount/Width.lean": {
+        "source_id": "SRC-ec355734f80de878",
+        "sha256": "82d1cd34fceb097ed1027229c49e4df8c7a5c7b90adf196bd21044a952fc8173",
+        "lines": [
+          1,
+          52
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "173a84d05cd35bf307564bdbc0b4b3d7352428c1",
+        "declaration": "stStepThree",
+        "scope": "Converts the finite-index count preservation theorem to the unary program input. Its width, old and fresh index range, absence of repeated clauses, clause bound and total count are separate fields.",
+        "declaration_line": 35,
+        "module": "SplitCount.Width",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Occ.Main",
+            "target": "SRC-b0c8758960018bc7"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/SplitSat/Leaf.lean": {
+        "source_id": "SRC-f2db1a44e73f6c12",
+        "sha256": "546ed15c631eae76b9841ad12ca6405196fef8574a3fc492c39f629a5f52ac84",
+        "lines": [
+          1,
+          88
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "4ac4f17cc3a1498b2c13ebe65ae0ea850a88efe5",
+        "declaration": "satisfiable_widthReduce",
+        "scope": "The decision proof uses restriction and existence of an extension, dropping the uniqueness witness. An O(n)-clause bound at fixed width bounds the number of new variables at a leaf.",
+        "declaration_line": 57,
+        "module": "SplitSat.Leaf",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/networks/Eight/Cor/Width.lean": {
+        "source_id": "SRC-a131a0ae17c7d430",
+        "sha256": "cd0835126e80ab78648d75b92b4feaa54240f1d3f003850199f35ee91487b345",
+        "lines": [
+          1,
+          418
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "c9d491aa917a1a21336fbe5893b5319e9715a7d4",
+        "declaration": "numSat_widthReduce",
+        "scope": "Restriction recovers a satisfying old assignment. Fresh disjoint variables give extension; exhausting exactly the allocated variables gives uniqueness. A finite-cardinality bijection proves total count preservation.",
+        "declaration_line": 388,
+        "module": "Eight.Cor.Width",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.WidthDefs",
+            "target": "SRC-29dbc918e8938283"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/networks/Eight/Cor/WidthDefs.lean": {
+        "source_id": "SRC-29dbc918e8938283",
+        "sha256": "b825acbcde0dd85afc32bfc776469a9a96108cc462150972f95207c3bb86b650",
+        "lines": [
+          1,
+          113
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f95339611c67ac3dcbba58004de6f44e1f0156dc",
+        "declaration": "StExtend",
+        "scope": "Allocates precisely length−3 fresh variables per long clause. Three clauses force each bit to the OR of the first two current literals. Allocations are disjoint and the final clause list is deduplicated.",
+        "declaration_line": 100,
+        "module": "Eight.Cor.WidthDefs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatStatement",
+            "target": "SRC-2fa515663e2975cb"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.Dedup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.FinRange",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/networks/Eight/Cor/WidthProg.lean": {
+        "source_id": "SRC-61fe6415bcb1966e",
+        "sha256": "060b7cde7292fb5b49aa88623662cd2b713dbb866c9144fa239fe3ecc3c3bc05",
+        "lines": [
+          1,
+          159
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "37495dc5f80cae7fd8b162c2b635a747eed69dad",
+        "declaration": "cntN_splitN",
+        "scope": "The nonrecursive listed gates equal the recursive split on sufficient input. Renaming finite indices commutes with splitting, supplying the same count for natural indices. Unary fresh supply supports a polynomial-time certificate.",
+        "declaration_line": 155,
+        "module": "Eight.Cor.WidthProg",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.Width",
+            "target": "SRC-a131a0ae17c7d430"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      }
+    },
+    "local_sha256": {
+      "code/WidthWeights.lean": "0c52aa863092815b6ac950e21322ea8befabcfe7205d70096316ac1cc986d866",
+      "code/width_weights.rs": "1d68e042b1eeb7a94fe3638eb06d3977f420f97efbd6f1ee98f0fc51bb3bbf24",
+      "derivations/width_weights.md": "1172527a04e458fa71b4e255e541854329b236b1f0d9b832069ed710b3240deb",
+      "code/check_width_weights.py": "811931f52dab31f9201517e81085115cb3b282be958c3ec0ba740101fcc0277b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "axioms_by_declaration": {
+      "ComputationReview.WidthWeights.forced_iff": [],
+      "ComputationReview.WidthWeights.chain_iff": [
+        "propext"
+      ],
+      "ComputationReview.WidthWeights.aux_seen": [
+        "propext"
+      ],
+      "ComputationReview.WidthWeights.aux_after_zeros": [
+        "propext"
+      ],
+      "ComputationReview.WidthWeights.first_middle_mark": [
+        "propext"
+      ],
+      "ComputationReview.WidthWeights.last_two_only": [
+        "propext"
+      ],
+      "ComputationReview.WidthWeights.triangle_needs_extra": []
+    },
+    "rust_tests": [
+      "a_triangle_excludes_every_expanded_assignment_of_weight_three",
+      "every_original_assignment_has_its_predicted_extensions"
+    ],
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

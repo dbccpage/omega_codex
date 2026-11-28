@@ -1,0 +1,193 @@
+# Computation research DAG
+
+AuthorityEffect None
+
+This map traces proposed steps from a supplied U0 occurrence and witnessed irreflexive relation through binary naming, rewriting, machines, complexity, multiway histories and quantum computation to program meaning and physical interpretation.
+
+The [248-file computation catalog](../../computation_file_catalog.jsonl) records the initial selection. The graph is in [computation_dag.json](computation_dag.json). The numbered cards in [derivations](derivations) use the five claim fields from the main atlas. All nodes are open review obligations. Incoming edges distinguish proposed research prerequisites from comparisons. Any later proof edge needs its exact jointly required premises.
+
+## Which information must the next step retain?
+
+Jeremy H. Carroll’s projection paper gives the DAG a test at every proposed step that forgets something. Specify the allowed inputs, what gets recorded, and the next question. If two inputs give the same record and different answers, keeping that record prevents exact recovery. When the answer is determined, its computation still has to be priced. [Projection paper and applications from binary naming to quantum measurement](derivations/projection_obstruction.md)
+
+| Retained record | Next question | Checked example |
+| --- | --- | --- |
+| All pairwise edge distributions | Can every edge have differently tagged ends? | [Path and triangle](derivations/edge_reports.md) |
+| Two grid bandwidths | Which network is cheaper? What is the signed term? | [Equal costs, opposite signs](derivations/grid_patterns.md) |
+| Payload after witness removal | Does it determine the verifier answer and the original wire length? | [Witness framing and erasure](derivations/witness_payload.md) |
+| One visible pole bit | Which sign did the original completion have? | [Five legal Fano completions](derivations/fano_section.md) |
+| A set of three clauses | How many equality tests touch the middle position on the tape? | [Twelve formula spellings](derivations/network_encodings.md) |
+
+An earlier-wire rule leaves no legal first gate on the empty input. This single length changes whether the constant-true language has an all-length linear circuit bound. [Source terms, proof and two package entry points](derivations/circuit_lengths.md)
+
+Two threshold cuts hide a descent in one numerical input, while all Boolean inputs suffice to certify a comparator network. [Two questions about threshold projections](derivations/sorting_thresholds.md)
+
+A counting branch can give the right total while losing one assignment and duplicating another. [Singleton tests and the 151 ETH consequence files](derivations/leaf_multiplicity.md)
+
+A report shared by valid and invalid proposals must stay unresolved under two-sided soundness. The remaining reports may still be decidable. [Engine verdicts and DER-189](derivations/report_verdicts.md)
+
+Fixing vertex zero makes a directed tour count once in every field. [Formal edge coefficients and the external Hamiltonian witness](derivations/rooted_tours.md)
+
+The Petersen assembly has exactly two models. Reversing between them one port at a time requires at least six simultaneous violations. [Counting and reversal costs](derivations/reversal_costs.md)
+
+Two SAT formulas with the same truth function and width declaration can send the counting machine down different branches. [Clause width and the two time bounds](derivations/width_regime.md)
+
+Checking for a mark among all eight three-bit oracle addresses costs at least 32 tape transitions on the empty table. [What an oracle query costs](derivations/oracle_costs.md)
+
+## Reading and evidence
+
+Look up a local computation node in the frozen master DAG with the [typed source links](derivations/guide_routes.md). The [counting and phase derivation](derivations/phase_count.md) follows one of those links through its actual Lean statements. The [witness-mark derivation](derivations/witness_marks.md) follows a clocked reduction and counts exactly what happens when the compiler repeats a report.
+
+The [OpenAI overview review](derivations/openai_overview.md) maps all 375 families and 730 manuscript links against both earlier lists. The [searchable table](derivations/openai_overview.tsv) exposes 117 families absent from both. Nine selected manuscripts connect to specific local questions about naming, termination, observation, witness recovery, randomness, quantum queries and physical readout.
+
+The [114-row paper index review](derivations/paper_routing.md) links its recommendations to local nodes, credited manuscripts and pinned OpenAI scope documents. All 161 source files inventoried under the original computation directory now have full readings. The [dated package comparison](derivations/computation_package_versions.md) also reviews the eleven changed versions. The later [Google collection](derivations/google_cogentic_review.md) keeps its own page-by-page coverage.
+
+[source_inventory.jsonl](source_inventory.jsonl) covers the seven requested source roots, the 248 local computation-catalog entries, the separate 248 OpenAI formalization scope documents, and the foundational and schema sources. Each record binds the local bytes and records its source revision where available. Cite modified and untracked files by their recorded hash. The absolute source checkout is recorded in the graph. When files move or change, the inventory can bind an exact local copy. The `snapshot_recovery` entries retain the original location and the matching Git blob. This worktree holds the new local artifacts. For source files that moved after intake, the inventory can name a hash-identical local checkout or an exact blob at a specific Git revision. The validator and source viewer restore missing blob-backed files into a temporary cache. Before a standalone replay on a cleared cache, run `python -B experiments/computation/code/restore_snapshot.py`. The cache can be rebuilt from the two recorded local repositories.
+
+Full semantic reading remains pending. Inventorying or displaying a file does not mark it reviewed. Each review needs full-file coverage, exact statement spans, imports, counterexamples and unresolved questions. Binary artifacts need format-specific inspection. Generated artifacts stay in the queue because the request covers every file.
+
+External author, license and notice records accompany each imported result. Preserve their wording and credit and record reconstructed changes separately. All source claims and local claims carry AuthorityEffect None throughout this investigation.
+
+## Local commands
+
+Run python experiments/computation/code/review_corpus.py validate from the worktree root to check the graph and pointers.
+
+Run the same script with queue to list pending files.
+
+Run it with show --source SRC_ID --start 1 --count 120 to display a source span after checking its hash.
+
+The validator checks graph structure, pointers and the original SHA-256 of every inventoried source. Mathematical review remains separate. The [foundation review](derivations/foundation_terms.md) records the terms for relative readout, gates, rewriting and binary coding. Its [verification record](derivations/foundation_evidence.json) binds 14 existing Lean module receipts and three local controls. Each affected card names its remaining obligation.
+
+## Order of work
+
+Begin with CMP-000 through CMP-004. Read U0, relation laws and pointing extraction together. Record all uses of carrier supply, single-orbit coverage, decidability and Prop-to-Type extraction. Continue through gates, supply, rewriting and continuation before machines and complexity.
+
+The VP/VNP and ETH branches require separate model and import reviews. CMP-021 requires a precise Ruliad definition. CMP-026 requires a calibrated physical interpretation and performed observations. CMP-027 specifies engine continuation and completion.
+
+Use pinned root toolchains for eventual formal/code checks. Rust research belongs in code here, with source/parity receipts linked on the cards. The dedicated computation crate and its integration remain design work for the relevant slice.
+
+## Google Cogentic papers
+
+The [ten-paper review](derivations/google_cogentic_review.md) links each paper to a local obligation, records authorship and concurrent work, and checks a correction to Lemma 8 of the convex-games paper. The [release manifest](sources/google_cogentic_release.json) binds the original PDFs and READMEs to one upstream revision.
+
+## External ETH and VP/VNP
+
+The [comparison of counting terms](derivations/external_complexity.md) traces each published Solution to its statement, distinguishes its source from the earlier dissections, and connects a local model-counting example to both reviews. The [evidence record](derivations/external_complexity_evidence.json) binds the upstream revision and local controls. Run `python experiments/computation/code/external_imports.py` to reproduce the direct-import map from the recorded source bytes.
+
+## Machines, halting and returned values
+
+The [machine comparison](derivations/machine_interpreter.md) connects the core program language to the fixed machine in the external Mathlib host. It identifies the terms for transferring halting, for decoding terminal values, and for measuring cost. The [verification record](derivations/machine_evidence.json) binds seven core receipts, two external Lean modules and three Rust controls.
+
+## Polynomial-time deciders and verifiers
+
+The [tape-class review](derivations/tape_classes.md) connects the halting clock to P and NP and shows where two projection programs disagree. Run `python experiments/computation/code/check_tape_projections.py` to replay the source tables and the Rust census. The [class evidence](derivations/tape_class_evidence.json) records the scopes of the archived proofs.
+
+## Quantum readouts and circuit costs
+
+The [quantum readout review](derivations/quantum_readout.md) connects retained records, interference, circuit compilation and bounded error. Run `python experiments/computation/code/check_lean_package.py` to verify the pinned local package cache against the recorded dependency census. The [Rust controls](code/quantum_readout.rs) replay three finite comparisons.
+
+## Prediction and retained histories
+
+The [three derivations](derivations/prediction_history.md) give an exact cost for predicting one Rule 90 cell, a criterion for charges to agree across histories, and a finite coverage theorem for a supplied rule dictionary. The [replay record](derivations/prediction_history_evidence.json) binds the Lean proofs, Rust controls and two archived Python runs. Use `python -B experiments/computation/code/check_prediction_history.py` to reproduce it.
+
+## Continuation and the classical-computation campaign
+
+The [continuation card](derivations/cmp-008.md) gives the one-step test for every finite future report. The [campaign review](derivations/classical_campaign.md) connects 57 archived attempts to the original kernel, independent finite answers and corrections to accepted explanations. [Reproducible evidence](derivations/classical_campaign_evidence.json)
+
+## Stack projection and the ETH machine
+
+The [stack projection review](derivations/stack_projection.md) gives the exact prefix needed after a given number of pops, the two clauses that keep copied tableau cells consistent, and a correction to the degree-three Pauli calculation in the projection paper. It names the missing translation between the external finite-stack host and the local binary tape. [Checked evidence](derivations/stack_projection_evidence.json)
+
+## Overhead bounds and machine encodings
+
+The [catalog review](derivations/catalog_limits.md) records opposite error trajectories with the same sharp bound, an exactly recoverable token grammar, and what these examples share with Carroll’s projection paper. Each of the 51 source cards has a claim-specific assessment in the [review receipt](derivations/catalog_limits_evidence.json).
+
+## Projection and shared choices
+
+The [witness review](derivations/reach_witnesses.md) compares Carroll’s Ising-ring measurement with two cells sharing a branch bit. It also derives a tight quadratic bit bound for explicit certificates on strictly shortening rewrite systems. [Lean and Rust receipt](derivations/reach_witness_evidence.json)
+
+## Counting by witness size
+
+The [weight-profile derivation](derivations/weight_profiles.md) follows the ETH proof from occurring variables to a circuit that tests the original input weight. It gives a counterexample from the nine-port patch and a source-level inspection of both external Solution import closures. [Evidence and replay scope](derivations/weight_profile_evidence.json)
+
+## What support can tell us about probability
+
+The [support readout review](derivations/support_readout.md) gives the sharp error for estimating an acceptance probability from the set of possible outcomes. It also compares the original answers, citations and verdicts in four archived campaign trials. [Lean and Rust evidence](derivations/support_readout_evidence.json)
+
+## Projection at the first witnessed update
+
+The [three-state example](derivations/reader_sources.md) connects Carroll’s projection paper to the distinction between changing a pole, observing a change, and predicting the next report. The [reader index](derivations/reader_source_evidence.json) resolves all 307 digest entries and identifies a wrong ledger pointer. The [source supplement](sources/2026-11-27-supplement.json) records new paths and changed versions alongside the initial snapshot. The queue includes pending versions using the original source ID followed by @ and the full comparison revision. Pass that identifier to the usual show command to read those bytes.
+
+## Which coefficient survives a finite counter?
+
+A two-bit counter can lose the difference between exponents while preserving the constant term. The [derivation and counterexamples](derivations/coefficient_counter.md) give the threshold for every target, the source of the VP/VNP extraction rule, and the corresponding counting-versus-decision issue in the ETH proof. Replay the local checks with `python -B experiments/computation/code/check_coefficient_counter.py --replay`.
+
+Two fair bits have the same local readouts whether they always agree or never agree. The [fair-pair derivation](derivations/pair_marginals.md) gives every joint table compatible with those readouts and the additional count that recovers it. The same replay command checks both derivations.
+
+## How many outputs can short programs describe?
+
+The [program-length derivation](derivations/program_length.md) gives the sharp prefix-free bound, a pair of machines that agree on all short programs, and the missing link from the supplied evaluator to a universal tape machine. The [receipt](derivations/program_length_evidence.json) records the Lean dependencies and the independent Rust and Python checks.
+
+## How much information must the program keep?
+
+The [task-completion derivation](derivations/task_completion.md) proves the minimum extra alphabet for a finite report and follows two questions through the same four-state transition table. The [node card](derivations/cmp-009.md) keeps the general program obligations visible. [Evidence and replay](derivations/task_completion_evidence.json)
+
+The [bounded interpreter](derivations/kleene_interpreter.md) accepts a program and input encoded in one number. Two explicit programs explain why a finite cutoff cannot settle whether a value will ever arrive.
+
+The [named-budget review](derivations/named_budget.md) proves which charge histories can be distinguished by exact accounting, follows the seven pinned VP/VNP modules that supply the example and compares the archived erasure claims with their receipts.
+
+The [QFT encoding review](derivations/qft_encoding.md) counts literal phase-exponent bits on the Lean circuit and checks an independent Rust gate generator. The [ETH statement review](derivations/eth_statement_terms.md) compares input, output and resource terms for thirteen external claims.
+
+The [compiled object review](derivations/compiled_objects.md) records which declarations the kernel replay covered in the nine cached computation modules and names its 68 partial exclusions.
+
+The [forty-claim ledger review](derivations/package_claim_ledger.md) traces the source paper’s rows to this program, including its Bell-state projection theorem and two version conflicts.
+
+The [Fourier window calculation](derivations/fourier_windows.md) classifies the exact zeros for a truncated period. The [classical factoring review](derivations/google_factorization_intake.md) traces all 54 pages and reconstructs the hidden-square-root calculation on explicit terms.
+
+The [recursive table sum](derivations/table_sum.md) separates the exact number of table entries needed from the operations a machine spends requesting them. The [marked-word example](derivations/cut_words.md) gives an exact boundary for decoding and the [circuit comparison](derivations/gate_cost.md) prices input rows and arithmetic operations.
+
+The [adaptive query calculation](derivations/algebraic_queries.md) identifies the exact evaluation cost of finding a Boolean witness and shows how the necessary sample points change with the field. The [SAT encoding review](derivations/eth_free_code.md) traces an explicit formula and its random suffix through the external machine model.
+
+The [weighted clause calculation](derivations/vp_clause_sum.md) connects the ETH disjunction to the VP archive’s grid convention and gives a one-variable example where a field-valued count loses existence.
+
+The [cut-threshold derivation](derivations/cut_threshold.md) gives a linear-size bounded-width encoding of a labelled cut, and identifies the cell queries needed for Rule 90 on an arbitrary initial row.
+
+The [Stage 29 review](derivations/stage_29_review.md) maps the 22 indexed claims and the other 20 dossier references to local cards. The [point-observation calculation](derivations/point_observations.md) prices exact permutation readout and compares two accepted swap histories.
+
+The [two-line boundary calculation](derivations/erased_line_boundary.md) compares which questions survive witness erasure and reconciles the two computation manuscripts with their Lean sources.
+
+The [transition coverage theorem](derivations/transition_coverage.md) identifies exactly when the three-state irreversible reset stays unique after a carrier extension. Its review covers all 406 frozen z_jhc paths and all 26 changed versions in the dated supplement.
+
+All 248 entries in the computation catalog have now been read in full. The [two-edge projection review](derivations/catalog_projection.md) connects the final three readers to the graph, proves when two edge records define a path renaming, and corrects the direction of a word-reachability implication and a missing positive-arrival condition in quantum repair.
+
+The [encyclopedia claim comparison](derivations/reader_claims.md) traces the five reader digests to their sources, reconciles historical gaps, and checks how many graph colorings encode one satisfying assignment. The [five original accounts](derivations/five_computation_accounts.md) distinguish pointing, irreversible updating and coherent scale alignment.
+
+Look up a paper label, declaration, or import path for either external Lean package in the [ETH and VP/VNP source map](derivations/external_paper_routes.md).
+
+The [dated computation package comparison](derivations/computation_package_versions.md) gives the two scopes of the projection and Fourier results, and identifies which source revision contains each theorem.
+
+The [compiler comparison](derivations/compiler_readout.md) reproduces all eight subject C files and tests when an executable exposes its acceptance rule. The [OpenAI document review](derivations/openai_math_documents.md) tracks the separate 248-document upstream collection, with exact scope, Comparator names and links into this DAG. Family 279 specifies a fixed-gate, length-uniform quantum factoring family.
+
+All 248 OpenAI scope documents have individual readings. To check the outstanding queue for this collection in PowerShell, run `python -B experiments/computation/code/review_corpus.py queue | Select-String "openai-math/lean/docs/"`. The validator reports separate reading totals for the OpenAI directory and the local computation catalog.
+
+In the five-clause SAT example, the same eight local yes/no answers are compatible with 56 or 40 global solutions. [Boundary-count proof, tables and reader corrections](derivations/boundary_counts.md)
+
+For a deterministic binary stream, remembering the $k$th bit from the end takes exactly $2^k$ states. Detecting whether any one has appeared takes two. [Proof, source readings and finite controls](derivations/suffix_memory.md)
+
+Two search trees can have identical ordered leaf answers and take different numbers of visits to reach their first success. The [ordered-search comparison](derivations/ordered_search.md) follows both external 3-SAT leaf interfaces and checks an exact local cost formula.
+
+At U0 the direction of the map matters. [From a witnessed pair to a Boolean readout](derivations/orientation_readout.md) compares the embedding, the reader and the actually attained image of a checker.
+
+For a table of eight candidates, a one-bit certificate cuts verification from eight queries to four. The [certificate and query theorem](derivations/witness_queries.md) gives the exact trade-off and compares it with the ETH package’s price for a query.
+
+A four-color triangle has 24 colorings. Its width-three encoding gives all of them a different weight from the original three true bits. [Width reduction and what the weight counts](derivations/width_weights.md)
+
+Two interchangeable input ends can supply four symmetry-respecting binary gates, each of which reads only one input. A third port acting as a reference makes relative NAND possible. [Local proof and project gate](derivations/symmetric_gates.md)
+
+A four-strategy learning rule converges slowly even though its exact counts can be predicted at round T from its binary round number. A right-moving blank tape gives a second comparison of simulation and readout. [Proof, source terms and checks](derivations/round_prediction.md)
+
+On a five-vertex chain, a radius-one endpoint observer identifies every vertex. A second observer using the same radius gives the same record at vertices 0 and 1. [Chain observers and binary decoder](derivations/alphabet_readouts.md)
+
+The stepped 3-SAT decoder reads 189 bit strings as the clause containing one positive literal at one variable. [Spellings, projection and when counts are preserved](derivations/sat_input_fibers.md)
+
+Two parties can keep the same sixteen tensor entries and need one or four products, depending on who holds which pair of indices. [Tensor placement, field dependence and the forty source readings](derivations/tensor_placement.md)

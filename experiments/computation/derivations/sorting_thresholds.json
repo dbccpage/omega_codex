@@ -1,0 +1,154 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_node": "DER-211",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "source": "lean4/Computation/SortingNetworkObstructions.lean",
+    "source_id": "SRC-ee6dff54fca9fe5d",
+    "source_sha256": "37298c1d372b73d71f8d689fd07f2c8192bc22ff9520c8b5d13308656e65d9ee",
+    "source_lines": [
+      1,
+      615
+    ],
+    "source_imports": "implicit Init",
+    "source_theorems": {
+      "zero_one_principle": {
+        "line": 541,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "adjacent_necessary": {
+        "line": 203,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "min_size_four": {
+        "line": 471,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "mirror_sorts": {
+        "line": 294,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "checkOn_sound": {
+        "line": 407,
+        "axioms": [
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "terms": [
+      "S0_lean_core_host"
+    ],
+    "legacy_revision": "8050c66900899771766f33e8f5fdd200b7dd9120",
+    "routes": {
+      "CMP-006": {
+        "scope": "Thresholding sends each minimum/maximum comparator to Boolean AND/OR and commutes with execution.",
+        "authority_effect": "None",
+        "review_note": "derivations/sorting_thresholds.md",
+        "receipt": "derivations/sorting_thresholds.json",
+        "source_refs": [
+          "SRC-ee6dff54fca9fe5d"
+        ]
+      },
+      "CMP-009": {
+        "scope": "Cuts 1 and 3 hide the descent (2,1). A Boolean checker fixing a scratch wire misses an attainable failed run.",
+        "authority_effect": "None",
+        "review_note": "derivations/sorting_thresholds.md",
+        "receipt": "derivations/sorting_thresholds.json",
+        "source_refs": [
+          "SRC-ee6dff54fca9fe5d"
+        ]
+      },
+      "CMP-013": {
+        "scope": "All adjacent descents force q−1 fixed cuts for q≥1. The separate four-wire comparator minimum counts gates.",
+        "authority_effect": "None",
+        "review_note": "derivations/sorting_thresholds.md",
+        "receipt": "derivations/sorting_thresholds.json",
+        "source_refs": [
+          "SRC-ee6dff54fca9fe5d"
+        ]
+      }
+    },
+    "archived_lean": {
+      "path": "dag/derivations/integration/evidence/lean_receipts/computation_sorting_network_obstructions_verification.json",
+      "sha256": "bb05f15949e7eac900effd1884b95510f86df022a1905d8c5958bc4b4fe73602",
+      "checked": 48,
+      "compiler": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+    },
+    "archived_python_mutations": {
+      "path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_sorting_network_obstructions_mutations.json",
+      "sha256": "5b58bdabf67170680afa35e8475c68fa0f33e357464cac741c0dbdc3b3a1a803",
+      "execution_at": "c43f9160fb80ae501e45198df1b00980070369ce",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-v",
+        "tests.test_sorting_network_obstructions_mutations"
+      ],
+      "tests_run": 2
+    },
+    "local_sha256": {
+      "derivations/sorting_thresholds.md": "56fe42d11b01d3c3927c819f0f27186aeed939b67c97c1608b20da0cf6231a8e",
+      "code/SortingThresholds.lean": "0d5cd7a86ba09bcabc520fca2efbecf1066d899844259fde61fe5e5294e8ea77",
+      "code/sorting_thresholds.rs": "126139690987da03ace06f43406fa16d4254fb268eb91102445548a101da5f4b",
+      "code/check_sorting_thresholds.py": "b02cc6ec294110fdd4fc12ae00d537c67380170f89c1707434aca3b14763a6d6",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/guide_routes.py": "d1b7b174e82afa448a87e77932815a3066b6e5092c91e51384b6b62064e01851",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.SortingThresholds.adjacent_detected": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SortingThresholds.complete_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SortingThresholds.consecutive_complete": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SortingThresholds.consecutive_length": [
+        "propext"
+      ],
+      "ComputationReview.SortingThresholds.minimum_length": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SortingThresholds.omitted_pair": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "false_scratch_can_hide_a_failure",
+      "fixed_threshold_families",
+      "minimum_four_wire_length"
+    ],
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "0d5cd7a86ba09bcabc520fca2efbecf1066d899844259fde61fe5e5294e8ea77",
+    "rust_sha256": "126139690987da03ace06f43406fa16d4254fb268eb91102445548a101da5f4b"
+  }
+}

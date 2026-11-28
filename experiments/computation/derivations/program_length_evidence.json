@@ -1,0 +1,602 @@
+{
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "readings": [
+    {
+      "source_id": "SRC-44b23a890d5bd84f",
+      "path": "dag/derivations/09_information/der_501_kraft_inequality.md",
+      "sha256": "79da99dd76b18cb683e2feb5ec8e0122d2edc9c0bb208c75c2ae69b3aeb11046",
+      "line": 41,
+      "anchor": "prefix_decode_unique",
+      "finding": "Kraft covers a finite prefix-free binary code, including its singleton empty code. Unique decoding of streams of arbitrary length additionally excludes the empty word. The Rust front matter repeats a key and points to an unrelated checker."
+    },
+    {
+      "source_id": "SRC-957e3e5e93d143b3",
+      "path": "dag/derivations/09_information/der_502_integer_source_coding_bound.md",
+      "sha256": "fa216fcdf432eca3b8c8aa4447e9f68176322a317682ae8ff33171f75e9fa786",
+      "line": 134,
+      "anchor": "fixture_three_one",
+      "finding": "The mean-length bound is integer arithmetic on positive counts. Counts (3,1) have Shannon cost five and another prefix code costs four. The codebook, count framing and runtime are outside the cost. The Rust pointers share the DER-501 metadata defect."
+    },
+    {
+      "source_id": "SRC-85b2a5ccac273220",
+      "path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean",
+      "sha256": "9cdafe5608e2fc9ad0862d2b544ab95cbfa6b751fcdf6a02db69cc4ce6cb3616",
+      "line": 81,
+      "anchor": "structure PrefixMachine",
+      "finding": "Each word receives an Option result from the supplied evaluator. The indexed dispatch adds e+1 bits, and finite counting permits outputs with no description. Its Kraft theorem caps the number of short halting programs."
+    },
+    {
+      "source_id": "SRC-10b1a0d6fc3ccaa1",
+      "path": "lean4/Computation/SourceCoding.lean",
+      "sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+      "line": 916,
+      "anchor": "theorem shannon_code_exists",
+      "finding": "Canonical blocks on sorted labelled lengths prove Kraft sufficiency. An integer AM-GM/Gibbs bound plus least binary lengths gives the strict one-bit window on a nonempty positive-count source. BinaryCoding supplies the word conversions."
+    },
+    {
+      "source_id": "SRC-655988b00cf21dbe",
+      "path": "experiments/computation/from_u0_to_computation/code/prefix_complexity_census.py",
+      "sha256": "9dd2bebc5dd5295e65d813fdff0d3028f7d43c360ef022dd9202cdce6c381def",
+      "line": 58,
+      "anchor": "def all_binary_strings",
+      "finding": "The finite host uses Fraction arithmetic, enumerates depth-three prefix trees and builds three tagged guests. Every tested n is positive. Its zero-width formatter produces the string 0 for length zero."
+    },
+    {
+      "source_id": "SRC-4d6b3c352c4f6ef9",
+      "path": "experiments/computation/from_u0_to_computation/evidence/ait_receipt.json",
+      "sha256": "3ec70f6b6d65e9e84ff4f8a239dd4f638d8531ffc1d893d72fa18eafb4506786",
+      "line": 41,
+      "anchor": "\"incompressibility_census_n1_to_6\"",
+      "finding": "All 677 prefix sets through depth three give 26 Kraft equalities. The reference table covers 126 words at lengths 1–6 and uses 139 descriptions. The alternative table depends on n. Both tables give three short outputs at n=6,k=0."
+    },
+    {
+      "source_id": "SRC-119ef8e05f936953",
+      "path": "experiments/computation/from_u0_to_computation/code/tests/test_computation_road_suite.py",
+      "sha256": "f69bef797af9a4728e7f2332a40d4f3c3fb6bbb352bf7ffb6e06381a320a42b0",
+      "line": 15,
+      "anchor": "def _load_suite_module",
+      "finding": "Discovery re-exports four TestCase classes from the sibling suite. If the name is in sys.modules the loader uses the cached object. Import alone writes no receipt."
+    },
+    {
+      "source_id": "SRC-9ad49d363f4e925c",
+      "path": "experiments/computation/from_u0_to_computation/evidence/python_suite_receipt.json",
+      "sha256": "e18cd16adf21d779af385aaf62a81c5781739ba51cbcd39699aa0cc694e70bb2",
+      "line": 127,
+      "anchor": "\"tests_run\"",
+      "finding": "The archived run reports 14 tests, six deterministic worker digests and nine scanned Python files. The prefix worker digest is independently compared with its stdout. Other worker statuses in this record are historical."
+    },
+    {
+      "source_id": "SRC-77aeac14990751a0",
+      "path": "experiments/computation/from_u0_to_computation/code/test_computation_road.py",
+      "sha256": "bc7a8d98fb05677eb20335ff9e2620e24d132eb5c0fb525beb61dd0587e4d28b",
+      "line": 210,
+      "anchor": "def run_worker_stdout",
+      "finding": "The harness runs each worker with stdout and the caller’s optimization level. It separately checks finite outputs, exact byte replay, two source manifests and the listed AST and wording patterns. Comparing two executions alone does not prove their answers."
+    },
+    {
+      "source_id": "SRC-f9997a62838d4e19",
+      "path": "experiments/computation/from_u0_to_computation/code/tests/__init__.py",
+      "sha256": "908e47377d908372fa39f72874a6fc322263c1ee07db1ee9e27a25b40e9bbf9a",
+      "line": 1,
+      "anchor": "Test package",
+      "finding": "The package initializer contains only a test-discovery docstring and registers no checks or imports."
+    },
+    {
+      "source_id": "SRC-bddae7ad6041a9a2",
+      "path": "experiments/computation/from_u0_to_computation/sources/SHA256_MANIFEST.json",
+      "sha256": "55b3c32a64a69922b4e1e68cc3982928c3c4e68e06d779126bfc3ae8116af0e9",
+      "line": 4,
+      "anchor": "\"verbatim_essays\"",
+      "finding": "Three original/reader-copy pairs bind identical bytes and line conventions. A fourth entry binds the historical public-search receipt. Byte identity permits a shared reading of the copied text."
+    },
+    {
+      "source_id": "SRC-cd77f37478da348c",
+      "path": "experiments/computation/from_u0_to_computation/sources/ADDENDUM_SHA256_MANIFEST.json",
+      "sha256": "3b47ecbec70d1385b051e53afc9c9179a1f159e0de8572f99a1834819c7d654d",
+      "line": 4,
+      "anchor": "\"preserves_historical_manifest\"",
+      "finding": "The addendum points to the original manifest and adds one 6,266-byte, forty-line external inspection receipt."
+    },
+    {
+      "source_id": "SRC-9237fb54368044d5",
+      "path": "experiments/computation/from_first_mark_to_quantum_computing.md",
+      "sha256": "e98a9e06496aea694c7695f211596754c85707e21cb52e7128f020d8ca7299ca",
+      "line": 18,
+      "anchor": "Universal Turing Machine",
+      "finding": "The original essay traces finite marks to Mathlib’s halting simulation, then separates output decoding, unary time certificates, polynomially related encodings, reversible ancillas, uniform circuit construction and a Born readout."
+    },
+    {
+      "source_id": "SRC-add31a13aae48836",
+      "path": "experiments/computation/from_u0_to_computation/sources/from_first_mark_to_quantum_computing.md",
+      "sha256": "e98a9e06496aea694c7695f211596754c85707e21cb52e7128f020d8ca7299ca",
+      "line": 18,
+      "anchor": "Universal Turing Machine",
+      "finding": "The folded copy has the same bytes as the original essay. Relative links in verbatim text retain the original directory assumptions. These historical pointers do not discharge present obligations."
+    },
+    {
+      "source_id": "SRC-e2f80fe2403720f2",
+      "path": "lean4/Computation/StackCounting.lean",
+      "sha256": "074b8c49f04274f0f8a5ffa42352bca701296333df541d56df8e0238654cc2cd",
+      "line": 20,
+      "anchor": "theorem count_into",
+      "finding": "A three-slot routine restores its source and scratch and adds a unary length to the target in exactly 5|x|+3 abstract steps. The loop counts calls only with the supplied body and return traces."
+    },
+    {
+      "source_id": "SRC-6a18c7710d9bddab",
+      "path": "lean4/Computation/StackSubroutine.lean",
+      "sha256": "a97865463327d676ffcca514a9b86b436eb0cf43e0d3a3832186854e1fc91a0c",
+      "line": 73,
+      "anchor": "theorem call_done",
+      "finding": "A clean tape program can run on stack zero with three initially empty work stacks. At return they are clear and all later stacks retain the caller data. The bound is 32(t+|x|+1) for the declared run."
+    },
+    {
+      "source_id": "SRC-90c33f4bc6eb4685",
+      "path": "lean4/Computation/StackTransfers.lean",
+      "sha256": "939cf3a8a1004ec8c24c1a4398dc59e31010dd81fdb11bd5c43ae097993c2c45",
+      "line": 54,
+      "anchor": "theorem transfer_done",
+      "finding": "A transfer costs 2|x|+1 single-bit steps or 3|x|+1 when doubling. The framed slot hypotheses preserve unrelated stacks. Sequencing charges one jump."
+    },
+    {
+      "source_id": "SRC-16d754a01225fe52",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Bool.lean",
+      "sha256": "618f16a6ad8269d9c5b8f70041b8c2b9e3d5fa9fe3318b904d45ae49f78eb377",
+      "line": 66,
+      "anchor": "class EqT",
+      "finding": "Boolean connectives preserve PolyT. Generic equality requires a polynomial encoded comparison as well as decidable equality. Pairs, sums and options inherit it from their components.",
+      "module": "ToTuring.Lib.Bool",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-fb1438ba9d712bc0",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Table.lean",
+      "sha256": "22659ca9dd25301fda5fd7dd57f29c467e8bf248ae00372a2b90f2c629b9df3a",
+      "line": 47,
+      "anchor": "theorem table [Finite",
+      "finding": "A fixed finite domain with a polynomial equality test admits a hard-coded chain of comparisons. The argument gives no uniform polynomial generator for a growing family of tables.",
+      "module": "ToTuring.Lib.Table",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-cf9f24eb4f56a4e9",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Unary.lean",
+      "sha256": "91411a446cf9e80ee76547fcd847f42c23076c11a2de949f91e21476b6050485",
+      "line": 31,
+      "anchor": "theorem of_le",
+      "finding": "Conversion of a unary list to its binary length is polynomial. A polynomial binary function dominated by a unary bound can produce a unary list by truncation. An arbitrary binary magnitude need not have that bound.",
+      "module": "ToTuring.Lib.Unary",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-bb03aa19931f7357",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Int.lean",
+      "sha256": "8b01a60c1fb793f78c4e75c40519257f1b936bfb71a32462755a5a162a82daf3",
+      "line": 27,
+      "anchor": "theorem sgn_mkZ",
+      "finding": "A signed magnitude encoding normalizes the sign of zero; addition compares magnitudes and multiplication combines signs and unsigned products. Encoded integer comparisons derive from these operations.",
+      "module": "ToTuring.Lib.Int",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-cc7118281530a36b",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/List1.lean",
+      "sha256": "b1a2ba4a7b2015bae71790d7c727420079a680a74e51ef90cb6ae486e18641dd",
+      "line": 69,
+      "anchor": "theorem foldr {",
+      "finding": "A fold requires polynomial bounds on encoded suffix accumulators or additive growth per step. These bounds justify map, filter, flattening via flatMap, quantifiers and search on the supplied list.",
+      "module": "ToTuring.Lib.List1",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-9f6cb00655adcac0",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/List1b.lean",
+      "sha256": "c69d3eeb9bbcb2977db78e05f1a4277d6752d4efd41c395b39a8222950b09991",
+      "line": 128,
+      "anchor": "theorem foldl_eqStep",
+      "finding": "Zipping reverses an accumulated prefix and stops pairing at the shorter list. List equality checks flags and emptiness of the remaining suffix, conditional on polynomial element equality.",
+      "module": "ToTuring.Lib.List1b",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-5a12facde4f6d610",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/List2.lean",
+      "sha256": "93487f0a753d6c13c80fc7f5cfc17afc10468efe0335e8f078088df6a6513174",
+      "line": 94,
+      "anchor": "theorem range {",
+      "finding": "Dropping or looking up at a binary position traverses the input list. Constructing range(n) or n output bits requires a unary bound on n. Splitting into chunks charges for the encoded intermediate list.",
+      "module": "ToTuring.Lib.List2",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-d8947d30459a6275",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/List3.lean",
+      "sha256": "2c383dd74dedd0b49809226eae32ff7a18cf9d3adada97f471f974c2f22d87aa",
+      "line": 43,
+      "anchor": "theorem dedup",
+      "finding": "Membership and deduplication rely on polynomial equality. A bounded-size fold gives takeWhile and dropWhile. List product uses mapped pairs then flatMap, with both input lists supplied in polynomial time.",
+      "module": "ToTuring.Lib.List3",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c26f51ddf9a1270f",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Nat1.lean",
+      "sha256": "9eb8a0ecdd9377150aba7dc7d97d2968c2b9a3e53f0d5536a3f6fb2e191acd7b",
+      "line": 247,
+      "anchor": "theorem subRun_spec",
+      "finding": "Least-significant-bit-first addition and truncated subtraction track carry and borrow. Canonical Nat digits trim high zeroes. The final borrow decides strict inequality.",
+      "module": "ToTuring.Lib.Nat1",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-fad7086399c109c8",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Nat1b.lean",
+      "sha256": "4b879890829f3bf4f98a33fcb38e9fe41f5ab3f3040d5ad83c54f6a4d7d28dd8",
+      "line": 107,
+      "anchor": "theorem testBit",
+      "finding": "Bit testing scans the supplied digits with false for an out-of-range position. The list index lookup by folding returns the list length when the value is absent.",
+      "module": "ToTuring.Lib.Nat1b",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-d5a1a184f2efde9a",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Lib/Nat2.lean",
+      "sha256": "891b2eda0011b61e90313b39928fe017ce27a91cdccf79d692b5d5daa4ec0262",
+      "line": 238,
+      "anchor": "theorem div_pow_min_size",
+      "finding": "Binary long division returns quotient zero and the input remainder for denominator zero. Power generation uses a unary exponent. Division by a power clips the exponent to input size and treats bases zero and one separately.",
+      "module": "ToTuring.Lib.Nat2",
+      "in_solution_closure": true
+    }
+  ],
+  "bytecode_comparison": {
+    "interpreter": "Python 3.12.10",
+    "caches": [
+      {
+        "cache_id": "SRC-bb082f2cfb8c6fbf",
+        "source_id": "SRC-92627edd03922b05",
+        "cache_sha256": "111cccfab6bda355aff68798f222a891a00aab26e9dea8b18417605019b03abf",
+        "source_sha256": "9764410dda4954853b0d6ccc29877778fad0be0bbe80ea91f1cba1fa78f9e271",
+        "optimization": 1,
+        "code_objects": 29,
+        "header_source_size": 22687,
+        "header_timestamp": 1795514103,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\ca_shortcut_and_hierarchy.py"
+      },
+      {
+        "cache_id": "SRC-5e1ff6ce9d577400",
+        "source_id": "SRC-92627edd03922b05",
+        "cache_sha256": "111cccfab6bda355aff68798f222a891a00aab26e9dea8b18417605019b03abf",
+        "source_sha256": "9764410dda4954853b0d6ccc29877778fad0be0bbe80ea91f1cba1fa78f9e271",
+        "optimization": 0,
+        "code_objects": 29,
+        "header_source_size": 22687,
+        "header_timestamp": 1795514103,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\ca_shortcut_and_hierarchy.py"
+      },
+      {
+        "cache_id": "SRC-860d8b955aa24831",
+        "source_id": "SRC-e615528f94c96cab",
+        "cache_sha256": "b980b337fa0ef866d62b4e3154cca25d8eee9784116c820bf50a54fff4ee3ff0",
+        "source_sha256": "c1117a953b6a8716fef275a710e1c48f025b6896f350b0cf1f033fbac99003bc",
+        "optimization": 1,
+        "code_objects": 23,
+        "header_source_size": 20384,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\dag_computation_census.py"
+      },
+      {
+        "cache_id": "SRC-2ef4a9d17b9890c2",
+        "source_id": "SRC-e615528f94c96cab",
+        "cache_sha256": "b980b337fa0ef866d62b4e3154cca25d8eee9784116c820bf50a54fff4ee3ff0",
+        "source_sha256": "c1117a953b6a8716fef275a710e1c48f025b6896f350b0cf1f033fbac99003bc",
+        "optimization": 0,
+        "code_objects": 23,
+        "header_source_size": 20384,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\dag_computation_census.py"
+      },
+      {
+        "cache_id": "SRC-b86204f0cf8c9514",
+        "source_id": "SRC-e84ede81e8ab5fff",
+        "cache_sha256": "c83b39a22605c948ec1ddea2b12ae6a3d0fc61bf0c97b80f619a41fbba401a93",
+        "source_sha256": "b1cc1d159ad6e2cc814c6e87d637edaed8627cfd4c72555b38e6e6a587721c31",
+        "optimization": 1,
+        "code_objects": 43,
+        "header_source_size": 27460,
+        "header_timestamp": 1795608806,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\exact_qi_circuit_replay.py"
+      },
+      {
+        "cache_id": "SRC-388e837ae9499b30",
+        "source_id": "SRC-e84ede81e8ab5fff",
+        "cache_sha256": "c83b39a22605c948ec1ddea2b12ae6a3d0fc61bf0c97b80f619a41fbba401a93",
+        "source_sha256": "b1cc1d159ad6e2cc814c6e87d637edaed8627cfd4c72555b38e6e6a587721c31",
+        "optimization": 0,
+        "code_objects": 43,
+        "header_source_size": 27460,
+        "header_timestamp": 1795608806,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\exact_qi_circuit_replay.py"
+      },
+      {
+        "cache_id": "SRC-597f51641fc1a19d",
+        "source_id": "SRC-d2844bcc34861de0",
+        "cache_sha256": "6e0dc5f02a5fc65fee2cf76474916ca5805e3439ceafcaa5fd737587a3c32628",
+        "source_sha256": "efdbe96653c63a1b04ef13dd825db77b7c860f70129f63f63e4205e4ce7305ee",
+        "optimization": 1,
+        "code_objects": 41,
+        "header_source_size": 22548,
+        "header_timestamp": 1795591074,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\multiway_causal_check.py"
+      },
+      {
+        "cache_id": "SRC-6855f1a85d1d962d",
+        "source_id": "SRC-d2844bcc34861de0",
+        "cache_sha256": "6e0dc5f02a5fc65fee2cf76474916ca5805e3439ceafcaa5fd737587a3c32628",
+        "source_sha256": "efdbe96653c63a1b04ef13dd825db77b7c860f70129f63f63e4205e4ce7305ee",
+        "optimization": 0,
+        "code_objects": 41,
+        "header_source_size": 22548,
+        "header_timestamp": 1795591074,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\multiway_causal_check.py"
+      },
+      {
+        "cache_id": "SRC-498f4f949394f4cb",
+        "source_id": "SRC-655988b00cf21dbe",
+        "cache_sha256": "eac062db6eaa0f40cf34a2037ab75d5700a6bfb111da0d12edda4e2cb162577f",
+        "source_sha256": "9dd2bebc5dd5295e65d813fdff0d3028f7d43c360ef022dd9202cdce6c381def",
+        "optimization": 1,
+        "code_objects": 22,
+        "header_source_size": 13675,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\prefix_complexity_census.py"
+      },
+      {
+        "cache_id": "SRC-92a889f57a2827b6",
+        "source_id": "SRC-655988b00cf21dbe",
+        "cache_sha256": "eac062db6eaa0f40cf34a2037ab75d5700a6bfb111da0d12edda4e2cb162577f",
+        "source_sha256": "9dd2bebc5dd5295e65d813fdff0d3028f7d43c360ef022dd9202cdce6c381def",
+        "optimization": 0,
+        "code_objects": 22,
+        "header_source_size": 13675,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\prefix_complexity_census.py"
+      },
+      {
+        "cache_id": "SRC-f414179cbb113cce",
+        "source_id": "SRC-77aeac14990751a0",
+        "cache_sha256": "1d2fd1bbd56860a6f0b43015dec933cb58864c3eb967dcaf942b0ef612bc32aa",
+        "source_sha256": "bc7a8d98fb05677eb20335ff9e2620e24d132eb5c0fb525beb61dd0587e4d28b",
+        "optimization": 0,
+        "code_objects": 34,
+        "header_source_size": 26918,
+        "header_timestamp": 1795606582,
+        "embedded_filename": "c:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\test_computation_road.py"
+      },
+      {
+        "cache_id": "SRC-51d9a9f6af1e405d",
+        "source_id": "SRC-8ffed59f0395f8d2",
+        "cache_sha256": "90fe35aeef7afad1dff1095aa9beb5bb4b2933110464db2bfe58dbfe037c9100",
+        "source_sha256": "a59fa3d57f776abd3c7b4f9233b6c0b08af7cb76f67b3fec6198f73efb55d1b4",
+        "optimization": 1,
+        "code_objects": 33,
+        "header_source_size": 15301,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\toffoli_and_ski_check.py"
+      },
+      {
+        "cache_id": "SRC-309a76ba2a64affa",
+        "source_id": "SRC-8ffed59f0395f8d2",
+        "cache_sha256": "90fe35aeef7afad1dff1095aa9beb5bb4b2933110464db2bfe58dbfe037c9100",
+        "source_sha256": "a59fa3d57f776abd3c7b4f9233b6c0b08af7cb76f67b3fec6198f73efb55d1b4",
+        "optimization": 0,
+        "code_objects": 33,
+        "header_source_size": 15301,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\toffoli_and_ski_check.py"
+      },
+      {
+        "cache_id": "SRC-4d3ab218f50516f7",
+        "source_id": "SRC-119ef8e05f936953",
+        "cache_sha256": "ff3cc958f21d6d594fd560652265409ce5a32903b499db8d8933b0efff7a3d30",
+        "source_sha256": "f69bef797af9a4728e7f2332a40d4f3c3fb6bbb352bf7ffb6e06381a320a42b0",
+        "optimization": 0,
+        "code_objects": 2,
+        "header_source_size": 1119,
+        "header_timestamp": 1795499144,
+        "embedded_filename": "C:\\Users\\a343o\\source\\repos\\omega_codex\\experiments\\computation\\from_u0_to_computation\\code\\tests\\test_computation_road_suite.py"
+      }
+    ]
+  },
+  "theorem_axioms": {
+    "PrefixBudget.short_words_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PrefixBudget.short_outputs_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PrefixBudget.sharp_at_each_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PrefixBudget.no_finite_timeout_decides": [],
+    "PrefixBudget.zero_from_silent_windows": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "rust_tests": [
+    "a_full_state_relation_detects_a_forged_early_cutoff",
+    "exhaustive_short_program_cap",
+    "reachable_output_changes_without_changing_short_count"
+  ],
+  "local_sha256": {
+    "code/PrefixBudget.lean": "645aa725a1c9185e23032e395e2a5b9ae14d30af4d372f0003e9cf73121d681a",
+    "code/prefix_budget.rs": "6a0d9e273a8c64bcf11b0a093505fbf260a38670fb8b2d8918fe9e2f2cd0b820",
+    "code/check_road_bytecode.py": "af72a9378fadaccdb42de1bd65ce634dc566194abc5f8606b37fd47bd1df10bf"
+  },
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "external_credit": "Claude (Anthropic), Anthropic PBC, Apache-2.0",
+  "external_repository": "https://github.com/anthropics/formal-math",
+  "package_import": {
+    "module": "FromU0ToComputation.AlgorithmicComplexity",
+    "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean",
+    "olean": {
+      "source_id": "SRC-963c397724603f78",
+      "sha256": "091e56b5057c89bab898653b243407b7ef48818ca2fb5e987fe919440f8c253f"
+    },
+    "direct_imports": [],
+    "transitive_imports": []
+  },
+  "archived_rust_paths": {
+    "code/rust/src/spine/information/source_coding.rs": "7156db211197dec69a7aec810fa9758abaca5c6ae62f83d0da908e0b57717bbd",
+    "code/rust/src/checks/checks_g07/src/bin/check_source_coding.rs": "ca560547819bc37d004d66f454ed672b9a64eb46212a105706b682594f5e4039",
+    "code/rust/src/checks/checks_g07/src/check_source_coding.rs": "a80cafdb58e17c7fbbf21515d01a198bba7c18e1d731a50d1c295df71010b7b3"
+  },
+  "archived_source_coding": {
+    "source": "lean4/Computation/SourceCoding.lean",
+    "source_sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+    "direct_imports": {
+      "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702"
+    },
+    "import_closure": {
+      "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+      "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+      "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+      "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    },
+    "theorems_checked": 62,
+    "allowed_axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json",
+    "receipt_sha256": "8c96de450d19cb88e22aa7b7a1bc0eecdc73365b9dd74cafc6f3a1ba3e6736bf"
+  },
+  "python_worker": {
+    "stdout_sha256": "3ec70f6b6d65e9e84ff4f8a239dd4f638d8531ffc1d893d72fa18eafb4506786",
+    "tested_lengths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "zero_width_actual": [
+      "0"
+    ],
+    "zero_width_expected": [
+      ""
+    ],
+    "prefix_sets": 677,
+    "full_kraft_mass": 26
+  },
+  "node_refs": [
+    "CMP-004",
+    "CMP-008",
+    "CMP-010",
+    "CMP-011",
+    "CMP-012",
+    "CMP-013",
+    "CMP-019",
+    "CMP-029"
+  ],
+  "projection_paper": {
+    "author": "Jeremy H. Carroll",
+    "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+    "source_id": "SRC-2f5f7cf7e6f67eaf",
+    "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+    "sections": [
+      "1–7",
+      "Appendices A–C",
+      "Data and Code Availability",
+      "Acknowledgments",
+      "References",
+      "supplement"
+    ],
+    "reviewed_ranges": [
+      [
+        1,
+        3760
+      ]
+    ],
+    "findings": [
+      "Finite-order coefficients stabilize on a local neighborhood under the stated product and two-site interaction terms. The cost may grow exponentially in the neighborhood size.",
+      "Uniform local evolution on compact times requires bounded incident interactions. Translation invariance and boundary control enter the separate spatial average.",
+      "A monic annihilator on the lifted initial state yields a recurrence at every shift. Checking output zeros alone can miss later onset.",
+      "Proposition 5.20 requires testing every crossing term against the local basis. A noncommuting boundary can give zero first jet and a nonzero second jet.",
+      "Theorem 5.10.B equates instantaneous clustering at a site-factorized pure state to a weighted cut on the listed edges. Bell factors within clusters can cause constructive or destructive interference at two distinct cut edges.",
+      "Theorem 5.11 normalizes squared excitation masses only after the Hilbert space and weights are specified.",
+      "The cutoff for fixed-support Taylor jets and the bound for spatially averaged finite shapes each use different terms. Matched cut degree sequences may differ in the cycle-dependent quartic coefficient."
+    ],
+    "review_note": "derivations/projection_obstruction.md",
+    "license": "CC-BY-4.0",
+    "release": "6.9.26",
+    "sources": [
+      {
+        "source_id": "SRC-2f5f7cf7e6f67eaf",
+        "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+        "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+        "line": 1780,
+        "anchor": "**Theorem 5.16",
+        "finding": "The paper distinguishes a lost distinction from computational cost. A lifted state recurrence can certify silence, all two-site reports can miss a star observable, and the Pythagorean cut law needs a site-factorized pure state."
+      },
+      {
+        "source_id": "SRC-023bee3207cc14d6",
+        "path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
+        "sha256": "f43c4f31ebdaff896959429e70a387433f217c1548648f8948ec450d34df690a",
+        "line": 33,
+        "anchor": "fibre_descent_vs_fibre_aggregation",
+        "finding": "A finite fiber sum exists even when a value does not descend from individual histories. The catalog card understates the present packaged module theorem count."
+      },
+      {
+        "source_id": "SRC-9563965c0548ef4e",
+        "path": "lean4/Computation/BoundaryProjectionBridge.lean",
+        "sha256": "d76f951b7aa0c986686c29fd0b7c5ea5d20a65166687a0f3a2c86224b89accfd",
+        "line": 327,
+        "anchor": "theorem schedule_vs_quotient_class_multiplicity",
+        "finding": "Commutative sums compose through a duplicate-free list covering every intermediate image. Counting each listed class with weight one includes extra uninhabited classes allowed by the displayed hypotheses. The concrete finite example uses three labels."
+      },
+      {
+        "source_id": "SRC-29491d316afbb67f",
+        "path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean",
+        "sha256": "a251eed12c938643613f732bc451a57e2fbac3c668e2cae37c4c21a45f63dbb1",
+        "line": 322,
+        "anchor": "theorem swap2_schedule_vs_history_class_counts",
+        "finding": "The packaged quotient equates two actual independent swap paths, with length and label counts descending. Its later theorems compare Gaussian and cyclotomic arithmetic, coherent and separate weights, and the joint readout distinguishing equal Bell marginals."
+      }
+    ],
+    "package_public_theorems": 24,
+    "package_zero_axiom_public_theorems": 5,
+    "lean_control": {
+      "file": "code/InhabitedClasses.lean",
+      "sha256": "13539e2f89e9fef6e1f5a13a7468203f413336df069c770b65003114460f97d5",
+      "module": "FromU0ToComputation.BoundaryProjectionBridge",
+      "olean": {
+        "source_id": "SRC-9a53f22443befa05",
+        "sha256": "7ddc718b60150c456257dc8ec0f4433d0762649ee7edc2113bae193145ea913d"
+      },
+      "declaration": "extra_class_changes_unweighted_count",
+      "axioms": [
+        "propext"
+      ]
+    },
+    "node_refs": [
+      "CMP-008",
+      "CMP-012",
+      "CMP-018",
+      "CMP-019",
+      "CMP-020",
+      "CMP-022",
+      "CMP-023",
+      "CMP-026"
+    ]
+  }
+}

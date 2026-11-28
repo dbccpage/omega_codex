@@ -1,0 +1,17 @@
+{
+  "authority_effect": "None",
+  "repository": "https://github.com/openai/math",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "directory": "lean/docs",
+  "tree_sha1": "f227cc875a8422e8191008edc5e68af1b55abcfd",
+  "document_count": 248,
+  "inventory_scope": "openai_math_248",
+  "source_directory": "C:\\Users\\a343o\\source\\repos\\math\\lean\\docs",
+  "prior_inventory_count": 2281,
+  "prior_source_ids_sha256": "fe0b379e137d626691f7c645cc74794c935a6ab0925894c59b9f01b09ceea23b",
+  "review_note": "derivations/openai_math_documents.md",
+  "credit": "OpenAI credits an unnamed internal OpenAI model. Use each manuscript’s own citation and credit any named prior or concurrent work.",
+  "repository_license": "Apache-2.0",
+  "root_readme_git_blob": "9dc39b832c0b6d9416c18a9c8d396bcda80ce351",
+  "license_git_blob": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+}
