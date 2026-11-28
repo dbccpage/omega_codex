@@ -19,9 +19,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bbb664a946045c550cc241f8ef89f31cb2d4b59984624d27635eb65c4a5bb4ff",
+      "content_sha256": "c2df7688f3999f33eff9809d0ed60b69665270bb18fd3f9e7503fccf219d7aa7",
       "kind": "local_disk",
-      "path": "dag/derivations/integration/source_reviews/owe_3568_relative_compression.md",
+      "path": "atlas/eschaton/owe_3568_relative_compression.md",
       "role": "document_reference"
     },
     {
