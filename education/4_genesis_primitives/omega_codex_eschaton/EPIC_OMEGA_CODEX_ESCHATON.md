@@ -117,6 +117,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S2.1 lesson](Primitive_Witness.md) starts with a self-loop on one card and uses an isolated third card to test when difference can define piles.
 
+[The S2.2 lesson](Pointed_Occurrence.md) compares a pointed arrow, occupied flip orbits and the three-edge coloring obstruction.
+
 ---
 
 ### Saga 3 — Stage Obstruction, Closure, Continuation & Network Fidelity

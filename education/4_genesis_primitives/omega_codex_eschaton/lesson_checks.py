@@ -401,6 +401,39 @@ def check_primitive_witness() -> dict[str, object]:
     }
 
 
+def check_pointed_occurrence() -> dict[str, object]:
+    for size, flip, occupied_orbit in [(0, (), False), (2, (1, 0), True), (4, (1, 0, 3, 2), False)]:
+        cards = range(size)
+        assert all(flip[flip[x]] == x and flip[x] != x for x in cards)
+        pairwise = all(y in (x, flip[x]) for x, y in product(cards, repeat=2))
+        covered = any(all(y in (x, flip[x]) for y in cards) for x in cards)
+        assert covered == occupied_orbit == (bool(size) and pairwise)
+
+    # Every target arrow gives one and only one point-preserving map from 0 → 1.
+    maps = tuple(product(range(2), repeat=2))
+    pairs = tuple(product(range(2), repeat=2))
+    targets = 0
+    for mask in range(1 << len(pairs)):
+        relation = {pair for bit, pair in enumerate(pairs) if mask & (1 << bit)}
+        for start, finish in relation:
+            valid = [f for f in maps if f[0] == start and f[1] == finish and (f[0], f[1]) in relation]
+            assert valid == [(start, finish)]
+            targets += 1
+
+    triangle = ((0, 1), (1, 2), (2, 0))
+    assert {v for edge in triangle for v in edge} == {0, 1, 2}
+    assert all(a != b for a, b in triangle)
+    colorings = tuple(product((False, True), repeat=3))
+    assert all(any(color[a] == color[b] for a, b in triangle) for color in colorings)
+    return {
+        "check": "pointed_occurrence",
+        "status": "PASS",
+        "pointed_boolean_targets": targets,
+        "involution_carrier_sizes": [0, 2, 4],
+        "triangle_colorings_rejected": len(colorings),
+    }
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -457,6 +490,7 @@ def run_all_checks() -> dict[str, object]:
         check_pair_and_update_domains(),
         check_relative_compression(),
         check_primitive_witness(),
+        check_pointed_occurrence(),
         check_source_and_receipt_hashes(),
     ]
     return {

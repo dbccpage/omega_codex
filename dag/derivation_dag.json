@@ -31380,10 +31380,18 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+          "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean"
         ]
       }
     },

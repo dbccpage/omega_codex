@@ -2487,6 +2487,641 @@
       "dag": [
         "DER-01"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "git_blob": "2202ec13654ade6c6b2ce85bf90927c759db9a82",
+      "sha256_lf": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
+      "imports": [
+        "WitnessedDifference.Beginning",
+        "WitnessedDifference.EdgeWithoutNodes",
+        "WitnessedDifference.ExternalWitness",
+        "WitnessedDifference.OccurrenceCoverage"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.PointedOccurrence.PairOrbit": {
+          "line": 13,
+          "source_signature": "def PairOrbit {X : Type} (flip : X → X) : Prop"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.ends_iff": {
+          "line": 18,
+          "source_signature": "theorem ends_iff {X : Type} (flip : X → X) (invol : ∀ x, flip (flip x) = x)\n    (free : ∀ x, flip x ≠ x) :\n    (∃ e : Unnamed.Ends X, e.swap = flip) ↔ Nonempty X ∧ PairOrbit flip"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.empty_flip": {
+          "line": 35,
+          "source_signature": "theorem empty_flip :\n    (∀ x : Empty, id (id x) = x) ∧ (∀ x : Empty, id x ≠ x) ∧ PairOrbit (@id Empty) ∧\n      ¬ Nonempty (Unnamed.Ends Empty)"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.flipFirst": {
+          "line": 43,
+          "source_signature": "def flipFirst (p : Bool × Bool) : Bool × Bool"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.four_two_cycles": {
+          "line": 45,
+          "source_signature": "theorem four_two_cycles :\n    (∀ p, flipFirst (flipFirst p) = p) ∧ (∀ p, flipFirst p ≠ p) ∧ ¬ PairOrbit flipFirst"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.swap_invariant_relation": {
+          "line": 55,
+          "source_signature": "theorem swap_invariant_relation (r : Bool → Bool → Prop)\n    (inv : ∀ x y, r x y ↔ r (!x) (!y)) (irr : ∀ x, ¬ r x x)\n    (edge : r false true ∨ r true false) :\n    ∀ x y, r x y ↔ PointedInitiality.S2 x y"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.supported_one_iff": {
+          "line": 64,
+          "source_signature": "theorem supported_one_iff {X : Type} (s t : Unit → X) :\n    Beginning.Supported s t ↔ ∀ v, s () = v ∨ t () = v"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.inhabited_edges_need_filling": {
+          "line": 73,
+          "source_signature": "theorem inhabited_edges_need_filling (I : Type) (i : I) :\n    ¬ Nonempty (OmegaCodex.IncidenceIdentity.Pole I → Empty)"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.initial_with_no_boolean_licence": {
+          "line": 77,
+          "source_signature": "theorem initial_with_no_boolean_licence :\n    PointedInitiality.Initial Beginning.oneOcc ∧\n      ∀ s : ExternalWitness.Lic Bool, ExternalWitness.Irrefl s → ∀ c x y, ¬ s.L c x y"
+        },
+        "OmegaCodexEschaton.PointedOccurrence.triangle_supported_without_coloring": {
+          "line": 82,
+          "source_signature": "theorem triangle_supported_without_coloring :\n    Beginning.Supported (fun i => OccurrenceCoverage.triangleFill (i, false))\n        (fun i => OccurrenceCoverage.triangleFill (i, true)) ∧\n    LocallyDistinct OccurrenceCoverage.triangleFill ∧\n    ¬ ∃ color : Fin 3 → Bool, LocallyDistinct (color ∘ OccurrenceCoverage.triangleFill)"
+        }
+      },
+      "holds_on": [
+        "point-preserving relation maps for initiality",
+        "inhabitance and pairwise orbit coverage for the Ends construction",
+        "end maps and their interpretation for support"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Uses the maintained occurrence and initiality owners. Proves the occupied-orbit criterion and combines endpoint coverage with the triangle obstruction.",
+      "disposition": "reconstructed_in_omega",
+      "ambient_binders": "Each claim states its own terms; the triangle lives on Fin 3.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ],
+      "evidence": "verification/pointed_occurrence.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "git_blob": "0d21ed4a8e904679ad02ab0cc8c7fb66f3a5c868",
+      "sha256_lf": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
+      "imports": [
+        "OmegaCodexEschaton.PointedOccurrence",
+        "Derivation.Bridge",
+        "Derivation.Breaking",
+        "Derivation.PrimitiveCats"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.PointedOccurrenceCompat.toPointed": {
+          "line": 12,
+          "source_signature": "def toPointed (P : PrimitiveCats.PtdRel) : PointedInitiality.PtdRel"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.toHom": {
+          "line": 15,
+          "source_signature": "def toHom {P Q : PrimitiveCats.PtdRel} (h : PrimitiveCats.Hom P Q) :\n    PointedInitiality.Hom (toPointed P) (toPointed Q)"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.fromHom": {
+          "line": 18,
+          "source_signature": "def fromHom {P Q : PrimitiveCats.PtdRel} (h : PointedInitiality.Hom (toPointed P) (toPointed Q)) :\n    PrimitiveCats.Hom P Q"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.initial_iff": {
+          "line": 21,
+          "source_signature": "theorem initial_iff (P : PrimitiveCats.PtdRel) :\n    PrimitiveCats.Initial P ↔ PointedInitiality.Initial (toPointed P)"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.frozen_initial": {
+          "line": 32,
+          "source_signature": "theorem frozen_initial : type_of% PrimitiveCats.d2_initial"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.frozen_swap_invariant": {
+          "line": 35,
+          "source_signature": "theorem frozen_swap_invariant : type_of% @Bridge.equivariant_witness_is_S2"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.distinct_recorded_ends_require_token": {
+          "line": 43,
+          "source_signature": "theorem distinct_recorded_ends_require_token (t0 : Nat) (h : List Derivation.TEvent)\n    {res : Derivation.TRegime}\n    (ok : Derivation.replayT h ⟨[], [], [], [], []⟩ = some res)\n    (fill : OmegaCodex.IncidenceIdentity.Pole Unit → Nat)\n    (apart : OmegaCodex.IncidenceIdentity.LocallyDistinct fill)\n    (recorded : ∀ b, fill ((), b) ∈ res.tokens) :\n    ∃ e ∈ h, ∃ tok, e = Derivation.TEvent.admitDatum tok ∧ tok ≠ t0"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.frozen_ends": {
+          "line": 62,
+          "source_signature": "theorem frozen_ends (B : Breaking.Break) :\n    (∃ e : Unnamed.Ends B.Whole, e.swap = B.e) ↔ Nonempty B.Whole ∧ Breaking.SingleOrbit B"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.frozen_empty": {
+          "line": 66,
+          "source_signature": "theorem frozen_empty : ¬ Nonempty (Unnamed.Ends Breaking.emptyBreak.Whole)"
+        },
+        "OmegaCodexEschaton.PointedOccurrenceCompat.frozen_four": {
+          "line": 68,
+          "source_signature": "theorem frozen_four : type_of% Breaking.fourBreak_not_singleOrbit"
+        }
+      },
+      "holds_on": [
+        "point-preserving relation maps for initiality",
+        "inhabitance and pairwise orbit coverage for the Ends construction",
+        "end maps and their interpretation for support"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Transports pointed maps in both directions, characterizes the frozen flip extension, and specializes successful token replay to two recorded distinct ends.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Each claim states its own terms; the triangle lives on Fin 3.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ],
+      "evidence": "verification/pointed_occurrence_compat.json"
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/PrimitiveCats.lean",
+      "git_blob": "019e5d2ca9d6b3addce751b10f1317451ed7dbb9",
+      "sha256_lf": "a6ec08d67334d89008ce5f631ee698336c0f0fc322124702a35ccc3e0be6e5b1",
+      "imports": [
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "PrimitiveCats.PtdRel": {
+          "line": 36,
+          "source_signature": "structure PtdRel"
+        },
+        "PrimitiveCats.Hom": {
+          "line": 45,
+          "source_signature": "structure Hom (P Q : PtdRel)"
+        },
+        "PrimitiveCats.d2Obj": {
+          "line": 97,
+          "source_signature": "def d2Obj : PtdRel"
+        },
+        "PrimitiveCats.Initial": {
+          "line": 132,
+          "source_signature": "def Initial (R : PtdRel) : Prop"
+        },
+        "PrimitiveCats.d2_initial": {
+          "line": 156,
+          "source_signature": "theorem d2_initial : Initial d2Obj"
+        }
+      },
+      "holds_on": [
+        "two ordered designated ends",
+        "one related-pair term",
+        "maps preserving both points and all edges"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Translates arbitrary objects and maps, preserving initiality in both directions.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen scopes and event grammar are retained.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/PrimitiveCats.lean",
+      "git_blob": "019e5d2ca9d6b3addce751b10f1317451ed7dbb9",
+      "sha256_lf": "a6ec08d67334d89008ce5f631ee698336c0f0fc322124702a35ccc3e0be6e5b1",
+      "imports": [
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "PrimitiveCats.PtdRel": {
+          "line": 36,
+          "source_signature": "structure PtdRel"
+        },
+        "PrimitiveCats.Hom": {
+          "line": 45,
+          "source_signature": "structure Hom (P Q : PtdRel)"
+        },
+        "PrimitiveCats.d2Obj": {
+          "line": 97,
+          "source_signature": "def d2Obj : PtdRel"
+        },
+        "PrimitiveCats.Initial": {
+          "line": 132,
+          "source_signature": "def Initial (R : PtdRel) : Prop"
+        },
+        "PrimitiveCats.d2_initial": {
+          "line": 156,
+          "source_signature": "theorem d2_initial : Initial d2Obj"
+        }
+      },
+      "holds_on": [
+        "two ordered designated ends",
+        "one related-pair term",
+        "maps preserving both points and all edges"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Translates arbitrary objects and maps, preserving initiality in both directions.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen scopes and event grammar are retained.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Bridge.lean",
+      "git_blob": "221f33ccb3e9050f49442e87dc6cd410d43b2cf0",
+      "sha256_lf": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Erasure",
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "Bridge.SingleTok": {
+          "line": 32,
+          "source_signature": "def SingleTok (t0 : Nat) (e : TEvent) : Prop"
+        },
+        "Bridge.single_token_carrier_bound": {
+          "line": 91,
+          "source_signature": "theorem single_token_carrier_bound (t0 : Nat) (h : List TEvent)\n    (hall : ∀ e ∈ h, SingleTok t0 e) {t : TRegime}\n    (ht : AtMostTok t0 t) {res : TRegime}\n    (hr : replayT h t = some res) : res.tokens.length ≤ 1"
+        },
+        "Bridge.second_token_required": {
+          "line": 149,
+          "source_signature": "theorem second_token_required (t0 : Nat) (h : List TEvent)\n    {res : TRegime}\n    (hr : replayT h ⟨[], [], [], [], []⟩ = some res)\n    (htwo : 2 ≤ res.tokens.length) :\n    ∃ e ∈ h, ∃ tok, e = TEvent.admitDatum tok ∧ tok ≠ t0"
+        },
+        "Bridge.equivariant_witness_is_S2": {
+          "line": 244,
+          "source_signature": "theorem equivariant_witness_is_S2 (S : Bool → Bool → Prop)\n    (hinv : ∀ x y, S x y ↔ S (Bool.not x) (Bool.not y))\n    (hi : PrimDiff.Irrefl S)\n    (hne : S false true ∨ S true false) : ∀ x y, S x y ↔ PrimDiff.S2 x y"
+        }
+      },
+      "holds_on": [
+        "successful token replay from the specified empty state for the token result",
+        "irreflexivity, swap invariance and an off-diagonal witness for the Boolean result"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the second-token theorem for a locally distinct recorded filling and reconstructs the swap-invariant classification.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen scopes and event grammar are retained.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Bridge.lean",
+      "git_blob": "221f33ccb3e9050f49442e87dc6cd410d43b2cf0",
+      "sha256_lf": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+      "imports": [
+        "Derivation.Basic",
+        "Derivation.Erasure",
+        "Derivation.PrimDiff"
+      ],
+      "declarations": {
+        "Bridge.SingleTok": {
+          "line": 32,
+          "source_signature": "def SingleTok (t0 : Nat) (e : TEvent) : Prop"
+        },
+        "Bridge.single_token_carrier_bound": {
+          "line": 91,
+          "source_signature": "theorem single_token_carrier_bound (t0 : Nat) (h : List TEvent)\n    (hall : ∀ e ∈ h, SingleTok t0 e) {t : TRegime}\n    (ht : AtMostTok t0 t) {res : TRegime}\n    (hr : replayT h t = some res) : res.tokens.length ≤ 1"
+        },
+        "Bridge.second_token_required": {
+          "line": 149,
+          "source_signature": "theorem second_token_required (t0 : Nat) (h : List TEvent)\n    {res : TRegime}\n    (hr : replayT h ⟨[], [], [], [], []⟩ = some res)\n    (htwo : 2 ≤ res.tokens.length) :\n    ∃ e ∈ h, ∃ tok, e = TEvent.admitDatum tok ∧ tok ≠ t0"
+        },
+        "Bridge.equivariant_witness_is_S2": {
+          "line": 244,
+          "source_signature": "theorem equivariant_witness_is_S2 (S : Bool → Bool → Prop)\n    (hinv : ∀ x y, S x y ↔ S (Bool.not x) (Bool.not y))\n    (hi : PrimDiff.Irrefl S)\n    (hne : S false true ∨ S true false) : ∀ x y, S x y ↔ PrimDiff.S2 x y"
+        }
+      },
+      "holds_on": [
+        "successful token replay from the specified empty state for the token result",
+        "irreflexivity, swap invariance and an off-diagonal witness for the Boolean result"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the second-token theorem for a locally distinct recorded filling and reconstructs the swap-invariant classification.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen scopes and event grammar are retained.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/Breaking.lean",
+      "git_blob": "20eeae66e2f168d130d06b0ddbc57419c53a0d9b",
+      "sha256_lf": "542f74adfb6eb96e627ad9161df6c7eee66961f8a33be90184f8c62db4beaf5b",
+      "imports": [],
+      "declarations": {
+        "Breaking.Break": {
+          "line": 84,
+          "source_signature": "structure Break"
+        },
+        "Breaking.SingleOrbit": {
+          "line": 107,
+          "source_signature": "def SingleOrbit (B : Break) : Prop"
+        },
+        "Breaking.emptyBreak": {
+          "line": 112,
+          "source_signature": "def emptyBreak : Break"
+        },
+        "Breaking.fourBreak": {
+          "line": 122,
+          "source_signature": "def fourBreak : Break"
+        },
+        "Breaking.fourBreak_not_singleOrbit": {
+          "line": 138,
+          "source_signature": "theorem fourBreak_not_singleOrbit : ¬ SingleOrbit fourBreak"
+        }
+      },
+      "holds_on": [
+        "a carrier with a fixed-point-free involution",
+        "an inhabitant and a pairwise orbit condition for Ends"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Checks why the old pairwise orbit condition needs inhabitance to give the maintained occupied orbit.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen scopes and event grammar are retained.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "369cd5687409cb43a963a875f172703cc5c26d65",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/Breaking.lean",
+      "git_blob": "20eeae66e2f168d130d06b0ddbc57419c53a0d9b",
+      "sha256_lf": "542f74adfb6eb96e627ad9161df6c7eee66961f8a33be90184f8c62db4beaf5b",
+      "imports": [],
+      "declarations": {
+        "Breaking.Break": {
+          "line": 84,
+          "source_signature": "structure Break"
+        },
+        "Breaking.SingleOrbit": {
+          "line": 107,
+          "source_signature": "def SingleOrbit (B : Break) : Prop"
+        },
+        "Breaking.emptyBreak": {
+          "line": 112,
+          "source_signature": "def emptyBreak : Break"
+        },
+        "Breaking.fourBreak": {
+          "line": 122,
+          "source_signature": "def fourBreak : Break"
+        },
+        "Breaking.fourBreak_not_singleOrbit": {
+          "line": 138,
+          "source_signature": "theorem fourBreak_not_singleOrbit : ¬ SingleOrbit fourBreak"
+        }
+      },
+      "holds_on": [
+        "a carrier with a fixed-point-free involution",
+        "an inhabitant and a pairwise orbit condition for Ends"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "correspondence": "theorem_equivalence",
+      "decision": "Checks why the old pairwise orbit condition needs inhabitance to give the maintained occupied orbit.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen scopes and event grammar are retained.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "git_blob": "bef5c71d32de68c750777af74039049779e7886b",
+      "sha256_lf": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.PointedInitiality.PtdRel": {
+          "line": 99,
+          "source_signature": "structure PtdRel"
+        },
+        "WitnessedDifference.PointedInitiality.Hom": {
+          "line": 107,
+          "source_signature": "structure Hom (P Q : PtdRel)"
+        },
+        "WitnessedDifference.PointedInitiality.Initial": {
+          "line": 129,
+          "source_signature": "def Initial (P : PtdRel) : Prop"
+        },
+        "WitnessedDifference.PointedInitiality.d2": {
+          "line": 142,
+          "source_signature": "def d2 : PtdRel"
+        },
+        "WitnessedDifference.PointedInitiality.d2_initial": {
+          "line": 160,
+          "source_signature": "theorem d2_initial : Initial d2"
+        },
+        "WitnessedDifference.PointedInitiality.S2": {
+          "line": 139,
+          "source_signature": "def S2 (x y : Bool) : Prop"
+        }
+      },
+      "holds_on": [
+        "pointed witnessed relations",
+        "maps preserving points and edges"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "specialization",
+      "decision": "Uses the maintained category and unique-map proof.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Named declarations use their own carrier and structure parameters.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/WitnessedDifference/Beginning.lean",
+      "git_blob": "c7cd48e49086e665b915dfad5d190a27884589a7",
+      "sha256_lf": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+      "imports": [
+        "WitnessedDifference.PointingFloor"
+      ],
+      "declarations": {
+        "WitnessedDifference.Beginning.IsEnd": {
+          "line": 73,
+          "source_signature": "def IsEnd {Oc V : Type} (s t : Oc → V) (v : V) : Prop"
+        },
+        "WitnessedDifference.Beginning.Supported": {
+          "line": 76,
+          "source_signature": "def Supported {Oc V : Type} (s t : Oc → V) : Prop"
+        },
+        "WitnessedDifference.Beginning.oneOcc_initial": {
+          "line": 233,
+          "source_signature": "theorem oneOcc_initial : Initial oneOcc"
+        }
+      },
+      "holds_on": [
+        "supplied start and finish maps",
+        "single occurrence for the specialization"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "specialization",
+      "decision": "Specializes support to one occurrence and reuses its initiality.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Named declarations use their own carrier and structure parameters.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/WitnessedDifference/EdgeWithoutNodes.lean",
+      "git_blob": "f1c0ff5e29a2c521e4e584af530d23e3614b3713",
+      "sha256_lf": "465012b4306b211659e898c9d84be20f42e4cad575bd6c976ebb873e3e368f96",
+      "imports": [
+        "IncidenceIdentity"
+      ],
+      "declarations": {
+        "WitnessedDifference.EdgeWithoutNodes.no_empty_filling": {
+          "line": 34,
+          "source_signature": "theorem no_empty_filling {I : Type} (i : I) : ¬ Nonempty (Pole I → Empty)"
+        }
+      },
+      "holds_on": [
+        "one occurrence index",
+        "a proposed filling"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the impossibility of filling an occupied port in Empty.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Named declarations use their own carrier and structure parameters.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/WitnessedDifference/ExternalWitness.lean",
+      "git_blob": "1b0ea8edcdd84f21ebf63235f5fa7973e6117f34",
+      "sha256_lf": "dbe37eedddfbe10564b4b31ef8172623a15860d525b945815643fc8493ecb781",
+      "imports": [
+        "WitnessedDifference.PointedInitiality"
+      ],
+      "declarations": {
+        "WitnessedDifference.ExternalWitness.Lic": {
+          "line": 79,
+          "source_signature": "structure Lic (X : Type)"
+        },
+        "WitnessedDifference.ExternalWitness.Irrefl": {
+          "line": 88,
+          "source_signature": "def Irrefl {X : Type} (s : Lic X) : Prop"
+        },
+        "WitnessedDifference.ExternalWitness.no_licence_on_bool": {
+          "line": 169,
+          "source_signature": "theorem no_licence_on_bool (s : Lic Bool) (hi : Irrefl s) : ∀ c x y, ¬ s.L c x y"
+        }
+      },
+      "holds_on": [
+        "the stated licence laws",
+        "irreflexivity of distinction"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "specialization",
+      "decision": "Uses the two-site licence obstruction alongside pointed initiality.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Named declarations use their own carrier and structure parameters.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/WitnessedDifference/OccurrenceCoverage.lean",
+      "git_blob": "2eda7de4d6f362398f2be19a54c93cf928ae7242",
+      "sha256_lf": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "imports": [
+        "WitnessedDifference.ReceiptPartnerIncidence"
+      ],
+      "declarations": {
+        "WitnessedDifference.OccurrenceCoverage.triangleFill": {
+          "line": 154,
+          "source_signature": "def triangleFill (p : Pole (Fin 3)) : Fin 3"
+        },
+        "WitnessedDifference.OccurrenceCoverage.triangle_distinct": {
+          "line": 156,
+          "source_signature": "theorem triangle_distinct : LocallyDistinct triangleFill"
+        },
+        "WitnessedDifference.OccurrenceCoverage.triangle_has_no_boolean_coloring": {
+          "line": 165,
+          "source_signature": "theorem triangle_has_no_boolean_coloring :\n    ¬ ∃ color : Fin 3 → Bool, LocallyDistinct (color ∘ triangleFill)"
+        }
+      },
+      "holds_on": [
+        "three cyclic incidences",
+        "local distinction of each pair"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "specialization",
+      "decision": "Establishes full endpoint coverage for the existing triangle and reuses the coloring obstruction.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Named declarations use their own carrier and structure parameters.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "4722b2bbe7962e8ce2662a6de9aeeead72ab1356",
+      "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "git_blob": "d000dea95ebe4dc52ae1c681b148db5a8bbb6c49",
+      "sha256_lf": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+      "imports": [
+        "WitnessedDifference.Beginning",
+        "WitnessedDifference.PointingExtraction"
+      ],
+      "declarations": {
+        "Unnamed.Ends": {
+          "line": 12,
+          "source_signature": "structure Ends (X : Type)"
+        }
+      },
+      "holds_on": [
+        "fixed-point-free involution",
+        "inhabited exhaustive orbit"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+      "correspondence": "specialization",
+      "decision": "Identifies the occupied-orbit structure that extends the frozen flip.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Named declarations use their own carrier and structure parameters.",
+      "lesson": "Pointed_Occurrence.md",
+      "story": "S2.2",
+      "dag": [
+        "DER-102"
+      ]
     }
   ],
   "later_queue": {
