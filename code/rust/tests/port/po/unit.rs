@@ -6,6 +6,8 @@ use std::path::PathBuf;
 use num_bigint::{BigInt, BigUint};
 use num_rational::BigRational;
 use num_traits::{Signed, Zero};
+use engine_number_theory::cyclotomic::GaussianRat;
+use engine_number_theory::scalar::{divide, ScalarError};
 
 use omega_codex_kernels::gauge_selection::gs000_coord_additivity::{check_coord_additivity_axioms, l1_norm};
 use omega_codex_kernels::gauge_selection::gs001_m_compatible::order_reversal_check;
@@ -15,7 +17,7 @@ use omega_codex_kernels::gauge_selection::gs003_observer_geometries::{
     triangle_separation_benchmark,
 };
 use omega_codex_kernels::po::caqd::*;
-use omega_codex_kernels::po::core_types::{q, qr, qv, GaussianRational, RationalMatrix, RefusalCode, Refused};
+use omega_codex_kernels::po::core_types::{q, qr, qv, RationalMatrix, RefusalCode, Refused};
 use omega_codex_kernels::po::covering_edge::*;
 use omega_codex_kernels::po::dual_certifier::*;
 use omega_codex_kernels::po::higher_cell::HigherCellOperatorSpace;
@@ -39,15 +41,26 @@ fn m(rows: &[&[i64]]) -> RationalMatrix {
 
 #[test]
 fn gaussian_rational_arithmetic() {
-    let z1 = GaussianRational::from_ints(1, 2);
-    let z2 = GaussianRational::from_ints(3, -4);
-    assert_eq!(z1.add(&z2), GaussianRational::from_ints(4, -2));
-    assert_eq!(z1.sub(&z2), GaussianRational::from_ints(-2, 6));
-    assert_eq!(z1.mul(&z2), GaussianRational::from_ints(11, 2));
-    assert_eq!(z1.conj(), GaussianRational::from_ints(1, -2));
+    let z1 = GaussianRat::from_ints(1, 2);
+    let z2 = GaussianRat::from_ints(3, -4);
+    assert_eq!(z1.add(&z2), GaussianRat::from_ints(4, -2));
+    assert_eq!(z1.sub(&z2), GaussianRat::from_ints(-2, 6));
+    assert_eq!(z1.mul(&z2), GaussianRat::from_ints(11, 2));
+    assert_eq!(z1.conj(), GaussianRat::from_ints(1, -2));
     assert_eq!(z1.norm_sq(), q(5));
-    assert_eq!(z1.div(&z1).unwrap(), GaussianRational::from_ints(1, 0));
-    assert!(z1.div(&GaussianRational::from_ints(0, 0)).is_err());
+    assert_eq!(divide(&z1, &z1).unwrap(), GaussianRat::from_ints(1, 0));
+    assert_eq!(divide(&z1, &GaussianRat::from_ints(0, 0)), Err(ScalarError::ZeroInverse));
+}
+
+#[test]
+fn gaussian_canonical_fractional_field_values() {
+    let a = GaussianRat { re: qr(1, 2), im: qr(2, 3) };
+    let b = GaussianRat { re: qr(3, 5), im: qr(-4, 5) };
+    assert_eq!(a.mul(&b), GaussianRat { re: qr(5, 6), im: q(0) });
+    assert_eq!(divide(&a, &b), Ok(GaussianRat { re: qr(-7, 30), im: qr(4, 5) }));
+    assert_eq!(a.norm_sq(), qr(25, 36));
+    assert_eq!(b.norm_sq(), q(1));
+    assert_eq!(a.conj(), GaussianRat { re: qr(1, 2), im: qr(-2, 3) });
 }
 
 #[test]

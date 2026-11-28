@@ -161,3 +161,6 @@ path = "../../tests/rational_lorentz_boost.rs"
 [[test]]
 name = "reconstruction_certificate"
 path = "../../tests/reconstruction_certificate.rs"
+
+[dev-dependencies]
+engine_number_theory = { path = "../../number_theory" }

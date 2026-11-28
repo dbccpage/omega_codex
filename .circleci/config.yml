@@ -62,6 +62,12 @@ jobs:
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib gcd_usize_boundary_contract
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 -p engine_quantum_physics --lib odd_prime_weyl::tests
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 -p engine_quantum_physics --test cli_review
+      - run:
+          name: Test canonical Gaussian scalar retirement
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib cyclotomic::tests::test_gaussian
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib scalar::tests::gaussian_rationals_form_a_field
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --test port_po unit::gaussian
       - store_test_results:
           path: test-results/rust
 
