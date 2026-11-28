@@ -216,3 +216,10 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) replaces another private
+rational representation and Euclidean GCD with canonical Rational64 storage and
+checked number-theory normalization. Its [receipt](slice3_functional_sum_receipt.json)
+records current source bindings and pending execution of seven selected unit
+methods. The bounded constructor/refusal contract is retained; derived Debug
+text reflects the intentional private representation change.
