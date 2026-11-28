@@ -134,6 +134,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S3.1 lesson](Stage_Refinement.md) asks when a coarser report can recover a fine class and which stage pairs count as obstructed.
 
+[The S3.2 lesson](Closure_Continuation.md) tests the old swap after a two-color repair and exhibits a same-carrier repair.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit
