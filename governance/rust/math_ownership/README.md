@@ -58,7 +58,7 @@ Installation is only needed when the pinned dependencies are absent.
 Generation calls offline, locked Cargo metadata with no dependencies; it does
 not compile any Rust or Lean code. The isolated tests create a small Cargo
 workspace with no dependencies and generate its lockfile without compiling.
-With RUSTC_FOR_REVIEW set, the graph regressions also compile seven tiny
+With RUSTC_FOR_REVIEW set, the graph regressions also compile twelve tiny
 standalone Rust fixtures, including decoy files that must never be loaded.
 See [the review repairs](REVIEW_REPAIRS.md) for their provenance and results.
 
@@ -117,7 +117,8 @@ it is not a cross-process mutual-exclusion protocol.
 Only a Cargo-declared target root receives resolved membership. Even that means
 a resolved declaration, not a successfully compiled target. The source graph
 follows actual mod declarations, literal path attributes, inline modules, and
-literal include expressions. Shared source can have multiple target memberships;
+literal include expressions, including raw identifier spellings such as
+r#path and r#include. Shared source can have multiple target memberships;
 a parent Cargo.toml is never used as a substitute.
 
 All transitively referenced memberships remain unresolved. No feature/cfg,
@@ -125,7 +126,10 @@ build-script, or macro-expansion execution is claimed. Expression includes and
 conditional path attributes are visible issues. A file with no discovered
 target route receives an explicit null-target unresolved entry, not a claim
 that it is unused or never compiled. Source parsing failures are membership
-issues; they do not prevent recording the file's current bytes.
+issues; they do not prevent recording the file's current bytes. Invalid UTF-8
+produces an invalid_utf8 issue at the first invalid byte's line. The scanner
+retains the exact original bytes and omits routes from that source file;
+it never uses replacement decoding to guess a pathname.
 
 Roles use actual target kinds first and limited directory hints second.
 A loose tests directory can contain unit modules, integration tests, fixtures,
@@ -143,7 +147,8 @@ The isolated tests exercise ignored and hidden files, explicit cache exclusions,
 missing tracked files, unreadable and changing files, directory links/junctions,
 shared roots outside package directories, path attributes, nested and inactive
 modules, literal and expression includes, macros, syntax gaps, ambiguous
-modules, stable IDs, schema constraints, and empty review/coverage fields.
+modules, raw identifiers, invalid UTF-8, stable IDs, schema constraints,
+and empty review/coverage fields.
 
 Only this governance directory changes in Slice 1. Existing Rust implementations,
 Cargo manifests, lockfiles, and historical inventories retain their bytes.

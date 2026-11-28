@@ -24251,13 +24251,13 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "efb2a7c2280e9a456fc439a364cd943d66844bd6",
+  "source_revision": "645a753dd08336ad945ac7ceddf6cd7cca753a89",
   "status": "complete",
   "target_count": 1308,
   "tool_inputs": [
     {
       "path": "governance/rust/math_ownership/census.py",
-      "sha256": "72060f59848849b31afebfff042550affa984b074d3dadc055b165ac1b0691d8"
+      "sha256": "989b60840c101610e3fa9388097e13210dfa96c23481f32f11c98760d193bc62"
     },
     {
       "path": "governance/rust/math_ownership/requirements.txt",
@@ -24270,6 +24270,10 @@
     {
       "path": "governance/rust/math_ownership/tests/test_graph_regressions.py",
       "sha256": "49186008c6106597b6b2e19bd57362de5bcad5205a4bb481dd282c5c0d1808ef"
+    },
+    {
+      "path": "governance/rust/math_ownership/tests/test_graph_residuals.py",
+      "sha256": "be6bb9bfaa7e49e9f9723aebeefb95239e9b59acb506c861bd04d34d03123245"
     },
     {
       "path": "governance/rust/math_ownership/tests/test_identity_regressions.py",

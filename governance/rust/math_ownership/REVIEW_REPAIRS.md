@@ -1,9 +1,10 @@
 # PR #604 review repairs
 
-The supplied review covers head
-efb2a7c2280e9a456fc439a364cd943d66844bd6. Its regression fixtures were inspected
-before execution and adapted into the scoped test directory without changing
-their expected routes. The original review archive remains unchanged.
+The supplied reviews cover heads
+efb2a7c2280e9a456fc439a364cd943d66844bd6 and
+645a753dd08336ad945ac7ceddf6cd7cca753a89. Their regression fixtures were
+inspected before execution and adapted into the scoped test directory without
+changing their expected routes. Both original review archives remain unchanged.
 
 ## Findings and checks
 
@@ -17,6 +18,11 @@ their expected routes. The original review archive remains unchanged.
 - Identity allocation reserves retained IDs before allocating new IDs.
   Reusing a moved file's old path receives a deterministic unused UUID while
   the moved file retains its identity.
+- Raw identifier spellings are normalized before matching attribute heads and
+  the final macro-path segment, as well as module names.
+- Readable invalid-UTF-8 source retains its bytes, hash, size, and identity.
+  It receives an unresolved encoding issue; its source routes are omitted
+  without replacement decoding.
 - The CLI rejects a different checkout supplied through root selection before
   enumeration. Run the scanner located in the checkout being scanned.
 - Collection detects edits to its input ledger, and publication checks that
@@ -28,8 +34,14 @@ counterexample failed on the reviewed head. Each graph fixture compiled as
 a standalone Rust library before its graph assertions failed. This reproduced
 the supplied review without relying on graph-internal consistency.
 
-After repair, the complete scoped suite passes **24 test methods**, including
-all seven compiler-backed graph cases, move/reuse refresh and repeated refresh,
+The second review reproduced two raw-identifier route assertion failures,
+each after successful Rust compilation, and one encoding error during
+collection. The added checks also cover qualified raw includes, encoding
+issue line numbers, declared roots with invalid source, and replacement
+pathname decoys.
+
+After both repairs, the complete scoped suite passes **29 test methods**,
+including twelve compiler-backed graph cases, move/reuse and repeated refresh,
 allocation with multiple retained-ID collisions, distinct module contexts,
 bounded recursive routes, root selection, and concurrent ledger edits.
 
@@ -37,8 +49,10 @@ The compiler used here is rustc 1.99.0 (b940084d7 2026-09-28). The review archiv
 records its own earlier run using a different compiler. No full Rust workspace
 or Lean build is claimed.
 
-The [repair receipt](review_repair.json) records the supplied archive's digest,
-test commands, regenerated artifact hashes, and the full regeneration result.
+The [first repair receipt](review_repair.json) preserves the 24-test result
+and its exact input bindings. The [second repair receipt][second-receipt]
+records the new archive's digest, 29-test run, current tool bindings, and
+full regeneration result. These are separate records of the two repairs.
 
 ## Scope
 
@@ -51,5 +65,6 @@ for the missing module beside gravity/regge_walk.rs in its explicit-path
 context. The missing route is recorded for later source inspection.
 This repair changes the census and its tests, not the pre-existing Rust layout.
 
+[second-receipt]: review_repair_645a753dd.json
 [modules]: https://doc.rust-lang.org/reference/items/modules.html
 [include]: https://doc.rust-lang.org/std/macro.include.html

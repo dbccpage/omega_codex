@@ -158,6 +158,10 @@ def text(node, data):
     return data[node.start_byte:node.end_byte].decode("utf-8")
 
 
+def identifier_name(value):
+    return value.removeprefix("r#")
+
+
 def literal(node, data):
     """Use parser nodes; escapes and expressions remain unresolved."""
     if node.type not in ("string_literal", "raw_string_literal"):
@@ -182,6 +186,13 @@ class References:
         if key in self.cache:
             return self.cache[key]
         data = self.inputs[path]
+        try:
+            data.decode("utf-8")
+        except UnicodeDecodeError as error:
+            line = data[:error.start].count(b"\n") + 1
+            self.issues.add((path, line, "invalid_utf8"))
+            self.cache[key] = []
+            return []
         tree = self.parser.parse(data)
         if tree.root_node.has_error:
             self.issue(path, tree.root_node, "syntax_error_or_parser_gap")
@@ -221,7 +232,7 @@ class References:
                     if name_node is None:
                         self.issue(path, node, "module_name_unresolved")
                         continue
-                    name = text(name_node, data).removeprefix("r#")
+                    name = identifier_name(text(name_node, data))
                     path_values = []
                     for attr in attrs:
                         attribute = next((c for c in attr.named_children if c.type == "attribute"), None)
@@ -229,6 +240,7 @@ class References:
                             continue
                         head = next((c for c in attribute.named_children if c.type == "identifier"), None)
                         head_text = text(head, data) if head else text(attribute, data).split("(")[0].strip()
+                        head_text = identifier_name(head_text)
                         if head_text == "path":
                             strings = [c for c in attribute.named_children
                                        if c.type in ("string_literal", "raw_string_literal")]
@@ -254,7 +266,9 @@ class References:
                         reference(node, candidates, "module", explicit_path=bool(path_values))
                 elif node.type == "macro_invocation":
                     macro = node.child_by_field_name("macro")
-                    if macro is not None and text(macro, data).split("::")[-1] == "include":
+                    if macro is not None:
+                        macro = macro.child_by_field_name("name") or macro
+                    if macro is not None and identifier_name(text(macro, data)) == "include":
                         tokens = next((c for c in node.named_children if c.type == "token_tree"), None)
                         children = tokens.named_children if tokens else []
                         value = literal(children[0], data) if len(children) == 1 else None
