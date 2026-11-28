@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
@@ -207,8 +208,14 @@ def test_live_artifacts_and_snapshot_digest_cover_projection() -> None:
 
     raw = source.load_raw_dag().unwrap()
     owe01 = next(n for n in raw["nodes"] if n["id"] == "OWE-01")
-    owe01["layer"] = "6_OWED_BRIDGES" if owe01["layer"] != "6_OWED_BRIDGES" else "8_ONE_WAY_OF_SEEING_SEAM"
+    # These source layers map to the same stage, so the layer is the only changed record field.
+    assert owe01["layer"] == "0_HOST_AND_ADMISSIONS"
+    owe01["layer"] = "1_MINIMAL_CHAIN_CORE"
     changed = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    before = next(n for n in base.nodes if n.dag_id == "OWE-01")
+    after = next(n for n in changed.nodes if n.dag_id == "OWE-01")
+    assert after == replace(before, source_layer="1_MINIMAL_CHAIN_CORE")
+    assert changed.artifacts == base.artifacts
     assert changed.snapshot_sha256 != base.snapshot_sha256
 
     raw = source.load_raw_dag().unwrap()
