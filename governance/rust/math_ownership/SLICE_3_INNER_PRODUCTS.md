@@ -3,7 +3,7 @@
 The original planning base is merged PR #628 at
 `98aed97caaf220398c84200fc10f9e8c65b0c928`. The
 [source-bound routines](slice3_inner_product_routines.jsonl) precede Rust edits.
-The PR is stacked on signed-GCD integration `8f3cfe594` (PR #627),
+The PR follows merged signed-GCD integration `eda9fbe6d` (PR #627),
 which contains merged PR #631. All parent source, resolutions and CI groups
 remain intact. The two selected source files are unchanged by those parents
 before this batch. Two local rational dot products duplicate the canonical API

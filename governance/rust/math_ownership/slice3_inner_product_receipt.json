@@ -1,14 +1,15 @@
 {
   "audit_verification": {
-    "discovery_check": "PASS",
+    "discovery_check": "PASS after metadata-only main merge",
     "discovery_regeneration": "PASS at current committed Rust source",
     "historical_receipts_and_pre_edit_plans_unchanged": true,
     "new_provider_entries": 0,
-    "ownership_check": "PASS",
+    "ownership_check": "PASS after metadata-only main merge",
     "ownership_regeneration": "PASS; includes the newly identified open generic LP finding",
-    "reused_provider_limits_updated": 1
+    "reused_provider_limits_updated": 1,
+    "source_revision_after_metadata_only_main_merge": "Original census source 13e050e502e30ab215362f194c60c55c4da2f860 is retained; every current input must still match the raw current Git tree."
   },
-  "base_revision": "8f3cfe5946e5e8d1ba4954f1f3a91e4af04fc30c",
+  "base_revision": "eda9fbe6d5ca4aaed4358dee33cc122c6bcb2d32",
   "batch": "slice3-exact-inner-products",
   "bindings": {
     ".circleci/config.yml": {
@@ -35,13 +36,17 @@
       "bytes": 58939,
       "sha256": "3457bc72f5c8e3da790e3e90d281ed1827320832891e8ad1ef732292d0cfbb09"
     },
+    "governance/rust/math_ownership/GCD_POST_WEYL.md": {
+      "bytes": 2090,
+      "sha256": "dea808e4adabb6c1c65d164e397dedc0c61c0828166d51855aabd0a0162147ab"
+    },
     "governance/rust/math_ownership/README.md": {
-      "bytes": 12773,
-      "sha256": "c861ad50ba5cbb6b6eafee7d6ee49880a904cdd2e0e54c63a7e9621d80d25887"
+      "bytes": 12910,
+      "sha256": "0171340d7b6f9671689fd5778b0c3c4e5260b8837a465fcc4da0d2ee859031ae"
     },
     "governance/rust/math_ownership/SLICE_3_INNER_PRODUCTS.md": {
-      "bytes": 3368,
-      "sha256": "b7c97106c44801b464392fa46dd1c2ce610d06898387812bd69b44857b866cad"
+      "bytes": 3369,
+      "sha256": "2f6d0c741e120c9589b50685554867c4012289144973f22bb9db5d0490e523a7"
     },
     "governance/rust/math_ownership/census_manifest.json": {
       "bytes": 919070,
@@ -50,6 +55,10 @@
     "governance/rust/math_ownership/files.jsonl": {
       "bytes": 3613046,
       "sha256": "c8f7f83ab4a0edcb71e1625f40a22b63cb4cff509120aded7eceac5857c64cb9"
+    },
+    "governance/rust/math_ownership/gcd_post_weyl_verification.json": {
+      "bytes": 3758,
+      "sha256": "a24120a97fe4ed9513529a449d38013df0e35e7623be7fd046c8db8413129896"
     },
     "governance/rust/math_ownership/inspection.py": {
       "bytes": 12372,
@@ -96,8 +105,9 @@
     "unique_blob_objects": 4819,
     "verified_inputs": 4842
   },
+  "integration_source_revision": "83bdfd796fd09be1fae33f1fad3f5af2b9439a63",
   "limits": [
-    "This PR is stacked on PR #627; its parent receipts remain frozen, and their passes do not imply execution of this child head.",
+    "Based on merged PR #627; its original receipts stay frozen and its completed joined-head verification is recorded separately. Parent passes do not imply execution of this child head.",
     "Both selected dot findings remain open with in-progress routines. One additional generic LP ownership finding remains open, so the certifier will remain dirty after dot remediation.",
     "Public length guards or self-pairing prevent supported callers from depending on the old private zip truncation.",
     "Existing scalar-validation rules, authority metadata and mathematical/Lean statements are preserved.",
@@ -138,6 +148,7 @@
     "dependency_direction": "engine_certifiers adds a direct dependency on already-workspace linear_algebra; no math-to-domain dependency.",
     "direct_canonical_calls": 7,
     "existing_finding_ids_and_statuses_preserved": true,
+    "locked_full_dependency_metadata": "PASS: cargo metadata --offline --locked (including dependency resolution), 369 resolved packages and 92 workspace members; no native build.",
     "locked_metadata": "PASS: cargo metadata --offline --locked --no-deps --manifest-path code/rust/Cargo.toml --format-version 1",
     "new_open_findings": 1,
     "new_unit_test_methods": 7,
@@ -147,6 +158,5 @@
     "rustfmt_parse": "PASS for both changed Rust files"
   },
   "source_revision": "13e050e502e30ab215362f194c60c55c4da2f860",
-  "stacked_base_branch": "codex/rust-math-slice3-checked-gcd",
   "status": "in_progress"
 }
