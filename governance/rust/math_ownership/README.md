@@ -124,12 +124,9 @@ The [science reconciliation](science_gcd_reconciliation_verification.json) recor
 separately proves the unchanged dependency closures and reuses the 43 science
 unit passes.
 
-The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) replaces another private
-rational representation and Euclidean GCD with canonical Rational64 storage and
-checked number-theory normalization. Its [receipt](slice3_functional_sum_receipt.json)
-records current source bindings and pending execution of seven selected unit
-methods. The bounded constructor/refusal contract is retained; derived Debug
-text reflects the intentional private representation change.
+The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64 Euclidean loop in exact Smith-form class counts and calls the actual number-theory API. Two provider and two consumer unit methods passed locally. The [local verification](holonomy_gcd_local_verification.json) closes the finding while preserving the original routine and publication receipt. All fifty-four other original function bodies remain unchanged.
+
+The [functional-sum batch](SLICE_3_FUNCTIONAL_SUM.md) stores the witness in real Rational64 and normalizes with the canonical checked number-theory GCD. Public parts, bounded arithmetic, ordered refusal and root exports remain. Seven focused local units on the combined source are pending; original plans and publication receipt remain frozen.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
