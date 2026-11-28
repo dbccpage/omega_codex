@@ -1,0 +1,162 @@
+"""Ephemeral localhost PostgreSQL 19 cluster fixture for Codex Studio integration tests."""
+
+from __future__ import annotations
+
+from collections.abc import Generator
+import os
+from pathlib import Path
+import socket
+import subprocess
+
+from alembic import command
+from alembic.config import Config as AlembicConfig
+import pytest
+from sqlalchemy import Engine
+
+from apps.codex_studio.backend.infrastructure.persistence import (
+    PersistenceConfig,
+    PostgresStudioRepository,
+    create_session_factory,
+    create_studio_engine,
+)
+
+PG19_BIN_DIR = Path(os.environ.get("CODEX_STUDIO_PG_BIN", r"C:\Program Files\PostgreSQL\19\bin"))
+ALEMBIC_INI_PATH = Path(__file__).resolve().parents[2] / "alembic.ini"
+
+
+def _find_free_port() -> int:
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as sock:
+        sock.bind(("127.0.0.1", 0))
+        return int(sock.getsockname()[1])
+
+
+def _run_pg_cmd(exe_name: str, args: list[str]) -> subprocess.CompletedProcess[str]:
+    exe_path = PG19_BIN_DIR / exe_name
+    if not exe_path.is_file():
+        raise RuntimeError(f"Required PostgreSQL binary missing: {exe_path}")
+    return subprocess.run(
+        [str(exe_path), *args],
+        check=True,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+    )
+
+
+@pytest.fixture(scope="session")
+def pg_database_url(tmp_path_factory: pytest.TempPathFactory) -> Generator[str, None, None]:
+    """Start an isolated localhost PostgreSQL 19 instance, run Alembic head, and stop cleanly."""
+    cluster_root = tmp_path_factory.mktemp("pg19_codex_studio")
+    data_dir = cluster_root / "data"
+    log_file = cluster_root / "postgres.log"
+    port = _find_free_port()
+
+    _run_pg_cmd(
+        "initdb.exe",
+        [
+            "-D",
+            str(data_dir),
+            "-U",
+            "postgres",
+            "--auth=trust",
+            "--encoding=UTF8",
+            "--locale=C",
+            "--no-sync",
+        ],
+    )
+
+    conf_path = data_dir / "postgresql.conf"
+    with conf_path.open("a", encoding="utf-8") as fh:
+        fh.write(
+            "\n"
+            "listen_addresses = '127.0.0.1'\n"
+            f"port = {port}\n"
+            "unix_socket_directories = ''\n"
+            "fsync = off\n"
+            "synchronous_commit = off\n"
+            "full_page_writes = off\n"
+            "max_connections = 32\n"
+        )
+
+    started = False
+    try:
+        try:
+            subprocess.run(
+                [
+                    str(PG19_BIN_DIR / "pg_ctl.exe"),
+                    "-D",
+                    str(data_dir),
+                    "-l",
+                    str(log_file),
+                    "-w",
+                    "start",
+                ],
+                check=True,
+                stdin=subprocess.DEVNULL,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                close_fds=True,
+            )
+            started = True
+        except subprocess.CalledProcessError as exc:
+            log_text = log_file.read_text(encoding="utf-8", errors="replace") if log_file.exists() else ""
+            raise RuntimeError(
+                f"pg_ctl start failed (exit {exc.returncode}), log={log_text!r}"
+            ) from exc
+
+        _run_pg_cmd(
+            "psql.exe",
+            [
+                "-h",
+                "127.0.0.1",
+                "-p",
+                str(port),
+                "-U",
+                "postgres",
+                "-d",
+                "postgres",
+                "-c",
+                "CREATE DATABASE codex_studio;",
+            ],
+        )
+
+        db_url = f"postgresql+psycopg://postgres@127.0.0.1:{port}/codex_studio"
+        alembic_cfg = AlembicConfig(str(ALEMBIC_INI_PATH))
+        alembic_cfg.set_main_option("sqlalchemy.url", db_url)
+        os.environ["CODEX_STUDIO_DATABASE_URL"] = db_url
+        try:
+            command.upgrade(alembic_cfg, "head")
+        finally:
+            os.environ.pop("CODEX_STUDIO_DATABASE_URL", None)
+
+        yield db_url
+    finally:
+        if started:
+            subprocess.run(
+                [str(PG19_BIN_DIR / "pg_ctl.exe"), "-D", str(data_dir), "-m", "immediate", "-w", "stop"],
+                check=False,
+                stdin=subprocess.DEVNULL,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+                close_fds=True,
+            )
+
+
+@pytest.fixture(scope="session")
+def pg_engine(pg_database_url: str) -> Generator[Engine, None, None]:
+    """Provide a SQLAlchemy 2.0 Engine bound to the ephemeral PostgreSQL 19 instance."""
+    engine = create_studio_engine(PersistenceConfig(database_url=pg_database_url))
+    try:
+        yield engine
+    finally:
+        engine.dispose()
+
+
+@pytest.fixture(scope="session")
+def studio_repo(pg_engine: Engine) -> PostgresStudioRepository:
+    """Provide PostgresStudioRepository backed by the migrated ephemeral database."""
+    return PostgresStudioRepository(
+        engine=pg_engine,
+        session_factory=create_session_factory(pg_engine),
+    )
