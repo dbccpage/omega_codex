@@ -9,8 +9,8 @@
       "sha256": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555"
     },
     "files.jsonl": {
-      "bytes": 3613045,
-      "sha256": "ff385f03252c1883b91f77bc7c9414a502f1948d1f4aaa6e28c25efab71b3f91"
+      "bytes": 3613046,
+      "sha256": "d99315d9b2da2fdfa4e67afad09f227d82188cc76234f46496bd217c8d5eba30"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -23211,9 +23211,9 @@
       "sha256": "a4d35e13d00ea2b71d194a3f6b9cac8d5bc13efa8ee9ca198c4d54689f1a107e"
     },
     {
-      "bytes": 22954,
+      "bytes": 22872,
       "path": "code/rust/wdp_engine/question_preserving_encoding.rs",
-      "sha256": "789ef67d68f115f83abc90e2c7b7e0a887b597240302115fb7c8d3830cb434b6"
+      "sha256": "d0fb4c360e64da52db44bc1e76feb611e2b28290668f2885135429643957ff34"
     },
     {
       "bytes": 6973,
@@ -24026,9 +24026,9 @@
       "sha256": "816e0806a1361909a5ad01ea87c4be6b7471391732a13d356cd208ae0f068aab"
     },
     {
-      "bytes": 9970,
+      "bytes": 10708,
       "path": "code/rust/wdp_engine/tests/test_question_preserving_encoding.rs",
-      "sha256": "8402892f39a32335e36385a53d32a0db3046efdb7553a81b84f69c2dcfa32669"
+      "sha256": "b62547d0a9bad32452fcea3db20a2cbac2a8eed6dc12f338304b3f5f1598d265"
     },
     {
       "bytes": 10242,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "3ef8ff166744dcefd3d32d29b96c91568dc99fd9",
+  "source_revision": "a97e02ff2f34bd0d9dbf2279ff8e3007a789a79e",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [

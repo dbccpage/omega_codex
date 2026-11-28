@@ -14,12 +14,12 @@
     "ownership_regeneration": "PASS",
     "routines_in_progress": 27
   },
-  "base_revision": "e94313204b24a3a921ab9ec07739a51c44d6b7e9",
+  "base_revision": "98aed97caaf220398c84200fc10f9e8c65b0c928",
   "batch": "slice3-checked-gcd-2",
   "bindings": {
     ".circleci/config.yml": {
-      "bytes": 3995,
-      "sha256": "0c1c97ba233f7a32622a99d50d58c8e00ae2621cbf5797e3a31b94d57c8f275a"
+      "bytes": 4492,
+      "sha256": "b38059904666f620652a1d78477b897f8da3862bbcc24bd1931879e5a6fb6c48"
     },
     "code/rust/Cargo.lock": {
       "bytes": 86594,
@@ -38,20 +38,20 @@
       "sha256": "7477af6309388d55643cf861a65c00051856fc2f7a9c2b11daa9f689a18a41f4"
     },
     "governance/rust/math_ownership/README.md": {
-      "bytes": 10868,
-      "sha256": "ef913cb7198b068eb6cf67450f3c08593898f08f053fddb3d5c0953833652921"
+      "bytes": 11326,
+      "sha256": "54721f821a2bd7a03c4641860ddae5f53733e40300e486a4560e2a4e2eaf3834"
     },
     "governance/rust/math_ownership/SLICE_3_GCD.md": {
-      "bytes": 4078,
-      "sha256": "b4d38c6fb2a4724312d1d766748620a71676a9f666d1ee6c2b15cf97059f9f40"
+      "bytes": 4668,
+      "sha256": "0e8e30afaee2b656a71cc33379f70e084784e81d8ae8a814b96e98b2b378655b"
     },
     "governance/rust/math_ownership/census_manifest.json": {
-      "bytes": 919069,
-      "sha256": "7a945e4cc063a99c4a177173dd7d70f39480263fdf758d78409ec1cd6f458946"
+      "bytes": 919070,
+      "sha256": "d533383d1efefea2414f39aee60a6e03ceda26a609c844b25b14f28d5855ba04"
     },
     "governance/rust/math_ownership/files.jsonl": {
-      "bytes": 3613045,
-      "sha256": "ff385f03252c1883b91f77bc7c9414a502f1948d1f4aaa6e28c25efab71b3f91"
+      "bytes": 3613046,
+      "sha256": "d99315d9b2da2fdfa4e67afad09f227d82188cc76234f46496bd217c8d5eba30"
     },
     "governance/rust/math_ownership/inspection.py": {
       "bytes": 12372,
@@ -62,8 +62,8 @@
       "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
     },
     "governance/rust/math_ownership/ownership.jsonl": {
-      "bytes": 6308725,
-      "sha256": "612a62bbe6f33f4379567139d690a1f51d623b0522f35759b8dc2a49eb4b402d"
+      "bytes": 6308969,
+      "sha256": "e955f9f83b4e8290baca31fc3ee594f500ddf26dc4e18656f3f7263ea84c430a"
     },
     "governance/rust/math_ownership/providers.jsonl": {
       "bytes": 30071,
@@ -71,21 +71,37 @@
     },
     "governance/rust/math_ownership/review_progress.json": {
       "bytes": 1069,
-      "sha256": "41b316fbc682ab9a71c98288bb2b53f2ede6d69821c8b792876867e53ac1c259"
+      "sha256": "760b8d4b6acfbe136e02d2f9273fb84ac484cc6354efc921d2dd95e3a31c3a55"
     },
     "governance/rust/math_ownership/reviews.jsonl": {
-      "bytes": 4453094,
-      "sha256": "8037fd9aa7a773c5ae5c273afcadbbbc309302d5322024e250e9a75650c9aa33"
+      "bytes": 4453337,
+      "sha256": "a679d656ed06086a39001d1509b5caa9d2e45c7d5c954f03e2e4363a93d5a3a0"
     },
     "governance/rust/math_ownership/slice3_gcd_routines.jsonl": {
       "bytes": 28938,
       "sha256": "bfdc4dd80db1af16153881a60adf5f61375afb5905aeeb0adc9b9cfb9422e78b"
+    },
+    "governance/rust/math_ownership/wdp_source_bindings_verification.json": {
+      "bytes": 1576,
+      "sha256": "4b6fab2f4db31505245dbd7d111e20b5d160e4fed820a488cb0149a224b2608f"
     }
   },
   "consumer_verification": {
     "closure_condition": "Hosted provider and consumer runs pass on matching Rust/Cargo bytes; then publish verified routines and resolved findings with fresh artifact checks.",
     "expected_source_test_attributes": 114,
-    "hosted_command": "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 --config profile.test.package.engine_runtime.debug=0 -p engine_runtime --test math_ownership_gcd_consumers",
+    "hosted_attempts": [
+      {
+        "consumer_tests_ran": false,
+        "exit_code": 101,
+        "failure_record": "governance/rust/math_ownership/wdp_source_bindings_failure.json",
+        "head": "085f6f3bf0f266d18ff4854b2e2c8ce38682edee",
+        "job": "099ddd48-7276-4cfe-96bc-ab05cfa6d284",
+        "provider_tests_passed": 3,
+        "result": "FAILED_BEFORE_TESTS",
+        "step": 106
+      }
+    ],
+    "hosted_command": "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 --config profile.test.package.engine_wdp.debug=0 --config profile.test.package.engine_runtime.debug=0 -p engine_runtime --test math_ownership_gcd_consumers",
     "ignored_source_test_attributes": 0,
     "local_attempts": [
       {
@@ -101,6 +117,7 @@
         "source_revision": "242abf3e19d7eeed0e49fc7805af7e86ee86218a"
       }
     ],
+    "prerequisite": "governance/rust/math_ownership/wdp_source_bindings_verification.json",
     "result": "pending"
   },
   "counts": {
@@ -154,6 +171,6 @@
     "new_harness_role": "integration_test; not unit-only coverage",
     "other_existing_consumer_function_bodies_byte_identical": 646
   },
-  "source_revision": "3ef8ff166744dcefd3d32d29b96c91568dc99fd9",
+  "source_revision": "a97e02ff2f34bd0d9dbf2279ff8e3007a789a79e",
   "status": "in_progress"
 }
