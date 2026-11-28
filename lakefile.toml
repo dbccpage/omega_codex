@@ -1445,3 +1445,18 @@ roots = ["OmegaCodexEschaton.ObserverPairs"]
 name = "EschatonObserverPairsCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ObserverPairsCompat"]
+
+[[lean_lib]]
+name = "EschatonSignatureOwner"
+srcDir = "lean4"
+roots = ["Reasoning.ObserverResolution"]
+
+[[lean_lib]]
+name = "EschatonRelativeCompression"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.RelativeCompression"]
+
+[[lean_lib]]
+name = "EschatonRelativeCompressionCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.RelativeCompressionCompat"]
