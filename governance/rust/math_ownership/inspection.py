@@ -22,8 +22,21 @@ def rows(path):
     return [json.loads(line) for line in path.read_bytes().splitlines()]
 
 
+def source_lines(data):
+    """Use the LF rows reported by the Rust parser, including inside literals.
+
+    str.splitlines also treats control characters and Unicode separators as
+    new rows. Those characters can occur within one Rust source row.
+    """
+    text = data.decode("utf-8")
+    if not text:
+        return []
+    lines = text.split("\n")
+    return lines[:-1] if text.endswith("\n") else lines
+
+
 def check_span(span, data):
-    lines = data.decode("utf-8").splitlines()
+    lines = source_lines(data)
     start, end = span["start_line"], span["end_line"]
     if not (1 <= start <= end <= len(lines)):
         raise c.CensusError("Evidence span is outside the current source")

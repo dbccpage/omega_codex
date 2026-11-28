@@ -79,6 +79,20 @@ class InspectionTests(unittest.TestCase):
                 with self.assertRaises(c.CensusError):
                     self.view()
 
+    def test_evidence_rows_match_rust_parser_with_non_lf_separators(self):
+        examples = (b"/* controls \v \f \r\r */\nfn alpha() {}\n",
+                    "/* separator \u2028 */\nfn alpha() {}\n".encode())
+        parser = c.References(Path.cwd(), {}).parser
+        for data in examples:
+            with self.subTest(data=data):
+                function = next(node for node in parser.parse(data).root_node.named_children
+                                if node.type == "function_item")
+                self.assertEqual(function.start_point.row + 1, 2)
+                self.assertGreater(len(data.decode().splitlines()), len(i.source_lines(data)))
+                i.check_span({"symbol": "alpha", "start_line": 2, "end_line": 2}, data)
+                with self.assertRaises(c.CensusError):
+                    i.check_span({"symbol": "alpha", "start_line": 3, "end_line": 3}, data)
+
     def test_only_the_two_classifications_are_accepted(self):
         self.decision["classification"] = "mixed"
         with self.assertRaises(ValidationError):

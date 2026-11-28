@@ -5,9 +5,9 @@ d158bc5b1b43e1e82a5d959fa6387a44b9440a84 after governance, Rust, Lean and Vercel
 checks passed on its exact head, 8d4e792dc72fc560bfb7d5240f3b72941d9d8209.
 
 The current census has **4,717 Rust files**. The published checkpoint contains
-**1,360 source inspections: 394 pure_math and 966 non_math**, with **324 dirty
-files and 328 open findings**. **3,357 files remain unreviewed.** The provider
-catalog is a partial set of six inspected API capabilities, not a completed
+**2,683 source inspections: 877 pure_math and 1,806 non_math**, with **750 dirty
+files and 756 open findings**. **2,034 files remain unreviewed.** The provider
+catalog is a partial set of 16 inspected API capabilities, not a completed
 provider audit. Worker batches continue separately; these counts describe only
 the validated decisions in reviews.jsonl and ownership.jsonl.
 
@@ -90,9 +90,8 @@ deduplicate and reorder the basis, whereas PO checks supplied closure and
 preserves ordering and repeated simplex entries. Signed labels, resource limits
 and wire validation also differ. No provider equivalence is asserted.
 
-The full body and symbol-level findings are in the JSONL decisions. Provider
-files remain pending whole-file review even when a specific API body has been
-inspected. Catalog gaps mean not yet located, not proven absent. Caller leads
+The full body and symbol-level findings are in the JSONL decisions. A catalog API inspection alone does not complete the file-level review; consult
+the matching ownership row for its current status. Catalog gaps mean not yet located, not proven absent. Caller leads
 recorded in the findings still require estate-wide reconciliation.
 
 ## Commands and gates
@@ -142,8 +141,11 @@ The join passed against every Rust/Cargo blob at the refreshed source revision,
 then regenerated ownership.jsonl with the existing on-disk collection checks.
 Those checks validate the census artifact/tool bindings, every current source
 hash, review IDs, evidence spans, classifications, dirty/open consistency and
-candidate-provider references. The source set is unchanged by this audit.
-The require-complete condition remains unsatisfied while 3,357 rows are pending.
+candidate-provider references. Ten focused inspection integrity tests passed,
+including a Rust-parser regression for LF row coordinates when control or
+Unicode separators occur inside a source row. The source set is unchanged by
+this audit.
+The require-complete condition remains unsatisfied while 2,034 rows are pending.
 
 ## Remaining work
 
