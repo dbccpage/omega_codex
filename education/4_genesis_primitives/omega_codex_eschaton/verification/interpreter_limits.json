@@ -1,0 +1,81 @@
+{
+  "target": "EschatonInterpreterLimits",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonInterpreterLimits"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/InterpreterLimits.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/InterpreterLimits.lean": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ControllerCategory.lean": "7a0fe9e452a8c1f83a867b695d1767c33390d655045b1544a6f4662ad14d1f34",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitivePassage.lean": "e14ca1a035e90e2d28cce2aca46f92425bf6e9304c8d274fbd2a21add09bd8a8",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCore.lean": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/InterpreterBoundary.lean": "1b8ed7bccefff85f60a7a8e7f2499fa19b7a7fd260ded786976f7b455c0c8f69",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean": "c77bef4b6ec965ccc6bcc805c8a0bca64773bc2873ddd2112796e503eaa78e94",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Completion.lean": "f1ee7fda1304d3e6ea8d65dc7b00115672fc8e26257e373fa341a25aa1cd6661",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Represented.lean": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RefusalFrontier.lean": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Refusal.lean": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Erasure.lean": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Initiality.lean": "ab1c1ebd328f2c704ece2baa050a38dcabc2ce6fe3e149ae6c0172e6391cafc4",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/NoOutside.lean": "8da63ea963fcabe5a2fcbc9ec950d937621f1a2bef6468b1c0a63253b151e630",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/G1Class.lean": "3b5e2a5dd75f51e91b715cc47598ea23311e59a284ebb22eb748238fa2be1d06",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/LocalStrategy.lean": "5802900337ffc9b03cf1ab5d727e364a017ecba832c2b60912dca894817c2a07",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/CapacityBound.lean": "77c09cd79990c67a6eb279a315d0270cb7af16b31d01279a8f77c59c905cbb71",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/SeparationCapacity.lean": "f4d2ff5b0948f2c77aba17c0b8f36c9cbfb1caec8b688812a3ba5cbf8163791b",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Generator.lean": "6834f5b4c487030b735dc76ef092c984954b98a6c4df6df94325438aef4112ff",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Pigeonhole.lean": "61edcde0b75aa7bf44395124eef78d8bf43accffefcb12334e01997765d86108"
+  },
+  "lakefile_sha256_lf": "1f36a8aba2638836fedb18090ebf72231b83b256a307e419a36a2bc7d1e23af3",
+  "compiler_output": [
+    "'OmegaCodexEschaton.InterpreterLimits.coded_replay' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.InterpreterLimits.declared_class' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.InterpreterLimits.extensions_disagree' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.InterpreterLimits.scheduled_tower' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.InterpreterLimits.reachable_agreement' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.InterpreterLimits.finite_class' depends on axioms: [propext, Quot.sound]"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.InterpreterLimits.coded_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.InterpreterLimits.declared_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.InterpreterLimits.extensions_disagree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.InterpreterLimits.scheduled_tower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.InterpreterLimits.reachable_agreement": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.InterpreterLimits.finite_class": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}
