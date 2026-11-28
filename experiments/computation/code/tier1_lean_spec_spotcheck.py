@@ -442,7 +442,7 @@ def main(argv: list[str] | None = None) -> int:
         sys.stdout.buffer.write(text.encode("utf-8"))
         return 0
     if args.check:
-        if DEFAULT_OUTPUT_PATH.is_file() and DEFAULT_OUTPUT_PATH.read_bytes() != text.encode("utf-8"):
+        if DEFAULT_OUTPUT_PATH.read_bytes() != text.encode("utf-8"):
             raise RuntimeError(f"Receipt byte mismatch at {DEFAULT_OUTPUT_PATH}")
     else:
         DEFAULT_OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)

@@ -8,16 +8,20 @@ import re
 import subprocess
 import tempfile
 
-class ComputationRoot(Path):
+class ComputationRoot(type(Path())):
     """Send logical derivation names to the dag directory."""
 
     def __truediv__(self, other):
-        text = str(other).replace("\\", "/")
+        return self.joinpath(other)
+
+    def joinpath(self, *parts):
+        relative = Path(*parts)
+        text = str(relative).replace("\\", "/")
         if text.startswith("./"):
             text = text[2:]
         if text == "computation_dag.json" or text == "derivations" or text.startswith("derivations/"):
-            return Path(super().__truediv__("dag"), other)
-        return super().__truediv__(other)
+            return Path(self, "dag", relative)
+        return Path(self, relative)
 
 
 ROOT = ComputationRoot(Path(__file__).resolve().parents[1])
@@ -212,6 +216,7 @@ def resolve_sources(rows, root=ROOT):
 
 
 def load_context(root=ROOT):
+    root = ComputationRoot(root)
     graph = json.loads((root / "computation_dag.json").read_bytes())
     graph["source_root"] = str(repositories()["omega_codex"])
     rows = [json.loads(line) for line in (root / graph["source_inventory"]).read_bytes().splitlines()]

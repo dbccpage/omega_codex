@@ -3968,6 +3968,21 @@ def verify_frozen_sources_manifests(repo_root: Path) -> dict[str, Any]:
     return {"checked_count": len(checked_files), "checked_files": checked_files}
 
 
+MONOGRAPH_SHARED_WORKERS = (
+    "ca_shortcut_and_hierarchy.py",
+    "dag_computation_census.py",
+    "exact_qi_circuit_replay.py",
+    "multiway_causal_check.py",
+    "prefix_complexity_census.py",
+    "toffoli_and_ski_check.py",
+    "tests/__init__.py",
+    "tests/test_computation_road.py",
+    "tests/test_computation_road_suite.py",
+    "review_bridges_check.py",
+    "erasure_census.py",
+)
+
+
 PR611_FORBIDDEN_SEGMENT_TUPLES: tuple[tuple[str, ...], ...] = (
     ("".join(("computation_file_", "catalog.jsonl")),),
     ("experiments", "computation", ".gitattributes"),
@@ -3977,6 +3992,8 @@ PR611_FORBIDDEN_SEGMENT_TUPLES: tuple[tuple[str, ...], ...] = (
     ("experiments", "computation", "".join(("source_", "inventory.jsonl"))),
     ("experiments", "computation", "code"),
     ("experiments", "computation", "derivations"),
+    ("experiments", "computation", "dag", "derivations"),
+    ("experiments", "computation", "dag", "".join(("computation_", "dag.json"))),
     ("experiments", "computation", "sources"),
 )
 

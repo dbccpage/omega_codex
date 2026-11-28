@@ -2,7 +2,7 @@
 
 AuthorityEffect None
 
-Run `python -B experiments/computation/code/guide_routes.py CMP-018` from the worktree root. For each central Lean computation source on the local node, the result shows its current reading status, the master cards that name that exact file, their terms and providers, and the direction, kind and explanation of every incident master edge. Omit the node ID for the whole-guide audit. The local graph keeps its 32 research nodes. [Query](../code/guide_routes.py) · [Local graph](../computation_dag.json)
+Run `python -B experiments/computation/code/guide_routes.py CMP-018` from the worktree root. For each central Lean computation source on the local node, the result shows its current reading status, the master cards that name that exact file, their terms and providers, and the direction, kind and explanation of every incident master edge. Omit the node ID for the whole-guide audit. The local graph keeps its 32 research nodes. [Query](../../code/guide_routes.py) · [Local graph](../computation_dag.json)
 
 ### Reading an actual connection
 

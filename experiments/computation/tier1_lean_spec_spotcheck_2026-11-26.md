@@ -5,7 +5,7 @@
 **Verified Evidence:**
 
 - Rust verification crate module & CLI: [`code/rust/checks/checks_g02/comparator.rs`](../../code/rust/checks/checks_g02/comparator.rs), [`bin/omega_comparator.rs`](../../code/rust/checks/checks_g02/bin/omega_comparator.rs), [`tests/test_omega_comparator.rs`](../../code/rust/checks/checks_g02/tests/test_omega_comparator.rs)
-- Deterministic Python spot-check verifier & receipt: [`tier1_lean_spec_spotcheck.py`](tier1_lean_spec_spotcheck.py) and [`tier1_lean_spec_spotcheck_receipt.json`](tier1_lean_spec_spotcheck_receipt.json)
+- Deterministic Python spot-check verifier & receipt: [`tier1_lean_spec_spotcheck.py`](code/tier1_lean_spec_spotcheck.py) and [`tier1_lean_spec_spotcheck_receipt.json`](tier1_lean_spec_spotcheck_receipt.json)
 
 ---
 
@@ -61,6 +61,12 @@ Counts in this table are the exact fields of `tier1_lean_spec_spotcheck_receipt.
 | **`3sum-apsp` EndStatement** (`EndStatement.lean`, external local) | `7,255` B, `0` sorries, **`0` classical**, **`0` noncomputable**, zero Mathlib | **`enable_nanoda: true`**, `comparator-endstatement.json` | `426` files, `4,741,628` B (`Agreement` + `ModelChecks` use Mathlib; `53` classical, `110` noncomputable) | Machine-local external scan (`EndStatement.lean` is not committed in `omega_codex`). Pure core Lean `BitVec W` 9-instruction word RAM (`W >= b*(log2 n + 1)`), rational-power `BigO` without `ℝ`, plus `ModelChecks/ThreeSumLowerBound.lean` enforcing non-vacuity via unread-cell memory footprints. | **Track A reference pattern** when machine-local `3sum-apsp` is brought into reviewable tracks. |
 
 ---
+
+### Replaying the recorded scan
+
+The six-spec receipt records the Lean package at revision `7d7875ae2b5f9a3f0c5ca0dd3076dbcec555630f`. Use its `experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation` directory with `--u0-dir`. The exact ThreeSum–APSP tree is available at `5add6bb4b7d4dc2872e14464e8fa3b6159fc0d6a:experiments/anthropic_math_ideas/3sum-apsp`. Both spot-check scripts accept that directory via `--threesum-root`. The recorded `EndStatement.lean` SHA-256 is `4291e3f05781cea42f9d672ff73ceac1f6d1a0c3021038e94372fa8f7e1ad987`.
+
+The live checker’s `--check` compares the serialized receipt byte for byte, including the absolute challenge paths. For exact historical replay, use the input locations recorded in `tier1_lean_spec_spotcheck_receipt.json`. Use `--stdout` to inspect a current checkout’s scan without updating the recorded receipt.
 
 ## 3. Recommended Promotion Order for Tracks `T1`–`T5`
 

@@ -4,7 +4,7 @@ AuthorityEffect None
 
 ## Statement
 
-The pinned Stage 29 README has 22 primary claim sections and reports 26 referencing claims. At the computation guide revision, **42 distinct DAG nodes have an explicit dossier reference inside that folder**. All 22 primary records have matching statements and incoming edges. The other 20 are DER-188, OWE-4264, OWE-9000, OWE-10900 and DER-44977 through DER-44992. The last sixteen account for the difference between 26 and 42 when the four earlier cross-references are included. This count considers the guide’s `artifacts.doc_refs` field. The README’s 136-file census explicitly predates its index and ledger files. [Retained index](../../../dag/derivations/29_computation/README.md) · [Reconciliation at the guide revision](stage_and_relabeling_evidence.json)
+The pinned Stage 29 README has 22 primary claim sections and reports 26 referencing claims. At the computation guide revision, **42 distinct DAG nodes have an explicit dossier reference inside that folder**. All 22 primary records have matching statements and incoming edges. The other 20 are DER-188, OWE-4264, OWE-9000, OWE-10900 and DER-44977 through DER-44992. The last sixteen account for the difference between 26 and 42 when the four earlier cross-references are included. This count considers the guide’s `artifacts.doc_refs` field. The README’s 136-file census explicitly predates its index and ledger files. [Retained index](../../../../dag/derivations/29_computation/README.md) · [Reconciliation at the guide revision](stage_and_relabeling_evidence.json)
 
 ## Holds On (Terms)
 
@@ -29,4 +29,4 @@ A discharge label alone can also overstate a result. OWE-10900 is marked dischar
 
 ## Lean / Rust / Receipt Pointers
 
-The source audit checks declaration counts and displayed names, registered Rust-check paths, dossier paths, the source and transitive imports in each archived Lean receipt, and the actual axiom sets recorded there. The count of 754 includes helper declarations. The linked matrix lists the local computation cards to consult for every primary row and every additional referencing node. [Audit code](../code/claims/stage_and_relabeling.py) · [Exact receipt](stage_and_relabeling_evidence.json)
+The source audit checks declaration counts and displayed names, registered Rust-check paths, dossier paths, the source and transitive imports in each archived Lean receipt, and the actual axiom sets recorded there. The count of 754 includes helper declarations. The linked matrix lists the local computation cards to consult for every primary row and every additional referencing node. [Audit code](../../code/claims/stage_and_relabeling.py) · [Exact receipt](stage_and_relabeling_evidence.json)

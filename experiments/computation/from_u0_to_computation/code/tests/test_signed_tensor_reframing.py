@@ -23,10 +23,10 @@ CODE_DIR = TESTS_DIR.parent
 PACKAGE_DIR = CODE_DIR.parent
 REPO_ROOT = Path(__file__).resolve().parents[5]
 
-def load_code_module(module_name: str) -> Any:
+def load_code_module(module_name: str, directory: Path = CODE_DIR) -> Any:
     if module_name in sys.modules:
         return sys.modules[module_name]
-    mod_path = CODE_DIR.joinpath(f"{module_name}.py")
+    mod_path = directory.joinpath(f"{module_name}.py")
     spec = importlib.util.spec_from_file_location(module_name, str(mod_path))
     if spec is None or spec.loader is None:
         raise ImportError(f"Unable to load {mod_path}")
@@ -75,7 +75,7 @@ def _all_binary_trees(leaves: list[int]) -> list[Any]:
 
 _REPLAY_MOD = load_code_module("signed_tensor_reframing_replay")
 _MONO_MOD = load_code_module("check_computation_monograph")
-_ROAD_MOD = load_code_module("test_computation_road")
+_ROAD_MOD = load_code_module("test_computation_road", PACKAGE_DIR.parent.joinpath("code", "tests"))
 _CACHED_RECEIPT: dict[str, Any] | None = None
 
 

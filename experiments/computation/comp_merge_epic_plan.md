@@ -217,7 +217,7 @@ Each slice is one reviewable change to `paper.md`, [paper_claim_ledger.md](paper
 | 4 | Chapter 5, finite circuit receipts separated from uniformity and fault tolerance | `CMP-024` and `CMP-025` remain `OPEN`. |
 | 5 | Chapters 6 and 7 | The device realization and the human-reference test are both named as missing. The incomparable-profile counterexample is in the chapter. |
 
-A slice that needs a new Lean or Rust check says so and does not invent the check. Python commands in the monograph use the paths under [code/](code/) and [code/tests/](code/tests/). The stored `python_suite_receipt.json` still lists the pre-move scan paths, so the monograph does not claim that `test_computation_road.py --check` matches that receipt.
+A slice that needs a new Lean or Rust check says so and does not invent the check. Python commands in the monograph use the paths under [code/](code/) and [code/tests/](code/tests/). The road checker resolves the 12 original scan names to their current files and compares its output with the stored `python_suite_receipt.json`.
 
 ## Checks before a slice is offered for review
 

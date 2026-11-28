@@ -1198,7 +1198,6 @@ def _t1_fi14_03(ctx: E2EContext) -> dict[str, Any]:
     wde_script = ctx.repo_root.joinpath(
         "experiments",
         "computation",
-        "witnessed_difference_erasure",
         "code",
         "review_bridges_check.py",
     )
@@ -1327,8 +1326,9 @@ def _t1_fi15_04(ctx: E2EContext) -> dict[str, Any]:
     code_dir = ctx.repo_root.joinpath(
         "experiments", "computation", "from_u0_to_computation", "code"
     )
-    road_py = code_dir.joinpath("test_computation_road.py")
-    census_py = code_dir.joinpath("dag_computation_census.py")
+    shared = code_dir.parents[1].joinpath("code")
+    road_py = shared.joinpath("tests", "test_computation_road.py")
+    census_py = shared.joinpath("dag_computation_census.py")
     census_json = code_dir.parent.joinpath("evidence", "dag_computation_census.json")
 
     base_py = python_cmd_prefix()[0]

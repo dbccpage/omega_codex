@@ -15,6 +15,15 @@ from registry import first_difference, published_record
 
 
 class ReceiptValidation(unittest.TestCase):
+    def test_logical_and_physical_dag_paths_agree(self):
+        for name in ("computation_dag.json", "derivations/boundary_counts.json"):
+            physical = Path(ROOT, "dag", name)
+            self.assertTrue(physical.is_file())
+            self.assertEqual(ROOT / name, physical)
+            self.assertEqual(ROOT.joinpath(*name.split("/")), physical)
+            self.assertEqual(ROOT / "dag" / name, physical)
+        self.assertEqual(ROOT / "sources" / "derivations", Path(ROOT, "sources", "derivations"))
+
     def test_changed_allowed_axiom_fails(self):
         path = "derivations/boundary_counts.json"
         registry = json.loads((ROOT / "code/claims.json").read_bytes())

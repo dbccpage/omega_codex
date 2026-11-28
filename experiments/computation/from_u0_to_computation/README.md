@@ -22,7 +22,7 @@ The signed crossing in §4.9 follows the two integer contributions from local ta
 - [`atlas/external_lean_sources.md`](../../../atlas/external_lean_sources.md) — Living catalog of verified external Lean 4 and Rust repositories, SPDX licenses, and Track A / Track B intake mappings for `OWE-51` and the wider DAG.
 - [`sources/SHA256_MANIFEST.json`](sources/SHA256_MANIFEST.json) & [`sources/ADDENDUM_SHA256_MANIFEST.json`](sources/ADDENDUM_SHA256_MANIFEST.json) — Verbatim SHA-256 provenance manifests for the three preserved essays, historical [`sources/perplexity_p_np_2026_11_23_receipt.md`](sources/perplexity_p_np_2026_11_23_receipt.md), and the companion [`sources/pequalnp_and_external_lean_2026_11_24_receipt.md`](sources/pequalnp_and_external_lean_2026_11_24_receipt.md).
 - [`lean4/FromU0ToComputation.lean`](lean4/FromU0ToComputation.lean) — Lean 4.33.0 root library importing the eight core modules (`MultiwayCausalInvariance`, `IrreducibilityAndHierarchy`, `AlgorithmicComplexity`, `CombinatorAndReversibleBasis`, `QuantumCircuitBridge`, `AlgebrizationQueryEvasion`, `CyclotomicQFT`, `BoundaryProjectionBridge`).
-- [`code/test_computation_road.py`](code/test_computation_road.py) — Zero-float exact `unittest` / AST / Claim-Hygiene / source-manifest / double-run determinism suite covering all six Python workers in `code/`.
+- [`../code/tests/test_computation_road.py`](../code/tests/test_computation_road.py) — Zero-float exact `unittest` / AST / Claim-Hygiene / source-manifest / double-run determinism suite covering all six Python workers in `code/`.
 - [`evidence/lean_axiom_audit.json`](evidence/lean_axiom_audit.json) — Programmatic `#print axioms` audit across all `387` public theorems (`92` zero-axiom `[]`, all within `[propext, Quot.sound]`).
 - [`evidence/python_suite_receipt.json`](evidence/python_suite_receipt.json) — Deterministic Python suite receipt (`14/14` `unittest` cases, `6/6` double-run byte-identical, `0` AST/hygiene/terms violations).
 - [`evidence/dag_computation_census.json`](evidence/dag_computation_census.json) — Live DAG and Lean receipt census (`4,802` nodes, `11,231` edges, `68` Layer 9 nodes, `87` registered core computation/quantum modules / `2,461` receipt-checked theorems).
@@ -49,7 +49,7 @@ Run from the repository root (`from_u0_to_computation`):
 lake -d experiments/computation/from_u0_to_computation/lean4 build
 
 # 2. Replay with standard and optimized Python
-# python_suite_receipt.json still lists the pre-move files_scanned paths, so --check reports a receipt mismatch.
+# The receipt uses the original package-relative names for its 12 audited sources.
 py -3.12 experiments/computation/code/tests/test_computation_road.py --check
 py -3.12 -O experiments/computation/code/tests/test_computation_road.py --check
 py -3.12 -m unittest discover -s experiments/computation/code/tests -p "test_computation_road_suite.py"

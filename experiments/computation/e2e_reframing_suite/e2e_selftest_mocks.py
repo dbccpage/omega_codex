@@ -27,6 +27,7 @@ from typing import Any
 
 from .e2e_common import (
     DEFAULT_SCRATCH_PARENT,
+    MONOGRAPH_SHARED_WORKERS,
     PR611_FORBIDDEN_SEGMENT_TUPLES,
     E2EContext,
     E2EFailure,
@@ -693,7 +694,7 @@ def _stage_mock_pass_repo(
         "experiments/computation/p_vs_np_and_eth_from_genesis.md",
         "experiments/computation/from_first_mark_to_quantum_computing.md",
         "experiments/computation/computation_proofs.md",
-        "experiments/computation/tier1_lean_spec_spotcheck.py",
+        "/".join(("experiments", "computation", "code", "tier1_lean_spec_spotcheck.py")),
         "experiments/computation/tier1_lean_spec_spotcheck_2026-11-26.md",
         "experiments/computation/tier1_lean_spec_spotcheck_receipt.json",
         "atlas/external_lean_sources.md",
@@ -710,8 +711,7 @@ def _stage_mock_pass_repo(
         "experiments/computation/from_u0_to_computation/lean4/lean-toolchain",
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean",
         "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean",
-        "experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py",
-        "experiments/computation/from_u0_to_computation/code/multiway_causal_check.py",
+        *("/".join(("experiments", "computation", "code", name)) for name in MONOGRAPH_SHARED_WORKERS),
         "experiments/computation/from_u0_to_computation/evidence/quantum_bridge_receipt.json",
         "experiments/computation/from_u0_to_computation/evidence/multiway_receipt.json",
     )
@@ -729,7 +729,7 @@ def _stage_mock_pass_repo(
         real_repo.joinpath("experiments", "computation", "from_u0_to_computation", "sources"),
         mock_repo.joinpath("experiments", "computation", "from_u0_to_computation", "sources"),
     )
-    for wde_sub in ("code", "evidence"):
+    for wde_sub in ("evidence",):
         shutil.copytree(
             real_repo.joinpath("experiments", "computation", "witnessed_difference_erasure", wde_sub),
             mock_repo.joinpath("experiments", "computation", "witnessed_difference_erasure", wde_sub),
@@ -793,6 +793,23 @@ def _stage_mock_pass_repo(
         real_codex_root=None,
         skip_build_lock=True,
     )
+    for simple_check in ("tests/test_computation_road.py", "dag_computation_census.py"):
+        mock_repo.joinpath("experiments", "computation", "code", simple_check).write_text(
+            "#!/usr/bin/env python3\n"
+            "from __future__ import annotations\n"
+            "import argparse\n"
+            "def main() -> int:\n"
+            "    ap = argparse.ArgumentParser()\n"
+            "    ap.add_argument('--check', action='store_true')\n"
+            "    ap.add_argument('--stdout', action='store_true')\n"
+            "    ap.parse_args()\n"
+            "    return 0\n"
+            "if __name__ == '__main__':\n"
+            "    raise SystemExit(main())\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+
     run_cmd(tmp_ctx, ["git", "init", "-q"], cwd=mock_repo, extra_env=git_env)
     run_cmd(
         tmp_ctx,
@@ -1093,23 +1110,6 @@ def _stage_mock_pass_repo(
         encoding="utf-8",
         newline="\n",
     )
-
-    for simple_check in ("test_computation_road.py", "dag_computation_census.py"):
-        code_dir.joinpath(simple_check).write_text(
-            "#!/usr/bin/env python3\n"
-            "from __future__ import annotations\n"
-            "import argparse\n"
-            "def main() -> int:\n"
-            "    ap = argparse.ArgumentParser()\n"
-            "    ap.add_argument('--check', action='store_true')\n"
-            "    ap.add_argument('--stdout', action='store_true')\n"
-            "    ap.parse_args()\n"
-            "    return 0\n"
-            "if __name__ == '__main__':\n"
-            "    raise SystemExit(main())\n",
-            encoding="utf-8",
-            newline="\n",
-        )
 
     tests_dir.joinpath("test_signed_tensor_reframing.py").write_text(
         "from __future__ import annotations\n"

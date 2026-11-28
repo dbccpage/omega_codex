@@ -174,11 +174,11 @@ These are **proposed operational definitions**. The computation papers supply mo
 [phasepaper]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/from_u0_to_computation/paper.md#L164
 [counts]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/from_u0_to_computation/paper.md#L245
 [census]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/from_u0_to_computation/evidence/dag_computation_census.json
-[spot]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/tier1_lean_spec_spotcheck.py#L119
+[spot]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/code/tier1_lean_spec_spotcheck.py#L119
 [roadaudit]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/from_u0_to_computation/evidence/lean_axiom_audit.json
 [wdeaudit]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/witnessed_difference_erasure/evidence/lean_axiom_audit.json
-[suite]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/from_u0_to_computation/code/test_computation_road.py
-[censusworker]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/from_u0_to_computation/code/dag_computation_census.py
-[bridges]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/witnessed_difference_erasure/code/review_bridges_check.py
+[suite]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/code/tests/test_computation_road.py
+[censusworker]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/code/dag_computation_census.py
+[bridges]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/code/review_bridges_check.py
 [authrec]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json
-[spotcheck]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/tier1_lean_spec_spotcheck.py#L291
+[spotcheck]: https://github.com/dbccpage/omega_codex/blob/e62b834471eaa85453fb23fa0e4a9fc5ec48e070/experiments/computation/code/tier1_lean_spec_spotcheck.py#L291
