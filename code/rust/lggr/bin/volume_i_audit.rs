@@ -88,7 +88,7 @@ fn census(text: &str, expected: &[String], allowed: &[&str]) -> Value {
 
 fn main() {
     let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("..")
+        .join("../..")
         .canonicalize()
         .unwrap();
     let omega = PathBuf::from(

@@ -7,6 +7,8 @@
 
 ---
 
+The signed crossing provides a companion example of erasure. An exterior integer weight can read the reconstructed scalar after summing the row and column contributions. A request for either individual contribution requires retaining the branch label and sign. [Signed crossing and cost examples](../from_u0_to_computation/paper.md#49-signed-tensor-reframing)
+
 ## Abstract
 
 In a setting built from self-witnessed differences, a certificate is a witnessed second end: an accepted pair `(x, y)` settles a positive case directly, while a presentation exposing only `x` asks whether an admissible calculation can decide if `x` has any compatible second end, describing the same relational structure without a global clock or a store of unrealized candidates. For a declared calculus, P equals NP precisely when erasing a polynomially bounded second end from any polynomially checkable relation leaves a relation decidable in polynomial cost (`pequalsnp_iff_second_end_erasure`, `0` axioms `[]`), posing the concrete question: *which local maps and representations preserve decidability or witness multiplicity at polynomial cost after erasure?*

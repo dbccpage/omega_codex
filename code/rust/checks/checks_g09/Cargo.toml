@@ -34,3 +34,7 @@ path = "bin/register_m5_dag_nodes.rs"
 [[bin]]
 name = "reproduce_lggr_synthetic_figures"
 path = "bin/reproduce_lggr_synthetic_figures.rs"
+
+[[test]]
+name = "test_signed_tensor_crossing_mutations"
+path = "tests/test_signed_tensor_crossing_mutations.rs"

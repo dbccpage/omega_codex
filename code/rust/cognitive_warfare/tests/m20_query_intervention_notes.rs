@@ -34,9 +34,9 @@ const GROUPS: [(Ports, usize, usize); 6] = [
 ];
 
 const ARCHIVED: [&str; 3] = [
-    "../../lean4",
-    ".",
-    "tests",
+    "../../../lean4/",
+    "../../../code/rust/src/",
+    "../../../code/rust/tests/",
 ];
 const PORTED: [&str; 3] = [
     "lean4/CognitiveWarfare/Source",

@@ -2,13 +2,16 @@
   "ast_zero_float_audit": {
     "files_scanned": [
       "code/ca_shortcut_and_hierarchy.py",
+      "code/check_computation_monograph.py",
       "code/dag_computation_census.py",
       "code/exact_qi_circuit_replay.py",
       "code/multiway_causal_check.py",
       "code/prefix_complexity_census.py",
+      "code/signed_tensor_reframing_replay.py",
       "code/test_computation_road.py",
       "code/tests/__init__.py",
       "code/tests/test_computation_road_suite.py",
+      "code/tests/test_signed_tensor_reframing.py",
       "code/toffoli_and_ski_check.py"
     ],
     "forbidden_imports_count": 0,
@@ -16,7 +19,7 @@
     "violations_count": 0
   },
   "claim_hygiene_audit": {
-    "files_scanned_count": 9,
+    "files_scanned_count": 12,
     "passed": true,
     "violations_count": 0
   },
@@ -29,7 +32,7 @@
       },
       "dag_computation_census": {
         "replay_identical": true,
-        "sha256": "2ecaed5805983225a25e717276871e804394b55714550db1e155279ae1bc5a8a"
+        "sha256": "a0371a9221fe205cb973ba08e063228190b3c5c8ccaf94582913d76cf2e6fb9c"
       },
       "exact_qi_circuit_replay": {
         "replay_identical": true,
@@ -57,7 +60,7 @@
     "supports": "Deterministic verification of the M3 Python codebase independent of evidence/ disk state."
   },
   "terms_audit": {
-    "files_scanned_count": 9,
+    "files_scanned_count": 12,
     "passed": true,
     "violations_count": 0
   },

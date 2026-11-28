@@ -752,6 +752,7 @@
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_root_order_forced.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_sequential_retention.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_signed_tensor_crossing.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_site_cost.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_test_gap_catalog.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g07/tests/test_trace_character_gauss.rs"}
@@ -1070,6 +1071,7 @@
 {"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_signed_cycle_weight_blocks.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_signed_graph_balance_mutations.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_signed_tensor_crossing_mutations.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_single_crossing.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs"}
@@ -4162,6 +4164,7 @@
 {"git_status":"tracked","path":"code/rust/spine/own_language.rs"}
 {"git_status":"tracked","path":"code/rust/spine/own_language_stage10.rs"}
 {"git_status":"tracked","path":"code/rust/spine/sign_cancellation.rs"}
+{"git_status":"tracked","path":"code/rust/spine/signed_tensor_crossing.rs"}
 {"git_status":"tracked","path":"code/rust/spine/succession.rs"}
 {"git_status":"tracked","path":"code/rust/spine/succession/additive_reach_containment.rs"}
 {"git_status":"tracked","path":"code/rust/spine/succession/additive_tensor_completion.rs"}

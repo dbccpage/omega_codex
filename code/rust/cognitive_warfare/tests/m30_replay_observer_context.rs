@@ -9,7 +9,7 @@ use std::{
 };
 
 const NOTE: &str =
-    include_str!("../../../dag/derivations/cw_migration/der_10581_replay_observer_context.md");
+    include_str!("../../../../dag/derivations/cw_migration/der_10581_replay_observer_context.md");
 const EDITION_SOURCE: &str = include_str!("../bin/replay_observer_context.rs");
 const TREE: &str =
     "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay";
