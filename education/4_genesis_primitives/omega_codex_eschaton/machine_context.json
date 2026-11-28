@@ -239,6 +239,10 @@
     "interpreter_limits_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json",
       "sha256_lf": "47188bc077b569cf4d0802227064a889ae3f2246ac406dbd224dec729808e3d4"
+    },
+    "reading_f_classes_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "sha256_lf": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
     }
   },
   "sealed_source_inventory": {
@@ -707,6 +711,25 @@
       ],
       "finite_checks": [
         "interpreter_limits"
+      ]
+    },
+    {
+      "id": "s6_1",
+      "title": "How many ways can two entries tell 1 from 2?",
+      "lesson": "Reading_F_Classes.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ReadingFClasses.ternaryDelta",
+        "OmegaCodexEschaton.ReadingFClasses.ternaryResult",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_applies",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_valid",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum",
+        "OmegaCodexEschaton.ReadingFClasses.catalog",
+        "OmegaCodexEschaton.ReadingFClasses.catalog_arities",
+        "OmegaCodexEschaton.ReadingFClasses.ternary_outside",
+        "OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive"
+      ],
+      "finite_checks": [
+        "reading_f_classes"
       ]
     }
   ]

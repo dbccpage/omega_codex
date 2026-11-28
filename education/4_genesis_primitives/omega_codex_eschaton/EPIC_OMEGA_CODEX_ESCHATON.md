@@ -150,6 +150,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S5.3 lesson](Interpreter_Limits.md) builds a missing row and compares two total extensions that agree on every code.
 
+[The S6.1 lesson](Reading_F_Classes.md) tests the arity bound behind five Reading F repairs and maps 18 research directories.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

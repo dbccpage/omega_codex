@@ -1,0 +1,693 @@
+{
+  "story": "S6.1",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "owner_revision": "418bce7405d8e873ed989f4e41fbc8b70e0e3be9",
+  "projects": [
+    {
+      "directory": "research/admission_sign_shadow",
+      "dag": [
+        "DER-330"
+      ],
+      "finding": "Two ordered histories can erase to one endpoint. On a supplied two-element exchange, both trivial and sign characters obey the laws. Separating the relative labels selects sign.",
+      "scope": "An occurrence count needs a retained trace. An integer unit, basepoint and natural section each require their own data.",
+      "files": [
+        {
+          "path": "research/admission_sign_shadow/lean/AdmissionSignShadow/ActualSectionAdapter.lean",
+          "git_blob": "d204b49bc424989e10b8d8f76f882979513402da",
+          "role": "proof",
+          "line": 57,
+          "anchor": "Kernel.toSec_isNatural"
+        },
+        {
+          "path": "research/admission_sign_shadow/lean/AdmissionSignShadow/AxiomReport.lean",
+          "git_blob": "a121ccabd5387b2b79ee86a4c1ee5f9d53753173",
+          "role": "audit",
+          "line": 3,
+          "anchor": "#print axioms AdmissionSignShadow.histories_distinct"
+        },
+        {
+          "path": "research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean",
+          "git_blob": "205db20476659280efaa3626d63fe2a3a7b0924f",
+          "role": "proof",
+          "line": 90,
+          "anchor": "character_classification"
+        },
+        {
+          "path": "research/admission_sign_shadow/lean/AdmissionSignShadow/FrozenPairBridge.lean",
+          "git_blob": "a932ae62ea87f53de1011f7a90a84be178eb236c",
+          "role": "proof",
+          "line": 111,
+          "anchor": "frozen_pair_supports_both_character_extensions"
+        },
+        {
+          "path": "research/admission_sign_shadow/lean/AdmissionSignShadow/ReplayOccurrence.lean",
+          "git_blob": "0551c64bc78dd7378a3da386da1696813cd97b04",
+          "role": "proof",
+          "line": 273,
+          "anchor": "endpoint_does_not_determine_occurrence_count"
+        },
+        {
+          "path": "research/admission_sign_shadow/lean/AdmissionSignShadow.lean",
+          "git_blob": "44448f3ed0ca6557386787b5d84bffffd8e6896e",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import AdmissionSignShadow.Core"
+        },
+        {
+          "path": "research/admission_sign_shadow/lean/lakefile.lean",
+          "git_blob": "7ca12404fd7d2d493057c9d9717add0f7637a457",
+          "role": "build",
+          "line": 4,
+          "anchor": "package admission_sign_shadow"
+        }
+      ]
+    },
+    {
+      "directory": "research/diagonal_identity",
+      "dag": [
+        "DER-108",
+        "OWE-6177"
+      ],
+      "finding": "A fixed-point-free change of the diagonal entry misses every listed sequence. Identifying the ends of a related pair can produce a forbidden self-loop.",
+      "scope": "The sequence family and the identifying map have different domains. The archive constructs both witnesses and leaves their proposed common specialization open.",
+      "files": [
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity/AxiomReport.lean",
+          "git_blob": "464437cec4c8b90a41b3823090b5d0e49bcd7399",
+          "role": "audit",
+          "line": 6,
+          "anchor": "#print axioms DiagonalIdentity.Covering.diagonal_bool"
+        },
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity/Collapse.lean",
+          "git_blob": "fb032f64743305be82641f597c629467ac2f175a",
+          "role": "proof",
+          "line": 34,
+          "anchor": "identifying_push_self_loop"
+        },
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity/Combinator.lean",
+          "git_blob": "ddf6ba9e0b3d0748f140f0b9a04528c1b5d76527",
+          "role": "proof",
+          "line": 38,
+          "anchor": "diagFlip_ne_row"
+        },
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity/Covering.lean",
+          "git_blob": "2e5cbdc6f9f95f1bb044d3716de8964248980da0",
+          "role": "proof",
+          "line": 117,
+          "anchor": "not_surjective_nat_to_thread"
+        },
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity/Dual.lean",
+          "git_blob": "92a9f474cc476e7d327dc82a012ab7b5dec38cd9",
+          "role": "proof",
+          "line": 186,
+          "anchor": "dual_on_declared_carriers"
+        },
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity/Split.lean",
+          "git_blob": "2eac03f07b1174cbedef8e499593d8b36b3a5476",
+          "role": "proof",
+          "line": 39,
+          "anchor": "family_miss_and_identifying_push"
+        },
+        {
+          "path": "research/diagonal_identity/lean/DiagonalIdentity.lean",
+          "git_blob": "b4a77e2ab7340d3f26c9d053a8e11405e862eb37",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import Derivation.PrimDiff"
+        },
+        {
+          "path": "research/diagonal_identity/lean/lakefile.lean",
+          "git_blob": "cf041203720c0d1512c5ee73fb68fd10fe32d27b",
+          "role": "build",
+          "line": 4,
+          "anchor": "package diagonal_identity"
+        }
+      ]
+    },
+    {
+      "directory": "research/f_class_distinctness",
+      "dag": [
+        "OWE-6191",
+        "OWE-6193",
+        "OWE-6194",
+        "DER-16534"
+      ],
+      "finding": "One unary and four binary two-item repairs are valid on R2F. Every pair of the five outputs is non-isomorphic.",
+      "scope": "S6.1 supplies a valid ternary repair with the same item bill. The original five-way completeness question requires a restricted grammar.",
+      "files": [
+        {
+          "path": "research/f_class_distinctness/lean/FClassDistinctness.lean",
+          "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+          "role": "proof",
+          "line": 278,
+          "anchor": "five_valid_pairwise_noniso"
+        },
+        {
+          "path": "research/f_class_distinctness/lean/Inventory.lean",
+          "git_blob": "856c493a63a27d4a4a00e763c27f8afb65160b93",
+          "role": "audit",
+          "line": 11,
+          "anchor": "run_cmd do"
+        }
+      ]
+    },
+    {
+      "directory": "research/g010_primitive_removal",
+      "dag": [
+        "DER-36206",
+        "OWE-6207"
+      ],
+      "finding": "The jump-free machine embeds into the larger machine with commuting steps. Its tape length cannot branch on register input. A length-preserving adapter retains the obstruction.",
+      "scope": "The public observation includes tape length. An arbitrary postprocessor can change it. Erasing stored memory and limiting addresses have separate witnesses.",
+      "files": [
+        {
+          "path": "research/g010_primitive_removal/lean/Capability.lean",
+          "git_blob": "422cec8b8562407f8fa07fda08c89130e18bbce6",
+          "role": "proof",
+          "line": 33,
+          "anchor": "removeCap_self"
+        },
+        {
+          "path": "research/g010_primitive_removal/lean/Inventory.lean",
+          "git_blob": "822db0ce8dfebb8fd8b4b080b4c4d68acd3177f4",
+          "role": "audit",
+          "line": 16,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/g010_primitive_removal/lean/Obstruction.lean",
+          "git_blob": "cde9be2463b1857d84f8eeefdc59fa4093289d0d",
+          "role": "proof",
+          "line": 183,
+          "anchor": "adapter_cannot_bypass_branching"
+        },
+        {
+          "path": "research/g010_primitive_removal/lean/Restriction.lean",
+          "git_blob": "16b5575d91d1afb5e18683fadd6717183791d70f",
+          "role": "proof",
+          "line": 254,
+          "anchor": "linear_embed_step_observe"
+        }
+      ]
+    },
+    {
+      "directory": "research/g012_typed_translation",
+      "dag": [
+        "DER-93"
+      ],
+      "finding": "A typed finite structure round-trips through the research carrier and commutes with its four specified updates. Native successful traces are stationary or strictly increase weight.",
+      "scope": "A reversible nontrivial two-cycle cannot satisfy the native commuting-trace and left-inverse laws together. The positive codec uses a separate target operation.",
+      "files": [
+        {
+          "path": "research/g012_typed_translation/lean/Codec.lean",
+          "git_blob": "f275e84841ac152af1d7f2d1f307b06818e75798",
+          "role": "proof",
+          "line": 142,
+          "anchor": "step_commutation"
+        },
+        {
+          "path": "research/g012_typed_translation/lean/Inventory.lean",
+          "git_blob": "9cb6124101d76787c219c5f57aeebe8896fd0e9d",
+          "role": "audit",
+          "line": 20,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/g012_typed_translation/lean/NativeAdmission.lean",
+          "git_blob": "3eedc551ba1313d2eab23053eb256f73bfb8ac77",
+          "role": "proof",
+          "line": 109,
+          "anchor": "no_roundtrip_commuting_trace_cycle"
+        },
+        {
+          "path": "research/g012_typed_translation/lean/Naturality.lean",
+          "git_blob": "0393e16b23e114770b2cd8aa33dcff72e5aa3a94",
+          "role": "proof",
+          "line": 68,
+          "anchor": "renaming_naturality"
+        },
+        {
+          "path": "research/g012_typed_translation/lean/Signature.lean",
+          "git_blob": "de70d92030f1d7d2221fb1f5ba52703dc72520a0",
+          "role": "proof",
+          "line": 173,
+          "anchor": "typedStructure_eq"
+        },
+        {
+          "path": "research/g012_typed_translation/lean/Specialization.lean",
+          "git_blob": "5594311974af950e5573f9c1dcb5e029143d5552",
+          "role": "proof",
+          "line": 100,
+          "anchor": "historical_prefix_census_count"
+        }
+      ]
+    },
+    {
+      "directory": "research/g014_observer_descent",
+      "dag": [
+        "DER-16400"
+      ],
+      "finding": "Two overlapping records of three natural numbers glue uniquely when their middle values agree. Swapping the ends carries the first projection to the second by an explicit transport.",
+      "scope": "Unequal middle values rule out a common state. This is a three-coordinate example alongside the general quotient-descent question.",
+      "files": [
+        {
+          "path": "research/g014_observer_descent/lean/Inventory.lean",
+          "git_blob": "9e829ea3c7cfc1c5314130d4804a0524ce1fafd6",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms CarrierState.ext'"
+        },
+        {
+          "path": "research/g014_observer_descent/lean/ObserverDescent.lean",
+          "git_blob": "a26d8c80a4a2e9d0f52ad665764db82017255773",
+          "role": "proof",
+          "line": 95,
+          "anchor": "failed_gluing_obstruction"
+        }
+      ]
+    },
+    {
+      "directory": "research/higher_order_diagonalization",
+      "dag": [
+        "DER-16399",
+        "OWE-3314"
+      ],
+      "finding": "At resolution k, an observer has at most 2^k signatures. The supplied canonical test family contains more isomorphism classes, so two share a report.",
+      "scope": "The pair can depend on the observer. The archived dependency report names 35 of 50 compiled non-internal theorem constants.",
+      "files": [
+        {
+          "path": "research/higher_order_diagonalization/lean/Diagonalization.lean",
+          "git_blob": "95a9982f3e564122fdcaa607c3ab6db17ce138ed",
+          "role": "proof",
+          "line": 210,
+          "anchor": "diagonal_fiber_non_singleton"
+        },
+        {
+          "path": "research/higher_order_diagonalization/lean/Inventory.lean",
+          "git_blob": "64a3c1f7aefdde244498f09d4ca121d93e339786",
+          "role": "audit",
+          "line": 29,
+          "anchor": "#print axioms HigherOrderDiagonalization.flip_token_involutive"
+        },
+        {
+          "path": "research/higher_order_diagonalization/lean/lakefile.lean",
+          "git_blob": "e42bc7d327cc1579a4dbece3697e690fcb02bb7b",
+          "role": "build",
+          "line": 4,
+          "anchor": "package higher_order_diagonalization"
+        },
+        {
+          "path": "research/higher_order_diagonalization/lean/ObserverHierarchy.lean",
+          "git_blob": "6356f479cafb5a9745cf8cd95b13ec8bdf427073",
+          "role": "proof",
+          "line": 123,
+          "anchor": "eval_lt_capacity",
+          "byte_identical_paths": [
+            "lean4/DerivationSources/Integration/Shortlist44/Observer/ObserverHierarchy.lean"
+          ]
+        },
+        {
+          "path": "research/higher_order_diagonalization/lean/SeparationCapacity.lean",
+          "git_blob": "c207022757411da195a13eb9b38b9eab9fc1bd1e",
+          "role": "proof",
+          "line": 112,
+          "anchor": "test_family_size_gt_capacity",
+          "byte_identical_paths": [
+            "lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean"
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "research/iso_sound",
+      "dag": [
+        "DER-16360",
+        "DER-16361"
+      ],
+      "finding": "The Lean source proves uniqueness of the empty regime from its fields. The two DAG computations compare refined keys with exhaustive relabeling on declared finite populations.",
+      "scope": "GeneralBridgeOpen is defined as True. Its inhabitant carries no serializer equivalence. The higher-arity two-form extension in DER-16361 is sampled.",
+      "files": [
+        {
+          "path": "research/iso_sound/lean/Inventory.lean",
+          "git_blob": "3a481631cc0ec82a72a594f176af50ee81816589",
+          "role": "audit",
+          "line": 11,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/iso_sound/lean/IsoSound.lean",
+          "git_blob": "2852203854149ce13d9cb0ae2c7a6030df48f87a",
+          "role": "proof",
+          "line": 70,
+          "anchor": "general_bridge_recorded_open"
+        }
+      ]
+    },
+    {
+      "directory": "research/iso_sound_lean",
+      "dag": [
+        "DER-16360",
+        "DER-16361"
+      ],
+      "finding": "For a lawful permutation action, an orbit representative selector that stays in each orbit and is invariant on that orbit classifies isomorphism. An injective serialization carries this to keys.",
+      "scope": "Applying this to the Python keys requires those laws for the actual implementation. The archived audit names 27 of 60 compiled non-internal theorem constants.",
+      "files": [
+        {
+          "path": "research/iso_sound_lean/lean/CanonicalMinimizer.lean",
+          "git_blob": "daa290ddb6cf70fe39545ea8b884b4e2ba27d99e",
+          "role": "proof",
+          "line": 171,
+          "anchor": "minimizer_isomorphism_sound",
+          "byte_identical_paths": [
+            "atlas/archive/030_genesis/lean4/CanonicalMinimizer.lean"
+          ]
+        },
+        {
+          "path": "research/iso_sound_lean/lean/Inventory.lean",
+          "git_blob": "aec35340dd6a78dce223b536317a0a6b1ba3886b",
+          "role": "audit",
+          "line": 31,
+          "anchor": "#print axioms Perm.ext",
+          "byte_identical_paths": [
+            "atlas/archive/030_genesis/lean4/Inventory.lean"
+          ]
+        },
+        {
+          "path": "research/iso_sound_lean/lean/lakefile.lean",
+          "git_blob": "4de77ae7addf790560e3320decbbf178dc81a997",
+          "role": "build",
+          "line": 4,
+          "anchor": "package iso_sound_lean"
+        },
+        {
+          "path": "research/iso_sound_lean/lean/Permutation.lean",
+          "git_blob": "e3afc340e8555e410c5d8bd308db3bb74b6cf96b",
+          "role": "proof",
+          "line": 129,
+          "anchor": "inv_comp",
+          "byte_identical_paths": [
+            "atlas/archive/030_genesis/lean4/Permutation.lean"
+          ]
+        },
+        {
+          "path": "research/iso_sound_lean/lean/RegimeAction.lean",
+          "git_blob": "a8bd9f9dd22cfbcb0475a566e81ca9b87545cd71",
+          "role": "proof",
+          "line": 221,
+          "anchor": "iso_iff_same_orbit",
+          "byte_identical_paths": [
+            "atlas/archive/030_genesis/lean4/RegimeAction.lean"
+          ]
+        }
+      ]
+    },
+    {
+      "directory": "research/m104_equality_order",
+      "dag": [
+        "DER-05"
+      ],
+      "finding": "The terms 1+2 and 3 have equal evaluations but distinct syntax. States (10,100) and (10,200) agree on the visible coordinate.",
+      "scope": "The trace example compares endpoint numbers and costs on unconstrained records. Its proposition contains no Reachable hypothesis.",
+      "files": [
+        {
+          "path": "research/m104_equality_order/lean/EqualityOrder.lean",
+          "git_blob": "4e9e3615322e1820b9d4a56ff0de481bf7f43391",
+          "role": "proof",
+          "line": 142,
+          "anchor": "reachability_not_cost"
+        },
+        {
+          "path": "research/m104_equality_order/lean/Inventory.lean",
+          "git_blob": "c00ab5d7b23e6381ada04b6ab5a03f6d0b1bfb4c",
+          "role": "audit",
+          "line": 5,
+          "anchor": "#print axioms presentation_implies_defeq"
+        }
+      ]
+    },
+    {
+      "directory": "research/primitive_difference_tower",
+      "dag": [
+        "OWE-6250",
+        "OWE-6251",
+        "DER-03"
+      ],
+      "finding": "Lifting a level retains old points and adds a fresh point. The anchored replay preserves its invariant. A singleton can be selected on raw Bool, while an equivariant choice fails on the swapped pair.",
+      "scope": "The anchored continuation carries the named anchor. The declared alternatives include retaining the orbit and refusing the choice. Preservation alone supplies no advance.",
+      "files": [
+        {
+          "path": "research/primitive_difference_tower/lean/lakefile.lean",
+          "git_blob": "c28b97e88bc851932c1647586f2f90fe7f955f25",
+          "role": "build",
+          "line": 4,
+          "anchor": "package primitive_difference_tower"
+        },
+        {
+          "path": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower/AxiomReport.lean",
+          "git_blob": "0002ee928ca24be4428865b70edb8bee47cae9f6",
+          "role": "audit",
+          "line": 4,
+          "anchor": "#print axioms PrimitiveDifferenceTower.towerDown_after_towerUp"
+        },
+        {
+          "path": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower/SymmetryObstructionBridge.lean",
+          "git_blob": "98b7a8d22726e4e07e9894ed8bfd1ca61c894ee1",
+          "role": "proof",
+          "line": 67,
+          "anchor": "nonanchored_continuations_have_no_singleton"
+        },
+        {
+          "path": "research/primitive_difference_tower/lean/PrimitiveDifferenceTower.lean",
+          "git_blob": "b9ade53d83b93452814e80b36d2c8d97a219f981",
+          "role": "proof",
+          "line": 340,
+          "anchor": "raw_bool_single_pair_selector_exists"
+        }
+      ]
+    },
+    {
+      "directory": "research/reading_f_iso",
+      "dag": [
+        "OWE-6191",
+        "OWE-6193"
+      ],
+      "finding": "A second presentation of the five Reading F outputs gives ten unordered non-isomorphism comparisons and ten disequalities.",
+      "scope": "Ten counts pairs among five named outputs. Pairwise distinction leaves exhaustiveness to a separate comparison.",
+      "files": [
+        {
+          "path": "research/reading_f_iso/ReadingFIso.lean",
+          "git_blob": "aec04d87d2160a147c0178345e2a8f27943f66d5",
+          "role": "proof",
+          "line": 324,
+          "anchor": "ten_pairwise_non_isomorphic"
+        }
+      ]
+    },
+    {
+      "directory": "research/s9_obligations",
+      "dag": [
+        "DER-112",
+        "DER-335",
+        "DER-403"
+      ],
+      "finding": "Horn transfer, initiality for specified map classes, and finite vocabularies for witness assignments answer three different questions. Richer questions can distinguish assignments that counts identify.",
+      "scope": "The archived above-point converse takes decidable equality. DER-403 subsequently proves the converse for every carrier. The 28-question vocabulary still misses a non-isomorphic pair.",
+      "files": [
+        {
+          "path": "research/s9_obligations/lean/lakefile.lean",
+          "git_blob": "ffaa845ba477a4048a925a6f4874a7c20daf40bd",
+          "role": "build",
+          "line": 4,
+          "anchor": "package s9_obligations"
+        },
+        {
+          "path": "research/s9_obligations/lean/S9Obligations/AxiomLattice.lean",
+          "git_blob": "4c499404977291ac3172bdbc75d27096e1bc4526",
+          "role": "proof",
+          "line": 494,
+          "anchor": "transfers_above_point_imp_entails_reflexive_point_forces_singleton"
+        },
+        {
+          "path": "research/s9_obligations/lean/S9Obligations/AxiomReport.lean",
+          "git_blob": "25c7a877b0216441c84f9f6c8ce77d7a11c590e4",
+          "role": "audit",
+          "line": 10,
+          "anchor": "#print axioms S9Obligations.AxiomLattice.irreflClause_holds_iff"
+        },
+        {
+          "path": "research/s9_obligations/lean/S9Obligations/MorphismClasses.lean",
+          "git_blob": "2a5865d900214f6fea7f80948111d918b114bbd4",
+          "role": "proof",
+          "line": 677,
+          "anchor": "admits_primary_exactly"
+        },
+        {
+          "path": "research/s9_obligations/lean/S9Obligations/WitnessTypes.lean",
+          "git_blob": "401cdd168f2b2d537c04a5d10f7edc3f9dbbe427",
+          "role": "proof",
+          "line": 406,
+          "anchor": "S9_3_inv_V1_V2_ANON_indistinguishable"
+        },
+        {
+          "path": "research/s9_obligations/lean/S9Obligations.lean",
+          "git_blob": "177b68f8d5f41ef3a64ada3549e5ee584aae2a4b",
+          "role": "imports",
+          "line": 1,
+          "anchor": "import Derivation.PrimDiff"
+        }
+      ]
+    },
+    {
+      "directory": "research/setting_translation",
+      "dag": [
+        "DER-140",
+        "OWE-3676"
+      ],
+      "finding": "Encoding operation graphs as binary forms translates a finite setting into the regime grammar. Reading E is equivalent to absence of an identifying word, with a bounded test.",
+      "scope": "A relation containing every pair and a relation containing no pair can each hide the selected ends from the declared internal contexts. The thirteen transcriptions use concrete finite carriers.",
+      "files": [
+        {
+          "path": "research/setting_translation/lean/Chains.lean",
+          "git_blob": "f1ad6c67e551644a4ed944b6510e57be59317ab2",
+          "role": "proof",
+          "line": 279,
+          "anchor": "E_iff_noChain"
+        },
+        {
+          "path": "research/setting_translation/lean/Inventory.lean",
+          "git_blob": "e87b362b7333efa22580f3199a3ea780ba689f2d",
+          "role": "audit",
+          "line": 14,
+          "anchor": "run_cmd do"
+        },
+        {
+          "path": "research/setting_translation/lean/Transcription.lean",
+          "git_blob": "5c4c874dbf34bec68e316592d7063e4c35444034",
+          "role": "proof",
+          "line": 171,
+          "anchor": "boolEmptyMerged_not_e"
+        },
+        {
+          "path": "research/setting_translation/lean/Translation.lean",
+          "git_blob": "333f97cec149d9f2903c6480135250be62983411",
+          "role": "proof",
+          "line": 456,
+          "anchor": "F_iff",
+          "byte_identical_paths": [
+            "lean4/Reasoning/AgentFour/Legacy/Translation.lean"
+          ]
+        },
+        {
+          "path": "research/setting_translation/lean/Visible.lean",
+          "git_blob": "ba6ed19a3d8ac412101ba53df27f743dc88ae855",
+          "role": "proof",
+          "line": 281,
+          "anchor": "witness_alone_invisible"
+        }
+      ]
+    },
+    {
+      "directory": "research/side_free",
+      "dag": [
+        "DER-31683",
+        "DER-33682"
+      ],
+      "finding": "Two occurrence events can retain two equal labels. Under the shared mark policy the same two presentations retain one mark. Forgetting sides commutes with the specified renaming.",
+      "scope": "With two retained marks, exchange can be an automorphism. Withdrawing mark permutations leaves each index fixed. The capability minimum is relative to four candidates.",
+      "files": [
+        {
+          "path": "research/side_free/lean/SideFree/Basic.lean",
+          "git_blob": "ff428509592be8b030578383e739bc2f59a2c773",
+          "role": "proof",
+          "line": 174,
+          "anchor": "shared_policy_retains_one_mark"
+        },
+        {
+          "path": "research/side_free/lean/SideFree/Forget.lean",
+          "git_blob": "f50207abaef81c907ab4f4badfac87d1d91c77b4",
+          "role": "proof",
+          "line": 263,
+          "anchor": "withdrawal_moves_no_index"
+        },
+        {
+          "path": "research/side_free/lean/SideFree.lean",
+          "git_blob": "c6f699dc0bae001969ebb61ffed58dd48ef7f5c1",
+          "role": "audit",
+          "line": 15,
+          "anchor": "#print axioms SideFree.admitMark_no_op"
+        }
+      ]
+    },
+    {
+      "directory": "research/symmetry_floor",
+      "dag": [
+        "DER-03",
+        "OWE-6308"
+      ],
+      "finding": "A single-valued rule commuting with renaming sends a fixed start to a fixed successor at each finite iterate. On Fin 3 the invariant offer {1,2} has no fixed member.",
+      "scope": "The offer gives no rule selecting either member. Equivariance, the fixed start and single-valuedness are supplied separately.",
+      "files": [
+        {
+          "path": "research/symmetry_floor/lean/SymmetryFloor.lean",
+          "git_blob": "2fcd174f54b497d7de6fea6c7643516b696b72ad",
+          "role": "proof",
+          "line": 45,
+          "anchor": "floor_iterated"
+        }
+      ]
+    },
+    {
+      "directory": "research/typed_translation",
+      "dag": [
+        "DER-93"
+      ],
+      "finding": "A fixed pair of block additions cannot satisfy the two incompatible balance equations. A nonempty side-symmetric block costs at least two marks. Distinct retained bit fields distinguish records.",
+      "scope": "These natural-number prices and Boolean provenance records constrain the proposed translations. DER-93 uses a different cost, the weight of native steps.",
+      "files": [
+        {
+          "path": "research/typed_translation/lean/TypedTranslation/Basic.lean",
+          "git_blob": "c533871855d603a706c8de6bd0da256208857c37",
+          "role": "proof",
+          "line": 21,
+          "anchor": "symmetric_form_cost_obstruction"
+        },
+        {
+          "path": "research/typed_translation/lean/TypedTranslation.lean",
+          "git_blob": "4fb2afbdad76078dedd34fc93bde998c7f5789ba",
+          "role": "audit",
+          "line": 11,
+          "anchor": "#print axioms TypedTranslation.memoryless_fixed_block_obstruction"
+        }
+      ]
+    },
+    {
+      "directory": "research/uncollapse",
+      "dag": [
+        "DER-124"
+      ],
+      "finding": "A successful separation after extending a collapsed regime must mention a relevant end under the stated constraints. An added regime separates a previously collapsed family exactly when it makes the distinction.",
+      "scope": "Mention can fail to separate, and adding a uniform rule can collapse the pair again. Combining families also requires an agreed index alignment.",
+      "files": [
+        {
+          "path": "research/uncollapse/lean/ResearchUncollapse/AxiomReport.lean",
+          "git_blob": "47b315d6f64e4ec23cf97e42061eb13e0991dea6",
+          "role": "audit",
+          "line": 4,
+          "anchor": "#print axioms ResearchUncollapse.uncollapse_by_delta"
+        },
+        {
+          "path": "research/uncollapse/lean/ResearchUncollapse.lean",
+          "git_blob": "af7c6d4c2d9b646dacee0c04cb8e4327dd12cd09",
+          "role": "proof",
+          "line": 276,
+          "anchor": "uncollapse_family_sep_iff"
+        }
+      ]
+    }
+  ]
+}
