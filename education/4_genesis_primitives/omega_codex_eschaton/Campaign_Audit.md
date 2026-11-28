@@ -42,6 +42,35 @@ The first branch tells you what it takes to call two ends distinct. The middle b
 
 The [original file index](../cosmology/source-index.tsv) stays at its own revision. Run the [ledger checker](audit_coverage.py) using the command in the [packet guide](README.md) to compare both source populations and the exact additional blob. The [coverage ledger](coverage_ledger.json) preserves the distinction between a source listing, a declaration review and a compiler receipt.
 
+## Which archived sources does Lake actually use?
+
+Open the root Lake configuration and look up `RecoveryRegime`. There are three different collections here.
+
+| Collection at the campaign pin | Files | What the comparison establishes |
+| --- | ---: | --- |
+| Historical `Derivation/` archive | 75 | Its Git tree is identical to the upstream directory, including filenames and original file bytes. |
+| Recovered source directory used by Lake | 75 | Every file yields the upstream Git blob after CRLF is normalized to LF. This accounts for all 75 differing raw blob IDs. |
+| Registered roots of `RecoveryRegime` | 48 | All local imports of those roots stay within the same 48. The other 27 are outside this target. |
+
+For example, `Derivation.ObsDescent` belongs to the 48. `Derivation.InterpreterBoundary` is among the 27 and has a separate Eschaton bridge and compiler evidence in S5.3. A source can be preserved, used in a theorem, and compiled by a different target. To check a particular result, follow its registration and receipt. [Lake configuration](../../../lakefile.toml) · [Historical source](../../../atlas/archive/030_genesis/lean4/Derivation/InterpreterBoundary.lean) · [Interpreter lesson](Interpreter_Limits.md)
+
+## What the sky-map papers ask
+
+Imagine two people holding the same microwave sky map. One counts sets of concentric rings with unusually low temperature variance, then repeats the count after twisting the sky coordinates. The other measures how temperature changes with radius across an annulus around a candidate hot spot. They can agree on every pixel and still be answering different questions. The first procedure comes from Gurzadyan and Penrose. The second comes from An and colleagues, who also compare the measured slopes with simulated maps. Each team proposes a CCC interpretation of its statistic. Inferring a previous aeon requires an observational model connecting that statistic to its proposed cause. The finite Lean examples specify how to test recoverability once such a model is supplied. [Circle analysis, Fig. 4](https://arxiv.org/pdf/1302.5162v1) · [Hawking-point analysis, pp. 5–6](https://arxiv.org/pdf/1808.01740v5) · [Three crossover papers](Crossover_Questions.md)
+
+## Review the slices in order
+
+| Saga | Pull requests in story order |
+| --- | --- |
+| 0 · Seed and replay | [S0.1–S0.6 · original campaign baseline](https://github.com/dbccpage/omega_codex/pull/610) |
+| 1 · What survives a report | [S1.1](https://github.com/dbccpage/omega_codex/pull/616) · [S1.1 native correspondence](https://github.com/dbccpage/omega_codex/pull/618) · [S1.2](https://github.com/dbccpage/omega_codex/pull/621) · [S1.3](https://github.com/dbccpage/omega_codex/pull/623) · [S1.4](https://github.com/dbccpage/omega_codex/pull/626) |
+| 2 · Witness, occurrence, refusal | [S2.1](https://github.com/dbccpage/omega_codex/pull/629) · [S2.2](https://github.com/dbccpage/omega_codex/pull/630) · [S2.3](https://github.com/dbccpage/omega_codex/pull/632) |
+| 3 · Refinement and fidelity | [S3.1](https://github.com/dbccpage/omega_codex/pull/633) · [S3.2](https://github.com/dbccpage/omega_codex/pull/634) · [S3.3](https://github.com/dbccpage/omega_codex/pull/635) |
+| 4 · Supply, demand, capacity | [S4.1](https://github.com/dbccpage/omega_codex/pull/636) · [S4.2](https://github.com/dbccpage/omega_codex/pull/637) · [S4.3](https://github.com/dbccpage/omega_codex/pull/638) |
+| 5 · Graphs, weights, interpreters | [S5.1](https://github.com/dbccpage/omega_codex/pull/639) · [S5.2](https://github.com/dbccpage/omega_codex/pull/640) · [S5.3](https://github.com/dbccpage/omega_codex/pull/642) |
+| 6 · Research experiments and computation | [S6.1](https://github.com/dbccpage/omega_codex/pull/645) · [S6.2](https://github.com/dbccpage/omega_codex/pull/647) · [S6.3](https://github.com/dbccpage/omega_codex/pull/648) · [S6.4](https://github.com/dbccpage/omega_codex/pull/649) · [S6.5](https://github.com/dbccpage/omega_codex/pull/650) |
+| 7 · Clock, quantum, crossover and audit | [S7.1](https://github.com/dbccpage/omega_codex/pull/651) · [S7.2](https://github.com/dbccpage/omega_codex/pull/652) · [S7.3](https://github.com/dbccpage/omega_codex/pull/653) · [S7.4](https://github.com/dbccpage/omega_codex/pull/655) |
+
 ## What remains before sign-off?
 
 - The offline archive row awaits a location or attachment and provenance from Jeremy. Its population and contents are unknown. The published file totals above have explicit online denominators.
