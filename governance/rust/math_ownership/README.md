@@ -9,7 +9,7 @@ across **92 workspace packages**. All 4,717 Rust paths are tracked; there were n
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,631 files, with 86 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `86691a09c`, not every checkout. The earlier merged-main
+describe source revision `abe74f02b`, not every checkout. The earlier merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
 subsequent source changes without discarding historical decisions.
 
@@ -37,6 +37,12 @@ The [WDP source-binding prerequisite](WDP_SOURCE_BINDINGS.md) repairs the
 workspace lockfile include and names the current files in its digest map. Its
 [receipt](wdp_source_bindings_receipt.json) records the pending hosted runtime
 check and filesystem-backed binding regression. No math finding is closed.
+
+The [exact inner-product batch](SLICE_3_INNER_PRODUCTS.md) replaces two private
+rational dot kernels with seven direct canonical calls, preserving caller
+shape checks and refusal order. Its [receipt](slice3_inner_product_receipt.json)
+records pending focused provider, LP-certifier and Lorentz execution. Both
+selected findings remain open until their actual focused checks pass.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
