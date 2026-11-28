@@ -84,10 +84,6 @@ pub enum ConvexHullError {
     Certificate(String),
 }
 
-fn dot(a: &[Rational], b: &[Rational]) -> Rational {
-    a.iter().zip(b).map(|(x, y)| x * y).sum()
-}
-
 /// A declared finite family of coordinate vectors of one length.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct DeclaredFamily {
@@ -227,7 +223,7 @@ impl SeparatingWitness {
                 actual: v.len(),
             });
         }
-        Ok(dot(&self.functional, v))
+        Ok(matrix::dot(&self.functional, v)?)
     }
 
     /// Check `phi(P_k) >= t` for every member and `phi(w) < t`; return the gap `t - phi(w) > 0`.
@@ -406,6 +402,82 @@ pub fn transport_decomposition(
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn witness_evaluation_preserves_exact_cancellation_and_large_rationals() {
+        let large = num_bigint::BigInt::from(1) << 160usize;
+        let witness = SeparatingWitness::new(
+            vec![
+                Rational::new(1.into(), 2.into()),
+                Rational::new((-3).into(), 4.into()),
+                Rational::from_integer(large.clone()),
+            ],
+            ri(0),
+        );
+        let input = [
+            Rational::new(2.into(), 3.into()),
+            Rational::new(4.into(), 9.into()),
+            Rational::new(1.into(), large),
+        ];
+        // The three terms are 1/3, -1/3, and 1, including a 161-bit integer.
+        assert_eq!(witness.evaluate(&input), Ok(ri(1)));
+    }
+
+    #[test]
+    fn witness_evaluation_preserves_empty_and_refusal_contracts() {
+        assert_eq!(
+            SeparatingWitness::new(vec![], ri(0)).evaluate(&[]),
+            Ok(ri(0))
+        );
+        let witness = SeparatingWitness::new(vec![ri(2)], ri(0));
+        for input in [vec![], vec![ri(3), ri(4)]] {
+            assert_eq!(
+                witness.evaluate(&input),
+                Err(ConvexHullError::Dimension {
+                    expected: 1,
+                    actual: input.len(),
+                })
+            );
+        }
+        let invalid = Rational::new_raw(1.into(), 0.into());
+        for (witness, input) in [
+            (SeparatingWitness::new(vec![invalid.clone()], ri(0)), vec![]),
+            (witness, vec![ri(3), invalid.clone()]),
+            (SeparatingWitness::new(vec![], invalid), vec![ri(3)]),
+        ] {
+            assert_eq!(
+                witness.evaluate(&input),
+                Err(ConvexHullError::InvalidRational)
+            );
+        }
+    }
+
+    #[test]
+    fn fractional_witness_checks_every_member_and_strict_separation() {
+        let family = DeclaredFamily::new(vec![vec![ri(1), ri(1)], vec![ri(0), ri(2)]]).unwrap();
+        let witness = SeparatingWitness::new(
+            vec![
+                Rational::new((-1).into(), 2.into()),
+                Rational::new(3.into(), 2.into()),
+            ],
+            Rational::new(1.into(), 2.into()),
+        );
+        assert_eq!(
+            witness.verify(&family, &[ri(2), ri(0)]),
+            Ok(Rational::new(3.into(), 2.into()))
+        );
+        assert_eq!(
+            witness.verify(&family, &[ri(2), ri(1)]),
+            Err(ConvexHullError::NotSeparating)
+        );
+        let failing_member =
+            DeclaredFamily::new(vec![vec![ri(1), ri(1)], vec![ri(2), ri(0)]]).unwrap();
+        assert_eq!(
+            witness.verify(&failing_member, &[ri(3), ri(0)]),
+            Err(ConvexHullError::MemberBelowThreshold { member: 1 })
+        );
+    }
+
     #[test]
     fn membership_separation_and_transport_replay_both_sides() {
         let f = DeclaredFamily::new(vec![vec![ri(0)], vec![ri(2)]]).unwrap();

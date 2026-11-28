@@ -71,6 +71,34 @@ def provider_index(providers, inputs):
     return result
 
 
+def check_remediation(finding):
+    """Keep proposed work open; require a complete routine for a resolution.
+
+    These are publication integrity checks, not proof that recorded test
+    commands ran or that a provider's mathematical contract is correct.
+    """
+    routine = finding["remediation"]
+    provider = finding["canonical_provider"]
+    resolved = finding["status"] == "resolved"
+    verified = routine is not None and routine["status"] == "verified"
+    if resolved != verified:
+        raise c.CensusError("Resolved findings require verified remediation, and conversely")
+    if routine is not None:
+        for field in ("callers", "preserved_contracts", "tests"):
+            if not routine[field] or any(not value.strip() for value in routine[field]):
+                raise c.CensusError(f"Remediation needs nonempty {field}")
+        if routine["action"] in ("reuse_provider", "extract_to_provider", "extend_provider"):
+            if provider is None or routine["destination"] != provider["path"]:
+                raise c.CensusError("Provider remediation needs a matching destination")
+            if verified and provider["status"] != "existing_verified":
+                raise c.CensusError("Verified provider remediation needs a verified provider")
+    if provider is not None:
+        if provider["status"] not in ("candidate", "existing_verified"):
+            raise c.CensusError("Provider status is not supported by completed inspection")
+        if provider["status"] == "existing_verified" and not verified:
+            raise c.CensusError("Verified provider requires verified remediation")
+
+
 def build_view(base, reviews, inputs, providers, schema):
     """Only explicit source-bound decisions can set classification or dirty."""
     c.validate_records(base, schema)  # The census remains unreviewed discovery data.
@@ -118,10 +146,7 @@ def build_view(base, reviews, inputs, providers, schema):
                 key = (provider["package"], provider["path"], provider["symbol"])
                 if key not in catalog or not provider["contract_comparison"]:
                     raise c.CensusError("Provider candidate needs catalog evidence and contract comparison")
-                if provider["status"] != "candidate":
-                    raise c.CensusError("Initial inspection only records candidate providers")
-            if finding["remediation"] is not None:
-                raise c.CensusError("Remediation routines belong to Slice 3")
+            check_remediation(finding)
         if row["dirty"] != bool(open_findings):
             raise c.CensusError("Dirty must agree with open ownership findings")
     return [records[path] for path in sorted(records)]
