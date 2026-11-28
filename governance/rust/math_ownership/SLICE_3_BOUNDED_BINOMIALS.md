@@ -56,3 +56,10 @@ CircleCI reports exhausted free-plan credits for current published jobs. The
 CI-route choice remains pending and no local native build resumed after the disk
 stop. Per-file 85% unit-only executable-line coverage remains unmeasured; no full
 workspace test, general theorem or authority result is claimed.
+
+
+Current focused local verification
+
+Local verification at b8e62943ace64fd66868f8b30e5c813724c88207: 7 unit and 1 integration methods passed, zero failed or ignored. The actual --lib/--test commands and reversible raw logs are recorded in bounded_binomial_local_verification.json. Per-file unit-only coverage remains unmeasured.
+
+The [local integration record](bounded_binomial_local_verification.json) binds the current ownership artifacts and verifies the original receipt at its own historical revision. Original plans and published evidence remain frozen. The user authorizes local Rust tests and review as the merge gate, ignoring CircleCI credit failures and app goal status.

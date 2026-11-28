@@ -128,7 +128,7 @@ The [holonomy GCD batch](SLICE_3_HOLONOMY_GCD.md) retires one private u64 Euclid
 
 The [functional sum batch](SLICE_3_FUNCTIONAL_SUM.md) uses the actual canonical math owner while preserving its recorded caller contracts. 7 local unit and 0 integration methods passed, with zero failed or ignored. Its [local verification](functional_sum_local_verification.json) records the exact source and raw logs, preserves original publication/hosted evidence, and verifies the selected remediation. Per-file unit-only coverage remains unmeasured.
 
-The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) retires private coefficient kernels in NMR and the H3 seed integration oracle. Both call the real combinatorics API within their checked bounds. Original plans and publication receipt remain frozen. Seven focused unit methods and one integration method await local verification on the combined source.
+The [bounded binomial batch](SLICE_3_BOUNDED_BINOMIALS.md) replaces private coefficient kernels in NMR and the H3 integration oracle with the actual combinatorics API. Seven local unit methods and one integration method passed, with zero failed or ignored. The [local verification](bounded_binomial_local_verification.json) closes both findings and preserves the original plans and publication receipt. Chemistry remains the owner of the physical multiplet interpretation.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
