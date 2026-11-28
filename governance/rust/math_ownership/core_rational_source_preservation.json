@@ -1,0 +1,54 @@
+{
+  "base": "5b78bd7a9261afad4ca52229612d87e7ce132dfd",
+  "dependency_diff": "",
+  "files": [
+    {
+      "after_sha256": "3ff0b6c7a54d9de0075b571d8c6b3bef41ff3a615d000551785818a011a20f6b",
+      "before_sha256": "04a898879bb9327a6e630c5f9d5f9500a3af1d722003e7087303d472e3fa82aa",
+      "changed_functions": [
+        "impl RationalValue::try_new"
+      ],
+      "new_functions": [
+        "rational_normalization_ownership::huge_common_factors_keep_existing_dto_and_wire_fields",
+        "rational_normalization_ownership::signed_and_zero_parts_keep_literal_normal_forms"
+      ],
+      "path": "code/rust/core/kernel/evidence.rs",
+      "removed_functions": [
+        "compute_gcd"
+      ],
+      "unchanged_original_functions": 38
+    },
+    {
+      "after_sha256": "393a1b69a374149c2527bb70db8e74c7c729fc7f26bfcf5786e94753ba7e070e",
+      "before_sha256": "d927536fbaa6b26cbd97ee84816d85b4dc2f60aeb59fc8bcabd35ee1678ca5fa",
+      "changed_functions": [
+        "impl Price::exact"
+      ],
+      "new_functions": [
+        "rational_normalization_ownership::exact_price_text_keeps_unit_errors_and_wire_contract",
+        "rational_normalization_ownership::exact_results_remain_broader_than_supplied_price_inputs"
+      ],
+      "path": "code/rust/core/types/context_outcome.rs",
+      "removed_functions": [
+        "gcd_is_one"
+      ],
+      "unchanged_original_functions": 10
+    },
+    {
+      "after_sha256": "693a0645fe6edda4562496a7151d894503bfebc14c201d03e704419895506605",
+      "before_sha256": "c5a823f381d40099a744043780125b713e622bb9568af4b30123513b7e956385",
+      "changed_functions": [
+        "canonical_parts"
+      ],
+      "new_functions": [
+        "rational_normalization_ownership::byte_cap_and_input_domain_refusal_order_stay_distinct",
+        "rational_normalization_ownership::canonical_text_keeps_original_parts_and_refuses_unreduced_pairs"
+      ],
+      "path": "code/rust/core/types/exact_domain.rs",
+      "removed_functions": [],
+      "unchanged_original_functions": 9
+    }
+  ],
+  "method": "Rust syntax-tree function declarations and bodies compared byte-for-byte; only the three planned functions changed and two private helpers were removed.",
+  "status": "PASS"
+}

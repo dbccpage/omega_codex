@@ -87,22 +87,6 @@ fn canonical_natural(text: &str) -> bool {
         || (!text.is_empty() && !text.starts_with('0') && text.bytes().all(|b| b.is_ascii_digit()))
 }
 
-fn gcd_is_one(num: &str, den: &str) -> bool {
-    use num_bigint::BigUint;
-    use num_traits::One;
-    let (Ok(n), Ok(d)) = (num.parse::<BigUint>(), den.parse::<BigUint>()) else {
-        return false;
-    };
-    let mut a = n;
-    let mut b = d;
-    while b != BigUint::from(0u8) {
-        let r = &a % &b;
-        a = b;
-        b = r;
-    }
-    a.is_one()
-}
-
 impl Price {
     /// Build an exact price, refusing any non-canonical text for the unit.
     pub fn exact(unit: PriceUnit, value: &str) -> Result<Self, PriceError> {
@@ -123,7 +107,7 @@ impl Price {
                         && d != "0"
                         && d != "1"
                         && n != "0"
-                        && gcd_is_one(n, d) => {}
+                        && crate::exact_domain::canonical_parts(value).is_some() => {}
                 _ => return Err(PriceError::NotCanonicalRational),
             },
         }
@@ -380,4 +364,65 @@ pub fn classify(source: &str, label: &str) -> Option<OutcomeClass> {
         .iter()
         .find(|r| r.source == source && r.label == label)
         .and_then(|r| OutcomeClass::parse_map_variant(r.variant))
+}
+
+#[cfg(test)]
+mod rational_normalization_ownership {
+    use super::*;
+
+    #[test]
+    fn exact_price_text_keeps_unit_errors_and_wire_contract() {
+        for text in ["0", "17", "7/3"] {
+            let price = Price::exact(PriceUnit::InstrumentCost, text).unwrap();
+            let wire = serde_json::json!({"unit": "instrument_cost", "value": text});
+            assert_eq!(serde_json::to_value(&price).unwrap(), wire);
+            assert_eq!(serde_json::from_value::<Price>(wire).unwrap(), price);
+        }
+        for bad in [
+            "2/4", "0/7", "1/1", "1/0", "1/-3", "01/3", "1/3/5", "1.5", "１/3",
+        ] {
+            assert_eq!(
+                Price::exact(PriceUnit::InstrumentCost, bad),
+                Err(PriceError::NotCanonicalRational)
+            );
+        }
+        assert_eq!(
+            Price::exact(PriceUnit::WorkUnits, "1/3"),
+            Err(PriceError::NotCanonicalInteger(PriceUnit::WorkUnits))
+        );
+        assert_eq!(
+            Price::exact(PriceUnit::Microusd, "-1"),
+            Err(PriceError::NotCanonicalInteger(PriceUnit::Microusd))
+        );
+    }
+
+    #[test]
+    fn exact_results_remain_broader_than_supplied_price_inputs() {
+        assert!(Price::exact(PriceUnit::InstrumentCost, "1/16777216").is_ok());
+        assert!(matches!(
+            Price::admit(PriceUnit::InstrumentCost, "1/16777216"),
+            Err(PriceError::Domain(
+                crate::exact_domain::DomainError::FloatShaped { .. }
+            ))
+        ));
+        let huge = format!("1/{}", num_bigint::BigUint::from(1u8) << 300usize);
+        assert!(Price::exact(PriceUnit::InstrumentCost, &huge).is_ok());
+        assert!(matches!(
+            Price::admit(PriceUnit::InstrumentCost, &huge),
+            Err(PriceError::Domain(
+                crate::exact_domain::DomainError::OutOfDomain { .. }
+            ))
+        ));
+        assert!(Price::exact(PriceUnit::InstrumentCost, &"9".repeat(MAX_PRICE_TEXT)).is_ok());
+        for unit in [
+            PriceUnit::InstrumentCost,
+            PriceUnit::WorkUnits,
+            PriceUnit::Microusd,
+        ] {
+            assert_eq!(
+                Price::exact(unit, &"/".repeat(MAX_PRICE_TEXT + 1)),
+                Err(PriceError::TooLong)
+            );
+        }
+    }
 }
