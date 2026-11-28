@@ -1,0 +1,120 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "source_bindings": {
+      "lean4/MirrorNonIdentification.lean": {
+        "source_id": "SRC-663a2f1211d87604",
+        "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+        "lines": [
+          1,
+          178
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/PrimitiveDifference.lean": {
+        "source_id": "SRC-6785f54d7aeb0914",
+        "sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+        "lines": [
+          1,
+          189
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/TorsorAndOperations.lean": {
+        "source_id": "SRC-b273085e674b5758",
+        "sha256": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+        "lines": [
+          1,
+          556
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/ZeroEquivalence.lean": {
+        "source_id": "SRC-980787bca54f811d",
+        "sha256": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d",
+        "lines": [
+          1,
+          586
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/ProfilePreorderAndGenerator.lean": {
+        "source_id": "SRC-d68839c4617d9023",
+        "sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+        "lines": [
+          1,
+          1226
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/GenesisComputation.lean": {
+        "source_id": "SRC-5aa668d5ddb904b3",
+        "sha256": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994",
+        "lines": [
+          1,
+          1114
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      }
+    },
+    "binary_source_imports": [
+      "Mathlib.Data.Fintype.Pi",
+      "Mathlib.Data.Fintype.Card",
+      "Mathlib.Data.Fintype.Sum",
+      "Mathlib.Data.Finset.Card",
+      "Mathlib.Logic.Relation",
+      "Mathlib.Data.List.Infix",
+      "Mathlib.Algebra.BigOperators.Fin",
+      "Mathlib.Data.Nat.Log",
+      "Mathlib.Tactic.Ring",
+      "Mathlib.Tactic.Linarith"
+    ],
+    "historical_profile_receipt": {
+      "path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
+      "sha256": "b9ba6cfa2f23ecf7535d0b5d46f030524a9b47640dec7791b13f3a2234ee50a3",
+      "toolchain": "leanprover/lean4:v4.33.0"
+    },
+    "local_sha256": {
+      "derivations/alphabet_readouts.md": "580d60900fd51e6a2811274e39b77ed34579e21cbb9ed3f6cae8067eca50692d",
+      "code/AlphabetReadouts.lean": "715937ecdcfd1496427717705b237c0065a7266213d125dc68f28b88bec1f915",
+      "code/alphabet_readouts.rs": "c564c872ff8601b58832356cdbd247c0b364f854b76100c5fd2505d48610eda5",
+      "code/check_alphabet_readouts.py": "6bd08d435f1e6f1b4921e2068d491c138f5c5847dd54d7879a597707a0ce20b5",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "axioms_by_declaration": {
+      "ComputationReview.AlphabetReadouts.left_boundary": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlphabetReadouts.window_zero": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlphabetReadouts.window_separates_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlphabetReadouts.five_vertex_comparison": [
+        "Quot.sound",
+        "propext"
+      ],
+      "TwoIndices.prefix_collision": [
+        "propext"
+      ]
+    },
+    "decoder_equations_sha256": "ad158764c2ab8d7f4cac3248df6ec0bb5eed74f1d1b9c09ae1ae7812a3ef02af",
+    "rust_tests": [
+      "compare_both_chain_observations",
+      "decoder_keeps_prefix_at_first_invalid_block"
+    ]
+  }
+}

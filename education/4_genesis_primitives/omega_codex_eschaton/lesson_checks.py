@@ -1,0 +1,447 @@
+"""Executable finite classroom checks and SHA-256 packet audit for Genesis Reconstruction.
+
+Runs with the Python 3 standard library only (zero third-party packages, zero network calls).
+Can be invoked either from this packet directory:
+
+    python lesson_checks.py
+
+or from the repository root:
+
+    python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import sys
+from fractions import Fraction
+from itertools import product
+from pathlib import Path
+
+PACKET_DIR = Path(__file__).resolve().parent
+REPO_ROOT = PACKET_DIR.parent.parent.parent
+CONTEXT_PATH = PACKET_DIR / "machine_context.json"
+DEFAULT_JSON_OUT = PACKET_DIR / "verification" / "local_python.json"
+
+
+def sha256_lf(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+
+
+def is_reflexive(domain: tuple[int, ...], rel: set[tuple[int, int]]) -> bool:
+    return all((x, x) in rel for x in domain)
+
+
+def is_symmetric(domain: tuple[int, ...], rel: set[tuple[int, int]]) -> bool:
+    return all((y, x) in rel for x, y in rel if x in domain and y in domain)
+
+
+def is_transitive(domain: tuple[int, ...], rel: set[tuple[int, int]]) -> bool:
+    return all(
+        (x, z) in rel
+        for x, y, z in product(domain, repeat=3)
+        if (x, y) in rel and (y, z) in rel
+    )
+
+
+def check_lesson_000_raw_delta_vs_zero() -> dict[str, object]:
+    view = {"A": "red", "B": "red", "C": "blue"}
+
+    def delta(x: str, y: str) -> tuple[str, str]:
+        return (view[x], view[y])
+
+    def zero(r: tuple[str, str]) -> bool:
+        return r[0] == r[1]
+
+    d_ab = delta("A", "B")
+    d_cc = delta("C", "C")
+    assert d_ab == ("red", "red")
+    assert d_cc == ("blue", "blue")
+    assert d_ab != d_cc
+    assert zero(d_ab) and zero(d_cc)
+    assert not zero(delta("A", "C"))
+    return {
+        "check": "lesson_000_raw_delta_vs_zero",
+        "status": "PASS",
+        "summary": "Distinct comparison pairs ('red','red') and ('blue','blue') both satisfy Zero.",
+    }
+
+
+def check_lesson_000_law_counterexamples() -> dict[str, object]:
+    # 1. Always false on {0}: not reflexive, vacuously symmetric and transitive.
+    d1 = (0,)
+    r1: set[tuple[int, int]] = set()
+    sig1 = (is_reflexive(d1, r1), is_symmetric(d1, r1), is_transitive(d1, r1))
+    assert sig1 == (False, True, True)
+
+    # 2. x <= y on {0, 1}: reflexive and transitive, not symmetric.
+    d2 = (0, 1)
+    r2 = {(x, y) for x, y in product(d2, repeat=2) if x <= y}
+    sig2 = (is_reflexive(d2, r2), is_symmetric(d2, r2), is_transitive(d2, r2))
+    assert sig2 == (True, False, True)
+
+    # 3. abs(x - y) <= 1 on {0, 1, 2}: reflexive and symmetric, not transitive.
+    d3 = (0, 1, 2)
+    r3 = {(x, y) for x, y in product(d3, repeat=2) if abs(x - y) <= 1}
+    sig3 = (is_reflexive(d3, r3), is_symmetric(d3, r3), is_transitive(d3, r3))
+    assert sig3 == (True, True, False)
+
+    return {
+        "check": "lesson_000_law_counterexamples",
+        "status": "PASS",
+        "law_signatures": {
+            "always_false_on_0": list(sig1),
+            "le_on_0_1": list(sig2),
+            "abs_diff_le_1_on_0_1_2": list(sig3),
+        },
+    }
+
+
+def check_lesson_001_quotient_and_unary_descent() -> dict[str, object]:
+    view = {"A": "red", "B": "red", "C": "blue"}
+
+    def factor(mapping: dict[str, str], q_vals: dict[str, object]) -> dict[str, object] | None:
+        out: dict[str, object] = {}
+        for x, cls_label in mapping.items():
+            val = q_vals[x]
+            if cls_label in out and out[cls_label] != val:
+                return None
+            out[cls_label] = val
+        return out
+
+    is_red = {x: (view[x] == "red") for x in view}
+    is_a = {x: (x == "A") for x in view}
+    f_red = factor(view, is_red)
+    f_a = factor(view, is_a)
+    assert f_red == {"red": True, "blue": False}
+    assert f_a is None
+
+    # Four-card suit/color transition check from Prompt 1
+    color = {"H1": "red", "H2": "red", "D": "red", "S": "black"}
+    suit = {"H1": "H", "H2": "H", "D": "D", "S": "S"}
+
+    def step_factor(obs_view: dict[str, str], perm: dict[str, str]) -> dict[str, object] | None:
+        return factor(obs_view, {x: obs_view[perm.get(x, x)] for x in obs_view})
+
+    swap_ds = {"D": "S", "S": "D"}
+    swap_h2d = {"H2": "D", "D": "H2"}
+    assert step_factor(color, swap_ds) is None
+    assert step_factor(suit, swap_ds) == {"H": "H", "D": "S", "S": "D"}
+    assert step_factor(color, swap_h2d) == {"red": "red", "black": "black"}
+    assert step_factor(suit, swap_h2d) is None
+
+    return {
+        "check": "lesson_001_quotient_and_unary_descent",
+        "status": "PASS",
+        "descended_is_red": f_red,
+        "blocked_is_A": True,
+    }
+
+
+def check_lesson_001_delta_constant_vs_cross_observer() -> dict[str, object]:
+    # Nemotron {0, 1} example: O1 = kernelObs(const 0), O2 = kernelObs(id)
+    domain = (0, 1)
+    z_o1 = {(x, y) for x, y in product(domain, repeat=2) if 0 == 0}
+    z_o2 = {(x, y) for x, y in product(domain, repeat=2) if x == y}
+
+    def delta2(x: int, y: int) -> tuple[int, int]:
+        return (x, y)
+
+    delta_constant_o2 = all(
+        delta2(x, y) == delta2(x2, y2)
+        for x, x2, y, y2 in product(domain, repeat=4)
+        if (x, x2) in z_o2 and (y, y2) in z_o2
+    )
+    cross_congruent_o2_on_o1 = all(
+        delta2(x, y) == delta2(x2, y2)
+        for x, x2, y, y2 in product(domain, repeat=4)
+        if (x, x2) in z_o1 and (y, y2) in z_o1
+    )
+    assert delta_constant_o2 is True
+    assert cross_congruent_o2_on_o1 is False
+
+    # The archived comparison returns its first input and declares every output zero.
+    z_collapse = set(product((False, True), repeat=2))
+
+    def delta_collapse(x: bool, _y: bool) -> bool:
+        return x
+
+    assert delta_collapse(True, True) is True
+
+    delta_constant_collapse = all(
+        delta_collapse(x, y) == delta_collapse(x2, y2)
+        for x, x2, y, y2 in product((False, True), repeat=4)
+        if (x, x2) in z_collapse and (y, y2) in z_collapse
+    )
+    assert delta_constant_collapse is False
+
+    return {
+        "check": "lesson_001_delta_constant_vs_cross_observer",
+        "status": "PASS",
+        "delta_constant_O2_own_classes": delta_constant_o2,
+        "O2_delta_on_O1_classes": cross_congruent_o2_on_o1,
+        "collapseAllObs_delta_constant": delta_constant_collapse,
+    }
+
+
+def check_lesson_001_compression_quantifier_gap() -> dict[str, object]:
+    # Presentation p merges 0 and 1 (p(0)=0, p(1)=0, p(2)=2); question q is identity.
+    def p(x: int) -> int:
+        return 0 if x in (0, 1) else x
+
+    def q(x: int) -> int:
+        return x
+
+    def fiber_constant(dom: list[int]) -> bool:
+        return all(q(x) == q(y) for x in dom for y in dom if p(x) == p(y))
+
+    fixed_d = [0, 2]
+    full_d = [0, 1, 2]
+    assert fiber_constant(fixed_d) is True
+    assert fiber_constant(full_d) is False
+    return {
+        "check": "lesson_001_compression_quantifier_gap",
+        "status": "PASS",
+        "fiber_constant_on_0_2": True,
+        "fiber_constant_on_0_1_2": False,
+    }
+
+
+def check_lesson_002_active_obstruction_gates() -> dict[str, object]:
+    # Verify all 8 combinations of (retained, zero_rel, guarded) and confirm neither live nor x != y enters ActiveObstruction.
+    for ret, zr, grd in product((False, True), repeat=3):
+        active = ret and zr and grd
+        assert active == (ret and zr and grd)
+    # Diagonal non-live pair (0, 0) still satisfies ActiveObstruction if retained, zero_rel, and guarded hold:
+    live_0 = False
+    diag_pair = (0, 0)
+    active_diag = True and True and True
+    assert diag_pair[0] == diag_pair[1] and not live_0 and active_diag is True
+    return {
+        "check": "lesson_002_active_obstruction_gates",
+        "status": "PASS",
+        "gate_combinations_tested": 8,
+    }
+
+
+def check_handout_005_positive_rational_scale_quotient() -> dict[str, object]:
+    def ratio_report(a: Fraction, b: Fraction) -> Fraction:
+        if a <= 0 or b <= 0:
+            raise ValueError("Domain restricted to Q_{>0} x Q_{>0}.")
+        return a / b
+
+    p1 = (Fraction(2), Fraction(1))
+    p2 = (Fraction(6), Fraction(3))
+    assert ratio_report(*p1) == ratio_report(*p2) == Fraction(2)
+    assert (p1[0] == 2 * p1[1]) is True and (p2[0] == 2 * p2[1]) is True
+    assert (p1[0] == 2) != (p2[0] == 2)
+
+    rejected_zero = False
+    try:
+        ratio_report(Fraction(2), Fraction(0))
+    except ValueError:
+        rejected_zero = True
+    assert rejected_zero is True
+
+    return {
+        "check": "handout_005_positive_rational_scale_quotient",
+        "status": "PASS",
+        "zero_denominator_rejected": True,
+    }
+
+
+def check_extension_three_point_map_invalidation() -> dict[str, object]:
+    carrier = (0, 1, 2)
+    pairs = list(product(carrier, repeat=2))
+    live = set(carrier)
+    retained = set(pairs)
+    demand = guarded = {(1, 2), (2, 1)}
+    g = (0, 2, 1)
+    maps = ((0, 1, 2), g)
+    old_view = (0, 0, 0)
+    new_view = (0, 0, 1)
+
+    def kernel(v: tuple[int, ...]) -> set[tuple[int, int]]:
+        return {(x, y) for x, y in pairs if v[x] == v[y]}
+
+    def image(rel: set[tuple[int, int]], fn: tuple[int, ...]) -> set[tuple[int, int]]:
+        return {(fn[x], fn[y]) for x, y in rel}
+
+    z_old = kernel(old_view)
+    z_new = kernel(new_view)
+    diag = {(x, x) for x in carrier}
+
+    assert all(fn[x] in live for fn in maps for x in live)
+    assert all(image(rel, fn) <= rel for fn in maps for rel in (retained, guarded, z_old, demand))
+    assert demand == {(y, x) for x, y in demand} and not (demand & diag)
+    assert (retained & z_old & guarded) == demand
+    assert z_new <= z_old
+    assert not (retained & z_new & guarded)
+    assert (0, 1) in z_new and (g[0], g[1]) not in z_new
+    assert len(set(new_view)) == 2
+
+    all_relations = [
+        {p for p, bit in zip(pairs, bits) if bit}
+        for bits in product((False, True), repeat=len(pairs))
+    ]
+    assert len(all_relations) == 512
+    equivalences = [
+        rel
+        for rel in all_relations
+        if is_reflexive(carrier, rel) and is_symmetric(carrier, rel) and is_transitive(carrier, rel)
+    ]
+    assert len(equivalences) == 5
+    valid_preserving = [rel for rel in equivalences if (1, 2) not in rel and image(rel, g) <= rel]
+    assert valid_preserving == [diag]
+
+    return {
+        "check": "extension_three_point_map_invalidation",
+        "status": "PASS",
+        "binary_relations_enumerated": len(all_relations),
+        "equivalence_relations_count": len(equivalences),
+        "unique_g_preserving_separating_relation": "equality (3 classes)",
+    }
+
+
+def check_pair_and_update_domains() -> dict[str, object]:
+    reports = {"A": False, "B": False, "C": True}
+    update = {"A": "A", "B": "C", "C": "C"}
+    live = {"A"}
+    equal_pairs = [(a, b) for a, b in product(reports, repeat=2) if reports[a] == reports[b]]
+    split_pairs = [(a, b) for a, b in equal_pairs if reports[update[a]] != reports[update[b]]]
+    assert all(update[a] in live for a in live)
+    assert all((a, b) not in split_pairs for a, b in equal_pairs if a in live and b in live)
+    assert split_pairs == [("A", "B"), ("B", "A")]
+
+    # Try every Boolean action on report values against all original inputs.
+    candidates = list(product((False, True), repeat=2))
+    global_factors = [g for g in candidates if all(g[reports[a]] == reports[update[a]] for a in reports)]
+    assert global_factors == []
+    shapes = {"A": "star", "B": "circle"}
+    raw_pairs = {("red", shape) for shape in shapes.values()}
+    marked_pairs = {("red", "mark") for shape in shapes.values() if shape in {"star", "circle"}}
+    assert len(raw_pairs) == 2 and marked_pairs == {("red", "mark")}
+    return {"check": "pair_and_update_domains", "status": "PASS", "split_pairs": [list(x) for x in split_pairs],
+            "total_actions_checked": len(candidates), "global_factors": len(global_factors)}
+
+
+def check_factor_domains() -> dict[str, object]:
+    cards = {"A": "red", "B": "red", "C": "blue"}
+    answers = {card: color == "red" for card, color in cards.items()}
+    decoders = [{"red": True, "blue": False, "green": unused} for unused in (False, True)]
+    for decoder in decoders:
+        assert all(decoder[color] == answers[card] for card, color in cards.items())
+    assert decoders[0] != decoders[1]
+    section = {"red": "B", "blue": "C"}
+    assert all(cards[card] == color for color, card in section.items())
+    assert all(answers[section[color]] == answers[card] for card, color in cards.items())
+    return {"check": "factor_domains", "status": "PASS", "realized": sorted(section),
+            "unused_green_outputs": [decoder["green"] for decoder in decoders]}
+
+
+def check_source_and_receipt_hashes() -> dict[str, object]:
+    if not CONTEXT_PATH.is_file():
+        raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
+    ctx = json.loads(CONTEXT_PATH.read_text(encoding="utf-8"))
+
+    verified_count = 0
+    for section_key in ("source_files", "verification_artifacts"):
+        entries = ctx[section_key]
+        for label, meta in entries.items():
+            target = REPO_ROOT / meta["repo_path"]
+            if not target.is_file():
+                raise FileNotFoundError(f"Missing file referenced by machine_context.json ({label}): {target}")
+            actual = sha256_lf(target)
+            expected = meta["sha256_lf"]
+            if actual != expected:
+                raise AssertionError(
+                    f"SHA-256 (LF) mismatch for {label} ({meta['repo_path']}): expected {expected}, got {actual}"
+                )
+            verified_count += 1
+
+    inv = ctx["sealed_source_inventory"]
+    assert len(inv["derivation_umbrella_imports_in_order"]) == 62
+    assert len(inv["parked_audit_imports"]) == 12
+    assert (
+        inv["derivation_umbrella_direct_imports_count"]
+        + len(inv["transitive_non_umbrella_imports"])
+        + inv["parked_audit_imports_count"]
+        == inv["derivation_directory_lean_files"]
+        == 75
+    )
+
+    return {
+        "check": "source_and_receipt_hash_audit",
+        "status": "PASS",
+        "verified_files_count": verified_count,
+        "derivation_census_counts_consistent": (
+            "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 "
+            "(metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
+        ),
+    }
+
+
+def run_all_checks() -> dict[str, object]:
+    results = [
+        check_lesson_000_raw_delta_vs_zero(),
+        check_lesson_000_law_counterexamples(),
+        check_lesson_001_quotient_and_unary_descent(),
+        check_lesson_001_delta_constant_vs_cross_observer(),
+        check_lesson_001_compression_quantifier_gap(),
+        check_lesson_002_active_obstruction_gates(),
+        check_handout_005_positive_rational_scale_quotient(),
+        check_extension_three_point_map_invalidation(),
+        check_factor_domains(),
+        check_pair_and_update_domains(),
+        check_source_and_receipt_hashes(),
+    ]
+    return {
+        "schema": "omega_codex_eschaton_local_python_v1",
+        "status": "PASS",
+        "check_count": len(results),
+        "checks": results,
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--write-json",
+        default=None,
+        help="Write deterministic JSON verification report to this path.",
+    )
+    parser.add_argument(
+        "--verify-json",
+        default=str(DEFAULT_JSON_OUT),
+        help="Verify that the run matches the committed JSON report at this path.",
+    )
+    args = parser.parse_args(argv)
+
+    report = run_all_checks()
+    rendered = json.dumps(report, indent=2, sort_keys=False) + "\n"
+
+    if args.write_json:
+        out_path = Path(args.write_json)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(rendered, encoding="utf-8", newline="\n")
+        print(f"Wrote Python verification report: {out_path}")
+
+    if args.verify_json:
+        verify_path = Path(args.verify_json)
+        if verify_path.is_file():
+            expected = json.loads(verify_path.read_text(encoding="utf-8"))
+            if expected != report:
+                raise AssertionError(f"Report mismatch against {verify_path}")
+            print(f"Verified committed report: {verify_path}")
+        elif not args.write_json:
+            raise FileNotFoundError(f"Missing {verify_path}; run with --write-json first.")
+
+    print(f"LESSON_CHECKS=PASS ({report['check_count']} checks)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+

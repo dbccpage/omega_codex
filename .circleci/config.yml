@@ -38,6 +38,8 @@ jobs:
           command: |
             cargo build --locked --manifest-path code/rust/Cargo.toml
             cargo build --locked --manifest-path code/rust/Cargo.toml -p governance --bin governance-check
+            cargo check --locked --manifest-path code/rust/Cargo.toml -p engine_quantum_physics --lib
+            cargo check --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_runtime --lib
       - save_cache:
           key: cargo-v1-{{ checksum "code/rust/Cargo.lock" }}
           paths:
@@ -46,6 +48,27 @@ jobs:
       - run:
           name: Run rust core tests
           command: circleci testsuite run "rust core tests"
+      - run:
+          name: Test WDP source bindings
+          command: cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 --config profile.test.package.engine_wdp.debug=0 -p engine_wdp --test test_question_preserving_encoding compiled_source_bindings_match_current_workspace
+      - run:
+          name: Test checked GCD provider and consumers
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib checked_gcd_tests
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 --config profile.test.package.engine_wdp.debug=0 --config profile.test.package.engine_runtime.debug=0 -p engine_runtime --test math_ownership_gcd_consumers
+      - run:
+          name: Test physics GCD delegation
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib gcd_usize_boundary_contract
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 -p engine_quantum_physics --lib odd_prime_weyl::tests
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --config profile.test.package.engine_quantum_physics.debug=0 -p engine_quantum_physics --test cli_review
+      - run:
+          name: Test canonical exact inner products
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib dot_is_the_bilinear_sum_and_checks_lengths
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_certifiers --lib phi1_certifier::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_lie_theory --lib lorentz::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_lie_theory --test lorentz --test lorentz_boost_tests
       - store_test_results:
           path: test-results/rust
 

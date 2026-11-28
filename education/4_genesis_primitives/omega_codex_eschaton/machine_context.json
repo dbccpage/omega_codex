@@ -1,0 +1,351 @@
+{
+  "packet_schema": "omega_codex_eschaton_machine_context_v1",
+  "edition": "0.2",
+  "canonical_packet_dir": "education/4_genesis_primitives/omega_codex_eschaton",
+  "source_repository": "dbccpage/19L57G1",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "source_files": {
+    "DiffInterface.lean": {
+      "repo_path": "_ow/oc_eschaton/DiffInterface.lean",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "origin": "frozen_19L57G1"
+    },
+    "ObsDescent.lean": {
+      "repo_path": "_ow/oc_eschaton/ObsDescent.lean",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "origin": "frozen_19L57G1"
+    },
+    "Compression.lean": {
+      "repo_path": "_ow/oc_eschaton/Compression.lean",
+      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "origin": "frozen_19L57G1"
+    },
+    "PrimitiveCore.lean": {
+      "repo_path": "_ow/oc_eschaton/PrimitiveCore.lean",
+      "sha256_lf": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+      "origin": "frozen_19L57G1"
+    },
+    "ThreePointMapInvalidation.lean": {
+      "repo_path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
+      "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
+      "origin": "seed_extension_opt_in_reproducible"
+    },
+    "ObsDescentBridge.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "sha256_lf": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
+      "origin": "maintained_omega_codex"
+    },
+    "Observation.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/Observation.lean",
+      "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
+      "origin": "maintained_omega_codex"
+    },
+    "ObservationCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+      "sha256_lf": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+      "origin": "maintained_omega_codex"
+    },
+    "FactorDomains.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+      "sha256_lf": "308ca5c3a3a31d71ac6b724e2e7d817004bcd75d9d4d345350e8bc1a262acab4",
+      "origin": "maintained_omega_codex"
+    },
+    "FactorDomainsCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "sha256_lf": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
+      "origin": "maintained_omega_codex"
+    },
+    "ObserverPairs.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+      "sha256_lf": "bcb984b45b1dac27a043c7e21d784102c08d85df74fb9f777e2543e85ab8975d",
+      "origin": "maintained_omega_codex"
+    },
+    "ObserverPairsCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean",
+      "sha256_lf": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
+      "origin": "maintained_omega_codex"
+    }
+  },
+  "verification_artifacts": {
+    "audit_lean": {
+      "repo_path": "_ow/oc_eschaton/verification/AuditThreePoint.lean",
+      "sha256_lf": "3ba9ff00ad7120ae8b58bafdeae152b8e27289a9966f9a4544a4fc43375f42df"
+    },
+    "replay_lakefile": {
+      "repo_path": "_ow/oc_eschaton/replay/lakefile.toml",
+      "sha256_lf": "d6647240f25962bd5ea4fb17c13604530896f3d2bc2eccc15d075c17047bf2ac"
+    },
+    "replay_toolchain": {
+      "repo_path": "_ow/oc_eschaton/replay/lean-toolchain",
+      "sha256_lf": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    "historical_lean_receipt": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_verification_receipt.json",
+      "sha256_lf": "ee9468d8ad45c2daa343909709c6f0f196c8ef31b02b30d62cd3d0ee29cb0426"
+    },
+    "reproducible_lean_replay_receipt": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_replay_receipt.json",
+      "sha256_lf": "b09a32de2bf2c74883e14c870e0d54bb9b650ed6bb19d69d6eaa1f5dd487460a"
+    },
+    "handout_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
+      "sha256_lf": "102842bbe63f0893233c301cf128ae3859e68c26f33433e648b4aa29407994f0"
+    },
+    "lean_replay_execution_evidence": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_replay_execution_evidence.json",
+      "sha256_lf": "baf2f8c5a1237fb5f1c4fa75e4db5145a236a5faeb6e5a7a7c73256aa1fd4183"
+    },
+    "obs_descent_bridge_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+      "sha256_lf": "a80992804073280ba21b89a06b4f1c11a7ac348977d73caaf5a8cdb1bc7aebf4"
+    },
+    "observation_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
+      "sha256_lf": "d2912cfa38779f5d920ad79985fb1a668310660995fd53d53c72728cf81c5489"
+    },
+    "observation_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
+      "sha256_lf": "601b064c1038ccb98bedb344bbd56040dbe1c1590b8182a91d067d74f525c048"
+    },
+    "factor_domains_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
+      "sha256_lf": "acf8e609ab37ea5b18440e7d42d4b0376cd89f5ae145481dfc17dfd39925d9cb"
+    },
+    "factor_domains_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json",
+      "sha256_lf": "07912eae3bfbaff3d94ce117a8cac521bdc9a465e56dd9f52764ebc73365b401"
+    },
+    "observer_pairs_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
+      "sha256_lf": "2c0c75a971432fe177fe64e49749fda14ea38fbcbfafe5f40620a6afc74d7b0a"
+    },
+    "observer_pairs_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json",
+      "sha256_lf": "b6cf84b0e265350d5464d97968cae9f509dfca59774ffff566205d686ece5411"
+    }
+  },
+  "sealed_source_inventory": {
+    "note": "Inventory counts at pinned 19L57G1 revision f7bc4af97ed616c9f03c791dc038ae65146bd9ff; listing an entry is metadata inventory, not a claim of completed reconstruction.",
+    "derivation_directory_lean_files": 75,
+    "derivation_umbrella_direct_imports_count": 62,
+    "transitive_non_umbrella_imports": [
+      "Derivation.LocalStrategy"
+    ],
+    "parked_audit_imports_count": 12,
+    "parked_audit_imports": [
+      "Derivation.Composing",
+      "Derivation.DiffAnchor",
+      "Derivation.DiffAnchorCompat",
+      "Derivation.FormRenaming",
+      "Derivation.FormTransport",
+      "Derivation.FormTransportCompat",
+      "Derivation.IsoBridge",
+      "Derivation.IsoBridgeCompat",
+      "Derivation.IsoCanon",
+      "Derivation.IsoCanonCompat",
+      "Derivation.IsoCollapse",
+      "Derivation.IsoCollapseCompat"
+    ],
+    "derivation_umbrella_imports_in_order": [
+      "Derivation.Basic",
+      "Derivation.Inertia",
+      "Derivation.Quot",
+      "Derivation.Counting",
+      "Derivation.CountTransport",
+      "Derivation.Mention",
+      "Derivation.TransitionTransport",
+      "Derivation.MinimalityF",
+      "Derivation.RuleBridge",
+      "Derivation.Rounds",
+      "Derivation.Minimality",
+      "Derivation.Progress",
+      "Derivation.Erasure",
+      "Derivation.Ext",
+      "Derivation.PrimDiff",
+      "Derivation.ObserverInventory",
+      "Derivation.Bridge",
+      "Derivation.Refusal",
+      "Derivation.RefusalFrontier",
+      "Derivation.Generator",
+      "Derivation.SeparationCapacity",
+      "Derivation.DiffInterface",
+      "Derivation.Represented",
+      "Derivation.Completion",
+      "Derivation.NoOutside",
+      "Derivation.Constitution",
+      "Derivation.Initiality",
+      "Derivation.Horizon",
+      "Derivation.PrimitiveCore",
+      "Derivation.PrimitiveCats",
+      "Derivation.PrimitiveContact",
+      "Derivation.PrimitivePassage",
+      "Derivation.HigherStructure",
+      "Derivation.Apartness",
+      "Derivation.InterpreterBoundary",
+      "Derivation.ControllerCategory",
+      "Derivation.Attachment",
+      "Derivation.LadderGeneral",
+      "Derivation.Compression",
+      "Derivation.StableContent",
+      "Derivation.RenamingStructure",
+      "Derivation.GraphGenesis",
+      "Derivation.BoundaryCancellation",
+      "Derivation.WeightProfile",
+      "Derivation.TransitionAlphabet",
+      "Derivation.TraceAlgebra",
+      "Derivation.ObsDescent",
+      "Derivation.ContactBridge",
+      "Derivation.ContactKernel",
+      "Derivation.PresentationNaturality",
+      "Derivation.Pigeonhole",
+      "Derivation.CapacityBound",
+      "Derivation.G1Class",
+      "Derivation.PresentationRelativity",
+      "Derivation.ClosureSymmetry",
+      "Derivation.ResidualClosure",
+      "Derivation.PresentationDescent",
+      "Derivation.QuotientRetention",
+      "Derivation.FidelityClosure",
+      "Derivation.NoOutsideFidelity",
+      "Derivation.EndogenousFidelityGenerator",
+      "Derivation.Breaking"
+    ],
+    "research_tree_counts": {
+      "lean_files": 483,
+      "immediate_dirs_with_lean": 102,
+      "immediate_dirs_total": 127,
+      "tracked_files_total": 2915
+    }
+  },
+  "teaching_prerequisites": {
+    "note": "Pedagogical lesson sequence only; distinct from Lean declaration dependency edges.",
+    "lesson_000": [],
+    "lesson_001": [
+      "lesson_000"
+    ],
+    "lesson_002": [
+      "lesson_000",
+      "lesson_001"
+    ],
+    "extension_three_point": [
+      "lesson_000",
+      "lesson_001",
+      "lesson_002"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson_000",
+      "title": "Before an observer: a comparison and a verdict",
+      "lean_declarations": [
+        "DiffInterface.DiffObs",
+        "DiffInterface.ZeroRel",
+        "DiffInterface.zeroRel_equivalence",
+        "DiffInterface.kernelObs",
+        "DiffInterface.kernel_zeroRel"
+      ],
+      "teaching_unpacking_note": "Raw (delta, Zero) without equivalence fields is a pedagogical unpacking; DiffInterface.ZeroRel itself takes a completed DiffObs.",
+      "finite_checks": [
+        "lesson_000_raw_delta_vs_zero",
+        "lesson_000_law_counterexamples"
+      ]
+    },
+    {
+      "id": "lesson_001",
+      "title": "What may we omit? Quotient and descent",
+      "lean_declarations": [
+        "ObsDescent.obsQuotient_mk_eq_iff",
+        "ObsDescent.obsQuotient_mk_surjective",
+        "ObsDescent.ClassConstant",
+        "ObsDescent.descend_exists_iff",
+        "ObsDescent.descend_unique",
+        "ObsDescent.descendMod_exists_iff",
+        "ObsDescent.DeltaConstant",
+        "ObsDescent.collapseAllObs_not_deltaConstant",
+        "ObsDescent.descend_iff_factorsOn_all",
+        "ObsDescent.fiberConstant_fixed_D_not_classConstant"
+      ],
+      "maintained_counterpart": "OmegaCodex.ZeroEquivalence (lean4/ZeroEquivalence.lean)",
+      "finite_checks": [
+        "lesson_001_quotient_and_unary_descent",
+        "lesson_001_delta_constant_vs_cross_observer",
+        "lesson_001_compression_quantifier_gap",
+        "handout_005_positive_rational_scale_quotient"
+      ],
+      "maintained_bridge": [
+        "OmegaCodexEschaton.ObsDescentBridge.toKernel",
+        "OmegaCodexEschaton.ObsDescentBridge.classConstant_iff",
+        "OmegaCodexEschaton.ObsDescentBridge.descends_iff",
+        "OmegaCodexEschaton.ObsDescentBridge.factor_unique"
+      ]
+    },
+    {
+      "id": "lesson_002",
+      "title": "A demand is another term",
+      "lean_declarations": [
+        "DiffInterface.Stage",
+        "DiffInterface.ActiveObstruction",
+        "DiffInterface.Refines",
+        "DiffInterface.StageMaps",
+        "DiffInterface.MapSaturated",
+        "DiffInterface.ClosureStep"
+      ],
+      "finite_checks": [
+        "lesson_002_active_obstruction_gates"
+      ]
+    },
+    {
+      "id": "extension_three_point",
+      "title": "Worked extension: repair and map continuation on Fin 3",
+      "build_status": "opt_in_reproducible_experiment (replay via python _ow/oc_eschaton/replay_three_point.py; not part of CircleCI root defaultTargets until promoted to lean4/OmegaCodexEschaton/)",
+      "lean_declarations": [
+        "DiffInterface.ClosureStep.PreservesMaps",
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
+        "DiffInterface.ThreePoint.no_active_after",
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample",
+        "DiffInterface.ThreePoint.not_preservesMaps",
+        "DiffInterface.ThreePoint.no_same_list_stageMaps",
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates"
+      ],
+      "reported_axioms": {
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps": [],
+        "DiffInterface.ThreePoint.no_active_after": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.not_preservesMaps": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.no_same_list_stageMaps": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "finite_checks": [
+        "extension_three_point_map_invalidation"
+      ]
+    },
+    {
+      "id": "s1_3",
+      "title": "What can you read from a pile of cards?",
+      "lesson": "Observer_Pairs.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ObserverPairs.pair_descend_exists_iff",
+        "OmegaCodexEschaton.ObserverPairs.descendMod_exists_iff",
+        "OmegaCodexEschaton.ObserverPairs.cross_delta_iff",
+        "OmegaCodexEschaton.ObserverPairs.own_does_not_imply_cross",
+        "OmegaCodexEschaton.ObserverPairsCompat.live_preservation_without_global_factor"
+      ],
+      "finite_checks": [
+        "lesson_001_delta_constant_vs_cross_observer",
+        "pair_and_update_domains"
+      ]
+    }
+  ]
+}

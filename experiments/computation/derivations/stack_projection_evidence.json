@@ -1,0 +1,483 @@
+{
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "external_credit": "Claude (Anthropic), Apache-2.0",
+  "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "external_check": "Pinned source reading and import resolution. No local external ETH kernel replay.",
+  "projection_credit": "Jeremy H. Carroll, Projection Obstruction for Factorized States 6.9.26, CC-BY-4.0",
+  "local_imports": "Lean Init via the pinned core prelude. Rust standard library collections and test harness.",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "axioms_by_declaration": {
+    "StackProjection.same_prefix_iff_same_reports": [
+      "Quot.sound",
+      "propext"
+    ],
+    "StackProjection.window_after_pops": [
+      "propext"
+    ],
+    "StackProjection.no_next_report": [
+      "propext"
+    ],
+    "StackProjection.one_fewer_bit_fails": [
+      "propext"
+    ],
+    "StackProjection.framed_pop": [],
+    "StackProjection.guarded_copy": [],
+    "IsingCycle.five_site_pairs": [
+      "propext"
+    ],
+    "IsingCycle.five_site_stars": [
+      "propext"
+    ],
+    "IsingCycle.four_site_boundary": [
+      "propext"
+    ],
+    "IsingCycle.pulse_preserves_every_pair": [
+      "propext"
+    ],
+    "IsingCycle.pulse_reverses_central_star": [
+      "propext"
+    ],
+    "IsingCycle.common_prediction_error": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "rust_tests": [
+    "both_guarded_copy_clauses_are_needed",
+    "degree_three_conjugation_keeps_the_central_z",
+    "reattaching_the_tail_preserves_a_pop",
+    "sharp_prefix_for_every_small_positive_window",
+    "all_pair_marginals_and_stars_on_five_sites",
+    "opposite_sites_of_a_square_keep_coherence",
+    "pulse_changes_star_and_preserves_all_pairs"
+  ],
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "local_sha256": {
+    "code/StackProjection.lean": "bc9ea51e17af4886da73dbec387d65c2bf3db93b65eb25543be8b1908291986a",
+    "code/stack_projection.rs": "91cfe664fced7e7431ee98924a453319d9046b836c99d7538d17ae2976e4db2a",
+    "code/IsingCycle.lean": "9d822d8a35e9e6c1e290fb86b07b9c2bccc91e913d106b91b2729a31e683809b",
+    "code/ising_cycle.rs": "570d403d3d8098f7cf50a367dbe1f596ae23cc3d58bb638d16783b5fd719111d",
+    "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+    "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+  },
+  "reviewed_sources": {
+    "dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md": {
+      "id": "SRC-7ebe807db427ddb5",
+      "sha256": "748dedcf9037e9e82fbbc191d017acaefc90660c97b616e0b22fdddfc8adca4e",
+      "line": 12,
+      "anchor": "## Prerequisites and imports"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Complete.lean": {
+      "id": "SRC-fda6c8037de07999",
+      "sha256": "be9d37cda4bbb43c2e916da51062f54c27d12f20841f19552fbd214d98bda24f",
+      "line": 48,
+      "anchor": "theorem spec_of_acc"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Frame.lean": {
+      "id": "SRC-b34c397236d312a2",
+      "sha256": "284ba2fed6923b752e88a55c72791c74d065c236118189b39aa5acd5e69ba65e",
+      "line": 37,
+      "anchor": "theorem stepAux_frame"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Glue.lean": {
+      "id": "SRC-9c431a1f2fd249ea",
+      "sha256": "a9df9747357cb6afe58b1704a82543dbe2ace89f386c4f70e7b85141f8ca0079",
+      "line": 20,
+      "anchor": "theorem stTab_of"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Pack.lean": {
+      "id": "SRC-72a35e81e5d92b47",
+      "sha256": "d0bee477648299ab9eb3bc74c601e067786568f5e03873bf4eeb03434c977ba7",
+      "line": 87,
+      "anchor": "theorem stPack"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Sound.lean": {
+      "id": "SRC-b23dc08be4ebc106",
+      "sha256": "967559659c731f5c0736ddd0509a9013751bd7e3d3b4d11aca702e5264d1447e",
+      "line": 63,
+      "anchor": "theorem Enc.step"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Spec.lean": {
+      "id": "SRC-7c844778da92e43a",
+      "sha256": "67c00aa7b7ef4f262baeffcb3dffd94938a4034ed4c91f9cedf44253bbb84244",
+      "line": 89,
+      "anchor": "structure Spec"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CircuitLowerBound/Tab/Table.lean": {
+      "id": "SRC-90de09b3c0148f0e",
+      "sha256": "149f3e2d2c4b1499f73f3e59c391af00bef8a5ed9fb918084d6b00fe9821d9c4",
+      "line": 120,
+      "anchor": "theorem bool_copy"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSat/Host.lean": {
+      "id": "SRC-c8c92a8144fe309e",
+      "sha256": "1dca2ffafe9011cff1ec25fc6a73677e661f7dc424d3a5fd38029b2fcfe60857",
+      "line": 222,
+      "anchor": "theorem exists_tmW"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Bound.lean": {
+      "id": "SRC-f76a6f3af2327a22",
+      "sha256": "776e9559ec7186a2c3c9c650c3a4d98cdae11c1553f24336ab498e37dcdffb57",
+      "line": 30,
+      "anchor": "theorem bound_comp"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Enc.lean": {
+      "id": "SRC-ea0352fa8cf02d64",
+      "sha256": "66aa4b980b5c1d3191489a04f6fe5e2243c9a31e6c04c569e95b23ba2d45ba38",
+      "line": 51,
+      "anchor": "class Carried"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/EncLemmas.lean": {
+      "id": "SRC-2696b6d8cc5588ee",
+      "sha256": "ebc54ebbb6cd7625b7a6be3a032692fb8f1b9a9dc21e0e9bc4f6a31cd0257247",
+      "line": 87,
+      "anchor": "theorem len_bools"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Machine/EndTM.lean": {
+      "id": "SRC-5d93502d980cb7e5",
+      "sha256": "15c9c1374d37640620d1a98b5cd153012c938609694e2a70d648216ff7d05c8c",
+      "line": 55,
+      "anchor": "theorem inTimeTM_of_machine"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Machine/Host.lean": {
+      "id": "SRC-b6e1da1fd3dc60cf",
+      "sha256": "f02ace421ec16b8908b7814f4d7210be787e0c672166525faf3f39aa9b8bf52d",
+      "line": 305,
+      "anchor": "theorem exists_tm"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/Machine/Lift.lean": {
+      "id": "SRC-d4aecdbfc05fb317",
+      "sha256": "ae72ad088beae3e408609c5edae73fa649c9be7e98fbf5badd8c5bb5e7e53128",
+      "line": 63,
+      "anchor": "theorem stepAux_liftIO"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/PolyT.lean": {
+      "id": "SRC-397d4b3fcc332c56",
+      "sha256": "28925257b2c11e91b40c499deea5630b6613b4d8466d3954a09be15923cc67a7",
+      "line": 54,
+      "anchor": "def PolyT"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/Arith.lean": {
+      "id": "SRC-b66c267058b37f56",
+      "sha256": "4b28a1a7c77e96807701b5fd50565bdb6f5c55d380915b0bfe58d2c02f8c2ce6",
+      "line": 206,
+      "anchor": "theorem wrapped_time_le ("
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/ArithRate.lean": {
+      "id": "SRC-e160af88e2ff4808",
+      "sha256": "cdeef11589007be053e4a4d91c25cdb24446e138e2deb8fc01060ce5b42fab8d",
+      "line": 187,
+      "anchor": "theorem wrapped_time_le_rate"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/Coding.lean": {
+      "id": "SRC-33e47b21d96fbe0b",
+      "sha256": "c07404f519da0ab5e54c63a6d95ccd3d0804fa6a910a3bf8e2b28399369be14c",
+      "line": 32,
+      "anchor": "structure Coding"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/CodingExists.lean": {
+      "id": "SRC-01bdf1138e9f1e7f",
+      "sha256": "4fb1c69a0b1976b1e6f38e343cf5edc6e0cbbc3a6da2dd36adc6ef991b01a697",
+      "line": 213,
+      "anchor": "theorem stepOf_repOf"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/Defs.lean": {
+      "id": "SRC-5ce6141568ce40db",
+      "sha256": "75809cc9afb183b9092a436953196dcf8bf652b9fbae3d0823a314728f079a9e",
+      "line": 85,
+      "anchor": "def Wraps"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/FrontEnd.lean": {
+      "id": "SRC-68f5ac7e2b75b782",
+      "sha256": "998832a0f501aadc8a426aebd3d04f36d00781e1b91e7e65d67866ac37eaf46c",
+      "line": 196,
+      "anchor": "theorem length_encC_pad4_le"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/Main.lean": {
+      "id": "SRC-6490525376d7d6e6",
+      "sha256": "1a34163b57d5b4d41a938e8405af8333c5087f35c6b56c91ab7430aaaef30459",
+      "line": 57,
+      "anchor": "theorem decidesTM_of_wraps_counter"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/machines/Wrap/Sim.lean": {
+      "id": "SRC-ff995c6d566f8ba8",
+      "sha256": "23101056aa26d7f82e8721ffd0ec3e03b78748ddeb7ece441ce6e0135a3b1177",
+      "line": 102,
+      "anchor": "theorem sim_runs"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/maintheorem/WidthThree/Rates.lean": {
+      "id": "SRC-847f5d9f83e705fc",
+      "sha256": "f3265c6026f509998a77fb76e4da6c1f298540f54c4df172577a445b7e48905f",
+      "line": 41,
+      "anchor": "theorem everyDeltaAMachine_of_subexpTM"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/statements/ThmEveryDeltaStatement.lean": {
+      "id": "SRC-089b980b38615be5",
+      "sha256": "30ef61f5dc4a58fc08d883f265bcfe079bfe8c9e2f9a0df6fb12eb1f1cbc4f87",
+      "line": 51,
+      "anchor": "def DecidedInTime"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/statements/ThreeSatRateStatement.lean": {
+      "id": "SRC-82e0a82fba0b2a78",
+      "sha256": "0a85ff90302092de88687efbe79332a6083dcfee64b7729d7e3ddfda9337aec4",
+      "line": 89,
+      "anchor": "def SubexpTM"
+    },
+    "experiments/anthropic_math_ideas/eth/proof/statements/ThreeSatStatement.lean": {
+      "id": "SRC-5be2479c3bd67cef",
+      "sha256": "8d7508de3939b8b5c7dec6c37baf9300b55899903826998b5c0db6361f948ac7",
+      "line": 44,
+      "anchor": "def Is3CNF"
+    },
+    "lean4/Computation/BinaryStackTape.lean": {
+      "id": "SRC-c2d25fbbb6484ed7",
+      "sha256": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea",
+      "line": 295,
+      "anchor": "theorem simulate"
+    },
+    "lean4/Computation/StackMachineSimulation.lean": {
+      "id": "SRC-c9d267f1f5fdd173",
+      "sha256": "3b3930534e41d8220b24453fba9d11fc4e8417535f533eec33f9c1e8031a7829",
+      "line": 65,
+      "anchor": "theorem transition"
+    },
+    "lean4/Computation/StackRoutines.lean": {
+      "id": "SRC-1a3e1943abda2120",
+      "sha256": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41",
+      "line": 57,
+      "anchor": "theorem transfer"
+    },
+    "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md": {
+      "id": "SRC-2f5f7cf7e6f67eaf",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "line": 3310,
+      "anchor": "Degree-Parity Stabilizers"
+    }
+  },
+  "archived_core_modules": {
+    "BinaryStackTape": {
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/BinaryStackTape.json",
+      "sha256": "e60ba9eed517592b6904ad4506c8548ff4eb016c829180f13f1b3f01583c2ffc",
+      "direct_imports": {
+        "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e"
+      },
+      "source_sha256": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "axioms_by_declaration": {
+        "consume_cons": [
+          "propext",
+          "Quot.sound"
+        ],
+        "push_walk": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pop_walk": [
+          "propext",
+          "Quot.sound"
+        ],
+        "empty_walk": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pack_append": [
+          "propext"
+        ],
+        "count_append": [
+          "propext"
+        ],
+        "count_reverse": [
+          "propext"
+        ],
+        "count_digits": [
+          "propext"
+        ],
+        "count_pack": [
+          "propext"
+        ],
+        "skip_bits": [
+          "propext",
+          "Quot.sound"
+        ],
+        "seek_prefix": [
+          "propext",
+          "Quot.sound"
+        ],
+        "arrive": [
+          "propext",
+          "Quot.sound"
+        ],
+        "tail_count": [
+          "propext",
+          "Quot.sound"
+        ],
+        "push_segment": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pop_segment": [
+          "propext",
+          "Quot.sound"
+        ],
+        "empty_segment": [
+          "propext",
+          "Quot.sound"
+        ],
+        "action_cost": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Trace.append": [],
+        "action_space": [
+          "propext",
+          "Quot.sound"
+        ],
+        "simulate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "numbered_step": [
+          "propext",
+          "Quot.sound"
+        ],
+        "number_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pack_empty": [
+          "propext"
+        ],
+        "pack_cells": [
+          "propext"
+        ],
+        "terminal_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "result_eq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "program_output": [
+          "propext",
+          "Quot.sound"
+        ],
+        "program_poly": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Trace.space": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Names.lookup": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {
+        "lean4/Computation/BinaryTMClock.lean": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+        "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e",
+        "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lean4/Computation/TMClassCorrespondence.lean": "db5904d9c42dad9a351bd63203ca704663a99fe22e9637a4a4bf5a10611c0dc4",
+        "lean4/Computation/TMProjection.lean": "aedfbd3a4129dc5d482eb32b52d77ec02eeb13376c97f2f271a0240d072dbe5d",
+        "lean4/Computation/TMSequencing.lean": "4a4d59b643a6b8c906bd72167d61cf8a2400ca4e77339c69fb2337d0e07db590",
+        "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+      }
+    },
+    "StackRoutines": {
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/StackRoutines.json",
+      "sha256": "0ce76d0126e84e31e45e698e1537b082e8f5e1a744861f59dbdc29010345115a",
+      "direct_imports": {
+        "lean4/Computation/BinaryStackTape.lean": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea"
+      },
+      "source_sha256": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "axioms_by_declaration": {
+        "relabel": [
+          "propext"
+        ],
+        "linked": [
+          "propext",
+          "Quot.sound"
+        ],
+        "transfer": [
+          "propext",
+          "Quot.sound"
+        ],
+        "stopped": [
+          "propext",
+          "Quot.sound"
+        ],
+        "skip_done": [
+          "propext"
+        ],
+        "push_done": [
+          "propext"
+        ],
+        "pop_bit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pop_empty": [
+          "propext",
+          "Quot.sound"
+        ],
+        "read": [],
+        "clear_done": [
+          "propext"
+        ],
+        "drop_trace": []
+      },
+      "import_closure": {
+        "lean4/Computation/BinaryStackTape.lean": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea",
+        "lean4/Computation/BinaryTMClock.lean": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+        "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e",
+        "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lean4/Computation/TMClassCorrespondence.lean": "db5904d9c42dad9a351bd63203ca704663a99fe22e9637a4a4bf5a10611c0dc4",
+        "lean4/Computation/TMProjection.lean": "aedfbd3a4129dc5d482eb32b52d77ec02eeb13376c97f2f271a0240d072dbe5d",
+        "lean4/Computation/TMSequencing.lean": "4a4d59b643a6b8c906bd72167d61cf8a2400ca4e77339c69fb2337d0e07db590",
+        "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+      }
+    },
+    "StackMachineSimulation": {
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/StackMachineSimulation.json",
+      "sha256": "64bc4b38afb4dcef5a2d3ce7cf0db56a5e9ffe32df7f2dcc38c19798183e6639",
+      "direct_imports": {
+        "lean4/Computation/StackRoutines.lean": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41"
+      },
+      "source_sha256": "3b3930534e41d8220b24453fba9d11fc4e8417535f533eec33f9c1e8031a7829",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "axioms_by_declaration": {
+        "Side.view": [],
+        "Side.lengths": [
+          "propext"
+        ],
+        "transition": [
+          "propext",
+          "Quot.sound"
+        ],
+        "simulate_run": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {
+        "lean4/Computation/BinaryStackTape.lean": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea",
+        "lean4/Computation/BinaryTMClock.lean": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+        "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e",
+        "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lean4/Computation/StackRoutines.lean": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41",
+        "lean4/Computation/TMClassCorrespondence.lean": "db5904d9c42dad9a351bd63203ca704663a99fe22e9637a4a4bf5a10611c0dc4",
+        "lean4/Computation/TMProjection.lean": "aedfbd3a4129dc5d482eb32b52d77ec02eeb13376c97f2f271a0240d072dbe5d",
+        "lean4/Computation/TMSequencing.lean": "4a4d59b643a6b8c906bd72167d61cf8a2400ca4e77339c69fb2337d0e07db590",
+        "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+      }
+    }
+  },
+  "replay": "python -B experiments/computation/code/check_stack_projection.py"
+}

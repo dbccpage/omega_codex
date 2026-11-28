@@ -1,6 +1,6 @@
 # LGGR Lean 4 Formalizations (`LGGR` / Volume VII)
 
-> **In Omega Codex (imported 2026-11-16).** This directory is a standalone Lake package. It is not a target of the root `lakefile.toml`, whose bytes custody receipts pin. Its `.lean` files are byte-identical to LGGR, and `lean-toolchain` is set to Omega's `v4.33.0`. `LGGR`'s `PrimitiveDifference` (namespace `OmegaCore`) differs from Omega's `lean4/PrimitiveDifference.lean`, and the two are never built together. From the repository root:
+> **In Omega Codex (imported 2026-11-16).** This directory is a standalone Lake package pinned to Lean `v4.33.0`. The root [Lake configuration](../../lakefile.toml) also exposes `LGGR.PrimitiveDifference` and `LGGR.LggrVIII` through the narrow `LggrQuotientSource` target. The standalone `PrimitiveDifference` uses namespace `OmegaCore`. Omega's own `lean4/PrimitiveDifference.lean` uses a separate namespace. From the repository root:
 >
 > ```console
 > lake -d lean4/LGGR build

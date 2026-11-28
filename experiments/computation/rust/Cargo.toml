@@ -1,0 +1,23 @@
+[package]
+name = "computation_review"
+version = "0.1.0"
+edition = "2021"
+publish = false
+autobins = false
+
+[workspace]
+
+[profile.test]
+debug = 0
+
+[[bin]]
+name = "primitive_controls"
+path = "src/primitive_controls.rs"
+
+[[bin]]
+name = "acceptance_reports"
+path = "src/acceptance_reports.rs"
+
+[[bin]]
+name = "qft_gates"
+path = "src/qft_gates.rs"

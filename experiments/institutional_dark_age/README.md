@@ -6,6 +6,7 @@ On a declared case family, an observer can recover a target when its report pres
 - [Promotion register and second-PR queue](docs/integration_candidates.md)
 - [Native execution, source custody and reproduction](receipts/promotion/README.md)
 - [Prepared AST-07 media protocol](docs/ast07_media_protocol_preregistration.md), zero collected articles
+- [Synthesis report](synthesis_report.md) for the correction and diagnosis interface, the benchmark theorem, and the milestone dispositions
 
 The Round 1 report and adjudication preserve the original `CL-*` IDs, rejected claims and checks for that edition. The current ledger maps those IDs to the consolidated `IDA-*` claims. [Round 1 report](ROUND1_REPORT.md) · [Historical CL ledger](adjudication/CLAIM_LEDGER.md) · [Rejected claims and counterexamples](adjudication/REJECTED_CLAIMS_AND_COUNTEREXAMPLES.md) · [Historical source manifest](receipts/SOURCE_MANIFEST.json)
 

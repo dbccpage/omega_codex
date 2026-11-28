@@ -1,0 +1,669 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "modules": {
+      "QueryMachines.Comb": {
+        "source_id": "SRC-b38e6fb6d3f0b3e6",
+        "sha256": "051af2cc18b34f13ed1dd9b597d64f5966fa4f33d2f0786b5fa20637ce5f33ac",
+        "lines": 144,
+        "declaration": "close_query",
+        "declaration_line": 44,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.CombDefs",
+            "target": "SRC-7a01872f77837546"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Runs",
+            "target": "SRC-744fd938a3b110e3"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "QueryMachines.CombDefs": {
+        "source_id": "SRC-7a01872f77837546",
+        "sha256": "9b8106f866581205672c5f7688525972836c7bdf894d9107f0f80fa8c968ee59",
+        "lines": 135,
+        "declaration": "foldWhile",
+        "declaration_line": 83,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.Kernel",
+            "target": "SRC-aa6b6bc28e90fe86"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Range",
+            "target": "SRC-89769becffddfd6a"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_LemGrouping",
+            "target": "SRC-ab1eb0dadb52b45e"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "QueryMachines.CombRuns": {
+        "source_id": "SRC-3afc715e18c4e696",
+        "sha256": "1142852db414e672cd00db45a518adc3ae64273fff9225b7a174365be9c9e990",
+        "lines": 295,
+        "declaration": "foldWhile_reaches",
+        "declaration_line": 181,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.CombRunsStatement",
+            "target": "SRC-3a7e3e0be3302b28"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Runs",
+            "target": "SRC-744fd938a3b110e3"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "QueryMachines.CombRunsStatement": {
+        "source_id": "SRC-3a7e3e0be3302b28",
+        "sha256": "2b6d9d876cc011118e401979ec5da5e991207feb445a71daa13955c9ce499d28",
+        "lines": 77,
+        "declaration": "StFoldWhileRuns",
+        "declaration_line": 66,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.CombDefs",
+            "target": "SRC-7a01872f77837546"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "QueryMachines.Kernel": {
+        "source_id": "SRC-aa6b6bc28e90fe86",
+        "sha256": "f0db67e615fc1f2feff85dea238b5296b90c8e76c11da8f3e504c5c101f0dab3",
+        "lines": 259,
+        "declaration": "QueryMachine",
+        "declaration_line": 89,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ToTuring.PolyT",
+            "target": "SRC-397d4b3fcc332c56"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "QueryMachines.Poly": {
+        "source_id": "SRC-ddbd182ad06557cb",
+        "sha256": "ec2b134522ef086aacd86989a1baf60adeb55d43d37928f6cd473bcec54789a8",
+        "lines": 384,
+        "declaration": "close_isPolyT",
+        "declaration_line": 291,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.Comb",
+            "target": "SRC-b38e6fb6d3f0b3e6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "QueryMachines.Runs": {
+        "source_id": "SRC-744fd938a3b110e3",
+        "sha256": "bc7fcbfb3f6e28c59095f2a6a996e2440299468cdc733538e8796486e6f3a2ac",
+        "lines": 322,
+        "declaration": "Reaches.unique",
+        "declaration_line": 53,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.Kernel",
+            "target": "SRC-aa6b6bc28e90fe86"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "StepMachines.Prog.Comb": {
+        "source_id": "SRC-999c055fae2d11d0",
+        "sha256": "0a1821decf1e37edf4dbc7a9b378fceb41eea1bb92add5f34622438bbd62a2fc",
+        "lines": 153,
+        "declaration": "both_runs",
+        "declaration_line": 112,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "StepMachines.Prog.Range": {
+        "source_id": "SRC-89769becffddfd6a",
+        "sha256": "a1d8ccc0d81a648a5a6342d5af66af3fafd9b428bd7d1230ce96f2ed90f9db6a",
+        "lines": 206,
+        "declaration": "firstRange_runs",
+        "declaration_line": 191,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Intervals",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.Range",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "StepMachines.Prog.SideBasics": {
+        "source_id": "SRC-d1c5d7fd9690f947",
+        "sha256": "ccbb640410969656cc8e8ba858f394df05e771ffe5cc039edeb69c002fc23289",
+        "lines": 39,
+        "declaration": "size_bools",
+        "declaration_line": 20,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Spec",
+            "target": "SRC-2a281a0e99ab09df"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Comb",
+            "target": "SRC-999c055fae2d11d0"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "StepMachines.Prog.Spec": {
+        "source_id": "SRC-2a281a0e99ab09df",
+        "sha256": "fdf1bb069df5faabd537f844fb29373979e97152aebdfb90a5bd7afc9c24a8b5",
+        "lines": 109,
+        "declaration": "ServesInst",
+        "declaration_line": 47,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Range",
+            "target": "SRC-89769becffddfd6a"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Brute",
+            "target": "SRC-eb5dcfb4fd234c99"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Net",
+            "target": "SRC-fe5ca8831f9b2f7b"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "StepMachines.Prog.Stepped": {
+        "source_id": "SRC-27f832433db36eda",
+        "sha256": "d624430e1ca859bf7a53f6e3ed0baf7a41fd91bf24d2cc6bdcbb1419977d9ead",
+        "lines": 286,
+        "declaration": "ofFun_runs",
+        "declaration_line": 120,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachineStatements",
+            "target": "SRC-ef86ec40e083537e"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Chain": {
+        "source_id": "SRC-8027588fc3e5842c",
+        "sha256": "4eae208a84f9e90dc108cebad1683e5d8ee2d619781918ba7d5dbc98188d358f",
+        "lines": 120,
+        "declaration": "chain_facts",
+        "declaration_line": 84,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Defs",
+            "target": "SRC-0059fdeb18f2edbf"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Cost": {
+        "source_id": "SRC-7ca55141429be55e",
+        "sha256": "19133bc24c3db517ecced68b1867123706bc16258143b1082916288dd0eff967",
+        "lines": 59,
+        "declaration": "costSlowDown",
+        "declaration_line": 39,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Defs",
+            "target": "SRC-0059fdeb18f2edbf"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Defs": {
+        "source_id": "SRC-0059fdeb18f2edbf",
+        "sha256": "d5fe807c7b842e9748f355325d3856d65239eb4640cf397df1caf5e693116512",
+        "lines": 293,
+        "declaration": "SelfCallRuns",
+        "declaration_line": 139,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.Kernel",
+            "target": "SRC-aa6b6bc28e90fe86"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.CombDefs",
+            "target": "SRC-7a01872f77837546"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "QueryMachines.CombRunsStatement",
+            "target": "SRC-3a7e3e0be3302b28"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Kernel": {
+        "source_id": "SRC-e85b0d8d10ee238a",
+        "sha256": "32ad20ed85c5428f2b1f19fbd081a8d575bbaa8cd0d292d2e3ee12fb6676e810",
+        "lines": 39,
+        "declaration": "wfQuery",
+        "declaration_line": 35,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.Runs",
+            "target": "SRC-744fd938a3b110e3"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Poly": {
+        "source_id": "SRC-e80f1f23f4e39ba4",
+        "sha256": "df09bbb21d8ee76655c4d84ad4d7b019c50457a0c0962b47c7a14397fc2b09cb",
+        "lines": 95,
+        "declaration": "rstep_poly",
+        "declaration_line": 36,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Defs",
+            "target": "SRC-0059fdeb18f2edbf"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Poly",
+            "target": "SRC-ddbd182ad06557cb"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.List1b",
+            "target": "SRC-9f6cb00655adcac0"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.PolyTower": {
+        "source_id": "SRC-d799a90efa49104f",
+        "sha256": "db3399a8587bb2b341321407dc4e3a10e104924408e4b132bd3e21f8a541fbc3",
+        "lines": 104,
+        "declaration": "towerIsPoly",
+        "declaration_line": 88,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Poly",
+            "target": "SRC-e80f1f23f4e39ba4"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Runs": {
+        "source_id": "SRC-06159c81b3c78c0b",
+        "sha256": "8f19d430147ba00edf88fc58201ba297acb847ddf6add8ac887e5bda776078c2",
+        "lines": 117,
+        "declaration": "selfCall_from",
+        "declaration_line": 66,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Defs",
+            "target": "SRC-0059fdeb18f2edbf"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Tower.Kernel",
+            "target": "SRC-e85b0d8d10ee238a"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.TowerRuns": {
+        "source_id": "SRC-e9e7e6f3655c84fb",
+        "sha256": "c46e3d6c81176a7ad49dce9680a97bdc914ae8e893f111dae592917200bfdd22",
+        "lines": 113,
+        "declaration": "nest_within",
+        "declaration_line": 83,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Chain",
+            "target": "SRC-8027588fc3e5842c"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Tower.Kernel",
+            "target": "SRC-e85b0d8d10ee238a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Tower.Runs",
+            "target": "SRC-06159c81b3c78c0b"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Tower.Toy.Defs": {
+        "source_id": "SRC-1e4f710264767c99",
+        "sha256": "2437590c450d1fec03a3241316d044eaf8e9b3e869975d80cc4270ca111fa54c",
+        "lines": 148,
+        "declaration": "ToyRuns",
+        "declaration_line": 145,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Defs",
+            "target": "SRC-0059fdeb18f2edbf"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "Tower.Toy.Machines": {
+        "source_id": "SRC-6fc86934d095f965",
+        "sha256": "5b6cb5e913f388153f83c0740dbd58843bc32e6161e32c268d82d1c0eb60e013",
+        "lines": 47,
+        "declaration": "toyPoly",
+        "declaration_line": 45,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Toy.Defs",
+            "target": "SRC-1e4f710264767c99"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Tower.PolyTower",
+            "target": "SRC-d799a90efa49104f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Nat1",
+            "target": "SRC-c26f51ddf9a1270f"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "Tower.Toy.Meets": {
+        "source_id": "SRC-6943e3d66562afa3",
+        "sha256": "97f080d892c465f2c247d5ef0f057386e33370b16be07c1498ada33a88df08ea",
+        "lines": 140,
+        "declaration": "cost_toy",
+        "declaration_line": 121,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Toy.Defs",
+            "target": "SRC-1e4f710264767c99"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Tower.Toy.Spec",
+            "target": "SRC-f7c8eb5fc1c5324e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Tower.Kernel",
+            "target": "SRC-e85b0d8d10ee238a"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Tower.TowerRuns",
+            "target": "SRC-e9e7e6f3655c84fb"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "StepMachines.Prog.SideBasics",
+            "target": "SRC-d1c5d7fd9690f947"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "Tower.Toy.Spec": {
+        "source_id": "SRC-f7c8eb5fc1c5324e",
+        "sha256": "7e474188cecacff7818a050ee502b2f5f83ebb60a506db131ae30edf67ad0a70",
+        "lines": 50,
+        "declaration": "sumF_congr",
+        "declaration_line": 28,
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Tower.Toy.Defs",
+            "target": "SRC-1e4f710264767c99"
+          }
+        ],
+        "in_solution_closure": false
+      }
+    },
+    "local_import": {
+      "module": "FromU0ToComputation.AlgorithmicComplexity",
+      "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean",
+      "olean": {
+        "source_id": "SRC-963c397724603f78",
+        "sha256": "091e56b5057c89bab898653b243407b7ef48818ca2fb5e987fe919440f8c253f"
+      },
+      "direct_imports": [],
+      "transitive_imports": []
+    },
+    "local_import_source_sha256": "9cdafe5608e2fc9ad0862d2b544ab95cbfa6b751fcdf6a02db69cc4ce6cb3616",
+    "files": {
+      "derivations/table_sum.md": "de046cd609180c78c4b98297ab63805ce22629d228c66e8cdc62136e9bbb55ad",
+      "code/TableSum.lean": "aecaccb8b3780c90003a8aea031c64717f8e743c112ef891bce56702fb2189df",
+      "code/table_sum.rs": "9b1e3a79893f66db03abae0ea5213b02dc5a949205be13719fc136f50f75f709",
+      "code/check_table_sum.py": "9ed5f742e07d9fbb1013cfc188a0a986b1f06924f6d2e2f0b9c709dd380c1ed5",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "native": {
+    "lean_axioms": {
+      "ComputationReview.TableSum.same_readings": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.TableSum.every_entry": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.TableSum.scan_result": [
+        "propext"
+      ],
+      "ComputationReview.TableSum.exact_binary_query_budget": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.TableSum.work_balance": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "rust_tests": [
+      "every_single_entry_changes_the_answer",
+      "missing_answer_and_zero_are_distinct",
+      "table_order_and_machine_prices"
+    ],
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

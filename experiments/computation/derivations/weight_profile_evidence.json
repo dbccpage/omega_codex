@@ -1,0 +1,3834 @@
+{
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "review_note": "derivations/weight_profiles.md",
+  "sources": {
+    "dag/derivations/29_computation/der_12901_sign_reversing_involution.md": {
+      "id": "SRC-c60811021fda604e",
+      "sha256": "9e3f67b6e8da956ea9ae2a42912ab65ce778e8528686842f0e9bd13cd39a02a4",
+      "scope": "Duplicate-free finite carrier closed under an involution. Opposite weights on each nonfixed pair reduce the signed sum to fixed points. A wrong bit flip gives six versus zero.",
+      "spans": [
+        [
+          1,
+          57
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md": {
+      "id": "SRC-0f42bbbcc73408e9",
+      "sha256": "3087705e4bcf406f7274763d93657f7e2fa02baaade3cd9392af041ec14d5d74",
+      "scope": "The ten-line affine patch has one extension per legal boundary; the two boundary weights 0 and 3 become 4 and 5 on all nine bits. The empty-context equality filter matters.",
+      "spans": [
+        [
+          1,
+          74
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md": {
+      "id": "SRC-be8b9ca79f37d03c",
+      "sha256": "9e706396c399466ff4989276321bb897ae8c12381ef2f6d53328d9a6b7896674",
+      "scope": "Global flip pairs all nonempty models. Half-count residues can miss satisfiability. Touching previously sealed interior ports can change the mod-five conclusion.",
+      "spans": [
+        [
+          1,
+          63
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md": {
+      "id": "SRC-39ded82a2f9ec511",
+      "sha256": "c8aff6aca011eff2953f498f5eaf10eeee6b284f1ae933e559e770b4baa28c22",
+      "scope": "Unique completion characterizes globally flip-invariant Boolean relations on arbitrary finite arity with the stated monotone linear patches. The ternary examples need 27 vertices and 30 to 34 triples. Parsimony tracks total count.",
+      "spans": [
+        [
+          1,
+          85
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md": {
+      "id": "SRC-396e09d814974f94",
+      "sha256": "ebdb2d35892bbf2265387a544eef882158600dc5fb07b3429b837a468d258df8",
+      "scope": "The choice of Fano interface changes the multiplicity. Walsh NAE and the crossing corrections use signed cancellation. An affine-cover sector bound on a simple chain prices that representation alone.",
+      "spans": [
+        [
+          1,
+          81
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-028"
+      ]
+    },
+    "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md": {
+      "id": "SRC-9ce6f9e314d17df2",
+      "sha256": "cc973ea0d133a25eb2f14f31ae3c5dc3bf5706938edfefcadb6ca190b11db97b",
+      "scope": "Second-end erasure is stated relative to a model and pairing. The forgotten-base swap and actual punctured-Fano action distinguish deciding, selecting and selecting equivariantly.",
+      "spans": [
+        [
+          1,
+          62
+        ]
+      ],
+      "nodes": [
+        "CMP-015",
+        "CMP-022"
+      ]
+    },
+    "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md": {
+      "id": "SRC-023bee3207cc14d6",
+      "sha256": "f43c4f31ebdaff896959429e70a387433f217c1548648f8948ec450d34df690a",
+      "scope": "Fiber summation composes under the duplicate-free intermediate-carrier terms. Order and sign alter the readout. Two schedules of one class agree in support and differ in natural multiplicity.",
+      "spans": [
+        [
+          1,
+          58
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-022",
+        "CMP-028"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/Challenge.lean": {
+      "id": "SRC-d672c45c03e9a60d",
+      "sha256": "63f54edafad0b4d1a4184c6279dc2fea4d8b3a6ef39fa04ab7fa72e86bfbb39e",
+      "scope": "2 placeholder statements for comparison. No Solution import path enters this file.",
+      "spans": [
+        [
+          1,
+          17
+        ]
+      ],
+      "nodes": [
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/PaperIndex.lean": {
+      "id": "SRC-784bad846b6c5d4f",
+      "sha256": "22f1b39f4c334535e4cbd06d8516e39dd4d162e74ef7c2dd543e7d8746eb85e8",
+      "scope": "Read the graph-corollary comparison, including its 39 aliases, the assignment weight convention, the separate decision route and the amended placement of Γ for domination. All 493 alias names were checked mechanically.",
+      "spans": [
+        [
+          1781,
+          1977
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/README.md": {
+      "id": "SRC-a9ea4665184ed9da",
+      "sha256": "de3ac0137f395239ecaa77a22a218dedb46f542735e53aed65decf800c91fa24",
+      "scope": "Read the distinction between corridor proofs, decision versus counting versions of Algorithm 1, and the named route that does not assume its other presentations.",
+      "spans": [
+        [
+          1,
+          11
+        ]
+      ],
+      "nodes": [
+        "CMP-015",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Complement/Defs.lean": {
+      "id": "SRC-2dae4332ec825b76",
+      "sha256": "e49d112e01a599a3595483cee3223c2b198ae815b7a960ff15411a3d8f342c90",
+      "scope": "Separates clique-in-complement and complement-of-cover readers, with s ≤ n and polynomial-size state bounds. Statements on codeWith G s are promises.",
+      "spans": [
+        [
+          1,
+          124
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Complement/FromGamma.lean": {
+      "id": "SRC-6429265fa96df96b",
+      "sha256": "0fd37ed0f105ff28f9bf29ce8642aa0a7ac03cd148d904b04cfeafda7a84e088",
+      "scope": "Instantiates the abstract end-to-end reduction with SizeCircuit.stSizedBy. Its engine and exponent hypotheses remain parameters.",
+      "spans": [
+        [
+          1,
+          29
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Complement/Main.lean": {
+      "id": "SRC-1849210f1fc8ae53",
+      "sha256": "62c30272f5d0b8f1d44e46b772d35caf16b099e225e0639a2d3d909c2a050b0a",
+      "scope": "Applies a width-two counter at exponent δ/2, absorbs the square input-size overhead, and emits either Nat.bits or a nonzero verdict on finite-alphabet TM2.",
+      "spans": [
+        [
+          1,
+          84
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Complement/Readers.lean": {
+      "id": "SRC-3a44f3280886994e",
+      "sha256": "444470e7787766dc90ec07af82e1193884785d0d4907b13b6c377fd1f036c45c",
+      "scope": "Certifies both reader maps. The independent-set formula has at most n² clauses. Mapping input preserves stepped transition count and needs a separate polynomial-time reader.",
+      "spans": [
+        [
+          1,
+          120
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Complement/Sets.lean": {
+      "id": "SRC-efa794781a2676ef",
+      "sha256": "a106d0285fc9d4c0795e95c9c2c1f5ad92629699fb5bf2f5676b7ca8163c862d",
+      "scope": "Clique sets agree under graph complementation. Complementing the selected vertices gives a bijection from size-s covers to size-(n−s) independent sets. Matrix complement leaves the diagonal false.",
+      "spans": [
+        [
+          1,
+          94
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Consequences/Defs.lean": {
+      "id": "SRC-ccf2be33cc255e56",
+      "sha256": "a7114516d7c248c0f735210c8d43cfd97e2ac91897f53be1a28a6456a783b171",
+      "scope": "CountsGraph bounds both the transition count and the largest state of a stepped machine on codeWith G s. Size of a graph instance means its vertex count.",
+      "spans": [
+        [
+          1,
+          35
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Consequences/Dom.lean": {
+      "id": "SRC-502ecdc6e7ca5954",
+      "sha256": "3e56e65e086aaf6594905a10dc07f0d536e5b9bc53ffc98e400e3022dbf372c7",
+      "scope": "Bounds the cardinality by 2^n, the size of a shortening-tree node by (4w+12)(n+2)^3, and the stack and partial sum by a polynomial depending on w and the engine constant.",
+      "spans": [
+        [
+          1,
+          94
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Consequences/Main.lean": {
+      "id": "SRC-049cddb5cf1c0451",
+      "sha256": "300b396f8578db1cf1458cf3e87a83cb89cf47fe4d0564568d8e45acf6add870",
+      "scope": "Transfers a polynomial-step calculation at δ/2 through a finite-alphabet TM2 host at δ, allowing a polynomial-time output function. The separate N+1-bit readback needs v < 2^(N+1).",
+      "spans": [
+        [
+          1,
+          61
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Consequences/Sets.lean": {
+      "id": "SRC-e8b67274578a7b6b",
+      "sha256": "9871e6c65ce800991231e2a27c185a72560455974167f25cfdc59af2fe8403dc",
+      "scope": "For m ≤ n² absorbs m into a doubled polynomial degree, and doubles a nonnegative coefficient for the time calculation.",
+      "spans": [
+        [
+          1,
+          43
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Blocks.lean": {
+      "id": "SRC-a71d0daa2ea192cd",
+      "sha256": "8cf56723bae0d7ca67aee918f6b8b7a7a7006b9c6bc8b653d264d1209c634cf6",
+      "scope": "Conjunction is encoded by appending the two clause lists. Bounded assignments extend by false at all natural indices outside Fin n, and agree with the input on every valid address.",
+      "spans": [
+        [
+          1,
+          38
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Cert.lean": {
+      "id": "SRC-6c6e535900e946a9",
+      "sha256": "6d5b2bd048712565f103dbf0070fe453cd30c6946f51cdcb0ecb495c53cf7a62",
+      "scope": "Separates generating ordered pairs from unary n, finite matrix lookups, fixed-color formula generation and fixed-block-width clauses. Uniformity in a growing k or b is not supplied by the fixed-parameter certificates.",
+      "spans": [
+        [
+          1,
+          85
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Color.lean": {
+      "id": "SRC-1b2815b6dabc6c24",
+      "sha256": "4d034687129c1bab56812668164af25ff94247b83911ecff65f6935434f37417",
+      "scope": "A proper coloring of labeled vertices by named colors corresponds bijectively to an n·k-bit one-hot assignment. The association is injective and each satisfying assignment recovers the unique color of every vertex.",
+      "spans": [
+        [
+          1,
+          205
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/ColorTM.lean": {
+      "id": "SRC-c1eaf2b32fe531ab",
+      "sha256": "eedbab5cb0efb07653cc6c5ce4386dc24270416dbd8d9caff6c164e8777f015d",
+      "scope": "Reads the graph into the unary length n·k and a deduplicated color formula for fixed k. Polynomial construction depends on reader and formula certificates.",
+      "spans": [
+        [
+          1,
+          39
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Defs.lean": {
+      "id": "SRC-df20c77e6b83ba32",
+      "sha256": "a2224292327d0715fedad9b6e26512430d14e67f1bf8b0b566fb800faac28b14",
+      "scope": "Defines the two unary headers, row-major lookup with false default, five graph predicates as CNFs, block digit counts and the domination branching rule.",
+      "spans": [
+        [
+          1,
+          134
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/DomTree.lean": {
+      "id": "SRC-095a259afc8c51b0",
+      "sha256": "29a39b9bd0c0d80b3a45a885e30d0ee28bfae68e59d40d127a4fe3d273cbd8bf",
+      "scope": "Each heavy step forces the first w candidates false while each light step requires a hit there. The disjoint split preserves each weight bin, bounds depth by 2n and yields at most 2^(εn) leaves at a suitably chosen fixed width.",
+      "spans": [
+        [
+          1,
+          258
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Engine.lean": {
+      "id": "SRC-5971fcefddf86314",
+      "sha256": "30e4b4f4fdae54533d2237a2b867049f65c15e59b7dc6eb8c13750ce6336816c",
+      "scope": "Reconstructs the count engine without its original reader. mapIn preserves its run after decoding, an empty clause yields zero, and bounded natural variables lift to Fin N.",
+      "spans": [
+        [
+          1,
+          108
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Host.lean": {
+      "id": "SRC-97720e58aaa657d1",
+      "sha256": "d5b543ce06462eae274a0ac347a5f5eab531166110711b7b23c7d75a451152d4",
+      "scope": "For positive δ, polynomial input length, polynomial space along the run and polynomial-time transitions absorb the simulator overhead from δ/2 to δ on promised coded instances.",
+      "spans": [
+        [
+          1,
+          69
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Interfaces.lean": {
+      "id": "SRC-87cb9d5fc711ad96",
+      "sha256": "fecba9cd702ee0ff65d6c4bec711fc60badca9810cd753684b8a04f956d24bfa",
+      "scope": "StSized quantifies width and positive exponent before choosing a machine; ShortensD adds up fixed-weight leaf counts. Read, shape, and circuit-construction properties are separate obligations.",
+      "spans": [
+        [
+          1,
+          106
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Read.lean": {
+      "id": "SRC-f486f5656c0edacf",
+      "sha256": "2d4117bdae9ae33d5f31886acf106dd12c8d44070f448069e2bf178c9ef2eaca",
+      "scope": "Both unary-delimited headers round-trip on encoded inputs. The matrix has n² entries and row-major index un+v is correct for bounded u,v.",
+      "spans": [
+        [
+          1,
+          77
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/SetTM.lean": {
+      "id": "SRC-4116c0fcd2b4b27e",
+      "sha256": "c56afb63ef20a1dd9d0f70fba88f9d635868ec91d1c1109bc7f4e71e94c174e2",
+      "scope": "Explicit lengths n+1+n² and n+1+s+1+n² and certified postprocessing to bits or a nonzero verdict are separate from the simulation.",
+      "spans": [
+        [
+          1,
+          56
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Sets.lean": {
+      "id": "SRC-8ab7583211c39947",
+      "sha256": "92fb4b39cf0a9cc685052689901d6e2facb4f1e1bb09cdb742dc0f9799ff3580",
+      "scope": "The map from assignments to their true vertex set is bijective. For s≤n, downward closure of independent sets and cliques, or upward closure of covers and dominating sets, gives decision from the exact-s count.",
+      "spans": [
+        [
+          1,
+          197
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/GraphProblems/Sized.lean": {
+      "id": "SRC-e5d48858e7dfdc6a",
+      "sha256": "36402942b854ff362a0b9dee05cbf43690c617b6b7227f96a7889b24bde6a147",
+      "scope": "A separate block algorithm sums over the base-(b+1) vectors, forces padding positions false and discards invalid digit totals. Deduplication preserves satisfaction and the result fits N+1 bits.",
+      "spans": [
+        [
+          1,
+          81
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Occ/Defs.lean": {
+      "id": "SRC-1b4cf0ba06db696e",
+      "sha256": "bb85d07f39ce8cea7a65c595a74e9737a0a555aa940241e3602f16fc33afe7bf",
+      "scope": "Separates total assignments on n positions from satisfying assignments of the occurring variables. timesFree uses the natural part of an integer input and unary n.",
+      "spans": [
+        [
+          1,
+          76
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-022",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/Occ/Main.lean": {
+      "id": "SRC-b0c8758960018bc7",
+      "sha256": "9ede3c3d0a5eff44aa9b171eae24e8817ab646e62e2d11be24429e405d2a9b93",
+      "scope": "Identifies bounded natural variables with Fin n, counts extensions by the missing-variable factor, and certifies computing that factor from unary n. Empty CNF and all-occurring formulas are checked separately.",
+      "spans": [
+        [
+          1,
+          148
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-022",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Addition.lean": {
+      "id": "SRC-3bc0f4e9622fbe09",
+      "sha256": "66f7be9535ec3792b582c5dbb3522bd762856c4990fdddb698cb73c5df137a96",
+      "scope": "One step removes one pending wire, emits at most five gates and records at most one digit. The weighted wire sum is invariant under the full and half adders.",
+      "spans": [
+        [
+          1,
+          277
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Cert.lean": {
+      "id": "SRC-fb78bdb7b50047bf",
+      "sha256": "f46413ae172a48abd08e1047780c88cc4a86f9694169d66b1503da1943696d23",
+      "scope": "A polynomial bound on all encoded fold states certifies n additions from a unary n. Circuit generation and the size of the generated circuit have separate proofs.",
+      "spans": [
+        [
+          1,
+          176
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Circuit.lean": {
+      "id": "SRC-f68b902446ba66ec",
+      "sha256": "ec380cfb576c8b352379112b0a39340d3d4ba599d89e7b5851ae748de78491f0",
+      "scope": "Combines well-founded wiring, the bound on the adders, and the comparator. For every positive n the emitted nonempty circuit tests input weight, with constant six.",
+      "spans": [
+        [
+          1,
+          72
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/CircuitDefs.lean": {
+      "id": "SRC-161220ad8fdb5ac5",
+      "sha256": "3a8e732f259e00c965a2bd397c162ee09485558831eee0fbf72ab374bf6d8108",
+      "scope": "Defines the five-gate full adder, two-gate half adder, n-step pending-wire procedure and the high-bit guard in the comparator. Local replay uses all eight original definitions and supplies the Boolean host.",
+      "spans": [
+        [
+          1,
+          105
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Compare.lean": {
+      "id": "SRC-3f9f9831e19f00cf",
+      "sha256": "6564502f4e3acab792c46fe44e3bf64328d4053cf597609e3d30a9ebedf07cdd",
+      "scope": "The comparator tests s<2^D as well as all D represented bits. Its D+1 gates read only preceding wires when input width is positive.",
+      "spans": [
+        [
+          1,
+          99
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Defs.lean": {
+      "id": "SRC-774224cbbdfe7046",
+      "sha256": "3aafc6d19df173a129954ba679eaf2703d74f9141a96461c79523d95ef9cc4a9",
+      "scope": "Defines four three-literal clauses per gate, a true final wire, a separate zero-input case, enlargement of the variable carrier and the conditional engine with adjusted exponent.",
+      "spans": [
+        [
+          1,
+          190
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Gamma.lean": {
+      "id": "SRC-296bbe0e49b845d9",
+      "sha256": "de10c38608fc7ab90668fd45eea1d017992f200837f2d5a2f1d9ddafbaa14afc",
+      "scope": "Restricting assignments to the first n coordinates is a bijection on the accepted extended models. With n=0, size zero yields empty conjunction and positive size an empty clause.",
+      "spans": [
+        [
+          1,
+          192
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/General.lean": {
+      "id": "SRC-8e929d8a47c0dcd5",
+      "sha256": "317e53f99e8b569542ae2e9a7b255dae07969bbfe71c9b1c245af2a8b5ab7fb7",
+      "scope": "Four clauses enforce each two-input truth table. A topological gate order ensures one extension per input, shown by agreement on all earlier wires and explicit evaluation.",
+      "spans": [
+        [
+          1,
+          193
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Main.lean": {
+      "id": "SRC-c9f0b9afba06d7d9",
+      "sha256": "12a8df014472b12647337fc43fe634e62e0e1f6ef7254f0414b91ede69c7778f",
+      "scope": "Combines the explicit constant a=6 with polynomial constructibility, then chooses a width-max(w,3) engine at exponent δ/(a+1). The source and machine quantifiers matter.",
+      "spans": [
+        [
+          1,
+          71
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/Sized.lean": {
+      "id": "SRC-5d0bed981e659fae",
+      "sha256": "2dda7f5ea3eb905d26917869813845d34369f592f4fb47124ff07007b029534b",
+      "scope": "Runs the engine on the deduplicated conjunction, counts over all variables after checking original weight and uses N≤(a+1)(n+1) to absorb overhead into c′.",
+      "spans": [
+        [
+          1,
+          116
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/proof/consequences/SizeCircuit/SizedCert.lean": {
+      "id": "SRC-6a93d5f7f311d4df",
+      "sha256": "135b49189f2aecd80ec221893f5e5743a84224411868619c9cd8e89a1d85faa8",
+      "scope": "Certifies writing and deduplicating ψ∧Γ as a polynomial-time input map, including the zero-variable case. The engine’s own polynomial-time steps remain a separate term.",
+      "spans": [
+        [
+          1,
+          74
+        ]
+      ],
+      "nodes": [
+        "CMP-013",
+        "CMP-016",
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/scripts/PrintAxioms.lean": {
+      "id": "SRC-e674a2e4d889ebf3",
+      "sha256": "2cee91aad13365865fbf239db74c3a05588d6721717d94720674bb260cfe2406",
+      "scope": "2 named requests about Solution proofs. The commands themselves contain no dependency output.",
+      "spans": [
+        [
+          1,
+          17
+        ]
+      ],
+      "nodes": [
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/eth/scripts/PrintAxiomsIndex.lean": {
+      "id": "SRC-9ce9834ef17fadb2",
+      "sha256": "4b9a1ca7ce6fd6752475036096c0638b58ae5f8c53d80f48e26f0d626cca20a4",
+      "scope": "All 493 print commands matched in order with the distinct aliases and distinct right-hand targets in PaperIndex. The commands request a future report.",
+      "spans": [
+        [
+          1,
+          503
+        ]
+      ],
+      "nodes": [
+        "CMP-029"
+      ]
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/Challenge.lean": {
+      "id": "SRC-826fa2ebd8d2cbab",
+      "sha256": "808337bc2f4bc2a60d3a1971c9caa1da11ce22bcd7ad5da94a663387a9540912",
+      "scope": "5 placeholder statements for comparison. No Solution import path enters this file.",
+      "spans": [
+        [
+          1,
+          33
+        ]
+      ],
+      "nodes": [
+        "CMP-028"
+      ]
+    },
+    "experiments/anthropic_math_ideas/vp-vnp/scripts/PrintAxioms.lean": {
+      "id": "SRC-a8fb68904375ee0c",
+      "sha256": "de62909ab66c165b55cd4a91c6f8e29806fd1c68c84dcef57b5fbb9d6c12ab63",
+      "scope": "5 named requests about Solution proofs. The commands themselves contain no dependency output.",
+      "spans": [
+        [
+          1,
+          12
+        ]
+      ],
+      "nodes": [
+        "CMP-028"
+      ]
+    },
+    "experiments/computation/from_u0_to_computation/packets/owe_51_packet.json": {
+      "id": "SRC-fe365e8fc5d83c44",
+      "sha256": "44feddb381390822cbdc0c723df656965014218b6622a11a71a9784ce024ed15",
+      "scope": "Historical OWE-51 packet at d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640. OWE-54 and OWE-62 supply terms. No proof passage or discharging node. The budget omitted 20 items on its own revision.",
+      "spans": [
+        [
+          1,
+          1
+        ]
+      ],
+      "nodes": [
+        "CMP-015",
+        "CMP-029"
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/packets/owe_51_packet.json": {
+      "id": "SRC-2db0265bd65b63e3",
+      "sha256": "bb7cf7fe1eb6b2817fdf55f2b17a2473d1abd846ec580ea2a87c9d0f8e0e90ec",
+      "scope": "Historical OWE-51 packet at 88071094e379586a2707d34142caa96729ffabad. OWE-54 and OWE-62 supply terms. No proof passage or discharging node. The budget omitted 3 items on its own revision.",
+      "spans": [
+        [
+          1,
+          1
+        ]
+      ],
+      "nodes": [
+        "CMP-015",
+        "CMP-029"
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/README.md": {
+      "id": "SRC-82b621f3f7dcd2cc",
+      "sha256": "123d620df73d40b72a89cbc1e73c7d6551e47fece1f06afd56050a23d2e588d4",
+      "scope": "The empty context needs a three-port equality filter. Chain and star assemblies agree on the two-port boundary table and exhibit distinct peak violation costs under one-occurrence moves.",
+      "spans": [
+        [
+          1,
+          22
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/Review526.lean": {
+      "id": "SRC-042f6a48731e0516",
+      "sha256": "6095eb204f7f8786e8541da86719b79e4b254e6700b585e97cf940efdaad419a",
+      "scope": "Five historical companion proofs compare Fano 10 and affine patch 2 with 8 free boundary choices, give routes between 79 and 432, and sum a pointwise hub-flip inequality to a peak lower bound.",
+      "spans": [
+        [
+          1,
+          83
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/sources/review_526_witnesses/check_526.py": {
+      "id": "SRC-4f53d98b8deb216f",
+      "sha256": "4ed63aa65cfd7bdb9c43e97bf52982e53d7fecb2a8f3be0aa16ade5fabedf364",
+      "scope": "The 27-port construction filters eight possible block combinations for each ternary mask, checks strict linearity and unique completion, and sweeps chains at 1, 2, 3, 10 and 25 copies. The new check regenerates the ten rows independently.",
+      "spans": [
+        [
+          1,
+          80
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "lean4/Computation/LocalReplacementObstructions.lean": {
+      "id": "SRC-02e30738de0450a6",
+      "sha256": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+      "scope": "Read the affine-line coordinates, legal nine-port extension and actual ten-report list used by the finite profile control.",
+      "spans": [
+        [
+          89,
+          103
+        ],
+        [
+          138,
+          176
+        ],
+        [
+          212,
+          215
+        ]
+      ],
+      "nodes": [
+        "CMP-016",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    "lean4/Computation/SignCancellation.lean": {
+      "id": "SRC-cc15cadf73c82fd8",
+      "sha256": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+      "scope": "Direct length induction removes a nonfixed pair or one fixed point. Membership after erasing relies on no duplicates. The three-bit example checks the wrong involution explicitly.",
+      "spans": [
+        [
+          1,
+          233
+        ]
+      ],
+      "nodes": [
+        "CMP-018",
+        "CMP-022"
+      ]
+    }
+  },
+  "external_imports_for_reviewed_sources": {
+    "SRC-d672c45c03e9a60d": {
+      "module": "Challenge",
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "MainResults",
+          "target": "SRC-e913afd54ba2bfc3"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-784bad846b6c5d4f": {
+      "module": "PaperIndex",
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "EightSquareStatement",
+          "target": "SRC-bc3137e27e819c77"
+        },
+        {
+          "line": 7,
+          "qualifier": "",
+          "module": "GeneralPieces.Main",
+          "target": "SRC-25382e522ab12ac9"
+        },
+        {
+          "line": 8,
+          "qualifier": "",
+          "module": "MinOfBounds.Arith",
+          "target": "SRC-ed228c21ab013b8e"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "MinOfBounds.Main",
+          "target": "SRC-978d107de9b199d3"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "MinOfBounds.Rename",
+          "target": "SRC-9c5c3ebb38a284ae"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "SparsificationLemma.Main",
+          "target": "SRC-9369a8b15022c2ec"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "CountedToPadded.GenLevels",
+          "target": "SRC-35f7fdc26eca7979"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "CountedToPadded.Levels",
+          "target": "SRC-948f1f78b75fb1fa"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "CountedToPadded.Main",
+          "target": "SRC-895186049a49e2b0"
+        },
+        {
+          "line": 15,
+          "qualifier": "",
+          "module": "CountedToPadded.Need",
+          "target": "SRC-00068a26ce462ef5"
+        },
+        {
+          "line": 16,
+          "qualifier": "",
+          "module": "CountedToPadded.Pick",
+          "target": "SRC-8199a4db77a07804"
+        },
+        {
+          "line": 17,
+          "qualifier": "",
+          "module": "CountedToPadded.RunFor",
+          "target": "SRC-1b99b894b0ce965f"
+        },
+        {
+          "line": 18,
+          "qualifier": "",
+          "module": "CountedToPadded.SolverPoly",
+          "target": "SRC-72302425b3e16aa4"
+        },
+        {
+          "line": 19,
+          "qualifier": "",
+          "module": "CountedToPadded.Tables",
+          "target": "SRC-5e0a0084e0adb47b"
+        },
+        {
+          "line": 20,
+          "qualifier": "",
+          "module": "CountedToPadded.TablesValue",
+          "target": "SRC-818f140a95ef642f"
+        },
+        {
+          "line": 21,
+          "qualifier": "",
+          "module": "Coding.Grid",
+          "target": "SRC-def4b875ec155ae0"
+        },
+        {
+          "line": 22,
+          "qualifier": "",
+          "module": "Coding.Occ",
+          "target": "SRC-f9dfff55d46d9296"
+        },
+        {
+          "line": 23,
+          "qualifier": "",
+          "module": "Coding.OccMore",
+          "target": "SRC-46aac3b753bfd94d"
+        },
+        {
+          "line": 24,
+          "qualifier": "",
+          "module": "Coding.OccTests",
+          "target": "SRC-f4d9753b9f2c41c2"
+        },
+        {
+          "line": 25,
+          "qualifier": "",
+          "module": "Coding.Padding",
+          "target": "SRC-6d3744f843cf5a79"
+        },
+        {
+          "line": 26,
+          "qualifier": "",
+          "module": "Coding.SetForm",
+          "target": "SRC-0456ac615770bad4"
+        },
+        {
+          "line": 27,
+          "qualifier": "",
+          "module": "Coding.Sets",
+          "target": "SRC-0801757034566c1c"
+        },
+        {
+          "line": 28,
+          "qualifier": "",
+          "module": "Complement.FromGamma",
+          "target": "SRC-6429265fa96df96b"
+        },
+        {
+          "line": 29,
+          "qualifier": "",
+          "module": "Complement.Main",
+          "target": "SRC-1849210f1fc8ae53"
+        },
+        {
+          "line": 30,
+          "qualifier": "",
+          "module": "Complement.Readers",
+          "target": "SRC-3a44f3280886994e"
+        },
+        {
+          "line": 31,
+          "qualifier": "",
+          "module": "Complement.Sets",
+          "target": "SRC-efa794781a2676ef"
+        },
+        {
+          "line": 32,
+          "qualifier": "",
+          "module": "QueryMachines.Comb",
+          "target": "SRC-b38e6fb6d3f0b3e6"
+        },
+        {
+          "line": 33,
+          "qualifier": "",
+          "module": "QueryMachines.CombRuns",
+          "target": "SRC-3afc715e18c4e696"
+        },
+        {
+          "line": 34,
+          "qualifier": "",
+          "module": "QueryMachines.Poly",
+          "target": "SRC-ddbd182ad06557cb"
+        },
+        {
+          "line": 35,
+          "qualifier": "",
+          "module": "QueryMachines.Runs",
+          "target": "SRC-744fd938a3b110e3"
+        },
+        {
+          "line": 36,
+          "qualifier": "",
+          "module": "CountedRoute.Main",
+          "target": "SRC-8bb8e791b7d6b8d1"
+        },
+        {
+          "line": 37,
+          "qualifier": "",
+          "module": "VariableBound.Field.Main",
+          "target": "SRC-7cae24e197d09f88"
+        },
+        {
+          "line": 38,
+          "qualifier": "",
+          "module": "VariableBound.StepParity",
+          "target": "SRC-de778da43e8e9232"
+        },
+        {
+          "line": 39,
+          "qualifier": "",
+          "module": "RecursionToBound.Cert.Top",
+          "target": "SRC-db783e4540c72219"
+        },
+        {
+          "line": 40,
+          "qualifier": "",
+          "module": "RecursionToBound.Exponent",
+          "target": "SRC-8a35a79254405dcc"
+        },
+        {
+          "line": 41,
+          "qualifier": "",
+          "module": "RecursionToBound.Guard",
+          "target": "SRC-0ba9273b17bdda5a"
+        },
+        {
+          "line": 42,
+          "qualifier": "",
+          "module": "RecursionToBound.Main",
+          "target": "SRC-0cd2626838d38ff2"
+        },
+        {
+          "line": 43,
+          "qualifier": "",
+          "module": "RecursionToBound.Numbers",
+          "target": "SRC-b6f8b7d463941dee"
+        },
+        {
+          "line": 44,
+          "qualifier": "",
+          "module": "RecursionToBound.OneOutput",
+          "target": "SRC-fb8c316c11648119"
+        },
+        {
+          "line": 45,
+          "qualifier": "",
+          "module": "RecursionToBound.Tree",
+          "target": "SRC-2268f1bf4514e4b7"
+        },
+        {
+          "line": 46,
+          "qualifier": "",
+          "module": "PairsToBound.Arith",
+          "target": "SRC-18e6d86976fa6a0b"
+        },
+        {
+          "line": 47,
+          "qualifier": "",
+          "module": "PairsToBound.Exhaust",
+          "target": "SRC-cb773a969200b720"
+        },
+        {
+          "line": 48,
+          "qualifier": "",
+          "module": "PairsToBound.FrontEnd",
+          "target": "SRC-fff4d5fc31a4a753"
+        },
+        {
+          "line": 49,
+          "qualifier": "",
+          "module": "PairsToBound.Main",
+          "target": "SRC-4e1e1d3e36805ce8"
+        },
+        {
+          "line": 50,
+          "qualifier": "",
+          "module": "PairsToBound.Pairs",
+          "target": "SRC-3fcfe095d2821f37"
+        },
+        {
+          "line": 51,
+          "qualifier": "",
+          "module": "PairsToBound.Width",
+          "target": "SRC-c0b4bf5661b9fc32"
+        },
+        {
+          "line": 52,
+          "qualifier": "",
+          "module": "Eight.SecNetworks_Defs",
+          "target": "SRC-972759bddbb103b5"
+        },
+        {
+          "line": 53,
+          "qualifier": "",
+          "module": "Eight.SecCrossing_Identity",
+          "target": "SRC-c870ccb0eae8f2f2"
+        },
+        {
+          "line": 54,
+          "qualifier": "",
+          "module": "Eight.SecCrossing_LemPieces",
+          "target": "SRC-735c0a0f06d8334a"
+        },
+        {
+          "line": 55,
+          "qualifier": "",
+          "module": "Enumerate.Enumeration",
+          "target": "SRC-a0873951fd54ac01"
+        },
+        {
+          "line": 56,
+          "qualifier": "",
+          "module": "Enumerate.Named",
+          "target": "SRC-2e7da1271a67cf1f"
+        },
+        {
+          "line": 57,
+          "qualifier": "",
+          "module": "Exits.Count",
+          "target": "SRC-9b65c7106c61b515"
+        },
+        {
+          "line": 58,
+          "qualifier": "",
+          "module": "Exits.Decides",
+          "target": "SRC-2151b18e84b7b17b"
+        },
+        {
+          "line": 59,
+          "qualifier": "",
+          "module": "Exits.End",
+          "target": "SRC-c687375459f56647"
+        },
+        {
+          "line": 60,
+          "qualifier": "",
+          "module": "Exits.Grouping",
+          "target": "SRC-9f04209e88e3716b"
+        },
+        {
+          "line": 61,
+          "qualifier": "",
+          "module": "Exits.Level",
+          "target": "SRC-35f0287bc7336224"
+        },
+        {
+          "line": 62,
+          "qualifier": "",
+          "module": "Exits.Poly",
+          "target": "SRC-f48be61ee052f1c9"
+        },
+        {
+          "line": 63,
+          "qualifier": "",
+          "module": "Exits.Runs",
+          "target": "SRC-50e295b17aeced3d"
+        },
+        {
+          "line": 64,
+          "qualifier": "",
+          "module": "ExplicitCost.Cost",
+          "target": "SRC-d12c81d99a84d6f1"
+        },
+        {
+          "line": 65,
+          "qualifier": "",
+          "module": "ExplicitCost.GroupingCall",
+          "target": "SRC-dd23286200f1bae0"
+        },
+        {
+          "line": 66,
+          "qualifier": "",
+          "module": "ExplicitCost.GroupingLemma",
+          "target": "SRC-dfeac25da61037b1"
+        },
+        {
+          "line": 67,
+          "qualifier": "",
+          "module": "ExplicitCost.GroupingNumbers",
+          "target": "SRC-8eed9068befab769"
+        },
+        {
+          "line": 68,
+          "qualifier": "",
+          "module": "ExplicitCost.GroupingPoly",
+          "target": "SRC-857f92792cc85b5a"
+        },
+        {
+          "line": 69,
+          "qualifier": "",
+          "module": "ExplicitCost.GroupingSearch",
+          "target": "SRC-85df5fedc1a3a7f7"
+        },
+        {
+          "line": 70,
+          "qualifier": "",
+          "module": "ExplicitCost.Poly",
+          "target": "SRC-43660d0bc93f575d"
+        },
+        {
+          "line": 71,
+          "qualifier": "",
+          "module": "ExplicitCost.SameRuns",
+          "target": "SRC-9b3c460b846da976"
+        },
+        {
+          "line": 72,
+          "qualifier": "",
+          "module": "FixedWidthSteps.Choice",
+          "target": "SRC-e1e6639e006e86fa"
+        },
+        {
+          "line": 73,
+          "qualifier": "",
+          "module": "FixedWidthSteps.Hypothesis",
+          "target": "SRC-3e3fc9bfb9c7f44c"
+        },
+        {
+          "line": 74,
+          "qualifier": "",
+          "module": "FixedWidthSteps.Main",
+          "target": "SRC-0d1f3ee713e420a9"
+        },
+        {
+          "line": 75,
+          "qualifier": "",
+          "module": "FixedWidthSteps.Numbers",
+          "target": "SRC-ad6aa5b3c991498e"
+        },
+        {
+          "line": 76,
+          "qualifier": "",
+          "module": "FixedWidthSteps.Sentence",
+          "target": "SRC-e06e067c64407302"
+        },
+        {
+          "line": 77,
+          "qualifier": "",
+          "module": "FixedWidthSteps.Small",
+          "target": "SRC-e78b78d9be74d33d"
+        },
+        {
+          "line": 78,
+          "qualifier": "",
+          "module": "FreeCode.Behind",
+          "target": "SRC-ead34bd852a29ea7"
+        },
+        {
+          "line": 79,
+          "qualifier": "",
+          "module": "FreeCode.Brute",
+          "target": "SRC-150f9027fcbbe182"
+        },
+        {
+          "line": 80,
+          "qualifier": "",
+          "module": "FreeCode.Code",
+          "target": "SRC-6ebc77b18354495a"
+        },
+        {
+          "line": 81,
+          "qualifier": "",
+          "module": "FreeCode.Main",
+          "target": "SRC-ded6e56eb46057c0"
+        },
+        {
+          "line": 82,
+          "qualifier": "",
+          "module": "FreeCode.Order",
+          "target": "SRC-47678df6a6bba803"
+        },
+        {
+          "line": 83,
+          "qualifier": "",
+          "module": "FreeCode.Random",
+          "target": "SRC-88067923bbb39c2f"
+        },
+        {
+          "line": 84,
+          "qualifier": "",
+          "module": "FreeCode.ReaderCert",
+          "target": "SRC-50637cb6002714cd"
+        },
+        {
+          "line": 85,
+          "qualifier": "",
+          "module": "FromPrinted.Circuits",
+          "target": "SRC-02c614f7b15551ee"
+        },
+        {
+          "line": 86,
+          "qualifier": "",
+          "module": "FromPrinted.Core",
+          "target": "SRC-15b6fd5f3b6510b1"
+        },
+        {
+          "line": 87,
+          "qualifier": "",
+          "module": "FromPrinted.Count",
+          "target": "SRC-d1c011877bdfca2a"
+        },
+        {
+          "line": 88,
+          "qualifier": "",
+          "module": "FromPrinted.Dom",
+          "target": "SRC-be1c9407d315ed8e"
+        },
+        {
+          "line": 89,
+          "qualifier": "",
+          "module": "FromPrinted.FreeCode",
+          "target": "SRC-783ddf829aa7833b"
+        },
+        {
+          "line": 90,
+          "qualifier": "",
+          "module": "FromPrinted.Sat3Graph",
+          "target": "SRC-2baab2572750e945"
+        },
+        {
+          "line": 91,
+          "qualifier": "",
+          "module": "FromPrinted.Sets",
+          "target": "SRC-d8a07f7927c0a64c"
+        },
+        {
+          "line": 92,
+          "qualifier": "",
+          "module": "FromPrinted.SplitSat",
+          "target": "SRC-c6a2b45610e10dd9"
+        },
+        {
+          "line": 93,
+          "qualifier": "",
+          "module": "FromPrinted.Verifier",
+          "target": "SRC-3667b91294f596f3"
+        },
+        {
+          "line": 94,
+          "qualifier": "",
+          "module": "Given.End",
+          "target": "SRC-2b3e90338d460683"
+        },
+        {
+          "line": 95,
+          "qualifier": "",
+          "module": "Given.Level",
+          "target": "SRC-52f07de37b688fb1"
+        },
+        {
+          "line": 96,
+          "qualifier": "",
+          "module": "Given.Networks",
+          "target": "SRC-63e001c843f9bc4c"
+        },
+        {
+          "line": 97,
+          "qualifier": "",
+          "module": "CountedInstance.Main",
+          "target": "SRC-1221b9635aa8c51f"
+        },
+        {
+          "line": 98,
+          "qualifier": "",
+          "module": "NamesInOrder.Arith",
+          "target": "SRC-20ce4015365a9a12"
+        },
+        {
+          "line": 99,
+          "qualifier": "",
+          "module": "NamesInOrder.Chain",
+          "target": "SRC-828decd9216c2459"
+        },
+        {
+          "line": 100,
+          "qualifier": "",
+          "module": "NamesInOrder.General",
+          "target": "SRC-c68d31927a3c9b83"
+        },
+        {
+          "line": 101,
+          "qualifier": "",
+          "module": "NamesInOrder.Main",
+          "target": "SRC-fe17301bcb0d5684"
+        },
+        {
+          "line": 102,
+          "qualifier": "",
+          "module": "Occ.Main",
+          "target": "SRC-b0c8758960018bc7"
+        },
+        {
+          "line": 103,
+          "qualifier": "",
+          "module": "PiecesCounted.Assume",
+          "target": "SRC-c06e60aa858c950c"
+        },
+        {
+          "line": 104,
+          "qualifier": "",
+          "module": "PiecesCounted.Basic",
+          "target": "SRC-23444b64d7d5c136"
+        },
+        {
+          "line": 105,
+          "qualifier": "",
+          "module": "PiecesCounted.EightSquare",
+          "target": "SRC-13519c6896a1fdce"
+        },
+        {
+          "line": 106,
+          "qualifier": "",
+          "module": "PiecesCounted.Half",
+          "target": "SRC-e46a2abd4e648214"
+        },
+        {
+          "line": 107,
+          "qualifier": "",
+          "module": "PiecesCounted.Oracle",
+          "target": "SRC-5c54d2becb9a6ea7"
+        },
+        {
+          "line": 108,
+          "qualifier": "",
+          "module": "PiecesCounted.Padded",
+          "target": "SRC-aec5d09735f1b5bc"
+        },
+        {
+          "line": 109,
+          "qualifier": "",
+          "module": "Printed.Achievable",
+          "target": "SRC-4b78fc61b212a089"
+        },
+        {
+          "line": 110,
+          "qualifier": "",
+          "module": "Printed.Coding",
+          "target": "SRC-7400bb7d6c98f526"
+        },
+        {
+          "line": 111,
+          "qualifier": "",
+          "module": "Printed.End",
+          "target": "SRC-f8446d1b6bf2403e"
+        },
+        {
+          "line": 112,
+          "qualifier": "",
+          "module": "Printed.GroupingEntry",
+          "target": "SRC-c5d1595f4bb3b602"
+        },
+        {
+          "line": 113,
+          "qualifier": "",
+          "module": "Printed.GroupingPoly",
+          "target": "SRC-8fd77d465051271e"
+        },
+        {
+          "line": 114,
+          "qualifier": "",
+          "module": "Printed.GroupingProcs",
+          "target": "SRC-85f05f449d443a24"
+        },
+        {
+          "line": 115,
+          "qualifier": "",
+          "module": "Printed.GroupingRun",
+          "target": "SRC-4d6bde4b52b97cbb"
+        },
+        {
+          "line": 116,
+          "qualifier": "",
+          "module": "Printed.LevelFrom",
+          "target": "SRC-6544a1308c2a4c54"
+        },
+        {
+          "line": 117,
+          "qualifier": "",
+          "module": "Printed.LevelNetworks",
+          "target": "SRC-018fe3adc37e044d"
+        },
+        {
+          "line": 118,
+          "qualifier": "",
+          "module": "PrintedOrder.AddUp",
+          "target": "SRC-26d8e581df667284"
+        },
+        {
+          "line": 119,
+          "qualifier": "",
+          "module": "PrintedOrder.Close",
+          "target": "SRC-94ac505c89bd6c7c"
+        },
+        {
+          "line": 120,
+          "qualifier": "",
+          "module": "PrintedOrder.Counting",
+          "target": "SRC-e0b29a1f8640f785"
+        },
+        {
+          "line": 121,
+          "qualifier": "",
+          "module": "PrintedOrder.Deciding",
+          "target": "SRC-8d535446bed46e87"
+        },
+        {
+          "line": 122,
+          "qualifier": "",
+          "module": "CountedRecursion.Main",
+          "target": "SRC-e4df9f978e616c34"
+        },
+        {
+          "line": 123,
+          "qualifier": "",
+          "module": "Sat3Graph.Ask",
+          "target": "SRC-4c9e0d97b3b496a3"
+        },
+        {
+          "line": 124,
+          "qualifier": "",
+          "module": "Sat3Graph.Cert",
+          "target": "SRC-0c2a906147a717c7"
+        },
+        {
+          "line": 125,
+          "qualifier": "",
+          "module": "Sat3Graph.Coloring",
+          "target": "SRC-a8ef60cdcc581b70"
+        },
+        {
+          "line": 126,
+          "qualifier": "",
+          "module": "Sat3Graph.Dominating",
+          "target": "SRC-2622ecb29494e995"
+        },
+        {
+          "line": 127,
+          "qualifier": "",
+          "module": "Sat3Graph.Main",
+          "target": "SRC-330af3bb35fcb59b"
+        },
+        {
+          "line": 128,
+          "qualifier": "",
+          "module": "Sat3Graph.Sets",
+          "target": "SRC-ddb51329347d5fe6"
+        },
+        {
+          "line": 129,
+          "qualifier": "",
+          "module": "SizeCircuit.Gamma",
+          "target": "SRC-296bbe0e49b845d9"
+        },
+        {
+          "line": 130,
+          "qualifier": "",
+          "module": "SizeCircuit.General",
+          "target": "SRC-8e929d8a47c0dcd5"
+        },
+        {
+          "line": 131,
+          "qualifier": "",
+          "module": "SizeCircuit.Main",
+          "target": "SRC-c9f0b9afba06d7d9"
+        },
+        {
+          "line": 132,
+          "qualifier": "",
+          "module": "SizeCircuit.Sized",
+          "target": "SRC-5d0bed981e659fae"
+        },
+        {
+          "line": 133,
+          "qualifier": "",
+          "module": "SizeCircuit.SizedCert",
+          "target": "SRC-6a93d5f7f311d4df"
+        },
+        {
+          "line": 134,
+          "qualifier": "",
+          "module": "SplitCount.Cert",
+          "target": "SRC-aca3718df926f2e0"
+        },
+        {
+          "line": 135,
+          "qualifier": "",
+          "module": "SplitCount.Disjoint",
+          "target": "SRC-9f35e10b9dc9d4f1"
+        },
+        {
+          "line": 136,
+          "qualifier": "",
+          "module": "SplitCount.StepOne",
+          "target": "SRC-a44564ad3db83c1d"
+        },
+        {
+          "line": 137,
+          "qualifier": "",
+          "module": "SplitCount.Suffices",
+          "target": "SRC-08991d9971549875"
+        },
+        {
+          "line": 138,
+          "qualifier": "",
+          "module": "SplitCount.Tree",
+          "target": "SRC-dea3663cd68a5ea6"
+        },
+        {
+          "line": 139,
+          "qualifier": "",
+          "module": "SplitCount.Width",
+          "target": "SRC-ec355734f80de878"
+        },
+        {
+          "line": 140,
+          "qualifier": "",
+          "module": "SplitSat.Cert",
+          "target": "SRC-962341119c38b68b"
+        },
+        {
+          "line": 141,
+          "qualifier": "",
+          "module": "SplitSat.Leaf",
+          "target": "SRC-f2db1a44e73f6c12"
+        },
+        {
+          "line": 142,
+          "qualifier": "",
+          "module": "SplitSat.Main",
+          "target": "SRC-7d21b1df67fa7362"
+        },
+        {
+          "line": 143,
+          "qualifier": "",
+          "module": "SplitSat.Reader",
+          "target": "SRC-6d4631e7e2b43e37"
+        },
+        {
+          "line": 144,
+          "qualifier": "",
+          "module": "SplitSat.Walk",
+          "target": "SRC-18c3268c84b7e8ec"
+        },
+        {
+          "line": 145,
+          "qualifier": "",
+          "module": "Suffices.Loop",
+          "target": "SRC-21d77adba1de6c95"
+        },
+        {
+          "line": 146,
+          "qualifier": "",
+          "module": "Suffices.Main",
+          "target": "SRC-312c75aeb3169224"
+        },
+        {
+          "line": 147,
+          "qualifier": "",
+          "module": "Suffices.Total",
+          "target": "SRC-825225814fe53d65"
+        },
+        {
+          "line": 148,
+          "qualifier": "",
+          "module": "ThmVariables.Bound",
+          "target": "SRC-7e94c1e0fe3db526"
+        },
+        {
+          "line": 149,
+          "qualifier": "",
+          "module": "ThmVariables.EveryMachine",
+          "target": "SRC-ba183658f715c1f7"
+        },
+        {
+          "line": 150,
+          "qualifier": "",
+          "module": "ThmVariables.Main",
+          "target": "SRC-4aca8213b0eae2ce"
+        },
+        {
+          "line": 151,
+          "qualifier": "",
+          "module": "ThmVariables.PartA",
+          "target": "SRC-d3b87a50aa50f2ef"
+        },
+        {
+          "line": 152,
+          "qualifier": "",
+          "module": "ThmCount.FrontEnd",
+          "target": "SRC-72b799e0680a97e8"
+        },
+        {
+          "line": 153,
+          "qualifier": "",
+          "module": "ThmCount.MEps",
+          "target": "SRC-c0b0a99c6c325772"
+        },
+        {
+          "line": 154,
+          "qualifier": "",
+          "module": "ThmCount.Main",
+          "target": "SRC-df0503997c166b3e"
+        },
+        {
+          "line": 155,
+          "qualifier": "",
+          "module": "ThmCount.Rates",
+          "target": "SRC-e5dbc9949b8ec72a"
+        },
+        {
+          "line": 156,
+          "qualifier": "",
+          "module": "ThmCount.Remark",
+          "target": "SRC-f28d3af2aea2b0e2"
+        },
+        {
+          "line": 157,
+          "qualifier": "",
+          "module": "Tower.Cost",
+          "target": "SRC-7ca55141429be55e"
+        },
+        {
+          "line": 158,
+          "qualifier": "",
+          "module": "Tower.Poly",
+          "target": "SRC-e80f1f23f4e39ba4"
+        },
+        {
+          "line": 159,
+          "qualifier": "",
+          "module": "Tower.PolyTower",
+          "target": "SRC-d799a90efa49104f"
+        },
+        {
+          "line": 160,
+          "qualifier": "",
+          "module": "Tower.Runs",
+          "target": "SRC-06159c81b3c78c0b"
+        },
+        {
+          "line": 161,
+          "qualifier": "",
+          "module": "Tower.TowerRuns",
+          "target": "SRC-e9e7e6f3655c84fb"
+        },
+        {
+          "line": 162,
+          "qualifier": "",
+          "module": "Tower.Toy.Machines",
+          "target": "SRC-6fc86934d095f965"
+        },
+        {
+          "line": 163,
+          "qualifier": "",
+          "module": "Tower.Toy.Meets",
+          "target": "SRC-6943e3d66562afa3"
+        },
+        {
+          "line": 164,
+          "qualifier": "",
+          "module": "Value.Blocks",
+          "target": "SRC-6ba14ec510505298"
+        },
+        {
+          "line": 165,
+          "qualifier": "",
+          "module": "Value.Clique",
+          "target": "SRC-3fe0b0743b887f3a"
+        },
+        {
+          "line": 166,
+          "qualifier": "",
+          "module": "Value.End",
+          "target": "SRC-f06e9f678966d7a5"
+        },
+        {
+          "line": 167,
+          "qualifier": "",
+          "module": "Value.Joint",
+          "target": "SRC-813af1d0b822495d"
+        },
+        {
+          "line": 168,
+          "qualifier": "",
+          "module": "Value.Sums",
+          "target": "SRC-8f6511ff16757b6e"
+        },
+        {
+          "line": 169,
+          "qualifier": "",
+          "module": "Variance.Cov",
+          "target": "SRC-72013a992382f1dc"
+        },
+        {
+          "line": 170,
+          "qualifier": "",
+          "module": "Variance.Grouping",
+          "target": "SRC-1723821ac5674953"
+        },
+        {
+          "line": 171,
+          "qualifier": "",
+          "module": "Variance.Var",
+          "target": "SRC-527da0540da11785"
+        },
+        {
+          "line": 172,
+          "qualifier": "",
+          "module": "GivenStatement",
+          "target": "SRC-c5a30539ce5b2a13"
+        },
+        {
+          "line": 173,
+          "qualifier": "",
+          "module": "KSatFreeCodeStatement",
+          "target": "SRC-d5fae69ae9a2d175"
+        },
+        {
+          "line": 174,
+          "qualifier": "",
+          "module": "Solution",
+          "target": "SRC-c096c0d024f3c9b1"
+        },
+        {
+          "line": 175,
+          "qualifier": "",
+          "module": "OccurM.AllOccur",
+          "target": "SRC-4b4370b72f96765e"
+        },
+        {
+          "line": 176,
+          "qualifier": "",
+          "module": "OccurM.Arith",
+          "target": "SRC-c4689e967a800e84"
+        },
+        {
+          "line": 177,
+          "qualifier": "",
+          "module": "OccurM.Main",
+          "target": "SRC-4f1c7f407d62bf41"
+        },
+        {
+          "line": 178,
+          "qualifier": "",
+          "module": "OccurM.Prep",
+          "target": "SRC-cae07489ef8952f7"
+        },
+        {
+          "line": 179,
+          "qualifier": "",
+          "module": "OccurM.Top",
+          "target": "SRC-7130ea339ee1abc3"
+        },
+        {
+          "line": 180,
+          "qualifier": "",
+          "module": "OccurM.Wrapper",
+          "target": "SRC-f249ec1ca0ed1243"
+        },
+        {
+          "line": 181,
+          "qualifier": "",
+          "module": "Paper.SecNetworks_DefFactor",
+          "target": "SRC-e8518303bb417f9e"
+        },
+        {
+          "line": 182,
+          "qualifier": "",
+          "module": "PaperSentencesStatement",
+          "target": "SRC-eef7c50b93cc6837"
+        },
+        {
+          "line": 183,
+          "qualifier": "",
+          "module": "PiecesCountedStatement",
+          "target": "SRC-1d0e1938c9bc87f7"
+        },
+        {
+          "line": 184,
+          "qualifier": "",
+          "module": "PrintedStatement",
+          "target": "SRC-818442af44203cb2"
+        },
+        {
+          "line": 185,
+          "qualifier": "",
+          "module": "KSatStatement",
+          "target": "SRC-d08e06bb094f4928"
+        },
+        {
+          "line": 186,
+          "qualifier": "",
+          "module": "Batteries.Tactic.Alias",
+          "target": "batteries@4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-2dae4332ec825b76": {
+      "module": "Complement.Defs",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "GraphProblems.SetTM",
+          "target": "SRC-4116c0fcd2b4b27e"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "SizeCircuit.Defs",
+          "target": "SRC-774224cbbdfe7046"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "Mathlib.Combinatorics.SimpleGraph.Clique",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "Mathlib.Combinatorics.SimpleGraph.VertexCover",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-6429265fa96df96b": {
+      "module": "Complement.FromGamma",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Complement.Defs",
+          "target": "SRC-2dae4332ec825b76"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Complement.Readers",
+          "target": "SRC-3a44f3280886994e"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "SizeCircuit.Sized",
+          "target": "SRC-5d0bed981e659fae"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-1849210f1fc8ae53": {
+      "module": "Complement.Main",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Complement.Defs",
+          "target": "SRC-2dae4332ec825b76"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Complement.Readers",
+          "target": "SRC-3a44f3280886994e"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "GraphProblems.Sets",
+          "target": "SRC-8ab7583211c39947"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "GraphProblems.Host",
+          "target": "SRC-97720e58aaa657d1"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-3a44f3280886994e": {
+      "module": "Complement.Readers",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Complement.Defs",
+          "target": "SRC-2dae4332ec825b76"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Complement.Sets",
+          "target": "SRC-efa794781a2676ef"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "GraphProblems.Sets",
+          "target": "SRC-8ab7583211c39947"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "GraphProblems.Cert",
+          "target": "SRC-6c6e535900e946a9"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-efa794781a2676ef": {
+      "module": "Complement.Sets",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Complement.Defs",
+          "target": "SRC-2dae4332ec825b76"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-ccf2be33cc255e56": {
+      "module": "Consequences.Defs",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SplitCount.Defs",
+          "target": "SRC-ebbc9945d4c3eb9d"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "SplitSat.Defs",
+          "target": "SRC-a97dd72af7564a94"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "SizeCircuit.CircuitDefs",
+          "target": "SRC-161220ad8fdb5ac5"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "Complement.Defs",
+          "target": "SRC-2dae4332ec825b76"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "Sat3Graph.Defs",
+          "target": "SRC-ab32f751c4ec1f23"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "Eight.Cor.NSETHDefs",
+          "target": "SRC-0410eaa9f994b33f"
+        },
+        {
+          "line": 14,
+          "qualifier": "public",
+          "module": "CircuitLowerBoundStatement",
+          "target": "SRC-9377412f96d6c3a8"
+        },
+        {
+          "line": 15,
+          "qualifier": "public",
+          "module": "CircuitLowerBoundInfinitelyOftenStatement",
+          "target": "SRC-284e8bb4e42297f8"
+        },
+        {
+          "line": 16,
+          "qualifier": "public",
+          "module": "CircuitLowerBound.Alg.Machine",
+          "target": "SRC-1a356d471e079cba"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-502ecdc6e7ca5954": {
+      "module": "Consequences.Dom",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Consequences.Defs",
+          "target": "SRC-ccf2be33cc255e56"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Consequences.Sets",
+          "target": "SRC-e8b67274578a7b6b"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "SplitCount.Sizes",
+          "target": "SRC-0c1601977aec2e32"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "GraphProblems.Sets",
+          "target": "SRC-8ab7583211c39947"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "GraphProblems.Cert",
+          "target": "SRC-6c6e535900e946a9"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "GraphProblems.DomTree",
+          "target": "SRC-095a259afc8c51b0"
+        },
+        {
+          "line": 15,
+          "qualifier": "",
+          "module": "CountKSat.Walk",
+          "target": "SRC-c77a0f62ae4bcf1d"
+        },
+        {
+          "line": 16,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Positivity",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 17,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Linarith",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 18,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Ring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-049cddb5cf1c0451": {
+      "module": "Consequences.Main",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Consequences.Defs",
+          "target": "SRC-ccf2be33cc255e56"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Consequences.Sets",
+          "target": "SRC-e8b67274578a7b6b"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "Consequences.Dom",
+          "target": "SRC-502ecdc6e7ca5954"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "SplitCount.Main",
+          "target": "SRC-eab7e66bf3261988"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Eight.ViaGrouping.CorGraph",
+          "target": "SRC-f513f8462bb28243"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "Eight.ViaGrouping.CorENP",
+          "target": "SRC-42514019617fac49"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "GraphProblems.Host",
+          "target": "SRC-97720e58aaa657d1"
+        },
+        {
+          "line": 15,
+          "qualifier": "",
+          "module": "GraphProblems.SetTM",
+          "target": "SRC-4116c0fcd2b4b27e"
+        },
+        {
+          "line": 16,
+          "qualifier": "",
+          "module": "SplitCount.Sizes",
+          "target": "SRC-0c1601977aec2e32"
+        },
+        {
+          "line": 17,
+          "qualifier": "",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        },
+        {
+          "line": 18,
+          "qualifier": "",
+          "module": "GraphProblems.Sets",
+          "target": "SRC-8ab7583211c39947"
+        },
+        {
+          "line": 19,
+          "qualifier": "",
+          "module": "GraphProblems.Color",
+          "target": "SRC-1b2815b6dabc6c24"
+        },
+        {
+          "line": 20,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Positivity",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 21,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Linarith",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-e8b67274578a7b6b": {
+      "module": "Consequences.Sets",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Consequences.Defs",
+          "target": "SRC-ccf2be33cc255e56"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "SplitCount.Main",
+          "target": "SRC-eab7e66bf3261988"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "SizeCircuit.Main",
+          "target": "SRC-c9f0b9afba06d7d9"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Complement.Readers",
+          "target": "SRC-3a44f3280886994e"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Eight.ViaGrouping.CorGraph",
+          "target": "SRC-f513f8462bb28243"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "GraphProblems.Sets",
+          "target": "SRC-8ab7583211c39947"
+        },
+        {
+          "line": 15,
+          "qualifier": "",
+          "module": "GraphProblems.Cert",
+          "target": "SRC-6c6e535900e946a9"
+        },
+        {
+          "line": 16,
+          "qualifier": "",
+          "module": "GraphProblems.SetTM",
+          "target": "SRC-4116c0fcd2b4b27e"
+        },
+        {
+          "line": 17,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Positivity",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 18,
+          "qualifier": "",
+          "module": "Mathlib.Tactic.Linarith",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-a71d0daa2ea192cd": {
+      "module": "GraphProblems.Blocks",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.BigOperators.Fin",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-6c6e535900e946a9": {
+      "module": "GraphProblems.Cert",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Sat",
+          "target": "SRC-7801a224cdd27ff9"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "CountKSat.Poly",
+          "target": "SRC-6fe965a1745911dd"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-1b2815b6dabc6c24": {
+      "module": "GraphProblems.Color",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Blocks",
+          "target": "SRC-a71d0daa2ea192cd"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-c1eaf2b32fe531ab": {
+      "module": "GraphProblems.ColorTM",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "GraphProblems.Host",
+          "target": "SRC-97720e58aaa657d1"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "GraphProblems.Engine",
+          "target": "SRC-5971fcefddf86314"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "GraphProblems.Sized",
+          "target": "SRC-e5d48858e7dfdc6a"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "GraphProblems.SetTM",
+          "target": "SRC-4116c0fcd2b4b27e"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-df20c77e6b83ba32": {
+      "module": "GraphProblems.Defs",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblemsStatement",
+          "target": "SRC-a506daabd3e49fd1"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "CountKSat.Defs",
+          "target": "SRC-d25af8e053f50935"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-095a259afc8c51b0": {
+      "module": "GraphProblems.DomTree",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "SparsifyWidthK.Thresholds",
+          "target": "SRC-0d465d512c2209ce"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-5971fcefddf86314": {
+      "module": "GraphProblems.Engine",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "CountKSatStatement",
+          "target": "SRC-2fa515663e2975cb"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "CountKSat.Interfaces",
+          "target": "SRC-cd1a52663affdb12"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "ToTuring.PolyT",
+          "target": "SRC-397d4b3fcc332c56"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "CountKSat.InOut",
+          "target": "SRC-b4a18a2f88857810"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "CountKSat.Value",
+          "target": "SRC-abf75ea2f7efba45"
+        },
+        {
+          "line": 13,
+          "qualifier": "public",
+          "module": "CountKSat.StepCount",
+          "target": "SRC-1fbc0616eaed75b8"
+        },
+        {
+          "line": 14,
+          "qualifier": "public",
+          "module": "CountKSat.Walk",
+          "target": "SRC-c77a0f62ae4bcf1d"
+        },
+        {
+          "line": 15,
+          "qualifier": "public",
+          "module": "CountKSat.ProgC",
+          "target": "SRC-abb8bda974ff5b29"
+        },
+        {
+          "line": 16,
+          "qualifier": "public",
+          "module": "CountKSat.Poly",
+          "target": "SRC-6fe965a1745911dd"
+        },
+        {
+          "line": 17,
+          "qualifier": "public",
+          "module": "CountKSat.Top.Count",
+          "target": "SRC-225fe0df3ed6f1dc"
+        },
+        {
+          "line": 18,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.BruteE",
+          "target": "SRC-946ec4e46fdb4c7b"
+        },
+        {
+          "line": 19,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetProg",
+          "target": "SRC-ab6f0d89df2a7d60"
+        },
+        {
+          "line": 20,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetRun",
+          "target": "SRC-d973cd4396fb0034"
+        },
+        {
+          "line": 21,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.NetVal",
+          "target": "SRC-365e93aab382a617"
+        },
+        {
+          "line": 22,
+          "qualifier": "public",
+          "module": "StepMachines.Math.RebalanceArith",
+          "target": "SRC-fa41439742cd7d06"
+        },
+        {
+          "line": 23,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.GridLoop",
+          "target": "SRC-4887ac11dddf9e96"
+        },
+        {
+          "line": 24,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.SidePresents",
+          "target": "SRC-3855415aedcb0cf3"
+        },
+        {
+          "line": 25,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Sat",
+          "target": "SRC-3c2cb4befaed056f"
+        },
+        {
+          "line": 26,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 27,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Order.Floor.Semiring",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 28,
+          "qualifier": "public",
+          "module": "Mathlib.Analysis.SpecificLimits.Basic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 29,
+          "qualifier": "public",
+          "module": "Mathlib.Tactic.Linarith",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 30,
+          "qualifier": "public",
+          "module": "Mathlib.Tactic.Positivity",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 31,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SparsifyCount",
+          "target": "SRC-4cf2627294e56a00"
+        },
+        {
+          "line": 32,
+          "qualifier": "public",
+          "module": "NetworkStatements",
+          "target": "SRC-27e4b14dd57d2dbd"
+        },
+        {
+          "line": 33,
+          "qualifier": "public",
+          "module": "Mathlib.Algebra.Polynomial.Coeff",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 34,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Spec",
+          "target": "SRC-09b1ea2ea92458f9"
+        },
+        {
+          "line": 35,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Brute",
+          "target": "SRC-f7747dbe2b7231c0"
+        },
+        {
+          "line": 36,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.NetFun",
+          "target": "SRC-c5748c77e81c1d50"
+        },
+        {
+          "line": 37,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 38,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 39,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Comb",
+          "target": "SRC-8ccc8d1a80d5c951"
+        },
+        {
+          "line": 40,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.GridSide",
+          "target": "SRC-7764f03ed44c7ca8"
+        },
+        {
+          "line": 41,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Count",
+          "target": "SRC-53361ab0ac9bb74d"
+        },
+        {
+          "line": 42,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Sat",
+          "target": "SRC-7801a224cdd27ff9"
+        },
+        {
+          "line": 43,
+          "qualifier": "public",
+          "module": "ToTuring.Machine.EndTM",
+          "target": "SRC-5d93502d980cb7e5"
+        },
+        {
+          "line": 44,
+          "qualifier": "public",
+          "module": "SparsifyWidthK.Thresholds",
+          "target": "SRC-0d465d512c2209ce"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-97720e58aaa657d1": {
+      "module": "GraphProblems.Host",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "CountKSat.Interfaces",
+          "target": "SRC-cd1a52663affdb12"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.Machine.EndTM",
+          "target": "SRC-5d93502d980cb7e5"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "CountKSat.Host",
+          "target": "SRC-c8c92a8144fe309e"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-87cb9d5fc711ad96": {
+      "module": "GraphProblems.Interfaces",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Defs",
+          "target": "SRC-df20c77e6b83ba32"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "ToTuring.PolyT",
+          "target": "SRC-397d4b3fcc332c56"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "StepMachines.Math.SparsifyTree",
+          "target": "SRC-e1445e875d58b087"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-f486f5656c0edacf": {
+      "module": "GraphProblems.Read",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-4116c0fcd2b4b27e": {
+      "module": "GraphProblems.SetTM",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "GraphProblems.Host",
+          "target": "SRC-97720e58aaa657d1"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "GraphProblems.Cert",
+          "target": "SRC-6c6e535900e946a9"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-8ab7583211c39947": {
+      "module": "GraphProblems.Sets",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "GraphProblems.Read",
+          "target": "SRC-f486f5656c0edacf"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-e5d48858e7dfdc6a": {
+      "module": "GraphProblems.Sized",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "GraphProblems.Engine",
+          "target": "SRC-5971fcefddf86314"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "GraphProblems.Cert",
+          "target": "SRC-6c6e535900e946a9"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "ToTuring.Poly.Range",
+          "target": "SRC-c08c8d5f1fd909a8"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "ToTuring.Machine.EndTM",
+          "target": "SRC-5d93502d980cb7e5"
+        },
+        {
+          "line": 13,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.Sat",
+          "target": "SRC-3c2cb4befaed056f"
+        },
+        {
+          "line": 14,
+          "qualifier": "all",
+          "module": "StepMachines.Prog.Decode",
+          "target": "SRC-d713ab5b6bce02dc"
+        },
+        {
+          "line": 15,
+          "qualifier": "all",
+          "module": "WidthK.Top.Sat",
+          "target": "SRC-a1b942f96fdaab1c"
+        },
+        {
+          "line": 16,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-1b4cf0ba06db696e": {
+      "module": "Occ.Defs",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "MainTheoremFormsStatement",
+          "target": "SRC-dc7f994f505ca98c"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "CountKSat.Defs",
+          "target": "SRC-d25af8e053f50935"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "Eight.SecProof_NetworkDefs",
+          "target": "SRC-a2d393ae411f5650"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "StepMachines.Prog.Decode",
+          "target": "SRC-d713ab5b6bce02dc"
+        },
+        {
+          "line": 12,
+          "qualifier": "public",
+          "module": "ToTuring.PolyT",
+          "target": "SRC-397d4b3fcc332c56"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-b0c8758960018bc7": {
+      "module": "Occ.Main",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "Occ.Defs",
+          "target": "SRC-1b4cf0ba06db696e"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "GraphProblems.Engine",
+          "target": "SRC-5971fcefddf86314"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "CountKSat.InOut",
+          "target": "SRC-b4a18a2f88857810"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "VariableBound.Paper.Rename.Math",
+          "target": "SRC-433f945ae188baf5"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "ToTuring.Lib.List3",
+          "target": "SRC-d8947d30459a6275"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Int",
+          "target": "SRC-bb03aa19931f7357"
+        },
+        {
+          "line": 15,
+          "qualifier": "",
+          "module": "Mathlib.SetTheory.Cardinal.Finite",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 16,
+          "qualifier": "",
+          "module": "Mathlib.Data.Fintype.Pi",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-3bc0f4e9622fbe09": {
+      "module": "SizeCircuit.Addition",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.CircuitDefs",
+          "target": "SRC-161220ad8fdb5ac5"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-fb78bdb7b50047bf": {
+      "module": "SizeCircuit.Cert",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.CircuitDefs",
+          "target": "SRC-161220ad8fdb5ac5"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "SizeCircuit.Addition",
+          "target": "SRC-3bc0f4e9622fbe09"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Nat2",
+          "target": "SRC-d5a1a184f2efde9a"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Nat1b",
+          "target": "SRC-fad7086399c109c8"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "ToTuring.Lib.List3",
+          "target": "SRC-d8947d30459a6275"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-f68b902446ba66ec": {
+      "module": "SizeCircuit.Circuit",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.CircuitDefs",
+          "target": "SRC-161220ad8fdb5ac5"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "SizeCircuit.General",
+          "target": "SRC-8e929d8a47c0dcd5"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "SizeCircuit.Addition",
+          "target": "SRC-3bc0f4e9622fbe09"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "SizeCircuit.Compare",
+          "target": "SRC-3f9f9831e19f00cf"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-161220ad8fdb5ac5": {
+      "module": "SizeCircuit.CircuitDefs",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.Defs",
+          "target": "SRC-774224cbbdfe7046"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "CircuitLowerBound.Circ.Blocks",
+          "target": "SRC-99f0a6a599d40171"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-3f9f9831e19f00cf": {
+      "module": "SizeCircuit.Compare",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.CircuitDefs",
+          "target": "SRC-161220ad8fdb5ac5"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-774224cbbdfe7046": {
+      "module": "SizeCircuit.Defs",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "GraphProblems.Interfaces",
+          "target": "SRC-87cb9d5fc711ad96"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "Eight.Cor.Defs",
+          "target": "SRC-ca2c3a86554c79ef"
+        },
+        {
+          "line": 10,
+          "qualifier": "public",
+          "module": "CircuitLowerBound.InterfacesPolyT",
+          "target": "SRC-06398b5c7a277017"
+        },
+        {
+          "line": 11,
+          "qualifier": "public",
+          "module": "Eight.ViaGrouping.CorDefs2",
+          "target": "SRC-5ec518f75a9e6a89"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-296bbe0e49b845d9": {
+      "module": "SizeCircuit.Gamma",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.Defs",
+          "target": "SRC-774224cbbdfe7046"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "CircuitLowerBound.Circ.Blocks",
+          "target": "SRC-99f0a6a599d40171"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "SizeCircuit.General",
+          "target": "SRC-8e929d8a47c0dcd5"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Mathlib.Data.Fintype.Fin",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-8e929d8a47c0dcd5": {
+      "module": "SizeCircuit.General",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.Defs",
+          "target": "SRC-774224cbbdfe7046"
+        },
+        {
+          "line": 9,
+          "qualifier": "public",
+          "module": "CircuitLowerBound.Circ.Blocks",
+          "target": "SRC-99f0a6a599d40171"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "CircuitLowerBound.Circ.Form",
+          "target": "SRC-14c5220567a79399"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-c9f0b9afba06d7d9": {
+      "module": "SizeCircuit.Main",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.CircuitDefs",
+          "target": "SRC-161220ad8fdb5ac5"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "SizeCircuit.Circuit",
+          "target": "SRC-f68b902446ba66ec"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "SizeCircuit.Cert",
+          "target": "SRC-fb78bdb7b50047bf"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "SizeCircuit.Sized",
+          "target": "SRC-5d0bed981e659fae"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "SizeCircuit.SizedCert",
+          "target": "SRC-6a93d5f7f311d4df"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-5d0bed981e659fae": {
+      "module": "SizeCircuit.Sized",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.Defs",
+          "target": "SRC-774224cbbdfe7046"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "SizeCircuit.Gamma",
+          "target": "SRC-296bbe0e49b845d9"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "GraphProblems.Sized",
+          "target": "SRC-e5d48858e7dfdc6a"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-6a93d5f7f311d4df": {
+      "module": "SizeCircuit.SizedCert",
+      "imports": [
+        {
+          "line": 8,
+          "qualifier": "public",
+          "module": "SizeCircuit.Defs",
+          "target": "SRC-774224cbbdfe7046"
+        },
+        {
+          "line": 9,
+          "qualifier": "",
+          "module": "ToTuring.Poly.Basic",
+          "target": "SRC-e67cc02543e99306"
+        },
+        {
+          "line": 10,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Unary",
+          "target": "SRC-cf9f24eb4f56a4e9"
+        },
+        {
+          "line": 11,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Nat2",
+          "target": "SRC-d5a1a184f2efde9a"
+        },
+        {
+          "line": 12,
+          "qualifier": "",
+          "module": "ToTuring.Lib.Nat1b",
+          "target": "SRC-fad7086399c109c8"
+        },
+        {
+          "line": 13,
+          "qualifier": "",
+          "module": "ToTuring.Lib.List3",
+          "target": "SRC-d8947d30459a6275"
+        },
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "Mathlib.Tactic",
+          "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-e674a2e4d889ebf3": {
+      "module": "scripts.PrintAxioms",
+      "imports": [
+        {
+          "line": 14,
+          "qualifier": "",
+          "module": "Solution",
+          "target": "SRC-c096c0d024f3c9b1"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-9ce9834ef17fadb2": {
+      "module": "scripts.PrintAxiomsIndex",
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "PaperIndex",
+          "target": "SRC-784bad846b6c5d4f"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-826fa2ebd8d2cbab": {
+      "module": "Challenge",
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "Statement",
+          "target": "SRC-48183f99389ae4c1"
+        }
+      ],
+      "in_solution_import_closure": false
+    },
+    "SRC-a8fb68904375ee0c": {
+      "module": "scripts.PrintAxioms",
+      "imports": [
+        {
+          "line": 6,
+          "qualifier": "",
+          "module": "Solution",
+          "target": "SRC-7c059d9de805785c"
+        }
+      ],
+      "in_solution_import_closure": false
+    }
+  },
+  "external_source_scan": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "markers_including_comments": [
+      "sorry",
+      "sorryAx",
+      "admit",
+      "axiom",
+      "native_decide",
+      "ofReduceBool",
+      "ofReduceNat",
+      "trustCompiler",
+      "unsafe",
+      "implemented_by",
+      "extern",
+      "opaque"
+    ],
+    "packages": {
+      "eth": {
+        "sources": 1052,
+        "solution_import_closure": 810,
+        "path_hash_closure_sha256": "f4966ba1f8c7c3d606a7138cf16b05029a6676d7cb2ed32ef413c3836b6f6438",
+        "raw_marker_occurrences": [
+          {
+            "source": "SRC-d672c45c03e9a60d",
+            "line": 8,
+            "marker": "sorry",
+            "whole_line_placeholder": false,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-d672c45c03e9a60d",
+            "line": 13,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-d672c45c03e9a60d",
+            "line": 17,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-e674a2e4d889ebf3",
+            "line": 9,
+            "marker": "axiom",
+            "whole_line_placeholder": false,
+            "in_solution_import_closure": false
+          }
+        ],
+        "whole_line_placeholders": 2,
+        "line_initial_set_options": {}
+      },
+      "vp-vnp": {
+        "sources": 324,
+        "solution_import_closure": 321,
+        "path_hash_closure_sha256": "09aef999b9ca8341703cb710528a06cad4a09a671f87ff895b05713d0541deae",
+        "raw_marker_occurrences": [
+          {
+            "source": "SRC-826fa2ebd8d2cbab",
+            "line": 8,
+            "marker": "sorry",
+            "whole_line_placeholder": false,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-826fa2ebd8d2cbab",
+            "line": 18,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-826fa2ebd8d2cbab",
+            "line": 21,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-826fa2ebd8d2cbab",
+            "line": 24,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-826fa2ebd8d2cbab",
+            "line": 27,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          },
+          {
+            "source": "SRC-826fa2ebd8d2cbab",
+            "line": 31,
+            "marker": "sorry",
+            "whole_line_placeholder": true,
+            "in_solution_import_closure": false
+          }
+        ],
+        "whole_line_placeholders": 5,
+        "line_initial_set_options": {
+          "exponentiation.threshold 1000": 1,
+          "linter.unusedSectionVars false": 196,
+          "linter.unusedSimpArgs false": 19,
+          "linter.unusedTactic false": 1,
+          "maxHeartbeats 1000000": 11,
+          "maxHeartbeats 1200000": 1,
+          "maxHeartbeats 1600000": 1,
+          "maxHeartbeats 2000000": 2,
+          "maxHeartbeats 4000000": 1,
+          "synthInstance.maxSize 20000": 4,
+          "synthInstance.maxSize 4000": 1
+        }
+      }
+    },
+    "eth_paper_index": {
+      "aliases": 493,
+      "distinct_targets": 493,
+      "print_requests_in_same_order": 493,
+      "groups": {
+        "Theorem 1, Section 1": {
+          "line": 244,
+          "aliases": 13
+        },
+        "Theorem 2, Section 2": {
+          "line": 331,
+          "aliases": 55
+        },
+        "Definition 1, Section 3": {
+          "line": 642,
+          "aliases": 1
+        },
+        "Definition 2, Section 3": {
+          "line": 649,
+          "aliases": 3
+        },
+        "Definition 3, Section 3": {
+          "line": 669,
+          "aliases": 11
+        },
+        "Definition 4, Section 3": {
+          "line": 725,
+          "aliases": 44
+        },
+        "Lemma 1, Section 3": {
+          "line": 909,
+          "aliases": 44
+        },
+        "Eight-square identity, Section 4": {
+          "line": 1112,
+          "aliases": 1
+        },
+        "Definition 5, Section 4": {
+          "line": 1118,
+          "aliases": 1
+        },
+        "Lemma 2, Section 4": {
+          "line": 1123,
+          "aliases": 1
+        },
+        "Proposition 3, Section 5": {
+          "line": 1131,
+          "aliases": 21
+        },
+        "Lemma 4, Section 6": {
+          "line": 1240,
+          "aliases": 8
+        },
+        "Definition 6, Section 7": {
+          "line": 1297,
+          "aliases": 19
+        },
+        "Corollary 5, Section 7": {
+          "line": 1387,
+          "aliases": 33
+        },
+        "Section 7, a passage without a number": {
+          "line": 1563,
+          "aliases": 3
+        },
+        "Corollary 6, Section 7": {
+          "line": 1583,
+          "aliases": 37
+        },
+        "Corollary 7, Section 7": {
+          "line": 1781,
+          "aliases": 39
+        },
+        "Definition 7, Appendix A": {
+          "line": 1978,
+          "aliases": 7
+        },
+        "Lemma 8, Appendix A": {
+          "line": 2017,
+          "aliases": 11
+        },
+        "Theorem A, Appendix A": {
+          "line": 2077,
+          "aliases": 55
+        },
+        "Theorem B, Appendix B": {
+          "line": 2354,
+          "aliases": 3
+        },
+        "Lemma 9, Appendix B": {
+          "line": 2381,
+          "aliases": 1
+        },
+        "Lemma 10, Appendix B": {
+          "line": 2391,
+          "aliases": 1
+        },
+        "Theorem C, Appendix C": {
+          "line": 2396,
+          "aliases": 13
+        },
+        "Theorem D, Appendix D": {
+          "line": 2461,
+          "aliases": 47
+        },
+        "Corollary 11, Appendix D": {
+          "line": 2723,
+          "aliases": 19
+        },
+        "Lemma 12, Appendix D": {
+          "line": 2835,
+          "aliases": 1
+        },
+        "Lemma 13, Appendix D": {
+          "line": 2841,
+          "aliases": 1
+        }
+      },
+      "index_source": "SRC-784bad846b6c5d4f",
+      "printer_source": "SRC-9ce9834ef17fadb2"
+    }
+  },
+  "patch": {
+    "source": "SRC-4f53d98b8deb216f",
+    "reports": 10,
+    "boundary": [
+      0,
+      1,
+      2
+    ],
+    "accepted_codes": [
+      79,
+      432
+    ],
+    "boundary_full_weights": [
+      [
+        3,
+        5
+      ],
+      [
+        0,
+        4
+      ]
+    ]
+  },
+  "local_sha256": {
+    "code/WeightProfile.lean": "c4c5ef6d022fd0473a037fd078ff9f2de68a5247c2708119942d2f5542ee71c8",
+    "code/weight_profile.rs": "2e0ff74c5b8b9436742843cace5e99c77d3b19b59b0b59b5d14e3398cec53f42",
+    "code/check_weight_profiles.py": "8d473cd890aaa93dacc2d7ae9c6ea1dd398cc13e98f0bd09ae34cb5da95bd767",
+    "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+    "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+    "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+  },
+  "size_circuit": {
+    "source": "SRC-161220ad8fdb5ac5",
+    "source_sha256": "3a8e732f259e00c965a2bd397c162ee09485558831eee0fbf72ab374bf6d8108",
+    "definition_block_sha256": "a12a89b5c2984f374bc3953f137db2dd8ffbb9c47d261f877fd4313f2b6b9155",
+    "gate_length_widths": [
+      1,
+      256
+    ],
+    "evaluated_input_widths": [
+      1,
+      8
+    ],
+    "target_sizes": "0 through n+2",
+    "truth_table_rows": 5116,
+    "host": "Nat and iteration notation, six Boolean operations and pair representation supplied locally. All wire lookups must succeed."
+  },
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "direct_lean_imports": [
+    "Init (implicit)"
+  ],
+  "axioms_by_declaration": {
+    "ComputationReview.Weight.words_complete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.Weight.words_unique": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.Weight.bucket_step": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.Weight.full_profile": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.Weight.recover_profile": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.Weight.equal_totals_distinct_size_one": [
+      "propext"
+    ],
+    "ComputationReview.Weight.patch_profiles": [
+      "propext"
+    ]
+  },
+  "rust_tests": [
+    "affine_plane_patch_weights",
+    "all_predicates_and_masks",
+    "all_simple_graphs_through_five_vertices",
+    "same_total_can_hide_different_profiles"
+  ]
+}

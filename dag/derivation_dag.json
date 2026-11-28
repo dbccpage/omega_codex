@@ -10991,7 +10991,7 @@
         "N32",
         "N33"
       ],
-      "statement": "Every observation kernel K : alpha -> beta induces an equivalence relation zeroRel; the canonical map factors injectively through ResidualQuotient K; collapse to a subsingleton quotient holds iff all pairs are zero-related; static kernel equivalence does not determine terminal behavior under admissible extensions.",
+      "statement": "For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.",
       "artifacts": {
         "lean_file": "lean4/ZeroEquivalence.lean",
         "lean_theorems": [
@@ -11074,11 +11074,21 @@
           "dag/derivations/09_information/lggr_carrier_recovery/README.md",
           "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
           "lean4/DerivationSources/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
-          "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean"
+          "lean4/DerivationSources/N09Information/LggrCarrierRecovery/Oracle.lean",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json"
         ],
         "lean_module": "ZeroEquivalence",
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
+          "lean4/OmegaCodexEschaton/Observation.lean",
+          "lean4/OmegaCodexEschaton/ObservationCompat.lean"
         ]
       },
       "holds_on": [
@@ -11356,9 +11366,16 @@
           "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
           "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
           "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
-          "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean"
+          "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
+          "education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains_compat.json"
         ],
-        "lean_module": "RetentionAndRefusal"
+        "lean_module": "RetentionAndRefusal",
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "lean4/OmegaCodexEschaton/FactorDomainsCompat.lean"
+        ]
       },
       "holds_on": [
         "S0_lean_core_host"
@@ -144357,7 +144374,15 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/shortlist_44/README.md"
+          "dag/derivations/integration/shortlist_44/README.md",
+          "dag/derivations/integration/shortlist_44/der_16400_observer_descent.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Observer_Pairs.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observer_pairs_compat.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ObserverPairs.lean",
+          "lean4/OmegaCodexEschaton/ObserverPairsCompat.lean"
         ]
       }
     },

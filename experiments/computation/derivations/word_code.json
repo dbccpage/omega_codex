@@ -1,0 +1,292 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "upstream_files": {
+      "Paper/UniversalSteps.lean": {
+        "source_id": "SRC-bb5e3ee427b2cf90",
+        "sha256": "b67c2958bfaaf4737c0b665a26f78eda02634697b690f172520fab3ba2121f87",
+        "git_blob": "ed9d4189d9096c100c2eea6d4f768c51f6f60b22",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Uni.Bounds",
+            "target": "SRC-21d2c0a15b8ca314"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Uni/Bounds.lean": {
+        "source_id": "SRC-21d2c0a15b8ca314",
+        "sha256": "07ed9f79196c93ca100a6760b956efae764cf79be9ed65f87e818cc2fc64fc21",
+        "git_blob": "9a9e872c89841dc52b8afd03e0f9c1d556e61dd1",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Uni.Exist",
+            "target": "SRC-243b130756abb6bb"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Uni.LenU",
+            "target": "SRC-5226a99c284d3881"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Uni.TopU",
+            "target": "SRC-bbf0cbe91739c6bf"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Nc.Tape.ProgRun",
+            "target": "SRC-4a7e220244ced759"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Paper/CircuitPhi.lean": {
+        "source_id": "SRC-22458cda544fa57a",
+        "sha256": "15a285e8f1f96e310a2f63e7199a317d8898ded31b9dfecf890b16cecb637c98",
+        "git_blob": "2c157da6034e3028447f812c4d71e45cf6cf06f7",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Flat",
+            "target": "SRC-d3a261498805f638"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.RunMn",
+            "target": "SRC-138f5931cbc7f547"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/RunMn.lean": {
+        "source_id": "SRC-138f5931cbc7f547",
+        "sha256": "2f6eeda38da10ced860226aaceb17f999ef3562974cf4d1ed5a9cf8178171592",
+        "git_blob": "98de5d04eba9fe7b091acca28a9617405802458e",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.RunOne",
+            "target": "SRC-5d3e12fa9bdbd712"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/RunOne.lean": {
+        "source_id": "SRC-5d3e12fa9bdbd712",
+        "sha256": "ad981baf40cd3d9079ac039121f6842774d05c207e6addb5623bbddc4eb98d8e",
+        "git_blob": "78e493c20002b0d7863b8f7de47bcea820db468f",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.RunPerm",
+            "target": "SRC-eb7682bce10acf3d"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/RunPerm.lean": {
+        "source_id": "SRC-eb7682bce10acf3d",
+        "sha256": "af9659e8d938aea81548012e7d638a407a251ef862aaba3e503f59f133dd9de3",
+        "git_blob": "50c9a42b569316931039d69e9f9685589d9d6123",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.RunSum",
+            "target": "SRC-8e55ca17c9a564e2"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/RunSum.lean": {
+        "source_id": "SRC-8e55ca17c9a564e2",
+        "sha256": "175be380572b44780720160a84d072346e33137de5c5f6c8929dfa799c703762",
+        "git_blob": "73e54d084e8bb95021bca5f513133e8dcd18ef09",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.RunGood",
+            "target": "SRC-2b09449569d10f30"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.FinDom",
+            "target": "SRC-1f5f07f3e4d47e1e"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/RunGood.lean": {
+        "source_id": "SRC-2b09449569d10f30",
+        "sha256": "17432a7cd3af14e04cd9c939727c22e64622f382121374e63790c21230479b89",
+        "git_blob": "10662f13aa695caacfe87c64dad7b44d5a64283b",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.RunWord",
+            "target": "SRC-d6b4eb2676b80d67"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/RunWord.lean": {
+        "source_id": "SRC-d6b4eb2676b80d67",
+        "sha256": "00117646c45b01e70b0c8fda71b88bb63f8223c895c7f278c407c56f6aa026d6",
+        "git_blob": "3fb27bc249789833ebe7e39ba6573ee12e184297",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Tape.Run",
+            "target": "SRC-2f0e0448c666d803"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/FinDom.lean": {
+        "source_id": "SRC-1f5f07f3e4d47e1e",
+        "sha256": "7e71e72d3160e222ae1803c7e9efd43b2e1f9762aeb77a053747f8573746f6ff",
+        "git_blob": "9e97f5c4464de1f117baf9128d0556f58538ab12",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.WidePerm",
+            "target": "SRC-5cb990d1975de13d"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Nc/Tape/Run.lean": {
+        "source_id": "SRC-2f0e0448c666d803",
+        "sha256": "04dedee90ed93fba1bad61f00db033c5f42139b57c4216aaec7dc1a877220d87",
+        "git_blob": "916cc64daa7f3c98d621529ead3b99d3521ab11a",
+        "direct_imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Tape.Task",
+            "target": "SRC-a0bafa494b05cc9f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "paper.pdf": {
+        "source_id": "SRC-602c6edfdee557cd",
+        "sha256": "882f5eefb1e067cc8c99ddfe660c10d1d67f9fcee7b69364bd0bab06c0c1f97c",
+        "git_blob": "5f7608fd559424700bd870430f68e6cd08c0a564",
+        "reviewed_pages": [
+          [
+            1,
+            70
+          ]
+        ],
+        "cited_pages": [
+          6,
+          57
+        ]
+      }
+    },
+    "projection_source": {
+      "id": "SRC-2f5f7cf7e6f67eaf",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "credit": {
+        "author": "Jeremy H. Carroll",
+        "title": "Projection Obstruction for Factorized States",
+        "version": "6.9.26",
+        "date": "2026-11-15",
+        "license": "CC-BY-4.0"
+      }
+    },
+    "local_sha256": {
+      "derivations/word_code.md": "675856be0cab30796a144e090008f2887e19559e747f962afef159de9fa3d813",
+      "code/WordCode.lean": "0856c683cedc7bb48198bfaa06da7dc1c40b58aca0644bfb94ef29a9f2330b4a",
+      "code/word_code.rs": "7bd501d2c319c4ebb677223786a6e7180d38a0dc8633654cf2d82689c11e6915",
+      "code/check_word_code.py": "11ce3e4641b8ae0d89b09355c8891b330b61e3815f3b6ee602ca640654fae7ff",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "axioms_by_declaration": {
+      "ComputationReview.WordCode.code_valid": [],
+      "ComputationReview.WordCode.below_empty": [
+        "propext"
+      ],
+      "ComputationReview.WordCode.isolated": [
+        "propext"
+      ],
+      "ComputationReview.WordCode.below_refl": [
+        "propext"
+      ],
+      "ComputationReview.WordCode.monomial_at_code": [
+        "propext"
+      ],
+      "ComputationReview.WordCode.cons_mem_prepend": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WordCode.free_mem": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WordCode.valid_mem": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WordCode.prepend_length": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WordCode.free_length": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WordCode.twice_valid_length": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WordCode.two_slots_unary": [],
+      "ComputationReview.WordCode.zero_step_coefficients": [
+        "propext"
+      ],
+      "ComputationReview.WordCode.same_word_values": [
+        "propext"
+      ],
+      "ComputationReview.WordCode.distinct_off_code": [
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "legal_subsets_and_counts_match_the_raw_input_bits",
+      "two_word_values_leave_three_binary_coefficients_free",
+      "zero_step_witness_and_printed_word_sum_agree_on_the_required_words"
+    ]
+  }
+}

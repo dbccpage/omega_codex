@@ -1,0 +1,1544 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "oracle_tape": {
+      "source_id": "SRC-2e04c82bb71f0816",
+      "sha256": "c249f5194c4335e0dfabc53e86979e747f7a1f64f1d9004dea4e4da1444c28a3",
+      "guide_lines": [
+        174824,
+        174945
+      ],
+      "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
+      "archive_sha256": "1927de7bd24382002cbfefc0501b3e9989a9758a8111741249a0c88ac3ea63b9",
+      "sections": [
+        [
+          1,
+          287,
+          "Configurations include a binary work tape, a reversed query buffer and a finite instruction table. Each query clears its buffer. Runs and segments retain an ordered list of submitted words. The bounded trace records steps and halting, including exact-boundary halts. Agreement on the first trace's queries suffices even at timeout."
+        ],
+        [
+          288,
+          438,
+          "Embedding ordinary machines preserves individual steps and uses no queries. At the constant-false oracle erasure replaces oracle-only operations by writing the current cell and takes the no branch. Terminal state and number of steps are preserved. This transfers both ordinary class definitions."
+        ],
+        [
+          439,
+          1000,
+          "Twenty states scan equal bit pairs until the aligned 10 separator, copy the suffix, then erase from both ends. An active round removes two equal bits and a final bit. Only the bare 10 in state 7 reaches a query. The phase-two bound is 5(m+1)^2. The proof covers malformed words as well."
+        ],
+        [
+          1001,
+          1325,
+          "The pair matching test accepts exactly equal component lengths. The first scan rejects absent or malformed delimiters. A valid witness is copied intact. The certificate pairs use length at most |x|+1 and the public verifier proof supplies a 12(m+1)^2 clock. The module introduction gives 10; the intermediate scan bound and the empty run justify the tighter value."
+        ],
+        [
+          1326,
+          1569,
+          "The instruction table has three possible scanned cells per state. Tags 0 through 8 distinguish the instruction payloads inside a positive code. Decoding invalid transitions can halt. Decoding the encoding recovers each specified transition, acceptance vector, entry state, coefficient and degree."
+        ],
+        [
+          1570,
+          1989,
+          "A fresh length L exceeds the old frontier and yields 2^L words exceeding the machine clock. Rejecting inserts an unqueried word, accepting leaves the slice empty and timeout violates the clock. The next frontier exceeds every query length. Membership stabilizes below it, giving one computable oracle across all candidate machines."
+        ],
+        [
+          1990,
+          2291,
+          "Every query from an empty buffer has length below the step horizon. Encode witness and verifier clocks with the finite machine. The padded query is longer than the full inner run budget. Fuel answers stabilize at the word's length because each nested query is shorter, enabling bounded witness enumeration."
+        ],
+        [
+          2292,
+          2475,
+          "A four-state postlude simulates a clean program then copies its result and asks one Boolean question. After the clean stage this costs 2|out|+2 steps. A polynomial output-length bound and runtime bound together control the composed computation."
+        ],
+        [
+          2476,
+          2679,
+          "Seven stacks construct the nested pair containing the fixed machine header, input and unary padding, with an explicit prepareTicks plus linear construction bound. For every relativized NP verifier a polynomial-length padded query decides its language using the collapse oracle. The two witnesses give opposite outcomes under distinct oracles."
+        ]
+      ],
+      "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+      "direct_imports": {
+        "lean4/Computation/StandardTapeClasses.lean": "6de6fa29a79f217d2d8fa2639e1eb6b68f795468b63bcd070d21390244323d45",
+        "lean4/Computation/CostModelIndependence.lean": "ad74e7d71fcfef5a54151bce2e4a0f70a1037b8ab5ea52e7285ece9c654576f2",
+        "lean4/Computation/UnaryWitnessBudget.lean": "579e8cfd822747c4811da5172ccf4afc559ba7b21f9a08632bd5b8e7f08ed95e"
+      },
+      "import_closure": {
+        "lean4/Computation/BinaryStackTape.lean": "de1ceafb25d142513faa611acc17639ad6af440801ddfc78c143950c76ce9dea",
+        "lean4/Computation/BinaryTMClock.lean": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+        "lean4/Computation/CleanProjection.lean": "ef5a0a1565dcf5a8b5add303cd6851d6506634e71740def902fc7f13c06dc01e",
+        "lean4/Computation/CostModelIndependence.lean": "ad74e7d71fcfef5a54151bce2e4a0f70a1037b8ab5ea52e7285ece9c654576f2",
+        "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+        "lean4/Computation/ErasureCountingAndBarriers.lean": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
+        "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+        "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+        "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+        "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+        "lean4/Computation/StackCounting.lean": "074b8c49f04274f0f8a5ffa42352bca701296333df541d56df8e0238654cc2cd",
+        "lean4/Computation/StackMachineSimulation.lean": "3b3930534e41d8220b24453fba9d11fc4e8417535f533eec33f9c1e8031a7829",
+        "lean4/Computation/StackRoutines.lean": "024da7993a402d974fa2bdc04288203b6149eebfe27c814acc7401050c665e41",
+        "lean4/Computation/StackSubroutine.lean": "a97865463327d676ffcca514a9b86b436eb0cf43e0d3a3832186854e1fc91a0c",
+        "lean4/Computation/StackTransfers.lean": "939cf3a8a1004ec8c24c1a4398dc59e31010dd81fdb11bd5c43ae097993c2c45",
+        "lean4/Computation/StandardTapeClasses.lean": "6de6fa29a79f217d2d8fa2639e1eb6b68f795468b63bcd070d21390244323d45",
+        "lean4/Computation/TMClassCorrespondence.lean": "db5904d9c42dad9a351bd63203ca704663a99fe22e9637a4a4bf5a10611c0dc4",
+        "lean4/Computation/TMProjection.lean": "aedfbd3a4129dc5d482eb32b52d77ec02eeb13376c97f2f271a0240d072dbe5d",
+        "lean4/Computation/TMSequencing.lean": "4a4d59b643a6b8c906bd72167d61cf8a2400ca4e77339c69fb2337d0e07db590",
+        "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+        "lean4/Computation/TapePairMap.lean": "81347d7c95806ebf4ddc88974d750c9f9b32d75c4438387fff246d99215c7dd9",
+        "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+        "lean4/Computation/UnaryWitnessBudget.lean": "579e8cfd822747c4811da5172ccf4afc559ba7b21f9a08632bd5b8e7f08ed95e",
+        "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+        "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+      },
+      "archived_axioms": {
+        "otmSeg_trans": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmSeg_to_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmTrace_steps_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmRun_trace": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmTrace_agree": [
+          "Quot.sound"
+        ],
+        "embed_step_none": [],
+        "embed_step_some": [],
+        "embed_run": [],
+        "liftCfg_ready": [
+          "propext"
+        ],
+        "standardP_subset_oracleP": [
+          "propext"
+        ],
+        "standardNP_subset_oracleNP": [
+          "propext"
+        ],
+        "eraseEmpty_step_none": [],
+        "eraseEmpty_step_some": [],
+        "eraseEmpty_run": [],
+        "dropOracle_otmInit": [
+          "propext"
+        ],
+        "oracleP_empty_iff_standardP": [
+          "propext"
+        ],
+        "oracleNP_empty_iff_standardNP": [
+          "propext"
+        ],
+        "oraclePEqualsNP_empty_iff": [
+          "propext"
+        ],
+        "headD_replicate_none": [],
+        "tail_replicate_none": [],
+        "headD_map_some_cons": [],
+        "tail_map_some_cons": [],
+        "rewindLeft_seg": [
+          "propext"
+        ],
+        "scanRight_seg": [
+          "propext"
+        ],
+        "copyY_seg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "split_snoc": [],
+        "matchActiveFuel_eq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "dropLast_append_singleton": [],
+        "matchActive_nil": [],
+        "matchActive_singleton": [],
+        "matchActive_tf": [],
+        "matchActive_ft": [],
+        "matchActive_ff": [],
+        "matchActive_tt": [],
+        "matchActive_tf_cons": [],
+        "matchActive_step_eq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "phase2_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "allDoubledPairs_dbl_true": [],
+        "allDoubledPairs_dropLast": [],
+        "matchActive_of_allDoubledPairs": [
+          "propext",
+          "Quot.sound"
+        ],
+        "matchActive_tpair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "scanX_run": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchVerifier_in_OracleP": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchLang_in_OracleNP": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pairPos_pos": [],
+        "decode_encodeNatList": [
+          "propext",
+          "Quot.sound"
+        ],
+        "tabulate_length": [
+          "propext"
+        ],
+        "getD_append_left": [
+          "propext",
+          "Quot.sound"
+        ],
+        "getD_append_right": [
+          "propext",
+          "Quot.sound"
+        ],
+        "tabulate_getD": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decode_encodeInstr": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decodeAccept_encodeAccept": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decodeProg_encodeProg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decodeSpec_encodeSpec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "prev_lt_diagLength": [
+          "propext",
+          "Quot.sound"
+        ],
+        "poly_lt_two_pow_diagLength": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmMaxQueryLen_ge_base": [
+          "propext"
+        ],
+        "otmMaxQueryLen_ge_mem": [
+          "propext"
+        ],
+        "bgsStep_fst": [],
+        "bgsStage_succ": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_len_lt_succ": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_len_mono": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_len_gt_index": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_pos_subset": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_new_ge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_pos_lt_bound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsStage_stable_below": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsOracle_eq_stage": [
+          "propext",
+          "Quot.sound"
+        ],
+        "no_otm_decides_bgs": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgs_separating_oracle": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmTrace_query_len_bound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "otmTrace_init_query_len_lt": [
+          "propext",
+          "Quot.sound"
+        ],
+        "encode_decodeWord": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mem_wordsOfLen_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mem_wordsUpTo_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "decodeNPSpec_encodeNPSpec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "verifier_budget_le_npStepBound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "collapseQueryWord_len_gt": [
+          "propext",
+          "Quot.sound"
+        ],
+        "list_any_congr": [],
+        "bgsCollapseFuel_stabilize": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgsCollapseOracle_query": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cleanQuery_sim_seg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "cleanQuery_copy_seg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "oracleP_of_cleanQuery": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pushWord0_done": [
+          "propext",
+          "Quot.sound"
+        ],
+        "collapseQueryRoutine_done": [
+          "propext",
+          "Quot.sound"
+        ],
+        "collapseQueryClean_out": [
+          "propext",
+          "Quot.sound"
+        ],
+        "collapseQueryClean_poly": [
+          "propext",
+          "Quot.sound"
+        ],
+        "collapseQueryClean_out_len": [
+          "propext",
+          "Quot.sound"
+        ],
+        "polyBounded_pow_nat": [
+          "propext"
+        ],
+        "npStepBound_poly": [
+          "propext"
+        ],
+        "bgs_collapsing_oracle": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bgs_full_relativization": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "public_theorems": 37,
+      "archive_compiler": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+    },
+    "counted_tables": {
+      "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+      "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+      "ledger_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+      "readings": {
+        "ThmVariables.Defs": {
+          "source_id": "SRC-b332b9dc4fff7304",
+          "sha256": "ee9a3d7da724b7bc3b22d04c5d328e127b2a57fd61585ca98c6d26a35afacf67",
+          "git_blob": "6fb50d5dfa5da144b01ec59d1df6261d7d8173f3",
+          "line_count": 174,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/ThmVariables/Defs.lean#L129",
+          "declaration": "PartAForEveryMachine",
+          "reading": "The counted operation model supplies polynomial-time steps, a separate bound on encoded states, a bounded unary level finder and a computable fraction. The time constant follows the machine and its coding certificate. The every-machine conclusion quantifies over simulations satisfying its resource contract.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CliqueLevelsStatement",
+              "target": "SRC-8fd86f4f88f048a9"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 10,
+              "qualifier": "public",
+              "module": "MainTheoremFormsStatement",
+              "target": "SRC-dc7f994f505ca98c"
+            },
+            {
+              "line": 11,
+              "qualifier": "public",
+              "module": "VariableBound.Printed.ThmVariablesADefs",
+              "target": "SRC-b09095fecce7d7e1"
+            },
+            {
+              "line": 12,
+              "qualifier": "public",
+              "module": "RecursionToBound.Defs",
+              "target": "SRC-6d5b11859f996b54"
+            }
+          ]
+        },
+        "ThmVariables.PartA": {
+          "source_id": "SRC-d3b87a50aa50f2ef",
+          "sha256": "58729f4c11d846274b50fb7c86870924422283c1c042943887514da156413033",
+          "git_blob": "f57c67737abc4d7fa48b495622e217348fd1b9c8",
+          "line_count": 86,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/ThmVariables/PartA.lean#L65",
+          "declaration": "conclusion_of_cut",
+          "reading": "Taking the minimum of numerator and denominator clips the computable positive rate to one. The solver keeps the same K levels. Its count bound at the clipped rate transfers to the original rate by doubling the exponent constant.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "ThmVariables.Defs",
+              "target": "SRC-b332b9dc4fff7304"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ThmVariables.Bound",
+              "target": "SRC-7e94c1e0fe3db526"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ToTuring.Closure.Basic",
+              "target": "SRC-4d317c6a48d22812"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Nat1",
+              "target": "SRC-c26f51ddf9a1270f"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ]
+        },
+        "ThmVariables.Bound": {
+          "source_id": "SRC-7e94c1e0fe3db526",
+          "sha256": "7ae74f9298ed3a3b546399497aa44617fe3cbd074c20332851443ece25dec8d3",
+          "git_blob": "897271e177d48b15a8e21f502ad8a4f4ef4bbba3",
+          "line_count": 162,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/ThmVariables/Bound.lean#L100",
+          "declaration": "boundAtANumberBetween",
+          "reading": "Strictly increasing K admits a largest level with K^17 at most n. Positive rates and the logarithmic inequalities bound the rounded time at e-prime by time with twice the constant at e. Rate decay gives the explicit log-log version.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "ThmVariables.Defs",
+              "target": "SRC-b332b9dc4fff7304"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "RecursionToBound.Numbers",
+              "target": "SRC-b6f8b7d463941dee"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Arith",
+              "target": "SRC-c3bf0fd6c20cf16d"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "VariableBound.Printed.VariablesA.Arith",
+              "target": "SRC-2963f22b6a55bd23"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "Mathlib.Order.Monotone.Basic",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 17,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 18,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.NormNum",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ]
+        },
+        "ThmVariables.EveryMachine": {
+          "source_id": "SRC-ba183658f715c1f7",
+          "sha256": "b2bd2d8286d1c157045449a7ae1fb5adea0aaae08a1b6988076b0a293e47ff6e",
+          "git_blob": "02dba132fc8bd6241042cbac75460b1d9e2dc067",
+          "line_count": 66,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/ThmVariables/EveryMachine.lean#L45",
+          "declaration": "partAForEveryMachineFrom",
+          "reading": "The counting function, its exponent, solver, picker and cut fraction are fixed. The representation of machine states comes from its certificate. Every implementation satisfying the specified time contract gets its own constant. Instantiating one at the threshold gives existence.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "ThmVariables.Defs",
+              "target": "SRC-b332b9dc4fff7304"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ThmVariables.Bound",
+              "target": "SRC-7e94c1e0fe3db526"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ThmVariables.PartA",
+              "target": "SRC-d3b87a50aa50f2ef"
+            }
+          ]
+        },
+        "ThmVariables.Main": {
+          "source_id": "SRC-4aca8213b0eae2ce",
+          "sha256": "c340968516ff034051fdcf7aad42b9f2389306f6dd01deb276e466377a1a3385",
+          "git_blob": "97e67fc4460a35f2525698c9df92f3dcb9d66326",
+          "line_count": 48,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/variables/ThmVariables/Main.lean#L46",
+          "declaration": "partA",
+          "reading": "Connects the counted-to-padded simulation with RecursionToBound's named counting algorithm to obtain Theorem D(a) under the counted-operation and state hypotheses.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "ThmVariables.Defs",
+              "target": "SRC-b332b9dc4fff7304"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "ThmVariables.Bound",
+              "target": "SRC-7e94c1e0fe3db526"
+            },
+            {
+              "line": 10,
+              "qualifier": "public",
+              "module": "ThmVariables.PartA",
+              "target": "SRC-d3b87a50aa50f2ef"
+            },
+            {
+              "line": 11,
+              "qualifier": "public",
+              "module": "ThmVariables.EveryMachine",
+              "target": "SRC-ba183658f715c1f7"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "CountedToPadded.Main",
+              "target": "SRC-895186049a49e2b0"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "RecursionToBound.Main",
+              "target": "SRC-0cd2626838d38ff2"
+            }
+          ]
+        },
+        "CountedToPadded.Defs": {
+          "source_id": "SRC-a411b7fb96a19ab9",
+          "sha256": "4736979cbc37e6a7f6f25ea9cc89609592e7d0792ba71da149e631761eb6adfa",
+          "git_blob": "4b2504fa8ada6af2daff53892d4b84567455af38",
+          "line_count": 240,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Defs.lean#L157",
+          "declaration": "solverOfMachine",
+          "reading": "The input carries materialized integer tables. runFor caps time and encoded intermediate state length. The integer result defaults to zero on an absent optional output. Correctness is promised when padding is sufficient. The room bound depends on table length independently of fuel.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CliqueLevelsStatement",
+              "target": "SRC-8fd86f4f88f048a9"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "QueryMachines.Poly",
+              "target": "SRC-ddbd182ad06557cb"
+            },
+            {
+              "line": 10,
+              "qualifier": "public",
+              "module": "ClauseBound.Alg.Interfaces",
+              "target": "SRC-6eb9d2a9b1f5aefd"
+            },
+            {
+              "line": 11,
+              "qualifier": "public",
+              "module": "PaddedDescent.F.Fuel",
+              "target": "SRC-151da2db6f259639"
+            },
+            {
+              "line": 12,
+              "qualifier": "public",
+              "module": "PaddedDescent.F.Data",
+              "target": "SRC-c233f53b5c8d28d2"
+            },
+            {
+              "line": 13,
+              "qualifier": "public",
+              "module": "VariableBound.Printed.ThmVariablesADefs",
+              "target": "SRC-b09095fecce7d7e1"
+            }
+          ]
+        },
+        "CountedToPadded.Compare": {
+          "source_id": "SRC-302f306eaf7e2fc2",
+          "sha256": "dffe69e34b6c46e639d9f11101129951638fdc2f6f9858b1c9a264cbe234fa99",
+          "git_blob": "4849d116ab225955cd3abb9a457d2eb2955ba018",
+          "line_count": 232,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Compare.lean#L175",
+          "declaration": "cmp_eq",
+          "reading": "A traversal distinguishes bits, empty trees and pairs, consuming one node per round. The visited symbol count plus remaining symbols is invariant. After as many rounds as the unary length bound, an empty work list and the count settle the comparison for arbitrary state encodings.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "ToTuring.PolyT",
+              "target": "SRC-397d4b3fcc332c56"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ToTuring.Closure.Fold",
+              "target": "SRC-f832dc1ca2fff819"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ToTuring.Lib.List1b",
+              "target": "SRC-9f6cb00655adcac0"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Nat1b",
+              "target": "SRC-fad7086399c109c8"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Bool",
+              "target": "SRC-16d754a01225fe52"
+            }
+          ]
+        },
+        "CountedToPadded.RunFor": {
+          "source_id": "SRC-1b99b894b0ce965f",
+          "sha256": "b9b4e883813c33ac77bd5b69b514628d191df13b31ef6d11116ac19bd4a7ae91",
+          "git_blob": "a33484406fa56640c4a3e17f7155d4414805c506",
+          "line_count": 121,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/RunFor.lean#L83",
+          "declaration": "runForIsRight",
+          "reading": "Completed states persist for unused fuel. A run within T steps and state size S retains its output given fuel at least T and room at least 7S+2. The fold with truncation is polynomial-time in the supplied unary limits even on machines with unfinished runs.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "CountedToPadded.Compare",
+              "target": "SRC-302f306eaf7e2fc2"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ToTuring.Closure.Fold",
+              "target": "SRC-f832dc1ca2fff819"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "ToTuring.Lib.List1b",
+              "target": "SRC-9f6cb00655adcac0"
+            }
+          ]
+        },
+        "CountedToPadded.Tables": {
+          "source_id": "SRC-5e0a0084e0adb47b",
+          "sha256": "45c60b4dcc5131c904e81c714e46260dee6e56746adf9e529b31cf06d804f481",
+          "git_blob": "ad62eb50be2e0cde9a698f6a2ac051c316c1e4bf",
+          "line_count": 162,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Tables.lean#L146",
+          "declaration": "bitsOfTablesFacts",
+          "reading": "Lookup decodes the column low bit first and uses zero for missing entries. A materialized table with absolute entries at most 2^B has strict bit bound at most B+1. Its serialized length includes signs, bits and list structure.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "ToTuring.Poly.IsPoly",
+              "target": "SRC-413c1b3e43fe20ca"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "PaddedDescent.F.FuelCert",
+              "target": "SRC-ac26eb573cb9eab5"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "PaddedDescent.F.CertNet",
+              "target": "SRC-b929c92a7ea85cc3"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "ToTuring.Poly.NetFun",
+              "target": "SRC-c5748c77e81c1d50"
+            }
+          ]
+        },
+        "CountedToPadded.TablesValue": {
+          "source_id": "SRC-818f140a95ef642f",
+          "sha256": "f28082b6d711604492e3208092008238da5afe7212ad43a316e7318b64f0fef9",
+          "git_blob": "2be4b247bd4c1374d619edbc2c413b72122fb70f",
+          "line_count": 31,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/TablesValue.lean#L24",
+          "declaration": "tablesValue",
+          "reading": "For K at least two and positive lambda, access through the written table gives the same integer clique sum as the source instance. The row and concatenated column naming conventions must agree.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "Printed.Coding",
+              "target": "SRC-7400bb7d6c98f526"
+            }
+          ]
+        },
+        "CountedToPadded.SolverPoly": {
+          "source_id": "SRC-72302425b3e16aa4",
+          "sha256": "e588bd9f04994dae432d895898268e676b3794d4fe9e2c4be84e8855196a5c77",
+          "git_blob": "b6e237f02b9f09ea5f7eb4558d8441b0e03ad379",
+          "line_count": 75,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/SolverPoly.lean#L49",
+          "declaration": "solverOfMachinePolyFrom",
+          "reading": "The named lookup implementation supplies the coding of plugged states. Its capped runner has unary room 7 times fuel plus 14 times encoded table length plus two. The capped need computation returns the exact exponent when it fits.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Tables",
+              "target": "SRC-5e0a0084e0adb47b"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Nat2",
+              "target": "SRC-d5a1a184f2efde9a"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Nat1b",
+              "target": "SRC-fad7086399c109c8"
+            }
+          ]
+        },
+        "CountedToPadded.Need": {
+          "source_id": "SRC-00068a26ce462ef5",
+          "sha256": "dd3444a027ccac2782713fd28b01576dfaeec01caf53fd97eed3b60d678e7572",
+          "git_blob": "be76b2d7271f7a60c27fdc5af044a1f1b510cf70",
+          "line_count": 203,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Need.lean#L143",
+          "declaration": "needSuffices",
+          "reading": "A positive rate and a valid bracket force a positive denominator. The integer ceiling and bit length in the padding exponent pay at least four times the printed bound at B+1. With positive lambda and B the rate overhead is bounded by (2C0+1)K² log base two of K(lambda+B).",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Nat1",
+              "target": "SRC-c26f51ddf9a1270f"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.NormNum",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.FieldSimp",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ]
+        },
+        "CountedToPadded.Pick": {
+          "source_id": "SRC-8199a4db77a07804",
+          "sha256": "f202906c2fb1b67100bd8dc53dc89b22e62ada1bb941194f893cba6fff404ec6",
+          "git_blob": "604074f647500bd91d9e53668956a95c19ceefb6",
+          "line_count": 116,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Pick.lean#L94",
+          "declaration": "pickOfFacts",
+          "reading": "Filtering the levels found under a unary cap and taking the last produces the largest fitting level. The fallback returns level zero when even K0 exceeds the cap. Strict growth and K at least two limit the search.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "PaddedDescent.F.FuelCert",
+              "target": "SRC-ac26eb573cb9eab5"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ToTuring.Lib.List2",
+              "target": "SRC-5a12facde4f6d610"
+            }
+          ]
+        },
+        "CountedToPadded.GenLevelsDefs": {
+          "source_id": "SRC-db10f88ba320e03c",
+          "sha256": "188a203a2fdcde1778e237cfad7b521e5c422815b232d253ed0c1aaaaac5d948",
+          "git_blob": "f02503af6080492e105eb773ba5c576843ccbbda",
+          "line_count": 43,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/GenLevelsDefs.lean#L32",
+          "declaration": "levelsUnder",
+          "reading": "The explicit level routine initializes at 2^x0 and tracks a pair whose next K is the square of the product. It stops producing a value upon exceeding the supplied unary cap.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CliqueLevelsStatement",
+              "target": "SRC-8fd86f4f88f048a9"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "LevelsStatement",
+              "target": "SRC-9249922a56f2fd24"
+            }
+          ]
+        },
+        "CountedToPadded.GenLevels": {
+          "source_id": "SRC-35f7fdc26eca7979",
+          "sha256": "03c9733e9a65cbf873779a75d3e8112ed8c1b75efe030afb3bed1e8aae8ccecd",
+          "git_blob": "e1a5d7dc286573de591af48cc95562a1e9fdff18",
+          "line_count": 193,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/GenLevels.lean#L156",
+          "declaration": "levelsAreComputed",
+          "reading": "The cap remains correct once exceeded because K is nondecreasing. Each surviving state adds at most 3b+16 encoded symbols in one round. Fixed x0, unary cap and level index give the bounded polynomial-time level computation.",
+          "imports": [
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "CountedToPadded.GenLevelsDefs",
+              "target": "SRC-db10f88ba320e03c"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "ToTuring.Lib.Nat2",
+              "target": "SRC-d5a1a184f2efde9a"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "ToTuring.Lib.List1b",
+              "target": "SRC-9f6cb00655adcac0"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "ToTuring.Closure.Fold",
+              "target": "SRC-f832dc1ca2fff819"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "ToTuring.Closure.Cases",
+              "target": "SRC-369f79a29282a704"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 17,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.NormNum",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ]
+        },
+        "CountedToPadded.Levels": {
+          "source_id": "SRC-948f1f78b75fb1fa",
+          "sha256": "1e5c6f733dfbef99ab13fbf6b5302106fa7095445f6428f1a0f948cf241828cf",
+          "git_blob": "ca2e9f6b173d0ce97986d906713b9711cd985431",
+          "line_count": 183,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Levels.lean#L65",
+          "declaration": "solver_right",
+          "reading": "A lookup becomes three plugged steps including dispatch and return. The proof budgets time and retained state separately, including the materialized tables. With well-formed tables and sufficient padding the optional output is present and equals the required integer value.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "CountedToPadded.Tables",
+              "target": "SRC-5e0a0084e0adb47b"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "CountedToPadded.Need",
+              "target": "SRC-00068a26ce462ef5"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "CountedToPadded.Pick",
+              "target": "SRC-8199a4db77a07804"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "QueryMachines.Runs",
+              "target": "SRC-744fd938a3b110e3"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "StepMachines.Prog.SideBasics",
+              "target": "SRC-d1c5d7fd9690f947"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 17,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 18,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 19,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.NormNum",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ]
+        },
+        "CountedToPadded.Main": {
+          "source_id": "SRC-895186049a49e2b0",
+          "sha256": "323aef9d79fb122f2783ae98d6038f3d6156dded401c49429a2e9b2e426940c7",
+          "git_blob": "f370add6e87450365bc1b55f5eb7c79e15d510cb",
+          "line_count": 35,
+          "url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/rates/CountedToPadded/Main.lean#L32",
+          "declaration": "solverOfMachineLevels",
+          "reading": "Assembles the proved lookup, room, fuel, table-value, rounding and picker components. For each qualifying query machine the solver has clipped rates and level constant 2C0+1.",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "CountedToPadded.Defs",
+              "target": "SRC-a411b7fb96a19ab9"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "CountedToPadded.RunFor",
+              "target": "SRC-1b99b894b0ce965f"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "CountedToPadded.TablesValue",
+              "target": "SRC-818f140a95ef642f"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "CountedToPadded.Tables",
+              "target": "SRC-5e0a0084e0adb47b"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "CountedToPadded.Need",
+              "target": "SRC-00068a26ce462ef5"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "CountedToPadded.Pick",
+              "target": "SRC-8199a4db77a07804"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "CountedToPadded.SolverPoly",
+              "target": "SRC-72302425b3e16aa4"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "CountedToPadded.Levels",
+              "target": "SRC-948f1f78b75fb1fa"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "QueryMachines.Runs",
+              "target": "SRC-744fd938a3b110e3"
+            }
+          ]
+        }
+      },
+      "entry_point_paths": {
+        "Solution": {
+          "ThmVariables.Defs": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedRoute.Defs",
+            "ThmVariables.Defs"
+          ],
+          "ThmVariables.PartA": [
+            "Solution",
+            "CountedRoute.Main",
+            "ThmVariables.PartA"
+          ],
+          "ThmVariables.Bound": [
+            "Solution",
+            "CountedRoute.Main",
+            "ThmVariables.PartA",
+            "ThmVariables.Bound"
+          ],
+          "CountedToPadded.Defs": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Defs"
+          ],
+          "CountedToPadded.Compare": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.RunFor",
+            "CountedToPadded.Compare"
+          ],
+          "CountedToPadded.RunFor": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.RunFor"
+          ],
+          "CountedToPadded.Tables": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Tables"
+          ],
+          "CountedToPadded.TablesValue": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.TablesValue"
+          ],
+          "CountedToPadded.SolverPoly": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.SolverPoly"
+          ],
+          "CountedToPadded.Need": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Need"
+          ],
+          "CountedToPadded.Pick": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Pick"
+          ],
+          "CountedToPadded.GenLevelsDefs": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedRoute.Defs",
+            "CountedInstanceStatement",
+            "CountedToPadded.GenLevelsDefs"
+          ],
+          "CountedToPadded.GenLevels": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedInstance.Main",
+            "CountedToPadded.GenLevels"
+          ],
+          "CountedToPadded.Levels": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Levels"
+          ],
+          "CountedToPadded.Main": [
+            "Solution",
+            "CountedRoute.Main",
+            "CountedToPadded.Main"
+          ]
+        },
+        "ThmVariables.Main": {
+          "ThmVariables.Defs": [
+            "ThmVariables.Main",
+            "ThmVariables.Defs"
+          ],
+          "ThmVariables.PartA": [
+            "ThmVariables.Main",
+            "ThmVariables.PartA"
+          ],
+          "ThmVariables.Bound": [
+            "ThmVariables.Main",
+            "ThmVariables.Bound"
+          ],
+          "ThmVariables.EveryMachine": [
+            "ThmVariables.Main",
+            "ThmVariables.EveryMachine"
+          ],
+          "ThmVariables.Main": [
+            "ThmVariables.Main"
+          ],
+          "CountedToPadded.Defs": [
+            "ThmVariables.Main",
+            "ThmVariables.Defs",
+            "CountedToPadded.Defs"
+          ],
+          "CountedToPadded.Compare": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.RunFor",
+            "CountedToPadded.Compare"
+          ],
+          "CountedToPadded.RunFor": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.RunFor"
+          ],
+          "CountedToPadded.Tables": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Tables"
+          ],
+          "CountedToPadded.TablesValue": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.TablesValue"
+          ],
+          "CountedToPadded.SolverPoly": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.SolverPoly"
+          ],
+          "CountedToPadded.Need": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Need"
+          ],
+          "CountedToPadded.Pick": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Pick"
+          ],
+          "CountedToPadded.Levels": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main",
+            "CountedToPadded.Levels"
+          ],
+          "CountedToPadded.Main": [
+            "ThmVariables.Main",
+            "CountedToPadded.Main"
+          ]
+        },
+        "CountedToPadded.Main": {
+          "CountedToPadded.Defs": [
+            "CountedToPadded.Main",
+            "CountedToPadded.Defs"
+          ],
+          "CountedToPadded.Compare": [
+            "CountedToPadded.Main",
+            "CountedToPadded.RunFor",
+            "CountedToPadded.Compare"
+          ],
+          "CountedToPadded.RunFor": [
+            "CountedToPadded.Main",
+            "CountedToPadded.RunFor"
+          ],
+          "CountedToPadded.Tables": [
+            "CountedToPadded.Main",
+            "CountedToPadded.Tables"
+          ],
+          "CountedToPadded.TablesValue": [
+            "CountedToPadded.Main",
+            "CountedToPadded.TablesValue"
+          ],
+          "CountedToPadded.SolverPoly": [
+            "CountedToPadded.Main",
+            "CountedToPadded.SolverPoly"
+          ],
+          "CountedToPadded.Need": [
+            "CountedToPadded.Main",
+            "CountedToPadded.Need"
+          ],
+          "CountedToPadded.Pick": [
+            "CountedToPadded.Main",
+            "CountedToPadded.Pick"
+          ],
+          "CountedToPadded.Levels": [
+            "CountedToPadded.Main",
+            "CountedToPadded.Levels"
+          ],
+          "CountedToPadded.Main": [
+            "CountedToPadded.Main"
+          ]
+        },
+        "CountedToPadded.GenLevels": {
+          "CountedToPadded.GenLevelsDefs": [
+            "CountedToPadded.GenLevels",
+            "CountedToPadded.GenLevelsDefs"
+          ],
+          "CountedToPadded.GenLevels": [
+            "CountedToPadded.GenLevels"
+          ]
+        }
+      }
+    },
+    "routes": {
+      "CMP-009": {
+        "scope": "A bounded reader observes only the answers on its own adaptive trace. An integer default of zero also forgets whether the capped simulation produced any result.",
+        "authority_effect": "None",
+        "receipt": "derivations/oracle_costs.json",
+        "review_note": "derivations/oracle_costs.md",
+        "source_refs": [
+          "SRC-1b99b894b0ce965f",
+          "SRC-2e04c82bb71f0816",
+          "SRC-a411b7fb96a19ab9"
+        ]
+      },
+      "CMP-013": {
+        "scope": "Writing and submitting a list of Boolean oracle queries costs at least the sum of their lengths plus one tick per query on an initially empty buffer. The external written-table simulation separately pays for encoded state and lookup.",
+        "authority_effect": "None",
+        "receipt": "derivations/oracle_costs.json",
+        "review_note": "derivations/oracle_costs.md",
+        "source_refs": [
+          "SRC-00068a26ce462ef5",
+          "SRC-1b99b894b0ce965f",
+          "SRC-2e04c82bb71f0816",
+          "SRC-302f306eaf7e2fc2",
+          "SRC-35f7fdc26eca7979",
+          "SRC-4aca8213b0eae2ce",
+          "SRC-5e0a0084e0adb47b",
+          "SRC-72302425b3e16aa4",
+          "SRC-7e94c1e0fe3db526",
+          "SRC-818f140a95ef642f",
+          "SRC-8199a4db77a07804",
+          "SRC-895186049a49e2b0",
+          "SRC-948f1f78b75fb1fa",
+          "SRC-a411b7fb96a19ab9",
+          "SRC-b332b9dc4fff7304",
+          "SRC-ba183658f715c1f7",
+          "SRC-d3b87a50aa50f2ef",
+          "SRC-db10f88ba320e03c"
+        ]
+      },
+      "CMP-014": {
+        "scope": "The constant-false oracle can be erased one instruction at a time while preserving the work tape, control state and step count.",
+        "authority_effect": "None",
+        "receipt": "derivations/oracle_costs.json",
+        "review_note": "derivations/oracle_costs.md",
+        "source_refs": [
+          "SRC-2e04c82bb71f0816"
+        ]
+      },
+      "CMP-015": {
+        "scope": "A twenty-state verifier copies an equal-length witness to the oracle tape and checks its answer. The proof supplies a quadratic clock even on malformed words.",
+        "authority_effect": "None",
+        "receipt": "derivations/oracle_costs.json",
+        "review_note": "derivations/oracle_costs.md",
+        "source_refs": [
+          "SRC-2e04c82bb71f0816"
+        ]
+      },
+      "CMP-017": {
+        "scope": "One computable oracle separates these tape classes and another collapses them. The new paid-query bound quantifies over all Boolean oracles at fixed width. The ordinary tape problem stays open.",
+        "authority_effect": "None",
+        "receipt": "derivations/oracle_costs.json",
+        "review_note": "derivations/oracle_costs.md",
+        "source_refs": [
+          "SRC-2e04c82bb71f0816"
+        ]
+      },
+      "CMP-029": {
+        "scope": "Theorem D(a) passes from counted signed-integer table queries to a padded machine with explicit time, state-size, magnitude and encoding bounds. The final constant depends on the machine.",
+        "authority_effect": "None",
+        "receipt": "derivations/oracle_costs.json",
+        "review_note": "derivations/oracle_costs.md",
+        "source_refs": [
+          "SRC-00068a26ce462ef5",
+          "SRC-1b99b894b0ce965f",
+          "SRC-302f306eaf7e2fc2",
+          "SRC-35f7fdc26eca7979",
+          "SRC-4aca8213b0eae2ce",
+          "SRC-5e0a0084e0adb47b",
+          "SRC-72302425b3e16aa4",
+          "SRC-7e94c1e0fe3db526",
+          "SRC-818f140a95ef642f",
+          "SRC-8199a4db77a07804",
+          "SRC-895186049a49e2b0",
+          "SRC-948f1f78b75fb1fa",
+          "SRC-a411b7fb96a19ab9",
+          "SRC-b332b9dc4fff7304",
+          "SRC-ba183658f715c1f7",
+          "SRC-d3b87a50aa50f2ef",
+          "SRC-db10f88ba320e03c"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/oracle_costs.md": "31c0c9f3ba41b7bf567c868afb0c912101e320f98749836b6e7b3c21f9b6dc5a",
+      "code/OracleCosts.lean": "f2854c64070a69f1eb2c9e6d5df00ddd3a741a9e59821c75af5c52027aa66b91",
+      "code/oracle_costs.rs": "8c627979bf869d3150fefe1ab7362264c3ed12055fb8b5cc18eec8c8488aa8da",
+      "code/check_oracle_costs.py": "3d198486252b6cabd46c6499aca8e68a1f95d06d661a75643bbbdaae8901186a",
+      "code/oracle_library.py": "ba9a6a394b1ffe95a90adf512853857047b5f90fb6e2ac9faa5768964b28e269",
+      "code/check_circuit_lengths.py": "24706d59f590c42df2ebcffcd7376420803b92aaf031af23d9ac995c9451c183",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.OracleCosts.transcript_cost_le": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.length_slice_cost": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.paid_queries": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.uniform_search_cost": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.three_bit_schedule": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.verifier_clock_arithmetic": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.empty_verifier_run": [
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.strict_entry_bits": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OracleCosts.default_zero_loses_completion": []
+    },
+    "archived_declarations_replayed_sha256": "24d92d7adc40306ecd4bf85838d2a91fc9cef7889f67d48ea7b78ed72b9d230d",
+    "rust_tests": [
+      "all_inputs_through_twelve_bits",
+      "default_zero_and_strict_entry_limit",
+      "transcript_budget_is_attained"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "f2854c64070a69f1eb2c9e6d5df00ddd3a741a9e59821c75af5c52027aa66b91",
+    "rust_sha256": "8c627979bf869d3150fefe1ab7362264c3ed12055fb8b5cc18eec8c8488aa8da"
+  }
+}

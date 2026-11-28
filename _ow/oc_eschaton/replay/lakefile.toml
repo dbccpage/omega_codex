@@ -1,0 +1,7 @@
+name = "oc_eschaton_three_point_replay"
+version = "0.1.0"
+defaultTargets = ["Derivation"]
+
+[[lean_lib]]
+name = "Derivation"
+roots = ["Derivation.DiffInterface", "Derivation.ThreePointMapInvalidation"]

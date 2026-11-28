@@ -1,0 +1,4317 @@
+{
+  "authority_effect": "None",
+  "by_reader": {
+    "A": 39,
+    "B": 39,
+    "C": 67,
+    "D": 67,
+    "E": 95
+  },
+  "by_resolution": {
+    "published_pin": 272,
+    "local_directory_match": 34,
+    "corrected_directory": 1
+  },
+  "entries": [
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        3,
+        9
+      ],
+      "index_line": 4,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/CLAIM_LEDGER.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/CLAIM_LEDGER.md",
+      "git_blob": "b8a86f68e2ee7d18eeb48245321a6e99e1811f22",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        11,
+        17
+      ],
+      "index_line": 5,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
+      "git_blob": "9844c4ffdf12d7819fd0d7a03341bcbf9086a16f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        19,
+        25
+      ],
+      "index_line": 6,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
+      "git_blob": "8224cbdfea12a07dd88222e83bc86b19a83f5851",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        27,
+        33
+      ],
+      "index_line": 7,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
+      "git_blob": "e1dd217f25d02286f673bd0ee866047be99eb080",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        35,
+        41
+      ],
+      "index_line": 8,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
+      "git_blob": "5d03617fc97281552272f7261458eceda50ab64f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        43,
+        49
+      ],
+      "index_line": 9,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md",
+      "git_blob": "f8071bdbc02d74d54d7ecba366e38969279e1c88",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        51,
+        57
+      ],
+      "index_line": 10,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md",
+      "git_blob": "6b580ab60ddc67ea2a6b58753b989bd88d43d015",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        59,
+        65
+      ],
+      "index_line": 11,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/codex_floor.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/codex_floor.md",
+      "git_blob": "2d97518f40ef048a744bd3780d243901b188cbb5",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        67,
+        73
+      ],
+      "index_line": 12,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md",
+      "git_blob": "7d588fdc6805dfbc3cd86cb24cb3e9509c26a66a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        75,
+        81
+      ],
+      "index_line": 13,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.prompt.md",
+      "git_blob": "2a129cd29905834f6f668e65c762fce716052a2a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        83,
+        89
+      ],
+      "index_line": 14,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+      "git_blob": "b9aba63a7fd53858de54706a7e4a059bfef05630",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        91,
+        97
+      ],
+      "index_line": 15,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.prompt.md",
+      "git_blob": "a5f11efb95aa754fff615b56f4c5ee32020309a6",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        99,
+        105
+      ],
+      "index_line": 16,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+      "git_blob": "ae8f03dc36ac040823ade0d16e27374adb473251",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        107,
+        113
+      ],
+      "index_line": 17,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.prompt.md",
+      "git_blob": "c1f856b8dd3cea87ae3613a63541ffe9acfca43a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        115,
+        121
+      ],
+      "index_line": 18,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+      "git_blob": "044688a34c557baf853ddec447e412143a145414",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        123,
+        129
+      ],
+      "index_line": 19,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md",
+      "git_blob": "2061807ee4c729da35c928ad9be1ca2d68814935",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        131,
+        137
+      ],
+      "index_line": 20,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/extension_review_prompt.md",
+      "git_blob": "0a33904ac82a6e5dce73d92988d27e3e783165bb",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        139,
+        145
+      ],
+      "index_line": 21,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/first_things_fable_scenario.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/first_things_fable_scenario.md",
+      "git_blob": "b08d0554199cdcd9007ae196867f49edb159cdf3",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        147,
+        153
+      ],
+      "index_line": 22,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/first_things_scenario.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+      "git_blob": "5dcbc8022e06047527e67c0738a6a86eec350a96",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        155,
+        161
+      ],
+      "index_line": 23,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md",
+      "git_blob": "3d53d141b7df3f62dbd31b796486bf8e59ebc620",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        163,
+        169
+      ],
+      "index_line": 24,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_05/review.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_05/review.md",
+      "git_blob": "5020ef8f5f3b0bec9e5079cab4356fedc4d94ec6",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        171,
+        177
+      ],
+      "index_line": 25,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+      "git_blob": "83ddc4b3d81c42518debb455dd14ade09e4064e6",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        179,
+        185
+      ],
+      "index_line": 26,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+      "git_blob": "79274f9c278c08b58a190052dd2ac03238dbc088",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        187,
+        193
+      ],
+      "index_line": 27,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/fork_lists/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/fork_lists/README.md",
+      "git_blob": "98e872102d711258b50b3e8c92bd3bc6c617ae2f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        195,
+        201
+      ],
+      "index_line": 28,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+      "git_blob": "51cf8f5acbd3a8f10b308266846f1e1234dea09d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        203,
+        209
+      ],
+      "index_line": 29,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/indexed_w/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/indexed_w/README.md",
+      "git_blob": "7a2d40d4b060b67019a0a199ef3709f8ceb4fcfa",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        211,
+        217
+      ],
+      "index_line": 30,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/owe_200/record_projection/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/owe_200/record_projection/README.md",
+      "git_blob": "6ea81a8e9d35ceb35211cb45b93f78c8d8d6f921",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        219,
+        225
+      ],
+      "index_line": 31,
+      "intake_path": "experiments/z_jhc/dag_derivations/01_pregenesis/tfq_2600_comp_mark_admission_gap.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/01_pregenesis/tfq_2600_comp_mark_admission_gap.md",
+      "git_blob": "6689663900febd1b84f3dd772630f6ee4cab00d9",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        227,
+        233
+      ],
+      "index_line": 32,
+      "intake_path": "experiments/z_jhc/dag_derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
+      "git_blob": "dc51d7fe9372568c5de010c4847d712f965b72e1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        235,
+        241
+      ],
+      "index_line": 33,
+      "intake_path": "experiments/z_jhc/dag_derivations/04_authorization/sources/qm_103_packet_evidence_checklist.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/04_authorization/sources/qm_103_packet_evidence_checklist.md",
+      "git_blob": "0b6ffa251c125cb2e701cf6b0846c6c5167486ef",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        243,
+        249
+      ],
+      "index_line": 34,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/der_166_two_occupant_exchange_sign_census.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/der_166_two_occupant_exchange_sign_census.md",
+      "git_blob": "4d8eebbe6e569657101ff7c78dadfa7902119aac",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        251,
+        257
+      ],
+      "index_line": 35,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_discrete_fisher.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
+      "git_blob": "977da1761a22915278120660b9563411f81fc877",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        259,
+        265
+      ],
+      "index_line": 36,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
+      "git_blob": "1d5559c2ff1b6cb948dc56ccd9311c1e9a0986a2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        267,
+        273
+      ],
+      "index_line": 37,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md",
+      "git_blob": "ce77dcaa51bc123faf7bc6655b3b5cc8346d6780",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        275,
+        281
+      ],
+      "index_line": 38,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/notes/wdp_relative_phase_witness.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md",
+      "git_blob": "f1df814c8b329398fdea6da892f288a94a92d8a4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        283,
+        289
+      ],
+      "index_line": 39,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/tfq_1026_fq_impl_wdp_amplitude_bridge.md",
+      "git_blob": "718ff68bd4627f8fe12421f09d1bb8328b3c7def",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        291,
+        297
+      ],
+      "index_line": 40,
+      "intake_path": "experiments/z_jhc/dag_derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/06_wdp/tfq_1027_fq_impl_realification_adapter.md",
+      "git_blob": "3eb8a9ea434128a2d3faa0402d27638796b49b17",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        299,
+        305
+      ],
+      "index_line": 41,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_l1_to_l2/tfq_1000_l1_operator_lift_trace_embed_013.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_l1_to_l2/tfq_1000_l1_operator_lift_trace_embed_013.md",
+      "git_blob": "1dc230af8a3e02c4568d315d75319a4a9a1960c7",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "A",
+      "reader_source_id": "SRC-f9ac76b5709bb265",
+      "lines": [
+        307,
+        313
+      ],
+      "index_line": 42,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_l1_to_l2/tfq_1005_l1_qm003_c17_composable_factorization.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_l1_to_l2/tfq_1005_l1_qm003_c17_composable_factorization.md",
+      "git_blob": "4f3734b574f9c31abc862a8eda4fc959647b5bdf",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        3,
+        8
+      ],
+      "index_line": 43,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16200_local_tableau.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md",
+      "git_blob": "1b595450bc129649a5690b8f49a5e12f598186b8",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        10,
+        15
+      ],
+      "index_line": 44,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md",
+      "git_blob": "6a5d4819a215b5c501c9d84c956f0a8887e7e320",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        17,
+        22
+      ],
+      "index_line": 45,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16208_modular_digons.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16208_modular_digons.md",
+      "git_blob": "faf40e505a2a429018abeb244959641851e58207",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        24,
+        29
+      ],
+      "index_line": 46,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16210_sat_graph_gadgets.md",
+      "git_blob": "22f3673dab25d7acf4495d9dabc7dbaca569586f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        31,
+        36
+      ],
+      "index_line": 47,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
+      "git_blob": "df06010a65a27c79d566d4312df63ebfe469276a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        38,
+        43
+      ],
+      "index_line": 48,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
+      "git_blob": "d84e960e6600ca694ebc33fdc1dc6e6485d42a1d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        45,
+        50
+      ],
+      "index_line": 49,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16219_terminal_track.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16219_terminal_track.md",
+      "git_blob": "8b855a73b4e2b5300d6cebcd9c6c1260ca9f8bd2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        52,
+        57
+      ],
+      "index_line": 50,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16222_tm_projection.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16222_tm_projection.md",
+      "git_blob": "c590c82e575048810a138d20aca296ce05f5a77b",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        59,
+        64
+      ],
+      "index_line": 51,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16224_tm_class_correspondence.md",
+      "git_blob": "6ebe8dc88fffb97c9b7a9a0b7f3dd327701d22c4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        66,
+        71
+      ],
+      "index_line": 52,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
+      "git_blob": "ece33578be77ac65427ae20c34d9591ba9505f64",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        73,
+        78
+      ],
+      "index_line": 53,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md",
+      "git_blob": "e3eb7e18ad094768582cb77fc88b844c7f4142dc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        80,
+        85
+      ],
+      "index_line": 54,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/atlas_summaries/der_16228_canonical_start_word.md",
+      "git_blob": "a56d976f5a550abffb344ae57fe5c9a4ed4986b1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        87,
+        92
+      ],
+      "index_line": 55,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16200_local_tableau.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16200_local_tableau.md",
+      "git_blob": "ba4888f7f5c87a718112fac68131818b2589d6ef",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        94,
+        99
+      ],
+      "index_line": 56,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16202_erasing_reach.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16202_erasing_reach.md",
+      "git_blob": "30b9723c57fbd347daadb14e0b6422086450f4d0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        101,
+        106
+      ],
+      "index_line": 57,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16208_modular_digons.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16208_modular_digons.md",
+      "git_blob": "1b5754de2fe542c6be5ea9391e1595a077016542",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        108,
+        113
+      ],
+      "index_line": 58,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16210_sat_graph_gadgets.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16210_sat_graph_gadgets.md",
+      "git_blob": "e80027c128441f1c0a807e318aa2c0eed8ebc385",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        115,
+        120
+      ],
+      "index_line": 59,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16212_binary_tm_clock.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
+      "git_blob": "e38a354fd690c781487ee6169ca78e98f2a28bd6",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        122,
+        127
+      ],
+      "index_line": 60,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16214_peel_candidate_bounds.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
+      "git_blob": "4bd31c3baeec4f7d168aff86ef3a53e2377a9af6",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        129,
+        134
+      ],
+      "index_line": 61,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16219_terminal_track.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16219_terminal_track.md",
+      "git_blob": "f1d110dee94f6f2b36b12073cf646f208ac41f62",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        136,
+        141
+      ],
+      "index_line": 62,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16222_tm_projection.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16222_tm_projection.md",
+      "git_blob": "b79deacbc3328661489bb1f970235cb10b259d8e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        143,
+        148
+      ],
+      "index_line": 63,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16224_tm_class_correspondence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16224_tm_class_correspondence.md",
+      "git_blob": "e5fbbb863cb03307936c99900bdd99f87f1f5db3",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        150,
+        155
+      ],
+      "index_line": 64,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16226_kleene_deciders.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16226_kleene_deciders.md",
+      "git_blob": "465fbddbfaed044d4c62cd2be9d0000ccf98cea4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        157,
+        162
+      ],
+      "index_line": 65,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16227_kleene_arithmetic.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
+      "git_blob": "7e159530ba0f44cc75796b8aa1556bd1f04064b2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        164,
+        169
+      ],
+      "index_line": 66,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_16228_canonical_start_word.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_16228_canonical_start_word.md",
+      "git_blob": "a8a76e57246b11d69dace96e4f92ca67fa6ddac1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        171,
+        176
+      ],
+      "index_line": 67,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_702_reach_certificate_checker.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_702_reach_certificate_checker.md",
+      "git_blob": "f401acf4c3da6952745a9f1faabba8940d063635",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        178,
+        183
+      ],
+      "index_line": 68,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/der_703_checker_inputs_are_words.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/der_703_checker_inputs_are_words.md",
+      "git_blob": "48bf9851449ceffa477dbb5ef9cc78b15c205d3e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        185,
+        190
+      ],
+      "index_line": 69,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/obligation_derivations/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/obligation_derivations/README.md",
+      "git_blob": "477daf9f54c5aef737ad235c102d54c93128c561",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        192,
+        197
+      ],
+      "index_line": 70,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_spine/obligation_derivations/computation.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "git_blob": "b3f241874afdc6eee367aaf317ed75699a3bd42a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        199,
+        204
+      ],
+      "index_line": 71,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_succession/der_165_obstruction_readings_census.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_succession/der_165_obstruction_readings_census.md",
+      "git_blob": "ce4ed7babc385e6fc946cebb27c935d5c8a5683d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        206,
+        211
+      ],
+      "index_line": 72,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_succession/der_168_orbit_periodicity_census.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_succession/der_168_orbit_periodicity_census.md",
+      "git_blob": "bef99830739ac9faff06b21c89b4fb7e3f8128ae",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        213,
+        218
+      ],
+      "index_line": 73,
+      "intake_path": "experiments/z_jhc/dag_derivations/08_succession/der_172_identification_undo_census.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/08_succession/der_172_identification_undo_census.md",
+      "git_blob": "0ea28cd824010a7ee9210bb9daf32ac2b8391525",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        220,
+        225
+      ],
+      "index_line": 74,
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/09_information/der_167_sharp_observer_knowledge_window_capacity_census.md",
+      "git_blob": "0791b60a2202fd45b11b420f406c1cb249a28637",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        227,
+        232
+      ],
+      "index_line": 75,
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_171_probe_acquisition_census.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/09_information/der_171_probe_acquisition_census.md",
+      "git_blob": "4e63a22f4c6cf7cec2ec2d39f75e6e450fc13a54",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        234,
+        239
+      ],
+      "index_line": 76,
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_501_kraft_inequality.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/09_information/der_501_kraft_inequality.md",
+      "git_blob": "b68e6ef4d79db69fccf47abae742c3d8eb08c74f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        241,
+        246
+      ],
+      "index_line": 77,
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_502_integer_source_coding_bound.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/09_information/der_502_integer_source_coding_bound.md",
+      "git_blob": "dc4547637d30e3ba3100171a06af458d43852689",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        248,
+        253
+      ],
+      "index_line": 78,
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
+      "git_blob": "5b7af7264d5a54c197d3b4948e114a7234fc6251",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        255,
+        260
+      ],
+      "index_line": 79,
+      "intake_path": "experiments/z_jhc/dag_derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
+      "git_blob": "4fc6e73a41c6d2819b9a40c3458de3d380efb10e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        262,
+        267
+      ],
+      "index_line": 80,
+      "intake_path": "experiments/z_jhc/dag_derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
+      "git_blob": "99ce4af09b874e2a4c822ead81b293277dd06616",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "B",
+      "reader_source_id": "SRC-d296eb1ef2629a31",
+      "lines": [
+        269,
+        274
+      ],
+      "index_line": 81,
+      "intake_path": "experiments/z_jhc/dag_derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
+      "git_blob": "ccbdf4aa68501220b734651bdd18bfd2e3d9b411",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        3,
+        9
+      ],
+      "index_line": 103,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/README.md",
+      "git_blob": "2929f1274d7455f715a6928153d1738b72ddca67",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        11,
+        17
+      ],
+      "index_line": 104,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/comparison_propagation.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/comparison_propagation.md",
+      "git_blob": "799d3a8d38a1f39186c671c8dab565106d8588f6",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        19,
+        25
+      ],
+      "index_line": 105,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_11000_peel_one_form.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_11000_peel_one_form.md",
+      "git_blob": "f7cd0880bdc80d582205e8e389fd6548632ae4c3",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        27,
+        33
+      ],
+      "index_line": 106,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_12900_check_against_blind_search.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_12900_check_against_blind_search.md",
+      "git_blob": "b5f6b599142244484470fbf666ad4edd7617e97b",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        35,
+        41
+      ],
+      "index_line": 107,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_12901_sign_reversing_involution.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_12901_sign_reversing_involution.md",
+      "git_blob": "69a543974d5e6beceb2210696f063e2241782bcb",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        43,
+        49
+      ],
+      "index_line": 108,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_12902_counted_np_verifier.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_12902_counted_np_verifier.md",
+      "git_blob": "a17633cd42b4bf2ec56fc76243a6cf76412d468d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        51,
+        57
+      ],
+      "index_line": 109,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_182_rewriting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_182_rewriting.md",
+      "git_blob": "17ffa12153824cd23dda254dee42f94db1d946e7",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        59,
+        65
+      ],
+      "index_line": 110,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_183_boole_from_difference.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_183_boole_from_difference.md",
+      "git_blob": "cf4a4cf081bdb49f607f0b25f1ac7f1ea5e6ff7c",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        67,
+        73
+      ],
+      "index_line": 111,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_184_binary_coding.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_184_binary_coding.md",
+      "git_blob": "c3d186ce1c49fc2e4a70d89377186f44449dccb2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        75,
+        81
+      ],
+      "index_line": 112,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_185_circuit_counting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_185_circuit_counting.md",
+      "git_blob": "26b487433737cf5c595ccab71670df12e8626a94",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        83,
+        89
+      ],
+      "index_line": 113,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_186_word_rewriting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_186_word_rewriting.md",
+      "git_blob": "46d79ad5b0079019e4560b7a0eb79a50c098ba60",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        91,
+        97
+      ],
+      "index_line": 114,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_187_turing_rewriting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_187_turing_rewriting.md",
+      "git_blob": "56f9f70e8c5777cf292c5ac08484c411b42c347a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        99,
+        105
+      ],
+      "index_line": 115,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_188_diagonal_halting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_188_diagonal_halting.md",
+      "git_blob": "76eceb783833c714104b97e66343ce9e808bb006",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        107,
+        113
+      ],
+      "index_line": 116,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_189_authorization_boundary.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_189_authorization_boundary.md",
+      "git_blob": "78530a7638c6827a1d4097d36692cae288b9194e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        115,
+        121
+      ],
+      "index_line": 117,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_190_authorization_machines.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_190_authorization_machines.md",
+      "git_blob": "c88514795409481cb355ca4749d0cf50faa3ace8",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        123,
+        129
+      ],
+      "index_line": 118,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_191_poly_time_classes.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_191_poly_time_classes.md",
+      "git_blob": "bddaeeddfae2c0d8c3d4d94b2eb312e1d53a25e0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        131,
+        137
+      ],
+      "index_line": 119,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_192_tag_colouring.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_192_tag_colouring.md",
+      "git_blob": "218bfc463998df5730b31ed087e2fb9ea49fd581",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        139,
+        145
+      ],
+      "index_line": 120,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_193_signed_sum_count.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_193_signed_sum_count.md",
+      "git_blob": "f0aed4af17881d3e70ee28a8e0101c119b76c7f1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        147,
+        153
+      ],
+      "index_line": 121,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_194_fault_tolerance_recurrences.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_194_fault_tolerance_recurrences.md",
+      "git_blob": "10c10e0513289f0bf22b0a084a255d9acbb970dc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        155,
+        161
+      ],
+      "index_line": 122,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+      "git_blob": "55f5ca949bf7055ab4f8824abab922136f7b86e1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        163,
+        169
+      ],
+      "index_line": 123,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
+      "git_blob": "f70ccb11d6fc337928357b89aa4204bcd39cafde",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        171,
+        177
+      ],
+      "index_line": 124,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+      "git_blob": "66a2a669d70e16ae800aa5d1702eb636a37be029",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        179,
+        185
+      ],
+      "index_line": 125,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "git_blob": "a8df1f4bd795a8df4271573c7f027776ef3a1f22",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        187,
+        193
+      ],
+      "index_line": 126,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44979_local_replacement_obstructions.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
+      "git_blob": "ead7fe56eb7a3da1555b5b6c2836af90f1f337d4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        195,
+        201
+      ],
+      "index_line": 127,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
+      "git_blob": "f1399fcadd779b970f1a7ee0d1f16e6cd397376f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        203,
+        209
+      ],
+      "index_line": 128,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44981_cost_model_independence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44981_cost_model_independence.md",
+      "git_blob": "fac0683d9d6b577c6ce687c0c7c1704d6ffc9e56",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        211,
+        217
+      ],
+      "index_line": 129,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+      "git_blob": "daaef87d0273e73648442aa327abb06c2f15104f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        219,
+        225
+      ],
+      "index_line": 130,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+      "git_blob": "a1186ea7fb814af3a9cef63331d10f931b7b6d11",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        227,
+        233
+      ],
+      "index_line": 131,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
+      "git_blob": "1292c0468d0bb9834864c3da4581b318c2ca1a00",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        235,
+        241
+      ],
+      "index_line": 132,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
+      "git_blob": "05d75866372df1b00d6d017640690c645c93a94c",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        243,
+        249
+      ],
+      "index_line": 133,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44986_linear_machine_compiler.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
+      "git_blob": "7bbae6a5294559f3ecaf9c63b2f4b4002c9b3596",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        251,
+        257
+      ],
+      "index_line": 134,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44987_oracle_tape_bgs.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
+      "git_blob": "92583b872b804aecca454f543929768f87812de2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        259,
+        265
+      ],
+      "index_line": 135,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+      "git_blob": "57273174442a2b445c70ae24f3ed1ed41da8eeed",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        267,
+        273
+      ],
+      "index_line": 136,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44989_explicit_expander_family.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
+      "git_blob": "11695d066b9b290a0222d56425e12c3064415535",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        275,
+        281
+      ],
+      "index_line": 137,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "git_blob": "dc308c7f7ef8aa4638157fd821cfc504380afcbc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        283,
+        289
+      ],
+      "index_line": 138,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "git_blob": "0ec71962c1b16f09f7f1caf608fca87196fa9542",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        291,
+        297
+      ],
+      "index_line": 139,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/der_44992_boundary_projection_bridge.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
+      "git_blob": "c2268cf130dba6343ad50bee4a13e294b5bbb124",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        299,
+        305
+      ],
+      "index_line": 140,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/genesis_to_universal_computation.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/genesis_to_universal_computation.md",
+      "git_blob": "f258cde361512cd3027238f50b871c01eb9819cf",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        307,
+        313
+      ],
+      "index_line": 141,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "git_blob": "2d923fcf6886b7e5731297849f9f06e6bea61988",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        315,
+        321
+      ],
+      "index_line": 142,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/quantum_computation_self_obstruction.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+      "git_blob": "d5be830a71b92d74db1c5062f6eeff1dd9f29460",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        323,
+        329
+      ],
+      "index_line": 143,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1283_comp_c1_first_separation_replay.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1283_comp_c1_first_separation_replay.md",
+      "git_blob": "d6bf2bd28802815bdf0e8ed0f31ed632cf2f39dc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        331,
+        337
+      ],
+      "index_line": 144,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1284_comp_c1_canonical_separated_alphabet.md",
+      "git_blob": "a869ed8a160c62de391c4244225e43de1dbab459",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        339,
+        345
+      ],
+      "index_line": 145,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1285_comp_c1_identity_convention_input.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1285_comp_c1_identity_convention_input.md",
+      "git_blob": "31b063e0804917c9e1f764dc473fff08a85b4a2c",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        347,
+        353
+      ],
+      "index_line": 146,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1286_comp_c2_word_rewriting.md",
+      "git_blob": "7b2018ec971a2a2c83764bb399c718485946de6a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        355,
+        361
+      ],
+      "index_line": 147,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1287_comp_c2_letter_rename_commutes.md",
+      "git_blob": "591094fbfe13e6b2d94a1140e4eac46e87d79e9f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        363,
+        369
+      ],
+      "index_line": 148,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1288_comp_c2_one_hole_contexts.md",
+      "git_blob": "9c631f690985ca3cdc2d321986f53f5697147250",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        371,
+        377
+      ],
+      "index_line": 149,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1289_comp_c2_context_counts_checked.md",
+      "git_blob": "490fdf05f438f362a63a9c1cb59a8ccc01b86cb2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        379,
+        385
+      ],
+      "index_line": 150,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md",
+      "git_blob": "7413e62fe92cad8e755aff0794bb3542347a4e0a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        387,
+        393
+      ],
+      "index_line": 151,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1291_comp_c3_bounded_reach_decidable.md",
+      "git_blob": "474199a4611b618fa1a404834adcaeb923acf9d5",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        395,
+        401
+      ],
+      "index_line": 152,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1292_comp_c3_verdict_sound.md",
+      "git_blob": "49bbc3d5000ab2d28a5e286d49d60eeb087c86ef",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        403,
+        409
+      ],
+      "index_line": 153,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1293_comp_c3_context_decision_partial.md",
+      "git_blob": "922c3f8a7373604a40e8c4705c85e64959cb07b1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        411,
+        417
+      ],
+      "index_line": 154,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1294_comp_c3_runner_needs_blanks.md",
+      "git_blob": "624a1fe9520681dd803d372435ad2aed5645e938",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        419,
+        425
+      ],
+      "index_line": 155,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md",
+      "git_blob": "4c3f9af083322df18842b4f6e15ac6e874cd6dce",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        427,
+        433
+      ],
+      "index_line": 156,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1296_comp_c4_stepe_uncapped.md",
+      "git_blob": "226e1bc43a093512c73bdf6576672af8aa60ec72",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        435,
+        441
+      ],
+      "index_line": 157,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1297_comp_c4_unbounded_supply_import.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1297_comp_c4_unbounded_supply_import.md",
+      "git_blob": "6bc78c967257dcdef67bc02a6f60d7fbac6027eb",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        443,
+        449
+      ],
+      "index_line": 158,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1298_comp_c4_supply_growth.md",
+      "git_blob": "4c4eb34e92fc49c564dac40be1b0d80b0c429b42",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        451,
+        457
+      ],
+      "index_line": 159,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1299_comp_c5_tm0_step_simulation.md",
+      "git_blob": "ccfc981f4d3d0023e3991198012ced8735a834d2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        459,
+        465
+      ],
+      "index_line": 160,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1300_comp_c5_closures_halting.md",
+      "git_blob": "a0a6eea2c3cd929b43a9b2ef3b9209150d524c73",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        467,
+        473
+      ],
+      "index_line": 161,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1301_comp_c5_mark_budget_rule_list.md",
+      "git_blob": "ca7dc821091237ede66d987a6488e50b389defef",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        475,
+        481
+      ],
+      "index_line": 162,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md",
+      "git_blob": "05a76b3995305761d1c542d0f969b9c9e186cb81",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        483,
+        489
+      ],
+      "index_line": 163,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+      "git_blob": "d514d72872b8de58ed85286b4e0aa3f9ffff51cd",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        491,
+        497
+      ],
+      "index_line": 164,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
+      "git_blob": "b1f52d711d979c61102e9839412a608a823cf956",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        499,
+        505
+      ],
+      "index_line": 165,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "git_blob": "d3b3f1a7d618f58ab3ef479ca6417bafbf2445b8",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        507,
+        513
+      ],
+      "index_line": 166,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
+      "git_blob": "57624835c11896c1b58894dc0ca8ba4929e1465e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        515,
+        521
+      ],
+      "index_line": 167,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md",
+      "git_blob": "fb9cc9254d8b8ec2b2d104dae5ffe65f2835e497",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        523,
+        529
+      ],
+      "index_line": 168,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "git_blob": "bf3433082db8d47b485c633cfc3c516677e16368",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "C",
+      "reader_source_id": "SRC-7e7f485559a014f8",
+      "lines": [
+        531,
+        537
+      ],
+      "index_line": 169,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "git_blob": "f0099df631f86b4bf9cffc53d47c72baafaf23e3",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        3,
+        9
+      ],
+      "index_line": 170,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "git_blob": "8dbd31e4028be3389e4d547dcac9e103fa72d203",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        11,
+        17
+      ],
+      "index_line": 171,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md",
+      "git_blob": "cb93898fedc61a1637bb8c6ebfcd9d0e9cf045c0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        19,
+        25
+      ],
+      "index_line": 172,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+      "git_blob": "42ee3ee32c328e1e943e5ecb92477706ea2d6e47",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        27,
+        33
+      ],
+      "index_line": 173,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md",
+      "git_blob": "175bda4579cdea102e4150c44e375a8ad0f73e2b",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        35,
+        41
+      ],
+      "index_line": 174,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+      "git_blob": "110f49bba5e8d0456c61d3a0e1b24eb27e7bcb29",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        43,
+        49
+      ],
+      "index_line": 175,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+      "git_blob": "3cf76a90c689be845dd1c5987508fea3c73fb7db",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        51,
+        57
+      ],
+      "index_line": 176,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "git_blob": "c4e2b279f308e038554b68af280d41b4bb538e93",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        59,
+        65
+      ],
+      "index_line": 177,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+      "git_blob": "106b1018642b365dc64d55a764c7756540274918",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        67,
+        73
+      ],
+      "index_line": 178,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+      "git_blob": "bf1c94be6f54a644d3f65ca650f5d0c2bfdd8adc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        75,
+        81
+      ],
+      "index_line": 179,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "git_blob": "3d2b9bf5d963e9a7fa84c908a24890b9f58f5313",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        83,
+        89
+      ],
+      "index_line": 180,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+      "git_blob": "019a03dc07f497738bdb23c0fd5e19bb59f0317d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        91,
+        97
+      ],
+      "index_line": 181,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "git_blob": "ecccc3bff51cbdaf30a821249f50dcb2e29b3feb",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        99,
+        105
+      ],
+      "index_line": 182,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "git_blob": "81ad62c9ae16d9a3abb9c405a2fdedc69d722f82",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        107,
+        113
+      ],
+      "index_line": 183,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "git_blob": "12af0b15fd1a64f82a1aed1a0fd5a660d94edd3b",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        115,
+        121
+      ],
+      "index_line": 184,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+      "git_blob": "6fbb735fc6bc9abd4483f5065e4283721fd3b3fc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        123,
+        129
+      ],
+      "index_line": 185,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+      "git_blob": "d7306c4d1d50ef20edbb153575e46f63c329b335",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        131,
+        137
+      ],
+      "index_line": 186,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+      "git_blob": "df5812aca278623a61392d8176735ed2191fda1d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        139,
+        145
+      ],
+      "index_line": 187,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "git_blob": "ef872056acf69b3f713eea6b66850900b9dce163",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        147,
+        153
+      ],
+      "index_line": 188,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+      "git_blob": "63de4736bcd18528a1ccd2e9a8cc6e8c493b6dd2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        155,
+        161
+      ],
+      "index_line": 189,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+      "git_blob": "20901402c47541bf4146c7378e7fb17b14a90f40",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        163,
+        169
+      ],
+      "index_line": 190,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "git_blob": "40b7f3bfa05bbb9f500aeb6ca512a8bee44da44d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        171,
+        177
+      ],
+      "index_line": 191,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "git_blob": "52125e164ed5e941f6012ceb9bb1349a4bda8e1f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        179,
+        185
+      ],
+      "index_line": 192,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "git_blob": "99d40a39be20ccae7107bde89c787bb4a6a8c87d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        187,
+        193
+      ],
+      "index_line": 193,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+      "git_blob": "bc13b740bfb865e1222c6bcf336b9afd3dc4d63c",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        195,
+        201
+      ],
+      "index_line": 194,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+      "git_blob": "972517a59398f27a68d08da88bfe5cb1f80f3a76",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        203,
+        209
+      ],
+      "index_line": 195,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+      "git_blob": "91b2c05faf571cd097bfb44b6dc781a72c3b5a69",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        211,
+        217
+      ],
+      "index_line": 196,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "git_blob": "2c6333f540859d8065e70a0c735ae4dece5d0adc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        219,
+        225
+      ],
+      "index_line": 197,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+      "git_blob": "4b03046529722edba2aaa184256c7ad8486d8d3a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        227,
+        233
+      ],
+      "index_line": 198,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+      "git_blob": "2c16ab9b9aa5d53a875e462196e869ba918d8fc1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        235,
+        241
+      ],
+      "index_line": 199,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+      "git_blob": "f7945a30f44f358c9344f041894d5d9702c78ca2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        243,
+        249
+      ],
+      "index_line": 200,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+      "git_blob": "0aa874097fc9b79a661fcf505315962e54bdba69",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        251,
+        257
+      ],
+      "index_line": 201,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+      "git_blob": "c3c8a98735cf79a94a34fba09511614939152ac5",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        259,
+        265
+      ],
+      "index_line": 202,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+      "git_blob": "367cd6673e2c8ccc20baa749cf259316813af723",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        267,
+        273
+      ],
+      "index_line": 203,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+      "git_blob": "7c53bc477b722bcc8bfb0b5620a8f9f702892187",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        275,
+        281
+      ],
+      "index_line": 204,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+      "git_blob": "b715dba52633a8a8bba3efaba1fa5011b8f94a71",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        283,
+        289
+      ],
+      "index_line": 205,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+      "git_blob": "4ed735ac6983d5af899bf643f0d522fca2b831d9",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        291,
+        297
+      ],
+      "index_line": 206,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+      "git_blob": "350d646deacf12dfaa7eccae54deaca01c4205e5",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        299,
+        305
+      ],
+      "index_line": 207,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+      "git_blob": "b900a44e9ee608aa4dae45c0567acaba59dd6781",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        307,
+        313
+      ],
+      "index_line": 208,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+      "git_blob": "c6431a4a4f2dd501722572be69d919c9898a424d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        315,
+        321
+      ],
+      "index_line": 209,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+      "git_blob": "a902a0c00b751124a963b6e26cbe70f2e81e60c1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        323,
+        329
+      ],
+      "index_line": 210,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+      "git_blob": "875821e629c3d616dbcc776ca256f6882f4ae6ec",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        331,
+        337
+      ],
+      "index_line": 211,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+      "git_blob": "b65968e881d84a4c2af21ea02181adf7378bc7b3",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        339,
+        345
+      ],
+      "index_line": 212,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+      "git_blob": "4283e25096a34962b3f9d37fca7b3c823a5de13a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        347,
+        353
+      ],
+      "index_line": 213,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+      "git_blob": "baf1fe771a3445be7ac6aff90647d8285352faeb",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        355,
+        361
+      ],
+      "index_line": 214,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+      "git_blob": "85a3a7fadef88e853ec862645af81a0f49625204",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        363,
+        369
+      ],
+      "index_line": 215,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+      "git_blob": "c75183b2581091d3909542a61813c1fcb5e4f8c4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        371,
+        377
+      ],
+      "index_line": 216,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+      "git_blob": "9e0e3833de26e2356beb1294662e459632ab524f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        379,
+        385
+      ],
+      "index_line": 217,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1358_authf_logical_externality.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+      "git_blob": "ae6f92ed01f2e5b5db0e180b325f6258816005d4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        387,
+        393
+      ],
+      "index_line": 218,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+      "git_blob": "bd3efdfc4db51f2044048a71b3c893e99abd32f4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        395,
+        401
+      ],
+      "index_line": 219,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+      "git_blob": "fde4ae7323c5a3be8f3719248ad1d09af1755c9c",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        403,
+        409
+      ],
+      "index_line": 220,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+      "git_blob": "4696a94910be0cc23c82b12adf0ccaed23dfebb1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        411,
+        417
+      ],
+      "index_line": 221,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+      "git_blob": "455ee7d1206a5f24e0936e94e44392a95b5f1a05",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        419,
+        425
+      ],
+      "index_line": 222,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+      "git_blob": "e40b03268cb1fb62a919fb3e0d181bc868fc57cd",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        427,
+        433
+      ],
+      "index_line": 223,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+      "git_blob": "15a49aefa2f1091037dde8cd101f05b2e62d917e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        435,
+        441
+      ],
+      "index_line": 224,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2601_comp_utm_conditional_route.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md",
+      "git_blob": "335f4f9b7aec60259691dee0b1f73a5118d280ad",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        443,
+        449
+      ],
+      "index_line": 225,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2602_comp_cost_model_import.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md",
+      "git_blob": "31327fa7c1d94b3744de85c3c206a9ce169822c1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        451,
+        457
+      ],
+      "index_line": 226,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2603_comp_p_definition.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2603_comp_p_definition.md",
+      "git_blob": "aa71ac875ce9fd534402d5f5af9738f6ac491896",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        459,
+        465
+      ],
+      "index_line": 227,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md",
+      "git_blob": "f7415b68588374ae313120c64073aef57d177da3",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        467,
+        473
+      ],
+      "index_line": 228,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md",
+      "git_blob": "b42869a968a2f033649e9470fa1e83ca229c4380",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        475,
+        481
+      ],
+      "index_line": 229,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2606_comp_cook_levin_import.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md",
+      "git_blob": "eba4c07aec2a7e46c1a0922ea7aec5502d51a34d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        483,
+        489
+      ],
+      "index_line": 230,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2607_comp_p_vs_np_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md",
+      "git_blob": "e4ea35f47452aa80ebc1802c9a845d282502a03e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        491,
+        497
+      ],
+      "index_line": 231,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md",
+      "git_blob": "9f89c83d0f51869e0c7f336764fc4d023cf18140",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        499,
+        505
+      ],
+      "index_line": 232,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md",
+      "git_blob": "f097e7c3f448675d89a06d031ee3a06ad644cbc2",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        507,
+        513
+      ],
+      "index_line": 233,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md",
+      "git_blob": "fe3056af3aa740dc5e0cf60fb115a0da2381834d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        515,
+        521
+      ],
+      "index_line": 234,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2615_qc_gate_error_budget.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md",
+      "git_blob": "7441b45b0179d3760b4fe173bf25afd7c308c96f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        523,
+        529
+      ],
+      "index_line": 235,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md",
+      "git_blob": "ec18b6c88924c05ccd4da3710cf249e500a0b2f9",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "D",
+      "reader_source_id": "SRC-4b3ad22d20448eec",
+      "lines": [
+        531,
+        537
+      ],
+      "index_line": 236,
+      "intake_path": "experiments/z_jhc/dag_derivations/29_computation/tfq_2617_qc_np_bqp_relation_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/29_computation/tfq_2617_qc_np_bqp_relation_open.md",
+      "git_blob": "66544a6f2b8f7339205772f03e6893bc1edc9603",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        3,
+        9
+      ],
+      "index_line": 1,
+      "intake_path": "experiments/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/README.md",
+      "git_blob": "0940a22df2b22232603129552f4fb2282ed515ad",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        11,
+        17
+      ],
+      "index_line": 2,
+      "intake_path": "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
+      "revision": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "canonical_path": "experiments/z_jhc/chatgpt_vs_jeremy_what_is_a_computation.md",
+      "git_blob": "c55ccccdfbb69686bf7ef9ea6f8eab3e14b6a592",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        19,
+        25
+      ],
+      "index_line": 3,
+      "intake_path": "experiments/z_jhc/classical_computation_definitions.md",
+      "revision": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "canonical_path": "experiments/z_jhc/classical_computation_definitions.md",
+      "git_blob": "e14a62797671206f60f43f4e68536ec9fb158880",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        27,
+        33
+      ],
+      "index_line": 82,
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1017_fq_busch_effect_frame.md",
+      "git_blob": "d310765f6729d6181c29db66f7680d3ce1019aa0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        35,
+        41
+      ],
+      "index_line": 83,
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1036_gp_gap_exact_duality.md",
+      "git_blob": "8b9d9a8d65f4c45cb63aa2739152eb0efa1df294",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        43,
+        49
+      ],
+      "index_line": 84,
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1041_ds_qm206_boundary_synthesis.md",
+      "git_blob": "a67432c44c7f953d98f576f880c971f4d73e9efa",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        51,
+        57
+      ],
+      "index_line": 85,
+      "intake_path": "experiments/z_jhc/dag_derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/16_finite_qm_structure/tfq_1042_ds_qm207_211_five_import_cascade.md",
+      "git_blob": "65bb1b46955e41809757d5b5c511d21a6f20785e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        59,
+        65
+      ],
+      "index_line": 86,
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md",
+      "git_blob": "b4db80c5b06e5a9bde82480b8b31340beb1dfbb8",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        67,
+        73
+      ],
+      "index_line": 87,
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md",
+      "git_blob": "54a0fb4098e6226b7ad12491b46fd54c992ecc4e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        75,
+        81
+      ],
+      "index_line": 88,
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1194_fsp_gin_equal_weight_pairing.md",
+      "git_blob": "a463ba29395841bf70ea808d798217d77f7a36c4",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        83,
+        89
+      ],
+      "index_line": 89,
+      "intake_path": "experiments/z_jhc/dag_derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md",
+      "git_blob": "96e5afb4ce0864fe0bf9c143c3b0821b88b471f0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        91,
+        97
+      ],
+      "index_line": 90,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/README.md",
+      "git_blob": "37f727b6bf8ffef41e21a17391ad8560f6678232",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        99,
+        105
+      ],
+      "index_line": 91,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1143_maj_trichotomy_elimination_decision.md",
+      "git_blob": "4669d1f688777e298a45115eb7c5d8e1ab8b8669",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        107,
+        113
+      ],
+      "index_line": 92,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md",
+      "git_blob": "f25f853286f728a8b7160a36d64c992346561c5d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        115,
+        121
+      ],
+      "index_line": 93,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1146_maj_lggr_torus_instance.md",
+      "git_blob": "efab3d74142876c93a14cd6ba660626f351d8a97",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        123,
+        129
+      ],
+      "index_line": 94,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md",
+      "git_blob": "6cd2dc6b68c9dd784134ec3f75a877f46c67a856",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        131,
+        137
+      ],
+      "index_line": 95,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1155_maj_torus_3x4_coset_weights.md",
+      "git_blob": "2732d8f28c73fd6263f57a89b65908792022643f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        139,
+        145
+      ],
+      "index_line": 96,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1159_maj_capped_coset_search.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md",
+      "git_blob": "64e63fb0eab9bc4a017f09b8ea37cdf6f7be40a0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        147,
+        153
+      ],
+      "index_line": 97,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1160_maj_torus_6x6_benchmark.md",
+      "git_blob": "677549ba2a75e627db8bdb537ec3a73bca52c559",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        155,
+        161
+      ],
+      "index_line": 98,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md",
+      "git_blob": "bd2d069291d3cc2e529df0ce56bf4c489b898b86",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        163,
+        169
+      ],
+      "index_line": 99,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md",
+      "git_blob": "2cb0f2845e726231ba6023a5a4a829871a5b4ced",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        171,
+        177
+      ],
+      "index_line": 100,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1171_maj_ising_braid_exact_open.md",
+      "git_blob": "baec861f411a0d9db7d343101a6b8526f37c1ced",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        179,
+        185
+      ],
+      "index_line": 101,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md",
+      "git_blob": "d9ef964d942255d50ad7ee1fcada6570a548b68d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        187,
+        193
+      ],
+      "index_line": 102,
+      "intake_path": "experiments/z_jhc/dag_derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md",
+      "git_blob": "d663bbeb207f52db0f677d6bee45c91596f7ce43",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        195,
+        201
+      ],
+      "index_line": 237,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2505_ops_noisy_pr_ncf.md",
+      "git_blob": "89625be23471c3e05f7ef1439c1106f9627ffd3e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        203,
+        209
+      ],
+      "index_line": 238,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md",
+      "git_blob": "36d86606be5b7d010d8b0ca9e27754e51aaa6873",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        211,
+        217
+      ],
+      "index_line": 239,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2511_ops_parity_cycle_descent_ncf.md",
+      "git_blob": "c92eeb3b3c2828ac5f59d67941c66391f551085d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        219,
+        225
+      ],
+      "index_line": 240,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2515_ops_vorobev_path_instance.md",
+      "git_blob": "4bd94b52475a159342bba74988b711cd091470d1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        227,
+        233
+      ],
+      "index_line": 241,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2516_ops_test_482_repair.md",
+      "git_blob": "03ae67f13fc781f1990f049d482b252f1de8e5e9",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        235,
+        241
+      ],
+      "index_line": 242,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md",
+      "git_blob": "e9944914b1e16eaafa07498ffce49342ef27b003",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        243,
+        249
+      ],
+      "index_line": 243,
+      "intake_path": "experiments/z_jhc/dag_derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md",
+      "git_blob": "a28c07a14e3a69faa4fa8d7c3f145c956b65b89d",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        251,
+        257
+      ],
+      "index_line": 244,
+      "intake_path": "experiments/z_jhc/dag_derivations/cw_migration/source/documentation/experiments/ranking.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/cw_migration/source/documentation/experiments/ranking.md",
+      "git_blob": "eda26b6b92d59c2a84032f0e2d013c9d02fce184",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        259,
+        265
+      ],
+      "index_line": 245,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/agent4_grade_one_remainder/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+      "git_blob": "7ad84634ecc3db5c97d2b976c0607e6b1fee401f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        267,
+        273
+      ],
+      "index_line": 246,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REPORT.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
+      "git_blob": "65c3a226f212c7e7c84135093bc418f1f216f426",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        275,
+        281
+      ],
+      "index_line": 247,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/computation_2026-11-11/REVIEW_LEDGER.md",
+      "git_blob": "f12bec1641361f5e4d7091e7903c77f6e42b5785",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        283,
+        289
+      ],
+      "index_line": 248,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/grade2_agent3/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/grade2_agent3/README.md",
+      "git_blob": "e32b726068c39e69fca5dcdcff43720230f36ee9",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        291,
+        297
+      ],
+      "index_line": 249,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/grade_one_agent_4/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/grade_one_agent_4/README.md",
+      "git_blob": "23cb3ee838261dad3e8220ad00b90a89c800269a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        299,
+        305
+      ],
+      "index_line": 250,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_10_contracts_types_solvers_s10_part_01.md",
+      "git_blob": "0ab2e22db25a7ed7900f817385dfc71dc8e1ab58",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        307,
+        313
+      ],
+      "index_line": 251,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/computation.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/tfqm/computation.md",
+      "git_blob": "8387063627baa5a331a05269a0761eb4868eaa9b",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        315,
+        321
+      ],
+      "index_line": 252,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/computation_authorization.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/tfqm/computation_authorization.md",
+      "git_blob": "fdc06ad6e06d3e6793226327d342fc48b14ac463",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        323,
+        329
+      ],
+      "index_line": 253,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/computation_viability.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/tfqm/computation_viability.md",
+      "git_blob": "16d53a96922ad141d6cf76aa01360f197033febd",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        331,
+        337
+      ],
+      "index_line": 254,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm/everett_proof_sources.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/tfqm/everett_proof_sources.md",
+      "git_blob": "3c41c18bccb6d005d5ad01858a969859ac8c8c15",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        339,
+        345
+      ],
+      "index_line": 255,
+      "intake_path": "experiments/z_jhc/dag_derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
+      "git_blob": "12ee9fc198be65421656f80bf60cb0c7dd16426e",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        347,
+        353
+      ],
+      "index_line": 256,
+      "intake_path": "experiments/z_jhc/dag_derivations/lggr/11_archive_papers/papers/028.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/lggr/11_archive_papers/papers/028.md",
+      "git_blob": "dd95a2ce330efe774a4fb26b0b9af79663db05ad",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        355,
+        361
+      ],
+      "index_line": 257,
+      "intake_path": "experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/campaign.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_350_r7_presentation_paths/campaign.md",
+      "git_blob": "27c6bbd4249786268c5b8bc810b9ed7e14026b8c",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        363,
+        369
+      ],
+      "index_line": 258,
+      "intake_path": "experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/disjoint_interchange.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md",
+      "git_blob": "13b99f54e8ba600022239094611796d412206694",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        371,
+        377
+      ],
+      "index_line": 259,
+      "intake_path": "experiments/z_jhc/dag_derivations/owe_350_r7_presentation_paths/native_boundary.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_350_r7_presentation_paths/native_boundary.md",
+      "git_blob": "76c4ecc92ab43c786a74445a6866e0ed6cfa77a1",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        379,
+        385
+      ],
+      "index_line": 260,
+      "intake_path": "experiments/z_jhc/deepseek.md",
+      "revision": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "canonical_path": "experiments/z_jhc/deepseek.md",
+      "git_blob": "11933032067a4de52776b82bdff981f4d3ad9d71",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        387,
+        393
+      ],
+      "index_line": 261,
+      "intake_path": "experiments/z_jhc/fugu.md",
+      "revision": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "canonical_path": "experiments/z_jhc/fugu.md",
+      "git_blob": "ea1e148aaa4fecb5fad286913bddc1f98b4572c0",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        395,
+        401
+      ],
+      "index_line": 262,
+      "intake_path": "experiments/z_jhc/gemini_carbon_high.md",
+      "revision": "fa12cfefa81d5aaa00d358686b4e203f7fdab9dc",
+      "canonical_path": "experiments/z_jhc/gemini_carbon_high.md",
+      "git_blob": "1ac22ab8ba7252df58bfccdb82514c0f8111688f",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        403,
+        409
+      ],
+      "index_line": 263,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/OmegaOne.agda",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/OmegaOne.agda",
+      "git_blob": "37786a2354ff2ec9117606ae8c3ac23911c47ee9",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        411,
+        417
+      ],
+      "index_line": 264,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/README.md",
+      "git_blob": "ae63dcb8d93276ca3cf6963df0a11abf252194a7",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        419,
+        425
+      ],
+      "index_line": 265,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/TruncatedEdge.agda",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/TruncatedEdge.agda",
+      "git_blob": "e671c475a0535f0f3bd6c2693a45438eb23a6e3a",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        427,
+        433
+      ],
+      "index_line": 266,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_prompt.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/fugu_prompt.md",
+      "git_blob": "70d55fef5c1873200bc282ec28edade497826acd",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        435,
+        441
+      ],
+      "index_line": 267,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_receipt.json",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/fugu_receipt.json",
+      "git_blob": "5d24cffa908088a3328ec712e371eba696921f18",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        443,
+        449
+      ],
+      "index_line": 268,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/fugu_reply.json",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/fugu_reply.json",
+      "git_blob": "54847b85a6a757d0a9f41da6e78018a9e8c314dc",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        451,
+        457
+      ],
+      "index_line": 269,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/omega_paths.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/omega_paths.py",
+      "git_blob": "9c0995cd81b71c48450e5861d0a777d3c7104e88",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        459,
+        465
+      ],
+      "index_line": 270,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/omega_subst.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/omega_subst.py",
+      "git_blob": "0576929a980a9174a6702ce0e92013740b2e47c8",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        467,
+        473
+      ],
+      "index_line": 271,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/omegaone.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/omegaone.py",
+      "git_blob": "36027755e2e44af1ddc347262e10f3bbf412fa2c",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        475,
+        481
+      ],
+      "index_line": 272,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/replay.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/replay.py",
+      "git_blob": "c428bead7eab822daed33fa66196ebb4a9735997",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        483,
+        489
+      ],
+      "index_line": 273,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/replay_paths.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/replay_paths.py",
+      "git_blob": "625214bfe5ac871f4eb1c0c381765765192e0ce8",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        491,
+        497
+      ],
+      "index_line": 274,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/replay_paths.sha256",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/replay_paths.sha256",
+      "git_blob": "dc440dc6c8e0cfc6dccc0d5e436da178e9fec17e",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        499,
+        505
+      ],
+      "index_line": 275,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/replay_subst.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/replay_subst.py",
+      "git_blob": "1076d51b9644d167f6a7f5635f5a961dbfc76e7f",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        507,
+        513
+      ],
+      "index_line": 276,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/replay_subst.sha256",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/replay_subst.sha256",
+      "git_blob": "2c397e39e13c53334f3d6e75f83edb6167effd28",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        515,
+        521
+      ],
+      "index_line": 277,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/roundtrip.json",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/roundtrip.json",
+      "git_blob": "654c1301753dd9312eb0a74022d532823faecf36",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        523,
+        529
+      ],
+      "index_line": 278,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/subst_merge.json",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/subst_merge.json",
+      "git_blob": "b880d25f01e0e693f52b7901362505f2319eeb39",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        531,
+        537
+      ],
+      "index_line": 279,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/subst_valid.json",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/subst_valid.json",
+      "git_blob": "1f7f43fa2a8f318d0c5432bc62e1f0e37b942f27",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        539,
+        545
+      ],
+      "index_line": 280,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/codex_omega_one/support.smt2",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "apps/codex_omega_one/support.smt2",
+      "git_blob": "c629ae40211fd38bd82184a73d75f1cf2ed27335",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        547,
+        553
+      ],
+      "index_line": 281,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/CLAIM_LEDGER.md",
+      "git_blob": "e12fa25773248dc028177282145faf2ed71a54e1",
+      "resolution": "corrected_directory",
+      "published_path": "dag/derivations/CLAIM_LEDGER.md",
+      "published_git_blob": "f4e1942895795947d404d1d44a8aab3edeaa4f4f"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        555,
+        561
+      ],
+      "index_line": 282,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/README.md",
+      "git_blob": "2afee1098c06dc1b90f324f81f185eea0554f729",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        563,
+        569
+      ],
+      "index_line": 283,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/campaign.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/campaign.md",
+      "git_blob": "aecfa3edb89269af9074c6484e77eebb54943777",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        571,
+        577
+      ],
+      "index_line": 284,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/chart_gluing.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/chart_gluing.md",
+      "git_blob": "3253863dd2d1fd538144938c2ad3c76b2948a242",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        579,
+        585
+      ],
+      "index_line": 285,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md",
+      "git_blob": "75858b7997d822e6b73fc20b649a5f0b955da9fc",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        587,
+        593
+      ],
+      "index_line": 286,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/lakefile.toml",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lakefile.toml",
+      "git_blob": "87add40074db2eadf969c767fafd4adfd400f580",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        595,
+        601
+      ],
+      "index_line": 287,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/edge_without_nodes/lean.json",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
+      "git_blob": "a66326a7e01c368121b80bb2d114a5358e41aad5",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        603,
+        609
+      ],
+      "index_line": 288,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/mark_byte_positions.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "dag/derivations/owe_05_occurrence_license/mark_byte_positions.md",
+      "git_blob": "864d4a71ad2e850b5da021294f64a2d206a71c19",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        611,
+        617
+      ],
+      "index_line": 289,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/README.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/README.md",
+      "git_blob": "b50862862d17af61782fd998006c9b851ae08777",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        619,
+        625
+      ],
+      "index_line": 290,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/__init__.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/__init__.py",
+      "git_blob": "9f8c7c7eff0760d58cf54479078b93e9302fb8f2",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        627,
+        633
+      ],
+      "index_line": 291,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/__main__.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/__main__.py",
+      "git_blob": "c089d36563f98d2b240f49cf65296ebc2eff1290",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        635,
+        641
+      ],
+      "index_line": 292,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/consult.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/consult.py",
+      "git_blob": "c38a8b485f4eba6eb386db0cc2c5d7820aaeaa29",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        643,
+        649
+      ],
+      "index_line": 293,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/fugu_stream.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/fugu_stream.py",
+      "git_blob": "228785920e3e4b9f2a0a9e9d1a0e2ce75d2c4898",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        651,
+        657
+      ],
+      "index_line": 294,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/next_15_targets.md",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/next_15_targets.md",
+      "git_blob": "c2341ca4ec244d9956964163c0c7614f37a4dd02",
+      "resolution": "published_pin"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        659,
+        665
+      ],
+      "index_line": 295,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/packet.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/packet.py",
+      "git_blob": "54353ab6477b3f0f546166b5e63b861af7f3bfa7",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        667,
+        673
+      ],
+      "index_line": 296,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/pilot_gate.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/pilot_gate.py",
+      "git_blob": "087b11f4c9710e440ef2195498d681a2c3e9a648",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        675,
+        681
+      ],
+      "index_line": 297,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/providers.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/providers.py",
+      "git_blob": "b4db06521e2a7503f32b1ef8eeff3f8b129e835a",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        683,
+        689
+      ],
+      "index_line": 298,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/runner.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/runner.py",
+      "git_blob": "dbf5d4e2539b7bd26a3f88064fcc141b366a9f10",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        691,
+        697
+      ],
+      "index_line": 299,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/state.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/state.py",
+      "git_blob": "711ae7c7ca31a01fdbe959652ddea1729754eac5",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        699,
+        705
+      ],
+      "index_line": 300,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/stream_journal.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/stream_journal.py",
+      "git_blob": "694387d3f4e68693e59e316662d4a559246e05ed",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        707,
+        713
+      ],
+      "index_line": 301,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_authority.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_authority.py",
+      "git_blob": "da60557fae97c40bc1ade6759a6f379a613d35fd",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        715,
+        721
+      ],
+      "index_line": 302,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_consult.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_consult.py",
+      "git_blob": "d567bb654e3d0c568ec53e75fc53d0da901f0af0",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        723,
+        729
+      ],
+      "index_line": 303,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_fugu_stream.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_fugu_stream.py",
+      "git_blob": "16e9629c32fd82663272f04d8dbe1cfd719bebc9",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        731,
+        737
+      ],
+      "index_line": 304,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_pilot_gate.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_pilot_gate.py",
+      "git_blob": "77509f5b4a5ef0ce2ed27699223d4419403db4c5",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        739,
+        745
+      ],
+      "index_line": 305,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_runner.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_runner.py",
+      "git_blob": "9800040d36bab8c9b7501d0430e9febe9bb0956b",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        747,
+        753
+      ],
+      "index_line": 306,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_versions.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_versions.py",
+      "git_blob": "6d9f560bf59288f98ca2f201a10d20f04acbbec8",
+      "resolution": "local_directory_match"
+    },
+    {
+      "reader": "E",
+      "reader_source_id": "SRC-09e9be20479276f8",
+      "lines": [
+        755,
+        761
+      ],
+      "index_line": 307,
+      "intake_path": "experiments/z_jhc/owe_05_bundle/grade5_campaign/test_wire.py",
+      "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+      "canonical_path": "experiments/grade5_campaign/test_wire.py",
+      "git_blob": "8d553ebe84dd3c30319584d20866de35dbc07d66",
+      "resolution": "local_directory_match"
+    }
+  ]
+}

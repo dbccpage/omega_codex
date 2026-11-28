@@ -1,0 +1,195 @@
+{
+  "authority_effect": "None",
+  "source_id": "SRC-2f5f7cf7e6f67eaf",
+  "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+  "source_path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+  "title": "Projection Obstruction for Factorized States",
+  "author": "Jeremy H. Carroll",
+  "version": "6.9.26",
+  "license": "CC-BY-4.0",
+  "source_ranges": [
+    [
+      207,
+      405
+    ],
+    [
+      406,
+      555
+    ],
+    [
+      556,
+      706
+    ]
+  ],
+  "anchors": [
+    {
+      "line": 268,
+      "text": "RE3+RE5"
+    },
+    {
+      "line": 360,
+      "text": "Theorem 4.3.A"
+    },
+    {
+      "line": 386,
+      "text": "Classical control"
+    },
+    {
+      "line": 494,
+      "text": "Lemma 5.3"
+    },
+    {
+      "line": 558,
+      "text": "Theorem 5.1"
+    },
+    {
+      "line": 651,
+      "text": "Taylor"
+    }
+  ],
+  "local_terms": "Lean core Init, Nat counts and their additive margins, four-cell tables. Rust standard library and test harness.",
+  "local_sha256": {
+    "code/PairMarginals.lean": "ffe279a68e329c11c867eb29cd4ffc03cc4578be7310a2e31d2c1e4e45ce7219",
+    "code/pair_marginals.rs": "b4d169aca69e498cff7c8d6c363c11dac49089f4e115a2c8d8c0af4956b18be8"
+  },
+  "node_refs": [
+    "CMP-008",
+    "CMP-018",
+    "CMP-023"
+  ],
+  "theorem_axioms": {
+    "PairMarginals.fair_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PairMarginals.coupling_reports": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PairMarginals.equality_distinguishes": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PairMarginals.no_equality_decoder": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "rust_tests": [
+    "classical_control_has_unit_raw_defect",
+    "enumerate_every_fair_pair_table"
+  ],
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "fano_probe": {
+    "credit": "Omega Codex, Holographic Retraction Gambit, evaluated against PR 526",
+    "basis_revision": "759656e04e1d39041c62c7a1b85d7e614434380c",
+    "readings": [
+      {
+        "path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/README.md",
+        "source_id": "SRC-b6c95a551b699567",
+        "sha256": "67b13775b1d9e3107bfcd05af502dfec37c99c8ba5028e868747b97e12919c2b",
+        "line": 28,
+        "anchor": "A section can coexist with failed sign descent",
+        "finding": "Two interfaces on one six-clause patch preserve different answers. An explicit section on the deleted line coexists with a sign that varies across its legal lifts. The fixed-target decision reduction requires a polynomial reader and writer."
+      },
+      {
+        "path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/FanoRetractionProbe.lean",
+        "source_id": "SRC-8d7d6b279c801dcc",
+        "sha256": "4e8a8b13a35b0dc84d07171a527c2331a0f5f1afb888a5d1a188fcbe442bf127",
+        "line": 186,
+        "anchor": "theorem section_and_failed_sign_descent",
+        "finding": "Exhibits two valid lifts of pole zero with opposite exchange signs and invokes quotient congruence. A rotated three-patch cover gives three completions per accepted tuple."
+      },
+      {
+        "path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/check_gambit.py",
+        "source_id": "SRC-e28be241c183807e",
+        "sha256": "1679d197cc303e5cc7d810f4fb2555227212c43901533bbbdfeddcfae9b2c327",
+        "line": 47,
+        "anchor": "def wire_test",
+        "finding": "Enumerates legal interiors and measures cancellation after adjacent closure. Its deterministic random pilot tests all 64 assignments on each of 128 drawn formulas. The multiplicity law applies after the NAE split."
+      },
+      {
+        "path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/expected.json",
+        "source_id": "SRC-7ca651d90f5dfde4",
+        "sha256": "037d0a59fd1c1b69000eb31e74115a278b6c184bc6fa97210f37fbe7fff54c5d",
+        "line": 8,
+        "anchor": "\"four_patch_closure\"",
+        "finding": "The expected result specifies ordinary weight 1250, signed weight zero and correction 1250. The report also contains both boundary tables, forced marks, Walsh values and the seeded pilot outcomes."
+      },
+      {
+        "path": "experiments/computation/witnessed_difference_erasure/sources/fano_retraction_gambit/lean_audit.txt",
+        "source_id": "SRC-01c12583811d34b0",
+        "sha256": "0ccd18a4b7b6483953b6f0579855d787b30d223b6c943cc4ee2b0b28749efa0d",
+        "line": 12,
+        "anchor": "section_and_failed_sign_descent",
+        "finding": "The archived dependency listing names all 19 printed theorems. The explicit pair uses no axioms in that archived report. The quotient factorization uses Quot.sound."
+      }
+    ],
+    "direct_lean_imports": [
+      {
+        "module": "Computation.WitnessedDifferenceErasure",
+        "path": "lean4/Computation/WitnessedDifferenceErasure.lean",
+        "revision": "759656e04e1d39041c62c7a1b85d7e614434380c",
+        "sha256": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+        "matching_inventory_id": "SRC-cf154eb28b8dc874"
+      },
+      {
+        "module": "Computation.PolyTimeClasses",
+        "path": "lean4/Computation/PolyTimeClasses.lean",
+        "revision": "759656e04e1d39041c62c7a1b85d7e614434380c",
+        "sha256": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd",
+        "matching_inventory_id": null
+      },
+      {
+        "module": "LGGR.PrimitiveDifference",
+        "path": "lean4/LGGR/PrimitiveDifference.lean",
+        "revision": "759656e04e1d39041c62c7a1b85d7e614434380c",
+        "sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+        "matching_inventory_id": null
+      }
+    ],
+    "replay": {
+      "python_version": "3.14.2",
+      "expected_sha256": "037d0a59fd1c1b69000eb31e74115a278b6c184bc6fa97210f37fbe7fff54c5d",
+      "stdout_sha256": "17068aee6306e1590f221518691ba89a936870074010a87adadff5cd11a585e8",
+      "json_equal": true,
+      "archived_lean_declarations": [
+        "encoder_spec",
+        "reduces_iff_inP",
+        "universality_iff_pequalsnp",
+        "canonical_present_line",
+        "present_line_iff",
+        "all_rows_lift_iff",
+        "present_line_count",
+        "three_rotations",
+        "fixed_readout_weight",
+        "total_rotated_count",
+        "exchange_global_flip",
+        "section_and_failed_sign_descent",
+        "no_binary_exchange_factor",
+        "walsh_nae_table",
+        "wire_is_weighted_equality",
+        "crossing_residuals",
+        "crossing_and_correction",
+        "closed_cancellation",
+        "odd_fibre_survives_signs"
+      ],
+      "seeded": {
+        "clauses": 28,
+        "instances": 128,
+        "readouts_compared": 8192,
+        "satisfiable": 88,
+        "seed": 526,
+        "unsatisfiable": 40,
+        "variables": 6
+      },
+      "closure": {
+        "correction": 1250,
+        "ordinary": 1250,
+        "signed": 0
+      }
+    },
+    "lean_status": "Archived declaration audit matched against the printed names. No fresh build of the Fano Lean package."
+  }
+}

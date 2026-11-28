@@ -1,0 +1,1763 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "omega": {
+      "lean4/Computation/WitnessedDifferenceErasure.lean": {
+        "id": "SRC-cf154eb28b8dc874",
+        "sha256": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+        "lines": [
+          1,
+          668
+        ],
+        "reading": "Reads the whole marked/erased and gauge equivalences, Fano decision and count under fresh interiors, and all signed-to-monotone machinery through the clocked reduction and strict single-gadget overlap check.",
+        "card": "DER-44977",
+        "imports": [
+          "Computation.TagColouring",
+          "Computation.SATGraphGadgets"
+        ],
+        "implicit_init": true,
+        "archived_receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
+        "receipt_sha256": "39eed2cde9995b6c430c6e0bcaef88e028079771fb21e82d73e4af6a5d58480f",
+        "archived_dependencies": {
+          "choose_mark": [],
+          "drop_mark": [],
+          "forget_marks": [],
+          "mixedBit_iff": [],
+          "mixedBit_eq_nae": [],
+          "six_forces_agreement": [],
+          "six_realizes_agreement": [],
+          "boundary_iff": [],
+          "replace_in_context": [],
+          "seven_impossible": [],
+          "extension_count": [],
+          "allMixed_append": [
+            "propext"
+          ],
+          "fanoPatch_iff_six": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fanoComplete_unsat": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mergePort_eq_of_agree": [],
+          "replace_fano_in_reports": [
+            "propext",
+            "Quot.sound"
+          ],
+          "flatMap_filter_length": [
+            "propext"
+          ],
+          "allBits_add_four": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBits_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "getD_append_left": [
+            "propext"
+          ],
+          "getD_append_four": [
+            "propext",
+            "Quot.sound"
+          ],
+          "checkAllMixed_append_lt": [
+            "propext"
+          ],
+          "block_count_eq": [],
+          "sum_if_five": [
+            "propext"
+          ],
+          "filter_length_eq_of_eq": [
+            "propext"
+          ],
+          "countModels_fano_compression": [
+            "propext",
+            "Quot.sound"
+          ],
+          "xor_eq_true_iff_ne": [],
+          "marked_iff_gauge": [
+            "propext",
+            "Quot.sound"
+          ],
+          "marked_sat_iff_two_colourable": [
+            "propext",
+            "Quot.sound"
+          ],
+          "marked_sat_implies_even_closed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "negGadget_length": [
+            "propext"
+          ],
+          "negGadget_forces_opposite": [
+            "propext",
+            "Quot.sound"
+          ],
+          "negGadget_satisfied_by_lift": [
+            "propext",
+            "Quot.sound"
+          ],
+          "tripleToMonotone_length": [
+            "propext"
+          ],
+          "signedToMonotone_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "liftAssignment_lit": [],
+          "val_from_opposite": [],
+          "signed_nae_iff_monotone_mixed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "local_machine_iff_monotone_mixed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "negGadget_eq_ofFn": [
+            "propext"
+          ],
+          "negGadgetAt_distinct": [
+            "propext"
+          ],
+          "negGadgetAt_linear": [
+            "propext",
+            "Quot.sound"
+          ],
+          "negGadget_uniform_and_linear": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "lean4/Computation/DifferencePatchAlgebra.lean": {
+        "id": "SRC-b00080854e7f24f1",
+        "sha256": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+        "lines": [
+          1,
+          899
+        ],
+        "reading": "Reads the full necessity and sufficiency construction, including empty and repeated literals, fresh-wire ranges, antipodal exclusion, injective port encoding and the finite multiplicity fixtures. The general classification concludes existential boundary realizability.",
+        "card": "DER-44978",
+        "imports": [
+          "Computation.WitnessedDifferenceErasure"
+        ],
+        "implicit_init": true,
+        "archived_receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_difference_patch_algebra_verification.json",
+        "receipt_sha256": "5bd5757eb7e690f70c3c8ee5d3fde5e06fb1d34789fd09f23d235e97c47e91b5",
+        "archived_dependencies": {
+          "mixed_flip": [],
+          "allMixed_flip": [],
+          "boundaryRealized_poleFlip_invariant": [
+            "propext"
+          ],
+          "splitNae_nil": [
+            "propext",
+            "Quot.sound"
+          ],
+          "splitNae_one": [
+            "propext",
+            "Quot.sound"
+          ],
+          "splitNae_two": [
+            "propext",
+            "Quot.sound"
+          ],
+          "splitNae_three": [
+            "propext",
+            "Quot.sound"
+          ],
+          "splitNae_cons4": [
+            "propext",
+            "Quot.sound"
+          ],
+          "splitNae_mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "splitNae_vars_lt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "val_congr_lt": [],
+          "holds_nae_iff": [],
+          "holds_nae_pair_iff": [],
+          "splitNae_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "antipodalLits_maxVarLt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "litMixed_antipodalLits_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainSplits_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "decode_encodeMonoPort": [
+            "propext",
+            "Quot.sound"
+          ],
+          "vec_mem_allBits": [
+            "propext",
+            "Quot.sound"
+          ],
+          "evalFin_list": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBits_len_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "poleFlip_invariant_boundaryRealized": [
+            "propext",
+            "Quot.sound"
+          ],
+          "boundary_relation_classification": [
+            "propext",
+            "Quot.sound"
+          ],
+          "eq2NonLinear_boundary_iff": [
+            "propext"
+          ],
+          "eq2NonLinear_count": [],
+          "twoEdgeTree_boundary_iff": [
+            "propext"
+          ],
+          "twoEdgeTree_count_histogram": []
+        }
+      },
+      "lean4/Computation/WitnessedOccurrenceCost.lean": {
+        "id": "SRC-56620142dad11784",
+        "sha256": "e5feda2fd49d7ada98cece79b0f7b1b60a4c530470a117076e8c104a307452ef",
+        "lines": [
+          1,
+          589
+        ],
+        "reading": "Reads model-relative second-word erasure, the output-length countermodels and their program grammars, two-element fibers with fixed base, and the distinct complete Fano section enumeration with moving base.",
+        "card": "DER-44985",
+        "imports": [
+          "Computation.CostModelIndependence"
+        ],
+        "implicit_init": true,
+        "archived_receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
+        "receipt_sha256": "5b0da0e36f42a8c20bde2336cb313f494be8a99a0887823a8d2251514a06221b",
+        "archived_dependencies": {
+          "accepted_pair_settles_first_end": [],
+          "eraseRelSecondEnd_in_NP": [],
+          "pequalsnp_iff_second_end_erasure": [],
+          "pequalsnp_iff_paired_second_end_erasure": [],
+          "fnModel_charge_eq_output_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fnModel_inP_iff_decidablePred": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fnModel_np_iff_decidablePred": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fnModel_retains_distinct_occurrences_and_opposite_verdicts": [
+            "propext",
+            "Quot.sound"
+          ],
+          "oOutLenModel_charge_eq_output_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "querySameLen_single_query_on_supplied_second_end": [
+            "propext",
+            "Quot.sound"
+          ],
+          "searchLang_in_NP_outLen": [
+            "propext",
+            "Quot.sound"
+          ],
+          "no_oprog_decides_diag_outLen": [
+            "propext",
+            "Quot.sound"
+          ],
+          "searchLang_not_in_P_diag_outLen": [
+            "propext",
+            "Quot.sound"
+          ],
+          "diag_outLen_not_PEqualsNP": [
+            "propext",
+            "Quot.sound"
+          ],
+          "grammar_vs_output_length_charge_separation": [
+            "propext",
+            "Quot.sound"
+          ],
+          "section_exists_on_shared_first_end": [],
+          "no_section_on_two_fibre_respects_swap": [],
+          "no_section_respects_swap": [],
+          "no_section_fixed_by_swap": [],
+          "shared_first_end_two_targets": [],
+          "fano_two_witness_shared_first_end": [],
+          "fano_boundary_projection_equivariant_sections": []
+        }
+      },
+      "lean4/Computation/LinearMachineCompiler.lean": {
+        "id": "SRC-4f44138f798ddaf4",
+        "sha256": "ee6115cb0c98377da41e78c64851cf686bd3eb5161c353de9eaafc9c96e443d5",
+        "lines": [
+          1,
+          713
+        ],
+        "reading": "Reads the entire distinct-variable signed CNF translation, suffix flags, relative decoding, occurrence-copy length and strict linearity, bounded time layers and final equisatisfiability and size theorem. Two flag lifts on x OR x test the scope of the copy-chain uniqueness.",
+        "card": "DER-44986",
+        "imports": [
+          "Computation.ParsimoniousPatchAlgebra",
+          "Computation.SATGraphGadgets"
+        ],
+        "implicit_init": true,
+        "archived_receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
+        "receipt_sha256": "ef41d8e316fec95d1fc701eb686c1f5dc74421074bf8545630673cd2da1fbaa8",
+        "archived_dependencies": {
+          "mem_allFinLinVars": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allFinLinVars_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "refEqClauses_distinct": [
+            "propext"
+          ],
+          "refEqClauses_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainDistinct_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainDistinct_distinct": [
+            "propext",
+            "Quot.sound"
+          ],
+          "topClauseDistinct_distinct": [
+            "propext",
+            "Quot.sound"
+          ],
+          "le_maxClauseLen": [
+            "propext"
+          ],
+          "cnfToDistinctSigned_distinct": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sum_finRange_clause_len": [
+            "propext",
+            "Quot.sound"
+          ],
+          "flatMap_length_sum": [
+            "propext"
+          ],
+          "cnfToDistinctSigned_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "evalSignedLit_eq_val": [],
+          "mixedBit_or_gate": [],
+          "mixedBit_prop_bit": [],
+          "cnfToDistinctSigned_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "compileLinear_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "cnfToLinearMonotone_strictlyLinear": [
+            "propext",
+            "Quot.sound"
+          ],
+          "cnfToLinearMonotone_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "cnfToLinearMonotone_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allBoundedTableauVars": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBoundedTableauVars_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "append_models_local": [
+            "propext",
+            "Quot.sound"
+          ],
+          "flatMap_models_local": [
+            "propext",
+            "Quot.sound"
+          ],
+          "boundedFormula_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "boundedFormula_size": [
+            "propext",
+            "Quot.sound"
+          ],
+          "local_machine_to_strictly_linear_monotone": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "external_credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "external": {
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Brute.lean": {
+        "id": "SRC-de5c6fcfb9e12529",
+        "sha256": "a813766149e9cce91eeeb2d7c011fd7fc18c7781d2fa1bfc4471ef477d2844d7",
+        "lines": [
+          1,
+          71
+        ],
+        "reading": "Pairs y below 2^n with its n low digits using Nat.ofBits as inverse. Exhaustive counting is complete when the pad covers 2^n assignments.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Brute.lean",
+        "git_blob": "312618608c1e645ee14eb5f33d3f55dbd6647a2f",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Batteries.Data.Nat.Lemmas",
+            "target": "batteries@4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
+          },
+          {
+            "line": 11,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Decode",
+            "target": "SRC-d713ab5b6bce02dc"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Cert.lean": {
+        "id": "SRC-8bcdbc25f7f50807",
+        "sha256": "7989efe1490a510fb1bf406ce76fe242725a18f350f3da860d1105deb35e4706",
+        "lines": [
+          1,
+          104
+        ],
+        "reading": "Builds polynomial-time certificates in the padded representation for a walk round, the capped fold, decoding, the leaf formula and bounded brute force.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Cert.lean",
+        "git_blob": "8c1960aefd11bea328ddda03c379c5411747fa66",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.CertA",
+            "target": "SRC-406707e272d0a641"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "PaddedDescent.F.CertNet",
+            "target": "SRC-b929c92a7ea85cc3"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "PaddedDescent.Col.CertG",
+            "target": "SRC-e195b3c79a002bf4"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "PaddedDescent.F.CertSide",
+            "target": "SRC-91272032f8228a8c"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "PaddedDescent.F.CertGrid",
+            "target": "SRC-90971801e94ce332"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "PaddedDescent.F.CertMark",
+            "target": "SRC-6e51267e6115d2fd"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Defs.lean": {
+        "id": "SRC-b56a3ed1bac33951",
+        "sha256": "9bd8b3c09f93394dd7b42e0dd50d8dd701c841664f8560b95803fff868229c38",
+        "lines": [
+          1,
+          84
+        ],
+        "reading": "Defines the summing walk, its reset on an oversized state, side-unit deduplication, the truncated brute count, doubling machine and stack length expression.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Defs.lean",
+        "git_blob": "75ba6a61333a4f3ee3c3578578573483976b6d05",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSat.Defs",
+            "target": "SRC-d25af8e053f50935"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.Prog",
+            "target": "SRC-164ed649607b7a76"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "PaddedDescent.Reduce",
+            "target": "SRC-208ea91380fe9cf6"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Interfaces.lean": {
+        "id": "SRC-9a5b519d3ee2f097",
+        "sha256": "245db957ed966c3fd79bb5f2ccba7618b54198d68588125960ceced4e60dd62d",
+        "lines": [
+          1,
+          98
+        ],
+        "reading": "Defines propositions for the tree, stack, rounds, pad sufficiency and finite-alphabet host, with quantitative premises explicit. The declarations here assert no theorem.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Interfaces.lean",
+        "git_blob": "033331c239f959d6967ec1f8545644e1ab502c6a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatStatement",
+            "target": "SRC-2fa515663e2975cb"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ThreeSatRateStatement",
+            "target": "SRC-82e0a82fba0b2a78"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "CountKSatRate.Defs",
+            "target": "SRC-b56a3ed1bac33951"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.Interfaces",
+            "target": "SRC-c6de9ab31af9f875"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Leaf.lean": {
+        "id": "SRC-1539992ff452a11a",
+        "sha256": "c3b8c760a717a3c0c57f095b6014b7143435b43d5efef657a516ece4dc23ebb4",
+        "lines": [
+          1,
+          92
+        ],
+        "reading": "With tautologies or unit side clauses, filtering to distinct units preserves satisfaction assignment by assignment on all n variables and adds at most two occurrence clauses per variable.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Leaf.lean",
+        "git_blob": "5abbcfe246793405d28c7de494deb0c020a5580d",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Pad.lean": {
+        "id": "SRC-eb5b4dd58c139bd3",
+        "sha256": "bb3a1b9e6bd996e530b4f84a4c7a5bedd91b1eed0a107f39eaf5b77475ec995c",
+        "lines": [
+          1,
+          129
+        ],
+        "reading": "Tracks e(x) doublings and one final stepped evaluation, including the size of the result word, then transfers to finite alphabets polynomially in |x|+2^e(x)+1.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Pad.lean",
+        "git_blob": "06bf8d2a57389c483e5f6b4bbf5b083d86a03589",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountKSat.Host",
+            "target": "SRC-c8c92a8144fe309e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Nat1b",
+            "target": "SRC-fad7086399c109c8"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Nat2",
+            "target": "SRC-d5a1a184f2efde9a"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Stack.lean": {
+        "id": "SRC-b71cb9187d856cfe",
+        "sha256": "417872e0a6caee56533476fbf0263ee7c2bf615d3c8f68b1a94889c694b9ac41",
+        "lines": [
+          1,
+          42
+        ],
+        "reading": "Uses list, pair, formula and natural-number encodings to bound the entire stored state, including the accumulator below 2^(n+1).",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Stack.lean",
+        "git_blob": "e367b09190d333468246568c21027c4feb5b8479",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "all",
+            "module": "PaddedDescent.F.Top",
+            "target": "SRC-a61db1466f00e775"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Top.lean": {
+        "id": "SRC-3c9accc6ca6e571a",
+        "sha256": "21ab2e74ce432bdcb8a7a10a13ed8592b7f4cfaa3e56eba36f2ca3753fe915f9",
+        "lines": [
+          1,
+          61
+        ],
+        "reading": "Shows the natural accumulator is monotone and cannot exceed the final leaf-value sum when the terminal-leaf and completion hypotheses hold.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Top.lean",
+        "git_blob": "f48549d7786a829d0b65c8762480cfbeb14c370e",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountKSatRate.Leaf",
+            "target": "SRC-1539992ff452a11a"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "CountKSat.Top.Count",
+            "target": "SRC-225fe0df3ed6f1dc"
+          },
+          {
+            "line": 11,
+            "qualifier": "all",
+            "module": "PaddedDescent.F.Top",
+            "target": "SRC-a61db1466f00e775"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Tree.lean": {
+        "id": "SRC-39658806bf57b83b",
+        "sha256": "a0680c105d088955fc9aaa173eedab6f7672004563d05e9b0feb44777fb20a9d",
+        "lines": [
+          1,
+          187
+        ],
+        "reading": "For width k>=1 and threshold tau>=k^2 the weighted side-list bound |X| tau <= n tau+k t yields at most 2n side clauses. Retains the exact disjoint leaf sum.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Tree.lean",
+        "git_blob": "23fd855b316a9aa2f9cdc90d2d440f72702a9b5b",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CountKSat.ProgC",
+            "target": "SRC-abb8bda974ff5b29"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "CountKSat.StepCount",
+            "target": "SRC-1fbc0616eaed75b8"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 12,
+            "qualifier": "all",
+            "module": "PaddedDescent.F.MarkDeg",
+            "target": "SRC-b2dc6128c5a1063f"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/CountKSatRate/Walk.lean": {
+        "id": "SRC-215802e5ff1f82d7",
+        "sha256": "36540aacdb0b9d8090c961837eb76f473f845088d90cc88803eeba7186bcafe8",
+        "lines": [
+          1,
+          75
+        ],
+        "reading": "Relates every summing round to the leaf-list walk. At least 2L-1 rounds and enough capacity for every encoded state recover the sum of L terminal leaves.",
+        "upstream_path": "eth/proof/consequences/CountKSatRate/Walk.lean",
+        "git_blob": "ad60afc7646509b920fe518749d920eab3de4ea3",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountKSatRate.Interfaces",
+            "target": "SRC-9a5b519d3ee2f097"
+          },
+          {
+            "line": 9,
+            "qualifier": "all",
+            "module": "PaddedDescent.F.Top",
+            "target": "SRC-a61db1466f00e775"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/CountedInstance/Main.lean": {
+        "id": "SRC-1221b9635aa8c51f",
+        "sha256": "07c01cfe5026957a6a51f847710c2065930a6c5b1c937a269af4b4306e4bb092",
+        "lines": [
+          1,
+          60
+        ],
+        "reading": "Instantiates the counted clique recursion with the Appendix B pieces, caps bounded by twice the level length, x0=c+18 and exponent constant max(C0,10).",
+        "upstream_path": "eth/proof/variables/CountedInstance/Main.lean",
+        "git_blob": "dc4ee1a85ccac06cde2a297e467e244b2c10f05c",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountedInstanceStatement",
+            "target": "SRC-2c83b6be4fbe2699"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountedInstance.Pairs",
+            "target": "SRC-f5921bf73c971ff5"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "CountedToPadded.GenLevels",
+            "target": "SRC-35f7fdc26eca7979"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "PiecesCounted.Half",
+            "target": "SRC-e46a2abd4e648214"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "PiecesCounted.Assume",
+            "target": "SRC-c06e60aa858c950c"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "CountedRecursion.Main",
+            "target": "SRC-e4df9f978e616c34"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/CountedInstance/Pairs.lean": {
+        "id": "SRC-f5921bf73c971ff5",
+        "sha256": "0086456e294dd5f6cabbada1f5832349953baf9c5379cc9f5d354bcd6c207fcd",
+        "lines": [
+          1,
+          64
+        ],
+        "reading": "Checks the level growth and rational precision bounds for rho=1/sqrt(2), x0>=18 and C0>=10. Computes a rational in [e_l,2e_l] and bounds e_l by a reciprocal square root of log K_l.",
+        "upstream_path": "eth/proof/variables/CountedInstance/Pairs.lean",
+        "git_blob": "049f8b1f8582f8c5d307c0809d4afa0c8dcf5c95",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "CountedInstanceStatement",
+            "target": "SRC-2c83b6be4fbe2699"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountedToPadded.GenLevels",
+            "target": "SRC-35f7fdc26eca7979"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "PairsToBound.Pairs",
+            "target": "SRC-3fcfe095d2821f37"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.PartA",
+            "target": "SRC-b51bd7adafc7976c"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.PartAUse",
+            "target": "SRC-93144288cd394dc1"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.Asymptotic",
+            "target": "SRC-bcf6ba3cf5a19635"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "GeneralPieces.Num.Between",
+            "target": "SRC-acdc8d3f8b88fcf4"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/CertBoth.lean": {
+        "id": "SRC-1ea78862d5c87db9",
+        "sha256": "8ef507e0a408f962d4927568ecf800951ae50105c7d3d3e1502fc8a18776a174",
+        "lines": [
+          1,
+          63
+        ],
+        "reading": "Certifies the all-variables-occur and nonempty formula guard, the comparison of exponents and the resulting merged function and exponent.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/CertBoth.lean",
+        "git_blob": "c253ee3c9e24fa06e031afd1888fbd1426e43afa",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SparsifyThenCount.CertTop",
+            "target": "SRC-b80aa1dba1c7adc0"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "UniformInK.Cert.Both",
+            "target": "SRC-5679d692af130b6c"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Decode",
+            "target": "SRC-1ef49af0880ccc06"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.CertTop",
+            "target": "SRC-678cf293ff927b11"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "PaddedDescent.Col.CertG",
+            "target": "SRC-e195b3c79a002bf4"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/CertTop.lean": {
+        "id": "SRC-b80aa1dba1c7adc0",
+        "sha256": "059131b8ee5cec1f48d28ec6010eca40534ecd1d6408e6967b927c9c69707398",
+        "lines": [
+          1,
+          104
+        ],
+        "reading": "Combines certified decoders, unary parameter bounds, tautology deletion, the threshold-parametric walk, sparse leaf evaluator and brute branch, polynomially in the padded input.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/CertTop.lean",
+        "git_blob": "dbed6cd1bae38c94a9d6e6e1ac003ba5589cc7fe",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "VariableBound.Cert.Top",
+            "target": "SRC-cf24f9f0fb25c94f"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "UniformInK.Cert.Top",
+            "target": "SRC-f284eb079e01080c"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ClauseBound.ParityChecks.CertTopOL",
+            "target": "SRC-e92bd8d72a09ef32"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Decode",
+            "target": "SRC-1ef49af0880ccc06"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/Correct.lean": {
+        "id": "SRC-31048dcb8a2eb128",
+        "sha256": "498f1d98a47b8d9517e7b15020ff5785e1827deb2b895bc2101ea589633153ef",
+        "lines": [
+          1,
+          95
+        ],
+        "reading": "For no plan the pad covers brute force. A successful plan supplies the tests, degree bound, rounds, stack budget and network budget needed by each sparse leaf.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/Correct.lean",
+        "git_blob": "f02f015d27f9eac15dc0ed233d1ab4383a32c289",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountKSatRate.Leaf",
+            "target": "SRC-1539992ff452a11a"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "CountKSat.Top.Count",
+            "target": "SRC-225fe0df3ed6f1dc"
+          },
+          {
+            "line": 11,
+            "qualifier": "all",
+            "module": "UniformInK.Top.Correct",
+            "target": "SRC-e8e59920d6171a4a"
+          },
+          {
+            "line": 12,
+            "qualifier": "all",
+            "module": "VariableBound.Top.Correct",
+            "target": "SRC-202a3e9c7d8467a8"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/CorrectB.lean": {
+        "id": "SRC-4567f1047b88bc1f",
+        "sha256": "3a56277494d759afde141065b81ec6871353bddd595a849bcaef1489124ab457",
+        "lines": [
+          1,
+          46
+        ],
+        "reading": "Dispatches correctness to the clause or variable branch using the same selector that defines the exponent. The clause branch needs every variable to occur and at least one clause.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/CorrectB.lean",
+        "git_blob": "c6b8830f3b432b5d569b57ffbb110594ce0b6989",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "VariableBound.Top.CorrectB",
+            "target": "SRC-25f9c4d8e5646656"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/Defs.lean": {
+        "id": "SRC-25aaaa571f1722f1",
+        "sha256": "a2f847c39d4c3c5414c956e421073d8371c303fd46f2966caf3bb395ad2c2be0",
+        "lines": [
+          1,
+          127
+        ],
+        "reading": "Defines the computed function with variable thresholds, the plan fallback and the merged branch. Records six operational differences from printed Steps 5 and 6.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/Defs.lean",
+        "git_blob": "0448e594c872a9750f668eb9f0cb487c7555df06",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "VariableBound.Printed.TiedDefs",
+            "target": "SRC-c42b5cd5b5aa456d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepSparsify.Defs",
+            "target": "SRC-75041d1a28946be8"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/Main.lean": {
+        "id": "SRC-72f798d47b431c0a",
+        "sha256": "a82235098d7413eed36c800365147ceeb1c493824078d253da54ce1f61eef0d2",
+        "lines": [
+          1,
+          86
+        ],
+        "reading": "Instantiates padded polynomial-time certificates and the variable-bound timing interface with a constant independent of k. Distinguishes a function and its realized machine steps.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/Main.lean",
+        "git_blob": "f4a097a3cca0e6286f4fd21a2302704c67d52330",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "UniformInKStatement",
+            "target": "SRC-4e9d5d4b1634772d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "UniformInK.Top.Defs",
+            "target": "SRC-47908d5a04018c0d"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "VariableBound.Printed.ThmVariablesADefs",
+            "target": "SRC-b09095fecce7d7e1"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SparsifyThenCount.Correct",
+            "target": "SRC-31048dcb8a2eb128"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SparsifyThenCount.CorrectB",
+            "target": "SRC-4567f1047b88bc1f"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SparsifyThenCount.CertTop",
+            "target": "SRC-b80aa1dba1c7adc0"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "SparsifyThenCount.CertBoth",
+            "target": "SRC-1ea78862d5c87db9"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "SparsifyThenCount.Tied",
+            "target": "SRC-ab0ac4acbeae3af3"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "VariableBound.MainPrinted",
+            "target": "SRC-c8d953860f746a18"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "VariableBound.Printed.Tied",
+            "target": "SRC-87d96dfaedf057db"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "VariableBound.Printed.TiedDefs",
+            "target": "SRC-c42b5cd5b5aa456d"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "ClauseBound.Gen.Defs",
+            "target": "SRC-e6b286c6485864ee"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "VariableBound.Paper.Decide",
+            "target": "SRC-095fbe76c3a95a9a"
+          },
+          {
+            "line": 22,
+            "qualifier": "",
+            "module": "VariableBound.Printed.VariablesA.Main",
+            "target": "SRC-c605d0bb29c53936"
+          },
+          {
+            "line": 23,
+            "qualifier": "",
+            "module": "VariableBound.Printed.VariablesA.Level",
+            "target": "SRC-cd7c8d8d5793bc95"
+          },
+          {
+            "line": 24,
+            "qualifier": "",
+            "module": "VariableBound.Top.Time",
+            "target": "SRC-2e0711dd95c82155"
+          },
+          {
+            "line": 25,
+            "qualifier": "",
+            "module": "VariableBound.Top.Budget",
+            "target": "SRC-9349c8940dc3a70e"
+          },
+          {
+            "line": 26,
+            "qualifier": "",
+            "module": "VariableBound.Top.CorrectB",
+            "target": "SRC-25f9c4d8e5646656"
+          },
+          {
+            "line": 27,
+            "qualifier": "",
+            "module": "VariableBound.Top.Arith",
+            "target": "SRC-7ba4f27a256dfde4"
+          },
+          {
+            "line": 28,
+            "qualifier": "",
+            "module": "VariableBound.Top.ArithPlan",
+            "target": "SRC-bcff3bd5696608ef"
+          },
+          {
+            "line": 29,
+            "qualifier": "",
+            "module": "StepSparsify.WalkCount",
+            "target": "SRC-1cc66655e3ab1e3f"
+          },
+          {
+            "line": 30,
+            "qualifier": "",
+            "module": "StepSparsify.CertWalk",
+            "target": "SRC-4bc628156c62ff70"
+          },
+          {
+            "line": 31,
+            "qualifier": "",
+            "module": "StepSparsify.CalServes",
+            "target": "SRC-96487548265cd2d6"
+          },
+          {
+            "line": 32,
+            "qualifier": "",
+            "module": "StepSparsify.Defs",
+            "target": "SRC-75041d1a28946be8"
+          },
+          {
+            "line": 33,
+            "qualifier": "",
+            "module": "UniformInK.Top.Correct",
+            "target": "SRC-e8e59920d6171a4a"
+          },
+          {
+            "line": 34,
+            "qualifier": "",
+            "module": "UniformInK.Top.CorrectB",
+            "target": "SRC-585fa05a34111c74"
+          },
+          {
+            "line": 35,
+            "qualifier": "",
+            "module": "UniformInK.Top.Leaves",
+            "target": "SRC-d81f8f2bf66600be"
+          },
+          {
+            "line": 36,
+            "qualifier": "",
+            "module": "ClauseBound.MainBoth",
+            "target": "SRC-c0f2027e27467489"
+          },
+          {
+            "line": 37,
+            "qualifier": "",
+            "module": "ClauseBound.Both.TimeM",
+            "target": "SRC-5ec71a0b75f06bf9"
+          },
+          {
+            "line": 38,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.TopArith",
+            "target": "SRC-7b8923bc9a0bc50e"
+          },
+          {
+            "line": 39,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.TopVal",
+            "target": "SRC-6f02ac1f93dafea4"
+          },
+          {
+            "line": 40,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Decode",
+            "target": "SRC-1ef49af0880ccc06"
+          },
+          {
+            "line": 41,
+            "qualifier": "",
+            "module": "CountKSatRate.Pad",
+            "target": "SRC-eb5b4dd58c139bd3"
+          },
+          {
+            "line": 42,
+            "qualifier": "",
+            "module": "CountKSatRate.Brute",
+            "target": "SRC-de5c6fcfb9e12529"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/PlanUsed.lean": {
+        "id": "SRC-c5003c7db852ab8b",
+        "sha256": "92663eb031734d88a63039e7a6a916eb947d1d230ee4a07331eb6128edb742f4",
+        "lines": [
+          1,
+          149
+        ],
+        "reading": "Uses the empty formula and a vanishing variable-rate bound to exclude brute fallback for all sufficiently large n at each fixed width. The plan depends only on k and n.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/PlanUsed.lean",
+        "git_blob": "7a1fa3abdc299d2b7a8cc3b6d237599b118f942b",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.PlanUsedDefs",
+            "target": "SRC-4535ab58ec700a05"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SparsifyThenCount.Main",
+            "target": "SRC-72f798d47b431c0a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "VariableBound.MainPrinted",
+            "target": "SRC-c8d953860f746a18"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ClauseBound.Alg.Decode",
+            "target": "SRC-1ef49af0880ccc06"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/PlanUsedDefs.lean": {
+        "id": "SRC-4535ab58ec700a05",
+        "sha256": "e62401fd5a6f6cf430bb0cb5950502820a26b933194c66a724436b764846b47f",
+        "lines": [
+          1,
+          59
+        ],
+        "reading": "States the eventual-plan property and its qualifications. A plan may coexist with the clause branch, a zero answer for an empty clause or a one-leaf tree.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/PlanUsedDefs.lean",
+        "git_blob": "3c4a91d10673977eb515f3d4eaa2327fc995bbbe",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          }
+        ],
+        "implicit_init": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/SparsifyThenCount/Tied.lean": {
+        "id": "SRC-ab0ac4acbeae3af3",
+        "sha256": "e5afd0eedfea392412f8fe09292826dda407daa3c3e7ede8b1f85d079ef04ec9",
+        "lines": [
+          1,
+          46
+        ],
+        "reading": "Assembles correctness, polynomial-time certificates, exponent bounds and both time estimates into Alg for a serving threshold family and supplied solver sequence.",
+        "upstream_path": "eth/proof/variables/SparsifyThenCount/Tied.lean",
+        "git_blob": "de6ed284560d5b61fecfd1362f43ee29375f0029",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsifyThenCount.Defs",
+            "target": "SRC-25aaaa571f1722f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "UniformInK.Top.End",
+            "target": "SRC-7ffae64087a43e42"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ClauseBound.Both.End",
+            "target": "SRC-157ae72140df489f"
+          }
+        ],
+        "implicit_init": true
+      }
+    },
+    "routes": {
+      "CMP-004": {
+        "source_refs": [
+          "SRC-56620142dad11784",
+          "SRC-b00080854e7f24f1"
+        ],
+        "scope": "Compare simultaneous pole exchange with exchange fixing the visible base point.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-005": {
+        "source_refs": [
+          "SRC-4f44138f798ddaf4",
+          "SRC-cf154eb28b8dc874"
+        ],
+        "scope": "Each position in a list has its own mark, including a repeated occurrence of the same report.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-006": {
+        "source_refs": [
+          "SRC-b00080854e7f24f1"
+        ],
+        "scope": "Finite monotone patches realize precisely complement-invariant decidable boundary relations. General construction enumerates the truth table.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-009": {
+        "source_refs": [
+          "SRC-56620142dad11784",
+          "SRC-b00080854e7f24f1",
+          "SRC-cf154eb28b8dc874"
+        ],
+        "scope": "Erasing marks preserves existence and changes extension counts. Equivariance of a section depends on the base action.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-013": {
+        "source_refs": [
+          "SRC-1221b9635aa8c51f",
+          "SRC-1539992ff452a11a",
+          "SRC-1ea78862d5c87db9",
+          "SRC-215802e5ff1f82d7",
+          "SRC-25aaaa571f1722f1",
+          "SRC-31048dcb8a2eb128",
+          "SRC-39658806bf57b83b",
+          "SRC-3c9accc6ca6e571a",
+          "SRC-4535ab58ec700a05",
+          "SRC-4567f1047b88bc1f",
+          "SRC-4f44138f798ddaf4",
+          "SRC-56620142dad11784",
+          "SRC-72f798d47b431c0a",
+          "SRC-8bcdbc25f7f50807",
+          "SRC-9a5b519d3ee2f097",
+          "SRC-ab0ac4acbeae3af3",
+          "SRC-b56a3ed1bac33951",
+          "SRC-b71cb9187d856cfe",
+          "SRC-b80aa1dba1c7adc0",
+          "SRC-c5003c7db852ab8b",
+          "SRC-de5c6fcfb9e12529",
+          "SRC-eb5b4dd58c139bd3",
+          "SRC-f5921bf73c971ff5"
+        ],
+        "scope": "Compare exact output-length charges across program grammars and isolate the input, time, stack and output bounds of the external padding machine.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-014": {
+        "source_refs": [
+          "SRC-56620142dad11784"
+        ],
+        "scope": "The host-function model charges only the output length and admits all languages with a host decider.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-015": {
+        "source_refs": [
+          "SRC-56620142dad11784",
+          "SRC-cf154eb28b8dc874"
+        ],
+        "scope": "A supplied selector reduces report feasibility to bipartiteness. Polynomially bounded second-word erasure defines the model-relative verifier task.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-016": {
+        "source_refs": [
+          "SRC-4f44138f798ddaf4",
+          "SRC-b00080854e7f24f1",
+          "SRC-cf154eb28b8dc874"
+        ],
+        "scope": "A clocked machine reduces to monotone difference reports. Repeated compiler gadgets preserve feasibility while changing mark-pair counts.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-017": {
+        "source_refs": [
+          "SRC-56620142dad11784"
+        ],
+        "scope": "Identical pairing and per-run output-length charge permit different model-relative NP inclusions under different program grammars.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-018": {
+        "source_refs": [
+          "SRC-1221b9635aa8c51f",
+          "SRC-1539992ff452a11a",
+          "SRC-1ea78862d5c87db9",
+          "SRC-215802e5ff1f82d7",
+          "SRC-25aaaa571f1722f1",
+          "SRC-31048dcb8a2eb128",
+          "SRC-39658806bf57b83b",
+          "SRC-3c9accc6ca6e571a",
+          "SRC-4535ab58ec700a05",
+          "SRC-4567f1047b88bc1f",
+          "SRC-4f44138f798ddaf4",
+          "SRC-72f798d47b431c0a",
+          "SRC-8bcdbc25f7f50807",
+          "SRC-9a5b519d3ee2f097",
+          "SRC-ab0ac4acbeae3af3",
+          "SRC-b00080854e7f24f1",
+          "SRC-b56a3ed1bac33951",
+          "SRC-b71cb9187d856cfe",
+          "SRC-b80aa1dba1c7adc0",
+          "SRC-c5003c7db852ab8b",
+          "SRC-cf154eb28b8dc874",
+          "SRC-de5c6fcfb9e12529",
+          "SRC-eb5b4dd58c139bd3",
+          "SRC-f5921bf73c971ff5"
+        ],
+        "scope": "The count over mark strings at a fixed readout is zero or a power of two. Counts of readouts, strings, and readout-string pairs can all differ.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      },
+      "CMP-029": {
+        "source_refs": [
+          "SRC-1221b9635aa8c51f",
+          "SRC-1539992ff452a11a",
+          "SRC-1ea78862d5c87db9",
+          "SRC-215802e5ff1f82d7",
+          "SRC-25aaaa571f1722f1",
+          "SRC-31048dcb8a2eb128",
+          "SRC-39658806bf57b83b",
+          "SRC-3c9accc6ca6e571a",
+          "SRC-4535ab58ec700a05",
+          "SRC-4567f1047b88bc1f",
+          "SRC-72f798d47b431c0a",
+          "SRC-8bcdbc25f7f50807",
+          "SRC-9a5b519d3ee2f097",
+          "SRC-ab0ac4acbeae3af3",
+          "SRC-b56a3ed1bac33951",
+          "SRC-b71cb9187d856cfe",
+          "SRC-b80aa1dba1c7adc0",
+          "SRC-c5003c7db852ab8b",
+          "SRC-de5c6fcfb9e12529",
+          "SRC-eb5b4dd58c139bd3",
+          "SRC-f5921bf73c971ff5"
+        ],
+        "scope": "Inspect the external counted recursion, leaf simplification, threshold choice, use of padding and eventual availability of the variable-based plan.",
+        "review_note": "derivations/witness_marks.md",
+        "receipt": "derivations/witness_marks.json",
+        "authority_effect": "None"
+      }
+    },
+    "lean_imports": {
+      "WitnessedDifference.SignedGraphBalance": {
+        "sha256": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
+        "imports": [],
+        "implicit_init": true
+      },
+      "Computation.TagColouring": {
+        "sha256": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+        "imports": [
+          "WitnessedDifference.SignedGraphBalance"
+        ],
+        "implicit_init": true
+      },
+      "Computation.LocalTableau": {
+        "sha256": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+        "imports": [],
+        "implicit_init": true
+      },
+      "Computation.SATGraphGadgets": {
+        "sha256": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+        "imports": [
+          "Computation.LocalTableau"
+        ],
+        "implicit_init": true
+      },
+      "Computation.WitnessedDifferenceErasure": {
+        "sha256": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+        "imports": [
+          "Computation.TagColouring",
+          "Computation.SATGraphGadgets"
+        ],
+        "implicit_init": true
+      }
+    },
+    "local_sha256": {
+      "derivations/witness_marks.md": "f4749f03d1131d49cb996cc6d60d8b22b71f265055185ac8d54c8f0c8b21328f",
+      "code/WitnessMarks.lean": "60ad428bce3f923a919cb8a80b53045b888efa813ea4b5cdc98b47e97d3eeb20",
+      "code/witness_marks.rs": "5e666e2171ed9a3e20eb13953182fe3367e9fd0f4608a3e6337f0b8d12e20720",
+      "code/check_witness_marks.py": "1c7179744640ec9a5e0e9e1524c02ec5cc5326311938c06b1be4eafd98ed6753",
+      "code/check_phase_count.py": "8b467ae88b8114fcd834eb7a7944f368c472ab7195b26abca717ea5ed29757f6",
+      "code/guide_routes.py": "d1b7b174e82afa448a87e77932815a3066b6e5092c91e51384b6b62064e01851",
+      "code/restore_snapshot.py": "78db378e916160086d7154a20fb63814b3e5fcabed4922de4132121f48655b0f",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+    }
+  },
+  "native": {
+    "axioms_by_declaration": {
+      "ComputationReview.WitnessMarks.words_count": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.markedBit_spec": [
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.compatible_spec": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.marked_count_cons": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.marked_fiber": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.marked_positive": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.flip_markedBit": [],
+      "ComputationReview.WitnessMarks.flip_marked_count": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.cube_sum_flip": [],
+      "ComputationReview.WitnessMarks.boundary_count_flip": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.punctured_fano_weights": [
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.repeated_same_ports": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.compiled_weights_spec": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.repeated_gadget_truth": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.repeated_gadget_counts": [
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.fits_compatible": [
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.fits_transfer": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.union_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.distinct_strings_at_pole": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessMarks.repeated_literal_flags": []
+    },
+    "rust_tests": [
+      "all_pairs_of_ordered_three_port_reports",
+      "deduplicating_side_units_preserves_every_assignment_on_the_declared_domain",
+      "repeated_row_keeps_readouts_and_multiplies_histories",
+      "repeating_negation_gadgets_changes_mark_counts_per_pole",
+      "six_lines_have_nonuniform_mark_multiplicity",
+      "two_distinct_flag_assignments_for_one_repeated_positive_literal"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

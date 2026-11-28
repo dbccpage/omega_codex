@@ -1,0 +1,106 @@
+{
+  "schema": "omega_codex_eschaton_local_python_v1",
+  "status": "PASS",
+  "check_count": 11,
+  "checks": [
+    {
+      "check": "lesson_000_raw_delta_vs_zero",
+      "status": "PASS",
+      "summary": "Distinct comparison pairs ('red','red') and ('blue','blue') both satisfy Zero."
+    },
+    {
+      "check": "lesson_000_law_counterexamples",
+      "status": "PASS",
+      "law_signatures": {
+        "always_false_on_0": [
+          false,
+          true,
+          true
+        ],
+        "le_on_0_1": [
+          true,
+          false,
+          true
+        ],
+        "abs_diff_le_1_on_0_1_2": [
+          true,
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "check": "lesson_001_quotient_and_unary_descent",
+      "status": "PASS",
+      "descended_is_red": {
+        "red": true,
+        "blue": false
+      },
+      "blocked_is_A": true
+    },
+    {
+      "check": "lesson_001_delta_constant_vs_cross_observer",
+      "status": "PASS",
+      "delta_constant_O2_own_classes": true,
+      "O2_delta_on_O1_classes": false,
+      "collapseAllObs_delta_constant": false
+    },
+    {
+      "check": "lesson_001_compression_quantifier_gap",
+      "status": "PASS",
+      "fiber_constant_on_0_2": true,
+      "fiber_constant_on_0_1_2": false
+    },
+    {
+      "check": "lesson_002_active_obstruction_gates",
+      "status": "PASS",
+      "gate_combinations_tested": 8
+    },
+    {
+      "check": "handout_005_positive_rational_scale_quotient",
+      "status": "PASS",
+      "zero_denominator_rejected": true
+    },
+    {
+      "check": "extension_three_point_map_invalidation",
+      "status": "PASS",
+      "binary_relations_enumerated": 512,
+      "equivalence_relations_count": 5,
+      "unique_g_preserving_separating_relation": "equality (3 classes)"
+    },
+    {
+      "check": "factor_domains",
+      "status": "PASS",
+      "realized": [
+        "blue",
+        "red"
+      ],
+      "unused_green_outputs": [
+        false,
+        true
+      ]
+    },
+    {
+      "check": "pair_and_update_domains",
+      "status": "PASS",
+      "split_pairs": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ],
+      "total_actions_checked": 4,
+      "global_factors": 0
+    },
+    {
+      "check": "source_and_receipt_hash_audit",
+      "status": "PASS",
+      "verified_files_count": 26,
+      "derivation_census_counts_consistent": "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 (metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
+    }
+  ]
+}

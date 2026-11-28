@@ -33,8 +33,9 @@ def main():
             require(decl["name"] in line, f"Missing declaration: {c['claim_id']} {decl['name']}")
         for rid in c["receipt_ids"]:
             require(rid in line, f"Missing receipt: {c['claim_id']} {rid}")
-    docs = [DARK / "paper.md", DARK / "paper_claim_ledger.md", IK / "paper_claim_ledger.md", IK / "paper.md", IK / "README.md",
-            IK / "research_report.md", Path(__file__).parent / "REVIEW.md"]
+    docs = [DARK / "paper.md", DARK / "paper_claim_ledger.md", DARK / "synthesis_report.md",
+            IK / "paper_claim_ledger.md", IK / "paper.md", IK / "README.md",
+            IK / "research_report.md", IK / "synthesis_report.md", Path(__file__).parent / "REVIEW.md"]
     links = 0
     for p in docs:
         for ref in re.findall(r"\]\(([^)]+)\)", p.read_text()):

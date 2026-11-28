@@ -1,0 +1,334 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "guide_node": "DER-189",
+    "terms": [
+      "S0_lean_core_host"
+    ],
+    "source_id": "SRC-d5036db9d397b005",
+    "source": "lean4/Computation/AuthorizationBoundary.lean",
+    "source_lines": [
+      1,
+      790
+    ],
+    "direct_imports": {
+      "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    },
+    "source_and_import_sha256": {
+      "lean4/Computation/AuthorizationBoundary.lean": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
+      "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    },
+    "tfqm_revision": "fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d",
+    "archived_receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json",
+    "archived_receipt_sha256": "3b8d97390636f777f1a59256ec1b53dfb2fae0b2a430d7c583cbc3f706c491ce",
+    "archived_compiler": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "original_theorems": {
+      "total_authorization_requires_adequacy": {
+        "line": 98,
+        "axioms": []
+      },
+      "split_fiber_blocks_total_authorization": {
+        "line": 110,
+        "axioms": []
+      },
+      "identity_report_decides": {
+        "line": 124,
+        "axioms": []
+      },
+      "self_receipt_splits_validity": {
+        "line": 140,
+        "axioms": []
+      },
+      "self_receipt_blocks_authorization": {
+        "line": 148,
+        "axioms": []
+      },
+      "complete_receipt_decides_toy_contract": {
+        "line": 159,
+        "axioms": []
+      },
+      "acceptance_bit_true_iff": {
+        "line": 213,
+        "axioms": []
+      },
+      "acceptance_bit_decides_of_sound_complete": {
+        "line": 224,
+        "axioms": []
+      },
+      "sound_complete_of_acceptance_bit_decides": {
+        "line": 241,
+        "axioms": []
+      },
+      "acceptance_bit_decides_iff": {
+        "line": 256,
+        "axioms": []
+      },
+      "no_total_decider_blocks_sound_complete_authorization": {
+        "line": 266,
+        "axioms": []
+      },
+      "closed_two_sided_terminalization_is_acceptance_complete": {
+        "line": 279,
+        "axioms": []
+      },
+      "no_total_decider_blocks_closed_two_sided_terminalization": {
+        "line": 296,
+        "axioms": []
+      },
+      "bool_terminalization_acceptance_sound": {
+        "line": 318,
+        "axioms": []
+      },
+      "bool_terminalization_acceptance_complete": {
+        "line": 325,
+        "axioms": []
+      },
+      "bool_terminalization_rejection_sound": {
+        "line": 332,
+        "axioms": []
+      },
+      "bool_terminalization_closed": {
+        "line": 339,
+        "axioms": []
+      },
+      "finite_closed_terminalizer_remains_possible": {
+        "line": 348,
+        "axioms": []
+      },
+      "decides_bool_validity_at_false": {
+        "line": 361,
+        "axioms": []
+      },
+      "decides_bool_validity_at_true": {
+        "line": 370,
+        "axioms": []
+      },
+      "closed_two_sided_needs_no_decider": {
+        "line": 380,
+        "axioms": []
+      },
+      "closed_two_sided_needs_allowed_bit": {
+        "line": 393,
+        "axioms": []
+      },
+      "closed_two_sided_needs_acceptance_sound": {
+        "line": 403,
+        "axioms": []
+      },
+      "closed_two_sided_needs_rejection_sound": {
+        "line": 421,
+        "axioms": []
+      },
+      "closed_two_sided_needs_closed": {
+        "line": 439,
+        "axioms": []
+      },
+      "sound_complete_needs_no_decider": {
+        "line": 460,
+        "axioms": []
+      },
+      "sound_complete_needs_allowed_bit": {
+        "line": 469,
+        "axioms": []
+      },
+      "sound_complete_needs_acceptance_sound": {
+        "line": 478,
+        "axioms": []
+      },
+      "sound_complete_needs_acceptance_complete": {
+        "line": 489,
+        "axioms": []
+      },
+      "acceptance_complete_needs_rejection_sound": {
+        "line": 500,
+        "axioms": []
+      },
+      "acceptance_complete_needs_closed": {
+        "line": 509,
+        "axioms": []
+      },
+      "can_authorize_requires_adequacy": {
+        "line": 536,
+        "axioms": []
+      },
+      "can_authorize_site_independent": {
+        "line": 547,
+        "axioms": []
+      },
+      "coLocatedComplete_same_site": {
+        "line": 562,
+        "axioms": []
+      },
+      "coLocatedComplete_can_authorize": {
+        "line": 565,
+        "axioms": []
+      },
+      "separatedCollapsed_distinct_sites": {
+        "line": 577,
+        "axioms": []
+      },
+      "separatedCollapsed_split_fiber": {
+        "line": 581,
+        "axioms": []
+      },
+      "separatedCollapsed_cannot_authorize": {
+        "line": 588,
+        "axioms": []
+      },
+      "physical_separation_neither_needed_nor_sufficient_for_toy_authorization": {
+        "line": 606,
+        "axioms": []
+      },
+      "site_relation_irrelevant_all_corners": {
+        "line": 617,
+        "axioms": []
+      },
+      "boolPrimitive_has_two_marks": {
+        "line": 649,
+        "axioms": []
+      },
+      "boolPrimitive_marks_the_pair": {
+        "line": 654,
+        "axioms": []
+      },
+      "same_primitive_extensions_split_validity": {
+        "line": 672,
+        "axioms": []
+      },
+      "same_primitive_extensions_split_policy": {
+        "line": 677,
+        "axioms": []
+      },
+      "extensions_differ": {
+        "line": 683,
+        "axioms": []
+      },
+      "primitive_interface_has_distinct_authorization_extensions": {
+        "line": 696,
+        "axioms": []
+      },
+      "pd_quotient_total_decision_requires_zeroRel_constancy": {
+        "line": 719,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "pd_quotient_split_blocks_report_only_authorization": {
+        "line": 729,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "pd_quotient_decision_if_zeroRel_constant": {
+        "line": 748,
+        "axioms": []
+      },
+      "pd_quotient_decision_exists_iff": {
+        "line": 756,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "collapse_pd_zeroRel_splits_validity": {
+        "line": 775,
+        "axioms": []
+      },
+      "collapse_pd_blocks_report_only_authorization": {
+        "line": 782,
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "routes": {
+      "CMP-004": {
+        "scope": "The two authorization extensions over one XOR carrier use only its type. Choosing a validity bit and its interpretation needs further terms.",
+        "authority_effect": "None",
+        "review_note": "derivations/report_verdicts.md",
+        "receipt": "derivations/report_verdicts.json",
+        "source_refs": [
+          "SRC-d5036db9d397b005"
+        ]
+      },
+      "CMP-008": {
+        "scope": "A report that mixes valid and invalid proposals can have only an unresolved verdict under two-sided soundness.",
+        "authority_effect": "None",
+        "review_note": "derivations/report_verdicts.md",
+        "receipt": "derivations/report_verdicts.json",
+        "source_refs": [
+          "SRC-d5036db9d397b005"
+        ]
+      },
+      "CMP-012": {
+        "scope": "The terminal obstruction assumes NoTotalDecider relative to a supplied class and membership of the acceptance bit in that class.",
+        "authority_effect": "None",
+        "review_note": "derivations/report_verdicts.md",
+        "receipt": "derivations/report_verdicts.json",
+        "source_refs": [
+          "SRC-d5036db9d397b005"
+        ]
+      },
+      "CMP-027": {
+        "scope": "With exact presence flags for both truth values, the engine can resolve every pure attained report. Computing those flags is owed.",
+        "authority_effect": "None",
+        "review_note": "derivations/report_verdicts.md",
+        "receipt": "derivations/report_verdicts.json",
+        "source_refs": [
+          "SRC-d5036db9d397b005"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/report_verdicts.md": "90c250617f0b6c212ce11f68f8527cecd9538319a4e483a58a7f95b7c43afa6f",
+      "code/ReportVerdicts.lean": "bbe017da8f7442cfd31cc7eaffbf9e55ab74772c1fe4ac41a6ec5b6eb4834bd8",
+      "code/report_verdicts.rs": "2ad5ed424b50785535e348fc3d9e6084ae280f942c0d5440ce8413ab9ddeb1c9",
+      "code/check_report_verdicts.py": "4ebaee9f3703895af3b674e0db7ded25ed9ff54c2569391a16e2c4f13379ab6e",
+      "code/check_sorting_thresholds.py": "b02cc6ec294110fdd4fc12ae00d537c67380170f89c1707434aca3b14763a6d6",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "code/guide_routes.py": "d1b7b174e82afa448a87e77932815a3066b6e5092c91e51384b6b62064e01851"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.ReportVerdicts.sound_iff": [
+        "propext"
+      ],
+      "ComputationReview.ReportVerdicts.mixed_forces_unresolved": [
+        "propext"
+      ],
+      "ComputationReview.ReportVerdicts.attained_iff": [
+        "propext"
+      ],
+      "ComputationReview.ReportVerdicts.strongest_is_sound": [
+        "propext"
+      ],
+      "ComputationReview.ReportVerdicts.unseen_allows_any": [
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "every_sound_policy_is_bounded_on_attained_reports",
+      "one_mixed_fiber_leaves_only_two_sound_policies",
+      "unseen_report_is_unconstrained"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "bbe017da8f7442cfd31cc7eaffbf9e55ab74772c1fe4ac41a6ec5b6eb4834bd8",
+    "rust_sha256": "2ad5ed424b50785535e348fc3d9e6084ae280f942c0d5440ce8413ab9ddeb1c9",
+    "compiled_sources": {
+      "lean4/Computation/AuthorizationBoundary.lean": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
+      "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+    }
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "catalog_files": 248,
+    "catalog_formats": {
+      "utf8_text": 248
+    },
+    "reader_reviews": {
+      "C": {
+        "source_id": "SRC-7e7f485559a014f8",
+        "sha256": "e49dcd18148cbf0d46d44409e2e97794ecb33fd7804f7b6f7c4d1aa9424e3c02",
+        "lines": 541,
+        "entries": 67,
+        "entry_groups_sha256": "2136d59b11e3c1b548098846c52f6539056046a272113ac6293774f462ee375a"
+      },
+      "D": {
+        "source_id": "SRC-4b3ad22d20448eec",
+        "sha256": "1f8ea187ff6ba80a97ef3fa2b82c89f1acda2e043e5c46c760a22e0ed8a047ea",
+        "lines": 541,
+        "entries": 67,
+        "entry_groups_sha256": "9e2e2ef52d533d05fef196797fc4447b0564f58ec09b472d7f36baddfad26239"
+      },
+      "E": {
+        "source_id": "SRC-09e9be20479276f8",
+        "sha256": "ef24918bfb264d91b6e567bb387af7b814f7dff98c7c41d06dcc73a7f1abba9f",
+        "lines": 766,
+        "entries": 95,
+        "entry_groups_sha256": "102d460f89062a0aa75a4f3895ae2bc5170b80e09ceac8cad87e341d6a940719"
+      }
+    },
+    "source_comparisons": [
+      {
+        "reader": "C",
+        "entry": 40,
+        "reader_lines": [
+          315,
+          321
+        ],
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "path": "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "git_blob": "d5be830a71b92d74db1c5062f6eeff1dd9f29460",
+        "line": 10,
+        "checked_text": "no repair rate bounds"
+      },
+      {
+        "reader": "C",
+        "entry": 40,
+        "reader_lines": [
+          315,
+          321
+        ],
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "path": "dag/derivations/29_computation/quantum_computation_self_obstruction.md",
+        "git_blob": "d5be830a71b92d74db1c5062f6eeff1dd9f29460",
+        "line": 63,
+        "checked_text": "lam > 0"
+      },
+      {
+        "reader": "D",
+        "entry": 1,
+        "reader_lines": [
+          3,
+          9
+        ],
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "path": "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+        "git_blob": "8dbd31e4028be3389e4d547dcac9e103fa72d203",
+        "line": 17,
+        "checked_text": "implication from that antecedent"
+      },
+      {
+        "reader": "D",
+        "entry": 7,
+        "reader_lines": [
+          51,
+          57
+        ],
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "path": "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+        "git_blob": "c4e2b279f308e038554b68af280d41b4bb538e93",
+        "line": 14,
+        "checked_text": "lam > 0"
+      },
+      {
+        "reader": "D",
+        "entry": 16,
+        "reader_lines": [
+          123,
+          129
+        ],
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "path": "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+        "git_blob": "d7306c4d1d50ef20edbb153575e46f63c329b335",
+        "line": 14,
+        "checked_text": "unbounded for every supply"
+      },
+      {
+        "reader": "E",
+        "entry": 52,
+        "reader_lines": [
+          411,
+          417
+        ],
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "path": "apps/codex_omega_one/README.md",
+        "git_blob": "ae63dcb8d93276ca3cf6963df0a11abf252194a7",
+        "line": 112,
+        "checked_text": "two edges sharing a vertex"
+      }
+    ],
+    "routes": {
+      "CMP-002": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "The equality report on each edge leaves cross-edge identity open.",
+        "source_refs": [
+          "SRC-09e9be20479276f8"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-003": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "Two ordered edge renamings glue exactly on agreement at the shared port.",
+        "source_refs": [
+          "SRC-09e9be20479276f8"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-008": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "Consistent adjacent names can lose the distinction between two path histories.",
+        "source_refs": [
+          "SRC-09e9be20479276f8"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-009": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "The image of the third position determines whether a consistent path folds.",
+        "source_refs": [
+          "SRC-09e9be20479276f8"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-011": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "The original code predicate and its encoding as a word have distinct computability obligations.",
+        "source_refs": [
+          "SRC-7e7f485559a014f8",
+          "SRC-4b3ad22d20448eec"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-012": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "Computable pullback yields a sufficient condition for undecidability on words.",
+        "source_refs": [
+          "SRC-7e7f485559a014f8",
+          "SRC-4b3ad22d20448eec"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-025": {
+        "review_note": "derivations/catalog_projection.md",
+        "receipt": "derivations/catalog_projection_evidence.json",
+        "scope": "At unit repair gain, positive arrivals determine the difference between constant and growing backlog.",
+        "source_refs": [
+          "SRC-7e7f485559a014f8",
+          "SRC-4b3ad22d20448eec",
+          "SRC-943b5630a3d72e58"
+        ],
+        "authority_effect": "None"
+      }
+    },
+    "archived_queue_source": {
+      "path": "lean4/Computation/FaultToleranceRecurrences.lean",
+      "source_id": "SRC-943b5630a3d72e58",
+      "sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2",
+      "receipt_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+      "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_fault_tolerance_recurrences_verification.json",
+      "receipt_sha256": "05a116c469fb4e7f5371002948536e775068f9222544d14b48832324e309ed55",
+      "theorems": 68,
+      "axiom_dependencies": {
+        "backlog_succ": [],
+        "backlog_ge_linear": [
+          "propext",
+          "Quot.sound"
+        ],
+        "backlog_le_of_drift_nonpos": [
+          "propext",
+          "Quot.sound"
+        ],
+        "backlog_nonneg": [
+          "propext",
+          "Quot.sound"
+        ],
+        "backlog_linear": [
+          "propext",
+          "Quot.sound"
+        ],
+        "backlog_linear_needs_nonneg_start": [],
+        "bounded_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "max0_mul": [
+          "propext"
+        ],
+        "backlog_scale": [
+          "propext"
+        ],
+        "backlog_bounded_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "no_bounded_backlog_if_unit_gain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "supply_bounded_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "no_supply_linear_growth": [
+          "propext",
+          "Quot.sound"
+        ],
+        "le_hsum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rounds_le_budget": [
+          "propext",
+          "Quot.sound"
+        ],
+        "budget_exhausted": [
+          "propext",
+          "Quot.sound"
+        ],
+        "two_pow_ge_succ": [],
+        "lt_of_mul_lt_mul_left_nat": [],
+        "pow_ratio_anti": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pow_gap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pow_gap_eventually": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bernoulli": [
+          "propext",
+          "Quot.sound"
+        ],
+        "lin_closed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "lin_ge_initial": [
+          "propext",
+          "Quot.sound"
+        ],
+        "lin_not_tendsToZero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pairCount_mono": [
+          "propext"
+        ],
+        "pairCount_pos": [
+          "propext",
+          "Quot.sound"
+        ],
+        "threshold_decreases_with_repair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sqRec_succ": [],
+        "sqRec_pos": [],
+        "conc_closed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sub_bound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sub_half_bound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sub_tendsToZero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "fixed_point": [
+          "propext",
+          "Quot.sound"
+        ],
+        "super_bound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sqRec_const_zero_den": [
+          "propext",
+          "Quot.sound"
+        ],
+        "super_diverges": [
+          "propext",
+          "Quot.sound"
+        ],
+        "tendsToZero_iff_below_threshold": [
+          "propext",
+          "Quot.sound"
+        ],
+        "threshold_trichotomy": [
+          "propext",
+          "Quot.sound"
+        ],
+        "concv_eq_amp": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ampBounded_region": [
+          "propext",
+          "Quot.sound"
+        ],
+        "region_ampBounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "threshold_region_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "threshold_region_needs_pos_den": [
+          "propext",
+          "Quot.sound"
+        ],
+        "region_empty_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "amp_le_of_bounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ampBounded_of_bounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bounded_overhead_tendsToZero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bounded_overhead_rational_instance": [
+          "propext",
+          "Quot.sound"
+        ],
+        "amp_le_of_geom": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ampBounded_of_geom": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sq_le_two_pow_aux": [
+          "propext",
+          "Quot.sound"
+        ],
+        "sq_succ_le_two_pow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ampBounded_poly": [
+          "propext",
+          "Quot.sound"
+        ],
+        "dexpExp_two_mul": [
+          "propext",
+          "Quot.sound"
+        ],
+        "dexp_lower": [
+          "propext",
+          "Quot.sound"
+        ],
+        "dexp_not_ampBounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "dexp_region_empty": [
+          "propext",
+          "Quot.sound"
+        ],
+        "dexp_needs_pos_den": [
+          "propext",
+          "Quot.sound"
+        ],
+        "level_error_ge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "level_error_le": [
+          "propext",
+          "Quot.sound"
+        ],
+        "model_viable_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "not_viable_without_supply": [
+          "propext",
+          "Quot.sound"
+        ],
+        "not_viable_unit_gain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "not_viable_dexp_profile": [
+          "propext",
+          "Quot.sound"
+        ],
+        "conditional_viability": [
+          "propext",
+          "Quot.sound"
+        ],
+        "conditional_viability_instance": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "source_map_sha256": "fb0c08e2823b831c81b3de9036a77a2c6adf0a14b749c8733264aedc2bb7ed08",
+    "local_sha256": {
+      "derivations/catalog_projection.md": "338a53a0437d8dcadd547975559459f6e0a37051c203fca5fe2584bfb53d5109",
+      "code/CatalogProjection.lean": "f2428fd6959c88da72490556f4820ae4ce7a9aa1c5af986e812b30f866442a77",
+      "code/catalog_projection.rs": "a2055c7e7350d1354de77a94c0d4b83f00a65005bf2be3c873af76db6c39afe2",
+      "code/check_catalog_projection.py": "a2e7dfdac78cc43b4d3e8f132110c2e918fcb4a8bcded13f3cab0ca44476c817"
+    }
+  },
+  "native": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_axioms": {
+      "CatalogProjection.glue_iff": [],
+      "CatalogProjection.unique_gluing": [],
+      "CatalogProjection.preserves_all_names_iff": [],
+      "CatalogProjection.history_collision": [],
+      "CatalogProjection.queue_formula": [
+        "propext"
+      ],
+      "CatalogProjection.bounded_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "CatalogProjection.reduction_direction": []
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "edge_reports_and_histories",
+      "repair_gain_and_arrivals"
+    ],
+    "imports": [
+      "Lean Init",
+      "Rust std"
+    ]
+  }
+}

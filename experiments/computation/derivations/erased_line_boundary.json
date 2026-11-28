@@ -1,0 +1,132 @@
+{
+  "inputs": {
+    "sources": {
+      "experiments/computation/witnessed_difference_erasure/paper.md": "370bcdfe4c5cf22ccfd2d33361b60c568c2cf15001f20353267f46e40b952e0b",
+      "experiments/computation/from_u0_to_computation/paper.md": "d0f4eda54d82e6db3826fbf049cfe4081cfd6ee00a315667cee34eff68851055",
+      "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "experiments/computation/witnessed_difference_erasure/evidence/erasure_census.json": "512f33e8f2c1491da25941663dd109b6b60ddc05d7c9402ed2056765e137c36f",
+      "experiments/computation/witnessed_difference_erasure/packets/owe_51_packet.json": "bb7cf7fe1eb6b2817fdf55f2b17a2473d1abd846ec580ea2a87c9d0f8e0e90ec",
+      "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+      "lean4/Computation/SparseCountingCompiler.lean": "2db250455cfed462fc2a1876140f9d8e5e34c1cf133552e24e920cad0193dba8",
+      "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26"
+    },
+    "local_sha256": {
+      "derivations/erased_line_boundary.md": "ae7208b430fd271239ec88fd36485466a73275b86d9a80cd8930f262282c2cc7",
+      "code/ErasedLineBoundary.lean": "1953488925188a882367ed531eae40d9adf193fc1867f413ee11a413c2ec5b50",
+      "code/erased_line_boundary.rs": "89b7b342d942e7b18a56445d848bb50cfd53ebba18917e37acdd00b15fb76569",
+      "code/check_erased_line_boundary.py": "a0820342ea3c9dee3aa36b33eaa571c64dde70a3514ae99fc74bcad95bbf5f33"
+    },
+    "case_order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "intersecting": {
+      "pairs": 54,
+      "extensions": [
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "parallel": {
+      "pairs": 12,
+      "extensions": [
+        0,
+        6,
+        6,
+        0
+      ]
+    },
+    "node_routes": {
+      "CMP-004": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "Exact letter width and the separate positive width for arbitrarily long words.",
+        "source_refs": [
+          "SRC-bed17f6d00d7dd86",
+          "SRC-5043c3f087c4009c"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-008": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "The first line color preserves feasibility and loses the second color across the two allowed geometries.",
+        "source_refs": [
+          "SRC-974678990c5e3792",
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-bb739e9898d4d208"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-009": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "Retaining both line colors distinguishes equality from inequality, with a finite count of all completions.",
+        "source_refs": [
+          "SRC-974678990c5e3792",
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-bb739e9898d4d208"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-013": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "Repeated empty clauses witness the missing clause-count term in a reported sparse compiler size.",
+        "source_refs": [
+          "SRC-bed17f6d00d7dd86",
+          "SRC-974678990c5e3792",
+          "SRC-9ecced740feb70c0"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-015": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "Witness complementation decides a concrete finite boundary relation. Polynomial-time decision of all verifier fibers remains open.",
+        "source_refs": [
+          "SRC-974678990c5e3792",
+          "SRC-2f5f7cf7e6f67eaf"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-018": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "Two-line extension multiplicities and the difference between a marginal sum and counting on a larger declared carrier.",
+        "source_refs": [
+          "SRC-974678990c5e3792",
+          "SRC-73542e9271ba875d",
+          "SRC-bb739e9898d4d208"
+        ],
+        "authority_effect": "None"
+      },
+      "CMP-024": {
+        "review_note": "derivations/erased_line_boundary.md",
+        "receipt": "derivations/erased_line_boundary.json",
+        "scope": "General-index QFT synthesis is present in the package. Fixed gate alphabet approximation and uniform costs remain open.",
+        "source_refs": [
+          "SRC-bed17f6d00d7dd86"
+        ],
+        "authority_effect": "None"
+      }
+    },
+    "authority_effect": "None"
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "axioms": {
+      "ComputationReview.ErasedLineBoundary.parallel_rows": [],
+      "ComputationReview.ErasedLineBoundary.same_first_support": [],
+      "ComputationReview.ErasedLineBoundary.second_color_obstruction": []
+    },
+    "rust_tests": [
+      "two_removed_lines_determine_equality_or_inequality_with_multiplicity"
+    ],
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

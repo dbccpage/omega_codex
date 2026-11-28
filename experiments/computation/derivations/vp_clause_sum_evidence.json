@@ -1,0 +1,367 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "upstream_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "credit": "Claude (Anthropic), Apache-2.0",
+    "sources": {
+      "Nc/PermCoeff": {
+        "id": "SRC-6e39b754591ba430",
+        "sha256": "9c9c454a714148de9f2cc2b2ceab3c65bd287dbc9714a52b314d842c7aa64b28",
+        "blob": "86af7770a9d6ad016783d61c76f89439e39b2179",
+        "lines": [
+          1,
+          164
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/Ryser": {
+        "id": "SRC-e7cbb9a7d491db99",
+        "sha256": "4fd219a5eb134e53fcebf867c805ca4d16cb4474f35c602d8c264234a1048d87",
+        "blob": "799fc87b61f2d12968042d76d41f18d3c1205a37",
+        "lines": [
+          1,
+          104
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.PermValiant",
+            "target": "SRC-13e24d9f270d5aed"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Final.CClasses",
+            "target": "SRC-5807842242c232ab"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Hc.Vnp",
+            "target": "SRC-158c4cfe8b74dd32"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/Grids": {
+        "id": "SRC-bf965dde5cc1330b",
+        "sha256": "329c667627c804d680cbaecb242d117e410b531884a39a34ccf1293416453f2a",
+        "blob": "2bae1a6c7dc6fc49cee9e17633eb64e05345880d",
+        "lines": [
+          1,
+          156
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Hc.Grid",
+            "target": "SRC-b5636298fbbec5ec"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/HcGrid": {
+        "id": "SRC-405be882459eb096",
+        "sha256": "0b885a34d1cc38ed44765a72e0d1f50c30ebe2bcb2c81fea449b2604e307a8ce",
+        "blob": "bd522bade49f9ba85754762e08d0437f85d2d39e",
+        "lines": [
+          1,
+          83
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Grids",
+            "target": "SRC-bf965dde5cc1330b"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/Fields": {
+        "id": "SRC-fd20b8ba6df90a3e",
+        "sha256": "cd7d2e27df51bac0cb02eccff738af8b5be9a82c78bb783cabee894631bd16b5",
+        "blob": "1e3990f04cd94784a97e69a6be7edbfd14901dc3",
+        "lines": [
+          1,
+          151
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Paper.Rate",
+            "target": "SRC-32f978e9fdd6215e"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Paper.HcGrid",
+            "target": "SRC-405be882459eb096"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Paper.Transfer",
+            "target": "SRC-cf716f2c1c13d6af"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Nc.Hc.Vnp",
+            "target": "SRC-158c4cfe8b74dd32"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/Transfer": {
+        "id": "SRC-cf716f2c1c13d6af",
+        "sha256": "b586940b6f5c743f8b46016be9a156086186f222ca68463c04b743cfd014e912",
+        "blob": "93c439dbc1c1209e17aa48d5e59132f69a92b560",
+        "lines": [
+          1,
+          74
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Rate.Transfer",
+            "target": "SRC-9989598ba1c5bdc4"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/LowDeg": {
+        "id": "SRC-5936a575b27df814",
+        "sha256": "21ffe11b927228c4cefc10bd7a0abf6783181fd27d64ada4c5e9502997b9cfc4",
+        "blob": "047121df00fee458765c574097ce03a3e14e13ce",
+        "lines": [
+          1,
+          74
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Acc.Main",
+            "target": "SRC-147130ba190b30f4"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Final.CClasses",
+            "target": "SRC-5807842242c232ab"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Paper/LowDegChains": {
+        "id": "SRC-de8758a74d4be98c",
+        "sha256": "b75a657d5164380b2d19685e53f69912331297199b32f83769cd1f8b58b1ac1b",
+        "blob": "753c756839b44f340e212a7f874f728100ad8abb",
+        "lines": [
+          1,
+          94
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Acc.Line",
+            "target": "SRC-ab3e248828e8a195"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Nc/PermValiant": {
+        "id": "SRC-13e24d9f270d5aed",
+        "sha256": "9b641520ee81b2633c6bad023ad8fa0387f16260fc687554b48b371809b72e7e",
+        "blob": "185b83957a0e2609d8326cee17db2df9c7f3713b",
+        "lines": [
+          1,
+          137
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.PermSum",
+            "target": "SRC-2d0a1565b4401854"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.PermPad",
+            "target": "SRC-98d1b5263eade64b"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.LowDegree",
+            "target": "SRC-7f3e2a8532bc5304"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Nc/Rate/Transfer": {
+        "id": "SRC-9989598ba1c5bdc4",
+        "sha256": "fef6635d4265d780ab41526da43e3ff0f4348fa70a86694b8b1acb21bcc86ee4",
+        "blob": "315f9aa94226ca4e6891764f0e154c4fcdbbcd85",
+        "lines": [
+          1,
+          64
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Rate.Truncate",
+            "target": "SRC-8fbf5dbfbe12dc97"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Nc/Rate/Circuit": {
+        "id": "SRC-c7d5b326a39db143",
+        "sha256": "46029cd3cbe9317f86f2d26dee01b859a51dbd77fc9aa92255d0ef3b51b68bc7",
+        "blob": "6734d312bd5277a3022ee5fa62da2be2b882fc80",
+        "lines": [
+          1,
+          60
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Rate.Defs",
+            "target": "SRC-cd0b24755cef986e"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Final.CClasses",
+            "target": "SRC-5807842242c232ab"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Rate.Truncate",
+            "target": "SRC-8fbf5dbfbe12dc97"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "Nc/Rate/Defs": {
+        "id": "SRC-cd0b24755cef986e",
+        "sha256": "fc75e02af3fdc602affaf2ef55c9052b3aff800fce76b992ee5e1b6cb3f4b032",
+        "blob": "c37fcff36e274180dc52f0c3d3fd20d33a0bf878",
+        "lines": [
+          1,
+          68
+        ],
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.PermValiant",
+            "target": "SRC-13e24d9f270d5aed"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Ov.Core.Tensor",
+            "target": "SRC-bd149990ac8aee93"
+          }
+        ],
+        "in_solution_closure": true
+      }
+    },
+    "retained_manuscript": {
+      "author": "Jeremy H. Carroll",
+      "license": "CC-BY-4.0",
+      "copies": {
+        "experiments/computation/p_vs_np_and_eth_from_genesis.md": {
+          "id": "SRC-72213ed41c0dfdb7",
+          "sha256": "a8af8dfea53785f2e50d8e8eb9a179070b6464cd1d6a1fb690e3f2caca5d9f3b",
+          "lines": [
+            1,
+            551
+          ]
+        },
+        "experiments/computation/from_u0_to_computation/sources/p_vs_np_and_eth_from_genesis.md": {
+          "id": "SRC-2e4eb2178d2e919a",
+          "sha256": "a8af8dfea53785f2e50d8e8eb9a179070b6464cd1d6a1fb690e3f2caca5d9f3b",
+          "lines": [
+            1,
+            551
+          ]
+        }
+      }
+    },
+    "local_sha256": {
+      "derivations/vp_clause_sum.md": "0b0e19bf8ef1c337a82d47e339c5d3ba3d76402445e3e2b051b7f28160e2fd42",
+      "code/ClauseSum.lean": "ee7b2da03256493e8548f914eea90e8b06efdfcc624c82276b4e326fab2893fb",
+      "code/vp_clause_sum.rs": "fc58a3ddac3275d47e5f5fb83c4f744662b2c7b8c3e0d6ccd7320e0eb682d998",
+      "derivations/cut_threshold.md": "0c9b646a3edba0e67641ab74b7860d1c06b417da5a1d3a5c581fa003ed46ea77",
+      "code/CutThreshold.lean": "9fe000336ea9a5f406de3179da1b7c2f2d10730f172787a3891473ec2c25f876",
+      "code/cut_threshold.rs": "2fb0647634d287d7bbdca97739cdeadf28d5360dcca1bf9ded725b8d0cdec9ba",
+      "code/check_vp_clause_sum.py": "13541cf8979eefb2a219e10606fffd4bc54237d0a29402342b739917e7b6a58f",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "native": {
+    "local_imports": [
+      "implicit Init"
+    ],
+    "axioms_by_declaration": {
+      "ComputationReview.ClauseSum.matches_complements": [],
+      "ComputationReview.ClauseSum.weight_complement": [],
+      "ComputationReview.ClauseSum.assignment_weight": [],
+      "ComputationReview.ClauseSum.sum_is_count": [
+        "propext"
+      ],
+      "ComputationReview.ClauseSum.bounded_count_survives": [
+        "propext"
+      ],
+      "ComputationReview.ClauseSum.two_witnesses_vanish": []
+    },
+    "rust_tests": [
+      "complemented_grid_weights_count_boolean_models",
+      "squarefree_coefficient_and_ryser_agree_on_three_by_three_inputs"
+    ],
+    "cut_threshold": {
+      "axioms_by_declaration": {
+        "ComputationReview.CutThreshold.stage_count": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.CutThreshold.full_adder": [],
+        "ComputationReview.CutThreshold.add_value": [
+          "Quot.sound",
+          "propext"
+        ],
+        "ComputationReview.CutThreshold.unique_extension": [
+          "propext"
+        ]
+      },
+      "rust_tests": [
+        "each_gate_forces_exactly_one_extension",
+        "rule_ninety_single_cell_queries",
+        "thresholds_match_all_four_vertex_graphs"
+      ]
+    },
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

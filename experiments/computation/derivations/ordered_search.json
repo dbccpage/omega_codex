@@ -1,0 +1,2112 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "modules": {
+      "Enumerate.Defs": {
+        "source_id": "SRC-6bd95f5b12061c6b",
+        "upstream_path": "eth/proof/threesat/Enumerate/Defs.lean",
+        "git_blob": "0c30d10927255044551297cc55f1ec96184286cc",
+        "sha256": "ff8d338649a0e24c71c302be5be6fe869d3b05d9dda8e10103e17f09652f6b24",
+        "declaration_line": 70,
+        "lines_read": [
+          1,
+          129
+        ],
+        "declaration": "Enumerates",
+        "scope": "Defines the polynomial-size depth-first stack, its capped tree, and ordered leaf outputs including the side lists. The Enumerates.sat field retains existence. The named machine specification also bounds the time to print that exact list.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SparsificationLemma.Mach.Defs",
+            "target": "SRC-4e7cb84032faba75"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Walk",
+            "target": "SRC-8c14cd7db116b265"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "SparsifyWidthK.DefsProg",
+            "target": "SRC-2e97e0af1c6c515d"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Enumerate.Enumeration": {
+        "source_id": "SRC-a0873951fd54ac01",
+        "upstream_path": "eth/proof/threesat/Enumerate/Enumeration.lean",
+        "git_blob": "4b62f782233b4bd10d95717df14b36bbe4ce240a",
+        "sha256": "d640d80c9f9b87d6516700c6f01364e3d0edd3e70742a361ca8564703afec9f2",
+        "declaration_line": 80,
+        "lines_read": [
+          1,
+          122
+        ],
+        "declaration": "sat_iff_of_exactlyOne",
+        "scope": "Identifies the ordered output list and the first-component tree, bounds stack size and traversal length, and obtains existential satisfiability by weakening the pointwise exactly-one result.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Enumerate.Defs",
+            "target": "SRC-6bd95f5b12061c6b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SparsificationLemma.Side",
+            "target": "SRC-4123efa2a0ade2fe"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SparsificationLemma.One",
+            "target": "SRC-372e68dce42209b5"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SparsificationLemma.Gen",
+            "target": "SRC-144840b374584bb0"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SparsificationLemma.Len",
+            "target": "SRC-74d575aa1aa1c772"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SparsificationLemma.Geo.Thr",
+            "target": "SRC-b3c7ba859952caa3"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SparsificationLemma.Geo.Tau",
+            "target": "SRC-c1dcbfd1b8787d77"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "SparsificationLemma.Geo.Eps",
+            "target": "SRC-875e2f574acf570b"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "UniformInK.Spars.Thresholds",
+            "target": "SRC-2d26bd7e49880619"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "CountKSatRate.Cert",
+            "target": "SRC-8bcdbc25f7f50807"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Enumerate.Named": {
+        "source_id": "SRC-2e7da1271a67cf1f",
+        "upstream_path": "eth/proof/threesat/Enumerate/Named.lean",
+        "git_blob": "e5be803481ab38eac5633aefa8c60c6aec668b3e",
+        "sha256": "c4b189b5539baba03440fe05e8b7c4b198297b8f160e930a3673fa65240c922b",
+        "declaration_line": 113,
+        "lines_read": [
+          1,
+          132
+        ],
+        "declaration": "stNamed",
+        "scope": "One finite-alphabet machine prints the same list in order. Precision, the tau threshold, a polynomial factor depending on epsilon and the bound in n enter separately. The exposed deciding form projects to existential satisfiability.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Enumerate.Defs",
+            "target": "SRC-6bd95f5b12061c6b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Enumerate.Enumeration",
+            "target": "SRC-a0873951fd54ac01"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SparsificationLemma.Mach.Full",
+            "target": "SRC-0bce5c48d8f08a81"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SparsificationLemma.Mach.LemSparsification",
+            "target": "SRC-3b15036a28ab9c3f"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SparsificationLemma.Mach.Len",
+            "target": "SRC-d52586d77f6032b7"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SparsificationLemma.Mach.Main",
+            "target": "SRC-ec17eed97544f791"
+          },
+          {
+            "line": 14,
+            "qualifier": "all",
+            "module": "UniformInK.Top.Leaves",
+            "target": "SRC-d81f8f2bf66600be"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "UniformInK.Top.Budget",
+            "target": "SRC-14eaa7aa3be87c81"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Exits.AlgDefs": {
+        "source_id": "SRC-177188e744d5ab88",
+        "upstream_path": "eth/proof/threesat/Exits/AlgDefs.lean",
+        "git_blob": "569abacdff06df14da19d6b81c61e5359c936ccd",
+        "sha256": "3bda1b6c2cf8314da9220b2b710d7377ae1a20f9ad4ea52d05c3fd71d0dc2bde",
+        "declaration_line": 124,
+        "lines_read": [
+          1,
+          187
+        ],
+        "declaration": "StCountCost",
+        "scope": "Defines the first-hit grouping search, recursive clique and network machines, Count on occurring variables and the decision loop. Level and sparsification parameter are selected outside the machine. Query-step cost enters the achievable predicate.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.Defs",
+            "target": "SRC-25a0434496462d9f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Suffices.Defs",
+            "target": "SRC-def39f6ca7e1f093"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.AlgDefs",
+            "target": "SRC-cef7eebe065cddf9"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.Level.SecPseudocode",
+            "target": "SRC-b8982cfec0e8b458"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "ThmEveryDeltaStatement",
+            "target": "SRC-089b980b38615be5"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Exits.Count": {
+        "source_id": "SRC-9b65c7106c61b515",
+        "upstream_path": "eth/proof/threesat/Exits/Count.lean",
+        "git_blob": "5015b98396c0095419e3dcf9509569800ef618f0",
+        "sha256": "2f74b2a6e301923e8d522eaf3f76a9bdec9b480a09c60abd6bbf20d9c3122d47",
+        "declaration_line": 51,
+        "lines_read": [
+          1,
+          84
+        ],
+        "declaration": "stCountCostOf",
+        "scope": "An empty formula returns one in one abstract step on the occurring-variable convention. The nonempty case imports the network count and raises the size and time constant to cover the branch.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.AlgDefs",
+            "target": "SRC-177188e744d5ab88"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Exits.Level",
+            "target": "SRC-35f0287bc7336224"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Count",
+            "target": "SRC-58cc23386b734d71"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Exits.Decides": {
+        "source_id": "SRC-2151b18e84b7b17b",
+        "upstream_path": "eth/proof/threesat/Exits/Decides.lean",
+        "git_blob": "8d465083b699641f06abd2ced69a62a72f3131a1",
+        "sha256": "35be4e46963f6d2001346a1ec53e509a727b15c1415c7e6976d9e4aa1108b97c",
+        "declaration_line": 121,
+        "lines_read": [
+          1,
+          126
+        ],
+        "declaration": "stByAlgorithmOf",
+        "scope": "Instantiates the sparse reduction with a positivity test, clamps the exponent at one, and chooses the step machine at half the desired time exponent before the Mathlib simulation.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.AlgDefs",
+            "target": "SRC-177188e744d5ab88"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Count",
+            "target": "SRC-58cc23386b734d71"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Eight.SecLevel_EStar",
+            "target": "SRC-5d404576abceef37"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Exits.Defs": {
+        "source_id": "SRC-25a0434496462d9f",
+        "upstream_path": "eth/proof/threesat/Exits/Defs.lean",
+        "git_blob": "7784447a278e0a1351b6a9ad396d6cd9fb96d85c",
+        "sha256": "9446173bd1395ae0dd7a7662a2d4c9ea5a0e96792d5c3cf8350b13d54f74da78",
+        "declaration_line": 100,
+        "lines_read": [
+          1,
+          117
+        ],
+        "declaration": "StWalkUntil",
+        "scope": "Defines early stopping after the accumulator update on a finite orbit. Only tested points need terminating bodies. A depth cap on a tree must expose actual leaves.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Range",
+            "target": "SRC-89769becffddfd6a"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Walk",
+            "target": "SRC-8c14cd7db116b265"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.PolyT",
+            "target": "SRC-397d4b3fcc332c56"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Exits.End": {
+        "source_id": "SRC-c687375459f56647",
+        "upstream_path": "eth/proof/threesat/Exits/End.lean",
+        "git_blob": "711b4c4b6bdb3368318fa19662226863c021e824",
+        "sha256": "08040086360bbff9b4c2a537281c4ea36bb00a9025da922e7d3aa64322f2345c",
+        "declaration_line": 107,
+        "lines_read": [
+          1,
+          109
+        ],
+        "declaration": "threeSat_by_algorithm",
+        "scope": "Instantiates search, table cost, variance, value, enumeration and simulation. The existential conclusion has two proof paths, via the exponent infimum and via the named algorithm.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.AlgDefs",
+            "target": "SRC-177188e744d5ab88"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Exits.Runs",
+            "target": "SRC-50e295b17aeced3d"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Exits.Poly",
+            "target": "SRC-f48be61ee052f1c9"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Exits.Grouping",
+            "target": "SRC-9f04209e88e3716b"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Exits.Level",
+            "target": "SRC-35f0287bc7336224"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Exits.Count",
+            "target": "SRC-9b65c7106c61b515"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Exits.Decides",
+            "target": "SRC-2151b18e84b7b17b"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Variance.Grouping",
+            "target": "SRC-1723821ac5674953"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Value.End",
+            "target": "SRC-f06e9f678966d7a5"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Enumerate.Enumeration",
+            "target": "SRC-a0873951fd54ac01"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Enumerate.Named",
+            "target": "SRC-2e7da1271a67cf1f"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Suffices.Main",
+            "target": "SRC-312c75aeb3169224"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Table",
+            "target": "SRC-8b63ca15858b0b0d"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Exits.Grouping": {
+        "source_id": "SRC-9f04209e88e3716b",
+        "upstream_path": "eth/proof/threesat/Exits/Grouping.lean",
+        "git_blob": "6ea45417204144dc09f530edf9ea638a31297515",
+        "sha256": "e862404a32fb52ef816107ecbf25ac3defdc3d404af392fbe82f6b4b9cb8dd19",
+        "declaration_line": 44,
+        "lines_read": [
+          1,
+          156
+        ],
+        "declaration": "stSearchStopsOf",
+        "scope": "If the first good grouping is x then search returns it within 2(x+1) abstract steps. Existence, table cost, value preservation and polynomial-time elementary operations are separate inputs.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.AlgDefs",
+            "target": "SRC-177188e744d5ab88"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Main",
+            "target": "SRC-eaeab742df0b69fc"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Keeps",
+            "target": "SRC-b21137cdd06d34af"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.GCongr",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Exits.Level": {
+        "source_id": "SRC-35f0287bc7336224",
+        "upstream_path": "eth/proof/threesat/Exits/Level.lean",
+        "git_blob": "ee53ecffc3eba1417d93e308cd095316a817c7c0",
+        "sha256": "68d2ffe6d6de8c8a6c959452b2cd7678f2839db744fb40cd7618d59cd5bb47fc",
+        "declaration_line": 47,
+        "lines_read": [
+          1,
+          74
+        ],
+        "declaration": "stLevelUpOf",
+        "scope": "Lifts a clique algorithm from K to 9 K^16 vertices using the network bound; the exponent becomes (rho+2/K)e+2/K. Brute force starts the recursion; an imported argument gives infimum zero.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.AlgDefs",
+            "target": "SRC-177188e744d5ab88"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.LevelEnd",
+            "target": "SRC-2518ea9b66680907"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.GridPsi",
+            "target": "SRC-099b26bd87afb975"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Eight.SecLevel_EStar",
+            "target": "SRC-5d404576abceef37"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Brute",
+            "target": "SRC-f7747dbe2b7231c0"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Exits.Poly": {
+        "source_id": "SRC-f48be61ee052f1c9",
+        "upstream_path": "eth/proof/threesat/Exits/Poly.lean",
+        "git_blob": "32a6bdffd560efcadf13e0b84610795a85103f3c",
+        "sha256": "86d9aa03355e987f549f5f97734d856af95f2f2bc21b789e20a35e58d3d22ff4",
+        "declaration_line": 81,
+        "lines_read": [
+          1,
+          103
+        ],
+        "declaration": "stFoldUntilPoly",
+        "scope": "Proves polynomial computability of the encoded transition, initialization and readout. Requires polynomial stopping, successor, body and accumulator functions plus the stated encodings.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.Defs",
+            "target": "SRC-25a0434496462d9f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Walk",
+            "target": "SRC-dda803184d1a5d4c"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Exits.Runs": {
+        "source_id": "SRC-50e295b17aeced3d",
+        "upstream_path": "eth/proof/threesat/Exits/Runs.lean",
+        "git_blob": "3ef8749c1c211a3a728cbe2f26f0ce318c96e6fd",
+        "sha256": "4623abeb2b4838d7e581aec2cb1beca8680e138877f16756215e19c39308253f",
+        "declaration_line": 159,
+        "lines_read": [
+          1,
+          229
+        ],
+        "declaration": "length_tested_visits",
+        "scope": "Proves bounds for the traversed prefix of a finite orbit, least successful index and visited tree stacks, including the no-hit sentinel. Two import-all directives supply non-public range and walk lemmas.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.Tested",
+            "target": "SRC-b8cd4dace4b7f97d"
+          },
+          {
+            "line": 9,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Range",
+            "target": "SRC-89769becffddfd6a"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Walk",
+            "target": "SRC-8c14cd7db116b265"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Exits.Tested": {
+        "source_id": "SRC-b8cd4dace4b7f97d",
+        "upstream_path": "eth/proof/threesat/Exits/Tested.lean",
+        "git_blob": "99299f1f7c2aa67b7048987e21896f33906e9c5e",
+        "sha256": "6b34e7adfc4c1bb03e6dce361091757475f36109f4fc84ab586d336ea04cf8a1",
+        "declaration_line": 126,
+        "lines_read": [
+          1,
+          205
+        ],
+        "declaration": "filterMap_tested",
+        "scope": "The tested prefix includes the first success. Filtering out internal positions commutes with this prefix when unselected positions always fail. Proves the OR and first-index folds.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Exits.Defs",
+            "target": "SRC-25a0434496462d9f"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Given.End": {
+        "source_id": "SRC-2b3e90338d460683",
+        "upstream_path": "eth/proof/threesat/Given/End.lean",
+        "git_blob": "e6293a496fdd7f2d0c5d554325027b93d1163b7e",
+        "sha256": "db2f993042d127137bde857b81687f2f3508a5d888bedd7d880c3c29def3b1e9",
+        "declaration_line": 128,
+        "lines_read": [
+          1,
+          144
+        ],
+        "declaration": "endStatements",
+        "scope": "Assembles the same Printed end propositions through the stronger given-network interface. The formula network uses B=1 and unit-priced procedures. Selection, costs and two decision endpoints keep their own proofs.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Given.Level",
+            "target": "SRC-52f07de37b688fb1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Given.Level": {
+        "source_id": "SRC-52f07de37b688fb1",
+        "upstream_path": "eth/proof/threesat/Given/Level.lean",
+        "git_blob": "a180c114e6181db5ee39a1aee8703398c79ae6ac",
+        "sha256": "0bc189b034b5f155c5858e1fc4fe54e10535a3b53fa5a669316307e0dae0e4b0",
+        "declaration_line": 111,
+        "lines_read": [
+          1,
+          307
+        ],
+        "declaration": "level_runs",
+        "scope": "For each pattern choose the less expensive row or column network, both with the same value. Sum bounded signed contributions, divide using exact divisibility, and charge state sizes, query simulation and iteration.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Given.Networks",
+            "target": "SRC-63e001c843f9bc4c"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.End",
+            "target": "SRC-f8446d1b6bf2403e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Given.Networks": {
+        "source_id": "SRC-63e001c843f9bc4c",
+        "upstream_path": "eth/proof/threesat/Given/Networks.lean",
+        "git_blob": "77803204b7a3f6bf4bbf2d8672fdf422361dc837",
+        "sha256": "93c816c4110796e3ca9dbb91dee635c738b5be2fa6e34cea8b8811020135fe6e",
+        "declaration_line": 41,
+        "lines_read": [
+          1,
+          104
+        ],
+        "declaration": "stOnGiven",
+        "scope": "Couples correctness of the oracle-closed network and polynomial-time query procedures, with unary bounds. Supplies both pieces for the grid and formula networks. The simulation charges each query.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "GivenStatement",
+            "target": "SRC-c5a30539ce5b2a13"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.LevelFrom",
+            "target": "SRC-6544a1308c2a4c54"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.Count",
+            "target": "SRC-db15058c7e832075"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.Absorb": {
+        "source_id": "SRC-4ba937da611d7b31",
+        "upstream_path": "eth/proof/threesat/Printed/Absorb.lean",
+        "git_blob": "38baa150b2aa5953e584ebb19feb935da1e40064",
+        "sha256": "be5d95f41ef42044340e6f01d19794446968cb253d1c210b8459a520605475a3",
+        "declaration_line": 33,
+        "lines_read": [
+          1,
+          44
+        ],
+        "declaration": "absorb_le",
+        "scope": "One constant can bound both the exponent and prefactor for linear rescalings of positive size. Includes the analogous real time inequality and its sign premises.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Real.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.Achievable": {
+        "source_id": "SRC-4b78fc61b212a089",
+        "upstream_path": "eth/proof/threesat/Printed/Achievable.lean",
+        "git_blob": "4df857ec446a988e1146e26e80114d3c3317a6ee",
+        "sha256": "ec5c52c5e6a1cc717f3723d8c761ac69cbae23255ac470ef51310d0a299215af",
+        "declaration_line": 143,
+        "lines_read": [
+          1,
+          160
+        ],
+        "declaration": "stAnswerEachQuery",
+        "scope": "Starts the monotone exponent argument with brute force at 1/2 for K at least two. Replacing each unit call by a t-step service charges t+2 and costs at most 3t times the abstract bill for t at least one.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Close",
+            "target": "SRC-180399a0cc08cdcb"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.Coding",
+            "target": "SRC-7400bb7d6c98f526"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.Absorb",
+            "target": "SRC-4ba937da611d7b31"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "QueryMachines.Poly",
+            "target": "SRC-ddbd182ad06557cb"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Brute",
+            "target": "SRC-f7747dbe2b7231c0"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.Close": {
+        "source_id": "SRC-180399a0cc08cdcb",
+        "upstream_path": "eth/proof/threesat/Printed/Close.lean",
+        "git_blob": "82f34fbcfda9a6b3d8f73b14958e423bc19b6fab",
+        "sha256": "17591b489e4d9abccc4b7a638dc6e0e7d811449ce54de7020423f87f0674a1d8",
+        "declaration_line": 55,
+        "lines_read": [
+          1,
+          71
+        ],
+        "declaration": "networkOn_close",
+        "scope": "Closing query procedures over an oracle commutes with table construction, weighted rows, branching, substitution and the level loop. Equality of resulting machines preserves the specified grid bit bound.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Comb",
+            "target": "SRC-b38e6fb6d3f0b3e6"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.Coding": {
+        "source_id": "SRC-7400bb7d6c98f526",
+        "upstream_path": "eth/proof/threesat/Printed/Coding.lean",
+        "git_blob": "9ce66a9e97fa868bbb6bbb2e02e0eec8c77cc288",
+        "sha256": "6a7861531a4b388ca340155c15808bd66fe336676f74c731e13198b65239aae4",
+        "declaration_line": 119,
+        "lines_read": [
+          1,
+          205
+        ],
+        "declaration": "flatten_copies",
+        "scope": "Checks that the flat (K-1)lambda-bit address and indexed blocks invert on the stated width with an empty self-block. Transfers exact clique value and bounds state size of the unit table request under the strict entry bound.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.CodingDefs",
+            "target": "SRC-a4ade3cce4b0d315"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Comb",
+            "target": "SRC-b38e6fb6d3f0b3e6"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Clique",
+            "target": "SRC-98cc9567828e9f28"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Value.Clique",
+            "target": "SRC-3fe0b0743b887f3a"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.CodingDefs": {
+        "source_id": "SRC-a4ade3cce4b0d315",
+        "upstream_path": "eth/proof/threesat/Printed/CodingDefs.lean",
+        "git_blob": "ccf68be3b35425c92cf9b6f254aec9253fbc04b3",
+        "sha256": "9c49ed27f0b59688464c1091c92e96f37accd7fcb061c37643d8befcb2f13998",
+        "declaration_line": 39,
+        "lines_read": [
+          1,
+          43
+        ],
+        "declaration": "StToLists",
+        "scope": "Defines the conversion between a flat (K-1)lambda-bit table address and K blocks with an empty self-block. States the valid-domain round trip, clique-value comparison and one-oracle-step service.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.Count": {
+        "source_id": "SRC-db15058c7e832075",
+        "upstream_path": "eth/proof/threesat/Printed/Count.lean",
+        "git_blob": "71800dd6709f32d3515b6b68c969b2475bcc1f22",
+        "sha256": "0db6efb2a99ccfcaa3b7ca020643500c345b9157022cf8764fbc4568e9308922",
+        "declaration_line": 108,
+        "lines_read": [
+          1,
+          220
+        ],
+        "declaration": "cost_of_bound",
+        "scope": "The formula network has B=tau=1 and gP<=6(m+g). The occurring-variable count satisfies the chosen positive-exponent bound using K>=72/delta' and slack delta'/4. The m=0 network has U=0 and is covered by raising the constant.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Achievable",
+            "target": "SRC-4b78fc61b212a089"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.HandOver",
+            "target": "SRC-7e393ab92b4a6d2f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Count",
+            "target": "SRC-58cc23386b734d71"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.End": {
+        "source_id": "SRC-f8446d1b6bf2403e",
+        "upstream_path": "eth/proof/threesat/Printed/End.lean",
+        "git_blob": "e9f3c9a049d0d3c6a6cfc49f872a1762b75917aa",
+        "sha256": "85a4e195bb0451a75317f7d79fe9ae46ddc6cfc50d48bb159fdea549f93e2c01",
+        "declaration_line": 44,
+        "lines_read": [
+          1,
+          131
+        ],
+        "declaration": "endStatements_of",
+        "scope": "Assembles existence and first-hit selection of a good grouping, value preservation, sparse decision reduction and enumeration. Two fields establish the same final quantified decision proposition.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Proof",
+            "target": "SRC-258e3e5b13881be1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.LevelFrom",
+            "target": "SRC-6544a1308c2a4c54"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.Grouping",
+            "target": "SRC-0dfc5b7ef483707f"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Variance.Grouping",
+            "target": "SRC-1723821ac5674953"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Exits.End",
+            "target": "SRC-c687375459f56647"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Value.End",
+            "target": "SRC-f06e9f678966d7a5"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Suffices.Main",
+            "target": "SRC-312c75aeb3169224"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "Enumerate.Enumeration",
+            "target": "SRC-a0873951fd54ac01"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.Grouping": {
+        "source_id": "SRC-0dfc5b7ef483707f",
+        "upstream_path": "eth/proof/threesat/Printed/Grouping.lean",
+        "git_blob": "215f7cbe71ff6d7b4c9fae79ae77f3ae827141d4",
+        "sha256": "5cfe46b9f1a0e1262b4f6de11956ede47f1c4875e9242327e8aefeeae3cd6c8f",
+        "declaration_line": 31,
+        "lines_read": [
+          1,
+          39
+        ],
+        "declaration": "stGroupingTied_of",
+        "scope": "Combines the first good grouping, bounded entry cost, value equality and query substitution into the named machine and existential grouping lemma.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.GroupingProcs",
+            "target": "SRC-85f05f449d443a24"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.GroupingRun",
+            "target": "SRC-4d6bde4b52b97cbb"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.GroupingPoly",
+            "target": "SRC-8fd77d465051271e"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.GroupingEntry": {
+        "source_id": "SRC-c5d1595f4bb3b602",
+        "upstream_path": "eth/proof/threesat/Printed/GroupingEntry.lean",
+        "git_blob": "637a2b9f1c6454ff5c0b699a7b1aeb11f8eb4090",
+        "sha256": "8e535824a4206caafcd467fdf10d09dd464c969b9ff101319fa72b485191a9eb",
+        "declaration_line": 266,
+        "lines_read": [
+          1,
+          333
+        ],
+        "declaration": "abs_display_lt",
+        "scope": "Grouping at most floor(2g/K) vertices bounds the number of summands, factors and signed magnitude of each entry. The strict bound needs positive g,B and strict input magnitudes. Entry service price includes tau; input header sizes are charged separately.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Close",
+            "target": "SRC-180399a0cc08cdcb"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.Coding",
+            "target": "SRC-7400bb7d6c98f526"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.Achievable",
+            "target": "SRC-4b78fc61b212a089"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Display",
+            "target": "SRC-0be7801fccb86420"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.GroupingPoly": {
+        "source_id": "SRC-8fd77d465051271e",
+        "upstream_path": "eth/proof/threesat/Printed/GroupingPoly.lean",
+        "git_blob": "2ec5012ae1888ed6da1ae52ef8ba3d73252746af",
+        "sha256": "1f195bfd7fd6f262b7400fd47c9c3a921b74f76031684892a58b99c342cc03e1",
+        "declaration_line": 103,
+        "lines_read": [
+          1,
+          124
+        ],
+        "declaration": "stGroupingPoly",
+        "scope": "Proves polynomial elementary operations on unary network inputs for valid table addressing, query substitution and first-hit grouping. The number of loop iterations has a separate bound.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Poly",
+            "target": "SRC-ddbd182ad06557cb"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Keeps",
+            "target": "SRC-b21137cdd06d34af"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Exits.Poly",
+            "target": "SRC-f48be61ee052f1c9"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.GroupingProcs": {
+        "source_id": "SRC-85f05f449d443a24",
+        "upstream_path": "eth/proof/threesat/Printed/GroupingProcs.lean",
+        "git_blob": "b277ccb67cf4c917730a3629351f53327a5528c5",
+        "sha256": "e123454214a263d96d3f50c619271a53c7c0481ff58756c8657b5c043fcf37e4",
+        "declaration_line": 82,
+        "lines_read": [
+          1,
+          103
+        ],
+        "declaration": "stOnProcedures",
+        "scope": "Valid network queries are answered by their designated four procedures. Plugging a service of cost tau charges tau+2 per call, yielding at most three times the quoted bill for tau>=1.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Close",
+            "target": "SRC-180399a0cc08cdcb"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.GroupingRun": {
+        "source_id": "SRC-4d6bde4b52b97cbb",
+        "upstream_path": "eth/proof/threesat/Printed/GroupingRun.lean",
+        "git_blob": "9b5dede761e5773440e0d8f10e9516468f3b60cb",
+        "sha256": "999436e888295c14fd965e8bcf4ffc0bd81eff75245bcdaa07a252083c0b7ef2",
+        "declaration_line": 42,
+        "lines_read": [
+          1,
+          249
+        ],
+        "declaration": "subst_within_of",
+        "scope": "Substitutes bounded services into finite query runs at E plus two steps per call. First-hit search pays 2(x+1)+1 including the bind; the composition accounts for the resulting value, step count and state sizes.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.GroupingEntry",
+            "target": "SRC-c5d1595f4bb3b602"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.CombRuns",
+            "target": "SRC-3afc715e18c4e696"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Main",
+            "target": "SRC-eaeab742df0b69fc"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.HandOver": {
+        "source_id": "SRC-7e393ab92b4a6d2f",
+        "upstream_path": "eth/proof/threesat/Printed/HandOver.lean",
+        "git_blob": "73845bf09f41ce1ddf2e5774841e77facc931431",
+        "sha256": "fdc357c2310bd2cd091bd8d9050f06b3c086afc078588997d7fdbceeb452a67b",
+        "declaration_line": 30,
+        "lines_read": [
+          1,
+          93
+        ],
+        "declaration": "inputOf_polyT",
+        "scope": "For fixed g, unary encodings of bounds, lengths and capacities make network input construction polynomial. Four typed query handlers supply the executable service with its own polynomial-step requirements.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Poly",
+            "target": "SRC-ddbd182ad06557cb"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.LevelCost": {
+        "source_id": "SRC-aef984177ec98c58",
+        "upstream_path": "eth/proof/threesat/Printed/LevelCost.lean",
+        "git_blob": "66e77d624f489f39c24014c76b11bb51cfb0cfdd",
+        "sha256": "2a7892781a09a4df92f66d081e57ebbe549e11b8484aa51431ade822a813722b",
+        "declaration_line": 202,
+        "lines_read": [
+          1,
+          376
+        ],
+        "declaration": "level_runs_of",
+        "scope": "Closes unit table queries, chooses between equal-value row and column networks, sums signed contributions over all patterns and divides exactly via the counting identity. Bounds absorb the larger entry width and the service overhead.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.LevelNetworks",
+            "target": "SRC-018fe3adc37e044d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Level",
+            "target": "SRC-ac9df2f1308863f1"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.LevelFrom": {
+        "source_id": "SRC-6544a1308c2a4c54",
+        "upstream_path": "eth/proof/threesat/Printed/LevelFrom.lean",
+        "git_blob": "3559ce61d724452eb6d21750ffc19c25839e43ab",
+        "sha256": "f03eb84e88f9972525a7d9a7e1c31b5c6bcd1b059960ea700f6cca7873b9ec84",
+        "declaration_line": 36,
+        "lines_read": [
+          1,
+          50
+        ],
+        "declaration": "stLevelTied_from",
+        "scope": "Instantiates the grid, polynomial steps, coding and oracle procedure results. Lemma 1 for its named grouping machine is the remaining explicit input to the level and infimum consequences.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.LevelSentences",
+            "target": "SRC-7788643d3a4c4f27"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.LevelPoly",
+            "target": "SRC-050ad20bb3825aa8"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.GroupingPoly",
+            "target": "SRC-8fd77d465051271e"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.LevelNetworks": {
+        "source_id": "SRC-018fe3adc37e044d",
+        "upstream_path": "eth/proof/threesat/Printed/LevelNetworks.lean",
+        "git_blob": "30621d79c9b48906c0afe6131ee097e1c9eaf914",
+        "sha256": "4d3f355f7aab014c9c03c6ab239339784ca830142e97395f0e657a4c0b8df534",
+        "declaration_line": 78,
+        "lines_read": [
+          1,
+          102
+        ],
+        "declaration": "stBothNetworks_of",
+        "scope": "Constructs both grid network services with P=g^3 lambda and B1=gB+g^2 lambda+1. Costs and state sizes use valid addresses, one-step table access and strict input magnitude bounds.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Close",
+            "target": "SRC-180399a0cc08cdcb"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Printed.CodingDefs",
+            "target": "SRC-a4ade3cce4b0d315"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Printed.Achievable",
+            "target": "SRC-4b78fc61b212a089"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Printed.GroupingProcs",
+            "target": "SRC-85f05f449d443a24"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.LevelEnd",
+            "target": "SRC-2518ea9b66680907"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.LevelPoly": {
+        "source_id": "SRC-050ad20bb3825aa8",
+        "upstream_path": "eth/proof/threesat/Printed/LevelPoly.lean",
+        "git_blob": "3997187cbe9cc4a552f7040e92f9bd01caec2549",
+        "sha256": "1f6cf88e892897cf00a72e063591688457c31dfe71b492b86996c55393efbcac",
+        "declaration_line": 83,
+        "lines_read": [
+          1,
+          89
+        ],
+        "declaration": "stLevelPoly_of",
+        "scope": "Builds polynomial-step certificates for unary data, priced queries, row or column selection, pattern iteration and final division. Correctness of exact division is established separately in LevelCost.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.HandOver",
+            "target": "SRC-7e393ab92b4a6d2f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.LevelEnd",
+            "target": "SRC-2518ea9b66680907"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.GridSide",
+            "target": "SRC-7764f03ed44c7ca8"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.LevelSentences": {
+        "source_id": "SRC-7788643d3a4c4f27",
+        "upstream_path": "eth/proof/threesat/Printed/LevelSentences.lean",
+        "git_blob": "c45e94412b4231a0b67e0dd8cb8b25eb56b8c8f3",
+        "sha256": "7b7a5ab9d4424d66c22ae9c6da1cb9f2d8afc175cf7329dc11d8cbfb00201ff6",
+        "declaration_line": 79,
+        "lines_read": [
+          1,
+          107
+        ],
+        "declaration": "eStarZero_of",
+        "scope": "Lifts machine bounds to achievable exponents. Taking arbitrarily large K removes 2(e+1)/K and gives 0 <= e* <= (11/12)e*. Infimum zero supplies arbitrarily small positive rates.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.LevelCost",
+            "target": "SRC-aef984177ec98c58"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Printed.Programs": {
+        "source_id": "SRC-4af8f56536c60fca",
+        "upstream_path": "eth/proof/threesat/Printed/Programs.lean",
+        "git_blob": "d39ba813a544814365447a4249fca9a96f592ea0",
+        "sha256": "6ca87d68f886cca8baca36ce8b2ddeb6f35faf8628b6c80c17ba2bb14583cdf9",
+        "declaration_line": 177,
+        "lines_read": [
+          1,
+          362
+        ],
+        "declaration": "groupingMachine",
+        "scope": "Defines the query machines, flat and block addresses, four services and existential SAT output. The named grouping machine receives L and B' in unary; the printed algorithm omits this explicit B' argument. Step, query and memory bounds have separate contracts.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PrintedStatement",
+            "target": "SRC-818442af44203cb2"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.AlgDefs",
+            "target": "SRC-cef7eebe065cddf9"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Exits.AlgDefs",
+            "target": "SRC-177188e744d5ab88"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Value.Defs",
+            "target": "SRC-5a0f05f7ad05837a"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Printed.Proof": {
+        "source_id": "SRC-258e3e5b13881be1",
+        "upstream_path": "eth/proof/threesat/Printed/Proof.lean",
+        "git_blob": "535fbea85f27e250dd7696618ef7c8ed012851e8",
+        "sha256": "ace187af17bfcb18f47316ca28436ee230c377c3469be313270c72190936aee3",
+        "declaration_line": 103,
+        "lines_read": [
+          1,
+          107
+        ],
+        "declaration": "threeSat_by_algorithm_of",
+        "scope": "Obtains a sparse decision by testing whether the occurring-variable count is positive. The named algorithm and exponent argument choose their parameters separately; both allow slack for the Mathlib machine simulation.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Count",
+            "target": "SRC-db15058c7e832075"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Suffices.Defs": {
+        "source_id": "SRC-def39f6ca7e1f093",
+        "upstream_path": "eth/proof/threesat/Suffices/Defs.lean",
+        "git_blob": "ac103526f19107fd152d449da8d8bbb301225ef4",
+        "sha256": "cdc2889b31ade39b6c9e48e5f9268ce3abe1bfce1529685a40521eec488d2d36",
+        "declaration_line": 72,
+        "lines_read": [
+          1,
+          95
+        ],
+        "declaration": "StLoopRuns",
+        "scope": "The callback need only decide sparse leaves with at most M n clauses and may spend an additive polynomial in n. satLoop tests the full emitted leaf, handles an empty clause first, and does not store the output list.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Enumerate.Defs",
+            "target": "SRC-6bd95f5b12061c6b"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Exits.Defs",
+            "target": "SRC-25a0434496462d9f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.SecProof_Proof",
+            "target": "SRC-1df6a0981ba449ae"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": true
+      },
+      "Suffices.Loop": {
+        "source_id": "SRC-21d77adba1de6c95",
+        "upstream_path": "eth/proof/threesat/Suffices/Loop.lean",
+        "git_blob": "a1ed94cdd03a96fb3747b7ead9cdd50e337103d2",
+        "sha256": "9fe5b49e93fb2b299adb31a1adb3b681c10317a3ae23f0270548737ab153f5ab",
+        "declaration_line": 99,
+        "lines_read": [
+          1,
+          119
+        ],
+        "declaration": "stLoopRuns",
+        "scope": "The output map transfers the tested prefix from nodes to formulas. The time bound charges each tested leaf and the stack depth, and the space bound adds the callback's own state.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Suffices.Sizes",
+            "target": "SRC-81f6ff3bef505a56"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Exits.Runs",
+            "target": "SRC-50e295b17aeced3d"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Suffices.Main": {
+        "source_id": "SRC-312c75aeb3169224",
+        "upstream_path": "eth/proof/threesat/Suffices/Main.lean",
+        "git_blob": "931d9b1dbde159151ec050cbb2168a233978e5bb",
+        "sha256": "4c44722ec61c1bcb3188ceb2397fb2ad19a0790534c13ad19fe8bf16e33accb5",
+        "declaration_line": 139,
+        "lines_read": [
+          1,
+          152
+        ],
+        "declaration": "stSuffices",
+        "scope": "Combines per-leaf sparsity and the existential cover with the walk, time and state-size estimates. Separates an empty clause; the printed assumption also suffices for the stronger all-clause callback interface when supplied.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Suffices.Loop",
+            "target": "SRC-21d77adba1de6c95"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Suffices.Total",
+            "target": "SRC-825225814fe53d65"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Exits.Poly",
+            "target": "SRC-f48be61ee052f1c9"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.FieldSimp",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Suffices.Sizes": {
+        "source_id": "SRC-81f6ff3bef505a56",
+        "upstream_path": "eth/proof/threesat/Suffices/Sizes.lean",
+        "git_blob": "c0dbca27c61061d382ddb5fedb1d4a65dab32d69",
+        "sha256": "db2595b52fc3210a4228203ab7e552aaed55c9a162ded2f9e9ed349d508ece51",
+        "declaration_line": 63,
+        "lines_read": [
+          1,
+          118
+        ],
+        "declaration": "size_stack_le",
+        "scope": "Bounds formula, decoded input, node, sparse callback and stack size in input-length units. With at most Dn+1 nodes the stack size is at most (143(D+1)+1)N^3 for N=encoded length+1.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Suffices.Defs",
+            "target": "SRC-def39f6ca7e1f093"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Exits.Tested",
+            "target": "SRC-b8cd4dace4b7f97d"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "Suffices.Total": {
+        "source_id": "SRC-825225814fe53d65",
+        "upstream_path": "eth/proof/threesat/Suffices/Total.lean",
+        "git_blob": "0ebf5a2a6d4ca0e873f338f1e205e5f720229381",
+        "sha256": "b132290bc6f52a2df9a2fb08954eaefe53993f1a9c8dc53e477f9bd17ab14c0e",
+        "declaration_line": 29,
+        "lines_read": [
+          1,
+          83
+        ],
+        "declaration": "stTotal",
+        "scope": "For fixed delta>0, absorbs callback polynomial, rounding, leaf multiplicity and linear traversal overhead into c 2^(delta n). The constant depends on delta and the source bounds.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Suffices.Defs",
+            "target": "SRC-def39f6ca7e1f093"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "StepMachines.Math.SatArith",
+            "target": "SRC-6ff8edb3e7121505"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "ThreeSatOnTree.Defs": {
+        "source_id": "SRC-d9348e2b773c36e1",
+        "upstream_path": "eth/proof/threesat/ThreeSatOnTree/Defs.lean",
+        "git_blob": "445b1e7f624e65371947bac2528c2ae5ea5a5d49",
+        "sha256": "d802b3b72f87caed9b0a8d727b77361d9ba0b97ae81dab2f3c5f24454d4d80e0",
+        "declaration_line": 30,
+        "lines_read": [
+          1,
+          32
+        ],
+        "declaration": "satC",
+        "scope": "Defines the depth-first wrapper satC around an integer-valued leaf test. Uses width three, the package thresholds and the formula component of a tree node.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "WidthK.Top.Sat",
+            "target": "SRC-a1b942f96fdaab1c"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "SparsifyWidthK.DefsProg",
+            "target": "SRC-2e97e0af1c6c515d"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "UniformInK.Spars.Defs",
+            "target": "SRC-7cad8cec21b09961"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "ThreeSatOnTree.ThmEveryDelta": {
+        "source_id": "SRC-4157e5aebd6abc2e",
+        "upstream_path": "eth/proof/threesat/ThreeSatOnTree/ThmEveryDelta.lean",
+        "git_blob": "65f0f326ec5db5704c3f0f988ea6b8145087996f",
+        "sha256": "8a992b8faa83bb1ab664956e1525d6cd20f04eb8e98ec01861da9fa4efb7e7dd",
+        "declaration_line": 56,
+        "lines_read": [
+          1,
+          65
+        ],
+        "declaration": "sufficesSparse_viaC",
+        "scope": "Chooses tau>=24 and uses M=2(theta0+theta1+theta2) plus a decision-only sparsification guarantee on bare leaf formulas. No time to print an expanded leaf list enters.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ThreeSatOnTree.Defs",
+            "target": "SRC-d9348e2b773c36e1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecProof_Proof",
+            "target": "SRC-1df6a0981ba449ae"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SparsificationLemma.TreeWalk.Walk",
+            "target": "SRC-04a627a169650c41"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "WidthK.Poly.Decode",
+            "target": "SRC-42858ac446a878b7"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Poly.Sparsify",
+            "target": "SRC-0f10177db3306f8c"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.FieldSimp",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "ThreeSatPrinted.Defs": {
+        "source_id": "SRC-7ad197493110f903",
+        "upstream_path": "eth/proof/threesat/ThreeSatPrinted/Defs.lean",
+        "git_blob": "c7e305e146f65c307715315d2378d7bfecb7311d",
+        "sha256": "6cffebda699e097c74a7b2fa8bce1818b477b1e3a78465da8d937b93bf03c2bd",
+        "declaration_line": 35,
+        "lines_read": [
+          1,
+          37
+        ],
+        "declaration": "SATCp",
+        "scope": "Instantiates the bare-leaf walker with the level-dependent COUNTp. The Appendix C style tree uses the package thresholds; the paper leaves the sparsification list procedure unspecified.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ThreeSatOnTree.Defs",
+            "target": "SRC-d9348e2b773c36e1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.AlgDefs",
+            "target": "SRC-cef7eebe065cddf9"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      },
+      "ThreeSatPrinted.ThmEveryDelta": {
+        "source_id": "SRC-d56bc773ad56761b",
+        "upstream_path": "eth/proof/threesat/ThreeSatPrinted/ThmEveryDelta.lean",
+        "git_blob": "7faf852edb9c9cf9ed0131a9be6b9557f83cdcfc",
+        "sha256": "ec8bb79701824f4901793a9526376ccd521c04a44fab5f5b1d0a528b93186799",
+        "declaration_line": 74,
+        "lines_read": [
+          1,
+          78
+        ],
+        "declaration": "algPseudocode_decides_viaC",
+        "scope": "For every positive delta selects tau and a first qualifying level for min(delta/(3M),1). Supplies a step-count and polynomial-time steps for SATCp. The leaf callback works for all clause counts.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ThreeSatPrinted.Defs",
+            "target": "SRC-7ad197493110f903"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecProof_Proof",
+            "target": "SRC-1df6a0981ba449ae"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.Level.SecPseudocode",
+            "target": "SRC-b8982cfec0e8b458"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ThmEveryDeltaStatement",
+            "target": "SRC-089b980b38615be5"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ThreeSatOnTree.ThmEveryDelta",
+            "target": "SRC-4157e5aebd6abc2e"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Alg",
+            "target": "SRC-afff20da4a53a405"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "WidthK.Poly.Decode",
+            "target": "SRC-42858ac446a878b7"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Poly.Sparsify",
+            "target": "SRC-0f10177db3306f8c"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "in_solution_closure": false
+      }
+    },
+    "external_toolchain": "leanprover/lean4:v4.33.1",
+    "package_pins": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "leansearchclient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importgraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    },
+    "local_sha256": {
+      "derivations/ordered_search.md": "9f593836395fcc74777800b76b0fa28c67b12076473076b02576a4bc9e7c7a43",
+      "code/OrderedSearch.lean": "ffcc14baf5d16aec89670d469e54f649f9bf8bedebbbec4a5c1bfcc634e887eb",
+      "code/ordered_search.rs": "b94309e7c9d6dd22026adc4b6ed45a48acf3033378bdff373ac5105ecb5db487",
+      "code/check_ordered_search.py": "2d351825f7b56e5e2d18d99d6a94e4327d8f54e86f5458b9ff8f6bd8a20a161d",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_axioms": {
+      "ComputationReview.OrderedSearch.exhausted": [
+        "propext"
+      ],
+      "ComputationReview.OrderedSearch.partition": [
+        "propext"
+      ],
+      "ComputationReview.OrderedSearch.verdict": [
+        "propext"
+      ],
+      "ComputationReview.OrderedSearch.visit_balance": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OrderedSearch.deferred_bound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OrderedSearch.visit_bound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.OrderedSearch.sharp": [
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "all_ordered_shapes_and_labels_through_six_leaves",
+      "equal_leaf_answers_can_hide_different_work_and_counts",
+      "the_first_positive_leaf_can_attain_the_depth_charge"
+    ],
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "imports": "Implicit Lean Init. Rust standard library and test harness.",
+    "scope": "Finite ordered trees. External ETH package read at its recorded revision."
+  }
+}

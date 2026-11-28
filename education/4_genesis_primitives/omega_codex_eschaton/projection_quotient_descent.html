@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Projection, Quotient, Obstruction, and Descent — Two-Column Visual Guide</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0.38in;
+  }
+  body {
+    font-family: "Georgia", "Cambria", "Times New Roman", serif;
+    font-size: 9.2pt;
+    line-height: 1.36;
+    color: #1a1a1a;
+    margin: 0;
+  }
+  h1 {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 14.5pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 2px 0;
+  }
+  .subtitle {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 8.8pt;
+    color: #475569;
+    border-bottom: 2px solid #0f172a;
+    padding-bottom: 4px;
+    margin-bottom: 7px;
+  }
+  table.two-col {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+  table.two-col tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  table.two-col th.col-header-left {
+    width: 47%;
+    background-color: #fef3c7;
+    color: #78350f;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.2pt;
+    font-weight: 700;
+    padding: 4px 8px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+  }
+  table.two-col th.col-header-right {
+    width: 53%;
+    background-color: #e0f2fe;
+    color: #0c4a6e;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 9.2pt;
+    font-weight: 700;
+    padding: 4px 8px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+  }
+  table.two-col td.left-cell {
+    width: 47%;
+    vertical-align: top;
+    padding: 7px 9px;
+    border: 1px solid #cbd5e1;
+    background-color: #fffdf7;
+    overflow-wrap: break-word;
+  }
+  table.two-col td.right-cell {
+    width: 53%;
+    vertical-align: top;
+    padding: 7px 9px;
+    border: 1px solid #cbd5e1;
+    background-color: #f8fafc;
+    overflow-wrap: break-word;
+  }
+  .sec-title {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 10pt;
+    font-weight: 700;
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 4px;
+  }
+  p {
+    margin: 3.5px 0;
+  }
+  ul, ol {
+    margin: 3.5px 0 3.5px 15px;
+    padding: 0;
+  }
+  li {
+    margin-bottom: 2.5px;
+  }
+  code {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 8.1pt;
+    background-color: #e2e8f0;
+    padding: 0.5px 3px;
+  }
+  pre {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 7.4pt;
+    line-height: 1.28;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    padding: 4px 6px;
+    margin: 4px 0;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  pre.diagram {
+    background-color: #eff6ff;
+    border: 1px solid #93c5fd;
+    color: #1e3a8a;
+    font-weight: 600;
+    font-size: 7.2pt;
+  }
+  .math-display {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 9.4pt;
+    font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif;
+  }
+  .math-box {
+    border: 1.4px solid #0f172a;
+    background-color: #ffffff;
+    padding: 3.5px 5px;
+    text-align: center;
+    font-family: "Cambria Math", "STIX Two Math", "Times New Roman", serif;
+    font-size: 9.2pt;
+    margin: 4px 0;
+  }
+  table.mini-table {
+    border-collapse: collapse;
+    margin: 4px 0;
+    font-size: 8.3pt;
+  }
+  table.mini-table th, table.mini-table td {
+    border: 1px solid #94a3b8;
+    padding: 2px 7px;
+    background-color: #ffffff;
+  }
+  table.mini-table th {
+    background-color: #e2e8f0;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  blockquote {
+    margin: 4px 0;
+    padding: 4px 7px;
+    border-left: 3px solid #b45309;
+    background-color: #fef3c7;
+    color: #78350f;
+    font-style: italic;
+  }
+  a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-size: 8.2pt;
+  }
+</style>
+</head>
+<body>
+
+<h1>Projection, Quotient, Obstruction, and Descent</h1>
+<div class="subtitle">Left Column: Plain English Intuition &nbsp;&middot;&nbsp; Right Column: Exact Mathematics, Executable Code &amp; Pinned Lean 4 Pointers</div>
+
+<table class="two-col">
+  <thead>
+    <tr>
+      <th class="col-header-left">LEFT: Plain English Intuition</th>
+      <th class="col-header-right">RIGHT: Exact Mathematics, Code &amp; Pinned Lean 4</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">1. Projection: What does the report omit?</div>
+        <p>Imagine three cards resting on a table: <strong>A</strong> is red, <strong>B</strong> is red, and <strong>C</strong> is blue.</p>
+<p>Close your eyes and ask a helper to read out only the <strong>colors</strong>: <em>&ldquo;red, red, blue.&rdquo;</em></p>
+<ul>
+  <li>The cards <strong>A</strong>, <strong>B</strong>, and <strong>C</strong> remain untouched on the table&mdash;the report <strong>omits</strong> card identity; it does not destroy the source cards.</li>
+  <li>Likewise, running <code>SELECT report FROM cards;</code> leaves the <code>cards</code> table intact and returns an unordered multiset of colors (retaining duplicates, unlike a quotient set).</li>
+  <li>A downstream listener given <strong>only</strong> the color <code>"red"</code> cannot tell whether the helper inspected card <strong>A</strong> or card <strong>B</strong>.</li>
+</ul>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">1. Relational Projection &amp; Report Function v</div>
+        <p>Carrier <i>X</i> = {<i>A</i>, <i>B</i>, <i>C</i>}, report type <i>V</i> = {red, blue}, report map <i>v</i> : <i>X</i> &rarr; <i>V</i>:</p>
+<table class="mini-table">
+  <tr><th>card (<i>X</i>)</th><th>report <i>v</i>(<i>x</i>) (&isin; <i>V</i>)</th></tr>
+  <tr><td>A</td><td>red</td></tr>
+  <tr><td>B</td><td>red</td></tr>
+  <tr><td>C</td><td>blue</td></tr>
+</table>
+<pre>SELECT report FROM cards;
+-- multiset: red, red, blue (order unspecified; `cards` table unchanged)</pre>
+<pre class="diagram">[Card A] ──┐
+           ├── v(x) (omits card letter) ──► "red"
+[Card B] ──┘
+[Card C] ───── v(x) (omits card letter) ──► "blue"</pre>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">2. Difference need not mean subtraction</div>
+        <p>In arithmetic, &ldquo;difference&rdquo; means subtraction (5 &minus; 3 = 2). In <code>DiffInterface</code>, comparing <i>x</i> and <i>y</i> produces a comparison value <i>&delta;</i>(<i>x</i>, <i>y</i>) : <i>R</i>, paired with a proposition <code>Zero : R &rarr; Prop</code> specifying <strong>which results count as zero difference</strong>.</p>
+<ul>
+  <li><strong>Condition vs. decision procedure:</strong> <code>Zero : R &rarr; Prop</code> states a condition; the general interface supplies no <code>Decidable</code> algorithm. In our finite color model, equality of <code>"red"</code> and <code>"blue"</code> is decidable, so Python tests it directly.</li>
+  <li><strong>Distinct zero-results:</strong> Comparing <strong>A, B</strong> gives <code>("red", "red")</code>; comparing <strong>C, C</strong> gives <code>("blue", "blue")</code>. The raw results differ, yet both satisfy <code>Zero</code>.</li>
+</ul>
+<p>To form a lawful observer (<code>DiffObs</code>), agreement <i>x</i> &sim; <i>y</i> must come with proofs of <strong>Reflexivity</strong> (<i>x</i> &sim; <i>x</i>), <strong>Symmetry</strong> (<i>x</i> &sim; <i>y</i> &rArr; <i>y</i> &sim; <i>x</i>), and <strong>Transitivity</strong> (<i>x</i> &sim; <i>y</i> &and; <i>y</i> &sim; <i>z</i> &rArr; <i>x</i> &sim; <i>z</i>).</p>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">2. Typed Observer Interface (DiffObs)</div>
+        <pre>delta : X &rarr; X &rarr; R   -- comparison result
+Zero  : R &rarr; Prop    -- condition (no Decidable instance assumed)</pre>
+<div class="math-display"><i>x</i> &sim;<sub><i>O</i></sub> <i>y</i> &nbsp;&hArr;&nbsp; ZeroRel(<i>O</i>, <i>x</i>, <i>y</i>) &nbsp;:=&nbsp; <i>O</i>.Zero(<i>O</i>.<i>&delta;</i>(<i>x</i>, <i>y</i>))</div>
+<p>For <code>kernelObs v</code> (with <i>R</i> = <i>V</i> &times; <i>V</i>):</p>
+<div class="math-display"><i>&delta;</i>(<i>x</i>, <i>y</i>) = (<i>v</i>(<i>x</i>), <i>v</i>(<i>y</i>)), &emsp; Zero(<i>u</i>, <i>w</i>) &hArr; <i>u</i> = <i>w</i></div>
+<div class="math-display"><i>&delta;</i>(<i>A</i>, <i>B</i>) = (red, red) &ne; (blue, blue) = <i>&delta;</i>(<i>C</i>, <i>C</i>)</div>
+<table class="mini-table">
+  <tr><th>Supplied Proof Field</th><th>Obligation</th></tr>
+  <tr><td><code>zero_refl</code></td><td>&forall; <i>x</i>, <i>x</i> &sim; <i>x</i></td></tr>
+  <tr><td><code>zero_symm</code></td><td>&forall; <i>x</i>, <i>y</i>, <i>x</i> &sim; <i>y</i> &rArr; <i>y</i> &sim; <i>x</i></td></tr>
+  <tr><td><code>zero_trans</code></td><td>&forall; <i>x</i>, <i>y</i>, <i>z</i>, <i>x</i> &sim; <i>y</i> &and; <i>y</i> &sim; <i>z</i> &rArr; <i>x</i> &sim; <i>z</i></td></tr>
+</table>
+<p><code>zeroRel_equivalence</code> bundles these three fields. <a href="https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L28-L80">[Lean: DiffInterface.lean#L28-L80]</a></p>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">3. Quotient &amp; Descent: When can a pile answer a question?</div>
+        <p>With the three equivalence laws proved, agreeing inputs form <strong>quotient classes</strong> (piles) in <i>X</i> / &sim;<sub><i>O</i></sub> without destroying <i>X</i>: <strong>Red Class</strong> {<i>A</i>, <i>B</i>} ([<i>A</i>] = [<i>B</i>]) and <strong>Blue Class</strong> {<i>C</i>} ([<i>A</i>] &ne; [<i>C</i>]).</p>
+<p>For a question <i>q</i> : <i>X</i> &rarr; <i>Y</i>, here is every symbol in <strong>(&forall; <i>x</i>, <i>q</i>(<i>x</i>) = <i>q&#x0304;</i>(<i>&pi;</i>(<i>x</i>))) &hArr; <i>q</i> = <i>q&#x0304;</i> &#8728; <i>&pi;</i></strong>:</p>
+<ul>
+  <li><strong><i>&pi;</i> (quotient map):</strong> sends each card <i>x</i> to its pile <i>&pi;</i>(<i>x</i>) = [<i>x</i>]<sub><i>O</i></sub>.</li>
+  <li><strong><i>q&#x0304;</i> (&ldquo;<i>q</i>-bar&rdquo;):</strong> answers from the <strong>pile alone</strong>, without access to which representative was chosen.</li>
+  <li><strong>&#8728; (composition):</strong> (<i>q&#x0304;</i> &#8728; <i>&pi;</i>)(<i>x</i>) := <i>q&#x0304;</i>(<i>&pi;</i>(<i>x</i>)).</li>
+  <li><strong>&forall; <i>x</i> (&ldquo;for all&rdquo; quantifier):</strong> equality of functions <i>q</i> = <i>q&#x0304;</i> &#8728; <i>&pi;</i> requires agreement at <strong>every</strong> input <i>x</i> &isin; <i>X</i>, not just at one input.</li>
+</ul>
+<p>&bull; <em>&ldquo;Is the card red?&rdquo;</em> agrees on {<i>A</i>, <i>B</i>} &rarr; <strong>descends uniquely</strong>.<br>
+&bull; <em>&ldquo;Is the card A?&rdquo;</em> gives <code>True</code> on <i>A</i> and <code>False</code> on <i>B</i> &rarr; <strong>blocked</strong>.</p>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">3. Quotient Classes &amp; Exact Descent Criterion (descend_exists_iff)</div>
+        <div class="math-display">[<i>x</i>]<sub><i>O</i></sub> = [<i>y</i>]<sub><i>O</i></sub> &hArr; <i>x</i> &sim;<sub><i>O</i></sub> <i>y</i>, &emsp; (&forall; <i>x</i> &isin; <i>X</i>, <i>q</i>(<i>x</i>) = <i>q&#x0304;</i>(<i>&pi;</i>(<i>x</i>))) &hArr; <i>q</i> = <i>q&#x0304;</i> &#8728; <i>&pi;</i></div>
+<div class="math-box">(&exist;! <i>q&#x0304;</i> : <i>X</i>/&sim;<sub><i>O</i></sub> &rarr; <i>Y</i>, &forall; <i>x</i>, <i>q&#x0304;</i>([<i>x</i>]<sub><i>O</i></sub>) = <i>q</i>(<i>x</i>)) &nbsp;&hArr;&nbsp; (&forall; <i>x</i>, <i>y</i>, <i>x</i> &sim;<sub><i>O</i></sub> <i>y</i> &rArr; <i>q</i>(<i>x</i>) = <i>q</i>(<i>y</i>))</div>
+<pre class="diagram">Input x ──── π (send to class) ────► Class [x]_O = π(x)
+   │                                        │
+   │ q(x) (ask input)                       │ q̄([x]_O) (ask class)
+   └─────────────► Answer in Y ◄────────────┘
+        (∀ x, q(x) = q̄(π(x)))  ⟺  q = q̄ ∘ π</pre>
+<pre>view = {"A": "red", "B": "red", "C": "blue"}
+
+def recover_on_classes(q):
+    factor = {}
+    for card, label in view.items():
+        ans = q(card)
+        if label in factor and factor[label] != ans:
+            return None
+        factor[label] = ans
+    return factor
+
+assert recover_on_classes(lambda x: view[x] == "red") == {"red": True, "blue": False}
+assert recover_on_classes(lambda x: x == "A") is None</pre>
+<p><a href="https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/ObsDescent.lean#L81-L146">[Lean: ObsDescent.lean#L81-L146]</a> &middot; <a href="https://github.com/dbccpage/omega_codex/blob/e1ac7ec990a62ed953c1c547dc8fd2e7405623cc/lean4/OmegaCodexEschaton/ObsDescentBridge.lean#L24-L36">Compiled bridge</a>. <code>descends_iff</code> uses the observer setoid directly. <code>factor_unique</code> covers every class because each has a representative. An unused report value would leave a free answer.</p>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">4. Obstruction: When is a merged class a problem?</div>
+        <p>Grouping <i>A</i> and <i>B</i> into the Red Class is harmless if we only ask about color.</p>
+<p>A <code>Stage X R</code> supplies four separate fields: unary <code>live : X &rarr; Prop</code> on individual inputs, binary <code>retained : X &rarr; X &rarr; Prop</code> designating <strong>pairs</strong> (separate from <code>live</code>), binary <code>guarded : X &rarr; X &rarr; Prop</code> marking protected separations, and <code>obs : DiffObs X R</code>.</p>
+<p>A pair (<i>x</i>, <i>y</i>) forms an <strong>Active Obstruction</strong> when three pair predicates hold together:</p>
+<ol>
+  <li><strong><code>retained x y</code>:</strong> the pair (<i>x</i>, <i>y</i>) is designated as retained (pair relation, distinct from unary <code>live</code>).</li>
+  <li><strong><code>ZeroRel obs x y</code>:</strong> the current observer merges <i>x</i> and <i>y</i> (<i>x</i> &sim;<sub><i>O</i></sub> <i>y</i>).</li>
+  <li><strong><code>guarded x y</code>:</strong> the guard requires separating the pair (<i>x</i>, <i>y</i>).</li>
+</ol>
+<p>Neither <code>live</code> nor <i>x</i> &ne; <i>y</i> is part of <code>ActiveObstruction</code>.</p>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">4. Stage Terms &amp; Active Obstruction (ActiveObstruction)</div>
+        <pre>structure Stage (X R : Type) where
+  live     : X &rarr; Prop       -- unary (individual inputs)
+  retained : X &rarr; X &rarr; Prop   -- binary (pairs; separate from live)
+  guarded  : X &rarr; X &rarr; Prop   -- binary (protected pairs)
+  obs      : DiffObs X R</pre>
+<div class="math-box">ActiveObstruction(<i>S</i>, <i>x</i>, <i>y</i>) := <i>S</i>.retained(<i>x</i>, <i>y</i>) &and; ZeroRel(<i>S</i>.obs, <i>x</i>, <i>y</i>) &and; <i>S</i>.guarded(<i>x</i>, <i>y</i>)</div>
+<pre class="diagram">(x,y) ─► [1. retained?] ─► [2. ZeroRel?] ─► [3. guarded?] ─► ACTIVE</pre>
+<p>Dropping any of the three gates clears the obstruction (<code>unretained_not_active</code>, <code>distinguished_not_active</code>, <code>no_guard_no_obstruction</code>). Off-diagonalness (<i>x</i> &ne; <i>y</i>) is supplied separately on <code>ClosureStep.D</code>. <a href="https://github.com/dbccpage/19L57G1/blob/f7bc4af97ed616c9f03c791dc038ae65146bd9ff/lean4/Derivation/DiffInterface.lean#L82-L165">[Lean: DiffInterface.lean#L82-L165]</a></p>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="left-cell">
+        <div class="sec-title">5. Scale Quotient &amp; Our Question Motivated by Penrose</div>
+        <p>Take pairs of <strong>strictly positive rationals</strong> (<i>a</i>, <i>b</i>) &isin; &#8474;<sub>&gt;0</sub> &times; &#8474;<sub>&gt;0</sub> (so <i>b</i> &gt; 0 is nonzero), and let the report record only the <strong>ratio</strong> <i>v</i>(<i>a</i>, <i>b</i>) = <i>a</i> / <i>b</i>:</p>
+<ul>
+  <li>(2, 1) gives 2 / 1 = 2; rescaling both entries by <i>k</i> = 3 &gt; 0 gives (6, 3) with 6 / 3 = 2.</li>
+  <li>Forming the quotient does not destroy (2, 1) or (6, 3), but from their shared ratio class alone:
+    <br>&bull; <em>&ldquo;Is <i>a</i> = 2<i>b</i>?&rdquo;</em> <strong>descends</strong> (<code>True</code> on the entire class).
+    <br>&bull; <em>&ldquo;Is <i>a</i> = 2?&rdquo;</em> is <strong>blocked</strong> (<code>True</code> at (2, 1), <code>False</code> at (6, 3)).</li>
+</ul>
+<blockquote>
+  You may omit which representative was given,<br>
+  provided every question you keep<br>
+  agrees across its class.
+</blockquote>
+      </td>
+      <td class="right-cell">
+        <div class="sec-title">5. Positive Rational Ratio Quotient &amp; Continuation Question</div>
+        <p>Domain <i>P</i> = &#8474;<sub>&gt;0</sub> &times; &#8474;<sub>&gt;0</sub> (strictly positive rationals, so <i>b</i> &ne; 0) and ratio report <i>v</i> : <i>P</i> &rarr; &#8474;<sub>&gt;0</sub>:</p>
+<div class="math-display"><i>v</i>(<i>a</i>, <i>b</i>) = <i>a</i> / <i>b</i>, &emsp; (<i>a</i>, <i>b</i>) &sim;<sub><i>v</i></sub> (<i>a&prime;</i>, <i>b&prime;</i>) &hArr; &exist; <i>k</i> &isin; &#8474;<sub>&gt;0</sub>, (<i>a&prime;</i>, <i>b&prime;</i>) = (<i>k a</i>, <i>k b</i>)</div>
+<pre>from fractions import Fraction
+
+def ratio_report(a: Fraction, b: Fraction) -> Fraction:
+    if a &lt;= 0 or b &lt;= 0:
+        raise ValueError("Domain is Q_{&gt;0} x Q_{&gt;0}.")
+    return a / b
+
+p1, p2 = (Fraction(2), Fraction(1)), (Fraction(6), Fraction(3))
+assert ratio_report(*p1) == ratio_report(*p2) == Fraction(2)
+assert (p1[0] == 2 * p1[1]) and (p2[0] == 2 * p2[1])
+assert (p1[0] == 2) != (p2[0] == 2)</pre>
+<pre class="diagram">(2, 1) ──┐
+         ├── π (ratio a/b on Q_{&gt;0} &times; Q_{&gt;0}) ──► Class [a/b = 2]
+(6, 3) ──┘</pre>
+<p><strong>Our question motivated by <a href="https://github.com/dbccpage/omega_codex/blob/main/_ow/penrose/README.md">[Penrose&rsquo;s CCC corpus]</a></strong> <em>(our question, not a proved physical bridge)</em>:<br>
+<em>Which specified continuation questions satisfy (&forall; <i>x</i>, <i>q</i>(<i>x</i>) = <i>q&#x0304;</i>(<i>&pi;</i>(<i>x</i>))) on the retained classes, and which require additional scale data?</em></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>

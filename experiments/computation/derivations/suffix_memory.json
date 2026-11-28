@@ -1,0 +1,837 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "sources": {
+      "lean4/Computation/SeparatedWordsStateBound.lean": {
+        "source_id": "SRC-dd23325bed62e234",
+        "sha256": "999a2e73ac27fa4034e58d3df0a72a56518c970c7fb0950391e929d498b5a8af",
+        "statement_line": 195,
+        "anchor": "theorem minimum_of_separated",
+        "lines_read": [
+          1,
+          468
+        ],
+        "scope": "A complete word recognizer separates states when a common legal suffix changes acceptance. Includes the finite pigeonhole argument, the four- and eight-state examples, and the independent recognition, separation and injective coding premises."
+      },
+      "lean4/Computation/WordRewriting.lean": {
+        "source_id": "SRC-5268a8ad85b8afe8",
+        "sha256": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b",
+        "statement_line": 967,
+        "anchor": "theorem verdict_unreachable_needs_complete",
+        "lines_read": [
+          1,
+          1279
+        ],
+        "scope": "Replay supplies data, forms, incidences and rules. A finite construction separates n data. Contextual steps transport under relabeling and reflect through injective relabeling. Bounded negative reach requires a complete alphabet and suitable length closure. The final supply recurrence needs its births and discharge terms."
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Arith.lean": {
+        "source_id": "SRC-c3bf0fd6c20cf16d",
+        "sha256": "5f2007fafd6d339066f466a342e1ff35630a4c21666a1dd8fa202cc1153b9eb6",
+        "statement_line": 233,
+        "anchor": "theorem timeMin_three_le",
+        "lines_read": [
+          1,
+          248
+        ],
+        "scope": "Shifted logarithm bounds and monotonicity convert the padded time estimates for k>=1, m>=2, n>=4 to paper form. The 3C factor becomes 9C at width three in the stated bound.",
+        "imports": {
+          "module": "VariableBound.Paper.Arith",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "MainTheoremFormsStatement",
+              "target": "SRC-dc7f994f505ca98c"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "Mathlib.Analysis.SpecialFunctions.Sqrt",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.NormNum",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.FieldSimp",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Decide.lean": {
+        "source_id": "SRC-095fbe76c3a95a9a",
+        "sha256": "a55ae015b31d0eb8ebe48ad7ce425380716c8624b0d131f89fc71907f11868af",
+        "statement_line": 42,
+        "anchor": "structure Alg ",
+        "lines_read": [
+          1,
+          79
+        ],
+        "scope": "Defines the uniform deciding-machine interface with encoded input, single Boolean output, finite tape alphabets and a time budget. bitOf reads the padded format. An instance of Alg is an input to this interface.",
+        "imports": {
+          "module": "VariableBound.Paper.Decide",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "UniformInKStatement",
+              "target": "SRC-4e9d5d4b1634772d"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "CountKSatRate.Interfaces",
+              "target": "SRC-9a5b519d3ee2f097"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "UniformInK.Top.End",
+              "target": "SRC-7ffae64087a43e42"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "ClauseBound.Both.End",
+              "target": "SRC-157ae72140df489f"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Forms.lean": {
+        "source_id": "SRC-b67a80522ec2c750",
+        "sha256": "669d7d5d08c5b00f2ad50940b2f345515a6389f332f78cd39bca94619efea528",
+        "statement_line": 67,
+        "anchor": "theorem together_of",
+        "lines_read": [
+          1,
+          75
+        ],
+        "scope": "Transports the given machine and constant through the printed n and min bounds with constant 3C. Retains all-occurring and range conditions; the clause bound uses the package k-CNF representation.",
+        "imports": {
+          "module": "VariableBound.Paper.Forms",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "MainTheoremFormsStatement",
+              "target": "SRC-dc7f994f505ca98c"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "VariableBound.Paper.Arith",
+              "target": "SRC-c3bf0fd6c20cf16d"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "UniformInKStatement",
+              "target": "SRC-4e9d5d4b1634772d"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "UniformInK.Top.Defs",
+              "target": "SRC-47908d5a04018c0d"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "WidthK.Decode",
+              "target": "SRC-c5ab4d86bc8d3d3e"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/MainTheorem.lean": {
+        "source_id": "SRC-09b6d13804b81804",
+        "sha256": "0a216c0bfb4d34b7a2546591a46a12d1cb0123367bf8315b25fb070e3df8c348",
+        "statement_line": 42,
+        "anchor": "theorem numSatOcc_lt",
+        "lines_read": [
+          1,
+          49
+        ],
+        "scope": "Positive count on occurring variables iff satisfiable, and its strict bound below 2^(v+1) for v occurring variables. These two results supply the count-to-decision step.",
+        "imports": {
+          "module": "VariableBound.Paper.MainTheorem",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "MainTheoremFormsStatement",
+              "target": "SRC-dc7f994f505ca98c"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "UniformInK.Top.Defs",
+              "target": "SRC-47908d5a04018c0d"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Arith",
+              "target": "SRC-c3bf0fd6c20cf16d"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.End",
+              "target": "SRC-90c951742dce5bef"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.Code",
+              "target": "SRC-b137026d3a824af2"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.Cert",
+              "target": "SRC-abf4282cfde530a9"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.Time",
+              "target": "SRC-67b6c6c826e11f48"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "ClauseBound.MainBoth",
+              "target": "SRC-c0f2027e27467489"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "CountKSatRate.Pad",
+              "target": "SRC-eb5b4dd58c139bd3"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/Cert.lean": {
+        "source_id": "SRC-abf4282cfde530a9",
+        "sha256": "45a5aaeb6d86f3ecc8e17c51c6894333fb2448d37ec30480f4679fcf557e2eec",
+        "statement_line": 62,
+        "anchor": "theorem renc_polyT",
+        "lines_read": [
+          1,
+          65
+        ],
+        "scope": "Compositional polynomial computability of occurrence lists, indexed renaming, slots and renc. Unary construction bounds the range lengths used by the program.",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.Cert",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "VariableBound.Paper.Rename.Defs",
+              "target": "SRC-f3213d2f77d7b444"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ClauseBound.Alg.Decode",
+              "target": "SRC-1ef49af0880ccc06"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/Code.lean": {
+        "source_id": "SRC-b137026d3a824af2",
+        "sha256": "a7f010b5375b9a34a9be0d7b1fa66105e4c1580f59ac7e4e470433ff8ca53de6",
+        "statement_line": 35,
+        "anchor": "theorem renc_enc",
+        "lines_read": [
+          1,
+          39
+        ],
+        "scope": "Correctness of slot encoding and renamed output on valid encoded k-CNF, given k>=1 and the original clause-width bound.",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.Code",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "VariableBound.Paper.Rename.Math",
+              "target": "SRC-433f945ae188baf5"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "ClauseBound.Alg.Decode",
+              "target": "SRC-1ef49af0880ccc06"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/Compact.lean": {
+        "source_id": "SRC-e6b430e9e5c749e5",
+        "sha256": "f5c7c7e01340990bc6479c0b58ec86b92b344a566c8532fb6310b524f1367b89",
+        "statement_line": 74,
+        "anchor": "theorem rencC_encC",
+        "lines_read": [
+          1,
+          96
+        ],
+        "scope": "Recovers the body from k and slot width w, finds its clause count from body length, re-encodes the renamed formula, proves polynomiality and bounds the encoded length. The original ambient variable count is absent.",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.Compact",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "VariableBound.Paper.Rename.Math",
+              "target": "SRC-433f945ae188baf5"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.Code",
+              "target": "SRC-b137026d3a824af2"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.Cert",
+              "target": "SRC-abf4282cfde530a9"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "ClauseBound.Alg.Decode",
+              "target": "SRC-1ef49af0880ccc06"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "WidthK.Decode",
+              "target": "SRC-c5ab4d86bc8d3d3e"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/Defs.lean": {
+        "source_id": "SRC-f3213d2f77d7b444",
+        "sha256": "34c3802aa3b4650cbf164e2df62524f185a27510d954e66ae1628bf0204558ac",
+        "statement_line": 30,
+        "anchor": "def occL ",
+        "lines_read": [
+          1,
+          52
+        ],
+        "scope": "Constructs the occurring variable list, relabels by indices, serializes unary sizes and low-endian slots, and defines a decoder followed by a fresh encoding.",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.Defs",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "ClauseBound.Alg.Top",
+              "target": "SRC-21b78c9a2f692631"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/End.lean": {
+        "source_id": "SRC-90c951742dce5bef",
+        "sha256": "77ee183764e95025600a2bb69af16550caa74a7b3bc62ff2357c51495a02add6",
+        "statement_line": 38,
+        "anchor": "theorem anyBit_binary",
+        "lines_read": [
+          1,
+          53
+        ],
+        "scope": "The last readout is a one-bit OR. For a count encoded in n+1 bits, exact testing for nonzero uses the stated strict upper bound.",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.End",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "UniformInK.Top.Defs",
+              "target": "SRC-47908d5a04018c0d"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "VariableBound.Paper.Rename.Math",
+              "target": "SRC-433f945ae188baf5"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "VariableBound.Paper.Rename.Time",
+              "target": "SRC-67b6c6c826e11f48"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "UniformInK.Top.End",
+              "target": "SRC-7ffae64087a43e42"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/Math.lean": {
+        "source_id": "SRC-433f945ae188baf5",
+        "sha256": "a947ba50dba4f66c97642b7d02d78eb65a218349ec332c857f137eb053c5bfa6",
+        "statement_line": 195,
+        "anchor": "theorem numSat_eq ",
+        "lines_read": [
+          1,
+          218
+        ],
+        "scope": "Builds the equivalence on occurring variables, transports satisfaction through the renaming, and counts free assignments. Restoring the ambient count uses 2^(N-v).",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.Math",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "MainTheoremFormsStatement",
+              "target": "SRC-dc7f994f505ca98c"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "VariableBound.Paper.Rename.Defs",
+              "target": "SRC-f3213d2f77d7b444"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "Mathlib.SetTheory.Cardinal.Finite",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "Mathlib.Data.Fintype.Pi",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "Mathlib.Data.List.Dedup",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "Mathlib.Logic.Equiv.Prod",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/variables/VariableBound/Paper/Rename/Time.lean": {
+        "source_id": "SRC-67b6c6c826e11f48",
+        "sha256": "abb97bf188a71b72d824460081b422f0ffb9c5ad4c1f9c401142f4c8f78a20d9",
+        "statement_line": 25,
+        "anchor": "theorem steps_split",
+        "lines_read": [
+          1,
+          56
+        ],
+        "scope": "Splits the polynomial overhead on a+2^E+1 into a factor for the original input size and an adjusted exponential term. Bounds growth of the polynomial factor.",
+        "imports": {
+          "module": "VariableBound.Paper.Rename.Time",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "Mathlib.Algebra.Order.Ring.Nat",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.NormNum",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/threesat/Enumerate/Defs.lean": {
+        "source_id": "SRC-6bd95f5b12061c6b",
+        "sha256": "ff8d338649a0e24c71c302be5be6fe869d3b05d9dda8e10103e17f09652f6b24",
+        "statement_line": 70,
+        "anchor": "structure Enumerates ",
+        "lines_read": [
+          1,
+          129
+        ],
+        "scope": "Defines the polynomial-size depth-first stack, its capped tree, and ordered leaf outputs including the side lists. The Enumerates.sat field retains existence. The named machine specification also bounds the time to print that exact list.",
+        "imports": {
+          "module": "Enumerate.Defs",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "SparsificationLemma.Mach.Defs",
+              "target": "SRC-4e7cb84032faba75"
+            },
+            {
+              "line": 9,
+              "qualifier": "public",
+              "module": "CountKSat.Interfaces",
+              "target": "SRC-cd1a52663affdb12"
+            },
+            {
+              "line": 10,
+              "qualifier": "public",
+              "module": "StepMachines.Prog.Walk",
+              "target": "SRC-8c14cd7db116b265"
+            },
+            {
+              "line": 11,
+              "qualifier": "public",
+              "module": "SparsifyWidthK.DefsProg",
+              "target": "SRC-2e97e0af1c6c515d"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": true
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/threesat/Enumerate/Enumeration.lean": {
+        "source_id": "SRC-a0873951fd54ac01",
+        "sha256": "d640d80c9f9b87d6516700c6f01364e3d0edd3e70742a361ca8564703afec9f2",
+        "statement_line": 80,
+        "anchor": "theorem sat_iff_of_exactlyOne",
+        "lines_read": [
+          1,
+          122
+        ],
+        "scope": "Identifies the ordered output list and the first-component tree, bounds stack size and traversal length, and obtains existential satisfiability by weakening the pointwise exactly-one result.",
+        "imports": {
+          "module": "Enumerate.Enumeration",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "Enumerate.Defs",
+              "target": "SRC-6bd95f5b12061c6b"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "SparsificationLemma.Side",
+              "target": "SRC-4123efa2a0ade2fe"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "SparsificationLemma.One",
+              "target": "SRC-372e68dce42209b5"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "SparsificationLemma.Gen",
+              "target": "SRC-144840b374584bb0"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "SparsificationLemma.Len",
+              "target": "SRC-74d575aa1aa1c772"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "SparsificationLemma.Geo.Thr",
+              "target": "SRC-b3c7ba859952caa3"
+            },
+            {
+              "line": 14,
+              "qualifier": "",
+              "module": "SparsificationLemma.Geo.Tau",
+              "target": "SRC-c1dcbfd1b8787d77"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "SparsificationLemma.Geo.Eps",
+              "target": "SRC-875e2f574acf570b"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "UniformInK.Spars.Thresholds",
+              "target": "SRC-2d26bd7e49880619"
+            },
+            {
+              "line": 17,
+              "qualifier": "",
+              "module": "CountKSat.Poly",
+              "target": "SRC-6fe965a1745911dd"
+            },
+            {
+              "line": 18,
+              "qualifier": "",
+              "module": "CountKSatRate.Cert",
+              "target": "SRC-8bcdbc25f7f50807"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": false
+        }
+      },
+      "experiments/anthropic_math_ideas/eth/proof/threesat/Enumerate/Named.lean": {
+        "source_id": "SRC-2e7da1271a67cf1f",
+        "sha256": "c4b189b5539baba03440fe05e8b7c4b198297b8f160e930a3673fa65240c922b",
+        "statement_line": 113,
+        "anchor": "theorem stNamed ",
+        "lines_read": [
+          1,
+          132
+        ],
+        "scope": "One finite-alphabet machine prints the same list in order. Precision, the tau threshold, a polynomial factor depending on epsilon and the bound in n enter separately. The exposed deciding form projects to existential satisfiability.",
+        "imports": {
+          "module": "Enumerate.Named",
+          "imports": [
+            {
+              "line": 8,
+              "qualifier": "public",
+              "module": "Enumerate.Defs",
+              "target": "SRC-6bd95f5b12061c6b"
+            },
+            {
+              "line": 9,
+              "qualifier": "",
+              "module": "Enumerate.Enumeration",
+              "target": "SRC-a0873951fd54ac01"
+            },
+            {
+              "line": 10,
+              "qualifier": "",
+              "module": "SparsificationLemma.Mach.Full",
+              "target": "SRC-0bce5c48d8f08a81"
+            },
+            {
+              "line": 11,
+              "qualifier": "",
+              "module": "SparsificationLemma.Mach.LemSparsification",
+              "target": "SRC-3b15036a28ab9c3f"
+            },
+            {
+              "line": 12,
+              "qualifier": "",
+              "module": "SparsificationLemma.Mach.Len",
+              "target": "SRC-d52586d77f6032b7"
+            },
+            {
+              "line": 13,
+              "qualifier": "",
+              "module": "SparsificationLemma.Mach.Main",
+              "target": "SRC-ec17eed97544f791"
+            },
+            {
+              "line": 14,
+              "qualifier": "all",
+              "module": "UniformInK.Top.Leaves",
+              "target": "SRC-d81f8f2bf66600be"
+            },
+            {
+              "line": 15,
+              "qualifier": "",
+              "module": "UniformInK.Top.Budget",
+              "target": "SRC-14eaa7aa3be87c81"
+            },
+            {
+              "line": 16,
+              "qualifier": "",
+              "module": "WidthK.Decode",
+              "target": "SRC-c5ab4d86bc8d3d3e"
+            },
+            {
+              "line": 17,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Linarith",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 18,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Positivity",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            },
+            {
+              "line": 19,
+              "qualifier": "",
+              "module": "Mathlib.Tactic.Ring",
+              "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+            }
+          ],
+          "implicit_init": true,
+          "in_solution_closure": false
+        }
+      }
+    },
+    "archived": {
+      "lean4/Computation/SeparatedWordsStateBound.lean": {
+        "path": "dag/derivations/integration/evidence/lean_receipts/computation_separated_words_state_bound_verification.json",
+        "sha256": "b9bcf802c00381154df65ba51caf37e439f61ae8a97f3c92a3f7b1e29a90d664",
+        "direct_imports": {
+          "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+          "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+        },
+        "import_closure": {
+          "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+          "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+          "lean4/WitnessedDifference/ObserverResolution.lean": "7a9ed62a1d797de50d326e7cd93c0b258869203057566df2f9d506bebdd86d97"
+        },
+        "archived_declarations": 38,
+        "toolchain": "leanprover/lean4:v4.33.0"
+      },
+      "lean4/Computation/WordRewriting.lean": {
+        "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json",
+        "sha256": "d6cd69f72e6f24ecdb932d4cc0dd74287453068c4f9b66570243bb606252bcea",
+        "direct_imports": {
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+        },
+        "import_closure": {
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+        },
+        "archived_declarations": 91,
+        "toolchain": "leanprover/lean4:v4.33.0"
+      }
+    },
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "anthropic_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "anthropic_credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "local_sha256": {
+      "code/SuffixMemory.lean": "d7458764ab34c2201dad7d03f721c1c09deacab34e45e632038ba3a01fc93a06",
+      "code/suffix_memory.rs": "dba61115f102baddd5d23f5e75683dd3e11d49effbe86ee5626105dd6675c12a",
+      "code/check_suffix_memory.py": "603c6666af82c8c8f6d9386eba351f86e3d02056c89546f7c22e54ba318730f2",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "native": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "core_prelude": "Init supplied by leanprover/lean4:v4.33.0",
+    "rebuilt_modules": [
+      "lean4/Computation/SeparatedWordsStateBound.lean",
+      "lean4/WitnessedDifference/BehavioralQuotient.lean",
+      "lean4/WitnessedDifference/Core.lean",
+      "lean4/WitnessedDifference/ObserverResolution.lean"
+    ],
+    "lean_axioms": {
+      "ComputationReview.SuffixMemory.window": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.SuffixMemory.recognizes": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.SuffixMemory.expose": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.SuffixMemory.separated": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.SuffixMemory.state_minimum": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ComputationReview.SuffixMemory.any_run": [
+        "propext"
+      ],
+      "ComputationReview.SuffixMemory.any_recognizes": [
+        "propext"
+      ],
+      "ComputationReview.SuffixMemory.any_minimum": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "rust_tests": [
+      "existence_discards_duplicate_leaf_multiplicity",
+      "nonzero_readout_requires_a_fitting_unsigned_count",
+      "windows_agree_with_direct_indexing",
+      "zero_continuations_distinguish_every_full_window"
+    ],
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

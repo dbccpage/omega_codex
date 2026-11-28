@@ -1,0 +1,643 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "sources": {
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean": {
+        "source_id": "SRC-c81f06e749964a7c",
+        "sha256": "b2b20a72c9b4ae34547e4d41d6ee534e95b24895e94c9f11674968f013f6e14c",
+        "lines": [
+          1,
+          1382
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.olean": {
+        "source_id": "SRC-7ac93d7dd471536d",
+        "sha256": "2d1cb77eba6572c96da341282393a6bf0d008b625a6d043fe8f6fac66dbf82a7",
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation.c": {
+        "source_id": "SRC-7383d9430bef7e82",
+        "sha256": "e77000a3bd08f00eb85ef06f40fe03ef3ea9751544e36bdb0f562eaa84404e55",
+        "lines": [
+          1,
+          65
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/computation/from_u0_to_computation/packets/owe_51_packet.json": {
+        "source_id": "SRC-fe365e8fc5d83c44",
+        "sha256": "44feddb381390822cbdc0c723df656965014218b6622a11a71a9784ce024ed15",
+        "lines": [
+          1,
+          1
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "dag/derivations/29_computation/comparison_propagation.md": {
+        "source_id": "SRC-3b909e335a2f64ac",
+        "sha256": "41ab179adbeb86b4959e7d53839946b9ae32d58fef0b0897d7ec58d3703ae764",
+        "lines": [
+          1,
+          282
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/anthropic_math_ideas/eth/proof/statements/KSatFreeCodeStatement.lean": {
+        "source_id": "SRC-d5fae69ae9a2d175",
+        "sha256": "9963be28cfcd57678d1ff448f354bc1762455a57b5677f350f44dec29339975c",
+        "lines": [
+          1,
+          213
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "7e3f1664a24a94f2fb436a204781e32aa905cc4a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Topology.Instances.ENNReal.Lemmas",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Behind.lean": {
+        "source_id": "SRC-ead34bd852a29ea7",
+        "sha256": "d4953b69e4769a1441bc762b0210edc622f7bfad95f049a8eb156ec856d67deb",
+        "lines": [
+          1,
+          111
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "e2ced4245fd90edd7ea2e5c33a22df682041a7ad",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FreeCode.Code",
+            "target": "SRC-6ebc77b18354495a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Brute.lean": {
+        "source_id": "SRC-150f9027fcbbe182",
+        "sha256": "467a1dfc1f812461d52c2b964095f2589a5fd781e0093460b559474ef64271b0",
+        "lines": [
+          1,
+          166
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "dd94ccce7849ef855245c5fd0ab496c44986a6b9",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FreeCode.Code",
+            "target": "SRC-6ebc77b18354495a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FreeCode.ReaderCert",
+            "target": "SRC-50637cb6002714cd"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "FreeCode.Behind",
+            "target": "SRC-ead34bd852a29ea7"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SplitSat.Sizes",
+            "target": "SRC-3017045f20d9df60"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SplitSat.Simulate",
+            "target": "SRC-842247249f2a690b"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Batteries.Data.Nat.Lemmas",
+            "target": "batteries@4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Code.lean": {
+        "source_id": "SRC-6ebc77b18354495a",
+        "sha256": "d6f32cea9453de372f1d0c8add40faca1c8a868c925573f77f88123ebbadb95d",
+        "lines": [
+          1,
+          120
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "d625b86f34ecbaf8771b04ed0eaed019327ad9ee",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Defs.lean": {
+        "source_id": "SRC-081df0eb02afc96e",
+        "sha256": "59e05072fd1132d54950b9385e572079be0093c9524fe2a863b29afc643c0d3f",
+        "lines": [
+          1,
+          91
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "dec048a45d425daab98eb32c2575e7c07d070a0e",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatFreeCodeStatement",
+            "target": "SRC-d5fae69ae9a2d175"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PaddedDescent.BrutePad",
+            "target": "SRC-2865a1754a47f798"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Main.lean": {
+        "source_id": "SRC-ded6e56eb46057c0",
+        "sha256": "25ab79ff9a9ac6f53c4257f7df467322cc08e5f778ef1b3692c8e4ae0a92d419",
+        "lines": [
+          1,
+          151
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "213bad8b6afda0cbd384bbc63984d0c4c4f5281b",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatFreeCodeStatement",
+            "target": "SRC-d5fae69ae9a2d175"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FreeCode.Reader",
+            "target": "SRC-6f30a5fe721942f3"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "FreeCode.Order",
+            "target": "SRC-47678df6a6bba803"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "FreeCode.Random",
+            "target": "SRC-88067923bbb39c2f"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "FreeCode.Behind",
+            "target": "SRC-ead34bd852a29ea7"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "FreeCode.Brute",
+            "target": "SRC-150f9027fcbbe182"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "FreeCode.Tied",
+            "target": "SRC-c28df9ebb3a25c5d"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Order.lean": {
+        "source_id": "SRC-47678df6a6bba803",
+        "sha256": "6d99254f1747f7ae15d80c357d82e61dc50c740498f268fbeb96d88d30a26cd6",
+        "lines": [
+          1,
+          64
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "93b727e10082036ee0aaad7a68fe88b55b404bcc",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatFreeCodeStatement",
+            "target": "SRC-d5fae69ae9a2d175"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Random.lean": {
+        "source_id": "SRC-88067923bbb39c2f",
+        "sha256": "fc121afd991227f102b261911cc40cc268bb2a52302e23b7e1da5bef278f3c4c",
+        "lines": [
+          1,
+          77
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "7b7cc04afe3a49017b8efd12307c2ebf848554cf",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatFreeCodeStatement",
+            "target": "SRC-d5fae69ae9a2d175"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Reader.lean": {
+        "source_id": "SRC-6f30a5fe721942f3",
+        "sha256": "7e974a12f642572b82d6ad7634af6715bbe69e71405bb8273e0a7f6f48c54ee9",
+        "lines": [
+          1,
+          162
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "7f3abf4fb5aa1b0e067c9236440c6593cacbc9cc",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "FreeCode.Code",
+            "target": "SRC-6ebc77b18354495a"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/ReaderCert.lean": {
+        "source_id": "SRC-50637cb6002714cd",
+        "sha256": "1b6ec387b608810f8e1b82acb9a59b1bde1d3db94fe22b8a3904872fd0e77096",
+        "lines": [
+          1,
+          60
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "251ae75fabf72ede207c2d82dbd9c32897494a36",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FreeCode.Reader",
+            "target": "SRC-6f30a5fe721942f3"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Decode",
+            "target": "SRC-b6771dd8c21215ab"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ToTuring.Closure.Fold",
+            "target": "SRC-f832dc1ca2fff819"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Lib.Unary",
+            "target": "SRC-cf9f24eb4f56a4e9"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      },
+      "experiments/anthropic_math_ideas/eth/proof/consequences/FreeCode/Tied.lean": {
+        "source_id": "SRC-c28df9ebb3a25c5d",
+        "sha256": "e54c80de9f0a41b6b0cd31bd6379dc5ab4470393429389533ba65c83af015db0",
+        "lines": [
+          1,
+          84
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "90333af770e9595cca4fa9fced5c7bf17c35a400",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "FreeCode.Defs",
+            "target": "SRC-081df0eb02afc96e"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "FreeCode.Reader",
+            "target": "SRC-6f30a5fe721942f3"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "FreeCode.ReaderCert",
+            "target": "SRC-50637cb6002714cd"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "FreeCode.Behind",
+            "target": "SRC-ead34bd852a29ea7"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitSat.Walk",
+            "target": "SRC-18c3268c84b7e8ec"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SplitSat.Cert",
+            "target": "SRC-962341119c38b68b"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "SplitSat.Procedure",
+            "target": "SRC-642682312983d629"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "SplitSat.Simulate",
+            "target": "SRC-842247249f2a690b"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "SplitSat.Main",
+            "target": "SRC-7d21b1df67fa7362"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Poly.Sparsify",
+            "target": "SRC-0f10177db3306f8c"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ]
+      }
+    },
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "packet_revision": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+    "packet_terms": [
+      "tm_cost_model_laws",
+      "standard_complexity_class_equivalence",
+      "p_versus_np_open_question"
+    ],
+    "upstream_axioms": {
+      "aaronson_wigderson_query_evasion": [
+        "Quot.sound",
+        "propext"
+      ],
+      "algebrizing_oracle_flip_evading_queries": [
+        "Quot.sound",
+        "propext"
+      ],
+      "degree_one_cannot_evade_off_cube_f3": [],
+      "f3_n2_single_query_evasion_length": [
+        "Quot.sound",
+        "propext"
+      ],
+      "f3_n2_full_cube_evasion_empty": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "eth_upstream_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "eth_in_solution_closure": false,
+    "eth_verification": "Source and import review. External Lean modules were not executed.",
+    "local_sha256": {
+      "code/AlgebraicQueries.lean": "48c8080af4ac0e290e670dee48335fbd87757211e38f1bfc9f2f7ab00b883b8b",
+      "code/algebraic_queries.rs": "f3acf8000900dd15c864b0298fe727a62d4e4c17016749e0f8688925ae1f0759",
+      "code/eth_free_code.rs": "55b2832de52e10c9fd33eb550af3907fa683fb6389f7a0b80ea2afc6554b1ebc",
+      "derivations/algebraic_queries.md": "7cc2b12c212f073c19fd5a7a0503293e1e0774cd0e9def25dc853375ba320a5e",
+      "derivations/eth_free_code.md": "1c8865afbc20053f3ade30f515c78c22bbb39ad70ca17f6c29cd33a090a19223",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16"
+    }
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "axioms_by_declaration": {
+      "ComputationReview.AlgebraicQueries.same_transcript": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.zero_rejected": [],
+      "ComputationReview.AlgebraicQueries.covered_indicator": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.zero_path_lower_bound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.scan_value": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.scan_cost": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.scan_zero_path": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.full_scan_correct": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.full_scan_cost": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.full_scan_zero_cost": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.coord_value": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.point_degree": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.point_self": [
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.point_other": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.f3_cube_injective": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.f3_query_required": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.two_off_cube_samples": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.AlgebraicQueries.off_cube_or": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": {
+      "code/algebraic_queries.rs": [
+        "every_f3_zero_query_record_has_exactly_the_predicted_boolean_tables",
+        "two_f5_off_cube_values_recover_both_boolean_values"
+      ],
+      "code/eth_free_code.rs": [
+        "every_small_valid_code_ends_before_its_random_suffix",
+        "width_zero_formulas_have_distinct_words_and_answers"
+      ]
+    }
+  }
+}

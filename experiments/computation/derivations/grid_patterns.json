@@ -1,0 +1,1094 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "sources": {
+      "Eight/App_Pieces": {
+        "id": "SRC-82c4f34567497d77",
+        "git_blob": "30d93dccb261a2e3add39eba2969d16fec23b9b6",
+        "sha256": "01bc0a9cd2e89b2ca8a8d8b67340420c36804ee61d10f9e71c7f0611014386d6",
+        "path": "eth/proof/networks/Eight/App_Pieces.lean",
+        "range": [
+          1,
+          47
+        ],
+        "reading": "The elementary width and magnitude inequalities consume positivity of the input width and exponent where needed. They bound entries and intermediate integers used by the piece routines.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "EightSquareStatement",
+            "target": "SRC-bc3137e27e819c77"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/App_Rate": {
+        "id": "SRC-cfc4a04cf0083e18",
+        "git_blob": "1e20ffecddc35d29fbbd70fc3944200c32dc847f",
+        "sha256": "ed9e150ed7c99390d6476183487135c2772e715cc9a2f591d3583180ae0472b7",
+        "path": "eth/proof/networks/Eight/App_Rate.lean",
+        "range": [
+          1,
+          34
+        ],
+        "reading": "Builds the bijection between length-c Boolean words and functions on Fin c, and uses it to transport finite integer sums across the two representations.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_PolyDefs",
+            "target": "SRC-8885ab9386c53f94"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ClauseBound.Gen.Defs",
+            "target": "SRC-e6b286c6485864ee"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Eight.App_Pieces",
+            "target": "SRC-82c4f34567497d77"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/Arith": {
+        "id": "SRC-7ed0961935eee411",
+        "git_blob": "3ea4089e9b772d45b70a744d800c86c3d21c8538",
+        "sha256": "7d53e2d2bd2da28d3b2cceaa2b4db22757d22297848a827cf54e23ab8d3566ef",
+        "path": "eth/proof/networks/Eight/Level/Arith.lean",
+        "range": [
+          1,
+          146
+        ],
+        "reading": "For fixed block and grid parameters it absorbs the pattern count and rounding factors into polynomial or constant prefactors. The exponent update is (ρ+2/K)e+2/K. Constants may depend on those fixed parameters.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SingleBitPieces.Level.Arith",
+            "target": "SRC-b44f977db2a9865e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/Cert": {
+        "id": "SRC-6f16631518978c58",
+        "git_blob": "883d295fc3b83673b357d3d1a657a60d632e4128",
+        "sha256": "5db9140bf9313e4db46e7eac68691ba6669a6516b8730442253070ead6c1fe42",
+        "path": "eth/proof/networks/Eight/Level/Cert.lean",
+        "range": [
+          1,
+          73
+        ],
+        "reading": "From the pieces' correctness and timing interfaces and unary width, establishes polynomial operation costs for pattern generation, comparison, division and table access for fixed grid size. The pattern loop still has its stated multiplicity.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.CertGridG",
+            "target": "SRC-18ebbb5ab789f524"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.CertLevel",
+            "target": "SRC-f85d1601aa9f0241"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.GridSide",
+            "target": "SRC-7764f03ed44c7ca8"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/Defs": {
+        "id": "SRC-009cdd3f93df63b6",
+        "git_blob": "08de54c2fd317ced48311e0cb2ce045e540be6db",
+        "sha256": "e9d0cb0316fa7b822e473590e955d79e7dcc2c0a12d608104f14aa07c9983b6d",
+        "path": "eth/proof/networks/Eight/Level/Defs.lean",
+        "range": [
+          1,
+          101
+        ],
+        "reading": "Enumerates (t+1)^R patterns. It compares the two global costs once per pattern, queries the selected network, accumulates integers and divides by 2^(tR) after the loop. StLevel and StLevelKeeps are interfaces.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_PolyDefs",
+            "target": "SRC-8885ab9386c53f94"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecNetworks_LemGrouping",
+            "target": "SRC-60fbdd3be346e92d"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Paper.SecPseudocode_Algorithm",
+            "target": "SRC-016506b08ee1f3d0"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.Grid",
+            "target": "SRC-8c575eaacaf9e2ff"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/End": {
+        "id": "SRC-7a4cdf954371ba31",
+        "git_blob": "f1eb33717e1d02c1e1dccdce6b14fee90ff83be9",
+        "sha256": "068f7916822204a620cf67b41fd0f46227950c553e94ee76d84022ff854aa346",
+        "path": "eth/proof/networks/Eight/Level/End.lean",
+        "range": [
+          1,
+          37
+        ],
+        "reading": "Combines the proved arithmetic and factorization components into the pieces interface used at the level above.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_LemPieces",
+            "target": "SRC-735c0a0f06d8334a"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.Level.Pieces",
+            "target": "SRC-83dfa4507a2b3370"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.Level.Presents",
+            "target": "SRC-8391ed1d94e9aa8a"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.Level.Cert",
+            "target": "SRC-6f16631518978c58"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Eight.Level.Min",
+            "target": "SRC-461be4d2df9c6f6e"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Eight.Level.Arith",
+            "target": "SRC-7ed0961935eee411"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridLoop",
+            "target": "SRC-4887ac11dddf9e96"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "Eight.Level.SecPseudocode",
+            "target": "SRC-b8982cfec0e8b458"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "Eight.SecLevel_EStar",
+            "target": "SRC-5d404576abceef37"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/Min": {
+        "id": "SRC-461be4d2df9c6f6e",
+        "git_blob": "589244c24df1681d6478ffa9a48fea113a7c9e9b",
+        "sha256": "ed83ccd2deeeab2bdc1102434f52ebe7e82e9522c554a268a34857f95e113ad6",
+        "path": "eth/proof/networks/Eight/Level/Min.lean",
+        "range": [
+          1,
+          36
+        ],
+        "reading": "Evaluates the two bandwidth reports on zero tables, identifies them with totalG and transfers the source minimum bound. The bandwidths depend on width and pattern, independent of node-table values.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecLevel_GridWords",
+            "target": "SRC-42587707977791b7"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/Pieces": {
+        "id": "SRC-83dfa4507a2b3370",
+        "git_blob": "13e499df6d28a31bfcd8639e4407e5bcf1674586",
+        "sha256": "399190218753ba0b7bd74c919ca46f0bafdec16878f869cc6629dd6013213f7f",
+        "path": "eth/proof/networks/Eight/Level/Pieces.lean",
+        "range": [
+          1,
+          58
+        ],
+        "reading": "Uses the payload bijection to transfer each fixed coefficient sum and its factor bounds into the row and column CutsOK interfaces. It takes the per-piece equalities and bounds as inputs.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SingleBitPieces.Level.Pieces",
+            "target": "SRC-059c2f9f39f09801"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/Presents": {
+        "id": "SRC-8391ed1d94e9aa8a",
+        "git_blob": "b56d2761f7364731dbcad00cbd11e5eb14499a2b",
+        "sha256": "89b0d1f02f66a9246ff82a7f134eda9f82997cffa5465d86263e7c193206aa84",
+        "path": "eth/proof/networks/Eight/Level/Presents.lean",
+        "range": [
+          1,
+          97
+        ],
+        "reading": "Accounts for machine queries on the presented table. A weight access makes g queries, while a factor uses its supplied evaluation routine. Step bounds depend on query service and output-size terms.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SingleBitPieces.Level.Presents",
+            "target": "SRC-54005e9ada58cfc9"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Level/SecPseudocode": {
+        "id": "SRC-b8982cfec0e8b458",
+        "git_blob": "e8b4bf04c097e56bb6d8f72c9dcea69aa619cf51",
+        "sha256": "52b6d743fed0b5b4153197e417ae959e69bfc6475d8f4cc79113a15c036d3352",
+        "path": "eth/proof/networks/Eight/Level/SecPseudocode.lean",
+        "range": [
+          1,
+          54
+        ],
+        "reading": "For a positive target real exponent it chooses the first suitable level noncomputably using a classical existence proof. An executable uniform selector on arbitrary real inputs is a further obligation.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.SecProof_Network",
+            "target": "SRC-7bf5f13874e0bbc1"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecCrossing_Blocks": {
+        "id": "SRC-a216bb9081e7f31f",
+        "git_blob": "f22557488b309c3f146a4ef82abd2e01c6081fbc",
+        "sha256": "99725619c205276bc7a905370b2ed7263aa8c13d3641cfdf544dfdb5dad5891b",
+        "path": "eth/proof/networks/Eight/SecCrossing_Blocks.lean",
+        "range": [
+          1,
+          147
+        ],
+        "reading": "The eight-label summation leaves a single compatible XOR label. R+C is two on crossed-equal ports and zero elsewhere. Both signed pieces take values in {-1,0,1}.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "EightSquareStatement",
+            "target": "SRC-bc3137e27e819c77"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecCrossing_FactDefs": {
+        "id": "SRC-4ea9493d781398a6",
+        "git_blob": "fb47f2d8331f543f4af853bdf4bd43aeaa2a8ef6",
+        "sha256": "c49681a00f0581599354f0d04e5d62e8f9a6a07c723a7a61daa62abe71e394bd",
+        "path": "eth/proof/networks/Eight/SecCrossing_FactDefs.lean",
+        "range": [
+          1,
+          36
+        ],
+        "reading": "For a fixed selector the payload length is 3t plus three per wide block. Both sides factor through exact word payloads. The selector prefix is separately charged.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_PolyDefs",
+            "target": "SRC-8885ab9386c53f94"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecCrossing_Identity": {
+        "id": "SRC-c870ccb0eae8f2f2",
+        "git_blob": "22db10641be70b454d8cb9f82ed957966eebd4c0",
+        "sha256": "9a5ad79047ae20f5794889144ea44d5f161a38c498da092289af3445a52ba518",
+        "path": "eth/proof/networks/Eight/SecCrossing_Identity.lean",
+        "range": [
+          1,
+          272
+        ],
+        "reading": "The octonion sign exponent is linear modulo two in its second argument. For a nonzero common XOR shift the four-sign exponent is odd, making the paired products cancel. The source cites Degen and Graves.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "EightSquareStatement",
+            "target": "SRC-bc3137e27e819c77"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.ModEq",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Data.Fintype.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.LinearCombination",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.NormNum",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecCrossing_LemPieces": {
+        "id": "SRC-735c0a0f06d8334a",
+        "git_blob": "d7c5b9426393b5b60ece7a3d7e51be199b73640f",
+        "sha256": "475b71009f02a99af102bbf11a7fddb382ace8726d746f88393fd96025a7cb36",
+        "path": "eth/proof/networks/Eight/SecCrossing_LemPieces.lean",
+        "range": [
+          1,
+          41
+        ],
+        "reading": "Assembles polynomial coefficients, fixed-selector factorizations, function magnitude and width bounds as separate obligations. Running-time obligations require additional results.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_Identity",
+            "target": "SRC-c870ccb0eae8f2f2"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_Blocks",
+            "target": "SRC-a216bb9081e7f31f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_PiecesAC",
+            "target": "SRC-9cf8e7047553f065"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_MulOut",
+            "target": "SRC-04204f43f4533d8a"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_Chunk",
+            "target": "SRC-575e68cec5fac975"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_Fact",
+            "target": "SRC-811166c9737a57ef"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_Cert",
+            "target": "SRC-026e1aff1fcdb3d7"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecCrossing_PiecesAC": {
+        "id": "SRC-9cf8e7047553f065",
+        "git_blob": "d3fd76c86bb00eeaf05fe032630ad9890cdbb468",
+        "sha256": "8c4e4446d5d7db62dcf2916f086ebce170c065fc89972bf8e89ce9fc45b6a573",
+        "path": "eth/proof/networks/Eight/SecCrossing_PiecesAC.lean",
+        "range": [
+          1,
+          181
+        ],
+        "reading": "Subset expansion gives the coefficient at i and the binomial magnitude bound. Zero-padded blocks determine the word. Evaluation at one yields the scaled crossing. Clipping capacities bounds their sum by 11t and by 4ρλ+8.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_Blocks",
+            "target": "SRC-a216bb9081e7f31f"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecCrossing_PolyDefs": {
+        "id": "SRC-8885ab9386c53f94",
+        "git_blob": "9b03be38322293d148edcd6e561b00ee5b097f7a",
+        "sha256": "6c679a20f0b3b5c0d15aac15fdf85582fcfa15ffd29f0133c8cbb23ddc8fccd1",
+        "path": "eth/proof/networks/Eight/SecCrossing_PolyDefs.lean",
+        "range": [
+          1,
+          156
+        ],
+        "reading": "A coefficient recurrence uses low-order-first lists. A selector with i wide blocks chooses the narrow or wide layout, with the raw 2λ-bit fallback. StPoly and StFact state the interfaces to prove.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "EightSquareStatement",
+            "target": "SRC-bc3137e27e819c77"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.Fuel",
+            "target": "SRC-151da2db6f259639"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.Data",
+            "target": "SRC-311ac84a6bf08b72"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecLevel_EStar": {
+        "id": "SRC-5d404576abceef37",
+        "git_blob": "c0fb69275c08002008a5c2c6028f9eb2cf1a71c0",
+        "sha256": "6c505f2e152cffb5e2db49461d1de64b2b6fe081df362ace30f1316590896a67",
+        "path": "eth/proof/networks/Eight/SecLevel_EStar.lean",
+        "range": [
+          1,
+          71
+        ],
+        "reading": "Under the improvement hypothesis the infimum of attainable exponents is zero. The argument chooses large K and a small positive slack. It gives no witness attaining exponent zero.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "EightSquareStatement",
+            "target": "SRC-bc3137e27e819c77"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Paper.SecLevel_Recursion",
+            "target": "SRC-f2b428f3559543fe"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecLevel_Grid": {
+        "id": "SRC-99439a4f5c4c80c7",
+        "git_blob": "33ecf92a2b4ef75c2ee40061e70c876a9fe71ca1",
+        "sha256": "c748ef71bc5e9a786d8882e71652646acaa70fd4a01af1947e6f73b4c7e73bce",
+        "path": "eth/proof/networks/Eight/SecLevel_Grid.lean",
+        "range": [
+          1,
+          196
+        ],
+        "reading": "Both supplied networks evaluate to the same individual pattern value. Summing patterns gives 2^(tR) times the clique value. The arithmetic-mean bound on the cheaper total, entry bounds and state bounds are separate from a time model.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecLevel_GridDefs",
+            "target": "SRC-2471f8eed4baba4f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_LemPieces",
+            "target": "SRC-735c0a0f06d8334a"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "SingleBitPieces.Level.Pieces",
+            "target": "SRC-059c2f9f39f09801"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecLevel_GridDefs": {
+        "id": "SRC-2471f8eed4baba4f",
+        "git_blob": "da39474079880df90dca4e06f7edd0b7646ba3f4",
+        "sha256": "bd3e831794bfc02db916c0430236c5da7bd267661195fc45e689c247fe148ffe",
+        "path": "eth/proof/networks/Eight/SecLevel_GridDefs.lean",
+        "range": [
+          1,
+          103
+        ],
+        "reading": "Constructs row and column presentations using different cuts of each coefficient. Padded word tuples include dummy positions. Digits outside the rectangles do not select any factor.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecCrossing_PolyDefs",
+            "target": "SRC-8885ab9386c53f94"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Paper.SecLevel_Grid",
+            "target": "SRC-3147db94dbbcbb17"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.GridNet",
+            "target": "SRC-481c5187c8d9bec5"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Sym.Sym2",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecLevel_GridWords": {
+        "id": "SRC-42587707977791b7",
+        "git_blob": "f9925bf482136ebd10ee3d5b25c09bfc647b4320",
+        "sha256": "14d64a1ea35bfbd63ceb28021dfd63f692c9827b4cd63b48015dad3a26bbfc73",
+        "path": "eth/proof/networks/Eight/SecLevel_GridWords.lean",
+        "range": [
+          1,
+          141
+        ],
+        "reading": "Fixed-length base-(t+1) indexing enumerates patterns once. Word-level tables pull back using completeness of the shorter state encoding, and totalG computes the two bandwidths.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecLevel_Grid",
+            "target": "SRC-99439a4f5c4c80c7"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecPseudocode_Levels": {
+        "id": "SRC-93d3db4086524e29",
+        "git_blob": "ab2499a145816122ee3477c879edcab92e9ef617",
+        "sha256": "aae0ba46fe16e4e463daba292e429bceeb71a205a4e80fdeba38e98fb4bbd4cc",
+        "path": "eth/proof/networks/Eight/SecPseudocode_Levels.lean",
+        "range": [
+          1,
+          103
+        ],
+        "reading": "An explicit level bound with leading term 0.56ρ^l tends to zero as the size parameter grows. This gives a suitable level for every positive target and prescribed lower size bound. Machine correctness is supplied elsewhere.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecPseudocode_Levels",
+            "target": "SRC-d00159eda17700c0"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Grid/Defs": {
+        "id": "SRC-cb54da0204dd0397",
+        "git_blob": "257e5f6ce3a6b817f2b8d23349af4a850fea9733",
+        "sha256": "cc2676eb94e051677c2d40f1c024ebc710c19b819d3406513940d625977e1400",
+        "path": "eth/proof/networks/Groundwork/Grid/Defs.lean",
+        "range": [
+          1,
+          142
+        ],
+        "reading": "Grid states include self-port defaults. A row-pair factor sums over vertical words and rectangle cut labels. Each cut declares an integer factorization and a capacity.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Calculus",
+            "target": "SRC-03ecbffbbf14b618"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Groundwork.Cross.Cuts",
+            "target": "SRC-1a09812e71c582f9"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Polynomial.Coeff",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Grid/Expand": {
+        "id": "SRC-30f24f5fbfa8de8a",
+        "git_blob": "925928d0e84bc6fc2941c8f1c8be3cc2853427c7",
+        "sha256": "aa55eb25e03abd5a74b30b2c9b2c0536bd42e870948937b367c5a1effe96d7a2",
+        "path": "eth/proof/networks/Groundwork/Grid/Expand.lean",
+        "range": [
+          1,
+          61
+        ],
+        "reading": "Transposition swaps coordinates and middle ports and preserves the grid value. Finite product expansion gives a sum over patterns for the unscaled binary variant.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.RowNet",
+            "target": "SRC-f9a103c40f6f8f07"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Cross.Bit",
+            "target": "SRC-d717d114ace5bda9"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Grid/Grid": {
+        "id": "SRC-5d0384117251e9b1",
+        "git_blob": "292c9d645189c89c854d047b4bc83eed5d38c46f",
+        "sha256": "7fe302d010b1a5f8bc690cbfe7f4f3875f4a001e6195d8dade997d39daf559ef",
+        "path": "eth/proof/networks/Groundwork/Grid/Grid.lean",
+        "range": [
+          1,
+          169
+        ],
+        "reading": "Ordering both coordinates separates horizontal, vertical and diagonal edges, assigning each diagonal to one rectangle. The guarded grid reindexing recovers the clique sum and gives choose(g,2)^2 rectangles.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.Defs",
+            "target": "SRC-cb54da0204dd0397"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Net",
+            "target": "SRC-fe5ca8831f9b2f7b"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.GroupWithZero.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Grid/RowNet": {
+        "id": "SRC-f9a103c40f6f8f07",
+        "git_blob": "9013eb6625af4c33c5a38e3730eb5100b04c2e36",
+        "sha256": "c4babe00e092828f0342721bf87049c7fbb670a27b1a8579258ba06aa4e7d91e",
+        "path": "eth/proof/networks/Groundwork/Grid/RowNet.lean",
+        "range": [
+          1,
+          72
+        ],
+        "reading": "Currying reindexes the full assignment. Row weights enforce horizontal equalities, shared labels enforce vertical equalities, and the per-rectangle factorizations give equality of the row-network and grid sums.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.Grid",
+            "target": "SRC-5d0384117251e9b1"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Grid/Size": {
+        "id": "SRC-2ab0bf882ff2be02",
+        "git_blob": "742cf1d02836ff3c705f094b4d265ba3de73ff48",
+        "sha256": "5fdc8ac5f57b65e3ea8bb74807bf048b56a7ea2c0135f56c578bc4c130705fa1",
+        "path": "eth/proof/networks/Groundwork/Grid/Size.lean",
+        "range": [
+          1,
+          232
+        ],
+        "reading": "For alphabet size 2^L each padded row has 2^(g^3 L) states. Label cardinality must fit its declared cut width. The total bandwidth charges straight edges and twice the rectangle capacities, separately from entry magnitudes.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.RowNet",
+            "target": "SRC-f9a103c40f6f8f07"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.Expand",
+            "target": "SRC-30f24f5fbfa8de8a"
+          }
+        ],
+        "implicit_init": true
+      },
+      "statements/EightSquareStatement": {
+        "id": "SRC-bc3137e27e819c77",
+        "git_blob": "7be52d17446eb2f47ea18b69358b7f3e70d95a8a",
+        "sha256": "d18e020499c9e0e08b1ef2c0c661a14f171e729b69b216d8ab05b9df8500f57a",
+        "path": "eth/proof/statements/EightSquareStatement.lean",
+        "range": [
+          1,
+          118
+        ],
+        "reading": "Previously reviewed definitions of the pieces and widths.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PiecesStatement",
+            "target": "SRC-4ec4952c12a7713d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Polynomial.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Prod",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Real.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      }
+    },
+    "routes": {
+      "CMP-009": {
+        "scope": "The reported total costs identify the whole-grid orientation but erase some named loads and signed contributions.",
+        "authority_effect": "None",
+        "receipt": "derivations/grid_patterns.json",
+        "review_note": "derivations/grid_patterns.md",
+        "source_refs": [
+          "SRC-42587707977791b7",
+          "SRC-5d0384117251e9b1",
+          "SRC-a216bb9081e7f31f",
+          "SRC-bc3137e27e819c77"
+        ]
+      },
+      "CMP-013": {
+        "scope": "At width three the cheaper of the two networks costs 126 + 4 min(k,9-k) bits. Minimizing independently in each rectangle can understate this by 16.",
+        "authority_effect": "None",
+        "receipt": "derivations/grid_patterns.json",
+        "review_note": "derivations/grid_patterns.md",
+        "source_refs": [
+          "SRC-009cdd3f93df63b6",
+          "SRC-2ab0bf882ff2be02",
+          "SRC-461be4d2df9c6f6e",
+          "SRC-6f16631518978c58",
+          "SRC-7ed0961935eee411",
+          "SRC-8391ed1d94e9aa8a",
+          "SRC-bc3137e27e819c77"
+        ]
+      },
+      "CMP-018": {
+        "scope": "The eight-square expansion preserves the normalized sum. Equal total bandwidths can accompany opposite signed terms on the same node tables.",
+        "authority_effect": "None",
+        "receipt": "derivations/grid_patterns.json",
+        "review_note": "derivations/grid_patterns.md",
+        "source_refs": [
+          "SRC-30f24f5fbfa8de8a",
+          "SRC-99439a4f5c4c80c7",
+          "SRC-9cf8e7047553f065",
+          "SRC-a216bb9081e7f31f",
+          "SRC-bc3137e27e819c77",
+          "SRC-c870ccb0eae8f2f2"
+        ]
+      },
+      "CMP-022": {
+        "scope": "The row and transposed cuts each compute the same grid value. Mixing local minima requires a separately specified factorization.",
+        "authority_effect": "None",
+        "receipt": "derivations/grid_patterns.json",
+        "review_note": "derivations/grid_patterns.md",
+        "source_refs": [
+          "SRC-4ea9493d781398a6",
+          "SRC-83dfa4507a2b3370",
+          "SRC-bc3137e27e819c77",
+          "SRC-cb54da0204dd0397",
+          "SRC-f9a103c40f6f8f07"
+        ]
+      },
+      "CMP-029": {
+        "scope": "Records the grid, crossing, level, exponent and machine-query terms supplied by the external ETH package.",
+        "authority_effect": "None",
+        "receipt": "derivations/grid_patterns.json",
+        "review_note": "derivations/grid_patterns.md",
+        "source_refs": [
+          "SRC-009cdd3f93df63b6",
+          "SRC-2471f8eed4baba4f",
+          "SRC-2ab0bf882ff2be02",
+          "SRC-30f24f5fbfa8de8a",
+          "SRC-42587707977791b7",
+          "SRC-461be4d2df9c6f6e",
+          "SRC-4ea9493d781398a6",
+          "SRC-5d0384117251e9b1",
+          "SRC-5d404576abceef37",
+          "SRC-6f16631518978c58",
+          "SRC-735c0a0f06d8334a",
+          "SRC-7a4cdf954371ba31",
+          "SRC-7ed0961935eee411",
+          "SRC-82c4f34567497d77",
+          "SRC-8391ed1d94e9aa8a",
+          "SRC-83dfa4507a2b3370",
+          "SRC-8885ab9386c53f94",
+          "SRC-93d3db4086524e29",
+          "SRC-99439a4f5c4c80c7",
+          "SRC-9cf8e7047553f065",
+          "SRC-a216bb9081e7f31f",
+          "SRC-b8982cfec0e8b458",
+          "SRC-bc3137e27e819c77",
+          "SRC-c870ccb0eae8f2f2",
+          "SRC-cb54da0204dd0397",
+          "SRC-cfc4a04cf0083e18",
+          "SRC-f9a103c40f6f8f07"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/grid_patterns.md": "2e3124ede97d733f22bb9fc1eb309e86acc1b9f7de472779c5b902af4b1b4db0",
+      "code/GridPatterns.lean": "a9c88861b22cdf4a772edf311e26a6a3970b2f05ee391245290842162a558b76",
+      "code/grid_patterns.rs": "233ef7ed107de02e51c51925c83168a8be9d9c2438940b0c6f342b5604c87e45",
+      "code/check_grid_patterns.py": "b9f347824e064d06c6da56108e6d5eed5bf388ce17a5aa603300346c8ab9fcf3",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.GridPatterns.width_three": [],
+      "ComputationReview.GridPatterns.global_charge": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.GridPatterns.same_charge": [],
+      "ComputationReview.GridPatterns.named_row_load": [],
+      "ComputationReview.GridPatterns.opposite_terms": [
+        "propext"
+      ],
+      "ComputationReview.GridPatterns.no_cost_decoder": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "lean_sha256": "a9c88861b22cdf4a772edf311e26a6a3970b2f05ee391245290842162a558b76",
+    "rust_sha256": "233ef7ed107de02e51c51925c83168a8be9d9c2438940b0c6f342b5604c87e45",
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "tests": [
+      "block_sum",
+      "network_choice",
+      "signed_fibers"
+    ]
+  }
+}
