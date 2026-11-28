@@ -326,3 +326,43 @@ mod l4_mutation_checks_e60d5cbc {
         assert!(invalid.is_err());
     }
 }
+
+
+#[cfg(test)]
+mod math_ownership_binomial_tests {
+    use super::*;
+
+    #[test]
+    fn binomial_exact_values_include_full_width_arguments_and_large_outputs() {
+        let cases: [(u64, u64, u128); 8] = [
+            (0, 0, 1), (0, 1, 0), (5, 2, 10), (32, 16, 601_080_390),
+            (64, 32, 1_832_624_140_942_590_534),
+            (100, 50, 100_891_344_545_564_193_334_812_497_256),
+            (u64::MAX, 1, u64::MAX as u128),
+            (u64::MAX, 2, 170_141_183_460_469_231_704_017_187_605_319_778_305),
+        ];
+        for (n, k, expected) in cases {
+            assert_eq!(binomial(n, k), Ok(BigUint::from(expected)));
+        }
+        assert_eq!(
+            binomial(256, 128).unwrap(),
+            BigUint::parse_bytes(b"5768658823449206338089748357862286887740211701975162032608436567264518750790", 10).unwrap()
+        );
+    }
+
+    #[test]
+    fn binomial_work_bound_and_count_narrowing_remain_explicit() {
+        let too_many = MAX_BINOMIAL_CHOICE + 1;
+        assert_eq!(
+            binomial(2 * too_many, too_many),
+            Err(CombinatoricsError::ArgumentTooLarge {
+                what: "binomial", argument: too_many, max: MAX_BINOMIAL_CHOICE,
+            })
+        );
+        assert_eq!(binomial(2 * too_many, 2 * too_many + 1), Ok(BigUint::zero()));
+        assert_eq!(to_u64(&binomial(32, 16).unwrap()), Some(601_080_390));
+        let wider = binomial(68, 34).unwrap();
+        assert_eq!(wider, BigUint::from(28_453_041_475_240_576_740u128));
+        assert_eq!(to_u64(&wider), None);
+    }
+}
