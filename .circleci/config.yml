@@ -78,6 +78,10 @@ jobs:
           name: Test empty rational row reduction
           command: |
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib linear_algebra::image_kernel::
+      - run:
+          name: Test canonical rational powers in exact probability moments
+          command: |
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_finite_probability --lib simplex::
       - store_test_results:
           path: test-results/rust
 

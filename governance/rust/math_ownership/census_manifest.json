@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "177ca2571a2d03cdfdbf570fb1e0e588e4f93a1239ccd1b68dc671a3a86c039b"
+      "sha256": "dccb30a619f7d6c5c697a4d92e8a96347a85cb22a8be15e13e8b9ec2bd61d570"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -10336,9 +10336,9 @@
       "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
     },
     {
-      "bytes": 27840,
+      "bytes": 29485,
       "path": "code/rust/finite_probability/simplex.rs",
-      "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+      "sha256": "7ec36e1597ec7ed93b551bf3ad822de26a793cad20be24548eb54fd92a7b8229"
     },
     {
       "bytes": 6288,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "067afbe548dc60764d1e004a3447dd0a4c4bc3e1",
+  "source_revision": "b84b976a32a4ef8bd07c34bffa80cefa46f0f0ca",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [

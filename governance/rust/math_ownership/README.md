@@ -73,9 +73,23 @@ which stays dirty after dot remediation.
 The [canonical-word root batch](SLICE_3_CANONICAL_WORD_ROOT.md) retires a
 private u128 root search and uses the actual checked number-theory API directly.
 It preserves all inverse checks and the upper-shell overflow refusal. Two new
-caller units join a seven-unit selection, all unrun at publication. Its
-[receipt](slice3_canonical_word_root_receipt.json) keeps the finding open and
-records the new normal dependency and unchanged provider source.
+caller units join a seven-unit selection. Its original
+[receipt](slice3_canonical_word_root_receipt.json) preserves the publication
+state; the [local verification](canonical_word_root_local_verification.json)
+records all seven units passing and closes the finding.
+
+The [empty-RREF prerequisite](SLICE_3_EMPTY_RREF.md) has 30 passing local unit
+methods, including extreme zero-area shapes. It leaves PO matrix remediation
+open and uses the existing sealed rational reduction implementation.
+
+The [probability-moment power batch](SLICE_3_PROBABILITY_POWER.md) retires the
+simplex module's private scalar exponentiation and uses the canonical Rational
+constructor and actual unsigned power trait. It preserves the full u32 exponent
+range and reduces accepted raw fractions before powering. Three new unit methods
+join the 22-method simplex group. Its original
+[receipt](slice3_probability_power_receipt.json) preserves the publication state;
+the [local verification](probability_power_local_verification.json) records all
+22 units passing and closes the finding.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
