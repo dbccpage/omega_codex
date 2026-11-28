@@ -23,7 +23,8 @@
       "head": "7e2bb81d78551c39f1926795760f8898fbf63121",
       "paths_and_digests_sha256": "5ea24cb37e5e5f876841d45364989609357b27cd4ff20eabd9a71d61fb697d13",
       "visible_paths": 1140,
-      "visible_paths_and_digests_sha256": "7aabf271025051095b79d32f684f5dc73c39d6126c1a15db22604d27f494b002"
+      "visible_paths_and_digests_sha256": "7aabf271025051095b79d32f684f5dc73c39d6126c1a15db22604d27f494b002",
+      "visible_manifest": "sources/2026-11-28-visible-paths.jsonl"
     }
   },
   "edge_kinds": {

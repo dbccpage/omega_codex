@@ -98,7 +98,7 @@ def run(mode, check_pdf_blobs=False):
     from native_imports import validate as check_native_imports
     check_native_imports(graph, sources)
     from checkout_sources import validate as check_checkout_sources
-    checkout_counts = check_checkout_sources(graph, sources)
+    checkout_counts = check_checkout_sources(graph, sources, check_blobs=mode != "validate")
     validate_claims(graph, sources, claims, records)
     if check_pdf_blobs:
         from claims.openai_overview import validate

@@ -64,6 +64,8 @@ The seven original directories and both named catalogs cover **2,466 distinct so
 | Local computation catalog | 248 |
 | OpenAI formalization scope documents | 248 |
 
+Validation checks original membership and extents against the frozen #611 intake. Native replay also reads all 528 checkout versions, checks their recorded text lengths, and verifies each Git-backed version at its declared revision and path. Seven historical working files require their original bytes in the supplied research checkout or source cache.
+
 The 37 supplemental versions have 36 full readings and one newline-only equivalent. The later checkout ledger covers 528 distinct contents. At research revision `7e2bb81d` all 1,140 visible files under the seven roots match a reviewed path and digest. `review_corpus.py queue` lists the remaining partial master guide. [Coverage, revisions and manuscript readings](derivations/checkout_sources.md)
 
 External author, license and notice records accompany each imported result. Preserve their wording and credit and record reconstructed changes separately. All source claims and local claims carry AuthorityEffect None throughout this investigation.
