@@ -27,6 +27,8 @@ TARGETS = {
     "collision-compat": ("EschatonReportCollisionCompat", "ReportCollisionCompat", "report_collision_compat.json"),
     "stage": ("EschatonStageRefinement", "StageRefinement", "stage_refinement.json"),
     "stage-compat": ("EschatonStageRefinementCompat", "StageRefinementCompat", "stage_refinement_compat.json"),
+    "three-point": ("EschatonThreePointMapInvalidation", "ThreePointMapInvalidation", "three_point_map_invalidation.json"),
+    "continuation": ("EschatonClosureContinuation", "ClosureContinuation", "closure_continuation.json"),
 }
 NATIVE_SOURCES = {
     "lean4/OmegaCodexEschaton/Observation.lean",
@@ -56,9 +58,10 @@ def collect(mode):
     check("lake", "build", target)
     output = check("lake", "env", "lean", proof.as_posix())
     namespace = module + "."
+    prefixes = ("DiffInterface.ClosureStep.", "DiffInterface.ThreePoint.") if mode == "three-point" else (namespace,)
     pattern = r"^'([^']+)' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])$"
     audit = {name: [dep.strip() for dep in deps.split(",")] if deps else []
-             for name, deps in re.findall(pattern, output, re.M) if name.startswith(namespace)}
+             for name, deps in re.findall(pattern, output, re.M) if name.startswith(prefixes)}
     sources = {}
     def visit(path):
         key = path.as_posix()
@@ -83,9 +86,16 @@ def collect(mode):
                      ("mk", "delta", "Zero", "zero_refl", "zero_symm", "zero_trans"))
     if mode == "stage":
         names.extend("Stage." + field for field in ("mk", "live", "retained", "guarded", "obs"))
-    if set(audit) != {namespace + name for name in names} or not names:
+    expected = {namespace + name for name in names}
+    if mode == "three-point":
+        expected = set()
+        for group in ("ClosureStep", "ThreePoint"):
+            block = source.split("namespace " + group + "\n", 1)[1].split("end " + group, 1)[0]
+            public = re.findall(r"^(?:def|theorem) (\w+)", block, re.M)
+            expected.update("DiffInterface." + group + "." + name for name in public)
+    if set(audit) != expected or not expected:
         raise ValueError("Incomplete compiler dependency report")
-    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat") else {"Quot.sound"}
+    allowed = {"Quot.sound", "propext"} if mode in ("factors", "factors-compat", "pairs", "pairs-compat", "compression", "witness", "witness-compat", "occurrence", "occurrence-compat", "collision", "collision-compat", "compression-compat", "stage", "stage-compat", "three-point", "continuation") else {"Quot.sound"}
     for name, deps in audit.items():
         permitted = allowed
         if mode == "factors" and name == namespace + "image_factor_iff":
