@@ -106,6 +106,9 @@ immediate Atlas files. PostgreSQL is a rebuildable view of those inputs.
 | Identifier regex and UTF-8 | ACCEPT_AND_FIX. Test terminal newlines through both public entry points and test an invalid UTF-8 file. |
 | ORM generated columns | ACCEPT_AND_FIX. A real flush inserts stage and statement rows and reads the server-generated values. |
 | Migration whitelist and downgrade | ACCEPT_AND_FIX. Restore the original edge kinds on empty downgrade, then upgrade and check the description constraint. Existing edges of the additional kinds block downgrade. |
+| Term-definition receipt identity | ACCEPT_AND_FIX. A node's artifact digest includes its normalized `defines_terms` list and the `(term_id, defining_dag_id)` bindings for terms it declares, holds, or is recorded as defining. Explicit derives, supplies_terms, and proves edges still propagate those hashes. Catalog membership does not add a dependency edge. |
+| Full downgrade to base | ACCEPT_AND_FIX. The `0001` downgrade drops application objects and leaves `codex_studio.alembic_version` until Alembic deletes the revision row. The regression runs `head → base → head`. |
+| Offline upgrade SQL | ACCEPT_AND_FIX. Offline mode emits `CREATE SCHEMA IF NOT EXISTS codex_studio` before migrations. The regression generates the script and executes it on an empty database. |
 | Node retirement and term ownership | ACCEPT_AND_FIX. Temporal presence drives live and historical node reads. Test that removed nodes disappear and definition ownership returns on restore. |
 | Ambiguous proof anchor hash | ACCEPT_AND_FIX. The persisted field is locator_sha256, as exercised by PostgreSQL and mapper tests. |
 | Statement edit closure coverage | ACCEPT_AND_FIX. Compute the expected descendants independently and compare exact closed statement and artifact sets. |
@@ -117,6 +120,10 @@ Local repair verification used Python 3.12, PostgreSQL 19 with pgvector,
 and Ruff 0.17.6. The Studio suite passed 41 tests. The three CircleCI jobs
 on the prior PR head and on current main show no job start and report
 “Task information unavailable”. Vercel records a deployment quota failure.
+
+The follow-up for term-definition receipts, downgrade to base, and offline
+SQL was checked on Python 3.12 with the suite’s PostgreSQL 19 fixture.
+Ruff passed and the Studio suite passed 46 tests.
 
 The imported readiness color comes from the source status. The effective
 projection can downgrade a green node with a missing, failed or stale

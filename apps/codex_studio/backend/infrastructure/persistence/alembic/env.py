@@ -37,6 +37,9 @@ def run_migrations_offline() -> None:
     )
 
     with context.begin_transaction():
+        # The version table lives in codex_studio. Offline SQL creates that
+        # table before migration 0001, so the schema must exist first.
+        context.execute("CREATE SCHEMA IF NOT EXISTS codex_studio")
         context.run_migrations()
 
 

@@ -156,6 +156,8 @@ def build_corpus_snapshot(
     closure_inputs: dict[str, ClosureInput] = {}
     node_content_hashes: dict[str, Sha256Digest] = {}
     node_holds_on: dict[str, tuple[str, ...]] = {}
+    node_defines_terms: dict[str, tuple[str, ...]] = {}
+    node_hash_sources: dict[str, dict[str, object]] = {}
 
     for raw_node in raw_nodes:
         if not isinstance(raw_node, Mapping):
@@ -256,6 +258,7 @@ def build_corpus_snapshot(
             holds_clean.append(tid)
             term_links_set.add((dag_id, tid, "holds_on"))
 
+        defines_clean: list[str] = []
         for tid in defines_list_raw:
             if tid not in known_term_ids:
                 return Err(
@@ -266,9 +269,11 @@ def build_corpus_snapshot(
                         details=(("term_id", tid),),
                     )
                 )
+            defines_clean.append(tid)
             term_links_set.add((dag_id, tid, "supplies_terms"))
 
         node_holds_on[dag_id] = tuple(sorted(set(holds_clean)))
+        node_defines_terms[dag_id] = tuple(sorted(set(defines_clean)))
 
         if status_detail in _OBLIGATION_PRIORITY:
             obligations.append(
@@ -339,16 +344,15 @@ def build_corpus_snapshot(
             )
             for anchor_kind, target_ref in sorted(anchors)
         )
-        node_content_hashes[dag_id] = _sha256_canonical(
-            {
-                "dag_id": dag_id,
-                "title": title,
-                "statement": statement,
-                "status_detail": status_detail.value,
-                "artifacts": artifacts_raw,
-                "proof_anchors": sorted(anchors),
-            }
-        )
+        node_hash_sources[dag_id] = {
+            "dag_id": dag_id,
+            "title": title,
+            "statement": statement,
+            "status_detail": status_detail.value,
+            "artifacts": artifacts_raw,
+            "proof_anchors": sorted(anchors),
+            "defines_terms": list(node_defines_terms[dag_id]),
+        }
 
     for term in terms:
         if term.defining_dag_id not in seen_dag_ids:
@@ -359,6 +363,25 @@ def build_corpus_snapshot(
                     subject=term.term_id,
                 )
             )
+
+    # Hash only the terms this node declares, holds, or is recorded as defining.
+    # Explicit derives, supplies_terms, and proves edges still propagate a
+    # definer's change. Catalog membership does not add a dependency edge:
+    # a self-defined term would otherwise become a parent of itself.
+    owners = {term.term_id: term.defining_dag_id for term in terms}
+    catalog_terms_by_definer: dict[str, set[str]] = {dag_id: set() for dag_id in seen_dag_ids}
+    for term in terms:
+        catalog_terms_by_definer[term.defining_dag_id].add(term.term_id)
+    for dag_id, source in node_hash_sources.items():
+        relevant = (
+            set(node_defines_terms[dag_id])
+            | set(node_holds_on[dag_id])
+            | catalog_terms_by_definer[dag_id]
+        )
+        source["term_definitions"] = [
+            [term_id, owners[term_id]] for term_id in sorted(relevant)
+        ]
+        node_content_hashes[dag_id] = _sha256_canonical(source)
 
     edges_set: set[tuple[str, str, EdgeKind]] = set()
     closure_parents: dict[str, list[str]] = {n.dag_id: [] for n in nodes}

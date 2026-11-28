@@ -224,3 +224,79 @@ def test_live_artifacts_and_snapshot_digest_cover_projection() -> None:
     changed = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
     assert changed.snapshot_sha256 != base.snapshot_sha256
     assert any(a.target_ref == "Tests.ChangedModule" for a in changed.proof_anchors)
+
+
+def _term_binding_raw(
+    *,
+    core_definer: str = "N-1",
+    aux_definer: str = "N-2",
+    n1_statement: str = "Statement for N-1",
+) -> dict[str, object]:
+    defines = {"N-1": [], "N-2": [], "N-3": [], "N-H": [], "N-4": [], "N-S": ["T_SELF"]}
+    defines[core_definer].append("T_CORE")
+    defines[aux_definer].append("T_AUX")
+    holds = {
+        "N-1": [],
+        "N-2": [],
+        "N-3": ["T_CORE", "T_AUX"],
+        "N-H": ["T_CORE"],
+        "N-4": [],
+        "N-S": ["T_SELF"],
+    }
+    return {
+        "nodes": [
+            {
+                "id": dag_id,
+                "code": dag_id,
+                "title": dag_id,
+                "statement": n1_statement if dag_id == "N-1" else f"Statement for {dag_id}",
+                "bucket": "DERIVED",
+                "status_detail": "LEAN4_VERIFIED",
+                "holds_on": holds[dag_id],
+                "defines_terms": defines[dag_id],
+                "layer": "1_MINIMAL_CHAIN_CORE",
+                "artifacts": {},
+            }
+            for dag_id in ("N-1", "N-2", "N-3", "N-H", "N-4", "N-S")
+        ],
+        "edges": [
+            {"from": "N-1", "to": "N-3", "kind": "supplies_terms"},
+            {"from": "N-2", "to": "N-3", "kind": "supplies_terms"},
+        ],
+        "terms_catalog": {
+            "T_CORE": core_definer,
+            "T_AUX": aux_definer,
+            "T_SELF": "N-S",
+        },
+    }
+
+
+def _artifact_digests(raw: dict[str, object]) -> dict[str, tuple[str, str]]:
+    snapshot = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    return {
+        artifact.dag_id: (artifact.content_sha256.value, artifact.closure_sha256.value)
+        for artifact in snapshot.artifacts
+    }
+
+
+def test_term_ownership_swap_changes_only_affected_artifact_digests() -> None:
+    base = build_corpus_snapshot(_term_binding_raw(), (), TOOLCHAIN_SHA).unwrap()
+    assert all(edge.parent_dag_id != edge.child_dag_id for edge in base.edges)
+    original = _artifact_digests(_term_binding_raw())
+    swapped = _artifact_digests(_term_binding_raw(core_definer="N-2", aux_definer="N-1"))
+    stated = _artifact_digests(_term_binding_raw(n1_statement="Statement for N-1 changed"))
+
+    assert original["N-4"] == swapped["N-4"] == stated["N-4"]
+    assert original["N-S"] == swapped["N-S"] == stated["N-S"]
+    assert original["N-1"] != swapped["N-1"]
+    assert original["N-2"] != swapped["N-2"]
+    assert original["N-3"] != swapped["N-3"]
+    assert original["N-H"] != swapped["N-H"]
+    assert original["N-3"] != stated["N-3"]
+    assert original["N-H"] == stated["N-H"]
+    assert original["N-2"] == stated["N-2"]
+    assert build_corpus_snapshot(
+        _term_binding_raw(), (), TOOLCHAIN_SHA
+    ).unwrap().snapshot_sha256 != build_corpus_snapshot(
+        _term_binding_raw(core_definer="N-2", aux_definer="N-1"), (), TOOLCHAIN_SHA
+    ).unwrap().snapshot_sha256

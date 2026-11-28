@@ -507,5 +507,40 @@ def upgrade() -> None:
 
 
 def downgrade() -> None:
-    """Drop the codex_studio schema."""
-    op.execute("DROP SCHEMA IF EXISTS codex_studio CASCADE;")
+    """Drop application objects and leave Alembic's version table in place.
+
+    Alembic deletes this revision's row after downgrade() returns. Dropping
+    the schema here removes codex_studio.alembic_version before that delete.
+    """
+    op.execute(
+        """
+        DROP VIEW IF EXISTS codex_studio.v_long_rectangle_live;
+        DROP VIEW IF EXISTS codex_studio.v_kwio_llm_gap_queue;
+        DROP VIEW IF EXISTS codex_studio.v_kwio_node_obligations;
+        DROP VIEW IF EXISTS codex_studio.v_kwik_node_knowledge;
+        DROP VIEW IF EXISTS codex_studio.v_artifact_receipt_freshness;
+        DROP FUNCTION IF EXISTS codex_studio.kwik_kwio_as_of(TIMESTAMPTZ);
+        DROP FUNCTION IF EXISTS codex_studio.artifact_receipt_freshness_at(TIMESTAMPTZ);
+        DROP TABLE IF EXISTS codex_studio.receipt;
+        DROP TABLE IF EXISTS codex_studio.artifact;
+        DROP TABLE IF EXISTS codex_studio.proof_anchor;
+        DROP TABLE IF EXISTS codex_studio.node_obligation;
+        DROP TABLE IF EXISTS codex_studio.node_term_link;
+        DROP TABLE IF EXISTS codex_studio.dag_edge;
+        DROP TABLE IF EXISTS codex_studio.node_embedding;
+        DROP TABLE IF EXISTS codex_studio.node_readiness;
+        DROP TABLE IF EXISTS codex_studio.node_bucket;
+        DROP TABLE IF EXISTS codex_studio.node_statement;
+        DROP TABLE IF EXISTS codex_studio.node_stage;
+        DROP TABLE IF EXISTS codex_studio.node_presence;
+        DROP TABLE IF EXISTS codex_studio.term;
+        DROP TABLE IF EXISTS codex_studio.dag_node;
+        DROP TABLE IF EXISTS codex_studio.snapshot_rev;
+        DROP TABLE IF EXISTS codex_studio.tool_kind_catalog;
+        DROP TABLE IF EXISTS codex_studio.receipt_status_catalog;
+        DROP TABLE IF EXISTS codex_studio.edge_kind_catalog;
+        DROP TABLE IF EXISTS codex_studio.bucket_catalog;
+        DROP TABLE IF EXISTS codex_studio.readiness_color_catalog;
+        DROP TABLE IF EXISTS codex_studio.stage_catalog;
+        """
+    )

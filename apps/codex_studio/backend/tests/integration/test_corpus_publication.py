@@ -2,17 +2,23 @@
 
 from __future__ import annotations
 
+import contextlib
+import os
+import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 from datetime import UTC, datetime, timedelta
+from io import StringIO
+from pathlib import Path
 from time import monotonic, sleep
 from uuid import uuid4
 
 import pytest
 from alembic import command
 from alembic.config import Config
-from sqlalchemy import Engine, text
+from sqlalchemy import Engine, create_engine, text
 from sqlalchemy.dialects.postgresql import Range
+from sqlalchemy.engine import make_url
 from sqlalchemy.exc import IntegrityError
 
 from apps.codex_studio.backend.domain.rop import StudioErrorCode
@@ -197,8 +203,7 @@ def test_orm_insert_reads_generated_columns(clean_corpus_engine: Engine) -> None
 
 def test_empty_downgrade_and_upgrade_preserve_edge_constraints(clean_corpus_engine: Engine) -> None:
     engine = clean_corpus_engine
-    cfg = Config("apps/codex_studio/alembic.ini")
-    cfg.set_main_option("sqlalchemy.url", engine.url.render_as_string(hide_password=False))
+    cfg = _alembic_config(engine)
     command.downgrade(cfg, "0001_codex_studio_6nf_core")
     with engine.connect() as conn:
         assert conn.scalar(text("SELECT count(*) FROM codex_studio.edge_kind_catalog")) == 6
@@ -208,3 +213,215 @@ def test_empty_downgrade_and_upgrade_preserve_edge_constraints(clean_corpus_engi
         assert conn.scalar(text("SELECT count(*) FROM codex_studio.edge_kind_catalog")) == 9
     with pytest.raises(IntegrityError), engine.begin() as conn:
         conn.execute(text("UPDATE codex_studio.edge_kind_catalog SET description = '' WHERE edge_kind = 'derives'"))
+
+
+def _alembic_config(engine: Engine) -> Config:
+    cfg = Config("apps/codex_studio/alembic.ini")
+    cfg.set_main_option("sqlalchemy.url", engine.url.render_as_string(hide_password=False))
+    return cfg
+
+
+def _binding_snapshot(
+    *,
+    core_definer: str = "N-1",
+    aux_definer: str = "N-2",
+    n1_statement: str = "Statement for N-1",
+):
+    defines = {"N-1": [], "N-2": [], "N-3": [], "N-H": [], "N-4": [], "N-S": ["T_SELF"]}
+    defines[core_definer].append("T_CORE")
+    defines[aux_definer].append("T_AUX")
+    holds = {
+        "N-1": [],
+        "N-2": [],
+        "N-3": ["T_CORE", "T_AUX"],
+        "N-H": ["T_CORE"],
+        "N-4": [],
+        "N-S": ["T_SELF"],
+    }
+    return build_corpus_snapshot(
+        {
+            "nodes": [
+                {
+                    "id": dag_id,
+                    "code": dag_id,
+                    "title": dag_id,
+                    "statement": n1_statement if dag_id == "N-1" else f"Statement for {dag_id}",
+                    "bucket": "DERIVED",
+                    "status_detail": "LEAN4_VERIFIED",
+                    "holds_on": holds[dag_id],
+                    "defines_terms": defines[dag_id],
+                    "layer": "1_MINIMAL_CHAIN_CORE",
+                    "artifacts": {},
+                }
+                for dag_id in ("N-1", "N-2", "N-3", "N-H", "N-4", "N-S")
+            ],
+            "edges": [
+                {"from": "N-1", "to": "N-3", "kind": "supplies_terms"},
+                {"from": "N-2", "to": "N-3", "kind": "supplies_terms"},
+            ],
+            "terms_catalog": {"T_CORE": core_definer, "T_AUX": aux_definer, "T_SELF": "N-S"},
+        },
+        (),
+        "a" * 64,
+    ).unwrap()
+
+
+def _record_pass_receipt(engine: Engine, artifact_id: str, owner: str) -> None:
+    with engine.begin() as conn:
+        inserted = conn.execute(text(
+            """
+            INSERT INTO codex_studio.receipt
+                (receipt_id, artifact_id, dag_id, tool_kind, status_code,
+                 verified_closure_sha256, toolchain_sha256, command_line, exit_code, verified_at)
+            SELECT :receipt, artifact_id, :owner, 'lean4', 'PASS',
+                   closure_sha256, toolchain_sha256, 'test receipt', 0, CAST(:stamp AS TIMESTAMPTZ)
+            FROM codex_studio.artifact
+            WHERE artifact_id = :artifact AND is_current
+            """
+        ), {"receipt": uuid4(), "owner": owner, "artifact": artifact_id, "stamp": T2})
+        assert inserted.rowcount == 1
+
+
+def _receipt_projection(engine: Engine, dag_id: str) -> tuple[str, str, int, int]:
+    with engine.connect() as conn:
+        freshness = conn.scalar(text(
+            "SELECT freshness_state FROM codex_studio.v_artifact_receipt_freshness WHERE dag_id = :dag"
+        ), {"dag": dag_id})
+        color, fresh, stale = conn.execute(text(
+            """
+            SELECT readiness_color, fresh_receipt_count, stale_receipt_count
+            FROM codex_studio.v_kwik_node_knowledge WHERE dag_id = :dag
+            """
+        ), {"dag": dag_id}).one()
+    return freshness, color, fresh, stale
+
+
+def test_term_definition_changes_invalidate_only_affected_receipts(
+    clean_corpus_engine: Engine,
+) -> None:
+    engine = clean_corpus_engine
+    repo = _repository(engine)
+    original = _binding_snapshot()
+    repo.ingest_snapshot(original, T1).unwrap()
+    for dag_id in ("N-3", "N-H", "N-4", "N-S"):
+        _record_pass_receipt(engine, f"dag:{dag_id}", dag_id)
+    unchanged = repo.ingest_snapshot(original, T2).unwrap()
+    assert unchanged.reused_existing_rev is True
+    for dag_id in ("N-3", "N-H", "N-4", "N-S"):
+        assert _receipt_projection(engine, dag_id) == ("FRESH", "green", 1, 0)
+
+    stated = _binding_snapshot(n1_statement="Statement for N-1 changed")
+    stated_result = repo.ingest_snapshot(stated, T3).unwrap()
+    assert stated_result.reused_existing_rev is False
+    assert _receipt_projection(engine, "N-3") == ("STALE_CLOSURE", "yellow", 0, 1)
+    assert _receipt_projection(engine, "N-H") == ("FRESH", "green", 1, 0)
+    assert _receipt_projection(engine, "N-S") == ("FRESH", "green", 1, 0)
+    assert _receipt_projection(engine, "N-4") == ("FRESH", "green", 1, 0)
+
+
+def test_term_ownership_swap_stales_holders_and_keeps_unrelated_receipts(
+    clean_corpus_engine: Engine,
+) -> None:
+    engine = clean_corpus_engine
+    repo = _repository(engine)
+    original = _binding_snapshot()
+    swapped = _binding_snapshot(core_definer="N-2", aux_definer="N-1")
+    assert original.snapshot_sha256 != swapped.snapshot_sha256
+    by_id = {artifact.dag_id: artifact for artifact in original.artifacts}
+    swapped_by_id = {artifact.dag_id: artifact for artifact in swapped.artifacts}
+    assert by_id["N-4"].content_sha256 == swapped_by_id["N-4"].content_sha256
+    assert by_id["N-S"].closure_sha256 == swapped_by_id["N-S"].closure_sha256
+    assert by_id["N-3"].closure_sha256 != swapped_by_id["N-3"].closure_sha256
+    assert by_id["N-H"].content_sha256 != swapped_by_id["N-H"].content_sha256
+    repo.ingest_snapshot(original, T1).unwrap()
+    for dag_id in ("N-3", "N-H", "N-4", "N-S"):
+        _record_pass_receipt(engine, f"dag:{dag_id}", dag_id)
+    published = repo.ingest_snapshot(swapped, T3).unwrap()
+    assert published.reused_existing_rev is False
+    with engine.connect() as conn:
+        owners = dict(conn.execute(text(
+            "SELECT term_id, defining_dag_id FROM codex_studio.term_definer WHERE is_current"
+        )).all())
+    assert owners == {"T_CORE": "N-2", "T_AUX": "N-1", "T_SELF": "N-S"}
+    assert _receipt_projection(engine, "N-3") == ("STALE_CLOSURE", "yellow", 0, 1)
+    assert _receipt_projection(engine, "N-H") == ("STALE_CLOSURE", "yellow", 0, 1)
+    assert _receipt_projection(engine, "N-4") == ("FRESH", "green", 1, 0)
+    assert _receipt_projection(engine, "N-S") == ("FRESH", "green", 1, 0)
+
+
+def test_head_to_base_to_head_preserves_revision_metadata(clean_corpus_engine: Engine) -> None:
+    engine = clean_corpus_engine
+    cfg = _alembic_config(engine)
+    command.downgrade(cfg, "base")
+    with engine.connect() as conn:
+        assert conn.scalar(text("SELECT count(*) FROM codex_studio.alembic_version")) == 0
+        assert conn.scalar(text("SELECT to_regclass('codex_studio.dag_node')")) is None
+        assert conn.scalar(text("SELECT to_regclass('codex_studio.stage_catalog')")) is None
+        assert conn.scalar(text("SELECT 1 FROM pg_namespace WHERE nspname = 'codex_studio'")) == 1
+    command.upgrade(cfg, "head")
+    with engine.connect() as conn:
+        assert conn.scalar(text("SELECT version_num FROM codex_studio.alembic_version")) == (
+            "0002_corpus_and_atlas"
+        )
+        assert conn.scalar(text("SELECT count(*) FROM codex_studio.edge_kind_catalog")) == 9
+        assert conn.scalar(text("SELECT to_regclass('codex_studio.term_definer')")) is not None
+        assert conn.scalar(text("SELECT to_regclass('codex_studio.v_kwik_node_knowledge')")) is not None
+
+
+def test_offline_upgrade_sql_applies_to_an_empty_database(pg_database_url: str) -> None:
+    db_root = pg_database_url.rsplit("/", 1)[0]
+    admin = create_engine(db_root + "/postgres", isolation_level="AUTOCOMMIT")
+    name = f"studio_offline_{uuid4().hex}"
+    empty_url = f"{db_root}/{name}"
+    engine = None
+    script_path = Path(os.environ.get("TEMP", ".")) / f"{name}.sql"
+    try:
+        with admin.connect() as conn:
+            conn.execute(text(f"CREATE DATABASE {name}"))
+        cfg = Config("apps/codex_studio/alembic.ini")
+        cfg.set_main_option("sqlalchemy.url", empty_url)
+        buffer = StringIO()
+        with contextlib.redirect_stdout(buffer):
+            command.upgrade(cfg, "head", sql=True)
+        script = buffer.getvalue()
+        assert script.index("CREATE SCHEMA IF NOT EXISTS codex_studio") < script.index(
+            "CREATE TABLE codex_studio.alembic_version"
+        )
+        url = make_url(empty_url)
+        script_path.write_text(script, encoding="utf-8")
+        psql = Path(os.environ.get("CODEX_STUDIO_PG_BIN", r"C:\Program Files\PostgreSQL\19\bin")) / "psql.exe"
+        completed = subprocess.run(
+            [
+                str(psql),
+                "-h", str(url.host),
+                "-p", str(url.port),
+                "-U", url.username or "postgres",
+                "-d", name,
+                "-v", "ON_ERROR_STOP=1",
+                "-f", str(script_path),
+            ],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        assert completed.returncode == 0, completed.stderr
+        engine = create_engine(empty_url)
+        with engine.connect() as conn:
+            assert conn.scalar(text("SELECT version_num FROM codex_studio.alembic_version")) == (
+                "0002_corpus_and_atlas"
+            )
+            assert conn.scalar(text("SELECT count(*) FROM codex_studio.stage_catalog")) == 15
+            assert conn.scalar(text("SELECT to_regclass('codex_studio.term_definer')")) is not None
+    finally:
+        if engine is not None:
+            engine.dispose()
+        with admin.connect() as conn:
+            conn.execute(text(
+                "SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = :name"
+            ), {"name": name})
+            conn.execute(text(f"DROP DATABASE IF EXISTS {name}"))
+        admin.dispose()
+        if script_path.exists():
+            script_path.unlink()
