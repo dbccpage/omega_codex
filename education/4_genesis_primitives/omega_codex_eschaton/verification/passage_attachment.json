@@ -1,0 +1,106 @@
+{
+  "target": "EschatonPassageAttachment",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonPassageAttachment"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/PassageAttachment.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/PassageAttachment.lean": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveContact.lean": "448bd29d6e5db6b3a615aa02b28d704f8604c0163e611cebe50860ee87acc23f",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCore.lean": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean": "f46c3bc439b7361bf19586e322bf95452b7e316844ae05815f27fcf42552dbea",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitiveCats.lean": "a6ec08d67334d89008ce5f631ee698336c0f0fc322124702a35ccc3e0be6e5b1",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ContactBridge.lean": "1b23a9e7f1b730ab41f6c55bd9f82fb43ef8eefdcebeded9888a507ae2ecc54c",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ObsDescent.lean": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Apartness.lean": "e9af3393bbcff170ce220145182b704da34881054fd7beb97691ef04b288d684",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimitivePassage.lean": "e14ca1a035e90e2d28cce2aca46f92425bf6e9304c8d274fbd2a21add09bd8a8",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/ContactKernel.lean": "ccd296f84f091ef7f9ba6a4de589a04feaf8e13db583f262ee1112a2c13ee2d7",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/StableContent.lean": "ab6ab867cbed308b4f907d10a6741f4d08583ffdb5198fd1f10b40adc705d0af",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean": "75e547b8685e9514bbb6584535a39ccb1726fd62b1383af0b0adc9a2b6d54e09",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Attachment.lean": "39f7001b5e1b1fbe299517fe01f0b56629928af23b907ee2e0a05171de55798c",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/HigherStructure.lean": "5a14d7c157e19680580cfa2d4d5dc91258273a1a2c78309e2bc071e1bec4cd51",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Horizon.lean": "8251fc44d369e71637d95c1d5b6cd6061835c0bfd27aeadf8dd3956ecaac328a",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Initiality.lean": "ab1c1ebd328f2c704ece2baa050a38dcabc2ce6fe3e149ae6c0172e6391cafc4",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Constitution.lean": "c77bef4b6ec965ccc6bcc805c8a0bca64773bc2873ddd2112796e503eaa78e94",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Completion.lean": "f1ee7fda1304d3e6ea8d65dc7b00115672fc8e26257e373fa341a25aa1cd6661",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Represented.lean": "7c331eaa25a877024ef79c22f7f4a5cb7b3e13d740f35acab70cc5dff50caaf6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RefusalFrontier.lean": "f3bfd62198a86dd8c5986c9275f0f7104b510615c69f9d6584e592617d789eba",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Refusal.lean": "89552213ee8bf60195477a500adf6c97d9a1c66af0878ea41eb86f8b5588fbfa",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean": "5dc42aed7ee99c2a2c66219bc875a1db109fbca8ca58d8dd552e72519ddcc3ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Erasure.lean": "a52cdd98aed2dfafbc4ed8eba2a904f813b582071f0c233098fdeb1fea516d30",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/NoOutside.lean": "8da63ea963fcabe5a2fcbc9ec950d937621f1a2bef6468b1c0a63253b151e630"
+  },
+  "lakefile_sha256_lf": "b51afc9f5c59d691bfc9b3bd3bbcd90f80553e83fd31ff3f596aa9e0f11d1758",
+  "compiler_output": [
+    "'OmegaCodexEschaton.PassageAttachment.PassageTrace' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.PassageTrace.idle' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.PassageTrace.respond' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.PassageTrace.attach' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.graph_growth_exact' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.stores_fixed_iff' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.passage_gates' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.two_internal_repairs' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.PassageAttachment.represented_stages' depends on axioms: [propext, Quot.sound]"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.PassageAttachment.PassageTrace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.PassageTrace.idle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.PassageTrace.respond": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.PassageTrace.attach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.graph_growth_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.stores_fixed_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.passage_gates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.two_internal_repairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.PassageAttachment.represented_stages": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

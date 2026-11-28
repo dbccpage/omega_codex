@@ -227,6 +227,10 @@
     "window_capacity_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/window_capacity.json",
       "sha256_lf": "9277d490355d54f648e154c64d5694158de2d0560f39b89dfa6500c502008542"
+    },
+    "passage_attachment_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
+      "sha256_lf": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58"
     }
   },
   "sealed_source_inventory": {
@@ -639,6 +643,26 @@
       ],
       "finite_checks": [
         "window_capacity"
+      ]
+    },
+    {
+      "id": "s5_1",
+      "title": "Can repairing a view add a vertex?",
+      "lesson": "Passage_Attachment.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace",
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace.idle",
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace.respond",
+        "OmegaCodexEschaton.PassageAttachment.PassageTrace.attach",
+        "OmegaCodexEschaton.PassageAttachment.graph_growth_exact",
+        "OmegaCodexEschaton.PassageAttachment.stores_fixed_of_zero",
+        "OmegaCodexEschaton.PassageAttachment.stores_fixed_iff",
+        "OmegaCodexEschaton.PassageAttachment.passage_gates",
+        "OmegaCodexEschaton.PassageAttachment.two_internal_repairs",
+        "OmegaCodexEschaton.PassageAttachment.represented_stages"
+      ],
+      "finite_checks": [
+        "passage_attachment"
       ]
     }
   ]

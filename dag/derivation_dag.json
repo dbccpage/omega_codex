@@ -163232,7 +163232,13 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_source_readouts/results.tsv",
           "dag/derivations/integration/agent4_source_readouts/README.md",
-          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean"
+          "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/GraphGenesis.lean",
+          "dag/derivations/integration/agent4_source_readouts/der_17119_passage_attachment.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/PassageAttachment.lean"
         ]
       }
     },
