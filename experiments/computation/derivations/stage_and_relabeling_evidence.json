@@ -1,0 +1,1291 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "stage_index": {
+      "source": "SRC-667450b2912fb226",
+      "sha256": "d4b5ebec7ec81a528f91f5967173bc95104524e0f734601e0e912cd9fd85bb14",
+      "total_references_printed": 26,
+      "primary": {
+        "DER-182": {
+          "lines": [
+            49,
+            69
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json",
+            "sha256": "41184307af94e6701a46c5c4b728f4b51ab7896ab2dd8ef0100e6005cc2fe1b2",
+            "source": "lean4/Computation/Rewriting.lean",
+            "source_sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+            "import_closure": {},
+            "declarations_checked": 5,
+            "axioms": [
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g10/tests/test_rewriting_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-183": {
+          "lines": [
+            70,
+            91
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-01",
+              "derives"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_boole_from_difference_verification.json",
+            "sha256": "07c6158bb9082705f41ab762c478a218a040eedd908e57adf922086e29884f4d",
+            "source": "lean4/Computation/BooleFromDifference.lean",
+            "source_sha256": "11680da14303a3570ea4f3b79786c6d9431186681975f39c12f5055c727aefb7",
+            "import_closure": {
+              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8"
+            },
+            "declarations_checked": 24,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_boole_from_difference_mutations.rs",
+            "code/rust/tests/spine/distinction.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-184": {
+          "lines": [
+            92,
+            113
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-26",
+              "derives"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json",
+            "sha256": "27ec3fbad4f00062907329e816940765159e4711d7239a012a2fd8217a3e6d36",
+            "source": "lean4/Computation/BinaryCoding.lean",
+            "source_sha256": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
+            "import_closure": {
+              "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
+              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+              "lean4/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",
+              "lean4/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
+              "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+            },
+            "declarations_checked": 19,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g10/tests/test_binary_coding_mutations.rs",
+            "code/rust/tests/spine/information.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-185": {
+          "lines": [
+            114,
+            135
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-183",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_circuit_counting_verification.json",
+            "sha256": "4b8598d25e01f410d791471da8f84ea903ea3b1070d93c6714447a07947db8ec",
+            "source": "lean4/Computation/CircuitCounting.lean",
+            "source_sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea",
+            "import_closure": {},
+            "declarations_checked": 44,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_circuit_counting_mutations.rs",
+            "code/rust/tests/spine/information.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-186": {
+          "lines": [
+            136,
+            157
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-182",
+              "derives"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json",
+            "sha256": "d6cd69f72e6f24ecdb932d4cc0dd74287453068c4f9b66570243bb606252bcea",
+            "source": "lean4/Computation/WordRewriting.lean",
+            "source_sha256": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b",
+            "import_closure": {
+              "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+            },
+            "declarations_checked": 91,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_word_rewriting_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-187": {
+          "lines": [
+            158,
+            179
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-182",
+              "derives"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json",
+            "sha256": "99f4f6c242eb5480602b529d545b37b8b3bcd9bd871b70920ed786b8ce588a34",
+            "source": "lean4/Computation/TuringRewriting.lean",
+            "source_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+            "import_closure": {
+              "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+            },
+            "declarations_checked": 62,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_turing_rewriting_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-189": {
+          "lines": [
+            180,
+            202
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-05",
+              "derives"
+            ],
+            [
+              "TFQ-0684",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json",
+            "sha256": "3b8d97390636f777f1a59256ec1b53dfb2fae0b2a430d7c583cbc3f706c491ce",
+            "source": "lean4/Computation/AuthorizationBoundary.lean",
+            "source_sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
+            "import_closure": {
+              "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+              "lean4/ZeroEquivalence.lean": "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"
+            },
+            "declarations_checked": 52,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g10/tests/test_authorization_boundary_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-190": {
+          "lines": [
+            203,
+            225
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-189",
+              "extends_to"
+            ],
+            [
+              "DER-187",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_machines_verification.json",
+            "sha256": "d079d96d26f413dd64dae03b28ae0f2c5b524943dd64b64753afe20bff90e063",
+            "source": "lean4/Computation/AuthorizationMachines.lean",
+            "source_sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
+            "import_closure": {},
+            "declarations_checked": 51,
+            "axioms": [
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g10/tests/test_authorization_machines_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-191": {
+          "lines": [
+            226,
+            248
+          ],
+          "status_detail": "LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS",
+          "holds_on": [
+            "S0_lean_core_host",
+            "tm_cost_model_laws"
+          ],
+          "incoming": [
+            [
+              "OWE-54",
+              "supplies_terms"
+            ],
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-182",
+              "derives"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_poly_time_classes_verification.json",
+            "sha256": "e9913946144f1944aa8aea463d812cd98474da5cd8db41377d78dea2c381a194",
+            "source": "lean4/Computation/PolyTimeClasses.lean",
+            "source_sha256": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+            "import_closure": {
+              "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+            },
+            "declarations_checked": 81,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_poly_time_classes_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-192": {
+          "lines": [
+            249,
+            270
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-155",
+              "derives"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json",
+            "sha256": "9761aa070c2cb9277e54ff42d33acee1939eb3822d7fc73f3b3005b864a8c47a",
+            "source": "lean4/Computation/TagColouring.lean",
+            "source_sha256": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+            "import_closure": {
+              "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+            },
+            "declarations_checked": 78,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_tag_colouring_mutations.rs",
+            "code/rust/src/checks/checks_g07/src/bin/check_complexity_small_instances.rs",
+            "code/rust/src/checks/checks_g07/tests/test_complexity_small_instances.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-193": {
+          "lines": [
+            271,
+            292
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-01",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_signed_sum_count_verification.json",
+            "sha256": "68bf6a566b444c46e4a6e9f930124f5e741560769b2d548d55c3e39b2ee19c2d",
+            "source": "lean4/Computation/SignedSumCount.lean",
+            "source_sha256": "46375fa26924783ac462d82e6df647130bf484239116d4d24ab5d4a0a7bb6c75",
+            "import_closure": {},
+            "declarations_checked": 60,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_signed_sum_count_mutations.rs",
+            "code/rust/src/checks/checks_g07/src/bin/check_complexity_small_instances.rs",
+            "code/rust/src/checks/checks_g07/tests/test_complexity_small_instances.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-194": {
+          "lines": [
+            293,
+            313
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_fault_tolerance_recurrences_verification.json",
+            "sha256": "05a116c469fb4e7f5371002948536e775068f9222544d14b48832324e309ed55",
+            "source": "lean4/Computation/FaultToleranceRecurrences.lean",
+            "source_sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2",
+            "import_closure": {},
+            "declarations_checked": 68,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/src/checks/checks_g09/tests/test_fault_tolerance_recurrences_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-363": {
+          "lines": [
+            314,
+            334
+          ],
+          "status_detail": "RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ]
+          ],
+          "receipt": null,
+          "rust_checks": [
+            "code/rust/src/checks/checks_g07/src/bin/check_fixed_basis_fit.rs",
+            "code/rust/src/checks/checks_g07/tests/test_fixed_basis_fit.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "OWE-119": {
+          "lines": [
+            335,
+            357
+          ],
+          "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+          "holds_on": [
+            "presentation_family_search_hardness_open_question"
+          ],
+          "incoming": [
+            [
+              "DER-363",
+              "motivates_bridge"
+            ],
+            [
+              "DER-12900",
+              "motivates_bridge"
+            ],
+            [
+              "DER-16300",
+              "extends_to"
+            ]
+          ],
+          "receipt": null,
+          "rust_checks": [],
+          "gate_displayed": "NONE"
+        },
+        "OWE-4075": {
+          "lines": [
+            358,
+            379
+          ],
+          "status_detail": "OPEN_PROOF_OBLIGATION",
+          "holds_on": [
+            "recovered_claim_intake_2026_11_16"
+          ],
+          "incoming": [
+            [
+              "OWE-3000",
+              "supplies_terms"
+            ],
+            [
+              "DER-363",
+              "motivates_bridge"
+            ]
+          ],
+          "receipt": null,
+          "rust_checks": [],
+          "gate_displayed": "NONE"
+        },
+        "OWE-4076": {
+          "lines": [
+            380,
+            402
+          ],
+          "status_detail": "DISCHARGED_PROOF_OBLIGATION",
+          "holds_on": [
+            "recovered_claim_intake_2026_11_16"
+          ],
+          "incoming": [
+            [
+              "OWE-3000",
+              "supplies_terms"
+            ],
+            [
+              "DER-363",
+              "motivates_bridge"
+            ],
+            [
+              "DER-32076",
+              "extends_to"
+            ]
+          ],
+          "receipt": null,
+          "rust_checks": [],
+          "gate_displayed": "NONE"
+        },
+        "OWE-4077": {
+          "lines": [
+            403,
+            424
+          ],
+          "status_detail": "OPEN_PROOF_OBLIGATION",
+          "holds_on": [
+            "recovered_claim_intake_2026_11_16"
+          ],
+          "incoming": [
+            [
+              "OWE-3000",
+              "supplies_terms"
+            ],
+            [
+              "DER-363",
+              "motivates_bridge"
+            ]
+          ],
+          "receipt": null,
+          "rust_checks": [],
+          "gate_displayed": "NONE"
+        },
+        "OWE-4078": {
+          "lines": [
+            425,
+            446
+          ],
+          "status_detail": "OPEN_PROOF_OBLIGATION",
+          "holds_on": [
+            "recovered_claim_intake_2026_11_16"
+          ],
+          "incoming": [
+            [
+              "OWE-3000",
+              "supplies_terms"
+            ],
+            [
+              "DER-363",
+              "motivates_bridge"
+            ]
+          ],
+          "receipt": null,
+          "rust_checks": [],
+          "gate_displayed": "NONE"
+        },
+        "DER-11000": {
+          "lines": [
+            447,
+            468
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-9808",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_peel_one_form_verification.json",
+            "sha256": "741479bb9867ba0a3f8f222ee66d6e802f50e81a9f72c5cac6a60eedb8859efb",
+            "source": "lean4/Computation/PeelOneForm.lean",
+            "source_sha256": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
+            "import_closure": {},
+            "declarations_checked": 18,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g07/tests/test_peel_one_form.rs",
+            "code/rust/src/checks/checks_g09/tests/test_peel_one_form_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-12900": {
+          "lines": [
+            469,
+            490
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-702",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_check_search_cost_verification.json",
+            "sha256": "f815743792b295ba396e299fbbc562be64d9545f67ece374cb780ed50cc6fe64",
+            "source": "lean4/Computation/CheckSearchCost.lean",
+            "source_sha256": "0bc9be25d3496d6e5984692ab1a006ec83ddcfe5c363aa2552df468e2cb4aedc",
+            "import_closure": {
+              "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+              "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+            },
+            "declarations_checked": 38,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g08/tests/test_check_search_cost.rs",
+            "code/rust/src/checks/checks_g09/tests/test_check_search_cost_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-12901": {
+          "lines": [
+            491,
+            511
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_sign_cancellation_verification.json",
+            "sha256": "a5ca271f5f1d9faf996088a30efd2994e7defb9adacc6cf1b1b7d4d4ba578deb",
+            "source": "lean4/Computation/SignCancellation.lean",
+            "source_sha256": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+            "import_closure": {},
+            "declarations_checked": 18,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g08/tests/test_sign_cancellation.rs",
+            "code/rust/src/checks/checks_g09/tests/test_sign_cancellation_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        },
+        "DER-12902": {
+          "lines": [
+            512,
+            532
+          ],
+          "status_detail": "LEAN4_AND_RUST_VERIFIED",
+          "holds_on": [
+            "S0_lean_core_host"
+          ],
+          "incoming": [
+            [
+              "OWE-01",
+              "supplies_terms"
+            ],
+            [
+              "DER-191",
+              "derives"
+            ],
+            [
+              "DER-12900",
+              "extends_to"
+            ]
+          ],
+          "receipt": {
+            "path": "dag/derivations/29_computation/evidence/lean_receipts/computation_certificate_verifier_verification.json",
+            "sha256": "efe0c446c2da1270dbcb8f2a045777a7e3b5f96f8f9958cae33435930e87deea",
+            "source": "lean4/Computation/CertificateVerifier.lean",
+            "source_sha256": "41889a3f141c2aa4000890e84fe410143f4bfc1d2f91784ab49a28cc7db367f2",
+            "import_closure": {
+              "lean4/Computation/CheckSearchCost.lean": "0bc9be25d3496d6e5984692ab1a006ec83ddcfe5c363aa2552df468e2cb4aedc",
+              "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+              "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+              "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+            },
+            "declarations_checked": 45,
+            "axioms": [
+              "Quot.sound",
+              "propext"
+            ]
+          },
+          "rust_checks": [
+            "code/rust/src/checks/checks_g08/tests/test_certificate_verifier.rs",
+            "code/rust/src/checks/checks_g09/tests/test_certificate_verifier_mutations.rs"
+          ],
+          "gate_displayed": "NONE"
+        }
+      },
+      "incoming_edge_kinds": {
+        "supplies_terms": 22,
+        "derives": 8,
+        "extends_to": 10,
+        "motivates_bridge": 6
+      },
+      "reading_routes": {
+        "DER-182": [
+          "CMP-007"
+        ],
+        "DER-183": [
+          "CMP-004",
+          "CMP-006"
+        ],
+        "DER-184": [
+          "CMP-004",
+          "CMP-010"
+        ],
+        "DER-185": [
+          "CMP-006",
+          "CMP-017"
+        ],
+        "DER-186": [
+          "CMP-005",
+          "CMP-007"
+        ],
+        "DER-187": [
+          "CMP-007",
+          "CMP-010"
+        ],
+        "DER-188": [
+          "CMP-011",
+          "CMP-012"
+        ],
+        "DER-189": [
+          "CMP-008",
+          "CMP-009"
+        ],
+        "DER-190": [
+          "CMP-008",
+          "CMP-009",
+          "CMP-027"
+        ],
+        "DER-191": [
+          "CMP-013",
+          "CMP-014",
+          "CMP-015",
+          "CMP-017"
+        ],
+        "DER-192": [
+          "CMP-015",
+          "CMP-016"
+        ],
+        "DER-193": [
+          "CMP-018"
+        ],
+        "DER-194": [
+          "CMP-025"
+        ],
+        "DER-363": [
+          "CMP-009",
+          "CMP-013"
+        ],
+        "OWE-119": [
+          "CMP-013"
+        ],
+        "OWE-4075": [
+          "CMP-009"
+        ],
+        "OWE-4076": [
+          "CMP-009"
+        ],
+        "OWE-4077": [
+          "CMP-009"
+        ],
+        "OWE-4078": [
+          "CMP-009"
+        ],
+        "DER-11000": [
+          "CMP-016",
+          "CMP-018"
+        ],
+        "DER-12900": [
+          "CMP-007",
+          "CMP-013",
+          "CMP-015"
+        ],
+        "DER-12901": [
+          "CMP-018"
+        ],
+        "DER-12902": [
+          "CMP-014",
+          "CMP-015"
+        ],
+        "OWE-4264": [
+          "CMP-009"
+        ],
+        "OWE-9000": [
+          "CMP-016",
+          "CMP-018"
+        ],
+        "OWE-10900": [
+          "CMP-007",
+          "CMP-015"
+        ],
+        "DER-44977": [
+          "CMP-009",
+          "CMP-016"
+        ],
+        "DER-44978": [
+          "CMP-009",
+          "CMP-016"
+        ],
+        "DER-44979": [
+          "CMP-009",
+          "CMP-016",
+          "CMP-018"
+        ],
+        "DER-44980": [
+          "CMP-018"
+        ],
+        "DER-44981": [
+          "CMP-017"
+        ],
+        "DER-44982": [
+          "CMP-016",
+          "CMP-018"
+        ],
+        "DER-44983": [
+          "CMP-016",
+          "CMP-018"
+        ],
+        "DER-44984": [
+          "CMP-013",
+          "CMP-018"
+        ],
+        "DER-44985": [
+          "CMP-009",
+          "CMP-013"
+        ],
+        "DER-44986": [
+          "CMP-010",
+          "CMP-016"
+        ],
+        "DER-44987": [
+          "CMP-017"
+        ],
+        "DER-44988": [
+          "CMP-009",
+          "CMP-018"
+        ],
+        "DER-44989": [
+          "CMP-013",
+          "CMP-018"
+        ],
+        "DER-44990": [
+          "CMP-009",
+          "CMP-019"
+        ],
+        "DER-44991": [
+          "CMP-016",
+          "CMP-018"
+        ],
+        "DER-44992": [
+          "CMP-020",
+          "CMP-022"
+        ]
+      },
+      "additional_references": [
+        "DER-188",
+        "DER-44977",
+        "DER-44978",
+        "DER-44979",
+        "DER-44980",
+        "DER-44981",
+        "DER-44982",
+        "DER-44983",
+        "DER-44984",
+        "DER-44985",
+        "DER-44986",
+        "DER-44987",
+        "DER-44988",
+        "DER-44989",
+        "DER-44990",
+        "DER-44991",
+        "DER-44992",
+        "OWE-10900",
+        "OWE-4264",
+        "OWE-9000"
+      ],
+      "resolving_nodes": {
+        "OWE-51": {
+          "status": "OPEN_PROOF_OBLIGATION",
+          "resolving_statements": {}
+        },
+        "OWE-52": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-16200": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2. The Rust census reads gate clause counts and widths on input lists of length 0, 1, and 2, and on one machine of width 2, tap length at most 1, and clock at most 2, where a compiled model exists exactly when some branch sequence accepts and the clause count obeys that bound; that census does not decide the claim for every machine."
+          }
+        },
+        "OWE-54": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-16212": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223. The Rust census, on one state, checks every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right (125 programs), on each input word of length 0 through 2 (7 words) and each budget t from 0 through 3 (3500 rows): the initial output equals the word, and on each of the 1058 rows where the clock returns a configuration and a count k, k is at most t, that configuration has no step, and the output length is at most the input length plus k, while 2442 rows time out; that census does not claim every machine and does not close DER-16223."
+          }
+        },
+        "OWE-62": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-16224": "For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions. The Rust census checks ready output for every word of length 0 through 6 and every left and right pad from 0 through 3, checks fstMachine from the unpadded ready configuration and every left and right pad in 0 through 2 on every word of length 0 through 4 under budget 3|w|+1 for a shared output word and transition count, and on the 127 unpadded words of length 0 through 6 records whether the output equals the one-bit list true and that the observed count is at most 3(|w|+1), without placing a language in P or NP, while a word of length 7 is not a row, a pad of 4 is not a row, a second machine is not a row, and every language, every program, and DER-16223 stay in Lean.",
+            "DER-16232": "Two data stacks and two presence masks represent the finite halves of an arbitrary binary tape. Each tape transition takes at most four stack instructions and preserves all caller stacks. Finite halting runs transfer with that bound.",
+            "DER-16233": "A deterministic one-head binary tape decides each language by its final control state with unrestricted head position and work tape. Its polynomial time class agrees in both directions with InP of the clean cost model. The same equivalence holds for polynomially bounded witnesses and one uniform state-accepting verifier on paired words. A normalization compiler and the reverse state-based output tester provide the two directions."
+          }
+        },
+        "OWE-119": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-16300": "For exact deterministic parity on two bits, the raw pair needs two probes. Supplying the reversible presentation (x xor y, y) lowers the online optimum to one. Producing its parity coordinate from the raw input still needs two probes."
+          }
+        },
+        "OWE-4076": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-32076": "Diagonal ranks of shifted projections and their midpoint. Checked declarations and their per-target source terms are listed in the linked results table."
+          }
+        },
+        "OWE-9000": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-16214": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625. The Rust census checks each bit width from 0 through 4 (31 vectors and 341 pairs) for the zero laws and the encode-unpack inverse, checks branch indices 1 through 4 against 9, 945, 893025 and 7059362625, checks all 7 linear windows and all 5 trilinear forms among 514 Boolean cubes on the coordinate pairs (0, 0), (0, 1) and (1, 0), checks all 1023 admissible count lists at j = 0, and at j = 1 checks only the 111 lists of length 0 through 2; the census does not claim every codimension or every list."
+          }
+        },
+        "OWE-10900": {
+          "status": "DISCHARGED_PROOF_OBLIGATION",
+          "resolving_statements": {
+            "DER-16202": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2. The Rust census checks words of length 0 through 4 with letters in {0,1}: every target reached by deleting zeros has a checked certificate of at most that bit length, and the deletion count plus the target length equals the source length; that census does not decide the claim for every word or every alphabet."
+          }
+        }
+      }
+    },
+    "point_import_closure": {
+      "Computation.FiniteRelabelingCongruence": {
+        "path": "lean4/Computation/FiniteRelabelingCongruence.lean",
+        "sha256": "f427efe3e3c7741ba19f14ae8791ed2e026fc5372ccf5999d7601fc22935fc11",
+        "git_blob": "c82a05a0de8ba556179a9dae0a1ffbc2c9a7b735",
+        "imports": [
+          {
+            "line": 1,
+            "module": "Computation.FiniteRelabelingWords"
+          }
+        ],
+        "source_id": "SRC-035cb6daa6582cef",
+        "printed_declarations": [
+          "sound",
+          "rel_iff_maps",
+          "encode_after_decode",
+          "compatible_append",
+          "inverse_laws",
+          "keeps_congr",
+          "checked_encode_after_decode",
+          "three_symbol_order"
+        ]
+      },
+      "Computation.FiniteRelabelingWords": {
+        "path": "lean4/Computation/FiniteRelabelingWords.lean",
+        "sha256": "e2dc997008d4fa986b572dd685cf8ef992f7cf182ddc6c06d135dfc194aefaa6",
+        "git_blob": "2bc483a2543c790c2a3c075a390b67962d232f4a",
+        "imports": [
+          {
+            "line": 1,
+            "module": "WitnessedDifference.PresentationIdentity"
+          },
+          {
+            "line": 2,
+            "module": "Computation.ReachCertificate"
+          }
+        ],
+        "source_id": "SRC-0fdfb9a5dd439821",
+        "printed_declarations": [
+          "checked_point_iff",
+          "spare_readout_replay",
+          "encodeOn_correct",
+          "decode_encode",
+          "encode_size",
+          "checkedDecode_encode",
+          "program_reaches",
+          "point_certificate"
+        ]
+      },
+      "Computation.PresentationTransportBoundary": {
+        "path": "lean4/Computation/PresentationTransportBoundary.lean",
+        "sha256": "b24ac0e0bae868d19711b5b4d19f9550449f1d05ca59e316ee46fc457c9e2ca5",
+        "git_blob": "2285f55f9ab3c0be4d7da93b46058fa9fb81918f",
+        "imports": [
+          {
+            "line": 1,
+            "module": "Computation.ReachCertificate"
+          },
+          {
+            "line": 2,
+            "module": "WitnessedDifference.WitnessedUnivalencePrice"
+          }
+        ],
+        "source_id": "SRC-c5aef1e5b77e1e3e",
+        "printed_declarations": [
+          "acceptedAction_some_iff",
+          "acceptedAction_roundtrip",
+          "absent_rule_rejected",
+          "unpack_encode",
+          "supplied_rule_accepts",
+          "append_accepted",
+          "accepted_iff_spell",
+          "related_append",
+          "related_iff_parity",
+          "cancel_with_reverse",
+          "related_preserves_parity",
+          "two_interpretations",
+          "encode_accepted",
+          "decode_encode",
+          "encode_decode",
+          "bit_only_cannot_decode"
+        ]
+      },
+      "Computation.R7DisjointInterchange": {
+        "path": "lean4/Computation/R7DisjointInterchange.lean",
+        "sha256": "aa42706dfef7e9da07a19211eb6d36f9ba11f0e5e011b66fbc54b395153832b4",
+        "git_blob": "1e1c8fa5c8181dd720133c7cad7c18366f279f9b",
+        "imports": [
+          {
+            "line": 1,
+            "module": "Computation.R7NativeBoundary"
+          }
+        ],
+        "source_id": "SRC-71d951d68e3ee41e",
+        "printed_declarations": [
+          "at_site",
+          "disjoint_native",
+          "move_lists_differ",
+          "disjoint_transport",
+          "reused_offset_refused",
+          "fixture_moves"
+        ]
+      },
+      "Computation.R7NativeBoundary": {
+        "path": "lean4/Computation/R7NativeBoundary.lean",
+        "sha256": "2a2d8634f73814813b86e1062e0805d1b0a85457da195be57561063ed0164ffb",
+        "git_blob": "2eb7f08dffc0235052377a76a48b6950fd20d95c",
+        "imports": [
+          {
+            "line": 1,
+            "module": "Computation.FiniteRelabelingCongruence"
+          },
+          {
+            "line": 2,
+            "module": "Computation.PresentationTransportBoundary"
+          },
+          {
+            "line": 3,
+            "module": "WitnessedDifference.ReachCheckerAsReach"
+          }
+        ],
+        "source_id": "SRC-8cd6f72caef56413",
+        "printed_declarations": [
+          "swap_reach_names",
+          "swapTransport",
+          "swapTransport_unique",
+          "swapTransport_comp",
+          "fixed_swap_two_actions",
+          "inner_table_control",
+          "pointTest_iff",
+          "rel_iff_point_tests",
+          "cancel_native",
+          "empty_point_certificate",
+          "cancellation_has_no_shared_certificate",
+          "one_point_misses_order",
+          "no_finite_carrier",
+          "wire_decoder_misses",
+          "no_wire_roundtrip"
+        ]
+      },
+      "Computation.ReachCertificate": {
+        "path": "lean4/Computation/ReachCertificate.lean",
+        "sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+        "git_blob": "f0fb346e346d14569a8119de9509bb9085b03bf2",
+        "imports": [
+          {
+            "line": 1,
+            "module": "Computation.Rewriting"
+          }
+        ]
+      },
+      "WitnessedDifference.PresentationIdentity": {
+        "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+        "sha256": "44bec834caf190dcd8543958473bc79966192f68a05be6b87cf6196e99792af8",
+        "git_blob": "2a019387ea490980bc19ef175de07d7f27f02580",
+        "imports": [
+          {
+            "line": 1,
+            "module": "WitnessedDifference.FamilyClosureNaturality"
+          }
+        ]
+      },
+      "WitnessedDifference.ReachCheckerAsReach": {
+        "path": "lean4/WitnessedDifference/ReachCheckerAsReach.lean",
+        "sha256": "e01b18ba15934eeb722599dabbdec354d8d9794f9167d37b8ebef1768f4b5c38",
+        "git_blob": "74f88a81b2d3066215661a590a0f7652197bc0fa",
+        "imports": [
+          {
+            "line": 1,
+            "module": "Computation.Rewriting"
+          },
+          {
+            "line": 2,
+            "module": "Computation.ReachCertificate"
+          }
+        ]
+      },
+      "WitnessedDifference.WitnessedUnivalencePrice": {
+        "path": "lean4/WitnessedDifference/WitnessedUnivalencePrice.lean",
+        "sha256": "a55cb05f764a33f82817bdc25e9accf7f4079119b39098676f976446133613ac",
+        "git_blob": "ad4333e18a16629524eb70da9d04939d9a2883f5",
+        "imports": [
+          {
+            "line": 1,
+            "module": "WitnessedDifference.WitnessedIdentityGroupoid"
+          }
+        ]
+      },
+      "Computation.Rewriting": {
+        "path": "lean4/Computation/Rewriting.lean",
+        "sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "git_blob": "706bcc405c2b1db16b911d46c907003d9c7c1b29",
+        "imports": []
+      },
+      "WitnessedDifference.FamilyClosureNaturality": {
+        "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+        "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+        "git_blob": "be78d5d84db263fd85ce3c0af1cdba1e0fed9ec0",
+        "imports": []
+      },
+      "WitnessedDifference.WitnessedIdentityGroupoid": {
+        "path": "lean4/WitnessedDifference/WitnessedIdentityGroupoid.lean",
+        "sha256": "1b3824e8c1c844fe098ecfe847767c72efd7ec9062eab7987e5ad7b6b3b976af",
+        "git_blob": "cda6afd9f34e9ff6f030e4c852d02a0737de2799",
+        "imports": [
+          {
+            "line": 1,
+            "module": "WitnessedDifference.PresentationIdentity"
+          }
+        ]
+      }
+    },
+    "atlas_packet": {
+      "id": "SRC-ff678df9e1c54259",
+      "sha256": "8af882fe290c01f59cf60cc138fee0fcd8392517257706a887721b126ec5ad6d",
+      "revision": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+      "missing_evidence_warnings": [
+        "DER-01 (N03-N09-PRIMITIVE-DIFFERENCE): Lean 4 proof verified (PrimitiveDifference); Rust check registered but lacks a current execution receipt.",
+        "DER-182 (COMP-WORD-REWRITING-BASE): Lean 4 proof verified (Computation.Rewriting); Rust check registered but lacks a current execution receipt.",
+        "DER-191 (COMP-P-NP-OVER-DECLARED-COST-MODEL): Lean 4 proof verified (Computation.PolyTimeClasses); Rust check registered but lacks a current execution receipt.",
+        "OWE-4264 (INTAKE-4264): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
+        "DER-16211 (RATIONALCIRCUITERROR): Lean 4 proof verified (Computation.RationalCircuitError); Rust check registered but lacks a current execution receipt.",
+        "DER-26366 (INTAKE-RESULT-6366): Lean 4 proof verified (Reasoning.GradeTwo.FiniteEvidence); Rust check registered but lacks a current execution receipt."
+      ],
+      "omitted": 13
+    },
+    "historical_reports": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "dag/derivations/owe_350_r7_presentation_paths/native_boundary.md": "696afc0191aaff5e65024ed82583cc4727b601fa98316b77661b4558a262d9a1",
+      "dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md": "7dce342f114a9df86968f611d0c00b3c56c8818621c8eb1d7c576ce7681db087"
+    },
+    "local_sha256": {
+      "derivations/point_observations.md": "7a77381461041a2f482b0a60547849aa152518361c6e8e49dbcab12a840d42b6",
+      "derivations/stage_29_review.md": "793cea80d8ac21491cb485ca0baad11037697e0f02b2e43a12a62c45dea84bd7",
+      "code/Relabeling.lean": "094a2caf11ef12f099a3cb4a094d429f3e9858c55c085c1a392549b51f07c32d",
+      "code/relabeling.rs": "a37bc3b68d4ca52508c48905783488d639a6e239d7fea2f18b99c9be3c505f17",
+      "code/check_stage_and_relabeling.py": "2f5c9198062f91036563c3f0adf1b52a6566764a248bce6e831f43813a92c61e",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+    }
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "axioms": {
+      "ComputationReview.Relabeling.swap_twice": [
+        "propext"
+      ],
+      "ComputationReview.Relabeling.determines_iff": [
+        "propext"
+      ],
+      "ComputationReview.Relabeling.swap_preserves_report": [
+        "propext"
+      ]
+    },
+    "local_imports": [
+      "implicit Init",
+      "Rust standard library"
+    ],
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "coarsening_collapses_maps_even_with_every_point_queried",
+      "disjoint_occurrences_keep_offsets_and_a_reused_offset_fails",
+      "exact_images_partition_permutations_by_unseen_factorial"
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "authority_effect": "None",
+  "revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "overview": "overview.tex",
+  "manuscript_map": "CONTENTS.md",
+  "catalog_git_blobs": {
+    "overview.tex": "1a56184b1f28a8750722dc2dd6306af8424da0b6",
+    "CONTENTS.md": "7d4a8770643439016a70f23a4524d0ebacc78900"
+  },
+  "preprints_tree": "dc801836efa12310e0620ca2e891658a93611ddd",
+  "pdfs_verified": 730,
+  "selected_source_and_credit_blobs_verified": 18,
+  "listed_pdf_paths_and_git_blobs_sha256": "c090b89cb2a6a907148a3937b2bd93dfe85bb96f2cb299586291cc8ed88f9343",
+  "coverage": {
+    "families": 375,
+    "manuscripts": 730,
+    "with_scope_document": 248,
+    "in_numbered_index": 88,
+    "in_both": 78,
+    "in_neither": 117
+  },
+  "selected": {
+    "136": {
+      "pdf": "preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/paper.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026",
+      "citation_file": "preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/README.md",
+      "citation_blob": "a3a04fe4103235f0cf2afddc6f3bdb6943acc81e",
+      "statement": "preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/build/sections/01-introduction.tex",
+      "statement_blob": "a4ab38db211310e2f24c53472cfa8ebf241b17e0",
+      "lines": [
+        125,
+        177
+      ],
+      "overview_line": 349,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-009",
+        "CMP-015",
+        "CMP-016"
+      ],
+      "idea": "A locally accepted assignment must yield a search witness",
+      "scope": "The paper gives an endpoint decoder for a rational assignment satisfying sufficiently many approximate numerical constraints.",
+      "open_check": "Specify the input circuits, finite rational assignment, precision, tolerated failures and decoder. Use a corrupted assignment to test recovery of a valid endpoint."
+    },
+    "137": {
+      "pdf": "preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026/article.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026",
+      "citation_file": "preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026/README.md",
+      "citation_blob": "d74c2476cf2421cc5c71e416a633edd6c7605560",
+      "statement": "preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026/build/source/sections/introduction.tex",
+      "statement_blob": "676b2bb90bc0768215345b2fcef36e2f58e3dc1e",
+      "lines": [
+        23,
+        75
+      ],
+      "overview_line": 351,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-008",
+        "CMP-010",
+        "CMP-019"
+      ],
+      "idea": "Predicting a machine outcome with bounded memory",
+      "scope": "The simulator reads a time cap and recovers a finite-control outcome using bounded workspace. The observation and resource determine what shortcut was demonstrated.",
+      "open_check": "For a fixed machine, compare a bounded observer of halting and state against an observer requesting the final tape. Price initial-symbol access and keep simulator time open."
+    },
+    "153": {
+      "pdf": "preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/paper.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026",
+      "citation_file": "preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/README.md",
+      "citation_blob": "fd1abc787eea89c1aa3a469c5a05cf1c7e939f34",
+      "statement": "preprints/Arithmetic-classification-and-non-Pisot-singularity-for-Bernoulli-convolutions-October-3-2026/build/classification.tex",
+      "statement_blob": "3abdd297813b3a2fd67c305468c0bc0e12fa59b6",
+      "lines": [
+        11,
+        65
+      ],
+      "overview_line": 391,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-020",
+        "CMP-021",
+        "CMP-031"
+      ],
+      "idea": "From finite branches to a law on infinite histories",
+      "scope": "The paper builds finite algebraic tests inside an infinite recurrence criterion for a measure on signed histories.",
+      "open_check": "Declare a distribution and readout on branches. Compare the finite bit sums at ratios one-half and one-third and identify the additional argument for each limiting law."
+    },
+    "239": {
+      "pdf": "preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/biased-symmetric-sign-singularity.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026",
+      "citation_file": "preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/README.md",
+      "citation_blob": "c1bebb3aa182af4d47d7219cd0fe0d3dd7029cc7",
+      "statement": "preprints/The-sharp-singularity-rate-for-biased-symmetric-sign-matrices-October-4-2026/build/sections/01-introduction.tex",
+      "statement_blob": "de63cc730ae9935bfce446e4c5c32075ff46133b",
+      "lines": [
+        2,
+        26
+      ],
+      "overview_line": 567,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-005",
+        "CMP-018",
+        "CMP-031"
+      ],
+      "idea": "A copied sign and an independent sign",
+      "scope": "The symmetric sign model spends one sample on an unordered pair of indices. Mirroring that bit changes the joint distribution.",
+      "open_check": "Compare exact determinant-zero probabilities for symmetric and independently filled two-by-two matrices at bias three-quarters."
+    },
+    "243": {
+      "pdf": "preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/paper.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026",
+      "citation_file": "preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/README.md",
+      "citation_blob": "6967f172cb9e2fd697e9d752964b00820d41ece7",
+      "statement": "preprints/Witnessed-symmetric-choice-is-strictly-stronger-than-choiceless-polynomial-time-with-counting-September-24-2026/build/sections/00-introduction.tex",
+      "statement_blob": "1a9d54a1ec1cc1bdb4465cfd83159f6364598095",
+      "lines": [
+        3,
+        50
+      ],
+      "overview_line": 577,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-004",
+        "CMP-014"
+      ],
+      "idea": "Choosing a name on a symmetric input",
+      "scope": "The paper uses explicit automorphisms to certify that choices lie in a common orbit. This is a candidate model for tracking what a chosen name costs.",
+      "open_check": "Swap the two ends of a free orbit and check that choosing either end complements the bit encoding while the invariant task answer is preserved. Record the supplier of the reference."
+    },
+    "283": {
+      "pdf": "preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/paper.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026",
+      "citation_file": "preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/README.md",
+      "citation_blob": "2024c03484037ddf27a2f1d2e99aea62455c39cd",
+      "statement": "preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/build/sections/01-introduction.tex",
+      "statement_blob": "5ad06c26238e2572e93f68b380f542b2ab1845fe",
+      "lines": [
+        46,
+        65
+      ],
+      "overview_line": 662,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-013",
+        "CMP-024",
+        "CMP-025"
+      ],
+      "idea": "Who supplies the target-dependent oracle?",
+      "scope": "A circuit can be uniform in width while its Boolean oracle carries target-specific information.",
+      "open_check": "Write the quantifiers for the circuit generator and oracle supplier separately. Require an encoding and price for preparing or evaluating the oracle before assigning native gate or tape time."
+    },
+    "284": {
+      "pdf": "preprints/A-Nearly-Quartic-Separation-Between-Randomized-and-Quantum-Query-Complexity-October-5-2026/quartic-query-separation.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:A-Nearly-Quartic-Separation-Between-Randomized-and-Quantum-Query-Complexity-October-5-2026",
+      "citation_file": "preprints/A-Nearly-Quartic-Separation-Between-Randomized-and-Quantum-Query-Complexity-October-5-2026/README.md",
+      "citation_blob": "cb29cb83f6ceb1c1abd2cbafd0eb915cc60130ae",
+      "statement": "preprints/A-Nearly-Quartic-Separation-Between-Randomized-and-Quantum-Query-Complexity-October-5-2026/build/sections/01-introduction.tex",
+      "statement_blob": "8a0b208fb30ff4a92d5c352e6caf5dfac02f9b0c",
+      "lines": [
+        29,
+        75
+      ],
+      "overview_line": 664,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-013",
+        "CMP-025",
+        "CMP-031"
+      ],
+      "idea": "What a query separation actually measures",
+      "scope": "The reported near-quartic construction compares bounded-error randomized and quantum queries over total Boolean functions.",
+      "open_check": "Compare both algorithms on the same total function and error budget. Record address preparation, computation between queries and input access separately before comparing end-to-end runtimes."
+    },
+    "376": {
+      "pdf": "preprints/A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026/manuscript.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026",
+      "citation_file": "preprints/A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026/README.md",
+      "citation_blob": "b23913d6afb47c3f9778ac78dd292237d6f7258e",
+      "statement": "preprints/A-Fixed-Particle-Test-for-Computation-in-a-Forced-Viscous-Flow-September-27-2026/build/main.tex",
+      "statement_blob": "ffb68879ddde5f73cb0d76661c53eebc237c9f7f",
+      "lines": [
+        87,
+        175
+      ],
+      "overview_line": 861,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-011",
+        "CMP-012",
+        "CMP-026"
+      ],
+      "idea": "When a physical readout means that a machine halted",
+      "scope": "The force compiler, exact trajectory and fixed readout give three separate maps to inspect in a physical interpretation.",
+      "open_check": "Trace one halting and one looping input through the same compiler and detector. A physical implementation must supply its own resolution, time horizon and stability bound."
+    },
+    "056": {
+      "pdf": "preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/termination-generalized-lc-kahler-fourfolds.pdf",
+      "credit": "OpenAI",
+      "citation_key": "OAI:Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026",
+      "citation_file": "preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/README.md",
+      "citation_blob": "281a2d029d64157d0485a167a7208680f334fd09",
+      "statement": "preprints/Termination-of-generalized-log-canonical-flips-on-compact-Kahler-fourfolds-October-7-2026/build/sections/01-introduction.tex",
+      "statement_blob": "f6006f24d433c20c08a41e065fe7a647681e0a9e",
+      "lines": [
+        25,
+        62
+      ],
+      "overview_line": 188,
+      "role": "external_comparison",
+      "nodes": [
+        "CMP-007",
+        "CMP-019"
+      ],
+      "idea": "Termination of a rewrite branch",
+      "scope": "A terminating relation restricts its permitted transitions. Its longest run and the work to find the next move are separate questions.",
+      "open_check": "Exhibit a natural-number countdown and a root with one successor for each possible initial count. Prove every run terminates and test any proposed uniform bound from that root."
+    }
+  }
+}

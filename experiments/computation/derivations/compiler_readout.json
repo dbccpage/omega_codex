@@ -1,0 +1,241 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "modules": {
+      "AlgebrizationQueryEvasion": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean": "b2b20a72c9b4ae34547e4d41d6ee534e95b24895e94c9f11674968f013f6e14c",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgebrizationQueryEvasion.setup.json": "90dbe5c18589627a878f84241fc5323210479c4071b2a952b46b4eec4e9f4d1d",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgebrizationQueryEvasion.c": "04340539dcb826bc65b26de5f6463a4722f44200ade601635002a3588ae93405"
+      },
+      "AlgorithmicComplexity": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgorithmicComplexity.lean": "9cdafe5608e2fc9ad0862d2b544ab95cbfa6b751fcdf6a02db69cc4ce6cb3616",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgorithmicComplexity.setup.json": "abf541810dcbf2e3022be08946c3d0b721f4325430270c1dcd2856ab0ccf033a",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/AlgorithmicComplexity.c": "9a852a03c0abef1768bd75efba7ef5613ae7c679074d273f946b97163bd93df5"
+      },
+      "BoundaryProjectionBridge": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean": "a251eed12c938643613f732bc451a57e2fbac3c668e2cae37c4c21a45f63dbb1",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/BoundaryProjectionBridge.setup.json": "d905ef45ccc7b63cd32cfb737db17f67aecf6875f00891e5bedd4613989de54b",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/BoundaryProjectionBridge.c": "00f2827dea17bb9c45a0c01f45b3d8824c8c53ae00130d7ca690af7298de4742",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/QuantumCircuitBridge.olean": "1fb7dae2edaefb53651aaef231ab94936a1ad110e487c60fa4f4ef861ea3fbd4",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/MultiwayCausalInvariance.olean": "159d6440488118e54706518225e86fd7b7ef0c7d3c43cfa92382f04c0ef95b73",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CyclotomicQFT.olean": "f53776802964e89f4a08776eefb002d15064e1c7c331e4b05b0d960c368e96ef",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.olean": "00891e664451000cb39bfe5d6b7e35b60a427461129612fb2442a42c5f64d438"
+      },
+      "CombinatorAndReversibleBasis": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean": "b6d8e88d3df01bea93c8eb232a34f93d72b4371b58a1157d03307efc4ad26115",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CombinatorAndReversibleBasis.setup.json": "fbc8618ea6402111718636988ec612645c4bee4a6aa72607fe77eb5c886ac195",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CombinatorAndReversibleBasis.c": "d8fdbaf1eb93f7c9d91586052b6dcaf8e403d3fa7a7a37d23a9bc76c82c683b7"
+      },
+      "CyclotomicQFT": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean": "03df2e456cf215daa607db7e925cc1dea3c49f29726d444aac07d928d256991d",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CyclotomicQFT.setup.json": "48677e6a6cd8c2714701d663d84e4256ac11eaf12485a59087f9d02e8449533b",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/CyclotomicQFT.c": "3f7689fc6b7189aec308f4778565e8ede5a3b4126fbacccbc24afc10f55c9a16"
+      },
+      "IrreducibilityAndHierarchy": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/IrreducibilityAndHierarchy.lean": "5abccfda7eb6f51813c3c1ca4fe147da30405eaeef7daf26bb1f201146a16767",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/IrreducibilityAndHierarchy.setup.json": "7f3d27e69097f962ea787b9962a84d0224a4646da19cdc0feb7647cdcb01a7b1",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/IrreducibilityAndHierarchy.c": "7fc30ec7202739d34740ddfda36e2f002c581c5ae4deb416d70f17c12d824402"
+      },
+      "MultiwayCausalInvariance": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/MultiwayCausalInvariance.lean": "c826e219454c54405a857ec05ae75fd31ce6392b2c29c4adf486fdc1b539710b",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/MultiwayCausalInvariance.setup.json": "ff6c3fe488c4b0d7972c71142e4dabe49ac67f297215764f3053fb8114fc73e5",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/MultiwayCausalInvariance.c": "2608d579890c0ea9a6722a8cec28cd5902a77847cf4d564af562765c0e650cc6"
+      },
+      "QuantumCircuitBridge": {
+        "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/QuantumCircuitBridge.setup.json": "7202c9e3db58d8b02da13205cec68b21c558a2d3a0ae3a974d98009820611db9",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/ir/FromU0ToComputation/QuantumCircuitBridge.c": "29d2a7660f306223b5acd72caf8dc534d8e7e667e10d94693357e0e987fea7e7",
+        "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/CombinatorAndReversibleBasis.olean": "00891e664451000cb39bfe5d6b7e35b60a427461129612fb2442a42c5f64d438"
+      }
+    },
+    "local_sha256": {
+      "code/check_compiler_readout.py": "0a92aa33858abb3365867d46b0fcd985a4cb2502901c605e343baa52c82a52b1",
+      "code/acceptance_reports.rs": "5008698cae843f20f96d94873daecd46152c252effa8a0f4bf6f04884fe1b08c",
+      "derivations/compiler_readout.md": "6ea1ddef9d2ef587ccdde5acc3bd6e9652438ce2aa7bdd0b1f196a429ea1e3d7"
+    }
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "clang": "clang version 22.1.4",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "modules": {
+      "AlgebrizationQueryEvasion": {
+        "lines": 3182,
+        "emitted_bytes": 163712,
+        "emitted_sha256": "04340539dcb826bc65b26de5f6463a4722f44200ade601635002a3588ae93405",
+        "function_definitions": 170,
+        "defined_names_sha256": "1882fe2e9e352e08ba4e80b735d4fdb158be4bc2b0bececc9d9c235fc75919e6",
+        "named_operations": {
+          "evasionPoly": "lp_from__u0__to__computation_FromU0ToComputation_AlgebrizationQueryEvasion_evasionPoly",
+          "findPivotAux": "lp_from__u0__to__computation_FromU0ToComputation_AlgebrizationQueryEvasion_findPivotAux",
+          "evalPoly": "lp_from__u0__to__computation_FromU0ToComputation_AlgebrizationQueryEvasion_evalPoly"
+        },
+        "audited_public_theorems": 78,
+        "storage": {
+          "LEAN_EXPORT": 170
+        }
+      },
+      "AlgorithmicComplexity": {
+        "lines": 2453,
+        "emitted_bytes": 82883,
+        "emitted_sha256": "9a852a03c0abef1768bd75efba7ef5613ae7c679074d273f946b97163bd93df5",
+        "function_definitions": 64,
+        "defined_names_sha256": "161f2b1a5b1bd855af3bca5dc04a44c9f103ac8a837e457de6035ecc1bacd9f6",
+        "named_operations": {
+          "univMachine": "lp_from__u0__to__computation_FromU0ToComputation_AlgorithmicComplexity_univMachine",
+          "isCompressible": "lp_from__u0__to__computation_FromU0ToComputation_AlgorithmicComplexity_isCompressible",
+          "allWordsLt": "lp_from__u0__to__computation_FromU0ToComputation_AlgorithmicComplexity_allWordsLt"
+        },
+        "audited_public_theorems": 41,
+        "storage": {
+          "LEAN_EXPORT": 64
+        }
+      },
+      "BoundaryProjectionBridge": {
+        "lines": 2215,
+        "emitted_bytes": 138799,
+        "emitted_sha256": "00f2827dea17bb9c45a0c01f45b3d8824c8c53ae00130d7ca690af7298de4742",
+        "function_definitions": 128,
+        "defined_names_sha256": "13b4d435f1e01e24038bb85ee05431f854434f50cca558dd85e11d18101511b8",
+        "named_operations": {
+          "bellPlusVec": "lp_from__u0__to__computation_FromU0ToComputation_BoundaryProjectionBridge_bellPlusVec",
+          "bellMinusVec": "lp_from__u0__to__computation_FromU0ToComputation_BoundaryProjectionBridge_bellMinusVec",
+          "jointH2ParityReadout": "lp_from__u0__to__computation_FromU0ToComputation_BoundaryProjectionBridge_jointH2ParityReadout",
+          "pathListPushforward": "lp_from__u0__to__computation_FromU0ToComputation_BoundaryProjectionBridge_pathListPushforward"
+        },
+        "audited_public_theorems": 24,
+        "storage": {
+          "LEAN_EXPORT": 103,
+          "static": 25
+        }
+      },
+      "CombinatorAndReversibleBasis": {
+        "lines": 1902,
+        "emitted_bytes": 90658,
+        "emitted_sha256": "d8fdbaf1eb93f7c9d91586052b6dcaf8e403d3fa7a7a37d23a9bc76c82c683b7",
+        "function_definitions": 80,
+        "defined_names_sha256": "2be0fda49568e67257a71eae331728e85dc6787d37d20e217ee6e6fb582e4028",
+        "named_operations": {
+          "toffoli": "lp_from__u0__to__computation_FromU0ToComputation_CombinatorAndReversibleBasis_toffoli",
+          "fredkin": "lp_from__u0__to__computation_FromU0ToComputation_CombinatorAndReversibleBasis_fredkin",
+          "minSinkDilation": "lp_from__u0__to__computation_FromU0ToComputation_CombinatorAndReversibleBasis_minSinkDilation"
+        },
+        "audited_public_theorems": 51,
+        "storage": {
+          "LEAN_EXPORT": 78,
+          "static": 2
+        }
+      },
+      "CyclotomicQFT": {
+        "lines": 7043,
+        "emitted_bytes": 398554,
+        "emitted_sha256": "3f7689fc6b7189aec308f4778565e8ede5a3b4126fbacccbc24afc10f55c9a16",
+        "function_definitions": 363,
+        "defined_names_sha256": "f3c7b04ee805feeb69ced7522e1b9191d87d475ec8de43cfa3b20f59623be87a",
+        "named_operations": {
+          "qftCircuitGates": "lp_from__u0__to__computation_FromU0ToComputation_CyclotomicQFT_qftCircuitGates",
+          "dftMat": "lp_from__u0__to__computation_FromU0ToComputation_CyclotomicQFT_dftMat"
+        },
+        "audited_public_theorems": 148,
+        "storage": {
+          "LEAN_EXPORT": 339,
+          "static": 24
+        }
+      },
+      "IrreducibilityAndHierarchy": {
+        "lines": 7398,
+        "emitted_bytes": 278041,
+        "emitted_sha256": "7fc30ec7202739d34740ddfda36e2f002c581c5ae4deb416d70f17c12d824402",
+        "function_definitions": 129,
+        "defined_names_sha256": "46f1c58390e2d3d9ad0dcc060f736f23e8e7bef0c7e76220621fcf6cb03661c3",
+        "named_operations": {
+          "cRun": "lp_from__u0__to__computation_FromU0ToComputation_IrreducibilityAndHierarchy_cRun",
+          "rule90Fast": "lp_from__u0__to__computation_FromU0ToComputation_IrreducibilityAndHierarchy_rule90Fast",
+          "concreteSim": "lp_from__u0__to__computation_FromU0ToComputation_IrreducibilityAndHierarchy_concreteSim"
+        },
+        "audited_public_theorems": 37,
+        "storage": {
+          "LEAN_EXPORT": 127,
+          "static": 2
+        }
+      },
+      "MultiwayCausalInvariance": {
+        "lines": 1647,
+        "emitted_bytes": 65152,
+        "emitted_sha256": "2608d579890c0ea9a6722a8cec28cd5902a77847cf4d564af562765c0e650cc6",
+        "function_definitions": 48,
+        "defined_names_sha256": "c8b0c9b4158a37d8442c23fef54ddd9a4535f0f1264457f07ff09d014dbcc915",
+        "named_operations": {
+          "MPath.labels": "lp_from__u0__to__computation_FromU0ToComputation_MultiwayCausalInvariance_MPath_labels",
+          "collideApply": "lp_from__u0__to__computation_FromU0ToComputation_MultiwayCausalInvariance_collideApply",
+          "seqApply": "lp_from__u0__to__computation_FromU0ToComputation_MultiwayCausalInvariance_seqApply"
+        },
+        "audited_public_theorems": 28,
+        "storage": {
+          "LEAN_EXPORT": 48
+        }
+      },
+      "QuantumCircuitBridge": {
+        "lines": 3357,
+        "emitted_bytes": 171640,
+        "emitted_sha256": "29d2a7660f306223b5acd72caf8dc534d8e7e667e10d94693357e0e987fea7e7",
+        "function_definitions": 145,
+        "defined_names_sha256": "2966887f6c27c45836d7e572b96e01d39c88a406ed96f9c9faf3dd7b223b29ce",
+        "named_operations": {
+          "matH2": "lp_from__u0__to__computation_FromU0ToComputation_QuantumCircuitBridge_matH2",
+          "IsConstant": "lp_from__u0__to__computation_FromU0ToComputation_QuantumCircuitBridge_IsConstant",
+          "IsBalanced": "lp_from__u0__to__computation_FromU0ToComputation_QuantumCircuitBridge_IsBalanced",
+          "groverCircuit": "lp_from__u0__to__computation_FromU0ToComputation_QuantumCircuitBridge_groverCircuit"
+        },
+        "audited_public_theorems": 77,
+        "storage": {
+          "LEAN_EXPORT": 121,
+          "static": 24
+        }
+      }
+    },
+    "controls": {
+      "payload_only": [
+        {
+          "accepted_bit": false,
+          "source_sha256": "017735816d79817c4a41466ed3e1033e87a2796299153a49aca205e1b70c7f5f",
+          "emitted_sha256": "e186b6b12491b4e78c9f0f1848f43185651b4d030752722b0528873a5f5824db",
+          "native_stdout": "(false, true)"
+        },
+        {
+          "accepted_bit": true,
+          "source_sha256": "19b26acea45d2d9bfcc242f84b55c642d10dd3d2a48bacf0ac8b7e2239c41971",
+          "emitted_sha256": "e186b6b12491b4e78c9f0f1848f43185651b4d030752722b0528873a5f5824db",
+          "native_stdout": "(false, true)"
+        }
+      ],
+      "reflected_decision": [
+        {
+          "accepted_bit": false,
+          "source_sha256": "d0e03b98e576933f6024fb179f93bfb4faabe5f79cb65de5f7e8264f5bc99009",
+          "emitted_sha256": "f6bf592f3c54afb0a79751eb56857b6a89f1c679e55068f9acec5a57436a8777",
+          "native_stdout": "(true, false)"
+        },
+        {
+          "accepted_bit": true,
+          "source_sha256": "938e4f562ad1cea75bfc58a2d212730915f4e325b594afb02b7d5eba287e7f3c",
+          "emitted_sha256": "4c832b57b7d382bc90176c2de93851ad331cf34f2fa754e4fc2eaa3788eb4dd2",
+          "native_stdout": "(false, true)"
+        }
+      ]
+    },
+    "finite": {
+      "inputs_through": 6,
+      "masks_checked": 127,
+      "reports_checked": 1093,
+      "largest_indistinguishable_family": 64
+    }
+  },
+  "replay_origin": {
+    "checker_sha256_at_run": "da961fed6a413c5e2e3ed627564e52d52a20dd2cdafb6fbc883735d9ce6d520f",
+    "note_sha256_at_run": "ad8ce5be0610387931c38bf3479aa13e73ef3a3afd479efd876d6c4a2c7f9b7d",
+    "unchanged_native_code_sha256": "6c580978a6926d89dfd27e76460b5ea9e1f1a4f00a2754fafab44fa04cd577ff",
+    "scope": "The compiled sources, toolchain, commands, controls and all native replay functions have identical inputs. The subsequent changes extend receipt validation, comparison of saved results and the reading note."
+  }
+}

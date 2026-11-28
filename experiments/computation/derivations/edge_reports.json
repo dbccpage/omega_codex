@@ -1,0 +1,1556 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "guide_card": "DER-192",
+    "archive_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json",
+    "archive_sha256": "9761aa070c2cb9277e54ff42d33acee1939eb3822d7fc73f3b3005b864a8c47a",
+    "direct_omega_dependencies": {
+      "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+    },
+    "native_implicit_init": true,
+    "rust_imports": [
+      "std"
+    ],
+    "upstream": "https://github.com/anthropics/formal-math",
+    "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "external_credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "external_imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "modules": {
+      "Eight/SecNetworks_Clique": {
+        "id": "SRC-98cc9567828e9f28",
+        "sha256": "7f47b9e4b847b2435c86bcf7a514a43c0b239999a1186d80006c7608475d07ae",
+        "lines": [
+          1,
+          116
+        ],
+        "reading": "Skipping the diagonal gives a bijection onto K−1 word slots, so summing settings agrees with summing per-neighbour words. Computes the encoded size of a list of bits as 2n+1.",
+        "upstream_path": "eth/proof/networks/Eight/SecNetworks_Clique.lean",
+        "git_blob": "b7cd63e0fc279d9d9645a7d4e55efbec543cd0fb",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Defs",
+            "target": "SRC-972759bddbb103b5"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecNetworks_Defs": {
+        "id": "SRC-972759bddbb103b5",
+        "sha256": "d73bc608faabd36d4d60fe400cad34e92fd478b1bb8635275926ba77327e850b",
+        "lines": [
+          1,
+          174
+        ],
+        "reading": "Defines the printed network using separate admissible settings, integer weights and interactions, a bounded factorization, and four timed procedures. Gives the clique with duplicated edge words and the weak G1 and G2 bounds for a good grouping.",
+        "upstream_path": "eth/proof/networks/Eight/SecNetworks_Defs.lean",
+        "git_blob": "543a9caf5265a8da79be5eb8c112e9162e54a130",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecNetworks_Networks",
+            "target": "SRC-75bd7b84bc0d8385"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecNetworks_Grouping": {
+        "id": "SRC-81c124fa3feb1ae6",
+        "sha256": "9317ba8c7a60153898d3201a84767c46ffcabc8783a9900da6a671b38518beba",
+        "lines": [
+          1,
+          359
+        ],
+        "reading": "Zeros the diagonal to reuse finite assignment moments. Weakens the sharper 4PU/K² variance bound to the printed 4PU. Clears denominators in Chebyshev and bounds the union of bad class pairs and oversized classes by less than the full sample at g=3K^8.",
+        "upstream_path": "eth/proof/networks/Eight/SecNetworks_Grouping.lean",
+        "git_blob": "8a923c2a99f21b7681cd0144bf591efed576de90",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Defs",
+            "target": "SRC-972759bddbb103b5"
+          },
+          {
+            "line": 9,
+            "qualifier": "all",
+            "module": "Groundwork.Net.Colouring",
+            "target": "SRC-c0cbb01d4b53e638"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecNetworks_LemGrouping": {
+        "id": "SRC-ab1eb0dadb52b45e",
+        "sha256": "008510b8021f2e95e5b3de4e93950f5f15ac4db00a6c2d1a4846b8392d2836e4",
+        "lines": [
+          1,
+          275
+        ],
+        "reading": "Extends a restricted set of settings to all fixed-length words with zero outside, preserving value and capacity. Membership-gated weight and factor queries use at most 2τ+1 steps; this conversion drops the independent interaction procedure. Derives bounds on U and the rounded grouped width.",
+        "upstream_path": "eth/proof/networks/Eight/SecNetworks_LemGrouping.lean",
+        "git_blob": "defb5ec0336b7b40911e13dfe3094f1617b40b93",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Defs",
+            "target": "SRC-972759bddbb103b5"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecNetworks_LemGrouping",
+            "target": "SRC-60fbdd3be346e92d"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/SecNetworks_Tables": {
+        "id": "SRC-3917b6b537746226",
+        "sha256": "388db90af6c34034449433db2e6ae8bf0ea95cb5cb2f23a2be294252fa1e719d",
+        "lines": [
+          1,
+          195
+        ],
+        "reading": "Unfolds the grouped network into the zero-padding indicator and the product-sum display. Both ends recover the same block when handed the same group edge word, and bandwidth determines block length. The printed subset of allowed settings is restored by zero weights outside it.",
+        "upstream_path": "eth/proof/networks/Eight/SecNetworks_Tables.lean",
+        "git_blob": "da7dd0a67ffc0a7a41132fbf2b201ddcbc55298a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_LemGrouping",
+            "target": "SRC-ab1eb0dadb52b45e"
+          },
+          {
+            "line": 9,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/Defs": {
+        "id": "SRC-d78f7c411033826f",
+        "sha256": "50bbc5e7cefc4e64fcf637d922ec0bd36658aaebace3a9cc4bb62b35d220ea12",
+        "lines": [
+          1,
+          212
+        ],
+        "reading": "Defines the actual full-range search, guarded network entry algorithm, unary P requirement, and the conditional clique-to-network time interface. B bounds outputs but need not be given to this algorithm. The bridge from a non-strict bound adds one to B.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/Defs.lean",
+        "git_blob": "b857d0d737363379151fa0e69a257607c7b6a3dc",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_LemGrouping",
+            "target": "SRC-ab1eb0dadb52b45e"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/Display": {
+        "id": "SRC-0be7801fccb86420",
+        "sha256": "3f6833282d985719f759a5adf36e0a2016d22dabdbeb3a882f19fc85aa6f46e5",
+        "lines": [
+          1,
+          70
+        ],
+        "reading": "Identifies grouped tables with the displayed guarded sum at properly sized inputs. Uses the table procedure to bound each query by c₁·2^(P floor(2g/K))·τ steps and a separately stated polynomial state-size bound.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/Display.lean",
+        "git_blob": "ca36af414481b67274f2c37fd856fd359f294bf6",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Table",
+            "target": "SRC-8b63ca15858b0b0d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Tables",
+            "target": "SRC-3917b6b537746226"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Clique",
+            "target": "SRC-98cc9567828e9f28"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/Keeps": {
+        "id": "SRC-b21137cdd06d34af",
+        "sha256": "4d15191eb7407d12f2592c9d56db59d8d1374809e770bc9eb3af4c49ee47208a",
+        "lines": [
+          1,
+          149
+        ],
+        "reading": "Constructs polynomial-time certificates for unary grouped widths, class-size and capacity tests, gated queries and each step of the enumeration. Polynomial-time steps require unary P and widths plus polynomial procedures and a compatible clique algorithm.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/Keeps.lean",
+        "git_blob": "0e1d39299db96b2eb32292887c39e2f91ae98b86",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Defs",
+            "target": "SRC-d78f7c411033826f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.NetFun",
+            "target": "SRC-c5748c77e81c1d50"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/LemGrouping": {
+        "id": "SRC-77cea4cbee7a7d83",
+        "sha256": "ba7a630379d6b07bf2f74ed490673a71a0eca254028c9ba05124c4991e936e78",
+        "lines": [
+          1,
+          32
+        ],
+        "reading": "Applies the cost composition to search, table construction and value preservation. The end theorem assumes a clique algorithm Within K e. Polynomial-time implementation of each step is a separate theorem.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/LemGrouping.lean",
+        "git_blob": "154b49637b8b072e1f9daefa826d3cef25ab1add",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Search",
+            "target": "SRC-f41e96418b41e44d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Keeps",
+            "target": "SRC-b21137cdd06d34af"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Table",
+            "target": "SRC-8b63ca15858b0b0d"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Main",
+            "target": "SRC-eaeab742df0b69fc"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/Main": {
+        "id": "SRC-eaeab742df0b69fc",
+        "sha256": "85f0fdab05b2a9bb9af368223caa468795d952c718b4c8fe9d9f4cd03b20060e",
+        "lines": [
+          1,
+          299
+        ],
+        "reading": "Charges 2K^g plus the handoff and clique call, including the cost of servicing its requests. For fixed K,g,e it absorbs search and rounding into constants; generalizes to g≥K when a successful search is supplied. Bounds state size separately.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/Main.lean",
+        "git_blob": "71fa50f398096d92b68f63fc98f67ec5b06391a7",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Search",
+            "target": "SRC-f41e96418b41e44d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.RebalanceArith",
+            "target": "SRC-fa41439742cd7d06"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/Search": {
+        "id": "SRC-f41e96418b41e44d",
+        "sha256": "20591efeb23ee34bce22ae9fbaaefc32eca11ef07821f999107ff36f2e9a655c",
+        "lines": [
+          1,
+          139
+        ],
+        "reading": "Identifies program capacities with the paper’s U and Y, proves equivalence of the numeric test and Good, codes assignments by base-K integers, and keeps the first successful number in a full scan bounded by 2K^g abstract steps.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/Search.lean",
+        "git_blob": "b616cd695c54c750bf23c19826eb41d1c061dab7",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Defs",
+            "target": "SRC-d78f7c411033826f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Grouping",
+            "target": "SRC-81c124fa3feb1ae6"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/Table": {
+        "id": "SRC-8b63ca15858b0b0d",
+        "sha256": "e41d8df3b5abbdb9b121ca80555e56b8151653fe34170f5147f79a34b763ba8b",
+        "lines": [
+          1,
+          471
+        ],
+        "reading": "Checks word/block lengths and gates membership before using weights and interactions. A factor uses at most 4τ+3 steps, and one table entry at most 2^(Pm)(g²(4τ+4)+1) for at most m nodes per group. Internal interactions use the supplied direct query. Regrouping recovers the original value.",
+        "upstream_path": "eth/proof/networks/Eight/ViaGrouping/Table.lean",
+        "git_blob": "e3e8f2488d9729446bc4c24ab0be78f93575c759",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Defs",
+            "target": "SRC-d78f7c411033826f"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Cross/Bit": {
+        "id": "SRC-d717d114ace5bda9",
+        "sha256": "eaf29a3403e18fddd13878760bde32462c1a9559597ebf9c34fe58d1b2799853",
+        "lines": [
+          1,
+          74
+        ],
+        "reading": "Reconstructs the crossing from a one-bit signed identity, distributes over bit positions, and groups terms by subset cardinality. Gives λ+1 pieces with integer magnitude ≤ 2^λ. This is a variant of the paper’s three-bit construction.",
+        "upstream_path": "eth/proof/networks/Groundwork/Cross/Bit.lean",
+        "git_blob": "a0612203066c8455de81c65152784bf7303e78a1",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Choose.Bounds",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Cross/Cuts": {
+        "id": "SRC-1a09812e71c582f9",
+        "sha256": "36901a65854445d06b0eb897c61f78a23bddd11393dd6fff6b3424279e5ece04",
+        "lines": [
+          1,
+          184
+        ],
+        "reading": "Uses integer bases and dual bases for two splits of the one-bit crossing. Terms vanish when the number of singlets or non-default labels misses the threshold. These label counts bound expansion sizes. Bell names here index integer arrays.",
+        "upstream_path": "eth/proof/networks/Groundwork/Cross/Cuts.lean",
+        "git_blob": "2e4312e4c612c53a8da24e9bb746cd642f316105",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Cross.Bit",
+            "target": "SRC-d717d114ace5bda9"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Net/Calculus": {
+        "id": "SRC-03ecbffbbf14b618",
+        "sha256": "d333afe94fe3c75c75226446d09b905eba594471625a0478d8732097800b4d1b",
+        "lines": [
+          1,
+          127
+        ],
+        "reading": "Proves product-of-sums over finite tuples, label renaming under an actual bijection with zero outside its image, and factorization through a full second argument. Counts unordered pairs by swapping orientations.",
+        "upstream_path": "eth/proof/networks/Groundwork/Net/Calculus.lean",
+        "git_blob": "89eba2cb319592a55d208a093c830c00cbd9be26",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Choose.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Set.Function",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Net/Colouring": {
+        "id": "SRC-c0cbb01d4b53e638",
+        "sha256": "f0a26110cea6a5fd17da5520a97c87dd2dad67673c460969ab33153e3717179d",
+        "lines": [
+          1,
+          515
+        ],
+        "reading": "Counts prescribed colours by a product over coordinates, bounds overlapping ordered pairs by four incident sums, and proves a sharper moment estimate. Its existence theorem gives strict small classes for g ≥ 3K^8 and K ≥ 2; its rounded bandwidth beta is bounded below by one.",
+        "upstream_path": "eth/proof/networks/Groundwork/Net/Colouring.lean",
+        "git_blob": "600dc0c3434914ed87995347a38fdbc656ba7e60",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Pi",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Prod",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Card",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fin.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Group.Action.Defs",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 21,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Zify",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 22,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Push",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 23,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.FieldSimp",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 24,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Semifield",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Net/ColouringNet": {
+        "id": "SRC-258a12529855cc31",
+        "sha256": "0472739f539f7fff22a86300883738a0bd21776c79ca52b46a3e0342b866798e",
+        "lines": [
+          1,
+          32
+        ],
+        "reading": "Reorders the sum over pairs of members into iterated sums between two classes, identifying the merged capacity with that grouped sum.",
+        "upstream_path": "eth/proof/networks/Groundwork/Net/ColouringNet.lean",
+        "git_blob": "72fd8e9c1208ab2cada6ea469d11ad7efbb558d0",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Colouring",
+            "target": "SRC-c0cbb01d4b53e638"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Net/Defs": {
+        "id": "SRC-377d74a988876333",
+        "sha256": "3474b27628ff41972ca8c0bd61475b8dca2e98d771d3d222d9794e1836cd4fee",
+        "lines": [
+          1,
+          144
+        ],
+        "reading": "The abstract integer value reads weights and factored interactions, while the capacity ledger is independent data. Shaped and Sized tie counts and magnitudes to capacities. Specifies defaults, half-edge labels, merge and padded instance maps.",
+        "upstream_path": "eth/proof/networks/Groundwork/Net/Defs.lean",
+        "git_blob": "e927df137cf9c335d46656ae57c20bb96ace178d",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Ring.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Prod",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Order.Fin.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groundwork/Net/Net": {
+        "id": "SRC-fe5ca8831f9b2f7b",
+        "sha256": "1aaff4074bf95853c7fe1d11a444579347b721a7388cc1090066d56187c45781",
+        "lines": [
+          1,
+          430
+        ],
+        "reading": "Proves that padded and half-edge representations preserve value via bijections and agreeing copies. Regrouping matches summands and gives size Pm and magnitude exponent B(m+m²) for maximum class size m. The half-edge construction may put all capacities at zero when only its value is requested.",
+        "upstream_path": "eth/proof/networks/Groundwork/Net/Net.lean",
+        "git_blob": "47e67d78888e45cb9af7b171bb3894e13fb288c9",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Calculus",
+            "target": "SRC-03ecbffbbf14b618"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/Level/Arith": {
+        "id": "SRC-b44f977db2a9865e",
+        "sha256": "7f0a7cd1305d9431bafeadff5e5a499d9f85d63a8e7f8ee7e62a1e18472626ac",
+        "lines": [
+          1,
+          81
+        ],
+        "reading": "For fixed grid and exponent parameters and positive word length, an explicit polynomial in the context size, B and λ dominates the aggregate state sizes of the modified piece loop.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/Level/Arith.lean",
+        "git_blob": "dc504c79d399c59ca8a1a5173c407f7baaeffa78",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecCrossing_Crossing",
+            "target": "SRC-b196095ad9c79499"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.Fuel",
+            "target": "SRC-151da2db6f259639"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecCrossing_PolyA",
+            "target": "SRC-f9c81a24c3a4aa63"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Table",
+            "target": "SRC-fb1438ba9d712bc0"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecNetworks_LemGrouping",
+            "target": "SRC-60fbdd3be346e92d"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Paper.SecLevel_Recursion",
+            "target": "SRC-f2b428f3559543fe"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.Grid",
+            "target": "SRC-8c575eaacaf9e2ff"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/Level/Pieces": {
+        "id": "SRC-059c2f9f39f09801",
+        "sha256": "f14b4da21300791f3c9a368f68ef20e86e34e2b2dae0a044e608613a29705072",
+        "lines": [
+          1,
+          40
+        ],
+        "reading": "Reindexes an integer sum on functions Fin c → Bool as a sum on length-c bit lists via List.ofFn. Equality of fixed-width representations supplies both injectivity and surjectivity.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/Level/Pieces.lean",
+        "git_blob": "f6ff3354bff8dda6935f866a39f1076dd906d206",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecCrossing_Crossing",
+            "target": "SRC-b196095ad9c79499"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.Fuel",
+            "target": "SRC-151da2db6f259639"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecCrossing_PolyA",
+            "target": "SRC-f9c81a24c3a4aa63"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Table",
+            "target": "SRC-fb1438ba9d712bc0"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecNetworks_LemGrouping",
+            "target": "SRC-60fbdd3be346e92d"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Paper.SecLevel_Recursion",
+            "target": "SRC-f2b428f3559543fe"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.Grid",
+            "target": "SRC-8c575eaacaf9e2ff"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "PaddedDescent.F.FuelCert",
+            "target": "SRC-ac26eb573cb9eab5"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/Level/Presents": {
+        "id": "SRC-54005e9ada58cfc9",
+        "sha256": "eb7b8279dcd1648d68c03ec963c09f2f4b80e30f72b382693fc85b6798a25be7",
+        "lines": [
+          1,
+          140
+        ],
+        "reading": "Identifies a grid query with the row or column weight, using failed consistency checks to zero a term. Gives the factor equation, the g-query weight bound, one abstract step for a factor, and polynomial state-size bounds on the specified query domain.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/Level/Presents.lean",
+        "git_blob": "69ca7419bb824299647c99c29b4cdfab2d1fc8e1",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecCrossing_Crossing",
+            "target": "SRC-b196095ad9c79499"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.Fuel",
+            "target": "SRC-151da2db6f259639"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecCrossing_PolyA",
+            "target": "SRC-f9c81a24c3a4aa63"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ToTuring.Lib.Table",
+            "target": "SRC-fb1438ba9d712bc0"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecNetworks_LemGrouping",
+            "target": "SRC-60fbdd3be346e92d"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Paper.SecLevel_Recursion",
+            "target": "SRC-f2b428f3559543fe"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "ClauseBound.Alg.Grid",
+            "target": "SRC-8c575eaacaf9e2ff"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/SecCrossing_PolyA": {
+        "id": "SRC-f9c81a24c3a4aa63",
+        "sha256": "fc84a4d606796023dcd0ede0f5443058ed0c85c2f545813a5ac97e922dae124b",
+        "lines": [
+          1,
+          44
+        ],
+        "reading": "A polynomial-time natural output bounded by a unary output is unary. Applies this to the minimum using closure of polynomial-time minimum, independent of the variant’s choice of pieces.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/SecCrossing_PolyA.lean",
+        "git_blob": "6795a9cd72f5c0d51de2f8b19b74ea173c71777a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecCrossing_Crossing",
+            "target": "SRC-b196095ad9c79499"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.FuelCert",
+            "target": "SRC-ac26eb573cb9eab5"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Choose.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Factorial.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Log",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/SecNetworks_LemGrouping": {
+        "id": "SRC-60fbdd3be346e92d",
+        "sha256": "554c02c6d12dcb35099688499a4ff4a87349dd4736fb8b9ef4ea5db2cf1d1f23",
+        "lines": [
+          1,
+          30
+        ],
+        "reading": "The two forms of the grouping exponent agree by a real ring identity. It contributes no evaluator or time estimate by itself.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/SecNetworks_LemGrouping.lean",
+        "git_blob": "514d55af379e617878c3f7d3dc720aaf45cd762a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecNetworks_Networks",
+            "target": "SRC-75bd7b84bc0d8385"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/SecProof_Cost": {
+        "id": "SRC-feee52faf298db48",
+        "sha256": "362983eb3185c45bca9956d41cd4c5321d832af25f09fe8b4c9bbb53ad8fd419",
+        "lines": [
+          1,
+          62
+        ],
+        "reading": "For 0<δ′≤1, K≥72/δ′, U≤6m and gP≤6(m+g), bounds the exponent by (97m+25g)δ′/144 and then by (3m/4+g)δ′. The first inequality is weak because the imported U bound is weak.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/SecProof_Cost.lean",
+        "git_blob": "65b7eb83eb239bf954e7ce7884f795863805773d",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SingleBitPieces.SecNetworks_LemGrouping",
+            "target": "SRC-60fbdd3be346e92d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Paper.SecProof_Proof",
+            "target": "SRC-a6a53e99de6f1ba8"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Count",
+            "target": "SRC-12f62ed038ad8493"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SingleBitPieces/SecPseudocode_Levels": {
+        "id": "SRC-d00159eda17700c0",
+        "sha256": "73c483fe59994325c01ca09265ae2e74ad1c3cda4521e595fb7e8b68a99053bf",
+        "lines": [
+          1,
+          45
+        ],
+        "reading": "From the level recurrence and Kℓ≥64 derives positivity and Kℓ₊₁≥19Kℓ. These two arithmetic facts do not evaluate any network.",
+        "upstream_path": "eth/proof/networks/SingleBitPieces/SecPseudocode_Levels.lean",
+        "git_blob": "4e72660d54ca0932f0790bded42f87b32a178c8e",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecPseudocode_Algorithm",
+            "target": "SRC-016506b08ee1f3d0"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/Blocks": {
+        "id": "SRC-6ba14ec510505298",
+        "sha256": "15672a9c747a3f117dbe4f22940cfb82372164c35978be15b05b245e1cb61dba",
+        "lines": [
+          1,
+          187
+        ],
+        "reading": "Uses the common order of cross-group pairs and prefix sums of capacities to locate the same payload at both ends. Each legal block tuple has exactly one full word of length L after enforcing zero padding. Uses the private sum_mdec identity.",
+        "upstream_path": "eth/proof/networks/Value/Blocks.lean",
+        "git_blob": "6eb129b8519d68ab59895ee498eed6f5c8f5989e",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Value.Words",
+            "target": "SRC-a64f107a89e72513"
+          },
+          {
+            "line": 9,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/Clique": {
+        "id": "SRC-3fe0b0743b887f3a",
+        "sha256": "a5dded69c46af48c902c964df69e02b075ab40fc9c9540896109fb69e7f437d1",
+        "lines": [
+          1,
+          119
+        ],
+        "reading": "A disagreeing endpoint copy makes its term zero. Agreeing settings are in bijection with one word per unordered edge using cut positions and a fixed diagonal default. Changing variables preserves the complete integer sum.",
+        "upstream_path": "eth/proof/networks/Value/Clique.lean",
+        "git_blob": "9ce3a5888408781e0791744e402308a544371154",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Value.Words",
+            "target": "SRC-a64f107a89e72513"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/Defs": {
+        "id": "SRC-5a0f05f7ad05837a",
+        "sha256": "a3df12753aae6ef7865c850755a4b74ee8d7f6cdc1bcc18e2460d49798287b84",
+        "lines": [
+          1,
+          201
+        ],
+        "reading": "Defines the two copies on every clique edge, the equality product, shared block tuples, the zero-padding guard and the joint signed term. The statements distinguish a value identity from its interfaces and the bounds needed for layout.",
+        "upstream_path": "eth/proof/networks/Value/Defs.lean",
+        "git_blob": "27ccdc206e95506739f05515ad146a255e6a5b85",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Display",
+            "target": "SRC-0be7801fccb86420"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/End": {
+        "id": "SRC-f06e9f678966d7a5",
+        "sha256": "a2837f7b03fda9abb07a88c9afc46bfeeb0a6ecf936a5d62fe893e0ebadc72fe",
+        "lines": [
+          1,
+          57
+        ],
+        "reading": "Composes the clique identity, the joint reindexing and summation over each shared label to recover the original value. Uses the table/display equality to return it in the public grouped-table interface.",
+        "upstream_path": "eth/proof/networks/Value/End.lean",
+        "git_blob": "4f6e0504bdc152cd0eb41997fe1c3e7df52d3746",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Value.Clique",
+            "target": "SRC-3fe0b0743b887f3a"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Value.Joint",
+            "target": "SRC-813af1d0b822495d"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/Joint": {
+        "id": "SRC-813af1d0b822495d",
+        "sha256": "5d7b27226fbf7c8e0844d3c1071edf2053048cf572d8f61e02d75eaa6b73928a",
+        "lines": [
+          1,
+          115
+        ],
+        "reading": "Drops nonzero padding, changes variables to the unique block tuples, sums all group settings jointly, then moves each node and pair contribution into the joint integer product.",
+        "upstream_path": "eth/proof/networks/Value/Joint.lean",
+        "git_blob": "8a29f9b5e1de374742eeac04b2c4cf5d0db5798d",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Value.Blocks",
+            "target": "SRC-6ba14ec510505298"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Value.Sums",
+            "target": "SRC-8f6511ff16757b6e"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/Sums": {
+        "id": "SRC-8f6511ff16757b6e",
+        "sha256": "1dcd31d518a9c776a63470a7dd4348c01626c03977f5aae81558f30e3ae6550e",
+        "lines": [
+          1,
+          117
+        ],
+        "reading": "Assembles group-local assignments via a bijection with total assignments. Collects internal pairs once and cross-group pairs in both orders. Distributing the sum over edge labels restores each supplied factorization of the interaction.",
+        "upstream_path": "eth/proof/networks/Value/Sums.lean",
+        "git_blob": "a6eea7375ab9dce424acd5be015b5c9bf9a2400a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Value.Defs",
+            "target": "SRC-5a0f05f7ad05837a"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Value/Words": {
+        "id": "SRC-a64f107a89e72513",
+        "sha256": "62e1804a7dec6f2501182a8f842925b9dcd3f6b63abbb12c6153b6696d02c673",
+        "lines": [
+          1,
+          89
+        ],
+        "reading": "Tests an identity for all integer summands on singleton indicators to recover unique preimages. Gives dependent tuple uniqueness, the starting offset of a variable-length block, and equality of the two views of a canonical unordered edge.",
+        "upstream_path": "eth/proof/networks/Value/Words.lean",
+        "git_blob": "ecb8b4a627e75890585bc520cf471e7efe71d22a",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Value.Defs",
+            "target": "SRC-5a0f05f7ad05837a"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Variance/Cov": {
+        "id": "SRC-72013a992382f1dc",
+        "sha256": "68c1a711622a5e0fea127277d0f11b5f046a92590a53483b44eae2a74e684765",
+        "lines": [
+          1,
+          93
+        ],
+        "reading": "Turns distinct ordered pairs into a double sum. With distinct target classes the diagonal contributes nothing. Prescribed endpoint counts give probability 1/K² for a pair and zero covariance for disjoint pairs. Symmetric incident capacities bound the total weight meeting a pair by 4P.",
+        "upstream_path": "eth/proof/networks/Variance/Cov.lean",
+        "git_blob": "2bfa28807bfa91bbef9792616b1a195cfda09df7",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Variance.Defs",
+            "target": "SRC-f48718e52481d58d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.SecNetworks_Grouping",
+            "target": "SRC-81c124fa3feb1ae6"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Variance/Defs": {
+        "id": "SRC-f48718e52481d58d",
+        "sha256": "0a43069ddeab9896cf72bd95a488de30ed821f9c9b5c6923ae3872d4d8a209c3",
+        "lines": [
+          1,
+          148
+        ],
+        "reading": "Defines directed contribution indicators, meeting pairs and integer-scaled covariance over every one of the K^g groupings. Separates hypotheses for expectation, variance, one-sided deviation, union bounds, and first successful search.",
+        "upstream_path": "eth/proof/networks/Variance/Defs.lean",
+        "git_blob": "bf63735989a6b7ed98f1461224f01044163872a3",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Defs",
+            "target": "SRC-d78f7c411033826f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Variance/Grouping": {
+        "id": "SRC-1723821ac5674953",
+        "sha256": "7edfb625cbb84445ae211a833bff556f82765b2bef911ced0c17717e103d41d2",
+        "lines": [
+          1,
+          167
+        ],
+        "reading": "Turns the variance and U ≤ gP into a one-pair tail count, combines symmetric class pairs and class-size bounds at g=3K^8, then finds the first good grouping by base-K enumeration. The private counting inequality is reached with an import-all declaration.",
+        "upstream_path": "eth/proof/networks/Variance/Grouping.lean",
+        "git_blob": "bcf5328c8411b8442e674f52b7717fb50995291e",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Variance.Var",
+            "target": "SRC-527da0540da11785"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.Search",
+            "target": "SRC-f41e96418b41e44d"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "Eight.SecNetworks_Grouping",
+            "target": "SRC-81c124fa3feb1ae6"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Variance/Var": {
+        "id": "SRC-527da0540da11785",
+        "sha256": "6a4ad5be5b08c740fcc5f87f593ea0f9af30d00fade54f208d84bc24a1a13fe8",
+        "lines": [
+          1,
+          141
+        ],
+        "reading": "Expands the square of the weighted sum and subtracts the squared mean to get the double covariance sum. Uses nonnegative capacities to discard disjoint terms and bound remaining covariances, yielding variance at most 4PU.",
+        "upstream_path": "eth/proof/networks/Variance/Var.lean",
+        "git_blob": "66153a849630551ba568fa5ba66fc11b73574f2e",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Variance.Cov",
+            "target": "SRC-72013a992382f1dc"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "TagColouring": {
+        "id": "SRC-41854e9700f0b020",
+        "sha256": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+        "lines": [
+          1,
+          857
+        ],
+        "reading": "Omega constructs maps between b-bit tags and 2^b colours, with disjoint encodings for vertices outside the declared range. One apex increases a palette by one. Exhaustive assignments and a constructed root-path gauge both decide one-bit existence with well-formed endpoints. The all-negative switching minimum is edge count minus maximum cut, including attainment and countermodels outside the range. Imported SignedGraphBalance supplies the parity obstruction. No clock or NP-hardness theorem is provided.",
+        "imports": [
+          "WitnessedDifference.SignedGraphBalance"
+        ]
+      }
+    },
+    "routes": {
+      "CMP-004": {
+        "scope": "A length-b tag is an explicitly coded colour below 2^b on the declared vertices. A chosen root bit and path differences reconstruct the vertex bits.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-059c2f9f39f09801",
+          "SRC-41854e9700f0b020",
+          "SRC-c0cbb01d4b53e638"
+        ]
+      },
+      "CMP-008": {
+        "scope": "Equal two-edge reports and equal load moments leave the existence of an all-different global tag undetermined.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-41854e9700f0b020",
+          "SRC-527da0540da11785",
+          "SRC-72013a992382f1dc",
+          "SRC-c0cbb01d4b53e638"
+        ]
+      },
+      "CMP-009": {
+        "scope": "Edge copies and length padding require a common payload and a unique legal extension to preserve a signed sum.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-3917b6b537746226",
+          "SRC-3fe0b0743b887f3a",
+          "SRC-6ba14ec510505298",
+          "SRC-a64f107a89e72513",
+          "SRC-fe5ca8831f9b2f7b"
+        ]
+      },
+      "CMP-013": {
+        "scope": "The proof prices grouping enumeration, table requests and the implementation of an abstract step on explicit encoding and size terms.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-54005e9ada58cfc9",
+          "SRC-8b63ca15858b0b0d",
+          "SRC-98cc9567828e9f28",
+          "SRC-b21137cdd06d34af",
+          "SRC-b44f977db2a9865e",
+          "SRC-d78f7c411033826f",
+          "SRC-eaeab742df0b69fc",
+          "SRC-f41e96418b41e44d",
+          "SRC-feee52faf298db48"
+        ]
+      },
+      "CMP-015": {
+        "scope": "Properly tagging every edge and meeting the weak capacity bound are different certificate predicates. At two groups even the constant assignment meets the latter.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-1723821ac5674953",
+          "SRC-41854e9700f0b020",
+          "SRC-972759bddbb103b5",
+          "SRC-f41e96418b41e44d"
+        ]
+      },
+      "CMP-016": {
+        "scope": "One apex changes the palette by one. The network grouping conversion separately needs a clique evaluator and priced procedures.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-41854e9700f0b020",
+          "SRC-77cea4cbee7a7d83",
+          "SRC-ab1eb0dadb52b45e"
+        ]
+      },
+      "CMP-018": {
+        "scope": "A path has two lifts of any edge report. A cycle imposes one parity equation. Unchecked padding multiplies each signed contribution by its number of spellings.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-03ecbffbbf14b618",
+          "SRC-41854e9700f0b020",
+          "SRC-527da0540da11785",
+          "SRC-6ba14ec510505298",
+          "SRC-813af1d0b822495d",
+          "SRC-8f6511ff16757b6e",
+          "SRC-f06e9f678966d7a5"
+        ]
+      },
+      "CMP-022": {
+        "scope": "Integer weights and equality of shared endpoint labels let a regrouping preserve the network value. The bit-by-bit sign decomposition uses explicit row and column factors.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-03ecbffbbf14b618",
+          "SRC-1a09812e71c582f9",
+          "SRC-8f6511ff16757b6e",
+          "SRC-d717d114ace5bda9",
+          "SRC-f06e9f678966d7a5",
+          "SRC-fe5ca8831f9b2f7b"
+        ]
+      },
+      "CMP-029": {
+        "scope": "Follow the external ETH grouping proof from data and covariance estimates to exact signed values, table charges and separate polynomial-step certificates. The printed three-bit pieces and the one-bit variant have distinct parameters.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-03ecbffbbf14b618",
+          "SRC-059c2f9f39f09801",
+          "SRC-0be7801fccb86420",
+          "SRC-1723821ac5674953",
+          "SRC-1a09812e71c582f9",
+          "SRC-258a12529855cc31",
+          "SRC-377d74a988876333",
+          "SRC-3917b6b537746226",
+          "SRC-3fe0b0743b887f3a",
+          "SRC-527da0540da11785",
+          "SRC-54005e9ada58cfc9",
+          "SRC-5a0f05f7ad05837a",
+          "SRC-60fbdd3be346e92d",
+          "SRC-6ba14ec510505298",
+          "SRC-72013a992382f1dc",
+          "SRC-77cea4cbee7a7d83",
+          "SRC-813af1d0b822495d",
+          "SRC-81c124fa3feb1ae6",
+          "SRC-8b63ca15858b0b0d",
+          "SRC-8f6511ff16757b6e",
+          "SRC-972759bddbb103b5",
+          "SRC-98cc9567828e9f28",
+          "SRC-a64f107a89e72513",
+          "SRC-ab1eb0dadb52b45e",
+          "SRC-b21137cdd06d34af",
+          "SRC-b44f977db2a9865e",
+          "SRC-c0cbb01d4b53e638",
+          "SRC-d00159eda17700c0",
+          "SRC-d717d114ace5bda9",
+          "SRC-d78f7c411033826f",
+          "SRC-eaeab742df0b69fc",
+          "SRC-f06e9f678966d7a5",
+          "SRC-f41e96418b41e44d",
+          "SRC-f48718e52481d58d",
+          "SRC-f9c81a24c3a4aa63",
+          "SRC-fe5ca8831f9b2f7b",
+          "SRC-feee52faf298db48"
+        ]
+      },
+      "CMP-031": {
+        "scope": "Uniform independent vertex bits give exact weighted cut moments. Different global feasibility can coexist with identical two-edge distributions.",
+        "authority_effect": "None",
+        "receipt": "derivations/edge_reports.json",
+        "review_note": "derivations/edge_reports.md",
+        "source_refs": [
+          "SRC-1723821ac5674953",
+          "SRC-41854e9700f0b020",
+          "SRC-527da0540da11785",
+          "SRC-72013a992382f1dc",
+          "SRC-81c124fa3feb1ae6",
+          "SRC-c0cbb01d4b53e638",
+          "SRC-f48718e52481d58d"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/edge_reports.md": "12b9d60cd7b6361b614465c767b30e8caa6c7d720081d7c92402f75b7b7b161f",
+      "code/EdgeReports.lean": "df39374f2839391e04b01067268a37146d149a523c9bb4da34c309a74c61c663",
+      "code/edge_reports.rs": "0bd1ca0471a5db4382a91b27e20026fcb8546060185d3b83ffdea5af371bc168",
+      "code/check_edge_reports.py": "9ac5fe94fa8429838db6dc72ebf5a3cc4dea3b0e23d2ec36a2f8a8f54e01c614",
+      "code/check_phase_count.py": "8b467ae88b8114fcd834eb7a7944f368c472ab7195b26abca717ea5ed29757f6",
+      "code/guide_routes.py": "d1b7b174e82afa448a87e77932815a3066b6e5092c91e51384b6b62064e01851",
+      "code/restore_snapshot.py": "78db378e916160086d7154a20fb63814b3e5fcabed4922de4132121f48655b0f",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms_by_declaration": {
+      "ComputationReview.EdgeReports.report_recover": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.recover_report": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.one_lift_per_root": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.closing_bit": [],
+      "ComputationReview.EdgeReports.cycle_lift": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.cut_histograms": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.equal_moments": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.weighted_moments": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.every_pair_uniform": [
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.full_edge_tag": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.constant_grouping": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.EdgeReports.padding_factor": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "a_shared_word_and_fixed_padding_preserve_the_signed_network_value",
+      "all_two_edge_views_match_while_full_tag_existence_differs",
+      "constant_grouping_passes_the_weak_bound_and_can_fail_as_a_tag",
+      "path_reconstruction_and_cycle_closure",
+      "weighted_cuts_preserve_the_two_moment_formulas"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "df39374f2839391e04b01067268a37146d149a523c9bb4da34c309a74c61c663",
+    "rust_sha256": "0bd1ca0471a5db4382a91b27e20026fcb8546060185d3b83ffdea5af371bc168"
+  }
+}

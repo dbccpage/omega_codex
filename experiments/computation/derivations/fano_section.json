@@ -1,0 +1,292 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "source": {
+      "id": "SRC-707f952131f49b86",
+      "path": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+      "full_range": [
+        1,
+        824
+      ],
+      "reading": "Lines 1–99 reduce a fixed 3-bit target to InP under the supplied polynomial reader/writer. Lines 100–173 give a canonical NAE surviving-line lift and 3^m multiplicity for three rotations per row. Lines 175–229 construct a section for the pole, opposite exchange signs in one fiber and failure of binary quotient factorization. Lines 231–546 compute the integer Walsh table and signed crossing identities, distinguish adjacent and disjoint crossings and realize each pinned fan by nested chords. ChordsCross formalizes strict interlacing only. Lines 548–824 bound exact binary-affine covers from above per sector and from below in sector count using triple-XOR closure while exhibiting a repeated legal witness. No uniform planar FKT algorithm or separation of P and NP."
+    },
+    "comparison": {
+      "id": "SRC-2f5f7cf7e6f67eaf",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "credit": {
+        "author": "Jeremy H. Carroll",
+        "title": "Projection Obstruction for Factorized States",
+        "version": "6.9.26",
+        "date": "2026-11-15",
+        "license": "CC-BY-4.0"
+      },
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "sections": [
+        "7.5",
+        "7.6"
+      ]
+    },
+    "guide_card": "DER-44983",
+    "archived_receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
+    "archived_sha256": "d556b0ce13c3c2a9e2fd07da5bd446762f23b784d7eb9bc7736eca67da3bfea4",
+    "archived_axioms": {
+      "encoder_spec": [
+        "propext"
+      ],
+      "reduces_iff_inP": [
+        "propext",
+        "Quot.sound"
+      ],
+      "universality_iff_pequalsnp": [
+        "propext",
+        "Quot.sound"
+      ],
+      "canonical_present_line": [],
+      "present_line_iff": [
+        "propext"
+      ],
+      "all_rows_lift_iff": [
+        "propext"
+      ],
+      "present_line_count": [],
+      "three_rotations": [],
+      "fixed_readout_weight": [
+        "propext"
+      ],
+      "total_rotated_count": [
+        "propext"
+      ],
+      "exchange_global_flip": [],
+      "xor_zero": [],
+      "section_and_failed_sign_descent": [],
+      "no_binary_exchange_factor": [
+        "Quot.sound"
+      ],
+      "odd_fibre_survives_signs": [
+        "propext",
+        "Quot.sound"
+      ],
+      "walsh_nae_table": [],
+      "wire_is_weighted_equality": [],
+      "crossing_residuals": [],
+      "crossing_and_correction": [],
+      "closed_cancellation": [],
+      "unit_crossing_algebra": [],
+      "double_crossing_cancels_in_any_closure": [
+        "Quot.sound"
+      ],
+      "crossing_fan_two_terms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "planarFanChords_length": [
+        "propext"
+      ],
+      "planarFanChords_planar_noncrossing": [
+        "propext",
+        "Quot.sound"
+      ],
+      "phasedWire_parallel_pfaffian_zero": [],
+      "foldl_mul_int_shift": [
+        "propext"
+      ],
+      "foldl_phasedWire_eq": [
+        "propext",
+        "Quot.sound"
+      ],
+      "planar_fan_ordinary_and_fermionic": [
+        "propext",
+        "Quot.sound"
+      ],
+      "disjoint_crossings_closure": [
+        "propext",
+        "Quot.sound"
+      ],
+      "disjoint_two_crossings_normalizations": [],
+      "chainLinkTuples_length": [
+        "propext",
+        "Quot.sound"
+      ],
+      "chainRelReadouts_length": [
+        "propext",
+        "Quot.sound"
+      ],
+      "easy_chain_linear_witness": [
+        "propext",
+        "Quot.sound"
+      ],
+      "chainRelReadouts_legal": [
+        "propext",
+        "Quot.sound"
+      ],
+      "pair_triple_xor_zero": [],
+      "filter_empty_of_forall_false": [
+        "propext"
+      ],
+      "affine_subspace_chain_card_le": [
+        "propext",
+        "Quot.sound"
+      ],
+      "easy_chain_affine_cover_lower_bound": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "lean_dependencies": {
+      "lean4/Computation/LocalTableau.lean": [],
+      "lean4/Computation/PolyTimeClasses.lean": [
+        "lean4/Computation/Rewriting.lean"
+      ],
+      "lean4/Computation/Rewriting.lean": [],
+      "lean4/Computation/SATGraphGadgets.lean": [
+        "lean4/Computation/LocalTableau.lean"
+      ],
+      "lean4/Computation/TagColouring.lean": [
+        "lean4/WitnessedDifference/SignedGraphBalance.lean"
+      ],
+      "lean4/Computation/WitnessedDifferenceErasure.lean": [
+        "lean4/Computation/TagColouring.lean",
+        "lean4/Computation/SATGraphGadgets.lean"
+      ],
+      "lean4/LGGR/PrimitiveDifference.lean": [],
+      "lean4/WitnessedDifference/SignedGraphBalance.lean": [],
+      "lean4/Computation/FanoRetractionAndMatchgates.lean": [
+        "lean4/Computation/WitnessedDifferenceErasure.lean",
+        "lean4/Computation/PolyTimeClasses.lean",
+        "lean4/LGGR/PrimitiveDifference.lean"
+      ]
+    },
+    "lean_sha256": {
+      "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+      "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+      "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+      "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+      "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+      "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+      "lean4/LGGR/PrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+      "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9",
+      "lean4/Computation/FanoRetractionAndMatchgates.lean": "ac101cbb2ef279090e675ad8a6053ea53c302ca577d3c9bcd6cf732e2d79ca2d"
+    },
+    "implicit_init": true,
+    "rust_imports": [
+      "std"
+    ],
+    "routes": {
+      "CMP-008": {
+        "scope": "One valid representative per pole supplies existence. Other representatives give a different sign.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-009": {
+        "scope": "A pole and a five-valued port index reconstruct every bit. One sign bit suffices for the smaller task.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-015": {
+        "scope": "The constant-size section supplies witnesses on the pole interface. The declared chain has an explicit legal witness for every length.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-016": {
+        "scope": "The fixed-target reduction and its converse require a polynomial reader and writer in the supplied machine model.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-017": {
+        "scope": "Universality of this particular target for all NP languages is equivalent to the model-specific PEqualsNP under those cost hypotheses.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-018": {
+        "scope": "Exposing a surviving line gives one or three lifts per legal triple. Three rotations yield multiplicity 3 per legal row.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-019": {
+        "scope": "Exponential binary-affine cover length coexists with an immediate witness on the same chain.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      },
+      "CMP-022": {
+        "scope": "Opposite sign lifts at the same pole and unequal signed sums on equal supports give two limits on recovering readouts from reduced data.",
+        "authority_effect": "None",
+        "receipt": "derivations/fano_section.json",
+        "review_note": "derivations/fano_section.md",
+        "source_refs": [
+          "SRC-2f5f7cf7e6f67eaf",
+          "SRC-707f952131f49b86"
+        ]
+      }
+    },
+    "local_sha256": {
+      "code/FanoSection.lean": "b34821152d0f47e0d66bbbadb2f6c5de64aa550f4b91704f26d906df1d84e574",
+      "code/fano_section.rs": "3cff32749f5030ad11ffb3d992e8d573597750e57aedd0b541c0577f0af7d430",
+      "derivations/fano_section.md": "3044657fa666416ab38a8fd5a6766fe25acd805bd925077b7baa0fe6ef51d065",
+      "code/check_fano_section.py": "1e10c82e1d4c807e5f134736aef57297847b8905908d5fc4bf348278f3bbd382",
+      "code/check_phase_count.py": "8b467ae88b8114fcd834eb7a7944f368c472ab7195b26abca717ea5ed29757f6",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "code/guide_routes.py": "d1b7b174e82afa448a87e77932815a3066b6e5092c91e51384b6b62064e01851",
+      "code/restore_snapshot.py": "78db378e916160086d7154a20fb63814b3e5fcabed4922de4132121f48655b0f"
+    }
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "axioms": {
+      "ComputationReview.FanoSection.legal_iff_at_most_one": [],
+      "ComputationReview.FanoSection.signs_at_each_pole": [],
+      "ComputationReview.FanoSection.restore_ports": [
+        "propext"
+      ],
+      "ComputationReview.FanoSection.all_five_codes_used": [
+        "propext"
+      ]
+    },
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "tests": [
+      "a_section_can_select_either_sign_at_each_pole",
+      "signed_counts_and_exact_recovery_at_both_poles"
+    ],
+    "lean_sha256": "b34821152d0f47e0d66bbbadb2f6c5de64aa550f4b91704f26d906df1d84e574",
+    "rust_sha256": "3cff32749f5030ad11ffb3d992e8d573597750e57aedd0b541c0577f0af7d430"
+  }
+}

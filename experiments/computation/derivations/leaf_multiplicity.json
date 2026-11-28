@@ -1,0 +1,3604 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "reviewed_modules": {
+      "SplitCount.Defs": {
+        "id": "SRC-ebbc9945d4c3eb9d",
+        "lines": [
+          1,
+          274
+        ],
+        "sha256": "6cfb15d5c120b7c2f7198ff12a7719f618cc4cce23fd9a19d4bd0a09acd2e7b9",
+        "blob": "0c1ce98237031198339852c8bd2ea10787faec8e",
+        "path": "eth/proof/consequences/SplitCount/Defs.lean",
+        "declaration": "engineBy",
+        "line": 95,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Defs.lean#L95",
+        "reading": "The root has an empty side list. Each node retains the declared variable count in unary. The engine short-circuits on an empty clause, reduces width at each leaf, multiplies the occurrence count by the number of free assignments and sums the leaves.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PaperSentencesStatement",
+            "target": "SRC-eef7c50b93cc6837"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Occ.Defs",
+            "target": "SRC-1b4cf0ba06db696e"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.Cor.WidthProg",
+            "target": "SRC-61fe6415bcb1966e"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.CorDefs2",
+            "target": "SRC-5ec518f75a9e6a89"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Disjoint": {
+        "id": "SRC-9f35e10b9dc9d4f1",
+        "lines": [
+          1,
+          161
+        ],
+        "sha256": "1f1afc72c036de00b2b216535691bd7eec51f6eb338bcbb5b089cd275335834e",
+        "blob": "0bac78944b7b0e25dce2762bfe4c59ffd03ec919",
+        "path": "eth/proof/consequences/SplitCount/Disjoint.lean",
+        "declaration": "stDisjointLeaves",
+        "line": 147,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Disjoint.lean#L147",
+        "reading": "The light child requires a true literal in the heart. The heavy child adds one negated unit per heart literal. Ancestor satisfaction and induction give pairwise disjoint satisfaction even for a depth-truncated tree.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Tauto",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Tree": {
+        "id": "SRC-dea3663cd68a5ea6",
+        "lines": [
+          1,
+          159
+        ],
+        "sha256": "21a37931002a6ab9f37c8cefa0d877bd19ed01baca02da45a4f3cf4a55bf75aa",
+        "blob": "bdf89087ec905ee7e19c703be9d24158c7efcd58",
+        "path": "eth/proof/consequences/SplitCount/Tree.lean",
+        "declaration": "stStepTwo",
+        "line": 155,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Tree.lean#L155",
+        "reading": "Appending tautologies to a side list cannot affect branch selection. Commutation transports the leaves and every intermediate stack from the older rooted tree. Tautologies preserve each count, while removing them only reduces the size bound.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Thresholds",
+            "target": "SRC-0d465d512c2209ce"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "CountKSat.ProgC",
+            "target": "SRC-abb8bda974ff5b29"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.StepCount",
+            "target": "SRC-1fbc0616eaed75b8"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Tauto",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Sizes": {
+        "id": "SRC-0c1601977aec2e32",
+        "lines": [
+          1,
+          116
+        ],
+        "sha256": "128b8557d749dd66cd25e64941d632e596f16fdbcc35dec86e6ec8769f21644e",
+        "blob": "4f8b1ff6586e98ab894a5af723d2f69d729a9535",
+        "path": "eth/proof/consequences/SplitCount/Sizes.lean",
+        "declaration": "outW_eq",
+        "line": 100,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Sizes.lean#L100",
+        "reading": "List, unary and binary sizes bound node and accumulator storage. An empty clause forces zero. The count can reach 2^n, so outW emits n+1 bits indexed least significant first.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.StepOne": {
+        "id": "SRC-a44564ad3db83c1d",
+        "lines": [
+          1,
+          108
+        ],
+        "sha256": "d4955f6a5ef13d46856d2b1cb3634864c5c410ff95c25ab4f6e6cb9e21b57e4a",
+        "blob": "8e706cd8884e9e66225c70ee67da1539699396db",
+        "path": "eth/proof/consequences/SplitCount/StepOne.lean",
+        "declaration": "stStepOneFor",
+        "line": 40,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/StepOne.lean#L40",
+        "reading": "The network counts occurring variables. The postprocessor restores every missing variable on the declared domain. The bound is T+2 stepped transitions, then a separate polynomial-time-per-step obligation. At level ℓ the proof requires K≥72/δ′ and e≤δ′/12.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitCount.Sizes",
+            "target": "SRC-0c1601977aec2e32"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Occ.Main",
+            "target": "SRC-b0c8758960018bc7"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Count",
+            "target": "SRC-58cc23386b734d71"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.LemGrouping",
+            "target": "SRC-77cea4cbee7a7d83"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Alg",
+            "target": "SRC-afff20da4a53a405"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Leaf": {
+        "id": "SRC-90cbaae39815c633",
+        "lines": [
+          1,
+          152
+        ],
+        "sha256": "f850856c2292c92d25b000166f4ae6b1930299d821adff4397a56d6f7299db69",
+        "blob": "6977a415e9be09243ffdef87a4de66451583e949",
+        "path": "eth/proof/consequences/SplitCount/Leaf.lean",
+        "declaration": "leaf_runs",
+        "line": 68,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Leaf.lean#L68",
+        "reading": "After width reduction the output still counts the original n-variable leaf. The 3-clause-count blow-up multiplies δ′. For a common bound M on n and the input clause count, the reducer bounds the leaf input quadratically and the live stack cubically.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitCount.Sizes",
+            "target": "SRC-0c1601977aec2e32"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitCount.Width",
+            "target": "SRC-ec355734f80de878"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Cert": {
+        "id": "SRC-aca3718df926f2e0",
+        "lines": [
+          1,
+          68
+        ],
+        "sha256": "fdf878faa15e936538c945b4a0f2f51a3aab434c6a288f900ff5f4b768f3b1e8",
+        "blob": "f08eaec710898e347e22b3791f0c730b23b650b0",
+        "path": "eth/proof/consequences/SplitCount/Cert.lean",
+        "declaration": "stCert",
+        "line": 48,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Cert.lean#L48",
+        "reading": "The postprocessing map for the free-variable multiplier, the width transformation, walkSum and fixed-width output each need polynomial implementations before the step bound can transfer.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Occ.Main",
+            "target": "SRC-b0c8758960018bc7"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Sat",
+            "target": "SRC-7801a224cdd27ff9"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Suffices": {
+        "id": "SRC-08991d9971549875",
+        "lines": [
+          1,
+          168
+        ],
+        "sha256": "03d5316b4b21152124dbd3cd38b75a1647b515d53de5719c604d828100e89966",
+        "blob": "8b802c245379f8c30440d20f2e8af4f0a6b991ab",
+        "path": "eth/proof/consequences/SplitCount/Suffices.lean",
+        "declaration": "engineBy_runs",
+        "line": 45,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Suffices.lean#L45",
+        "reading": "An empty clause bypasses the tree. Otherwise the walk sums terminal counts, bounds the accumulated value by 2^n, multiplies the number of leaves by their step cost, then writes the sum. Deduplication bounds the encoded input size in n for fixed k.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitCount.Sizes",
+            "target": "SRC-0c1601977aec2e32"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitCount.Leaf",
+            "target": "SRC-90cbaae39815c633"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.Walk",
+            "target": "SRC-c77a0f62ae4bcf1d"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Host": {
+        "id": "SRC-9904fbfde66cf51d",
+        "lines": [
+          1,
+          82
+        ],
+        "sha256": "ae64666129076e9102efc08be7b79200f18d39c7838dabeac3fae1b9de9f03c1",
+        "blob": "95cd6b3c14ad6f38cec81f81c9d5a6f1ad18245a",
+        "path": "eth/proof/consequences/SplitCount/Host.lean",
+        "declaration": "counts_of_simulation",
+        "line": 35,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Host.lean#L35",
+        "reading": "A given simulator of a named word-output computation satisfies the counting time bound. Both state size polynomial in code length and code length polynomial in n are used. The host starts from exponent δ/2 to pay this overhead.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.GCongr",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitCount.Main": {
+        "id": "SRC-eab7e66bf3261988",
+        "lines": [
+          1,
+          77
+        ],
+        "sha256": "ded8ec538b5f77421226d73a7aeaa104ef1ad4b69584bffde1b1c0d85f1a341a",
+        "blob": "8cb836522c07ccb5655a8375c5426659ea3c3b88",
+        "path": "eth/proof/consequences/SplitCount/Main.lean",
+        "declaration": "endFrom",
+        "line": 70,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitCount/Main.lean#L70",
+        "reading": "The positive truncated δ′ is chosen after the leaf-size constant. stCountsAt plugs a level-specific counting procedure into the parameterized reduction. endFrom consumes a tied-machine hypothesis to get the printed counting statement.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitCount.Defs",
+            "target": "SRC-ebbc9945d4c3eb9d"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitCount.StepOne",
+            "target": "SRC-a44564ad3db83c1d"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitCount.Tree",
+            "target": "SRC-dea3663cd68a5ea6"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitCount.Suffices",
+            "target": "SRC-08991d9971549875"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitCount.Cert",
+            "target": "SRC-aca3718df926f2e0"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SplitCount.Host",
+            "target": "SRC-9904fbfde66cf51d"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "CountKSat.Host",
+            "target": "SRC-c8c92a8144fe309e"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "CountKSat.Poly",
+            "target": "SRC-6fe965a1745911dd"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "CountKSat.EndLemmas",
+            "target": "SRC-f2d36a77650bd420"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Alg",
+            "target": "SRC-afff20da4a53a405"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Eight.SecPseudocode_Levels",
+            "target": "SRC-93d3db4086524e29"
+          },
+          {
+            "line": 20,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 21,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 22,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 23,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.FieldSimp",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Defs": {
+        "id": "SRC-a97dd72af7564a94",
+        "lines": [
+          1,
+          209
+        ],
+        "sha256": "5afcd737ce88e347cfb42e09e788ca8b4ecedfff67ec51e89b3a084be99a5a76",
+        "blob": "716c85cacef10c8ae1070a04bf170f707e5cbea3",
+        "path": "eth/proof/consequences/SplitSat/Defs.lean",
+        "declaration": "StImplication",
+        "line": 151,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Defs.lean#L151",
+        "reading": "The family of 3-SAT solvers ranges over polynomial-size stepped procedures with polynomial-time steps. Width reduction is parsimonious even though decision needs only satisfiability. The tree uses thetaU; the counting tree uses a different threshold and side list.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "PaperSentencesStatement",
+            "target": "SRC-eef7c50b93cc6837"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.Cor.WidthProg",
+            "target": "SRC-61fe6415bcb1966e"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.CorDefs2",
+            "target": "SRC-5ec518f75a9e6a89"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "ThreeSatPrinted.Defs",
+            "target": "SRC-7ad197493110f903"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "WidthK.Top.Sat",
+            "target": "SRC-a1b942f96fdaab1c"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Cert": {
+        "id": "SRC-962341119c38b68b",
+        "lines": [
+          1,
+          51
+        ],
+        "sha256": "2315780e386f557794788d8c430c758ebbba8abac666e96262c7f5fb01cbf329",
+        "blob": "86178ade51d95292557acba24329f2f45d46c8ba",
+        "path": "eth/proof/consequences/SplitSat/Cert.lean",
+        "declaration": "stReduceCert",
+        "line": 47,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Cert.lean#L47",
+        "reading": "The polynomial-step implementation composes a fixed-width reader, the thetaU branch rule, root preparation, width reduction and the supplied per-step certificate of the leaf solver.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Poly.Sparsify",
+            "target": "SRC-0f10177db3306f8c"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Reader": {
+        "id": "SRC-6d4631e7e2b43e37",
+        "lines": [
+          1,
+          51
+        ],
+        "sha256": "2325099610358a1ec2701afbb72b2f827b5b38dd57a8a3a804e8a44a40a9a86b",
+        "blob": "e6cc1f8ddc3a5580e2b93dafd1e5bdcd69b33b47",
+        "path": "eth/proof/consequences/SplitSat/Reader.lean",
+        "declaration": "decides_of_decidesW",
+        "line": 31,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Reader.lean#L31",
+        "reading": "On a valid width-k code, its unary header and literal decoder recover the natural-index formula. The header lower-bounds word length, so the state-size bound transfers from n to encoded length.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Walk",
+            "target": "SRC-18c3268c84b7e8ec"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "CountKSat.InOut",
+            "target": "SRC-b4a18a2f88857810"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Procedure": {
+        "id": "SRC-642682312983d629",
+        "lines": [
+          1,
+          83
+        ],
+        "sha256": "6fc58b50762cc34b09de6475945e8d1af835e07169965c33e61eeda33141864d",
+        "blob": "8ff6ee445910f2b7b9a6910417a96086e8c1d5dd",
+        "path": "eth/proof/consequences/SplitSat/Procedure.lean",
+        "declaration": "stCore3",
+        "line": 79,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Procedure.lean#L79",
+        "reading": "core3 drops the original input reader. Every duplicate-free well-formed formula arises by decoding an instance; the proof transports runs back to pairs, then constructs a separate polynomial-step certificate for the reader-free core.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ThreeSatPrinted.ThmEveryDelta",
+            "target": "SRC-d56bc773ad56761b"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SparsifyWidthK.Poly.Sparsify",
+            "target": "SRC-0f10177db3306f8c"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Alg",
+            "target": "SRC-afff20da4a53a405"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Main": {
+        "id": "SRC-7d21b1df67fa7362",
+        "lines": [
+          1,
+          146
+        ],
+        "sha256": "e94b8aab144441b9721f9f6eb90ed655f3b03851bfabbf45b0703aa06f5ae4f6",
+        "blob": "6dfb63d25f6c2e60985de65edf9ef2376f7ec98a",
+        "path": "eth/proof/consequences/SplitSat/Main.lean",
+        "declaration": "eth_and_seth_false",
+        "line": 144,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Main.lean#L144",
+        "reading": "The branching threshold and solver exponent are chosen before the procedure D. The k=3 result uses the original decision machine; k>3 uses the reduction. The source applies endFrom to its two tied witnesses and takes a supremum for the limiting exponent.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Cert",
+            "target": "SRC-962341119c38b68b"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Reader",
+            "target": "SRC-6d4631e7e2b43e37"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "SplitSat.Procedure",
+            "target": "SRC-642682312983d629"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "SplitSat.Simulate",
+            "target": "SRC-842247249f2a690b"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "SparsificationLemma.TreeWalk.Walk",
+            "target": "SRC-04a627a169650c41"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "ThreeSatPrinted.ThmEveryDelta",
+            "target": "SRC-d56bc773ad56761b"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "WidthK.Top.EndLemmas",
+            "target": "SRC-3d0360b52e354f6e"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Simulate": {
+        "id": "SRC-842247249f2a690b",
+        "lines": [
+          1,
+          104
+        ],
+        "sha256": "0a5c21310a1a7e923b8a36cd0159e5f5f049bbda7880975589c4514be17ddd2d",
+        "blob": "ed46eec3fe60b08f57b3bd8378d8084b0866e52e",
+        "path": "eth/proof/consequences/SplitSat/Simulate.lean",
+        "declaration": "decidesTM_of_simulates",
+        "line": 56,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Simulate.lean#L56",
+        "reading": "A singleton word embeds a bit-valued output in the word host. Running the stepped solver at δ/2 leaves enough exponent to absorb the polynomial input and state overhead of its particular finite-alphabet simulator.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "CountKSat.Host",
+            "target": "SRC-c8c92a8144fe309e"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Sizes": {
+        "id": "SRC-3017045f20d9df60",
+        "lines": [
+          1,
+          183
+        ],
+        "sha256": "c1630589b2c1a04c3d9ca1b06c763d9725debe34abd5abc1197e29655480f202",
+        "blob": "cd6112bf728f188d622a61cb25972c61f6baee4e",
+        "path": "eth/proof/consequences/SplitSat/Sizes.lean",
+        "declaration": "length_le_of_nodup",
+        "line": 75,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Sizes.lean#L75",
+        "reading": "Adding unary n commutes with every stack round. Distinct bounded-width clauses imply a polynomial formula-length bound at fixed k; the stack and leaf bounds then use n+2 as their common base.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "SplitSat.Walk": {
+        "id": "SRC-18c3268c84b7e8ec",
+        "lines": [
+          1,
+          159
+        ],
+        "sha256": "4e7f656eaa7da9ba6153f9ad8a5dcc7570e76ff0293a282fba067550f9e19c4a",
+        "blob": "7f05c9afcf99a885bcab970ef7ef8814fe7c1d10",
+        "path": "eth/proof/consequences/SplitSat/Walk.lean",
+        "declaration": "reduceCore_decides",
+        "line": 35,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/SplitSat/Walk.lean#L35",
+        "reading": "Leaf truth is combined by OR, using the same assignment on parent and leaf. The variable blow-up 1+(k−3)B adjusts the exponent charged per leaf. An empty clause returns false before the walk.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "SplitSat.Defs",
+            "target": "SRC-a97dd72af7564a94"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "SplitSat.Leaf",
+            "target": "SRC-f2db1a44e73f6c12"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "SplitSat.Sizes",
+            "target": "SRC-3017045f20d9df60"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "WidthK.Decode": {
+        "id": "SRC-c5ab4d86bc8d3d3e",
+        "lines": [
+          1,
+          150
+        ],
+        "sha256": "fc72bc9033c6dac2d10d367fbf872a66bfa0f08cbe53a5e4bd1527cb6e4422dc",
+        "blob": "1fc8d3f8ea5b9a231cb995a90ff6881370ea18a3",
+        "path": "eth/proof/consequences/WidthK/Decode.lean",
+        "declaration": "decK_enc",
+        "line": 112,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/WidthK/Decode.lean#L112",
+        "reading": "For k≥1 bounded-length clauses round-trip without a uniqueness requirement. Duplicate-free clauses enter only the n-only size bound. At k=0 all clauses occupy zero bits, so a false empty clause and the true empty formula collide.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Decode",
+            "target": "SRC-d713ab5b6bce02dc"
+          },
+          {
+            "line": 10,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Decode",
+            "target": "SRC-d713ab5b6bce02dc"
+          },
+          {
+            "line": 11,
+            "qualifier": "all",
+            "module": "StepMachines.Math.Formula",
+            "target": "SRC-7f5e72a5b411d3da"
+          }
+        ],
+        "implicit_init": true
+      },
+      "WidthK.Poly.Decode": {
+        "id": "SRC-42858ac446a878b7",
+        "lines": [
+          1,
+          47
+        ],
+        "sha256": "28b41ac4f23927d7992d883925389ce610d842b12acf2840771264860581d829",
+        "blob": "30a21bead880c3bf1abc6dd0ad562df95ed73144",
+        "path": "eth/proof/consequences/WidthK/Poly/Decode.lean",
+        "declaration": "decK_polyT",
+        "line": 42,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/WidthK/Poly/Decode.lean#L42",
+        "reading": "The width k is fixed when the function is built. Clause decoding takes complete blocks of k slots. A list range bounded by the physical body length permits a polynomial-time decoder on arbitrary words.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Decode",
+            "target": "SRC-b6771dd8c21215ab"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          }
+        ],
+        "implicit_init": true
+      },
+      "WidthK.Top.EndLemmas": {
+        "id": "SRC-3d0360b52e354f6e",
+        "lines": [
+          1,
+          24
+        ],
+        "sha256": "1598743eb646e5b8c50aceecc51388e80378ee1378282f9ad16c4e8b59eefb54",
+        "blob": "78565711a9bd312372d135e4e9f4418522a07881",
+        "path": "eth/proof/consequences/WidthK/Top/EndLemmas.lean",
+        "declaration": "sTM_eq_zero_of",
+        "line": 19,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/WidthK/Top/EndLemmas.lean#L19",
+        "reading": "An algorithm at every positive exponent bounds the infimum by every positive number. This step supplies neither an exponent-zero machine nor a uniform choice of machines.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.NNReal",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "WidthK.Top.Poly": {
+        "id": "SRC-3b1681f36dd01a05",
+        "lines": [
+          1,
+          62
+        ],
+        "sha256": "14943d8fc8f367eec5a22dd9c4be6273d4684502f42fdf97a864b11f0b1ae05b",
+        "blob": "b877b899c3431126147dbc0992bcef2ef87b2dc8",
+        "path": "eth/proof/consequences/WidthK/Top/Poly.lean",
+        "declaration": "isPolyT_satMK",
+        "line": 52,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/WidthK/Top/Poly.lean#L52",
+        "reading": "Polynomial-step certificates for decoder, root, split and leaf machine compose through the empty-clause branch, DFS and the positivity map on integers.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.BruteE",
+            "target": "SRC-946ec4e46fdb4c7b"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetProg",
+            "target": "SRC-ab6f0d89df2a7d60"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetRun",
+            "target": "SRC-d973cd4396fb0034"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "StepMachines.Math.RebalanceArith",
+            "target": "SRC-fa41439742cd7d06"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridLoop",
+            "target": "SRC-4887ac11dddf9e96"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.SidePresents",
+            "target": "SRC-3855415aedcb0cf3"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Semiring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecificLimits.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 21,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyCount",
+            "target": "SRC-4cf2627294e56a00"
+          },
+          {
+            "line": 22,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 23,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Polynomial.Coeff",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 24,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Spec",
+            "target": "SRC-09b1ea2ea92458f9"
+          },
+          {
+            "line": 25,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Brute",
+            "target": "SRC-f7747dbe2b7231c0"
+          },
+          {
+            "line": 26,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.NetFun",
+            "target": "SRC-c5748c77e81c1d50"
+          },
+          {
+            "line": 27,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Basic",
+            "target": "SRC-e67cc02543e99306"
+          },
+          {
+            "line": 28,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Range",
+            "target": "SRC-c08c8d5f1fd909a8"
+          },
+          {
+            "line": 29,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Comb",
+            "target": "SRC-8ccc8d1a80d5c951"
+          },
+          {
+            "line": 30,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.GridSide",
+            "target": "SRC-7764f03ed44c7ca8"
+          },
+          {
+            "line": 31,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Count",
+            "target": "SRC-53361ab0ac9bb74d"
+          },
+          {
+            "line": 32,
+            "qualifier": "public",
+            "module": "ToTuring.Poly.Sat",
+            "target": "SRC-7801a224cdd27ff9"
+          },
+          {
+            "line": 33,
+            "qualifier": "public",
+            "module": "WidthK.Top.Sat",
+            "target": "SRC-a1b942f96fdaab1c"
+          }
+        ],
+        "implicit_init": true
+      },
+      "WidthK.Top.Sat": {
+        "id": "SRC-a1b942f96fdaab1c",
+        "lines": [
+          1,
+          267
+        ],
+        "sha256": "08b83cb29acad0c8d30f5fe5192ca60820de847b7c8710ce50cfba0cf8472c8b",
+        "blob": "7fb07a448af584cfe1df4f6af82c963b15d2ff53",
+        "path": "eth/proof/consequences/WidthK/Top/Sat.lean",
+        "declaration": "sat_correct",
+        "line": 102,
+        "source_url": "https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/WidthK/Top/Sat.lean#L102",
+        "reading": "An integer positive exactly on satisfiable leaves suffices for the DFS decision. A per-assignment union-of-leaves condition, stack bounds, code size and leaf time yield the stepped bound. Exact leaf counts and disjointness are unnecessary here.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Count",
+            "target": "SRC-12f62ed038ad8493"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Walk",
+            "target": "SRC-8c14cd7db116b265"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Comb",
+            "target": "SRC-999c055fae2d11d0"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Decode",
+            "target": "SRC-d713ab5b6bce02dc"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyTree",
+            "target": "SRC-e1445e875d58b087"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "all",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          }
+        ],
+        "implicit_init": true
+      }
+    },
+    "consequences": {
+      "CircuitLowerBound.Alg.Machine": {
+        "id": "SRC-1a356d471e079cba",
+        "sha256": "6c88f07bc23efed8359e53be718ca5c0aa9450dfbba14863c7907ecdd4bfa1b2",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Alg.Parse": {
+        "id": "SRC-fdfb73a78387f93f",
+        "sha256": "f40ba69e62d3e3ef8917badb9955533dd5affaa097c4f7a4bcb2ac478e56b5e1",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Alg.Time": {
+        "id": "SRC-56c44b406dfd85f6",
+        "sha256": "d2b4973f85960223df1f013248f3f80fd57ef692d0556af7a1d0f562f412d909",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Cert.Sched": {
+        "id": "SRC-752dc9258ecf60a8",
+        "sha256": "20ece9407a053a8a8cc2d8d55bc06c619861e686b44e048b94b61cc02e0785d2",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Cert.TabF": {
+        "id": "SRC-4444f239d8ae0a7c",
+        "sha256": "2a160815327c8583e745c5abf27c8dd5575b7322f53e903890f47ed58883d835",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Circ.Blocks": {
+        "id": "SRC-99f0a6a599d40171",
+        "sha256": "54dee15827d88efbab039fafbe25c18fd109d813562f2738850eb57463d5da35",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Circ.Clause": {
+        "id": "SRC-8790c0859c4dac0d",
+        "sha256": "1477f0dd5f2b0d6d513f352e259fddf455f142759c6dba3796c479f008cce291",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Circ.Form": {
+        "id": "SRC-14c5220567a79399",
+        "sha256": "495fa0818e4a7ce5672f4e0e9097a1ffd405941c8e29c2e5988cbbbb76663bbc",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Circ.Norm": {
+        "id": "SRC-2ca4b98966be557c",
+        "sha256": "80cc518c250a52126fb0a99526c8c138446742dfd3df41094522763e23e03b7e",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Closed": {
+        "id": "SRC-969dd744454090e6",
+        "sha256": "0df4870cc8f2c4e95b01cc1c413dae0a65ac494c9dc97ca5a15127b237a97039",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Defs": {
+        "id": "SRC-b29ec48a1c6b508c",
+        "sha256": "bc052974a9ac6921c3c09e782340425e55ade530985f41a5f9871f4344d96861",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.ENP.Restart": {
+        "id": "SRC-32f0fa9b86f02a19",
+        "sha256": "3be39bc3917a9a01da8cee7875db8885f56e7b12998917a0218cb72e2e31409b",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.ENP.Round": {
+        "id": "SRC-9c65f4d7514c12b6",
+        "sha256": "6ab99d21c5938aac9a39309a37ab49d03533afea22f25881f1a71a8e4fe28cb2",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Inf": {
+        "id": "SRC-4b2e89d201d9f645",
+        "sha256": "696fb5c13f74fb934fdbf773d08e725005d6be02340d92c380b9a0f3926530ac",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Interfaces": {
+        "id": "SRC-b8ea0dc025e8f671",
+        "sha256": "ef024e4308dfbc054f46a9cade262925ca8c93f4d8f8ab997090e8bf970e5256",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.InterfacesPolyT": {
+        "id": "SRC-06398b5c7a277017",
+        "sha256": "fe89570bfc4f93f74c4b7e5ecad49cdc3b1aa86c9aadbf25f07f84f166e9bb5d",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Main": {
+        "id": "SRC-69b0f658421372d0",
+        "sha256": "0cae572a3b561d5e79801313d65b84f66dec6ee4c84ab652d1527635c30661b8",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Oracle.Machine": {
+        "id": "SRC-6db129140764d915",
+        "sha256": "5354936b39d7631eb15dbde337d1c320668157b9c122db54c550364bbd50d9ce",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Oracle.Restart": {
+        "id": "SRC-bc806e832965b976",
+        "sha256": "91bdbe22b4e3aa56b4ea458172d6da359eae1062bdbc9c587cd349adc525a23f",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Oracle.Runs": {
+        "id": "SRC-38ffd56955c69b22",
+        "sha256": "adf33654bae30fe5952d66a8a4c90cd21de9d256d4596778a7fc396776465356",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Small": {
+        "id": "SRC-87762261e5162f90",
+        "sha256": "3b6db8ba2eb92f4379ef2920648f696ae76fc591131214b388aad394950c51df",
+        "first_review_note": "derivations/circuit_lengths.md"
+      },
+      "CircuitLowerBound.Tab.Complete": {
+        "id": "SRC-fda6c8037de07999",
+        "sha256": "be9d37cda4bbb43c2e916da51062f54c27d12f20841f19552fbd214d98bda24f",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CircuitLowerBound.Tab.Frame": {
+        "id": "SRC-b34c397236d312a2",
+        "sha256": "284ba2fed6923b752e88a55c72791c74d065c236118189b39aa5acd5e69ba65e",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CircuitLowerBound.Tab.Glue": {
+        "id": "SRC-9c431a1f2fd249ea",
+        "sha256": "a9df9747357cb6afe58b1704a82543dbe2ace89f386c4f70e7b85141f8ca0079",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CircuitLowerBound.Tab.Pack": {
+        "id": "SRC-72a35e81e5d92b47",
+        "sha256": "d0bee477648299ab9eb3bc74c601e067786568f5e03873bf4eeb03434c977ba7",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CircuitLowerBound.Tab.Sound": {
+        "id": "SRC-b23dc08be4ebc106",
+        "sha256": "967559659c731f5c0736ddd0509a9013751bd7e3d3b4d11aca702e5264d1447e",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CircuitLowerBound.Tab.Spec": {
+        "id": "SRC-7c844778da92e43a",
+        "sha256": "67c00aa7b7ef4f262baeffcb3dffd94938a4034ed4c91f9cedf44253bbb84244",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CircuitLowerBound.Tab.Table": {
+        "id": "SRC-90de09b3c0148f0e",
+        "sha256": "149f3e2d2c4b1499f73f3e59c391af00bef8a5ed9fb918084d6b00fe9821d9c4",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "Complement.Defs": {
+        "id": "SRC-2dae4332ec825b76",
+        "sha256": "e49d112e01a599a3595483cee3223c2b198ae815b7a960ff15411a3d8f342c90",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Complement.FromGamma": {
+        "id": "SRC-6429265fa96df96b",
+        "sha256": "0fd37ed0f105ff28f9bf29ce8642aa0a7ac03cd148d904b04cfeafda7a84e088",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Complement.Main": {
+        "id": "SRC-1849210f1fc8ae53",
+        "sha256": "62c30272f5d0b8f1d44e46b772d35caf16b099e225e0639a2d3d909c2a050b0a",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Complement.Readers": {
+        "id": "SRC-3a44f3280886994e",
+        "sha256": "444470e7787766dc90ec07af82e1193884785d0d4907b13b6c377fd1f036c45c",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Complement.Sets": {
+        "id": "SRC-efa794781a2676ef",
+        "sha256": "a106d0285fc9d4c0795e95c9c2c1f5ad92629699fb5bf2f5676b7ca8163c862d",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Consequences.Defs": {
+        "id": "SRC-ccf2be33cc255e56",
+        "sha256": "a7114516d7c248c0f735210c8d43cfd97e2ac91897f53be1a28a6456a783b171",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Consequences.Dom": {
+        "id": "SRC-502ecdc6e7ca5954",
+        "sha256": "3e56e65e086aaf6594905a10dc07f0d536e5b9bc53ffc98e400e3022dbf372c7",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Consequences.Main": {
+        "id": "SRC-049cddb5cf1c0451",
+        "sha256": "300b396f8578db1cf1458cf3e87a83cb89cf47fe4d0564568d8e45acf6add870",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Consequences.Sets": {
+        "id": "SRC-e8b67274578a7b6b",
+        "sha256": "9871e6c65ce800991231e2a27c185a72560455974167f25cfdc59af2fe8403dc",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "CountKSat.Defs": {
+        "id": "SRC-d25af8e053f50935",
+        "sha256": "e788859358f828eecc95c4e2eeda528e39d34d4bb80ecca39dd0bed708acd5a9",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.EndLemmas": {
+        "id": "SRC-f2d36a77650bd420",
+        "sha256": "05f21838cba264599a07f07839f32ae9bc0f8aad8ea7b10a7aa832466ca0ab7f",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.Host": {
+        "id": "SRC-c8c92a8144fe309e",
+        "sha256": "1dca2ffafe9011cff1ec25fc6a73677e661f7dc424d3a5fd38029b2fcfe60857",
+        "first_review_note": "derivations/stack_projection.md"
+      },
+      "CountKSat.InOut": {
+        "id": "SRC-b4a18a2f88857810",
+        "sha256": "c0b6fcfc2aebb854dde9f04143eabac052c118c049ba65ac7b4a9a996d7a6462",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.Interfaces": {
+        "id": "SRC-cd1a52663affdb12",
+        "sha256": "88ec50870d1d5827ac6f34d3e9e893bd5c5b472387794d527755f22022f30b40",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.Poly": {
+        "id": "SRC-6fe965a1745911dd",
+        "sha256": "5a0935685ef99ceeef3211665ba6a5817c0aa0b606c6e6e6ec7902cff92cd093",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.ProgC": {
+        "id": "SRC-abb8bda974ff5b29",
+        "sha256": "4937f689e16f014cd2a96692dc145f6128d987cde2ec5e9a7fd1cc3e7c626ba0",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.StepCount": {
+        "id": "SRC-1fbc0616eaed75b8",
+        "sha256": "dfdf831445244f40e199184708514160b75bfcbd909f393112c540fa2c82db95",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.Top.Count": {
+        "id": "SRC-225fe0df3ed6f1dc",
+        "sha256": "d020ed49978bd1801776b9ebe3446ee79f77289d840875492804f7c8f7f5c40c",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.Value": {
+        "id": "SRC-abf75ea2f7efba45",
+        "sha256": "fe88c4d7d096aef98093e69d6680461761d220d2892a8caaf44ba8b94221f426",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSat.Walk": {
+        "id": "SRC-c77a0f62ae4bcf1d",
+        "sha256": "4a4f367d72351c7439a80800c625d1425dd3d25ad6772dc57fa95150aebebbec",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "CountKSatRate.Brute": {
+        "id": "SRC-de5c6fcfb9e12529",
+        "sha256": "a813766149e9cce91eeeb2d7c011fd7fc18c7781d2fa1bfc4471ef477d2844d7",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Cert": {
+        "id": "SRC-8bcdbc25f7f50807",
+        "sha256": "7989efe1490a510fb1bf406ce76fe242725a18f350f3da860d1105deb35e4706",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Defs": {
+        "id": "SRC-b56a3ed1bac33951",
+        "sha256": "9bd8b3c09f93394dd7b42e0dd50d8dd701c841664f8560b95803fff868229c38",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Interfaces": {
+        "id": "SRC-9a5b519d3ee2f097",
+        "sha256": "245db957ed966c3fd79bb5f2ccba7618b54198d68588125960ceced4e60dd62d",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Leaf": {
+        "id": "SRC-1539992ff452a11a",
+        "sha256": "c3b8c760a717a3c0c57f095b6014b7143435b43d5efef657a516ece4dc23ebb4",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Pad": {
+        "id": "SRC-eb5b4dd58c139bd3",
+        "sha256": "bb3a1b9e6bd996e530b4f84a4c7a5bedd91b1eed0a107f39eaf5b77475ec995c",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Stack": {
+        "id": "SRC-b71cb9187d856cfe",
+        "sha256": "417872e0a6caee56533476fbf0263ee7c2bf615d3c8f68b1a94889c694b9ac41",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Top": {
+        "id": "SRC-3c9accc6ca6e571a",
+        "sha256": "21ab2e74ce432bdcb8a7a10a13ed8592b7f4cfaa3e56eba36f2ca3753fe915f9",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Tree": {
+        "id": "SRC-39658806bf57b83b",
+        "sha256": "a0680c105d088955fc9aaa173eedab6f7672004563d05e9b0feb44777fb20a9d",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "CountKSatRate.Walk": {
+        "id": "SRC-215802e5ff1f82d7",
+        "sha256": "36540aacdb0b9d8090c961837eb76f473f845088d90cc88803eeba7186bcafe8",
+        "first_review_note": "derivations/witness_marks.md"
+      },
+      "FreeCode.Behind": {
+        "id": "SRC-ead34bd852a29ea7",
+        "sha256": "d4953b69e4769a1441bc762b0210edc622f7bfad95f049a8eb156ec856d67deb",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Brute": {
+        "id": "SRC-150f9027fcbbe182",
+        "sha256": "467a1dfc1f812461d52c2b964095f2589a5fd781e0093460b559474ef64271b0",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Code": {
+        "id": "SRC-6ebc77b18354495a",
+        "sha256": "d6f32cea9453de372f1d0c8add40faca1c8a868c925573f77f88123ebbadb95d",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Defs": {
+        "id": "SRC-081df0eb02afc96e",
+        "sha256": "59e05072fd1132d54950b9385e572079be0093c9524fe2a863b29afc643c0d3f",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Main": {
+        "id": "SRC-ded6e56eb46057c0",
+        "sha256": "25ab79ff9a9ac6f53c4257f7df467322cc08e5f778ef1b3692c8e4ae0a92d419",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Order": {
+        "id": "SRC-47678df6a6bba803",
+        "sha256": "6d99254f1747f7ae15d80c357d82e61dc50c740498f268fbeb96d88d30a26cd6",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Random": {
+        "id": "SRC-88067923bbb39c2f",
+        "sha256": "fc121afd991227f102b261911cc40cc268bb2a52302e23b7e1da5bef278f3c4c",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Reader": {
+        "id": "SRC-6f30a5fe721942f3",
+        "sha256": "7e974a12f642572b82d6ad7634af6715bbe69e71405bb8273e0a7f6f48c54ee9",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.ReaderCert": {
+        "id": "SRC-50637cb6002714cd",
+        "sha256": "1b6ec387b608810f8e1b82acb9a59b1bde1d3db94fe22b8a3904872fd0e77096",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FreeCode.Tied": {
+        "id": "SRC-c28df9ebb3a25c5d",
+        "sha256": "e54c80de9f0a41b6b0cd31bd6379dc5ab4470393429389533ba65c83af015db0",
+        "first_review_note": "derivations/eth_free_code.md"
+      },
+      "FromPrinted.Circuits": {
+        "id": "SRC-02c614f7b15551ee",
+        "sha256": "3c50429432248df915d9a62e95613d37791edba6174df0612c1bc1d7d62d9aef",
+        "first_review_note": "derivations/external_paper_routes.md"
+      },
+      "FromPrinted.Core": {
+        "id": "SRC-15b6fd5f3b6510b1",
+        "sha256": "0e068d8e7a40b8188fcbf77cdc4edd0befa774a7516a76871a68a97394f8d4ef",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.Count": {
+        "id": "SRC-d1c011877bdfca2a",
+        "sha256": "af7d873aa369aff34b1e52d763c4b81d5936d81f7081b73148ac03102bdef942",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.CountDefs": {
+        "id": "SRC-c2209959451b1ef9",
+        "sha256": "1b0c82084dcbc1d9c8ab0e07f7547e7b1893d86508a906312b24d41d53e2601a",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.Dom": {
+        "id": "SRC-be1c9407d315ed8e",
+        "sha256": "d121a71bf16d48fc6881a93dbc4b03b7342d859caf2793e9643f3f2b3b0131a5",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.FreeCode": {
+        "id": "SRC-783ddf829aa7833b",
+        "sha256": "050c8619edfaf9d059cf3b8debb91ab7433c2f0c7014aa874b654c5b770d0e54",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.GraphDefs": {
+        "id": "SRC-749e19591c04b0a8",
+        "sha256": "d71856f941cae569ca8233aaf46544e14fbcc2a6642c55bf5ebb395db55aa86f",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.Sat3Graph": {
+        "id": "SRC-2baab2572750e945",
+        "sha256": "04b58a94c1e8d8fc2b215eee9092497c99cbb3dad7bd2d7d12240729e8a44173",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.SatDefs": {
+        "id": "SRC-313fdb5851239926",
+        "sha256": "1ddae8fb3f876f9fb16fc5275d0c6a194c324ea78b3dfe6dda3bbf59439f6be0",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.Sets": {
+        "id": "SRC-d8a07f7927c0a64c",
+        "sha256": "370fa2f4dcf0085bc73884d4e0d58f17dbbac68938c099806e7d852d31ab1775",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.SplitSat": {
+        "id": "SRC-c6a2b45610e10dd9",
+        "sha256": "575df9424aeef9db1795cc991228f00612732148b53a8f70b26f2e6b01d8c963",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "FromPrinted.Verifier": {
+        "id": "SRC-3667b91294f596f3",
+        "sha256": "45425a81f05d0666a79013a13dae1c2063c374824333af216e0be3e9018b0798",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "GraphProblems.Blocks": {
+        "id": "SRC-a71d0daa2ea192cd",
+        "sha256": "8cf56723bae0d7ca67aee918f6b8b7a7a7006b9c6bc8b653d264d1209c634cf6",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Cert": {
+        "id": "SRC-6c6e535900e946a9",
+        "sha256": "6d5b2bd048712565f103dbf0070fe453cd30c6946f51cdcb0ecb495c53cf7a62",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Color": {
+        "id": "SRC-1b2815b6dabc6c24",
+        "sha256": "4d034687129c1bab56812668164af25ff94247b83911ecff65f6935434f37417",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.ColorTM": {
+        "id": "SRC-c1eaf2b32fe531ab",
+        "sha256": "eedbab5cb0efb07653cc6c5ce4386dc24270416dbd8d9caff6c164e8777f015d",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Defs": {
+        "id": "SRC-df20c77e6b83ba32",
+        "sha256": "a2224292327d0715fedad9b6e26512430d14e67f1bf8b0b566fb800faac28b14",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.DomTree": {
+        "id": "SRC-095a259afc8c51b0",
+        "sha256": "29a39b9bd0c0d80b3a45a885e30d0ee28bfae68e59d40d127a4fe3d273cbd8bf",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Engine": {
+        "id": "SRC-5971fcefddf86314",
+        "sha256": "30e4b4f4fdae54533d2237a2b867049f65c15e59b7dc6eb8c13750ce6336816c",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Host": {
+        "id": "SRC-97720e58aaa657d1",
+        "sha256": "d5b543ce06462eae274a0ac347a5f5eab531166110711b7b23c7d75a451152d4",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Interfaces": {
+        "id": "SRC-87cb9d5fc711ad96",
+        "sha256": "fecba9cd702ee0ff65d6c4bec711fc60badca9810cd753684b8a04f956d24bfa",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Read": {
+        "id": "SRC-f486f5656c0edacf",
+        "sha256": "2d4117bdae9ae33d5f31886acf106dd12c8d44070f448069e2bf178c9ef2eaca",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.SetTM": {
+        "id": "SRC-4116c0fcd2b4b27e",
+        "sha256": "c56afb63ef20a1dd9d0f70fba88f9d635868ec91d1c1109bc7f4e71e94c174e2",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Sets": {
+        "id": "SRC-8ab7583211c39947",
+        "sha256": "92fb4b39cf0a9cc685052689901d6e2facb4f1e1bb09cdb742dc0f9799ff3580",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "GraphProblems.Sized": {
+        "id": "SRC-e5d48858e7dfdc6a",
+        "sha256": "36402942b854ff362a0b9dee05cbf43690c617b6b7227f96a7889b24bde6a147",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Occ.Defs": {
+        "id": "SRC-1b4cf0ba06db696e",
+        "sha256": "bb85d07f39ce8cea7a65c595a74e9737a0a555aa940241e3602f16fc33afe7bf",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "Occ.Main": {
+        "id": "SRC-b0c8758960018bc7",
+        "sha256": "9ede3c3d0a5eff44aa9b171eae24e8817ab646e62e2d11be24429e405d2a9b93",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "PrintedOrder.AddUp": {
+        "id": "SRC-26d8e581df667284",
+        "sha256": "b6f65751302286393a343d5a7fa03799a58adf63f8a7311856dbdb68526cf52e",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "PrintedOrder.Close": {
+        "id": "SRC-94ac505c89bd6c7c",
+        "sha256": "7029250e395b394e23408b31c0c71fe3b6734702ef1dc290bef9abf3fe03dc56",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "PrintedOrder.Counting": {
+        "id": "SRC-e0b29a1f8640f785",
+        "sha256": "d93a61a8c481b165c3101a8daeb98b7dfae2531e964f25a02236b6d638609213",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "PrintedOrder.Deciding": {
+        "id": "SRC-8d535446bed46e87",
+        "sha256": "bfa735ca422571f0455a3bd73f29bc677049eea6bcf5067369c737d22950c14a",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "PrintedOrder.Defs": {
+        "id": "SRC-250410142d2c1b87",
+        "sha256": "9b34987e51efb5f67165e6e1ff3d313fd94f9ec536d8b65827fe80184d3c4569",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Ask": {
+        "id": "SRC-4c9e0d97b3b496a3",
+        "sha256": "4d81e813b7fdd6759bf89515b2f0756a1bc7c8fe541c6d34428e6666980a9ae3",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Cert": {
+        "id": "SRC-0c2a906147a717c7",
+        "sha256": "3686c58afec94d687df08e39766200521ba7df146c17f10075d8c2176a153a3f",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Coloring": {
+        "id": "SRC-a8ef60cdcc581b70",
+        "sha256": "f4bc371fa4d73e76a928492268310690b3ae11ed60d510468f9f0a5cad58f868",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Defs": {
+        "id": "SRC-ab32f751c4ec1f23",
+        "sha256": "e48e4f9200a7d6e7466a8163221de069cfa7553eabd4c0a497e9a89023945878",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Dominating": {
+        "id": "SRC-2622ecb29494e995",
+        "sha256": "5508f3e63bb2ba584abceaa536c35ebb705f00e6405d9011a796a606f98451e1",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Host": {
+        "id": "SRC-69630042a8a9dc1b",
+        "sha256": "9256fc4e4e62ca127e64adf6a1351029a8625c939c6b8a799e735a925575f1ff",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Main": {
+        "id": "SRC-330af3bb35fcb59b",
+        "sha256": "ba3b66a02fda1ff17832a60dc68e693a15c41db60f3fda409f1c680a9ac6f941",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Sets": {
+        "id": "SRC-ddb51329347d5fe6",
+        "sha256": "55eb1d0985cfd4cb1e8a8ad7abaef1715c994fb2403ff078e776bdb6735ceaf1",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "Sat3Graph.Split": {
+        "id": "SRC-ec8d6260dc591c6a",
+        "sha256": "f7e460fa98afae8595946167f68b331d8bb42e2d9de5a3d041bacaf4a7f801a3",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "SizeCircuit.Addition": {
+        "id": "SRC-3bc0f4e9622fbe09",
+        "sha256": "66f7be9535ec3792b582c5dbb3522bd762856c4990fdddb698cb73c5df137a96",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Cert": {
+        "id": "SRC-fb78bdb7b50047bf",
+        "sha256": "f46413ae172a48abd08e1047780c88cc4a86f9694169d66b1503da1943696d23",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Circuit": {
+        "id": "SRC-f68b902446ba66ec",
+        "sha256": "ec380cfb576c8b352379112b0a39340d3d4ba599d89e7b5851ae748de78491f0",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.CircuitDefs": {
+        "id": "SRC-161220ad8fdb5ac5",
+        "sha256": "3a8e732f259e00c965a2bd397c162ee09485558831eee0fbf72ab374bf6d8108",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Compare": {
+        "id": "SRC-3f9f9831e19f00cf",
+        "sha256": "6564502f4e3acab792c46fe44e3bf64328d4053cf597609e3d30a9ebedf07cdd",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Defs": {
+        "id": "SRC-774224cbbdfe7046",
+        "sha256": "3aafc6d19df173a129954ba679eaf2703d74f9141a96461c79523d95ef9cc4a9",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Gamma": {
+        "id": "SRC-296bbe0e49b845d9",
+        "sha256": "de10c38608fc7ab90668fd45eea1d017992f200837f2d5a2f1d9ddafbaa14afc",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.General": {
+        "id": "SRC-8e929d8a47c0dcd5",
+        "sha256": "317e53f99e8b569542ae2e9a7b255dae07969bbfe71c9b1c245af2a8b5ab7fb7",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Main": {
+        "id": "SRC-c9f0b9afba06d7d9",
+        "sha256": "12a8df014472b12647337fc43fe634e62e0e1f6ef7254f0414b91ede69c7778f",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.Sized": {
+        "id": "SRC-5d0bed981e659fae",
+        "sha256": "2dda7f5ea3eb905d26917869813845d34369f592f4fb47124ff07007b029534b",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SizeCircuit.SizedCert": {
+        "id": "SRC-6a93d5f7f311d4df",
+        "sha256": "135b49189f2aecd80ec221893f5e5743a84224411868619c9cd8e89a1d85faa8",
+        "first_review_note": "derivations/weight_profiles.md"
+      },
+      "SplitCount.Cert": {
+        "id": "SRC-aca3718df926f2e0",
+        "sha256": "fdf878faa15e936538c945b4a0f2f51a3aab434c6a288f900ff5f4b768f3b1e8",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Defs": {
+        "id": "SRC-ebbc9945d4c3eb9d",
+        "sha256": "6cfb15d5c120b7c2f7198ff12a7719f618cc4cce23fd9a19d4bd0a09acd2e7b9",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Disjoint": {
+        "id": "SRC-9f35e10b9dc9d4f1",
+        "sha256": "1f1afc72c036de00b2b216535691bd7eec51f6eb338bcbb5b089cd275335834e",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Host": {
+        "id": "SRC-9904fbfde66cf51d",
+        "sha256": "ae64666129076e9102efc08be7b79200f18d39c7838dabeac3fae1b9de9f03c1",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Leaf": {
+        "id": "SRC-90cbaae39815c633",
+        "sha256": "f850856c2292c92d25b000166f4ae6b1930299d821adff4397a56d6f7299db69",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Main": {
+        "id": "SRC-eab7e66bf3261988",
+        "sha256": "ded8ec538b5f77421226d73a7aeaa104ef1ad4b69584bffde1b1c0d85f1a341a",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Sizes": {
+        "id": "SRC-0c1601977aec2e32",
+        "sha256": "128b8557d749dd66cd25e64941d632e596f16fdbcc35dec86e6ec8769f21644e",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.StepOne": {
+        "id": "SRC-a44564ad3db83c1d",
+        "sha256": "d4955f6a5ef13d46856d2b1cb3634864c5c410ff95c25ab4f6e6cb9e21b57e4a",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Suffices": {
+        "id": "SRC-08991d9971549875",
+        "sha256": "03d5316b4b21152124dbd3cd38b75a1647b515d53de5719c604d828100e89966",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Tree": {
+        "id": "SRC-dea3663cd68a5ea6",
+        "sha256": "21a37931002a6ab9f37c8cefa0d877bd19ed01baca02da45a4f3cf4a55bf75aa",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitCount.Width": {
+        "id": "SRC-ec355734f80de878",
+        "sha256": "82d1cd34fceb097ed1027229c49e4df8c7a5c7b90adf196bd21044a952fc8173",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "SplitSat.Cert": {
+        "id": "SRC-962341119c38b68b",
+        "sha256": "2315780e386f557794788d8c430c758ebbba8abac666e96262c7f5fb01cbf329",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Defs": {
+        "id": "SRC-a97dd72af7564a94",
+        "sha256": "5afcd737ce88e347cfb42e09e788ca8b4ecedfff67ec51e89b3a084be99a5a76",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Leaf": {
+        "id": "SRC-f2db1a44e73f6c12",
+        "sha256": "546ed15c631eae76b9841ad12ca6405196fef8574a3fc492c39f629a5f52ac84",
+        "first_review_note": "derivations/width_weights.md"
+      },
+      "SplitSat.Main": {
+        "id": "SRC-7d21b1df67fa7362",
+        "sha256": "e94b8aab144441b9721f9f6eb90ed655f3b03851bfabbf45b0703aa06f5ae4f6",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Procedure": {
+        "id": "SRC-642682312983d629",
+        "sha256": "6fc58b50762cc34b09de6475945e8d1af835e07169965c33e61eeda33141864d",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Reader": {
+        "id": "SRC-6d4631e7e2b43e37",
+        "sha256": "2325099610358a1ec2701afbb72b2f827b5b38dd57a8a3a804e8a44a40a9a86b",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Simulate": {
+        "id": "SRC-842247249f2a690b",
+        "sha256": "0a5c21310a1a7e923b8a36cd0159e5f5f049bbda7880975589c4514be17ddd2d",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Sizes": {
+        "id": "SRC-3017045f20d9df60",
+        "sha256": "c1630589b2c1a04c3d9ca1b06c763d9725debe34abd5abc1197e29655480f202",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "SplitSat.Walk": {
+        "id": "SRC-18c3268c84b7e8ec",
+        "sha256": "4e7f656eaa7da9ba6153f9ad8a5dcc7570e76ff0293a282fba067550f9e19c4a",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "ThmCount.Defs": {
+        "id": "SRC-9a13380d5e31f349",
+        "sha256": "b364236ebb8942835cdd754263c178fac33d5c206ffde3a7d24e8d41afc2f8ae",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "ThmCount.FrontEnd": {
+        "id": "SRC-72b799e0680a97e8",
+        "sha256": "77fe78aab5d1cbc3d78a5a5386168e7472486a2ed1f616b4ef05912360cc9d73",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "ThmCount.MEps": {
+        "id": "SRC-c0b0a99c6c325772",
+        "sha256": "077ccb4796a05ff6e844576f87d56296065765a6ba3285356d0cb09d670e5198",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "ThmCount.Main": {
+        "id": "SRC-df0503997c166b3e",
+        "sha256": "8588b8f30eea99daeda7f0389766cd2ae0f25f5e19d56aadafa96278ee47b15d",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "ThmCount.Rates": {
+        "id": "SRC-e5dbc9949b8ec72a",
+        "sha256": "6b13ff63b09335bbd11686ee2f438b605c6e37e7b7cc11b57d8f263621e2606d",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "ThmCount.Remark": {
+        "id": "SRC-f28d3af2aea2b0e2",
+        "sha256": "1594fcf321e54a1903507ffcc26544116f18fa8f14a93f79e1a788e4443d62ee",
+        "first_review_note": "derivations/counted_k_sat.md"
+      },
+      "WidthK.Decode": {
+        "id": "SRC-c5ab4d86bc8d3d3e",
+        "sha256": "fc72bc9033c6dac2d10d367fbf872a66bfa0f08cbe53a5e4bd1527cb6e4422dc",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "WidthK.Poly.Decode": {
+        "id": "SRC-42858ac446a878b7",
+        "sha256": "28b41ac4f23927d7992d883925389ce610d842b12acf2840771264860581d829",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "WidthK.Top.EndLemmas": {
+        "id": "SRC-3d0360b52e354f6e",
+        "sha256": "1598743eb646e5b8c50aceecc51388e80378ee1378282f9ad16c4e8b59eefb54",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "WidthK.Top.Poly": {
+        "id": "SRC-3b1681f36dd01a05",
+        "sha256": "14943d8fc8f367eec5a22dd9c4be6273d4684502f42fdf97a864b11f0b1ae05b",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      },
+      "WidthK.Top.Sat": {
+        "id": "SRC-a1b942f96fdaab1c",
+        "sha256": "08b83cb29acad0c8d30f5fe5192ca60820de847b7c8710ce50cfba0cf8472c8b",
+        "first_review_note": "derivations/leaf_multiplicity.md"
+      }
+    },
+    "entry_point_paths": {
+      "Solution": {
+        "CircuitLowerBound.Defs": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.CodingExists",
+          "Wrap.Coding",
+          "CircuitLowerBound.Tab.Frame",
+          "CircuitLowerBound.Tab.Spec",
+          "CircuitLowerBound.Interfaces",
+          "CircuitLowerBound.Defs"
+        ],
+        "CircuitLowerBound.Interfaces": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.CodingExists",
+          "Wrap.Coding",
+          "CircuitLowerBound.Tab.Frame",
+          "CircuitLowerBound.Tab.Spec",
+          "CircuitLowerBound.Interfaces"
+        ],
+        "CircuitLowerBound.Tab.Frame": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.CodingExists",
+          "Wrap.Coding",
+          "CircuitLowerBound.Tab.Frame"
+        ],
+        "CircuitLowerBound.Tab.Sound": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.CodingExists",
+          "CircuitLowerBound.Tab.Sound"
+        ],
+        "CircuitLowerBound.Tab.Spec": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.CodingExists",
+          "Wrap.Coding",
+          "CircuitLowerBound.Tab.Frame",
+          "CircuitLowerBound.Tab.Spec"
+        ],
+        "CountKSat.Defs": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.Sim",
+          "CountKSat.Host",
+          "CountKSat.Interfaces",
+          "CountKSat.Defs"
+        ],
+        "CountKSat.Host": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.Sim",
+          "CountKSat.Host"
+        ],
+        "CountKSat.InOut": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Arith",
+          "ClauseBound.Alg.End",
+          "CountKSat.InOut"
+        ],
+        "CountKSat.Interfaces": [
+          "Solution",
+          "Wrap.Main",
+          "Wrap.Sim",
+          "CountKSat.Host",
+          "CountKSat.Interfaces"
+        ],
+        "CountKSat.Poly": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.Exhaust",
+          "CountKSat.Poly"
+        ],
+        "CountKSat.ProgC": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Tree",
+          "CountKSat.ProgC"
+        ],
+        "CountKSat.StepCount": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Tree",
+          "CountKSat.StepCount"
+        ],
+        "CountKSat.Top.Count": [
+          "Solution",
+          "CountedRoute.Main",
+          "MainRoute.GeneralMain",
+          "MainRoute.GeneralInM",
+          "ClauseBound.Alg.TopVal",
+          "CountKSat.Top.Count"
+        ],
+        "CountKSat.Value": [
+          "Solution",
+          "CountedRoute.Main",
+          "MainRoute.GeneralMain",
+          "MainRoute.GeneralInM",
+          "GeneralPieces.Top.CaseI",
+          "CountKSat.Value"
+        ],
+        "CountKSat.Walk": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Tree",
+          "CountKSat.Walk"
+        ],
+        "CountKSatRate.Brute": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Brute"
+        ],
+        "CountKSatRate.Cert": [
+          "Solution",
+          "NamesInOrder.Main",
+          "PairsToBound.Main",
+          "PairsToBound.Exhaust",
+          "CountKSatRate.Cert"
+        ],
+        "CountKSatRate.Defs": [
+          "Solution",
+          "Wrap.Main",
+          "VariableBound.Paper.MainTheorem",
+          "CountKSatRate.Pad",
+          "CountKSatRate.Interfaces",
+          "CountKSatRate.Defs"
+        ],
+        "CountKSatRate.Interfaces": [
+          "Solution",
+          "Wrap.Main",
+          "VariableBound.Paper.MainTheorem",
+          "CountKSatRate.Pad",
+          "CountKSatRate.Interfaces"
+        ],
+        "CountKSatRate.Leaf": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "ClauseBound.ParityChecks.TopOL",
+          "CountKSatRate.Leaf"
+        ],
+        "CountKSatRate.Pad": [
+          "Solution",
+          "Wrap.Main",
+          "VariableBound.Paper.MainTheorem",
+          "CountKSatRate.Pad"
+        ],
+        "CountKSatRate.Stack": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Stack"
+        ],
+        "CountKSatRate.Top": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "ClauseBound.TopN.Walk",
+          "CountKSatRate.Top"
+        ],
+        "CountKSatRate.Tree": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Tree"
+        ],
+        "CountKSatRate.Walk": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Chain",
+          "GeneralPieces.ThmRunningTime",
+          "CountKSatRate.Walk"
+        ],
+        "WidthK.Decode": [
+          "Solution",
+          "CountedRoute.Main",
+          "MainRoute.GeneralMain",
+          "MinOfBounds.Rename",
+          "WidthK.Decode"
+        ],
+        "WidthK.Poly.Decode": [
+          "Solution",
+          "NamesInOrder.Main",
+          "NamesInOrder.Arith",
+          "ClauseBound.Alg.End",
+          "CountKSat.InOut",
+          "WidthK.Poly.Decode"
+        ],
+        "WidthK.Top.Sat": [
+          "Solution",
+          "CountedRoute.Main",
+          "MainRoute.GeneralMain",
+          "MainRoute.GeneralInM",
+          "ClauseBound.Alg.TopVal",
+          "CountKSat.Top.Count",
+          "WidthK.Top.Sat"
+        ]
+      },
+      "SplitSat.Main": {
+        "CircuitLowerBound.Alg.Machine": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine"
+        ],
+        "CircuitLowerBound.Alg.Parse": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse"
+        ],
+        "CircuitLowerBound.Defs": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse",
+          "CircuitLowerBound.InterfacesPolyT",
+          "CircuitLowerBound.Interfaces",
+          "CircuitLowerBound.Defs"
+        ],
+        "CircuitLowerBound.Interfaces": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse",
+          "CircuitLowerBound.InterfacesPolyT",
+          "CircuitLowerBound.Interfaces"
+        ],
+        "CircuitLowerBound.InterfacesPolyT": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse",
+          "CircuitLowerBound.InterfacesPolyT"
+        ],
+        "CountKSat.Defs": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "CountKSat.Interfaces",
+          "CountKSat.Defs"
+        ],
+        "CountKSat.Host": [
+          "SplitSat.Main",
+          "SplitSat.Simulate",
+          "CountKSat.Host"
+        ],
+        "CountKSat.InOut": [
+          "SplitSat.Main",
+          "SplitSat.Cert",
+          "CountKSat.InOut"
+        ],
+        "CountKSat.Interfaces": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "CountKSat.Interfaces"
+        ],
+        "CountKSat.Poly": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine",
+          "CountKSat.Poly"
+        ],
+        "CountKSat.ProgC": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine",
+          "CountKSat.ProgC"
+        ],
+        "CountKSat.StepCount": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine",
+          "CountKSat.StepCount"
+        ],
+        "CountKSat.Top.Count": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine",
+          "CountKSat.Top.Count"
+        ],
+        "CountKSat.Value": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine",
+          "CountKSat.Value"
+        ],
+        "CountKSat.Walk": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine",
+          "CountKSat.Walk"
+        ],
+        "CountKSatRate.Defs": [
+          "SplitSat.Main",
+          "SparsificationLemma.TreeWalk.Walk",
+          "SparsificationLemma.Gen",
+          "CountKSatRate.Tree",
+          "CountKSatRate.Interfaces",
+          "CountKSatRate.Defs"
+        ],
+        "CountKSatRate.Interfaces": [
+          "SplitSat.Main",
+          "SparsificationLemma.TreeWalk.Walk",
+          "SparsificationLemma.Gen",
+          "CountKSatRate.Tree",
+          "CountKSatRate.Interfaces"
+        ],
+        "CountKSatRate.Leaf": [
+          "SplitSat.Main",
+          "SparsificationLemma.TreeWalk.Walk",
+          "SparsificationLemma.Gen",
+          "CountKSatRate.Leaf"
+        ],
+        "CountKSatRate.Tree": [
+          "SplitSat.Main",
+          "SparsificationLemma.TreeWalk.Walk",
+          "SparsificationLemma.Gen",
+          "CountKSatRate.Tree"
+        ],
+        "GraphProblems.Cert": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized",
+          "GraphProblems.Cert"
+        ],
+        "GraphProblems.ColorTM": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.ColorTM"
+        ],
+        "GraphProblems.Defs": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized",
+          "GraphProblems.Interfaces",
+          "GraphProblems.Defs"
+        ],
+        "GraphProblems.Engine": [
+          "SplitSat.Main",
+          "SplitSat.Procedure",
+          "GraphProblems.Engine"
+        ],
+        "GraphProblems.Host": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.ColorTM",
+          "GraphProblems.Host"
+        ],
+        "GraphProblems.Interfaces": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized",
+          "GraphProblems.Interfaces"
+        ],
+        "GraphProblems.SetTM": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.ColorTM",
+          "GraphProblems.SetTM"
+        ],
+        "GraphProblems.Sized": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized"
+        ],
+        "SplitSat.Cert": [
+          "SplitSat.Main",
+          "SplitSat.Cert"
+        ],
+        "SplitSat.Defs": [
+          "SplitSat.Main",
+          "SplitSat.Defs"
+        ],
+        "SplitSat.Leaf": [
+          "SplitSat.Main",
+          "SplitSat.Reader",
+          "SplitSat.Leaf"
+        ],
+        "SplitSat.Main": [
+          "SplitSat.Main"
+        ],
+        "SplitSat.Procedure": [
+          "SplitSat.Main",
+          "SplitSat.Procedure"
+        ],
+        "SplitSat.Reader": [
+          "SplitSat.Main",
+          "SplitSat.Reader"
+        ],
+        "SplitSat.Simulate": [
+          "SplitSat.Main",
+          "SplitSat.Simulate"
+        ],
+        "SplitSat.Sizes": [
+          "SplitSat.Main",
+          "SplitSat.Reader",
+          "SplitSat.Walk",
+          "SplitSat.Sizes"
+        ],
+        "SplitSat.Walk": [
+          "SplitSat.Main",
+          "SplitSat.Reader",
+          "SplitSat.Walk"
+        ],
+        "WidthK.Decode": [
+          "SplitSat.Main",
+          "SplitSat.Simulate",
+          "WidthK.Decode"
+        ],
+        "WidthK.Poly.Decode": [
+          "SplitSat.Main",
+          "ThreeSatPrinted.ThmEveryDelta",
+          "WidthK.Poly.Decode"
+        ],
+        "WidthK.Top.EndLemmas": [
+          "SplitSat.Main",
+          "WidthK.Top.EndLemmas"
+        ],
+        "WidthK.Top.Poly": [
+          "SplitSat.Main",
+          "SplitSat.Cert",
+          "WidthK.Top.Poly"
+        ],
+        "WidthK.Top.Sat": [
+          "SplitSat.Main",
+          "SplitSat.Defs",
+          "WidthK.Top.Sat"
+        ]
+      },
+      "FromPrinted.Count": {
+        "CircuitLowerBound.Alg.Machine": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine"
+        ],
+        "CircuitLowerBound.Alg.Parse": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse"
+        ],
+        "CircuitLowerBound.Defs": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse",
+          "CircuitLowerBound.InterfacesPolyT",
+          "CircuitLowerBound.Interfaces",
+          "CircuitLowerBound.Defs"
+        ],
+        "CircuitLowerBound.Interfaces": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse",
+          "CircuitLowerBound.InterfacesPolyT",
+          "CircuitLowerBound.Interfaces"
+        ],
+        "CircuitLowerBound.InterfacesPolyT": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse",
+          "CircuitLowerBound.InterfacesPolyT"
+        ],
+        "CountKSat.Defs": [
+          "FromPrinted.Count",
+          "CountKSat.Host",
+          "CountKSat.Interfaces",
+          "CountKSat.Defs"
+        ],
+        "CountKSat.EndLemmas": [
+          "FromPrinted.Count",
+          "CountKSat.EndLemmas"
+        ],
+        "CountKSat.Host": [
+          "FromPrinted.Count",
+          "CountKSat.Host"
+        ],
+        "CountKSat.InOut": [
+          "FromPrinted.Count",
+          "CountKSat.InOut"
+        ],
+        "CountKSat.Interfaces": [
+          "FromPrinted.Count",
+          "CountKSat.Host",
+          "CountKSat.Interfaces"
+        ],
+        "CountKSat.Poly": [
+          "FromPrinted.Count",
+          "CountKSat.Poly"
+        ],
+        "CountKSat.ProgC": [
+          "FromPrinted.Count",
+          "SplitCount.Tree",
+          "CountKSat.ProgC"
+        ],
+        "CountKSat.StepCount": [
+          "FromPrinted.Count",
+          "SplitCount.Tree",
+          "CountKSat.StepCount"
+        ],
+        "CountKSat.Top.Count": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine",
+          "CountKSat.Top.Count"
+        ],
+        "CountKSat.Value": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine",
+          "CountKSat.Value"
+        ],
+        "CountKSat.Walk": [
+          "FromPrinted.Count",
+          "SplitCount.Tree",
+          "CountKSat.Walk"
+        ],
+        "CountKSatRate.Cert": [
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "CountKSatRate.Cert"
+        ],
+        "CountKSatRate.Defs": [
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "CountKSatRate.Cert",
+          "CountKSatRate.Interfaces",
+          "CountKSatRate.Defs"
+        ],
+        "CountKSatRate.Interfaces": [
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "CountKSatRate.Cert",
+          "CountKSatRate.Interfaces"
+        ],
+        "CountKSatRate.Leaf": [
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "SparsificationLemma.One",
+          "CountKSatRate.Leaf"
+        ],
+        "CountKSatRate.Pad": [
+          "FromPrinted.Count",
+          "Printed.End",
+          "Exits.End",
+          "Enumerate.Named",
+          "SparsificationLemma.Mach.Main",
+          "CountKSatRate.Pad"
+        ],
+        "CountKSatRate.Tree": [
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "SparsificationLemma.Gen",
+          "CountKSatRate.Tree"
+        ],
+        "FromPrinted.Count": [
+          "FromPrinted.Count"
+        ],
+        "FromPrinted.CountDefs": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs"
+        ],
+        "GraphProblems.Cert": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized",
+          "GraphProblems.Cert"
+        ],
+        "GraphProblems.ColorTM": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.ColorTM"
+        ],
+        "GraphProblems.Defs": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized",
+          "GraphProblems.Interfaces",
+          "GraphProblems.Defs"
+        ],
+        "GraphProblems.Engine": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine"
+        ],
+        "GraphProblems.Host": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.ColorTM",
+          "GraphProblems.Host"
+        ],
+        "GraphProblems.Interfaces": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized",
+          "GraphProblems.Interfaces"
+        ],
+        "GraphProblems.SetTM": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.ColorTM",
+          "GraphProblems.SetTM"
+        ],
+        "GraphProblems.Sized": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Eight.ViaGrouping.CorDefs2",
+          "Eight.Cor.Defs",
+          "GraphProblems.Sized"
+        ],
+        "Occ.Defs": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs",
+          "Occ.Defs"
+        ],
+        "Occ.Main": [
+          "FromPrinted.Count",
+          "SplitCount.StepOne",
+          "Occ.Main"
+        ],
+        "SplitCount.Cert": [
+          "FromPrinted.Count",
+          "SplitCount.Cert"
+        ],
+        "SplitCount.Defs": [
+          "FromPrinted.Count",
+          "FromPrinted.CountDefs",
+          "SplitCount.Defs"
+        ],
+        "SplitCount.Host": [
+          "FromPrinted.Count",
+          "SplitCount.Host"
+        ],
+        "SplitCount.Leaf": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "SplitCount.Leaf"
+        ],
+        "SplitCount.Main": [
+          "FromPrinted.Count",
+          "SplitCount.Main"
+        ],
+        "SplitCount.Sizes": [
+          "FromPrinted.Count",
+          "SplitCount.StepOne",
+          "SplitCount.Sizes"
+        ],
+        "SplitCount.StepOne": [
+          "FromPrinted.Count",
+          "SplitCount.StepOne"
+        ],
+        "SplitCount.Suffices": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices"
+        ],
+        "SplitCount.Tree": [
+          "FromPrinted.Count",
+          "SplitCount.Tree"
+        ],
+        "SplitCount.Width": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "SplitCount.Leaf",
+          "SplitCount.Width"
+        ],
+        "WidthK.Decode": [
+          "FromPrinted.Count",
+          "WidthK.Decode"
+        ],
+        "WidthK.Poly.Decode": [
+          "FromPrinted.Count",
+          "CountKSat.InOut",
+          "WidthK.Poly.Decode"
+        ],
+        "WidthK.Top.Sat": [
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine",
+          "CountKSat.Top.Count",
+          "WidthK.Top.Sat"
+        ]
+      },
+      "FromPrinted.Circuits": {
+        "CircuitLowerBound.Alg.Machine": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "CircuitLowerBound.Alg.Machine"
+        ],
+        "CircuitLowerBound.Alg.Parse": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "CircuitLowerBound.Alg.Machine",
+          "CircuitLowerBound.Alg.Parse"
+        ],
+        "CircuitLowerBound.Alg.Time": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Alg.Time"
+        ],
+        "CircuitLowerBound.Cert.Sched": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Cert.TabF",
+          "CircuitLowerBound.Cert.Sched"
+        ],
+        "CircuitLowerBound.Cert.TabF": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Cert.TabF"
+        ],
+        "CircuitLowerBound.Circ.Blocks": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "SizeCircuit.CircuitDefs",
+          "CircuitLowerBound.Circ.Blocks"
+        ],
+        "CircuitLowerBound.Circ.Clause": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Circ.Clause"
+        ],
+        "CircuitLowerBound.Circ.Form": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Circ.Form"
+        ],
+        "CircuitLowerBound.Circ.Norm": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Circ.Norm"
+        ],
+        "CircuitLowerBound.Closed": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed"
+        ],
+        "CircuitLowerBound.Defs": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Main",
+          "CircuitLowerBound.Interfaces",
+          "CircuitLowerBound.Defs"
+        ],
+        "CircuitLowerBound.ENP.Restart": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.ENP.Restart"
+        ],
+        "CircuitLowerBound.ENP.Round": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.ENP.Restart",
+          "CircuitLowerBound.ENP.Round"
+        ],
+        "CircuitLowerBound.Inf": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Inf"
+        ],
+        "CircuitLowerBound.Interfaces": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Main",
+          "CircuitLowerBound.Interfaces"
+        ],
+        "CircuitLowerBound.InterfacesPolyT": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "SizeCircuit.CircuitDefs",
+          "SizeCircuit.Defs",
+          "CircuitLowerBound.InterfacesPolyT"
+        ],
+        "CircuitLowerBound.Main": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Main"
+        ],
+        "CircuitLowerBound.Oracle.Machine": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Oracle.Restart",
+          "CircuitLowerBound.Oracle.Runs",
+          "CircuitLowerBound.Oracle.Machine"
+        ],
+        "CircuitLowerBound.Oracle.Restart": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Oracle.Restart"
+        ],
+        "CircuitLowerBound.Oracle.Runs": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Oracle.Restart",
+          "CircuitLowerBound.Oracle.Runs"
+        ],
+        "CircuitLowerBound.Small": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Small"
+        ],
+        "CircuitLowerBound.Tab.Complete": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Complete"
+        ],
+        "CircuitLowerBound.Tab.Frame": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Table",
+          "CircuitLowerBound.Tab.Frame"
+        ],
+        "CircuitLowerBound.Tab.Glue": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Glue"
+        ],
+        "CircuitLowerBound.Tab.Pack": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Pack"
+        ],
+        "CircuitLowerBound.Tab.Sound": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Complete",
+          "CircuitLowerBound.Tab.Sound"
+        ],
+        "CircuitLowerBound.Tab.Spec": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Pack",
+          "CircuitLowerBound.Tab.Spec"
+        ],
+        "CircuitLowerBound.Tab.Table": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.Tab.Table"
+        ],
+        "Complement.Defs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "Complement.Defs"
+        ],
+        "Complement.Readers": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "Complement.Readers"
+        ],
+        "Complement.Sets": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "Complement.Readers",
+          "Complement.Sets"
+        ],
+        "Consequences.Defs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs"
+        ],
+        "Consequences.Dom": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Dom",
+          "Consequences.Dom"
+        ],
+        "Consequences.Main": [
+          "FromPrinted.Circuits",
+          "Consequences.Main"
+        ],
+        "Consequences.Sets": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "Consequences.Sets"
+        ],
+        "CountKSat.Defs": [
+          "FromPrinted.Circuits",
+          "GraphProblems.Host",
+          "CountKSat.Interfaces",
+          "CountKSat.Defs"
+        ],
+        "CountKSat.EndLemmas": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "CountKSat.EndLemmas"
+        ],
+        "CountKSat.Host": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "CountKSat.Host"
+        ],
+        "CountKSat.InOut": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "CountKSat.InOut"
+        ],
+        "CountKSat.Interfaces": [
+          "FromPrinted.Circuits",
+          "GraphProblems.Host",
+          "CountKSat.Interfaces"
+        ],
+        "CountKSat.Poly": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "CountKSat.Poly"
+        ],
+        "CountKSat.ProgC": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Tree",
+          "CountKSat.ProgC"
+        ],
+        "CountKSat.StepCount": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Tree",
+          "CountKSat.StepCount"
+        ],
+        "CountKSat.Top.Count": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine",
+          "CountKSat.Top.Count"
+        ],
+        "CountKSat.Value": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine",
+          "CountKSat.Value"
+        ],
+        "CountKSat.Walk": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Dom",
+          "CountKSat.Walk"
+        ],
+        "CountKSatRate.Cert": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "CountKSatRate.Cert"
+        ],
+        "CountKSatRate.Defs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "CountKSatRate.Cert",
+          "CountKSatRate.Interfaces",
+          "CountKSatRate.Defs"
+        ],
+        "CountKSatRate.Interfaces": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "CountKSatRate.Cert",
+          "CountKSatRate.Interfaces"
+        ],
+        "CountKSatRate.Leaf": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "SparsificationLemma.One",
+          "CountKSatRate.Leaf"
+        ],
+        "CountKSatRate.Pad": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorENP",
+          "Eight.Cor.ENP",
+          "CircuitLowerBound.Closed",
+          "CircuitLowerBound.ENP.Restart",
+          "CountKSatRate.Pad"
+        ],
+        "CountKSatRate.Tree": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "Printed.End",
+          "Enumerate.Enumeration",
+          "SparsificationLemma.Gen",
+          "CountKSatRate.Tree"
+        ],
+        "FromPrinted.Circuits": [
+          "FromPrinted.Circuits"
+        ],
+        "FromPrinted.Count": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count"
+        ],
+        "FromPrinted.CountDefs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "FromPrinted.CountDefs"
+        ],
+        "FromPrinted.Dom": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Dom"
+        ],
+        "FromPrinted.GraphDefs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs"
+        ],
+        "FromPrinted.Sets": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets"
+        ],
+        "GraphProblems.Blocks": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "GraphProblems.Blocks"
+        ],
+        "GraphProblems.Cert": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "GraphProblems.Cert"
+        ],
+        "GraphProblems.Color": [
+          "FromPrinted.Circuits",
+          "GraphProblems.Color"
+        ],
+        "GraphProblems.ColorTM": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "Eight.Cor.Graph",
+          "GraphProblems.ColorTM"
+        ],
+        "GraphProblems.Defs": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "GraphProblems.Interfaces",
+          "GraphProblems.Defs"
+        ],
+        "GraphProblems.DomTree": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Dom",
+          "GraphProblems.DomTree"
+        ],
+        "GraphProblems.Engine": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "GraphProblems.Engine"
+        ],
+        "GraphProblems.Host": [
+          "FromPrinted.Circuits",
+          "GraphProblems.Host"
+        ],
+        "GraphProblems.Interfaces": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "GraphProblems.Interfaces"
+        ],
+        "GraphProblems.Read": [
+          "FromPrinted.Circuits",
+          "GraphProblems.Read"
+        ],
+        "GraphProblems.SetTM": [
+          "FromPrinted.Circuits",
+          "GraphProblems.SetTM"
+        ],
+        "GraphProblems.Sets": [
+          "FromPrinted.Circuits",
+          "GraphProblems.Sets"
+        ],
+        "GraphProblems.Sized": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "Eight.Cor.Graph",
+          "GraphProblems.Sized"
+        ],
+        "Occ.Defs": [
+          "FromPrinted.Circuits",
+          "SplitCount.Sizes",
+          "SplitCount.Defs",
+          "Occ.Defs"
+        ],
+        "Occ.Main": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.StepOne",
+          "Occ.Main"
+        ],
+        "Sat3Graph.Defs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "Sat3Graph.Defs"
+        ],
+        "SizeCircuit.Addition": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Circuit",
+          "SizeCircuit.Addition"
+        ],
+        "SizeCircuit.Cert": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Cert"
+        ],
+        "SizeCircuit.Circuit": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Circuit"
+        ],
+        "SizeCircuit.CircuitDefs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "SizeCircuit.CircuitDefs"
+        ],
+        "SizeCircuit.Compare": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Circuit",
+          "SizeCircuit.Compare"
+        ],
+        "SizeCircuit.Defs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "SizeCircuit.CircuitDefs",
+          "SizeCircuit.Defs"
+        ],
+        "SizeCircuit.Gamma": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Sized",
+          "SizeCircuit.Gamma"
+        ],
+        "SizeCircuit.General": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Circuit",
+          "SizeCircuit.General"
+        ],
+        "SizeCircuit.Main": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main"
+        ],
+        "SizeCircuit.Sized": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.Sized"
+        ],
+        "SizeCircuit.SizedCert": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Sets",
+          "SizeCircuit.Main",
+          "SizeCircuit.SizedCert"
+        ],
+        "SplitCount.Cert": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Cert"
+        ],
+        "SplitCount.Defs": [
+          "FromPrinted.Circuits",
+          "SplitCount.Sizes",
+          "SplitCount.Defs"
+        ],
+        "SplitCount.Host": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Host"
+        ],
+        "SplitCount.Leaf": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "SplitCount.Leaf"
+        ],
+        "SplitCount.Main": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Main"
+        ],
+        "SplitCount.Sizes": [
+          "FromPrinted.Circuits",
+          "SplitCount.Sizes"
+        ],
+        "SplitCount.StepOne": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.StepOne"
+        ],
+        "SplitCount.Suffices": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Suffices"
+        ],
+        "SplitCount.Tree": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Tree"
+        ],
+        "SplitCount.Width": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "SplitCount.Suffices",
+          "SplitCount.Leaf",
+          "SplitCount.Width"
+        ],
+        "SplitSat.Defs": [
+          "FromPrinted.Circuits",
+          "FromPrinted.GraphDefs",
+          "Consequences.Defs",
+          "SplitSat.Defs"
+        ],
+        "WidthK.Decode": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "WidthK.Decode"
+        ],
+        "WidthK.Poly.Decode": [
+          "FromPrinted.Circuits",
+          "FromPrinted.Count",
+          "CountKSat.InOut",
+          "WidthK.Poly.Decode"
+        ],
+        "WidthK.Top.EndLemmas": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "Eight.Cor.Graph",
+          "WidthK.Top.EndLemmas"
+        ],
+        "WidthK.Top.Poly": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "Eight.Cor.Graph",
+          "WidthK.Top.Poly"
+        ],
+        "WidthK.Top.Sat": [
+          "FromPrinted.Circuits",
+          "Eight.ViaGrouping.CorGraph",
+          "Eight.Cor.Graph",
+          "WidthK.Top.Sat"
+        ]
+      }
+    },
+    "routes": {
+      "CMP-008": {
+        "scope": "The branch rule ignores the side list at every depth. Deciding the next branch and counting terminal assignments require different observations.",
+        "authority_effect": "None",
+        "receipt": "derivations/leaf_multiplicity.json",
+        "review_note": "derivations/leaf_multiplicity.md",
+        "source_refs": [
+          "SRC-18c3268c84b7e8ec",
+          "SRC-9f35e10b9dc9d4f1",
+          "SRC-dea3663cd68a5ea6"
+        ]
+      },
+      "CMP-009": {
+        "scope": "An erased guard can duplicate assignments. Erasing the declared input arity can lose powers of two, and width-zero clause encoding can erase an empty clause.",
+        "authority_effect": "None",
+        "receipt": "derivations/leaf_multiplicity.json",
+        "review_note": "derivations/leaf_multiplicity.md",
+        "source_refs": [
+          "SRC-9f35e10b9dc9d4f1",
+          "SRC-a44564ad3db83c1d",
+          "SRC-c5ab4d86bc8d3d3e"
+        ]
+      },
+      "CMP-013": {
+        "scope": "The cost transfer charges leaves by variable or clause count, then bounds step computation, state sizes and physical code length.",
+        "authority_effect": "None",
+        "receipt": "derivations/leaf_multiplicity.json",
+        "review_note": "derivations/leaf_multiplicity.md",
+        "source_refs": [
+          "SRC-0c1601977aec2e32",
+          "SRC-3017045f20d9df60",
+          "SRC-42858ac446a878b7",
+          "SRC-842247249f2a690b",
+          "SRC-90cbaae39815c633",
+          "SRC-9904fbfde66cf51d",
+          "SRC-c5ab4d86bc8d3d3e"
+        ]
+      },
+      "CMP-016": {
+        "scope": "The two reductions instantiate different leaf procedures, sparsification rules and time parameters, with a named finite-alphabet simulator for the final word problem.",
+        "authority_effect": "None",
+        "receipt": "derivations/leaf_multiplicity.json",
+        "review_note": "derivations/leaf_multiplicity.md",
+        "source_refs": [
+          "SRC-08991d9971549875",
+          "SRC-18c3268c84b7e8ec",
+          "SRC-642682312983d629",
+          "SRC-6d4631e7e2b43e37",
+          "SRC-7d21b1df67fa7362",
+          "SRC-90cbaae39815c633"
+        ]
+      },
+      "CMP-018": {
+        "scope": "For an exact cover, the overlap is exactly the excess in the sum of two leaf counts. Singleton tests also expose a double count that masks an omission.",
+        "authority_effect": "None",
+        "receipt": "derivations/leaf_multiplicity.json",
+        "review_note": "derivations/leaf_multiplicity.md",
+        "source_refs": [
+          "SRC-08991d9971549875",
+          "SRC-0c1601977aec2e32",
+          "SRC-9f35e10b9dc9d4f1",
+          "SRC-a44564ad3db83c1d",
+          "SRC-c5ab4d86bc8d3d3e",
+          "SRC-dea3663cd68a5ea6"
+        ]
+      },
+      "CMP-029": {
+        "scope": "The external decision and counting articles use distinct reducers, tree thresholds and output types. All 151 consequence modules have full source readings; upstream network/rate verification and the local machine transfer remain open.",
+        "authority_effect": "None",
+        "receipt": "derivations/leaf_multiplicity.json",
+        "review_note": "derivations/leaf_multiplicity.md",
+        "source_refs": [
+          "SRC-08991d9971549875",
+          "SRC-0c1601977aec2e32",
+          "SRC-18c3268c84b7e8ec",
+          "SRC-3017045f20d9df60",
+          "SRC-3b1681f36dd01a05",
+          "SRC-3d0360b52e354f6e",
+          "SRC-42858ac446a878b7",
+          "SRC-642682312983d629",
+          "SRC-6d4631e7e2b43e37",
+          "SRC-7d21b1df67fa7362",
+          "SRC-842247249f2a690b",
+          "SRC-90cbaae39815c633",
+          "SRC-962341119c38b68b",
+          "SRC-9904fbfde66cf51d",
+          "SRC-9f35e10b9dc9d4f1",
+          "SRC-a1b942f96fdaab1c",
+          "SRC-a44564ad3db83c1d",
+          "SRC-a97dd72af7564a94",
+          "SRC-aca3718df926f2e0",
+          "SRC-c5ab4d86bc8d3d3e",
+          "SRC-dea3663cd68a5ea6",
+          "SRC-eab7e66bf3261988",
+          "SRC-ebbc9945d4c3eb9d"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/leaf_multiplicity.md": "3d917c156f2430eb34aae8b9f2585ef9acf2648ab460b117b5f9bfebaee0a362",
+      "code/LeafMultiplicity.lean": "4c7505da93a36b351056323fb93c4ec3ca8259fc685b8af7189328c6a0631b92",
+      "code/leaf_multiplicity.rs": "a5ffebae720bf72ba2a07a0bc0f96dca300941c28fc0fa949c78532151f5664a",
+      "code/check_leaf_multiplicity.py": "9b419d53f258d2785e2e48deb71d36fbfb97e7064b685b1b64824a813a054450",
+      "code/check_circuit_lengths.py": "24706d59f590c42df2ebcffcd7376420803b92aaf031af23d9ac995c9451c183",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.LeafMultiplicity.overlap_identity": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.LeafMultiplicity.sum_exact_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.LeafMultiplicity.guarded_partition": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.LeafMultiplicity.singleton_tests": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.LeafMultiplicity.equal_totals_can_hide_a_missing_assignment": []
+    },
+    "rust_tests": [
+      "all_leaf_pairs_on_eight_assignments",
+      "missed_and_doubled_assignments_cancel_in_one_total",
+      "omitted_side_clause_and_unused_variable",
+      "width_zero_hides_an_empty_clause"
+    ],
+    "lean_sha256": "4c7505da93a36b351056323fb93c4ec3ca8259fc685b8af7189328c6a0631b92",
+    "rust_sha256": "a5ffebae720bf72ba2a07a0bc0f96dca300941c28fc0fa949c78532151f5664a",
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

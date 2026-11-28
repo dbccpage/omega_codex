@@ -1,0 +1,481 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "sources": {
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/1_README.md": {
+        "id": "SRC-abcfab5043a5434e",
+        "sha256": "7224602dea1c369135b6ef10241d0fa9028ce0145d82bd0cb4d2ae020126fce5"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/2_dag.json": {
+        "id": "SRC-9cacde77a00d52ce",
+        "sha256": "e706a34d595cae24e650060d63ac85b6bf57687ea74b7812ac0fca287eff434d"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/3_paper.md": {
+        "id": "SRC-c2ad14d7f2f15982",
+        "sha256": "813eec9592e9f6c58050891671ee466a30aae98f0d645853baa57a641f039aa4"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/5_dissection.md": {
+        "id": "SRC-4fd06b6cf2f0bd54",
+        "sha256": "2ee1da77cae9fe0439c159b4a065f57a72a37844e33f04841f571b90aab40456"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/5_dissection.pdf": {
+        "id": "SRC-fa2b79989235cfa9",
+        "sha256": "7d3466b419be03547239054a6ef9eb82d7c0503971115522e881628ab2484d00"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/6_review_for_the_authors.md": {
+        "id": "SRC-cba436a77cb2d6da",
+        "sha256": "afec2fb4a7a8083eacca67793b6b4fe585167804881cbe00fca347bc36be77ad"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/8_checks.py": {
+        "id": "SRC-d0792a9800f4cf08",
+        "sha256": "611701af6e00acc3986fb6846ee43801864458cd88ef21a555d4815ea8c66b1e"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/8_proofs.lean": {
+        "id": "SRC-c916b38ee36d46a4",
+        "sha256": "1fc2246248dc4576b8a8309b53575999bfc9152003196eb3ea5395cd86a91c73"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/paper_intake.yaml": {
+        "id": "SRC-ed5192f9419fe15c",
+        "sha256": "27db002777c190aedca5b84c377ca0eecbe16f9aa7f3198ef14ef05e9d63e307"
+      },
+      "experiments/product_paper_ripper/eth_2_o_n_3sat/reader_pdf_validation.json": {
+        "id": "SRC-6f397afe475dc36a",
+        "sha256": "c3ee9d79473aba6ff3b354cc07019af0059f832be95b1dc33382cfd9c7608332"
+      },
+      "experiments/anthropic_math_ideas/eth/paper.pdf": {
+        "id": "SRC-d40e542801398f99",
+        "sha256": "7af518b09342c967ea371c74b8989806684c5d02aabe5763ca08554aff5025a0"
+      },
+      "experiments/anthropic_math_ideas/eth/MainResults.lean": {
+        "id": "SRC-e913afd54ba2bfc3",
+        "sha256": "47f78a9550d95b37d8718dd1ee16ae824da893a5e17c319f737e6d0a5ed24944"
+      },
+      "experiments/anthropic_math_ideas/eth/README.md": {
+        "id": "SRC-8ae7ccdc25e9737b",
+        "sha256": "844e0dd78593f728e6a6a1f52b7b3d1e162020c1746ac1f4b3c4e5f2ff7f494e"
+      },
+      "experiments/anthropic_math_ideas/eth/proof/PaperIndex.lean": {
+        "id": "SRC-784bad846b6c5d4f",
+        "sha256": "22f1b39f4c334535e4cbd06d8516e39dd4d162e74ef7c2dd543e7d8746eb85e8"
+      },
+      "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md": {
+        "id": "SRC-2f5f7cf7e6f67eaf",
+        "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68"
+      }
+    },
+    "local_sha256": {
+      "derivations/boundary_counts.md": "d35956cf90a90d162d1f892e261f4047039b2125c20c8db562c983e0db9c608b",
+      "code/BoundaryCounts.lean": "01231309f94cab2383212c245b2570c6b0971e99105eb2e8031d43efee9d24f9",
+      "code/boundary_counts.rs": "9ec85f70d0ea461de94fc630ea78805375d9c121406d909f931fae0dcd8f2c80",
+      "code/check_boundary_counts.py": "b91c1004c8e3beaa16fa58816a5be75a2d85e4b145915930692e4d25fe66c12e",
+      "code/check_gate_cost.py": "2f185bbb5bc1392a1c40b59c547da1a8713e0e3206e80976beac898f8c4b6db0",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "native": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_axioms": {
+      "ComputationReview.BoundaryCounts.pin_reads_entry": [
+        "propext"
+      ],
+      "ComputationReview.BoundaryCounts.all_continuations": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.BoundaryCounts.same_support": [
+        "Quot.sound"
+      ],
+      "ComputationReview.BoundaryCounts.figure_counts": [],
+      "ComputationReview.BoundaryCounts.no_decoder": [
+        "Quot.sound"
+      ]
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "every_boundary_count_matches_the_formula",
+      "support_loses_count_and_pins_recover_entries"
+    ]
+  },
+  "documents": {
+    "reader_pages": 12,
+    "primary_pdf_census": 49,
+    "primary_pages_read": [
+      [
+        1,
+        49
+      ]
+    ],
+    "primary_excerpt_coverage": {
+      "1": "prefix",
+      "4": "full text",
+      "5": "full text",
+      "8": "full text",
+      "10": "full text",
+      "17": "full text",
+      "18": "full text",
+      "19": "full text",
+      "22": "full text",
+      "30": "full text",
+      "31": "full text",
+      "32": "full text",
+      "44": "full text",
+      "48": "full text",
+      "49": "full text"
+    }
+  },
+  "reader": {
+    "archived_checks": [
+      "PASS S1 [pdf_intake_and_pin]  PDF sha256 matches pin (7af518b09342c967...)",
+      "PASS S1 [pdf_intake_and_pin]  PDF byte size 900337 == 900337",
+      "PASS S1 [pdf_intake_and_pin]  PDF page count 49 == 49",
+      "PASS S1 [pdf_intake_and_pin]  paper_intake.yaml accounts for all pages 1..49",
+      "PASS S2 [main_results_lean_fidelity]  MainResults.lean imports only Mathlib (['import Mathlib'])",
+      "PASS S2 [main_results_lean_fidelity]  all 19 MainResults definitions match Appendix E",
+      "PASS S2 [main_results_lean_fidelity]  Challenge.lean imports MainResults alone and declares both target theorems",
+      "PASS S2 [main_results_lean_fidelity]  encoding length 33 == 33, numSat=12 round-trips, threshold m>=2/n>=4 verified",
+      "PASS S3 [lean_source_static_scan]  scanned all 1052 .lean files (152,420 lines)",
+      "PASS S3 [lean_source_static_scan]  sorry restricted strictly to Challenge.lean (['Challenge.lean:13', 'Challenge.lean:17'])",
+      "PASS S3 [lean_source_static_scan]  zero imports of Challenge and zero forbidden code constructs (all code-stripped hits={'sorry': 2})",
+      "PASS C1 [eight_square_and_crossing_pieces]  Sec 4 / App F Eq (28) & R+C = 2[x=v][y=u] hold identically across all 4,096 triples",
+      "PASS C1 [eight_square_and_crossing_pieces]  exact 64x64 flattening ranks: rk_row(R)=8, rk_col(R)=64, rk_row(C)=64, rk_col(C)=8",
+      "PASS C1 [eight_square_and_crossing_pieces]  Lemma 2 bounds & exact ranks verified for lam=1..3 (dims<=30 checked); sample=[(1, 0, 2, 2, 4, 4), (1, 1, 2, 2, 4, 4), (2, 0, 4, 16, 16, 16), (2, 1, 16, 4, 16, 16)]",
+      "PASS C1 [eight_square_and_crossing_pieces]  README 1-bit SWAP=I-2*singlet yields (row_rk * col_rk) <= 12^lam for lam=1..3 (max_prod=370)",
+      "PASS C2 [heisenberg_fock_pieces_appendix_b]  Lemma 10 dual partition basis a_mu[-h] b_nu == h! [mu == nu] verified for all partitions of h=1..4",
+      "PASS C2 [heisenberg_fock_pieces_appendix_b]  Lemma 9 swap-invariance, |s|>E+h vanishing, and sum Q_s == (a[-h] b)*Id verified for h=2, E=2",
+      "PASS C2 [heisenberg_fock_pieces_appendix_b]  Theorem B Fock-space crossing pieces sum to h![x=v][y=u] with exact ranks <= partition bounds for h=2,3 (sample s=-2,0,2 ranks=[(-2, 8, 9, 12, 65), (0, 9, 9, 30, 30), (2, 9, 9, 65, 12)])",
+      "PASS C2 [heisenberg_fock_pieces_appendix_b]  Appendix H concavity (sqrt(2h+s)+sqrt(2h-s))/(4 sqrt(h)) <= 1/sqrt(2) verified up to h=50",
+      "PASS C3 [grid_merge_and_balancing_simulation]  Fig 1 7-var 5-clause #3-SAT count matches group tensor network (56 == 56)",
+      "PASS C3 [grid_merge_and_balancing_simulation]  2x2 signed crossing + row/col contraction recovers exact Z ((Z_row=-2 + Z_col=-24) == 2*-13)",
+      "PASS C3 [grid_merge_and_balancing_simulation]  Eq (38) rho=11/12: e_1=0.505208 (>0.5 bump), K_1=9*64^16=7.13e+29, log10(K_2)=478.6, e<=0.1 at l=20 (log10 K=2.26e+24), e<=0.01 at l=47; rho=1/sqrt(2) hits <=0.1 at l=6",
+      "PASS C4 [consequences_and_encoding_checks]  Sec 7 dominating-set disjoint branching equals brute force (35 == 35) on 6-vertex graph",
+      "PASS C4 [consequences_and_encoding_checks]  NamesInOrder.codeIsShort length <= 6(km)^2 and <= k(2n+1)^(k+3) holds on k=1..4, n=4..10",
+      "PASS D1 [doc_quotes_and_hygiene]  all 17 >=4-word prose quotes in 5_dissection.md & 6_review_for_the_authors.md match PDF/3_paper.md (mismatches=[])",
+      "PASS D1 [doc_quotes_and_hygiene]  BANNED_DOCS in-house terminology firewall clean (hits=[])",
+      "PASS D1 [doc_quotes_and_hygiene]  Claim Hygiene unquoted hype-word scan clean (hits=[])",
+      "PASS D2 [pdf_source_binding]  5_dissection.pdf /Keywords source-sha256-2ee1da77cae9fe04 == 2ee1da77cae9fe04",
+      "PASS D2 [pdf_source_binding]  reader_pdf_validation.json matches current 5_dissection.md & 5_dissection.pdf SHA-256"
+    ],
+    "mutation_checks": [
+      "CAUGHT octonion_sign_flip",
+      "CAUGHT singlet_sign_flip",
+      "CAUGHT heisenberg_sign_flip",
+      "CAUGHT dropped_quote_word",
+      "CAUGHT banned_term_caught",
+      "CAUGHT hype_word_caught"
+    ],
+    "rational_ranks": [
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        16,
+        16,
+        16
+      ],
+      [
+        16,
+        16,
+        1
+      ],
+      [
+        16,
+        16,
+        7
+      ],
+      [
+        16,
+        16,
+        7
+      ],
+      [
+        16,
+        16,
+        1
+      ],
+      [
+        16,
+        16,
+        16
+      ],
+      [
+        64,
+        64,
+        64
+      ],
+      [
+        64,
+        64,
+        1
+      ],
+      [
+        64,
+        64,
+        37
+      ],
+      [
+        64,
+        64,
+        10
+      ],
+      [
+        64,
+        64,
+        10
+      ],
+      [
+        64,
+        64,
+        37
+      ],
+      [
+        64,
+        64,
+        1
+      ],
+      [
+        64,
+        64,
+        64
+      ],
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        4,
+        1
+      ],
+      [
+        9,
+        9,
+        1
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        2
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        4
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        6
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        8
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        7
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        6
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        4
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        2
+      ],
+      [
+        9,
+        9,
+        9
+      ],
+      [
+        9,
+        9,
+        1
+      ]
+    ],
+    "static_scan_source_manifest_sha256": "8d1aabc364920f8e93754d2d6804670723415c620a539a2b7b67868e53e230dd"
+  }
+}

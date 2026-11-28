@@ -1,0 +1,316 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "lean_archives": {
+      "lean4/WitnessedDifference/TwonessSupply.lean": {
+        "source_id": "SRC-d3ab56d46469f749",
+        "sha256": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57",
+        "lines_read": [
+          1,
+          334
+        ],
+        "anchors": {
+          "floor_supply_iff_bool_embeds": 126,
+          "two_not_from_forward_property": 203,
+          "boolSeparation_wlem": 312
+        },
+        "scope": "Compares five forms of a supplied distinction, closure of subsingleton carriers under specified type formers, the one-point morphism, and the additional strength of Boolean separation on arbitrary carriers.",
+        "archived_receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_twoness_supply_verification.json",
+        "receipt_sha256": "545bf61805eb1735eb09b3b7d791b5f0c8266579f89714c4e8fe6c42febb30cb",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "direct_imports": {
+          "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48"
+        },
+        "import_closure": {
+          "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+          "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+          "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+          "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+          "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+        },
+        "dependencies": {
+          "not_two_of_atMostOne": [],
+          "ne_iff_pred_separates": [],
+          "ne_iff_irrefl_related": [],
+          "ne_iff_readout": [],
+          "ne_iff_bool_embeds": [],
+          "floor_supply_iff_bool_embeds": [],
+          "two_iff_bool_embeds": [],
+          "ne_reflected": [],
+          "atMostOne_image": [],
+          "atMostOne_of_onto": [],
+          "two_of_onto": [],
+          "no_irrefl_related_of_atMostOne": [],
+          "loop_terminal": [
+            "Quot.sound"
+          ],
+          "one_point_quotient": [],
+          "two_reflected_by_hom": [],
+          "forward_property_holds_of_loop": [],
+          "two_not_from_forward_property": [],
+          "interp_atMostOne": [
+            "Quot.sound"
+          ],
+          "no_floor_on_code": [
+            "Quot.sound"
+          ],
+          "atMostOne_subtype": [],
+          "atMostOne_quot": [],
+          "atMostOne_sigma": [],
+          "atMostOne_pi": [
+            "Quot.sound"
+          ],
+          "sum_two": [],
+          "option_two": [],
+          "bool_two": [],
+          "prop_two": [],
+          "unit_ne_empty": [],
+          "propSetting_a": [],
+          "label_ends_irrefl_iff": [],
+          "label_ends_need_two": [],
+          "boolSeparation_wlem": [
+            "propext"
+          ],
+          "boolSeparation_of_boolComp": [],
+          "bool_separates_of_decidableEq": []
+        }
+      },
+      "lean4/Research/UnnamedStructure/C1/Yardstick.lean": {
+        "source_id": "SRC-f3a02e3bc8e864b5",
+        "sha256": "ded9e73fb6499d3bfb221c7572aebf96520bf64f3516dc00384914cfd677af08",
+        "lines_read": [
+          1,
+          333
+        ],
+        "anchors": {
+          "local_iff_initial": 55,
+          "oneOcc_not_atom": 208,
+          "u0_scope": 304
+        },
+        "scope": "Specifies the construction grammar and local readout for pointed initiality. Merged points survive the grammar. A spare carrier point obstructs leastness, and injection into an enlarged carrier can lose full support.",
+        "archived_receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.replay-2026-11-24.json",
+        "receipt_sha256": "762b677b2bf37adaf1ae2687de2c33920ebfb1a5f293cd936997775761e42bb9",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "direct_imports": {
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+          "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+        },
+        "import_closure": {
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+          "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+          "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+          "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+          "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+          "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+          "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+          "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+        },
+        "dependencies": {
+          "local_iff_initial": [
+            "propext",
+            "Quot.sound"
+          ],
+          "arbitrary_collapse": [],
+          "interpretation_preorder": [],
+          "build_invariants": [],
+          "grammar_does_not_collapse": [
+            "propext",
+            "Quot.sound"
+          ],
+          "oneOcc_nontrivial": [
+            "propext",
+            "Quot.sound"
+          ],
+          "oneOcc_not_atom": [
+            "propext",
+            "Quot.sound"
+          ],
+          "spareBill_rehousing": [],
+          "oneOcc_no_container": [],
+          "injection_adds_unoccupied": [],
+          "oneOcc_local": [
+            "propext",
+            "Quot.sound"
+          ],
+          "beginningBill_not_local": [],
+          "oneOcc_not_noOrder": [],
+          "oneOcc_reflective_bool": [
+            "propext",
+            "Quot.sound"
+          ],
+          "u0_scope": []
+        }
+      },
+      "lean4/Research/UnnamedStructure/C2/Presentations.lean": {
+        "source_id": "SRC-cefb93b04491c46e",
+        "sha256": "e662bdaeaa7740946e6c1222437377d46f0dc2271c742f87870c1e8b0fd6aa43",
+        "lines_read": [
+          1,
+          130
+        ],
+        "anchors": {
+          "free_single_orbit_is_involutive": 16,
+          "occurrence_roundtrips": 71,
+          "maps_to_bool_iff_decidable": 100
+        },
+        "scope": "Proves the partner model round-trips through unordered occurrences with decidable equality. Existence of a map class to Bool is equivalent in Prop to existence of decidable equality on the source.",
+        "archived_receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_Presentations.replay-2026-11-24.json",
+        "receipt_sha256": "27329457002659de1bf450edb36676cef5c5c9d57c0baf615ddc2b79864f8587",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "direct_imports": {
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30"
+        },
+        "import_closure": {
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+          "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+          "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+          "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+          "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+          "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+          "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+        },
+        "dependencies": {
+          "bool_graph_iff_s2": [],
+          "free_single_orbit_is_involutive": [],
+          "occurrence_independent": [
+            "Quot.sound"
+          ],
+          "occurrence_roundtrips": [
+            "propext",
+            "Quot.sound"
+          ],
+          "maps_to_bool_iff_decidable": [
+            "Quot.sound"
+          ]
+        }
+      },
+      "lean4/Research/UnnamedStructure/C5/Reflective.lean": {
+        "source_id": "SRC-a83ebe8aed7b52e7",
+        "sha256": "cb632fd1a95b6266aeb19ee2ca4ee89d51f4e49c84ad95fe5a05d2c386de2043",
+        "lines_read": [
+          1,
+          148
+        ],
+        "anchors": {
+          "prop_iso_iff_readout": 72,
+          "checker_realizes_pair": 132
+        },
+        "scope": "Constructs the sum, option, and proposition-pair presentations. The last requires a readout for its Boolean isomorphism. Supplies accepted and refused checker inputs.",
+        "archived_receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_Reflective.replay-2026-11-24.json",
+        "receipt_sha256": "1afa75e43534ddabdb3d4bc786bf4aa089305e760ee7a22d053b020d9b945e82",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "direct_imports": {
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57",
+          "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
+        },
+        "import_closure": {
+          "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+          "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+          "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+          "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+          "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+          "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+          "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+          "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+        },
+        "dependencies": {
+          "sum_models_pair": [],
+          "inductive_models_pair": [],
+          "prop_iso_iff_readout": [
+            "propext"
+          ],
+          "prop_readout_of_unique_choice": [],
+          "checker_realizes_pair": [
+            "propext"
+          ],
+          "checker_distinguishes_inputs": [
+            "propext"
+          ]
+        }
+      },
+      "lean4/Research/UnnamedStructure/C5/ReflectionBridges.lean": {
+        "source_id": "SRC-b4779f0161441f82",
+        "sha256": "9b6e5c810702abe4adf99c17646c11fa8e0b2399c40426e8fb832977a3db11b5",
+        "lines_read": [
+          1,
+          75
+        ],
+        "anchors": {
+          "prop_readout_iff_unique_choice": 12,
+          "checker_image_iso": 50,
+          "checker_encoded_verdicts": 62
+        },
+        "scope": "Identifies the logical price of a readout on the proposition-pair subtype with UniqueChoiceBool and constructs the attained verdict image from accepted and refused words, including a well-encoded wrong target.",
+        "archived_receipt": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json",
+        "receipt_sha256": "b45da79cefe1c117bc2cdbebecba180faf776f4fe1b92ed361cd35b9f0ddc064",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "direct_imports": {
+          "lean4/Research/UnnamedStructure/C5/Reflective.lean": "cb632fd1a95b6266aeb19ee2ca4ee89d51f4e49c84ad95fe5a05d2c386de2043"
+        },
+        "import_closure": {
+          "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+          "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean": "50f6e098fe3dd03f9867a89b19d5c31bbefcdcc0c24530fd1a85945596d0ea30",
+          "lean4/Research/UnnamedStructure/C5/Reflective.lean": "cb632fd1a95b6266aeb19ee2ca4ee89d51f4e49c84ad95fe5a05d2c386de2043",
+          "lean4/WitnessedDifference/ApartnessSchemaPrices.lean": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5",
+          "lean4/WitnessedDifference/Beginning.lean": "854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1",
+          "lean4/WitnessedDifference/LocatedCellPrices.lean": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48",
+          "lean4/WitnessedDifference/NineReadings.lean": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f",
+          "lean4/WitnessedDifference/PointedInitiality.lean": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a",
+          "lean4/WitnessedDifference/PointingExtraction.lean": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da",
+          "lean4/WitnessedDifference/PointingFloor.lean": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85",
+          "lean4/WitnessedDifference/TwonessSupply.lean": "512c2c6d699e2440782dc56234a172a615f4ce3adb3a77ec6d8cae3416dbab57"
+        },
+        "dependencies": {
+          "prop_readout_iff_unique_choice": [
+            "propext"
+          ],
+          "checker_image_iso": [
+            "propext"
+          ],
+          "checker_image_receives": [
+            "propext"
+          ],
+          "checker_encoded_verdicts": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "finite_rust": {
+      "source": "code/primitive_controls.rs",
+      "sha256": "e8acc961edfbbd8e177e5729f8adb8e5caeeabd571c5fbf0c8fb515e20a4ea4c",
+      "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
+      "command": "rustc --edition 2021 code/primitive_controls.rs -o <temporary executable>; execute without arguments",
+      "result": {
+        "authority_effect": "None",
+        "relation_tables": 531,
+        "witnessed_irreflexive": 66,
+        "valid_referenced_readouts": 2,
+        "local_pair_with_loop": true,
+        "forward_pointed_morphisms": 0,
+        "backward_pointed_morphisms": 0,
+        "four_end_orbit_size": 2,
+        "self_swap_fixed_endpoints": 0
+      }
+    },
+    "local_sha256": {
+      "derivations/orientation_readout.md": "6dda5f8aefc004dd2cb7774f12689c6d01f60782a397c09362afa591c648d9d9",
+      "code/check_orientation_readout.py": "2b793a17d872cd9febc1613e4fa96ec1c3558dd6a806292914173b7db5fceff9"
+    }
+  }
+}

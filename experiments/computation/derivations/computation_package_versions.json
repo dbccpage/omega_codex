@@ -1,0 +1,338 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+    "versions": {
+      "experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py": {
+        "original_sha256": "b1cc1d159ad6e2cc814c6e87d637edaed8627cfd4c72555b38e6e6a587721c31",
+        "sha256": "7ccfe7fb3414537b21d1e20d945c65d8b32472fae6e9bc5a1653b1bf423ea3a1",
+        "git_blob": "4ec0f1bcd5871cec0d8de4b6f71fbc1ad5119b79",
+        "reviewed_ranges": [
+          [
+            1,
+            490
+          ]
+        ],
+        "review_assessment": "Exact 2-bit Deutsch\u2013Jozsa and four-item Grover checks remain. The intake additionally replays coherent and separate alternatives, marginal readout and general-width examples."
+      },
+      "experiments/computation/from_u0_to_computation/code/test_computation_road.py": {
+        "original_sha256": "bc7a8d98fb05677eb20335ff9e2620e24d132eb5c0fb525beb61dd0587e4d28b",
+        "sha256": "83388c3842035f5ba3132958fd4378acae1f4143fd265d074de5be72b8375c4b",
+        "git_blob": "7d9b0ba58f73d73afef99daf70271384e6567ebd",
+        "reviewed_ranges": [
+          [
+            1,
+            584
+          ]
+        ],
+        "review_assessment": "Both snapshots have fourteen test methods. The dated quantum test lacks the assertions for the two additional receipt sections in the intake."
+      },
+      "experiments/computation/from_u0_to_computation/evidence/dag_computation_census.json": {
+        "original_sha256": "ae103ef0bd3aad37bdef773e2cb327450b50006c87f122ce4e318db221c6ab5e",
+        "sha256": "dd332c4f6a50ac655f1240346730daaf13a0dde846120f8eef2ee58cf82a3987",
+        "git_blob": "2ebb88e2dd7d1ee8231e2121d7828f142c133f6a",
+        "reviewed_ranges": [
+          [
+            1,
+            5412
+          ]
+        ],
+        "review_assessment": "Dated main-DAG census 4790 nodes and 11185 edges. Intake 4796 and 11216. The counts, parent counts, linked WDP tail files and serialization order are snapshot-specific."
+      },
+      "experiments/computation/from_u0_to_computation/evidence/lean_axiom_audit.json": {
+        "original_sha256": "045ca2e82795242caa683eabeba1e3733687282697537a1b8d26ed7658949081",
+        "sha256": "b4e96181436643376e25dcc48d1eca4a33cd5420759e9cafb9ffc87fba80d0fd",
+        "git_blob": "31cb40be63a2d6078319fae05f72706c0e7c49ad",
+        "reviewed_ranges": [
+          [
+            1,
+            1311
+          ]
+        ],
+        "review_assessment": "Eight archived modules at 387 public declarations and 92 empty axiom lists. The intake records 484 and 98. All 387 shared dependency lists agree by declaration name."
+      },
+      "experiments/computation/from_u0_to_computation/evidence/python_suite_receipt.json": {
+        "original_sha256": "e18cd16adf21d779af385aaf62a81c5781739ba51cbcd39699aa0cc694e70bb2",
+        "sha256": "9bead785b98896bb32696ba8f99268543783fc645d3802026cb4571a5382bac8",
+        "git_blob": "044fa393e0d1dc0c7ba85376d05fa1744850a5d8",
+        "reviewed_ranges": [
+          [
+            1,
+            129
+          ]
+        ],
+        "review_assessment": "The archived suite records fourteen tests with digests for double-run replay. Census and quantum replay digests belong to the retained dated JSON."
+      },
+      "experiments/computation/from_u0_to_computation/evidence/quantum_bridge_receipt.json": {
+        "original_sha256": "933ebf55f2b5075ed212f64bf8a95384e7ec1c3a7e22199730581fcaa90bec19",
+        "sha256": "b1c8c05cdc92e13e0ec339548d12c6db4652509ba1d4c19ff872486bfb331c56",
+        "git_blob": "03e3764b1c21e0099d7fa305da65cec6599f27b9",
+        "reviewed_ranges": [
+          [
+            1,
+            446
+          ]
+        ],
+        "review_assessment": "Gate identities, Deutsch\u2013Jozsa and Grover groups agree between copies. The intake adds separate quantum readout and general-n QFT groups."
+      },
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/BoundaryProjectionBridge.lean": {
+        "original_sha256": "a251eed12c938643613f732bc451a57e2fbac3c668e2cae37c4c21a45f63dbb1",
+        "sha256": "14123d0c4919ed242bd1b777c737392c682d5bf46ff13a3f4f74ae1f74ff6e37",
+        "git_blob": "261af5abaa89c6809bc8398e69ae21441f7e39f6",
+        "reviewed_ranges": [
+          [
+            1,
+            415
+          ]
+        ],
+        "review_assessment": "Finite additive pushforward, ordered-list counterexample, cancellation, history quotient and descent. Eleven public declarations. The intake also contains Bell marginal collisions and coherent-vs-separate readout."
+      },
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean": {
+        "original_sha256": "03df2e456cf215daa607db7e925cc1dea3c49f29726d444aac07d928d256991d",
+        "sha256": "696c2218c8377be4221976f2fb9e87d5e28fd223cedc7c76e938ae4685ac29c6",
+        "git_blob": "54df3582490ab101bf9e0495567af813788de93d",
+        "reviewed_ranges": [
+          [
+            1,
+            1509
+          ]
+        ],
+        "review_assessment": "General matrix identities and product factorization with named gate synthesis at one, two and three qubits. The all-width indexed-gate synthesis and general swap controls occur in the larger intake."
+      },
+      "experiments/computation/from_u0_to_computation/paper.md": {
+        "original_sha256": "d0f4eda54d82e6db3826fbf049cfe4081cfd6ee00a315667cee34eff68851055",
+        "sha256": "f0220ca417758c23f664b280aa86eddeba4d5519d61bd0dc382cc53bcde6a097",
+        "git_blob": "0500ff03a9dbbeff2daa245486ee738521492a90",
+        "reviewed_ranges": [
+          [
+            1,
+            353
+          ]
+        ],
+        "review_assessment": "Sections 4.7 and 4.8 report 64 and 11 public declarations. The boundary source has 415 physical lines versus the 413 cited. Fixed-basis resource translation remains open."
+      },
+      "experiments/computation/from_u0_to_computation/paper_change_log.md": {
+        "original_sha256": "ad1c221badb3a0fc3f68b162c9ddb37ba26736efc2904dd281b648636c83dfa5",
+        "sha256": "9d90d89262589da78b2320f755c924b0e0e5ac34719054df604b81d55b919e6e",
+        "git_blob": "7d5ed07dc9697fc4245af474b4ec9bdb2528c90c",
+        "reviewed_ranges": [
+          [
+            1,
+            94
+          ]
+        ],
+        "review_assessment": "The dated change log traces the finite cyclotomic and eleven-theorem boundary bridges. The larger intake separately records the subsequent mathematical extensions it contains."
+      },
+      "experiments/computation/from_u0_to_computation/paper_claim_ledger.md": {
+        "original_sha256": "fb3a5f2e315f7322a746f48f05a1a84461c06f8aed5477b7c485915ee38afc98",
+        "sha256": "deda6990132f0a19494bc2bcdc30f9b6d9ef9a9a5374099bac1f297345c0404e",
+        "git_blob": "2e5ad81a0ccb1a8970c33bddd9831f361f63553a",
+        "reviewed_ranges": [
+          [
+            1,
+            46
+          ]
+        ],
+        "review_assessment": "U0C-39 and U0C-40 refer to the concrete one-to-three-qubit synthesis and eleven-theorem boundary bridge at this revision. The intake assigns stronger statements to the same claim labels."
+      }
+    },
+    "archived_lean_modules": {
+      "FromU0ToComputation.MultiwayCausalInvariance": {
+        "dated_count": 28,
+        "intake_count": 28,
+        "dated_zero_axiom": 6,
+        "dated_source_sha256": "c826e219454c54405a857ec05ae75fd31ce6392b2c29c4adf486fdc1b539710b",
+        "intake_only_at_these_versions": []
+      },
+      "FromU0ToComputation.IrreducibilityAndHierarchy": {
+        "dated_count": 37,
+        "intake_count": 37,
+        "dated_zero_axiom": 6,
+        "dated_source_sha256": "5abccfda7eb6f51813c3c1ca4fe147da30405eaeef7daf26bb1f201146a16767",
+        "intake_only_at_these_versions": []
+      },
+      "FromU0ToComputation.AlgorithmicComplexity": {
+        "dated_count": 41,
+        "intake_count": 41,
+        "dated_zero_axiom": 1,
+        "dated_source_sha256": "9cdafe5608e2fc9ad0862d2b544ab95cbfa6b751fcdf6a02db69cc4ce6cb3616",
+        "intake_only_at_these_versions": []
+      },
+      "FromU0ToComputation.CombinatorAndReversibleBasis": {
+        "dated_count": 51,
+        "intake_count": 51,
+        "dated_zero_axiom": 22,
+        "dated_source_sha256": "b6d8e88d3df01bea93c8eb232a34f93d72b4371b58a1157d03307efc4ad26115",
+        "intake_only_at_these_versions": []
+      },
+      "FromU0ToComputation.QuantumCircuitBridge": {
+        "dated_count": 77,
+        "intake_count": 77,
+        "dated_zero_axiom": 5,
+        "dated_source_sha256": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c",
+        "intake_only_at_these_versions": []
+      },
+      "FromU0ToComputation.AlgebrizationQueryEvasion": {
+        "dated_count": 78,
+        "intake_count": 78,
+        "dated_zero_axiom": 25,
+        "dated_source_sha256": "b2b20a72c9b4ae34547e4d41d6ee534e95b24895e94c9f11674968f013f6e14c",
+        "intake_only_at_these_versions": []
+      },
+      "FromU0ToComputation.CyclotomicQFT": {
+        "dated_count": 64,
+        "intake_count": 148,
+        "dated_zero_axiom": 24,
+        "dated_source_sha256": "696c2218c8377be4221976f2fb9e87d5e28fd223cedc7c76e938ae4685ac29c6",
+        "intake_only_at_these_versions": [
+          "binRecon_congr",
+          "binRecon_eq_mod",
+          "bitRevAux_flipBit_low",
+          "bitRevAux_lt",
+          "bitRevFin_invol",
+          "bitRevSwapsPerm_full",
+          "bitRevSwapsPrefix_length",
+          "bitRev_invol",
+          "bitRev_lt",
+          "bitRev_one",
+          "cphaseChain_length",
+          "cycConjSign_inv",
+          "cycConj_mul",
+          "cycConj_omega_eq_basisPow",
+          "cycInvIdx_invol",
+          "cycMul_assoc",
+          "cycMul_basisPow",
+          "cycMul_comm",
+          "cycMul_left_distrib",
+          "cycMul_ofNat_two",
+          "cycMul_one_left",
+          "cycOne_ne_cycZero",
+          "cycPow_omega_eq_basisPow",
+          "cyc_exists_mul_one_sub_omega_eq_two",
+          "div_mod_add_div",
+          "eq_neg_of_add_eq_zero",
+          "eq_of_qBit_eq",
+          "evalCircuitFrom_append",
+          "evalCircuitFrom_bitRevSwapsPrefix",
+          "evalCircuitFrom_cphaseChain",
+          "evalCircuitFrom_qftStage",
+          "evalCircuitFrom_singleton",
+          "evalCircuit_qftNoSwap",
+          "evalCircuit_qftNoSwapPrefix",
+          "flipBitFin_invol",
+          "flipBitFin_ne_self",
+          "flipBit_invol",
+          "flipBit_lt",
+          "flipBit_mod_le",
+          "hadamard_stageMat",
+          "iSum_add",
+          "iSum_comm",
+          "iSum_congr",
+          "iSum_involution",
+          "iSum_mul_left",
+          "iSum_mul_right",
+          "iSum_single",
+          "iSum_zero",
+          "le_of_qBit_true",
+          "matMul_cphase_left",
+          "matMul_hadamard_left",
+          "matMul_swap_left",
+          "mod_eq_of_mod_succ_eq",
+          "mod_two_pow_succ",
+          "omega_half_eq_neg_one",
+          "omega_pow_mod_shift",
+          "qBit_bitRev",
+          "qBit_bitRevAux",
+          "qBit_bitRevSwapsPerm",
+          "qBit_eq_false_iff",
+          "qBit_eq_true_iff",
+          "qBit_flipBit_ne",
+          "qBit_flipBit_self",
+          "qBit_mod_two_pow",
+          "qBit_swapBits",
+          "qftCircuitGates_length",
+          "qftCircuit_1_eq_hadamard1Mat",
+          "qftCircuit_2_eq_qft2Circuit",
+          "qftCircuit_3_eq_qft3Circuit",
+          "qftCircuit_eq_dft",
+          "qftCircuit_eq_dft_Z2Pow",
+          "qftCircuit_parseval",
+          "qftCircuit_period_comb_cancel",
+          "qftCircuit_period_comb_peak",
+          "qftCircuit_scaled_unitary_left",
+          "qftCircuit_scaled_unitary_right",
+          "qftNoSwapPrefix_length",
+          "qftNoSwap_ne_dft_Z2Pow",
+          "qftNoSwap_ne_dft_at_one_one",
+          "qftStageGates_length",
+          "rSum_pair",
+          "signPow_add",
+          "stageMat_zero",
+          "swapBits_lt"
+        ]
+      },
+      "FromU0ToComputation.BoundaryProjectionBridge": {
+        "dated_count": 11,
+        "intake_count": 24,
+        "dated_zero_axiom": 3,
+        "dated_source_sha256": "14123d0c4919ed242bd1b777c737392c682d5bf46ff13a3f4f74ae1f74ff6e37",
+        "intake_only_at_these_versions": [
+          "bell_marginal_collision_nonfactorization",
+          "coherent_eq_separate_iff_cross_zero",
+          "coherent_sub_separate_eq_two_cross_terms",
+          "coherent_vs_separate_minimal_witness",
+          "cross_cancel_without_pairwise_orthogonality",
+          "interferometer_detector_readout_transport",
+          "pushforward_qcbToQftGI",
+          "qcbToQftGI_ring_conj_normSq",
+          "qftGIToCyc2_ring_conj_bij",
+          "qftGIToZ8_ring_conj_normSq",
+          "qtToZ8_eq_comp",
+          "qt_normSq_add_phase",
+          "scaledUnitary_readout_normalization"
+        ]
+      }
+    },
+    "quantum_intake_only_receipt_sections": [
+      "coherent_separate_and_marginal_bridge",
+      "general_n_cyclotomic_qft"
+    ],
+    "dated_quantum_sha256": "b1c8c05cdc92e13e0ec339548d12c6db4652509ba1d4c19ff872486bfb331c56",
+    "dated_census_sha256": "dd332c4f6a50ac655f1240346730daaf13a0dde846120f8eef2ee58cf82a3987",
+    "cleanup": {
+      "origin_main_sha": "d023168a7ae5dd27ca54a8a3a3f08b3fe89d5640",
+      "counts": {
+        "worktrees_removed": 14,
+        "worktrees_pruned_or_verified_absent": 3,
+        "worktrees_preserved": 8,
+        "worktrees_created": 1,
+        "worktrees_post_total": 9,
+        "local_branches_pre_total": 200,
+        "local_branches_deleted": 171,
+        "local_branches_deleted_via_d": 150,
+        "local_branches_deleted_via_D": 21,
+        "local_branches_preserved": 29,
+        "local_branches_created": 1,
+        "local_branches_post_total": 30,
+        "remote_refs_pre_total": 14,
+        "remote_branches_deleted": 7,
+        "remote_refs_preserved": 7,
+        "remote_refs_post_total": 7,
+        "open_prs_count": 3
+      },
+      "matched_table_rows": 239,
+      "source_hashes": {
+        "json": "028432eff0fc9649b8becdb2d3a9aa2ccadbb615b3fca40297703a1679fe0767",
+        "md": "52508e87dac97fda31f60faaf1660d0f8b262b880a8560b51445b89bc31dc860"
+      }
+    },
+    "local_sha256": {
+      "derivations/computation_package_versions.md": "4b2b3a375c0916b7ff1e9bfb04957645f56c98ebc9459758cb8d5ba5da2ddc52",
+      "code/check_computation_versions.py": "a4022b697b1d1501fff7fee9eab55eb843f693dd7a993f132133f065da6ddfaa"
+    }
+  },
+  "quantum_replay": {
+    "script_sha256": "7ccfe7fb3414537b21d1e20d945c65d8b32472fae6e9bc5a1653b1bf423ea3a1",
+    "stdout_sha256": "b1c8c05cdc92e13e0ec339548d12c6db4652509ba1d4c19ff872486bfb331c56"
+  }
+}

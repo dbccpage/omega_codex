@@ -1,0 +1,1586 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "machines_tree_files": 118,
+    "step_modules": {
+      "Math/Code": {
+        "source_id": "SRC-b3394d625431042f",
+        "sha256": "874312385207957b9874e8bea01f3c0379d99b94913b4d108c20ca7de027fff9",
+        "lines": [
+          1,
+          123
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ef4d091b08730852d4ea0d1e6fb4200e608a0178",
+        "module": "StepMachines.Math.Code",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Net",
+            "target": "SRC-fe5ca8831f9b2f7b"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Code pairs a finite domain of fixed-length bit names with a total decoder whose restriction is bijective. Product codes concatenate legal names. Summing over all words requires assigning zero to unused names."
+      },
+      "Math/CodeMore": {
+        "source_id": "SRC-92c2238a315c2eb9",
+        "sha256": "76334080671eaec6c0b513e82b3190520efc36c552b4980436fdfd01c169b2ea",
+        "lines": [
+          1,
+          207
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "149d31b2ca99038b7488b3397b7b813b68ff0195",
+        "module": "StepMachines.Math.CodeMore",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.Code",
+            "target": "SRC-b3394d625431042f"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Data.List.GetD",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "The inverse name uses noncomputable invFunOn on the legal set. Fixed-width blocks code functions, and a supplied bijection to positions codes subsets with one true bit per member. Tuple sums transport componentwise."
+      },
+      "Math/CodeSeq": {
+        "source_id": "SRC-98cdaf57c8944a50",
+        "sha256": "311756f8f8b0e8e46a9633859042a6417a48ea823a112025f74cac6e9dc18b8a",
+        "lines": [
+          1,
+          135
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "b955f7902857580da5811d8759bbef855e3dfc77",
+        "module": "StepMachines.Math.CodeSeq",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.CodeMore",
+            "target": "SRC-92c2238a315c2eb9"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Variable-length chunks start at sums of prior widths. Exact total length and a bijection from active indices to chunk positions establish reconstruction and existence. Outside active indices the tuple keeps a supplied default."
+      },
+      "Math/CutWord": {
+        "source_id": "SRC-3f1c6b1e7a42dc8d",
+        "sha256": "0c8fd21812683b3654c8001ea531e88b1aa6e7f7f5b0cb860aefc5b09d6be960",
+        "lines": [
+          1,
+          221
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "55a96b8965e51b1df5c09ea8d3d27797fc319447",
+        "module": "StepMachines.Math.CutWord",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.Sparse",
+            "target": "SRC-4b2de8f019d3f2f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.Expand",
+            "target": "SRC-30f24f5fbfa8de8a"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Two-bit Bell labels give integer factorisations of the one-bit-built rectangle piece across rows or transposed columns. The row proof needs i ≤ n. Empty or invalid code words of the stated width receive zero when invalid. Bottom sums enumerate popcount-i masks among 2^n patterns."
+      },
+      "Math/Digits": {
+        "source_id": "SRC-6a947acecf56e6b5",
+        "sha256": "1d5c87923ae0b9f94bea6d34dcb2d892c1b029921c5d0ebf2a362571efea8b6a",
+        "lines": [
+          1,
+          178
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "874d2a073b88524f92a08d49568f1a104adba39e",
+        "module": "StepMachines.Math.Digits",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridDefs",
+            "target": "SRC-f0a729b47d401cfc"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.Expand",
+            "target": "SRC-30f24f5fbfa8de8a"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Triangular indices and mixed radix index exactly the ordered row and column pairs forming each rectangle. Base-(n+1) digits index all patterns once, with zero on nonrectangles. Signed pattern sums are carried by bijections."
+      },
+      "Math/Formula": {
+        "source_id": "SRC-7f5e72a5b411d3da",
+        "sha256": "8a7532f9cd36a49a220fca1b0d0011127bc273353c36058722c3298649c9934d",
+        "lines": [
+          1,
+          44
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "e57279591e4ae135f8f8d5beb1a2f6c1d941854f",
+        "module": "StepMachines.Math.Formula",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ThreeSatStatement",
+            "target": "SRC-5be2479c3bd67cef"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Three ordered optional slots recover every clause of length at most three. Distinct clauses give the bound (2n+1)^3. The unary header ending in zero uniquely separates the declared dimension from the body."
+      },
+      "Math/GridArith": {
+        "source_id": "SRC-497fa77b56223769",
+        "sha256": "1027f25e00ee9ee9024ff102d6f26a4a1cec704bef4d0d05375cb243ad4d7b62",
+        "lines": [
+          1,
+          64
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "86c05577d648fe94515714325326832388077f86",
+        "module": "StepMachines.Math.GridArith",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Bounds the binary size of 3^c, complementary row and column widths, and 4·choose(g,2)^2. Here 4ρ=log₂12. The manuscript uses a separate constant 11/12 in another lemma."
+      },
+      "Math/Pull": {
+        "source_id": "SRC-990c06b837e29e48",
+        "sha256": "4c04e8868cebd2733fcd6c0ecb1cc610eb1489924a558d8762173ac6b0015731",
+        "lines": [
+          1,
+          99
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "e17ece03821f921214a486c34f5e733d655770a7",
+        "module": "StepMachines.Math.Pull",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.Code",
+            "target": "SRC-b3394d625431042f"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Converts finite states and labels to binary words. Invalid label names contribute zero. Pull preserves the full network value under Full for every state code, and the size bound requires state widths within P."
+      },
+      "Math/RebalanceArith": {
+        "source_id": "SRC-fa41439742cd7d06",
+        "sha256": "1f4c21b3019d76d1cd76b05f03b841d877bb9191909a114d6a5be9b4b49ec488",
+        "lines": [
+          1,
+          63
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "a90285829a2728715a6fd4470c889abe22e081f2",
+        "module": "StepMachines.Math.RebalanceArith",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Derives β ≤ 3gP from the stated capacity, positivity and class hypotheses. Combines size inequalities into a higher polynomial whose exponent depends on the supplied parameters. These estimates assume the component bounds."
+      },
+      "Math/SatArith": {
+        "source_id": "SRC-6ff8edb3e7121505",
+        "sha256": "6160e4ee84fe9ff28f3a20b57870c856265569f6ee2fc41ea72df0b939ccd5ce",
+        "lines": [
+          1,
+          32
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "2a5288a3b5bc5d6e3814fd14a4d488f4d38eeca4",
+        "module": "StepMachines.Math.SatArith",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.FieldSimp",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "For fixed natural A and real c>0 gives an explicit ceiling constant bounding x^A by C·2^(cx) at every natural x, using the exponential-series term and real logarithms."
+      },
+      "Math/SatNet": {
+        "source_id": "SRC-2242293f271ee854",
+        "sha256": "53edaf032a2f45ce93acb9ff6256c8013e88a79b8c2ffc1be49a1179bd3d59ad",
+        "lines": [
+          1,
+          504
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "9aa772520f29c2af44e639ed4d64b31634e0c73a",
+        "module": "StepMachines.Math.SatNet",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ThreeSatStatement",
+            "target": "SRC-5be2479c3bd67cef"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Combinatorics.Enumerative.DoubleCounting",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Fin",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Pi",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Prod",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Consecutive occurrence links propagate equality. Empty slots must be false; unused variables must be false in IsModel. Good assignments and such models correspond on a wide enough grid. Summed weights count good states; ordered wire capacity is bounded by 2k times the clause count."
+      },
+      "Math/SideCodes": {
+        "source_id": "SRC-23a100404cb92095",
+        "sha256": "047979d5ce9daf70d4e97b425d22ffaeaa3b7d735a428b46e096bc90d5f81e88",
+        "lines": [
+          1,
+          148
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ef90309f3dd07f2c3b9b4bbb968caa02470a0ee3",
+        "module": "StepMachines.Math.SideCodes",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.CutWord",
+            "target": "SRC-3f1c6b1e7a42dc8d"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.Digits",
+            "target": "SRC-6a947acecf56e6b5"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Brute",
+            "target": "SRC-eb5dcfb4fd234c99"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Logic.Equiv.Fin.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Row/column transposition gives explicit indexing of grid nodes. A part-state code of g³n bits is full. Half-edge queries recover local words, replacing the diagonal query by [] and imposing an all-zero self block in the grid weight."
+      },
+      "Math/SideNet": {
+        "source_id": "SRC-07120a3f7ff440c1",
+        "sha256": "2f191ad827149efce3a7fa12a8d882640a82afd01bc458c87fbdb45030fdae76",
+        "lines": [
+          1,
+          220
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "020fc19f3df55f9618bed0fa3c439f87e04f2729",
+        "module": "StepMachines.Math.SideNet",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SideCodes",
+            "target": "SRC-23a100404cb92095"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.CodeSeq",
+            "target": "SRC-98cdaf57c8944a50"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Math.Pull",
+            "target": "SRC-990c06b837e29e48"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Groundwork.Grid.Size",
+            "target": "SRC-2ab0bf882ff2be02"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Combines full part-state codes with variable-width sparse rectangle labels. Both orientations have the same integer value per pattern; total ordered wire bits split into a straight-edge term and the appropriate orientation price. Side capacities include all rectangles on the pair."
+      },
+      "Math/SideX": {
+        "source_id": "SRC-08a234801130c0da",
+        "sha256": "1cca39855477a1759ebe7a335ab1c4cb3fbf511c6b10043143c1bb97d4ca5275",
+        "lines": [
+          1,
+          192
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "366c04545ed70c1f616ebc609b57355cd188ce8c",
+        "module": "StepMachines.Math.SideX",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SideNet",
+            "target": "SRC-07120a3f7ff440c1"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Expands whole-part weights into local tensors and equality tests. Factors split straight-edge agreement from rectangle products. A single invalid rectangle code zeros the product. The translations require prescribed state and label lengths."
+      },
+      "Math/Sparse": {
+        "source_id": "SRC-4b2de8f019d3f2f1",
+        "sha256": "529f49684c48436b9e3dca531e39fc8671693e18dbef7bd7c1bfdadf88390d1c",
+        "lines": [
+          1,
+          261
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ebead8957dafe5d5717a71f41d4aaadd1c4944cb",
+        "module": "StepMachines.Math.Sparse",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridDefs",
+            "target": "SRC-f0a729b47d401cfc"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.CodeMore",
+            "target": "SRC-92c2238a315c2eb9"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Encodes four-valued label strings using a positional mask and one base-three digit per marked position. Validity bounds popcount and demands a counter below 3^popcount. Decoding is bijective on the fixed-width valid domain; a four-bit-per-position bound applies for n≥1 and c≤n."
+      },
+      "Math/Sparsify": {
+        "source_id": "SRC-e926b632b94be8e4",
+        "sha256": "f7b44c7afe10183dea15d806a8d8f1ba8f18143c0cba617eb4d7f7034838892f",
+        "lines": [
+          1,
+          140
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "07f8b3924f88e659532173dcf9f3497869a61101",
+        "module": "StepMachines.Math.Sparsify",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Card",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Tauto",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Algebra.Order.Ring.Nat",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Finite-set inclusion-minimal clause reduction preserves satisfaction at every literal valuation. The root has zero potentials; the node invariant tracks a bounded-degree family of binary clauses and units. Double counting bounds incidences."
+      },
+      "Math/SparsifyCount": {
+        "source_id": "SRC-4cf2627294e56a00",
+        "sha256": "bf61ab8241ecd83cdaee5d343797e606e09e5253c8e91e84b6506663521b2556",
+        "lines": [
+          1,
+          37
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "e837b04434c1f9b8e5feb923bb07cf0de9dc642a",
+        "module": "StepMachines.Math.SparsifyCount",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Data.Nat.Choose.Sum",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Uses the binomial theorem and 1+x≤exp(x) to bound the truncated binomial sum after multiplication by x^r. The range is 0<x≤1 and r≤D."
+      },
+      "Math/SparsifyList": {
+        "source_id": "SRC-befbf7c38b82562f",
+        "sha256": "cb45e1e676e19b698e0c8a619a7f27e25e12cbf7219e7de78119f7ac2aa1f283",
+        "lines": [
+          1,
+          85
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "ae8bc4be9244b7e493282164e2527c949df7cacb",
+        "module": "StepMachines.Math.SparsifyList",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyStep",
+            "target": "SRC-d3a3b762235ea943"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyCount",
+            "target": "SRC-4cf2627294e56a00"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "ThreeSatStatement",
+            "target": "SRC-5be2479c3bd67cef"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Data.Finset.Dedup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Data.List.Dedup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Data.List.FinRange",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Data.Fintype.Prod",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Data.Fintype.BigOperators",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "A map simulating each step on invariant states transports the ordered leaf list at a given cutoff. Reduction of literal lists commutes with reduction after mapping clauses to finite sets."
+      },
+      "Math/SparsifyProg": {
+        "source_id": "SRC-5a503443bcee3b1c",
+        "sha256": "92df8646fcb19a5f95c1c2fc3e6e0427f56a86c2ab4c59fb8d6ff6347ee08294",
+        "lines": [
+          1,
+          163
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "5dcbfacba80f47d189794b9959e1245fc588a4af",
+        "module": "StepMachines.Math.SparsifyProg",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyList",
+            "target": "SRC-befbf7c38b82562f"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Tauto",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Data.Finset.Prod",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Mathlib.Data.Fintype.Card",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Data.List.Dedup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Data.List.Nodup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Normalizes, deduplicates and subsumption-reduces the root. pickP uses the first applicable rule at thresholds τ, τ and 2τ³, with a τ² greedy limit. Branches add the common part or the petals. This file proves root validity and representation lemmas."
+      },
+      "Math/SparsifyStep": {
+        "source_id": "SRC-d3a3b762235ea943",
+        "sha256": "551adde502639c4d81e29a0b463db0dd8f95728c166f66386bc836940484deea",
+        "lines": [
+          1,
+          51
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f4b63f392906ef50957691404512f26173bf20f0",
+        "module": "StepMachines.Math.SparsifyStep",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Math.Sparsify",
+            "target": "SRC-e926b632b94be8e4"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyTree",
+            "target": "SRC-e1445e875d58b087"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Finset.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Finset.Card",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.ProdSigma",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Finset.Powerset",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Data.Finset.Dedup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Mathlib.Data.List.Nodup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "A list of finite clauses is filtered to inclusion minima. Its finite set agrees with abstract reduction. NodeL adds list distinctness to the finite-set node and potential conditions."
+      },
+      "Math/SparsifyTree": {
+        "source_id": "SRC-e1445e875d58b087",
+        "sha256": "8a82def7eaa6de61563cffc6cc1aa121a632300b3d1f78c39374332510a16f49",
+        "lines": [
+          1,
+          282
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "8c2ff43c31fcefcbb0067057a0255080636c211b",
+        "module": "StepMachines.Math.SparsifyTree",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Intervals",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Choose.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Logic.Function.Iterate",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Depth-truncated leaves, counted DFS with reverse accumulation, and a Boolean projection have exact iteration relations under terminal-cutoff conditions. Depth and heavy-step potentials bound leaf count by a binomial sum and live stack height by D+1."
+      },
+      "Prog/Brute": {
+        "source_id": "SRC-eb5dcfb4fd234c99",
+        "sha256": "47e5349a26eda13a94554c32b52dfa6ebf789c535c80bb50c5d5bd9cb53d0625",
+        "lines": [
+          1,
+          149
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "1c0f0f85bb4bced2637d50e2b27b2190b1ede2fe",
+        "module": "StepMachines.Prog.Brute",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Range",
+            "target": "SRC-89769becffddfd6a"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Fin",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.OfFn",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Enumerates 2^(choose(K,2)·λ) edge labelings; each query sends the node, ordered incident labels and a diagonal default. The stepped sum of products has explicit time and space bounds conditional on all well-formed tensor-entry queries and their magnitudes."
+      },
+      "Prog/BruteE": {
+        "source_id": "SRC-946ec4e46fdb4c7b",
+        "sha256": "8710d159ad990d0bc143ed5517e5be6ed3529108bd895301522cb8d0ae902394",
+        "lines": [
+          1,
+          86
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "943cf10775fd8da4768fdba9db672f9e05e6e3e7",
+        "module": "StepMachines.Prog.BruteE",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Spec",
+            "target": "SRC-2a281a0e99ab09df"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Uses the empty diagonal word and the complete-graph brute evaluator as a base case at ε=1/2. Correctness is monotone toward a larger ε; the resource constants can depend on K."
+      },
+      "Prog/Chunks": {
+        "source_id": "SRC-0b70e75e166f1d8f",
+        "sha256": "46efc9425ad15f7043a54780a41c1ee57e283455cbeffa79c1d5b430a3a15863",
+        "lines": [
+          1,
+          383
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "2ab3e7e9d6bd0bf471d56e322e6cd4f2c800dd19",
+        "module": "StepMachines.Prog.Chunks",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.TakeDrop",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Group.List.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Pi",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Fintype.Vector",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.FinRange",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.Nodup",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "LSB-first words and bounded counters are inverse on exact widths. Cutting and gluing variable chunks needs distinct indices, specified total length and defaults outside the selected set. Triangular numbering enumerates pairs without duplication."
+      },
+      "Prog/Comb": {
+        "source_id": "SRC-999c055fae2d11d0",
+        "sha256": "0a1821decf1e37edf4dbc7a9b378fceb41eea1bb92add5f34622438bbd62a2fc",
+        "lines": [
+          1,
+          153
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "eab67a8537a7813b9dd8c102ff1347b86f9a7afd",
+        "module": "StepMachines.Prog.Comb",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Branch selection happens at initialization. Sequentially computing both results retains the first result and costs one handover. The resulting map or multiplication can occur at readout."
+      },
+      "Prog/Count": {
+        "source_id": "SRC-12f62ed038ad8493",
+        "sha256": "000200daa6858463a0485bb4160314ce37302da8fe48b35df8a90ed143ff28c7",
+        "lines": [
+          1,
+          102
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "8e1abe663b3db3712ff9cd59ddbebe91d217eb48",
+        "module": "StepMachines.Prog.Count",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.CountNet",
+            "target": "SRC-5014534fe5088461"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "StepMachines.Math.SatArith",
+            "target": "SRC-6ff8edb3e7121505"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Wraps the Boolean network weights and factors with ofFun. One abstract step suffices in that interface. The state-size proof explicitly charges Boolean lists by 2d+1 and bounds each query with S₀."
+      },
+      "Prog/CountNet": {
+        "source_id": "SRC-5014534fe5088461",
+        "sha256": "303ce9d15e5bace000a394ceb54215432680904dd5f8d5a1d570d3afd2f5966a",
+        "lines": [
+          1,
+          451
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "8a6e4e78a24d964fa00a5aba83e8903f4ebaed43",
+        "module": "StepMachines.Prog.CountNet",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Spec",
+            "target": "SRC-2a281a0e99ab09df"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SatNet",
+            "target": "SRC-2242293f271ee854"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Builds μ=ceil(m/g) groups and explicitly searches for adjacent occurrences using a list of slots. With correctly sized label words, summing the two zipped consistency tests leaves one common word or none. The value and ordered wire capacity agree with the abstract network for g>0."
+      },
+      "Prog/CutProg": {
+        "source_id": "SRC-76f0a7c31115e4c1",
+        "sha256": "fa8299d8dce2204e4287d8dd72f46b3a0227eacbce4f6b86a1c4a2d0afbe8b7a",
+        "lines": [
+          1,
+          61
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "9ec1eae1f397f7f78e8caa4b4c53d9232cf80f03",
+        "module": "StepMachines.Prog.CutProg",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.SideBasics",
+            "target": "SRC-d1c5d7fd9690f947"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.CutWord",
+            "target": "SRC-3f1c6b1e7a42dc8d"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Realizes a rectangle side by testing validity, multiplying top factors, or enumerating all 2^λ masks and multiplying bottom factors on masks of the specified popcount. An invalid name gives zero."
+      },
+      "Prog/Decode": {
+        "source_id": "SRC-d713ab5b6bce02dc",
+        "sha256": "6eec301b541259313d90a339a5adf567738058ebb252f96cacefdd023fe83514",
+        "lines": [
+          1,
+          216
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "d66f8dc99d48bfc282a70ab67abece85b2737ad7",
+        "module": "StepMachines.Prog.Decode",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ThreeSatStatement",
+            "target": "SRC-5be2479c3bd67cef"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Data.Nat.Size",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "StepMachines.Math.Formula",
+            "target": "SRC-7f5e72a5b411d3da"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Reads the initial run of ones, drops the delimiter position, and decodes only full three-slot blocks. Nonzero slots map to natural-number literals; zero slots are filtered wherever they occur. The inverse theorem covers encoded short clauses and the size theorem additionally uses distinct clauses."
+      },
+      "Prog/GridCount": {
+        "source_id": "SRC-6f3e7030e5775389",
+        "sha256": "27cd092f632f9613b4533223760d1bbeaea5ac180dd9e9b65de055b707dd4192",
+        "lines": [
+          1,
+          32
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "aa923eea50f3a95514089ab9c73c506a8526f14f",
+        "module": "StepMachines.Prog.GridCount",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Defs",
+            "target": "SRC-377d74a988876333"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Fin",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Logic.Equiv.Fin.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "The nested square scan tests p(i,j) only when i<j; diagonal and descending positions pass vacuously. Its Boolean result is equivalent to testing all unordered pairs in increasing orientation."
+      },
+      "Prog/GridDefs": {
+        "source_id": "SRC-f0a729b47d401cfc",
+        "sha256": "958f12e51d6a666951094d1c95456a759858cab92e7223bd93fd61d1f6539398",
+        "lines": [
+          1,
+          133
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "7d84005f53515d1e609fb6b201275e4241096bc2",
+        "module": "StepMachines.Prog.GridDefs",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Spec",
+            "target": "SRC-2a281a0e99ab09df"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Comb",
+            "target": "SRC-999c055fae2d11d0"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "StepMachines.Math.GridArith",
+            "target": "SRC-497fa77b56223769"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Numbers rectangle patterns in radix n+1. Wire names use n+size(3^c) bits, including one spare bit at c=0. Ordered-pair costs charge every rectangle twice. The cheaper orientation is bounded using the sum of complementary capacities."
+      },
+      "Prog/GridLoop": {
+        "source_id": "SRC-4887ac11dddf9e96",
+        "sha256": "583d25f4b191778710955969a37998f8555ad0691e8216f04e2cfdea67eb1d61",
+        "lines": [
+          1,
+          73
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "1e2a8df9ddc89be8501f1903d85cc2e0e2e08606",
+        "module": "StepMachines.Prog.GridLoop",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridDefs",
+            "target": "SRC-f0a729b47d401cfc"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Bounds the absolute network sum by counting at most 2^(P·|J|) states, bounding the weight and interaction products and using the triangle inequality. This supplies a size bound on the integer value."
+      },
+      "Prog/NetProg": {
+        "source_id": "SRC-ab6f0d89df2a7d60",
+        "sha256": "7b2bc4c801a6a39bd6760c699a3d3d173c362eba15be7823703fffb6c9154754",
+        "lines": [
+          1,
+          197
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "c9d18a3e0efb1b2fe827e69bb592f62286c4e83e",
+        "module": "StepMachines.Prog.NetProg",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Spec",
+            "target": "SRC-2a281a0e99ab09df"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Comb",
+            "target": "SRC-999c055fae2d11d0"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Colouring",
+            "target": "SRC-c0cbb01d4b53e638"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Groundwork.Net.ColouringNet",
+            "target": "SRC-258a12529855cc31"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Defines the base-K coloring counters, balanced-size and wire-capacity tests, zero-padding check, and merged program. A table entry enumerates class states and ordered node pairs. validB tests suffix zeros, with the length of each label supplied externally."
+      },
+      "Prog/NetRun": {
+        "source_id": "SRC-d973cd4396fb0034",
+        "sha256": "6cb8685fb479e569a056c48db9681efd64d8dca12fd7c010139cfb235950bbd6",
+        "lines": [
+          1,
+          348
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "c0921511ac01b5803d378e662ecdb3eac91cd18d",
+        "module": "StepMachines.Prog.NetRun",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetProg",
+            "target": "SRC-ab6f0d89df2a7d60"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Proves bounds for the four branches of termM and for mergedM, under sized network and served-entry hypotheses, class-size and capacity bounds, off-diagonal words of width β, and the empty self word. An internal interaction sums over all edge labels."
+      },
+      "Prog/NetVal": {
+        "source_id": "SRC-365e93aab382a617",
+        "sha256": "33ab4c11cd19a87c992ea033cb08716faa8f18e2b6e04059849ec2d0bdfb347d",
+        "lines": [
+          1,
+          508
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "3147bd4f9dde9b44746fa8ab503acdfad49f3d2f",
+        "module": "StepMachines.Prog.NetVal",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetProg",
+            "target": "SRC-ab6f0d89df2a7d60"
+          }
+        ],
+        "implicit_init": true,
+        "review": "A sum-preserving label map transports the partition function. Fixed-width zero padding gives exactly one name for each tuple and preserves the merged value. Some good coloring exists among K^g counters for K≥2 and g≥3K^8 on the stated terms."
+      },
+      "Prog/Range": {
+        "source_id": "SRC-89769becffddfd6a",
+        "sha256": "a1d8ccc0d81a648a5a6342d5af66af3fafd9b428bd7d1230ce96f2ed90f9db6a",
+        "lines": [
+          1,
+          206
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "1b54d07dbd1e21ef1cffed92f9f3c296157b04ce",
+        "module": "StepMachines.Prog.Range",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Group.Finset.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.BigOperators.Intervals",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "Mathlib.Data.List.Range",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "A range fold charges the body plus one at every index and bounds the accumulator size at every prefix. The least passing index is remembered while the loop still visits the whole range."
+      },
+      "Prog/Sat": {
+        "source_id": "SRC-3c2cb4befaed056f",
+        "sha256": "1913b11a73b1bfc64209133bfff3b49ccfe783444d62a18d7665fd01c8a558d1",
+        "lines": [
+          1,
+          65
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "b39eb3a8e3a3ef12905dc2aa6ead2281218bd426",
+        "module": "StepMachines.Prog.Sat",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Count",
+            "target": "SRC-12f62ed038ad8493"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Walk",
+            "target": "SRC-8c14cd7db116b265"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Comb",
+            "target": "SRC-999c055fae2d11d0"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Decode",
+            "target": "SRC-d713ab5b6bce02dc"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyProg",
+            "target": "SRC-5a503443bcee3b1c"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "ThreeSatStatement",
+            "target": "SRC-5be2479c3bd67cef"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Log.Base",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "StepMachines.Math.SparsifyCount",
+            "target": "SRC-4cf2627294e56a00"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Projects the parsed pair to its formula and immediately returns false on an empty clause. Otherwise it folds OR over the depth-first sparsification walk, testing whether each leaf procedure returns a positive integer."
+      },
+      "Prog/Side": {
+        "source_id": "SRC-26bd5ac1a6bdc8b6",
+        "sha256": "02880432dfa996615393e88d4921cb667f4cadc065238d9ed3912f3040572e52",
+        "lines": [
+          1,
+          156
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "17ae3c3ebe67055d352901ca3a7c9b1f76c21fb1",
+        "module": "StepMachines.Prog.Side",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridDefs",
+            "target": "SRC-f0a729b47d401cfc"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.CutProg",
+            "target": "SRC-76f0a7c31115e4c1"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SideX",
+            "target": "SRC-08a234801130c0da"
+          }
+        ],
+        "implicit_init": true,
+        "review": "The side weight checks self labels and internal edge agreement, then queries g original tensors. The factor scans g² positions, using the rectangle procedure on increasing pairs. Weight runtime depends on the supplied instance query budget."
+      },
+      "Prog/SideBasics": {
+        "source_id": "SRC-d1c5d7fd9690f947",
+        "sha256": "ccbb640410969656cc8e8ba858f394df05e771ffe5cc039edeb69c002fc23289",
+        "lines": [
+          1,
+          39
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "632962efede561edc5e2a1ba5a29128db3eafe86",
+        "module": "StepMachines.Prog.SideBasics",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Spec",
+            "target": "SRC-2a281a0e99ab09df"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Comb",
+            "target": "SRC-999c055fae2d11d0"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Derives size 2d+1 for a d-bit Boolean list, monotonic natural sizes, and size k+2 for 2 to the power k. Relates a mapped range to the finite-domain list encoding."
+      },
+      "Prog/SidePresents": {
+        "source_id": "SRC-3855415aedcb0cf3",
+        "sha256": "e4115f3b956cbd29ffcad588773068f42ba5a584ab266159c30069efa9134303",
+        "lines": [
+          1,
+          160
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "bf05bcf657dab5bbda367ad355a770984ae6f013",
+        "module": "StepMachines.Prog.SidePresents",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Side",
+            "target": "SRC-26bd5ac1a6bdc8b6"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.SideBasics",
+            "target": "SRC-d1c5d7fd9690f947"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridCount",
+            "target": "SRC-6f3e7030e5775389"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Relates the Boolean checks and explicit products to side-network weights and factors on correctly sized words. The size of a pattern counter and the overhead for weight evaluation are bounded in terms of g, λ and the query bound."
+      },
+      "Prog/Spec": {
+        "source_id": "SRC-2a281a0e99ab09df",
+        "sha256": "fdf1bb069df5faabd537f844fb29373979e97152aebdfb90a5bd7afc9c24a8b5",
+        "lines": [
+          1,
+          109
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "81deeed63052be688a138cd4ef3ad25ae378aa54",
+        "module": "StepMachines.Prog.Spec",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Range",
+            "target": "SRC-89769becffddfd6a"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Chunks",
+            "target": "SRC-0b70e75e166f1d8f"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Brute",
+            "target": "SRC-eb5dcfb4fd234c99"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Net",
+            "target": "SRC-fe5ca8831f9b2f7b"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecialFunctions.Pow.Real",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Specifies integer tensor-entry procedures only on well-formed label queries and bounds absolute entry values, time and state size. Network evaluation also supplies the label domains, procedure bounds and network size."
+      },
+      "Prog/Stepped": {
+        "source_id": "SRC-27f832433db36eda",
+        "sha256": "d624430e1ca859bf7a53f6e3ed0baf7a41fd91bf24d2cc6bdcbb1419977d9ead",
+        "lines": [
+          1,
+          286
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "00c3a89e9e5d3c1fc0b0171908ace4209c29c983",
+        "module": "StepMachines.Prog.Stepped",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachineStatements",
+            "target": "SRC-ef86ec40e083537e"
+          }
+        ],
+        "implicit_init": true,
+        "review": "Relates bounded runs to iteration with halted states fixed. Any supplied function fits the one-step operational interface. Bind counts a handover and the fold counts each round with bounds on all intermediate accumulators."
+      },
+      "Prog/Walk": {
+        "source_id": "SRC-8c14cd7db116b265",
+        "sha256": "a060e842155cbf6ee5c1ef9a252bc4a7946e61d50f9f3638dcc208805fc931ef",
+        "lines": [
+          1,
+          219
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "5d446ce04718701acf9e0a41baceac47ceadd95f",
+        "module": "StepMachines.Prog.Walk",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Stepped",
+            "target": "SRC-27f832433db36eda"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyTree",
+            "target": "SRC-e1445e875d58b087"
+          }
+        ],
+        "implicit_init": true,
+        "review": "The guarded fold processes every leaf even after an earlier true test. A binary tree with L genuine leaves gives 2L−1 nonempty-stack visits plus the terminal empty stack. Leaf-test time t gives a run bound L(t+2) under a stack-size hypothesis."
+      }
+    },
+    "local_sha256": {
+      "derivations/sat_input_fibers.md": "fa9e916cbaacc4329dd7e321eeedfb7270cea0196ba215f709a358d7494a1e69",
+      "code/SatInputFibers.lean": "83e6e8648634a52110f5b6947a1ffa287173f71528292b6af1bf095a0920e746",
+      "code/sat_input_fibers.rs": "57c9cdede715620896752fb04f1c444af9d7f29c145a3ddb7da6312f5dccbbb5",
+      "code/check_sat_input_fibers.py": "7ff8797e942ad6c9b492e7f319886af7fe0eed91e5857368a70c644c049a9045",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "local_replay": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "axioms": {
+      "ComputationReview.SatInputFibers.exhaustive": [
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.sound": [
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.distinct_layouts": [
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.layout_count": [
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.body_membership": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.body_count": [
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.distinct_bodies": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.SatInputFibers.short_tails": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "wire": {
+      "equations_and_controls_sha256": "cd03b91465e4f72f37fd00f835b73bdbc70caaa3271594393e393b69ed829c2e",
+      "axiom_report": "'FrozenSat.wire_examples' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "n_one_counts": [
+        189,
+        64,
+        63
+      ]
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "all_decoded_fibers_through_sixteen_bits",
+      "full_one_clause_fibers_and_raw_exceptions"
+    ]
+  }
+}

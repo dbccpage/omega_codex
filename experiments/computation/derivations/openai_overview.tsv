@@ -1,0 +1,376 @@
+family	subject	overview_line	title_tex	manuscripts	scope_document	earlier_index_row	prior_comparison_nodes	selected_comparison_nodes
+001	Number theory	78	Milne's rationality conjecture	1	no	-	-	-
+002	Number theory	80	The full Birch--Swinnerton-Dyer formula in Selmer coranks zero and one	3	no	-	-	-
+003	Number theory	82	The quasi-Riemann hypothesis	3	yes	-	-	-
+004	Number theory	84	Hilbert's tenth problem over $\mathbb Q$	2	no	6	CMP-012	-
+005	Number theory	86	Irrationality of Catalan's constant	1	yes	-	-	-
+006	Number theory	88	Goldfeld's conjecture	2	no	-	-	-
+007	Number theory	90	Two-point Chowla and the corrected binary Elliott conjecture	1	yes	-	-	-
+008	Number theory	92	The Deligne--Drinfeld conjecture	1	yes	-	-	-
+009	Number theory	94	Bogomolov--Pop and Milnor $K$-theoretic reconstruction	3	yes	-	CMP-008	-
+010	Number theory	96	Fontaine--Mazur modularity at the prime $2$ and $2$-adic pro-modularity	3	no	-	-	-
+011	Number theory	98	The Ford--Konyagin--Luca conjecture on prime predecessors	3	no	-	-	-
+012	Number theory	100	Independent largest prime factors of consecutive integers	1	yes	-	-	-
+013	Number theory	102	Ostmann's inverse Goldbach conjecture	1	yes	-	-	-
+014	Number theory	104	Restricted geometric Langlands, generic Ramanujan and Arthur parameters	8	no	-	-	-
+015	Number theory	106	Torus-packet equidistribution in prime, quartic, and sextic degrees	3	yes	-	-	-
+016	Number theory	108	Zilber--Pink in abelian varieties and the Siegel threefold	4	no	-	-	-
+017	Number theory	110	The irrationality exponent of $\pi$ is $2$	1	yes	-	-	-
+018	Number theory	112	The Margulis--Platonov conjecture over global fields	2	no	-	-	-
+019	Number theory	114	The $p$-adic section conjecture	2	no	-	-	-
+020	Number theory	116	Squarefree quartics and power-free polynomial values	1	yes	-	-	-
+021	Number theory	118	A quadratic bound for Jacobsthal's function	1	yes	-	-	-
+022	Number theory	120	The weak inhomogeneous Duffin--Schaeffer conjecture	1	no	-	-	-
+023	Number theory	122	Patterson’s first moment for cubic Gauss sums	1	yes	-	-	-
+024	Number theory	124	An asymptotic formula for the number of totients	1	yes	-	-	-
+025	Number theory	126	Erd\H{o}s’s short Egyptian-fraction conjecture	1	yes	-	CMP-013	-
+026	Number theory	128	Positive lower density of large prime gaps	1	yes	-	-	-
+027	Number theory	130	Integral density on curve character varieties	1	yes	-	-	-
+028	Number theory	132	The Gaussian moat conjecture	1	yes	-	CMP-007	-
+029	Number theory	134	Artin's primitive root conjecture: infinitude for every base	2	no	-	-	-
+030	Number theory	136	Modularity over imaginary quadratic fields	1	no	-	-	-
+031	Number theory	138	Uchida's conjecture for open Galois homomorphisms	1	no	-	-	-
+032	Algebraic and complex geometry	142	The rational Hodge conjecture for CM abelian varieties	5	yes	-	-	-
+033	Algebraic and complex geometry	144	Campana's orbifold Iitaka conjecture and logarithmic subadditivity	5	yes	-	-	-
+034	Algebraic and complex geometry	146	Log abundance and effective Iitaka fibrations	14	no	-	-	-
+035	Algebraic and complex geometry	148	Threefold log abundance in numerical dimension one in characteristic $p>3$	2	no	-	-	-
+036	Algebraic and complex geometry	150	Numerical semiampleness and generalized minimal models	4	no	-	-	-
+037	Algebraic and complex geometry	152	The sharp ordinary-double-point volume gap	2	no	-	-	-
+038	Algebraic and complex geometry	154	Fujita's freeness conjecture	1	no	-	-	-
+039	Algebraic and complex geometry	156	Nagata's conjecture and maximal Seshadri constants	4	yes	-	-	-
+040	Algebraic and complex geometry	158	Bloch's conjecture for complex surfaces	1	no	-	-	-
+041	Algebraic and complex geometry	160	Hyperk\"ahler SYZ and projective-space bases	2	no	-	-	-
+042	Algebraic and complex geometry	162	Oka classification for K3 surfaces and other compact complex surfaces	1	no	-	-	-
+043	Algebraic and complex geometry	164	$P=W$ for fixed-determinant moduli spaces	1	no	-	-	-
+044	Algebraic and complex geometry	166	The equivariant cohomological Hikita conjecture for quivers	1	no	-	-	-
+046	Algebraic and complex geometry	168	Counterexamples to Shafarevich holomorphic convexity	2	no	-	-	-
+047	Algebraic and complex geometry	170	Complex counterexamples to cancellation and affine fibrations	1	yes	-	CMP-008	-
+048	Algebraic and complex geometry	172	A characteristic-zero counterexample to Lipman--Zariski	1	no	-	-	-
+049	Algebraic and complex geometry	174	A stable-coordinate counterexample in four variables	2	yes	-	CMP-008	-
+050	Algebraic and complex geometry	176	A counterexample to Griffiths' positivity conjecture	1	yes	-	-	-
+051	Algebraic and complex geometry	178	Kobayashi's canonical-ampleness conjecture	1	no	-	-	-
+052	Algebraic and complex geometry	180	Tangent-bundle splittings and universal covers	2	yes	-	-	-
+053	Algebraic and complex geometry	182	A counterexample to Pixton's original completeness conjecture	1	no	-	-	-
+054	Algebraic and complex geometry	184	Counterexamples to Kuznetsov's rationality conjecture	1	no	-	-	-
+055	Algebraic and complex geometry	186	Toda's Gepner conjecture and large-volume stability	2	no	-	-	-
+056	Algebraic and complex geometry	188	Termination of fourfold minimal model programs	5	no	-	-	CMP-007,CMP-019
+057	Algebraic and complex geometry	190	Campana's abelianity conjecture and special varieties	3	no	-	-	-
+058	Algebraic and complex geometry	192	The Koll\'ar--Pardon universal-cover conjecture	2	yes	-	-	-
+059	Algebraic and complex geometry	194	Counterexamples to Zariski's multiplicity conjecture	2	no	-	-	-
+060	Algebraic and complex geometry	196	The Global Spherical Shell conjecture	1	no	-	-	-
+062	Algebraic and complex geometry	198	The LeBrun--Salamon conjecture and projective contact classification	1	no	-	-	-
+063	Algebraic and complex geometry	200	The generalized Mukai conjecture	1	no	-	-	-
+064	Algebraic and complex geometry	202	The $\mu$-constant problem for surface singularities	1	no	-	-	-
+065	Algebraic and complex geometry	204	Virasoro constraints for complete intersections and projective bundles	2	no	-	-	-
+066	Algebraic and complex geometry	206	Bounded klt complements for Fano contractions	2	yes	-	-	-
+067	Algebraic and complex geometry	208	The Campana--Peternell conjecture in dimension six	1	no	-	-	-
+068	Algebraic and complex geometry	210	Anticanonical nonvanishing under smooth semipositivity	7	no	-	-	-
+069	Algebraic and complex geometry	212	Quantum geometric Langlands at irrational level	1	no	-	-	-
+071	Real and complex analysis	216	Koebe's circle-domain conjecture and circle-domain rigidity	2	yes	-	-	-
+072	Real and complex analysis	218	Brennan's conjecture and a counterexample to Kraetzer's prediction	2	yes	-	-	-
+073	Real and complex analysis	220	The Falconer distance conjecture	1	yes	-	-	-
+074	Real and complex analysis	222	Kakeya in three and four dimensions	2	no	-	-	-
+075	Real and complex analysis	224	The $L\log L$ Fourier-convergence conjecture	1	yes	-	-	-
+076	Real and complex analysis	226	Ultraflat real Littlewood polynomials	3	yes	-	CMP-013	-
+077	Real and complex analysis	228	Fourier restriction for positively curved surfaces	2	no	-	-	-
+078	Real and complex analysis	230	The three-dimensional Bochner--Riesz conjecture	1	no	-	-	-
+079	Real and complex analysis	232	Local smoothing for the Euclidean wave equation	2	yes	-	-	-
+080	Real and complex analysis	234	The Sobolev endpoint in Carleson's Schr\"odinger convergence problem	2	no	-	-	-
+081	Real and complex analysis	236	The David--Semmes Riesz-transform problem in higher codimension	1	yes	-	-	-
+082	Real and complex analysis	238	Maximal and variational bounds for the triangular Hilbert transform	3	yes	-	-	-
+083	Real and complex analysis	240	Stein's conjecture for Hilbert transforms along Lipschitz directions	1	yes	-	-	-
+084	Real and complex analysis	242	The geometric case of the Erd\H{o}s similarity conjecture	2	yes	-	-	-
+085	Real and complex analysis	244	Endpoint regularity of the planar centered maximal function	1	yes	-	-	-
+086	Real and complex analysis	246	An $L^3$ bound for the trilinear Hilbert transform	1	no	-	-	-
+087	Convex and metric geometry	250	The Mahler conjectures and symplectic width	3	yes	-	-	-
+088	Convex and metric geometry	252	Petty's projection-volume conjecture and simplex counterexamples	2	yes	-	-	-
+089	Convex and metric geometry	254	Bounded-distortion $L_1$ embeddings of planar and bounded-treewidth graphs	2	yes	7	CMP-013	-
+090	Convex and metric geometry	256	Universal optimality of the triangular lattice	4	yes	-	-	-
+091	Convex and metric geometry	258	The logarithmic Brunn--Minkowski conjecture	1	yes	-	-	-
+092	Convex and metric geometry	260	The optimal order of convex-body covering density	2	yes	-	-	-
+093	Convex and metric geometry	262	Dimension-free logarithmic Sobolev inequality for subgaussian log-concave measures	1	no	-	-	-
+094	Convex and metric geometry	264	Subpolynomial dimension reduction in $L_p$	1	yes	-	CMP-013	-
+095	Convex and metric geometry	266	Hyperbolicity cones without semidefinite lifts	3	yes	8	-	-
+096	Convex and metric geometry	268	The Gaussian propeller conjecture	1	yes	9	-	-
+097	Convex and metric geometry	270	The Euclidean Steinitz--Bergstr\"om conjecture	1	yes	-	CMP-013	-
+098	Convex and metric geometry	272	A negative answer to the Lang--Plaut problem	1	yes	-	-	-
+099	Convex and metric geometry	274	The sharp distortion of edit distance into $\ell_1$	3	yes	10	CMP-013	-
+100	Convex and metric geometry	276	A counterexample to Bang's cylinder-covering bound	4	yes	-	-	-
+101	Convex and metric geometry	278	The sharp simplex conjecture for isotropic constants	1	no	-	-	-
+102	Theoretical computer science	282	The Unique Games Conjecture and optimal approximation thresholds	5	yes	11	CMP-016,CMP-017	-
+103	Theoretical computer science	284	Derandomization of logarithmic space: $\mathsf L=\mathsf{RL}=\mathsf{BPL}$	1	yes	12	CMP-014,CMP-031	-
+104	Theoretical computer science	286	Quasipolynomial algorithms for mean-payoff, stochastic and parity games	4	yes	13	CMP-013,CMP-031	-
+105	Theoretical computer science	288	The 2-to-1 Games Conjecture with perfect completeness	1	yes	14	CMP-016	-
+106	Theoretical computer science	290	Hardness of coloring three-colorable graphs	1	yes	15	CMP-016	-
+107	Theoretical computer science	292	Matrix multiplication with exponent at most $9/4$	3	yes	16	CMP-013,CMP-028	-
+108	Theoretical computer science	294	A cubic permanent--determinant lower bound	1	yes	17	CMP-028	-
+109	Theoretical computer science	296	Integer multiplication below $n\log n$	1	yes	18	CMP-013,CMP-029	-
+110	Theoretical computer science	298	Optimal-order randomized $k$-server on arbitrary metrics	2	yes	74	CMP-013,CMP-031	-
+111	Theoretical computer science	300	One-sample matroid prophet inequalities against an almighty adversary	1	yes	75	CMP-008,CMP-031	-
+112	Theoretical computer science	302	Beyond the square-root exponent for depth-three circuits	1	yes	19	CMP-014,CMP-019	-
+113	Theoretical computer science	304	Approximate counting and the perfect-matching entropy conjecture	2	yes	20	CMP-018,CMP-031	-
+114	Theoretical computer science	306	Approximate counting of common integer polymatroid bases	2	yes	21	CMP-018,CMP-031	-
+115	Theoretical computer science	308	Sampling and counting contingency tables with arbitrary margins	2	yes	22	CMP-018,CMP-031	-
+116	Theoretical computer science	310	Uniform identity testing for noncommutative formulas	3	yes	23	CMP-028	-
+117	Theoretical computer science	312	Uniform sparsest cut: hardness and semidefinite gaps	2	yes	24	CMP-013,CMP-016	-
+118	Theoretical computer science	314	Unbounded bin-packing gaps and the modified integer round-up conjecture	1	yes	25	CMP-016,CMP-017	-
+119	Theoretical computer science	316	The Courtade--Kumar and Hellinger conjectures	2	yes	26	CMP-008,CMP-022	-
+120	Theoretical computer science	318	Almost-linear-time exact matching in general graphs	1	no	27	CMP-013,CMP-031	-
+121	Theoretical computer science	320	Almost-linear expected-time approximation of edit distance	1	yes	28	CMP-013,CMP-031	-
+122	Theoretical computer science	322	Superpolynomial lower bounds and quasipolynomial reconstruction from deletion traces	3	yes	76	CMP-008,CMP-013	-
+124	Theoretical computer science	325	Polynomial-time scheduling on three identical machines	1	yes	77	CMP-014	-
+125	Theoretical computer science	327	The approximation threshold for metric $k$-median	2	yes	29	CMP-016,CMP-017,CMP-031	-
+126	Theoretical computer science	329	Exponential semidefinite complexity of perfect matching	1	yes	30	CMP-018,CMP-028	-
+127	Theoretical computer science	331	The asymptotic Gotsman--Linial conjecture	1	yes	31	CMP-008,CMP-013	-
+128	Theoretical computer science	333	A factor-two approximation for shortest common superstring	1	yes	78	CMP-013,CMP-014	-
+129	Theoretical computer science	335	Exponential state costs for two-way automata	2	yes	32	CMP-010,CMP-013	-
+130	Theoretical computer science	337	Fourier transforms below $n\log n$	2	yes	33	CMP-013,CMP-024	-
+131	Theoretical computer science	339	Polynomial mixing of graph switches with prescribed degrees	1	yes	79	CMP-022,CMP-031	-
+132	Theoretical computer science	341	A counterexample to the quadratic sensitivity conjecture	1	yes	34	CMP-008,CMP-019	-
+133	Theoretical computer science	343	The complexity of Weisfeiler--Leman refinement	4	yes	35	CMP-013,CMP-019	-
+134	Theoretical computer science	345	Generalized star height at most three	3	yes	36	CMP-007	-
+135	Theoretical computer science	347	Sharp homogeneous depth-five complexity of matrix products	1	yes	37	CMP-028	-
+136	Theoretical computer science	349	The quasilinear PCP-for-PPAD conjecture	1	no	38	CMP-015,CMP-016	CMP-009,CMP-015,CMP-016
+137	Theoretical computer science	351	One-tape time simulation in two-fifths-power space	1	yes	39	CMP-010,CMP-012	CMP-008,CMP-010,CMP-019
+138	Theoretical computer science	353	Subset Sum in $O(2^{0.49n})$ time	2	no	40	CMP-013,CMP-015,CMP-031	-
+139	Theoretical computer science	355	Subpolynomial queries for log-concave sampling	1	yes	80	CMP-013,CMP-031	-
+140	Theoretical computer science	357	Memory--sample lower bounds for noiseless Gaussian regression	6	yes	81	CMP-008,CMP-013,CMP-022	-
+141	Theoretical computer science	359	The existential theory of the reals and existential--universal sentences in the counting hierarchy	1	no	41	CMP-014,CMP-018	-
+142	Theoretical computer science	361	Deterministic polynomial factorization over prime fields	1	no	42	CMP-013,CMP-028	-
+378	Theoretical computer science	363	Disproof of the Exponential Time Hypothesis	1	yes	67	CMP-018,CMP-029	-
+379	Theoretical computer science	365	Euclidean tensor geometry and its applications to complexity and combinatorics	7	yes	68	CMP-013,CMP-024,CMP-028,CMP-029	-
+380	Theoretical computer science	367	Strongly polynomial-time linear programming	2	yes	69	CMP-013,CMP-014	-
+143	Dynamical systems and ergodic theory	371	Uniform limit-cycle bounds in Hilbert's sixteenth problem	2	yes	-	-	-
+144	Dynamical systems and ergodic theory	373	Banach's simple Lebesgue-spectrum problem	1	yes	-	-	-
+145	Dynamical systems and ergodic theory	375	Rokhlin's multiple-mixing problem	1	yes	-	-	-
+146	Dynamical systems and ergodic theory	377	Sinai's positive-entropy conjecture for the standard map	1	yes	-	-	-
+147	Dynamical systems and ergodic theory	379	The near-boundary Birkhoff conjecture	2	no	-	-	-
+148	Dynamical systems and ergodic theory	381	The dimension formula for self-similar measures on the line	1	yes	-	CMP-020	-
+149	Dynamical systems and ergodic theory	383	Permanence for weakly reversible reaction networks	2	yes	-	-	-
+150	Dynamical systems and ergodic theory	385	Weak mixing of irrational triangular billiards	2	yes	-	-	-
+151	Dynamical systems and ergodic theory	387	A $C^1$ counterexample to Shub’s entropy conjecture	1	yes	-	-	-
+152	Dynamical systems and ergodic theory	389	Zero entropy does not guarantee a smooth positive-volume model	1	yes	-	-	-
+153	Dynamical systems and ergodic theory	391	Arithmetic classification of Bernoulli convolutions	1	no	-	-	CMP-020,CMP-021,CMP-031
+154	Dynamical systems and ergodic theory	393	Pointwise multiple ergodic averages for mixing transformations	4	no	-	-	-
+155	Combinatorics	397	A counterexample to periodic tiling in dimension three	1	yes	82	CMP-020	-
+156	Combinatorics	399	Borsuk's conjecture fails in dimension nine	1	yes	-	-	-
+157	Combinatorics	401	Counterexamples to the Hadwiger and Colin de Verdi\`ere conjectures	3	yes	-	-	-
+158	Combinatorics	403	The Euclidean plane cannot be colored with five colors	1	yes	-	-	-
+159	Combinatorics	405	Erd\H{o}s's reciprocal-sum conjecture and quasipolynomial Szemer\'edi bounds	1	yes	-	-	-
+160	Combinatorics	407	Superexponential van der Waerden numbers	1	yes	-	-	-
+161	Combinatorics	409	Counterexamples to Sidorenko's conjecture and the forcing conjecture	1	yes	-	-	-
+162	Combinatorics	411	Counterexamples to Ryser's covering and Gy\'arf\'as's tree-cover conjectures	2	yes	-	-	-
+164	Combinatorics	413	Hindman's finite sums and products conjecture	1	no	-	-	-
+165	Combinatorics	415	Exact crossing numbers of complete and complete bipartite graphs	2	yes	-	-	-
+166	Combinatorics	417	The higher-dimensional Erd\H{o}s distinct-distances conjecture	1	no	-	-	-
+167	Combinatorics	419	Pinned distances and a power saving for planar unit distances	2	yes	-	-	-
+168	Combinatorics	421	Combinatorial invariance of Kazhdan--Lusztig polynomials	1	yes	-	CMP-008	-
+169	Combinatorics	423	The Shareshian--Wachs $e$-positivity conjecture	1	yes	-	-	-
+170	Combinatorics	425	Sharp logarithmic exponents for off-diagonal Ramsey numbers	2	yes	-	-	-
+171	Combinatorics	427	The hypercube Ramsey conjecture	1	no	-	-	-
+172	Combinatorics	429	Classification of finite Euclidean Ramsey configurations	1	yes	-	-	-
+173	Combinatorics	431	Seymour's second-neighborhood conjecture	1	yes	-	-	-
+174	Combinatorics	433	Deterministic construction of strong thin spanning trees	2	yes	83	CMP-013,CMP-014	-
+175	Combinatorics	435	Talagrand's conjectures and graph decompositions at expectation thresholds	3	yes	84	-	-
+176	Combinatorics	437	The second Kahn--Kalai conjecture	1	yes	85	-	-
+177	Combinatorics	439	Bounded-degree coboundary expanders in every dimension	1	yes	43	-	-
+178	Combinatorics	441	Deterministic nonbipartite Ramanujan graphs in every fixed degree	1	no	44	CMP-013,CMP-016	-
+179	Combinatorics	443	The circulant Hadamard conjecture	1	yes	86	CMP-024	-
+180	Combinatorics	445	Barnette's Hamiltonian-cycle conjecture	1	yes	87	CMP-015	-
+181	Combinatorics	447	The Erd\H{o}s--Gallai cycle-decomposition conjecture	1	yes	-	-	-
+182	Combinatorics	449	Power savings for polynomial-difference-free sets	3	yes	-	-	-
+183	Combinatorics	451	Power savings for planar halving lines and $k$-sets	1	yes	-	-	-
+184	Combinatorics	453	Coloring and independence in graphs with forbidden subgraphs	2	yes	-	-	-
+185	Combinatorics	455	Counterexamples to infinite matroid intersection and packing/covering	1	yes	-	-	-
+186	Combinatorics	457	The Friedgut--Kalai graph and hypergraph threshold conjectures	2	yes	45	-	-
+187	Combinatorics	459	Snaky in 21 Maker moves	1	yes	-	CMP-013	-
+188	Combinatorics	461	The sharp constant in random triangle removal	1	yes	-	CMP-031	-
+189	Combinatorics	463	Exact cycle--clique Ramsey numbers	1	yes	-	-	-
+190	Combinatorics	465	Polynomial removal fails for ordered binary matrices	1	yes	46	CMP-008	-
+191	Combinatorics	467	A power improvement in the Heilbronn triangle problem	1	yes	-	-	-
+192	Combinatorics	469	A counterexample to the Gopalan--Servedio conjecture	1	yes	47	-	-
+193	Algebra	473	Serre's intersection-multiplicity conjecture	1	no	-	-	-
+194	Algebra	475	Lech's multiplicity conjecture	1	yes	-	-	-
+195	Algebra	477	A counterexample to the small Cohen--Macaulay module conjecture	1	yes	-	-	-
+196	Algebra	479	A counterexample to Kaplansky's zero-divisor conjecture	1	yes	-	CMP-022	-
+197	Algebra	481	Nonsofic groups and group-ring counterexamples	4	yes	48	CMP-007,CMP-019	-
+198	Algebra	483	A counterexample to the little finitistic-dimension conjecture	1	yes	-	-	-
+199	Algebra	485	Counterexamples to conjectures of Auslander--Reiten, Tachikawa, and Nakayama	2	yes	-	-	-
+200	Algebra	487	Eisenbud--Green--Harris and lex-plus-powers in characteristic zero	2	no	-	-	-
+201	Algebra	489	A counterexample to Kurosh's division-ring problem	1	no	-	-	-
+202	Algebra	491	The blockwise Alperin weight conjecture	1	no	-	-	-
+203	Algebra	493	Donovan's conjecture over fields and discrete valuation rings	2	no	-	-	-
+204	Algebra	495	Tensor saturation for even spin groups	1	no	-	-	-
+205	Algebra	497	Saxl's conjecture and universal tensor squares	2	yes	-	-	-
+206	Algebra	499	Finite lattice representation: counterexamples and undecidability	2	yes	49	CMP-012,CMP-015	-
+207	Algebra	501	The $\ell^1$-Bass and complex Bass trace conjectures	2	yes	-	-	-
+208	Algebra	503	The finite Benson--Etingof--Ostrik conjecture	1	no	-	-	-
+209	Algebra	505	Integral counterexamples to Gersten’s conjecture	2	no	-	-	-
+210	Algebra	507	Foulkes’ conjecture for sixth powers and quadratic stabilization	2	yes	-	-	-
+211	Probability and statistical mechanics	511	Geometry, diffusion, and spectra of random planar maps	7	yes	-	-	-
+212	Probability and statistical mechanics	513	No bigeodesics and smooth limit shapes in planar first-passage percolation	2	yes	-	-	-
+213	Probability and statistical mechanics	515	No infinite critical clusters on quasi-transitive graphs	2	yes	-	-	-
+214	Probability and statistical mechanics	517	The Benjamini--Schramm nonuniqueness conjecture	1	yes	-	-	-
+215	Probability and statistical mechanics	519	Massive continuum limits and exact mass asymptotics for planar $O(n)$ models	5	yes	-	-	-
+216	Probability and statistical mechanics	521	Critical logarithmic corrections and BKT scaling for the planar XY model	6	no	-	-	-
+217	Probability and statistical mechanics	523	The low-temperature Sherrington--Kirkpatrick fluctuation law	2	no	-	-	-
+218	Probability and statistical mechanics	525	Conformal universality for weakly interacting and disordered Ising models	6	yes	-	CMP-022	-
+219	Probability and statistical mechanics	527	GOE universality for random regular graphs with weak disorder	2	no	-	-	-
+220	Probability and statistical mechanics	529	Directional zero--one laws and ballisticity in random environments	3	yes	-	-	-
+221	Probability and statistical mechanics	531	The M\'ezard--Parisi formula for diluted spin glasses	1	yes	50	-	-
+222	Probability and statistical mechanics	533	Perceptron free energies and microscopic jamming	4	yes	88	-	-
+223	Probability and statistical mechanics	535	Conformal limits of square-lattice random-cluster interfaces	6	no	-	-	-
+224	Probability and statistical mechanics	537	Critical and near-critical universality for Voronoi percolation	3	no	-	-	-
+225	Probability and statistical mechanics	539	Gaussian free field limits for the balanced six-vertex model	1	no	-	-	-
+226	Probability and statistical mechanics	541	The double-dimer $\mathrm{CLE}_4$ conjecture in the half-plane	1	no	-	-	-
+227	Probability and statistical mechanics	543	The dynamical phase transition in the Sherrington--Kirkpatrick model	8	yes	51	CMP-013,CMP-031	-
+228	Probability and statistical mechanics	545	Continuum phase transitions for radial pair potentials	2	yes	-	-	-
+229	Probability and statistical mechanics	547	Sharp three- and four-state reconstruction thresholds	3	yes	89	CMP-008	-
+230	Probability and statistical mechanics	549	Exact Hausdorff measure for SLE	2	yes	-	-	-
+231	Probability and statistical mechanics	551	The free uniform spanning forest is a factor of IID	1	yes	-	CMP-031	-
+232	Probability and statistical mechanics	553	Gaussian fields and SLE interfaces for Lipschitz heights	3	no	-	-	-
+233	Probability and statistical mechanics	555	The joint critical Ashkin--Teller scaling limit	1	no	-	-	-
+234	Probability and statistical mechanics	557	All-temperature pressure for orthogonally invariant Ising spin glasses	1	yes	-	-	-
+235	Probability and statistical mechanics	559	Random-SAT thresholds, sharp variance and computability	4	yes	52	CMP-029,CMP-031	-
+236	Probability and statistical mechanics	561	The factor-of-IID threshold for free Ising states on trees	1	yes	90	CMP-008,CMP-031	-
+237	Probability and statistical mechanics	563	The three-quarter diameter exponent for honeycomb walks	13	yes	-	-	-
+238	Probability and statistical mechanics	565	Optimal logarithmic mixing of the Thorp shuffle	12	yes	91	CMP-008,CMP-031	-
+239	Probability and statistical mechanics	567	Sharp singularity rates for symmetric sign matrices	2	no	-	-	CMP-005,CMP-018,CMP-031
+240	Mathematical logic	571	Shelah's eventual categoricity conjecture	2	yes	92	-	-
+241	Mathematical logic	573	Rigidity of the Turing degrees	1	yes	53	CMP-011,CMP-012	-
+242	Mathematical logic	575	Single-fold Diophantine representations	1	yes	54	CMP-012,CMP-015	-
+243	Mathematical logic	577	Choiceless counting does not capture polynomial time	2	yes	55	CMP-004,CMP-014	CMP-004,CMP-014
+244	Mathematical logic	579	The partition principle does not imply choice	1	yes	93	CMP-000,CMP-004	-
+245	Mathematical logic	581	The $\beta$-Barendregt--Geuvers--Klop conjecture	1	yes	94	CMP-007,CMP-019	-
+246	Group theory	585	Cannon's conjecture	1	yes	-	-	-
+247	Group theory	587	An infinite finitely presented residually finite $2$-group	2	yes	-	-	-
+248	Group theory	589	Thompson's group $F$ is nonamenable	1	yes	-	-	-
+249	Group theory	591	A finitely generated counterexample to Eilenberg--Ganea	1	yes	-	-	-
+250	Group theory	593	The Boone--Higman conjecture and higher finiteness	3	yes	56	CMP-011,CMP-012	-
+251	Group theory	595	Amenability, unitarizability, and Ulam stability	2	yes	-	-	-
+252	Group theory	597	A non-residually-finite torsion-free hyperbolic group	1	yes	-	CMP-008	-
+253	Group theory	599	An infinite finitely presented simple amenable group	1	yes	-	-	-
+254	Group theory	601	Classifying spaces and geometric obstructions for Artin groups	3	yes	-	-	-
+255	Group theory	603	Quasi-isometric rigidity of virtually polycyclic groups	1	yes	-	-	-
+256	Group theory	605	Howie's conjecture on equations over groups	2	yes	-	-	-
+257	Group theory	607	A hyperbolic group with no geometric CAT(0) action	1	yes	-	-	-
+258	Group theory	609	Gersten's conjecture for one-relator groups	2	no	-	-	-
+259	Group theory	611	A group without fixed price	1	no	-	-	-
+260	Mathematical physics	615	Spacetime Penrose inequalities and rigidity	13	yes	-	-	-
+261	Mathematical physics	617	Localization and delocalization in the Anderson model	2	yes	-	CMP-022	-
+262	Mathematical physics	619	Sharp one-dimensional Lieb--Thirring inequalities	3	yes	-	-	-
+263	Mathematical physics	621	The ionization and generalized ionization conjectures	3	yes	-	-	-
+264	Mathematical physics	623	Strong cosmic censorship near two-ended Kerr data	3	no	-	-	-
+265	Mathematical physics	625	The two-dimensional gapped area law	2	no	57	CMP-022,CMP-023	-
+266	Mathematical physics	627	Exactly three mutually unbiased bases in dimension six	2	yes	95	CMP-022,CMP-023	-
+267	Mathematical physics	629	Positive-temperature Bose--Einstein condensation and quantum depletion	5	yes	-	-	-
+268	Mathematical physics	631	The spin-one Haldane gap	2	no	-	-	-
+269	Mathematical physics	633	The Laughlin gap and stability under scalar disorder	2	yes	-	-	-
+270	Mathematical physics	635	Threshold and positive-energy bound states of the BFSS model	2	no	-	-	-
+271	Mathematical physics	637	Bloch's law and spontaneous ferromagnetic order	4	yes	-	-	-
+272	Mathematical physics	639	Entanglement without secret key and the PPT-square conjecture	1	yes	58	CMP-022,CMP-023	-
+273	Mathematical physics	641	The entropy photon-number inequality	1	yes	96	CMP-022,CMP-026	-
+274	Mathematical physics	643	Moore's parity conjecture for $\mathrm{QAC}^0$	2	yes	59	CMP-019,CMP-023,CMP-025	-
+275	Mathematical physics	645	QMA-hardness of continuum Coulomb energy	2	yes	60	CMP-016,CMP-025,CMP-026	-
+276	Mathematical physics	647	The classical capacity of generalized amplitude damping	1	yes	97	CMP-022,CMP-023	-
+277	Mathematical physics	649	Threshold repetition for entangled games	1	yes	61	CMP-023,CMP-031	-
+278	Mathematical physics	651	Failure of Kohn--Sham ensemble representation	1	no	-	-	-
+279	Mathematical physics	653	Exact quantum factoring over a fixed finite gate set	1	yes	62	CMP-013,CMP-024,CMP-025,CMP-030	-
+280	Mathematical physics	655	Strong locality for strongly rational unitary vertex operator algebras	1	yes	-	-	-
+281	Mathematical physics	657	QAOA optimality for the SK model	2	yes	63	CMP-023,CMP-026	-
+282	Mathematical physics	660	Scale-to-conformal enhancement in four-dimensional QFT	1	no	-	-	-
+283	Mathematical physics	662	Polynomial-time, constant-error unitary synthesis from a Boolean oracle	1	no	64	CMP-013,CMP-024	CMP-013,CMP-024,CMP-025
+284	Mathematical physics	664	The optimal randomized--quantum query exponent	1	no	65	CMP-013,CMP-025,CMP-031	CMP-013,CMP-025,CMP-031
+285	Operator algebras	668	Counterexamples to Baum--Connes and Kadison--Kaplansky	3	no	-	-	-
+286	Operator algebras	670	Arithmetic rigidity of lattice von Neumann algebras	2	no	-	-	-
+287	Operator algebras	672	All nonabelian free group factors are isomorphic	1	yes	-	-	-
+288	Operator algebras	674	Kadison's similarity conjecture	1	yes	-	-	-
+289	Operator algebras	676	The strong Kadison--Kastler conjecture	3	yes	-	-	-
+290	Operator algebras	678	Connes' bicentralizer conjecture and relative bicentralizers	2	yes	-	-	-
+291	Operator algebras	680	Toms--Winter and equivariant Jiang--Su stability	4	yes	-	-	-
+292	Operator algebras	682	A counterexample to Kirchberg's norm-ultrapower embedding problem	1	yes	-	-	-
+293	Operator algebras	684	A counterexample to the hyperinvariant-subspace problem	2	yes	-	-	-
+294	Operator algebras	686	A counterexample to Kaplansky's quasitrace conjecture	1	yes	-	-	-
+295	Operator algebras	688	The Kadison--Ringrose cohomology conjecture	1	yes	-	-	-
+296	Operator algebras	690	The generator problem for finite factors	1	yes	-	-	-
+297	Operator algebras	692	A ZFC counterexample to Naimark's problem	1	yes	-	-	-
+298	Operator algebras	694	A counterexample to Voiculescu’s free-entropy equality conjecture	1	yes	-	-	-
+299	Operator algebras	696	The Kirchberg--R\o rdam character criterion	1	yes	-	-	-
+300	Operator algebras	698	The Popa--Vaes quadratic strong-operator paving conjecture	2	no	-	-	-
+301	Operator algebras	700	Classification by trace cones after Razak--Jacelon stabilization	1	yes	-	CMP-008	-
+302	Operator algebras	702	The Phillips--Toms formula for minimal integer actions	2	no	-	-	-
+303	Operator algebras	704	From ordinary to strong pure infiniteness	1	yes	-	-	-
+304	Topology	708	The Hilbert--Smith conjecture in every dimension	1	no	-	-	-
+305	Topology	710	Counterexamples to disk embedding and Wall's manifold conjecture	3	no	-	-	-
+306	Topology	712	The purely cosmetic surgery conjecture for knots in $S^3$	1	no	-	-	-
+307	Topology	714	Failure of rational injectivity for maximal coarse assembly	2	yes	-	CMP-022	-
+308	Topology	716	Smith--Toda complexes at every height with varying primes	2	no	-	-	-
+309	Topology	718	The Kervaire invariant problem at the prime three	1	no	-	-	-
+310	Topology	720	Quillen's conjecture in rational homology	1	no	-	-	-
+311	Topology	722	Chai's invariant-ideal conjecture	1	no	-	-	-
+312	Topology	724	The Grothendieck homotopy hypothesis	1	yes	-	-	-
+313	Topology	726	Finite generation for the $K(n)$-local sphere	1	no	-	-	-
+314	Topology	728	The chromatic Smith fixed-point problem for finite $p$-groups	1	no	-	-	-
+315	Topology	730	The four-dimensional Singer conjecture	1	no	-	-	-
+316	Topology	732	Curtis’s conjecture	1	no	-	-	-
+317	Topology	734	Thomason model structures in every strict higher dimension	1	yes	-	-	-
+318	Topology	736	Chromatic splitting: counterexamples and filtrations	5	no	-	-	-
+319	Topology	738	Counterexamples to the Hahn--Wilson conjecture at height two	1	no	-	-	-
+320	Topology	740	A four-dimensional counterexample to Borel rigidity	1	no	-	-	-
+321	Topology	742	A counterexample to Wall's finite D(2) conjecture	1	no	-	-	-
+322	Functional analysis	746	Tingley's sphere-isometry problem	1	yes	-	CMP-008	-
+323	Functional analysis	748	Relative independence of the separable quotient problem	1	yes	-	-	-
+324	Functional analysis	750	Lipschitz equivalence without linear isomorphism	2	yes	-	CMP-008	-
+325	Functional analysis	752	The complete Crouzeix conjecture	2	yes	-	-	-
+326	Functional analysis	754	The cotype--cotype conjecture under the approximation property	1	yes	-	-	-
+327	Functional analysis	756	Markov type characterizes superreflexivity	1	yes	-	-	-
+328	Functional analysis	758	Fixed points of nonexpansive maps in reflexive Banach spaces	1	yes	-	-	-
+329	Functional analysis	760	A counterexample to Pietsch's metric-entropy duality conjecture	1	yes	-	-	-
+330	Functional analysis	762	A negative answer to Kalton's Lipschitz-free approximation question	1	yes	-	-	-
+331	Functional analysis	764	Asymptotic midpoint uniform convexity without asymptotically uniformly convex renorming	7	yes	-	-	-
+332	Functional analysis	766	Metric Markov cotype two for $\ell_1$	1	no	-	-	-
+333	Differential geometry	770	Smooth isometric immersions of surfaces into $\mathbb R^4$	1	yes	-	-	-
+334	Differential geometry	772	A smooth surface metric with no local immersion in $\mathbb R^3$	1	yes	-	-	-
+335	Differential geometry	774	Gromov's integral scalar-curvature inequality	2	no	-	-	-
+336	Differential geometry	776	Spectral scalar curvature and codimension-two width	3	no	-	-	-
+337	Differential geometry	778	Cartan--Hadamard isoperimetry and CAT$(0)$ fillings	2	yes	-	-	-
+338	Differential geometry	780	Yau's uniformization conjecture	1	no	-	-	-
+339	Differential geometry	782	Katok's entropy rigidity conjecture	1	no	-	-	-
+340	Differential geometry	784	A counterexample to the nearby Lagrangian conjecture	1	no	-	-	-
+341	Differential geometry	786	Donaldson's hypersymplectic deformation conjecture	1	no	-	-	-
+342	Differential geometry	788	Donaldson's tamed-to-compatible conjecture	1	yes	-	-	-
+343	Differential geometry	790	Sharp symplectic ball-packing criteria in higher dimensions	1	yes	-	-	-
+344	Differential geometry	792	The metric Blaschke conjecture	1	no	-	-	-
+345	Differential geometry	794	Infinitely many closed geodesics on spheres and three-manifolds	1	no	-	-	-
+346	Differential geometry	796	Sharp singular-set bounds for stationary integral varifolds	2	no	-	-	-
+347	Differential geometry	798	Counterexamples to strong forms of Arnold's fixed-point conjecture	5	yes	-	-	-
+348	Differential geometry	800	Nonnegatively curved Einstein four-manifolds and a topological gap	3	yes	-	-	-
+349	Differential geometry	802	The Solomon--Yau least-volume conjecture	1	no	-	-	-
+350	Differential geometry	804	Yau's nodal conjecture: surfaces and counterexamples	3	yes	-	-	-
+351	Differential geometry	806	Scalar curvature detects four-dimensional Ricci-flow singularities	3	no	-	-	-
+352	Differential geometry	808	Finite-time singularity of Calabi flow	1	no	-	-	-
+353	Differential geometry	810	The sharp dimension threshold for affine Bernstein rigidity	2	yes	-	-	-
+354	Differential geometry	812	Isoperimetric regions in the cubic three-torus	1	yes	-	-	-
+355	Differential geometry	814	Unique tangent flows at the first surface singularity	1	no	-	-	-
+356	Differential geometry	816	Gigli's characterization of Alexandrov curvature	2	yes	-	-	-
+357	Differential geometry	818	Bi-Lipschitz coordinates at every regular RCD point	1	no	-	-	-
+358	Differential geometry	820	A three-manifold with no conjugate points and no nonpositively curved metric	1	yes	-	-	-
+359	Differential geometry	822	Negative K\"ahler curvature without bounded holomorphic coordinates	2	yes	-	-	-
+360	Differential geometry	824	Villani’s convexity conjecture and regular optimal transport	2	yes	-	-	-
+361	Differential geometry	826	Counterexamples to Yau's harmonic dimension bound	2	yes	-	-	-
+362	Partial differential equations	830	Global smoothness for relativistic Vlasov--Maxwell	1	yes	-	-	-
+363	Partial differential equations	832	Boltzmann nonuniqueness with exact local conservation	2	yes	-	-	-
+364	Partial differential equations	834	Kinetic limits and fluctuations over the Boltzmann lifespan	2	no	-	-	-
+365	Partial differential equations	836	Joint metric and connection recovery from one boundary patch	3	yes	-	CMP-008,CMP-022	-
+366	Partial differential equations	838	The planar Mumford--Shah regularity conjecture	1	no	-	-	-
+367	Partial differential equations	840	The critical dimension for the one-phase Bernoulli problem	1	yes	-	-	-
+368	Partial differential equations	843	The three-dimensional Ball--Evans approximation problem	2	no	-	-	-
+369	Partial differential equations	845	The hot spots conjecture for simply connected planar domains	1	yes	-	-	-
+370	Partial differential equations	847	The subcritical Lane--Emden and H\'enon--Lane--Emden conjectures	1	yes	-	-	-
+371	Partial differential equations	849	Stable blowup for a defocusing Schr\"odinger equation	1	yes	-	-	-
+372	Partial differential equations	852	Global uniqueness in smooth isotropic elasticity	1	yes	-	CMP-008,CMP-013	-
+373	Partial differential equations	854	Nonattainment in three-marginal Coulomb transport	1	yes	-	-	-
+374	Partial differential equations	856	Sharp one-third stability of optimal transport maps	1	yes	-	-	-
+375	Partial differential equations	858	De Giorgi's conjecture in dimension eight	1	no	-	-	-
+376	Partial differential equations	861	Universal computation in forced Navier--Stokes flows	9	yes	66	CMP-011,CMP-012,CMP-026	CMP-011,CMP-012,CMP-026
+377	Partial differential equations	863	Interior $C^{1,\alpha}$ regularity for infinity-harmonic functions	1	no	-	-	-

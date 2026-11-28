@@ -1,0 +1,299 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "reviewed_modules": {
+      "Blocks": {
+        "id": "SRC-d8f8d72e35907cbe",
+        "path": "vp-vnp/Nc/Cut/Blocks.lean",
+        "sha256": "320bee1b68aea35da7c1e096efb7b7b73139e56448bb97f43dc437b773ab490c",
+        "lines": 218,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Tape.Run",
+            "target": "SRC-2f0e0448c666d803"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Tape.Refine",
+            "target": "SRC-66394ea4aaf52d7c"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Codes": {
+        "id": "SRC-98aff744d266a265",
+        "path": "vp-vnp/Nc/Cut/Codes.lean",
+        "sha256": "84f7b4ebc9a5e4955889cfbbd1359c0088408ed01b86dc8e9af9143f484ffebb",
+        "lines": 108,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Defs",
+            "target": "SRC-0eb69c29e2fc7924"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Defs": {
+        "id": "SRC-0eb69c29e2fc7924",
+        "path": "vp-vnp/Nc/Cut/Defs.lean",
+        "sha256": "95d69f14e81f3401b7c247f1ecdcbec1b3c3ed1b67f84489e625f8ec274e5b3c",
+        "lines": 90,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Blocks",
+            "target": "SRC-d8f8d72e35907cbe"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cut.Units",
+            "target": "SRC-b2971139c73c4426"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Cut.Play",
+            "target": "SRC-37ac51bc8518169f"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Nc.LowDegree",
+            "target": "SRC-7f3e2a8532bc5304"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Nc.Tape.Run",
+            "target": "SRC-2f0e0448c666d803"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Nc.Tape.Refine",
+            "target": "SRC-66394ea4aaf52d7c"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Exact": {
+        "id": "SRC-3a1c3eb32edf4807",
+        "path": "vp-vnp/Nc/Cut/Exact.lean",
+        "sha256": "3886c1298f7dafc563386ed49c68f72f2ca091103a956da93085db430f2744ef",
+        "lines": 54,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Codes",
+            "target": "SRC-98aff744d266a265"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cut.Groups",
+            "target": "SRC-67096ef3ef415fe7"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Cut.StartB",
+            "target": "SRC-69711cf9ee2eb5fa"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Facts": {
+        "id": "SRC-3f79b1b04a57c92e",
+        "path": "vp-vnp/Nc/Cut/Facts.lean",
+        "sha256": "3ccc2eec13d60042df8b4e62f4ad83ffb42ea8e7a0944974a75aed863c8c992e",
+        "lines": 53,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Exact",
+            "target": "SRC-3a1c3eb32edf4807"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Groups": {
+        "id": "SRC-67096ef3ef415fe7",
+        "path": "vp-vnp/Nc/Cut/Groups.lean",
+        "sha256": "72edcb669eeeb889e88a05973073d89841e11554264c674f7fd0e28519a27a69",
+        "lines": 192,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Play",
+            "target": "SRC-37ac51bc8518169f"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Play": {
+        "id": "SRC-37ac51bc8518169f",
+        "path": "vp-vnp/Nc/Cut/Play.lean",
+        "sha256": "1f8e6e82823acd22d8c21f3cdc14fe759494d124fd4ee75129b2de45898c1e15",
+        "lines": 130,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Rows": {
+        "id": "SRC-123e6780a723ec86",
+        "path": "vp-vnp/Nc/Cut/Rows.lean",
+        "sha256": "7920046e7fe4b9af91adf68e3b9e03d0bdded60347b5a31f73859433a18f89ef",
+        "lines": 271,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Defs",
+            "target": "SRC-0eb69c29e2fc7924"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Slp": {
+        "id": "SRC-2637b44ba86154d1",
+        "path": "vp-vnp/Nc/Cut/Slp.lean",
+        "sha256": "8e17d987ea956c01d0ee82f0bce45f7c90afaabe012e0ac2b0252f38684289e9",
+        "lines": 24,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "StartA": {
+        "id": "SRC-f96f1fbc5d972c4d",
+        "path": "vp-vnp/Nc/Cut/StartA.lean",
+        "sha256": "2dc11692ac88d80ac0c8366970a6e928b5c39e2a07c9aabed5ebe115a1364293",
+        "lines": 340,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.Rows",
+            "target": "SRC-123e6780a723ec86"
+          }
+        ],
+        "implicit_init": true
+      },
+      "StartB": {
+        "id": "SRC-69711cf9ee2eb5fa",
+        "path": "vp-vnp/Nc/Cut/StartB.lean",
+        "sha256": "9b38f0ec82e59ec9ed0a01d129755fa8ebe6b1aa6fc101d749327d65a158f503",
+        "lines": 35,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Nc.Cut.StartA",
+            "target": "SRC-f96f1fbc5d972c4d"
+          },
+          {
+            "line": 7,
+            "qualifier": "",
+            "module": "Nc.Cut.Codes",
+            "target": "SRC-98aff744d266a265"
+          },
+          {
+            "line": 8,
+            "qualifier": "",
+            "module": "Nc.Cut.Groups",
+            "target": "SRC-67096ef3ef415fe7"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Units": {
+        "id": "SRC-b2971139c73c4426",
+        "path": "vp-vnp/Nc/Cut/Units.lean",
+        "sha256": "0c8dae5a89881d5e018570b33e88d338fe58c0e5202d6d04de6a30e522fac2ad",
+        "lines": 120,
+        "imports": [
+          {
+            "line": 6,
+            "qualifier": "",
+            "module": "Mathlib",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      }
+    },
+    "local_sha256": {
+      "derivations/cut_words.md": "cfb1d7c640a7741323f812d024fc03b73350c0b81a78027da18b7d244ad51cda",
+      "code/CutWords.lean": "efec28fbe0d73c4b0a260b3aa6be89f396e9aaa78a1e8129167835db0a758278",
+      "code/cut_words.rs": "d5d3998cf0e40718185bb742f8e6eabea5e824da868084e8683979c23cdd1ce0",
+      "code/check_cut_words.py": "5facf9488981417666a32f304b75f9ea71cc7e4dae712e2336c1d1823940c3a7",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+    }
+  },
+  "native": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_axioms": {
+      "ComputationReview.CutWords.distinguish_lengths": [
+        "propext"
+      ],
+      "ComputationReview.CutWords.recover_from_bits": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CutWords.hidden_marker": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CutWords.source_cutoff": [
+        "propext"
+      ],
+      "ComputationReview.CutWords.recover_from_units": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CutWords.unit_collision": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CutWords.exact_budget": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "exact_unit_budget_for_all_words_through_eight_bits",
+      "final_data_bit_can_look_like_the_marker",
+      "sum_over_a_shared_index_preserves_the_equality_constraint"
+    ]
+  }
+}

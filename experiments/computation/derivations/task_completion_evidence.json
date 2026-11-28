@@ -1,0 +1,449 @@
+{
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "credit": {
+    "proposal": "Omega Codex computation_without_containers_todo_and_plan.md",
+    "projection": "Jeremy H. Carroll, Projection Obstruction for Factorized States 6.9.26, CC-BY-4.0",
+    "external": "Claude (Anthropic), ETH paper and accompanying Apache-2.0 source"
+  },
+  "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "node_refs": [
+    "CMP-005",
+    "CMP-006",
+    "CMP-008",
+    "CMP-009",
+    "CMP-010",
+    "CMP-013",
+    "CMP-022",
+    "CMP-023",
+    "CMP-024",
+    "CMP-026",
+    "CMP-027",
+    "CMP-029",
+    "CMP-018"
+  ],
+  "plan_excerpt": {
+    "source_id": "SRC-1d334921a1cbaa11",
+    "sha256": "318135c25502e09023fb665c5b13acb4eca5a83c4dc71bc0226f67ad497ebe60",
+    "ranges": [
+      [
+        90,
+        104
+      ],
+      [
+        241,
+        266
+      ]
+    ]
+  },
+  "readings": [
+    {
+      "source_id": "SRC-8ffed59f0395f8d2",
+      "path": "experiments/computation/from_u0_to_computation/code/toffoli_and_ski_check.py",
+      "sha256": "a59fa3d57f776abd3c7b4f9233b6c0b08af7cb76f67b3fec6198f73efb55d1b4",
+      "line": 289,
+      "anchor": "def check_nand_ancilla_embedding",
+      "finding": "A target initialized to one returns NAND beside both inputs. Normal-order SKI checkpoints describe one strategy. The compute-copy-uncompute example restores its work bits."
+    },
+    {
+      "source_id": "SRC-ab107d1dbe30f0f8",
+      "path": "experiments/computation/from_u0_to_computation/evidence/combinator_reversible_receipt.json",
+      "sha256": "2eee2039786c4a839107bf910da71a149203da71683f888085b2aab3b423d041",
+      "line": 252,
+      "anchor": "\"omega_self_replication\"",
+      "finding": "Four normal-order checkpoints at steps 0, 3, 8, 15 grow through sizes 27, 33, 39, 45. One finite replay does not establish general normalization."
+    },
+    {
+      "source_id": "SRC-35da7e206a041927",
+      "path": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean",
+      "sha256": "b6d8e88d3df01bea93c8eb232a34f93d72b4371b58a1157d03307efc4ad26115",
+      "line": 813,
+      "anchor": "theorem general_reversible_sink_exact_min",
+      "finding": "For f : Fin n → Fin m, the least sink cardinality permitting an injective dilation is the largest fiber, including empty carriers. The five-step Omega cycle uses the declared reduction relation."
+    },
+    {
+      "source_id": "SRC-e84ede81e8ab5fff",
+      "path": "experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py",
+      "sha256": "b1cc1d159ad6e2cc814c6e87d637edaed8627cfd4c72555b38e6e6a587721c31",
+      "line": 531,
+      "anchor": "def check_general_n_cyclotomic_qft",
+      "finding": "Exact scaled DFT and unitarity for n=1..4. The odd-support period-two check only runs at n=2..4. The helpers mat_vec and cyc_add truncate on mismatched dimensions."
+    },
+    {
+      "source_id": "SRC-ebf007cdcffafa22",
+      "path": "experiments/computation/witnessed_difference_erasure/code/erasure_census.py",
+      "sha256": "0646f361f3b20036fc72495ebdb501314179a16fb53e207e340788e0964ee241",
+      "line": 96,
+      "anchor": "def check_all_16_ternary_relations",
+      "finding": "The sixteen antipodally invariant ternary masks use an analytical factor 5 per negation gadget. Seven new indices are allocated, although the comment says six."
+    },
+    {
+      "source_id": "SRC-bb739e9898d4d208",
+      "path": "experiments/computation/witnessed_difference_erasure/evidence/erasure_census.json",
+      "sha256": "512f33e8f2c1491da25941663dd109b6b60ddc05d7c9402ed2056765e137c36f",
+      "line": 159,
+      "anchor": "\"ternary_clone_census\"",
+      "finding": "Enumerates 66 pairs of affine-plane line deletions, separating 54 intersecting from 12 parallel pairs. The ternary multiplicity table uses the gadget factor."
+    },
+    {
+      "source_id": "SRC-4f4cfb25f94fa03f",
+      "path": "dag/derivations/29_computation/der_192_tag_colouring.md",
+      "sha256": "f7147ab40fa23eef7962fcaa127d4dba0fcea671d5d3e34ff4bc18237d6975d3",
+      "line": 40,
+      "anchor": "`tag_iff_colourable`",
+      "finding": "With a fixed tag per answer, an incompatibility edge requires distinct tags at its ends. The triangle and four-cycle distinguish odd-cycle and even-cycle constraints."
+    },
+    {
+      "source_id": "SRC-e594e45c1c2b6649",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Stacks.lean",
+      "sha256": "3b629e3f249ae8ad80389d11cb2c8031c4971cac16ba48b75074b2a1bc983430",
+      "line": 20,
+      "anchor": "inductive Stk",
+      "finding": "Four named stacks and a local optional symbol. Explicit updates preserve untargeted stacks and fragment contracts restore the local state.",
+      "module": "ToTuring.TM.Stacks",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-8995656ddf4bd820",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Tree.lean",
+      "sha256": "8aa50f5ff3f0997dc95a30a4a9c0b5a60c020abad31a109d0531e848fdfc8cee",
+      "line": 64,
+      "anchor": "theorem code_mir",
+      "finding": "Four symbols encode bits, nil and pairs. Reversal with bracket exchange represents mirroring the encoded tree.",
+      "module": "ToTuring.TM.Tree",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-f5d3918392971312",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Run.lean",
+      "sha256": "43151190bbc9402376b345e43e6b264e60b0ba57200759345322568c427ab727",
+      "line": 78,
+      "anchor": "theorem run_place",
+      "finding": "Counts successful TM2 transitions. Placing a fragment redirects halt to continuation without an additional dispatch tick under this semantics.",
+      "module": "ToTuring.TM.Run",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-5a2b6a5f518b3bad",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Rename.lean",
+      "sha256": "3d8b360035ff95a6f9cbe0e9804756f0c311f4a8bdc53b2ab8af722f10642db7",
+      "line": 104,
+      "anchor": "theorem Frag.ren_runs",
+      "finding": "An injective renaming of stacks preserves the exact run length with unchanged off-image stacks. Aliasing requires a different argument.",
+      "module": "ToTuring.TM.Rename",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-aefd81ce7e62b23d",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Frag.lean",
+      "sha256": "96163c4937c82125c3e9767fc64bacc74b9853c5207038065dd3294fa6bad5a0",
+      "line": 49,
+      "anchor": "theorem Frag.seq_runs",
+      "finding": "Composition adds the two run lengths. Branch selection and a loop guard each cost a label transition.",
+      "module": "ToTuring.TM.Frag",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-5aa537a679629643",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Move.lean",
+      "sha256": "d721b0c6db6f9114361c04273c0aab9c88a007456364e51cb650bc9d8cc3a014",
+      "line": 175,
+      "anchor": "theorem mvB_runs",
+      "finding": "Mirroring an encoded tree onto zero, one or two targets takes |code x|+1 TM2 steps on distinct named stacks. The unary bracket counter restores its previous stack.",
+      "module": "ToTuring.TM.Move",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-aa86d53dc8ca31fc",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/ToTuring/TM/Ops.lean",
+      "sha256": "0d14fa5a24422b0db99bca543562c00e2c77783213d14a93f8344db1afd5fc52",
+      "line": 98,
+      "anchor": "theorem dupF_within",
+      "finding": "Duplicating a supplied encoded tree costs at most 3|code x|+3. A literal word can be pushed in one TM2 statement with its fixed push instructions embedded in the program.",
+      "module": "ToTuring.TM.Ops",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c832c92ab72dec2a",
+      "path": "experiments/computation/witnessed_difference_erasure/sources/WitnessedDifferenceErasure_seed.lean",
+      "sha256": "92f648d983c0f34a9f0b3b1bbbe978498e86f5def96ef95e80eac7b35299c72f",
+      "line": 87,
+      "anchor": "theorem replace_in_context",
+      "finding": "A context observing only the three boundary bits sees equality; precisely five interior assignments extend each uniform boundary. Eight public declarations in the Init-only seed were independently checked."
+    },
+    {
+      "source_id": "SRC-60b92956913717b5",
+      "path": "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+      "sha256": "be18f98f566c80aabd999ff74e493c2c313b3ad0057b3b3be3d01ac73bb1d634",
+      "line": 49,
+      "anchor": "countModels_fano_compression",
+      "finding": "The central module extends the seed to counting with the boundary-agreement filter, retained marks, and a clocked reduction. Repeated-port clauses can survive the compiler."
+    },
+    {
+      "source_id": "SRC-a8768a77e66d45ce",
+      "path": "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
+      "sha256": "517b74a937545e650947f085c723ac965f74bb50dd14a8d0f84518be2558a583",
+      "line": 41,
+      "anchor": "boundary_relation_classification",
+      "finding": "An existential Boolean boundary relation permits exactly global-flip-invariant tables in the stated patch language. A two-edge tree gives extension counts 0, 1 and 2; recovery of support alone loses weights."
+    },
+    {
+      "source_id": "SRC-486aee96d8c62034",
+      "path": "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
+      "sha256": "f1c1e436705b0b3b94df35ccf930ebfed00c7c6ac7a40e7546270165238a1cb4",
+      "line": 66,
+      "anchor": "solvePartialErasureArr_spec",
+      "finding": "The 2^r(13n+21m+7) upper bound charges indexed store and list operations. Equality assemblies have 2^components models, even when restricted contraction has exponential intermediate tables."
+    },
+    {
+      "source_id": "SRC-d874cd1a186bb951",
+      "path": "experiments/computation/witnessed_difference_erasure/code/review_bridges_check.py",
+      "sha256": "d6e4a63a6e0cfdbd3cace0b8402ca99b6c7e17e3bde964e7270a5fdc5ae0affd",
+      "line": 44,
+      "anchor": "def check_section_2_counterexamples",
+      "finding": "The double-projection fixture explicitly doubles a marginal; live_port_guard_blocks_second_project is a literal. Two large sparse NAE fixtures are independently counted, while the diamond size pair is assigned."
+    },
+    {
+      "source_id": "SRC-219d2a1fcbdfaffe",
+      "path": "experiments/computation/witnessed_difference_erasure/evidence/review_bridges_receipt.json",
+      "sha256": "0f8a2ac06958cdde8e5ad6a0e2496159da7057e121214d908dbdba3ef127f438",
+      "line": 7,
+      "anchor": "\"s2_1_double_projection_overcount\"",
+      "finding": "The one-port marginal sums to 6, an erroneously repeated sum reaches 12. The open Fano interior changes counts and the sparse compilers have pinned counts 3 and 1."
+    },
+    {
+      "source_id": "SRC-6c58506d4d2bb1db",
+      "path": "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
+      "sha256": "6ad93e664da0f7767bc929bc659c24e85331f8fb391e435497c2135c186479d1",
+      "line": 1,
+      "anchor": "OWE-4264",
+      "finding": "Archived replay reports 32 Rust tests, 23 unit cases, 21 rejected mutations and an explicit Lean 4.35.0 replay. Open atlas obligation still lacks a formally discharging edge."
+    },
+    {
+      "source_id": "SRC-82455f4372465b99",
+      "path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json",
+      "sha256": "bf67b7c5fada55b04b4accc717ce5148c331a3afc7b0dafc2cf0ff61020a53cc",
+      "line": 24,
+      "anchor": "\"control_only_counterexample\"",
+      "finding": "Both haltedBlank and haltedMarked report stay. Verification is recorded while terminal policy remains open. The four-state table supports different tasks on the same report."
+    },
+    {
+      "source_id": "SRC-131cca7b502551d6",
+      "path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_audit.json",
+      "sha256": "ec088c82e3f1a727984d71191b70e4ca4b77d62662d3c97780b21c9f678b18b4",
+      "line": 10,
+      "anchor": "\"lean_files_lf_sha256_identical\"",
+      "finding": "Checked all 42 external LF hashes and all 38 available archive hashes. The historical source reconciliation identifies 25 identical, 13 adapted and four external-only entries."
+    }
+  ],
+  "cache_reviews": [
+    "SRC-b86204f0cf8c9514",
+    "SRC-388e837ae9499b30",
+    "SRC-51d9a9f6af1e405d",
+    "SRC-309a76ba2a64affa"
+  ],
+  "package_import": {
+    "source": "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CombinatorAndReversibleBasis.lean",
+    "direct_imports": [],
+    "transitive_imports": [],
+    "module": "FromU0ToComputation.CombinatorAndReversibleBasis",
+    "olean": {
+      "source_id": "SRC-3cf090132445197f",
+      "sha256": "00891e664451000cb39bfe5d6b7e35b60a427461129612fb2442a42c5f64d438"
+    }
+  },
+  "local_sha256": {
+    "code/TaskCompletion.lean": "6783f4e3ab8d9cc5cee2119087ecd9bb19557ef0e77ba8475bf6263a9b48cd1d",
+    "code/task_completion.rs": "02ab7344fa756ee304a61d3078f7163e09b3d1f717918327ef2a20b7a5574d7f",
+    "code/check_task_completion.py": "937e4a0eba052daa5e18959f2b2e1d3f3db872e3cadffaf885e031b397163a26"
+  },
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "theorem_axioms": {
+    "TaskCompletion.mem_answers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.capacity_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.coarsening": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.common_code_iff": [
+      "propext"
+    ],
+    "TaskCompletion.one_symbol_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.full_state_iff": [
+      "propext"
+    ],
+    "TaskCompletion.triangle_two_local": [
+      "propext"
+    ],
+    "TaskCompletion.triangle_no_common_bit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.swap_invariant_tag_fails": [],
+    "TaskCompletion.identity_capacity_eq_maxFiber": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.completion_for_equivalence": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.acceptable_menu_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.pairwise_acceptance_can_fail_globally": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TaskCompletion.packet_task_capacities": [
+      "propext"
+    ]
+  },
+  "rust_tests": [
+    "acceptable_outputs_need_a_menu_hitting_every_state",
+    "minimum_matches_exhaustive_encoders",
+    "negation_gadget_counts_both_boundaries",
+    "packet_control_retains_successor_and_can_lose_the_old_mark",
+    "retaining_a_copy_changes_interference",
+    "same_report_can_have_different_tasks",
+    "triangle_prices_a_shared_code"
+  ],
+  "worker_outputs": {
+    "exact_qi_circuit_replay.py": {
+      "worker_id": "SRC-e84ede81e8ab5fff",
+      "receipt_id": "SRC-9f4d9424533075ca",
+      "sha256": "933ebf55f2b5075ed212f64bf8a95384e7ec1c3a7e22199730581fcaa90bec19"
+    },
+    "toffoli_and_ski_check.py": {
+      "worker_id": "SRC-8ffed59f0395f8d2",
+      "receipt_id": "SRC-ab107d1dbe30f0f8",
+      "sha256": "2eee2039786c4a839107bf910da71a149203da71683f888085b2aab3b423d041"
+    },
+    "erasure_census.py": {
+      "worker_id": "SRC-ebf007cdcffafa22",
+      "receipt_id": "SRC-bb739e9898d4d208",
+      "sha256": "512f33e8f2c1491da25941663dd109b6b60ddc05d7c9402ed2056765e137c36f"
+    }
+  },
+  "suite_id": "SRC-9ad49d363f4e925c",
+  "controls": {
+    "exhaustive_row_lists": 1555,
+    "alphabet_budgets": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "independent_feasibility_comparisons": 6220,
+    "triangle_local_symbols": 2,
+    "triangle_shared_symbols": 3,
+    "ancilla_retained_first_qubit_weights": [
+      2,
+      2
+    ],
+    "ancilla_uncomputed_first_qubit_weights": [
+      4,
+      0
+    ],
+    "negation_gadget_boundary_counts": [
+      [
+        0,
+        5
+      ],
+      [
+        5,
+        0
+      ]
+    ]
+  },
+  "erasure_replay": {
+    "seed_id": "SRC-c832c92ab72dec2a",
+    "seed_declarations": [
+      "WitnessedDifferenceErasure.forget_marks",
+      "WitnessedDifferenceErasure.mixedBit_iff",
+      "WitnessedDifferenceErasure.six_forces_agreement",
+      "WitnessedDifferenceErasure.six_realizes_agreement",
+      "WitnessedDifferenceErasure.boundary_iff",
+      "WitnessedDifferenceErasure.replace_in_context",
+      "WitnessedDifferenceErasure.seven_impossible",
+      "WitnessedDifferenceErasure.extension_count"
+    ],
+    "bridges_worker_id": "SRC-d874cd1a186bb951",
+    "bridges_receipt_id": "SRC-219d2a1fcbdfaffe",
+    "audit_id": "SRC-131cca7b502551d6",
+    "historical_replay_id": "SRC-82455f4372465b99",
+    "proposal": "code/replay_packet/transition_proposal.json",
+    "contract": "code/replay_packet/transition_contract.json",
+    "lf_source_hashes_compared": 42,
+    "lf_archive_hashes_compared": 38,
+    "capacities": {
+      "control_to_successor_all": 1,
+      "control_to_original_mark_all": 2,
+      "control_to_original_mark_reachable_from_runningBlank": 1
+    },
+    "qft_n1_odd_input_scaled_amplitudes": [
+      1,
+      -1
+    ]
+  },
+  "atlas_packet": {
+    "revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+    "claim": "DER-44977",
+    "source": "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
+    "lines": [
+      70,
+      77
+    ],
+    "holds_on": [
+      "S0_lean_core_host"
+    ],
+    "warnings": [
+      "DER-44977 has no registered native Rust check in the packet.",
+      "OWE-4264 remained open at this revision."
+    ]
+  },
+  "compression_paper": {
+    "source_id": "SRC-8369f6e575fecfad",
+    "sha256": "ed69fd1b1ff7fe6486dfa63447bf00fe3bbec5893e2adf94702b8268dc13da45",
+    "byline_credit": "The release README credits Cogentic. The PDF byline lists Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Shay Moran, Grigoris Velegkas, Di Wang, Manfred K. Warmuth. The p. 22 disclosure credits Cogentic with the proof and the authors with simplifying it and revising the exposition.",
+    "reviewed_pages": [
+      [
+        1,
+        30
+      ]
+    ],
+    "figure_pages": [
+      2,
+      5,
+      17
+    ],
+    "theorem_page": 3,
+    "decoding_pages": [
+      9,
+      11
+    ],
+    "progress_pages": [
+      12,
+      22
+    ],
+    "appendix_pages": [
+      28,
+      30
+    ],
+    "fixed_report_criterion": "An s-entry menu for each report must intersect every acceptable set of a state with that report.",
+    "permitted_messages": "Retained labeled subset of the input and side bits; the orders on the fixed class and labeled examples are supplied.",
+    "local_menu_families": 585,
+    "local_menu_budget_comparisons": 2340
+  }
+}

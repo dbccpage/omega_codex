@@ -1,0 +1,141 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "pdf": {
+      "path": "sources/google_cogentic/fictitious_play_convergence/Fictitious_Play_Convergence.pdf",
+      "source_id": "SRC-904faaec902a4f37",
+      "sha256": "341d3948c3ff9048579f75e33dabb597d5923b2e73df42939cab449fade8049f",
+      "revision": "90d8da31512e2945f3b4d3a04c02e4419333ad44",
+      "git_blob": "31fbaf122bc80e68e6d2f729ce4ab1c622e1aad9",
+      "read_pages": [
+        [
+          1,
+          32
+        ]
+      ],
+      "credit": "The release README credits Cogentic.",
+      "concurrent_work": {
+        "credit": "Jacob Abernethy, John Lazarsfeld and Andre Wibisono independently study the same exponent; their construction and tight bound are credited on p. 3.",
+        "url": "https://arxiv.org/abs/2610.08768"
+      },
+      "license": "Apache-2.0"
+    },
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "source_bindings": {
+      "lean4/GenesisCompTM.lean": {
+        "source_id": "SRC-1168468b3c4c07c8",
+        "sha256": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
+        "lines": [
+          1,
+          574
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/Computation/Rewriting.lean": {
+        "source_id": "SRC-fe4e2c1c85e294d6",
+        "sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lines": [
+          1,
+          54
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "lean4/Computation/TuringRewriting.lean": {
+        "source_id": "SRC-55383cd4b5708229",
+        "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+        "lines": [
+          1,
+          873
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      }
+    },
+    "comparison_imports": [
+      "GenesisComputation",
+      "Mathlib.Computability.TuringMachine.PostTuringMachine"
+    ],
+    "core_receipt": {
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json",
+      "receipt_sha256": "99f4f6c242eb5480602b529d545b37b8b3bcd9bd871b70920ed786b8ce588a34",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "source_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
+    },
+    "rust_engine": {
+      "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+      "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
+      "source_id": "SRC-a7a5e0c70724c9ff"
+    },
+    "local_sha256": {
+      "derivations/round_prediction.md": "834f55178270ded74ee4156c7d86ec6e3e4937611215e27c2a19135c161666f4",
+      "code/FictitiousPlay.lean": "276c8fa3cf7835f4dcd2fdd750e5c14b7ce4e2671c88e60a1898081afde1fcb0",
+      "code/RunnerPrediction.lean": "0ac170d2705e713e67960b0e7e1d1be4ee7bdd12ede0dfaf915f166cf07a5f12",
+      "code/fictitious_play.rs": "3e61bdd1d9a102857ad0422a97bf3eeed0cd43e3c0585a1b7999921fd9f5721e",
+      "code/runner_prediction.rs": "d35cab5b97a5cdb41ee0493f9ddb37201bc3d8718bc7e11123a482190d5208c9",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "axioms_by_declaration": {
+      "ComputationReview.FictitiousPlay.run_add": [],
+      "ComputationReview.FictitiousPlay.first_steps": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.second_steps": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.third_steps": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.one_cycle": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.square_checkpoint": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.strict_lift": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.macro_score": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.equilibrium_payoffs": [],
+      "ComputationReview.FictitiousPlay.shifted_payoffs": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.FictitiousPlay.restarted_checkpoint": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.RunnerPrediction.same_observed_tape": [
+        "propext"
+      ],
+      "ComputationReview.RunnerPrediction.identical_reports_different_lengths": [
+        "propext"
+      ],
+      "ComputationReview.RunnerPrediction.constant_report_unbounded_words": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "direct_simultaneous_play_matches_every_readout_through_100000",
+      "macro_gap_and_uniform_equilibrium_have_different_answers",
+      "runner_words_grow_while_their_decodings_agree"
+    ]
+  }
+}

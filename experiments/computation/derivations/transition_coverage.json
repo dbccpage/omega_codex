@@ -1,0 +1,669 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "intake_files": 406,
+    "formats": {
+      "utf8_text": 397,
+      "binary": 9
+    },
+    "final_source_reviews": {
+      "experiments/z_jhc/pfp_classical_computation/evidence/pr587_fixture_revalidation.json": {
+        "id": "SRC-20dd26d02e7ea7e8",
+        "sha256": "22f90d66da22b0ae28c3a356fade1e0c43bd8fc8a5544b0fd11cee79606b9410"
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_wit_fugu_construction/rendered_prompt.json": {
+        "id": "SRC-2d58486b5ee0edbc",
+        "sha256": "6c1c2d7df679816537e5acd79690a73ae288df01b3ddd30aaba17aec2ac4ae30"
+      },
+      "experiments/z_jhc/pfp_classical_computation/lean4/WitnessedInternalTransition.lean": {
+        "id": "SRC-0018e579d822c5d0",
+        "sha256": "872e8314a633db036f80a143c14c94134057e7fd25484ecbb1586fb3e1eea169"
+      },
+      "experiments/z_jhc/pfp_classical_computation/lean4/WitnessedTransitionSupportBridge.lean": {
+        "id": "SRC-967ce091a946d66b",
+        "sha256": "8b308c5cd071be2f2d2074ca1d76605b6d8bea12ce8eb36ba617b3a379f4f544"
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/transition_verifier.py": {
+        "id": "SRC-fda02744c17b49b6",
+        "sha256": "2c1c942c4dc1a0f65ebcb7c480435ed2aafea3e24938036036091aef5b974f33"
+      },
+      "experiments/z_jhc/pfp_classical_computation/tests/test_pr587_review_regressions.py": {
+        "id": "SRC-4db01d8ac0c5c879",
+        "sha256": "4c6f28f43fa0e9837fc0af409db0e59d7fdf4802b22967c59cfd3c47df703b93"
+      },
+      "experiments/z_jhc/pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml": {
+        "id": "SRC-505ffcbcf91e4975",
+        "sha256": "dc0af577f8697c6fc811eb678cef87a40d9f5559254581c2bb06354fe909052d"
+      }
+    },
+    "supplement_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+    "version_reviews": {
+      "experiments/z_jhc/_encyclopedia_intake/editor_collation.md": {
+        "old_sha256": "8092984d16840497e49955f90ab548620cac1945951261fcfab4fbbee360e957",
+        "sha256": "cd724d817ef80613243c1a55e4767913cb724241b0e4c31e1f99b6d6f14c1602",
+        "git_blob": "e22ccc3b377ea030b7b0a7ef9594567e221c478b",
+        "lines": 71,
+        "changed_new_lines": 3,
+        "assessment": "Adds the two historical source pins, two-slot coverage, an equality decider and a selected point for the Bool transfer."
+      },
+      "experiments/z_jhc/_encyclopedia_intake/editor_verdict.md": {
+        "old_sha256": "99fcb9dece4598c0ef283a775ca6c957cbc219bd9a3c69a49d0e4aa8cd62b1aa",
+        "sha256": "7df2d3ead499a8a8581eec6f472def72d088e26947869f174e670afa88e90808",
+        "git_blob": "dfce09bad1efeb707c4f485924232e5b69c7584a",
+        "lines": 30,
+        "changed_new_lines": 9,
+        "assessment": "Checks the five supplemental sources and their sizes. Corrects the Fugu formulation and the scope of the claimed minimum."
+      },
+      "experiments/z_jhc/_encyclopedia_intake/reader_A.md": {
+        "old_sha256": "b25c5d97688bcfc6fd90cec5d781193d3d3cfb527f1d7f2a2919acf627ca9325",
+        "sha256": "41a6e86aa18792b6cf8207360a87584c3218b12eb4066289075433e2cedf4527",
+        "git_blob": "ae5ac742beebb9b7f7695f9a304e65f4f25dc618",
+        "lines": 321,
+        "changed_new_lines": 42,
+        "assessment": "Adds the provenance preamble and pinned source links. All entries retain their original claim, scope, dependencies and gap text."
+      },
+      "experiments/z_jhc/_encyclopedia_intake/reader_B.md": {
+        "old_sha256": "007beb48118b89a0e26cdd5eb691b81ab12f6fe99b51a81e20d8b2a5563202d2",
+        "sha256": "254c68faa053a7f71c707e3a1878e347b9829b59a5f3e282cef92ff2905ded10",
+        "git_blob": "92356d15688d492cda50e3d51b292579d24cf22a",
+        "lines": 281,
+        "changed_new_lines": 42,
+        "assessment": "Adds the provenance preamble and pinned source links. All entries retain their original claim, scope, dependencies and gap text."
+      },
+      "experiments/z_jhc/_encyclopedia_intake/reader_C.md": {
+        "old_sha256": "e49dcd18148cbf0d46d44409e2e97794ecb33fd7804f7b6f7c4d1aa9424e3c02",
+        "sha256": "cb660750e62098c67293b875426fe269597f1a286a9ca2d88ba1d2daf3834ced",
+        "git_blob": "47b5fcc162d51f7121c397250a34d1abf5cdcca5",
+        "lines": 544,
+        "changed_new_lines": 70,
+        "assessment": "Adds the provenance preamble and pinned source links. All entries retain their original claim, scope, dependencies and gap text."
+      },
+      "experiments/z_jhc/_encyclopedia_intake/reader_D.md": {
+        "old_sha256": "1f8ea187ff6ba80a97ef3fa2b82c89f1acda2e043e5c46c760a22e0ed8a047ea",
+        "sha256": "d021b007e17419ab8e012fe0f6cf3a884f6ed4c29a0e6a9a79218d866a725d59",
+        "git_blob": "717977c27be143849e264f80f918db86bbdcb541",
+        "lines": 544,
+        "changed_new_lines": 113,
+        "assessment": "Adds source pins and resolves relative dependency links in 43 existing lines. Its synthesis still calls a sufficient encoding condition necessary."
+      },
+      "experiments/z_jhc/_encyclopedia_intake/reader_E.md": {
+        "old_sha256": "ef24918bfb264d91b6e567bb387af7b814f7dff98c7c41d06dcc73a7f1abba9f",
+        "sha256": "be76f2913d032582a30519f9320c98afc0a95276cd382092d074b4a02f9bba08",
+        "git_blob": "835b7ab1f71dc1e973450819a0a0be7bca6e804c",
+        "lines": 769,
+        "changed_new_lines": 65,
+        "assessment": "Adds source pins, including five at the second revision. Sharpens the Fugu minimum and preserves one published pointer to the wrong ledger."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/operad_catalog_audit.json": {
+        "old_sha256": "7cd92c9eb3132fb93864afc07d74f108d0b0d08db071dcc353bd2ea5a72e69fc",
+        "sha256": "9cc09fd2c1540dc7fc42cab44f2b11a0b48538d48c926f50a03299f8bd4299bb",
+        "git_blob": "e0558bd5184a0abb45bb21aa75b9cbe90aac2c5f",
+        "lines": 112,
+        "changed_new_lines": 0,
+        "assessment": "The original JSON and the dated Git blob have identical text after line ending normalization."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/host_receipt.json": {
+        "old_sha256": "e255f7848b32a8830687bc12a3f6b662554d900cf24fcbaa45c2baf0a46d5dad",
+        "sha256": "0a205f32fac901e3227e9dbf974ef93aa75af9be570dc5470ac22d56c7530525",
+        "git_blob": "198f6beecf18b2c8fa980474c8f30eec15ceb815",
+        "lines": 9,
+        "changed_new_lines": 1,
+        "assessment": "Updates checker digest. The positive Lean case also binds a newer harness digest. The recorded case verdict is preserved."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_cal01_valid/replay_manifest.json": {
+        "old_sha256": "3ff6a244ad21b5d83c8642b64389437eeb53cd5ee42210c116027f643c4ab75d",
+        "sha256": "91b4eb7b5f324ecdcffdd5bfbf0f047157db79e4c270a99e8304b509819ea65d",
+        "git_blob": "1ad8841b5cbd7eca168c304ba33d11942f7b33fc",
+        "lines": 18,
+        "changed_new_lines": 2,
+        "assessment": "Updates the checker and corresponding saved receipt digests for this fixture. The task and verdict retain their identities."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/host_receipt.json": {
+        "old_sha256": "a182dcaf4450844fc445d55d5c0d60691d9f4cda308a605857388bad81c54bc9",
+        "sha256": "9dfb9bfdb815b5e3f0c9591ce530ad82e527b556de72852efbf55804ffcea61b",
+        "git_blob": "1592ff82f9b717446d018c7596771066170d06b0",
+        "lines": 13,
+        "changed_new_lines": 2,
+        "assessment": "Updates checker digest. The positive Lean case also binds a newer harness digest. The recorded case verdict is preserved."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/lean_receipt.json": {
+        "old_sha256": "4f6be3ed0018493d3e157979dfa30d33caba6df3d7ca7c44bd78a185756cf4a9",
+        "sha256": "5182ddda4c7e0591efe4a58a77fcebc27c082f59af4b116d4f73df88c77e0d34",
+        "git_blob": "d73403d5374721805bc6bc1b2bfb9182379f2f8b",
+        "lines": 1,
+        "changed_new_lines": 1,
+        "assessment": "The host harness and combined-source digests change. The candidate and its checked acceptance remain the same."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_prob_accepted/replay_manifest.json": {
+        "old_sha256": "fd7a8f138b610782bf53dff57a8b39ea15859efe2de5ea9d0ea8a326a42dd274",
+        "sha256": "615cda2affdb8a165eab286673053fc7dfec1e596e32b873f8cca8d07a4a3783",
+        "git_blob": "5a4e5d9183fa41bdc70c1409d4f20bc68f8d2fc7",
+        "lines": 18,
+        "changed_new_lines": 2,
+        "assessment": "Updates the checker and corresponding saved receipt digests for this fixture. The task and verdict retain their identities."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/host_receipt.json": {
+        "old_sha256": "32c088752b24fa34ec30641f5148ee415fb4ee6b4e631a7e899bd9979d74b1b6",
+        "sha256": "3053db155ee1f8d984b2e68449bc9169b3533171ff1dd7e36f82418ee7b5db2f",
+        "git_blob": "337c702b6a13dc7f5efadf912097c718be445ae5",
+        "lines": 15,
+        "changed_new_lines": 1,
+        "assessment": "Updates checker digest. The positive Lean case also binds a newer harness digest. The recorded case verdict is preserved."
+      },
+      "experiments/z_jhc/pfp_classical_computation/evidence/replay_fixtures/fx_lean_sorry_rejected/replay_manifest.json": {
+        "old_sha256": "9063fc6fb2bdc837306119b94815a3ac49569ed273932b029c57bdb58adcb1d0",
+        "sha256": "7a447d9b593d56540d73284322e71f6081bdf01a5ced318f12fd2d629f54e2da",
+        "git_blob": "5a31b3bd1fa797ef79543fb8f9086de78b211d8b",
+        "lines": 18,
+        "changed_new_lines": 2,
+        "assessment": "Updates the checker and corresponding saved receipt digests for this fixture. The task and verdict retain their identities."
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/operad_runner.py": {
+        "old_sha256": "695c59f3b683f92a21a03c5387bbbf442ac63c2b48c10c5ad0595a50f2ed20bc",
+        "sha256": "2f03e7e317f864343c2954ce78a3103622eea58a98e7ddfad69bce6a2b2abca2",
+        "git_blob": "6d622b067ce2e4d65d3952962c8df8d618b0e9e8",
+        "lines": 438,
+        "changed_new_lines": 76,
+        "assessment": "Binds operation signatures and term slots, including the actual catalogue bodies, well-typed graft and refusal at the other slot."
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/oracles.py": {
+        "old_sha256": "9fe67a12814effc91201d018c2f57ff76ba059a6d5946ec3b48f4d0b3963e5d7",
+        "sha256": "da429e1384ca750682c4879f0e3f04b7d95ea1c419e4f1ff8461c32e31600322",
+        "git_blob": "a28a4972fdbcc09409dbb2ce3b9d103f62d5ac3c",
+        "lines": 1432,
+        "changed_new_lines": 337,
+        "assessment": "The revised checker binds the transition verifier, packet schemas, expected Lean version and fully qualified host statements; it separately checks the submission and the host harness."
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/prompt_family.py": {
+        "old_sha256": "44a97226827c70309ef09fa5734d6ba71c055a05a33d3d3c25a0c2f14749e21d",
+        "sha256": "29457165c8f72e7148fd0a0e3f585d7b7d169efaa505c64966e4eef901e509fc",
+        "git_blob": "c5a30c1074b075a1a2f5a3edae75bc40449e7381",
+        "lines": 346,
+        "changed_new_lines": 44,
+        "assessment": "Replay checks stored residual context, checksums, and deterministic semantic fields. Explicit revalidation records the old and new terminals and metadata."
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/providers.py": {
+        "old_sha256": "fd54af2b25d7bbe8dd4508afd6601d664e7d6911954b4b040480eb0882efb431",
+        "sha256": "67f0869c1ddab8e24e4ebc4cc31c32c10381c1c76856a74161187445030006fc",
+        "git_blob": "2be095c3d2e975465557e93f645775ee2ca015da",
+        "lines": 434,
+        "changed_new_lines": 89,
+        "assessment": "Distinguishes an upper bound from an estimate, retains unresolved charges, and reconciles a later total against a partial payment."
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/workflow.py": {
+        "old_sha256": "ad2717deb9a003e810ecc1327aacd894ebe24cd9b9f361938a3b3bc39b42cb65",
+        "sha256": "1c6837bb18f44cf4c1a8323eef65649f7833929530d9561200b3900c19daa133",
+        "git_blob": "60bb439a34c87ebe8f0d6717152678d951622d42",
+        "lines": 395,
+        "changed_new_lines": 123,
+        "assessment": "Checks pre-dispatch state and residual history, separates run directories and static checks, and explicitly revalidates the four archived fixtures."
+      },
+      "experiments/z_jhc/pfp_classical_computation/README.md": {
+        "old_sha256": "e44a61521e3606401ad93a907b1fbd3304d1d2e65f73451dd3f8e17f147f9f97",
+        "sha256": "4d79d8ae2aa73af39ab206bc2605eb5d794ff32436a48f9f4eea1d077ac07383",
+        "git_blob": "467044c041b0d38c8b0f1722e8756e0ef3d55352",
+        "lines": 55,
+        "changed_new_lines": 13,
+        "assessment": "Lists the 54-theorem core and separate bridge modules, 4 offline fixtures, and the limits of the priced subtotal and reported CI coverage."
+      },
+      "experiments/z_jhc/pfp_classical_computation/run_campaign.py": {
+        "old_sha256": "0238eca996811eafa623e01302e3cfba86240fe1c24d438796cedfc6d22f732a",
+        "sha256": "137df0cda7b7dd8847f45d8dd574b6b185c3c043f01de8e931c225322c8ca4d6",
+        "git_blob": "370d29c268db3083004224910b0ecd48e4e8a209",
+        "lines": 720,
+        "changed_new_lines": 82,
+        "assessment": "Resume verifies both the saved run and the requested dispatch identity. A failed static check prevents a campaign run."
+      },
+      "experiments/z_jhc/pfp_classical_computation/tests/test_pfp_classical_computation.py": {
+        "old_sha256": "660e84c652614a4e044202784dd7d2b0ffac21ea5f2071ffc824325caade173f",
+        "sha256": "65067618844c524dece1b1f0a844ecbb9a9993fb14662b9c4712ad40eaa666b1",
+        "git_blob": "9c9139acf54a6a654b5e4011f8abc023a485cde3",
+        "lines": 1657,
+        "changed_new_lines": 1111,
+        "assessment": "Read all changed tests against the completed original. They exercise the four fixtures, model-specific transition levels and negative cases, replay and duplicate context, Lean boundaries, budget reconciliation, catalogue typing and supplemental source pins."
+      },
+      "experiments/z_jhc/u0_to_a_bit.md": {
+        "old_sha256": "12c08cb522c1ed75fac1a99c956c2311e8324127f95206a025672269dffa41a7",
+        "sha256": "218d3b9eef3456a0d71234d2030395bce463b3b6a035ac4908ca124b25cc78c1",
+        "git_blob": "b24c19e1c75b6106644e794c2b4ce1d32c1fef0c",
+        "lines": 67,
+        "changed_new_lines": 3,
+        "assessment": "Records source pins and the distinct roles of coverage, a selected pole and decidable equality in binary coordinates."
+      },
+      "experiments/z_jhc/what_is_a_classical_computation.md": {
+        "old_sha256": "2cc316d305e1c4ac84ee4ba34a53753fd4cbe534d1ae6255f361d91c7741a518",
+        "sha256": "e6b79c4d25083b33110a25483739c0361ec591d1eb68377456a2468c15ae5169",
+        "git_blob": "591b83dcdab9529221989e3cc739d9cdeaf0feb6",
+        "lines": 114,
+        "changed_new_lines": 10,
+        "assessment": "Requires the intermediate list to cover the attained image. Ranks 20 and 25 retain schedule completeness and codec round trips as open targets."
+      },
+      "experiments/z_jhc/what_is_classical_computation.md": {
+        "old_sha256": "5e481a9471be856841b549dec5380f4274c5887beed29f0cd1f3abee3c33d499",
+        "sha256": "c7572fe1127fbf97b165c804864464a59f0a1f1685b4083efefdb0384b62120d",
+        "git_blob": "b6b1afda3d8fec71c6a8a3363fa0b37afefd0370",
+        "lines": 85,
+        "changed_new_lines": 3,
+        "assessment": "Adds the supplemental pin, tightens the binary transfer and acknowledges the existing clean-tape cost model while P versus NP remains open."
+      }
+    },
+    "published_reader_pins": 273,
+    "remaining_misattribution": [
+      {
+        "intake": "experiments/z_jhc/owe_05_bundle/dag_owe_05_occurrence_license/CLAIM_LEDGER.md",
+        "revision": "9a4cf3ec08b886775fef538e391a5ba0bdb8350e",
+        "target": "dag/derivations/CLAIM_LEDGER.md",
+        "matches_corrected_source": false
+      }
+    ],
+    "changed_nonpath_reader_lines": {
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "D": 43,
+      "E": 1
+    },
+    "fixture_revalidation_inputs": {
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/canonical.py": {
+        "checked_sha256": "de944e37da4f925e4d4235a835e476512bf02035469eb64293ebd82a751e8ee6",
+        "same_bytes_at_intake": true
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/oracles.py": {
+        "checked_sha256": "da429e1384ca750682c4879f0e3f04b7d95ea1c419e4f1ff8461c32e31600322",
+        "same_bytes_at_intake": false
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/transition_verifier.py": {
+        "checked_sha256": "2c1c942c4dc1a0f65ebcb7c480435ed2aafea3e24938036036091aef5b974f33",
+        "same_bytes_at_intake": true
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/prompt_family.py": {
+        "checked_sha256": "29457165c8f72e7148fd0a0e3f585d7b7d169efaa505c64966e4eef901e509fc",
+        "same_bytes_at_intake": false
+      },
+      "experiments/z_jhc/pfp_classical_computation/pfp_cc/workflow.py": {
+        "checked_sha256": "1c6837bb18f44cf4c1a8323eef65649f7833929530d9561200b3900c19daa133",
+        "same_bytes_at_intake": false
+      },
+      "experiments/z_jhc/pfp_classical_computation/yaml/packets/witnessed_internal_transition.yaml": {
+        "checked_sha256": "dc0af577f8697c6fc811eb678cef87a40d9f5559254581c2bb06354fe909052d",
+        "same_bytes_at_intake": true
+      }
+    },
+    "source_lean": {
+      "WitnessedInternalTransition": {
+        "id": "SRC-0018e579d822c5d0",
+        "sha256": "872e8314a633db036f80a143c14c94134057e7fd25484ecbb1586fb3e1eea169",
+        "direct_imports": [
+          "Init"
+        ],
+        "axioms_by_declaration": {
+          "ZjhcWitnessedTransition.u0_orbit_from_any": [],
+          "ZjhcWitnessedTransition.u0_no_invariant_pole": [],
+          "ZjhcWitnessedTransition.u0_equivariant_endomorphism_is_id_or_swap": [],
+          "ZjhcWitnessedTransition.u0_equivariant_endomorphism_injective": [],
+          "ZjhcWitnessedTransition.u0_invariant_unary_readout_constant": [],
+          "ZjhcWitnessedTransition.native_unordered_occurrence_inhabited": [],
+          "ZjhcWitnessedTransition.subsingleton_no_witnessed_transition": [],
+          "ZjhcWitnessedTransition.relReadout_eq_equal_iff": [],
+          "ZjhcWitnessedTransition.relReadout_diag": [],
+          "ZjhcWitnessedTransition.data_readout_iff_decidableEq": [],
+          "ZjhcWitnessedTransition.relLatchStep_not_injective": [],
+          "ZjhcWitnessedTransition.native_unordered_occurrence_subsingleton": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.u0_orbit_subsingleton": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.upair_comm": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.upair_eq_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.embedDiag_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.mixed_unique": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.embedNativeOcc_eq_mixed": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.unorderedPair_three_states": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.three_states_pairwise_ne": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.exchAct_invol": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.embedDiag_equivariant": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.exchAct_fixes_mixed": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.makeDiffStep_eq_mixed": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.makeDiffStep_commutes_exchAct": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.makeDiffStep_idem": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.makeDiffStep_constant": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.makeDiffStep_not_injective": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.equivariant_endomorphism_classification": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.unique_equivariant_noninjective_step": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.isEqual_exchAct_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.isDifferent_exchAct_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.isEqual_after_makeDiffStep_false": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.isDifferent_after_makeDiffStep": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.relReadout_exchAct_invariant": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.relReadout_after_step": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.relReadout_factors_latch": [
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.witnessed_internal_transition_on_u0": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.boolU0_checked_before_after_witness": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransition.witnessedTransitionTerms_soundness": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "WitnessedTransitionSupportBridge": {
+        "id": "SRC-967ce091a946d66b",
+        "sha256": "8b308c5cd071be2f2d2074ca1d76605b6d8bea12ce8eb36ba617b3a379f4f544",
+        "direct_imports": [
+          "Init",
+          "ClassicalComputationDefinitive",
+          "WitnessedInternalTransition"
+        ],
+        "axioms_by_declaration": {
+          "ZjhcWitnessedTransitionBridge.wordSymSwap_1212_eq_2121": [],
+          "ZjhcWitnessedTransitionBridge.wordSymSwap_invariant_cannot_separate_1212_2121": [],
+          "ZjhcWitnessedTransitionBridge.equalFiber_nat_pushforward_preserves_before_after_witness": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransitionBridge.equalFiber_int_antisymmetric_cancels_prestate": [
+            "propext"
+          ],
+          "ZjhcWitnessedTransitionBridge.countOnes_wordRevSwap": [
+            "propext"
+          ],
+          "ZjhcWitnessedTransitionBridge.invCount_wordRevSwap": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ZjhcWitnessedTransitionBridge.diamond_1212_revSwap_witness": [
+            "propext"
+          ]
+        }
+      }
+    },
+    "routes": {
+      "CMP-003": {
+        "review_note": "derivations/transition_coverage.md",
+        "receipt": "derivations/transition_coverage.json",
+        "source_refs": [
+          "SRC-0018e579d822c5d0",
+          "SRC-fda02744c17b49b6",
+          "SRC-505ffcbcf91e4975"
+        ],
+        "scope": "Native unordered occurrences form a singleton. A symmetry-closed post-state subset may instead contain a two-element orbit.",
+        "authority_effect": "None"
+      },
+      "CMP-004": {
+        "review_note": "derivations/transition_coverage.md",
+        "receipt": "derivations/transition_coverage.json",
+        "source_refs": [
+          "SRC-0018e579d822c5d0",
+          "SRC-505ffcbcf91e4975"
+        ],
+        "scope": "Propositional comparison on unordered pairs and its decidable readout are separate obligations.",
+        "authority_effect": "None"
+      },
+      "CMP-005": {
+        "review_note": "derivations/transition_coverage.md",
+        "receipt": "derivations/transition_coverage.json",
+        "source_refs": [
+          "SRC-20dd26d02e7ea7e8",
+          "SRC-0018e579d822c5d0",
+          "SRC-fda02744c17b49b6"
+        ],
+        "scope": "Two copies with repetition add the diagonals. Completeness of the three configurations is essential to uniqueness.",
+        "authority_effect": "None"
+      },
+      "CMP-007": {
+        "review_note": "derivations/transition_coverage.md",
+        "receipt": "derivations/transition_coverage.json",
+        "source_refs": [
+          "SRC-967ce091a946d66b"
+        ],
+        "scope": "Bare symbol exchange and reversal combined with exchange induce different observable equivalences on the directed word step.",
+        "authority_effect": "None"
+      },
+      "CMP-009": {
+        "review_note": "derivations/transition_coverage.md",
+        "receipt": "derivations/transition_coverage.json",
+        "source_refs": [
+          "SRC-20dd26d02e7ea7e8",
+          "SRC-2d58486b5ee0edbc",
+          "SRC-0018e579d822c5d0",
+          "SRC-fda02744c17b49b6",
+          "SRC-4db01d8ac0c5c879"
+        ],
+        "scope": "Additional configurations can preserve the original witnessed update and change which irreversible maps are possible.",
+        "authority_effect": "None"
+      },
+      "CMP-022": {
+        "review_note": "derivations/transition_coverage.md",
+        "receipt": "derivations/transition_coverage.json",
+        "source_refs": [
+          "SRC-967ce091a946d66b"
+        ],
+        "scope": "Counting two equal-start histories after reset gives weight two at their single endpoint. Signed weights can cancel.",
+        "authority_effect": "None"
+      }
+    },
+    "local_sha256": {
+      "derivations/transition_coverage.md": "53d283560eca85f338d2b921938eb5696365a4e389af26492af286fb92c93d68",
+      "code/TransitionCoverage.lean": "519cda5eb71ae1e4c129bf9c41e4234c1a2a1e54f10d78e1cefd22ac36655e69",
+      "code/transition_coverage.rs": "036e667ebf36f8abb0da412fbe1940b35a52ea6e1e0042833b630a9ef276541e",
+      "code/check_transition_coverage.py": "0811089179e6a2f2def19a393d9d7f9604716ca9d063f24a784d6feeebdff69b"
+    }
+  },
+  "native": {
+    "imports": [
+      "Lean Init",
+      "Rust std"
+    ],
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_axioms": {
+      "TransitionCoverage.exchange_involutive": [
+        "propext"
+      ],
+      "TransitionCoverage.local_resets": [
+        "propext"
+      ],
+      "TransitionCoverage.unique_reset_iff_coverage": [
+        "propext"
+      ]
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "closed_pair_and_fixed_mixed_are_distinct_terms",
+      "counts_by_orbits",
+      "fourth_configuration_changes_uniqueness"
+    ]
+  },
+  "offline": {
+    "fixture_reports": [
+      {
+        "schema_id": "omega.pfp.revalidation-receipt.v1",
+        "authority_effect": "None",
+        "run_name": "fx_cal01_valid",
+        "task_id": "CAL_01_SEMIRING_PAIR",
+        "status": "REVALIDATED",
+        "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+        "original_verdict": true,
+        "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+        "revalidated_verdict": true,
+        "verdict_changed": false,
+        "revalidated_errors": [],
+        "original_terminal": "HOST_ACCEPTED",
+        "revalidated_terminal": "HOST_ACCEPTED",
+        "original_transition_meta": null,
+        "revalidated_transition_meta": null,
+        "lean_verified": null,
+        "network_calls": 0
+      },
+      {
+        "schema_id": "omega.pfp.revalidation-receipt.v1",
+        "authority_effect": "None",
+        "run_name": "fx_lean_prob_accepted",
+        "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+        "status": "REVALIDATED",
+        "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+        "original_verdict": true,
+        "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+        "revalidated_verdict": true,
+        "verdict_changed": false,
+        "revalidated_errors": [],
+        "original_terminal": "HOST_ACCEPTED",
+        "revalidated_terminal": "HOST_ACCEPTED",
+        "original_transition_meta": null,
+        "revalidated_transition_meta": null,
+        "lean_verified": true,
+        "network_calls": 0
+      },
+      {
+        "schema_id": "omega.pfp.revalidation-receipt.v1",
+        "authority_effect": "None",
+        "run_name": "fx_lean_sorry_rejected",
+        "task_id": "LEAN_PROB_WEIGHT_ZERO_SUM_FREE",
+        "status": "REVALIDATED",
+        "original_checker_digest": "sha256:7ea3162d3d5fd140fa230337ddca71c8bd05a109ab818274fa8e0d94798e6d15",
+        "original_verdict": false,
+        "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+        "revalidated_verdict": false,
+        "verdict_changed": false,
+        "revalidated_errors": [
+          "forbidden token/command: sorry"
+        ],
+        "original_terminal": "TYPED_REFUSAL",
+        "revalidated_terminal": "TYPED_REFUSAL",
+        "original_transition_meta": null,
+        "revalidated_transition_meta": null,
+        "lean_verified": false,
+        "network_calls": 0
+      },
+      {
+        "schema_id": "omega.pfp.revalidation-receipt.v1",
+        "authority_effect": "None",
+        "run_name": "fx_wit_fugu_construction",
+        "task_id": "WITNESSED_INTERNAL_TRANSITION_U0_V1",
+        "status": "REVALIDATED",
+        "original_checker_digest": "sha256:a48373d6faebdef607b3283b365e95a2c580c3efc78760d9657fa990d2aa1106",
+        "original_verdict": true,
+        "new_checker_digest": "sha256:0358a5b92c152ef45a05bfe241be52175f169b2956a54e48e1b36663feb94f58",
+        "revalidated_verdict": true,
+        "verdict_changed": false,
+        "revalidated_errors": [],
+        "original_terminal": "HOST_ACCEPTED",
+        "revalidated_terminal": "HOST_ACCEPTED",
+        "original_transition_meta": {
+          "outcome_kind": "VALID_CONSTRUCTION",
+          "u0_carrier_size": 2,
+          "config_count": 3,
+          "is_irreversible": true,
+          "is_idempotent": true,
+          "term_count": 4,
+          "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+          "verified_levels": [
+            "L1_SUPPLIED_FINITE_COMPUTATION",
+            "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+            "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+          ],
+          "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+          "unmet_levels": {
+            "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+            "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+          },
+          "equivariant_map_count": 3,
+          "equivariant_noninjective_count": 1
+        },
+        "revalidated_transition_meta": {
+          "outcome_kind": "VALID_CONSTRUCTION",
+          "u0_carrier_size": 2,
+          "config_count": 3,
+          "is_irreversible": true,
+          "is_idempotent": true,
+          "term_count": 4,
+          "claimed_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+          "verified_levels": [
+            "L1_SUPPLIED_FINITE_COMPUTATION",
+            "L2_GAUGE_INVARIANT_INTERNAL_CHANGE",
+            "L4_TERMS_FORCE_UNIQUE_TRANSITION"
+          ],
+          "highest_verified_level": "L4_TERMS_FORCE_UNIQUE_TRANSITION",
+          "unmet_levels": {
+            "L3_TERMS_CONSTRUCTED_FROM_U0": "Explicit additional_terms supplied beyond bare U0.",
+            "L5_PROGRAMMABLE_COMPUTER": "Single finite transition does not certify a programmable computer."
+          },
+          "equivariant_map_count": 3,
+          "equivariant_noninjective_count": 1
+        },
+        "lean_verified": null,
+        "network_calls": 0
+      }
+    ],
+    "regression_tests": [
+      "test_disconnected_transition_is_refused",
+      "test_invalid_u0_swap_is_a_typed_refusal",
+      "test_replay_recomputes_semantic_receipt_fields"
+    ],
+    "source_tree": "bf95a156dba2ba3562804493cdadbfbf789a7317"
+  }
+}

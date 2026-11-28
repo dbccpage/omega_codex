@@ -1,0 +1,564 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "modules": {
+      "DER-44984": {
+        "path": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+        "source_id": "SRC-c154ef623e8e29c6",
+        "sha256": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28",
+        "guide_lines": [
+          174637,
+          174716
+        ],
+        "sections": [
+          [
+            1,
+            329,
+            "Support and multiplicity tables charge by the boundary list length. Boolean refutation is sound and a zero count refutes. The given count derivation can double an eliminated bit. The Fano certificate uses 599 table entries."
+          ],
+          [
+            330,
+            393,
+            "Two satisfying nine-bit masks are complements. A source walk keeps defect at most two with endpoint order fixed. Flipping the common hub yields a summed lower bound over any list of blocks."
+          ],
+          [
+            394,
+            921,
+            "A threshold assignment describes completed chain blocks. A mask handles the currently active block. Their composition proves the peak-two walk for every length, with final complementation required on the finite support."
+          ],
+          [
+            922,
+            1148,
+            "A cut edge forces a violation. GraphSingleFlip permits stuttering and changes the vertex count by at most one. A walk must meet every intermediate cardinality, so any bound on all cuts of that size transfers."
+          ],
+          [
+            1149,
+            1230,
+            "All 1,024 vertex masks cover the ten-vertex domain. The archived theorem uses balanced cuts of size five. The edge list and permitted single-port walk are the data used by the new size-four check."
+          ]
+        ],
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
+        "archive_sha256": "2de258b3c727d71685b173b7282eb96b8a76e4f20afd80e0fdacb5e1faa32fb4",
+        "direct_imports": {
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d"
+        },
+        "import_closure": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+          "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+          "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+          "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        },
+        "archived_axioms": {
+          "singleEdge_support_vs_count": [],
+          "supportDeriv_sound": [
+            "propext",
+            "Quot.sound"
+          ],
+          "supportDeriv_refutation_sound": [
+            "propext",
+            "Quot.sound"
+          ],
+          "countDeriv_sound": [
+            "propext",
+            "Quot.sound"
+          ],
+          "countDeriv_refutation_sound": [
+            "propext",
+            "Quot.sound"
+          ],
+          "supportDeriv_local": [
+            "propext",
+            "Quot.sound"
+          ],
+          "singleEdge_two_system_fixture": [
+            "propext"
+          ],
+          "supportDeriv_hyperforest_le3_trivial": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fano_support_refutation": [
+            "propext",
+            "Quot.sound"
+          ],
+          "empty_context_counts": [
+            "propext"
+          ],
+          "chain_route": [
+            "propext"
+          ],
+          "hub_flip_cost": [
+            "propext"
+          ],
+          "hub_sum": [
+            "propext",
+            "Quot.sound"
+          ],
+          "star_peak": [
+            "propext",
+            "Quot.sound"
+          ],
+          "totalDefect_append": [
+            "propext"
+          ],
+          "chainAssembly_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainPoleVal_complement": [],
+          "cbp0": [
+            "propext"
+          ],
+          "cbp1": [
+            "propext"
+          ],
+          "cbp2": [
+            "propext"
+          ],
+          "cbp3": [
+            "propext"
+          ],
+          "cbp4": [
+            "propext"
+          ],
+          "cbp5": [
+            "propext"
+          ],
+          "cbp6": [
+            "propext"
+          ],
+          "cbp7": [
+            "propext"
+          ],
+          "cbp8": [
+            "propext"
+          ],
+          "length_filter_cons": [
+            "propext"
+          ],
+          "blockDefect_eq_bits": [
+            "propext"
+          ],
+          "chainBlockPort_mod": [
+            "propext",
+            "Quot.sound"
+          ],
+          "blockBits_chainPoleVal": [
+            "propext",
+            "Quot.sound"
+          ],
+          "flipWalk_trans": [],
+          "flipOnePort_blockLocalState": [
+            "propext",
+            "Quot.sound"
+          ],
+          "blockLocalState_zero_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "blockLocalState_full_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "blockBits_blockLocalState_other": [
+            "propext",
+            "Quot.sound"
+          ],
+          "blockBits_blockLocalState_self": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainDefect_of_blockLocalState": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainStageState_defect_le_two": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chainStageState_sweep": [
+            "propext",
+            "Quot.sound"
+          ],
+          "chain_reversal_peak_le_two": [
+            "propext",
+            "Quot.sound"
+          ],
+          "cross_edge_has_defect": [
+            "propext",
+            "Quot.sound"
+          ],
+          "list_filter_len_finRange": [
+            "propext",
+            "Quot.sound"
+          ],
+          "graphDefect_ge_cutSize": [
+            "propext",
+            "Quot.sound"
+          ],
+          "vertexCount_step_le_one": [
+            "propext",
+            "Quot.sound"
+          ],
+          "graph_discrete_ivt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "graph_expander_reversal_barrier": [
+            "propext",
+            "Quot.sound"
+          ],
+          "petersen_3regular": [
+            "propext"
+          ],
+          "petersenBisectionCheck_true": [
+            "propext"
+          ],
+          "maskToFin10_fin10ToMask": [
+            "propext",
+            "Quot.sound"
+          ],
+          "petersen_bisection_ge_five": [
+            "propext",
+            "Quot.sound"
+          ],
+          "petersen_reversal_barrier": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "archived_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      },
+      "DER-44990": {
+        "path": "lean4/Computation/ShortcutsAndQuantitativeErasure.lean",
+        "source_id": "SRC-825cc2e3fc7b032f",
+        "sha256": "af8e41151d60d8c4ceda05945d92cba35ce8baea64c73bb4287053934c643926",
+        "guide_lines": [
+          175363,
+          175440
+        ],
+        "sections": [
+          [
+            1,
+            243,
+            "Merging representatives coequalizes the two endpoints of each edge for any output type. Root fixed points include isolated vertices. Each private assignment on an equality edge is forced by its endpoint bit."
+          ],
+          [
+            244,
+            629,
+            "The model list is exhaustive and duplicate-free. Idempotence ensures lookup is of a present root. Positive cuts imply one component, including in the explicit expander family. A signed triangle breaks the count by forcing a bit to equal its complement."
+          ],
+          [
+            630,
+            674,
+            "Testing pairwise equality needs at most k comparisons and is sensitive to every one of 2k individual bits on equal inputs. A dense output table has exponentially many entries."
+          ],
+          [
+            675,
+            1000,
+            "Every erased NAE report can choose one endpoint unequal to its anchor. Enumerating r marks yields bipartiteness tests. A functional adjacency update installs two incidences per edge, counting a loop twice."
+          ],
+          [
+            1001,
+            1571,
+            "The queue potential charges each uncolored or queued vertex one plus its degree. Componentwise XOR against a supplied valid coloring proves correctness. The functional solver charges visits and tries all completions."
+          ],
+          [
+            1572,
+            1860,
+            "Closure-store equality probes and graph visits differ. A sized indexed array refines pointwise lookup and update. The scan, frontier and outer sweep preserve reference colors with separately bounded operation counters."
+          ],
+          [
+            1861,
+            2143,
+            "The final edge pass reads both colors. Depth-first completion shares its edge-list tail and charges both branches. The array bound is 2^r(13n+21m+7) in the stated unit-cost model."
+          ]
+        ],
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_shortcuts_and_quantitative_erasure_verification.json",
+        "archive_sha256": "c3007f06ed8da39a5bd41eaab6b19d6792b56c5cf9de9a1ad630cb2a9e5306b3",
+        "direct_imports": {
+          "lean4/Computation/ExplicitExpanderFamily.lean": "34dfcb44100996e208b3cae778beb351da07cc7e7a7f1e946295bafff247cff4",
+          "lean4/Computation/ParsimoniousPatchAlgebra.lean": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
+        },
+        "import_closure": {
+          "lean4/Computation/CountDerivLowerBounds.lean": "bc088b9b402af87c4af1d192016ea614427e132dee5ff201a0bf93ac509ded26",
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/ExplicitExpanderFamily.lean": "34dfcb44100996e208b3cae778beb351da07cc7e7a7f1e946295bafff247cff4",
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+          "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+          "lean4/Computation/ParsimoniousPatchAlgebra.lean": "41161dc6000d9cf8f858a81e97b8ed1cd6ddc7cd1db71886536c7d55f73997c9",
+          "lean4/Computation/ReplacementCostAndReversalBarrier.lean": "8e027e800dd43a4791501cf31d15a8d7ced0f9ba62ea3c22b1a638b1ed8f3d28",
+          "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+          "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        },
+        "archived_axioms": {
+          "compRep_idem": [],
+          "compRep_edge_eq": [
+            "propext"
+          ],
+          "compRep_universal": [
+            "propext"
+          ],
+          "nodup_filter_fin": [
+            "propext"
+          ],
+          "compRoots_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "compRep_mem_compRoots": [
+            "propext"
+          ],
+          "allMixed_edgeBlockReports_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allMixed_graphAssembly_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "getD_rootIdx_of_mem": [
+            "propext"
+          ],
+          "allBoolLists_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBoolLists_elem_len": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allBoolLists": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBoolLists_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "graphAssembly_models_count_eq_two_pow_components": [
+            "propext",
+            "Quot.sound"
+          ],
+          "numComponents_eq_one_of_positive_cuts": [
+            "propext",
+            "Quot.sound"
+          ],
+          "connected_graphAssembly_two_models": [
+            "propext",
+            "Quot.sound"
+          ],
+          "expanderG_shortcut_beside_contraction": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ten_port4_neg": [],
+          "triangleParityConflict_unsat": [
+            "propext",
+            "Quot.sound"
+          ],
+          "parallel_eq_compact_and_bit_flip_sensitive": [
+            "propext",
+            "Quot.sound"
+          ],
+          "marked_iff_edge_neq": [],
+          "partiallyMarkedSat_iff_exists_completion": [
+            "propext",
+            "Quot.sound"
+          ],
+          "buildAdjLists_work": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_buildAdjLists_iff": [
+            "propext",
+            "Quot.sound"
+          ],
+          "sum_adj_lengths_eq": [
+            "propext",
+            "Quot.sound"
+          ],
+          "uncolored_sum_remove": [
+            "propext",
+            "Quot.sound"
+          ],
+          "not_xor_of_ne": [],
+          "xor_ne_of_ne": [],
+          "scanAdjNeighbors_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bfsQueueLoop_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "scanAdjNeighbors_witness": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bfsQueueLoop_witness": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bfsSweepVertices_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bipartiteAdjCheck_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "solvePartialErasure_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "quantitative_erasure_regimes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "functional_closure_lookup_depth_counterexample": [],
+          "SizedArr.replicate_toFn": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SizedArr.set_toFn": [
+            "propext",
+            "Quot.sound"
+          ],
+          "buildAdjArr_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "scanAdjNeighborsArr_refines": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bfsQueueLoopArr_refines": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bfsSweepVerticesArr_refines": [
+            "propext",
+            "Quot.sound"
+          ],
+          "checkEdgesArr_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "bipartiteAdjCheckArr_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "buildSuppliedEdges_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "dfsPartialErasureArr_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "solvePartialErasureArr_spec": [
+            "propext",
+            "Quot.sound"
+          ],
+          "quantitative_erasure_regimes_arr": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "archived_lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)"
+      }
+    },
+    "links": {
+      "CMP-009": {
+        "scope": "On a fixed Petersen vertex coloring with b crossing edges, the least defect over hidden private bits is b, with 15^b ways to attain it. A path must also connect its successive private fillings.",
+        "authority_effect": "None",
+        "receipt": "derivations/reversal_costs.json",
+        "review_note": "derivations/reversal_costs.md",
+        "source_refs": [
+          "SRC-825cc2e3fc7b032f",
+          "SRC-c154ef623e8e29c6"
+        ]
+      },
+      "CMP-013": {
+        "scope": "The indexed-array decision solver costs at most 2^r(13n+21m+7) charged operations. On the eight-vertex example, a graph-visit count of 22 and a closure lookup count of 34 describe different operations.",
+        "authority_effect": "None",
+        "receipt": "derivations/reversal_costs.json",
+        "review_note": "derivations/reversal_costs.md",
+        "source_refs": [
+          "SRC-825cc2e3fc7b032f",
+          "SRC-c154ef623e8e29c6"
+        ]
+      },
+      "CMP-018": {
+        "scope": "Each connected component has one free bit in a pure equality assembly, including isolated vertices. All seven private bits on each satisfied edge are then forced.",
+        "authority_effect": "None",
+        "receipt": "derivations/reversal_costs.json",
+        "review_note": "derivations/reversal_costs.md",
+        "source_refs": [
+          "SRC-825cc2e3fc7b032f",
+          "SRC-c154ef623e8e29c6"
+        ]
+      },
+      "CMP-019": {
+        "scope": "Counting the two satisfying models of the connected Petersen assembly and traversing between them have different costs. Every single-port reversal incurs at least six simultaneous violations. Six is sharp for a walk on the ten vertex bits alone.",
+        "authority_effect": "None",
+        "receipt": "derivations/reversal_costs.json",
+        "review_note": "derivations/reversal_costs.md",
+        "source_refs": [
+          "SRC-825cc2e3fc7b032f",
+          "SRC-c154ef623e8e29c6"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/reversal_costs.md": "b21a1ac33dc2afde43953993418f1aace32d751d17fc854c8ec2f9a437f79ea4",
+      "code/ReversalCosts.lean": "51418fd8da63f8c8a79d7a8c8c6d86b11dfb078bb458ba0f3f149752dfafae14",
+      "code/reversal_costs.rs": "05addcb1d4a2a9933c1057c8dc37407a28e26b73c8ffeee84f3416fb5e455ce4",
+      "code/check_reversal_costs.py": "deafe98c7e641c210569c46c62ac4e47c90b9a5199732bc7329aba176a5bf07f",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.ReversalCosts.four_vertex_cut": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.ReversalCosts.vertex_route": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.ReversalCosts.path_lower_bound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.ReversalCosts.minimum_filling_count": [
+        "propext"
+      ],
+      "ComputationReview.ReversalCosts.missing_root_index": [
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "closure_visits_and_key_comparisons",
+      "optimal_private_choices_and_single_block_walk",
+      "petersen_cut_threshold_is_six"
+    ],
+    "lean_sha256": "51418fd8da63f8c8a79d7a8c8c6d86b11dfb078bb458ba0f3f149752dfafae14",
+    "rust_sha256": "05addcb1d4a2a9933c1057c8dc37407a28e26b73c8ffeee84f3416fb5e455ce4",
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "authority_effect": "None",
+  "external_credit": "Claude (Anthropic), Anthropic PBC, Apache-2.0",
+  "external_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+  "external_repository": "https://github.com/anthropics/formal-math",
+  "projection_credit": "Jeremy H. Carroll, Projection Obstruction for Factorized States, 6.9.26, CC-BY-4.0",
+  "local_terms": "Lean core Init, finite lists, natural-number modulo and order, integer addition. Rust standard library, Euclidean remainder, test harness.",
+  "local_sha256": {
+    "code/CoefficientCounter.lean": "67f3ae1c7f38da7ae8b6d1753ed46455819fe3383e4048a0cc970176258edeb3",
+    "code/coefficient_counter.rs": "d0c381ddb8b044ca5949f5e914305b4721c5cecce1ec66295dc1c7a62aa7569c"
+  },
+  "theorem_axioms": {
+    "CoefficientCounter.isolated_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoefficientCounter.recovers_iff_isolated": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoefficientCounter.decoder_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoefficientCounter.target_threshold": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoefficientCounter.constant_threshold": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CoefficientCounter.all_coefficients_threshold": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "rust_tests": [
+    "agreeing_decisions_can_hide_a_counting_error",
+    "each_target_has_its_own_threshold",
+    "signed_cancellation_and_boundary_alias"
+  ],
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "node_refs": [
+    "CMP-008",
+    "CMP-013",
+    "CMP-017",
+    "CMP-018",
+    "CMP-028",
+    "CMP-029"
+  ],
+  "readings": [
+    {
+      "source_id": "SRC-daeeabedeaa6aa09",
+      "sha256": "e1efd57ca2471a578ed8fbfff54c6499b10cebd6d285ec6ec0273bcdb875e98a",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MainRoute/Defs.lean",
+      "line": 98,
+      "anchor": "def BoundInMForEveryMachine : Prop :=",
+      "finding": "The clause-parameter time contract is quantified over machines that meet its padded bound. Assembling answers and constructing finite machines are separate obligations.",
+      "module": "MainRoute.Defs",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-76bf296a5d6f5a73",
+      "sha256": "fc26060e2f6dd6d4f753e846567711de2ed4bb72a165f84c1b1733e74fcc5940",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MainRoute/EveryMachine.lean",
+      "line": 71,
+      "anchor": "theorem boundInMForEveryMachine : BoundInMForEveryMachine := by",
+      "finding": "Transfers the padded running-time contract to the clause bound. Correctness alone imposes no upper bound on a slow machine.",
+      "module": "MainRoute.EveryMachine",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-cd7aeec5afd0adbf",
+      "sha256": "20a5a4ab24c751354c8c4446ca5ee94b7db3591a7c3ddd7b1fdc48f5484d17e0",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MainRoute/General.lean",
+      "line": 36,
+      "anchor": "theorem routeOn_of (hVariablesAEvery : RecursionToBound.ThmVariablesAForEveryMachine) (hChoice : Eve",
+      "finding": "Constructs counting and decision machines for each suitable solver by alternating or choosing named components. Preprocessing carries a polynomial-time contract.",
+      "module": "MainRoute.General",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-92b0b9b63f86be22",
+      "sha256": "b0c672f9866b491ffc48e266a2c476549e40d236d6db34df7b780ea92d22c113",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MainRoute/GeneralDefs.lean",
+      "line": 100,
+      "anchor": "def RouteOnEverySolver : Prop :=",
+      "finding": "Quantifies the solver, computable rational approximants to level rates, then the size thresholds. Both time bounds must apply to the same solver.",
+      "module": "MainRoute.GeneralDefs",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-3739dd82424423b0",
+      "sha256": "937a4294129b6344ad12bf1d2042028c3a0c5dc5c214451ee5a19a840656c41d",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MainRoute/GeneralInM.lean",
+      "line": 140,
+      "anchor": "theorem boundInMOnEverySolver : BoundInMOnEverySolver := by",
+      "finding": "Transfers the level bound at floor(m^(1/9)) to the exponent in the clause count. The input interpretation and counted recursion remain premises.",
+      "module": "MainRoute.GeneralInM",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c2dab78f57e6735a",
+      "sha256": "b3929350eda4f39d656690a554972511e27b04c98ca7bc6ce95a7d877df12dfa",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MainRoute/GeneralMain.lean",
+      "line": 45,
+      "anchor": "theorem bothBoundsOnEverySolver : BothBoundsOnEverySolver := bothBounds_of routeOnEverySolver boundI",
+      "finding": "Connects the route construction and both time bounds through the concrete components for each solver satisfying the displayed hypotheses.",
+      "module": "MainRoute.GeneralMain",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-082a68f16638414d",
+      "sha256": "6d962ec0c092ebdcef8184eff096899f21386f4c157b215c5bd85bce5c65a256",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MinOfBounds/Defs.lean",
+      "line": 140,
+      "anchor": "def BothComputeTheSameNumber : Prop :=",
+      "finding": "Both transformed runs must compute the binary encoding of the same assignment count over occurring names. The minimum time bound includes a polynomial in input length.",
+      "module": "MinOfBounds.Defs",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-ed228c21ab013b8e",
+      "sha256": "b990e1f82ab0827ec3ccaed5f6b3607c07804a5b644b17817b4ca486a01b48f5",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MinOfBounds/Arith.lean",
+      "line": 132,
+      "anchor": "theorem overheadGoesIntoC : OverheadGoesIntoC := by",
+      "finding": "Splits the minimum of the two time bounds and absorbs polynomial simulation overhead into an exponential and an input polynomial with explicit constants.",
+      "module": "MinOfBounds.Arith",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-978d107de9b199d3",
+      "sha256": "7b483a663d16b1980d1d7d9f9dadc9fab9ac8f0317b3f92e0d386a63fd1aef31",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MinOfBounds/Main.lean",
+      "line": 64,
+      "anchor": "theorem bothComputeTheSameNumber : BothComputeTheSameNumber := by",
+      "finding": "Proves equality of the entire encoded answers before alternating. Postprocessing that same word yields either the count or the satisfiability bit.",
+      "module": "MinOfBounds.Main",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-9c5c3ebb38a284ae",
+      "sha256": "9e9260d1f824d3efe004b38d08bf4377cb897528cb110facadd1aa68b7fafd32",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/MinOfBounds/Rename.lean",
+      "line": 80,
+      "anchor": "theorem length_renamedCode_le {k V : ℕ} (φ : CNF V) (h : ∀ C ∈ φ, C.length ≤ k) : (renamedCode k φ).",
+      "finding": "Renames occurring variables on a valid compact k-CNF. The occurring variable count is at most km and the renamed code length is bounded by twice the compact length.",
+      "module": "MinOfBounds.Rename",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-059ff28911be0b87",
+      "sha256": "248ea5ccef50b8b5603cc486d5f72022580bb09028700a428ffe262de4510b4d",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/CountedRoute/Defs.lean",
+      "line": 104,
+      "anchor": "def OnEveryMachineWithQueryAccess : Prop :=",
+      "finding": "A counted recursion with query access supplies a conditional chain. Source-level access, padding and a finite machine executing the queries are distinct terms.",
+      "module": "CountedRoute.Defs",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-20ce4015365a9a12",
+      "sha256": "b88decef168e73ea843c8599ce656c3f3873c0ca0b0785c5880f60b909ada0b9",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/NamesInOrder/Arith.lean",
+      "line": 205,
+      "anchor": "theorem alternationCostGoesIntoC : AlternationCostGoesIntoC := by",
+      "finding": "When names are in order, all variables occur and there are no repeated clauses. Two bounds on code length permit absorption of the alternation overhead.",
+      "module": "NamesInOrder.Arith",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-828decd9216c2459",
+      "sha256": "73517c70a4b07d56d14b10995cde71902ba4026e48a461069781e9023e0be0cb",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/NamesInOrder/Chain.lean",
+      "line": 48,
+      "anchor": "theorem everyDirectAlternation_of (hCost : AlternationCostGoesIntoC) : EveryDirectAlternationMeetsTh",
+      "finding": "The two component machines receive the same original input. Combines direct alternation with the size estimates and the supplied component contracts.",
+      "module": "NamesInOrder.Chain",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c47f5256b3a827d4",
+      "sha256": "e55abc91701ebc7cbff576449fbb6cf3e33c604c3bbec64fc13428d9e38da2c2",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/NamesInOrder/Defs.lean",
+      "line": 140,
+      "anchor": "def AssembledDirectly (fa : List Bool × U → List Bool) (ea : List Bool → ℕ) (fm : List Bool × U → Li",
+      "finding": "Separates direct assembly on formulas with all names in use from renaming. Counting on extra declared bits multiplies the occurring-variable count.",
+      "module": "NamesInOrder.Defs",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-c68d31927a3c9b83",
+      "sha256": "4a20742e26732d7d45019a8585d2745966728e5f807ee39c2fc0785c24b473ff",
+      "path": "experiments/anthropic_math_ideas/eth/proof/maintheorem/NamesInOrder/General.lean",
+      "line": 40,
+      "anchor": "theorem generalFormFollows : GeneralFormFollows := by",
+      "finding": "Extends the ordered-names bound to arbitrary valid names with polynomial preprocessing on the compact input. The output counts assignments on the occurring names.",
+      "module": "NamesInOrder.General",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-58c1df8cac6b853a",
+      "sha256": "374349ad6c367d093327b517fe8e125aadcdedfde4ee0e0827276c13bc827933",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/TwoMachines/Defs.lean",
+      "line": 96,
+      "anchor": "def Alternates (M₁ M₂ : TM2ComputableAux Bool Bool) (pre₁ pre₂ post₁ post₂ : List Bool → List Bool) ",
+      "finding": "The paired stepper prioritizes the left on simultaneous termination. Its Alternates specification quantifies over two completed runs with equal postprocessed outputs.",
+      "module": "TwoMachines.Defs",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-2ee23598aa748b90",
+      "sha256": "ab4af77fa8ce1a93ed58c34b4d4687e0ccc502f4ab2e3636bef52503bcd6cc43",
+      "path": "experiments/anthropic_math_ideas/eth/proof/machines/TwoMachines/Main.lean",
+      "line": 189,
+      "anchor": "theorem everyTwoMachinesCanBeAlternated : EveryTwoMachinesCanBeAlternated := by",
+      "finding": "The paired computation reaches an answer in at most the smaller number of simulated rounds. Hosting the coded pair of configurations incurs polynomial overhead in that minimum and input length.",
+      "module": "TwoMachines.Main",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-78f5fa0098eac726",
+      "sha256": "68db17033856c05d40252480c82dcee5e70dd1c03e3ad5dc8497ffbdb93db8ae",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Nc/End/Run.lean",
+      "line": 22,
+      "anchor": "theorem runVal_map {J : Type*} [DecidableEq J] [Fintype J] {K : Type*} [CommRing K] (φ : A →+* K)",
+      "finding": "Evaluation of a weighted run commutes with a ring homomorphism, through the finite sums and products of weights.",
+      "module": "Nc.End.Run",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-430f874419863d03",
+      "sha256": "cb66507cee9b5fd40d86d476babbdbb5a9361c522eca7c3ef51f378476760044",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Nc/End/Thm.lean",
+      "line": 129,
+      "anchor": "theorem eval_sub {K : Type} [Field K] {Γ : Type} [DecidableEq Γ] {bt : Bool → Γ}",
+      "finding": "Substitution embeds the two chosen letters into the larger alphabet, keeping the terminator distinct and assigning zero elsewhere. Evaluation uses injectivity.",
+      "module": "Nc.End.Thm",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-fc1cc81db9c06ca2",
+      "sha256": "f79767f790f3a261427c0d97b8af9990bbaa60d4b4c848894a87577620243d7a",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Nc/End/ApproxThm.lean",
+      "line": 42,
+      "anchor": "theorem Approximates.substitute_affine {f : MvPolynomial X F} {s : ℕ} (h : Approximates f s)",
+      "finding": "Epsilon-free affine substitutions preserve approximation order with a size bound of 5s for the substituted circuit. The substitutions are constants or scaled, shifted single variables.",
+      "module": "Nc.End.ApproxThm",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-0d219f670bc75d5a",
+      "sha256": "5b9bc8f1f82ded7b395afea9e974d772edc3a74eb07ab8fe3ddb54dc8e38e92b",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Nc/End/PermThm.lean",
+      "line": 60,
+      "anchor": "theorem lg_pow_transport {v M b E a : ℕ} (hb : b ≠ 0) (hvM : v ≤ M) (hMv : M ≤ v ^ b)",
+      "finding": "Transports logarithmic bounds along parameter substitution; also supplies root, evaluation and affine-closure lemmas used by the permanent argument.",
+      "module": "Nc.End.PermThm",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-193d615cd59675c7",
+      "sha256": "847fe7452f6bb65a1b5a93a3065b1ad245cbecb403dad20c78ea15905aa65b10",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Nc/Vp/Main.lean",
+      "line": 30,
+      "anchor": "noncomputable def towFlag {F : Type} [CommRing F] {h : ℕ} [NeZero h]",
+      "finding": "Transports supplied VLaws along the specified tower with identity reindexing at the stated heights. The constructor takes the laws as input.",
+      "module": "Nc.Vp.Main",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-1d2fa00a03b41dfd",
+      "sha256": "99511ad53e95df0d36fc251fa13146ddb3828c806ee98eaa48479d0f3741e9b2",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Nc/Vp/Gen.lean",
+      "line": 147,
+      "anchor": "theorem const_of_x {β : Type*} (f : U h → β) (hf : ∀ j u, f (x h j * u) = f u) (p q : U h) :",
+      "finding": "Column factorization in a unitriangular group over F2 extends left invariance under the generators to constancy. This result supplies no word-length estimate.",
+      "module": "Nc.Vp.Gen",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-ca17be4eac0512c4",
+      "sha256": "ba7f8520222d49ab2902dd69dcab17c4efd8fee7356617aece323a5254e28e6d",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxMain.lean",
+      "line": 33,
+      "anchor": "structure InvA (θ : List Bool → A) (h cB U Δ cΔ b₀ : ℕ) (u : ℕ) (K : KT E[T;T⁻¹]) (B : ℕ) (D : Tree)",
+      "finding": "Defines a bounded accelerator and the invariant combining it with description-size and approximation terms. Also bounds the logarithmic size change.",
+      "module": "NS1.ApproxMain",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-e41f6c0af20bbf47",
+      "sha256": "beb71f88519338c08fd82fee94edefcf6410c68cc9223d09998bb345ffbdfdb8",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxScale.lean",
+      "line": 28,
+      "anchor": "theorem span_expand_budg {K : KT E[T;T⁻¹]} {M B J : ℕ} (hM : K.All (Span M)) {q : Bt × E[T;T⁻¹]}",
+      "finding": "Bounds size after rounding and bounds exponent span after expansion by the product of node, degree and input-scale budgets.",
+      "module": "NS1.ApproxScale",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-00f48845a6b942ba",
+      "sha256": "908c64300610cc752e0e616c8d0ec5cbc534d4fad1ef129e7913111b625ef985",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxAdd.lean",
+      "line": 41,
+      "anchor": "theorem val_addc (c : Bool) {x y : List Bool} (h : x.length = y.length) :",
+      "finding": "Little-endian ripple addition on two equal-width words computes their sum modulo the counter period. The machine cost is bounded in its own abstract steps.",
+      "module": "NS1.ApproxAdd",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-5dc7d77c820be1e9",
+      "sha256": "fe7a51fbfb73a874efd9a3492956dad7d0d09644f099bb0bf8de2da494ea8352",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxOrd.lean",
+      "line": 179,
+      "anchor": "def Thin (Δ : ℕ) (c : E[T;T⁻¹]) : Prop := ∀ n, (c ^ n).coeff.support.card ≤ 2 * (n * Δ) + 1",
+      "finding": "Separates a bound on absolute exponent from a bound on the number of nonzero terms. Rescaling can enlarge the first while preserving the second.",
+      "module": "NS1.ApproxOrd",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-e77f536d404e4db6",
+      "sha256": "3597722ea05490cc89161044219d586f60126541805a1ced9171181b8c512f54",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxBack.lean",
+      "line": 131,
+      "anchor": "theorem extF_kv {κ : List Bool → E} {S : Set (List Bool)} {P z : Tree} {g : Fm} {cg T H n W : ℕ}",
+      "finding": "Builds the extractor from weighted guesses and accumulates contributions at residue zero. Tracks execution steps separately from code size, which includes enumerated choices.",
+      "module": "NS1.ApproxBack",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-650071b87a048ab1",
+      "sha256": "beecbdd339f1d5b3628796e53ef6d756accb02c11d333f42829c57c63e1a3671",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxExtract.lean",
+      "line": 118,
+      "anchor": "theorem coeff_wrap_zero {W n : ℕ} {P : E[T;T⁻¹]} (h : Span n P) (hn : n < 2 ^ W) :",
+      "finding": "A signed Laurent exponent that wraps to zero with absolute value strictly below the period must be zero. The construction also uses noncomputable support indexing.",
+      "module": "NS1.ApproxExtract",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-77299be39499443f",
+      "sha256": "daca076d6170da0c26fcbc05badeea89698df6be678c96010211af9af438fdda",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/NS1/ApproxRound.lean",
+      "line": 201,
+      "anchor": "structure IsAccA (θ : List Bool → A) (H v t : ℕ) (K : KT E[T;T⁻¹]) (B : ℕ) (D : Tree) : Prop where",
+      "finding": "Defines the bounded accelerator on small inputs, a precondition for plain inputs, and the round operator. Reindexing and rescaling transport the approximation.",
+      "module": "NS1.ApproxRound",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-a7b097e868d94ff9",
+      "sha256": "098b6f89b093ca175437ec42b16dcdc6bade0b01900947551d9fd42d6cf67435",
+      "path": "experiments/anthropic_math_ideas/vp-vnp/Paper/ApproxRound.lean",
+      "line": 473,
+      "anchor": "theorem prop_approx_acc_exact {H v t t' : ℕ} {K : KT E[T;T⁻¹]} {B : ℕ} {D : Tree} (hD : IsAccA θ H v",
+      "finding": "Extracts an exact coefficient once the expanded span is strictly below the period and term count fits the guessed index. Tracks the separate execution and description bounds.",
+      "module": "Paper.ApproxRound",
+      "in_solution_closure": true
+    },
+    {
+      "source_id": "SRC-90023bc30b8be7d1",
+      "sha256": "3205b13e22ec800c241a6d334c2d07c56a8eae87be9e2c0118ff0ebfdad07e1c",
+      "path": "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
+      "line": 53,
+      "anchor": "- **Counterexamples / Excluded Scope** countermodel:",
+      "finding": "DER-44986 repairs repeated ports in the decision compiler. Unused max-width flags give multiple witnesses for the same original assignment. Equivalence of satisfiability only promises a nonempty fiber."
+    },
+    {
+      "source_id": "SRC-35dfe1824f3bc9fc",
+      "sha256": "2f5b6d870b50284d0840ac3442021e7187e6dc3dd5135dc31718cab2ba18b960",
+      "path": "dag/derivations/29_computation/der_44988_count_deriv_lower_bounds.md",
+      "line": 122,
+      "anchor": "- **Counterexamples / Excluded Scope** countermodel:",
+      "finding": "DER-44988 gives the live-port guard for exact marginalization. Projecting an already removed bit doubles six to twelve. The positive-count to Boolean shadow also fails for signed cancellation."
+    },
+    {
+      "source_id": "SRC-3be165a18b1b4f33",
+      "sha256": "47c470f1e8c6c4219e034c576fc3bd57ce74df689f8c0167b0814537d3199238",
+      "path": "dag/derivations/29_computation/der_44991_sparse_counting_compiler.md",
+      "line": 90,
+      "anchor": "- **Counterexamples / Excluded Scope** countermodel:",
+      "finding": "DER-44991 determines fiber sizes after sparse deterministic compilation. On x OR y the original and pinned counts are three and the unpinned count is six. Binary clock length is a separate resource."
+    },
+    {
+      "source_id": "SRC-d3a2d673e218abaf",
+      "sha256": "4c0081f33df4e838f7bf3ea9226bc2667b2f245c84b48c98e7dd8277d1c22496",
+      "path": "experiments/computation/from_u0_to_computation/sources/pequalnp_and_external_lean_2026_11_24_receipt.md",
+      "line": 38,
+      "anchor": "2. **What this receipt does not support:**",
+      "finding": "The dated inspection records limited Lean source reads, dependency choices and a blueprint revision. Its changing dashboard counts and partial inspection cannot certify a complexity result."
+    },
+    {
+      "source_id": "SRC-6ee9e64b32b7ee27",
+      "sha256": "6916ced23725c8362666da8b5c05679bf2f08eb9d40d96c563fb7120c57a2985",
+      "path": "experiments/computation/from_u0_to_computation/sources/perplexity_p_np_2026_11_23_receipt.md",
+      "line": 55,
+      "anchor": "2. **What this receipt does not support:**",
+      "finding": "The dated public search separates the company, a language-model metric and external complexity projects. Its negative search and externally reported ETH claims have a limited source and time window."
+    }
+  ]
+}

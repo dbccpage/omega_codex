@@ -1,0 +1,2633 @@
+{
+  "authority_effect": "None",
+  "source_id": "SRC-b9071a8cf12e7924",
+  "sha256": "8a9013a79f3f6c28b600026058a1cccd3c340a882bf803a58924e2f33149026f",
+  "openai_scope_revision": "3344da59991ed94f9ba711217b29c1d760badfa6",
+  "groups": {
+    "anthropic_math_ideas": 2,
+    "experiments_papers": 16,
+    "experiments_z_jhc": 3,
+    "openai_math_gh": 92,
+    "product_paper_ripper": 1
+  },
+  "tiers": {
+    "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY": 70,
+    "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE": 28,
+    "TIER_3_ASI_AGENT_SELF_EVOLUTION_AND_METAMATH": 3,
+    "TIER_4_LOW_OR_INDIRECT_RELEVANCE": 13
+  },
+  "kinds": {
+    "research_or_method_pointer": 10,
+    "inventoried_manuscript": 3,
+    "numbered_literature_pointer": 10,
+    "numbered_scope_document": 78,
+    "individual_scope_exclusion": 10,
+    "subject_group_summary": 3
+  },
+  "same_manuscript_directory": 65,
+  "other_manuscript_directory": 13,
+  "rows": [
+    {
+      "line": 1,
+      "line_sha256": "1386c1397dd47a17614abe677b79db06784ec620e8dc005f77832098b5b83f10",
+      "id": "3sum-apsp",
+      "title": "Truly Subquadratic 3SUM and Truly Subcubic APSP via Triangles in Sparse Lopsided Graphs (Lean 4 Word-RAM Formalization)",
+      "source_group": "anthropic_math_ideas",
+      "original_path": "experiments/anthropic_math_ideas/3sum-apsp",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-010",
+        "CMP-013",
+        "CMP-014"
+      ]
+    },
+    {
+      "line": 2,
+      "line_sha256": "1150a6174eb6af88a3de6681b1c3d2da32c52d06f43a9c2a16f807b1401a6fe5",
+      "id": "papers_metamathematics_algebraic_complexity",
+      "title": "Meta-Mathematics of Algebraic Complexity",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/Meta-Mathematics of Algebraic Complexity.pdf",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-017",
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 3,
+      "line_sha256": "0689749c2c1fea7e3825e12d4fd634e795ac89383dd559f8698a700445bbd826",
+      "id": "z_jhc_u0_to_a_bit",
+      "title": "U0 to a Bit (Collation of Occurrence, Inscription, Carrier, and Encoding Breaks)",
+      "source_group": "experiments_z_jhc",
+      "original_path": "experiments/z_jhc/u0_to_a_bit.md",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "manuscript_source_id": "SRC-7ecefff52c765f62",
+      "manuscript_sha256": "12c08cb522c1ed75fac1a99c956c2311e8324127f95206a025672269dffa41a7",
+      "later_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+      "later_sha256": "218d3b9eef3456a0d71234d2030395bce463b3b6a035ac4908ca124b25cc78c1",
+      "later_review": "derivations/transition_coverage.md",
+      "kind": "inventoried_manuscript",
+      "comparison_nodes": [
+        "CMP-001",
+        "CMP-002",
+        "CMP-004"
+      ]
+    },
+    {
+      "line": 4,
+      "line_sha256": "df4880ad0166b2d5063e4de24500409461b9d7c7d6f2ae536183a1db72688080",
+      "id": "z_jhc_what_is_a_classical_computation",
+      "title": "Noncancelling Boundary Semantics and Classical Computation Terms in Omega Codex",
+      "source_group": "experiments_z_jhc",
+      "original_path": "experiments/z_jhc/what_is_a_classical_computation.md",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "manuscript_source_id": "SRC-2a166940cfdf6948",
+      "manuscript_sha256": "2cc316d305e1c4ac84ee4ba34a53753fd4cbe534d1ae6255f361d91c7741a518",
+      "later_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+      "later_sha256": "e6b79c4d25083b33110a25483739c0361ec591d1eb68377456a2468c15ae5169",
+      "later_review": "derivations/transition_coverage.md",
+      "kind": "inventoried_manuscript",
+      "comparison_nodes": [
+        "CMP-007",
+        "CMP-018",
+        "CMP-022"
+      ]
+    },
+    {
+      "line": 5,
+      "line_sha256": "64bac878cc313599381bc4566e398858e2aa61d6518c958a22c724a2a9433c6d",
+      "id": "z_jhc_what_is_classical_computation",
+      "title": "What is Classical Computation? (Conservative Collation of 307 Corpus Files)",
+      "source_group": "experiments_z_jhc",
+      "original_path": "experiments/z_jhc/what_is_classical_computation.md",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "manuscript_source_id": "SRC-d0afbde14a3043f6",
+      "manuscript_sha256": "5e481a9471be856841b549dec5380f4274c5887beed29f0cd1f3abee3c33d499",
+      "later_revision": "bf95a156dba2ba3562804493cdadbfbf789a7317",
+      "later_sha256": "c7572fe1127fbf97b165c804864464a59f0a1f1685b4083efefdb0384b62120d",
+      "later_review": "derivations/transition_coverage.md",
+      "kind": "inventoried_manuscript",
+      "comparison_nodes": [
+        "CMP-001",
+        "CMP-007",
+        "CMP-010"
+      ]
+    },
+    {
+      "line": 6,
+      "line_sha256": "fa0ee0b698158e1de542b307149d4ebcef62d827057564c51815342bcfad869c",
+      "id": "oai_math_004_hilbert_s_tenth_problem_over_q",
+      "title": "[004] Hilbert's tenth problem over Q",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "004",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-012"
+      ]
+    },
+    {
+      "line": 7,
+      "line_sha256": "ac8a050495b5e1bc7f966e2569f0157256f6f280c76b23d0a3a5b1caed8e2463",
+      "id": "oai_math_089_bounded_distortion_l_1_embeddings_of_planar_and_",
+      "title": "[089] Bounded-distortion L_1 embeddings of planar and bounded-treewidth graphs",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Planar-Graph-Metrics-Embed-into-L1-with-Constant-Distortion-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "089",
+      "scope_source_id": "SRC-09762dcbbee3e8e4",
+      "scope_sha256": "9197d381902b113596c41fac6953642580d2d39fd902d040bd082e1d99455728",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BoundedTreewidthL1.lean",
+        "lean/ComparatorChallenges/PlanarL1.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013"
+      ]
+    },
+    {
+      "line": 8,
+      "line_sha256": "308e9c26d97e955dd6e01a1aae401d298124756e8b687ce6f75eec2b664bfbbc",
+      "id": "oai_math_095_hyperbolicity_cones_without_semidefinite_lifts",
+      "title": "[095] Hyperbolicity cones without semidefinite lifts",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Hyperbolicity-Cones-Without-Semidefinite-Lifts-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "095",
+      "scope_source_id": "SRC-b1e5b13ffd1ef68c",
+      "scope_sha256": "44523beb07c86d6c8afdedc4ec6c5ef0706f1e5f7674e38f3863653dcc001c97",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/HyperbolicCones.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 9,
+      "line_sha256": "09785c7fe3a1b4ec312acb34ac0be67169831a013fce04acbab888e0b07068e4",
+      "id": "oai_math_096_the_gaussian_propeller_conjecture",
+      "title": "[096] The Gaussian propeller conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-Gaussian-Propeller-Bound-in-Every-Dimension-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "096",
+      "scope_source_id": "SRC-7f3b84151d07160f",
+      "scope_sha256": "07bb29596404b72e1f43e19aca0bd0cb7c7a9278603ea3025d734bf10f2c5552",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/GaussianPropeller.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 10,
+      "line_sha256": "06e728d0ce8d700e787cf289c7414bcd566c7eabcf51ae6cab230a4bfd39049f",
+      "id": "oai_math_099_the_sharp_distortion_of_edit_distance_into_l_1",
+      "title": "[099] The sharp distortion of edit distance into l_1",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Edit-Distance-in-l1-Matching-Bounds-up-to-Constants-in-the-Exponent-September-27-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "099",
+      "scope_source_id": "SRC-b2928ef4d254129b",
+      "scope_sha256": "cdb22861be44f4e69214274cf2c754f21c6c5eba897b3ebdb6949611b69f0d67",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 3,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BinaryEditLower.lean",
+        "lean/ComparatorChallenges/EditDistance.lean",
+        "lean/ComparatorChallenges/FiniteCircle.lean",
+        "lean/ComparatorChallenges/TreeEdit.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013"
+      ]
+    },
+    {
+      "line": 11,
+      "line_sha256": "bf37c1ad54ecfe4b88a45fe6c9b393ccb9deaca08788052d435dfd5c43b5f7c8",
+      "id": "oai_math_102_the_unique_games_conjecture_and_optimal_approxim",
+      "title": "[102] The Unique Games Conjecture and optimal approximation thresholds",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-Unique-Games-Theorem-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "102",
+      "scope_source_id": "SRC-516d0a2f62f89ff9",
+      "scope_sha256": "f151da08ec48650ac00c0fe2c7f846bc5ec69c3367629217e7d3876c4fd20b8e",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 5,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/DirectedFeedback.lean",
+        "lean/ComparatorChallenges/MinUncut.lean",
+        "lean/ComparatorChallenges/OptimalMaxCut.lean",
+        "lean/ComparatorChallenges/UniqueGamesTheorem.lean",
+        "lean/ComparatorChallenges/VertexCover.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-016",
+        "CMP-017"
+      ]
+    },
+    {
+      "line": 12,
+      "line_sha256": "3bee437d1ff0032c1f0da383f000caaf93b038a8c0743323f315613ed66da7ed",
+      "id": "oai_math_103_derandomization_of_logarithmic_space_l_mathsfrl_",
+      "title": "[103] Derandomization of logarithmic space: L=\\mathsfRL=\\mathsfBPL",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "103",
+      "scope_source_id": "SRC-d796025e486367c3",
+      "scope_sha256": "b1e2feab32e03109010da8273f2db34361e3046bdaf94506005b58aeec97cec8",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/LogspaceEquality.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-014",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 13,
+      "line_sha256": "a2fb57117a84cdb4a36aa61deccd9b9ea5bb54686e0b939405e1055554361c12",
+      "id": "oai_math_104_quasipolynomial_algorithms_for_mean_payoff_stoch",
+      "title": "[104] Quasipolynomial algorithms for mean-payoff, stochastic and parity games",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Turn-Based-Stochastic-Mean-Payoff-Games-in-Deterministic-Quasipolynomial-Time-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "104",
+      "scope_source_id": "SRC-dba9661cc638c0b6",
+      "scope_sha256": "1feb0c95bbf2fdcf45b32e49d0e2e79ed6bfff80cb902f5e48367a3c78ccdd08",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/RandomizedMeanPayoff.lean",
+        "lean/ComparatorChallenges/TruffetCounterexample.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 14,
+      "line_sha256": "3db878ab1eaf5d25dd188f7926af0da1361881b4b59f742ad5e495f048ac58a9",
+      "id": "oai_math_105_the_2_to_1_games_conjecture_with_perfect_complet",
+      "title": "[105] The 2-to-1 Games Conjecture with perfect completeness",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Perfect-completeness-for-2-to-1-games-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "105",
+      "scope_source_id": "SRC-bb871c842711aabc",
+      "scope_sha256": "7e9f3d642a556e1f40c5a5dda75fe1dcedcb36047569165e99546a49b026c15c",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/PerfectCompleteness.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-016"
+      ]
+    },
+    {
+      "line": 15,
+      "line_sha256": "0dea62b5c9bb2f81a92738eaaa28be6c6eed1fed13c5ec64864f01d65b8d70d6",
+      "id": "oai_math_106_hardness_of_coloring_three_colorable_graphs",
+      "title": "[106] Hardness of coloring three-colorable graphs",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Hardness-of-finding-large-independent-sets-in-three-colorable-graphs-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "106",
+      "scope_source_id": "SRC-8fce89ada40ca16a",
+      "scope_sha256": "210cfe0faff38ce7c784892606025a3c456b66706b834146fee7295fdf2594fd",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/IndependentSets.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-016"
+      ]
+    },
+    {
+      "line": 16,
+      "line_sha256": "044e554db9efbbb1edc3a552dd2619043d7e7a4532344c88a3e335171513e21a",
+      "id": "oai_math_107_matrix_multiplication_with_exponent_at_most_9_4",
+      "title": "[107] Matrix multiplication with exponent at most 9/4",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "107",
+      "scope_source_id": "SRC-9739b433e830e6db",
+      "scope_sha256": "472eac8586083e22e97b4b57df6282c9e4d5037c916c68ec6a79c52a3e365a69",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 4,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/MatrixExponent.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 17,
+      "line_sha256": "7309d749c5e7f3009f4eb220ff14c0ac711b241a69297a58378ce36dfb914e0e",
+      "id": "oai_math_108_a_cubic_permanent_determinant_lower_bound",
+      "title": "[108] A cubic permanent-determinant lower bound",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-cubic-lower-bound-for-border-determinantal-complexity-of-the-permanent-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "108",
+      "scope_source_id": "SRC-2349db66fd1a2334",
+      "scope_sha256": "5249b1bf505ec52520b9c7da74783cc9d1ce24e839411bb40cb7fa0df0f4cf6f",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/PermanentCubic.lean",
+        "lean/ComparatorChallenges/SmoothInitialForm.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 18,
+      "line_sha256": "0d303d26f22f669c127125b9cc3430b4d3abfeaa586d609811c3dc113c348dc9",
+      "id": "oai_math_109_integer_multiplication_below_n_log_n",
+      "title": "[109] Integer multiplication below n\\log n",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Integer-multiplication-below-n-log-n-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "109",
+      "scope_source_id": "SRC-f93ca1f46ae4ebf4",
+      "scope_sha256": "44d31f085e56600e7574335c2adca982255186941346ac13758f7da8ca973925",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/MultitapeWeakETH.lean",
+        "lean/ComparatorChallenges/NearSquareRootMultiplication.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-029"
+      ]
+    },
+    {
+      "line": 19,
+      "line_sha256": "bd14d37aef444656f30d5c11f6cc23245ed58ad55e0a3282547976cf00be48f3",
+      "id": "oai_math_112_beyond_the_square_root_exponent_for_depth_three_",
+      "title": "[112] Beyond the square-root exponent for depth-three circuits",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Beyond-the-Square-Root-Exponent-for-Depth-Three-Boolean-Circuits-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "112",
+      "scope_source_id": "SRC-5382c1e65ac17da6",
+      "scope_sha256": "938dc1c0414594dc3e4a440d3a2304d34df392717c90fe06a7267a4362776fbd",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/DepthThree.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-014",
+        "CMP-019"
+      ]
+    },
+    {
+      "line": 20,
+      "line_sha256": "aaa533a0ac6317868ec15c0e77341c9af82a6d3f1d49d46b65343f5a8ae9e055",
+      "id": "oai_math_113_approximate_counting_and_the_perfect_matching_en",
+      "title": "[113] Approximate counting and the perfect-matching entropy conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "113",
+      "scope_source_id": "SRC-947c082e6cfa73de",
+      "scope_sha256": "d5795a1d95cf5af94def8e2e9085dbacc509548d147b86b2b0b16376aa3b795c",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BinaryMatching.lean",
+        "lean/ComparatorChallenges/MatchingEntropy.lean",
+        "lean/ComparatorChallenges/MatchingEntropyBounds.lean",
+        "lean/ComparatorChallenges/MatchingFPRAS.lean",
+        "lean/ComparatorChallenges/SingletonLoopMatching.lean",
+        "lean/ComparatorChallenges/TriangleFace.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-018",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 21,
+      "line_sha256": "6af8082230db5796a0ce3ced427939f8c5226dc33015b922049fa8cd5adbee5f",
+      "id": "oai_math_114_approximate_counting_of_common_integer_polymatro",
+      "title": "[114] Approximate counting of common integer polymatroid bases",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/An-FPRAS-for-Common-Integer-Polymatroid-Bases-with-Binary-Capacities-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "114",
+      "scope_source_id": "SRC-f4916297478c605f",
+      "scope_sha256": "6dfdceeb0566fe400f7bad82dbfdf60291b664cc28be287705ed0e3e3e5aca7f",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/CommonBasesFPRAS.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-018",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 22,
+      "line_sha256": "3c64f8c804c08e0a2eea181287b4f712b0763c9144642e383e3ab0c17e7539e5",
+      "id": "oai_math_115_sampling_and_counting_contingency_tables_with_ar",
+      "title": "[115] Sampling and counting contingency tables with arbitrary margins",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Exact-Uniform-Sampling-of-Contingency-Tables-with-Arbitrary-Margins-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "115",
+      "scope_source_id": "SRC-2636e2ba7ea4d844",
+      "scope_sha256": "4cd517f3af21951ad4973ce867cbdd161aa0413f333089ae6bb05f64f22f004e",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ContingencyTables.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-018",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 23,
+      "line_sha256": "4e85c0e3d1096876030e6a11e9cf0f58b29460541b237618731bba8d38b0083e",
+      "id": "oai_math_116_uniform_identity_testing_for_noncommutative_form",
+      "title": "[116] Uniform identity testing for noncommutative formulas",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Uniform-Matrix-Hitting-Points-in-Every-Positive-Characteristic-October-4-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "116",
+      "scope_source_id": "SRC-448d9cb5c9d6e5a5",
+      "scope_sha256": "28060b818f37781382ef3c842978ae1f95cf1443e12d1551d14192410280bb4e",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/FormulaHitting.lean",
+        "lean/ComparatorChallenges/RationalHitting.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 24,
+      "line_sha256": "ceb8dfa1061587fa7fd8fc169477600f38d79f5b727cfe291229f5bee55c7b6e",
+      "id": "oai_math_117_uniform_sparsest_cut_hardness_and_semidefinite_g",
+      "title": "[117] Uniform sparsest cut: hardness and semidefinite gaps",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Constant-factor-hardness-of-uniform-sparsest-cut-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "117",
+      "scope_source_id": "SRC-546a18755b9d4bef",
+      "scope_sha256": "b37bdc5c008bef0f2aae0b68fcf398f0c94decb49286129cf17b1da69ed03f34",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/UniformSparsestCut.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-016"
+      ]
+    },
+    {
+      "line": 25,
+      "line_sha256": "12dbd02e712b555d7d5bae428cd8cd86f33fbf799df8153d39e9cf1af9198414",
+      "id": "oai_math_118_unbounded_bin_packing_gaps_and_the_modified_inte",
+      "title": "[118] Unbounded bin-packing gaps and the modified integer round-up conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "118",
+      "scope_source_id": "SRC-97bb5f633abbc02d",
+      "scope_sha256": "3dd8da93699d3210da32280f7691fab4317de6bf1067bf5222bf57ec9781ab06",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BinPackingGap.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-016",
+        "CMP-017"
+      ]
+    },
+    {
+      "line": 26,
+      "line_sha256": "8b0e2a77e779064ecf56f06632e166a243fe484496b6115c1038798dbd6dba01",
+      "id": "oai_math_119_the_courtade_kumar_and_hellinger_conjectures",
+      "title": "[119] The Courtade-Kumar and Hellinger conjectures",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "119",
+      "scope_source_id": "SRC-dccfccd82b2ac106",
+      "scope_sha256": "379514e2469f34059ff50ddf91bdfcd1900ffc759f7e59c538048489f7f8de13",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/CourtadeKumar.lean",
+        "lean/ComparatorChallenges/SoftChannel204.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-022"
+      ]
+    },
+    {
+      "line": 27,
+      "line_sha256": "2f5d77e8eb354d9bf6474cbb922d5a7799f593436497b2b5832ef6f59808aa55",
+      "id": "oai_math_120_almost_linear_time_exact_matching_in_general_gra",
+      "title": "[120] Almost-linear-time exact matching in general graphs",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "120",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 28,
+      "line_sha256": "cf60047a708f78cbd5428a27a298029b596c54fa558cd281ac3d0eb8e0735224",
+      "id": "oai_math_121_almost_linear_expected_time_approximation_of_edi",
+      "title": "[121] Almost-linear expected-time approximation of edit distance",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/An-Almost-Linear-Approximation-Scheme-for-Edit-Distance-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "121",
+      "scope_source_id": "SRC-8a9903dbb53f4b7e",
+      "scope_sha256": "110a7ac24d06c0b60ab963f3477210188cb54cab1663654977a112ff9a4d2e31",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/EditApproximation.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 29,
+      "line_sha256": "95b75756e4e63038d528d87c86761213e7d882264b352b0281aed9b4f9e8bdba",
+      "id": "oai_math_125_the_approximation_threshold_for_metric_k_median",
+      "title": "[125] The approximation threshold for metric k-median",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Single-Exponential-Recovery-and-Bounded-Price-Strictness-for-Metric-k-Median-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "125",
+      "scope_source_id": "SRC-13b66be04908e457",
+      "scope_sha256": "4d7d28bc96039da292efdac352e227bae99a887906aedb3cd66baba8b61ba050",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/KMedianRecovery.lean",
+        "lean/ComparatorChallenges/KMedianRefinedRecovery.lean",
+        "lean/ComparatorChallenges/KMedianThreshold.lean",
+        "lean/ComparatorChallenges/MetricKMedian.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-016",
+        "CMP-017",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 30,
+      "line_sha256": "8334e0b355e9171935eccd201f3a4fae1ea35ce7ca299287020914dcb292e956",
+      "id": "oai_math_126_exponential_semidefinite_complexity_of_perfect_m",
+      "title": "[126] Exponential semidefinite complexity of perfect matching",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Exponential-PSD-rank-of-positively-shifted-matching-matrices-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "126",
+      "scope_source_id": "SRC-7564dd4b806e0e7f",
+      "scope_sha256": "71c965486e81a96a92e41bcc1cdd3d79111d7fce98233f1d1bbd273c079fe068",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/MatchingAffineLift.lean",
+        "lean/ComparatorChallenges/MatchingPSD.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-018",
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 31,
+      "line_sha256": "06b6ffb3803e60298c4ab64fdad594c973652ff7ac32cf88bd1ddc57a6fa7f0b",
+      "id": "oai_math_127_the_asymptotic_gotsman_linial_conjecture",
+      "title": "[127] The asymptotic Gotsman-Linial conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "127",
+      "scope_source_id": "SRC-4cb447fffd753929",
+      "scope_sha256": "3b1521c21f9befcde10657b90679a50c784dc7cbaf6d51d13f7060cfa6b54b4a",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/GotsmanLinial.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-013"
+      ]
+    },
+    {
+      "line": 32,
+      "line_sha256": "52a391b936073f3d4759de78d790c95d355f918873566a938584ee1a5009ab9f",
+      "id": "oai_math_129_exponential_state_costs_for_two_way_automata",
+      "title": "[129] Exponential state costs for two-way automata",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/An-exponential-state-lower-bound-for-two-way-nondeterministic-complementation-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "129",
+      "scope_source_id": "SRC-91753af676d08634",
+      "scope_sha256": "1d0f5d911f53f659764c15a5623d7aafaefa5683267312708431edc68babd0b4",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/OneWayLiveness.lean",
+        "lean/ComparatorChallenges/TwoWayComplementation.lean",
+        "lean/ComparatorChallenges/TwoWayDeterminization.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-010",
+        "CMP-013"
+      ]
+    },
+    {
+      "line": 33,
+      "line_sha256": "a0d324263cf5d99fbb4bf60211439da4ed8a7f1180614ac499fa2705bc85bcc2",
+      "id": "oai_math_130_fourier_transforms_below_n_log_n",
+      "title": "[130] Fourier transforms below n\\log n",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "130",
+      "scope_source_id": "SRC-0a05839cf8f1153d",
+      "scope_sha256": "bd1db098ee6d429205ee02ba84808a822a11d604a9265504c21af676bb366f1c",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 3,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ExactFourier.lean",
+        "lean/ComparatorChallenges/UniformFourier.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-024",
+        "CMP-013"
+      ]
+    },
+    {
+      "line": 34,
+      "line_sha256": "74f1f92080814f1e2ab681b62690ed3fb34ef477821f626c283481535370f4a3",
+      "id": "oai_math_132_a_counterexample_to_the_quadratic_sensitivity_co",
+      "title": "[132] A counterexample to the quadratic sensitivity conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-superquadratic-separation-between-sensitivity-and-block-sensitivity-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "132",
+      "scope_source_id": "SRC-187c0c46b64ba792",
+      "scope_sha256": "b28f0dbd4ef1974f9257da79e38bd88be52f79dbb0d3c89a6d865fed0a9b6ae7",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SensitivitySeparation.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-019"
+      ]
+    },
+    {
+      "line": 35,
+      "line_sha256": "a2131f2ad016aee9f2c2e29dafa5f5041fa61a9ea0a930c25420722bca7536b3",
+      "id": "oai_math_133_the_complexity_of_weisfeiler_leman_refinement",
+      "title": "[133] The complexity of Weisfeiler-Leman refinement",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Parity-lifts-and-bounded-treewidth-witnesses-for-Weisfeiler-Leman-equivalence-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "133",
+      "scope_source_id": "SRC-27c2e83fa990284d",
+      "scope_sha256": "703f82e06e82baa15a0438733f8507b0d5e82cf67304eb40a5d59707e0a593f3",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 4,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ParityLifts.lean",
+        "lean/ComparatorChallenges/VariableWL.lean",
+        "lean/ComparatorChallenges/WLIdentification.lean",
+        "lean/ComparatorChallenges/WeisfeilerLeman.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-019"
+      ]
+    },
+    {
+      "line": 36,
+      "line_sha256": "0f11131a448a6a1da61bce89029299df013b876d9d8f92fad097db65d504f602",
+      "id": "oai_math_134_generalized_star_height_at_most_three",
+      "title": "[134] Generalized star height at most three",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Finite-Monoid-Computations-and-a-Uniform-Generalized-Star-Height-Bound-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "134",
+      "scope_source_id": "SRC-800c8b270a11c4e5",
+      "scope_sha256": "5d842f479dad1826e4e9bb9a87212b810f8e5b3496e5ff5f160b800cdc821c39",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 3,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/GeneralizedStarHeight.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-007"
+      ]
+    },
+    {
+      "line": 37,
+      "line_sha256": "fd3be7c8113a078838e14e1d89c00b14132541bd9b39034cac5da0b9a426c9ee",
+      "id": "oai_math_135_sharp_homogeneous_depth_five_complexity_of_matri",
+      "title": "[135] Sharp homogeneous depth-five complexity of matrix products",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Homogeneous-depth-five-lower-bounds-for-iterated-matrix-multiplication-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "135",
+      "scope_source_id": "SRC-edf0a120418212da",
+      "scope_sha256": "c88e4fc4a9e3d318c960830173fbebae639ff10ebd842eb3124e32dc270c8e82",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/DepthFive.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 38,
+      "line_sha256": "5ae5b904ad3ed20a3020ed1aa4d6fd2f56608e7ed611b0de0292daceec3eb817",
+      "id": "oai_math_136_the_quasilinear_pcp_for_ppad_conjecture",
+      "title": "[136] The quasilinear PCP-for-PPAD conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-PCP-for-PPAD-conjecture-a-quasilinear-reduction-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "136",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-015",
+        "CMP-016"
+      ]
+    },
+    {
+      "line": 39,
+      "line_sha256": "a9e914b16f75507a0fc2561c260950d4d33f33666be8c0770be0d5ad038eae84",
+      "id": "oai_math_137_one_tape_time_simulation_in_two_fifths_power_spa",
+      "title": "[137] One-tape time simulation in two-fifths-power space",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Simulating-One-Tape-Time-in-Two-Fifths-Power-Space-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "137",
+      "scope_source_id": "SRC-dc824db3a64aa8a0",
+      "scope_sha256": "7b703a69ffcb453911a102f132d71e2f20a2bf981b0e3b94a57301e5b156a08d",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/OneTapeSpace.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-010",
+        "CMP-012"
+      ]
+    },
+    {
+      "line": 40,
+      "line_sha256": "231ebf9df617f19a2400c027030f5f3bd5c85baf4fafa9e9119fac7d9d312782",
+      "id": "oai_math_138_subset_sum_in_o_2_0_49n_time",
+      "title": "[138] Subset Sum in O(2^0.49n) time",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "138",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-015",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 41,
+      "line_sha256": "ffcac770ce4d110a433aa821de82a1d6c65ed99e5f99b14d0621b24609d89af1",
+      "id": "oai_math_141_the_existential_theory_of_the_reals_and_exists_f",
+      "title": "[141] The existential theory of the reals and exists-forall sentences in the counting hierarchy",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/overview.tex#result141",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "141",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-014",
+        "CMP-018"
+      ]
+    },
+    {
+      "line": 42,
+      "line_sha256": "d5082dba277bd80367aee90799f0be96a060d94630d1a70cddaa04c76522b177",
+      "id": "oai_math_142_deterministic_polynomial_factorization_over_prim",
+      "title": "[142] Deterministic polynomial factorization over prime fields",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Deterministic-Polynomial-Factorization-over-Prime-Fields-October-4-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "142",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-028"
+      ]
+    },
+    {
+      "line": 43,
+      "line_sha256": "231b06bf9a6cad97fcb3470415fe410e63a478d2e6ed390d4eb27db85e0a63ba",
+      "id": "oai_math_177_bounded_degree_coboundary_expanders_in_every_dim",
+      "title": "[177] Bounded-degree coboundary expanders in every dimension",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Bounded-degree-coboundary-expanders-in-every-dimension-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "177",
+      "scope_source_id": "SRC-e6c25f9d7890af19",
+      "scope_sha256": "d61f963cfc00b44494148b1e9b536ccdc89e1177da343b9689c92e2120e5d7dc",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/CoboundaryExpanders.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 44,
+      "line_sha256": "cd8dee3be179fad13b9a2379c14b7953be16d120541d2bb822cbe12426c6f23d",
+      "id": "oai_math_178_deterministic_nonbipartite_ramanujan_graphs_in_e",
+      "title": "[178] Deterministic nonbipartite Ramanujan graphs in every fixed degree",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Deterministic-nonbipartite-Ramanujan-graphs-in-every-fixed-degree-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "178",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-016"
+      ]
+    },
+    {
+      "line": 45,
+      "line_sha256": "94bb6ad6f61049067bd93ba45bc05e4c1db8167bfc73e9bb150c615e2d4cd15e",
+      "id": "oai_math_186_the_friedgut_kalai_graph_and_hypergraph_threshol",
+      "title": "[186] The Friedgut-Kalai graph and hypergraph threshold conjectures",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "186",
+      "scope_source_id": "SRC-8ed30ee64b43701a",
+      "scope_sha256": "c073ba62ac20969de5df64028e4a4edded79e4730a0127b0e703805b9aba8ee1",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SharpThreshold.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 46,
+      "line_sha256": "edaa174da9ddacb23ca0f9bd05581583866f95742fee8bfd3dfe9122856f7ea1",
+      "id": "oai_math_190_polynomial_removal_fails_for_ordered_binary_matr",
+      "title": "[190] Polynomial removal fails for ordered binary matrices",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "190",
+      "scope_source_id": "SRC-1d1f311c40afc8b6",
+      "scope_sha256": "83d756b310e975714657c3a38ae9797b2fd8bdf759002e72eb1d14bd733f06fd",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/MatrixRemoval.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008"
+      ]
+    },
+    {
+      "line": 47,
+      "line_sha256": "194606a399ea6594e314b3cfe440da0b96cdd0e4fd0d3ccc012f3fcf6bba8c7e",
+      "id": "oai_math_192_a_counterexample_to_the_gopalan_servedio_conject",
+      "title": "[192] A counterexample to the Gopalan-Servedio conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Unbounded-Violations-of-the-Square-Root-Degree-Bound-September-26-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "192",
+      "scope_source_id": "SRC-9ccf33389416f289",
+      "scope_sha256": "f3ddefde58c7dc35ef4802e431aa7da411148e400b630c5e344afda0331ed662",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SquareRootDegree.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 48,
+      "line_sha256": "9f0462290b845bae699fd13d8c7699b09e9528fb15e83395c3f71c2cffdf3705",
+      "id": "oai_math_197_nonsofic_groups_and_group_ring_counterexamples",
+      "title": "[197] Nonsofic groups and group-ring counterexamples",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-Torsion-Free-Group-Algebra-That-Is-Not-Directly-Finite-October-4-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "197",
+      "scope_source_id": "SRC-a051807b67942a1c",
+      "scope_sha256": "4ba0c8e0cf4e5ce956f27eaaaff3c6eb2650aa4fb648856f7f64a6ca54e8eda6",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 3,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/GroupRingDeterminant.lean",
+        "lean/ComparatorChallenges/KaplanskyDirectFiniteness.lean",
+        "lean/ComparatorChallenges/KaplanskyFinitelyPresented.lean",
+        "lean/ComparatorChallenges/OddKaplansky.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-007",
+        "CMP-019"
+      ]
+    },
+    {
+      "line": 49,
+      "line_sha256": "0759d6856438bdf0ee05be9d0561fd48ce4375f7a3e6f433f41f90ef96bd0d90",
+      "id": "oai_math_206_finite_lattice_representation_counterexamples_an",
+      "title": "[206] Finite lattice representation: counterexamples and undecidability",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Finite-Congruence-Lattices-Characterization-and-Undecidability-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "206",
+      "scope_source_id": "SRC-65a29d0ef8e2713e",
+      "scope_sha256": "9e4b3a5064e767e1d845012cfaa79f1d87a5a1fefe105f3ffd7785117e5208a8",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/FiniteCongruenceGraph.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-012",
+        "CMP-015"
+      ]
+    },
+    {
+      "line": 50,
+      "line_sha256": "6b1ded1e0b208e755111f11b6e2711cb67ebaac90e0d5cdbe4dcc4fb91b5bb6e",
+      "id": "oai_math_221_the_mezard_parisi_formula_for_diluted_spin_glass",
+      "title": "[221] The Mezard-Parisi formula for diluted spin glasses",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "221",
+      "scope_source_id": "SRC-40b3e76ef1eb5219",
+      "scope_sha256": "1e05cd4c5d1e70dc67a2a09f93039849799698b291ed1352ddb28e4594d693ec",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/DilutedSpin.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 51,
+      "line_sha256": "93b7fbc2d93ad1032f34d01685c3387bacfac60682c24f1f9acad0db99b2c7a6",
+      "id": "oai_math_227_the_dynamical_phase_transition_in_the_sherringto",
+      "title": "[227] The dynamical phase transition in the Sherrington-Kirkpatrick model",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Universality-of-critical-quench-autocorrelations-in-the-Sherrington-Kirkpatrick-model-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "227",
+      "scope_source_id": "SRC-c66e325eecddb133",
+      "scope_sha256": "b07d319840f14f7c86e72c943b573b7f3a0605e209614a32d0ff5901fbb6aa0c",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 4,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/CriticalSK.lean",
+        "lean/ComparatorChallenges/CriticalSKMixing.lean",
+        "lean/ComparatorChallenges/SKBarriers.lean",
+        "lean/ComparatorChallenges/SKHighTemperature.lean",
+        "lean/ComparatorChallenges/SKRatio.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 52,
+      "line_sha256": "f96cc1b9857db0a13efa5be9fb6370f12857f80fc47a287484dfe8718579e0ff",
+      "id": "oai_math_235_random_sat_thresholds_sharp_variance_and_computa",
+      "title": "[235] Random-SAT thresholds, sharp variance and computability",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "235",
+      "scope_source_id": "SRC-c785686031730b39",
+      "scope_sha256": "d41d1f08dc87683dcae44763c3f5f3b5a55064ac6970b37e9998b1c5002e18a5",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 3,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/FixedClauseThreshold.lean",
+        "lean/ComparatorChallenges/SATComputability.lean",
+        "lean/ComparatorChallenges/SATSharpness.lean",
+        "lean/ComparatorChallenges/SATVariance.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-029",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 53,
+      "line_sha256": "19f3d920715852ffc60103caba67501e11091b5de1faebaa19f27afa6737bc70",
+      "id": "oai_math_241_rigidity_of_the_turing_degrees",
+      "title": "[241] Rigidity of the Turing degrees",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Rigidity-of-the-Turing-degrees-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "241",
+      "scope_source_id": "SRC-7b1b0a571570cd67",
+      "scope_sha256": "ac8010a364c126a669112139a1d92aa061755e7776c6d04af3cd1a230d6efe0a",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/DegreeRigidity.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-011",
+        "CMP-012"
+      ]
+    },
+    {
+      "line": 54,
+      "line_sha256": "0bff753af8d0ced64f65e69f9a03112536901e6d9dbba5a236165b7926d556e3",
+      "id": "oai_math_242_single_fold_diophantine_representations",
+      "title": "[242] Single-fold Diophantine representations",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Single-fold-Diophantine-representations-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "242",
+      "scope_source_id": "SRC-0943445532e8ff8f",
+      "scope_sha256": "8ef6f9d7e0dc178cc8d373f67bd7c891990b1b28943558cb19c04bf97745606f",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SingleFold.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-012",
+        "CMP-015"
+      ]
+    },
+    {
+      "line": 55,
+      "line_sha256": "c015de49e68ebf607b0ff8eb43b193d498d162d2eeee62594ab7f07dcf3ef0e3",
+      "id": "oai_math_243_choiceless_counting_does_not_capture_polynomial_",
+      "title": "[243] Choiceless counting does not capture polynomial time",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "243",
+      "scope_source_id": "SRC-fca3126dec957cef",
+      "scope_sha256": "f25790f928381c449c415cb91c935c7002226c75b6d6d61b099d65736e88ba0a",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ChoicelessPolynomialTime.lean",
+        "lean/ComparatorChallenges/WitnessedChoice.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-004",
+        "CMP-014"
+      ]
+    },
+    {
+      "line": 56,
+      "line_sha256": "fb3f6523009a2c5e16b6f529556b7600e0aaaefc3ada83178ec496cf46251eb4",
+      "id": "oai_math_250_the_boone_higman_conjecture_and_higher_finitenes",
+      "title": "[250] The Boone-Higman conjecture and higher finiteness",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Finite-algebraic-envelopes-and-the-Boone-Higman-conjecture-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "250",
+      "scope_source_id": "SRC-85451e18a088953c",
+      "scope_sha256": "b5ac1a30ba6b2f85d4453b9df70f4e92445ab26d33dadf3a9c4f13b590ea30bc",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 3,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BooneHigman.lean",
+        "lean/ComparatorChallenges/SimpleOvergroups.lean",
+        "lean/ComparatorChallenges/UniversalFInfinity.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-011",
+        "CMP-012"
+      ]
+    },
+    {
+      "line": 57,
+      "line_sha256": "4648423d3b0a27e1505f81dfc8b7a82d7faeb1cdc589e57bf97bb2d5de8313db",
+      "id": "oai_math_265_the_two_dimensional_gapped_area_law",
+      "title": "[265] The two-dimensional gapped area law",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-two-dimensional-area-law-from-a-global-spectral-gap-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "265",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-022",
+        "CMP-023"
+      ]
+    },
+    {
+      "line": 58,
+      "line_sha256": "956d036f4a686be02e86b9649ac75cbfbe935b99bd540e27c74421f30182916c",
+      "id": "oai_math_272_entanglement_without_secret_key_and_the_ppt_squa",
+      "title": "[272] Entanglement without secret key and the PPT-square conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Entanglement-with-zero-distillable-secret-key-in-local-dimension-ten-September-27-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "272",
+      "scope_source_id": "SRC-1ecc61d2b2d9ec32",
+      "scope_sha256": "42a24775161dbf1b768fbec7b298e8b0617f606dad8d6f33a063cda1e7af2bf6",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/DimensionTenChannel.lean",
+        "lean/ComparatorChallenges/DimensionTenPair.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-022",
+        "CMP-023"
+      ]
+    },
+    {
+      "line": 59,
+      "line_sha256": "5a69a4f7a42f6703436e3026b8e35824cb321381da40d37e4d6bb72e9c8b1d66",
+      "id": "oai_math_274_moore_s_parity_conjecture_for_mathrmqac_0",
+      "title": "[274] Moore's parity conjecture for \\mathrmQAC^0",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "274",
+      "scope_source_id": "SRC-5473522b3f8c4d63",
+      "scope_sha256": "d82512b8ca62109740e3dbfc169f737e24deea24f9d9ec62efd7e4eb20f699ba",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/QACParity.lean",
+        "lean/ComparatorChallenges/RegularParity.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-019",
+        "CMP-023",
+        "CMP-025"
+      ]
+    },
+    {
+      "line": 60,
+      "line_sha256": "230f89586ef7aa5e57e6cf9801061e443cc1f4e9b13f21cc8852186967f19088",
+      "id": "oai_math_275_qma_hardness_of_continuum_coulomb_energy",
+      "title": "[275] QMA-hardness of continuum Coulomb energy",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Continuum-Coulomb-hardness-with-binary-nuclear-charges-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "275",
+      "scope_source_id": "SRC-d6823eb43846d32c",
+      "scope_sha256": "0f1e8a9034e3ddee7014a863c78d0b6ae5fcbdfc8c84a8e255c76afaa88cbc87",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ContinuumCoulombHardness.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-016",
+        "CMP-025",
+        "CMP-026"
+      ]
+    },
+    {
+      "line": 61,
+      "line_sha256": "3a6ca91876c5c84cb46985adb5c1db37ca03eb09ce55db2caf1a629388cdcf69",
+      "id": "oai_math_277_threshold_repetition_for_entangled_games",
+      "title": "[277] Threshold repetition for entangled games",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Threshold-parallel-repetition-for-finite-dimensional-entangled-games-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "277",
+      "scope_source_id": "SRC-a7d48ddbc08a5e77",
+      "scope_sha256": "511b8f28b7a25de29b7c38bdbe7b672aa75153025f39d6a0a04b5f71507bacdf",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/EntangledGames.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-023",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 62,
+      "line_sha256": "8298503924705576c1c0ad50a55bd3f9389753161332415d8b011a372806aed6",
+      "id": "oai_math_279_exact_quantum_factoring_over_a_fixed_finite_gate",
+      "title": "[279] Exact quantum factoring over a fixed finite gate set",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Exact-quantum-factoring-over-a-fixed-finite-gate-set-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "279",
+      "scope_source_id": "SRC-ba4732205fc153a7",
+      "scope_sha256": "8c2987e00ec403b5d32b46f076b287230375348341205cfbadd1861b52b97dca",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ExactQuantumFactoring.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-024",
+        "CMP-025",
+        "CMP-030"
+      ]
+    },
+    {
+      "line": 63,
+      "line_sha256": "c74a4ce4a8b2d787e41228f361874470987fe78fe8ac972d82a95fe8e464dee7",
+      "id": "oai_math_281_qaoa_optimality_for_the_sk_model",
+      "title": "[281] QAOA optimality for the SK model",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/QAOA-attains-the-SK-ground-state-energy-in-the-thermodynamic-first-limit-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "281",
+      "scope_source_id": "SRC-b677e39cb81709aa",
+      "scope_sha256": "efbb1d0a2593c3ff1096f936ecda934fb37708b6198c6db2b5b8dddf83803fb3",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SKFullSupport.lean",
+        "lean/ComparatorChallenges/SKValue.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-023",
+        "CMP-026"
+      ]
+    },
+    {
+      "line": 64,
+      "line_sha256": "6cc159f72606a11cc2652a08dcd409615139964daf6105953f69bb29859786ad",
+      "id": "oai_math_283_polynomial_time_constant_error_unitary_synthesis",
+      "title": "[283] Polynomial-time, constant-error unitary synthesis from a Boolean oracle",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Polynomial-Time-Unitary-Synthesis-from-a-Boolean-Oracle-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "283",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-024"
+      ]
+    },
+    {
+      "line": 65,
+      "line_sha256": "26c16e7ad0949c866adddadacebbc5662bde1f58d38cda1ffff8489cadf9ba4a",
+      "id": "oai_math_284_the_optimal_randomized_quantum_query_exponent",
+      "title": "[284] The optimal randomized-quantum query exponent",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-Nearly-Quartic-Separation-Between-Randomized-and-Quantum-Query-Complexity-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "284",
+      "kind": "numbered_literature_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-025",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 66,
+      "line_sha256": "2ba3fc0f2d6e51d9a127ac7bd3d31a311b6d47356d78801230f52f323af1b69a",
+      "id": "oai_math_376_fixed_particle_computation_in_forced_navier_stok",
+      "title": "[376] Fixed-particle computation in forced Navier-Stokes flows",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Finite-Instructions-and-Solenoidal-Shear-Flows-September-27-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "376",
+      "scope_source_id": "SRC-601af858e49ff21f",
+      "scope_sha256": "84da9a89e33913667584f7856d9fa3593c91a14b0325156ab47e1eea2acfde3d",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 4,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BalancedBoxRouting.lean",
+        "lean/ComparatorChallenges/BalancedThreeStack.lean",
+        "lean/ComparatorChallenges/ForcedNavierStokesComputation.lean",
+        "lean/ComparatorChallenges/NavierStokesAlternating.lean",
+        "lean/ComparatorChallenges/NavierStokesVelocity.lean",
+        "lean/ComparatorChallenges/SolenoidalSheetPrograms.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-011",
+        "CMP-012",
+        "CMP-026"
+      ]
+    },
+    {
+      "line": 67,
+      "line_sha256": "fa1c919d0d650536cafad7f630eda3655ea498704ca5eb1bdfa429485e08d6ad",
+      "id": "oai_math_378_disproof_of_the_exponential_time_hypothesis",
+      "title": "[378] Disproof of the Exponential Time Hypothesis",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "378",
+      "scope_source_id": "SRC-3e005b89f09bb215",
+      "scope_sha256": "185aeaa8918cdef42bb7128e456e60339fa52a1206b2c05a13e57ec34839ef93",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SubexponentialSAT.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-018",
+        "CMP-029"
+      ]
+    },
+    {
+      "line": 68,
+      "line_sha256": "a81c112b371ac6c751ea12fcf526b2a24e2b3c43653446e8453f4aee3946d887",
+      "id": "oai_math_379_euclidean_tensor_geometry_and_its_applications_t",
+      "title": "[379] Euclidean tensor geometry and its applications to complexity and combinatorics",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "379",
+      "scope_source_id": "SRC-93d87df7d813f89c",
+      "scope_sha256": "0b745234dda8476b0a1240366b89216f51b6b1ead49d8e35062294b7d0c2439e",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 7,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ArithmeticHierarchy.lean",
+        "lean/ComparatorChallenges/ExactFourier.lean",
+        "lean/ComparatorChallenges/MatrixExponent.lean",
+        "lean/ComparatorChallenges/MultitapeWeakETH.lean",
+        "lean/ComparatorChallenges/NearSquareRootMultiplication.lean",
+        "lean/ComparatorChallenges/Sunflower.lean",
+        "lean/ComparatorChallenges/UniformFourier.lean",
+        "lean/ComparatorChallenges/VPVNP.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-024",
+        "CMP-028",
+        "CMP-029"
+      ]
+    },
+    {
+      "line": 69,
+      "line_sha256": "b68172dbc0f4139c88c2df25dd277bd6b01e4e5c4bb352605c32dd09d966027b",
+      "id": "oai_math_380_strongly_polynomial_time_linear_programming",
+      "title": "[380] Strongly polynomial-time linear programming",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Strongly-polynomial-linear-programming-November-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "family": "380",
+      "scope_source_id": "SRC-5d1dd597a517f496",
+      "scope_sha256": "775adc46a908dd9d6d35c4a404552505a2ad2c279dd26a36f5876866735cb7b0",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/Hirsch.lean",
+        "lean/ComparatorChallenges/LinearProgramming.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-014"
+      ]
+    },
+    {
+      "line": 70,
+      "line_sha256": "7df07a852a27248d053a6dd6e0efe258d34e55a9fb74444636c3c838dedf4978",
+      "id": "aaronson_ambainis_proof_claim",
+      "title": "Audit and Finite Verification of Claimed Proof of the Aaronson-Ambainis Conjecture",
+      "source_group": "product_paper_ripper",
+      "original_path": "experiments/product_paper_ripper/aaronson_ambainis_proof_claim",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_1_CORE_COMPUTATION_AND_COMPLEXITY",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-025"
+      ]
+    },
+    {
+      "line": 71,
+      "line_sha256": "3d540bb56961aa4c6719a7bddb07dcf6d63725250550d8b14ce133a09bc1ab83",
+      "id": "zeta23",
+      "title": "Zeta23: Lean 4 Formalization of Zeta and Dirichlet L-Function Zero Proportions",
+      "source_group": "anthropic_math_ideas",
+      "original_path": "experiments/anthropic_math_ideas/zeta23",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-000"
+      ]
+    },
+    {
+      "line": 72,
+      "line_sha256": "0d4e75d5c0c8b195d93c572d67a1b0592fa9a8bc80727480e1490e9df5713ec0",
+      "id": "papers_meta_theory_ablation_and_meno",
+      "title": "Ablation and the Meno: Tools for Empirical Metamathematics",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/meta_theory_Ablation and the Meno-Tools for Empirical Metamathematics.pdf",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-000"
+      ]
+    },
+    {
+      "line": 73,
+      "line_sha256": "691e619cdea9e76ff6e17aed1db15404d6f971ac913a54dbf16c10564fee8e46",
+      "id": "papers_meta_theory_correspondence_problem",
+      "title": "A correspondence problem for mathematical proof",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/meta_theory_a_correspondence problem for mathematical proof.pdf",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-000"
+      ]
+    },
+    {
+      "line": 74,
+      "line_sha256": "649d3cf6f48dc390ae434db6600af3cc219394f2a5fb6afc67699ad8f06a97cb",
+      "id": "oai_math_110_optimal_order_randomized_k_server_on_arbitrary_m",
+      "title": "[110] Optimal-order randomized k-server on arbitrary metrics",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Squared-logarithmic-randomized-k-server-on-arbitrary-metrics-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "110",
+      "scope_source_id": "SRC-c1ddd34e2bfbbd7f",
+      "scope_sha256": "a71b1d318c1ab0f29609fd7c31e899401efd9a34e562c673e0413af06d981757",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/KServer.lean",
+        "lean/ComparatorChallenges/UniformKServer.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 75,
+      "line_sha256": "4dbe753d83b4e1b9a6089b17489a7510b8af43a664938f5cba277e79679315da",
+      "id": "oai_math_111_one_sample_matroid_prophet_inequalities_against_",
+      "title": "[111] One-sample matroid prophet inequalities against an almighty adversary",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/One-Sample-Suffices-for-Matroid-Prophet-Inequalities-against-an-Almighty-Adversary-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "111",
+      "scope_source_id": "SRC-e2f73da8fd707c8b",
+      "scope_sha256": "cc9913bafe26104beaf630d21623f7ce2ab620f79a57066dfd3305a0ede7f7c6",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/MatroidProphet.lean",
+        "lean/ComparatorChallenges/MatroidSecretary.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 76,
+      "line_sha256": "05c58c70456197ca7f4141df632b2059d66ffab61a5f9b0ad3576e5f56924005",
+      "id": "oai_math_122_superpolynomial_lower_bounds_and_quasipolynomial",
+      "title": "[122] Superpolynomial lower bounds and quasipolynomial reconstruction from deletion traces",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Uniform-quasipolynomial-time-trace-reconstruction-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "122",
+      "scope_source_id": "SRC-61a42cac69a40b6b",
+      "scope_sha256": "f860fc954121359b1e1692b6cfd5b217d22751f8768e0d3dc6f38ca4647fb716",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/TraceReconstruction.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-013"
+      ]
+    },
+    {
+      "line": 77,
+      "line_sha256": "77bfd617e7b4cb8626feae5e980b56f289de0c186ca94defd7bd6a003176e8aa",
+      "id": "oai_math_124_polynomial_time_scheduling_on_three_identical_ma",
+      "title": "[124] Polynomial-time scheduling on three identical machines",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "124",
+      "scope_source_id": "SRC-8f9d0b8ab002addb",
+      "scope_sha256": "d9a4b9054ad169405f5a26192271b82d4d53fab0880e11ec23a4a95b8cd21efe",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ThreeMachine.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-014"
+      ]
+    },
+    {
+      "line": 78,
+      "line_sha256": "a3f4ab941275b048d1b1960727bd0b5591d2e115d74098dc61417d4858ed0da0",
+      "id": "oai_math_128_a_factor_two_approximation_for_shortest_common_s",
+      "title": "[128] A factor-two approximation for shortest common superstring",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-Polynomial-Time-2-Approximation-for-Shortest-Common-Superstring-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "128",
+      "scope_source_id": "SRC-5e02aba2767d5763",
+      "scope_sha256": "e87b93b68b909fa99c6fe1eb31f2b8600a31e2329ac814e3a2333a5bf29be9cf",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/Superstring.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-014"
+      ]
+    },
+    {
+      "line": 79,
+      "line_sha256": "14e9f228972ebd50b9f7573db1b789d7844059602dfce1391b45ffa05bc78cb6",
+      "id": "oai_math_131_polynomial_mixing_of_graph_switches_with_prescri",
+      "title": "[131] Polynomial mixing of graph switches with prescribed degrees",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "131",
+      "scope_source_id": "SRC-f30f4bf5e8cb4019",
+      "scope_sha256": "5996375f14128830281a6dda0042c229a4119f50ef73bbe7848520e0788cf700",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SwitchChain.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-022",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 80,
+      "line_sha256": "f3cfb4f0afa283b7eef4f3b6b15eedd7b1bb47bb70a904720ed5bcb563ed76ea",
+      "id": "oai_math_139_subpolynomial_queries_for_log_concave_sampling",
+      "title": "[139] Subpolynomial queries for log-concave sampling",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Subpolynomial-query-complexity-for-well-conditioned-log-concave-sampling-September-26-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "139",
+      "scope_source_id": "SRC-e6c9811248ce860a",
+      "scope_sha256": "030183506fff70da3fb7f2e61557acee6addc9be343fa84ed5f0f8b95b3d36b5",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/LogConcaveQuery.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 81,
+      "line_sha256": "f38d4738ade0fc0f64d7663c25411f98fd9ba5defeb55bbcdae8fc38274cc2d4",
+      "id": "oai_math_140_memory_sample_lower_bounds_for_noiseless_gaussia",
+      "title": "[140] Memory-sample lower bounds for noiseless Gaussian regression",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Memory-and-precision-in-noiseless-Gaussian-regression-September-27-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "140",
+      "scope_source_id": "SRC-1093828473299c27",
+      "scope_sha256": "9dda5f5361e4cbc8512eeb76d6dce1c2484e27b2e54b979293018ebc4641fdfb",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 6,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/GaussianFiniteEntropy.lean",
+        "lean/ComparatorChallenges/GaussianInformation.lean",
+        "lean/ComparatorChallenges/GaussianReplacement.lean",
+        "lean/ComparatorChallenges/MemoryPrecision.lean",
+        "lean/ComparatorChallenges/NoiselessRegression.lean",
+        "lean/ComparatorChallenges/PosteriorReplicas.lean",
+        "lean/ComparatorChallenges/ProjectionMoments.lean",
+        "lean/ComparatorChallenges/SubsphereCurrent.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-013",
+        "CMP-022"
+      ]
+    },
+    {
+      "line": 82,
+      "line_sha256": "1edd2762d8807dff5f0a7b8ec93010b1feaa864b72699f61ddc64b02ae88b8cf",
+      "id": "oai_math_155_a_counterexample_to_periodic_tiling_in_dimension",
+      "title": "[155] A counterexample to periodic tiling in dimension three",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-translational-tile-with-no-fully-periodic-tiling-in-dimension-three-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "155",
+      "scope_source_id": "SRC-a2de35d559b945de",
+      "scope_sha256": "e8eb10c59e637c0d7ec5cac7c55cf106e38802b3ffc3387bc9579d8d22870ecc",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/PeriodicTilingThree.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-020"
+      ]
+    },
+    {
+      "line": 83,
+      "line_sha256": "66e48cc0768f026d8be56cfdfbf6aaacbad9fdf0a559c6790190404b63c9a8f4",
+      "id": "oai_math_174_deterministic_construction_of_strong_thin_spanni",
+      "title": "[174] Deterministic construction of strong thin spanning trees",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-strong-thin-tree-conjecture-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "174",
+      "scope_source_id": "SRC-45562825f89074aa",
+      "scope_sha256": "e726e8a54a6c3f67e44a6b379bcb6d0bc63ffc27a9986884c3d82bd730a3c499",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/AlgorithmicThinTrees.lean",
+        "lean/ComparatorChallenges/StrongThinTree.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-013",
+        "CMP-014"
+      ]
+    },
+    {
+      "line": 84,
+      "line_sha256": "1a145c20cc0d47e48a6cd6c2dea2f5c1ea490b41a5f9ef38f106883afd717e38",
+      "id": "oai_math_175_talagrand_s_conjectures_and_graph_decompositions",
+      "title": "[175] Talagrand's conjectures and graph decompositions at expectation thresholds",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Graph-Decompositions-at-the-Integral-Expectation-Threshold-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "175",
+      "scope_source_id": "SRC-689753feaf392a4f",
+      "scope_sha256": "15fbe25e9654717b98c97dffdebf78897238534145a80b5641eb55a06c1e98e5",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/TalagrandDiscreteConvexity.lean",
+        "lean/ComparatorChallenges/TalagrandExpectationThreshold.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 85,
+      "line_sha256": "36bcb085494727e35588a350300d047800276eb623285d28db681bca425caf36",
+      "id": "oai_math_176_the_second_kahn_kalai_conjecture",
+      "title": "[176] The second Kahn-Kalai conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-second-Kahn-Kalai-conjecture-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "176",
+      "scope_source_id": "SRC-12eecb4adc31abd2",
+      "scope_sha256": "98dceb5b554065fca44ddcea14215c9dc59f0c210e91a0f0293b8691a77e8ba4",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/SecondKahnKalai.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 86,
+      "line_sha256": "a1bfb7531321602ce8534a053cf1c83c8fa20c4eff15bc9de83352fb80672c79",
+      "id": "oai_math_179_the_circulant_hadamard_conjecture",
+      "title": "[179] The circulant Hadamard conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-circulant-Hadamard-conjecture-September-23-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "179",
+      "scope_source_id": "SRC-6c3ed404dce3964b",
+      "scope_sha256": "d262739e531af56d11bf7a547b93fa0db387df3c760d13a5318b92c642e99563",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/CirculantHadamard.lean",
+        "lean/ComparatorChallenges/EvenBarker.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-024"
+      ]
+    },
+    {
+      "line": 87,
+      "line_sha256": "56d60760ed85f3449a8a061854598587186e012f6796b83ad373cc35cd023df1",
+      "id": "oai_math_180_barnette_s_hamiltonian_cycle_conjecture",
+      "title": "[180] Barnette's Hamiltonian-cycle conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "180",
+      "scope_source_id": "SRC-ca8897c6deed17a9",
+      "scope_sha256": "ce80013ee2bc99382c3ede523478545ee806c3dfeceffb576e2f1bd3a2399a4b",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BarnetteHamiltonian.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-015"
+      ]
+    },
+    {
+      "line": 88,
+      "line_sha256": "d6a0cd6d419e39a5137c3f86712350f539d0f0a4f597e5bf7897f8aacca1a89b",
+      "id": "oai_math_222_perceptron_free_energies_and_microscopic_jamming",
+      "title": "[222] Perceptron free energies and microscopic jamming",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-free-energy-of-the-Ising-random-perceptron-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "222",
+      "scope_source_id": "SRC-0c1cddcf08d86b78",
+      "scope_sha256": "086e6304d7d621bfc5cd00e35d6b8809643721a18023958bf734791bae4f6030",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/IsingFiniteness.lean",
+        "lean/ComparatorChallenges/PerceptronFreeEnergy.lean",
+        "lean/ComparatorChallenges/SphericalField.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 89,
+      "line_sha256": "a437c8d74fb7d9d12afcf46d6e9ba0b0becfe3ef0588d9d5dd99dcac74bcf7af",
+      "id": "oai_math_229_sharp_three_and_four_state_reconstruction_thresh",
+      "title": "[229] Sharp three- and four-state reconstruction thresholds",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "229",
+      "scope_source_id": "SRC-4eeaa80cc4ddac64",
+      "scope_sha256": "840c391f58d401771a086f1fe26fe9696853cf66d255bf9e7a1e36400fe1547b",
+      "chosen_directory_linked_by_scope": false,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/ThreeStateSupercritical.lean",
+        "lean/ComparatorChallenges/ThreeStateTreeClauses.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008"
+      ]
+    },
+    {
+      "line": 90,
+      "line_sha256": "a3eaf082da3e72cb8473ef2f0add98a27000b7b9d660b9d8569ee67588f16034",
+      "id": "oai_math_236_the_factor_of_iid_threshold_for_free_ising_state",
+      "title": "[236] The factor-of-IID threshold for free Ising states on trees",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-sharp-factor-of-IID-threshold-for-the-free-Ising-model-on-regular-trees-September-26-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "236",
+      "scope_source_id": "SRC-a674544ec708d486",
+      "scope_sha256": "3e6c80007a16d050b54da20ee86a24fd09ab70f0adf015c0a0b8a3a91fe153f7",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/FreeIsing.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 91,
+      "line_sha256": "be74b65b9fe7336f7e88e0c11650ce7b4b3ba3f2408cc59edabec626a894829f",
+      "id": "oai_math_238_optimal_logarithmic_mixing_of_the_thorp_shuffle",
+      "title": "[238] Optimal logarithmic mixing of the Thorp shuffle",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "238",
+      "scope_source_id": "SRC-0cd4dd65389b70c3",
+      "scope_sha256": "1c5add02f1dfe6e3765f6cbdea0b521bd126a6fafcb7e86daa0b4c5acdfcdecc",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 10,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/BinarySweep.lean",
+        "lean/ComparatorChallenges/CoordinateSweeps.lean",
+        "lean/ComparatorChallenges/CoordinateTrace.lean",
+        "lean/ComparatorChallenges/FourRowPermanent.lean",
+        "lean/ComparatorChallenges/OccupiedOverlap.lean",
+        "lean/ComparatorChallenges/PartialPermutation.lean",
+        "lean/ComparatorChallenges/SignedSweepMoment.lean",
+        "lean/ComparatorChallenges/SpinAngle.lean",
+        "lean/ComparatorChallenges/ThorpFirstReciprocal.lean",
+        "lean/ComparatorChallenges/ThorpRemaining.lean",
+        "lean/ComparatorChallenges/ThorpRouting.lean",
+        "lean/ComparatorChallenges/ThorpWeightedCompatibility.lean",
+        "lean/ComparatorChallenges/WeightedSweepMoments.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-008",
+        "CMP-031"
+      ]
+    },
+    {
+      "line": 92,
+      "line_sha256": "3158f9f863d17d873be98f33fbe579b0c8717a8cf3f34276293a97109889e5b1",
+      "id": "oai_math_240_shelah_s_eventual_categoricity_conjecture",
+      "title": "[240] Shelah's eventual categoricity conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/A-CH-Obstruction-to-a-Prescribed-Categoricity-Threshold-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "240",
+      "scope_source_id": "SRC-5ae411b7cc48683e",
+      "scope_sha256": "55440324db03548fe96c72030d43efcc3c232e20291e5c738e8e159f948674b3",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/CHObstruction.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": []
+    },
+    {
+      "line": 93,
+      "line_sha256": "8232c1ffb29e7aa4faa481fa2d99cc2b499396fc111038a416187d4256197edf",
+      "id": "oai_math_244_the_partition_principle_does_not_imply_choice",
+      "title": "[244] The partition principle does not imply choice",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "244",
+      "scope_source_id": "SRC-d632f731855c7316",
+      "scope_sha256": "f294720dadf85fab0edd9e014795f4a67ea4cef711a7071ed8ee0c359b3e43b8",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/PartitionConsistency.lean",
+        "lean/ComparatorChallenges/PartitionPrinciple.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-000",
+        "CMP-004"
+      ]
+    },
+    {
+      "line": 94,
+      "line_sha256": "170d8f80f1f1539f637df9b038ec2a47697c5a2ecf40c37bbb8a2479afb6cb63",
+      "id": "oai_math_245_the_beta_barendregt_geuvers_klop_conjecture",
+      "title": "[245] The beta-Barendregt-Geuvers-Klop conjecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Weak-and-strong-normalization-in-pure-type-systems-September-25-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "245",
+      "scope_source_id": "SRC-25ddcdc3496500e2",
+      "scope_sha256": "0761fe7a282aee33b06afe51e49ba49ff7823d90273397c398962657d6675d2f",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/TypeSystemNormalization.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-007",
+        "CMP-019"
+      ]
+    },
+    {
+      "line": 95,
+      "line_sha256": "a7f4a2f8e3715b80a2da20931de3fbf59eac1fe0810257cef1185476a7649f56",
+      "id": "oai_math_266_exactly_three_mutually_unbiased_bases_in_dimensi",
+      "title": "[266] Exactly three mutually unbiased bases in dimension six",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "266",
+      "scope_source_id": "SRC-6d8c54fe11530d30",
+      "scope_sha256": "9ff5d658b791315cf8c3daafd96ebb3f5c59e0e12aeba0a8339a3d5626d7d1b3",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 2,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/HadamardCubeFiber.lean",
+        "lean/ComparatorChallenges/MUBSix.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-022",
+        "CMP-023"
+      ]
+    },
+    {
+      "line": 96,
+      "line_sha256": "24340a4df1a1a4ed3c05c4a7ad8c8cd0d69072864955d36c4eb5bdd0ba0f8c55",
+      "id": "oai_math_273_the_entropy_photon_number_inequality",
+      "title": "[273] The entropy photon-number inequality",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/The-entropy-photon-number-inequality-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "273",
+      "scope_source_id": "SRC-4219db53f546202e",
+      "scope_sha256": "fca6fdde99b32557bc0ffb090ebb15752413b4faf9952e7faf7ce633eddceee7",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/EntropyPhotonNumber.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-022",
+        "CMP-026"
+      ]
+    },
+    {
+      "line": 97,
+      "line_sha256": "5ff8bfbfe938f417083ddf0772a8ad1b26a6e7916419fb5e42653ab99bea64c8",
+      "id": "oai_math_276_the_classical_capacity_of_generalized_amplitude_",
+      "title": "[276] The classical capacity of generalized amplitude damping",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "family": "276",
+      "scope_source_id": "SRC-1754346d9354ff6d",
+      "scope_sha256": "326c9091b4775a0f32e2892ba8dd471180a369e6be7275de824bcc69a02fe46c",
+      "chosen_directory_linked_by_scope": true,
+      "linked_manuscript_count": 1,
+      "distinct_lean_comparators": [
+        "lean/ComparatorChallenges/AmplitudeDamping.lean"
+      ],
+      "kind": "numbered_scope_document",
+      "comparison_nodes": [
+        "CMP-022",
+        "CMP-023"
+      ]
+    },
+    {
+      "line": 98,
+      "line_sha256": "eb176e8d1255374b80c527c9f04eaf73bc0b878636074f62483a0a0c25e07bff",
+      "id": "oai_math_comparator_and_reasoning_traces_arch",
+      "title": "OpenAI Math Lean 4 ComparatorChallenges, formalization.yaml, lean/docs, and reasoning_traces Architecture",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/lean/ComparatorChallenges/",
+      "valuable": true,
+      "original_has_lean4": true,
+      "tier": "TIER_2_FORMALIZATION_AND_PROOF_ARCHITECTURE",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-000"
+      ]
+    },
+    {
+      "line": 99,
+      "line_sha256": "bb58eb6bb737ae400d21fdc5b13bdfb86f00588add7bd23281c9ddc4dc964433",
+      "id": "papers_agent0_self_evolving_tir",
+      "title": "Agent0: Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/Agent0 Unleashing Self-Evolving Agents from Zero Data via Tool-Integrated Reasoning.pdf",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_3_ASI_AGENT_SELF_EVOLUTION_AND_METAMATH",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-027"
+      ]
+    },
+    {
+      "line": 100,
+      "line_sha256": "29bac55bfd622c3bea85ab6c7bea7bfc53204db23aff94bfa36e32da111587e9",
+      "id": "papers_agentevolver_self_evolving_system",
+      "title": "AgentEvolver: Towards Efficient Self-Evolving Agent System",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/AgentEvolver Towards Efficient Self-Evolving Agent System.pdf",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_3_ASI_AGENT_SELF_EVOLUTION_AND_METAMATH",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-027"
+      ]
+    },
+    {
+      "line": 101,
+      "line_sha256": "760ea104ba002f486c19d4b087958a7e83ea2e7c20b961204ebce62195d1026e",
+      "id": "papers_hexagon_2611_00175v1_hawking_page_ai_workflow",
+      "title": "The Hawking-Page transition at weak coupling (with Appendix C: AI multi-agent computation protocol)",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/hexagon-2611.00175v1-source/",
+      "valuable": true,
+      "original_has_lean4": false,
+      "tier": "TIER_3_ASI_AGENT_SELF_EVOLUTION_AND_METAMATH",
+      "authority_effect": "None",
+      "kind": "research_or_method_pointer",
+      "comparison_nodes": [
+        "CMP-000",
+        "CMP-027"
+      ]
+    },
+    {
+      "line": 102,
+      "line_sha256": "daae572ed030b873f43cae5e4a1609cfa8e1f53707a1dd08cf4b4b77061fa213",
+      "id": "papers_arxiv_1403_0241_crn_thermodynamics",
+      "title": "Some consequences of thermodynamic feasibility for the multistability and injectivity in chemical reaction networks",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/arxiv_1403.0241.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 103,
+      "line_sha256": "9f5842a9096095345c696409597ef5dbec0230b006857fc6f681623d2b724f7d",
+      "id": "papers_arxiv_1408_1446_continuity_of_minima",
+      "title": "Continuity of Minima: Local Results",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/arxiv_1408.1446v1.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 104,
+      "line_sha256": "aba527e77c12f30b701bf8d015eca4f8bcb34b6a0405f275715e3d79ba39f16f",
+      "id": "papers_arxiv_1409_5893_wave_teleportation",
+      "title": "Fast evaluation of far-field signals for time-domain wave propagation",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/arxiv_1409.5893v2.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 105,
+      "line_sha256": "431c159fc8f40b6b554e6db21196bd87f98f55a2bf7adb4d28acfb829f84115b",
+      "id": "papers_arxiv_1701_08995_phylogenetic_binets",
+      "title": "Binets: fundamental building blocks for phylogenetic networks",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/arxiv_1701.08995.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 106,
+      "line_sha256": "d1f004ce199b6d16973ff6ff03daa1b4e75e6e52813c6a0f253a0e4089e43484",
+      "id": "papers_hexagon_2611_00174v1_modular_bootstrap",
+      "title": "The spinless modular bootstrap at large central charge",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/hexagon-2611.00174v1-source/",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 107,
+      "line_sha256": "07df5abbf9d9885e5db4a6092526b34ab310a4b13c40abce41692b9cd2cef769",
+      "id": "papers_l_infty_symplectic_cohomology",
+      "title": "An L_infty structure on symplectic cohomology",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/An $L_infty$ structure on symplectic cohomology.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 108,
+      "line_sha256": "0bb174d79c055215f56aefb830bceabd81748a098cdc6d3bae2eccef6166a3e6",
+      "id": "papers_multi_trial_guruswami_sudan_grs",
+      "title": "Multi-Trial Guruswami-Sudan Decoding for Generalised Reed-Solomon Codes",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/Multi-Trial Guruswami–Sudan Decoding for Generalised Reed–Solomon Codes.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 109,
+      "line_sha256": "373e28c54dd2d709b8b2b5e368df604585e341c8dad49880e2a5268711e2e639",
+      "id": "papers_quantum_cohomology_split_generation",
+      "title": "Quantum cohomology and split generation in Lagrangian Floer theory",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/Quantum cohomology and split generation in Lagrangian Floer theory.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 110,
+      "line_sha256": "02c3186b1ab829ea3db81d8be17ba2eed9ae660c1a538c283bd398f2ff7945f9",
+      "id": "papers_quantum_obstruction_theory",
+      "title": "Quantum Obstruction Theory",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/Quantum Obstruction Theory.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 111,
+      "line_sha256": "fb97b7f63e4bccc0bada0bdfa8ac9b58a0a04dbbe9c9fc46bb607668e73c38b7",
+      "id": "papers_relative_quantum_cohomology",
+      "title": "Relative quantum cohomology",
+      "source_group": "experiments_papers",
+      "original_path": "experiments/papers/Relative quantum cohomology.pdf",
+      "valuable": false,
+      "original_has_lean4": false,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "individual_scope_exclusion",
+      "comparison_nodes": []
+    },
+    {
+      "line": 112,
+      "line_sha256": "89a858eb8b17c5a5eb20eb57b0ed24c2976cee0cf484d8bdb5483a6b8540bc7f",
+      "id": "oai_math_tier4_comb_statmech_phys_opalg_disposition",
+      "title": "TIER_4 Disposition: Non-Computation Combinatorics (26/37), Stat-Mech (22/29), Math Physics (13/25), and Operator Algebras (19/19) (80 Families)",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/overview.tex#subject13",
+      "valuable": false,
+      "original_has_lean4": true,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "subject_group_summary",
+      "comparison_nodes": []
+    },
+    {
+      "line": 113,
+      "line_sha256": "0a756f58b927a031dd4b9a94b0ce01a11b82cdb8ada47d3e95db120bd1085721",
+      "id": "oai_math_tier4_geometry_analysis_topology_pde_disposition",
+      "title": "TIER_4 Disposition: Algebraic/Complex/Differential/Metric Geometry, Analysis, Dynamics, Topology, and PDEs (148 Families)",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/overview.tex#subject3",
+      "valuable": false,
+      "original_has_lean4": true,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "subject_group_summary",
+      "comparison_nodes": []
+    },
+    {
+      "line": 114,
+      "line_sha256": "231df9961e9a02f0812b37694581fecdc8e21b5bfadd033c585df06114dbda8f",
+      "id": "oai_math_tier4_number_theory_algebra_group_disposition",
+      "title": "TIER_4 Disposition: Number Theory (30/31), Algebra (16/18), and Group Theory (13/14) Non-Computation Families",
+      "source_group": "openai_math_gh",
+      "original_path": "C:/Users/a343o/source/repos/math/overview.tex#subject1",
+      "valuable": false,
+      "original_has_lean4": true,
+      "tier": "TIER_4_LOW_OR_INDIRECT_RELEVANCE",
+      "authority_effect": "None",
+      "kind": "subject_group_summary",
+      "comparison_nodes": []
+    }
+  ],
+  "local_sha256": {
+    "code/check_paper_routing.py": "18446454fa26213b23823ac58e37753a6a2d188c0488b69238c5e5f69fd286a5",
+    "derivations/paper_routing.md": "c6a508acabd5e80f46cb44689c9d6a83078fda35b9679d608fb9f99bc4dcc8a7"
+  }
+}

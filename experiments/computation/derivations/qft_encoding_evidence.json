@@ -1,0 +1,219 @@
+{
+  "inputs": {
+    "authority_effect": "None",
+    "reviewed_sources": {
+      "experiments/computation/from_u0_to_computation/README.md": {
+        "id": "SRC-45bdeae6017bca62",
+        "sha256": "53ee26df98e91f22654136433d609fe06cbf5b876c45c49f9758fec2923aee1d",
+        "ranges": [
+          [
+            1,
+            61
+          ]
+        ]
+      },
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean": {
+        "id": "SRC-5cf090ea95427477",
+        "sha256": "03df2e456cf215daa607db7e925cc1dea3c49f29726d444aac07d928d256991d",
+        "ranges": [
+          [
+            2014,
+            2586
+          ]
+        ]
+      },
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/QuantumCircuitBridge.lean": {
+        "id": "SRC-5c5d1259db643ccc",
+        "sha256": "4b5d920be9594b424927c95d6a507cd1d02b5654a152d336b7f83d192f25377c",
+        "ranges": [
+          [
+            1,
+            978
+          ]
+        ]
+      },
+      "experiments/computation/from_u0_to_computation/paper_change_log.md": {
+        "id": "SRC-e0e03bb52419c22a",
+        "sha256": "ad1c221badb3a0fc3f68b162c9ddb37ba26736efc2904dd281b648636c83dfa5",
+        "ranges": [
+          [
+            1,
+            108
+          ]
+        ]
+      },
+      "lean4/Computation/PeelCandidateBounds.lean": {
+        "id": "SRC-8dec10e96b2d28f3",
+        "sha256": "8d71386b632ec6fa02a5a783957a4b3c3ebcb99251b4911aa350193e56d6ae19",
+        "ranges": [
+          [
+            1,
+            226
+          ]
+        ]
+      },
+      "lean4/Computation/RationalCircuitError.lean": {
+        "id": "SRC-93a4d7f17a444695",
+        "sha256": "86b6a83c8a45777c5640be85294752e67ce8f329643e21159357fe2ed8ded20d",
+        "ranges": [
+          [
+            1,
+            91
+          ]
+        ]
+      }
+    },
+    "cache": {
+      "source_id": "SRC-d433a0ef64ae177d",
+      "sha256": "f53776802964e89f4a08776eefb002d15064e1c7c331e4b05b0d960c368e96ef"
+    },
+    "source_dependencies": {
+      "qftCircuitGates_length": [
+        "Quot.sound",
+        "propext"
+      ],
+      "qftCircuit_eq_dft_Z2Pow": [
+        "Quot.sound",
+        "propext"
+      ],
+      "qftNoSwap_ne_dft_Z2Pow": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "local_sha256": {
+      "code/PhaseEncoding.lean": "3f686ec6ef72be4c6b0cf21556ecb7370e8bd001b63516a3b02a6ddfbcc9a911",
+      "code/qft_gates.rs": "1cf0f24cb95923f6bce8b15b49615f15b4d167ed9cc9b77e42dafdbd3059e01a",
+      "code/check_qft_encoding.py": "9dda6197ba603b705aff94b1827fbae6c6aafc69ca15298f2a855c318933b91b",
+      "derivations/qft_encoding.md": "cc8563727504afe29c3499909faf45cd136a58bb31f630de670a1b2feb2f9bd7"
+    }
+  },
+  "native": {
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "axioms_by_declaration": {
+      "ComputationReview.PhaseEncoding.literalBits_append": [
+        "propext"
+      ],
+      "ComputationReview.PhaseEncoding.cphase_bits": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.PhaseEncoding.prefix_bits": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.PhaseEncoding.swap_bits": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.PhaseEncoding.circuit_literal_bits": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "rust_tests": [
+      "coordinate_and_phase_errors_change_the_matrix",
+      "every_column_matches_positive_dft",
+      "every_divisor_comb_has_exact_peaks_and_zeros",
+      "literal_and_compact_phase_counts"
+    ],
+    "gate_comparisons": {
+      "0": {
+        "gate_count": 0,
+        "literal_power_bits": 0,
+        "stream_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "1": {
+        "gate_count": 1,
+        "literal_power_bits": 0,
+        "stream_sha256": "fce37a6c4a9ea506261b5ed1ae2604d996da43f522b4b7dded5ea1fbfdeb30c5"
+      },
+      "2": {
+        "gate_count": 4,
+        "literal_power_bits": 1,
+        "stream_sha256": "1ad40ce8c22ac09579e08e2bba69d9a7f385db706cbf3cf498cb925e3b676ff6"
+      },
+      "3": {
+        "gate_count": 7,
+        "literal_power_bits": 5,
+        "stream_sha256": "ab31d8a406ebe02faeaa31001ce0d5a48e5bd66111748f77677004f71dab5ff2"
+      },
+      "4": {
+        "gate_count": 12,
+        "literal_power_bits": 14,
+        "stream_sha256": "d44b931fec60c87e00e0f1bcf3898adbb04a4eb443ca0044e64b4ed1f8c06213"
+      },
+      "5": {
+        "gate_count": 17,
+        "literal_power_bits": 30,
+        "stream_sha256": "cd8b118ad70afacd4b44c2acca6d87886cd2796f2cb76f29cc32eb6acca39325"
+      },
+      "6": {
+        "gate_count": 24,
+        "literal_power_bits": 55,
+        "stream_sha256": "d2fee815b15b24c9df4aa124d855cd8d7e21cd2f6f2b6405acb102e8a1b20a39"
+      },
+      "7": {
+        "gate_count": 31,
+        "literal_power_bits": 91,
+        "stream_sha256": "c83c7cc8a7046f92be7bc19e1f1b422030363853622f5c41e11bf9445a2ae74f"
+      },
+      "8": {
+        "gate_count": 40,
+        "literal_power_bits": 140,
+        "stream_sha256": "f718aa8945d7409b997591cdc24b3594c006d0641c2a6fbc54df7fe06b3d8a5d"
+      },
+      "9": {
+        "gate_count": 49,
+        "literal_power_bits": 204,
+        "stream_sha256": "e7c97bd5f102a419c2fe14aab9f3b2786782804f348b2fd161a13960a45549ea"
+      },
+      "10": {
+        "gate_count": 60,
+        "literal_power_bits": 285,
+        "stream_sha256": "8ee131943c88c2516182e701b6d4cda9cc8e41b3cea87e111725b8f17c4a054e"
+      },
+      "11": {
+        "gate_count": 71,
+        "literal_power_bits": 385,
+        "stream_sha256": "fcccaa87ae54b210ee7bd6c3837bd3a4daa7ba53d87904cd5b01163a8e890fe1"
+      },
+      "12": {
+        "gate_count": 84,
+        "literal_power_bits": 506,
+        "stream_sha256": "77242fcabd909a0cdf16201db5de0eb63013f23e22e6b739b1e09ffec429e6a1"
+      },
+      "24": {
+        "gate_count": 312,
+        "literal_power_bits": 4324,
+        "stream_sha256": "50a5f75865d96e25bd9a576a251bbc3b46207ded3dffccabdf97bc96c59300e4"
+      },
+      "40": {
+        "gate_count": 840,
+        "literal_power_bits": 20540,
+        "stream_sha256": "a3ac748690f55afbd30169c7bd1eabf93d23f612f3f692d16ee2ff184b8c1366"
+      },
+      "64": {
+        "gate_count": 2112,
+        "literal_power_bits": 85344,
+        "stream_sha256": "7db915b72940748bbedd839ff4ae6fb67b5fbde905e45cec87d80b698b14732a"
+      },
+      "100": {
+        "gate_count": 5100,
+        "literal_power_bits": 328350,
+        "stream_sha256": "c02e8190d7d2ec10c2930c2dfcec9b8f41738e1a611df0c0da5ef28a05171817"
+      }
+    },
+    "matrix_widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "basis_entries": 5460,
+    "periodic_inputs": 246
+  }
+}
