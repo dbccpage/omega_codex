@@ -10062,6 +10062,50 @@
       "dag": [
         "DER-133"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "5cabc3b0af27c014ba83501fbcb241f73a84c90c",
+      "path": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "git_blob": "2ae8a83e26716a689daf956fd70dd59381bad6a9",
+      "sha256_lf": "c38a7ecec054bbfd3f151007077c1bb0b878fa65fb239bec61cf8acc5d55cd94",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.ObserverVisibility.scaled_mass": {
+          "line": 356,
+          "source_signature": "theorem scaled_mass (lam : Int) :\n    sumNu vGauge (patch3_edges.map (cob (scaled_s lam))) = 6 * lam.natAbs"
+        },
+        "WitnessedDifference.ObserverVisibility.scaled_j_zero": {
+          "line": 375,
+          "source_signature": "theorem scaled_j_zero (lam : Int) :\n    Jwatch coord (patch3_edges.map (cob (scaled_s lam))) = 0"
+        },
+        "WitnessedDifference.ObserverVisibility.no_recovery_modulus": {
+          "line": 393,
+          "source_signature": "theorem no_recovery_modulus (f : Nat → Nat) :\n    ∃ lam : Int,\n      Jwatch coord (patch3_edges.map (cob (scaled_s lam))) = 0 ∧\n      f (Jwatch coord (patch3_edges.map (cob (scaled_s lam)))) <\n        sumNu vGauge (patch3_edges.map (cob (scaled_s lam)))"
+        },
+        "WitnessedDifference.ObserverVisibility.trivial_kernel_sound": {
+          "line": 406,
+          "source_signature": "theorem trivial_kernel_sound (NG : Gauge G) (NH : Gauge H) (f : LinCon NG NH)\n    (ker : ∀ x, f.toFun x = NH.zero → x = NG.zero)\n    (xs : List G) (green : ∀ x ∈ xs, f.toFun x = NH.zero) :\n    sumNu NG xs = 0"
+        },
+        "WitnessedDifference.ObserverVisibility.allGreen_iff_joint_kernel": {
+          "line": 207,
+          "source_signature": "theorem allGreen_iff_joint_kernel {NG : Gauge G} {NH : Gauge H}\n    (fs : List (LinCon NG NH)) (xs : List G) :\n    allGreen fs xs ↔ ∀ x ∈ xs, inJointKer fs x"
+        }
+      },
+      "holds_on": [
+        "supplied pointed carrier, faithful natural-valued gauge and contractive watcher",
+        "three patches, three overlaps and the six directed edges of the scaled integer-pair fixture"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ObserverVisibility.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "The classroom example uses the maintained coordinate watcher. The formal result defeats every finite bound based only on its reading.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Observer_Visibility.md",
+      "story": "S6.4",
+      "dag": [
+        "DER-110"
+      ]
     }
   ],
   "later_queue": {
@@ -10306,6 +10350,43 @@
         "research/sign_tower",
         "research/twin_pricing"
       ]
+    },
+    {
+      "story": "S6.4",
+      "file": "research_readings/s6_4.json",
+      "directories": [
+        "research/actor_institution",
+        "research/coherent_process_limits",
+        "research/domain_adapters",
+        "research/endogenous_continuum",
+        "research/evidence_graph",
+        "research/institution_forces",
+        "research/internal_syntax_logic",
+        "research/limit_and_observer",
+        "research/m105_number_tower",
+        "research/m108_internal_algebra",
+        "research/observer_visibility",
+        "research/p200_operational_protocols",
+        "research/p201_relational_spacetime",
+        "research/p203_composite_systems",
+        "research/p204_operational_valuations",
+        "research/p208a_path_interference",
+        "research/p208b_contextuality_nonlocality",
+        "research/p208c_commutator_tomography",
+        "research/p209a_wigner_phase_space",
+        "research/p209b_clifford_symplectic",
+        "research/p209c_stabilizer_codes",
+        "research/p209d_nonclassical_horizons",
+        "research/qm_bridge",
+        "research/target_b_dynamics",
+        "research/two_theorems",
+        "research/x300_observer_information",
+        "research/x301_formal_semantics",
+        "research/x302_operational_reasoning",
+        "research/x303_bounded_agency",
+        "research/x310_vertical_integration"
+      ]
     }
-  ]
+  ],
+  "research_support_review": "research_readings/s6_4_support.json"
 }

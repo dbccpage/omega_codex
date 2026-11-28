@@ -78,10 +78,28 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "246f4a733f7a4503a2d638e8ec6db689a3bf7fc663dcd51e58de7007813cc21d",
+      "content_sha256": "41970296081f9be14c417eaec854f11fba659abc2bfffb23f676b21641b4093b",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md",
       "role": "document_reference"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Observer_Visibility.md",
+      "content_sha256": "51774c38ba46d865dac58465c0878e9743d8d739318317ab111be38bd6d0e4fd"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4.json",
+      "content_sha256": "a13ddc299fe75000b0b5665f36100ff46c2ec3ddf1a77e7d1b3e535cab7e256a"
+    },
+    {
+      "kind": "local_disk",
+      "role": "document_reference",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/research_readings/s6_4_support.json",
+      "content_sha256": "c00665831c00880a129d0d3fc1396e089637d8a24766d8b0533013e811cebc88"
     }
   ],
   "bucket": "DERIVED",

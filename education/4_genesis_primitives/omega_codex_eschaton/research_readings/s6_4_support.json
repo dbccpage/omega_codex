@@ -1,0 +1,385 @@
+{
+  "story": "S6.4",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "research_tree": "575be1c49d10525bedebdce56c498d4d46b9c334",
+  "tracked_files": 2915,
+  "lean_files": 483,
+  "projects": [
+    {
+      "directory": "research/_scaffold",
+      "git_tree": "409f09304f5c90c93f060493a284bb0b239a2d5a",
+      "files": 18,
+      "disposition": "workflow",
+      "finding": "Reusable research directory template, setup command and synchronization checks. Use to interpret the packet layout.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/_scaffold/README.md",
+      "git_blob": "fdc9980527cb5dbac0a1189c23ef8555b2b8174e",
+      "line": 1,
+      "anchor": "# research/_scaffold — canonical copy-source for research trees"
+    },
+    {
+      "directory": "research/admit_leftover",
+      "git_tree": "9485bd013a306d9a20507b106fcefb29057580ab",
+      "files": 10,
+      "disposition": "experiment",
+      "finding": "An asserted collision pair enters the new state while its identifying map stays outside. The choice comes from the run.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/admit_leftover/CLAIM_LEDGER.md",
+      "git_blob": "081a713dc8918da580c5e8f582382b41473dc20f",
+      "line": 1,
+      "anchor": "# Admit-leftover claim ledger"
+    },
+    {
+      "directory": "research/blind_restart",
+      "git_tree": "fbe15d90bd7aa289375af02096d2e713ea04476c",
+      "files": 8,
+      "disposition": "protocol",
+      "finding": "A staged challenge supplies questions and a reply format. Read it as a protocol for producing a record.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/blind_restart/KERNEL.md",
+      "git_blob": "46f40c6ca87a3ebbadf6a611c9481cc74e4ff76a",
+      "line": 1,
+      "anchor": "# Blind restart kernel"
+    },
+    {
+      "directory": "research/cost_cohomology",
+      "git_tree": "97ee52d06208e7a8d11a75848ecdab7cafe5b7f0",
+      "files": 6,
+      "disposition": "finite computation",
+      "finding": "Fundamental-cycle tests on one depth-three move multigraph with 262 vertices and 638 moves.",
+      "dag": [
+        "DER-125"
+      ],
+      "source": "research/cost_cohomology/CLAIMS.md",
+      "git_blob": "63869d5df3a126796885e2ea68a115f062c693a8",
+      "line": 1,
+      "anchor": "# cost_cohomology: claims"
+    },
+    {
+      "directory": "research/dynamics_step",
+      "git_tree": "1cb679597eeaf96083d69df3f5d0b498eb28eb62",
+      "files": 7,
+      "disposition": "experiment",
+      "finding": "Records obstruction removal, alternative responses and a five-atom collapse example. The update rule is supplied.",
+      "dag": [
+        "DER-127"
+      ],
+      "source": "research/dynamics_step/STATUS.md",
+      "git_blob": "342d33d75480d6b40b5bddbd3745d687fc2edd13",
+      "line": 1,
+      "anchor": "# STATUS — dynamics_step (Research Packet)"
+    },
+    {
+      "directory": "research/e2e_tests",
+      "git_tree": "4c3794b0f6f615b2378fb8c645f556aeed70b433",
+      "files": 32,
+      "disposition": "test suite",
+      "finding": "Opaque-box integration tests of the specified execution substrate, including empty inputs and exhausted fuel.",
+      "dag": [
+        "DER-127"
+      ],
+      "source": "research/e2e_tests/README.md",
+      "git_blob": "f081dc9d0f178c2d6d537523f90f8779a3ce8fb4",
+      "line": 1,
+      "anchor": "# Genesis Cohort 2 E2E Test Suite"
+    },
+    {
+      "directory": "research/estate_honesty",
+      "git_tree": "a570f47227ebdce00d3ee1fa32356231ced7b00f",
+      "files": 11,
+      "disposition": "inventory",
+      "finding": "An auditor compares a historical fixed snapshot with projects discovered in a later registry. Counts are revision-specific.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/estate_honesty/CLAIMS.md",
+      "git_blob": "84cf2b7185f35eb5245c20b3c1678f1eb25843d2",
+      "line": 1,
+      "anchor": "# estate_honesty: claims"
+    },
+    {
+      "directory": "research/full_accounting",
+      "git_tree": "43bcc47043595940869d068b4a4e3653970daa19",
+      "files": 15,
+      "disposition": "history",
+      "finding": "Chronological commit ledger and pinned revision for comparing historical reconstructions.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/full_accounting/README.md",
+      "git_blob": "aba2023a6effcdccbbc07dc9f8f4d5917c9860d4",
+      "line": 1,
+      "anchor": "# Full accounting of this repository"
+    },
+    {
+      "directory": "research/g1_local_class",
+      "git_tree": "78558df3e34a6c4a394236e12414fa5f1a8ded9e",
+      "files": 4,
+      "disposition": "finite computation",
+      "finding": "Classifies named finite-alphabet local strategies against a stated evaluator; records the challenge and counterexample separately.",
+      "dag": [
+        "DER-100"
+      ],
+      "source": "research/g1_local_class/CLAIM_LEDGER.md",
+      "git_blob": "423021558aa8923e77f77a4f41c24e77247554d1",
+      "line": 1,
+      "anchor": "# G1 local finite-alphabet class — claim and attack ledger"
+    },
+    {
+      "directory": "research/genesis_continuation",
+      "git_tree": "9b7f16f3ae1eaa48e5efe2cbec25c6a9811cf335",
+      "files": 7,
+      "disposition": "research synthesis",
+      "finding": "Assesses the reusable finite process against named conditions and compares the effect of two prices on minimum responses.",
+      "dag": [
+        "DER-125"
+      ],
+      "source": "research/genesis_continuation/claims.md",
+      "git_blob": "9e30dbf0a1ed343905e0d6e01df8d80c8ed6e1bf",
+      "line": 1,
+      "anchor": "# Claims"
+    },
+    {
+      "directory": "research/grammar_fit",
+      "git_tree": "5ef4284f49a032be58153e49787945c3886a5979",
+      "files": 10,
+      "disposition": "experiment",
+      "finding": "Places collision, profile and directional examples in local grammar states and lists data still outside those states.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/grammar_fit/CLAIM_LEDGER.md",
+      "git_blob": "95cda8424b60079c4c7dd294d8fd20d1062192af",
+      "line": 1,
+      "anchor": "# Grammar-fit claim ledger"
+    },
+    {
+      "directory": "research/identification_dual",
+      "git_tree": "e9aad865dc73ee7d82b12102afe57574a2946f32",
+      "files": 13,
+      "disposition": "experiment",
+      "finding": "Adds a RequireSame challenge and compares retraction and switching under the supplied rules.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/identification_dual/CLAIM_LEDGER.md",
+      "git_blob": "05cb867c7f7579369a1ba64666f35af31e046277",
+      "line": 1,
+      "anchor": "# Claim ledger: identification_dual"
+    },
+    {
+      "directory": "research/multi_magnitude",
+      "git_tree": "57b8aac61fc2f341406620f98d91b48885075f7d",
+      "files": 11,
+      "disposition": "finite computation",
+      "finding": "Compares cyclotomic magnitudes and distinct repair channels across three research packets.",
+      "dag": [
+        "OWE-6199"
+      ],
+      "source": "research/multi_magnitude/CLAIMS.md",
+      "git_blob": "b39cff0a7d636de6c56045e4e5776735b3425300",
+      "line": 1,
+      "anchor": "# multi_magnitude: claims"
+    },
+    {
+      "directory": "research/notes",
+      "git_tree": "3e0d9536cfe731ffe5a8a98f4179a00eb3568efa",
+      "files": 4,
+      "disposition": "commentary",
+      "finding": "Reading notes on the sealed development and diagnostic comparisons.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/notes/README.md",
+      "git_blob": "d73b0a4f707f04bebc119be91dcd03aed5e6d8d8",
+      "line": 1,
+      "anchor": "# Research Notes"
+    },
+    {
+      "directory": "research/partial_decide",
+      "git_tree": "e1032a7b0cc3488fabff74233a2eae34f7135c99",
+      "files": 10,
+      "disposition": "finite computation",
+      "finding": "A bounded decision-grade procedure compares minimum responses where the candidate and isomorphism budgets suffice.",
+      "dag": [
+        "DER-122"
+      ],
+      "source": "research/partial_decide/CLAIM_LEDGER.md",
+      "git_blob": "303dcfe4d9a76221208d40fb749ef04208cc447b",
+      "line": 1,
+      "anchor": "# Partial decision-grade claim ledger"
+    },
+    {
+      "directory": "research/portable_interface",
+      "git_tree": "b5f8f39e820626c3c1e6c8fef48f71555acbe30b",
+      "files": 5,
+      "disposition": "interface inventory",
+      "finding": "Maps exported constructions to pinned sources, verification instructions and scope.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/portable_interface/INTERFACE.md",
+      "git_blob": "b2f4f78c95de836121743ec606d20a65a8a7af93",
+      "line": 1,
+      "anchor": "# The portable interface"
+    },
+    {
+      "directory": "research/post_seal_walk",
+      "git_tree": "bb199c56d1a1afeda6f6511ae7aeeac0ab40f578",
+      "files": 13,
+      "disposition": "history",
+      "finding": "Historical reading of the repository from a named commit.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/post_seal_walk/README.md",
+      "git_blob": "c8cbd7a444caa978e277b2b4c0ae61893889c80b",
+      "line": 1,
+      "anchor": "# Post-seal walk"
+    },
+    {
+      "directory": "research/priced_admissions",
+      "git_tree": "b030a98e0eca1d7143d92e79844facb5c8c4623b",
+      "files": 10,
+      "disposition": "finite computation",
+      "finding": "Evaluates different declared prices and records finite receipts against the pinned grammar.",
+      "dag": [
+        "DER-125"
+      ],
+      "source": "research/priced_admissions/CLAIM_LEDGER.md",
+      "git_blob": "6a871310b20fcf48b62eab2038e60be18faf3265",
+      "line": 1,
+      "anchor": "# Priced admissions claim ledger"
+    },
+    {
+      "directory": "research/second",
+      "git_tree": "165c64904ebc38ecf522a8dc850a51bb20eab013",
+      "files": 9,
+      "disposition": "research synthesis",
+      "finding": "Candidate synthesis compares two continuation attempts, including a forced-column census. The archive labels its freeze status as provisional.",
+      "dag": [
+        "DER-134"
+      ],
+      "source": "research/second/claim_ledger.md",
+      "git_blob": "f4023e1eefb10057a6b18de03568154d77f0eb23",
+      "line": 1,
+      "anchor": "# FREEZE CANDIDATE -- claim ledger of the second derivation"
+    },
+    {
+      "directory": "research/second_inheritance",
+      "git_tree": "5583714fd6f8b2b6e3a5f7f61c9d27dc27cc9254",
+      "files": 12,
+      "disposition": "finite computation",
+      "finding": "Rung-zero replay compares challenge reports byte for byte. Its ledger distinguishes replay from stronger claims.",
+      "dag": [
+        "DER-134"
+      ],
+      "source": "research/second_inheritance/CLAIM_LEDGER.md",
+      "git_blob": "26029e688f9e6a53fbbc1fd2205f819924ba1366",
+      "line": 1,
+      "anchor": "# Claim ledger: second_inheritance (rung zero)"
+    },
+    {
+      "directory": "research/second_stake",
+      "git_tree": "989eed925195c6cb7438bfc26b860e5c6b811fe5",
+      "files": 18,
+      "disposition": "finite computation",
+      "finding": "Compares a fixed finite menu of rules and counts capabilities and generated demands.",
+      "dag": [
+        "DER-134"
+      ],
+      "source": "research/second_stake/CLAIM_LEDGER.md",
+      "git_blob": "19754b9b2cd75db1c5a43b423577ae4cfa960c7f",
+      "line": 1,
+      "anchor": "# Claim ledger: second_stake"
+    },
+    {
+      "directory": "research/second_stream",
+      "git_tree": "31f4ef79cc29686882fd889358c576c8ba410d34",
+      "files": 15,
+      "disposition": "finite computation",
+      "finding": "Tests the declared three-item candidate space against independently generated response spaces at named sizes.",
+      "dag": [
+        "DER-134"
+      ],
+      "source": "research/second_stream/CLAIM_LEDGER.md",
+      "git_blob": "e416faeb36df0cc338f6689e364e639aba7d4a44",
+      "line": 1,
+      "anchor": "# CLAIM LEDGER: rung one, the stream as a response"
+    },
+    {
+      "directory": "research/sign_slice",
+      "git_tree": "eb8b847e55a94adc961ef6c1d4db4d3b15d6e331",
+      "files": 16,
+      "disposition": "finite computation",
+      "finding": "Tests priced presentations and holonomy criteria for named chain, square, star and triangle fixtures.",
+      "dag": [
+        "DER-132"
+      ],
+      "source": "research/sign_slice/CLAIM_LEDGER.md",
+      "git_blob": "0b48486cb0ce82356624ae7e0a88c817bbedfad4",
+      "line": 1,
+      "anchor": "# Claim ledger -- sign_slice"
+    },
+    {
+      "directory": "research/thinghood",
+      "git_tree": "a78db3ca0e8a263505a7618858c267ce4a1ec708",
+      "files": 10,
+      "disposition": "finite computation",
+      "finding": "Treats the question of a thing as an external challenge and enumerates small carriers and candidate laws.",
+      "dag": [
+        "DER-03"
+      ],
+      "source": "research/thinghood/CLAIM_LEDGER.md",
+      "git_blob": "37f09ef4faffaa58addabd7b46a88f36b3c2ee6d",
+      "line": 1,
+      "anchor": "# Thinghood claim ledger"
+    },
+    {
+      "directory": "research/two_sided_commitment",
+      "git_tree": "fa2bfcbfe4d6f9d61b7c038e506c45db3c6522b8",
+      "files": 13,
+      "disposition": "experiment",
+      "finding": "Supplies a policy for every pair to be kept apart, identified or left free; growth and demands depend on it.",
+      "dag": [
+        "DER-05"
+      ],
+      "source": "research/two_sided_commitment/CLAIM_LEDGER.md",
+      "git_blob": "a9ba53fec47c1a115160ceb428ec9c2f1db02b25",
+      "line": 1,
+      "anchor": "# Claim ledger: two_sided_commitment"
+    }
+  ],
+  "root_files": [
+    {
+      "path": "research/BOUNDARY_CUSTODY_AMENDMENT.md",
+      "git_blob": "eb3d7513aa4d91b575eb70fbf7d1e32a0a10062f"
+    },
+    {
+      "path": "research/README.md",
+      "git_blob": "e157b4a88cbf4ae5d1d4acbca887e6b3d7df6b94"
+    },
+    {
+      "path": "research/REVIEW_GATE_STATUS.md",
+      "git_blob": "fddfc7038d76358780c96b50659189c04168c51d"
+    },
+    {
+      "path": "research/SIDE_FREE_CUSTODY_AMENDMENT.md",
+      "git_blob": "c8b3b203a3de0f12f6ed0215f2e788d02acf621e"
+    },
+    {
+      "path": "research/boundary_custody_policy.json",
+      "git_blob": "d18ee7d157bfa983486e7c2f5d494452a9bcb9f3"
+    },
+    {
+      "path": "research/house_diff.py",
+      "git_blob": "8a2abea84c056d1e957578f74a5dc51ff00533bc"
+    }
+  ]
+}

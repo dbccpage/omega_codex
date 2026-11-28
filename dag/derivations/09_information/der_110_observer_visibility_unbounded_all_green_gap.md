@@ -23,6 +23,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-110: Observer Visibility: Passivity, Joint-Kernel Cover, and an Unbounded All-Green Mass Gap on the Three-Patch Family
 
+- **Statement** For every function from a reported natural size to a proposed bound, some member of the six-edge scaled family reads zero on the first coordinate and exceeds that bound in full mass. A watcher with trivial zero kernel ensures that an all-zero report implies zero mass on any finite list.
+
+- **Holds On (Terms)** DER-110 holds on `S0_lean_core_host`. The general statements take a pointed carrier, a faithful natural-valued gauge and contractive watchers. The unbounded gap uses a specific integer-pair gauge, six edges and a chosen coordinate projection.
+
+- **Discharges / Extends** S6.4 makes the existing result executable as a classroom comparison of two viewing strips. The source register locates the archive’s broader observer-visibility development and the separate questions of family determination and authorization.
+
+- **Counterexamples / Excluded Scope** A zero readout under the first coordinate is compatible with arbitrarily large second coordinates. Whether a pair of parties has access to another watcher or can perform a physical measurement requires additional terms.
+
+- **Lean / Rust / Receipt Pointers** [Maintained Lean proof](../../../lean4/WitnessedDifference/ObserverVisibility.lean) · [Existing compiler receipt](evidence/lean_receipts/wdp_observer_visibility_verification.json) · [Viewing-strip lesson and research map](../../../education/4_genesis_primitives/omega_codex_eschaton/Observer_Visibility.md). The lesson binds the source to this receipt. Atlas records the missing current Rust execution evidence.
+
+countermodel: Give three patches (0,0) and three overlaps (0,λ). All six overlap-to-patch differences are (0,−λ). The watcher sees only their first coordinates, while their full mass is 6|λ|.
+
+obstructs: No function of that watcher’s total readout bounds the full mass on the entire supplied family.
+
 ## §1. Mathematical Statement
 
 **Claim label: DERIVED.** Labels used in this paper: DERIVED (a Lean statement checked in core Lean 4.33 under propext and Quot.sound, in the stated model), CONDITIONAL (checked, with a premise that is an owed node), IMPORTED (a literature result that is cited and not carried), OPEN (no answer is claimed), READING (an interpretation with no theorem).
