@@ -32,10 +32,18 @@ No new dependency or source file is needed in the Rust workspace.
 
 ## Verification state
 
-No local native build is started after the recorded disk stop. Hosted CI must
-compile the runtime library and pass the focused source-binding test before
-this prerequisite is merged. The audit is refreshed at the implementation
-commit, with two current-hash re-reviews and both reproducibility checks.
-Neither source is changed to resolve a math finding; classifications and
-ownership dispositions remain unchanged. Type checking and digest equality do
-not establish authentication, a theorem, a score promotion or unit coverage.
+No local native build was started after the recorded disk stop. At reviewed
+head `1a235445f2793355bf7e4ddbebf540d07bd25279`, hosted CI compiled the runtime
+library and passed the focused binding test: one passed, zero failed, nine
+filtered out. All four PR checks were green before PR #628 merged at
+`98aed97caaf220398c84200fc10f9e8c65b0c928`. The
+[verification record](wdp_source_bindings_verification.json) identifies the
+exact job, steps and log hashes. The original publication receipt retains its
+pre-CI pending state and original artifact bindings.
+
+The audit was refreshed at the implementation commit, with two current-hash
+re-reviews and both reproducibility checks. Neither source resolved a math
+finding; classifications and ownership dispositions remained unchanged.
+Type checking and digest equality do not establish authentication, a theorem,
+a score promotion or unit coverage. The GCD consumer target still requires its
+own complete passing run after integrating this prerequisite.

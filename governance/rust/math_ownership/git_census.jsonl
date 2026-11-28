@@ -2992,6 +2992,7 @@
 {"git_status":"tracked","path":"code/rust/runtime/runtime/quantum/residual_density_bridge.rs"}
 {"git_status":"tracked","path":"code/rust/runtime/runtime/quantum/semantic_geometry_engine.rs"}
 {"git_status":"tracked","path":"code/rust/runtime/runtime/tests/engine_bridge_domain.rs"}
+{"git_status":"tracked","path":"code/rust/runtime/runtime/tests/math_ownership_gcd_consumers.rs"}
 {"git_status":"tracked","path":"code/rust/runtime/state/Cargo.toml"}
 {"git_status":"tracked","path":"code/rust/runtime/state/application_convergence.rs"}
 {"git_status":"tracked","path":"code/rust/runtime/state/coda1_classifier.rs"}

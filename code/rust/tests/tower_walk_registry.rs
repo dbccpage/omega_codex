@@ -34,23 +34,7 @@ fn checked_rem(left: i64, right: i64) -> Result<i64, ClaimError> {
     left.checked_rem(right).ok_or_else(|| violated("rem", left, right))
 }
 
-fn gcd_pos(mut left: i64, mut right: i64) -> Result<i64, ClaimError> {
-    if left < 0 {
-        left = left.checked_neg().ok_or_else(|| violated("gcd sign", left, 0))?;
-    }
-    if right < 0 {
-        right = right.checked_neg().ok_or_else(|| violated("gcd sign", right, 0))?;
-    }
-    while right != 0 {
-        let next = checked_rem(left, right)?;
-        left = right;
-        right = next;
-    }
-    if left == 0 {
-        return Err(violated("gcd", 0, 1));
-    }
-    Ok(left)
-}
+
 
 fn dotted_token() -> String {
     let mut text = String::from("2");

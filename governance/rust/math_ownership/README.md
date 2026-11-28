@@ -4,12 +4,12 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,717 Rust files** and **1,309 Cargo targets**
-across **92 workspace packages**. All 4,717 Rust paths are tracked; there were no
+The current census contains **4,718 Rust files** and **1,310 Cargo targets**
+across **92 workspace packages**. All 4,718 Rust paths are tracked; there were no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,631 files, with 86 files
+encountered. The graph records target routes for 4,633 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `abe74f02b`, not every checkout. The earlier merged-main
+describe source revision `679b26095`, not every checkout. The earlier merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
 subsequent source changes without discarding historical decisions.
 
@@ -33,10 +33,32 @@ flattening-related paths and adds an explicit quantum-library check to CI.
 Its [receipt](quantum_module_routes_receipt.json) records native compilation,
 source and graph changes; all four affected math findings remain open.
 
+The [checked-GCD batch](SLICE_3_GCD.md) defines 27 source-bound remediation
+routines and adds a combined consumer test target. Three provider unit tests
+and all 114 consumer tests passed, including all 27 source modules and six
+refusal regressions. Its [receipt](slice3_gcd_receipt.json) records the exact
+hosted result; all 27 selected findings now have verified remediation and are
+resolved. The integration result is separate from unit-only line coverage.
+
 The [WDP source-binding prerequisite](WDP_SOURCE_BINDINGS.md) repairs the
-workspace lockfile include and names the current files in its digest map. Its
-[receipt](wdp_source_bindings_receipt.json) records the pending hosted runtime
-check and filesystem-backed binding regression. No math finding is closed.
+workspace lockfile include and names current files in its digest map. The
+[publication receipt](wdp_source_bindings_receipt.json) is its frozen pre-CI
+snapshot. The [hosted verification](wdp_source_bindings_verification.json)
+records the passing runtime compilation and filesystem-backed binding test
+at PR #628's exact reviewed head. No math finding is closed by that prerequisite.
+
+The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
+with the existing number-theory API and retires an unused CLI-test copy.
+Its [receipt](slice3_weyl_receipt.json) records three source re-reviews and
+nine passing focused tests: one provider unit test, four Weyl unit tests and
+four CLI integration tests. Both selected findings are resolved through verified
+routines; per-file unit-only line coverage remains unmeasured.
+
+The [post-Weyl GCD integration](GCD_POST_WEYL.md) joins the two verified
+parents, preserves all 29 resolutions and refreshes the combined source audit.
+Its [receipt](gcd_post_weyl_integration.json) distinguishes unchanged provider
+and test bodies from the pending complete combined-head native checks. The
+earlier batch receipts remain frozen at their original tested snapshots.
 
 The [exact inner-product batch](SLICE_3_INNER_PRODUCTS.md) replaces two private
 rational dot kernels with seven direct canonical calls, preserving caller

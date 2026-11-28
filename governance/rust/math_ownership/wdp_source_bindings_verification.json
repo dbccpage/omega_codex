@@ -1,0 +1,39 @@
+{
+  "all_four_status_contexts": "success",
+  "binding_regression": {
+    "exit_code": 0,
+    "failed": 0,
+    "filtered_out": 9,
+    "ignored": 0,
+    "log_bytes": 331233,
+    "log_sha256": "6ee03a1562f0ddd166381af878eca34c7a08dd13faa941714f8d60e0397a47b4",
+    "passed": 1,
+    "step": 106
+  },
+  "job": "dbcd3fb4-8ab6-4431-a7bf-db47f4fa83ed",
+  "limits": [
+    "No local native build resumed.",
+    "No math finding, coverage, theorem, authentication or engineering-score result follows.",
+    "GCD consumers need their own complete passing test run."
+  ],
+  "merge_revision": "98aed97caaf220398c84200fc10f9e8c65b0c928",
+  "merge_verification": "Reviewed head is an ancestor of the merge; .circleci, code/rust and ownership artifact trees are byte-identical.",
+  "pr": 628,
+  "publication_receipt": {
+    "path": "governance/rust/math_ownership/wdp_source_bindings_receipt.json",
+    "sha256": "85b2b197df521ca3cbb0fe722eb6dd15dde0e719e6998142af37fb2573a1fe06",
+    "state": "Historical pre-CI snapshot; original bytes preserved."
+  },
+  "result": "PASS",
+  "review": "No actionable source findings; no submitted reviews or inline threads at merge.",
+  "runtime_check": {
+    "exit_code": 0,
+    "log_bytes": 637776,
+    "log_sha256": "b37322f4dbb180a8c24a4c2529cc759084c8b09e695539da98e2e02de0f39e32",
+    "step": 103
+  },
+  "schema": "omega.rust-math-ownership.compilation-verification/v1",
+  "source_revision": "86691a09cf1c6dafb50fbb3350546a5b93b27cc5",
+  "tested_head": "1a235445f2793355bf7e4ddbebf540d07bd25279",
+  "workflow": "9c5121d8-5313-4f00-b993-92da25ee4ceb"
+}
