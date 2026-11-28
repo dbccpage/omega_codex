@@ -17,7 +17,11 @@ struct Tier1Target<'a> {
 }
 
 fn spotcheck_tier1() -> Result<String, String> {
-    let math_root = Path::new(r"C:\Users\a343o\source\repos\math\lean");
+    let math_root_buf = std::env::var_os("OMEGA_MATH_LEAN_ROOT")
+        .map(std::path::PathBuf::from)
+        .unwrap_or_else(|| std::path::PathBuf::from(r"C:\Users\a343o\source\repos\math\lean"));
+    let math_root = math_root_buf.as_path();
+    let threesum_root_opt = std::env::var_os("OMEGA_THREESUM_ROOT").map(std::path::PathBuf::from);
     let targets = [
         Tier1Target {
             id: "243_ChoicelessPolynomialTime",
@@ -73,22 +77,28 @@ fn spotcheck_tier1() -> Result<String, String> {
     let mut rows = Vec::new();
     let mut all_core_clean = true;
     for t in &targets {
-        let ch_path = if t.is_external_math {
-            math_root.join(t.challenge_rel)
-        } else {
-            repo_path(t.challenge_rel)
+        let resolve_path = |rel: &str| {
+            if t.is_external_math {
+                math_root.join(rel)
+            } else if t.id == "3sum_apsp_EndStatement" {
+                if let Some(ref ts_root) = threesum_root_opt {
+                    let prefix = "experiments/anthropic_math_ideas/3sum-apsp/";
+                    ts_root.join(rel.strip_prefix(prefix).unwrap_or(rel))
+                } else {
+                    repo_path(rel)
+                }
+            } else {
+                repo_path(rel)
+            }
         };
+        let ch_path = resolve_path(t.challenge_rel);
         let src = std::fs::read_to_string(&ch_path)
             .map_err(|e| format!("missing target {}: {e}", ch_path.display()))?;
         let scan = scan_lean_bypass_hazards(&src, false);
         all_core_clean &= scan.is_core_clean();
 
         let (enable_nanoda, permits_choice) = if let Some(cfg_rel) = t.config_rel {
-            let cfg_path = if t.is_external_math {
-                math_root.join(cfg_rel)
-            } else {
-                repo_path(cfg_rel)
-            };
+            let cfg_path = resolve_path(cfg_rel);
             let cfg_raw = std::fs::read_to_string(&cfg_path)
                 .map_err(|e| format!("missing comparator json {}: {e}", cfg_path.display()))?;
             let cfg = parse_comparator_config(&cfg_raw)?;

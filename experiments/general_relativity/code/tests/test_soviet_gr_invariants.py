@@ -18,28 +18,10 @@ from __future__ import annotations
 
 import math
 from fractions import Fraction
+
 import numpy as np
 import pytest
 
-from gr_l1.domain.geometry.simplex import (
-    Simplex,
-    simplex_volume,
-    regular_simplex_dihedral_angle,
-    tetrahedron_dihedral_angle,
-    four_simplex_dihedral_angle,
-    compute_simplex_dihedral_angles,
-    compute_hinge_deficit_angle,
-)
-from gr_l1.domain.geometry.complex import (
-    build_4simplex_boundary_3sphere,
-    build_5simplex_boundary_4sphere,
-    build_flat_torus_2d,
-)
-from gr_l1.domain.regge.bianchi import (
-    contracted_bianchi_vertex_flux_3d,
-    verify_contracted_bianchi_3d,
-    verify_closed_bianchi_flux,
-)
 from gr_l1.application.regge.wdw_constraint import (
     CauchySlice3D,
     DiscreteWDWConstraintSystem,
@@ -49,21 +31,40 @@ from gr_l1.application.solvers.dual_witness import (
     DualCertifiedL1Solver,
     compute_l1_quotient_with_dual_witness,
 )
-from gr_l1.domain.solvers.exact_lp import exact_rational_l1_quotient
-from gr_l1.domain.regge.ponzano_regge import (
-    evaluate_semiclassical_regge_phase,
-    compute_l1_phase_envelope,
-    verify_regge_action_lipschitz_bound,
-    evaluate_schlafli_path_bound,
-)
 from gr_l1.domain.fences.high_energy import (
     HighEnergyQuarantineRegister,
+    falsify_alpha_fine_structure_wall,
+    falsify_dark_sector_analogy,
     falsify_gauge_group_uniqueness,
     falsify_higgs_vev_derivation,
     falsify_susy_saturation_scale,
-    falsify_alpha_fine_structure_wall,
-    falsify_dark_sector_analogy,
 )
+from gr_l1.domain.geometry.complex import (
+    build_4simplex_boundary_3sphere,
+    build_5simplex_boundary_4sphere,
+    build_flat_torus_2d,
+)
+from gr_l1.domain.geometry.simplex import (
+    Simplex,
+    compute_hinge_deficit_angle,
+    compute_simplex_dihedral_angles,
+    four_simplex_dihedral_angle,
+    regular_simplex_dihedral_angle,
+    simplex_volume,
+    tetrahedron_dihedral_angle,
+)
+from gr_l1.domain.regge.bianchi import (
+    contracted_bianchi_vertex_flux_3d,
+    verify_closed_bianchi_flux,
+    verify_contracted_bianchi_3d,
+)
+from gr_l1.domain.regge.ponzano_regge import (
+    compute_l1_phase_envelope,
+    evaluate_schlafli_path_bound,
+    evaluate_semiclassical_regge_phase,
+    verify_regge_action_lipschitz_bound,
+)
+from gr_l1.domain.solvers.exact_lp import exact_rational_l1_quotient
 
 
 class TestSovietSimplicialTopologyInvariants:
@@ -98,7 +99,7 @@ class TestSovietSimplicialBianchiInvariants:
     """Rigorous simplicial Bianchi identity tests in 3D and 4D."""
 
     def test_flat_space_zero_deficit_and_bianchi(self):
-        """On a regular flat 2D triangular grid, every interior vertex has valency 6 and deficit 0."""
+        """On a regular flat 2D triangular grid, interior vertices have valency 6, deficit 0."""
         torus = build_flat_torus_2d(3, 3)
         deficits = np.zeros(torus.num_edges)
         res = verify_closed_bianchi_flux(torus, deficits, hinge_dim=1)
@@ -149,7 +150,12 @@ class TestSovietSimplicialBianchiInvariants:
         d2_eps: dict[tuple[int, int, int, int], float] = {}
         for tau in tetrahedra:
             v0, v1, v2, v3 = tau
-            val = deficits[(v1, v2, v3)] - deficits[(v0, v2, v3)] + deficits[(v0, v1, v3)] - deficits[(v0, v1, v2)]
+            val = (
+                deficits[(v1, v2, v3)]
+                - deficits[(v0, v2, v3)]
+                + deficits[(v0, v1, v3)]
+                - deficits[(v0, v1, v2)]
+            )
             d2_eps[tau] = val
 
         l1_flux = sum(abs(v) for v in d2_eps.values())
@@ -186,7 +192,7 @@ class TestSovietSimplicialBianchiInvariants:
         assert res["is_satisfied"] is True
 
     def test_contracted_bianchi_vertex_flux_vanishing(self):
-        """In 3D, verify contracted Bianchi flux sum_{e in star(v)} eps_e * hat{e} = 0 for symmetric star."""
+        """In 3D, verify contracted Bianchi flux sum_{e in star(v)} eps_e * hat{e} = 0."""
         coords = {
             0: np.array([0.0, 0.0, 0.0]),
             1: np.array([1.0, 0.0, 0.0]),
@@ -211,7 +217,7 @@ class TestSovietWDWConstraintAndDualL1Solvers:
     """Rigorous tests for Wheeler-DeWitt constraint closure and exact dual witnesses."""
 
     def test_exact_constraint_closure_pure_gauge(self):
-        """When constraint violation is pure gauge omega = d_0 alpha, Phi = 0 and is_closed is True."""
+        """When constraint violation is pure gauge omega = d_0 alpha, Phi = 0 and is_closed."""
         torus = build_flat_torus_2d(3, 3)
         d0 = torus.coboundary_matrix(0)
         np.random.seed(42)
@@ -227,7 +233,7 @@ class TestSovietWDWConstraintAndDualL1Solvers:
         assert res.dual_divergence_norm < 1e-8
 
     def test_non_closable_constraint_violation_dual_witness_certification(self):
-        """When constraint violation has genuine obstruction (loop/cycle), Phi > 0 and dual witness certifies it."""
+        """When constraint violation has loop obstruction, Phi > 0 and dual witness certifies."""
         torus = build_flat_torus_2d(3, 3)
         d0 = torus.coboundary_matrix(0)
 
@@ -244,7 +250,7 @@ class TestSovietWDWConstraintAndDualL1Solvers:
         assert abs(dot_val - res.primal_obj) < 1e-8
 
     def test_wdw_gauge_invariance_under_arbitrary_shifts(self):
-        """The L1 quotient residual Phi([omega]) is strictly gauge invariant: Phi([omega + d_0 gamma]) = Phi([omega])."""
+        """L1 quotient residual is gauge invariant: Phi([omega + d_0 gamma]) = Phi([omega])."""
         s3 = build_4simplex_boundary_3sphere()
         d0 = s3.coboundary_matrix(0)
 
@@ -413,7 +419,9 @@ class TestSovietPonzanoReggeAsymptotics:
             regular_simplex_dihedral_angle(0)
 
         with pytest.raises(ValueError):
-            compute_discrete_scalar_curvature(0, [(0, 1)], {(0, 1): 1.0}, {(0, 1): 0.1}, dual_volume=0.0)
+            compute_discrete_scalar_curvature(
+                0, [(0, 1)], {(0, 1): 1.0}, {(0, 1): 0.1}, dual_volume=0.0
+            )
 
 
     def test_solver_dictionaries_and_zero_cochains(self):

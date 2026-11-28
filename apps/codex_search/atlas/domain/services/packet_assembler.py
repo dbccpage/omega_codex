@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+from dataclasses import dataclass
+import hashlib
 import json
 import re
-from typing import Any, Callable
+from typing import Any, Callable, Mapping, Sequence
 
 from ..models import (
     TOKEN_ESTIMATE_METHOD,
@@ -49,9 +51,18 @@ def assemble_evidence_packet(
     included_dependencies: list[dict[str, Any]] = []
     included_passages: list[dict[str, Any]] = []
     omitted_by_budget: list[dict[str, Any]] = []
+    full_omission_manifest: list[dict[str, Any]] = []
     omitted_count = 0
     missing_evidence_warnings: list[str] = []
     minimum_required_tokens_for_first_bundle: int | None = None
+
+    def make_omission_handle(entries: list[dict[str, Any]]) -> str | None:
+        if not entries:
+            return None
+        digest = hashlib.sha256(
+            json.dumps(entries, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+        ).hexdigest()[:16]
+        return f"omit::{snap}::{digest}"
 
     def render_packet(
         cards_list: list[dict[str, Any]],
@@ -62,6 +73,7 @@ def assemble_evidence_packet(
         omitted_list: list[dict[str, Any]],
         status_str: str,
         est_toks: int,
+        manifest_handle: str | None = None,
     ) -> dict[str, Any]:
         pkt: dict[str, Any] = {
             "question": question,
@@ -80,6 +92,8 @@ def assemble_evidence_packet(
         }
         if minimum_required_tokens_for_first_bundle is not None:
             pkt["minimum_required_tokens_for_first_bundle"] = minimum_required_tokens_for_first_bundle
+        if manifest_handle is not None:
+            pkt["omission_manifest_handle"] = manifest_handle
         return pkt
 
     def packet_tokens(
@@ -89,6 +103,7 @@ def assemble_evidence_packet(
         passages_list: list[dict[str, Any]],
         warnings_list: list[str],
         omitted_list: list[dict[str, Any]],
+        manifest_handle: str | None = None,
     ) -> int:
         draft = render_packet(
             cards_list,
@@ -99,6 +114,7 @@ def assemble_evidence_packet(
             omitted_list,
             BudgetStatus.PARTIAL_BUDGET_TRUNCATED.value,
             token_budget,
+            manifest_handle=manifest_handle,
         )
         return packet_wire_size(draft)
 
@@ -269,6 +285,8 @@ def assemble_evidence_packet(
                 "estimated_bundle_tokens": bundle_only_toks,
                 "holds_on": c["holds_on"],
             }
+            full_omission_manifest.append(omit_entry)
+            cand_handle = make_omission_handle(full_omission_manifest)
             cand_omitted = omitted_by_budget + [omit_entry]
             if (
                 packet_tokens(
@@ -278,6 +296,7 @@ def assemble_evidence_packet(
                     included_passages,
                     new_warnings,
                     cand_omitted,
+                    manifest_handle=cand_handle,
                 )
                 <= token_budget
             ):
@@ -293,6 +312,7 @@ def assemble_evidence_packet(
                         included_passages,
                         missing_evidence_warnings,
                         brief,
+                        manifest_handle=cand_handle,
                     )
                     <= token_budget
                 ):
@@ -386,6 +406,8 @@ def assemble_evidence_packet(
                 "estimated_tokens": c_toks,
                 "holds_on": ch["holds_on"],
             }
+            full_omission_manifest.append(omit_p)
+            cand_handle = make_omission_handle(full_omission_manifest)
             cand_omitted = omitted_by_budget + [omit_p]
             if (
                 packet_tokens(
@@ -395,6 +417,7 @@ def assemble_evidence_packet(
                     included_passages,
                     missing_evidence_warnings,
                     cand_omitted,
+                    manifest_handle=cand_handle,
                 )
                 <= token_budget
             ):
@@ -405,6 +428,7 @@ def assemble_evidence_packet(
         if (omitted_count and not included_cards)
         else (BudgetStatus.PARTIAL_BUDGET_TRUNCATED if omitted_count else BudgetStatus.COMPLETE_WITHIN_BUDGET)
     )
+    manifest_handle = make_omission_handle(full_omission_manifest)
     final_pkt = render_packet(
         included_cards,
         included_terms,
@@ -414,6 +438,7 @@ def assemble_evidence_packet(
         omitted_by_budget,
         prelim_status.value,
         token_budget,
+        manifest_handle=manifest_handle,
     )
     final_tokens = packet_wire_size(final_pkt)
 
@@ -428,20 +453,22 @@ def assemble_evidence_packet(
             omitted_by_budget,
             prelim_status.value,
             token_budget,
+            manifest_handle=manifest_handle,
         )
         final_tokens = packet_wire_size(final_pkt)
 
     while final_tokens > token_budget and included_passages:
         p_dropped = included_passages.pop()
         omitted_count += 1
+        dropped_entry = {
+            "kind": "passage",
+            "id": p_dropped.get("chunk_id") or p_dropped.get("section_id"),
+            "estimated_tokens": p_dropped.get("estimated_tokens", 0),
+        }
+        full_omission_manifest.append(dropped_entry)
+        manifest_handle = make_omission_handle(full_omission_manifest)
         if not omitted_by_budget:
-            omitted_by_budget.append(
-                {
-                    "kind": "passage",
-                    "id": p_dropped.get("chunk_id") or p_dropped.get("section_id"),
-                    "estimated_tokens": p_dropped.get("estimated_tokens", 0),
-                }
-            )
+            omitted_by_budget.append(dropped_entry)
         prelim_status = (
             BudgetStatus.PARTIAL_BUDGET_TRUNCATED if included_cards else BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET
         )
@@ -454,6 +481,7 @@ def assemble_evidence_packet(
             omitted_by_budget,
             prelim_status.value,
             token_budget,
+            manifest_handle=manifest_handle,
         )
         final_tokens = packet_wire_size(final_pkt)
 
@@ -467,13 +495,29 @@ def assemble_evidence_packet(
             omitted_by_budget,
             prelim_status.value,
             final_tokens,
+            manifest_handle=manifest_handle,
         )
         final_tokens = packet_wire_size(final_pkt)
 
     if final_tokens > token_budget:
-        final_pkt = render_packet([], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, token_budget)
+        for dropped_card in included_cards:
+            omitted_count += 1
+            full_omission_manifest.append(
+                {
+                    "kind": "applicability_bundle",
+                    "id": dropped_card.get("result_id"),
+                    "reason": dropped_card.get("inclusion_reason", "budget_overflow"),
+                    "holds_on": dropped_card.get("holds_on", []),
+                }
+            )
+        manifest_handle = make_omission_handle(full_omission_manifest)
+        final_pkt = render_packet(
+            [], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, token_budget, manifest_handle=manifest_handle
+        )
         final_tokens = packet_wire_size(final_pkt)
-        final_pkt = render_packet([], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, final_tokens)
+        final_pkt = render_packet(
+            [], {}, [], [], [], [], BudgetStatus.INSUFFICIENT_CONTEXT_BUDGET.value, final_tokens, manifest_handle=manifest_handle
+        )
         final_tokens = packet_wire_size(final_pkt)
         if final_tokens > token_budget:
             return Err(
@@ -499,6 +543,8 @@ def assemble_evidence_packet(
             omitted_count=final_pkt["omitted_count"],
             omitted_by_budget=tuple(final_pkt["omitted_by_budget"]),
             minimum_required_tokens_for_first_bundle=minimum_required_tokens_for_first_bundle,
+            omission_manifest_handle=manifest_handle,
+            omission_manifest=tuple(full_omission_manifest),
         )
     )
 
@@ -547,4 +593,147 @@ def compute_term_cluster(
             "nodes": [nodes[rid] for rid in selected],
             "edges": [edge for edge in cone["edges"] if edge["from"] in selected and edge["to"] in selected],
         }
+    )
+
+
+class OmissionManifestRegistry:
+    """Revision-bound store for fetching the complete omitted set outside the wire packet envelope."""
+
+    def __init__(self) -> None:
+        self._entries: dict[str, tuple[str, tuple[dict[str, Any], ...]]] = {}
+
+    def register(
+        self,
+        *,
+        handle: str,
+        snapshot_revision: str,
+        omitted_items: Sequence[Mapping[str, Any]],
+    ) -> None:
+        self._entries[handle] = (snapshot_revision, tuple(dict(item) for item in omitted_items))
+
+    def fetch(
+        self,
+        handle: str,
+        *,
+        expected_snapshot_revision: str,
+    ) -> Result[tuple[dict[str, Any], ...], Refusal]:
+        stored = self._entries.get(handle)
+        if stored is None:
+            return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"Unknown omission manifest handle: {handle!r}"))
+        bound_rev, items = stored
+        if bound_rev != expected_snapshot_revision:
+            return Err(
+                Refusal(
+                    AtlasErrorCode.VALIDATION_ERROR,
+                    f"Stale omission handle {handle!r}: bound to snapshot {bound_rev!r}, expected {expected_snapshot_revision!r}.",
+                )
+            )
+        return Ok(items)
+
+
+@dataclass(frozen=True)
+class SymbolLineSpan:
+    """Exact symbol/line span indexed from Lean, Rust, Python, or Markdown sources."""
+
+    file_path: str
+    symbol_name: str
+    symbol_kind: str
+    line_start: int
+    line_end: int
+    content_sha256: str
+
+
+_SYMBOL_PATTERNS: dict[str, tuple[tuple[str, re.Pattern[str]], ...]] = {
+    ".lean": (
+        ("theorem", re.compile(r"^\s*(?:private\s+|protected\s+)?(?:theorem|lemma)\s+([A-Za-z0-9_'.]+)")),
+        ("def", re.compile(r"^\s*(?:private\s+|protected\s+|noncomputable\s+)?(?:def|structure|inductive)\s+([A-Za-z0-9_'.]+)")),
+    ),
+    ".rs": (
+        ("fn", re.compile(r"^\s*(?:pub(?:\([^)]*\))?\s+)?(?:async\s+)?fn\s+([A-Za-z0-9_]+)")),
+        ("type", re.compile(r"^\s*(?:pub(?:\([^)]*\))?\s+)?(?:struct|enum|trait)\s+([A-Za-z0-9_]+)")),
+    ),
+    ".py": (
+        ("class", re.compile(r"^\s*class\s+([A-Za-z0-9_]+)")),
+        ("def", re.compile(r"^\s*(?:async\s+)?def\s+([A-Za-z0-9_]+)")),
+    ),
+    ".md": (
+        ("heading", re.compile(r"^\s*#{1,6}\s+(.+?)\s*$")),
+    ),
+}
+
+
+def extract_symbol_line_spans(
+    source_text: str,
+    *,
+    file_path: str,
+    content_sha256: str | None = None,
+) -> tuple[SymbolLineSpan, ...]:
+    """Deterministically index symbol/line spans across Lean, Rust, Python, and Markdown files."""
+    normalized = source_text.replace("\r\n", "\n")
+    digest = content_sha256 or hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+    lower_path = file_path.lower()
+    ext = next((e for e in _SYMBOL_PATTERNS if lower_path.endswith(e)), ".md")
+    patterns = _SYMBOL_PATTERNS[ext]
+    lines = normalized.splitlines()
+
+    starts: list[tuple[int, str, str]] = []
+    for idx, line in enumerate(lines, start=1):
+        for skind, pat in patterns:
+            m = pat.match(line)
+            if m:
+                starts.append((idx, skind, m.group(1).strip()))
+                break
+
+    spans: list[SymbolLineSpan] = []
+    for i, (start_ln, skind, sname) in enumerate(starts):
+        end_ln = (starts[i + 1][0] - 1) if i + 1 < len(starts) else max(start_ln, len(lines))
+        spans.append(
+            SymbolLineSpan(
+                file_path=file_path,
+                symbol_name=sname,
+                symbol_kind=skind,
+                line_start=start_ln,
+                line_end=max(start_ln, end_ln),
+                content_sha256=digest,
+            )
+        )
+    return tuple(spans)
+
+
+@dataclass(frozen=True)
+class SummaryCollisionReport:
+    """T6 finite summary-sufficiency audit (static and post-retraction)."""
+
+    sufficient: bool
+    static_collisions: tuple[tuple[str, str], ...]
+    post_retraction_collisions: tuple[tuple[str, str], ...]
+
+
+def check_summary_compression_sufficiency(
+    *,
+    states: Mapping[str, Any],
+    summary_fn: Callable[[Any], Any],
+    query_fn: Callable[[Any], Any],
+    retraction_fn: Callable[[Any], Any] | None = None,
+) -> SummaryCollisionReport:
+    """Verify whether equal compressed summaries yield equal answers both statically and after retraction."""
+    keys = sorted(states.keys())
+    static_cols: list[tuple[str, str]] = []
+    retract_cols: list[tuple[str, str]] = []
+    for i, k1 in enumerate(keys):
+        s1 = states[k1]
+        sum1 = summary_fn(s1)
+        q1 = query_fn(s1)
+        rq1 = query_fn(retraction_fn(s1)) if retraction_fn is not None else None
+        for k2 in keys[i + 1 :]:
+            s2 = states[k2]
+            if summary_fn(s2) == sum1:
+                if query_fn(s2) != q1:
+                    static_cols.append((k1, k2))
+                if retraction_fn is not None and query_fn(retraction_fn(s2)) != rq1:
+                    retract_cols.append((k1, k2))
+    return SummaryCollisionReport(
+        sufficient=(not static_cols and not retract_cols),
+        static_collisions=tuple(static_cols),
+        post_retraction_collisions=tuple(retract_cols),
     )

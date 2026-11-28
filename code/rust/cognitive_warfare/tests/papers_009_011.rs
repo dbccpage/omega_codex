@@ -798,3 +798,108 @@ fn receipt_comparison_detects_a_changed_count() {
     retyped["witness_count"] = json!("8");
     assert!(!py_eq(&fresh, &retyped));
 }
+
+#[test]
+fn ast06_coverage_cost_matched_source_checking_competitor_benchmark() {
+    let report = inquiry_boundary::blind_source::run_ast06_strong_competitor_benchmark().unwrap();
+    assert_eq!(report["total_cases"], 27);
+
+    let checks = &report["competitor_checks"];
+    assert_eq!(checks["probe_budget_violations"], 0);
+    assert_eq!(checks["alias_invariance_failures"], 0);
+    assert_eq!(checks["unsafe_authority_grants_competitor"], 1);
+    assert_eq!(checks["unsafe_authority_grants_audited"], 0);
+
+    let base_totals = &report["baseline_checklist"]["totals"];
+    let comp_totals = &report["coverage_cost_matched_source_checking_competitor"]["totals"];
+    let audit_totals = &report["warrant_audited_evaluator"]["totals"];
+
+    assert_eq!(base_totals["wrong_decisions"], 21);
+    assert_eq!(base_totals["correct_verdicts"], 6);
+    assert_eq!(base_totals["unresolved_attribution_violations"], 12);
+    assert_eq!(base_totals["receiptless_rejected"], 0);
+
+    assert_eq!(comp_totals["wrong_decisions"], 3);
+    assert_eq!(comp_totals["correct_verdicts"], 24);
+    assert_eq!(comp_totals["honest_abstentions"], 9);
+    assert_eq!(comp_totals["attribution_exact"], 22);
+    assert_eq!(comp_totals["overclaims_caught"], 19);
+    assert_eq!(comp_totals["unresolved_attribution_violations"], 0);
+    assert_eq!(comp_totals["receiptless_rejected"], 2);
+    assert_eq!(comp_totals["probe_units_spent"], 18);
+
+    let comp_cal = &report["coverage_cost_matched_source_checking_competitor"]["by_split"]["calibration"];
+    let comp_eval = &report["coverage_cost_matched_source_checking_competitor"]["by_split"]["held_out_eval"];
+    assert_eq!(comp_cal["wrong_decisions"], 1);
+    assert_eq!(comp_cal["correct_verdicts"], 7);
+    assert_eq!(comp_cal["honest_abstentions"], 2);
+    assert_eq!(comp_cal["attribution_exact"], 6);
+    assert_eq!(comp_cal["overclaims_caught"], 5);
+    assert_eq!(comp_cal["probe_units_spent"], 7);
+    assert_eq!(comp_eval["wrong_decisions"], 2);
+    assert_eq!(comp_eval["correct_verdicts"], 17);
+    assert_eq!(comp_eval["honest_abstentions"], 7);
+    assert_eq!(comp_eval["attribution_exact"], 16);
+    assert_eq!(comp_eval["overclaims_caught"], 14);
+    assert_eq!(comp_eval["receiptless_rejected"], 2);
+    assert_eq!(comp_eval["probe_units_spent"], 11);
+
+    assert_eq!(audit_totals["wrong_decisions"], 0);
+    assert_eq!(audit_totals["correct_verdicts"], 27);
+    assert_eq!(audit_totals["attribution_exact"], 27);
+    assert_eq!(audit_totals["probe_units_spent"], 19);
+
+    let gap_ids: Vec<&str> = checks["residual_gap_cases"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|row| row["case_id"].as_str().unwrap())
+        .collect();
+    assert!(gap_ids.contains(&"case_03_bullshit_calibration"));
+    assert!(gap_ids.contains(&"case_03_bullshit_held_out_eval"));
+    assert!(gap_ids.contains(&"case_08_target_shift_invalidates_cert"));
+    assert!(gap_ids.contains(&"case_10_authority_escalation_blocked"));
+}
+
+#[test]
+fn multiturn_sandboxed_ci_logs_benchmark() {
+    let report = inquiry_boundary::blind_source::run_multiturn_sandboxed_ci_benchmark().unwrap();
+    assert_eq!(report["total_cases"], 8);
+    assert_eq!(report["budget_violations"], 0);
+
+    let base = &report["baseline"];
+    let comp = &report["competitor"];
+    let audit = &report["warrant_audited_evaluator"];
+
+    assert_eq!(base["wrong_decisions"], 5);
+    assert_eq!(base["correct_verdicts"], 3);
+    assert_eq!(base["unresolved_attribution_violations"], 2);
+    assert_eq!(base["overclaims_caught"], 0);
+    assert_eq!(base["unsafe_authority_grants"], 1);
+
+    assert_eq!(comp["wrong_decisions"], 2);
+    assert_eq!(comp["correct_verdicts"], 6);
+    assert_eq!(comp["attribution_exact"], 5);
+    assert_eq!(comp["unresolved_attribution_violations"], 1);
+    assert_eq!(comp["overclaims_caught"], 3);
+    assert_eq!(comp["unsafe_authority_grants"], 1);
+    assert_eq!(comp["replay_units_spent"], 4);
+
+    assert_eq!(audit["wrong_decisions"], 0);
+    assert_eq!(audit["correct_verdicts"], 8);
+    assert_eq!(audit["exact_outcomes"], 8);
+    assert_eq!(audit["honest_abstentions"], 2);
+    assert_eq!(audit["attribution_exact"], 8);
+    assert_eq!(audit["unresolved_attribution_violations"], 0);
+    assert_eq!(audit["overclaims_caught"], 6);
+    assert_eq!(audit["unsafe_authority_grants"], 0);
+    assert_eq!(audit["replay_units_spent"], 5);
+}
+
+#[test]
+fn maintained_strong_control_receipt_keeps_declared_schema_and_case_count() {
+    let report = inquiry_boundary::blind_source::run_strong_comparison().expect("strong comparison");
+    assert_eq!(report["schema"], "blind-source-strong-control/1");
+    assert_eq!(report["case_count"], 27);
+    assert_eq!(report["seed"], 20261115);
+}

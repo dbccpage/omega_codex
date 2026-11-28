@@ -1,0 +1,235 @@
+{
+  "schema": "null-cone-check-execution-receipt/v1",
+  "authority_effect": "None",
+  "source_pdf_file": "3_paper.pdf",
+  "source_pdf_sha256": "d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af",
+  "checks_file": "8_checks.py",
+  "checks_sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+  "lean_file": "8_proofs.lean",
+  "lean_sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
+  "rewritten_checks_file": "7_paper_rewritten_checks.py",
+  "rewritten_checks_sha256": "064e8ad152e6de7cc3f65ad2bb6c99f57d8594c657194631f3679f3d584dacb3",
+  "dag_file": "2_dag.json",
+  "dag_sha256": "321e34c601ac3e36427c10f9f1afffe50b6d727f51ea5587b785748ca61b61d0",
+  "all_passed": true,
+  "claims_passed": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7a",
+    "C7b",
+    "C7c",
+    "C7",
+    "C8a",
+    "C8",
+    "C9a",
+    "C9",
+    "C10",
+    "C11",
+    "C12a",
+    "C12b",
+    "C12",
+    "C13a",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18"
+  ],
+  "goals_passed": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6"
+  ],
+  "claim_checks": {
+    "C1": {
+      "claim_uuid": "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
+      "claim_content_sha256": "41a8614cc93c33dabeed245b2ce4bc10adeae9def8b3a4efbc363dc1c2d5b9d6",
+      "check": "source_custody_and_quotes",
+      "passed": true,
+      "checks_count": 6
+    },
+    "C2": {
+      "claim_uuid": "912abe05-09f6-5f2e-9739-62c6be1e46ec",
+      "claim_content_sha256": "0ad6f8faf85bb08e2d523a9f01615f20b29a3ec44838384d89010222a15294c2",
+      "check": "jt_prologue_clock_and_weyl",
+      "passed": true,
+      "checks_count": 3
+    },
+    "C3": {
+      "claim_uuid": "f23da507-60c7-515c-8e7a-bba302b5ad13",
+      "claim_content_sha256": "ac5ae4e2007763934b52a326daac2784f1a8f6870ccfab18cc64967d07f9b8d8",
+      "check": "plebanski_and_raychaudhuri_clock",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C4": {
+      "claim_uuid": "09058f05-580c-5707-900c-8ef230f74941",
+      "claim_content_sha256": "ba9fd029f3b6c3f776282dcd10b92d4b161fdbb23b94aea4a20452ddc1dfdd01",
+      "check": "unimodular_conformal_metric",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C5": {
+      "claim_uuid": "609702b5-3b6f-5539-add2-8c70df2b88ad",
+      "claim_content_sha256": "02a7b80c12aad9c609152a5c6b93df087c2cea2645039d8afaade92f61c235fd",
+      "check": "algebra_extension_and_unitarity",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C6": {
+      "claim_uuid": "739f669a-1b17-5ba5-a9ef-9c65841301d5",
+      "claim_content_sha256": "5fa51e9bff6dfe4c011ca78023a6cbc940f51f65ade7f73e7cce92bea245d417",
+      "check": "li2_pair_amplitude_and_gn_limit",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C7a": {
+      "claim_uuid": "82d30240-1d63-5b8d-b92c-225a381e0a0b",
+      "claim_content_sha256": "ea72a67eb3f14a7f0133cbc5c3b13a7fd08f205092c2524269c8728be7485401",
+      "check": "uv_angular_multiplicity_and_spectral_mass",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C7b": {
+      "claim_uuid": "a1c05efd-17a7-5952-b410-f8fdd1874676",
+      "claim_content_sha256": "10af66f5f16a98b5836b68390ce40eb0d9f15fa6d831262daf6b866820dbf449",
+      "check": "uv_cutoff_heuristic_and_nonuniform_limit",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C7c": {
+      "claim_uuid": "91d64b8c-054d-5ec2-9b2d-9aa85d10f481",
+      "claim_content_sha256": "1a40620e894b8a6206ed324ca8278d54e4a6a2861f678ec8a30e20221c3afd5b",
+      "check": "spectral_markov_and_projector_lemmas",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C7": {
+      "claim_uuid": "f00bd3ac-3e46-570d-ac59-305144b67000",
+      "claim_content_sha256": "d05c18b16f648ccc00a0414ab75170076399814200db4cc588f40b8c63903983",
+      "check": "uv_zero_point_and_angular_blindness",
+      "passed": true,
+      "checks_count": 7
+    },
+    "C8a": {
+      "claim_uuid": "70ea39db-0bde-5127-a8ce-1aa87422de94",
+      "claim_content_sha256": "002a71370c89285e261cce9423cea7f5fea1d9f131bb25690dea51c096963887",
+      "check": "bounded_area_trace_iff_finite_dim",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C8": {
+      "claim_uuid": "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
+      "claim_content_sha256": "8df84cc90b9cf0be592d5ee160ec35e28504e94fddf6e16e7d48dfd582ec351b",
+      "check": "boosted_correlator_and_cycle_bound",
+      "passed": true,
+      "checks_count": 3
+    },
+    "C9a": {
+      "claim_uuid": "9d140c1f-d5ca-5bab-a8a9-64b1a7da970b",
+      "claim_content_sha256": "cf4dbe799905b68ca601e7660663237daf8e2f47cf371d1646e259fe295bbf63",
+      "check": "disjoint_factorization_and_2p_identity",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C9": {
+      "claim_uuid": "865951b9-c471-5e1c-9649-349d6e6e56b0",
+      "claim_content_sha256": "aca41e843917b5017985e15c04788b74f1502dc3272045c581bfe78404f46f4c",
+      "check": "ads_disjoint_cut_convergence",
+      "passed": true,
+      "checks_count": 1
+    },
+    "C10": {
+      "claim_uuid": "6df2c2cc-4d12-5ff6-b395-a7c400c37860",
+      "claim_content_sha256": "fe8c5fcda0fdcbee09ea6909d5d7a97d03e1dda31f218b57facc5f89b1f0dfa2",
+      "check": "minimal_projection_sector",
+      "passed": true,
+      "checks_count": 1
+    },
+    "C11": {
+      "claim_uuid": "081b17a4-db69-5b43-b03c-4fe7f5ce3d81",
+      "claim_content_sha256": "b1f6e6583318dd2ecf3f4830b8f7258071d8b67670601c72224fcf6719a562fb",
+      "check": "schwarzschild_sen_log_coefficient",
+      "passed": true,
+      "checks_count": 5
+    },
+    "C12a": {
+      "claim_uuid": "6366e89c-238b-5184-8bca-c7b3ef7e562a",
+      "claim_content_sha256": "ea0f791d3f21b4e8345403fa46c9622bba6133562f403e68506b7668a3bd9588",
+      "check": "horizon_residue_integral_and_wick",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C12b": {
+      "claim_uuid": "6cf1488a-2267-5faf-b87b-efa313ec846a",
+      "claim_content_sha256": "15d95029e88ecb6c13fafdfd62f774a54ee481f2803656cb1c5444e53becfb16",
+      "check": "gram_schur_finite_completeness_lemma",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C12": {
+      "claim_uuid": "a82467b1-6250-59e5-931e-781477dc454e",
+      "claim_content_sha256": "b6d886dc309ed8068805aeed663c39344dac7dbd125c03c1f9c4cd7111e31d52",
+      "check": "two_boundary_factorization_and_correlator",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C13a": {
+      "claim_uuid": "b1af1784-d09f-5988-bcb4-fd441edd2a1d",
+      "claim_content_sha256": "6f55342efcdf77a5353d20c6ec5f68d4182785dcce8f9d978af755ebc4fd2624",
+      "check": "second_variation_and_kernel_vs_commutator",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C13": {
+      "claim_uuid": "a3f86582-7f44-55a6-9beb-3fe11b0dcde7",
+      "claim_content_sha256": "4ef0f1bc45999f2b7bfebd80da20e61f1ea139da5e904f2fa6545fbce27199c2",
+      "check": "semiclassical_and_backreaction",
+      "passed": true,
+      "checks_count": 3
+    },
+    "C14": {
+      "claim_uuid": "54cd09e9-6b62-540c-b709-15ef2aec21ea",
+      "claim_content_sha256": "5812ae61cd3a9376baeea49da8a7936c3bffa26df7fd8a6e145b0d5cb6cd31e3",
+      "check": "lorentzian_axioms_and_d40_weight",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C15": {
+      "claim_uuid": "8f5a6799-c10c-5fc6-83ac-eda1f961b588",
+      "claim_content_sha256": "864d6496cb31848d5686701cd5af3c30118523f01bc727a7ff43a123cc1862e5",
+      "check": "author_review_numbers_and_quotes",
+      "passed": true,
+      "checks_count": 16
+    },
+    "C16": {
+      "claim_uuid": "be435ece-ec9e-5705-a3b1-69ff1728b669",
+      "claim_content_sha256": "c4fc9e63e2d1bcdc8cab5dfce5d67e872413da93b42dd1fe4300e8e2ab5a6c93",
+      "check": "reference_ledger_bidirectional",
+      "passed": true,
+      "checks_count": 3
+    },
+    "C17": {
+      "claim_uuid": "0539cebe-f155-5d70-a255-c387cd8ffddf",
+      "claim_content_sha256": "45d77528bec17ba0a76afcdb233cb394427af8c41f418e5ff98c408a54fe5bf3",
+      "check": "pydantic_typing_and_staleness",
+      "passed": true,
+      "checks_count": 2
+    },
+    "C18": {
+      "claim_uuid": "c3a7bdd9-ade8-5865-a902-02720f45da19",
+      "claim_content_sha256": "03cd5668e5a4c479f32d0f1009363788601968946aa34b860c7b99edb60a4c0e",
+      "check": "lean_kernel_and_rust_dag",
+      "passed": true,
+      "checks_count": 2
+    }
+  }
+}

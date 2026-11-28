@@ -12,7 +12,7 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass
 from fractions import Fraction
-from math import isqrt
+from math import gcd, isqrt, lcm
 
 from gr_l1.domain.presheaf.basic_matrix import (
     BasicMatrix,
@@ -25,6 +25,9 @@ from gr_l1.domain.presheaf.basic_matrix import (
     trace_gaussian,
 )
 from gr_l1.domain.result import DomainError, Err, Ok, Result
+
+_MAX_CHARPOLY_DIM = 12
+_MAX_RRT_COEFF_HEIGHT = 1_000_000
 
 
 def _coerce_entry_sequence(
@@ -56,9 +59,15 @@ class DensityMatrixValidationReport:
     def __post_init__(self) -> None:
         if type(self.trace) is not Fraction or type(self.purity) is not Fraction:
             raise TypeError("DensityMatrixValidationReport requires exact Fraction scalars")
-        for piv in self.ldlt_pivots:
+        if not isinstance(self.ldlt_pivots, Sequence) or isinstance(
+            self.ldlt_pivots, (str, bytes)
+        ):
+            raise TypeError("ldlt_pivots must be a sequence of exact Fraction entries")
+        frozen_pivots = tuple(self.ldlt_pivots)
+        for piv in frozen_pivots:
             if type(piv) is not Fraction:
                 raise TypeError("ldlt_pivots must contain exact Fraction entries")
+        object.__setattr__(self, "ldlt_pivots", frozen_pivots)
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(
@@ -522,6 +531,124 @@ def try_partial_trace(
     return rho.partial_trace_b(keep_dim, rho.dim // keep_dim)
 
 
+def _validate_unique_int_events(
+    events: Sequence[int], label: str
+) -> DomainError | None:
+    if not events:
+        return DomainError("INVALID_DIMENSION", f"{label} must be non-empty")
+    for ev in events:
+        if isinstance(ev, bool) or not isinstance(ev, int):
+            return DomainError("INVALID_LABEL", f"{label} label must be int, got {ev!r}")
+    if len(set(events)) != len(events):
+        return DomainError("DUPLICATE_EVENT", f"{label} must contain unique labels")
+    return None
+
+
+def _validate_qubit_event_subset(
+    dim: int,
+    source_events: Sequence[int],
+    keep_events: Sequence[int],
+) -> Result[tuple[dict[int, int], tuple[int, ...]], DomainError]:
+    for events, label in ((source_events, "source_events"), (keep_events, "keep_events")):
+        err = _validate_unique_int_events(events, label)
+        if err is not None:
+            return Err(err, refusal=True)
+    expected_dim = 1 << len(source_events)
+    if dim != expected_dim:
+        return Err(
+            DomainError(
+                "INCOMPATIBLE_DIMENSION",
+                f"DensityMatrix dim={dim} != 2^{len(source_events)}={expected_dim}",
+            ),
+            refusal=True,
+        )
+    src_pos = {ev: idx for idx, ev in enumerate(source_events)}
+    for ev in keep_events:
+        if ev not in src_pos:
+            return Err(
+                DomainError(
+                    "INVALID_SUBSYSTEM_SUBSET",
+                    f"Keep event {ev} is not in source_events",
+                ),
+                refusal=True,
+            )
+    keep_set = set(keep_events)
+    traced = tuple(ev for ev in source_events if ev not in keep_set)
+    return Ok((src_pos, traced))
+
+
+def _pack_bitmask(index: int, shifts: tuple[int, ...]) -> int:
+    n_bits = len(shifts)
+    mask = 0
+    for pos, shift in enumerate(shifts):
+        if (index >> (n_bits - 1 - pos)) & 1:
+            mask |= 1 << shift
+    return mask
+
+
+def try_partial_trace_qubits(
+    rho: DensityMatrix,
+    source_events: Sequence[int],
+    keep_events: Sequence[int],
+) -> Result[DensityMatrix, DomainError]:
+    """Trace out source_events not in keep_events, preserving keep_events tensor order."""
+    val_res = _validate_qubit_event_subset(rho.dim, source_events, keep_events)
+    if isinstance(val_res, Err):
+        return val_res
+    src_pos, traced = val_res.value
+    n_src = len(source_events)
+    keep_dim = 1 << len(keep_events)
+
+    keep_shifts = tuple(n_src - 1 - src_pos[ev] for ev in keep_events)
+    traced_shifts = tuple(n_src - 1 - src_pos[ev] for ev in traced)
+    row_masks = tuple(_pack_bitmask(r, keep_shifts) for r in range(keep_dim))
+    trace_masks = tuple(_pack_bitmask(t, traced_shifts) for t in range(1 << len(traced)))
+
+    entries: list[GaussianRational] = []
+    for base_r in row_masks:
+        for base_c in row_masks:
+            acc = GaussianRational.zero()
+            for t_bits in trace_masks:
+                acc = acc + rho.entry(base_r | t_bits, base_c | t_bits)
+            entries.append(acc)
+    return DensityMatrix.try_from_raw(keep_dim, entries)
+
+
+def try_entrywise_l1_distance(
+    a: DensityMatrix, b: DensityMatrix
+) -> Result[Fraction, DomainError]:
+    """Return checked exact rational componentwise L1 distance."""
+    if a.dim != b.dim:
+        return Err(
+            DomainError("SHAPE_MISMATCH", f"Dimension mismatch: {a.dim} vs {b.dim}"),
+            refusal=True,
+        )
+    return Ok(
+        sum(
+            ((x - y).l1_component_norm() for x, y in zip(a.data, b.data, strict=True)),
+            Fraction(0, 1),
+        )
+    )
+
+
+def try_hilbert_schmidt_distance_sq(
+    a: DensityMatrix, b: DensityMatrix
+) -> Result[Fraction, DomainError]:
+    """Return checked exact rational (1/2) Tr((a - b)^2)."""
+    if a.dim != b.dim:
+        return Err(
+            DomainError("SHAPE_MISMATCH", f"Dimension mismatch: {a.dim} vs {b.dim}"),
+            refusal=True,
+        )
+    diff_res = a.matrix.sub(b.matrix)
+    if isinstance(diff_res, Err):
+        return Err(diff_res.error.to_domain_error(), refusal=True)
+    sq_res = hs_inner(diff_res.value, diff_res.value)
+    if isinstance(sq_res, Err):
+        return Err(sq_res.error.to_domain_error(), refusal=True)
+    return Ok(Fraction(1, 2) * sq_res.value.re)
+
+
 def entrywise_l1_distance(a: DensityMatrix, b: DensityMatrix) -> Fraction:
     """Return exact rational componentwise L1 sum_{i,j} (|Re(a-b)| + |Im(a-b)|)."""
     if a.dim != b.dim:
@@ -564,10 +691,184 @@ def _is_diagonal_matrix(mat: BasicMatrix[GaussianRational]) -> bool:
     return True
 
 
+def _irrational_spectrum_refusal() -> Result[Fraction, DomainError]:
+    return Err(
+        DomainError(
+            "IRRATIONAL_SPECTRUM",
+            "Exact Schatten-1 distance is irrational over Q; "
+            "use hilbert_schmidt_distance_sq or entrywise_l1_distance",
+        ),
+        refusal=True,
+    )
+
+
+def _unsupported_spectrum_refusal() -> Result[Fraction, DomainError]:
+    return Err(
+        DomainError(
+            "UNSUPPORTED_SPECTRUM",
+            "Exact rational Schatten-1 decidability outside supported spectral degree/height; "
+            "use hilbert_schmidt_distance_sq or entrywise_l1_distance",
+        ),
+        refusal=True,
+    )
+
+
+def _try_scalar_or_rank2_schatten1(
+    diff: BasicMatrix[GaussianRational], hs_sq: Fraction
+) -> Result[Fraction, DomainError] | None:
+    dim = diff.rows()
+    d2_res = diff.mul(diff, GaussianRational.zero())
+    if isinstance(d2_res, Err):
+        return Err(d2_res.error.to_domain_error(), refusal=True)
+    d2 = d2_res.value
+
+    c_val = (Fraction(2, 1) * hs_sq) / Fraction(dim, 1)
+    c_eye_res = BasicMatrix.identity(
+        dim, GaussianRational.zero(), GaussianRational(c_val, Fraction(0, 1))
+    )
+    if isinstance(c_eye_res, Ok) and d2 == c_eye_res.value:
+        root_c = _exact_rational_sqrt(c_val)
+        if root_c is not None:
+            return Ok(Fraction(dim, 2) * root_c)
+        return _irrational_spectrum_refusal()
+
+    d3_res = d2.mul(diff, GaussianRational.zero())
+    if isinstance(d3_res, Err):
+        return Err(d3_res.error.to_domain_error(), refusal=True)
+    scale = GaussianRational(hs_sq, Fraction(0, 1))
+    scaled_res = diff.map(lambda entry: scale * entry)
+    if isinstance(scaled_res, Ok) and d3_res.value == scaled_res.value:
+        root_s = _exact_rational_sqrt(hs_sq)
+        if root_s is not None:
+            return Ok(root_s)
+        return _irrational_spectrum_refusal()
+    return None
+
+
+def _hermitian_charpoly_monic(
+    diff: BasicMatrix[GaussianRational],
+) -> list[Fraction] | None:
+    """Compute exact monic characteristic polynomial of Hermitian diff via Faddeev-LeVerrier."""
+    dim = diff.rows()
+    eye_res = BasicMatrix.identity(dim, GaussianRational.zero(), GaussianRational.one())
+    if isinstance(eye_res, Err):
+        return None
+    m_mat = eye_res.value
+    coeffs: list[Fraction] = [Fraction(1, 1)]
+    for step in range(1, dim + 1):
+        am_res = diff.mul(m_mat, GaussianRational.zero())
+        if isinstance(am_res, Err):
+            return None
+        tr_res = trace_gaussian(am_res.value)
+        if isinstance(tr_res, Err):
+            return None
+        c_k = -tr_res.value.re / Fraction(step, 1)
+        coeffs.append(c_k)
+        if step < dim:
+            shift_res = BasicMatrix.identity(
+                dim,
+                GaussianRational.zero(),
+                GaussianRational(c_k, Fraction(0, 1)),
+            )
+            if isinstance(shift_res, Err):
+                return None
+            next_m = am_res.value.add(shift_res.value)
+            if isinstance(next_m, Err):
+                return None
+            m_mat = next_m.value
+    return coeffs
+
+
+def _positive_divisors(num: int) -> list[int]:
+    limit = isqrt(num)
+    divs: list[int] = []
+    for cand in range(1, limit + 1):
+        if num % cand == 0:
+            divs.append(cand)
+            if cand * cand != num:
+                divs.append(num // cand)
+    divs.sort()
+    return divs
+
+
+def _eval_and_deflate_poly(
+    poly: list[Fraction], root: Fraction
+) -> list[Fraction] | None:
+    quotient: list[Fraction] = [poly[0]]
+    for coeff in poly[1:-1]:
+        quotient.append(coeff + root * quotient[-1])
+    remainder = poly[-1] + root * quotient[-1]
+    if remainder != 0:
+        return None
+    return quotient
+
+
+def _rational_root_candidates(int_poly: list[int]) -> list[Fraction]:
+    lead_divs = _positive_divisors(abs(int_poly[0]))
+    tail_divs = _positive_divisors(abs(int_poly[-1]))
+    seen: set[Fraction] = set()
+    for p_val in tail_divs:
+        for q_val in lead_divs:
+            if gcd(p_val, q_val) == 1:
+                pos = Fraction(p_val, q_val)
+                seen.add(pos)
+                seen.add(-pos)
+    return sorted(seen)
+
+
+def _deflate_rational_roots(
+    coeffs: list[Fraction],
+) -> tuple[Fraction, list[Fraction]] | None:
+    poly = list(coeffs)
+    while len(poly) > 1 and poly[-1] == 0:
+        poly.pop()
+    if len(poly) == 1:
+        return (Fraction(0, 1), poly)
+    common_den = lcm(*(c.denominator for c in poly))
+    int_poly = [int(c * common_den) for c in poly]
+    common_div = gcd(*int_poly)
+    int_poly = [val // common_div for val in int_poly]
+    if abs(int_poly[0]) > _MAX_RRT_COEFF_HEIGHT or abs(int_poly[-1]) > _MAX_RRT_COEFF_HEIGHT:
+        return None
+    abs_sum = Fraction(0, 1)
+    for cand in _rational_root_candidates(int_poly):
+        while len(poly) > 1:
+            deflated = _eval_and_deflate_poly(poly, cand)
+            if deflated is None:
+                break
+            abs_sum += abs(cand)
+            poly = deflated
+    return (abs_sum, poly)
+
+
+def _try_charpoly_schatten1(
+    diff: BasicMatrix[GaussianRational],
+) -> Result[Fraction, DomainError]:
+    if diff.rows() > _MAX_CHARPOLY_DIM:
+        return _unsupported_spectrum_refusal()
+    coeffs = _hermitian_charpoly_monic(diff)
+    if coeffs is None:
+        return _unsupported_spectrum_refusal()
+    deflated = _deflate_rational_roots(coeffs)
+    if deflated is None:
+        return _unsupported_spectrum_refusal()
+    abs_sum, rem_poly = deflated
+    rem_deg = len(rem_poly) - 1
+    if rem_deg == 0:
+        return Ok(Fraction(1, 2) * abs_sum)
+    if rem_deg == 2:
+        b1, b0 = rem_poly[1], rem_poly[2]
+        if b0 > 0:
+            return Ok(Fraction(1, 2) * (abs_sum + abs(b1)))
+        if b0 < 0:
+            return _irrational_spectrum_refusal()
+    return _unsupported_spectrum_refusal()
+
+
 def try_schatten1_distance(
     a: DensityMatrix, b: DensityMatrix
 ) -> Result[Fraction, DomainError]:
-    """Compute exact rational trace distance (1/2)||a - b||_1 when rational, else Err."""
+    """Compute exact rational trace distance (1/2)||a - b||_1 when decidable over Q."""
     if a.dim != b.dim:
         return Err(
             DomainError("SHAPE_MISMATCH", f"Dimension mismatch: {a.dim} vs {b.dim}"),
@@ -586,28 +887,10 @@ def try_schatten1_distance(
     hs_sq = hilbert_schmidt_distance_sq(a, b)
     if hs_sq == 0:
         return Ok(Fraction(0, 1))
-    d2 = diff.mul(diff, GaussianRational.zero())
-    if isinstance(d2, Err):
-        return Err(d2.error.to_domain_error(), refusal=True)
-    d3 = d2.value.mul(diff, GaussianRational.zero())
-    if isinstance(d3, Err):
-        return Err(d3.error.to_domain_error(), refusal=True)
-    scale = GaussianRational(hs_sq, Fraction(0, 1))
-    scaled_diff = diff.map(lambda entry: scale * entry)
-    if isinstance(scaled_diff, Err):
-        return Err(scaled_diff.error.to_domain_error(), refusal=True)
-    if d3.value == scaled_diff.value:
-        root = _exact_rational_sqrt(hs_sq)
-        if root is not None:
-            return Ok(root)
-    return Err(
-        DomainError(
-            "IRRATIONAL_SPECTRUM",
-            "Exact Schatten-1 distance is not representable as Fraction; "
-            "use hilbert_schmidt_distance_sq or entrywise_l1_distance",
-        ),
-        refusal=True,
-    )
+    fast_res = _try_scalar_or_rank2_schatten1(diff, hs_sq)
+    if fast_res is not None:
+        return fast_res
+    return _try_charpoly_schatten1(diff)
 
 
 def schatten1_distance(a: DensityMatrix, b: DensityMatrix) -> Fraction:
@@ -625,6 +908,9 @@ __all__ = [
     "entrywise_l1_distance",
     "hilbert_schmidt_distance_sq",
     "schatten1_distance",
+    "try_entrywise_l1_distance",
+    "try_hilbert_schmidt_distance_sq",
     "try_partial_trace",
+    "try_partial_trace_qubits",
     "try_schatten1_distance",
 ]

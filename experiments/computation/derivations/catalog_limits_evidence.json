@@ -1,0 +1,2902 @@
+{
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "review_note": "derivations/catalog_limits.md",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "direct_imports": [
+    "Computation.FaultToleranceRecurrences",
+    "Computation.AuthorizationMachines"
+  ],
+  "transitive_source_import": "Lean Init via the pinned core prelude",
+  "axioms_by_declaration": {
+    "ComputationReview.amplification_fraction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.sharp_overhead_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.tail_shift": [],
+    "ComputationReview.first_high_decays": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.constant_high_diverges": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.no_threshold_classifier_from_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.retained_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.retained_above_half": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ComputationReview.accepted_rules_canonical": [
+      "propext"
+    ],
+    "ComputationReview.accepted_machine_iff": [
+      "propext"
+    ]
+  },
+  "rust_tests": [
+    "amplification_uses_both_denominators",
+    "exactly_the_canonical_token_streams_parse",
+    "positive_noise_can_retain_contrast",
+    "same_sharp_bound_opposite_orbits"
+  ],
+  "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+  "local_sha256": {
+    "code/CatalogLimits.lean": "6c48f27b3bfc21e08c716cff709edf361ab75395d66cc151c85d6f97743206ca",
+    "code/catalog_limits.rs": "eb5c10ac069c7dea11d2b8efe28bb7da3c80d372495d5a51263552c8439e79aa",
+    "code/check_catalog_limits.py": "1a06072fe6917307046a1c135c64158924325cfa4de2d67d8f41a56780f16171",
+    "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+    "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d"
+  },
+  "sources": {
+    "dag/derivations/29_computation/der_189_authorization_boundary.md": {
+      "source_id": "SRC-30dc3b45c48582b3",
+      "sha256": "a3a6c515adc252ef1a8cfbb9c6bc340c40bdf816a8f23787e05873d91033e615",
+      "read_spans": [
+        [
+          1,
+          93
+        ]
+      ]
+    },
+    "dag/derivations/29_computation/der_190_authorization_machines.md": {
+      "source_id": "SRC-6a66ae17941d618c",
+      "sha256": "e5d76a45a281b61bbf4b9b89640aec335ed6e1210a26dce0c49dee0aa5436ac3",
+      "read_spans": [
+        [
+          1,
+          87
+        ]
+      ]
+    },
+    "dag/derivations/29_computation/der_194_fault_tolerance_recurrences.md": {
+      "source_id": "SRC-97eeaac60b244b3d",
+      "sha256": "5e8dfb573aeea0fcd2fdbb138fa0d8f2ce703338c953e5a304861fffadc3eb34",
+      "read_spans": [
+        [
+          1,
+          102
+        ]
+      ]
+    },
+    "dag/derivations/29_computation/quantum_computation_self_obstruction.md": {
+      "source_id": "SRC-2fe7bd929b64cd0e",
+      "sha256": "f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1",
+      "read_spans": [
+        [
+          1,
+          188
+        ]
+      ]
+    },
+    "experiments/computation/witnessed_difference_erasure/packets/owe_4264_auth_packet.json": {
+      "source_id": "SRC-9e3b319b754a01d1",
+      "sha256": "e459f984763202d0b6dc4ba75267164601ef07688a1c11d1b3e818fc69006275",
+      "read_spans": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "lean4/Computation/AuthorizationMachines.lean": {
+      "source_id": "SRC-1048b9f3cdc71aad",
+      "sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
+      "read_spans": [
+        [
+          1,
+          110
+        ],
+        [
+          279,
+          403
+        ]
+      ]
+    },
+    "lean4/Computation/FaultToleranceRecurrences.lean": {
+      "source_id": "SRC-943b5630a3d72e58",
+      "sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2",
+      "read_spans": [
+        [
+          1,
+          189
+        ],
+        [
+          309,
+          315
+        ],
+        [
+          370,
+          379
+        ],
+        [
+          389,
+          397
+        ],
+        [
+          412,
+          436
+        ],
+        [
+          462,
+          480
+        ],
+        [
+          500,
+          521
+        ],
+        [
+          671,
+          680
+        ],
+        [
+          918,
+          941
+        ]
+      ]
+    },
+    "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md": {
+      "source_id": "SRC-2f5f7cf7e6f67eaf",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "read_spans": [
+        [
+          2203,
+          2277
+        ],
+        [
+          2547,
+          2984
+        ],
+        [
+          3358,
+          3535
+        ],
+        [
+          3732,
+          3760
+        ]
+      ]
+    }
+  },
+  "cards": [
+    {
+      "tfq": 1314,
+      "source_id": "SRC-40bda61055e7d89b",
+      "sha256": "d89fee250ff0f28d8eb40e3cf2e900f4d6fcecfbf9d43e0fde875619ab7a7efc",
+      "source_path": "dag/derivations/29_computation/tfq_1314_qcv_question_self_limiting_repair.md",
+      "source_lineage": "`QCV-Q0` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `OPEN`)",
+      "parent_as_published": "[TFQ-0269](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/13_finite_qm_information/tfq_0269_threshold_theorems_read_as_repair_capacity_certificates.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 30,
+        "## 3. Multi-Tier Code & Proof Witnesses": 38,
+        "### Lean 4 Theorems": 40,
+        "### Rust Certifiers": 43,
+        "### Python Checks": 46,
+        "### Cited by the source, not in this checkout": 49,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 54,
+        "## 5. Audit Trail & Primary Source Lineage": 60
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            46,
+            48
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-025",
+        "CMP-026"
+      ],
+      "scope": "The question needs a code, noise, supply and control costs. No measurement appears on this card."
+    },
+    {
+      "tfq": 1315,
+      "source_id": "SRC-acde97084607b172",
+      "sha256": "99ff0b69ceff20054e158fae421bab39e88fa6a604479bee010270149500c3d7",
+      "source_path": "dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md",
+      "source_lineage": "`QCV-Q1` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `DEFINITION`)",
+      "parent_as_published": "[TFQ-1314](tfq_1314_qcv_question_self_limiting_repair.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 32,
+        "### See Also": 37,
+        "## 3. Multi-Tier Code & Proof Witnesses": 43,
+        "### Lean 4 Theorems": 45,
+        "### Rust Certifiers": 50,
+        "### Python Checks": 54,
+        "### Cited by the source, not in this checkout": 58,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 63,
+        "## 5. Audit Trail & Primary Source Lineage": 72
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            45,
+            49
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            50,
+            53
+          ],
+          "count": 2,
+          "rust_paths": 2
+        },
+        "python": {
+          "lines": [
+            54,
+            57
+          ],
+          "count": 2,
+          "rust_paths": 2
+        }
+      },
+      "nodes": [
+        "CMP-025"
+      ],
+      "scope": "Queue drift and the count of unordered pairs are supplied models. The calculation has no measured residual per gate."
+    },
+    {
+      "tfq": 1316,
+      "source_id": "SRC-ba949c52b91d8a2c",
+      "sha256": "4b732e4039c62d73c88e63284f05fbf352317a757911737b0209d4984971ceea",
+      "source_path": "dag/derivations/29_computation/tfq_1316_qcv_net_rate_backlog_dichotomy.md",
+      "source_lineage": "`QCV-Q1B` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1315](tfq_1315_qcv_self_obstruction_model.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 41,
+        "### Python Checks": 46,
+        "### Cited by the source, not in this checkout": 51,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 56,
+        "## 5. Audit Trail & Primary Source Lineage": 62
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            40
+          ],
+          "count": 6,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            41,
+            45
+          ],
+          "count": 3,
+          "rust_paths": 3
+        },
+        "python": {
+          "lines": [
+            46,
+            50
+          ],
+          "count": 3,
+          "rust_paths": 3
+        }
+      },
+      "nodes": [
+        "CMP-025",
+        "CMP-026"
+      ],
+      "scope": "Bounded backlog is a drift condition. Unboundedness at unit gain needs positive generation. The rate threshold in division form also needs positive efficiency."
+    },
+    {
+      "tfq": 1317,
+      "source_id": "SRC-21d70aceea0842ff",
+      "sha256": "50e56a29d575c557e5ca678cf853a75651c3e96f87cc3c094796d66fe135b6bf",
+      "source_path": "dag/derivations/29_computation/tfq_1317_qcv_repair_needed_but_costly.md",
+      "source_lineage": "`QCV-Q1C` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1315](tfq_1315_qcv_self_obstruction_model.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 36,
+        "### Python Checks": 40,
+        "### Cited by the source, not in this checkout": 44,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 49,
+        "## 5. Audit Trail & Primary Source Lineage": 55
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            35
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            36,
+            39
+          ],
+          "count": 2,
+          "rust_paths": 2
+        },
+        "python": {
+          "lines": [
+            40,
+            43
+          ],
+          "count": 2,
+          "rust_paths": 2
+        }
+      },
+      "nodes": [
+        "CMP-025"
+      ],
+      "scope": "A positive linear union-bound recurrence with multiplier at least one cannot shrink to zero. Location count affects the sufficient threshold."
+    },
+    {
+      "tfq": 1318,
+      "source_id": "SRC-49dd5cf65db604ff",
+      "sha256": "2130eabcf3b3dce58db7b74a4844db00204c98db3272a74e8efabac25a0e421a",
+      "source_path": "dag/derivations/29_computation/tfq_1318_qcv_import_threshold_theorem.md",
+      "source_lineage": "`QCV-IMP-THRESHOLD` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `IMPORTED_ASSUMPTION`)",
+      "parent_as_published": "[TFQ-0269](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/13_finite_qm_information/tfq_0269_threshold_theorems_read_as_repair_capacity_certificates.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 35,
+        "### Lean 4 Theorems": 37,
+        "### Rust Certifiers": 48,
+        "### Python Checks": 51,
+        "### Cited by the source, not in this checkout": 54,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 59,
+        "## 5. Audit Trail & Primary Source Lineage": 65
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            37,
+            47
+          ],
+          "count": 9,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            48,
+            50
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            51,
+            53
+          ],
+          "count": 1,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-025"
+      ],
+      "scope": "Threshold theorems retain the named authors and their hypotheses. The attached integer orbit supplies no threshold for a code."
+    },
+    {
+      "tfq": 1319,
+      "source_id": "SRC-4f6244700faaca1f",
+      "sha256": "26ef68ef63f3e65649d184a4f08785d05fd303e78a1f93643bf64b4d28b44fd4",
+      "source_path": "dag/derivations/29_computation/tfq_1319_qcv_concatenation_threshold_dichotomy.md",
+      "source_lineage": "`QCV-Q2` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1315](tfq_1315_qcv_self_obstruction_model.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 44,
+        "### Python Checks": 52,
+        "### Cited by the source, not in this checkout": 60,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 65,
+        "## 5. Audit Trail & Primary Source Lineage": 71
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            43
+          ],
+          "count": 9,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            44,
+            51
+          ],
+          "count": 6,
+          "rust_paths": 6
+        },
+        "python": {
+          "lines": [
+            52,
+            59
+          ],
+          "count": 6,
+          "rust_paths": 6
+        }
+      },
+      "nodes": [
+        "CMP-025"
+      ],
+      "scope": "The scalar trichotomy applies to a single constant coefficient. Its converse breaks after replacing a sequence by its supremum."
+    },
+    {
+      "tfq": 1320,
+      "source_id": "SRC-2facd6a85aa68860",
+      "sha256": "8a3efed2b066a1257663da69276e66a609dbc0699558872e34f5ec5fd6e33841",
+      "source_path": "dag/derivations/29_computation/tfq_1320_qcv_overhead_growth_criterion.md",
+      "source_lineage": "`QCV-Q3` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1319](tfq_1319_qcv_concatenation_threshold_dichotomy.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 48,
+        "### Python Checks": 58,
+        "### Cited by the source, not in this checkout": 68,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 73,
+        "## 5. Audit Trail & Primary Source Lineage": 79
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            47
+          ],
+          "count": 13,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            48,
+            57
+          ],
+          "count": 8,
+          "rust_paths": 8
+        },
+        "python": {
+          "lines": [
+            58,
+            67
+          ],
+          "count": 8,
+          "rust_paths": 8
+        }
+      },
+      "nodes": [
+        "CMP-025"
+      ],
+      "scope": "The weighted amplification criterion asks whether some positive initial error works. Determining the outcome at a particular initial error is a different question."
+    },
+    {
+      "tfq": 1321,
+      "source_id": "SRC-b6e28f6473624001",
+      "sha256": "9749cd550ff64c8401f936dcc4bf2622491c2f360a8139d4545135ba572b66bc",
+      "source_path": "dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md",
+      "source_lineage": "`QCV-IMP-ABIN` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `IMPORTED_ASSUMPTION`)",
+      "parent_as_published": "[TFQ-0269](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/13_finite_qm_information/tfq_0269_threshold_theorems_read_as_repair_capacity_certificates.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 54,
+        "### Python Checks": 57,
+        "### Cited by the source, not in this checkout": 60,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 65,
+        "## 5. Audit Trail & Primary Source Lineage": 71
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            53
+          ],
+          "count": 19,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            54,
+            56
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            57,
+            59
+          ],
+          "count": 1,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-025",
+        "CMP-026"
+      ],
+      "scope": "The Aharonov–Ben-Or–Impagliazzo–Nisan result is a citation about its noise model. The four integer pairs certify no trace-distance law."
+    },
+    {
+      "tfq": 1322,
+      "source_id": "SRC-25a15da9ea911f96",
+      "sha256": "22155fb003b2140b2a385f2c4ade36e70d7c2dd3c12ca1cd6370c30be92f6d41",
+      "source_path": "dag/derivations/29_computation/tfq_1322_qcv_noisy_history_trace_distance_decay.md",
+      "source_lineage": "`QCV-Q4` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1315](tfq_1315_qcv_self_obstruction_model.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 30,
+        "### See Also": 33,
+        "## 3. Multi-Tier Code & Proof Witnesses": 38,
+        "### Lean 4 Theorems": 40,
+        "### Rust Certifiers": 52,
+        "### Python Checks": 58,
+        "### Cited by the source, not in this checkout": 64,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 69,
+        "## 5. Audit Trail & Primary Source Lineage": 76
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            40,
+            51
+          ],
+          "count": 10,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            52,
+            57
+          ],
+          "count": 4,
+          "rust_paths": 4
+        },
+        "python": {
+          "lines": [
+            58,
+            63
+          ],
+          "count": 4,
+          "rust_paths": 4
+        }
+      },
+      "nodes": [
+        "CMP-022",
+        "CMP-025"
+      ],
+      "scope": "The global channel has an exact retained-distance product for equal-trace inputs. A positive lower bound on per-step noise suffices for uniform exponential forgetting."
+    },
+    {
+      "tfq": 1323,
+      "source_id": "SRC-89ee9d7d59366113",
+      "sha256": "f401babb90c8dadcbfad266974a5aa979825963d57984184efc3a5001194f754",
+      "source_path": "dag/derivations/29_computation/tfq_1323_qcv_qubit_bloch_decay_exact.md",
+      "source_lineage": "`QCV-Q4B` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1322](tfq_1322_qcv_noisy_history_trace_distance_decay.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 40,
+        "### Python Checks": 47,
+        "### Cited by the source, not in this checkout": 54,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 59,
+        "## 5. Audit Trail & Primary Source Lineage": 65
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            39
+          ],
+          "count": 5,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            40,
+            46
+          ],
+          "count": 5,
+          "rust_paths": 5
+        },
+        "python": {
+          "lines": [
+            47,
+            53
+          ],
+          "count": 5,
+          "rust_paths": 5
+        }
+      },
+      "nodes": [
+        "CMP-022",
+        "CMP-025"
+      ],
+      "scope": "Rational Bloch rotations preserve squared distance before the specified scalar contraction. Identifying matrix trace norm uses an additional spectral fact."
+    },
+    {
+      "tfq": 1324,
+      "source_id": "SRC-735dc04a56c7f49f",
+      "sha256": "c2c96c7f365a1601d04a82ea21bf5330fad9b0328cbeb695f1c8ad09608833b1",
+      "source_path": "dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md",
+      "source_lineage": "`QCV-Q5` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `CONDITIONAL`)",
+      "parent_as_published": "[TFQ-1320](tfq_1320_qcv_overhead_growth_criterion.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 32,
+        "### See Also": 36,
+        "## 3. Multi-Tier Code & Proof Witnesses": 41,
+        "### Lean 4 Theorems": 43,
+        "### Rust Certifiers": 52,
+        "### Python Checks": 56,
+        "### Cited by the source, not in this checkout": 60,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 65,
+        "## 5. Audit Trail & Primary Source Lineage": 72
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            43,
+            51
+          ],
+          "count": 7,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            52,
+            55
+          ],
+          "count": 2,
+          "rust_paths": 2
+        },
+        "python": {
+          "lines": [
+            56,
+            59
+          ],
+          "count": 2,
+          "rust_paths": 2
+        }
+      },
+      "nodes": [
+        "CMP-025"
+      ],
+      "scope": "The nonnegative backlog, control, noise, overhead and supply terms give a conditional guarantee. A sufficiently small upper bound licenses a target level."
+    },
+    {
+      "tfq": 1325,
+      "source_id": "SRC-3d3fc70bc4eda6a6",
+      "sha256": "c3d366704298d79c3ab525fe38704018b78603e8c14925f16ba5d1377244a09b",
+      "source_path": "dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md",
+      "source_lineage": "`QCV-Q5B` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1324](tfq_1324_qcv_conditional_viability_certificate.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 37,
+        "### Python Checks": 40,
+        "### Cited by the source, not in this checkout": 43,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 48,
+        "## 5. Audit Trail & Primary Source Lineage": 54
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            36
+          ],
+          "count": 5,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            37,
+            39
+          ],
+          "count": 1,
+          "rust_paths": 1
+        },
+        "python": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 1,
+          "rust_paths": 1
+        }
+      },
+      "nodes": [
+        "CMP-025",
+        "CMP-026"
+      ],
+      "scope": "Zero supply alone permits a bounded zero-generation queue. Distinguish positive generation, a lower error recurrence, and a merely sufficient upper bound."
+    },
+    {
+      "tfq": 1326,
+      "source_id": "SRC-59f6c364cd4603e5",
+      "sha256": "29b34e0f14067f21ce862087560ebdfba0090e2065da647e0c41616e292bfb68",
+      "source_path": "dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md",
+      "source_lineage": "`QCV-Q5C` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `OPEN`)",
+      "parent_as_published": "[TFQ-1324](tfq_1324_qcv_conditional_viability_certificate.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 30,
+        "## 3. Multi-Tier Code & Proof Witnesses": 36,
+        "### Lean 4 Theorems": 38,
+        "### Rust Certifiers": 41,
+        "### Python Checks": 44,
+        "### Cited by the source, not in this checkout": 47,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 52,
+        "## 5. Audit Trail & Primary Source Lineage": 58
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            44,
+            46
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-026"
+      ],
+      "scope": "The locality, overhead and throughput comparison for a specified device needs independent calibration."
+    },
+    {
+      "tfq": 1327,
+      "source_id": "SRC-fd49aa673b8dd0f7",
+      "sha256": "a13629e8a937552e3cf97e4e61df0359dbacbe72400684f7d1e102b08cb347c1",
+      "source_path": "dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md",
+      "source_lineage": "`QCV-Q6` in `dag/derivations/29_computation/quantum_computation_self_obstruction.md` (claimed status `DEFINITION`)",
+      "parent_as_published": "[TFQ-1322](tfq_1322_qcv_noisy_history_trace_distance_decay.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 35,
+        "### Lean 4 Theorems": 37,
+        "### Rust Certifiers": 41,
+        "### Python Checks": 44,
+        "### Cited by the source, not in this checkout": 47,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 52,
+        "## 5. Audit Trail & Primary Source Lineage": 58
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            37,
+            40
+          ],
+          "count": 2,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 1,
+          "rust_paths": 1
+        },
+        "python": {
+          "lines": [
+            44,
+            46
+          ],
+          "count": 1,
+          "rust_paths": 1
+        }
+      },
+      "nodes": [
+        "CMP-005",
+        "CMP-011",
+        "CMP-025"
+      ],
+      "scope": "Charging a positive number of single-use marks each round bounds the round count. A revisitable tape and an entropy sink need an explicit resource map."
+    },
+    {
+      "tfq": 1328,
+      "source_id": "SRC-fa43619ae6db0200",
+      "sha256": "db90676152b96ab081b7d6a0874ec04130ec65928ddb6b25eb31eb0f4e13554f",
+      "source_path": "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
+      "source_lineage": "`AIT-TC0` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `proved (Lean finite model, all axiom-free)`)",
+      "parent_as_published": "[TFQ-0433](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0433_contexts_plugging_profiles.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 31,
+        "### See Also": 35,
+        "## 3. Multi-Tier Code & Proof Witnesses": 42,
+        "### Lean 4 Theorems": 44,
+        "### Rust Certifiers": 50,
+        "### Python Checks": 53,
+        "### Cited by the source, not in this checkout": 56,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 61,
+        "## 5. Audit Trail & Primary Source Lineage": 67
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            44,
+            49
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            50,
+            52
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            53,
+            55
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "Two halted presentations share control while their scanned cells differ. Reading a token still leaves the meaning and terminal policy to be specified."
+    },
+    {
+      "tfq": 1329,
+      "source_id": "SRC-05eaff764a778a73",
+      "sha256": "ee3570a16724808ac45666c3f1217d504684fb0efd18406c32b8e0a77393dc38",
+      "source_path": "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
+      "source_lineage": "`AIT-TC2` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `proved, rooted target (Lean finite model, axiom-free)`)",
+      "parent_as_published": "[TFQ-1328](tfq_1328_auth_tc0_tape_control_typing.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### See Also": 30,
+        "## 3. Multi-Tier Code & Proof Witnesses": 37,
+        "### Lean 4 Theorems": 39,
+        "### Rust Certifiers": 47,
+        "### Python Checks": 50,
+        "### Cited by the source, not in this checkout": 53,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 58,
+        "## 5. Audit Trail & Primary Source Lineage": 64
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            39,
+            46
+          ],
+          "count": 6,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            47,
+            49
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            50,
+            52
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "Four configurations test clean and marked-cell contracts. Full configuration determines the contract by evaluation; the projected control loses its distinguishing bit."
+    },
+    {
+      "tfq": 1330,
+      "source_id": "SRC-c384f0d745f41def",
+      "sha256": "a01cd286325cf6718cd0f2a3b698cf8d80e73c88c25e64467da334acc1bed168",
+      "source_path": "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
+      "source_lineage": "`AIT-DTM0` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `proved; partial carrier only`)",
+      "parent_as_published": "[TFQ-1329](tfq_1329_auth_tc2_finite_transition_contract.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 31,
+        "### See Also": 34,
+        "## 3. Multi-Tier Code & Proof Witnesses": 42,
+        "### Lean 4 Theorems": 44,
+        "### Rust Certifiers": 53,
+        "### Python Checks": 56,
+        "### Cited by the source, not in this checkout": 59,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 64,
+        "## 5. Audit Trail & Primary Source Lineage": 70
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            44,
+            52
+          ],
+          "count": 7,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            53,
+            55
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            56,
+            58
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010",
+        "CMP-011"
+      ],
+      "scope": "Finite ordered rows use the first match on an integer-indexed tape. Comparing this evaluator with TM0 requires an input domain and a step simulation."
+    },
+    {
+      "tfq": 1331,
+      "source_id": "SRC-c0e455e1878f8b89",
+      "sha256": "9454b58d3d0a218cb8e732d90599cd81e1a2f3e701afb212000a1bb648dea081",
+      "source_path": "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
+      "source_lineage": "`AUTH-PAPER-1` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `stated in prose and by a closed fixture (no separate claim id)`)",
+      "parent_as_published": "[TFQ-0501](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0501_runs_past_declared_bounds.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 35,
+        "### Lean 4 Theorems": 37,
+        "### Rust Certifiers": 42,
+        "### Python Checks": 45,
+        "### Cited by the source, not in this checkout": 48,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 53,
+        "## 5. Audit Trail & Primary Source Lineage": 59
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            37,
+            41
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            45,
+            47
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-012"
+      ],
+      "scope": "Halt, stuck and exhausted are distinct outputs. A one-step budget on the loop supplies no judgment about an infinite execution."
+    },
+    {
+      "tfq": 1332,
+      "source_id": "SRC-187fd41f458eff05",
+      "sha256": "8d702e38f8035af809049fde3b7ed1aadca592c06abf16c0903756eb0428b741",
+      "source_path": "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
+      "source_lineage": "`AIT-DTM1` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `proved; partial carrier only`)",
+      "parent_as_published": "[TFQ-1330](tfq_1330_auth_dtm0_finite_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 37,
+        "### Lean 4 Theorems": 39,
+        "### Rust Certifiers": 47,
+        "### Python Checks": 50,
+        "### Cited by the source, not in this checkout": 53,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 58,
+        "## 5. Audit Trail & Primary Source Lineage": 65
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            39,
+            46
+          ],
+          "count": 6,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            47,
+            49
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            50,
+            52
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010",
+        "CMP-011"
+      ],
+      "scope": "The archived encoder round trip and four malformed fixtures leave the converse open. The local equivalence covers every successful parse of this token grammar."
+    },
+    {
+      "tfq": 1333,
+      "source_id": "SRC-38b2e9e738aea43f",
+      "sha256": "91558a59c69c659ade9dd00983f509603d72cb7d7f0e7b35c11d47e72adda1b6",
+      "source_path": "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
+      "source_lineage": "`AIT-DTM2` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `planned in a producer-side update packet; absent from ledger, proof program, goals and Lean`)",
+      "parent_as_published": "[TFQ-1332](tfq_1332_auth_dtm1_token_code_roundtrip.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 32,
+        "### Lean 4 Theorems": 34,
+        "### Rust Certifiers": 38,
+        "### Python Checks": 41,
+        "### Cited by the source, not in this checkout": 44,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 49,
+        "## 5. Audit Trail & Primary Source Lineage": 55
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            34,
+            37
+          ],
+          "count": 2,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010",
+        "CMP-011"
+      ],
+      "scope": "A fuel token, machine length and input word are proposed. A single request fixture leaves general framing and evaluation agreement open."
+    },
+    {
+      "tfq": 1334,
+      "source_id": "SRC-65136657a46f6704",
+      "sha256": "2cce7338a59f2772fccbb9b7018cf799beeca51f8ece1716e39b90dc1b121c81",
+      "source_path": "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
+      "source_lineage": "`AIT-G5a` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `proved, rooted target (axiom-free)`)",
+      "parent_as_published": "[TFQ-0330](../04_authorization/tfq_0330_terminalize_only_as_authorized_rejected_unresolved_refused_or_not_admitted_and_do.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 36,
+        "### Lean 4 Theorems": 38,
+        "### Rust Certifiers": 42,
+        "### Python Checks": 45,
+        "### Cited by the source, not in this checkout": 48,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 53,
+        "## 5. Audit Trail & Primary Source Lineage": 59
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            38,
+            41
+          ],
+          "count": 2,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            45,
+            47
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012",
+        "CMP-016"
+      ],
+      "scope": "Decision transport uses closure under precomposition and a predicate-preserving map. Instantiating computability requires a carrier and an effective map."
+    },
+    {
+      "tfq": 1335,
+      "source_id": "SRC-d4d04408adfd7b39",
+      "sha256": "b88254925e7335a790ecc8cf47e71d920fec0d7dd55e01e0790fad270452249c",
+      "source_path": "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
+      "source_lineage": "`AIT-G5c` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `proved, rooted target`)",
+      "parent_as_published": "[TFQ-0330](../04_authorization/tfq_0330_terminalize_only_as_authorized_rejected_unresolved_refused_or_not_admitted_and_do.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 30,
+        "### See Also": 34,
+        "## 3. Multi-Tier Code & Proof Witnesses": 41,
+        "### Lean 4 Theorems": 43,
+        "### Rust Certifiers": 50,
+        "### Python Checks": 53,
+        "### Cited by the source, not in this checkout": 56,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 61,
+        "## 5. Audit Trail & Primary Source Lineage": 67
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            43,
+            49
+          ],
+          "count": 5,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            50,
+            52
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            53,
+            55
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012",
+        "CMP-027"
+      ],
+      "scope": "A two-sided sound, resolving policy yields a decider when its acceptance bit belongs to the class. A finite Bool example makes the premise visible."
+    },
+    {
+      "tfq": 1336,
+      "source_id": "SRC-faf22188fa8422aa",
+      "sha256": "ced0dee3ea6993940809ff55748524c291bb41c1d73436baaef09c5de84bb4d7",
+      "source_path": "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
+      "source_lineage": "`AIT-G5b` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `defined; open`)",
+      "parent_as_published": "[TFQ-1332](tfq_1332_auth_dtm1_token_code_roundtrip.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 35,
+        "### Lean 4 Theorems": 37,
+        "### Rust Certifiers": 40,
+        "### Python Checks": 43,
+        "### Cited by the source, not in this checkout": 46,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 51,
+        "## 5. Audit Trail & Primary Source Lineage": 57
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            37,
+            39
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-011",
+        "CMP-012"
+      ],
+      "scope": "The eight carrier conditions are requirements. Syntax and a bounded evaluator meet only part of them."
+    },
+    {
+      "tfq": 1337,
+      "source_id": "SRC-76aedf6149a7d272",
+      "sha256": "e0638df0f801e19201b073dac9fc397cfb09ac409458004675e0295485c13972",
+      "source_path": "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
+      "source_lineage": "`AIT-5` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `cited; local formalization open`)",
+      "parent_as_published": "[TFQ-1336](tfq_1336_auth_g5b_carrier_admission_gate.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### See Also": 30,
+        "## 3. Multi-Tier Code & Proof Witnesses": 35,
+        "### Lean 4 Theorems": 37,
+        "### Rust Certifiers": 51,
+        "### Python Checks": 54,
+        "### Cited by the source, not in this checkout": 57,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 63,
+        "## 5. Audit Trail & Primary Source Lineage": 69
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            37,
+            50
+          ],
+          "count": 12,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            51,
+            53
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            54,
+            56
+          ],
+          "count": 1,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012"
+      ],
+      "scope": "Rice retains credit for the external theorem. A three-code table cannot instantiate nontrivial extensional behavior on an unbounded language."
+    },
+    {
+      "tfq": 1338,
+      "source_id": "SRC-cbd6e8c4a2262bbd",
+      "sha256": "8df84c981b147f4e9ff512e6baa4060d39c74eb3fa022fee8af63459874d250e",
+      "source_path": "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
+      "source_lineage": "`AIT-G5` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `open`)",
+      "parent_as_published": "[TFQ-1337](tfq_1337_auth_rice_theorem_import.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 30,
+        "### See Also": 34,
+        "## 3. Multi-Tier Code & Proof Witnesses": 40,
+        "### Lean 4 Theorems": 42,
+        "### Rust Certifiers": 45,
+        "### Python Checks": 48,
+        "### Cited by the source, not in this checkout": 51,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 56,
+        "## 5. Audit Trail & Primary Source Lineage": 62
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            45,
+            47
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            48,
+            50
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-011",
+        "CMP-012"
+      ],
+      "scope": "A specific pair of programs with opposite semantic behavior, an effective reduction and closure are still owed."
+    },
+    {
+      "tfq": 1339,
+      "source_id": "SRC-7cf3d5328f71c54d",
+      "sha256": "50db09e5ed72307fcc643bc813b94422df153e992ee689593bad763d3f896e21",
+      "source_path": "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
+      "source_lineage": "`AIT-TC1` in `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md` (claimed status `design`)",
+      "parent_as_published": "[TFQ-0486](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0486_genesis_freeze_endpoint_ledger.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 32,
+        "### Lean 4 Theorems": 34,
+        "### Rust Certifiers": 37,
+        "### Python Checks": 40,
+        "### Cited by the source, not in this checkout": 43,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 48,
+        "## 5. Audit Trail & Primary Source Lineage": 54
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            34,
+            36
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            37,
+            39
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-000"
+      ],
+      "scope": "Sealed prompts, inputs and witness records preserve provenance. The substantive assertions need separate checks."
+    },
+    {
+      "tfq": 1340,
+      "source_id": "SRC-d2304a695673a17e",
+      "sha256": "de04cd7fac65f95770e0a89a55f2bbb612ac6a87685088f22a9d57739982a623",
+      "source_path": "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
+      "source_lineage": "`AUTHF-1` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0390](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0390_rewriting_and_persistence_reconcile.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "### Further Prerequisites": 31,
+        "### See Also": 34,
+        "## 3. Multi-Tier Code & Proof Witnesses": 41,
+        "### Lean 4 Theorems": 43,
+        "### Rust Certifiers": 53,
+        "### Python Checks": 56,
+        "### Cited by the source, not in this checkout": 59,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 64,
+        "## 5. Audit Trail & Primary Source Lineage": 76
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            43,
+            52
+          ],
+          "count": 8,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            53,
+            55
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            56,
+            58
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010",
+        "CMP-011"
+      ],
+      "scope": "Priority goes first to the halt state, then to the first matching row. A total tape function can carry infinitely many marks; a finite-support comparison needs a restriction."
+    },
+    {
+      "tfq": 1341,
+      "source_id": "SRC-202074a609de97a9",
+      "sha256": "fae8c95a1e41a476c21a97a68ecb3c0aa20c3f87e0c0d73ebd9a674377cac3b1",
+      "source_path": "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
+      "source_lineage": "`step_halted_iff_declared_halt` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 34,
+        "### Python Checks": 37,
+        "### Cited by the source, not in this checkout": 40,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 45,
+        "## 5. Audit Trail & Primary Source Lineage": 51
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            33
+          ],
+          "count": 2,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            34,
+            36
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            37,
+            39
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-011",
+        "CMP-027"
+      ],
+      "scope": "Immediate declared halt is equivalent to the halt-state test and persists at every fuel limit. This checks only a machine already in that state."
+    },
+    {
+      "tfq": 1342,
+      "source_id": "SRC-27d5ea788e33bcfa",
+      "sha256": "133b1ac191cf11d71306d3da8fd0750aedf55e07f9e0b48f0d0c0a801adb5d42",
+      "source_path": "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
+      "source_lineage": "`AUTHF-3` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 34,
+        "### Lean 4 Theorems": 36,
+        "### Rust Certifiers": 43,
+        "### Python Checks": 46,
+        "### Cited by the source, not in this checkout": 49,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 54,
+        "## 5. Audit Trail & Primary Source Lineage": 60
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            36,
+            42
+          ],
+          "count": 5,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            46,
+            48
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-011",
+        "CMP-012"
+      ],
+      "scope": "The three closed examples distinguish a successful write, a missing rule and fuel exhaustion. They do not decide termination on arbitrary programs."
+    },
+    {
+      "tfq": 1343,
+      "source_id": "SRC-9dc287dc6cc92f34",
+      "sha256": "f367d8687e4de70e04a2afc17ce6e4c167e70095dc43efef54f0464a185a4ebf",
+      "source_path": "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
+      "source_lineage": "`AUTHF-4` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 40,
+        "### Python Checks": 43,
+        "### Cited by the source, not in this checkout": 46,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 51,
+        "## 5. Audit Trail & Primary Source Lineage": 58
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            39
+          ],
+          "count": 5,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010"
+      ],
+      "scope": "One natural-number header followed by complete five-token rows defines the grammar. Naturals still require an encoding onto a binary tape."
+    },
+    {
+      "tfq": 1344,
+      "source_id": "SRC-ce9e46cde2e50121",
+      "sha256": "1384b1fee81dd1437e6310c0793de7c301e77b9285d7a52eb19e3584264cb760",
+      "source_path": "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
+      "source_lineage": "`decodeMachine_encodeMachine` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1343](tfq_1343_authf_dtm1_token_grammar.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 32,
+        "### Lean 4 Theorems": 34,
+        "### Rust Certifiers": 40,
+        "### Python Checks": 43,
+        "### Cited by the source, not in this checkout": 46,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 51,
+        "## 5. Audit Trail & Primary Source Lineage": 57
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            34,
+            39
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010"
+      ],
+      "scope": "The archived left inverse gives injectivity. The new successful-parse converse identifies the exact range."
+    },
+    {
+      "tfq": 1345,
+      "source_id": "SRC-9be097655785fe9f",
+      "sha256": "cba9a662d5957ecc37aec64d01a28eee59d17fff29baf35303cbb8e32b16d5a4",
+      "source_path": "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
+      "source_lineage": "`invalid_symbol_tag_is_rejected` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1343](tfq_1343_authf_dtm1_token_grammar.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 36,
+        "### Python Checks": 39,
+        "### Cited by the source, not in this checkout": 42,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 47,
+        "## 5. Audit Trail & Primary Source Lineage": 53
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            35
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            36,
+            38
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            39,
+            41
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010"
+      ],
+      "scope": "Empty code, truncated rows and illegal symbol or move tags are four negative examples. The local range theorem quantifies over every token stream."
+    },
+    {
+      "tfq": 1346,
+      "source_id": "SRC-9f536a6e8faae898",
+      "sha256": "6995b020eac3dd829039e911cce3f8b5af39225b55837e5c0044804c973984f5",
+      "source_path": "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
+      "source_lineage": "`self_receipt_blocks_authorization` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0556](../06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 35,
+        "### Python Checks": 38,
+        "### Cited by the source, not in this checkout": 41,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 46,
+        "## 5. Audit Trail & Primary Source Lineage": 52
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            34
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            35,
+            37
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "A constant self-receipt identifies two cases with opposite validity. The positive comparison exposes the discriminating bit."
+    },
+    {
+      "tfq": 1347,
+      "source_id": "SRC-2aec064cb0aee3eb",
+      "sha256": "ec6e51466cf8da2bb77f00c155cdb3e450fd3e613945eb266edd6bd593bb7e00",
+      "source_path": "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
+      "source_lineage": "`no_source_decider_blocks_total_authorizer` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0497](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0497_context_decision_procedure.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 33,
+        "### Lean 4 Theorems": 35,
+        "### Rust Certifiers": 43,
+        "### Python Checks": 46,
+        "### Cited by the source, not in this checkout": 49,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 54,
+        "## 5. Audit Trail & Primary Source Lineage": 61
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            35,
+            42
+          ],
+          "count": 6,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            46,
+            48
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012",
+        "CMP-016"
+      ],
+      "scope": "The general reduction theorem is typed composition. Its use on machine halting needs a computable map in the chosen class."
+    },
+    {
+      "tfq": 1348,
+      "source_id": "SRC-4e2be9d1cc94afb5",
+      "sha256": "a9bc088b730468ee8845860ca82181f8e852a0cf0c124fe1a72dc40ffe26ecd9",
+      "source_path": "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
+      "source_lineage": "`no_computable_authorizer_of_computable_reduction` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1347](tfq_1347_authf_class_relative_transport.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 39,
+        "### Python Checks": 42,
+        "### Cited by the source, not in this checkout": 45,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 50,
+        "## 5. Audit Trail & Primary Source Lineage": 56
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            38
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            39,
+            41
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012"
+      ],
+      "scope": "The recovery adds a Mathlib halting bridge on its own program carrier. A translation from the finite-row evaluator remains open."
+    },
+    {
+      "tfq": 1349,
+      "source_id": "SRC-4d0b78681fa360ff",
+      "sha256": "24d1903ff8b3900c93e29db4695aa582ccfe603b4f461d0fad151a16aa59810d",
+      "source_path": "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
+      "source_lineage": "`acceptance_bit_decides_of_sound_complete` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1347](tfq_1347_authf_class_relative_transport.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 38,
+        "### Python Checks": 41,
+        "### Cited by the source, not in this checkout": 44,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 49,
+        "## 5. Audit Trail & Primary Source Lineage": 55
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            37
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012",
+        "CMP-027"
+      ],
+      "scope": "Two acceptance implications and the allowed acceptance bit produce a decision procedure for the chosen validity predicate."
+    },
+    {
+      "tfq": 1350,
+      "source_id": "SRC-c015d113bbbfeac4",
+      "sha256": "6526d5a8f986e93b8e4d606959b8a5ee996b340affbf977e61010cf5d52fa642",
+      "source_path": "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
+      "source_lineage": "`closed_two_sided_terminalization_is_acceptance_complete` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1349](tfq_1349_authf_terminal_accept_bit.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 32,
+        "### Lean 4 Theorems": 34,
+        "### Rust Certifiers": 38,
+        "### Python Checks": 41,
+        "### Cited by the source, not in this checkout": 44,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 49,
+        "## 5. Audit Trail & Primary Source Lineage": 55
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            34,
+            37
+          ],
+          "count": 2,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012",
+        "CMP-027"
+      ],
+      "scope": "Sound rejection and absence of unresolved outcomes force acceptance completeness under the three-way policy."
+    },
+    {
+      "tfq": 1351,
+      "source_id": "SRC-1df34c1947dced0e",
+      "sha256": "270a7a545e4d65b0b8b300bd69854eaa9857307f1d78959ec2c2c8f6791e6776",
+      "source_path": "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
+      "source_lineage": "`finite_closed_terminalizer_remains_possible` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1350](tfq_1350_authf_terminal_closed_two_sided.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 35,
+        "### Python Checks": 38,
+        "### Cited by the source, not in this checkout": 41,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 46,
+        "## 5. Audit Trail & Primary Source Lineage": 52
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            34
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            35,
+            37
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-027"
+      ],
+      "scope": "A decided Boolean predicate admits a fully resolving policy on the finite carrier."
+    },
+    {
+      "tfq": 1352,
+      "source_id": "SRC-5f8cc8022f7c35af",
+      "sha256": "31b772688308f931320523dd8b91e8b704137e9980d37ba2d239c4bc0aca26ef",
+      "source_path": "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
+      "source_lineage": "`same_halt_control_blocks_control_only_decider` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 39,
+        "### Python Checks": 42,
+        "### Cited by the source, not in this checkout": 45,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 50,
+        "## 5. Audit Trail & Primary Source Lineage": 56
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            38
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            39,
+            41
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "The halt bit discards tape content; reading a cell still leaves its semantic adapter supplied."
+    },
+    {
+      "tfq": 1353,
+      "source_id": "SRC-f4ed3b7ab80858af",
+      "sha256": "07124a25ff7578b6bfa3c3339b8f5123e585ed346f6aacebae1b7aaccbdcb44e",
+      "source_path": "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
+      "source_lineage": "`syntactic_halt_does_not_select_terminal_policy` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 35,
+        "### Python Checks": 38,
+        "### Cited by the source, not in this checkout": 41,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 46,
+        "## 5. Audit Trail & Primary Source Lineage": 52
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            34
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            35,
+            37
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-009",
+        "CMP-027"
+      ],
+      "scope": "Identical halt or verification outcomes support different policies. Naming the selected policy is an extra term."
+    },
+    {
+      "tfq": 1354,
+      "source_id": "SRC-a264aa46eefcf97c",
+      "sha256": "d8765decdc2a339f2e4748d2246029c1f758b83cabd0496bfc31fb73628b5a00",
+      "source_path": "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
+      "source_lineage": "`transition_preserves_clean_terminal_contract` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 39,
+        "### Python Checks": 42,
+        "### Cited by the source, not in this checkout": 45,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 50,
+        "## 5. Audit Trail & Primary Source Lineage": 56
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            38
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            39,
+            41
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "The specified finite transition preserves the clean-terminal predicate and provides a concrete failure for the marked-cell predicate."
+    },
+    {
+      "tfq": 1355,
+      "source_id": "SRC-83bbca5fc4ebd4e5",
+      "sha256": "fb310f82070e2c6550725fd36fc022a835b6b7d0bc41cc07177b1d4d8027c40e",
+      "source_path": "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
+      "source_lineage": "`full_configuration_report_adequate_for_marked_cell_contract` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1354](tfq_1354_authf_transition_invariants.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 36,
+        "### Python Checks": 39,
+        "### Cited by the source, not in this checkout": 42,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 47,
+        "## 5. Audit Trail & Primary Source Lineage": 53
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            35
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            36,
+            38
+          ],
+          "count": 1,
+          "rust_paths": 1
+        },
+        "python": {
+          "lines": [
+            39,
+            41
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "The identity report decides the marked-cell predicate; the stay report has a mixed fiber. The finite trace directly witnesses the obstruction."
+    },
+    {
+      "tfq": 1356,
+      "source_id": "SRC-9a942f4654873914",
+      "sha256": "98d72b6fd41f843518defb6fb888d3a4d9da70ff372f61ed090cb19365fcf29f",
+      "source_path": "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
+      "source_lineage": "`replayed_status_requires_bound_submission` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0486](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0486_genesis_freeze_endpoint_ledger.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 35,
+        "### Python Checks": 38,
+        "### Cited by the source, not in this checkout": 41,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 46,
+        "## 5. Audit Trail & Primary Source Lineage": 52
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            34
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            35,
+            37
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-009",
+        "CMP-027"
+      ],
+      "scope": "A successful replay binds the structurally equal submission on these terms. This supplies neither a cryptographic guarantee nor an execution semantics."
+    },
+    {
+      "tfq": 1357,
+      "source_id": "SRC-da66329aeb164480",
+      "sha256": "3e02ff21eda80a805232c256b0f3d2fe0653fa0676e784fdefed88f29059c5d0",
+      "source_path": "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
+      "source_lineage": "`self_pass_cannot_authorize_invalid_content` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-1356](tfq_1356_authf_replay_bound_submission.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 38,
+        "### Python Checks": 41,
+        "### Cited by the source, not in this checkout": 44,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 49,
+        "## 5. Audit Trail & Primary Source Lineage": 55
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            37
+          ],
+          "count": 6,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-009",
+        "CMP-027"
+      ],
+      "scope": "Changing the recorded payload, checker, contract or schema breaks the corresponding bindings. The fixtures exercise named substitutions."
+    },
+    {
+      "tfq": 1358,
+      "source_id": "SRC-28397193b35c9207",
+      "sha256": "4512dfcc1611b3132e53b46cb7dd56b565bd4248e5467d361749dbe45e60ec8c",
+      "source_path": "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
+      "source_lineage": "`physical_separation_neither_needed_nor_sufficient_for_toy_authorization` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0556](../06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 35,
+        "### Python Checks": 38,
+        "### Cited by the source, not in this checkout": 41,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 46,
+        "## 5. Audit Trail & Primary Source Lineage": 52
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            34
+          ],
+          "count": 3,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            35,
+            37
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "A colocated full report suffices and a spatially separated collapsed report fails on the toy cases. A site label supplies no missing distinction."
+    },
+    {
+      "tfq": 1359,
+      "source_id": "SRC-82100111dffce910",
+      "sha256": "802a241e40ba80241079c92b33fccc576ad6b7cca71bcd3e50df34b0ede8ee4a",
+      "source_path": "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
+      "source_lineage": "`primitive_interface_has_distinct_authorization_extensions` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0332](../04_authorization/tfq_0332_hold_the_paper_0_report_erasure_boundary_as_a_supplied_factorization_and_leave.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "## 3. Multi-Tier Code & Proof Witnesses": 28,
+        "### Lean 4 Theorems": 30,
+        "### Rust Certifiers": 36,
+        "### Python Checks": 39,
+        "### Cited by the source, not in this checkout": 42,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 47,
+        "## 5. Audit Trail & Primary Source Lineage": 53
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            30,
+            35
+          ],
+          "count": 4,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            36,
+            38
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            39,
+            41
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-001",
+        "CMP-002",
+        "CMP-027"
+      ],
+      "scope": "Two extensions of the supplied Boolean interface disagree on validity and policy. Selecting one requires further structure."
+    },
+    {
+      "tfq": 1360,
+      "source_id": "SRC-a53d27b849fb3798",
+      "sha256": "88cd3e992b816d614970a2c698ba443231c36766905f2c104a48c2a8c32f84e0",
+      "source_path": "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
+      "source_lineage": "`pd_quotient_split_blocks_report_only_authorization` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `PROVED_LEAN`)",
+      "parent_as_published": "[TFQ-0332](../04_authorization/tfq_0332_hold_the_paper_0_report_erasure_boundary_as_a_supplied_factorization_and_leave.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Admitted Structural Imports": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 40,
+        "### Python Checks": 43,
+        "### Cited by the source, not in this checkout": 46,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 51,
+        "## 5. Audit Trail & Primary Source Lineage": 57
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            39
+          ],
+          "count": 5,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-003",
+        "CMP-008",
+        "CMP-027"
+      ],
+      "scope": "A decision through a quotient needs constancy on its zero relation. The historical J011 file is cited as missing; the local comparison uses an explicitly supplied equivalence."
+    },
+    {
+      "tfq": 1361,
+      "source_id": "SRC-25f50c0de5864201",
+      "sha256": "cb9b9867dc924ee9faa331dbcb8287971a1d21bf1e2040196cc68b69d4784642",
+      "source_path": "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
+      "source_lineage": "`AUTHF-23` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `COMPUTATIONALLY_CHECKED`)",
+      "parent_as_published": "[TFQ-1355](tfq_1355_authf_transition_adequacy.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 36,
+        "### Python Checks": 42,
+        "### Cited by the source, not in this checkout": 45,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 50,
+        "## 5. Audit Trail & Primary Source Lineage": 56
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            35
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            36,
+            41
+          ],
+          "count": 4,
+          "rust_paths": 4
+        },
+        "python": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-009",
+        "CMP-027"
+      ],
+      "scope": "The migrated replay suite reports 23 cases, including 21 mutations. Its named Rust paths and historical counts are witness pointers."
+    },
+    {
+      "tfq": 1362,
+      "source_id": "SRC-5783d6d4414d54cc",
+      "sha256": "1ad31d8c8222d76a2af48030556c4e3d6eaec6690b7b816f18f0c127f705d59a",
+      "source_path": "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
+      "source_lineage": "`AUTHF-24` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `OPEN`)",
+      "parent_as_published": "[TFQ-0486](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0486_genesis_freeze_endpoint_ledger.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### See Also": 26,
+        "## 3. Multi-Tier Code & Proof Witnesses": 31,
+        "### Lean 4 Theorems": 33,
+        "### Rust Certifiers": 37,
+        "### Python Checks": 42,
+        "### Cited by the source, not in this checkout": 45,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 50,
+        "## 5. Audit Trail & Primary Source Lineage": 56
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            33,
+            36
+          ],
+          "count": 2,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            37,
+            41
+          ],
+          "count": 3,
+          "rust_paths": 3
+        },
+        "python": {
+          "lines": [
+            42,
+            44
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-011",
+        "CMP-012"
+      ],
+      "scope": "The candidate inventory records partial encodings and replay. It selects no program carrier for global claims."
+    },
+    {
+      "tfq": 1363,
+      "source_id": "SRC-a93bc8e4104b2cb3",
+      "sha256": "e3b29285228e98a77a0a6e36ad878463215a405b072cdba5cbd209bf07112194",
+      "source_path": "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
+      "source_lineage": "`AUTHF-25` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `OPEN`)",
+      "parent_as_published": "[TFQ-0497](https://github.com/dbccpage/omega_codex/blob/52412a99c5edf0594aaa93114e18c3836c212245/dag/derivations/02_genesis/tfq_0497_context_decision_procedure.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 36,
+        "### Lean 4 Theorems": 38,
+        "### Rust Certifiers": 41,
+        "### Python Checks": 44,
+        "### Cited by the source, not in this checkout": 47,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 52,
+        "## 5. Audit Trail & Primary Source Lineage": 58
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            38,
+            40
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            41,
+            43
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            44,
+            46
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-012"
+      ],
+      "scope": "The missing diagonal source and unspecified semantic predicate leave the Rice and Gödel extensions open."
+    },
+    {
+      "tfq": 1364,
+      "source_id": "SRC-b57b0c27e36a597d",
+      "sha256": "2a9108350a72b8a99db24c1e0fddc8fb34fe5e4144fb1d25b364c5a3043e631a",
+      "source_path": "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
+      "source_lineage": "`AUTHF-26` in `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md` (claimed status `OPEN`)",
+      "parent_as_published": "[TFQ-1340](tfq_1340_authf_dtm0_rule_machine.md)",
+      "headings_at_lines": {
+        "## 1. Abstract & Formal Statement": 12,
+        "### Governing Obligation": 16,
+        "### Witness Audit": 19,
+        "## 2. Derivation Context": 24,
+        "### Further Prerequisites": 26,
+        "### See Also": 29,
+        "## 3. Multi-Tier Code & Proof Witnesses": 35,
+        "### Lean 4 Theorems": 37,
+        "### Rust Certifiers": 40,
+        "### Python Checks": 43,
+        "### Cited by the source, not in this checkout": 46,
+        "## 4. Downstream Derivations (Outgoing DAG Links)": 51,
+        "## 5. Audit Trail & Primary Source Lineage": 57
+      },
+      "witness_fields_as_published": {
+        "lean": {
+          "lines": [
+            37,
+            39
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "rust": {
+          "lines": [
+            40,
+            42
+          ],
+          "count": 0,
+          "rust_paths": 0
+        },
+        "python": {
+          "lines": [
+            43,
+            45
+          ],
+          "count": 0,
+          "rust_paths": 0
+        }
+      },
+      "nodes": [
+        "CMP-010",
+        "CMP-011"
+      ],
+      "scope": "Bounded DTM0 execution on total tapes still needs a finite-input simulation and a translation to the imported machine carrier."
+    }
+  ]
+}

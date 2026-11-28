@@ -1,0 +1,475 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "upstream": "https://github.com/anthropics/formal-math",
+    "credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "imports_sha256": "253a84bf6a3d8ba77b95eda6a408635edf6bca5796b32e233b26c6c6906097d0",
+    "guide_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+    "sources": {
+      "Eight/Cor/Defs": {
+        "id": "SRC-ca2c3a86554c79ef",
+        "git_blob": "4135bde6bce3194fcf776518955b7515781c3657",
+        "sha256": "4bc36cacdad6a106307a63abb7cf93f07f71a79a99172a12d86f768b6810904d",
+        "path": "eth/proof/networks/Eight/Cor/Defs.lean",
+        "range": [
+          1,
+          72
+        ],
+        "reading": "Serves counts on unary N and duplicate-free bounded-width clauses with in-range variables. The result is an N+1-bit count. StEngine existentially quantifies a polynomial-step machine and a constant for each k and positive δ. stripW decodes the framed input.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Paper.SecPseudocode_Algorithm",
+            "target": "SRC-016506b08ee1f3d0"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PaperSentencesStatement",
+            "target": "SRC-eef7c50b93cc6837"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "GraphProblemsStatement",
+            "target": "SRC-a506daabd3e49fd1"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundStatement",
+            "target": "SRC-9377412f96d6c3a8"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "CircuitLowerBoundInfinitelyOftenStatement",
+            "target": "SRC-284e8bb4e42297f8"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "Eight.Level.Defs",
+            "target": "SRC-009cdd3f93df63b6"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.BruteE",
+            "target": "SRC-946ec4e46fdb4c7b"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetProg",
+            "target": "SRC-ab6f0d89df2a7d60"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetRun",
+            "target": "SRC-d973cd4396fb0034"
+          },
+          {
+            "line": 18,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.NetVal",
+            "target": "SRC-365e93aab382a617"
+          },
+          {
+            "line": 19,
+            "qualifier": "public",
+            "module": "StepMachines.Math.RebalanceArith",
+            "target": "SRC-fa41439742cd7d06"
+          },
+          {
+            "line": 20,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.GridLoop",
+            "target": "SRC-4887ac11dddf9e96"
+          },
+          {
+            "line": 21,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.SidePresents",
+            "target": "SRC-3855415aedcb0cf3"
+          },
+          {
+            "line": 22,
+            "qualifier": "public",
+            "module": "StepMachines.Prog.Sat",
+            "target": "SRC-3c2cb4befaed056f"
+          },
+          {
+            "line": 23,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Archimedean.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 24,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Semiring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 25,
+            "qualifier": "public",
+            "module": "Mathlib.Analysis.SpecificLimits.Basic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 26,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Linarith",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 27,
+            "qualifier": "public",
+            "module": "Mathlib.Tactic.Positivity",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 28,
+            "qualifier": "public",
+            "module": "StepMachines.Math.SparsifyCount",
+            "target": "SRC-4cf2627294e56a00"
+          },
+          {
+            "line": 29,
+            "qualifier": "public",
+            "module": "NetworkStatements",
+            "target": "SRC-27e4b14dd57d2dbd"
+          },
+          {
+            "line": 30,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Polynomial.Coeff",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          },
+          {
+            "line": 31,
+            "qualifier": "public",
+            "module": "WidthK.Top.Sat",
+            "target": "SRC-a1b942f96fdaab1c"
+          },
+          {
+            "line": 32,
+            "qualifier": "public",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 33,
+            "qualifier": "public",
+            "module": "SparsifyWidthK.DefsProg",
+            "target": "SRC-2e97e0af1c6c515d"
+          },
+          {
+            "line": 34,
+            "qualifier": "public",
+            "module": "CountKSat.Interfaces",
+            "target": "SRC-cd1a52663affdb12"
+          },
+          {
+            "line": 35,
+            "qualifier": "public",
+            "module": "GraphProblems.Engine",
+            "target": "SRC-5971fcefddf86314"
+          },
+          {
+            "line": 36,
+            "qualifier": "public",
+            "module": "GraphProblems.Sized",
+            "target": "SRC-e5d48858e7dfdc6a"
+          },
+          {
+            "line": 37,
+            "qualifier": "public",
+            "module": "GraphProblems.ColorTM",
+            "target": "SRC-c1eaf2b32fe531ab"
+          },
+          {
+            "line": 38,
+            "qualifier": "public",
+            "module": "CircuitLowerBound.Alg.Machine",
+            "target": "SRC-1a356d471e079cba"
+          },
+          {
+            "line": 39,
+            "qualifier": "public",
+            "module": "PaddedDescent.BrutePad",
+            "target": "SRC-2865a1754a47f798"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Cor/NSETHDefs": {
+        "id": "SRC-0410eaa9f994b33f",
+        "git_blob": "08bcb75499c82b1e937c1c14f006b35acbb0704d",
+        "sha256": "4f69e3c0f7935f3bbf5f0586f838aa8f6a4c3b4092d0d6c130fd5a75b01d1c81",
+        "path": "eth/proof/networks/Eight/Cor/NSETHDefs.lean",
+        "range": [
+          1,
+          94
+        ],
+        "reading": "Defines verifier-form recognition for k-DNF tautologies, with finite alphabets, unbounded witness words and an accepting-time bound indexed by variable count. Equivalence to nondeterministic-machine presentations and a clock that halts all runs are stated background.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/Cor/NSETH": {
+        "id": "SRC-1b0f13a4c4a69807",
+        "git_blob": "237f8f255369ebdac51367f707f7367306edb6f8",
+        "sha256": "74b0dd0509a303c283e32ae39403be5f01ce8e4e6cfe55141923aeb6e95d7e72",
+        "path": "eth/proof/networks/Eight/Cor/NSETH.lean",
+        "range": [
+          1,
+          77
+        ],
+        "reading": "Complementing the assignment turns a counterexample to DNF tautology into a witness of satisfiability for the same lists read as CNF. stripW_withWitness and stripW_polyT give payload recovery on valid frames and polynomial decoding cost.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.NSETHDefs",
+            "target": "SRC-0410eaa9f994b33f"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.Cor.Defs",
+            "target": "SRC-ca2c3a86554c79ef"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Eight.Level.End",
+            "target": "SRC-7a4cdf954371ba31"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "WidthK.Top.Poly",
+            "target": "SRC-3b1681f36dd01a05"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "KSatStatement",
+            "target": "SRC-d08e06bb094f4928"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "ToTuring.PolyT",
+            "target": "SRC-397d4b3fcc332c56"
+          },
+          {
+            "line": 14,
+            "qualifier": "public",
+            "module": "ToTuring.Machine.EndTM",
+            "target": "SRC-5d93502d980cb7e5"
+          },
+          {
+            "line": 15,
+            "qualifier": "public",
+            "module": "WidthK.Top.EndLemmas",
+            "target": "SRC-3d0360b52e354f6e"
+          },
+          {
+            "line": 16,
+            "qualifier": "public",
+            "module": "WidthK.Decode",
+            "target": "SRC-c5ab4d86bc8d3d3e"
+          },
+          {
+            "line": 17,
+            "qualifier": "public",
+            "module": "SparsifyWidthK.DefsProg",
+            "target": "SRC-2e97e0af1c6c515d"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "GraphProblems.Host",
+            "target": "SRC-97720e58aaa657d1"
+          },
+          {
+            "line": 19,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/CorDefs2": {
+        "id": "SRC-5ec518f75a9e6a89",
+        "git_blob": "d76b3a954abd68881d572d6125c437ae28d7feb2",
+        "sha256": "157636a8a957d7d3d1730cb48d6bd451a08a248957e93ba360be386267b892ac",
+        "path": "eth/proof/networks/Eight/ViaGrouping/CorDefs2.lean",
+        "range": [
+          1,
+          53
+        ],
+        "reading": "EngineCounts quantifies level and sparsification threshold for each k and positive δ. Decides specifies encoded k-CNF, time and size separately. verifier strips the input witness and negates the SAT decision.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.Defs",
+            "target": "SRC-ca2c3a86554c79ef"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.AlgDefs",
+            "target": "SRC-cef7eebe065cddf9"
+          }
+        ],
+        "implicit_init": true
+      },
+      "Eight/ViaGrouping/CorNSETH": {
+        "id": "SRC-e2c52c6a448317ba",
+        "git_blob": "d83fb452281f921e86169391507f6a2b15315b8a",
+        "sha256": "7182de2111634569421236e0f89887877361a8378d048e3d5c34646c05aed328",
+        "path": "eth/proof/networks/Eight/ViaGrouping/CorNSETH.lean",
+        "range": [
+          1,
+          126
+        ],
+        "reading": "Assuming a SAT decider at δ/2 with polynomial-time steps, constructs the finite-alphabet verifier at δ. Native simulation budgets n+|w|, uses w=[] in completeness and output uniqueness for soundness. The refutation of verifier-form NSETH is conditional on the full family of deciders.",
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Eight.Cor.NSETH",
+            "target": "SRC-1b0f13a4c4a69807"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Eight.ViaGrouping.CorDefs2",
+            "target": "SRC-5ec518f75a9e6a89"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "GraphProblems.Host",
+            "target": "SRC-97720e58aaa657d1"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "implicit_init": true
+      }
+    },
+    "routes": {
+      "CMP-009": {
+        "scope": "Every valid frame recovers its payload. Two frames with the same payload can have different transmission lengths.",
+        "authority_effect": "None",
+        "receipt": "derivations/witness_payload.json",
+        "review_note": "derivations/witness_payload.md",
+        "source_refs": [
+          "SRC-1b0f13a4c4a69807",
+          "SRC-ca2c3a86554c79ef"
+        ]
+      },
+      "CMP-013": {
+        "scope": "The verifier proof accounts for simulation with witness length present and chooses the empty witness to establish accepting time in the number of variables.",
+        "authority_effect": "None",
+        "receipt": "derivations/witness_payload.json",
+        "review_note": "derivations/witness_payload.md",
+        "source_refs": [
+          "SRC-0410eaa9f994b33f",
+          "SRC-e2c52c6a448317ba"
+        ]
+      },
+      "CMP-015": {
+        "scope": "Erasing the witness preserves this deterministic verifier answer. DNF tautology is related to unsatisfiability of the same literals under the CNF reader by complementing the assignment.",
+        "authority_effect": "None",
+        "receipt": "derivations/witness_payload.json",
+        "review_note": "derivations/witness_payload.md",
+        "source_refs": [
+          "SRC-0410eaa9f994b33f",
+          "SRC-1b0f13a4c4a69807",
+          "SRC-5ec518f75a9e6a89",
+          "SRC-ca2c3a86554c79ef",
+          "SRC-e2c52c6a448317ba"
+        ]
+      },
+      "CMP-029": {
+        "scope": "Tracks precisely the verifier-form NSETH statement and the family of positive-exponent bounded-width SAT deciders it assumes in the corollary.",
+        "authority_effect": "None",
+        "receipt": "derivations/witness_payload.json",
+        "review_note": "derivations/witness_payload.md",
+        "source_refs": [
+          "SRC-0410eaa9f994b33f",
+          "SRC-1b0f13a4c4a69807",
+          "SRC-5ec518f75a9e6a89",
+          "SRC-ca2c3a86554c79ef",
+          "SRC-e2c52c6a448317ba"
+        ]
+      }
+    },
+    "local_sha256": {
+      "derivations/witness_payload.md": "7f40885fd76f048cecf61309916daec10ecda95c8cbd2b4b9203796bdee4f71e",
+      "code/WitnessPayload.lean": "2a059df9f645c109a5532943990ed7ec34e599ba11ae1813d52742c762e5030d",
+      "code/witness_payload.rs": "727e83feb78b70d8960943a86b3483fde9e8b1f12faf1f5bb0420e8863210c14",
+      "code/check_witness_payload.py": "d2404fcbc4907e3182654e22ff0bbcc95182a80058475b12df6e766092cd85c6",
+      "code/check_grid_patterns.py": "b9f347824e064d06c6da56108e6d5eed5bf388ce17a5aa603300346c8ab9fcf3",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "native": {
+    "axioms": {
+      "ComputationReview.WitnessPayload.unpack": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessPayload.payload_readout": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessPayload.wire_length": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessPayload.no_frame_length_decoder": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "tests": [
+      "framed_words",
+      "same_literals_different_readers"
+    ],
+    "lean": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "lean_sha256": "2a059df9f645c109a5532943990ed7ec34e599ba11ae1813d52742c762e5030d",
+    "rust_sha256": "727e83feb78b70d8960943a86b3483fde9e8b1f12faf1f5bb0420e8863210c14"
+  }
+}

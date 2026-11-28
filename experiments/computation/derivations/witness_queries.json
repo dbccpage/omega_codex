@@ -1,0 +1,1345 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "projection_paper": {
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "comparison_lines": [
+        3175,
+        3288
+      ],
+      "source_id": "SRC-2f5f7cf7e6f67eaf",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "lines": [
+        1,
+        3760
+      ],
+      "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+    },
+    "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+    "upstream_revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+    "upstream_credit": "Papers by Claude (Anthropic). The proof packages and their included papers carry the Apache-2.0 notices of Anthropic, PBC. The local reviews and controls are identified separately.",
+    "upstream_toolchain": "leanprover/lean4:v4.33.1",
+    "upstream_packages": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "leansearchclient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importgraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+    },
+    "modules": {
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/Cost.lean": {
+        "source_id": "SRC-d12c81d99a84d6f1",
+        "sha256": "ce9c680064df7bd48efd5963a59e74f3a84401431a608976109875719b110c45",
+        "lines": [
+          1,
+          149
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "208fc7f3b22c80939a1790d1a11811df17a6a3a2",
+        "declaration": "entryCostExplicit",
+        "scope": "Transfers the fixed machine's entry evaluation to unary input. With balanced grouping, valid addresses, strict magnitudes and a positive service price, the operation prefactor and state sizes fit exponent ten. Before absorption the time factor is 8g²+1.",
+        "statement_line": 139,
+        "module": "ExplicitCost.Cost",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.EntryDefs",
+            "target": "SRC-bbb3440dee6ba2f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ExplicitCost.SameRuns",
+            "target": "SRC-9b3c460b846da976"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Printed.GroupingEntry",
+            "target": "SRC-c5d1595f4bb3b602"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Printed.Close",
+            "target": "SRC-180399a0cc08cdcb"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Printed.Coding",
+            "target": "SRC-7400bb7d6c98f526"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "QueryMachines.Runs",
+            "target": "SRC-744fd938a3b110e3"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/EntryDefs.lean": {
+        "source_id": "SRC-bbb3440dee6ba2f1",
+        "sha256": "bc26957ceecb81793eb2a68803b2aabefd994b937d9b10d5bff230e14e5864e7",
+        "lines": [
+          1,
+          116
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "2e7bacc1cd5668089b64244976590b3e9fd5f5dd",
+        "declaration": "EntryCostExplicit",
+        "scope": "Defines one machine taking K,g in unary and a four-query network service. Its entry sum has a strict bit bound and a state size bound. One uniform exponent for all K,g is stronger than a separately chosen constant per K,g.",
+        "statement_line": 99,
+        "module": "ExplicitCost.EntryDefs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "Printed.Programs",
+            "target": "SRC-4af8f56536c60fca"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/GroupingCall.lean": {
+        "source_id": "SRC-dd23286200f1bae0",
+        "sha256": "2a257a05d873a0c72336a285d2550c96d9c8316a547e8a3411e0253d76de74ca",
+        "lines": [
+          1,
+          153
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "8abb27b9159d0d4cd9bbaf39de84cfdc2ac1d95f",
+        "declaration": "groupingWithCall",
+        "scope": "Bounds |N.value| by 2^(gP+gB+g²B) and includes the returned integer in state size. One correct clique reply returns the network value. Search contributes its own work; the reply is charged at its supplied price.",
+        "statement_line": 150,
+        "module": "ExplicitCost.GroupingCall",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.GroupingDefs",
+            "target": "SRC-7e0b3dde22743a1b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ExplicitCost.GroupingSearch",
+            "target": "SRC-85df5fedc1a3a7f7"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ExplicitCost.Cost",
+            "target": "SRC-d12c81d99a84d6f1"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Printed.GroupingEntry",
+            "target": "SRC-c5d1595f4bb3b602"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "Printed.GroupingRun",
+            "target": "SRC-4d6bde4b52b97cbb"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "QueryMachines.CombRuns",
+            "target": "SRC-3afc715e18c4e696"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Value.End",
+            "target": "SRC-f06e9f678966d7a5"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "GeneralPieces.Main",
+            "target": "SRC-25382e522ab12ac9"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/GroupingDefs.lean": {
+        "source_id": "SRC-7e0b3dde22743a1b",
+        "sha256": "9fd7c9954c9ef0980fc018795ef33caca3ea673241cd9daa655462edf18cf1b9",
+        "lines": [
+          1,
+          198
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "c5dd1ba630733f5158f7d34efd11fa57dd99855f",
+        "declaration": "GroupingExplicit",
+        "scope": "Defines the first good grouping, a single conditional clique-value call, and two substitutions. Records a/b, unary K,g,P,B, arbitrary supplied clique-state bound, and the polynomial elementary-step obligation separately.",
+        "statement_line": 180,
+        "module": "ExplicitCost.GroupingDefs",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.EntryDefs",
+            "target": "SRC-bbb3440dee6ba2f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "AppRunningTimeStatement",
+            "target": "SRC-a330fda48e0d5933"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/GroupingLemma.lean": {
+        "source_id": "SRC-dfeac25da61037b1",
+        "sha256": "bf039ca36d08b226c89350d545ca7a7e2b9e152be342f78c0e9a663944cfb1bf",
+        "lines": [
+          1,
+          215
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "04cfe26646788c9f4883e61d23b6871d9399cc5a",
+        "declaration": "groupingExplicit",
+        "scope": "Substitutes a priced entry evaluation into the clique solver, then the clique solver into the top call. With t as entry bound, the intermediate time bound is C K^g + T(t+2)+2. Converts the floored integer exponent to the printed real upper bound.",
+        "statement_line": 212,
+        "module": "ExplicitCost.GroupingLemma",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.GroupingDefs",
+            "target": "SRC-7e0b3dde22743a1b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ExplicitCost.GroupingNumbers",
+            "target": "SRC-8eed9068befab769"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ExplicitCost.GroupingSearch",
+            "target": "SRC-85df5fedc1a3a7f7"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "ExplicitCost.GroupingCall",
+            "target": "SRC-dd23286200f1bae0"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "ExplicitCost.Cost",
+            "target": "SRC-d12c81d99a84d6f1"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Printed.GroupingEntry",
+            "target": "SRC-c5d1595f4bb3b602"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Printed.GroupingRun",
+            "target": "SRC-4d6bde4b52b97cbb"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Printed.Achievable",
+            "target": "SRC-4b78fc61b212a089"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "QueryMachines.Runs",
+            "target": "SRC-744fd938a3b110e3"
+          },
+          {
+            "line": 17,
+            "qualifier": "",
+            "module": "GeneralPieces.Main",
+            "target": "SRC-25382e522ab12ac9"
+          },
+          {
+            "line": 18,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": false
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/GroupingNumbers.lean": {
+        "source_id": "SRC-8eed9068befab769",
+        "sha256": "2f377420be24f69c7147afe636df747ca4587c4eb7a80acdedbe7e1ee1ab3ea8",
+        "lines": [
+          1,
+          101
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "f604f7d6596c5aa966387f8f4e7c0b3654521211",
+        "declaration": "labelLengthIsL",
+        "scope": "Shows the input capacities compute the actual U and group bit load. The natural ceiling division agrees with the real formula when denominators are positive and a≤b. Computes L and B' used in the call.",
+        "statement_line": 85,
+        "module": "ExplicitCost.GroupingNumbers",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.GroupingDefs",
+            "target": "SRC-7e0b3dde22743a1b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "Printed.GroupingEntry",
+            "target": "SRC-c5d1595f4bb3b602"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Search",
+            "target": "SRC-f41e96418b41e44d"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/GroupingPoly.lean": {
+        "source_id": "SRC-857f92792cc85b5a",
+        "sha256": "3abefd7aff823995e7a8f2315ed09ebaf5d8046866095c026cfc4fada856307e",
+        "lines": [
+          1,
+          179
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "368eee9e84be644d4e295c076ba5e26765f7bd24",
+        "declaration": "groupingPoly",
+        "scope": "One polynomial-step certificate handles all input parameters including malformed fractions. Clamping min(a,b) keeps the unary label length polynomial. The complete execution needs the separate grouping operation count.",
+        "statement_line": 169,
+        "module": "ExplicitCost.GroupingPoly",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.GroupingDefs",
+            "target": "SRC-7e0b3dde22743a1b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ExplicitCost.Poly",
+            "target": "SRC-43660d0bc93f575d"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Exits.Poly",
+            "target": "SRC-f48be61ee052f1c9"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "QueryMachines.Poly",
+            "target": "SRC-ddbd182ad06557cb"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "PaddedDescent.F.CertNet",
+            "target": "SRC-b929c92a7ea85cc3"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/GroupingSearch.lean": {
+        "source_id": "SRC-85df5fedc1a3a7f7",
+        "sha256": "beec172f68e342db97d2c6250faf99b05b1e50f75ddc47cdc906ddc2bcca75e7",
+        "lines": [
+          1,
+          145
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "827fae35264579eca8d92ac7e8d053ae22a0a9df",
+        "declaration": "searchCost",
+        "scope": "Identifies good groupings with the tested predicate, selects the first successful index x<K^g and charges its tested prefix. Search uses no network queries. The size helper proves a tenth-power bound; its comment's intermediate square claim can fail on the stated arithmetic domain.",
+        "statement_line": 120,
+        "module": "ExplicitCost.GroupingSearch",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.GroupingDefs",
+            "target": "SRC-7e0b3dde22743a1b"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "ExplicitCost.GroupingNumbers",
+            "target": "SRC-8eed9068befab769"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "ExplicitCost.Cost",
+            "target": "SRC-d12c81d99a84d6f1"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Printed.GroupingEntry",
+            "target": "SRC-c5d1595f4bb3b602"
+          },
+          {
+            "line": 12,
+            "qualifier": "",
+            "module": "GeneralPieces.Main",
+            "target": "SRC-25382e522ab12ac9"
+          },
+          {
+            "line": 13,
+            "qualifier": "",
+            "module": "Exits.Runs",
+            "target": "SRC-50e295b17aeced3d"
+          },
+          {
+            "line": 14,
+            "qualifier": "",
+            "module": "Exits.Tested",
+            "target": "SRC-b8cd4dace4b7f97d"
+          },
+          {
+            "line": 15,
+            "qualifier": "",
+            "module": "Eight.ViaGrouping.Search",
+            "target": "SRC-f41e96418b41e44d"
+          },
+          {
+            "line": 16,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/Mirror.lean": {
+        "source_id": "SRC-6325e82483afa2be",
+        "sha256": "e27e5271fa7183d3ae13e412a7d4b810e0721c88b32498ac24f768ccc8d33a6e",
+        "lines": [
+          1,
+          312
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "dac340dddd035db5501409347e50fd4f26fad816",
+        "declaration": "Mirrors.runs",
+        "scope": "A state map commutes with initialization, step, query, resumption and output and has bounded size growth. Under input widening, every run with a supplied oracle preserves the ordered query list, own steps and result. Composition accounts for retained input copies.",
+        "statement_line": 55,
+        "module": "ExplicitCost.Mirror",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "QueryMachines.CombDefs",
+            "target": "SRC-7a01872f77837546"
+          },
+          {
+            "line": 9,
+            "qualifier": "",
+            "module": "QueryMachines.Runs",
+            "target": "SRC-744fd938a3b110e3"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/Poly.lean": {
+        "source_id": "SRC-43660d0bc93f575d",
+        "sha256": "8c9be3e5fe0f807358691fa161e6482c5fe0d6ffd108b736eaac3f926e9a3843",
+        "lines": [
+          1,
+          149
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "0c987521921389fdac54397ad9b927e765880044",
+        "declaration": "entryPoly",
+        "scope": "Proves one elementary-step certificate for the entry procedure jointly in K and g. It composes unary length and capacity access, four oracle addresses, guarded products and sums. Iteration count has a separate bound.",
+        "statement_line": 147,
+        "module": "ExplicitCost.Poly",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.EntryDefs",
+            "target": "SRC-bbb3440dee6ba2f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "QueryMachines.Poly",
+            "target": "SRC-ddbd182ad06557cb"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.CertNet",
+            "target": "SRC-b929c92a7ea85cc3"
+          },
+          {
+            "line": 11,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/ExplicitCost/SameRuns.lean": {
+        "source_id": "SRC-9b3c460b846da976",
+        "sha256": "b40616c2a023f7c6561faaf248aac55c14dedfbed1eac357722eb1fe725a7613",
+        "lines": [
+          1,
+          192
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "bb869a69a44fd7a76e5b0c8ec9a6f73d3730d622",
+        "declaration": "entrySameRuns",
+        "scope": "Putting K and g into the input preserves the requested addresses, gates, factors, sum and product bounds. The widened entry procedure preserves the result and own steps and queries while allowing four additional unary parameter pairs in its state.",
+        "statement_line": 190,
+        "module": "ExplicitCost.SameRuns",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "ExplicitCost.EntryDefs",
+            "target": "SRC-bbb3440dee6ba2f1"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ExplicitCost.Mirror",
+            "target": "SRC-6325e82483afa2be"
+          },
+          {
+            "line": 10,
+            "qualifier": "",
+            "module": "Mathlib.Tactic",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/GeneralPieces/Group/Calls.lean": {
+        "source_id": "SRC-e45a644786038dab",
+        "sha256": "4bfb63f4dbe6045e832e250f361db8e326a60a1fa4a9bcf8717c7d096fd91918",
+        "lines": [
+          1,
+          44
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "7c922cddef424ee7865754bc9efa85710a781b6b",
+        "declaration": "groupingSizes",
+        "scope": "The case g = 3K^8 or the divisibility condition in the balanced case supplies K ≤ g. Summing the per-row bound gives U ≤ gP and then L ≤ gP+1.",
+        "statement_line": 23,
+        "module": "GeneralPieces.Group.Calls",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "GeneralPieces.Group.Lemma",
+            "target": "SRC-528ff85fca15e2c7"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/GeneralPieces/Group/CaseI.lean": {
+        "source_id": "SRC-bc5676b410df91d9",
+        "sha256": "aa64dabf861c1421c35631712e7b09af84d150fa9989b089ff0af276dc8a50b1",
+        "lines": [
+          1,
+          56
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "e15b83022f1bcf3323899713efec435fee85fb16",
+        "declaration": "caseI",
+        "scope": "For g = 3K^8 and ζ = 1/(2K), symmetry and the shared-bit row bounds support an independent colouring via the imported concentration estimate. Taking the floor of the real row bound allows the integer theorem and gives strict group occupancy.",
+        "statement_line": 29,
+        "module": "GeneralPieces.Group.CaseI",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "GeneralPieces.Defs",
+            "target": "SRC-ebf56bd275ce8581"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "Groundwork.Net.Colouring",
+            "target": "SRC-c0cbb01d4b53e638"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/GeneralPieces/Group/CaseII.lean": {
+        "source_id": "SRC-b5beae31b466727a",
+        "sha256": "1438cbfda3b9a15a68f01d1626ad234c0ea3e7325f004c4f87d5d06b327676b6",
+        "lines": [
+          1,
+          265
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "a1aab973edbf89911e86a315c4fe3a4ed3056393",
+        "declaration": "stCaseII",
+        "scope": "Permuting g = Kn indices gives groups of equal size. Hoeffding sampling without replacement, the off-diagonal cap P/g and K log(2gK) ≤ 2ζ²g bound each of (g+1)K bad-event fractions by 1/(2gK). There are fewer than 2gK events, so one permutation realizes both load bounds.",
+        "statement_line": 253,
+        "module": "GeneralPieces.Group.CaseII",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "GeneralPieces.Defs",
+            "target": "SRC-ebf56bd275ce8581"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "ClauseBound.Group.Grouping",
+            "target": "SRC-183d42a5eb7af1ec"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "experiments/anthropic_math_ideas/eth/proof/rates/GeneralPieces/Group/Lemma.lean": {
+        "source_id": "SRC-528ff85fca15e2c7",
+        "sha256": "30f67fdcc8197495627ae0391f4083d0108977b5b9380e4095e96795f6e0fa0d",
+        "lines": [
+          1,
+          278
+        ],
+        "revision": "11b6c7e3c927df2658f513b6b68ea7f8929c62c5",
+        "git_blob": "037e1e50c3d6f186b1f6677bfdcbacc9f2f3f7f3",
+        "declaration": "grouping_general",
+        "scope": "Two existence cases, including zero shared-bit budget, justify the search for a grouping. The padded rebalG procedure writes every table row on four explicit lower bounds on its padding, with β ≥ L and β ≥ 1. The network value is preserved and the entry magnitude convention is inclusive.",
+        "statement_line": 260,
+        "module": "GeneralPieces.Group.Lemma",
+        "implicit_init": true,
+        "imports": [
+          {
+            "line": 8,
+            "qualifier": "public",
+            "module": "AppRunningTimeStatement",
+            "target": "SRC-a330fda48e0d5933"
+          },
+          {
+            "line": 9,
+            "qualifier": "public",
+            "module": "GeneralPieces.Group.CaseI",
+            "target": "SRC-bc5676b410df91d9"
+          },
+          {
+            "line": 10,
+            "qualifier": "public",
+            "module": "GeneralPieces.Group.CaseII",
+            "target": "SRC-b5beae31b466727a"
+          },
+          {
+            "line": 11,
+            "qualifier": "public",
+            "module": "PaddedDescent.F.RebalG",
+            "target": "SRC-a0bb1aae8ea63009"
+          },
+          {
+            "line": 12,
+            "qualifier": "public",
+            "module": "PaddedDescent.Col.CertG",
+            "target": "SRC-e195b3c79a002bf4"
+          },
+          {
+            "line": 13,
+            "qualifier": "public",
+            "module": "Mathlib.Algebra.Order.Floor.Ring",
+            "target": "mathlib@0df444a360eaa60ab8c11dca51a86af692955474"
+          }
+        ],
+        "in_solution_closure": true
+      },
+      "lean4/Computation/PolyTimeClasses.lean": {
+        "source_id": "SRC-3f565307b649595e",
+        "sha256": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+        "lines": [
+          1,
+          1478
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declaration": "p_sub_np",
+        "scope": "Membership is relative to a total word-program cost model. Projection gives P inside NP with an empty certificate. Explicit polynomial witness caps, finite choice replay, preimage transport with a guard and one round trip, and the rewriting checker work bound each have different terms. The all-functions model charges only output length.",
+        "statement_line": 536,
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_poly_time_classes_verification.json",
+        "archive_sha256": "e9913946144f1944aa8aea463d812cd98474da5cd8db41377d78dea2c381a194",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "dependencies": {
+          "powBound_mono": [],
+          "polyBounded_powBound": [],
+          "polyBounded_const": [],
+          "polyBounded_id": [
+            "propext"
+          ],
+          "polyBounded_of_le": [],
+          "polyBounded_add": [
+            "propext"
+          ],
+          "polyBounded_mul": [
+            "propext"
+          ],
+          "polyBounded_comp": [
+            "propext",
+            "Quot.sound"
+          ],
+          "comp_bound_of_mono": [],
+          "comp_bound_needs_mono": [
+            "propext"
+          ],
+          "linear_polyBounded": [
+            "propext",
+            "Quot.sound"
+          ],
+          "gen_linear_polyBounded": [
+            "propext",
+            "Quot.sound"
+          ],
+          "gen_congr": [
+            "Quot.sound"
+          ],
+          "pow_in_gen_linear": [
+            "Quot.sound"
+          ],
+          "sq_le_two_pow": [
+            "propext",
+            "Quot.sound"
+          ],
+          "self_lt_two_pow": [
+            "propext",
+            "Quot.sound"
+          ],
+          "two_pow_escapes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "two_pow_not_polyBounded": [
+            "propext",
+            "Quot.sound"
+          ],
+          "generators_decide_the_class": [
+            "propext",
+            "Quot.sound"
+          ],
+          "polyBounded_iff_dominated": [
+            "propext",
+            "Quot.sound"
+          ],
+          "linear_mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "gen_linear_mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "polyBounded_without_gen_linear": [
+            "propext",
+            "Quot.sound"
+          ],
+          "out_comp": [],
+          "polyProg_size": [
+            "propext"
+          ],
+          "comp_poly": [
+            "propext",
+            "Quot.sound"
+          ],
+          "inP_congr": [],
+          "inP_preimage": [
+            "propext",
+            "Quot.sound"
+          ],
+          "p_transport": [
+            "propext",
+            "Quot.sound"
+          ],
+          "np_congr": [],
+          "np_preimage": [
+            "propext",
+            "Quot.sound"
+          ],
+          "np_transport": [
+            "propext",
+            "Quot.sound"
+          ],
+          "p_sub_np": [
+            "propext",
+            "Quot.sound"
+          ],
+          "verifier_poly_in_x": [
+            "propext",
+            "Quot.sound"
+          ],
+          "dbl_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "dec_tpair": [
+            "propext"
+          ],
+          "dec_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fnModel_all_in_P": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_allWords": [
+            "propext",
+            "Quot.sound"
+          ],
+          "len_allWords": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fnModel_PEqualsNP": [
+            "propext",
+            "Quot.sound"
+          ],
+          "MProg.eval_size": [
+            "propext",
+            "Quot.sound"
+          ],
+          "minModel_out_shape": [],
+          "minModel_not_inP": [
+            "propext",
+            "Quot.sound"
+          ],
+          "minModel_const_poly": [
+            "propext",
+            "Quot.sound"
+          ],
+          "minModel_id_poly": [
+            "propext",
+            "Quot.sound"
+          ],
+          "transport_needs_round_trip": [
+            "propext",
+            "Quot.sound"
+          ],
+          "p_sub_np_needs_projection": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SProg.out_le_steps": [
+            "propext",
+            "Quot.sound"
+          ],
+          "synModel_all_poly": [
+            "propext",
+            "Quot.sound"
+          ],
+          "encNat_app": [
+            "propext"
+          ],
+          "encWord_app": [
+            "propext"
+          ],
+          "SProg.enc_app": [
+            "propext"
+          ],
+          "synDiag_not_NP": [
+            "propext",
+            "Quot.sound"
+          ],
+          "np_transport_needs_round_trip": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mem_of_getElem_some": [
+            "propext"
+          ],
+          "getElem_some_of_mem": [
+            "propext"
+          ],
+          "NReachLe.mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "replayN_sound": [
+            "propext"
+          ],
+          "replayN_complete": [
+            "propext"
+          ],
+          "choice_replay_iff_branching_reach": [
+            "propext",
+            "Quot.sound"
+          ],
+          "branching_bound_needed": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ReachLe.mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "ReachLe.toReach": [],
+          "ReachLe.tail": [],
+          "reach_iff_exists_reachLe": [],
+          "check_iff": [
+            "propext"
+          ],
+          "applyAt_step": [
+            "propext"
+          ],
+          "applyAt_of_step": [
+            "propext"
+          ],
+          "replay_sound": [
+            "propext"
+          ],
+          "replay_complete": [
+            "propext"
+          ],
+          "cert_iff_reachLe": [
+            "propext",
+            "Quot.sound"
+          ],
+          "step_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "reachLe_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "intermediate_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "length_bound_needs_rhs_bound": [],
+          "replay_complete_small": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stepWork_le": [
+            "propext",
+            "Quot.sound"
+          ],
+          "replayWork_le": [
+            "propext",
+            "Quot.sound"
+          ],
+          "checkWork_bound": [
+            "propext",
+            "Quot.sound"
+          ],
+          "checkWork_poly": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "direct_imports": {
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+        },
+        "import_closure": {
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+        }
+      },
+      "lean4/Computation/CostModelIndependence.lean": {
+        "source_id": "SRC-29678261fd249199",
+        "sha256": "ad74e7d71fcfef5a54151bce2e4a0f70a1037b8ab5ea52e7285ece9c654576f2",
+        "lines": [
+          1,
+          974
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declaration": "pequalsnp_independent_of_costmodel_laws",
+        "scope": "Operates on finite adaptive syntax with a static query cap for each individual program. Equality of answers at every queried word preserves the output, cost and query trace. A computable staged oracle freezes all earlier query lengths and separates the one-query existential witness language from every program in this grammar.",
+        "statement_line": 963,
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json",
+        "archive_sha256": "ae067a47faa1652ce3d5c71d359cc7ef8b4ac9822cded3d2a855e054003fc68f",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "dependencies": {
+          "factor2_pairPos": [
+            "propext",
+            "Quot.sound"
+          ],
+          "fst_factor2_lt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "snd_factor2_lt": [
+            "propext",
+            "Quot.sound"
+          ],
+          "decode_encodeWord": [
+            "propext",
+            "Quot.sound"
+          ],
+          "evalWithLog_size_law": [
+            "propext",
+            "Quot.sound"
+          ],
+          "queries_le_budget": [
+            "propext",
+            "Quot.sound"
+          ],
+          "evalWithLog_agree": [
+            "propext",
+            "Quot.sound"
+          ],
+          "searchLang_in_NP": [
+            "propext",
+            "Quot.sound"
+          ],
+          "pairPos_pos": [],
+          "decode_encodeOProg": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBitsHead_card": [
+            "propext",
+            "Quot.sound"
+          ],
+          "filter_beq_nil_of_not_mem": [
+            "propext"
+          ],
+          "filter_beq_nodup_le_one": [
+            "propext"
+          ],
+          "filter_contains_le": [
+            "propext",
+            "Quot.sound"
+          ],
+          "filter_compl_sum": [
+            "propext",
+            "Quot.sound"
+          ],
+          "firstUnqueried_some": [
+            "propext",
+            "Quot.sound"
+          ],
+          "maxQueryLen_ge_base": [
+            "propext"
+          ],
+          "maxQueryLen_ge_mem": [
+            "propext"
+          ],
+          "stage_succ": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_len_lt_succ": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_len_mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_len_gt_index": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_pos_subset": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_pos_mono": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_new_ge": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_pos_lt_bound": [
+            "propext",
+            "Quot.sound"
+          ],
+          "stage_stable_below": [
+            "propext",
+            "Quot.sound"
+          ],
+          "diagOracle_eq_stage": [
+            "propext",
+            "Quot.sound"
+          ],
+          "no_oprog_decides_diag": [
+            "propext",
+            "Quot.sound"
+          ],
+          "searchLang_not_in_P_diag": [
+            "propext",
+            "Quot.sound"
+          ],
+          "diag_not_PEqualsNP": [
+            "propext",
+            "Quot.sound"
+          ],
+          "pequalsnp_independent_of_costmodel_laws": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "direct_imports": {
+          "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+          "lean4/Computation/ErasureCountingAndBarriers.lean": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee"
+        },
+        "import_closure": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/ErasureCountingAndBarriers.lean": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+          "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+          "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+          "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+          "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+          "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        }
+      },
+      "lean4/Computation/ErasureCountingAndBarriers.lean": {
+        "source_id": "SRC-b2d3eca855c83375",
+        "sha256": "993c6ff3ab8d80980b7ae3f84b6e9abecf054e5b1825ce79f386fc6faba918ee",
+        "lines": [
+          1,
+          349
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+        "declaration": "fano_unsealed_interior_breaks_mod5",
+        "scope": "Bit-flip pairs give even counts and zero antisymmetric sum on nonempty, in-range port assignments. Pinned half-counts 4 and 5 collide with zero modulo 2 and 5. Touching the Fano interior produces actual half-counts 4 or 1. Its duplicate-free exact-length Boolean enumeration also supplies the oracle diagonal proof.",
+        "statement_line": 335,
+        "archive": "dag/derivations/29_computation/evidence/lean_receipts/computation_erasure_counting_and_barriers_verification.json",
+        "archive_sha256": "95439476df2ecba0ccbec661433b6b9ab6baccf1a6cdbdf9269ffe87108fbcbd",
+        "toolchain": "leanprover/lean4:v4.33.0",
+        "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+        "dependencies": {
+          "flipVec_invol": [
+            "propext"
+          ],
+          "flipVec_length": [
+            "propext"
+          ],
+          "flipVec_ne_self_of_nonempty": [],
+          "evalList_flipVec": [
+            "propext"
+          ],
+          "mixedBit_flip": [],
+          "checkAllMixed_flipVec": [
+            "propext"
+          ],
+          "allBitsHead_length": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nodup_map_cons": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBitsHead_nodup": [
+            "propext",
+            "Quot.sound"
+          ],
+          "flipVec_mem_allBitsHead": [
+            "propext",
+            "Quot.sound"
+          ],
+          "allBitsHead_map_flip": [
+            "propext",
+            "Quot.sound"
+          ],
+          "filter_reverse_length": [
+            "propext"
+          ],
+          "filter_map_eq_length": [
+            "propext"
+          ],
+          "totalCountHead_eq_two_mul_halfCount": [
+            "propext",
+            "Quot.sound"
+          ],
+          "totalCountHead_mod_two_zero": [
+            "propext",
+            "Quot.sound"
+          ],
+          "signed_sum_vanishes": [
+            "propext",
+            "Quot.sound"
+          ],
+          "mod2_blindness_countermodel": [
+            "propext"
+          ],
+          "mod5_blindness_countermodel": [
+            "propext"
+          ],
+          "ag23Ten_halfCount_one": [
+            "propext"
+          ],
+          "hypertree_small_counts": [
+            "propext"
+          ],
+          "fano_unsealed_interior_breaks_mod5": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "direct_imports": {
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+          "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c"
+        },
+        "import_closure": {
+          "lean4/Computation/DifferencePatchAlgebra.lean": "75072881bd8b60adeed2d248bb70ad0a3de304dcb2f44f38e06fcb7714acee96",
+          "lean4/Computation/LocalReplacementObstructions.lean": "2c9ce1f618a4105d06c1e0426bb6231b6505ebdd31e1e8a7fea76adffc0d924d",
+          "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+          "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+          "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+          "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+          "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+          "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+        }
+      }
+    },
+    "reader_inputs": {
+      "experiments/computation/from_u0_to_computation/lean4/FromU0ToComputation/AlgebrizationQueryEvasion.lean": {
+        "source_id": "SRC-c81f06e749964a7c",
+        "sha256": "b2b20a72c9b4ae34547e4d41d6ee534e95b24895e94c9f11674968f013f6e14c",
+        "lines": [
+          1,
+          1382
+        ],
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      },
+      "experiments/computation/from_u0_to_computation/lean4/.lake/build/lib/lean/FromU0ToComputation/AlgebrizationQueryEvasion.olean": {
+        "source_id": "SRC-7ac93d7dd471536d",
+        "sha256": "2d1cb77eba6572c96da341282393a6bf0d008b625a6d043fe8f6fac66dbf82a7",
+        "checkout_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
+      }
+    },
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "local_sha256": {
+      "code/AlgebraicQueries.lean": "48c8080af4ac0e290e670dee48335fbd87757211e38f1bfc9f2f7ab00b883b8b",
+      "code/WitnessQueries.lean": "e1d1cbe53685c7eea0e29d4a3f9566ee21a61080c9d24a58194fee29dcd95aec",
+      "code/witness_queries.rs": "51acc6dfc0941f08f7641b913b60582102413ecf60926542a6afe574325d459c",
+      "derivations/witness_queries.md": "5b520ac78211c1d9cfc2229073de040c09c6ba51ff2c9ac309bf7bbbf8630d4f",
+      "code/check_witness_queries.py": "f476212f4c214b558f72ff3f9548a5473716ea7b7ec8a21ce5848a59a6e2e2ea",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/check_query_and_sat.py": "152be5cd31a636cac557e09ce74320686a10f70dbe1aa8bea09101e8b7e2dd16",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "local_replay": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "axioms_by_declaration": {
+      "ComputationReview.WitnessQueries.zero_cover": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.capacity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.scan_accepts": [
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.scan_budget": [
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.block_budget": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.blocks_correct": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.certificate_query_tradeoff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.WitnessQueries.search_sizes_square_example": []
+    },
+    "rust_tests": [
+      "all_small_adaptive_verifiers_give_the_predicted_threshold",
+      "framed_variable_length_changes_the_number_of_certificates",
+      "truncated_blocks_handle_padding_and_empty_ranges"
+    ],
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)"
+  }
+}

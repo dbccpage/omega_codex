@@ -1,6 +1,14 @@
-"""Generate records/typed_claim_reviews.json and records/claim_dag.json with exact file hashes."""
+"""Generate unreviewed TypedClaim inventory and claim_dag.json, or bind ClaimReview records from an execution receipt.
+
+    py -3.12 scripts/build_records.py
+        Emits unreviewed records/typed_claim_reviews.json (reviews=[], supported=0) and records/claim_dag.json.
+
+    py -3.12 scripts/build_records.py --from-receipt records/check_execution_receipt.json
+        Emits ClaimReview records bound per-claim to the exact claim_content_sha256 recorded in the verified receipt.
+"""
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import pathlib
@@ -15,7 +23,6 @@ if str(REPO_ROOT) not in sys.path:
 from apps.codex_papers.domain.models.paper_typing import (
     ArtifactFormat,
     ClaimReview,
-    FailureReason,
     PaperArtifact,
     ReviewEvidence,
     ReviewStatus,
@@ -25,21 +32,38 @@ from apps.codex_papers.domain.models.paper_typing import (
 
 REL_DIR = "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone"
 NS = uuid.UUID("7f3b8c90-9f5c-4c36-8a2b-1c82b6f4e901")
+CRITICAL_CLAIM_IDS = frozenset({"C7b", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14"})
 
 
 def sha(rel: str) -> str:
     return hashlib.sha256((HERE / rel).read_bytes()).hexdigest()
 
 
-def main() -> None:
-    dag = json.loads((HERE / "2_dag.json").read_text(encoding="utf-8"))
+def is_valid_execution_receipt(
+    receipt: dict | None,
+    checks_sha: str,
+    lean_sha: str,
+    pdf_sha: str,
+) -> bool:
+    if not isinstance(receipt, dict):
+        return False
+    return (
+        receipt.get("schema") == "null-cone-check-execution-receipt/v1"
+        and receipt.get("all_passed") is True
+        and receipt.get("authority_effect") == "None"
+        and receipt.get("checks_sha256") == checks_sha
+        and receipt.get("lean_sha256") == lean_sha
+        and receipt.get("source_pdf_sha256") == pdf_sha
+        and isinstance(receipt.get("claim_checks"), dict)
+    )
+
+
+def build_typed_payload(dag: dict, receipt: dict | None = None) -> dict:
     paper_id = uuid.uuid5(NS, "paper:chandrasekaran_2026")
     edition_id = uuid.uuid5(NS, "edition:chandrasekaran_2026_v1")
     pdf_sha = sha("3_paper.pdf")
     checks_sha = sha("8_checks.py")
     lean_sha = sha("8_proofs.lean")
-    diss_sha = sha("5_dissection.md")
-    ref_sha = sha("records/reference_ledger.yaml")
 
     artifact = PaperArtifact(
         paper_id=paper_id,
@@ -56,63 +80,114 @@ def main() -> None:
         "reading": "contract",
         "lean": "theorem",
     }
+    id_to_uuid: dict[str, uuid.UUID] = {}
+    for c in dag["claims"]:
+        raw_id = c.get("id")
+        if not isinstance(raw_id, str) or not raw_id:
+            raise ValueError(f"Claim entry has invalid id: {raw_id!r}")
+        if raw_id in id_to_uuid:
+            raise ValueError(f"Duplicate claim id in DAG: {raw_id!r}")
+        id_to_uuid[raw_id] = uuid.uuid5(NS, f"claim:{raw_id}")
+
+    receipt_ok = is_valid_execution_receipt(receipt, checks_sha, lean_sha, pdf_sha)
+    claim_checks = receipt["claim_checks"] if receipt_ok and isinstance(receipt, dict) else {}
+
     typed_claims: list[TypedClaim] = []
     claim_reviews: list[ClaimReview] = []
     for c in dag["claims"]:
-        cid = uuid.uuid5(NS, f"claim:{c['id']}")
+        cid = id_to_uuid[c["id"]]
+        raw_deps = c.get("depends_on", [])
+        if not isinstance(raw_deps, list) or any(not isinstance(dep, str) for dep in raw_deps):
+            raise ValueError(f"Claim {c['id']!r} must declare depends_on as a list of strings")
+        unknown_deps = [dep for dep in raw_deps if dep not in id_to_uuid]
+        if unknown_deps:
+            raise ValueError(
+                f"Claim {c['id']!r} declares unknown depends_on ID(s): {unknown_deps}"
+            )
+        deps = tuple(id_to_uuid[dep] for dep in raw_deps)
+        raw_assumptions = c.get("assumptions")
+        assumptions = (
+            tuple(str(a) for a in raw_assumptions)
+            if isinstance(raw_assumptions, list) and raw_assumptions
+            else (c["rests_on"],)
+        )
         tc = TypedClaim(
             claim_id=cid,
             statement=c["says"],
             kind=kind_map.get(c["kind"], "contract"),
             domain="quantum_gravity_null_cone",
-            assumptions=(c["rests_on"],),
-            depends_on=(),
-            critical=c["id"] in ("C7", "C8", "C9", "C11", "C12", "C13"),
+            assumptions=assumptions,
+            depends_on=deps,
+            critical=c["id"] in CRITICAL_CLAIM_IDS,
         )
         typed_claims.append(tc)
-        ev = ReviewEvidence(
-            locator=f"{REL_DIR}/8_checks.py#{c['check']}",
-            sha256=checks_sha,
-            method="lean_kernel" if c["kind"] == "lean" else "finite_test",
-            scope=c["rests_on"],
-        )
-        cr = ClaimReview(
-            claim_id=cid,
-            claim_content_sha256=tc.content_sha256,
-            reviewer="null_cone_ripper_replay",
-            status=ReviewStatus.SUPPORTED,
-            evidence=(ev,),
-            reasons=(),
-            explanation=f"Replayed via 8_checks.py::{c['check']} ({c['role']} / {c['basis']}).",
-        )
-        claim_reviews.append(cr)
+        rec_entry = claim_checks.get(c["id"]) if isinstance(claim_checks, dict) else None
+        if (
+            receipt_ok
+            and isinstance(rec_entry, dict)
+            and rec_entry.get("passed") is True
+            and int(rec_entry.get("checks_count", 0)) > 0
+            and rec_entry.get("check") == c["check"]
+            and isinstance(rec_entry.get("claim_content_sha256"), str)
+        ):
+            ev_sha = lean_sha if c["kind"] == "lean" else checks_sha
+            ev_loc = (
+                f"{REL_DIR}/8_proofs.lean#NullConeAudit"
+                if c["kind"] == "lean"
+                else f"{REL_DIR}/8_checks.py#{c['check']}"
+            )
+            ev = ReviewEvidence(
+                locator=ev_loc,
+                sha256=ev_sha,
+                method="lean_kernel" if c["kind"] == "lean" else "finite_test",
+                scope=c["rests_on"],
+            )
+            # Bind to the exact claim_content_sha256 recorded at check execution time so
+            # subsequent edits to 2_dag.json become STALE until 8_checks.py --emit-receipt reruns.
+            cr = ClaimReview(
+                claim_id=cid,
+                claim_content_sha256=rec_entry["claim_content_sha256"],
+                reviewer="null_cone_ripper_replay",
+                status=ReviewStatus.SUPPORTED,
+                evidence=(ev,),
+                reasons=(),
+                explanation=(
+                    f"Executed via 8_checks.py::{c['check']} "
+                    f"({rec_entry['checks_count']} assertions passed; layer={c.get('layer', 'atomic')})."
+                ),
+            )
+            claim_reviews.append(cr)
 
     summary = review_summary(tuple(typed_claims), tuple(claim_reviews))
-    typed_payload = {
+    return {
         "paper_artifact": json.loads(artifact.model_dump_json()),
         "claims": [json.loads(tc.model_dump_json()) for tc in typed_claims],
         "reviews": [json.loads(cr.model_dump_json()) for cr in claim_reviews],
         "summary": summary,
     }
-    (HERE / "records" / "typed_claim_reviews.json").write_text(
-        json.dumps(typed_payload, indent=2) + "\n", encoding="utf-8"
-    )
 
-    # Build strict DagRecord list for code/rust/src/wdp_engine/src/examples/validate_claim_dag.rs
+
+def build_claim_dag_records(dag: dict) -> list[dict]:
+    pdf_sha = sha("3_paper.pdf")
+    checks_sha = sha("8_checks.py")
+    lean_sha = sha("8_proofs.lean")
+    diss_sha = sha("5_dissection.md")
+    ref_sha = sha("records/reference_ledger.yaml")
+
     py_owner = {"path": f"{REL_DIR}/8_checks.py", "sha256": checks_sha, "anchor": "main_replay"}
     lean_oracle = {"path": f"{REL_DIR}/8_proofs.lean", "sha256": lean_sha, "anchor": "NullConeAudit"}
     pdf_art = {"path": f"{REL_DIR}/3_paper.pdf", "sha256": pdf_sha, "anchor": "pp.1-83"}
     diss_art = {"path": f"{REL_DIR}/5_dissection.md", "sha256": diss_sha, "anchor": "sections_1_to_6"}
     ref_art = {"path": f"{REL_DIR}/records/reference_ledger.yaml", "sha256": ref_sha, "anchor": "refs_1_to_84"}
 
-    records = [
+    return [
         {
             "type": "node",
             "id": "paper_source",
             "title": "Chandrasekaran 2026 null-cone paper (3_paper.pdf)",
             "kind": "paper",
             "artifact": pdf_art,
-            "scope": "Pinned 83-page source PDF (arXiv:2611.34924v1).",
+            "scope": "Pinned 83-page source PDF (manuscript 2026-11-23; arXiv:2611.34924v1 2026-11-25).",
         },
         {
             "type": "node",
@@ -120,7 +195,7 @@ def main() -> None:
             "title": "Six-section back-to-front reader dissection (5_dissection.md)",
             "kind": "paper",
             "artifact": diss_art,
-            "scope": "Reader-facing dissection bound to 3_paper.md and 8_checks.py.",
+            "scope": "Reader-facing dissection bound to 3_paper.md, source_units.jsonl, and 8_checks.py.",
         },
         {
             "type": "node",
@@ -128,47 +203,63 @@ def main() -> None:
             "title": "Bidirectional 84-reference ledger",
             "kind": "paper",
             "artifact": ref_art,
-            "scope": "Pointer resolution only; primary-source support separate.",
+            "scope": "Full relational pointer join against source_units.jsonl; primary-source support separate.",
         },
         {
             "type": "node",
             "id": "py_checker_owner",
-            "title": "Deterministic SymPy/NumPy/SciPy replay suite (8_checks.py)",
+            "title": "Deterministic SymPy/NumPy/SciPy/Fraction replay suite (8_checks.py)",
             "kind": "python",
             "artifact": py_owner,
-            "scope": "Executable symbolic, numerical, and quote-fidelity replay.",
+            "scope": "Executable symbolic, numerical, relational-custody, and receipt-bound evaluation suite.",
         },
         {
             "type": "node",
             "id": "obl_uv_clock_domain",
-            "title": "Close uniform (L, K) cutoff removal, occupation budget, and fn. 18 bound in (4.22)/(5.16)",
+            "title": "Construct closed limiting clock form and uniform bound beyond finite L and fn. 18 in (4.22)/(5.16)",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Requires mode-normalization lemma, confining/occupation budget, and uniform bound beyond fn. 18 heuristic.",
+            "scope": "Addresses C7b: finite-L scope in App. C.2, fn. 18 heuristic, and non-uniform regulator decay.",
         },
         {
             "type": "node",
             "id": "obl_angular_focusing_projector",
-            "title": "Reconcile transverse Q[h] (D.40) with P_D (5.2) via joint subspace and spectral Markov bound",
+            "title": "Prove App. D.3 transverse-focusing bound Q[h] (D.40) controls full clock-projected space (5.2)",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Addresses [P_clock, P_Q] != 0 and spectral Markov rank bound on orthogonal high-l states.",
+            "scope": "Addresses C7: [P_clock, P_Q] != 0 and spectral Markov rank bound on orthogonal high-l states.",
+        },
+        {
+            "type": "node",
+            "id": "obl_diamond_finite_dim",
+            "title": "Establish boost-cut commutativity of P_D at S and closed cycle-gluing convergence for dim H_D < oo",
+            "kind": "obligation",
+            "artifact": None,
+            "scope": "Addresses C8/C8a without presupposing Tr(exp(-s)) < oo (already equivalent to dim H_D < oo).",
         },
         {
             "type": "node",
             "id": "obl_ads_disjoint_and_wormhole",
-            "title": "Independent AdS trace-class proof and Schur Gram completeness S = 0",
+            "title": "Supply independent AdS trace-class proof (5.45) and derive two-boundary pairing (5.71)",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Removes disjoint-union circularity (5.44) and single-boundary ansatz (5.71) with Schur residual S.",
+            "scope": "Addresses C9, C10, and C12: 2p(1-p)Z_beta equivalence on AdS sqcup D and Parseval premise (5.71).",
         },
         {
             "type": "node",
             "id": "obl_hadamard_counterterms",
-            "title": "Full tensor prescription, ambiguity control, Ward/Bianchi, and smearing kernel in (6.13)-(6.15)",
+            "title": "Specify full graviton tensor prescription in (6.13), Ward/Bianchi, and map S(ker E^(1)) <= ker E^(1)",
             "kind": "obligation",
             "artifact": None,
-            "scope": "Extends App. D.2 p. 71 local subtraction to full tensor (6.13) and checks S(ker E^(1)) <= ker E^(1).",
+            "scope": "Addresses C13: extends App. D.2 p. 71 subtraction beyond scalar [63] and identifies smearing map S.",
+        },
+        {
+            "type": "node",
+            "id": "obl_appendix_e3_axiom5",
+            "title": "Independently discharge Lorentzian Axiom 5 (E.17)-(E.18) and closure identity (E.15a) in Appendix E.3",
+            "kind": "obligation",
+            "artifact": None,
+            "scope": "Addresses C14: Appendix E.3 inherits unresolved obligations (5.39c), (5.45), and single-boundary closure.",
         },
         {
             "type": "edge",
@@ -177,12 +268,12 @@ def main() -> None:
             "to": "paper_dissection",
             "kind": "source_relationship",
             "owner": None,
-            "input_contract": "Pinned 83-page PDF",
-            "output_contract": "6-section reader dissection",
+            "input_contract": "Pinned 83-page PDF and 6,614 source_units.jsonl records",
+            "output_contract": "6-section reader dissection and deterministic 3_paper.md",
             "oracle": None,
-            "negative_control": "Quote/label mismatch caught by 8_checks.py",
+            "negative_control": "Fabricated 3_paper.md line or truncated source_units.jsonl caught by 8_checks.py",
             "premises": None,
-            "scope": "Reading edition and quote-fidelity extraction.",
+            "scope": "Deterministic page reconstruction and quote-fidelity custody.",
             "added_since_baseline": False,
         },
         {
@@ -192,12 +283,12 @@ def main() -> None:
             "to": "ref_ledger_node",
             "kind": "source_relationship",
             "owner": None,
-            "input_contract": "Bibliography pp.80-83 and in-text citations",
-            "output_contract": "Bidirectional 84-entry ledger",
+            "input_contract": "Bibliography pp.80-83 and 141 in-text citations in source_units.jsonl",
+            "output_contract": "Relational 84-entry reference_ledger.yaml",
             "oracle": None,
-            "negative_control": "Unreferenced bibliography entry check",
+            "negative_control": "Target 999, missing source_unit_id, or forged reverse citation_ids caught by 8_checks.py",
             "premises": None,
-            "scope": "Pointer matching only.",
+            "scope": "Full relational pointer join; primary-source claim support separate.",
             "added_since_baseline": False,
         },
         {
@@ -207,19 +298,19 @@ def main() -> None:
             "to": "py_checker_owner",
             "kind": "implemented_finite_route",
             "owner": py_owner,
-            "input_contract": "18 claims + 5_dissection.md + 6_review_for_the_authors.md",
-            "output_contract": "ALL PASS exit 0 and Lean 4 standard-axiom check",
+            "input_contract": f"{len(dag['claims'])} layered claims + 5_dissection.md + 6_review_for_the_authors.md",
+            "output_contract": "ALL PASS exit 0, check_execution_receipt.json, and Lean 4 standard-axiom check",
             "oracle": lean_oracle,
-            "negative_control": "8_checks.py --selftest catches quote drop, banned term, >500 char, 5%-tightened bound, STALE claim mutation, and indefinite Gram matrix",
+            "negative_control": "8_checks.py --selftest catches all 12 corruption, staleness, Gram, and arithmetic traps",
             "premises": {
-                "question": "Do the algebraic identities, numerical integrals, finite-carrier obstructions, and citation pointers hold as stated?",
-                "scalar": "Exact rationals (SymPy/Lean 4 Nat/Int) and IEEE-754 quadrature to 1e-10",
-                "quotient": "Modulo pure-state extension and fixed-resolution cutoff L",
-                "positivity": "Cauchy-Schwarz and positive DeWitt metric (4.21c) verified",
-                "composition": "Checked claims compose into 6 goals in 2_dag.json",
-                "availability": "8_checks.py, 7_paper_rewritten_checks.py, and 8_proofs.lean run locally offline"
+                "question": "Do the algebraic identities, contour integrals, finite-carrier lemmas, and custody joins hold as stated?",
+                "scalar": "Exact rationals (SymPy/Fraction/Lean 4 Nat-Int) and IEEE-754 quadrature cross-checks to 1e-10",
+                "quotient": "Modulo pure-state extension and fixed-resolution regulator L",
+                "positivity": "Cauchy-Schwarz, positive DeWitt metric (4.21c), and PSD Schur complements verified",
+                "composition": "26 layered claims compose via depends_on into 6 goals in 2_dag.json",
+                "availability": "8_checks.py, 7_paper_rewritten_checks.py, and 8_proofs.lean run locally offline",
             },
-            "scope": "Finite/symbolic verification of local calculations and bounded countermodels.",
+            "scope": "Finite/symbolic verification of local calculations, bounded countermodels, and custody joins.",
             "added_since_baseline": False,
         },
         {
@@ -229,12 +320,12 @@ def main() -> None:
             "to": "obl_uv_clock_domain",
             "kind": "open_obligation",
             "owner": None,
-            "input_contract": "Un-normal-ordered (4.22) and fn. 18 heuristic (5.16)",
-            "output_contract": "Uniform (L, K) cutoff-removal bound and occupation budget on full Fock space",
+            "input_contract": "Un-normal-ordered (4.22), finite-L App. C.2, and fn. 18 heuristic (5.16)",
+            "output_contract": "Closed densely defined limiting clock operator and uniform noncommuting bound",
             "oracle": lean_oracle,
-            "negative_control": "zero_point_angular_sum_diverges and infinite_mean_finite_cutoff_mass in 8_proofs.lean",
+            "negative_control": "zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass, and f_N(L)=N/(L+N) witness",
             "premises": None,
-            "scope": "Open operator-domain and uniform cutoff-removal gap in Sections 4.3 & 5.1.",
+            "scope": "Upstream operator-domain and cutoff-removal obligation (C7b).",
             "added_since_baseline": False,
         },
         {
@@ -244,27 +335,57 @@ def main() -> None:
             "to": "obl_angular_focusing_projector",
             "kind": "open_obligation",
             "owner": None,
-            "input_contract": "Clock projector P_D (5.2) without transverse Theta_(n)",
-            "output_contract": "Joint subspace or combined constraint incorporating Q[h] <= Q_* from (D.40)",
+            "input_contract": "Clock-only projector P_D (5.2) vs App. D.3 focusing bound (D.40)",
+            "output_contract": "Full-space transverse-focusing control or joint clock-and-focusing form domain",
             "oracle": lean_oracle,
-            "negative_control": "second_arg_invariant_pred_unbounded_and_penalty_bound, two_cutoff_mode_cost_bounds, and spectral_markov_rank_bound in 8_proofs.lean",
+            "negative_control": "two_cutoff_mode_cost_bounds, [P_clock, P_Q] != 0, and spectral_markov_rank_bound",
             "premises": None,
-            "scope": "Open transverse-focusing and noncommuting projector gap between (5.2) and Appendix D.3.",
+            "scope": "Upstream transverse-focusing obligation on H_D (C7).",
             "added_since_baseline": False,
         },
         {
             "type": "edge",
-            "id": "edge_obl_ads_wormhole",
-            "from": "paper_dissection",
+            "id": "edge_uv_to_diamond_dim",
+            "from": "obl_uv_clock_domain",
+            "to": "obl_diamond_finite_dim",
+            "kind": "open_obligation",
+            "owner": None,
+            "input_contract": "Non-trivial limiting clock space H_D in (5.19)",
+            "output_contract": "Boost-cut commutativity and cycle-gluing finiteness dim H_D < oo in (5.38)-(5.39c)",
+            "oracle": lean_oracle,
+            "negative_control": "cycle_variance_bound_and_sign_obstruction and C8a Tr(exp(-s)) < oo iff dim H_D < oo",
+            "premises": None,
+            "scope": "Mathematical dependency C7b -> C8.",
+            "added_since_baseline": False,
+        },
+        {
+            "type": "edge",
+            "id": "edge_focus_to_diamond_dim",
+            "from": "obl_angular_focusing_projector",
+            "to": "obl_diamond_finite_dim",
+            "kind": "open_obligation",
+            "owner": None,
+            "input_contract": "Transverse high-l occupation control on H_D",
+            "output_contract": "Finite-dimensional bounded-area diamond Hilbert space H_D",
+            "oracle": lean_oracle,
+            "negative_control": "spectral_markov_rank_bound in 8_proofs.lean",
+            "premises": None,
+            "scope": "Mathematical dependency C7 -> C8.",
+            "added_since_baseline": False,
+        },
+        {
+            "type": "edge",
+            "id": "edge_diamond_to_ads_wormhole",
+            "from": "obl_diamond_finite_dim",
             "to": "obl_ads_disjoint_and_wormhole",
             "kind": "open_obligation",
             "owner": None,
-            "input_contract": "Disjoint net (5.44) and single-boundary trace ansatz (5.71)",
-            "output_contract": "Direct AdS trace-class proof and vanishing Schur Gram residual S = 0",
+            "input_contract": "Disjoint union AdS sqcup D in (5.44) and single-boundary pairing in (5.71)",
+            "output_contract": "Independent Z_beta < oo proof (enabling Q_0 in M_partial) and path-integral derivation of (5.71)",
             "oracle": lean_oracle,
-            "negative_control": "nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below, disjoint_product_l1_sum_factorizes, gram_orthogonal_residual_iff_in_span, and gram_example_schur_witness",
+            "negative_control": "disjoint_product_l1_sum_factorizes, gram_orthogonal_residual_iff_in_span, and C^2xC^2 sample control",
             "premises": None,
-            "scope": "Open global-spectrum and Schur completeness gaps in Sections 5.2 & 5.4.",
+            "scope": "Mathematical dependencies C8 -> C9 -> C10 and C12b -> C12.",
             "added_since_baseline": False,
         },
         {
@@ -274,17 +395,88 @@ def main() -> None:
             "to": "obl_hadamard_counterterms",
             "kind": "open_obligation",
             "owner": None,
-            "input_contract": "App. D.2 p. 71 local subtraction for (6.14) and conservation (6.15)",
-            "output_contract": "Full tensor prescription, ambiguity control, Ward/Bianchi, and S(ker E^(1)) <= ker E^(1)",
+            "input_contract": "App. D.2 p. 71 local subtraction for (6.14) and tangent modes in (6.6)-(6.12)",
+            "output_contract": "Full graviton tensor prescription in (6.13), Ward/Bianchi, and S(ker E^(1)) <= ker E^(1)",
             "oracle": None,
-            "negative_control": "non-kernel-preserving spacetime smearing vs on-shell mode filter in 8_checks.py",
+            "negative_control": "S(ker L) <= ker L without [L, S] = 0 vs non-kernel-preserving filter in 8_checks.py",
             "premises": None,
-            "scope": "Open full-tensor renormalization and smearing kernel gap in Section 6.2.",
+            "scope": "Semiclassical backreaction obligation in Section 6.2 (C13).",
+            "added_since_baseline": False,
+        },
+        {
+            "type": "edge",
+            "id": "edge_diamond_to_e3",
+            "from": "obl_diamond_finite_dim",
+            "to": "obl_appendix_e3_axiom5",
+            "kind": "open_obligation",
+            "owner": None,
+            "input_contract": "Imported dim H_D < oo in (E.17)",
+            "output_contract": "Lorentzian Axiom 5 on causal-diamond sector in Appendix E.3",
+            "oracle": None,
+            "negative_control": "Unclosed upstream import from (5.39c) into (E.17)",
+            "premises": None,
+            "scope": "Mathematical dependency C8 -> C14.",
+            "added_since_baseline": False,
+        },
+        {
+            "type": "edge",
+            "id": "edge_ads_to_e3",
+            "from": "obl_ads_disjoint_and_wormhole",
+            "to": "obl_appendix_e3_axiom5",
+            "kind": "open_obligation",
+            "owner": None,
+            "input_contract": "Imported Z_beta < oo in (E.18) and trace closure (E.15a)",
+            "output_contract": "Lorentzian Axiom 5 on AdS sector and single-boundary closure in Appendix E.3",
+            "oracle": None,
+            "negative_control": "Unclosed upstream imports from (5.45) and Section 5.4 into (E.15a)-(E.18)",
+            "premises": None,
+            "scope": "Mathematical dependencies C9, C12 -> C14.",
             "added_since_baseline": False,
         },
     ]
-    (HERE / "records" / "claim_dag.json").write_text(json.dumps(records, indent=2) + "\n", encoding="utf-8")
-    print(f"Wrote typed_claim_reviews.json ({len(typed_claims)} claims) and claim_dag.json ({len(records)} records)")
+
+
+def write_reviews_from_receipt(receipt: dict) -> dict:
+    dag = json.loads((HERE / "2_dag.json").read_text(encoding="utf-8"))
+    typed_payload = build_typed_payload(dag, receipt=receipt)
+    (HERE / "records" / "typed_claim_reviews.json").write_text(
+        json.dumps(typed_payload, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
+    return typed_payload
+
+
+def main(argv: list[str] | None = None) -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument(
+        "--from-receipt",
+        type=pathlib.Path,
+        default=None,
+        help="Optional path to verified check_execution_receipt.json; without this flag, emits unreviewed inventory only.",
+    )
+    args = ap.parse_args(argv)
+
+    dag = json.loads((HERE / "2_dag.json").read_text(encoding="utf-8"))
+    receipt = None
+    if args.from_receipt is not None:
+        rec_path = args.from_receipt if args.from_receipt.is_absolute() else (HERE / args.from_receipt)
+        if not rec_path.is_file():
+            raise FileNotFoundError(f"Execution receipt not found: {rec_path}")
+        receipt = json.loads(rec_path.read_text(encoding="utf-8"))
+
+    typed_payload = build_typed_payload(dag, receipt=receipt)
+    (HERE / "records" / "typed_claim_reviews.json").write_text(
+        json.dumps(typed_payload, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
+
+    records = build_claim_dag_records(dag)
+    (HERE / "records" / "claim_dag.json").write_text(
+        json.dumps(records, indent=2) + "\n", encoding="utf-8", newline="\n"
+    )
+    print(
+        f"Wrote typed_claim_reviews.json ({len(typed_payload['claims'])} claims, "
+        f"{len(typed_payload['reviews'])} reviews, supported={typed_payload['summary']['counts']['supported']}, "
+        f"unreviewed={typed_payload['summary']['counts']['unreviewed']}) and claim_dag.json ({len(records)} records)"
+    )
 
 
 if __name__ == "__main__":

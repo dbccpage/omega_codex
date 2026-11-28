@@ -51,8 +51,21 @@ class CausalSet:
 
     def __post_init__(self) -> None:
         sorted_events = tuple(sorted(self.events, key=lambda ev: ev.label))
+        clean_rels: set[tuple[int, int]] = set()
+        for pair in self.relations:
+            if len(pair) != 2:
+                raise ValueError(f"Causal relation must be a 2-tuple, got {pair!r}")
+            src, dst = pair[0], pair[1]
+            if (
+                isinstance(src, bool)
+                or isinstance(dst, bool)
+                or not isinstance(src, int)
+                or not isinstance(dst, int)
+            ):
+                raise TypeError("Causal relation labels must be exact int")
+            clean_rels.add((src, dst))
         object.__setattr__(self, "events", sorted_events)
-        object.__setattr__(self, "relations", tuple(sorted(set(self.relations))))
+        object.__setattr__(self, "relations", tuple(sorted(clean_rels)))
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, CausalSet):
@@ -79,6 +92,31 @@ class CausalSet:
         if a.label == b.label:
             return True
         return (a.label, b.label) in self.relations
+
+    def strictly_precedes(self, a: CausalEvent, b: CausalEvent) -> bool:
+        """Return True iff a < b strictly in the causal partial order."""
+        return a.label != b.label and (a.label, b.label) in self.relations
+
+    def causal_past_labels(self, event: CausalEvent) -> tuple[int, ...]:
+        """Return sorted event labels in J^-(event) = {z : z <= event}."""
+        return tuple(
+            ev.label for ev in self.events if self.precedes(ev, event)
+        )
+
+    def covering_edges(self) -> tuple[tuple[CausalEvent, CausalEvent], ...]:
+        """Return Hasse covering edges (a < b with no intermediate z)."""
+        edges: list[tuple[CausalEvent, CausalEvent]] = []
+        for a in self.events:
+            for b in self.events:
+                if not self.strictly_precedes(a, b):
+                    continue
+                is_cover = not any(
+                    self.strictly_precedes(a, z) and self.strictly_precedes(z, b)
+                    for z in self.events
+                )
+                if is_cover:
+                    edges.append((a, b))
+        return tuple(edges)
 
     @classmethod
     def from_relations(

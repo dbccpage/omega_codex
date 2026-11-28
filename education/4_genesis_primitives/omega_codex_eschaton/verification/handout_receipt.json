@@ -1,0 +1,14 @@
+{
+  "schema": "eschaton_handout_generation_receipt_v1",
+  "generator": "education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py",
+  "generator_sha256_lf": "fda25ae5ee66fd71d37f5328d3f314cb8f237c5881b19d87221a53e5dd6ef743",
+  "markdown": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.md",
+  "markdown_sha256_lf": "06ef60133d40e54d05c6e96b98bcfd32ea77459ce61798f48c825fc46744ca68",
+  "html": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.html",
+  "html_sha256_lf": "d8c4fe7514aa75968d7ef15f4fa4e9b72ffa4aaa1dadda503742edef938a0db2",
+  "pdf": "education/4_genesis_primitives/omega_codex_eschaton/projection_quotient_descent.pdf",
+  "pdf_sha256": "14b61bd0f787db286b22b5ff32d123eabbcae72074778040e6d2516d242ed4e8",
+  "pdf_page_count": 3,
+  "pdf_uri_count": 5,
+  "automated_check_scope": "Checks generator/Markdown/HTML sync, generation-receipt SHA-256 bindings (generator/Markdown/HTML to PDF), PDF header/EOF and page-tree parse validity, expected 3-page count, and absence of local file links. Visual layout inspection is separate."
+}

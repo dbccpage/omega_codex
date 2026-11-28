@@ -48,11 +48,15 @@ def current_report(revision):
         rel, recorded = row["path"], row["sha256"]
         live = _live_bytes(rel)
         live_sha = sha(live) if live is not None else None
-        found = resolve_at(revision if revision != "HEAD" else BASE, rel, recorded)
+        # HEAD is the named revision. The historical base must not stand in for it.
+        found = resolve_at(revision, rel, recorded)
         if found["status"] == "relocated" and rel not in seen_moves:
             seen_moves.add(rel)
             moved.append({"path": rel, "resolved_path": found["path"], "sha256": recorded,
                           "revision": found["revision"]})
+        elif found["status"] == "changed":
+            changed.append({"path": rel, "recorded_sha256": recorded, "live_sha256": found["sha256"],
+                            "bytes": len(found["data"]), "revision": found["revision"]})
         elif live_sha is not None and live_sha != recorded:
             changed.append({"path": rel, "recorded_sha256": recorded, "live_sha256": live_sha,
                             "bytes": len(live)})

@@ -15,15 +15,9 @@ from gr_l1.domain.result import DomainError, Err, Ok, Result
 
 
 def default_notebook_path() -> Path:
-    """Resolve the reviewer notebook this package ships."""
+    """Resolve the package-local reviewer notebook path."""
     exp_root = Path(__file__).resolve().parents[3]
-    return (
-        exp_root
-        / "002_constraint_closure_and_the_l1structure_of_physical_law"
-        / "code"
-        / "jupyter_notebooks"
-        / "reviewer_constraint_closure_l1.ipynb"
-    )
+    return exp_root / "jupyter_notebooks" / "reviewer_constraint_closure_l1.ipynb"
 
 
 def _configure_windows_selector_loop() -> None:
@@ -114,9 +108,12 @@ def execute_notebook(
     return Ok(target)
 
 
-def main(notebook_path: Path | None = None) -> int:
+def main(notebook_path: Path | None = None, argv: list[str] | None = None) -> int:
     """CLI wrapper returning 0 on Ok and 1 on typed Err."""
-    res = execute_notebook(notebook_path=notebook_path)
+    resolved_path = notebook_path
+    if resolved_path is None and argv is not None and len(argv) > 0:
+        resolved_path = Path(argv[0])
+    res = execute_notebook(notebook_path=resolved_path)
     if isinstance(res, Err):
         print(f"ERROR [{res.error.code}]: {res.error.message}")
         return 1
@@ -124,6 +121,6 @@ def main(notebook_path: Path | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(argv=sys.argv[1:]))
 
 __all__ = ["default_notebook_path", "execute_notebook", "main"]

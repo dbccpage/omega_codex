@@ -1,0 +1,176 @@
+# Rust mathematical ownership: current file census
+
+Slice 1 records every authored Rust file under code/rust. It does not classify
+mathematics, mark ownership violations, remove implementations, or measure
+coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
+
+The current census contains **4,717 Rust files** and **1,309 Cargo targets**
+across **92 workspace packages**. All 4,717 Rust paths are tracked; there were no
+ignored or untracked Rust paths in this checkout. No cache roots or links were
+encountered. The graph records target routes for 4,597 files, with 120 files
+without a discovered route and 163 explicit membership issues. These counts
+describe source revision `02de69bb9`, not every checkout. The earlier merged-main
+census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
+subsequent source changes without discarding historical decisions.
+
+Slice 2 has completed its [file-level source inspection](INSPECTION.md).
+Its classifications and dirty flags are in [ownership.jsonl](ownership.jsonl);
+reviews stay separate
+from discovery so unreviewed files cannot become implicitly clean.
+
+Slice 3 has begun with [one rational dot-product routine](SLICE_3_DOT.md).
+The [batch receipt](slice3_dot_receipt.json) records the original source and
+finding, the replacement caller, checks and artifact hashes. Resolved findings
+retain their IDs and current source evidence in the ownership ledger. Proposed
+routines leave findings open and files dirty; a resolved finding requires a
+verified routine. Provider reuse also requires a current catalog entry, a
+contract comparison and a verified provider matching the routine destination.
+These publication checks validate records; recorded commands and labels alone
+do not establish mathematical correctness or coverage.
+
+The Slice 2 checkpoint and repair receipts remain historical snapshots.
+[review_progress.json](review_progress.json) gives current aggregate counts.
+
+## Files
+
+- [files.jsonl](files.jsonl): one current record per Rust path, using the
+  [file-record schema](file_record.schema.json). Each record has an ID, path,
+  basename, byte SHA-256, size, role, Cargo references, and empty review fields.
+- [census_manifest.json](census_manifest.json): source revision, prerequisite
+  merge, counts, input and artifact hashes, exclusions, links, and limitations.
+- [exclusions.json](exclusions.json): the named directory exclusions.
+- [git_census.jsonl](git_census.jsonl): independent Git reconciliation for Rust
+  source and Cargo manifests/lockfiles, including ignored and untracked files.
+- [cargo_targets.jsonl](cargo_targets.jsonl): Cargo's declared workspace targets,
+  with normalized paths, kinds, and required features.
+- [cargo_references.jsonl](cargo_references.jsonl): literal module/include
+  references with source lines. These are source references, not compiled edges.
+- [membership_issues.jsonl](membership_issues.jsonl): missing/ambiguous modules,
+  expression includes, macro definitions, conditional path attributes, and
+  parser gaps requiring inspection.
+
+Older inventories, relocation maps, and the illustrative
+[file record](file_record.example.jsonl) remain historical or illustrative
+records. They are not substituted for this ledger.
+
+## Run and verify
+
+Use Python 3.12 and the versions in [requirements.txt](requirements.txt).
+The implementation uses Python's standard SHA-256 and JSON libraries and the
+Tree-sitter Rust grammar. The older Rust scanner implements its own hash and
+lexical parser; the historical physics generator selects by names and tokens
+and assigns nearest-manifest ownership. Neither supplies this census's
+ignore-independent enumeration and actual source-reference graph. They remain
+unchanged rather than copying those implementations into another scanner.
+
+From the repository root:
+
+~~~powershell
+py -3.12 -m pip install -r governance/rust/math_ownership/requirements.txt
+$env:RUSTC_FOR_REVIEW = (Get-Command rustc).Source
+$censusTests = 'governance/rust/math_ownership/tests'
+py -3.12 -m unittest discover -s $censusTests -p 'test*.py' -v
+py -3.12 governance/rust/math_ownership/census.py
+py -3.12 governance/rust/math_ownership/census.py --check
+~~~
+
+Installation is only needed when the pinned dependencies are absent.
+Generation calls offline, locked Cargo metadata with no dependencies; it does
+not compile any Rust or Lean code. The isolated tests create a small Cargo
+workspace with no dependencies and generate its lockfile without compiling.
+With RUSTC_FOR_REVIEW set, the graph regressions also compile twelve tiny
+standalone Rust fixtures, including decoy files that must never be loaded.
+See [the review repairs](REVIEW_REPAIRS.md) for their provenance and results.
+
+Run the scanner located in the checkout being scanned. The optional root
+argument may name that same checkout; selecting a different checkout is
+explicitly rejected before enumeration.
+
+The check command recomputes the census and compares every artifact byte for
+byte, including the manifest. It accepts a descendant of the recorded source
+revision when all recorded inputs and observations still match. A changed
+source, missing/extra file, altered record, changed generator, or changed
+schema fails verification. The source revision records the checkout used to
+generate the census; it does not claim every file was committed at that revision.
+Git reconciliation records that distinction.
+
+Refresh after deliberate source changes using the generator, inspect the diff,
+and commit the ledger and manifest together. IDs initially use UUIDv5 over
+repository-relative paths; existing IDs are carried forward by path when bytes
+change. Identical copies have different IDs. When a file moves in a later
+slice, carry its existing ID explicitly to the destination before refreshing.
+Keep retargeted ledger rows sorted by path. Retained IDs are reserved before
+new IDs are allocated; a reused former path gets a deterministic unused
+identity when its original path-derived identity is still carried elsewhere.
+The Slice 1 generator refuses to overwrite reviewed records; later slices need
+a refresh routine that preserves review history and marks changed reviews stale.
+
+## Scope and failure behavior
+
+The filesystem walk ignores Git ignore rules and includes hidden directories,
+tests, examples, generators, fixtures, build hooks, inactive code, and loose
+modules. Directories named target and .lake at any depth are explicit cache
+exclusions; encountered roots and excluded Git-listed paths are recorded.
+There are no filename, topic, crate-membership, or mathematical-content filters.
+
+A separate Git traversal lists tracked, untracked, and ignored files with
+NUL-delimited paths. Any unexplained difference fails generation. Unreadable
+files and files that change during a read fail. The scanner repeats discovery,
+byte reads, and Git reconciliation after building the reference graph; persistent
+changes during the scan fail without publishing a new complete bundle.
+
+In-scope file links retain their own path/ID and record their resolved target.
+Broken links, links into excluded caches, out-of-scope links, and directory
+links/junctions fail rather than silently omitting or repeatedly traversing
+sources. The walk checks links before applying directory exclusions.
+Two snapshots cannot detect a transient edit restored between reads.
+
+Outputs use sorted forward-slash paths, sorted object keys, UTF-8, and LF.
+Temporary writes replace artifacts only after successful collection; the
+manifest is replaced last. An interrupted multi-file replacement cannot pass
+the check command. A concurrent edit to the input ledger during collection
+or before its replacement aborts publication. This detects the reviewed race;
+it is not a cross-process mutual-exclusion protocol.
+
+## Reading Cargo membership and roles
+
+Only a Cargo-declared target root receives resolved membership. Even that means
+a resolved declaration, not a successfully compiled target. The source graph
+follows actual mod declarations, literal path attributes, inline modules, and
+literal include expressions, including raw identifier spellings such as
+r#path and r#include. Shared source can have multiple target memberships;
+a parent Cargo.toml is never used as a substitute.
+
+All transitively referenced memberships remain unresolved. No feature/cfg,
+build-script, or macro-expansion execution is claimed. Expression includes and
+conditional path attributes are visible issues. A file with no discovered
+target route receives an explicit null-target unresolved entry, not a claim
+that it is unused or never compiled. Source parsing failures are membership
+issues; they do not prevent recording the file's current bytes. Invalid UTF-8
+produces an invalid_utf8 issue at the first invalid byte's line. The scanner
+retains the exact original bytes and omits routes from that source file;
+it never uses replacement decoding to guess a pathname.
+
+Roles use actual target kinds first and limited directory hints second.
+A loose tests directory can contain unit modules, integration tests, fixtures,
+or unused sources, so ambiguous files retain unknown roles. Inline unit tests
+do not change an implementation file's role. Roles and memberships may be
+refined during Slice 2 without treating file names as semantic evidence.
+
+The ledger leaves classification and dirty null, review not_reviewed,
+findings empty, and coverage not_measured. No mathematical review or coverage
+percentage can be inferred from the census.
+
+## Verification scope
+
+The isolated tests exercise ignored and hidden files, explicit cache exclusions,
+missing tracked files, unreadable and changing files, directory links/junctions,
+shared roots outside package directories, path attributes, nested and inactive
+modules, literal and expression includes, macros, syntax gaps, ambiguous
+modules, raw identifiers, invalid UTF-8, stable IDs, schema constraints,
+and empty review/coverage fields.
+
+Only this governance directory changes in Slice 1. Existing Rust implementations,
+Cargo manifests, lockfiles, and historical inventories retain their bytes.
+Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
+are not outcomes of this slice.

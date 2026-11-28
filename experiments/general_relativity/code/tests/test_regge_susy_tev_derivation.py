@@ -28,7 +28,6 @@ from gr_l1.infrastructure.legacy_quarantine.solver import (
 )
 
 
-
 def test_4d_regge_immirzi_action_and_deficit():
     """Verify 4D Regge-Barbero-Immirzi action and hyper-dihedral deficit calculations."""
     res = compute_4d_regge_immirzi_action_and_deficit(
@@ -87,12 +86,13 @@ def test_regge_susy_solver_adapter_contract():
 
     output = solver.solve(solver_input)
     assert output.solver_id == "regge_susy_saturation"
-    assert output.status in ["SOLVED", "FEASIBLE"]
-    assert output.authority_effect == "EvidenceOnly"
+    assert output.status == "HISTORICAL_ANSATZ_UNVERIFIED"
+    assert output.authority_effect == "None"
     assert output.certificate is not None
-    assert output.certificate.certificate_type == "RESIDUAL_BOUND"
-    assert output.certificate.is_valid is True
+    assert output.certificate.certificate_type == "HISTORICAL_UNVERIFIED_ANSATZ"
+    assert output.certificate.is_valid is False
 
     checked = solver.verify_output(output)
-    assert checked.authority_effect == "FactOnly"
+    assert checked.authority_effect == "None"
+    assert checked.is_valid is False
     assert len(checked.verification_hash) == 64

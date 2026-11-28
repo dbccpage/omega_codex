@@ -149,10 +149,18 @@ class ReggeSUSYSaturationSolverAdapter(BaseSolver):
             "regge": regge_res,
             "susy": susy_res,
             "primitive_difference": pd_res,
+            "note": (
+                "Quarantined legacy solver: uncertified float LP and hardcoded v_ew=246.0 "
+                "ansatz do not constitute a physical derivation."
+            ),
         }
         cert_bytes = json.dumps(witness_data, sort_keys=True, default=str).encode("utf-8")
         cert_hash = hashlib.sha256(cert_bytes).hexdigest()
-        status = "SOLVED" if pd_res.get("solved") else "OBSTRUCTED"
+        status = (
+            "HISTORICAL_ANSATZ_UNVERIFIED"
+            if pd_res.get("solved")
+            else "OBSTRUCTED"
+        )
 
         return SolverOutput(
             problem_id=solver_input.problem_id,
@@ -161,13 +169,13 @@ class ReggeSUSYSaturationSolverAdapter(BaseSolver):
             residual_mass=float(pd_res.get("min_l1", 0.0)),
             residual_vector=tuple(float(x) for x in pd_res.get("residual_vector", ())),
             certificate=SolverCertificate(
-                certificate_type="RESIDUAL_BOUND",
+                certificate_type="HISTORICAL_UNVERIFIED_ANSATZ",
                 witness_data=witness_data,
-                is_valid=(status == "SOLVED"),
+                is_valid=False,
                 certificate_hash=cert_hash,
             ),
             metadata={"authority_effect": "None"},
-            authority_effect="EvidenceOnly",
+            authority_effect="None",
         )
 
 

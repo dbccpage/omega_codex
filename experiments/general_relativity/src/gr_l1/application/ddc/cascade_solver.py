@@ -381,8 +381,7 @@ class CascadeSolver:
             TerminationStatus.AUTHORIZATION_EXHAUSTED: "AUTHORIZATION_EXHAUSTED",
         }
         status_str = status_map.get(term_cert.status, "TYPED_OBSTRUCTION")
-        class_id = term_cert.algebraic_class_id or ""
-        if status_str == "TYPED_OBSTRUCTION" and class_id.startswith("closed-residual:"):
+        if gamma2_m < tol and status_str == "TYPED_OBSTRUCTION":
             status_str = "ClosedResidual"
 
         return self._make_receipt(

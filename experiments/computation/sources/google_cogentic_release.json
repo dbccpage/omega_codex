@@ -1,0 +1,315 @@
+{
+  "repository": "https://github.com/google-research/google-research",
+  "revision": "90d8da31512e2945f3b4d3a04c02e4419333ad44",
+  "directory": "cogentic_research_papers",
+  "git_tree": "0f23870661688c8b291e5b0ff2d23081767eb0f4",
+  "authority_effect": "None",
+  "files": [
+    {
+      "upstream_path": "cogentic_research_papers/README.md",
+      "local_path": "sources/google_cogentic/README.md",
+      "source_id": "SRC-1cc17a6aa1777dc2",
+      "git_blob": "53130e6df6b1a98945087fc96748bff57236f1aa",
+      "sha256": "88d49408819905d1675ab818acd17c193059ececb6ddbe18a429b7a5012a08e6",
+      "size_bytes": 2249
+    },
+    {
+      "upstream_path": "cogentic_research_papers/bimatrix_nash_equilibrium/README.md",
+      "local_path": "sources/google_cogentic/bimatrix_nash_equilibrium/README.md",
+      "source_id": "SRC-2d2e226eabe90140",
+      "git_blob": "ead8b716e09c0cf5c82a426eab6c22c0bc1c8bac",
+      "sha256": "d9bea66d831838eb36088c81ed3cdae23856f7052d31872f4f2983bc2c3e66f6",
+      "size_bytes": 2579
+    },
+    {
+      "upstream_path": "cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf",
+      "local_path": "sources/google_cogentic/bimatrix_nash_equilibrium/paper.pdf",
+      "source_id": "SRC-c9e87b49123e8bca",
+      "git_blob": "7dabb09caab0760638eb74ac0c25b861dcef5882",
+      "sha256": "32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337",
+      "size_bytes": 736245,
+      "physical_pages": 41
+    },
+    {
+      "upstream_path": "cogentic_research_papers/ce_convex_games/CE_in_Convex_Games.pdf",
+      "local_path": "sources/google_cogentic/ce_convex_games/CE_in_Convex_Games.pdf",
+      "source_id": "SRC-500d42f66063bec9",
+      "git_blob": "44a1c377b5e2035b39e6ff9fd80b24ab6b3d6074",
+      "sha256": "9f937cc115aeddbabedc540ab0732f91318d0dbb0979cafef1d52918b37d1f5f",
+      "size_bytes": 480489,
+      "physical_pages": 17
+    },
+    {
+      "upstream_path": "cogentic_research_papers/ce_convex_games/README.md",
+      "local_path": "sources/google_cogentic/ce_convex_games/README.md",
+      "source_id": "SRC-671f469558227841",
+      "git_blob": "9370113d09be5a025b63e5b61cbd052d1b8294bd",
+      "sha256": "f96c1d09fa4f1bd599f91bef4206fe5dfa3fe71cd1cac8103719e601a27d4023",
+      "size_bytes": 1391
+    },
+    {
+      "upstream_path": "cogentic_research_papers/deterministic_factoring_l34/README.md",
+      "local_path": "sources/google_cogentic/deterministic_factoring_l34/README.md",
+      "source_id": "SRC-1fffad3d1008d8bd",
+      "git_blob": "69f78802a6192908a7572fbeba00fa2b2fd964b0",
+      "sha256": "ca9dab30f609066d77fd2cd5a8fb158c04f6e6611cb491b0d8541d3c01f8f59d",
+      "size_bytes": 3289
+    },
+    {
+      "upstream_path": "cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+      "local_path": "sources/google_cogentic/deterministic_factoring_l34/paper.pdf",
+      "source_id": "SRC-5ed1292ff937a83d",
+      "git_blob": "973002e0eb92acf3964fc020ca52ba6f1ac384ac",
+      "sha256": "0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993",
+      "size_bytes": 1132128,
+      "physical_pages": 59
+    },
+    {
+      "upstream_path": "cogentic_research_papers/discrete_logarithm/README.md",
+      "local_path": "sources/google_cogentic/discrete_logarithm/README.md",
+      "source_id": "SRC-8bdfde70046ae78b",
+      "git_blob": "eae99af4ffd7d798fe3831030c7367947f5d96ce",
+      "sha256": "c7e05a39198c0f1b9c9545c2437c052393854b0365c5aa569f6367f5b67979a4",
+      "size_bytes": 2465
+    },
+    {
+      "upstream_path": "cogentic_research_papers/discrete_logarithm/paper.pdf",
+      "local_path": "sources/google_cogentic/discrete_logarithm/paper.pdf",
+      "source_id": "SRC-5de0d7a18adcb505",
+      "git_blob": "aa05dcb57e15feedb1ec8bf72e6e1ac42a160e71",
+      "sha256": "fba12f4d5e98152d52226887c4af2606039725f898bffecbc8a4d91ccaf9d0d7",
+      "size_bytes": 892178,
+      "physical_pages": 36
+    },
+    {
+      "upstream_path": "cogentic_research_papers/edge_reconstruction/README.md",
+      "local_path": "sources/google_cogentic/edge_reconstruction/README.md",
+      "source_id": "SRC-ac53a6b06fec2945",
+      "git_blob": "7be1da1d044784e39fb82cfe29edad8d40a35116",
+      "sha256": "c90353c7b7031fa9e8a2c9bef72003c976ff1d1323664eee0a548b6cf4f8c023",
+      "size_bytes": 2479
+    },
+    {
+      "upstream_path": "cogentic_research_papers/edge_reconstruction/paper.pdf",
+      "local_path": "sources/google_cogentic/edge_reconstruction/paper.pdf",
+      "source_id": "SRC-703b94105c62e750",
+      "git_blob": "14a020d1b5a184d1ae4acc41521808f3b39f3e96",
+      "sha256": "170b2fc1f241cc8325e0b5573d444e061b1b7bb8fb3083a3ac88cabd0ce4f196",
+      "size_bytes": 789868,
+      "physical_pages": 47
+    },
+    {
+      "upstream_path": "cogentic_research_papers/fictitious_play_convergence/Fictitious_Play_Convergence.pdf",
+      "local_path": "sources/google_cogentic/fictitious_play_convergence/Fictitious_Play_Convergence.pdf",
+      "source_id": "SRC-904faaec902a4f37",
+      "git_blob": "31fbaf122bc80e68e6d2f729ce4ab1c622e1aad9",
+      "sha256": "341d3948c3ff9048579f75e33dabb597d5923b2e73df42939cab449fade8049f",
+      "size_bytes": 607380,
+      "physical_pages": 32
+    },
+    {
+      "upstream_path": "cogentic_research_papers/fictitious_play_convergence/README.md",
+      "local_path": "sources/google_cogentic/fictitious_play_convergence/README.md",
+      "source_id": "SRC-7d16e7da6ea32ff5",
+      "git_blob": "2750273cfc71d698d8f4fa35b37e6619c59b5bcb",
+      "sha256": "d6cc62242b5d39bbefbad6ef3736a560cf0f7de17ac75a263cbc61689ee902c7",
+      "size_bytes": 3595
+    },
+    {
+      "upstream_path": "cogentic_research_papers/integer_factorization/README.md",
+      "local_path": "sources/google_cogentic/integer_factorization/README.md",
+      "source_id": "SRC-d24c59609ee71468",
+      "git_blob": "f9dee368b5b73985a704851401c2b10e30cf2580",
+      "sha256": "e2a8087f532b5cb2da218b2a5a316292f6283353d791dbc2d8ff5e9dbf113104",
+      "size_bytes": 2381
+    },
+    {
+      "upstream_path": "cogentic_research_papers/integer_factorization/paper.pdf",
+      "local_path": "sources/google_cogentic/integer_factorization/paper.pdf",
+      "source_id": "SRC-172079b00d5f2d03",
+      "git_blob": "19f36b2f189ed41ec8e112b92aa9b88a96c6bd1e",
+      "sha256": "9ac07593ca90c0f315af0b0214320823a43e7c905e6700948261ebb09a4d537d",
+      "size_bytes": 1072968,
+      "physical_pages": 54
+    },
+    {
+      "upstream_path": "cogentic_research_papers/logrank_conjecture/README.md",
+      "local_path": "sources/google_cogentic/logrank_conjecture/README.md",
+      "source_id": "SRC-5b97427c59b3e313",
+      "git_blob": "0b5a8b3e2ba0c25779475572a3a7cd51d10a8aaf",
+      "sha256": "0125de488c93f40c6a03471cf12333a481bf3087ddc0ef594ccb98ddf97660cd",
+      "size_bytes": 2514
+    },
+    {
+      "upstream_path": "cogentic_research_papers/logrank_conjecture/paper.pdf",
+      "local_path": "sources/google_cogentic/logrank_conjecture/paper.pdf",
+      "source_id": "SRC-75abb727e19835e6",
+      "git_blob": "2cd2ccbaa563485719aa5edd84efc08788aa9f90",
+      "sha256": "9c941a918c5e5cea1624adee676c010efb85b60b3cd77455640cd578f54f6bc9",
+      "size_bytes": 823350,
+      "physical_pages": 37
+    },
+    {
+      "upstream_path": "cogentic_research_papers/subadditive_prophet_inequalities/README.md",
+      "local_path": "sources/google_cogentic/subadditive_prophet_inequalities/README.md",
+      "source_id": "SRC-5eba3c6f8581dec7",
+      "git_blob": "e3a900378fc58cfd178d36da009e0d397b3f94e5",
+      "sha256": "9d85c5ba6a6e173bc259691da2c69252a77e101ec4ed2cbadcdc4de8298484b8",
+      "size_bytes": 3020
+    },
+    {
+      "upstream_path": "cogentic_research_papers/subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf",
+      "local_path": "sources/google_cogentic/subadditive_prophet_inequalities/Subadditive_Prophet_Inequalities.pdf",
+      "source_id": "SRC-7b22e03b04ce18fb",
+      "git_blob": "b7304c90b9c5127c7b74ca9121f685567cec5b8f",
+      "sha256": "f49ea5630c1aaead322a0b7f87ac145181af4e86c574df5965cf9e30ba7b31aa",
+      "size_bytes": 812579,
+      "physical_pages": 36
+    },
+    {
+      "upstream_path": "cogentic_research_papers/vc_sample_compression/Near_Quadratic_Sample_Compression.pdf",
+      "local_path": "sources/google_cogentic/vc_sample_compression/Near_Quadratic_Sample_Compression.pdf",
+      "source_id": "SRC-8369f6e575fecfad",
+      "git_blob": "66940810177a642e7aa214fbfc821455158248a4",
+      "sha256": "ed69fd1b1ff7fe6486dfa63447bf00fe3bbec5893e2adf94702b8268dc13da45",
+      "size_bytes": 579302,
+      "physical_pages": 30
+    },
+    {
+      "upstream_path": "cogentic_research_papers/vc_sample_compression/README.md",
+      "local_path": "sources/google_cogentic/vc_sample_compression/README.md",
+      "source_id": "SRC-4c434bf4226fa256",
+      "git_blob": "6cf32d46712c987c869140a0f281055113a571fd",
+      "sha256": "b94054b5b936934a4a1988fa8da1eba885f5921fae341d708773d3f7367d2d02",
+      "size_bytes": 1615
+    },
+    {
+      "upstream_path": "LICENSE",
+      "local_path": "sources/google_cogentic/LICENSE",
+      "source_id": "SRC-7d524444a9153bf9",
+      "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size_bytes": 11358
+    }
+  ],
+  "papers": [
+    {
+      "id": "integer_factorization",
+      "title": "Unconditional Integer Factorization in Time L_N[1/3, O(1)]",
+      "release_index_date": "2026-11-25",
+      "pdf_source": "SRC-172079b00d5f2d03",
+      "readme_source": "SRC-d24c59609ee71468",
+      "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC.",
+      "license": "CC-BY-4.0",
+      "lean_companion_announced": "4.35.0",
+      "review": "derivations/google_cogentic_review.md#integer-factorization"
+    },
+    {
+      "id": "deterministic_factoring_l34",
+      "title": "Unconditional Deterministic Subexponential Integer Factoring and Quadratic Nonresidue Construction",
+      "release_index_date": "2026-11-25",
+      "pdf_source": "SRC-5ed1292ff937a83d",
+      "readme_source": "SRC-1fffad3d1008d8bd",
+      "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC.",
+      "license": "CC-BY-4.0",
+      "lean_companion_announced": "4.33.0",
+      "review": "derivations/google_cogentic_review.md#deterministic-factoring-l34"
+    },
+    {
+      "id": "discrete_logarithm",
+      "title": "Discrete Logarithms in Finite Fields of Fixed Characteristic in Sub-Quasi-Polynomial Time",
+      "release_index_date": "2026-11-25",
+      "pdf_source": "SRC-5de0d7a18adcb505",
+      "readme_source": "SRC-8bdfde70046ae78b",
+      "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC.",
+      "license": "CC-BY-4.0",
+      "lean_companion_announced": "4.35.0",
+      "review": "derivations/google_cogentic_review.md#discrete-logarithm"
+    },
+    {
+      "id": "bimatrix_nash_equilibrium",
+      "title": "An Exact Polynomial-Time Algorithm for 1/5-Approximate Nash Equilibria in Bimatrix Games",
+      "release_index_date": "2026-11-25",
+      "pdf_source": "SRC-c9e87b49123e8bca",
+      "readme_source": "SRC-2d2e226eabe90140",
+      "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC.",
+      "license": "CC-BY-4.0",
+      "lean_companion_announced": "4.35.0",
+      "review": "derivations/google_cogentic_review.md#bimatrix-nash-equilibrium"
+    },
+    {
+      "id": "logrank_conjecture",
+      "title": "Breaking the Square-Root Barrier for the Log-Rank Conjecture",
+      "release_index_date": "2026-11-25",
+      "pdf_source": "SRC-75abb727e19835e6",
+      "readme_source": "SRC-5b97427c59b3e313",
+      "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC.",
+      "license": "CC-BY-4.0",
+      "lean_companion_announced": "4.33.0",
+      "review": "derivations/google_cogentic_review.md#logrank-conjecture"
+    },
+    {
+      "id": "edge_reconstruction",
+      "title": "Unconditional Edge Reconstruction of Simple Graphs of Linear Density",
+      "release_index_date": "2026-11-25",
+      "pdf_source": "SRC-703b94105c62e750",
+      "readme_source": "SRC-ac53a6b06fec2945",
+      "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC.",
+      "license": "CC-BY-4.0",
+      "lean_companion_announced": "4.33.0",
+      "review": "derivations/google_cogentic_review.md#edge-reconstruction"
+    },
+    {
+      "id": "fictitious_play_convergence",
+      "title": "Polynomial Dimension Dependence for Fictitious Play Convergence",
+      "release_index_date": "2026-11-23",
+      "pdf_source": "SRC-904faaec902a4f37",
+      "readme_source": "SRC-7d16e7da6ea32ff5",
+      "credit": "The release README credits Cogentic.",
+      "license": "Apache-2.0",
+      "lean_companion_announced": null,
+      "review": "derivations/google_cogentic_review.md#fictitious-play-convergence",
+      "concurrent_work": {
+        "credit": "Jacob Abernethy, John Lazarsfeld and Andre Wibisono independently study the same exponent; their construction and tight bound are credited on p. 3.",
+        "url": "https://arxiv.org/abs/2610.08768"
+      }
+    },
+    {
+      "id": "subadditive_prophet_inequalities",
+      "title": "Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions",
+      "release_index_date": "2026-11-23",
+      "pdf_source": "SRC-7b22e03b04ce18fb",
+      "readme_source": "SRC-5eba3c6f8581dec7",
+      "credit": "The release README credits Cogentic. The PDF byline lists Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, Mingfei Zhao.",
+      "license": "Apache-2.0",
+      "lean_companion_announced": null,
+      "review": "derivations/google_cogentic_review.md#subadditive-prophet-inequalities",
+      "concurrent_work": {
+        "credit": "Dimitris Fotakis, Konstantinos Kritharidis, Charalampos Platanos and Thanos Tolias independently obtained the same upper and lower rates for static pricing; both papers are credited in the release.",
+        "url": "https://github.com/harrisp28/Nearly-Tight-Bounds-for-Static-Item-Pricing-in-Subadditive-Combinatorial-Auctions"
+      }
+    },
+    {
+      "id": "vc_sample_compression",
+      "title": "Near-Quadratic Sample Compression for All VC Classes",
+      "release_index_date": "2026-11-18",
+      "pdf_source": "SRC-8369f6e575fecfad",
+      "readme_source": "SRC-4c434bf4226fa256",
+      "credit": "The release README credits Cogentic. The PDF byline lists Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Shay Moran, Grigoris Velegkas, Di Wang, Manfred K. Warmuth. The p. 22 disclosure credits Cogentic with the proof and the authors with simplifying it and revising the exposition.",
+      "license": "Apache-2.0",
+      "lean_companion_announced": null,
+      "review": "derivations/google_cogentic_review.md#vc-sample-compression"
+    },
+    {
+      "id": "ce_convex_games",
+      "title": "Intractability of Approximate Correlated Equilibria in Two-Player Convex Games",
+      "release_index_date": "2026-10-30",
+      "pdf_source": "SRC-500d42f66063bec9",
+      "readme_source": "SRC-671f469558227841",
+      "credit": "The release README credits Cogentic.",
+      "license": "Apache-2.0",
+      "lean_companion_announced": null,
+      "review": "derivations/google_cogentic_review.md#ce-convex-games"
+    }
+  ]
+}

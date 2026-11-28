@@ -1,0 +1,25 @@
+{
+  "bindings": {
+    "census_manifest": "1494a87b4dd383d1c65713589ab525f837d1706e4fbac1b044c75e1b08f73eb5",
+    "providers": "6dd3dcee566e45804b3c942f8f9a5a7932cc320391f5fa45eedaa659010e057c",
+    "reviews": "f75dbdb87a25de478e593a6fa5b243699afaf7c231080193a81a48195b0cffe4",
+    "tests": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf",
+    "tool": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+  },
+  "catalog_entries": 24,
+  "census_pr_merge": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
+  "dirty": 1572,
+  "layout_prerequisite_merge": "2f2bb82e997771d43c2a5b5ce8299faad25ca2bf",
+  "non_math": 3044,
+  "open_findings": 1581,
+  "ownership_sha256": "f99e76a71754c99d624c72601a4d7e8faa0728e4290329866bd742e48189d945",
+  "pending": 0,
+  "pending_by_directory": {},
+  "provider_catalog": "partial_capability_inspection",
+  "pure_math": 1673,
+  "reviewed": 4717,
+  "schema": "omega.rust-math-ownership.inspection/v1",
+  "source_revision": "02de69bb96323dabc9381a169b0677fab59b09e0",
+  "status": "complete",
+  "total_files": 4717
+}

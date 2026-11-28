@@ -1,0 +1,86 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "projection_manuscript": {
+      "id": "SRC-2f5f7cf7e6f67eaf",
+      "path": "atlas/archive/080_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "credit": {
+        "author": "Jeremy H. Carroll",
+        "title": "Projection Obstruction for Factorized States",
+        "version": "6.9.26",
+        "date": "2026-11-15",
+        "license": "CC-BY-4.0"
+      }
+    },
+    "pdfs": {
+      "deterministic_factoring_l34": {
+        "revision": "90d8da31512e2945f3b4d3a04c02e4419333ad44",
+        "path": "sources/google_cogentic/deterministic_factoring_l34/paper.pdf",
+        "sha256": "0ccf115516dab3cbeee15167f2dea62fcb29d03a19224cb4a9ae69a5ce402993",
+        "id": "SRC-5ed1292ff937a83d",
+        "pages": [
+          [
+            1,
+            59
+          ]
+        ],
+        "license": "CC-BY-4.0",
+        "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC."
+      },
+      "bimatrix_nash_equilibrium": {
+        "revision": "90d8da31512e2945f3b4d3a04c02e4419333ad44",
+        "path": "sources/google_cogentic/bimatrix_nash_equilibrium/paper.pdf",
+        "sha256": "32196e6a64d13fbd216c7e7353a3b44a46e8389eb3d15bad48ffb3dd926cc337",
+        "id": "SRC-c9e87b49123e8bca",
+        "pages": [
+          [
+            1,
+            41
+          ]
+        ],
+        "license": "CC-BY-4.0",
+        "credit": "The PDF attributes the paper to Cogentic using Gemini 4. The README credits the harness to Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang. Copyright 2026 Google LLC."
+      }
+    },
+    "local_sha256": {
+      "derivations/cogentic_projections.md": "f7ead552c386a913f57b27f93111365b2bcee10a8b9f2e238166def24d68fbf3",
+      "code/CogenticProjections.lean": "31481f8c0a17531840740e3b924bdffe8248a60345ab984e1b90d19bba8d0e0e",
+      "code/cogentic_projections.rs": "4b959c352859268baca32dc5a5347e75136ab90863f61fd996f41587099503e2",
+      "code/check_cogentic_projections.py": "df894140b6f46e7fd219ad61c9dae2f04b0b0bed17a558437a1a6e81176eaeda",
+      "code/check_round_prediction.py": "9b9521323b355a28031a59a9451a1d4db4a1a38e3f91563887e949d3d3602b7b",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c",
+      "code/check_lean_package.py": "321fe7907eac3882e54685ffe8a7aa06a8d246382ee712e503520a38416ca95d",
+      "code/external_imports.py": "5f3986ce964ea8496528cb6bfe4b7a420a31e44ff425a54dbe866476a988276d"
+    }
+  },
+  "local_replay": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "axioms_by_declaration": {
+      "ComputationReview.CogenticProjections.same_base_roots": [],
+      "ComputationReview.CogenticProjections.different_character_sums": [],
+      "ComputationReview.CogenticProjections.three_extension_roots": [],
+      "ComputationReview.CogenticProjections.one_order_is_insufficient": [],
+      "ComputationReview.CogenticProjections.nearest_and_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CogenticProjections.midpoint_attains": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CogenticProjections.no_symmetric_odd_grid": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.CogenticProjections.rounded_report_loses_threshold": []
+    },
+    "rust_tests": [
+      "base_roots_do_not_fix_the_character_sum",
+      "split_products_satisfy_the_squared_bound",
+      "two_action_rounding_is_nearest_with_a_sharp_radius"
+    ]
+  }
+}

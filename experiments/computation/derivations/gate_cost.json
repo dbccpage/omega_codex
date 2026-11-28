@@ -1,0 +1,156 @@
+{
+  "authority_effect": "None",
+  "inputs": {
+    "sources": {
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/1_README.md": {
+        "id": "SRC-ca1955e473698ae8",
+        "sha256": "3f6a4660e63b424eef49fb0dcdf7b634d548e05fa3d1748fb5a8fc4d3104bd69"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/2_dag.json": {
+        "id": "SRC-85432f8e819bdac5",
+        "sha256": "2710919df660c958053dc7a647d4bf6336767fe825d5d073802bcf4c41d2fb71"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/3_paper.md": {
+        "id": "SRC-45f10f26f4a4add6",
+        "sha256": "e3e9449378f47de0d3904b936f3702daffb96c41b621720b424ca04ceab7e768"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/5_dissection.md": {
+        "id": "SRC-f4f22562b0ec29fb",
+        "sha256": "ef49b0064cdef1f28353a054aef287f1893bb23a6c8d6c8a7274d3bb9bc3306d"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/5_dissection.pdf": {
+        "id": "SRC-5ee9741e159f49d6",
+        "sha256": "ca16018da16aa918889357b01fed339a8f09cefb833031e30d8cfda94eba1862"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/6_review_for_the_authors.md": {
+        "id": "SRC-42f998075c5547a2",
+        "sha256": "53f85e154f7aecfbc76f3110595e24d1d1010df6da6cdbdcd824212cfd9fb53d"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/8_checks.py": {
+        "id": "SRC-12ca9fbb4e3893ad",
+        "sha256": "54df17548c5589faf4107b296e850093698d2858efabce964314aed3789572ec"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/8_proofs.lean": {
+        "id": "SRC-3937fdc6b07695ca",
+        "sha256": "5552d6287df439f56adba83b1b10b828f0ec51a730546b517989347d512ae510"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/8_repo_verify.lean": {
+        "id": "SRC-db7f6b4c504c53ab",
+        "sha256": "aac50edcac9a39fcdb43adf8bc1461b47d58d4567b8bbf6cda3f59802026cf61"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/__pycache__/8_checks.cpython-312.pyc": {
+        "id": "SRC-b5c2669fd96a4b5c",
+        "sha256": "485b5aec8d6eea4cefccdefa5873296eb9d7c5bbf35f34e2171438357f5e4c1e"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/paper_intake.yaml": {
+        "id": "SRC-a5d2183e4ccfdcf7",
+        "sha256": "83975039db1300826f894e115357b9816545935157fb07fb16bfb63d2599d303"
+      },
+      "experiments/product_paper_ripper/vp_neq_vnp_over_every_field/reader_pdf_validation.json": {
+        "id": "SRC-fd154964abd7c0ad",
+        "sha256": "27678a912abc6677f5156570eb398f2eb3574926a7714bff666a4314681ba27f"
+      },
+      "experiments/anthropic_math_ideas/vp-vnp/Statement.lean": {
+        "id": "SRC-48183f99389ae4c1",
+        "sha256": "f090345dafa13c7629ff0c0737bb1c2fe5d60e8b2d08372281cbb2e65b506ffd"
+      },
+      "experiments/anthropic_math_ideas/vp-vnp/Paper/Circuit.lean": {
+        "id": "SRC-e0df0b22165d3498",
+        "sha256": "bfc74e1d2683393b1d7e045e4b5f217fd5316c97279130de2011d5c868284397"
+      },
+      "experiments/anthropic_math_ideas/vp-vnp/Nc/Cut/Slp.lean": {
+        "id": "SRC-2637b44ba86154d1",
+        "sha256": "8e17d987ea956c01d0ee82f0bce45f7c90afaabe012e0ac2b0252f38684289e9"
+      },
+      "experiments/anthropic_math_ideas/vp-vnp/paper.pdf": {
+        "id": "SRC-602c6edfdee557cd",
+        "sha256": "882f5eefb1e067cc8c99ddfe660c10d1d67f9fcee7b69364bd0bab06c0c1f97c"
+      },
+      "lean4/Computation/CircuitCounting.lean": {
+        "id": "SRC-998c55cfd501d8fb",
+        "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
+      }
+    },
+    "local_sha256": {
+      "derivations/gate_cost.md": "61dd145644ffe2845fc15278f76077f61ab0c6a6f8f68f128f6bde46f39d8dff",
+      "code/GateCost.lean": "7907490229e7d8786d4045e3ce56b5ffe5c2fcebb27072c58c7bece0f22284c0",
+      "code/gate_cost.rs": "fdffcc967b05eaae6d706f03452b88743ac042db51046561cb3fe8cfa5b1e9a5",
+      "code/check_gate_cost.py": "2f185bbb5bc1392a1c40b59c547da1a8713e0e3206e80976beac898f8c4b6db0",
+      "code/check_road_bytecode.py": "af72a9378fadaccdb42de1bd65ce634dc566194abc5f8606b37fd47bd1df10bf",
+      "code/check_stack_projection.py": "d1b3b3e2139260f3ee519bc39cc022e61aa4e9c82c3b3a83b8d1cea9f479634c"
+    }
+  },
+  "reader": {
+    "rendered_pages": 11,
+    "markdown_lines": 160,
+    "archived_checks": [
+      "PASS S1 [pdf_intake_and_pin]  PDF sha256 matches pin (882f5eefb1e067cc...)",
+      "PASS S1 [pdf_intake_and_pin]  PDF byte size 1023554 == 1023554",
+      "PASS S1 [pdf_intake_and_pin]  PDF page count 70 == 70",
+      "PASS S1 [pdf_intake_and_pin]  paper_intake.yaml accounts for all pages 1..70",
+      "PASS S2 [statement_lean_fidelity]  Statement.lean pp.11-12 contains all 14 import/symbol anchors (missing=[])",
+      "PASS S2 [statement_lean_fidelity]  Beyond(c, m, s) matches 2^(c * (log2 m)^(4/3)) < s for m in {4,16,256,4096}",
+      "PASS S2 [statement_lean_fidelity]  Lean perm X(sigma i, i) equals printed PERM_m X(i, sigma i) for m = 2,3,4",
+      "PASS S2 [statement_lean_fidelity]  Single-cycle permutations count equals (m-1)! for m = 2,3,4,5",
+      "PASS C1 [frobenius_symbol_count_B1]  Frobenius counts P(0)=1, P(2)=2, P(4)=4",
+      "PASS C1 [frobenius_symbol_count_B1]  P(k^2 E) >= P(E)^k verified for {(2, 2): (12, 4), (4, 2): (67, 16), (2, 3): (97, 8)}",
+      "PASS C1 [frobenius_symbol_count_B1]  explicit Lemma B.1 interleaving injective & energy-doubling on 4 pairs",
+      "PASS C1 [frobenius_symbol_count_B1]  ln P(E) <= 10 sqrt(E) verified for E = 1..20",
+      "PASS C2 [meixner_orthogonality_B1]  C(r, n) == y^n B(r, n)|_{y -> 1/y} for all 0 <= r, n <= 4",
+      "PASS C2 [meixner_orthogonality_B1]  orthogonality (1 - y) sum_{r<R} y^r B(r,i) B(r,j) === [i=j] y^i (mod y^R) for R=1..5",
+      "PASS C3 [crossing_identity_B2]  16-quadruple 4x4 determinant M satisfies deg <= 16 and reflection X^16 Psi(1/X) == Psi_swap(X)",
+      "PASS C3 [crossing_identity_B2]  Psi|_{X=1} equals eps * [Jc=Ia, Ic=Ja, Jb=Id, Ib=Jd] with eps={1}",
+      "PASS C3 [crossing_identity_B2]  flattening ranks of all 17 coefficients satisfy (b) and (c) bounds (sample N=0..4 ranks=[(0, 1, 4), (1, 0, 0), (2, 3, 4), (3, 0, 0), (4, 4, 4)])",
+      "PASS C4 [grid_sum_permanent_E1]  Prop E.1 9x9 symbolic permanent equals sum_{x,r} prod_n W_n(x_{v(n)}, r_{w(n)})",
+      "PASS C4 [grid_sum_permanent_E1]  Cor E.2 9x9 permanent equals 2-clause sum in (w0, w1)",
+      "PASS C5 [hc_xor_gadget_M2]  M.2 vertex count 76 <= 39*|I| = 78 (exact |V|+|K|+7|I|+30|I|=76)",
+      "PASS C5 [hc_xor_gadget_M2]  M.2 HC_M graph has 4 Hamiltonian cycles summing to sum_{x,r} W_0(x,r) W_1(x,r) over Z",
+      "PASS C5 [hc_xor_gadget_M2]  M.2 reduction holds over F_2 with zero division by 2 (value=1)",
+      "PASS C6 [flat_case_hub_saving_E10]  Prop E.10 Euclidean hub placement meets crossing >= 2k^2/9 and dist_sum <= N - 4k/81 across all balanced cuts for k=4,6 (min_slack=0.187186)",
+      "PASS C6 [flat_case_hub_saving_E10]  Thm E.11 parameter scaling 3 k^3 l 2^{kl} <= 2^{200 r^3} and l k^{3/2}/16 = (25/4) r^4 holds for r=2..9",
+      "PASS C7 [unitriangular_rank_one_F2]  Lemma F.2 word construction verified across all 95 nonzero rank-1 pairs for n=4,5 (max generator uses=16 <= 16)",
+      "PASS C8 [ryser_vnp_and_boolean_barrier]  Ryser formula (Cor L.3) matches PERM_m identically for m = 2, 3, 4",
+      "PASS C8 [ryser_vnp_and_boolean_barrier]  Sec 2.5 Boolean perturbation vanishes on {0,1}^3 while multilinear coeff = -1",
+      "PASS D1 [doc_quotes_and_hygiene]  all 10 >=4-word prose quotes in 5_dissection.md & 6_review_for_the_authors.md match PDF (mismatches=[])",
+      "PASS D1 [doc_quotes_and_hygiene]  BANNED_DOCS in-house terminology firewall clean (hits=[])",
+      "PASS D1 [doc_quotes_and_hygiene]  Claim Hygiene unquoted hype-word scan clean (hits=[])",
+      "PASS D2 [pdf_source_binding]  5_dissection.pdf /Keywords source-sha256-ef49b0064cdef1f2 == ef49b0064cdef1f2",
+      "PASS D2 [pdf_source_binding]  reader_pdf_validation.json matches current 5_dissection.md & 5_dissection.pdf SHA-256"
+    ],
+    "mutation_controls": [
+      "CAUGHT meixner_sign_flip",
+      "CAUGHT prop_e1_sign_flip",
+      "CAUGHT dropped_quote_word",
+      "CAUGHT banned_term_caught",
+      "CAUGHT hype_word_caught"
+    ],
+    "cached_code_objects": 64,
+    "candidate_sha256": "fe8ad4cb17d9dcc5b41789f538b2214bb1f15696c3c460857a38781d1a0c0147"
+  },
+  "native": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "lean_axioms": {
+      "ComputationReview.GateCost.materialize_operations": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.GateCost.erase_inputs": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.GateCost.output_bound": [
+        "Quot.sound",
+        "propext"
+      ],
+      "ComputationReview.GateCost.direct_leaf_minimum": [
+        "propext"
+      ]
+    },
+    "rust_version": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "rust_tests": [
+      "all_programs_through_three_operations",
+      "empty_direct_and_unavailable_outputs",
+      "four_input_nand_descriptions_and_truth_tables"
+    ]
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "authority_effect": "None",
+  "guide_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0",
+  "core_receipts": {
+    "lean4/Computation/TuringRewriting.lean": {
+      "atlas_node": "DER-187",
+      "source_id": "SRC-55383cd4b5708229",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json",
+      "receipt_sha256": "99f4f6c242eb5480602b529d545b37b8b3bcd9bd871b70920ed786b8ce588a34",
+      "source_sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 62,
+      "axioms_by_declaration": {
+        "BlankEq.rfl_of": [],
+        "BlankEq.symm_of": [],
+        "BlankEq.trans_of": [
+          "propext"
+        ],
+        "BlankEq.cons": [
+          "propext"
+        ],
+        "BlankEq.headD_tail": [
+          "propext"
+        ],
+        "CfgEq.rfl_of": [],
+        "CfgEq.symm_of": [],
+        "CfgEq.trans_of": [
+          "propext"
+        ],
+        "blankEq_equivalence": [
+          "propext"
+        ],
+        "cfgEq_equivalence": [
+          "propext"
+        ],
+        "blankEq_pad": [
+          "propext"
+        ],
+        "blankEq_least": [],
+        "step_congr": [
+          "propext"
+        ],
+        "step_congr_none": [],
+        "reaches_congr": [
+          "propext"
+        ],
+        "halts_congr": [
+          "propext"
+        ],
+        "noSt_map_sym": [
+          "propext",
+          "Quot.sound"
+        ],
+        "noSt_prefix": [
+          "propext",
+          "Quot.sound"
+        ],
+        "noSt_suffix": [
+          "propext",
+          "Quot.sound"
+        ],
+        "split_st": [
+          "propext"
+        ],
+        "cfgWord_eq": [
+          "propext"
+        ],
+        "map_sym_inj": [
+          "propext"
+        ],
+        "cfgWord_injective": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rep_exists": [],
+        "rep_unique": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rep_congr": [
+          "propext"
+        ],
+        "word_step_fwd": [
+          "propext"
+        ],
+        "snoc_inj": [
+          "propext"
+        ],
+        "prefix_snoc": [
+          "propext"
+        ],
+        "word_step_bwd": [
+          "propext",
+          "Quot.sound"
+        ],
+        "word_step_deterministic": [
+          "propext",
+          "Quot.sound"
+        ],
+        "step_fwd": [
+          "propext"
+        ],
+        "step_bwd": [
+          "propext",
+          "Quot.sound"
+        ],
+        "irreducible_iff_halted": [
+          "propext",
+          "Quot.sound"
+        ],
+        "reaches_fwd": [
+          "propext"
+        ],
+        "reach_bwd": [
+          "propext",
+          "Quot.sound"
+        ],
+        "halts_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "allMarks_length": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mem_allMarks": [
+          "propext",
+          "Quot.sound"
+        ],
+        "nodup_map_of_inj": [
+          "propext",
+          "Quot.sound"
+        ],
+        "allMarks_nodup": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mem_ruleList_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mem_ruleList_complete": [
+          "propext",
+          "Quot.sound"
+        ],
+        "inRules_ruleList_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "step_mono": [],
+        "reach_mono": [],
+        "reach_ruleList_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "runnerWord_length": [
+          "propext"
+        ],
+        "runner_cfg_step": [
+          "propext"
+        ],
+        "runner_step": [
+          "propext"
+        ],
+        "runner_reach": [
+          "propext"
+        ],
+        "runner_unbounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "runner_not_reachBounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "runner_ruleList_not_reachBounded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "runner_never_halts": [
+          "propext"
+        ],
+        "writeOne_halts": [],
+        "writeOne_irreducible": [
+          "propext",
+          "Quot.sound"
+        ],
+        "halts_iff_needs_rep": [
+          "propext"
+        ],
+        "step_bwd_needs_rep": [
+          "propext"
+        ],
+        "ruleList_needs_cover": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ruleList_needs_state_cover": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rep_unique_not_eq": []
+      },
+      "import_closure": {
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+      }
+    },
+    "lean4/Computation/BinaryTMClock.lean": {
+      "atlas_node": "DER-16212",
+      "source_id": "SRC-41a7b83853c70100",
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/BinaryTMClock.json",
+      "receipt_sha256": "5b6d656461f332be30c964d3c7fc94c1e91c311ab380677d6879b1174d889f46",
+      "source_sha256": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 6,
+      "axioms_by_declaration": {
+        "output_initial": [
+          "propext",
+          "Quot.sound"
+        ],
+        "count_cons": [
+          "propext"
+        ],
+        "output_length": [
+          "propext"
+        ],
+        "step_size": [
+          "propext",
+          "Quot.sound"
+        ],
+        "clock_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "binary_size_law": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {
+        "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+      }
+    },
+    "lean4/Computation/DiagonalHalting.lean": {
+      "atlas_node": "DER-188",
+      "source_id": "SRC-103fc31c0d698812",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_diagonal_halting_verification.json",
+      "receipt_sha256": "fe0b1d37277bdbb21cdf69876c14266cdf12a424c4aed86ce7a9fbc45afbeeba",
+      "source_sha256": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 35,
+      "axioms_by_declaration": {
+        "pair_halting_no_allowed_decider": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pointwise_diagonal_of_realises": [],
+        "no_decider_of_pointwise_diagonal": [],
+        "self_halting_no_allowed_decider": [],
+        "unit_system_decided": [],
+        "unit_system_pair_decided": [],
+        "unit_system_not_realises": [],
+        "unit_full_not_realises": [],
+        "unit_full_countermodel": [],
+        "row_system_realises": [],
+        "row_system_not_neg_closed": [],
+        "row_system_decided": [],
+        "row_system_not_diag_closed": [],
+        "row_system_pair_decided": [],
+        "row_system_self_countermodel": [],
+        "row_system_pair_countermodel": [],
+        "bool_system_realises": [],
+        "bool_system_neg_closed": [],
+        "bool_system_no_const_decider": [],
+        "bool_system_decided_outside_class": [],
+        "total_decider_pullback": [],
+        "no_decider_transport": [],
+        "transport_needs_closure_fixture": [],
+        "transport_needs_iff_fixture": [],
+        "pair_halting_no_allowed_decider_of_self": [],
+        "nfReach_no_allowed_decider": [],
+        "nfReach_undecidable_of_fixed_interpreter": [],
+        "empty_rules_nfReach_decided": [],
+        "loop_nonempty_reducible": [],
+        "loop_reach_nonempty": [
+          "propext"
+        ],
+        "loop_nfReach_iff": [
+          "propext"
+        ],
+        "bool_fixed_interpreter_fixture": [
+          "propext"
+        ],
+        "loop_rules_nfReach_decided_outside_class": [
+          "propext"
+        ],
+        "o05_start_closure_needed": [
+          "propext"
+        ],
+        "o05_sim_needed": []
+      },
+      "import_closure": {
+        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+      }
+    },
+    "lean4/Computation/KleeneDeciders.lean": {
+      "atlas_node": "DER-16226",
+      "source_id": "SRC-7b75f12a5ef97ab9",
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/KleeneDeciders.json",
+      "receipt_sha256": "0e4a6939f893d3a624749b06f561e80adca900f34920588c0dbd58ce7ad2f0bb",
+      "source_sha256": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 14,
+      "axioms_by_declaration": {
+        "shell": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pair_injective": [
+          "propext",
+          "Quot.sound"
+        ],
+        "right_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "searchRight_aux": [
+          "propext",
+          "Quot.sound"
+        ],
+        "gate_yes": [],
+        "gate_no": [
+          "propext",
+          "Quot.sound"
+        ],
+        "realises": [
+          "propext",
+          "Quot.sound"
+        ],
+        "flip_zero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "flip_one": [
+          "propext",
+          "Quot.sound"
+        ],
+        "negation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "precompose": [],
+        "search_sound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "search_iff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "self_halting_not_computable": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
+      }
+    },
+    "lean4/Computation/KleeneArithmetic.lean": {
+      "atlas_node": "DER-16227",
+      "source_id": "SRC-7dec14fc6d9cfffa",
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/KleeneArithmetic.json",
+      "receipt_sha256": "88eb73b141d6b1936fd7aa005ed4ead12b7c08f5ba11bb945dd09e89aab278d7",
+      "source_sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 21,
+      "axioms_by_declaration": {
+        "next_pair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pair_unpair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "unpair_pair": [
+          "propext",
+          "Quot.sound"
+        ],
+        "replace": [
+          "Quot.sound"
+        ],
+        "zeroR": [],
+        "succR": [],
+        "compose": [],
+        "pairR": [],
+        "leftR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "rightR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "idR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "constR": [],
+        "precGraph": [
+          "propext",
+          "Quot.sound"
+        ],
+        "precR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "loop": [
+          "propext",
+          "Quot.sound"
+        ],
+        "addR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "mulR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "branch": [
+          "propext",
+          "Quot.sound"
+        ],
+        "halfRec": [
+          "propext",
+          "Quot.sound"
+        ],
+        "halfR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "parityR": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {
+        "lean4/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+        "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
+        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
+      }
+    },
+    "lean4/Computation/CanonicalStartWord.lean": {
+      "atlas_node": "DER-16228",
+      "source_id": "SRC-a114bb84ee62b5b0",
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/CanonicalStartWord.json",
+      "receipt_sha256": "ee3423f0b4a513958e6b7585e7be3e0d64a09e17d3466144e48b72cf33750618",
+      "source_sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 15,
+      "axioms_by_declaration": {
+        "start_rep": [
+          "propext",
+          "Quot.sound"
+        ],
+        "write_pos": [
+          "propext",
+          "Quot.sound"
+        ],
+        "snocInduct": [
+          "propext"
+        ],
+        "name_injective": [
+          "propext",
+          "Quot.sound"
+        ],
+        "render_zero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "render_pos": [
+          "propext",
+          "Quot.sound"
+        ],
+        "updateR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "invariant": [
+          "propext",
+          "Quot.sound"
+        ],
+        "remaining": [
+          "propext",
+          "Quot.sound"
+        ],
+        "stepsR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "exhausted": [
+          "propext",
+          "Quot.sound"
+        ],
+        "renderR": [
+          "propext",
+          "Quot.sound"
+        ],
+        "start_name_computable": [
+          "propext",
+          "Quot.sound"
+        ],
+        "closure_under_start": [
+          "propext",
+          "Quot.sound"
+        ],
+        "interpreter_bundle": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {
+        "lean4/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+        "lean4/Computation/TuringRewriting.lean": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+        "lean4/Computation/KleeneArithmetic.lean": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+        "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+        "lean4/WitnessedDifference/DiagonalFlip.lean": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+        "lean4/Computation/DiagonalHalting.lean": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
+      }
+    },
+    "lean4/Computation/TerminalTrack.lean": {
+      "atlas_node": "DER-16219",
+      "source_id": "SRC-f4ca6d3b12c1d4a2",
+      "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/TerminalTrack.json",
+      "receipt_sha256": "eff8ad2ca21469da0fabd69e685b865d8fecfdec338ef574915f04932f326d2a",
+      "source_sha256": "d2854f556878cbbbb697470cb6ac7e5d0f7fca24632d6e19b7d7c683b582809a",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "declarations": 4,
+      "axioms_by_declaration": {
+        "digits_right": [
+          "propext"
+        ],
+        "markedPrefix_padding": [
+          "propext"
+        ],
+        "decode_terminal": [
+          "propext"
+        ],
+        "encodable": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "import_closure": {}
+    }
+  },
+  "external_host": {
+    "receipt": "dag/derivations/08_spine/obligation_derivations/evidence/external_host_verification.json",
+    "receipt_sha256": "d1d5b1dd82a712055c8b1684a0c7c456b7f8e364ec178a2e091e28b3eadc60e6",
+    "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "mathlib_commit": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "tfqm_commit": "fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d",
+    "modules": {
+      "lean4/ExternalHosts/FixedInterpreter.lean": {
+        "source_id": "SRC-0f50880e86cfda6c",
+        "source_sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
+        "axioms_by_declaration": {
+          "machine_none": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "machine_some": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "step_agrees": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "halts_agrees": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "pos_bits": [
+            "propext",
+            "Quot.sound"
+          ],
+          "nat_bits": [
+            "propext",
+            "Quot.sound"
+          ],
+          "canonical_eq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "machine_law": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "faithful_names": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "fixed_bundle": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "undecidable": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "no_mathlib_decider": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "lean4/ExternalHosts/KleeneEvaluation.lean": {
+        "source_id": "SRC-e2bb2be974f135d9",
+        "source_sha256": "c9eb4126d3d4ea795c81e88b16248842860e87d64d3d58be57d34fd5635d1c1c",
+        "axioms_by_declaration": {
+          "pair_eq": [],
+          "code_eq": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "search_mem": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "eval_agrees": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "translate_onto": [],
+          "computes_iff_mathlib": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "tfqm_file_sha256": {
+      "lean4/GenesisCompTM.lean": "5e02374ea98ced960a8d3deef1dd84f1b0d053ef00b268d66804af665e2dfe5c",
+      "lean4/GenesisCompUniv.lean": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
+      "lean4/GenesisComputation.lean": "f7d47a38eba64f3ec82570efa952824487575f76305877a4acf0e15165657994"
+    },
+    "omega_copies_matching_tfqm_census": {
+      "lean4/GenesisCompTM.lean": "SRC-1168468b3c4c07c8",
+      "lean4/GenesisCompUniv.lean": "SRC-3036a7f5223b8ea7",
+      "lean4/GenesisComputation.lean": "SRC-5aa668d5ddb904b3"
+    }
+  },
+  "source_declarations": {
+    "lean4/Computation/TuringRewriting.lean": {
+      "step": 113,
+      "halts_iff": 595,
+      "halts_iff_needs_rep": 830
+    },
+    "lean4/Computation/BinaryTMClock.lean": {
+      "clock": 53,
+      "clock_sound": 58,
+      "binary_size_law": 80
+    },
+    "lean4/Computation/DiagonalHalting.lean": {
+      "Realises": 148,
+      "fixed_interpreter_in_rewriting_model": 423,
+      "loop_rules_nfReach_decided_outside_class": 498
+    },
+    "lean4/Computation/KleeneDeciders.lean": {
+      "Eval": 51,
+      "Computes": 71,
+      "self_halting_not_computable": 209
+    },
+    "lean4/Computation/KleeneArithmetic.lean": {
+      "loop": 112,
+      "parityR": 168
+    },
+    "lean4/Computation/CanonicalStartWord.lean": {
+      "start_name_computable": 166,
+      "closure_under_start": 182,
+      "interpreter_bundle": 191
+    },
+    "lean4/Computation/TerminalTrack.lean": {
+      "decode": 41,
+      "decode_terminal": 51,
+      "encodable": 59
+    },
+    "lean4/ExternalHosts/FixedInterpreter.lean": {
+      "machine_law": 128,
+      "faithful_names": 152,
+      "fixed_bundle": 158,
+      "no_mathlib_decider": 172
+    },
+    "lean4/ExternalHosts/KleeneEvaluation.lean": {
+      "eval_agrees": 52,
+      "translate_onto": 127,
+      "computes_iff_mathlib": 138
+    }
+  },
+  "rust_control": {
+    "source": "code/machine_boundary.rs",
+    "sha256": "adaa5985841f6d0739ac238133b5b4e5df634999673144687ec7eca9eef93092",
+    "upstream": "code/rust/src/genesis_tm/genesis_tm.rs",
+    "upstream_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
+    "rustc": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "argv_templates": [
+      [
+        "rustc",
+        "--edition=2021",
+        "--crate-name",
+        "genesis_tm",
+        "--crate-type",
+        "rlib",
+        "{repo}/code/rust/src/genesis_tm/genesis_tm.rs",
+        "-o",
+        "{scratch}/libgenesis_tm.rlib"
+      ],
+      [
+        "rustc",
+        "--edition=2021",
+        "--test",
+        "{root}/code/machine_boundary.rs",
+        "--extern",
+        "genesis_tm={scratch}/libgenesis_tm.rlib",
+        "-o",
+        "{scratch}/check.exe"
+      ],
+      [
+        "{scratch}/check.exe",
+        "--test-threads=1"
+      ]
+    ],
+    "result": "running 3 tests\ntest empty_output_and_timeout_have_different_results ... ok\ntest halting_domain_and_clock_do_not_determine_output ... ok\ntest irreducible_word_must_represent_the_start ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s"
+  },
+  "reviewed_sources": [
+    {
+      "source_id": "SRC-55383cd4b5708229",
+      "path": "lean4/Computation/TuringRewriting.lean",
+      "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970",
+      "lines": [
+        1,
+        873
+      ]
+    },
+    {
+      "source_id": "SRC-41a7b83853c70100",
+      "path": "lean4/Computation/BinaryTMClock.lean",
+      "sha256": "c997a64b5c2b92cd1339d9827ed1b180aa667a8558eb221c1ee852bb6f1e527c",
+      "lines": [
+        1,
+        85
+      ]
+    },
+    {
+      "source_id": "SRC-103fc31c0d698812",
+      "path": "lean4/Computation/DiagonalHalting.lean",
+      "sha256": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab",
+      "lines": [
+        1,
+        544
+      ]
+    },
+    {
+      "source_id": "SRC-7b75f12a5ef97ab9",
+      "path": "lean4/Computation/KleeneDeciders.lean",
+      "sha256": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3",
+      "lines": [
+        1,
+        213
+      ]
+    },
+    {
+      "source_id": "SRC-7dec14fc6d9cfffa",
+      "path": "lean4/Computation/KleeneArithmetic.lean",
+      "sha256": "31fc559d9062bb2d7e7e549d60c9d0797f99af970b6f41ef9cd56f5c34c5a592",
+      "lines": [
+        1,
+        171
+      ]
+    },
+    {
+      "source_id": "SRC-a114bb84ee62b5b0",
+      "path": "lean4/Computation/CanonicalStartWord.lean",
+      "sha256": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+      "lines": [
+        1,
+        201
+      ]
+    },
+    {
+      "source_id": "SRC-f4ca6d3b12c1d4a2",
+      "path": "lean4/Computation/TerminalTrack.lean",
+      "sha256": "d2854f556878cbbbb697470cb6ac7e5d0f7fca24632d6e19b7d7c683b582809a",
+      "lines": [
+        1,
+        75
+      ]
+    },
+    {
+      "source_id": "SRC-0f50880e86cfda6c",
+      "path": "lean4/ExternalHosts/FixedInterpreter.lean",
+      "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
+      "lines": [
+        1,
+        180
+      ]
+    },
+    {
+      "source_id": "SRC-e2bb2be974f135d9",
+      "path": "lean4/ExternalHosts/KleeneEvaluation.lean",
+      "sha256": "c9eb4126d3d4ea795c81e88b16248842860e87d64d3d58be57d34fd5635d1c1c",
+      "lines": [
+        1,
+        145
+      ]
+    },
+    {
+      "source_id": "SRC-25480ad68a87c8bd",
+      "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
+      "sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "lines": [
+        1,
+        51
+      ]
+    },
+    {
+      "source_id": "SRC-a7a5e0c70724c9ff",
+      "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+      "sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
+      "lines": [
+        1,
+        957
+      ]
+    },
+    {
+      "source_id": "SRC-afe2bf40f86f7a1a",
+      "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
+      "sha256": "c0910e51596cde3575fe31ae14fa518a858e6d713d1bbd7065e47f10950f408c",
+      "lines": [
+        1,
+        55
+      ]
+    },
+    {
+      "source_id": "SRC-8936f777ea0d86b9",
+      "path": "dag/derivations/29_computation/der_187_turing_rewriting.md",
+      "sha256": "feb419432c84d2a14dcbaeb7d0cbe48326351a66f2c63b386f0a0867cf2cac53",
+      "lines": [
+        1,
+        105
+      ]
+    },
+    {
+      "source_id": "SRC-e1da383f9c96ad73",
+      "path": "dag/derivations/29_computation/der_188_diagonal_halting.md",
+      "sha256": "445d4fbf6b8b12b4ffd8773005231912a94d1d7c7e4ea98fb66675598a3c9f9c",
+      "lines": [
+        1,
+        85
+      ]
+    },
+    {
+      "source_id": "SRC-a90aab24079b5801",
+      "path": "dag/derivations/29_computation/genesis_to_universal_computation.md",
+      "sha256": "169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616",
+      "lines": [
+        1,
+        167
+      ]
+    },
+    {
+      "source_id": "SRC-37980d15ecfa56c6",
+      "path": "dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md",
+      "sha256": "c31809c0981a98a4f6de499f267cbfe198aa236d7d51b722b7dae94b404114bc",
+      "lines": [
+        1,
+        61
+      ]
+    },
+    {
+      "source_id": "SRC-5e386ba996f3da3e",
+      "path": "dag/derivations/29_computation/tfq_1304_comp_c6_tm2_output_form.md",
+      "sha256": "1a0eb2008b1fc8c46e2e9a1b9357675a5d204525adca1a3e38c0db0f68d5937a",
+      "lines": [
+        1,
+        57
+      ]
+    },
+    {
+      "source_id": "SRC-e07aa53e5fece03a",
+      "path": "dag/derivations/29_computation/tfq_1305_comp_c6_tm0_halting_equivalence.md",
+      "sha256": "a156f79b2476e3b1efd22ae74cf54d509adeb75fd1bfcaa0d98265e2c9ac8d8d",
+      "lines": [
+        1,
+        68
+      ]
+    },
+    {
+      "source_id": "SRC-4dcf14a69ae8b2da",
+      "path": "dag/derivations/29_computation/tfq_1306_comp_c6_finite_marks.md",
+      "sha256": "f24a3f1f0e7e42dff6bbbb64ef9156bfda1163a8cc0d8ce2b5f066f9d62a4d59",
+      "lines": [
+        1,
+        62
+      ]
+    },
+    {
+      "source_id": "SRC-8eb4ca7aa548bdb3",
+      "path": "dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md",
+      "sha256": "226f36531c5cca9a09d0891c8a9938da742a0d362a5d9f668f603bfc4e27902d",
+      "lines": [
+        1,
+        59
+      ]
+    },
+    {
+      "source_id": "SRC-903d18529a3fc0f9",
+      "path": "dag/derivations/29_computation/tfq_1308_comp_c7_machine_halting_undecidable.md",
+      "sha256": "22960f1f654b510450eac70cec4126b04c45355fb32fa467fd8aeae4fdf8df8f",
+      "lines": [
+        1,
+        60
+      ]
+    },
+    {
+      "source_id": "SRC-91bd85f71e60157b",
+      "path": "dag/derivations/29_computation/tfq_1309_comp_c7_nf_reach_undecidable.md",
+      "sha256": "c9b9c802899ad1321c0e97c63ffab2cea292c0f1d46fce3a9d7ff833af80b21c",
+      "lines": [
+        1,
+        74
+      ]
+    },
+    {
+      "source_id": "SRC-b84cc2912d7425ff",
+      "path": "dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md",
+      "sha256": "dbf14eb020b31a240263230a8698f43b16e62d4e3c38e1a25a0eb49305dce2dc",
+      "lines": [
+        1,
+        59
+      ]
+    },
+    {
+      "source_id": "SRC-7da73a58199c6454",
+      "path": "dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md",
+      "sha256": "0a5214ff53b59d5288a69ae287bd501a6dc36fe64c1636dc26607ee3f05bb72b",
+      "lines": [
+        1,
+        57
+      ]
+    },
+    {
+      "source_id": "SRC-07fcad2695062b26",
+      "path": "dag/derivations/29_computation/tfq_1312_comp_c8_binary_coding.md",
+      "sha256": "26aac6c9dbf6124660d70ed41b755fe39c9d462f3355b6e22a7176f6558e03c2",
+      "lines": [
+        1,
+        69
+      ]
+    },
+    {
+      "source_id": "SRC-a4e2fdd7eb1dbd9d",
+      "path": "dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md",
+      "sha256": "465db526639f568f3af2aa84ab0dcb0d2b7ac5be1bf8db730faa5526fbc40b4f",
+      "lines": [
+        1,
+        60
+      ]
+    },
+    {
+      "source_id": "SRC-964c411255848d40",
+      "path": "dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md",
+      "sha256": "a9595cf8e2462dc9bfbf29aec7445f3baef0ed5e3ad99620e3f2fee3c6b24d21",
+      "lines": [
+        1,
+        32
+      ]
+    },
+    {
+      "source_id": "SRC-9652526a5e87c847",
+      "path": "dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md",
+      "sha256": "2d6cfcf941f55da509cbf02356e42c9c9ad09618d2a3850f32456c8092490985",
+      "lines": [
+        1,
+        27
+      ]
+    },
+    {
+      "source_id": "SRC-c07669ef383ac7c0",
+      "path": "dag/derivations/29_computation/tfq_2603_comp_p_definition.md",
+      "sha256": "0b60c1c6fd2ac749bddb44eb66dbd1dd08e9200d893ce2ca5be940b665f8d682",
+      "lines": [
+        1,
+        25
+      ]
+    },
+    {
+      "source_id": "SRC-b707983b04bf8b4f",
+      "path": "dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md",
+      "sha256": "72f78d18a3105d0e7031e52d8b1898b5f4f8cb0ef489eee7a0bb884b3d108d45",
+      "lines": [
+        1,
+        27
+      ]
+    },
+    {
+      "source_id": "SRC-3036a7f5223b8ea7",
+      "path": "lean4/GenesisCompUniv.lean",
+      "sha256": "966d60cf259d7c22f275e13ab58dd6d027330f6ae146536eb68a97ddb97620f3",
+      "lines": [
+        1,
+        401
+      ]
+    },
+    {
+      "source_id": "SRC-acc2a2ea3b4ce2bb",
+      "path": "lean4/WitnessedDifference/DiagonalFlip.lean",
+      "sha256": "2f99081bfdb1105120c9c9da517b8e7180c789711c7aa54036c83233296250d3",
+      "lines": [
+        1,
+        140
+      ]
+    }
+  ]
+}

@@ -10,516 +10,805 @@
   "claims": [
     {
       "claim_id": "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
-      "statement": "Pinned source 3_paper.pdf has 83 pages, 1,979,526 bytes, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af, 552 detected equation tags, and 84 references; p. 12 exhibits pypdf clipped-subgraph ghosting absent in PyMuPDF, and p. 48 interleaves footnote equations (5.60)-(5.61) and (5.63)-(5.64).",
+      "statement": "Pinned source 3_paper.pdf (manuscript date 2026-11-23; arXiv submission 2026-11-25) has 83 pages, 1,979,526 bytes, SHA-256 d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af, 6,614 extracted source units, 552 detected equation tags, and 84 references; 3_paper.md reproduces deterministically from records/source_units.jsonl, p. 12 documents pypdf clipped-subgraph ghosting absent in PyMuPDF, and p. 48 interleaves footnote equations (5.60)-(5.61) and (5.63)-(5.64).",
       "kind": "empirical",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "records/source_manifest.json, records/transcription_notes.json, 3_paper.md"
+        "Pinned PDF 3_paper.pdf is the primary source artifact",
+        "PyMuPDF text extraction with ligature and line-break hyphenation normalization"
       ],
       "depends_on": [],
       "critical": false,
-      "content_sha256": "854c241c5144074e5dfea7955e5a3ccd80722cc5652e398d4777a8c9f2508781"
+      "content_sha256": "41a8614cc93c33dabeed245b2ce4bc10adeae9def8b3a4efbc363dc1c2d5b9d6"
     },
     {
       "claim_id": "912abe05-09f6-5f2e-9739-62c6be1e46ec",
-      "statement": "In JT gravity (Section 2), the regularized affine clock u_*(w) in (2.4c) vanishes at epsilon=1, reduces to L_AdS sinh(w/(2 L_AdS)) at epsilon=0, satisfies dPhi = c sin(tau)/cos(sigma) vanishing at both corners in (2.9b), and yields 2*pi*n*hbar*int u_* |h(u_*)|^4 du_* in (2.15) with an infinite orthonormal family Psi_n at fixed dilaton.",
+      "statement": "In JT gravity (Section 2), the regularized affine clock u_*(w) in (2.4c) vanishes at epsilon=1, approaches L_AdS sinh(w/(2 L_AdS)) at epsilon=0, satisfies dPhi = c sin(tau)/cos(sigma) vanishing at both corners in (2.9b), and yields 2*pi*n*hbar*int u_* |h(u_*)|^4 du_* in (2.15) on the orthonormal family Psi_n at fixed corner dilatons.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 6-10, eqs. (2.4c), (2.5), (2.9b), (2.14)-(2.15)"
+        "2D AdS_2 metric (2.3) with massless scalar matter and cap parameter lambda_c = epsilon*w/2"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "85d09bd9d08ab9015b696b3d8a771fee42672975895f20c378410db60035c96a"
+      "content_sha256": "0ad6f8faf85bb08e2d523a9f01615f20b29a3ec44838384d89010222a15294c2"
     },
     {
       "claim_id": "f23da507-60c7-515c-8e7a-bba302b5ad13",
-      "statement": "On a smooth expanding null cone (Section 3.2), rho(v) with d_u rho = p_{epsilon,y} exp(-Xi_y(v)) solves the Raychaudhuri equation d^2 rho/du^2 + (rho/8)(d_u qbar)^AB (d_u qbar_AB) = 0 in (3.25f)-(3.26d), and u_*(y) = rho_S(y) int_epsilon^1 exp(Xi_y(v)) dv in (3.27) is invariant under positive affine rescalings.",
+      "statement": "On a declared invertible-tetrad Plebanski branch (3.4) and caustic-free expanding null cone B_epsilon (Section 3.2), rho(v) with d_u rho = p_{epsilon,y} exp(-Xi_y(v)) solves the Raychaudhuri equation (3.25f)-(3.26d), and u_*(y) = rho_S(y) int_epsilon^1 exp(Xi_y(v)) dv in (3.27) is invariant under positive affine rescalings; extending beyond fixed covers requires compatible refinement/transport maps or a cover-independent quantum construction.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 12-16, eqs. (3.4)-(3.5), (3.25f)-(3.27)"
+        "Invertible tetrad branch (3.4) and smooth caustic-free truncated null cone B_epsilon (3.18)"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "a951553829cfae961b9f5be518a51352daf5fd3f716eeecaafd1f92bb450408e"
+      "content_sha256": "ac5ae4e2007763934b52a326daac2784f1a8f6870ccfab18cc64967d07f9b8d8"
     },
     {
       "claim_id": "09058f05-580c-5707-900c-8ef230f74941",
-      "statement": "The unimodular parametrization qbar_AB(z1, z2) in (4.21a) has det(qbar) = 1 identically and induces the DeWitt metric (1/2) qbar^{AC} qbar^{BD} delta qbar_AB delta' qbar_CD = delta z^1 delta' z^1 + exp(2 z^1) delta z^2 delta' z^2 in (4.21b)-(4.21c), making the ordered integrand in (4.22) formally positive.",
+      "statement": "The unimodular parametrization qbar_AB(z1, z2) in (4.21a) has det(qbar) = 1 identically and induces the DeWitt metric (1/2) qbar^{AC} qbar^{BD} delta qbar_AB delta' qbar_CD = delta z^1 delta' z^1 + exp(2 z^1) delta z^2 delta' z^2 in (4.21b)-(4.21c), making the ordered integrand in (4.22) formally nonnegative.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf p. 30, eqs. (4.21a)-(4.22)"
+        "Smooth 2x2 unimodular symmetric matrix coordinates (z^1, z^2) in (4.21a)"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "4a86ffbcf836ba15937539642d7417a6ca1c34d3fd712ab0ea618b9060f4099f"
+      "content_sha256": "ba9fd029f3b6c3f776282dcd10b92d4b161fdbb23b94aea4a20452ddc1dfdd01"
     },
     {
       "claim_id": "609702b5-3b6f-5539-add2-8c70df2b88ad",
-      "statement": "Section 4.1-4.2 defines the C*-algebra A by the supremum over unitary representations satisfying (4.2d)-(4.2e) and chooses a pure extension omega (4.16) via [60] (a standard existence step once a nonzero C*-algebra and genuine subalgebra exist, without claiming uniqueness and deferring equivalence in fn. 20); constructing a non-trivial representation compatible with nonlinear (4.2d), bounding bosonic occupation numbers, and tracking observable dependence on omega remain open.",
+      "statement": "Sections 4.1-4.2 define A by the supremum over unitary representations satisfying (4.2d)-(4.2e) and extend the pure Gaussian state from the incoming C*-subalgebra (whose weak/von Neumann closure on K_A is B(K_A)) via [60] in (4.16), with unitary equivalence across choices of omega explicitly deferred in Footnote 20; constructing a nontrivial representation of nonlinear (4.2d) and tracking observable dependence on omega remain open.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 25-29, 38 fn. 20, eqs. (4.2d)-(4.2e), (4.16)-(4.18)"
+        "Existence of at least one non-degenerate unitary representation of (4.2d)-(4.2e) containing the incoming Weyl C*-subalgebra"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
+        "09058f05-580c-5707-900c-8ef230f74941"
+      ],
       "critical": false,
-      "content_sha256": "ae27a3113834eb5b2a827530088864727b77d18c4d0ea74b41b51cd5189e7629"
+      "content_sha256": "02a7b80c12aad9c609152a5c6b93df087c2cea2645039d8afaade92f61c235fd"
     },
     {
       "claim_id": "739f669a-1b17-5ba5-a9ef-9c65841301d5",
-      "statement": "For fixed-variance mode pairs (Delta q_k)^2 = 1/(2 s k) in (4.32)-(4.33), the connected two-point sum converges absolutely for every s > 0 to Li_2(exp(-2i/s))/(2 s^2), whose O(G_N^3) Taylor term (G_N^3/3!) d^3/dG_N^3[...]|_{G_N=0} = -(i/s^3) H_N diverges logarithmically as N -> infinity (standard Taylor evaluation of the derivative leaving outer G_N^3 intact); however, the affine shift 1/(s omega_1) proportional to G_N is put in by hand (fn. 17) for one angular harmonic.",
+      "statement": "In one angular channel summing all radial modes k >= 1 with (Delta q_k)^2 = 1/(2 s k) and g = 1/s > 0 in (4.32)-(4.33), A(g) = (g^2/2) Li_2(exp(-2 i g)) satisfies the truncation bound |A(g) - A_N(g)| <= g^2/(2 N), has finite-N cubic Taylor coefficient -i H_N in (4.34), and obeys the exact small-g expansion (pi^2 g^2)/12 - (pi g^3)/2 + i g^3 [log(2 g) - 1] + O(g^4) whose nonanalytic g^3 log g term explains the -i H_N divergence; the affine shift 1/(s omega_1) is inserted externally (fn. 17).",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 33-34, eqs. (4.32)-(4.34), fn. 17"
+        "Single fixed angular harmonic (l, m, p), radial variances 1/(2 s k), and prescribed shift 1/(s omega_1) in (4.32)"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "347cf21bfba61684ab92eb238f2f7e8fabb14b18db23f0802770aaab05e9c8e4"
+      "content_sha256": "5fa51e9bff6dfe4c011ca78023a6cbc940f51f65ade7f73e7cce92bea245d417"
+    },
+    {
+      "claim_id": "82d30240-1d63-5b8d-b92c-225a381e0a0b",
+      "statement": "Angular tensor-harmonic multiplicity satisfies sum_{l=2}^L (2l+1) = (L+1)^2 - 4 exactly, so any sum with a uniform positive per-mode floor c > 0 diverges as L -> infinity (zero_point_angular_sum_diverges); independently, on any closed densely defined nonnegative self-adjoint T, 1_{[0,ell]}(T) psi -> psi holds even when <psi, T psi> = +infinity, as illustrated by T e_n = 2^n e_n with |psi_n|^2 = 2^{-n} having spectral mass 1 - 2^{-N} (infinite_mean_finite_cutoff_mass).",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Uniform positive per-mode floor c > 0 for the divergence implication; diagonal self-adjoint model for the spectral-mass witness"
+      ],
+      "depends_on": [
+        "09058f05-580c-5707-900c-8ef230f74941"
+      ],
+      "critical": false,
+      "content_sha256": "ea72a67eb3f14a7f0133cbc5c3b13a7fd08f205092c2524269c8728be7485401"
+    },
+    {
+      "claim_id": "a1c05efd-17a7-5952-b410-f8fdd1874676",
+      "statement": "Appendix C.2 proves convergence in (C.15a)-(C.16d) only at finite mode resolution L, and Footnote 18 explicitly marks the noncommuting clock tail estimate in (5.16) as heuristic; while a uniform positive mode floor would make <Omega_A|Xi_hat|Omega_A> diverge, that nonlinear mode lower bound is not established here, and pointwise convergence at each fixed regulator (witnessed by f_N(L) = N/(L+N) -> 0 at fixed N with sup_N f_N(L) = 1) does not construct the closed densely defined limiting clock operator.",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Text of Appendix C.2 p. 66 and Footnote 18 p. 37 in 3_paper.pdf"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
+        "82d30240-1d63-5b8d-b92c-225a381e0a0b"
+      ],
+      "critical": true,
+      "content_sha256": "10af66f5f16a98b5836b68390ce40eb0d9f15fa6d831262daf6b866820dbf449"
+    },
+    {
+      "claim_id": "91d64b8c-054d-5ec2-9b2d-9aa85d10f481",
+      "statement": "For m orthonormal form-domain vectors satisfying <e_i, T e_i> <= E < Lambda on a nonnegative spectrum, Bessel's inequality yields rank 1_{[0,Lambda)}(T) >= m(1 - E/Lambda) (spectral_markov_rank_bound); in the two-cutoff model, k + l(l+1)/k <= B bounds both k <= B and l(l+1) <= B^2 (two_cutoff_mode_cost_bounds); (D.40) satisfies v/8 - (1-v)v/8 = v^2/8; and noncommuting projectors [P, Q] != 0 have non-projector product PQ, distinguishing range intersection from product or sequential projection.",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Orthonormality, common form-domain membership, and <e_i, T e_i> <= E < Lambda on the finite spectral carrier"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
+      "critical": false,
+      "content_sha256": "1a40620e894b8a6206ed324ca8278d54e4a6a2861f678ec8a30e20221c3afd5b"
     },
     {
       "claim_id": "f00bd3ac-3e46-570d-ac59-305144b67000",
-      "statement": "Three scoped gaps affect (4.22), (4.26), (5.2), and (5.19): (a) un-normal-ordered (4.22) has divergent expectation on |Omega_A> over radial modes k and angular harmonics l=2..L (sum (2l+1) = (L+1)^2 - 4), removing |Omega_A> from the form domain without implying an empty finite-clock sector (T e_n = 2^n e_n witness, (5.4)-(5.19)), while a mode-normalization lemma linking (4.7)/(4.32)/(D.41) and a bosonic occupation budget remain unproved; (b) (C.15a)-(C.16d) cover finite sets L and (5.16) relies on a noncommuting heuristic (fn. 18) without a uniform (L, K) cutoff-removal bound; (c) (5.2) omits Appendix D.3's transverse focusing bound Q[h] <= Q_* in (D.38)-(D.46c), leaving high-l spectral Markov rank bounds rank 1_{[0,Lambda]}(T) >= m(1 - E/Lambda) and noncommuting projector composition [P_clock, P_Q] != 0 open.",
+      "statement": "Although Appendix D.3 discusses transverse-focusing occupation bounds of the form sum_i n_i nu_i <= Q_* in (D.38)-(D.46c), the causal-diamond projector P_D = 1_{[0,ell(D)]}(u_bar_*) in (5.2) projects on the affine clock alone; what establishes that the one-loop sector controlled by Appendix D.3's transverse-focusing bound controls the entire clock-projected space in (5.2) (preventing large orthonormal families below Lambda via spectral_markov_rank_bound) remains unproved.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 30-31, 35-38, 66-67, 73-75, eqs. (4.22), (4.26), (5.2), (5.4)-(5.19), (C.15)-(C.16), (D.38)-(D.46c); 8_proofs.lean zero_point_angular_sum_diverges, two_cutoff_mode_cost_bounds, infinite_mean_finite_cutoff_mass, spectral_markov_rank_bound"
+        "Comparison of definition (5.2) on p. 35 with Appendix D.3 pp. 73-75 in 3_paper.pdf"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "a1c05efd-17a7-5952-b410-f8fdd1874676",
+        "91d64b8c-054d-5ec2-9b2d-9aa85d10f481"
+      ],
       "critical": true,
-      "content_sha256": "bccc4e4d200daf3bd0694d8d8f2cca389172c20cd8fd04a0e1ed7ee1b5655355"
+      "content_sha256": "d05c18b16f648ccc00a0414ab75170076399814200db4cc588f40b8c63903983"
+    },
+    {
+      "claim_id": "70ea39db-0bde-5127-a8ce-1aa87422de94",
+      "statement": "On the bounded-area sector 0 <= s <= s_* I with C_D^dagger C_D = exp(-s) from (5.21d) and (5.23b), exp(-s_*) I <= exp(-s) <= I implies Tr(exp(-s)) >= N exp(-s_*) on every N-dimensional orthonormal subspace, hence Tr(exp(-s)) < infinity if and only if dim H_D < infinity directly; assuming finite closed thermal trace in advance already assumes finite dimensionality.",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Bounded nonnegative operator 0 <= s <= s_* I and C_D^dagger C_D = exp(-s) on H_D"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
+      "critical": false,
+      "content_sha256": "002a71370c89285e261cce9423cea7f5fea1d9f131bb25690dea51c096963887"
     },
     {
       "claim_id": "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
-      "statement": "The relative boost ratio in (5.29) equals 4 exp(eta)/(1+exp(eta))^2 = 1 - tanh^2(eta/2) exactly, and one-cut Cauchy-Schwarz (4.30) holds on constructed Hilbert vectors/unitaries without establishing closed thermal trace finiteness Tr(C^dagger C) < infinity; the cycle-permutation argument (5.30)-(5.38), (D.23)-(D.25) is conditional on non-triviality of H_D, boost-cut commutativity of P_D at S without corner dressing, and a remainder bound for (5.28a) below the boost margin.",
+      "statement": "The relative boost ratio in (5.29) equals 4 exp(eta)/(1+exp(eta))^2 = 1 - tanh^2(eta/2) exactly and the finite cycle-averaging inequality holds (cycle_variance_bound_and_sign_obstruction), while one-cut Cauchy-Schwarz (4.30) does not supply closed-gluing convergence; without assuming Tr(C_D^dagger C_D) < infinity (which is already equivalent to dim H_D < infinity by C8a), the cycle-permutation deduction (5.30)-(5.38) remains conditional on H_D non-triviality, boost-cut commutativity of P_D at S, closed cycle-gluing convergence, and saddle remainder bounds.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 32, 39-43, 70-73, eqs. (4.30), (5.21)-(5.39), (D.22)-(D.36); 8_proofs.lean cycle_variance_bound_and_sign_obstruction"
+        "Equations (4.30), (5.21)-(5.39), and (D.22)-(D.36) in 3_paper.pdf"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "a1c05efd-17a7-5952-b410-f8fdd1874676",
+        "f00bd3ac-3e46-570d-ac59-305144b67000",
+        "70ea39db-0bde-5127-a8ce-1aa87422de94"
+      ],
       "critical": true,
-      "content_sha256": "f4c326ec42cc34e3c505ab3934aa2a6062278977349e251d012c0df0dc565c41"
+      "content_sha256": "8df84cc90b9cf0be592d5ee160ec35e28504e94fddf6e16e7d48dfd582ec351b"
+    },
+    {
+      "claim_id": "9d140c1f-d5ca-5bab-a8a9-64b1a7da970b",
+      "statement": "For c_a = v_a (1_I(A_a) - p) with sum_a v_a = 1 and p = sum_{a in I} v_a in (0, 1), exact algebra gives sum_a c_a = 0, sum_a |c_a| = 2 p (1 - p), and finite L1 factorization sum_{i,a} |w_i c_a| = 2 p (1 - p) sum_i w_i (disjoint_product_l1_sum_factorizes); for (+1/4, -1/4) rows, completed rows sum to 0 while negative-only finite subsets sum to -N/4 (disjoint_cut_paired_zero_vs_neg_subset), and unbounded Nat prefix sums are equivalent to negative-multiplied unboundedness below (nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below).",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Nonnegative weights w_i >= 0, normalized weights sum_a v_a = 1, and 0 < p < 1 on finite index sets"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
+      "critical": false,
+      "content_sha256": "cf4dbe799905b68ca601e7660663237daf8e2f47cf371d1646e259fe295bbf63"
     },
     {
       "claim_id": "865951b9-c471-5e1c-9649-349d6e6e56b0",
-      "statement": "The AdS boundary finiteness deduction Z_beta = Tr(C^dagger C) < infinity in (5.44)-(5.46) rearranges an unclosed infinite sum over a disconnected manifold (AdS_4 cylinder disjoint from D): paired rows can cancel to 0 while negative-only finite subsets grow as -N/4, and sum |w_i c_a| = (sum w_i)(sum |c_a|), so assuming unconditional finite-subset net convergence as F -> infinity is algebraically equivalent to already assuming Z_beta = sum w_i < infinity.",
+      "statement": "Combining C9a's exact coefficient sum_{i,a} |w_i c_a| = 2 p (1 - p) Z_beta with the standard scalar theorem equating unconditional arbitrary-finite-subset convergence and absolute summability, unconditional subset convergence in (5.44) on AdS sqcup D has the exact trace-class strength Z_beta < infinity; row cancellation and one-cut Cauchy-Schwarz alone do not establish it, though an independently justified closed-gluing axiom could supply that stronger premise.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf p. 44, eqs. (5.42)-(5.46); 8_proofs.lean nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below, disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset"
+        "Standard real/complex analysis equivalence between unconditional finite-subset net convergence and absolute summability (applied to C9a)"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
+        "9d140c1f-d5ca-5bab-a8a9-64b1a7da970b"
+      ],
       "critical": true,
-      "content_sha256": "92ea68d8b5ba170a14381675590df07478596fe9a1c9f70bc754b50f48be904d"
+      "content_sha256": "aca41e843917b5017985e15c04788b74f1502dc3272045c581bfe78404f46f4c"
     },
     {
       "claim_id": "6df2c2cc-4d12-5ff6-b395-a7c400c37860",
-      "statement": "On a sector generated from a finite-dimensional ground-state subspace Q_0, minimal projection P_0 gives P_0 M_partial P_0 = C P_0 and rank-one operators O_i P_0 O_j^dagger = |v_i><v_j| in (5.47)-(5.48), conditional on Marolf's perturbative boundary algebra claim Q_0 in M_partial [17] holding nonperturbatively.",
+      "statement": "Because p. 45 defines the boundary von Neumann algebra M_partial to include bounded functions of the Hamiltonian, once a finite-multiplicity ground state exists (inheriting C9's trace-class/spectral obligation), its spectral projection belongs to M_partial by spectral calculus without needing a separate extrapolation of [17]; on the stated cyclic sector, minimal projection rank-one structure yields the checked algebraic sandwich O_i P_0 O_j^dagger = |v_i><v_j| in (5.47)-(5.48) (given_rank_one_projector_sandwich).",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit"
+        "Existence of a finite-multiplicity ground state of H_hat (from C9) and cyclic-sector minimal-projection rank-one hypothesis"
       ],
-      "depends_on": [],
-      "critical": false,
-      "content_sha256": "f53a42d2864964765ce8cf849bb1bfecd05e758193eeb7c44aa51aa550760f43"
+      "depends_on": [
+        "865951b9-c471-5e1c-9649-349d6e6e56b0"
+      ],
+      "critical": true,
+      "content_sha256": "fe8c5fcda0fdcbee09ea6909d5d7a97d03e1dda31f218b57facc5f89b1f0dfa2"
     },
     {
       "claim_id": "081b17a4-db69-5b43-b03c-4fe7f5ce3d81",
-      "statement": "The Gauss identity (5.67b), the one-loop conformal-anomaly factor (53/(45*(4*pi)^2)) * 8*pi * 8*pi * (1/2) = 106/45 in (5.67c), the shift +1/2 giving alpha = 257/90 and q = 257/302 in (5.68), the fixed-mass Legendre/Jacobian conversion q/(2(1-q)) - 1/2 = 106/45 in (5.69), and Footnote 23's x^2 = 257/347 satisfying 2*x^2/(1+x^2) = 257/302 are all exact; however, marginality (5.51) is imposed on the classical Schwarzschild saddle in (5.66) rather than as a quantum operator constraint on H_D, and the text on p. 47 writes as if l(D)/r_h > 1 - epsilon were a free ratio while q = 257/302 forces x = sqrt(257/347) approx 0.8606.",
+      "statement": "The Gauss identity (5.67b), conformal-anomaly factor 106/45 in (5.67c), measure shift alpha = 257/90 and q = 257/302 in (5.68), fixed-mass conversion q/(2(1-q)) - 1/2 = 106/45 in (5.69), and Footnote 23's asymptotic one-loop saddle consistency relation x^2 = 257/347 (2*x^2/(1+x^2) = 257/302) are exact rational identities; marginality (5.51) is imposed on the classical Schwarzschild saddle in (5.66) rather than as an operator constraint inside P_D, and the asymptotic saddle links x to q rather than leaving ell(D)/r_h independent.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency"
+        "One-loop expansion around smooth R_ab = 0 Schwarzschild saddle with UV cancellation across cyclic vs separate gluings"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
+        "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62"
+      ],
       "critical": true,
-      "content_sha256": "94b497d7172ba3aa94429511e1a3b9996389afa84f1ff90e77f54b85d356ceab"
+      "content_sha256": "b1f6e6583318dd2ecf3f4830b8f7258071d8b67670601c72224fcf6719a562fb"
+    },
+    {
+      "claim_id": "6366e89c-238b-5184-8bca-c7b3ef7e562a",
+      "statement": "Contour residue summation at poles z_n = i n establishes int_0^infty x cos(a x) / sinh(pi x) dx = 1 / (4 cosh^2(a/2)) analytically for real a, which at a = log(u_L / u_R) for u_L, u_R > 0 yields -c_perp / (u_L + u_R)^2 in (5.76) identically (cross-checked by quadrature), and Gaussian Wick pairings under the stated free-falling state model give the factor 2 in (5.77b).",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Positive affine parameters u_L, u_R > 0 in the linearized regime ell_P << u_L, u_R << r_h and Gaussian Hartle-Hawking quadrupole state (5.75)"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
+      "critical": false,
+      "content_sha256": "ea0f791d3f21b4e8345403fa46c9622bba6133562f403e68506b7668a3bd9588"
+    },
+    {
+      "claim_id": "6cf1488a-2267-5faf-b87b-efa313ec846a",
+      "statement": "For any supplied PSD rational Gram matrix, S = G_{CC} - G_{CP} G_{PP}^+ G_{PC} in scripts/gram_audit.py certifies complete_for_supplied_connected_preparations (S = 0 iff supplied C states lie in the span of supplied P states, gram_orthogonal_residual_iff_in_span); on C^2 tensor C^2, P = {|00>} and C = {|11>} give sampled residual S = [[1]] even though the full space factorizes (enlarging P to the 4-state product basis gives S = [[0]]), showing S > 0 on an incomplete sample does not refute global factorization.",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Finite symmetric PSD rational Gram matrix with designated product-preparation prefix"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
+      "critical": false,
+      "content_sha256": "15d95029e88ecb6c13fafdfd62f774a54ee481f2803656cb1c5444e53becfb16"
     },
     {
       "claim_id": "a82467b1-6250-59e5-931e-781477dc454e",
-      "statement": "In Section 5.4, the two-boundary factorization norm identity (5.73) rests on the trace-pairing ansatz <M_1|M_2> = Tr(N_{M1}^dagger N_{M2}) in (5.71), which presupposes vanishing Schur Gram residual S = G_{CC} - G_{CP} G_{PP}^+ G_{PC} = 0 and omits any baby-universe / disconnected-topology variance (Delta_BU) that models like [74] include; meanwhile, the two-sided horizon integral (5.76) -c_perp/(u_L u_R) int_0^infty nu cos(nu log(u_L/u_R))/sinh(pi nu) dnu = -c_perp/(u_L + u_R)^2 and Wick factor 2 in (5.77b) check out exactly.",
+      "statement": "In Section 5.4, once the single-boundary trace-pairing and product-completeness identification <M_1|M_2> = Tr(N_{M1}^dagger N_{M2}) in (5.71) is assumed, (5.73) follows by Parseval; the substantive open question is what derives (5.71) and establishes completeness of the product sector for connected two-boundary preparations (tested on finite samples by complete_for_supplied_connected_preparations in C12b, without claiming that every cross-correlation forces S > 0).",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 49-51, eqs. (5.70)-(5.77b); scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean int_additive_defect_vanishes_iff_zero, gram_orthogonal_residual_iff_in_span, gram_example_schur_witness"
+        "Equations (5.71)-(5.73) on p. 50 of 3_paper.pdf"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "6cf1488a-2267-5faf-b87b-efa313ec846a"
+      ],
       "critical": true,
-      "content_sha256": "be8b80aaaea1a6cdb6f5593e9c39a3625bd2120f8944f761ed66692c45cfa4c0"
+      "content_sha256": "b6d886dc309ed8068805aeed663c39344dac7dbd125c03c1f9c4cd7111e31d52"
+    },
+    {
+      "claim_id": "b1af1784-d09f-5988-bcb4-fd441edd2a1d",
+      "statement": "Expanding exact classical solution families in (6.6)-(6.12) satisfies the second-variation identity and keeps finite linear combinations of tangent modes on shell (E^{(1)}[delta_I g] = 0); Appendix D.2 (p. 71) explicitly states local vacuum singularity subtraction before coincidence; and exact matrix witnesses confirm that preserving ker L (S(ker L) <= ker L) is strictly weaker than full commutation [L, S] = 0.",
+      "kind": "theorem",
+      "domain": "quantum_gravity_null_cone",
+      "assumptions": [
+        "Smooth second-order expansion around classical solutions and finite-dimensional linear test operators"
+      ],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
+      "critical": false,
+      "content_sha256": "6f55342efcdf77a5353d20c6ec5f68d4182785dcce8f9d978af755ebc4fd2624"
     },
     {
       "claim_id": "a3f86582-7f44-55a6-9beb-3fe11b0dcde7",
-      "statement": "Section 6.1 recovers classical Einstein equations in the hbar -> 0 stationary-phase limit (6.3)-(6.4) assuming sharp coherent states in H_D; in Section 6.2, Appendix D.2 (p. 71, before (D.21), citing (6.14)) explicitly states local vacuum singularity subtraction before coincidence [33, 63], leaving open the full tensor prescription in (6.13), finite renormalization ambiguities, Ward/Bianchi conservation, and verification that the actual smearing map S preserves ker E^{(1)} and constraint subspaces (on-shell mode filters pass while generic spacetime filters can fail).",
+      "statement": "With Appendix D.2's local vacuum singularity subtraction acknowledged and scalar Hollands-Wald results [63] distinguished from a full graviton implementation, Section 6.2 still owes the full tensor backreaction prescription in (6.13), finite renormalization ambiguity control, Ward/Bianchi conservation after subtraction, and identification of the paper's specific smearing map S with verification that S(ker E^{(1)}) <= ker E^{(1)}.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21)"
+        "Equations (6.1)-(6.16) and Appendix D.2 p. 71 in 3_paper.pdf"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "609702b5-3b6f-5539-add2-8c70df2b88ad",
+        "b1af1784-d09f-5988-bcb4-fd441edd2a1d"
+      ],
       "critical": true,
-      "content_sha256": "db4752e77e2bbe131836adc33c55a569768569f18843650be6b0c9ac24f2de1a"
+      "content_sha256": "4ef0f1bc45999f2b7bfebd80da20e61f1ea139da5e904f2fa6545fbce27199c2"
     },
     {
       "claim_id": "54cd09e9-6b62-540c-b709-15ef2aec21ea",
-      "statement": "Appendix E proves equivalence between Lorentzian closed-manifold axioms and Marolf-et-al. Euclidean axioms [36] conditional on Axiom 5 (finite compact-energy trace, which imports (5.39c) dim H_D < infinity and (5.45) Z_beta < infinity) and conditional on first-order gravity gluing satisfying (E.15a) without replica/wormhole defects; Appendix D.3's Q[h] weight identity v/8 - (1-v)v/8 = v^2/8 confirms the radial derivative term in (D.40).",
+      "statement": "Appendix E.2 establishes equivalence between Lorentzian cobordism Axioms 1-5 and the Euclidean axioms of [36] whenever Axioms 1-5 hold; Appendix E.3's realization claim for first-order gravity inherits Section 5.2's unresolved obligations (5.39c) dim H_D < infinity and (5.45) Z_beta < infinity as well as single-boundary closure (E.15a) without independent verification (an unclosed upstream dependency rather than a cycle).",
       "kind": "contract",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "3_paper.pdf pp. 73-80, eqs. (D.37)-(D.55), (E.1)-(E.18)"
+        "Text of Appendix E.2-E.3 pp. 76-80 in 3_paper.pdf"
       ],
-      "depends_on": [],
-      "critical": false,
-      "content_sha256": "a2f64fe421f362231bd56e48218419889446c485b05695024f6199a977ca7768"
+      "depends_on": [
+        "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
+        "865951b9-c471-5e1c-9649-349d6e6e56b0",
+        "a82467b1-6250-59e5-931e-781477dc454e"
+      ],
+      "critical": true,
+      "content_sha256": "5812ae61cd3a9376baeea49da8a7936c3bffa26df7fd8a6e145b0d5cb6cd31e3"
     },
     {
       "claim_id": "8f5a6799-c10c-5fc6-83ac-eda1f961b588",
-      "statement": "Every recomputed numerical constant and symbolic ratio in 6_review_for_the_authors.md and every >=4-word quotation and equation tag in 5_dissection.md match 3_paper.md and 8_checks.py.",
+      "statement": "All named audited symbolic/rational expressions appear in 6_review_for_the_authors.md with arithmetically consistent explicit rational equalities, zero retired Lean theorem names appear across the bundle, and every cited equation tag and >=4-word verbatim quotation in 5_dissection.md, 6_review_for_the_authors.md, and 4_replies.md matches 3_paper.md as a normalized substring.",
       "kind": "contract",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "5_dissection.md, 6_review_for_the_authors.md, 3_paper.md"
+        "Substring quotation normalization and explicit rational-equality parsing over audited constants"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
+        "739f669a-1b17-5ba5-a9ef-9c65841301d5",
+        "82d30240-1d63-5b8d-b92c-225a381e0a0b",
+        "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
+        "081b17a4-db69-5b43-b03c-4fe7f5ce3d81"
+      ],
       "critical": false,
-      "content_sha256": "3fbc224de029dbe8655a878526cff16d2b5484d3281e9d977cb25823415b111f"
+      "content_sha256": "864d6496cb31848d5686701cd5af3c30118523f01bc727a7ff43a123cc1862e5"
     },
     {
       "claim_id": "be435ece-ec9e-5705-a3b1-69ff1728b669",
-      "statement": "All 84 bibliography entries [1]-[84] and all 141 in-text citation occurrences resolve bidirectionally in records/reference_ledger.yaml without unreferenced entries; primary-source support remains unverified separately.",
+      "statement": "Recomputing the full relational join between records/reference_ledger.yaml and records/source_units.jsonl confirms that all 84 bibliography entries [1]-[84] and all 141 in-text citation occurrences resolve to existing source units with matching printed text, page numbers, valid target numbers 1..84, and exact reconstructed reverse citation_ids; primary-source claim support remains unverified.",
       "kind": "empirical",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "records/reference_ledger.yaml"
+        "Captured bibliography [1]-[84] and numeric bracket citation occurrences in records/source_units.jsonl"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "a3945854dae9166b39bf87663d4736a72df17a74f5158fe9ca8d4bfcbc0e0bde"
+      "content_sha256": "c4fc9e63e2d1bcdc8cab5dfce5d67e872413da93b42dd1fe4300e8e2ab5a6c93"
     },
     {
       "claim_id": "0539cebe-f155-5d70-a255-c387cd8ffddf",
-      "statement": "apps.codex_papers.domain.models.paper_typing validates all typed claim and review records in records/typed_claim_reviews.json and marks dependent reviews STALE when a claim assumption changes.",
+      "statement": "Inventory generation without an execution receipt emits zero supported reviews (all unreviewed), receipt-bound evaluation validates all 24 TypedClaim and ClaimReview records with non-empty depends_on edges, and mutating an upstream assumption on an A -> B -> C chain with unrelated D flips A to STALE and withholds grounding from B and C while keeping D supported and grounded.",
       "kind": "empirical",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
+        "Content-addressed SHA-256 claim hashing and topological grounding in apps.codex_papers.domain.models.paper_typing"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "1f2fefdb760253d4c8211d8a5b131d62dd58e3019a63ef8050defca7de38bb02"
+      "content_sha256": "45d77528bec17ba0a76afcdb233cb394427af8c41f418e5ff98c408a54fe5bf3"
     },
     {
       "claim_id": "c3a7bdd9-ade8-5865-a902-02720f45da19",
-      "statement": "8_proofs.lean passes Lean 4.33.0 with zero sorry and standard axioms only, and records/claim_dag.json passes Rust validate_claim_dag with all 3 negative controls.",
+      "statement": "8_proofs.lean compiles under Core Lean 4.33.0 with zero sorry and standard axioms only across all 18 bounded theorems (with finite hypotheses carried explicitly), and records/claim_dag.json passes Rust validate_claim_dag with all 3 structural negative controls.",
       "kind": "theorem",
       "domain": "quantum_gravity_null_cone",
       "assumptions": [
-        "8_proofs.lean, records/claim_dag_validation_receipt.json"
+        "Local Lean 4.33.0 kernel and engine_wdp validate_claim_dag structural validator"
       ],
-      "depends_on": [],
+      "depends_on": [
+        "ab7f5699-fd7c-57fa-b052-9fa4c169ba16"
+      ],
       "critical": false,
-      "content_sha256": "97b7ef583f10c87316b08ff293f884ff2caeb49c780beeeb0f74b368775ba524"
+      "content_sha256": "03cd5668e5a4c479f32d0f1009363788601968946aa34b860c7b99edb60a4c0e"
     }
   ],
   "reviews": [
     {
       "claim_id": "ab7f5699-fd7c-57fa-b052-9fa4c169ba16",
-      "claim_content_sha256": "854c241c5144074e5dfea7955e5a3ccd80722cc5652e398d4777a8c9f2508781",
+      "claim_content_sha256": "41a8614cc93c33dabeed245b2ce4bc10adeae9def8b3a4efbc363dc1c2d5b9d6",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#source_custody_and_quotes",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "records/source_manifest.json, records/transcription_notes.json, 3_paper.md"
+          "scope": "records/source_manifest.json, records/source_units.jsonl, records/transcription_notes.json, 3_paper.md"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::source_custody_and_quotes (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::source_custody_and_quotes (6 assertions passed; layer=source_statement)."
     },
     {
       "claim_id": "912abe05-09f6-5f2e-9739-62c6be1e46ec",
-      "claim_content_sha256": "85d09bd9d08ab9015b696b3d8a771fee42672975895f20c378410db60035c96a",
+      "claim_content_sha256": "0ad6f8faf85bb08e2d523a9f01615f20b29a3ec44838384d89010222a15294c2",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#jt_prologue_clock_and_weyl",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 6-10, eqs. (2.4c), (2.5), (2.9b), (2.14)-(2.15)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::jt_prologue_clock_and_weyl (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::jt_prologue_clock_and_weyl (3 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "f23da507-60c7-515c-8e7a-bba302b5ad13",
-      "claim_content_sha256": "a951553829cfae961b9f5be518a51352daf5fd3f716eeecaafd1f92bb450408e",
+      "claim_content_sha256": "ac5ae4e2007763934b52a326daac2784f1a8f6870ccfab18cc64967d07f9b8d8",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#plebanski_and_raychaudhuri_clock",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf pp. 12-16, eqs. (3.4)-(3.5), (3.25f)-(3.27)"
+          "scope": "3_paper.pdf pp. 12-17, eqs. (3.4)-(3.5), (3.18), (3.25f)-(3.31)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::plebanski_and_raychaudhuri_clock (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::plebanski_and_raychaudhuri_clock (2 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "09058f05-580c-5707-900c-8ef230f74941",
-      "claim_content_sha256": "4a86ffbcf836ba15937539642d7417a6ca1c34d3fd712ab0ea618b9060f4099f",
+      "claim_content_sha256": "ba9fd029f3b6c3f776282dcd10b92d4b161fdbb23b94aea4a20452ddc1dfdd01",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#unimodular_conformal_metric",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf p. 30, eqs. (4.21a)-(4.22)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::unimodular_conformal_metric (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::unimodular_conformal_metric (2 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "609702b5-3b6f-5539-add2-8c70df2b88ad",
-      "claim_content_sha256": "ae27a3113834eb5b2a827530088864727b77d18c4d0ea74b41b51cd5189e7629",
+      "claim_content_sha256": "02a7b80c12aad9c609152a5c6b93df087c2cea2645039d8afaade92f61c235fd",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#algebra_extension_and_unitarity",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 25-29, 38 fn. 20, eqs. (4.2d)-(4.2e), (4.16)-(4.18)"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::algebra_extension_and_unitarity (assumes / witnessed)."
+      "explanation": "Executed via 8_checks.py::algebra_extension_and_unitarity (2 assertions passed; layer=application_condition)."
     },
     {
       "claim_id": "739f669a-1b17-5ba5-a9ef-9c65841301d5",
-      "claim_content_sha256": "347cf21bfba61684ab92eb238f2f7e8fabb14b18db23f0802770aaab05e9c8e4",
+      "claim_content_sha256": "5fa51e9bff6dfe4c011ca78023a6cbc940f51f65ade7f73e7cce92bea245d417",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#li2_pair_amplitude_and_gn_limit",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 33-34, eqs. (4.32)-(4.34), fn. 17"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::li2_pair_amplitude_and_gn_limit (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::li2_pair_amplitude_and_gn_limit (2 assertions passed; layer=local_checked_result)."
+    },
+    {
+      "claim_id": "82d30240-1d63-5b8d-b92c-225a381e0a0b",
+      "claim_content_sha256": "ea72a67eb3f14a7f0133cbc5c3b13a7fd08f205092c2524269c8728be7485401",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_angular_multiplicity_and_spectral_mass",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "8_proofs.lean zero_point_angular_sum_diverges, infinite_mean_finite_cutoff_mass; 8_checks.py"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::uv_angular_multiplicity_and_spectral_mass (2 assertions passed; layer=local_checked_result)."
+    },
+    {
+      "claim_id": "a1c05efd-17a7-5952-b410-f8fdd1874676",
+      "claim_content_sha256": "10af66f5f16a98b5836b68390ce40eb0d9f15fa6d831262daf6b866820dbf449",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_cutoff_heuristic_and_nonuniform_limit",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "3_paper.pdf pp. 30-31, 35-38, 66-67, eqs. (4.22), (4.26), (5.16), (C.15)-(C.16), fn. 18"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::uv_cutoff_heuristic_and_nonuniform_limit (2 assertions passed; layer=application_condition)."
+    },
+    {
+      "claim_id": "91d64b8c-054d-5ec2-9b2d-9aa85d10f481",
+      "claim_content_sha256": "1a40620e894b8a6206ed324ca8278d54e4a6a2861f678ec8a30e20221c3afd5b",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#spectral_markov_and_projector_lemmas",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "8_proofs.lean spectral_markov_rank_bound, two_cutoff_mode_cost_bounds, second_arg_invariant_pred_unbounded_and_penalty_bound; 3_paper.pdf (D.40)"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::spectral_markov_and_projector_lemmas (2 assertions passed; layer=general_theorem)."
     },
     {
       "claim_id": "f00bd3ac-3e46-570d-ac59-305144b67000",
-      "claim_content_sha256": "bccc4e4d200daf3bd0694d8d8f2cca389172c20cd8fd04a0e1ed7ee1b5655355",
+      "claim_content_sha256": "d05c18b16f648ccc00a0414ab75170076399814200db4cc588f40b8c63903983",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#uv_zero_point_and_angular_blindness",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf pp. 30-31, 35-38, 66-67, 73-75, eqs. (4.22), (4.26), (5.2), (5.4)-(5.19), (C.15)-(C.16), (D.38)-(D.46c); 8_proofs.lean zero_point_angular_sum_diverges, two_cutoff_mode_cost_bounds, infinite_mean_finite_cutoff_mass, spectral_markov_rank_bound"
+          "scope": "3_paper.pdf pp. 35, 73-75, eqs. (5.2), (D.38)-(D.46c); C7b; C7c"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::uv_zero_point_and_angular_blindness (claims / witnessed)."
+      "explanation": "Executed via 8_checks.py::uv_zero_point_and_angular_blindness (7 assertions passed; layer=target_audit_claim)."
+    },
+    {
+      "claim_id": "70ea39db-0bde-5127-a8ce-1aa87422de94",
+      "claim_content_sha256": "002a71370c89285e261cce9423cea7f5fea1d9f131bb25690dea51c096963887",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#bounded_area_trace_iff_finite_dim",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "3_paper.pdf pp. 39-40, eqs. (5.21d), (5.23b); 7_paper_rewritten.md P5a"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::bounded_area_trace_iff_finite_dim (2 assertions passed; layer=general_theorem)."
     },
     {
       "claim_id": "b65a7340-eac2-5e5b-b9f1-a4cd433bbf62",
-      "claim_content_sha256": "f4c326ec42cc34e3c505ab3934aa2a6062278977349e251d012c0df0dc565c41",
+      "claim_content_sha256": "8df84cc90b9cf0be592d5ee160ec35e28504e94fddf6e16e7d48dfd582ec351b",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#boosted_correlator_and_cycle_bound",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf pp. 32, 39-43, 70-73, eqs. (4.30), (5.21)-(5.39), (D.22)-(D.36); 8_proofs.lean cycle_variance_bound_and_sign_obstruction"
+          "scope": "3_paper.pdf pp. 32, 39-43, 70-73; 8_proofs.lean cycle_variance_bound_and_sign_obstruction; C8a"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::boosted_correlator_and_cycle_bound (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::boosted_correlator_and_cycle_bound (3 assertions passed; layer=target_audit_claim)."
+    },
+    {
+      "claim_id": "9d140c1f-d5ca-5bab-a8a9-64b1a7da970b",
+      "claim_content_sha256": "cf4dbe799905b68ca601e7660663237daf8e2f47cf371d1646e259fe295bbf63",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#disjoint_factorization_and_2p_identity",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "8_proofs.lean disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset, nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::disjoint_factorization_and_2p_identity (2 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "865951b9-c471-5e1c-9649-349d6e6e56b0",
-      "claim_content_sha256": "92ea68d8b5ba170a14381675590df07478596fe9a1c9f70bc754b50f48be904d",
+      "claim_content_sha256": "aca41e843917b5017985e15c04788b74f1502dc3272045c581bfe78404f46f4c",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#ads_disjoint_cut_convergence",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf p. 44, eqs. (5.42)-(5.46); 8_proofs.lean nat_prefix_sum_unbounded_iff_neg_mul_unbounded_below, disjoint_product_l1_sum_factorizes, disjoint_cut_paired_zero_vs_neg_subset"
+          "scope": "3_paper.pdf p. 44, eqs. (5.42)-(5.46); C9a"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::ads_disjoint_cut_convergence (claims / witnessed)."
+      "explanation": "Executed via 8_checks.py::ads_disjoint_cut_convergence (1 assertions passed; layer=target_audit_claim)."
     },
     {
       "claim_id": "6df2c2cc-4d12-5ff6-b395-a7c400c37860",
-      "claim_content_sha256": "f53a42d2864964765ce8cf849bb1bfecd05e758193eeb7c44aa51aa550760f43",
+      "claim_content_sha256": "fe8c5fcda0fdcbee09ea6909d5d7a97d03e1dda31f218b57facc5f89b1f0dfa2",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#minimal_projection_sector",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit"
+          "scope": "3_paper.pdf p. 45, eqs. (5.47)-(5.49); 8_proofs.lean given_rank_one_projector_sandwich, rank_one_projector_idempotent_of_unit; C9"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::minimal_projection_sector (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::minimal_projection_sector (1 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "081b17a4-db69-5b43-b03c-4fe7f5ce3d81",
-      "claim_content_sha256": "94b497d7172ba3aa94429511e1a3b9996389afa84f1ff90e77f54b85d356ceab",
+      "claim_content_sha256": "b1f6e6583318dd2ecf3f4830b8f7258071d8b67670601c72224fcf6719a562fb",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#schwarzschild_sen_log_coefficient",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
           "scope": "3_paper.pdf pp. 45-49, eqs. (5.50)-(5.69), fn. 23; 8_proofs.lean sen_log_coefficient_and_fn23_consistency"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::schwarzschild_sen_log_coefficient (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::schwarzschild_sen_log_coefficient (5 assertions passed; layer=local_checked_result)."
+    },
+    {
+      "claim_id": "6366e89c-238b-5184-8bca-c7b3ef7e562a",
+      "claim_content_sha256": "ea0f791d3f21b4e8345403fa46c9622bba6133562f403e68506b7668a3bd9588",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#horizon_residue_integral_and_wick",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "3_paper.pdf pp. 50-51, eqs. (5.75)-(5.77b)"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::horizon_residue_integral_and_wick (2 assertions passed; layer=local_checked_result)."
+    },
+    {
+      "claim_id": "6cf1488a-2267-5faf-b87b-efa313ec846a",
+      "claim_content_sha256": "15d95029e88ecb6c13fafdfd62f774a54ee481f2803656cb1c5444e53becfb16",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#gram_schur_finite_completeness_lemma",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean gram_orthogonal_residual_iff_in_span, gram_example_schur_witness, int_additive_defect_vanishes_iff_zero"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::gram_schur_finite_completeness_lemma (2 assertions passed; layer=general_theorem)."
     },
     {
       "claim_id": "a82467b1-6250-59e5-931e-781477dc454e",
-      "claim_content_sha256": "be8b80aaaea1a6cdb6f5593e9c39a3625bd2120f8944f761ed66692c45cfa4c0",
+      "claim_content_sha256": "b6d886dc309ed8068805aeed663c39344dac7dbd125c03c1f9c4cd7111e31d52",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#two_boundary_factorization_and_correlator",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf pp. 49-51, eqs. (5.70)-(5.77b); scripts/gram_audit.py; records/gram_example.json; 8_proofs.lean int_additive_defect_vanishes_iff_zero, gram_orthogonal_residual_iff_in_span, gram_example_schur_witness"
+          "scope": "3_paper.pdf pp. 49-50, eqs. (5.71)-(5.73); C12b"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::two_boundary_factorization_and_correlator (claims / witnessed)."
+      "explanation": "Executed via 8_checks.py::two_boundary_factorization_and_correlator (2 assertions passed; layer=target_audit_claim)."
+    },
+    {
+      "claim_id": "b1af1784-d09f-5988-bcb4-fd441edd2a1d",
+      "claim_content_sha256": "6f55342efcdf77a5353d20c6ec5f68d4182785dcce8f9d978af755ebc4fd2624",
+      "reviewer": "null_cone_ripper_replay",
+      "status": "supported",
+      "evidence": [
+        {
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#second_variation_and_kernel_vs_commutator",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
+          "method": "finite_test",
+          "scope": "3_paper.pdf pp. 52-54, 71, eqs. (6.6)-(6.15), (D.21)"
+        }
+      ],
+      "reasons": [],
+      "explanation": "Executed via 8_checks.py::second_variation_and_kernel_vs_commutator (2 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "a3f86582-7f44-55a6-9beb-3fe11b0dcde7",
-      "claim_content_sha256": "db4752e77e2bbe131836adc33c55a569768569f18843650be6b0c9ac24f2de1a",
+      "claim_content_sha256": "4ef0f1bc45999f2b7bfebd80da20e61f1ea139da5e904f2fa6545fbce27199c2",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#semiclassical_and_backreaction",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21)"
+          "scope": "3_paper.pdf pp. 51-54, 71, eqs. (6.1)-(6.16), (D.21); C5; C13a"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::semiclassical_and_backreaction (claims / witnessed)."
+      "explanation": "Executed via 8_checks.py::semiclassical_and_backreaction (3 assertions passed; layer=target_audit_claim)."
     },
     {
       "claim_id": "54cd09e9-6b62-540c-b709-15ef2aec21ea",
-      "claim_content_sha256": "a2f64fe421f362231bd56e48218419889446c485b05695024f6199a977ca7768",
+      "claim_content_sha256": "5812ae61cd3a9376baeea49da8a7936c3bffa26df7fd8a6e145b0d5cb6cd31e3",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#lorentzian_axioms_and_d40_weight",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "3_paper.pdf pp. 73-80, eqs. (D.37)-(D.55), (E.1)-(E.18)"
+          "scope": "3_paper.pdf pp. 76-80, eqs. (E.1)-(E.18); C8; C9; C12"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::lorentzian_axioms_and_d40_weight (assumes / witnessed)."
+      "explanation": "Executed via 8_checks.py::lorentzian_axioms_and_d40_weight (2 assertions passed; layer=target_audit_claim)."
     },
     {
       "claim_id": "8f5a6799-c10c-5fc6-83ac-eda1f961b588",
-      "claim_content_sha256": "3fbc224de029dbe8655a878526cff16d2b5484d3281e9d977cb25823415b111f",
+      "claim_content_sha256": "864d6496cb31848d5686701cd5af3c30118523f01bc727a7ff43a123cc1862e5",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#author_review_numbers_and_quotes",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "5_dissection.md, 6_review_for_the_authors.md, 3_paper.md"
+          "scope": "5_dissection.md, 6_review_for_the_authors.md, 4_replies.md, 3_paper.md"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::author_review_numbers_and_quotes (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::author_review_numbers_and_quotes (16 assertions passed; layer=source_statement)."
     },
     {
       "claim_id": "be435ece-ec9e-5705-a3b1-69ff1728b669",
-      "claim_content_sha256": "a3945854dae9166b39bf87663d4736a72df17a74f5158fe9ca8d4bfcbc0e0bde",
+      "claim_content_sha256": "c4fc9e63e2d1bcdc8cab5dfce5d67e872413da93b42dd1fe4300e8e2ab5a6c93",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#reference_ledger_bidirectional",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "records/reference_ledger.yaml"
+          "scope": "records/reference_ledger.yaml, records/source_units.jsonl"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::reference_ledger_bidirectional (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::reference_ledger_bidirectional (3 assertions passed; layer=source_statement)."
     },
     {
       "claim_id": "0539cebe-f155-5d70-a255-c387cd8ffddf",
-      "claim_content_sha256": "1f2fefdb760253d4c8211d8a5b131d62dd58e3019a63ef8050defca7de38bb02",
+      "claim_content_sha256": "45d77528bec17ba0a76afcdb233cb394427af8c41f418e5ff98c408a54fe5bf3",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
           "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#pydantic_typing_and_staleness",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "sha256": "fbc5de9828cfbc71bc4794dda86dd869500d48f9ab7cb37bacac2344198468f9",
           "method": "finite_test",
-          "scope": "records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
+          "scope": "scripts/build_records.py, records/check_execution_receipt.json, records/typed_claim_reviews.json, apps/codex_papers/domain/models/paper_typing.py"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::pydantic_typing_and_staleness (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::pydantic_typing_and_staleness (2 assertions passed; layer=local_checked_result)."
     },
     {
       "claim_id": "c3a7bdd9-ade8-5865-a902-02720f45da19",
-      "claim_content_sha256": "97b7ef583f10c87316b08ff293f884ff2caeb49c780beeeb0f74b368775ba524",
+      "claim_content_sha256": "03cd5668e5a4c479f32d0f1009363788601968946aa34b860c7b99edb60a4c0e",
       "reviewer": "null_cone_ripper_replay",
       "status": "supported",
       "evidence": [
         {
-          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_checks.py#lean_kernel_and_rust_dag",
-          "sha256": "adb33e662ecaf1f10b10f0a548e5222104e3fb9c975e3bf35d60075271cca80f",
+          "locator": "experiments/general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean#NullConeAudit",
+          "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a",
           "method": "lean_kernel",
-          "scope": "8_proofs.lean, records/claim_dag_validation_receipt.json"
+          "scope": "8_proofs.lean, records/claim_dag.json, records/claim_dag_validation_receipt.json"
         }
       ],
       "reasons": [],
-      "explanation": "Replayed via 8_checks.py::lean_kernel_and_rust_dag (shows / witnessed)."
+      "explanation": "Executed via 8_checks.py::lean_kernel_and_rust_dag (2 assertions passed; layer=local_checked_result)."
     }
   ],
   "summary": {
-    "denominator": 18,
+    "denominator": 26,
     "weighting": "one_per_declared_claim",
     "counts": {
-      "supported": 18,
+      "supported": 26,
       "refuted": 0,
       "unresolved": 0,
       "unreviewed": 0,

@@ -38,6 +38,13 @@ class ClaimStrength(str, Enum):
     IMAGINED = "IMAGINED"
 
 
+class CorrespondenceStatus(str, Enum):
+    MATCHED = "MATCHED"
+    MISMATCH = "MISMATCH"
+    STALE = "STALE"
+    UNREVIEWED = "UNREVIEWED"
+
+
 class LocatorHealth(str, Enum):
     PRESENT = "PRESENT"
     MISSING = "MISSING"
@@ -116,6 +123,7 @@ class PaperCompileRequest:
     title: str | None = None
     eadc: str = "EA:005.coda.001"
     workspace_root: str | None = None
+    require_explicit_correspondence: bool = False
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other):
@@ -129,6 +137,7 @@ class PaperCompileRequest:
             self.title,
             self.eadc,
             self.workspace_root,
+            self.require_explicit_correspondence,
         ) == (
             other.dag_ids,
             other.out_dir,
@@ -138,6 +147,7 @@ class PaperCompileRequest:
             other.title,
             other.eadc,
             other.workspace_root,
+            other.require_explicit_correspondence,
         )
 
 
@@ -183,6 +193,7 @@ class PaperCompileOutput:
 __all__ = [
     "ClaimStrength",
     "CompiledClaimCard",
+    "CorrespondenceStatus",
     "DagCompileError",
     "LocatorHealth",
     "PaperCompileOutput",

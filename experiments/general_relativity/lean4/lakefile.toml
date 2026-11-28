@@ -1,0 +1,63 @@
+name = "GR002"
+version = "0.1.0"
+defaultTargets = [
+  "GR002",
+  "HodgeDiracSUSY",
+  "HodgeSplitC3",
+  "LinearEnergy",
+  "PonzanoRegge6j",
+  "ReggeDeficit",
+  "TopDimensionVanishing",
+]
+
+[[lean_lib]]
+name = "GR002"
+srcDir = "."
+roots = [
+  "GR002",
+  "GR002.HodgeDiracSUSY",
+  "GR002.HodgeSplitC3",
+  "GR002.LinearEnergy",
+  "GR002.PonzanoRegge6j",
+  "GR002.ReggeDeficit",
+  "GR002.TopDimensionVanishing",
+  "GR002.ExactRat",
+  "GR002.RestrictionContractivity",
+  "GR002.LossCocycle",
+  "GR002.LorentzNormObstruction",
+  "GR002.NonlinearL1Bound",
+  "GR002.GramSchurCompleteness",
+  "GR002.PhaseClosureCounterexample",
+  "GR002.QuotientL1Duality",
+  "GR002.SimplicialComplex",
+  "GR002.HodgeComplexGeneral",
+  "GR002.IntrinsicLorentzianRegge",
+  "GR002.StrongLPDuality",
+  "GR002.ObserverCovariantPairing",
+  "GR002.PatchGluingHorizon",
+  "GR002.ConformalScaleDescent",
+]
+
+[[lean_lib]]
+name = "HodgeDiracSUSY"
+srcDir = "."
+
+[[lean_lib]]
+name = "HodgeSplitC3"
+srcDir = "."
+
+[[lean_lib]]
+name = "LinearEnergy"
+srcDir = "."
+
+[[lean_lib]]
+name = "PonzanoRegge6j"
+srcDir = "."
+
+[[lean_lib]]
+name = "ReggeDeficit"
+srcDir = "."
+
+[[lean_lib]]
+name = "TopDimensionVanishing"
+srcDir = "."

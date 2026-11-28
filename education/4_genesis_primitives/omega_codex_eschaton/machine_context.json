@@ -1,0 +1,266 @@
+{
+  "packet_schema": "omega_codex_eschaton_machine_context_v1",
+  "edition": "0.2",
+  "canonical_packet_dir": "education/4_genesis_primitives/omega_codex_eschaton",
+  "source_repository": "dbccpage/19L57G1",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "source_files": {
+    "DiffInterface.lean": {
+      "repo_path": "_ow/oc_eschaton/DiffInterface.lean",
+      "sha256_lf": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+      "origin": "frozen_19L57G1"
+    },
+    "ObsDescent.lean": {
+      "repo_path": "_ow/oc_eschaton/ObsDescent.lean",
+      "sha256_lf": "33b0ec0df9e7fe5ace93972802b6d23e83ad829e24e4e05af91a0806fe1bde03",
+      "origin": "frozen_19L57G1"
+    },
+    "Compression.lean": {
+      "repo_path": "_ow/oc_eschaton/Compression.lean",
+      "sha256_lf": "61dae37d53399ef40159648dd65d644ecfc666b6c324e72e7386a71377859e95",
+      "origin": "frozen_19L57G1"
+    },
+    "PrimitiveCore.lean": {
+      "repo_path": "_ow/oc_eschaton/PrimitiveCore.lean",
+      "sha256_lf": "013507abbe2be33b5e3049a086d8566a3c0ec615645bcbeec260db08421fcc56",
+      "origin": "frozen_19L57G1"
+    },
+    "ThreePointMapInvalidation.lean": {
+      "repo_path": "_ow/oc_eschaton/ThreePointMapInvalidation.lean",
+      "sha256_lf": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
+      "origin": "seed_extension_opt_in_reproducible"
+    }
+  },
+  "verification_artifacts": {
+    "audit_lean": {
+      "repo_path": "_ow/oc_eschaton/verification/AuditThreePoint.lean",
+      "sha256_lf": "3ba9ff00ad7120ae8b58bafdeae152b8e27289a9966f9a4544a4fc43375f42df"
+    },
+    "replay_lakefile": {
+      "repo_path": "_ow/oc_eschaton/replay/lakefile.toml",
+      "sha256_lf": "d6647240f25962bd5ea4fb17c13604530896f3d2bc2eccc15d075c17047bf2ac"
+    },
+    "replay_toolchain": {
+      "repo_path": "_ow/oc_eschaton/replay/lean-toolchain",
+      "sha256_lf": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    "historical_lean_receipt": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_verification_receipt.json",
+      "sha256_lf": "ee9468d8ad45c2daa343909709c6f0f196c8ef31b02b30d62cd3d0ee29cb0426"
+    },
+    "reproducible_lean_replay_receipt": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_replay_receipt.json",
+      "sha256_lf": "b09a32de2bf2c74883e14c870e0d54bb9b650ed6bb19d69d6eaa1f5dd487460a"
+    },
+    "handout_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/handout_receipt.json",
+      "sha256_lf": "9b9c90010c845efe4dd892bfc75897e53415155e1f6d33bf46a089e7d1ba3002"
+    },
+    "lean_replay_execution_evidence": {
+      "repo_path": "_ow/oc_eschaton/verification/lean_replay_execution_evidence.json",
+      "sha256_lf": "baf2f8c5a1237fb5f1c4fa75e4db5145a236a5faeb6e5a7a7c73256aa1fd4183"
+    }
+  },
+  "sealed_source_inventory": {
+    "note": "Inventory counts at pinned 19L57G1 revision f7bc4af97ed616c9f03c791dc038ae65146bd9ff; listing an entry is metadata inventory, not a claim of completed reconstruction.",
+    "derivation_directory_lean_files": 75,
+    "derivation_umbrella_direct_imports_count": 62,
+    "transitive_non_umbrella_imports": [
+      "Derivation.LocalStrategy"
+    ],
+    "parked_audit_imports_count": 12,
+    "parked_audit_imports": [
+      "Derivation.Composing",
+      "Derivation.DiffAnchor",
+      "Derivation.DiffAnchorCompat",
+      "Derivation.FormRenaming",
+      "Derivation.FormTransport",
+      "Derivation.FormTransportCompat",
+      "Derivation.IsoBridge",
+      "Derivation.IsoBridgeCompat",
+      "Derivation.IsoCanon",
+      "Derivation.IsoCanonCompat",
+      "Derivation.IsoCollapse",
+      "Derivation.IsoCollapseCompat"
+    ],
+    "derivation_umbrella_imports_in_order": [
+      "Derivation.Basic",
+      "Derivation.Inertia",
+      "Derivation.Quot",
+      "Derivation.Counting",
+      "Derivation.CountTransport",
+      "Derivation.Mention",
+      "Derivation.TransitionTransport",
+      "Derivation.MinimalityF",
+      "Derivation.RuleBridge",
+      "Derivation.Rounds",
+      "Derivation.Minimality",
+      "Derivation.Progress",
+      "Derivation.Erasure",
+      "Derivation.Ext",
+      "Derivation.PrimDiff",
+      "Derivation.ObserverInventory",
+      "Derivation.Bridge",
+      "Derivation.Refusal",
+      "Derivation.RefusalFrontier",
+      "Derivation.Generator",
+      "Derivation.SeparationCapacity",
+      "Derivation.DiffInterface",
+      "Derivation.Represented",
+      "Derivation.Completion",
+      "Derivation.NoOutside",
+      "Derivation.Constitution",
+      "Derivation.Initiality",
+      "Derivation.Horizon",
+      "Derivation.PrimitiveCore",
+      "Derivation.PrimitiveCats",
+      "Derivation.PrimitiveContact",
+      "Derivation.PrimitivePassage",
+      "Derivation.HigherStructure",
+      "Derivation.Apartness",
+      "Derivation.InterpreterBoundary",
+      "Derivation.ControllerCategory",
+      "Derivation.Attachment",
+      "Derivation.LadderGeneral",
+      "Derivation.Compression",
+      "Derivation.StableContent",
+      "Derivation.RenamingStructure",
+      "Derivation.GraphGenesis",
+      "Derivation.BoundaryCancellation",
+      "Derivation.WeightProfile",
+      "Derivation.TransitionAlphabet",
+      "Derivation.TraceAlgebra",
+      "Derivation.ObsDescent",
+      "Derivation.ContactBridge",
+      "Derivation.ContactKernel",
+      "Derivation.PresentationNaturality",
+      "Derivation.Pigeonhole",
+      "Derivation.CapacityBound",
+      "Derivation.G1Class",
+      "Derivation.PresentationRelativity",
+      "Derivation.ClosureSymmetry",
+      "Derivation.ResidualClosure",
+      "Derivation.PresentationDescent",
+      "Derivation.QuotientRetention",
+      "Derivation.FidelityClosure",
+      "Derivation.NoOutsideFidelity",
+      "Derivation.EndogenousFidelityGenerator",
+      "Derivation.Breaking"
+    ],
+    "research_tree_counts": {
+      "lean_files": 483,
+      "immediate_dirs_with_lean": 102,
+      "immediate_dirs_total": 127,
+      "tracked_files_total": 2915
+    }
+  },
+  "teaching_prerequisites": {
+    "note": "Pedagogical lesson sequence only; distinct from Lean declaration dependency edges.",
+    "lesson_000": [],
+    "lesson_001": [
+      "lesson_000"
+    ],
+    "lesson_002": [
+      "lesson_000",
+      "lesson_001"
+    ],
+    "extension_three_point": [
+      "lesson_000",
+      "lesson_001",
+      "lesson_002"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson_000",
+      "title": "Before an observer: a comparison and a verdict",
+      "lean_declarations": [
+        "DiffInterface.DiffObs",
+        "DiffInterface.ZeroRel",
+        "DiffInterface.zeroRel_equivalence",
+        "DiffInterface.kernelObs",
+        "DiffInterface.kernel_zeroRel"
+      ],
+      "teaching_unpacking_note": "Raw (delta, Zero) without equivalence fields is a pedagogical unpacking; DiffInterface.ZeroRel itself takes a completed DiffObs.",
+      "finite_checks": [
+        "lesson_000_raw_delta_vs_zero",
+        "lesson_000_law_counterexamples"
+      ]
+    },
+    {
+      "id": "lesson_001",
+      "title": "What may we omit? Quotient and descent",
+      "lean_declarations": [
+        "ObsDescent.obsQuotient_mk_eq_iff",
+        "ObsDescent.obsQuotient_mk_surjective",
+        "ObsDescent.ClassConstant",
+        "ObsDescent.descend_exists_iff",
+        "ObsDescent.descend_unique",
+        "ObsDescent.descendMod_exists_iff",
+        "ObsDescent.DeltaConstant",
+        "ObsDescent.collapseAllObs_not_deltaConstant",
+        "ObsDescent.descend_iff_factorsOn_all",
+        "ObsDescent.fiberConstant_fixed_D_not_classConstant"
+      ],
+      "maintained_counterpart": "OmegaCodex.ZeroEquivalence (lean4/ZeroEquivalence.lean)",
+      "finite_checks": [
+        "lesson_001_quotient_and_unary_descent",
+        "lesson_001_delta_constant_vs_cross_observer",
+        "lesson_001_compression_quantifier_gap",
+        "handout_005_positive_rational_scale_quotient"
+      ]
+    },
+    {
+      "id": "lesson_002",
+      "title": "A demand is another term",
+      "lean_declarations": [
+        "DiffInterface.Stage",
+        "DiffInterface.ActiveObstruction",
+        "DiffInterface.Refines",
+        "DiffInterface.StageMaps",
+        "DiffInterface.MapSaturated",
+        "DiffInterface.ClosureStep"
+      ],
+      "finite_checks": [
+        "lesson_002_active_obstruction_gates"
+      ]
+    },
+    {
+      "id": "extension_three_point",
+      "title": "Worked extension: repair and map continuation on Fin 3",
+      "build_status": "opt_in_reproducible_experiment (replay via python _ow/oc_eschaton/replay_three_point.py; not part of CircleCI root defaultTargets until promoted to lean4/OmegaCodexEschaton/)",
+      "lean_declarations": [
+        "DiffInterface.ClosureStep.PreservesMaps",
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
+        "DiffInterface.ThreePoint.no_active_after",
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample",
+        "DiffInterface.ThreePoint.not_preservesMaps",
+        "DiffInterface.ThreePoint.no_same_list_stageMaps",
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates"
+      ],
+      "reported_axioms": {
+        "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps": [],
+        "DiffInterface.ThreePoint.no_active_after": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.g_zero_pres_counterexample": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.not_preservesMaps": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.no_same_list_stageMaps": [
+          "propext"
+        ],
+        "DiffInterface.ThreePoint.eq_of_preserves_g_and_separates": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "finite_checks": [
+        "extension_three_point_map_invalidation"
+      ]
+    }
+  ]
+}

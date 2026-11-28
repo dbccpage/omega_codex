@@ -69,6 +69,19 @@ pub fn verify_locator_hash(
     failures: &mut Vec<String>,
     warnings: &mut Vec<String>,
 ) {
+    if let Some(raw_corr) = locator.correspondence_status() {
+        let corr = raw_corr.trim();
+        if corr != "MATCHED" {
+            let msg = format!(
+                "LOCATOR_CORRESPONDENCE_MISMATCH: {context}: locator correspondence_status is '{corr}' (requires MATCHED)"
+            );
+            if require_digest_for_local {
+                failures.push(msg);
+            } else {
+                warnings.push(msg);
+            }
+        }
+    }
     match locator {
         ArtifactLocator::LocalDisk {
             path,

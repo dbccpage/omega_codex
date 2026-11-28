@@ -13,7 +13,7 @@ import sys
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
 from fractions import Fraction
-from typing import Generic, Protocol, TypeVar
+from typing import Any, Generic, Protocol, TypeVar
 
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
@@ -199,6 +199,8 @@ class OperationLimits:
         if (
             isinstance(self.max_elements, bool)
             or isinstance(self.max_scalar_ops, bool)
+            or not isinstance(self.max_elements, int)
+            or not isinstance(self.max_scalar_ops, int)
             or self.max_elements < 0
             or self.max_scalar_ops < 0
         ):
@@ -242,7 +244,14 @@ class MatrixError:
 def _check_dims_and_limit(
     rows: int, cols: int, max_elements: int
 ) -> Result[int, MatrixError]:
-    if isinstance(rows, bool) or isinstance(cols, bool) or rows < 0 or cols < 0:
+    if (
+        isinstance(rows, bool)
+        or isinstance(cols, bool)
+        or not isinstance(rows, int)
+        or not isinstance(cols, int)
+        or rows < 0
+        or cols < 0
+    ):
         return Err(
             MatrixError("INVALID_DIMENSION", f"Dimensions must be non-negative: ({rows}, {cols})"),
             refusal=True,
@@ -269,6 +278,90 @@ def _reject_non_exact_entry(entry: object) -> MatrixError | None:
     return None
 
 
+def _validate_direct_dims(rows: object, cols: object) -> tuple[int, int]:
+    if (
+        isinstance(rows, bool)
+        or isinstance(cols, bool)
+        or not isinstance(rows, int)
+        or not isinstance(cols, int)
+    ):
+        raise TypeError("INVALID_DIMENSION: BasicMatrix dimensions must be exact int")
+    if rows < 0 or cols < 0:
+        raise ValueError(f"INVALID_DIMENSION: negative shape ({rows}, {cols})")
+    return rows, cols
+
+
+def _freeze_and_validate_storage(
+    expected_len: int, raw_data: object
+) -> tuple[Any, ...]:
+    if not isinstance(raw_data, Sequence) or isinstance(raw_data, (str, bytes)):
+        raise TypeError("INVALID_STORAGE: BasicMatrix data must be a sequence of entries")
+    frozen = tuple(raw_data)
+    if len(frozen) != expected_len:
+        raise ValueError(
+            f"SHAPE_MISMATCH: expected {expected_len} entries, got {len(frozen)}"
+        )
+    for item in frozen:
+        err = _reject_non_exact_entry(item)
+        if err is not None:
+            raise TypeError(f"{err.code}: {err.message}")
+    return frozen
+
+
+def _validate_mul_inputs(
+    rows: int,
+    cols: int,
+    rhs_rows: int,
+    rhs_cols: int,
+    zero_val: object,
+    limits: OperationLimits,
+) -> MatrixError | None:
+    zero_err = _reject_non_exact_entry(zero_val)
+    if zero_err is not None:
+        return zero_err
+    if cols != rhs_rows:
+        return MatrixError(
+            "DIMENSION_MISMATCH", f"Left cols {cols} != right rows {rhs_rows}"
+        )
+    out_elems = rows * rhs_cols
+    if out_elems > limits.max_elements:
+        return MatrixError(
+            "ALLOCATION_LIMIT_EXCEEDED", f"{out_elems} > {limits.max_elements}"
+        )
+    scalar_ops = out_elems * cols * 2
+    if scalar_ops > limits.max_scalar_ops:
+        return MatrixError(
+            "OPERATION_LIMIT_EXCEEDED", f"{scalar_ops} > {limits.max_scalar_ops}"
+        )
+    return None
+
+
+def _validate_mul_vec_inputs(
+    rows: int,
+    cols: int,
+    vec: Sequence[object],
+    zero_val: object,
+    limits: OperationLimits,
+) -> MatrixError | None:
+    zero_err = _reject_non_exact_entry(zero_val)
+    if zero_err is not None:
+        return zero_err
+    if len(vec) != cols:
+        return MatrixError("DIMENSION_MISMATCH", f"cols {cols} != vec len {len(vec)}")
+    if rows > limits.max_elements:
+        return MatrixError("ALLOCATION_LIMIT_EXCEEDED", f"{rows} > {limits.max_elements}")
+    scalar_ops = rows * cols * 2
+    if scalar_ops > limits.max_scalar_ops:
+        return MatrixError(
+            "OPERATION_LIMIT_EXCEEDED", f"{scalar_ops} > {limits.max_scalar_ops}"
+        )
+    for item in vec:
+        err = _reject_non_exact_entry(item)
+        if err is not None:
+            return err
+    return None
+
+
 @dataclass(frozen=True, slots=True)
 class BasicMatrix(Generic[T]):
     """Immutable row-major dense matrix refusing float, complex, and bool entries."""
@@ -278,19 +371,9 @@ class BasicMatrix(Generic[T]):
     _data: tuple[T, ...]
 
     def __post_init__(self) -> None:
-        if isinstance(self._rows, bool) or isinstance(self._cols, bool):
-            raise TypeError("INVALID_DIMENSION: BasicMatrix dimensions cannot be bool")
-        if self._rows < 0 or self._cols < 0:
-            raise ValueError(f"INVALID_DIMENSION: negative shape ({self._rows}, {self._cols})")
-        if len(self._data) != self._rows * self._cols:
-            raise ValueError(
-                f"SHAPE_MISMATCH: expected {self._rows * self._cols} entries, "
-                f"got {len(self._data)}"
-            )
-        for item in self._data:
-            err = _reject_non_exact_entry(item)
-            if err is not None:
-                raise TypeError(f"{err.code}: {err.message}")
+        r_int, c_int = _validate_direct_dims(self._rows, self._cols)
+        frozen = _freeze_and_validate_storage(r_int * c_int, self._data)
+        object.__setattr__(self, "_data", frozen)
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, BasicMatrix):
@@ -389,12 +472,19 @@ class BasicMatrix(Generic[T]):
     def zero(
         cls, rows: int, cols: int, zero_val: T, max_elements: int = sys.maxsize
     ) -> Result[BasicMatrix[T], MatrixError]:
+        z_err = _reject_non_exact_entry(zero_val)
+        if z_err is not None:
+            return Err(z_err, refusal=True)
         return cls.try_from_fn_with_limit(rows, cols, max_elements, lambda _r, _c: zero_val)
 
     @classmethod
     def identity(
         cls, dim: int, zero_val: T, one_val: T, max_elements: int = sys.maxsize
     ) -> Result[BasicMatrix[T], MatrixError]:
+        for seed in (zero_val, one_val):
+            seed_err = _reject_non_exact_entry(seed)
+            if seed_err is not None:
+                return Err(seed_err, refusal=True)
         return cls.try_from_fn_with_limit(
             dim, dim, max_elements, lambda r, c: one_val if r == c else zero_val
         )
@@ -506,26 +596,11 @@ class BasicMatrix(Generic[T]):
         zero_val: R,
         limits: OperationLimits,
     ) -> Result[BasicMatrix[R], MatrixError]:
-        if self._cols != rhs._rows:
-            return Err(
-                MatrixError(
-                    "DIMENSION_MISMATCH",
-                    f"Left cols {self._cols} != right rows {rhs._rows}",
-                ),
-                refusal=True,
-            )
-        out_elems = self._rows * rhs._cols
-        if out_elems > limits.max_elements:
-            return Err(
-                MatrixError("ALLOCATION_LIMIT_EXCEEDED", f"{out_elems} > {limits.max_elements}"),
-                refusal=True,
-            )
-        scalar_ops = out_elems * self._cols * 2
-        if scalar_ops > limits.max_scalar_ops:
-            return Err(
-                MatrixError("OPERATION_LIMIT_EXCEEDED", f"{scalar_ops} > {limits.max_scalar_ops}"),
-                refusal=True,
-            )
+        pre_err = _validate_mul_inputs(
+            self._rows, self._cols, rhs._rows, rhs._cols, zero_val, limits
+        )
+        if pre_err is not None:
+            return Err(pre_err, refusal=True)
         data: list[R] = []
         for r in range(self._rows):
             for c in range(rhs._cols):
@@ -543,31 +618,19 @@ class BasicMatrix(Generic[T]):
     def checked_mul_vec_with_limits(
         self: BasicMatrix[R], vec: Sequence[R], zero_val: R, limits: OperationLimits
     ) -> Result[tuple[R, ...], MatrixError]:
-        if len(vec) != self._cols:
-            return Err(
-                MatrixError("DIMENSION_MISMATCH", f"cols {self._cols} != vec len {len(vec)}"),
-                refusal=True,
-            )
-        if self._rows > limits.max_elements:
-            return Err(
-                MatrixError("ALLOCATION_LIMIT_EXCEEDED", f"{self._rows} > {limits.max_elements}"),
-                refusal=True,
-            )
-        scalar_ops = self._rows * self._cols * 2
-        if scalar_ops > limits.max_scalar_ops:
-            return Err(
-                MatrixError("OPERATION_LIMIT_EXCEEDED", f"{scalar_ops} > {limits.max_scalar_ops}"),
-                refusal=True,
-            )
-        for item in vec:
-            err = _reject_non_exact_entry(item)
-            if err is not None:
-                return Err(err, refusal=True)
+        pre_err = _validate_mul_vec_inputs(
+            self._rows, self._cols, vec, zero_val, limits
+        )
+        if pre_err is not None:
+            return Err(pre_err, refusal=True)
         out: list[R] = []
         for r in range(self._rows):
             acc: R = zero_val
             for c in range(self._cols):
                 acc = acc + (self._data[r * self._cols + c] * vec[c])
+            out_err = _reject_non_exact_entry(acc)
+            if out_err is not None:
+                return Err(out_err, refusal=True)
             out.append(acc)
         return Ok(tuple(out))
 
@@ -575,6 +638,21 @@ class BasicMatrix(Generic[T]):
         self: BasicMatrix[R], vec: Sequence[R], zero_val: R
     ) -> Result[tuple[R, ...], MatrixError]:
         return self.checked_mul_vec_with_limits(vec, zero_val, OperationLimits.unlimited())
+
+
+def _validate_gaussian_sequence(
+    seq: Sequence[object],
+) -> MatrixError | None:
+    for item in seq:
+        err = _reject_non_exact_entry(item)
+        if err is not None:
+            return err
+        if not isinstance(item, GaussianRational):
+            return MatrixError(
+                "INVALID_SCALAR",
+                f"Expected GaussianRational entry, got {type(item).__name__}",
+            )
+    return None
 
 
 def adjoint(
@@ -622,6 +700,10 @@ def outer_product(
     ket: Sequence[GaussianRational], bra: Sequence[GaussianRational]
 ) -> Result[BasicMatrix[GaussianRational], MatrixError]:
     """Return |ket><bra| with entry (i, j) = ket[i] * conj(bra[j])."""
+    for seq in (ket, bra):
+        seq_err = _validate_gaussian_sequence(seq)
+        if seq_err is not None:
+            return Err(seq_err, refusal=True)
     return BasicMatrix.try_from_fn(
         len(ket),
         len(bra),
@@ -652,6 +734,9 @@ def hermitian_form(
     """Evaluate v^dagger A v over Q(i)."""
     if matrix.rows() != matrix.cols():
         return Err(MatrixError("NOT_SQUARE", f"Not square: {matrix.shape()}"), refusal=True)
+    seq_err = _validate_gaussian_sequence(vec)
+    if seq_err is not None:
+        return Err(seq_err, refusal=True)
     mv_res = matrix.mul_vec(vec, GaussianRational.zero())
     if isinstance(mv_res, Err):
         return mv_res
@@ -671,6 +756,20 @@ class HermitianLdlt:
     step: int | None = None
     row: int | None = None
     witness: tuple[GaussianRational, ...] = ()
+
+    def __post_init__(self) -> None:
+        if not isinstance(self.unit_lower, BasicMatrix):
+            raise TypeError("HermitianLdlt unit_lower must be a BasicMatrix")
+        frozen_pivots = tuple(self.pivots)
+        frozen_witness = tuple(self.witness)
+        for piv in frozen_pivots:
+            if type(piv) is not Fraction:
+                raise TypeError("HermitianLdlt pivots must be exact Fraction instances")
+        for wit in frozen_witness:
+            if not isinstance(wit, GaussianRational):
+                raise TypeError("HermitianLdlt witness entries must be GaussianRational")
+        object.__setattr__(self, "pivots", frozen_pivots)
+        object.__setattr__(self, "witness", frozen_witness)
 
     def __eq__(self, other: object) -> bool:
         if type(self) is not type(other) or not isinstance(other, HermitianLdlt):
@@ -707,8 +806,8 @@ class HermitianLdlt:
     def is_positive_semidefinite(self) -> bool:
         return self.outcome_kind == "POSITIVE_SEMIDEFINITE"
 
-    def reconstruct(self) -> Result[BasicMatrix[GaussianRational], MatrixError]:
-        """Reconstruct L D L^dagger over Q(i)."""
+    def partial_product(self) -> Result[BasicMatrix[GaussianRational], MatrixError]:
+        """Evaluate L D L^dagger from stored factors (partial when stopped early)."""
         n = len(self.pivots)
         diag_res = BasicMatrix.try_from_fn(
             n,
@@ -728,6 +827,19 @@ class HermitianLdlt:
         if isinstance(adj_res, Err):
             return adj_res
         return ld_res.value.mul(adj_res.value, GaussianRational.zero())
+
+    def reconstruct(self) -> Result[BasicMatrix[GaussianRational], MatrixError]:
+        """Reconstruct A = L D L^dagger when completed; refuse stopped factorizations."""
+        if not self.is_positive_semidefinite():
+            return Err(
+                MatrixError(
+                    "INCOMPLETE_FACTORIZATION",
+                    f"Factorization stopped early ({self.outcome_kind} at step {self.step}); "
+                    "stored L and D do not factor the input matrix",
+                ),
+                refusal=True,
+            )
+        return self.partial_product()
 
 
 def _ldl_coupling(

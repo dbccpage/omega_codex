@@ -359,8 +359,10 @@ def test_ingest_source_cas_dedup_e6_truncation_and_quarantine(tmp_path: Path) ->
     assert p2["deduplicated"] is True and p2["triage_reused"] is True
     assert any("DEFECT_NOTE" in n for n in p2["defect_notes"])
 
-    # Oversized >256 KB E6 truncation
+    # Oversized >256 KB E6 truncation (with explicit OPEN_LICENSE prose rights so body is stored & truncated)
     big = ("A" * (BLOB_TRUNCATION_THRESHOLD_BYTES + 200)).encode("utf-8")
+    from apps.codex_papers.domain.models.external_ingest import ModalityRightsStatus, RightsPolicy
+
     r_big = pipeline.ingest(
         IngestSourceRequest(
             attach_to="DER-10",
@@ -369,6 +371,7 @@ def test_ingest_source_cas_dedup_e6_truncation_and_quarantine(tmp_path: Path) ->
             uri="https://example.org/big.md",
             filename="big.md",
             raw_bytes=big,
+            rights_policy=RightsPolicy(prose_rights=ModalityRightsStatus.OPEN_LICENSE.value),
         )
     )
     assert r_big.is_ok
