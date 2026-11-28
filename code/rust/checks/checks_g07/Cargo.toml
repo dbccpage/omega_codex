@@ -609,3 +609,7 @@ path = "tests/test_signed_tensor_crossing.rs"
 
 [lib]
 path = "lib.rs"
+
+[[test]]
+name = "test_chalmers_conformal_crossover"
+path = "tests/test_chalmers_conformal_crossover.rs"
