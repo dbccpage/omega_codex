@@ -40,6 +40,18 @@
       ]
     },
     {
+      "content_sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "role": "secondary_lean_source"
+    },
+    {
+      "content_sha256": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
+      "kind": "local_disk",
+      "path": "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
+      "role": "secondary_lean_source"
+    },
+    {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
       "crate": "checks_g02",
       "file": "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
@@ -60,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "dc099aab73e1460644b5f09c7519f1c1790d8aa5c2c3a567b66b0287a46e7131",
+      "content_sha256": "7daec701096db2a37adf9e339089ddb3d68e0f1c4b9c66f6392ab6a591b42f0b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
       "role": "document_reference"
@@ -69,6 +81,24 @@
       "content_sha256": "f73aafbb87993e3dd6feed130be16c27309d1e59d65a82e0f917b5fad1631a1a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "57eb14e7b97c43a1c7aafc978150b6cf1f6fb7702b662ef2b7f9a4220d894d00",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "7d56a104c4ea34743fae31d7972b732fd4432db83d5b33024c03f96414bedd8d",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
+      "role": "document_reference"
+    },
+    {
+      "content_sha256": "0e79ffc30e0a2ca67e04d576193011302de0f47d416ad4a005f7bde266457b1f",
+      "kind": "local_disk",
+      "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
       "role": "document_reference"
     },
     {

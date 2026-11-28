@@ -29,6 +29,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-134: RungRegime History Round Counts: Growth and Rest Split, No Return and Recurrence on a Clean Base, Naming Bounds
 
+- **Statement** For any successful native replay, the list of closed gaps has length equal to the increase in the datum count. The sum of the gap entries and final tail equals the increase in total regime size less that datum increase.
+
+- **Holds On (Terms)** The node holds on `S0_lean_core_host`, `M2_indexed_context_family` and `M3_step_history_dynamics`. The count uses the supplied CHANGING reading on a finite list of events from a specified base. A rest round changes the regime while its datum count stays fixed. Counts take values in the host type `Nat`.
+
+- **Discharges / Extends** S6.2 connects the existing Batch 11 duration fold to the round-count theorems for every successful replay. The primary module supplies the counts, their split, and the condition that pins a rest round after the second growth. The new proof also excludes a decoder for the entire duration vector from the final regime, even with genesis fixed.
+
+- **Counterexamples / Excluded Scope** Two different placements of one form give the same ending and the same total number of rest rounds. A physical clock, an enacted history, and realizability of arbitrary gap vectors remain separate questions.
+
+- **Lean / Rust / Receipt Pointers** [Duration proof](../../../lean4/OmegaCodexEschaton/SuccessionDuration.lean) · [Compiler receipt](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/succession_duration.json) · [Lesson and research map](../../../education/4_genesis_primitives/omega_codex_eschaton/Succession_and_Duration.md). The new result has a scoped Lean receipt.
+
+countermodel: Starting at genesis, datum–form–datum and datum–datum–form reach two data with the same single unary form. Their (closed gaps, tail) outputs are ([0,1],0) and ([0,0],1).
+
+obstructs: A single function on final regimes cannot recover the full duration vector on all successful histories from genesis.
+
 ## §1. Statement
 
 **Claim label: DERIVED.** Labels used in this paper: DERIVED (a Lean statement checked in core Lean 4.33 under propext and Quot.sound, in the stated model), FIXTURE (a decided finite instance), COMPUTED (a finite enumeration recorded in the node, bounded as stated), OWED (no Lean statement is carried), OPEN (no answer is claimed), READING (an interpretation with no theorem).
@@ -148,7 +162,7 @@ carried (a duplicate of `WdpBatch11.rung6_succession_element_count_and_countermo
   attained on `pinned_fixture`.
 - The counts are of rounds in a supplied history. Nothing says a history occurs, and the counts
   live in the host's `Nat`; the naturals are used, not recovered.
-- Not carried: the duration vectors and "during" counts of the source's `Gaps.lean`.
+- The primary module omits the duration vectors and "during" counts of the source's `Gaps.lean`. S6.2 treats the native segment vector in the companion module named above.
 - The headline unsplit succession law with its countermodels belongs to DER-139.
 
 ## §7. Discrepancies

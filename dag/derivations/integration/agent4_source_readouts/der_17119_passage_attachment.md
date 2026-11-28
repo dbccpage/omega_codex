@@ -1,0 +1,11 @@
+# DER-17119: Exact graph growth along a passage trace
+
+- **Statement** Take a finite derivation in the two-block trace grammar. A response block must belong to the current internal menu. An attachment block requires a live state, well-formed stores and a represented parent at that state. If the derivation records k attachments, each of the occurrence, asserted, retained and protected store lengths increases by exactly k. The four lists themselves are fixed exactly when k is zero.
+
+- **Holds On (Terms)** The registered term is `S0_lean_core_host`. The trace supplies the state-specific menu memberships, attachment parents, validity and liveness proofs. The graph stores, budget, observation, four-event attachment grammar and interpreter come from the sealed passage model. The four-gate calculation uses the vacuous-true undeclared convention for `zeroDeclP`.
+
+- **Discharges / Extends** S5.1 composes the single-block DER-17119 source results across mixed finite traces and proves the exact counting and preservation laws. On the two-dot blind sheet both available internal blocks clear the obstruction and keep all graph lists fixed. In the distinct represented generator, every scheduled stage is well formed and quiescent. DER-16414 already discharges OWE-6337.
+
+- **Counterexamples / Excluded Scope** countermodel: On the blind pair sheet, a funded column on either endpoint resolves the obstruction with the old carrier. A legal proposal applied to a halted sheet does nothing. On a three-vertex path different parents produce a path or a star at equal event count. obstructs: A need to distinguish cannot entail a new vertex or a unique parent. Positive growth in the trace theorem requires an actual attachment constructor. The unrestricted interpreter also permits individual store-writing events outside this trace grammar.
+
+- **Lean / Rust / Receipt Pointers** [Passage trace and proofs](../../../../lean4/OmegaCodexEschaton/PassageAttachment.lean) · [Compiler audit](../../../../education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json) · [Two-dot lesson](../../../../education/4_genesis_primitives/omega_codex_eschaton/Passage_Attachment.md) · [Primary receipt](SourceReadouts.replay-2026-11-24.json). The primary node has no registered native Rust check.

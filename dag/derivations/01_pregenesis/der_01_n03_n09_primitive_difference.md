@@ -60,6 +60,17 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-01: Primitive Difference, Soundness Equivalence, and Two-Slot Counterpart Involution
 
+- **Statement** For a relation on a supplied type, irreflexivity is equivalent to every related pair having unequal ends. The symmetric off-diagonal Boolean relation has a unique counterpart for each point. In S2.1, the one-way and reciprocal Boolean relations have the same collision verdict after any supplied labeling map.
+- **Holds On (Terms)** DER-01 holds on `S0_lean_core_host` and `S1_off_diagonal_pair_witness`. The local inequality needs a relation, a related pair, and global irreflexivity. The positive partition theorem also takes symmetry and cotransitivity.
+- **Discharges / Extends** S2.1 compares the maintained primitive and three-point results with the selected frozen PrimDiff, PrimitiveCore and Apartness statements. The relation and the evidence for the designated pair are supplied.
+- **Counterexamples / Excluded Scope** A self-loop fits on one point. An empty relation fits on two different labels. A reciprocal edge between two of three points leaves the third isolated. A term of the relation carries no record of physical registration.
+- **Lean / Rust / Receipt Pointers** [Native Lean](../../../lean4/OmegaCodexEschaton/PrimitiveWitness.lean) · [Frozen comparison](../../../lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean) · [Native audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json) · [Comparison audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json) · [Three-card lesson](../../../education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md).
+
+countermodel: With precisely the two arrows A → B and B → A, the complement relates A to C and C to B while failing to relate A to B.
+
+obstructs: Irreflexivity and symmetry alone cannot identify a given difference relation with the complement of an equivalence.
+
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
