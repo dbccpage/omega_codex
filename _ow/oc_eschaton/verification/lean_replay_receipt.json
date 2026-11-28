@@ -1,0 +1,36 @@
+{
+  "schema": "oc_eschaton_lean_replay_receipt_v1",
+  "status": "PASS",
+  "source_repo": "dbccpage/19L57G1",
+  "source_revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+  "replay_procedure": "python _ow/oc_eschaton/replay_three_point.py",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version_header": "Lean (version 4.33.0)",
+  "build_command": "lake build --rehash Derivation.ThreePointMapInvalidation",
+  "build_exit_code": 0,
+  "audit_command": "lake env lean Derivation/AuditThreePoint.lean",
+  "audit_exit_code": 0,
+  "axiom_audit_lines": [
+    "'DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps' does not depend on any axioms",
+    "'DiffInterface.ThreePoint.no_active_after' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.g_zero_pres_counterexample' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.not_preservesMaps' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.no_same_list_stageMaps' depends on axioms: [propext]",
+    "'DiffInterface.ThreePoint.eq_of_preserves_g_and_separates' depends on axioms: [propext, Quot.sound]"
+  ],
+  "committed_inputs_sha256_lf": {
+    "replay/lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "replay/lakefile.toml": "d6647240f25962bd5ea4fb17c13604530896f3d2bc2eccc15d075c17047bf2ac",
+    "DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+    "ThreePointMapInvalidation.lean": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
+    "verification/AuditThreePoint.lean": "3ba9ff00ad7120ae8b58bafdeae152b8e27289a9966f9a4544a4fc43375f42df"
+  },
+  "staged_sandbox_sha256": {
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "lakefile.toml": "d6647240f25962bd5ea4fb17c13604530896f3d2bc2eccc15d075c17047bf2ac",
+    "Derivation/DiffInterface.lean": "1548ab6eaf991e4df5f2e6fd8bb8abc9a6c17c249b18ba73522bce59d6240469",
+    "Derivation/ThreePointMapInvalidation.lean": "f196e25309e2640001ed245fad79bfaa9558c89dffcec1ea4395206bd01b9687",
+    "Derivation/AuditThreePoint.lean": "3ba9ff00ad7120ae8b58bafdeae152b8e27289a9966f9a4544a4fc43375f42df"
+  },
+  "historical_receipt_preserved": "_ow/oc_eschaton/verification/lean_verification_receipt.json"
+}

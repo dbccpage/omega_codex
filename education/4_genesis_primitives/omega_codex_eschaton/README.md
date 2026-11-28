@@ -1,0 +1,25 @@
+# Omega Codex Eschaton — Companion Lessons, Runnable Packet & Campaign Epic
+
+**AuthorityEffect:** None.
+
+Canonical educational packet and campaign coordination home paired with [`../../../lean4/OmegaCodexEschaton/`](../../../lean4/OmegaCodexEschaton/README.md), the pinned `19L57G1` (`f7bc4af97ed616c9f03c791dc038ae65146bd9ff`) source review ([`../cosmology/source-review.md`](../cosmology/source-review.md)), and the reproducible seed archive ([`../../../_ow/oc_eschaton/`](../../../_ow/oc_eschaton/README.md)).
+
+## 1. Campaign Charter, Team Roles & Saga/Story Roadmap
+
+- **[EPIC_OMEGA_CODEX_ESCHATON.md](EPIC_OMEGA_CODEX_ESCHATON.md)** — Five-member operating agreement (**Jeremy**, **ChatGPT**, **Codex**, **Gemini**, **Grok**), anti-mess git/worktree/build fences, 6-part slice Definition of Done, and Sagas `S0`–`S7`.
+- **[Codex_Eschaton_Reconstruction_Prompt.md](../../../_ow/oc_eschaton/Codex_Eschaton_Reconstruction_Prompt.md)** — Ready-to-send operational prompt for Codex aligned with the repaired PR #610 seed and Story `S1.1`.
+
+## 2. Working Notebook & Runnable Companion Packet
+
+- **[Genesis_Reconstruction.md](Genesis_Reconstruction.md)** — Working notebook (Edition 0.2: Lessons 000–002 + worked 3-point map-preservation extension + verification scope).
+- **[lesson_checks.py](lesson_checks.py)** — Python 3 standard-library check suite (9 checks covering raw vs. zero comparison, non-equivalence counterexamples, unary & transition descent, `DeltaConstant` vs. cross-observer congruence, compression quantifier gap, 3-gate `ActiveObstruction`, positive-rational scale quotient, exhaustive $2^9 = 512$ relation enumeration on `Fin 3`, and SHA-256 packet audit).
+- **[machine_context.json](machine_context.json)** — Pinned source/receipt SHA-256 digests, 75-file `Derivation/` census (62 umbrella + `LocalStrategy` + 12 `ParkedAudit`), and lesson declaration map.
+- **[verification/local_python.json](verification/local_python.json)** — Deterministic output of `python lesson_checks.py`.
+
+## 3. Single-Source Visual Handout (`DiffInterface`, `ObsDescent`, and Positive-Rational Scale Quotient)
+
+Generated and verified from one canonical source by **[generate_handout.py](generate_handout.py)** (`python education/4_genesis_primitives/omega_codex_eschaton/generate_handout.py --check`):
+
+- **[projection_quotient_descent.md](projection_quotient_descent.md)** — Valid GitHub-Flavored Markdown (sequential *"Plain English"* and *"Exact mathematics and example"* sections; zero code blocks inside pipe tables).
+- **[projection_quotient_descent.html](projection_quotient_descent.html)** — Synchronized print-styled two-column HTML visual guide.
+- **[projection_quotient_descent.pdf](projection_quotient_descent.pdf)** — Synchronized 3-page two-column PDF rendered via headless Edge and visually checked via PyMuPDF page previews.
