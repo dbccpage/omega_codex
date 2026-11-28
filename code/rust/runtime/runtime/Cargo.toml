@@ -53,6 +53,7 @@ name = "replays"
 path = "examples/replays.rs"
 
 [dev-dependencies]
+algebraic_fields = { path = "../../algebraic_fields" }
 num-rational = "0.4"
 
 [[test]]
@@ -62,3 +63,7 @@ path = "tests/engine_bridge_domain.rs"
 [[test]]
 name = "engine_bridge_tests"
 path = "../../tests/engine_bridge_tests.rs"
+
+[[test]]
+name = "math_ownership_gcd_consumers"
+path = "tests/math_ownership_gcd_consumers.rs"

@@ -1,0 +1,54 @@
+# Slice 3, batch 2: checked signed GCD
+
+## Source and intended result
+
+The base is merged PR #620 at
+`582fcc28b9c34b811338b1a9b45472a05c930401`. The
+[source-bound routines](slice3_gcd_routines.jsonl) were recorded before editing
+Rust. They identify all 27 selected findings, original hashes/spans, callers,
+actions, contracts and verification commands. All 27 helper bodies have the
+same SHA-256: `d32a3e72924d6e0003cfaf309bb4adebb898f2c3c6122bda0c6c5abe30c351b8`.
+Six bodies have one call each; 21 have no calls in their source syntax trees.
+
+## Remediation
+
+Extend `engine_number_theory::rational` with `checked_positive_gcd_i64` and a
+`PositiveGcdError` enum. The existing `num_integer::Integer::gcd` supplies the
+Euclidean implementation. The new API checks signed magnitudes before calling
+it and rejects `(0, 0)`. No integer widening or representation change is needed.
+It returns a positive `i64` on success and never takes the absolute value of
+`i64::MIN` unchecked. The existing `gcd_usize` API remains unchanged.
+
+Replace the six active calls directly with that API. Each consumer converts
+its typed error into its existing private `ClaimError` through `From`:
+`SignOverflow { value }` becomes `gcd sign / value / 0`; `BothZero` becomes
+`gcd / 0 / 1`. Left operand validation remains first. After valid magnitudes,
+the old checked-remainder failure was unreachable because both operands were
+nonnegative and the divisor was nonzero. Add consumer refusal tests through
+the actual conversion used by `?`.
+
+Remove the 21 unused helper bodies without introducing imports or forwarding
+functions. Preserve all files and every other existing function. Original
+findings remain in the ledger with current source evidence and original
+hash/span lineage in the batch receipt.
+
+## Tests and limits
+
+Provider unit tests cover signed/zero inputs, both extrema, both refusal cases,
+and all pairs in `-64..=64` against an independent bounded divisor-search oracle.
+A single `engine_runtime` integration target includes all 27 existing test
+modules, preserving their private scopes and file-relative fixtures. This runs
+the previously unrouted `suite_report.rs` as well. The test target uses existing
+runtime dependencies plus an explicit test-only `algebraic_fields` dependency
+for the existing Hilbert test. No math-to-domain dependency is added.
+
+Use one Cargo job and the shared target cache after checking active builds.
+The routines contain the two focused Cargo commands. Refresh discovery at the
+implementation commit; re-review all changed/new Rust files and compare the
+remaining decisions byte for byte. Independently rescan syntax for removed
+local bodies and six direct canonical calls. Run both reproducibility checks
+and the inspection integrity suite before publication.
+
+The integration harness is not counted as unit-only coverage. The 85 percent
+per-file coverage floor remains outstanding. This batch resolves only the 27
+selected GCD findings; other arithmetic and physical claims retain their scope.
