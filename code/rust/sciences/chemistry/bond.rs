@@ -85,14 +85,7 @@ pub struct BondOrderWitness {
     right_valence: u64,
 }
 
-fn gcd_u64(mut left: u64, mut right: u64) -> u64 {
-    while right != 0 {
-        let next = left % right;
-        left = right;
-        right = next;
-    }
-    left
-}
+
 
 impl BondOrderWitness {
     pub fn try_from_carrier(carrier: &Bond, left_valence: u64, right_valence: u64, denom: u64) -> Result<Self, BondOrderError> {
@@ -106,7 +99,7 @@ impl BondOrderWitness {
             return Err(BondOrderError::ZeroDenominator);
         }
         let numer = u64::try_from(carrier.degree).map_err(|_| BondOrderError::Overflow)?;
-        if gcd_u64(numer, denom) != 1 {
+        if engine_number_theory::rational::gcd_u64(numer, denom) != 1 {
             return Err(BondOrderError::Unreduced { numer, denom });
         }
         for (side, valence) in [("left", left_valence), ("right", right_valence)] {
@@ -144,5 +137,18 @@ mod bond_order_tests {
         let carrier = Bond::new(4, "over");
         let witness = BondOrderWitness::try_from_carrier(&carrier, 3, 3, 1);
         assert!(matches!(witness, Err(BondOrderError::ExceedsValence { side: "left" })));
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let witness = BondOrderWitness::try_from_carrier(&Bond::new(3, "bond"), 2, 2, 2).unwrap();
+        assert_eq!((witness.numer(), witness.denom()), (3, 2));
+        assert!(matches!(BondOrderWitness::try_from_carrier(&Bond::new(2, "bond"), 2, 2, 4), Err(BondOrderError::Unreduced { numer: 2, denom: 4 })));
+        assert!(matches!(BondOrderWitness::try_from_carrier(&Bond::new(3, "bond"), 2, 2, 0), Err(BondOrderError::ZeroDenominator)));
     }
 }

@@ -63,7 +63,7 @@ def audit_content_reviews(ledger, genesis, source_dir):
             for row in files:
                 path = row["path"]
                 require(row["git_blob"] == genesis[path]["sha"], path)
-                require(row["role"] in {"proof", "audit", "build", "imports"}, path)
+                require(row["role"] in {"proof", "definitions", "audit", "build", "imports"}, path)
                 require(row["line"] >= 1 and row["anchor"].strip(), path)
                 for owner in row.get("byte_identical_paths", []):
                     require(git("rev-parse", review["owner_revision"] + ":" + owner).decode().strip()

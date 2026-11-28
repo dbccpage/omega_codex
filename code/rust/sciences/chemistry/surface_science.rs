@@ -157,14 +157,7 @@ pub struct OccupancyRatio {
     denom: u64,
 }
 
-fn gcd_u64(mut left: u64, mut right: u64) -> Result<u64, OccupancyError> {
-    while right != 0 {
-        let next = left.checked_rem(right).ok_or_else(|| OccupancyError::new("gcd remainder failed", u128::from(left), u128::from(right)))?;
-        left = right;
-        right = next;
-    }
-    Ok(left)
-}
+
 
 impl OccupancyRatio {
     pub fn try_new(sites: u64, occupied: u64) -> Result<Self, OccupancyError> {
@@ -174,7 +167,7 @@ impl OccupancyRatio {
         if occupied > sites {
             return Err(OccupancyError::new("occupancy exceeds sites", u128::from(occupied), u128::from(sites)));
         }
-        let divisor = gcd_u64(occupied, sites)?;
+        let divisor = engine_number_theory::rational::gcd_u64(occupied, sites);
         let numer = occupied.checked_div(divisor).ok_or_else(|| OccupancyError::new("numerator reduction failed", u128::from(occupied), u128::from(divisor)))?;
         let denom = sites.checked_div(divisor).ok_or_else(|| OccupancyError::new("denominator reduction failed", u128::from(sites), u128::from(divisor)))?;
         if denom == 0 {
@@ -230,5 +223,20 @@ mod l4_boundary_tests_fb6357ca {
         assert!(zero_cap.is_err());
         assert_eq!(BoundaryErrorfb6357ca::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
         assert_eq!(BoundaryErrorfb6357ca::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let full = OccupancyRatio::try_new(u64::MAX, u64::MAX).unwrap();
+        assert_eq!((full.numer(), full.denom()), (1, 1));
+        let empty = OccupancyRatio::try_new(u64::MAX, 0).unwrap();
+        assert_eq!((empty.numer(), empty.denom()), (0, 1));
+        let error = OccupancyRatio::try_new(0, 1).unwrap_err();
+        assert_eq!((error.kind(), error.left(), error.right()), ("a surface has at least one site", 0, 0));
     }
 }

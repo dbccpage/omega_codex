@@ -78,14 +78,7 @@ impl std::fmt::Display for HeadcountError {
 
 impl std::error::Error for HeadcountError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let remainder = a % b;
-        a = b;
-        b = remainder;
-    }
-    a
-}
+
 
 impl HeadcountRatio {
     pub fn try_new(poor: u64, population: u64) -> Result<Self, HeadcountError> {
@@ -99,7 +92,7 @@ impl HeadcountRatio {
     }
 
     pub fn reduced(&self) -> (u64, u64) {
-        let divisor = gcd_u64(self.poor, self.population).max(1);
+        let divisor = engine_number_theory::rational::gcd_u64(self.poor, self.population).max(1);
         (self.poor / divisor, self.population / divisor)
     }
 }
@@ -113,5 +106,17 @@ mod headcount_witness {
         let ratio = HeadcountRatio::try_new(4, 6).ok();
         assert_eq!(ratio.map(|r| r.reduced()), Some((2, 3)));
         assert!(HeadcountRatio::try_new(3, 2).is_err());
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        assert_eq!(HeadcountRatio::try_new(6, 10).unwrap().reduced(), (3, 5));
+        assert_eq!(HeadcountRatio::try_new(0, u64::MAX).unwrap().reduced(), (0, 1));
+        assert!(matches!(HeadcountRatio::try_new(0, 0), Err(HeadcountError::EmptyPopulation)));
     }
 }

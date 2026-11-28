@@ -1666,3 +1666,8 @@ roots = ["FClassDistinctness"]
 name = "EschatonReadingFClasses"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ReadingFClasses"]
+
+[[lean_lib]]
+name = "EschatonSuccessionDuration"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.SuccessionDuration"]

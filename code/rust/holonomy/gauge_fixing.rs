@@ -1022,13 +1022,6 @@ pub fn holonomy_verdict<T: ExactScalar>(
     }
 }
 
-fn gcd(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        (a, b) = (b, a % b);
-    }
-    a
-}
-
 fn accumulate_face_boundary(
     face_index: usize,
     face: &Face,
@@ -1125,7 +1118,7 @@ fn compute_smith_gauge_classes(
                     .into(),
             }
         })?;
-        count *= BigUint::from(gcd(residue, order));
+        count *= BigUint::from(engine_number_theory::rational::gcd_u64(residue, order));
     }
     Ok(count)
 }
@@ -1163,4 +1156,52 @@ pub fn flat_cyclic_gauge_classes(
         )?;
     }
     compute_smith_gauge_classes(faces, z, data, order)
+}
+
+#[cfg(test)]
+mod gcd_ownership_regressions {
+    use super::*;
+
+    #[test]
+    fn literal_torsion_counts_keep_zero_residues_and_full_width_orders() {
+        let maximum = u64::MAX;
+        assert_eq!(
+            compute_smith_gauge_classes(1, 1, vec![BigInt::from(maximum)], maximum),
+            Ok(BigUint::from(maximum))
+        );
+        assert_eq!(
+            compute_smith_gauge_classes(1, 1, vec![BigInt::from(2_u8)], maximum),
+            Ok(BigUint::from(1_u8))
+        );
+        let huge = (BigInt::from(1_u8) << 200_usize) * BigInt::from(18_u8) + BigInt::from(12_u8);
+        assert_eq!(
+            compute_smith_gauge_classes(1, 1, vec![huge], 18),
+            Ok(BigUint::from(6_u8))
+        );
+    }
+
+    #[test]
+    fn two_generator_counts_match_independent_modular_equation_enumeration() {
+        let cases: [(u64, u64); 6] = [(6, 12), (9, 6), (7, 12), (12, 12), (0, 12), (15, 1)];
+        for (coefficient, order) in cases {
+            let mut direct = 0_u64;
+            for x in 0..order {
+                for _y in 0..order {
+                    if (coefficient * x) % order == 0 {
+                        direct += 1;
+                    }
+                }
+            }
+            assert_eq!(
+                compute_smith_gauge_classes(
+                    1,
+                    2,
+                    vec![BigInt::from(coefficient), BigInt::zero()],
+                    order,
+                ),
+                Ok(BigUint::from(direct)),
+                "coefficient={coefficient}, order={order}"
+            );
+        }
+    }
 }

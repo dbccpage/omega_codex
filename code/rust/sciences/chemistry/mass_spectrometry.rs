@@ -77,14 +77,7 @@ impl std::fmt::Display for NominalPeakError {
 
 impl std::error::Error for NominalPeakError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let remainder = a % b;
-        a = b;
-        b = remainder;
-    }
-    a
-}
+
 
 impl NominalPeak {
     pub fn try_new(mass_number: u64, charge: u64) -> Result<Self, NominalPeakError> {
@@ -95,7 +88,7 @@ impl NominalPeak {
     }
 
     pub fn reduced_mass_over_charge(&self) -> (u64, u64) {
-        let divisor = gcd_u64(self.mass_number, self.charge).max(1);
+        let divisor = engine_number_theory::rational::gcd_u64(self.mass_number, self.charge).max(1);
         (self.mass_number / divisor, self.charge / divisor)
     }
 
@@ -115,5 +108,17 @@ mod nominal_peak_witness {
         assert_eq!(peak.map(|p| p.reduced_mass_over_charge()), Some((6, 1)));
         assert_eq!(peak.map(|p| p.clears_denominator()), Some(true));
         assert!(NominalPeak::try_new(12, 0).is_err());
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        assert_eq!(NominalPeak::try_new(u64::MAX, u64::MAX).unwrap().reduced_mass_over_charge(), (1, 1));
+        assert_eq!(NominalPeak::try_new(0, u64::MAX).unwrap().reduced_mass_over_charge(), (0, 1));
+        assert!(matches!(NominalPeak::try_new(1, 0), Err(NominalPeakError::ZeroCharge)));
     }
 }

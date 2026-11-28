@@ -106,19 +106,12 @@ impl ReactionMassBalance {
     pub fn atoms_each_side(&self) -> u64 { self.atoms_each_side }
 
     pub fn yield_ratio(&self) -> (u64, u64) {
-        let g = gcd_u64(self.product_coeff, self.substrate_coeff);
+        let g = engine_number_theory::rational::gcd_u64(self.product_coeff, self.substrate_coeff);
         (self.product_coeff / g, self.substrate_coeff / g)
     }
 }
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let r = a % b;
-        a = b;
-        b = r;
-    }
-    a
-}
+
 
 #[cfg(test)]
 mod mass_balance_checks {
@@ -136,5 +129,18 @@ mod mass_balance_checks {
             ReactionMassBalance::try_new(1, 2, 1, 3),
             Err(MassBalanceError::AtomMismatch)
         ));
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let balance = ReactionMassBalance::try_new(6, 4, 8, 3).unwrap();
+        assert_eq!(balance.yield_ratio(), (4, 3));
+        assert_eq!(balance.atoms_each_side(), 24);
+        assert!(matches!(ReactionMassBalance::try_new(0, 4, 8, 3), Err(MassBalanceError::ZeroCoefficient)));
     }
 }

@@ -762,6 +762,54 @@ def check_reading_f_classes() -> dict[str, object]:
             "output_classes_by_arity": [n for _, n in counts]}
 
 
+def check_succession_duration() -> dict[str, object]:
+    # D adds a datum, F adds a unary form, Q imposes (0,1), S supplies a token.
+    def replay(events):
+        data = forms = 0
+        requirement = False
+        gaps = []
+        tail = 0
+        for event in events:
+            if event == "D":
+                gaps.append(tail)
+                tail = 0
+                data += 1
+            elif event == "F":
+                forms += 1
+                tail += 1
+            elif event == "Q":
+                if data < 2:
+                    return None
+                if not requirement:
+                    requirement = True
+                    tail += 1
+        return (data, forms, requirement), (tuple(gaps), tail)
+
+    before = replay("DFD")
+    after = replay("DDF")
+    assert before == ((2, 1, False), ((0, 1), 0))
+    assert after == ((2, 1, False), ((0, 0), 1))
+    assert replay("DQD") is None
+    assert replay("DDQ") == replay("SDDQQ")
+    accepted = refused = pinned = 0
+    for length in range(6):
+        for events in product("DFQS", repeat=length):
+            run = replay(events)
+            if run is None:
+                refused += 1
+                continue
+            accepted += 1
+            (data, forms, requirement), (gaps, tail) = run
+            assert len(gaps) == data
+            assert sum(gaps) + tail == forms + int(requirement)
+            if (data, forms, requirement) == (2, 0, True):
+                pinned += 1
+                assert (gaps, tail) == ((0, 0), 1)
+    assert accepted + refused == 1365 and pinned > 0
+    return {"check": "succession_duration", "status": "PASS", "successful": accepted,
+            "refused": refused, "ending_with_only_two_data_and_request": pinned}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -830,6 +878,7 @@ def run_all_checks() -> dict[str, object]:
         check_boundary_weights(),
         check_interpreter_limits(),
         check_reading_f_classes(),
+        check_succession_duration(),
         check_source_and_receipt_hashes(),
     ]
     return {
