@@ -234,6 +234,19 @@ The declarations above form the maintained unary observer. The Python card exerc
 
 From this lesson directory, replay each source closure with `python verify_obs_descent.py --target native` and `python verify_obs_descent.py --target compat`. Both use Lean 4.33.0. The hosted core job builds three other targets. To verify the existing handout, use `python generate_handout.py --check` with PyMuPDF installed in that interpreter.
 
+### What the archive already proved
+
+Give each card two tests, one returning a color and one returning a number. Cover the letters. Two cards share a **profile** when they agree on every test. A letter question can still separate cards with the same profile. Each test gets its own answer type.
+
+| Archived declaration | Maintained construction and consequence |
+| --- | --- |
+| `SameProfile`, `profileSetoid`, `Observed`, `profileClass` | `SameProfile` compares reports at every index. `profileObs` supplies the three laws using equality at each index. Apply `obsSetoid`, `ObsQuotient` and `project` to this observer. |
+| `task_descent_iff` | A task factors through profile classes exactly when equal profiles give equal task answers. Reuses native unary descent. |
+| `task_descent_unique` | Two factors computing the task at every projected input agree everywhere on profile classes. |
+| `collapsed_quotient_barrier` | Two equal profiles with different required answers rule out every decoder on those classes. |
+
+Run `python verify_archived_profiles.py` here to compile the two pinned archive files in a temporary directory and ask Lean to use the maintained proofs at the three original theorem statements. The archive pins Lean 4.35.0. This selected comparison also passes on Eschaton's 4.33.0. The adjacent report-image proof chooses a representative with `Classical.choose`. Image factorization belongs to the next lesson. [Archived quotient proofs](https://github.com/dbccpage/omega_codex/blob/13ddfcd35f68b350af528a77ce3a2f2431b28e2c/atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Observation.lean#L10-L62) · [Archived image proof](https://github.com/dbccpage/omega_codex/blob/13ddfcd35f68b350af528a77ce3a2f2431b28e2c/atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Paper.lean#L7-L34)
+
 ### Read the bridge in Lean
 
 Cover the card letters and leave the colors visible. Predict the answer to “red?” for A and B. Then try “A?” on the same two cards. The two questions use exactly the same piles.
@@ -254,7 +267,7 @@ Cover the card letters and leave the colors visible. Predict the answer to “re
 
 countermodel: “A?” gives opposite answers for the two red cards. A second control, `same_zeroRel_different_descent`, uses two Boolean kernels with the same single class. Only the constant raw comparator factors through it.
 
-obstructs: Agreement on the zero pairs alone cannot determine whether the raw comparator descends. No rule for how cards evolve has entered this argument.
+obstructs: Two observers can have the same zero relation while only one raw comparator descends. No rule for how cards evolve has entered this argument.
 
 **Try it.** From the repository root run `python education/4_genesis_primitives/omega_codex_eschaton/lesson_checks.py`. The three-card check recovers red ↦ true and blue ↦ false for “red?” and rejects “A?”. Teach it back by explaining why no chosen card per pile is needed in the Lean proof. Lesson 002 supplies a retained demand before asking about repair.
 

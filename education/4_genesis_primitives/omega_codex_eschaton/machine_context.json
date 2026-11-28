@@ -38,7 +38,7 @@
     },
     "Observation.lean": {
       "repo_path": "lean4/OmegaCodexEschaton/Observation.lean",
-      "sha256_lf": "a2dfcf3935a0522aa1c5e6fb994790d8f3f88b15b16da5d8774d7a73e00797a4",
+      "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "origin": "maintained_omega_codex"
     },
     "ObservationCompat.lean": {
@@ -82,11 +82,11 @@
     },
     "observation_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
-      "sha256_lf": "4f5cda0994ee2543a9aeb923f36eb546d1a1ad2c9704e7b8fcbdfb0cd30efd1a"
+      "sha256_lf": "d2912cfa38779f5d920ad79985fb1a668310660995fd53d53c72728cf81c5489"
     },
     "observation_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
-      "sha256_lf": "3586a2668d6587d34bb06f34473bd8d17f94a1fd6d4430e124ad50aa92c836e2"
+      "sha256_lf": "601b064c1038ccb98bedb344bbd56040dbe1c1590b8182a91d067d74f525c048"
     }
   },
   "sealed_source_inventory": {

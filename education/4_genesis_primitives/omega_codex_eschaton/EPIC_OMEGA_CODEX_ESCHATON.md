@@ -100,6 +100,8 @@ Jeremy accepted the frozen-to-maintained correspondence in PR #616. For the rest
 
 The [native observer](../../../lean4/OmegaCodexEschaton/Observation.lean) completes the selected unary interface through `kernelObs`. Its [compatibility target](../../../lean4/OmegaCodexEschaton/ObservationCompat.lean) compares it at the frozen universes. Binary descent, transition compatibility and closure remain later work. S1.2 next compares quotient, realized image and a report type with a supplied section.
 
+For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](Genesis_Reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
+
 Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-52 Rust path. For DER-9704, locate an actual owner check or record the missing binding as open. Regenerate the affected registries, compare the before/after failure lists, and run all three estate gates before reporting a repair.
 
 ### Saga 2 — Primitive Difference, First Distinction & Authorization Boundaries

@@ -178,6 +178,13 @@
       "path": "dag/derivations/08_succession",
       "git_object": "6feb425b96f6122a9f8090fb10821feab478e109",
       "files": 126
+    },
+    {
+      "repo": "omega_codex",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems",
+      "git_object": "f374fbbba307f9a42764ba2fbfb6b6196fa3ce39",
+      "files": 72,
+      "lean_files": 34
     }
   ],
   "existing_indexes": {
@@ -542,10 +549,10 @@
     },
     {
       "repository": "omega_codex",
-      "revision": "035a70c87fe99ca5ad90b78598eaf83493ae7535",
+      "revision": "ba90e1b6f05001fe6905ec5cdd494f296fb8a014",
       "path": "lean4/OmegaCodexEschaton/Observation.lean",
-      "git_blob": "7e06b92cbbf11727605f42ea784fe3773df3534c",
-      "sha256_lf": "a2dfcf3935a0522aa1c5e6fb994790d8f3f88b15b16da5d8774d7a73e00797a4",
+      "git_blob": "ef4f06cf4c055d471aba9d2b8809e51046b4cb65",
+      "sha256_lf": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "imports": [
         "ZeroEquivalence"
       ],
@@ -607,6 +614,26 @@
         "OmegaCodexEschaton.Observation.kernel_zeroRel": {
           "line": 54,
           "source_signature": "theorem kernel_zeroRel (view : X → R) (x y : X) :\n    ZeroRel (kernelObs view) x y ↔ view x = view y"
+        },
+        "OmegaCodexEschaton.Observation.SameProfile": {
+          "line": 62,
+          "source_signature": "def SameProfile (observe : ∀ i, X → V i) (a b : X) : Prop"
+        },
+        "OmegaCodexEschaton.Observation.profileObs": {
+          "line": 65,
+          "source_signature": "def profileObs (observe : ∀ i, X → V i) : Observer X Prop"
+        },
+        "OmegaCodexEschaton.Observation.task_descent_iff": {
+          "line": 75,
+          "source_signature": "theorem task_descent_iff (observe : ∀ i, X → V i) (task : X → A) :\n    (∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x) ↔\n      ∀ x y, SameProfile observe x y → task x = task y"
+        },
+        "OmegaCodexEschaton.Observation.task_descent_unique": {
+          "line": 80,
+          "source_signature": "theorem task_descent_unique (observe : ∀ i, X → V i) (task : X → A)\n    (F G : ObsQuotient (profileObs observe) → A)\n    (hF : ∀ x, F (project _ x) = task x) (hG : ∀ x, G (project _ x) = task x) : F = G"
+        },
+        "OmegaCodexEschaton.Observation.collapsed_quotient_barrier": {
+          "line": 86,
+          "source_signature": "theorem collapsed_quotient_barrier (observe : ∀ i, X → V i) (task : X → A) (a b : X)\n    (same : SameProfile observe a b) (different : task a ≠ task b) :\n    ¬ ∃ F : ObsQuotient (profileObs observe) → A, ∀ x, F (project _ x) = task x"
         }
       },
       "holds_on": [
@@ -616,9 +643,9 @@
       ],
       "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
       "correspondence": "theorem_equivalence",
-      "decision": "Recreate the selected observer interface and reporting constructor. The class type and projection wrap Lean core. The lift wraps unaryFactor and the two general proof steps specialize maintained ZeroEquivalence theorems.",
+      "decision": "Recreate the selected observer interface and reporting constructor. The class type and projection wrap Lean core. The lift wraps unaryFactor and the two general proof steps specialize maintained ZeroEquivalence theorems. Recover pointwise profile equality from PreMssn. Repackage it as an observer and specialize native unary descent for indexed tasks.",
       "disposition": "reconstructed_in_omega",
-      "ambient_binders": "{X : Type u} {R : Type v} {Y : Type w}",
+      "ambient_binders": "{X : Type u} {R : Type v} {Y : Type w}; indexed profiles use {I : Type v} {V : I → Type w} and independent task answers {A : Type s}.",
       "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
       "evidence": "verification/observation.json"
     },
@@ -690,12 +717,65 @@
       "ambient_binders": "{X R Y : Type 0}",
       "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
       "evidence": "verification/observation_compat.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "13ddfcd35f68b350af528a77ce3a2f2431b28e2c",
+      "path": "atlas/archive/010_pregenesis_to_minimal_symbol_systems/lean4/Observation.lean",
+      "git_blob": "ea3f3261e1b30dcec81016bc60d5420a4f0afe33",
+      "sha256_lf": "729b3a6f64cde47e4fb3ccb6da95f9574c0700072807fc4e42e153e3e715f28c",
+      "imports": [
+        "Paper"
+      ],
+      "declarations": {
+        "PreMssn.Observation.SameProfile": {
+          "line": 10,
+          "source_signature": "def SameProfile {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) (a b : A) : Prop"
+        },
+        "PreMssn.Observation.profileSetoid": {
+          "line": 13,
+          "source_signature": "def profileSetoid {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) : Setoid A"
+        },
+        "PreMssn.Observation.Observed": {
+          "line": 19,
+          "source_signature": "def Observed {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i)"
+        },
+        "PreMssn.Observation.profileClass": {
+          "line": 22,
+          "source_signature": "def profileClass {A : Type u} {I : Type v} {V : I → Type w}\n    (observe : ∀ i, A → V i) (a : A) : Observed observe"
+        },
+        "PreMssn.Observation.task_descent_iff": {
+          "line": 38,
+          "source_signature": "theorem task_descent_iff {A : Type u} {I : Type v} {V : I → Type w} {S : Type s}\n    (observe : ∀ i, A → V i) (task : A → S) :\n    (∃ f : Observed observe → S, ∀ a, f (profileClass observe a) = task a) ↔\n    (∀ a b, SameProfile observe a b → task a = task b)"
+        },
+        "PreMssn.Observation.task_descent_unique": {
+          "line": 48,
+          "source_signature": "theorem task_descent_unique {A : Type u} {I : Type v} {V : I → Type w} {S : Type s}\n    (observe : ∀ i, A → V i) (task : A → S) (f g : Observed observe → S)\n    (hf : ∀ a, f (profileClass observe a) = task a)\n    (hg : ∀ a, g (profileClass observe a) = task a) : f = g"
+        },
+        "PreMssn.Observation.collapsed_quotient_barrier": {
+          "line": 56,
+          "source_signature": "theorem collapsed_quotient_barrier {A : Type u} {I : Type v} {V : I → Type w}\n    {S : Type s} (observe : ∀ i, A → V i) (task : A → S) (a b : A)\n    (same : SameProfile observe a b) (different : task a ≠ task b) :\n    ¬∃ f : Observed observe → S, ∀ x, f (profileClass observe x) = task x"
+        }
+      },
+      "holds_on": [
+        "indexed family of reports with index-dependent codomains",
+        "named task",
+        "two representatives for the collision control"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/Observation.lean",
+      "correspondence": "model_specialization",
+      "decision": "Capture SameProfile and the three task statements. The archived setoid, class type and projection correspond by reduction to the native constructions at profileObs. Remaining declarations, including pointed maps, are queued.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "{A : Type u} {I : Type v} {V : I → Type w} {S : Type s}",
+      "comparison_verifier": "verify_archived_profiles.py",
+      "lesson": "Genesis_Reconstruction.md#what-the-archive-already-proved"
     }
   ],
   "later_queue": {
-    "S1.2": "Compression.factor_unique_on_image, factor_not_unique_off_image and OmegaCodex.ReadoutDescent; compare LGGR root registration.",
+    "S1.2": "Compression.factor_unique_on_image, factor_not_unique_off_image and OmegaCodex.ReadoutDescent; compare LGGR root registration. Compare PreMssn.history_report_criterion in archived Paper.lean (its image construction uses Classical.choose).",
     "S2-S5": "All other sealed declaration families, including ParkedAudit, according to the charter.",
-    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora."
+    "S6-S7": "All research leaves including the six files at the research root, computation, physical bridges and remaining maintained corpora.",
+    "WordRecovery": "Archived WordRecovery.lean remains in the inventory for the later encoding and recovery lesson."
   },
   "offline_archives": [
     {

@@ -83,7 +83,7 @@
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "a2dfcf3935a0522aa1c5e6fb994790d8f3f88b15b16da5d8774d7a73e00797a4",
+      "content_sha256": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "kind": "local_disk",
       "path": "lean4/OmegaCodexEschaton/Observation.lean",
       "role": "secondary_lean_source"
@@ -137,7 +137,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c8eb5bb201bfde0d94f9392ddffb4db43dd49a13fefcf8cdbfea0342b02534d5",
+      "content_sha256": "46cdce7d1a8264af85c3445aa44774f88df94baf5719e0196d942fe4c8f39d6c",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
       "role": "document_reference"
@@ -173,25 +173,25 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d2e0447f59d22cf36cb10a72cd0b5d690daacaa0f32a75d270a994eb74f4dac6",
+      "content_sha256": "041280f18ecddcdc97d61c03516f28d126539076efd93957daee99c399dc15cc",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3e16e9d654f980f69bf7e4c00899a51f64a1a1d2f3b76e30c228137ce9ac10d2",
+      "content_sha256": "5fc9141676ae9efb96cc775462bcc0f9120143910ad312392a5fe2f2e6366bf6",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4f5cda0994ee2543a9aeb923f36eb546d1a1ad2c9704e7b8fcbdfb0cd30efd1a",
+      "content_sha256": "d2912cfa38779f5d920ad79985fb1a668310660995fd53d53c72728cf81c5489",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3586a2668d6587d34bb06f34473bd8d17f94a1fd6d4430e124ad50aa92c836e2",
+      "content_sha256": "601b064c1038ccb98bedb344bbd56040dbe1c1590b8182a91d067d74f525c048",
       "kind": "local_disk",
       "path": "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
       "role": "document_reference"
