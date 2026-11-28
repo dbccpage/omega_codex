@@ -107,6 +107,23 @@ unit methods and five port integration methods passed locally. The original
 the [local verification](diagonal_probability_local_verification.json) closes
 the finding. Physical interpretation remains in quantum physics.
 
+The [science unsigned-GCD batch](SLICE_3_SCIENCE_GCD.md) replaces 14 private
+Euclidean kernels with 15 native-u64 number-theory calls. Its source-bound
+[routines](slice3_science_gcd_routines.jsonl) precede edits. The
+[receipt](slice3_science_gcd_receipt.json) records 43 passing selected unit
+methods, including both provider units and all 14 new domain regressions. All
+14 findings have verified remediation and are resolved.
+
+The [post-inner-product science integration](SCIENCE_POST_INNER_PRODUCTS.md)
+joins verified parents without changing their mathematical source bodies. Its
+[integration receipt](science_post_inner_products_integration.json) gives the
+bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
+records PR #641's repeated 39-test pass and observed merge.
+
+The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The [current integration record](science_gcd_current_integration_local_verification.json)
+separately proves the unchanged dependency closures and reuses the 43 science
+unit passes.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 

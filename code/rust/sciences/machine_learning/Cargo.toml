@@ -7,6 +7,7 @@ description = "Best-effort dual-face scaffold for omega_machine_learning (Author
 license = "PolyForm-Noncommercial-1.0.0"
 
 [dependencies]
+engine_number_theory = { path = "../../number_theory" }
 
 [[test]]
 name = "scaffold_not_certified"
