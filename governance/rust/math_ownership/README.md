@@ -206,10 +206,14 @@ bodies are unchanged; only one direct existing-package dependency edge is added.
 Unit-only coverage remains unmeasured.
 
 The [mutation-suite ratio GCD batch](SLICE_3_MUTATION_RATIO_GCD.md) retires one
-private u64 kernel using the existing number-theory API. It retains
-zero-denominator string 0, full-width ratio spelling and all nine other original
-functions. Source-bound routines precede editing; seven focused local unit
-methods are pending and the finding remains open.
+private u64 kernel with the actual number-theory API. Seven selected local unit
+methods passed, zero failed or ignored, including two new ratio/JSON
+regressions. Zero-denominator string 0, full-width spelling, all nine other
+original functions and Cargo files remain unchanged. Its [local
+verification](mutation_ratio_gcd_local_verification.json) preserves the source
+publication and the initial compiler stop at the disk threshold; the completed
+retry used one CPU core. No optimizer correctness or unit-only coverage claim is
+made.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
