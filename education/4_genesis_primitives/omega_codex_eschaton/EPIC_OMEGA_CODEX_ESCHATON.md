@@ -144,6 +144,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S4.3 lesson](Window_Capacity.md) counts common windows and records the disposition of all twelve parked files.
 
+[The S5.1 lesson](Passage_Attachment.md) counts the separately supplied attachment blocks along a mixed passage trace.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit
