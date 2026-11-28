@@ -1,8 +1,8 @@
 # Can one mark serve nine questions?
 
-There are 18 labels numbered 0 through 17. Each row below asks for exactly one marked label. A mark belongs to its label everywhere it occurs. Cover the last row and mark **9, 10, 15, 16 and 17**. Count the marks in every visible row. Then uncover the last row.
+There are 18 labels numbered 0 through 17. Each numbered context in the table asks for exactly one marked label. A mark belongs to its label everywhere it occurs. Cover the context labeled **8** and mark **9, 10, 15, 16 and 17**. Count the marks in contexts **0 through 7**. Then uncover context **8**.
 
-| Row | Four labels | Row | Four labels |
+| Context | Four labels | Context | Four labels |
 |---:|---|---:|---|
 | 0 | 0, 3, 8, 17 | 5 | 3, 4, 9, 11 |
 | 1 | 0, 7, 9, 14 | 6 | 5, 7, 12, 16 |
@@ -10,7 +10,7 @@ There are 18 labels numbered 0 through 17. Each row below asks for exactly one m
 | 3 | 1, 5, 10, 14 | 8 | 6, 12, 15, 17 |
 | 4 | 2, 4, 10, 13 | | |
 
-The visible rows each contain one mark. The last contains two. Could moving the marks fix it? Nine rows would need nine marks counted with repetitions. Every label appears twice, so every assignment gives an **even** total. This rules out a shared solution. Lean proves the stronger result allowing arbitrary natural-number weights on labels with each row sum one. Both this theorem and the eight-row control use `propext`. The coordinates, the table, and the rule that every occurrence of a label shares one value are terms you supplied. [Cabello proof](../../../lean4/WitnessedDifference/CabelloParity.lean) · [Receipt](../../../dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json)
+Contexts 0 through 7 each contain one mark. Context 8 contains two (15 and 17). Could moving the marks fix it? Nine rows would need nine marks counted with repetitions. Every label appears twice, so every assignment gives an **even** total. This rules out a shared solution. Lean proves the stronger result allowing arbitrary natural-number weights on labels with each row sum one. Both this theorem and the eight-row control use `propext`. The coordinates, the table, and the rule that every occurrence of a label shares one value are terms you supplied. [Cabello proof](../../../lean4/WitnessedDifference/CabelloParity.lean) · [Receipt](../../../dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json)
 
 ### Two paths and three paths
 
