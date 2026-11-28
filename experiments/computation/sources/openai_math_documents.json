@@ -6,7 +6,7 @@
   "tree_sha1": "f227cc875a8422e8191008edc5e68af1b55abcfd",
   "document_count": 248,
   "inventory_scope": "openai_math_248",
-  "source_directory": "C:\\Users\\a343o\\source\\repos\\math\\lean\\docs",
+  "source_directory": "lean/docs",
   "prior_inventory_count": 2281,
   "prior_source_ids_sha256": "fe0b379e137d626691f7c645cc74794c935a6ab0925894c59b9f01b09ceea23b",
   "review_note": "derivations/openai_math_documents.md",

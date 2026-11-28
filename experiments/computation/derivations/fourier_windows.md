@@ -11,7 +11,7 @@ The order of 2 modulo 21 is 6. A binary register has \(Q=2^n\) slots, so the pac
 | 1 or 2 | 0 or 1, respectively | 86 | 128 and 384 |
 | 4, 8, 16 or 11 | 2, 3, 4 or 5, respectively | 85 | None |
 
-The input is the equal-amplitude sum of the basis states at the compatible exponents. The result concerns exact algebraic zeros. Sampling probabilities, precision, continued-fraction decoding and the cost of preparing this state remain obligations for an order-finding algorithm. [Package QFT](../from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean) · [Local Lean derivation](../code/FourierWindows.lean)
+The input is the equal-amplitude sum of the basis states at the compatible exponents. The result concerns exact algebraic zeros. Sampling probabilities, precision, continued-fraction decoding and the cost of preparing this state remain obligations for an order-finding algorithm. [Package QFT](../from_u0_to_computation/lean4/FromU0ToComputation/CyclotomicQFT.lean) · [Local Lean derivation](../lean/ComputationReview/FourierWindows.lean)
 
 ## Holds On (Terms)
 
@@ -27,7 +27,7 @@ For positive width the concrete scalar has $2^{n-1}$ integer coefficients. Multi
    \]
    Multiplication by the leading phase preserves zeros because its conjugate is its inverse.
 2. When \(Q\nmid kr\), multiplying the geometric sum by \(1-\omega^{kr}\) gives \(1-\omega^{krL}\). Reduce \(kr\) modulo \(Q\) to apply the package's cancellation condition. In a nontrivial ring it also gives \(\omega^e=1\) exactly when \(Q\mid e\). Thus an off-harmonic amplitude is zero exactly when \(Q\mid krL\). At a harmonic the coefficient is \(L\omega^{ks}\).
-3. For \(Q=512,r=6\), the 512 exponents decompose into two progressions of length 86 and four of length 85. The Lean proof identifies each progression with the actual modular-function fiber. It then classifies **all** 512 frequencies in each case using the zero criterion. The Rust control generates the orbit by repeated modular doubling and evaluates all 3,072 amplitudes as integer coefficient vectors. It uses the divisibility prediction only for comparison. [Rust exact checks](../code/fourier_windows.rs) · [Formal and executable receipt](factor_and_fourier_evidence.json)
+3. For \(Q=512,r=6\), the 512 exponents decompose into two progressions of length 86 and four of length 85. The Lean proof identifies each progression with the actual modular-function fiber. It then classifies **all** 512 frequencies in each case using the zero criterion. The Rust control generates the orbit by repeated modular doubling and evaluates all 3,072 amplitudes as integer coefficient vectors. It uses the divisibility prediction only for comparison. [Rust exact checks](../rust/src/fourier_windows.rs) · [Formal and executable receipt](factor_and_fourier_evidence.json)
 
 ## Counterexamples / Excluded Scope
 
@@ -37,4 +37,4 @@ For \(Q=512\) and length 85 every bin is supported. This fact alone gives no pro
 
 ## Lean / Rust / Receipt Pointers
 
-The eleven local Fourier theorems include a closed, axiom-free order check for 2 modulo 21. The geometric zero criterion uses Lean's `propext`; the remaining dependency sets are listed by declaration in the receipt. The Rust tests also compare 27,687 frequency entries across 1,119 windows over the field of 97 elements and enumerate all 25 two-coordinate vectors over the five residues. The general window statement is from Lean. The Rust checks are finite. [Verifier](../code/check_factor_and_fourier.py) · [Receipt](factor_and_fourier_evidence.json)
+The eleven local Fourier theorems include a closed, axiom-free order check for 2 modulo 21. The geometric zero criterion uses Lean's `propext`; the remaining dependency sets are listed by declaration in the receipt. The Rust tests also compare 27,687 frequency entries across 1,119 windows over the field of 97 elements and enumerate all 25 two-coordinate vectors over the five residues. The general window statement is from Lean. The Rust checks are finite. [Verifier](../code/claims/factor_and_fourier.py) · [Receipt](factor_and_fourier_evidence.json)

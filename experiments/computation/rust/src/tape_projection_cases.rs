@@ -1,4 +1,4 @@
-mod projection;
+use crate::projection;
 
 #[test]
 fn unpaired_bit_halts_with_empty_loose_output() {

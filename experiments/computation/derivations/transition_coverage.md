@@ -4,7 +4,7 @@
 
 On the supplied two-pole carrier, exchange permits two symmetry-respecting self-maps. One keeps each pole and one swaps them. Both are reversible. The archived construction then allows two copies and forgets their order. This gives three configurations: the two equal pairs $a=[0,0]$, $b=[1,1]$, and the mixed pair $m=[0,1]$. Exchange swaps $a,b$ and fixes $m$. Of its three symmetry-respecting updates, exactly one loses information. It sends everything to $m$. The relative readout changes from equal to different when the initial configuration is a diagonal. [Original construction and source attribution](../../z_jhc/fugu.md) · [Historical Lean proof](../../z_jhc/pfp_classical_computation/lean4/WitnessedInternalTransition.lean)
 
-The local theorem identifies the role of **coverage**. Enlarge that carrier by any type $E$ of additional configurations on which exchange acts as an involution. Among all self-maps commuting with exchange, the constant reset to $m$ is the only non-injective update **if and only if $E$ is empty**. This conclusion covers infinitely many extra configurations as well. [Local Lean theorem](../code/TransitionCoverage.lean)
+The local theorem identifies the role of **coverage**. Enlarge that carrier by any type $E$ of additional configurations on which exchange acts as an involution. Among all self-maps commuting with exchange, the constant reset to $m$ is the only non-injective update **if and only if $E$ is empty**. This conclusion covers infinitely many extra configurations as well. [Local Lean theorem](../lean/ComputationReview/TransitionCoverage.lean)
 
 **Holds On (Terms)**
 
@@ -20,7 +20,7 @@ If the three positions cover the carrier, an equivariant map must send $m$ to a 
 | $m$ | $m$ | $m$ |
 | An extra configuration $e$ | $m$ | $e$ |
 
-On finite carriers there is an independent count. If the exchange has $p$ two-cycles, $f$ fixed points, and $n=2p+f$, the number of commuting self-maps is $n^p f^f$, with an empty product equal to one. Each two-cycle chooses any image for one end, and each fixed point chooses a fixed image. The commuting permutations number $2^p p! f!$ since they permute the two-cycles, choose their orientations, and permute the fixed points. Subtraction gives the number of irreversible updates. Rust enumerates the actual maps for every cycle type on one through six configurations. These are finite counts under a named symmetry. [Independent Rust enumeration](../code/transition_coverage.rs)
+On finite carriers there is an independent count. If the exchange has $p$ two-cycles, $f$ fixed points, and $n=2p+f$, the number of commuting self-maps is $n^p f^f$, with an empty product equal to one. Each two-cycle chooses any image for one end, and each fixed point chooses a fixed image. The commuting permutations number $2^p p! f!$ since they permute the two-cycles, choose their orientations, and permute the fixed points. Subtraction gives the number of irreversible updates. Rust enumerates the actual maps for every cycle type on one through six configurations. These are finite counts under a named symmetry. [Independent Rust enumeration](../rust/src/transition_coverage.rs)
 
 | Configuration model | Commuting maps | Non-injective | What the observed change establishes |
 | --- | ---: | ---: | --- |

@@ -29,4 +29,4 @@ A discharge label alone can also overstate a result. OWE-10900 is marked dischar
 
 ## Lean / Rust / Receipt Pointers
 
-The source audit checks declaration counts and displayed names, registered Rust-check paths, dossier paths, the source and transitive imports in each archived Lean receipt, and the actual axiom sets recorded there. The count of 754 includes helper declarations. The linked matrix lists the local computation cards to consult for every primary row and every additional referencing node. [Audit code](../code/check_stage_and_relabeling.py) · [Exact receipt](stage_and_relabeling_evidence.json)
+The source audit checks declaration counts and displayed names, registered Rust-check paths, dossier paths, the source and transitive imports in each archived Lean receipt, and the actual axiom sets recorded there. The count of 754 includes helper declarations. The linked matrix lists the local computation cards to consult for every primary row and every additional referencing node. [Audit code](../code/claims/stage_and_relabeling.py) · [Exact receipt](stage_and_relabeling_evidence.json)

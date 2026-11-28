@@ -26,4 +26,4 @@ Gemini's identity-padding suggestion can be checked on two paths. In the integer
 
 ## Lean / Rust / Receipt Pointers
 
-The compiled package receipt records the axiom dependencies for `matH2_scaled_unitary` and `scaledUnitary_compose`. Its Rust readout uses the exact pair update $(a,b)\mapsto(a+b,a-b)$. The reader check evaluates the two matrix sums with integers and verifies the five frozen discussion files against the supplemental Git blobs. It does not claim an experiment with physical gates. [Package receipt](quantum_package_evidence.json) · [Rust pair update](../code/quantum_readout.rs) · [Reader receipt](reader_claims.json)
+The compiled package receipt records the axiom dependencies for `matH2_scaled_unitary` and `scaledUnitary_compose`. Its Rust readout uses the exact pair update $(a,b)\mapsto(a+b,a-b)$. The reader check evaluates the two matrix sums with integers and verifies the five frozen discussion files against the supplemental Git blobs. It does not claim an experiment with physical gates. [Package receipt](quantum_package_evidence.json) · [Rust pair update](../rust/src/quantum_readout.rs) · [Reader receipt](reader_claims.json)

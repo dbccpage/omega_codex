@@ -8,7 +8,6 @@
     "sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
     "repository_revision": "25f6b6b2db89bb77b968e6746528e0d95a805cb0"
   },
-  "source_root": "C:\\Users\\a343o\\source\\repos\\omega_codex",
   "source_inventory": "source_inventory.jsonl",
   "edge_kinds": {
     "requires_review_of": "Proposed research prerequisite carrying no proof or authority transfer.",
@@ -1489,8 +1488,8 @@
           "authority_effect": "None",
           "finding": "For one bit per party, deterministic NAND has exact worst-case cost two bits with public leaf labels. With only Bob requiring the answer, its cost is one bit.",
           "scope": "Local example on the protocol definition. The paper’s asymptotic bound remains under review.",
-          "local_lean": "code/SplitInputNand.lean",
-          "local_rust": "code/binary_operations.rs",
+          "local_lean": "lean/ComputationReview/SplitInputNand.lean",
+          "local_rust": "rust/src/binary_operations.rs",
           "lean_check": {
             "version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
             "source_sha256": "cb73c52e3e5882ab1444fd8dd3738f45c1963e937d77c543782118b34d62e4bc",
@@ -1931,7 +1930,7 @@
         },
         "lean": {
           "status": "LOCAL_LEAN_CHECKED",
-          "source": "code/Continuation.lean",
+          "source": "lean/ComputationReview/Continuation.lean",
           "receipt": "derivations/classical_campaign_evidence.json",
           "declarations": [
             "Continuation.futureEq_stable",
@@ -1941,7 +1940,7 @@
         },
         "rust": {
           "status": "LOCAL_FINITE_CONTROLS_PASSED",
-          "source": "code/continuation.rs",
+          "source": "rust/src/continuation.rs",
           "receipt": "derivations/classical_campaign_evidence.json",
           "tests": [
             "agreeing_on_a_prefix_and_agreeing_forever_are_different",
@@ -2562,12 +2561,12 @@
         "lean": {
           "status": "KERNEL_CHECKED",
           "receipt": "derivations/task_completion_evidence.json",
-          "path": "code/TaskCompletion.lean"
+          "path": "lean/ComputationReview/TaskCompletion.lean"
         },
         "rust": {
           "status": "FINITE_CONTROLS",
           "receipt": "derivations/task_completion_evidence.json",
-          "path": "code/task_completion.rs"
+          "path": "rust/src/task_completion.rs"
         }
       },
       "artifacts": {
@@ -2599,7 +2598,7 @@
           "pdf_source": "SRC-703b94105c62e750",
           "page": 2,
           "finding": "The four-vertex claw and triangle with isolated vertex share an edge deck. This tests an inference with the density term removed.",
-          "local_rust": "code/cogentic_controls.rs",
+          "local_rust": "rust/src/cogentic_controls.rs",
           "rust_check": {
             "version": "1.99.0",
             "source_sha256": "d8585da5f2c206759461570fb6397918ed9bd100f24ab98cbab2856ece9d3380",
@@ -5112,8 +5111,8 @@
           "authority_effect": "None",
           "finding": "On all 36 pairs of nonzero residues in F₇, exactly one certificate type from Definition 1.1 has a valid exponent in its specified range. Rust compares both with enumeration of the generated subgroup.",
           "scope": "Valid degree-one instances presented by X over F₇. No descent, randomized search, uniform bit-cost proof or other finite fields were tested.",
-          "local_lean": "code/SubgroupCertificates.lean",
-          "local_rust": "code/subgroup_certificates.rs",
+          "local_lean": "lean/ComputationReview/SubgroupCertificates.lean",
+          "local_rust": "rust/src/subgroup_certificates.rs",
           "lean_check": {
             "version": "4.33.0",
             "source_sha256": "2b6e77d26c40de6483c83bb9a16ccd514494a4233113696468ca05fcc9f4073d",
@@ -5529,7 +5528,7 @@
         "lean": {
           "status": "LOCAL_CONTROL_EXECUTED",
           "receipt": "derivations/stack_projection_evidence.json",
-          "source": "code/StackProjection.lean",
+          "source": "lean/ComputationReview/StackProjection.lean",
           "declarations": [
             "StackProjection.guarded_copy"
           ],
@@ -5538,7 +5537,7 @@
         "rust": {
           "status": "LOCAL_CONTROL_EXECUTED",
           "receipt": "derivations/stack_projection_evidence.json",
-          "source": "code/stack_projection.rs",
+          "source": "rust/src/stack_projection.rs",
           "tests": [
             "both_guarded_copy_clauses_are_needed"
           ],
@@ -6861,7 +6860,7 @@
           "local_goal_status": "open",
           "prediction_review": {
             "status": "LOCAL_LEAN_CHECKED",
-            "source": "code/PredictionAndHistory.lean",
+            "source": "lean/ComputationReview/PredictionAndHistory.lean",
             "receipt": "derivations/prediction_history_evidence.json",
             "declarations": [
               "ComputationReview.Prediction.agree_on_trace",
@@ -6874,7 +6873,7 @@
         },
         "rust": {
           "status": "LOCAL_FINITE_CONTROLS_PASSED",
-          "source": "code/prediction_and_history.rs",
+          "source": "rust/src/prediction_and_history.rs",
           "receipt": "derivations/prediction_history_evidence.json",
           "tests": [
             "changing_either_endpoint_changes_the_dyadic_answer",
@@ -6910,8 +6909,8 @@
           "page": 14,
           "finding": "Lemma 8 has a reversed intermediate reciprocal comparison. Its required endpoint follows from the preceding bound and Definition 4.",
           "scope": "Denominator arithmetic given the integer dimension bound",
-          "local_lean": "code/CogenticOracleCost.lean",
-          "local_rust": "code/cogentic_controls.rs",
+          "local_lean": "lean/ComputationReview/CogenticOracleCost.lean",
+          "local_rust": "rust/src/cogentic_controls.rs",
           "authority_effect": "None",
           "lean_check": {
             "version": "4.33.0",
@@ -7176,7 +7175,7 @@
         },
         "lean": {
           "status": "LOCAL_LEAN_CHECKED",
-          "source": "code/PredictionAndHistory.lean",
+          "source": "lean/ComputationReview/PredictionAndHistory.lean",
           "receipt": "derivations/prediction_history_evidence.json",
           "declarations": [
             "ComputationReview.History.charge_respects_history_iff"
@@ -7184,7 +7183,7 @@
         },
         "rust": {
           "status": "LOCAL_FINITE_CONTROLS_PASSED",
-          "source": "code/prediction_and_history.rs",
+          "source": "rust/src/prediction_and_history.rs",
           "receipt": "derivations/prediction_history_evidence.json",
           "tests": [
             "endpoint_and_label_counts_can_agree_while_costs_differ"
@@ -7329,7 +7328,7 @@
         },
         "lean": {
           "status": "LOCAL_LEAN_CHECKED",
-          "source": "code/PredictionAndHistory.lean",
+          "source": "lean/ComputationReview/PredictionAndHistory.lean",
           "receipt": "derivations/prediction_history_evidence.json",
           "declarations": [
             "ComputationReview.RuleStages.mem_schedules",
@@ -7343,7 +7342,7 @@
         },
         "rust": {
           "status": "LOCAL_FINITE_CONTROLS_PASSED",
-          "source": "code/prediction_and_history.rs",
+          "source": "rust/src/prediction_and_history.rs",
           "receipt": "derivations/prediction_history_evidence.json",
           "tests": [
             "finite_stages_cover_the_chosen_descriptions"
@@ -7512,7 +7511,7 @@
         "rust": {
           "status": "FINITE_CASES_REPLAYED",
           "receipt": "derivations/quantum_readout.md",
-          "path": "code/quantum_readout.rs",
+          "path": "rust/src/quantum_readout.rs",
           "tests": [
             "interference_and_cancelling_cross_terms",
             "one_site_readout_loses_relative_phase"
@@ -7999,7 +7998,7 @@
         "rust": {
           "status": "FINITE_CASES_REPLAYED",
           "receipt": "derivations/quantum_readout.md",
-          "path": "code/quantum_readout.rs",
+          "path": "rust/src/quantum_readout.rs",
           "tests": [
             "two_query_bits_all_truth_tables"
           ]
@@ -8205,7 +8204,7 @@
         "rust": {
           "status": "SCOPED_EXECUTION",
           "receipt": "derivations/qft_encoding_evidence.json",
-          "source": "code/qft_gates.rs",
+          "source": "rust/src/qft_gates.rs",
           "scope": "Generator compared at 17 widths. Exact integer matrix and periodic-input replay at widths 1 through 6."
         }
       },
@@ -11835,5 +11834,6 @@
   "reversal_costs": "derivations/reversal_costs.json",
   "width_regime": "derivations/width_regime.json",
   "oracle_costs": "derivations/oracle_costs.json",
-  "openai_catalog_overview": "derivations/openai_overview.json"
+  "openai_catalog_overview": "derivations/openai_overview.json",
+  "source_repository": "omega_codex"
 }

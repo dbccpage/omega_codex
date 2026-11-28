@@ -24,7 +24,7 @@ DER-193 constructs a CNF whose models count the zeros of a polynomial over the t
 (¬a ∨ z) ∧ (¬b ∨ z) ∧ (a ∨ b ∨ ¬z) ∧ (z ∨ c ∨ d)
 ~~~
 
-The first three require z = a ∨ b. The last checks the old clause. Each satisfying old assignment has exactly one extension, and each falsifying one has none. For a list of wide clauses at a fixed old assignment, giving each row its own fresh coordinate makes the unique auxiliary list the row-by-row choices of a ∨ b. The original cubic fixture has five variables and seven clauses. After replacing its one wide clause it has six variables, ten distinct clauses, maximum width three, every variable occurring, and seven satisfying assignments. The signed sum uses the three original polynomial variables, giving 2×7−2³ = 6. [Local Lean statements](../code/CountingBridges.lean) · [Rust enumeration](../code/counting_bridges.rs)
+The first three require z = a ∨ b. The last checks the old clause. Each satisfying old assignment has exactly one extension, and each falsifying one has none. For a list of wide clauses at a fixed old assignment, giving each row its own fresh coordinate makes the unique auxiliary list the row-by-row choices of a ∨ b. The original cubic fixture has five variables and seven clauses. After replacing its one wide clause it has six variables, ten distinct clauses, maximum width three, every variable occurring, and seven satisfying assignments. The signed sum uses the three original polynomial variables, giving 2×7−2³ = 6. [Local Lean statements](../lean/ComputationReview/CountingBridges.lean) · [Rust enumeration](../rust/src/counting_bridges.rs)
 
 ## Counterexamples / Excluded Scope
 

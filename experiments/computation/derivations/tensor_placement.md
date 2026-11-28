@@ -56,7 +56,7 @@ A constructive encoding and simulation cost would still be needed to interpret a
 The Lean file imports Std and uses Lean's implicit Init. The Rust tests use the standard library. The receipt records the axioms reported by Lean for every named declaration, source hashes, external imports and individual DAG routes. Run the following from the repository root to replay the sixteen Lean declarations and four Rust tests.
 
 ```powershell
-python -B experiments/computation/code/check_tensor_placement.py
+python -B experiments/computation/code/review_corpus.py replay
 ```
 
-[Local Lean](../code/TensorPlacement.lean) · [Local Rust](../code/tensor_placement.rs) · [Replay and receipt validation](../code/check_tensor_placement.py) · [Receipt](tensor_placement.json)
+[Local Lean](../lean/ComputationReview/TensorPlacement.lean) · [Local Rust](../rust/src/tensor_placement.rs) · [Replay and receipt validation](../code/claims/tensor_placement.py) · [Receipt](tensor_placement.json)

@@ -1,4 +1,4 @@
-use genesis_tm::{decode, encode, right_runner, rules_of, tm_step, Config};
+use crate::genesis_tm::{decode, encode, right_runner, rules_of, tm_step, Config};
 
 #[test]
 fn runner_words_grow_while_their_decodings_agree() {

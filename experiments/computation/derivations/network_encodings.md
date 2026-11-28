@@ -11,7 +11,7 @@ Use three named clauses \(A=(x), B=(\neg x\lor y), C=(y)\), with one cluster for
 | A B C | \(x:1\leftrightarrow2,\; y:2\leftrightarrow3\) | 1, 2, 1 |
 | B A C | \(x:1\leftrightarrow2,\; y:1\leftrightarrow3\) | 2, 1, 1 |
 
-The formula as a set determines satisfiability and the assignment count on a declared domain. It loses the load on a particular *tape position*. Retaining the spelling suffices to reconstruct that load. The total directed cross-cluster capacity is four in both cases. An independent enumeration checks all six clause orders, both orders of the literals in \(B\), and every one of the 512 padded bit strings per spelling. [Local check and its inputs](../code/check_network_encodings.py) · [Source readings and numerical results](network_encodings.json)
+The formula as a set determines satisfiability and the assignment count on a declared domain. It loses the load on a particular *tape position*. Retaining the spelling suffices to reconstruct that load. The total directed cross-cluster capacity is four in both cases. An independent enumeration checks all six clause orders, both orders of the literals in \(B\), and every one of the 512 padded bit strings per spelling. [Local check and its inputs](../code/claims/network_encodings.py) · [Source readings and numerical results](network_encodings.json)
 
 ## Holds On (Terms)
 
@@ -29,4 +29,4 @@ The source distinguishes three assertions. An integer interaction can be a sum o
 
 ## Lean / Rust / Receipt Pointers
 
-All eight Lean sources in the external network package's Paper directory and all eleven in Coding have full-file readings, original Git blob identifiers, credited revision and direct imports in the receipt. The local replay checks the two formula presentations and grid sizes. The general Lean result for free padding and its Rust finite controls are already bound on this DAG. The ETH machine theorem retains its external proof scope. Compiling the imported evaluator to the local binary tape and charging its state manipulation remain open. [Evidence](network_encodings.json) · [Lean padding calculation](../code/EdgeReports.lean) · [Rust finite checks](../code/edge_reports.rs) · [External ETH obligation](cmp-029.md)
+All eight Lean sources in the external network package's Paper directory and all eleven in Coding have full-file readings, original Git blob identifiers, credited revision and direct imports in the receipt. The local replay checks the two formula presentations and grid sizes. The general Lean result for free padding and its Rust finite controls are already bound on this DAG. The ETH machine theorem retains its external proof scope. Compiling the imported evaluator to the local binary tape and charging its state manipulation remain open. [Evidence](network_encodings.json) · [Lean padding calculation](../lean/ComputationReview/EdgeReports.lean) · [Rust finite checks](../rust/src/edge_reports.rs) · [External ETH obligation](cmp-029.md)

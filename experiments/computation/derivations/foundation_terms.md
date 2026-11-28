@@ -38,10 +38,10 @@ The inventory records the original sources, hashes and review ranges. The [verif
 5. The meanings of “irreducible” require different arguments. In `NineReadings.Irred`, the endpoints remain distinct under every composite in a specified family; a constant map erases them. In `Rewriting.Irreducible`, no single rewrite step exists. A computational shortcut lower bound in CMP-019 needs a prediction task, competing algorithms and a cost measure.
 6. On a singleton alphabet the single letter admits a zero-bit fixed-width code. Encoding a word that way identifies one occurrence with two. Storing word length or framing would add information to the representation.
 
-7. With two letters numbered zero and one and width two, the Lean decoder takes the lone bit [false] as letter zero. Re-encoding that letter produces [false, false]. The Rust decoder rejects the short input at its length check. Both decode the full zero block and reject the full encoding of index two. The Lean theorem decWord_encWord concerns encoded words. This example makes its input domain consequential for CMP-010. [Reproduce both results](../code/check_binary_decoder.py)
+7. With two letters numbered zero and one and width two, the Lean decoder takes the lone bit [false] as letter zero. Re-encoding that letter produces [false, false]. The Rust decoder rejects the short input at its length check. Both decode the full zero block and reject the full encoding of index two. The Lean theorem decWord_encWord concerns encoded words. This example makes its input domain consequential for CMP-010. [Reproduce both results](../code/review_corpus.py)
 
 **Lean / Rust / Receipt Pointers**
 
 The eight local modules reachable from C2 (including C2 itself) have now been read in full. Core types, propositions, quotient rules, finite enumeration, and decisions remain explicit host terms. C6 imports additional modules; their hashes are bound by the replay receipts and their outstanding semantic readings remain in the inventory.
 
-[Finite relation and readout controls](../code/primitive_controls.rs) · [Gate and rewriting controls](../code/binary_operations.rs) · [Atlas packet and source inventory](../source_inventory.jsonl) · [Term and node links](../computation_dag.json)
+[Finite relation and readout controls](../rust/src/primitive_controls.rs) · [Gate and rewriting controls](../rust/src/binary_operations.rs) · [Atlas packet and source inventory](../source_inventory.jsonl) · [Term and node links](../computation_dag.json)

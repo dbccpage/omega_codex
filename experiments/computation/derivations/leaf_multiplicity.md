@@ -10,7 +10,7 @@ For a decision procedure, one accepting leaf is enough. A counter that adds acce
 |L|+|R|=|L\cup R|+|L\cap R|.
 \]
 
-If their union gives the parent exactly, the extra count is the intersection size. Without coverage, one lost assignment and one double-counted assignment can cancel in the total. Testing equality on every singleton assignment detects both errors. The local proof gives the equivalence for arbitrary finite lists, allowing repeated inputs with their multiplicities. [Lean proof](../code/LeafMultiplicity.lean) · [Rust enumeration](../code/leaf_multiplicity.rs)
+If their union gives the parent exactly, the extra count is the intersection size. Without coverage, one lost assignment and one double-counted assignment can cancel in the total. Testing equality on every singleton assignment detects both errors. The local proof gives the equivalence for arbitrary finite lists, allowing repeated inputs with their multiplicities. [Lean proof](../lean/ComputationReview/LeafMultiplicity.lean) · [Rust enumeration](../rust/src/leaf_multiplicity.rs)
 
 ## Holds On (Terms)
 
@@ -41,4 +41,4 @@ The counting formalization credits Dell, Husfeldt, Marx, Taslaman and Wahlén fo
 
 The 23 new readings finish all 151 inventoried Lean files in the external ETH `proof/consequences` directory. The frozen import graph reaches 28 from `Solution`, 41 from `SplitSat.Main`, 47 from `FromPrinted.Count`, and 101 from `FromPrinted.Circuits` within that directory. The register identifies the actual modules in each closure. `SplitCount.Main.endFrom` takes a tied-machine hypothesis; the printed counting wrapper defines its own machine and applies its own `endFrom` to its own `stTiedTM`. Anthropic, PBC released the external sources under Apache-2.0. [Printed counting wrapper](https://github.com/anthropics/formal-math/blob/11b6c7e3c927df2658f513b6b68ea7f8929c62c5/eth/proof/consequences/FromPrinted/Count.lean) · [Checked register](leaf_multiplicity.json)
 
-The five local Lean declarations include the overlap identity, exact addition given coverage, guarded partition, the singleton criterion, and a counterexample to aggregate-only testing. Rust exhausts all 65,536 pairs of leaf sets on eight assignments and checks the side guard, free-variable factor, compensating mistakes and width-zero code. [Lean](../code/LeafMultiplicity.lean) · [Rust](../code/leaf_multiplicity.rs) · [Replay](../code/check_leaf_multiplicity.py)
+The five local Lean declarations include the overlap identity, exact addition given coverage, guarded partition, the singleton criterion, and a counterexample to aggregate-only testing. Rust exhausts all 65,536 pairs of leaf sets on eight assignments and checks the side guard, free-variable factor, compensating mistakes and width-zero code. [Lean](../lean/ComputationReview/LeafMultiplicity.lean) · [Rust](../rust/src/leaf_multiplicity.rs) · [Replay](../code/claims/leaf_multiplicity.py)

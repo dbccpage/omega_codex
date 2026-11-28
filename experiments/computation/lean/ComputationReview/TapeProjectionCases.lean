@@ -1,4 +1,8 @@
--- The replay driver prepends the published machine, clock, pair and tape definitions.
+import Computation.CleanProjection
+
+open OmegaCodex.Computation
+open PolyTimeClasses BinaryTMClock CleanProjection TMProjection TMSequencing TuringRewriting
+
 private def looseCount (w : Word) :=
   (clock fstMachine (3*w.length+1) (initial 0 w)).map (fun (z,k) => (output z,k))
 

@@ -1,5 +1,5 @@
 //! Finite controls on the repository's TM0 and word-rewriting implementation.
-use genesis_tm::{decode, encode, right_runner, rules_of, run_both, Config, Machine, Stmt};
+use crate::genesis_tm::{decode, encode, right_runner, rules_of, run_both, Config, Machine, Stmt};
 use std::collections::BTreeMap;
 
 // Symbols 0, 1, 2 stand for blank, false and true. State 1 has no transitions.

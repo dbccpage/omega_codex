@@ -8,7 +8,7 @@ The frozen computation package has nine Lean objects. Eight contain 3,180 serial
 
 ## Holds On (Terms)
 
-The objects and paired Lean sources are identified by inventory ID and SHA-256. The package uses Lean 4.33.0 at commit `d8b18978322de05a8f3dba51ef03cf5461676c17`. Its standard library, loader and kernel are supplied. The inspector opens the serialized module data, checks each name against the corresponding constant, and resolves every constant reference returned by Lean to its defining module. It records a digest of names, declaration kinds, partial/unsafe flags and reference lists in deterministic order. The receipt also records imports, extra-name counts and digests, and entry counts for each environment extension. [Inspector](../code/InspectCompiledObjects.lean)
+The objects and paired Lean sources are identified by inventory ID and SHA-256. The package uses Lean 4.33.0 at commit `d8b18978322de05a8f3dba51ef03cf5461676c17`. Its standard library, loader and kernel are supplied. The inspector opens the serialized module data, checks each name against the corresponding constant, and resolves every constant reference returned by Lean to its defining module. It records a digest of names, declaration kinds, partial/unsafe flags and reference lists in deterministic order. The receipt also records imports, extra-name counts and digests, and entry counts for each environment extension. [Inspector](../lean/ComputationReview/InspectCompiledObjects.lean)
 
 ## Discharges / Extends
 
@@ -32,4 +32,4 @@ The empty import module illustrates why counting loaded files gives little infor
 
 ## Lean / Rust / Receipt Pointers
 
-Run `python -B experiments/computation/code/check_compiled_objects.py --replay` from the worktree root to repeat both the kernel replay and the object inspection on the bound package. Running the checker without arguments validates the saved result against its sources. The inspector and the two installed kernel-replay source files are hash-bound. No Rust translation is used to decide Lean kernel validity. [Checker](../code/check_compiled_objects.py) · [Package theorem queries](quantum_readout.md)
+Run `python -B experiments/computation/code/review_corpus.py replay` from the worktree root to repeat both the kernel replay and the object inspection on the bound package. Running the checker without arguments validates the saved result against its sources. The inspector and the two installed kernel-replay source files are hash-bound. No Rust translation is used to decide Lean kernel validity. [Checker](../code/claims/compiled_objects.py) · [Package theorem queries](quantum_readout.md)

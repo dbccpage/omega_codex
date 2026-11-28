@@ -42,7 +42,7 @@ The [OpenAI overview review](derivations/openai_overview.md) maps all 375 famili
 
 The [114-row paper index review](derivations/paper_routing.md) links its recommendations to local nodes, credited manuscripts and pinned OpenAI scope documents. All 161 source files inventoried under the original computation directory now have full readings. The [dated package comparison](derivations/computation_package_versions.md) also reviews the eleven changed versions. The later [Google collection](derivations/google_cogentic_review.md) keeps its own page-by-page coverage.
 
-[source_inventory.jsonl](source_inventory.jsonl) covers the seven requested source roots, the 248 local computation-catalog entries, the separate 248 OpenAI formalization scope documents, and the foundational and schema sources. Each record binds the local bytes and records its source revision where available. Cite modified and untracked files by their recorded hash. The absolute source checkout is recorded in the graph. When files move or change, the inventory can bind an exact local copy. The `snapshot_recovery` entries retain the original location and the matching Git blob. This worktree holds the new local artifacts. For source files that moved after intake, the inventory can name a hash-identical local checkout or an exact blob at a specific Git revision. The validator and source viewer restore missing blob-backed files into a temporary cache. Before a standalone replay on a cleared cache, run `python -B experiments/computation/code/restore_snapshot.py`. The cache can be rebuilt from the two recorded local repositories.
+[source_inventory.jsonl](source_inventory.jsonl) covers the seven requested source roots, the 248 local computation-catalog entries, the separate 248 OpenAI formalization scope documents, and the foundational and schema sources. Each record binds the local bytes and records its source revision where available. Cite modified and untracked files by their recorded hash. The inventory uses repository names and relative paths. A recovery Git blob records a way to recover the captured bytes. It leaves the original intake revision and reading status intact. The source viewer and validator resolve each entry against the provided checkout and a SHA-256 cache. Restored blobs must also match the recorded revision and tree path.
 
 Full semantic reading remains pending. Inventorying or displaying a file does not mark it reviewed. Each review needs full-file coverage, exact statement spans, imports, counterexamples and unresolved questions. Binary artifacts need format-specific inspection. Generated artifacts stay in the queue because the request covers every file.
 
@@ -50,13 +50,18 @@ External author, license and notice records accompany each imported result. Pres
 
 ## Local commands
 
-Run python experiments/computation/code/review_corpus.py validate from the worktree root to check the graph and pointers.
+Run these commands from the repository root. Supply the source checkout containing the unpublished research corpus. The default external collections are its sibling checkouts `formal-math` and `math`. Override them with `--formal-math` or `--openai-math`. The checkout must contain the Git history of this PR and the referenced revisions.
 
-Run the same script with queue to list pending files.
+```text
+python -B experiments/computation/code/review_corpus.py validate --source-root <corpus> --cache <cache>
+python -B experiments/computation/code/review_corpus.py replay --source-root <corpus> --cache <cache>
+python -B experiments/computation/code/review_corpus.py queue
+python -B experiments/computation/code/review_corpus.py show --source SRC_ID --start 1 --count 120 --source-root <corpus>
+```
 
-Run it with show --source SRC_ID --start 1 --count 120 to display a source span after checking its hash.
+[Validation](code/registry.py) checks the graph, immutable published receipts, source hashes and per-declaration replay record offline. Replay additionally prepares named, pinned dependencies, builds the [Lake package](lean/lakefile.toml), queries its compiled theorems, runs the [Rust crate](rust/Cargo.toml) and its registered binaries, then compares the fresh results with the record. The [claim registry](code/claims.json) identifies the extra document and bytecode comparisons. Full reader replay uses Python 3.12 for archived bytecode and the readers' PyMuPDF, NumPy and SymPy dependencies. Use `record` to regenerate the current native receipt after a reviewed change. Each node retains its OWED obligation and AuthorityEffect None. The 71 published JSON receipts keep their original bytes. Their original Python drivers stay at the cited paths as historical inputs. The active registry imports its checks from `code/claims` and `code/support`. A fresh run rebuilds the project-local witnesses and checks every dependency list shared with a published receipt. To repeat the relocation check, use a second checkout with its own `lean/.lake`, `rust/target` and empty `--cache` directory. Both checkouts may use the same verified research corpus.
 
-The validator checks graph structure, pointers and the original SHA-256 of every inventoried source. Mathematical review remains separate. The [foundation review](derivations/foundation_terms.md) records the terms for relative readout, gates, rewriting and binary coding. Its [verification record](derivations/foundation_evidence.json) binds 14 existing Lean module receipts and three local controls. Each affected card names its remaining obligation.
+The [foundation review](derivations/foundation_terms.md) records the terms for relative readout, gates, rewriting and binary coding. Its [verification record](derivations/foundation_evidence.json) binds 14 existing Lean module receipts and three local controls. Each affected card names its remaining obligation.
 
 ## Order of work
 
@@ -80,15 +85,15 @@ The [machine comparison](derivations/machine_interpreter.md) connects the core p
 
 ## Polynomial-time deciders and verifiers
 
-The [tape-class review](derivations/tape_classes.md) connects the halting clock to P and NP and shows where two projection programs disagree. Run `python experiments/computation/code/check_tape_projections.py` to replay the source tables and the Rust census. The [class evidence](derivations/tape_class_evidence.json) records the scopes of the archived proofs.
+The [tape-class review](derivations/tape_classes.md) connects the halting clock to P and NP and shows where two projection programs disagree. Run `python experiments/computation/code/review_corpus.py replay` to replay the source tables and the Rust census. The [class evidence](derivations/tape_class_evidence.json) records the scopes of the archived proofs.
 
 ## Quantum readouts and circuit costs
 
-The [quantum readout review](derivations/quantum_readout.md) connects retained records, interference, circuit compilation and bounded error. Run `python experiments/computation/code/check_lean_package.py` to verify the pinned local package cache against the recorded dependency census. The [Rust controls](code/quantum_readout.rs) replay three finite comparisons.
+The [quantum readout review](derivations/quantum_readout.md) connects retained records, interference, circuit compilation and bounded error. Run `python experiments/computation/code/review_corpus.py replay` to verify the pinned local package cache against the recorded dependency census. The [Rust controls](rust/src/quantum_readout.rs) replay three finite comparisons.
 
 ## Prediction and retained histories
 
-The [three derivations](derivations/prediction_history.md) give an exact cost for predicting one Rule 90 cell, a criterion for charges to agree across histories, and a finite coverage theorem for a supplied rule dictionary. The [replay record](derivations/prediction_history_evidence.json) binds the Lean proofs, Rust controls and two archived Python runs. Use `python -B experiments/computation/code/check_prediction_history.py` to reproduce it.
+The [three derivations](derivations/prediction_history.md) give an exact cost for predicting one Rule 90 cell, a criterion for charges to agree across histories, and a finite coverage theorem for a supplied rule dictionary. The [replay record](derivations/prediction_history_evidence.json) binds the Lean proofs, Rust controls and two archived Python runs. Use `python -B experiments/computation/code/review_corpus.py replay` to reproduce it.
 
 ## Continuation and the classical-computation campaign
 
@@ -120,7 +125,7 @@ The [three-state example](derivations/reader_sources.md) connects Carroll’s pr
 
 ## Which coefficient survives a finite counter?
 
-A two-bit counter can lose the difference between exponents while preserving the constant term. The [derivation and counterexamples](derivations/coefficient_counter.md) give the threshold for every target, the source of the VP/VNP extraction rule, and the corresponding counting-versus-decision issue in the ETH proof. Replay the local checks with `python -B experiments/computation/code/check_coefficient_counter.py --replay`.
+A two-bit counter can lose the difference between exponents while preserving the constant term. The [derivation and counterexamples](derivations/coefficient_counter.md) give the threshold for every target, the source of the VP/VNP extraction rule, and the corresponding counting-versus-decision issue in the ETH proof. Replay the local checks with `python -B experiments/computation/code/review_corpus.py replay`.
 
 Two fair bits have the same local readouts whether they always agree or never agree. The [fair-pair derivation](derivations/pair_marginals.md) gives every joint table compatible with those readouts and the additional count that recovers it. The same replay command checks both derivations.
 

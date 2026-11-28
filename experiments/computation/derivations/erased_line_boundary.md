@@ -31,4 +31,4 @@ The two reconstruction manuscripts make further uses of projection where the cho
 
 ## Lean / Rust / Receipt Pointers
 
-The local Lean proof checks the parallel-row condition and proves the first-color obstruction. The Rust replay constructs all twelve lines from the determinant over the three-element field and checks all 66 deletion pairs against every coloring. The archive supplies the historical single-boundary census. These checks cover the finite example and its stated Boolean consequence. [Lean](../code/ErasedLineBoundary.lean) · [Rust](../code/erased_line_boundary.rs) · [Receipt](erased_line_boundary.json)
+The local Lean proof checks the parallel-row condition and proves the first-color obstruction. The Rust replay constructs all twelve lines from the determinant over the three-element field and checks all 66 deletion pairs against every coloring. The archive supplies the historical single-boundary census. These checks cover the finite example and its stated Boolean consequence. [Lean](../lean/ComputationReview/ErasedLineBoundary.lean) · [Rust](../rust/src/erased_line_boundary.rs) · [Receipt](erased_line_boundary.json)

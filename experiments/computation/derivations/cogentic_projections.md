@@ -26,7 +26,7 @@ The authors first solve two exact rational security games. If their screen fails
 
 ## Checks
 
-Lean evaluates both character sums, classifies the cubic’s roots in the displayed 25-element arithmetic, checks the exponent example, proves the integer residual bound and its midpoint equality, and checks the odd-grid obstruction and the two threshold decisions. Rust independently enumerates the 4,350 eligible split polynomials and compares two-action rounding against every candidate grid point for denominators q = 1 through 48 and D = 1 through 24. [Lean](../code/CogenticProjections.lean) · [Rust](../code/cogentic_projections.rs) · [Native results](cogentic_projections.json)
+Lean evaluates both character sums, classifies the cubic’s roots in the displayed 25-element arithmetic, checks the exponent example, proves the integer residual bound and its midpoint equality, and checks the odd-grid obstruction and the two threshold decisions. Rust independently enumerates the 4,350 eligible split polynomials and compares two-action rounding against every candidate grid point for denominators q = 1 through 48 and D = 1 through 24. [Lean](../lean/ComputationReview/CogenticProjections.lean) · [Rust](../rust/src/cogentic_projections.rs) · [Native results](cogentic_projections.json)
 
 ## Unresolved
 

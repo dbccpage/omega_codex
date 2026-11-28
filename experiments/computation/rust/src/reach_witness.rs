@@ -1,6 +1,6 @@
-use omega_reach::certificate_verifier::{cubic_budget, enc_input, enc_instance, has_short_witness, verify};
-use omega_reach::local_tableau::{formula, gate, models, run, Machine, Var};
-use omega_reach::own_language::{Move, Rules, Word};
+use crate::certificate_verifier::{cubic_budget, enc_input, enc_instance, has_short_witness, verify};
+use crate::local_tableau::{formula, gate, models, run, Machine, Var};
+use crate::own_language::{Move, Rules, Word};
 use std::collections::{BTreeMap, VecDeque};
 
 fn words(limit: usize) -> Vec<Word> {
