@@ -9,7 +9,7 @@ across **92 workspace packages**. All 4,717 Rust paths are tracked; there were n
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,631 files, with 86 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `86691a09c`, not every checkout. The earlier merged-main
+describe source revision `79780d5f6`, not every checkout. The earlier merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
 subsequent source changes without discarding historical decisions.
 
@@ -37,6 +37,13 @@ The [WDP source-binding prerequisite](WDP_SOURCE_BINDINGS.md) repairs the
 workspace lockfile include and names the current files in its digest map. Its
 [receipt](wdp_source_bindings_receipt.json) records the pending hosted runtime
 check and filesystem-backed binding regression. No math finding is closed.
+
+The [physics GCD batch](SLICE_3_WEYL.md) replaces the Weyl determinant check
+with the existing number-theory API and retires an unused CLI-test copy.
+Its [receipt](slice3_weyl_receipt.json) records three source re-reviews and
+nine passing focused tests: one provider unit test, four Weyl unit tests and
+four CLI integration tests. Both selected findings are resolved through verified
+routines; per-file unit-only line coverage remains unmeasured.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
