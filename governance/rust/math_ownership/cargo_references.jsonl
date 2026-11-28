@@ -281,8 +281,9 @@
 {"destination":"code/rust/category_theory/monoidal/symmetric_monoidal.rs","kind":"module","line":14,"source":"code/rust/category_theory/monoidal/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/category_theory/monoidal/symmetric_monoidal_functor.rs","kind":"module","line":15,"source":"code/rust/category_theory/monoidal/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/category_theory/monoidal/traced_monoidal.rs","kind":"module","line":16,"source":"code/rust/category_theory/monoidal/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g02/comparator/lean_driver.rs","kind":"module","line":31,"source":"code/rust/checks/checks_g02/comparator/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g02/lean_checker.rs","kind":"module","line":9,"source":"code/rust/checks/checks_g02/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
-{"destination":"code/rust/checks/checks_g02/comparator.rs","kind":"module","line":10,"source":"code/rust/checks/checks_g02/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g02/comparator/mod.rs","kind":"module","line":10,"source":"code/rust/checks/checks_g02/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g02/box_regge_action.rs","kind":"module","line":11,"source":"code/rust/checks/checks_g02/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g02/corner_holonomy.rs","kind":"module","line":12,"source":"code/rust/checks/checks_g02/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g02/rational_boost_group.rs","kind":"module","line":13,"source":"code/rust/checks/checks_g02/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
@@ -304,10 +305,11 @@
 {"destination":"code/rust/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs","kind":"module","line":7,"source":"code/rust/checks/checks_g02/tests/test_grade_one_fermions.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/atpu/atpu_c5/circuit.rs","kind":"module","line":8,"source":"code/rust/checks/checks_g03/bin/check_finite_product_fixtures.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g03/dag_v2/gate.rs","kind":"module","line":3,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
-{"destination":"code/rust/checks/checks_g03/dag_v2/hash.rs","kind":"module","line":4,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
-{"destination":"code/rust/checks/checks_g03/dag_v2/locators.rs","kind":"module","line":5,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
-{"destination":"code/rust/checks/checks_g03/dag_v2/model.rs","kind":"module","line":6,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
-{"destination":"code/rust/checks/checks_g03/dag_v2/store.rs","kind":"module","line":7,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g03/dag_v2/terms_supply.rs","kind":"module","line":4,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g03/dag_v2/hash.rs","kind":"module","line":5,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g03/dag_v2/locators.rs","kind":"module","line":6,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g03/dag_v2/model.rs","kind":"module","line":7,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/checks/checks_g03/dag_v2/store.rs","kind":"module","line":8,"source":"code/rust/checks/checks_g03/dag_v2/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g03/claim_alignment.rs","kind":"module","line":6,"source":"code/rust/checks/checks_g03/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g03/evidence_class.rs","kind":"module","line":7,"source":"code/rust/checks/checks_g03/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/checks/checks_g03/pyjson.rs","kind":"module","line":8,"source":"code/rust/checks/checks_g03/lib.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}

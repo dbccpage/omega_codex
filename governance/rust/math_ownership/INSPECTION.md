@@ -4,11 +4,21 @@ Status: started, not complete. The census PR merged at
 d158bc5b1b43e1e82a5d959fa6387a44b9440a84 after governance, Rust, Lean and Vercel
 checks passed on its exact head, 8d4e792dc72fc560bfb7d5240f3b72941d9d8209.
 
-The refreshed merged-main census has **4,715 Rust files**. Four files and one
-Cargo target arrived on main while Slice 1 was under review; those sources are
-included. The first batch has **6 completed body reviews, 5 dirty files and
-9 open findings**. **4,709 files remain unreviewed.** The provider catalog is a
-partial set of six inspected API capabilities, not a completed provider audit.
+The current census has **4,717 Rust files**. The published checkpoint contains
+**1,360 source inspections: 394 pure_math and 966 non_math**, with **324 dirty
+files and 328 open findings**. **3,357 files remain unreviewed.** The provider
+catalog is a partial set of six inspected API capabilities, not a completed
+provider audit. Worker batches continue separately; these counts describe only
+the validated decisions in reviews.jsonl and ownership.jsonl.
+
+The PR branch externally received a main merge at
+1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a while this review was running.
+Discovery was refreshed at that revision: two net additional Rust files,
+a comparator-module rename and eight changed source files. Unchanged decisions
+retain their identities and hashes; changed-source decisions are excluded until
+reinspection. The [refresh delta](census_refresh_delta.json) preserves the old
+decisions and identifies the affected paths. The original merged-main census
+had 4,715 files; its first six reviews remain part of the current view.
 
 ## Data and authority
 
@@ -19,6 +29,7 @@ partial set of six inspected API capabilities, not a completed provider audit.
 | [providers.jsonl](providers.jsonl) | Source-bound candidate APIs with actual contracts and unresolved differences. |
 | [ownership.jsonl](ownership.jsonl) | Current ownership view: census rows joined to reviewed decisions. |
 | [review_progress.json](review_progress.json) | Current counts, input hashes and remaining-file counts by directory. |
+| [batch_checkpoint.json](batch_checkpoint.json) | Hashes and accepted counts of the worker snapshots used for this publication. |
 
 Read classification and dirty flags from ownership.jsonl. A missing decision
 leaves classification and dirty null and review not_reviewed. No folder,
@@ -29,6 +40,31 @@ Keeping the discovery census separate lets the reviewed Slice 1 generator
 continue refusing to overwrite reviews. The inspection join reuses its schema,
 filesystem enumeration and hashing. No second Rust parser or hashing algorithm
 is introduced.
+
+## Inspection method
+
+The user authorized parallel review of disjoint file groups. Small files are
+read as complete executable bodies. Larger files are inspected through a
+whole-file Rust syntax-tree declaration/call inventory and focused bodies that
+establish their actual purpose and mathematical ownership. Comments may be
+omitted from the reading view. Literal mutation replacements and fixture data
+may be represented as data; embedded executable drivers and kernels require
+code inspection. A filename or keyword match never substitutes for this pass.
+
+Review complete means the file-level ownership pass is recorded at its current
+source hash. It does not mean every mathematical capability has been cataloged,
+every numerical result is correct, or every possible duplicate has been proved
+equivalent. A single supported open ownership finding is enough to make a file
+dirty. Provider calls, domain-specific scalar laws, ordinary record counting
+and input-format checks do not automatically become contraband. Independent
+bounded test oracles need an explicit source-local justification.
+
+The batches identify generic algebra, graphs, cochains, simplices, probability,
+norms and optimization hidden in application/physics/checker modules. They also
+inspect provider crates: for example, pfp_exact.rs in the probability crate
+contains another matrix carrier and elimination kernel, and several math
+modules define additional rational-normalization carriers. Named shells and
+arithmetic metadata witnesses are described at their actual executable scope.
 
 ## First body-review batch
 
@@ -99,6 +135,15 @@ initial inspection batch.
   1,309 targets, 3,523 reference edges and 163 membership issues.
 - Schema, source spans, source hashes, documentation links, Markdown lint and
   whitespace checks passed. The Rust Git tree is unchanged from the merge base.
+
+## Current checkpoint verification
+
+The join passed against every Rust/Cargo blob at the refreshed source revision,
+then regenerated ownership.jsonl with the existing on-disk collection checks.
+Those checks validate the census artifact/tool bindings, every current source
+hash, review IDs, evidence spans, classifications, dirty/open consistency and
+candidate-provider references. The source set is unchanged by this audit.
+The require-complete condition remains unsatisfied while 3,357 rows are pending.
 
 ## Remaining work
 

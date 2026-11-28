@@ -349,7 +349,8 @@
 {"git_status":"tracked","path":"code/rust/checks/checks_g02/bin/omega_comparator.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g02/bin/trotter_characteristic_polynomials.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g02/box_regge_action.rs"}
-{"git_status":"tracked","path":"code/rust/checks/checks_g02/comparator.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g02/comparator/lean_driver.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g02/comparator/mod.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g02/cone_dilation.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g02/corner_holonomy.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g02/label_exchange.rs"}
@@ -418,6 +419,7 @@
 {"git_status":"tracked","path":"code/rust/checks/checks_g03/dag_v2/mod.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g03/dag_v2/model.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g03/dag_v2/store.rs"}
+{"git_status":"tracked","path":"code/rust/checks/checks_g03/dag_v2/terms_supply.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g03/evidence_class.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g03/ftc_defect.rs"}
 {"git_status":"tracked","path":"code/rust/checks/checks_g03/lib.rs"}

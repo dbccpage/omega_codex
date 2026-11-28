@@ -1,20 +1,20 @@
 {
   "artifacts": {
     "cargo_references.jsonl": {
-      "bytes": 734934,
-      "sha256": "b35150b22bf81be936dafe6a2a793e87b529d653d405edbc8c1ca0712072c845"
+      "bytes": 735360,
+      "sha256": "6a124123d97e102b095b78e8eddbe4b6f9e3e2fafb1135a79932804b8efd0d83"
     },
     "cargo_targets.jsonl": {
       "bytes": 300648,
       "sha256": "5023d44eef6ab1beaa1233fbf183e6053897b53ec765b11f4c4ca3231f8d9cb5"
     },
     "files.jsonl": {
-      "bytes": 3603446,
-      "sha256": "76e0211c8611628bff10b611a5d8fcc07a6d6de1e7cf7ac9673e41aadcacae88"
+      "bytes": 3604919,
+      "sha256": "bced805077cae88fb340a40b28356c5a9dc495cf8bc892bf8abe1748fbbd51e1"
     },
     "git_census.jsonl": {
-      "bytes": 428664,
-      "sha256": "fd983178af08a4d913741c197c65b1d6a458b4bb790ecdb518fa8c52077a782c"
+      "bytes": 428841,
+      "sha256": "86fcb376734c590bde7227a8fe8a6b6f0a0d547e1dae474fd0cdd2cf1da6a773"
     },
     "membership_issues.jsonl": {
       "bytes": 21788,
@@ -34,10 +34,10 @@
     "encountered_roots": [],
     "policy_sha256": "922338d80979f2122ad8e158b541dd376b119c0135a27451ac88b04b6d6e4471"
   },
-  "file_count": 4715,
+  "file_count": 4717,
   "independent_census": {
     "counts": {
-      "tracked": 4715
+      "tracked": 4717
     },
     "excluded_git_paths": [],
     "filesystem_only": [],
@@ -1786,9 +1786,9 @@
       "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
     },
     {
-      "bytes": 7082,
+      "bytes": 7679,
       "path": "code/rust/checks/checks_g02/bin/omega_comparator.rs",
-      "sha256": "ad581bca8e07457399988552c01853f06d710a05d8351dff6ffefd72e4838f02"
+      "sha256": "0dddb0f8cf59fa32ebe41aa8a33eb6ecc67847f491e79783fc420e2b801e1e02"
     },
     {
       "bytes": 529,
@@ -1801,9 +1801,14 @@
       "sha256": "814943e408f96a26d99dbc96b576c252a5663b26f6b7c96fc1c69fbed83ca377"
     },
     {
-      "bytes": 33920,
-      "path": "code/rust/checks/checks_g02/comparator.rs",
-      "sha256": "44f90faf98f94d4ca2be15471f1d40e446cd60f8adce8789856b86a33783c614"
+      "bytes": 9862,
+      "path": "code/rust/checks/checks_g02/comparator/lean_driver.rs",
+      "sha256": "f8ba4a74a5d495bf68b49255cc4d55546aeacf379b06bccfdf7c9bd777d86de1"
+    },
+    {
+      "bytes": 34865,
+      "path": "code/rust/checks/checks_g02/comparator/mod.rs",
+      "sha256": "78bf6b2679d2790b42741f927c1915b1c3d4e24b1d8cb7a5517aa608800452f7"
     },
     {
       "bytes": 2156,
@@ -1946,9 +1951,9 @@
       "sha256": "b1fae05891d47de1f5ea0661a5741c8daf7849ecf3cf3d2731272ca837eea24b"
     },
     {
-      "bytes": 5688,
+      "bytes": 12924,
       "path": "code/rust/checks/checks_g02/tests/test_omega_comparator.rs",
-      "sha256": "bec53e3fd487751dd5ef4c23ad27139495d06b6c013d4aeaad51d94fc7d5f5f2"
+      "sha256": "c292c9d7cc037e3c23185841152745f8c3a4c0d0e86b9cbf0a73767ab733a466"
     },
     {
       "bytes": 235,
@@ -2061,9 +2066,9 @@
       "sha256": "793913420da4d7dcc96affb40d5acd26170654bb190f3b73b937c8c0cff59b5e"
     },
     {
-      "bytes": 8298,
+      "bytes": 8642,
       "path": "code/rust/checks/checks_g03/bin/dag_v2_gate.rs",
-      "sha256": "fcfcb450dab7c32c59cd6fe00f7a0f3b8ddd68caab5c6b2f02cb822f9be3ec88"
+      "sha256": "0c151ba416bf070847ddfb8e49798c41ecd0feeefa5b8b5c85c4312759b4a666"
     },
     {
       "bytes": 2825,
@@ -2116,9 +2121,9 @@
       "sha256": "959d0b2e77adce6edff4ac7f497f7a59e0852669536bfc666b80ce4957a167de"
     },
     {
-      "bytes": 45499,
+      "bytes": 47994,
       "path": "code/rust/checks/checks_g03/dag_v2/gate.rs",
-      "sha256": "f269724068c48f63c847762d4c40780463d090ff023a80e24db85acf5f592f0a"
+      "sha256": "7734f8edc351729966745284f4b206fea577b9b0f347e6ef08108140011f6555"
     },
     {
       "bytes": 5266,
@@ -2126,24 +2131,29 @@
       "sha256": "0fae705c7fd8794261cfc708672d30592825525c7d639742de6312247479e41a"
     },
     {
-      "bytes": 37366,
+      "bytes": 37829,
       "path": "code/rust/checks/checks_g03/dag_v2/locators.rs",
-      "sha256": "411fcc0471e240b84570ae34f50bf9657d97109b2e21eba509451787bd289c96"
+      "sha256": "1569137a98a8bed2f44b324503507bdb3b576df040228949b6e85d668653e12a"
     },
     {
-      "bytes": 1001,
+      "bytes": 1019,
       "path": "code/rust/checks/checks_g03/dag_v2/mod.rs",
-      "sha256": "7613caad9ea611f4475f877158b9b78175e475e10dee78d51e73da373f8caa09"
+      "sha256": "13f62e12f0113be8afa648c55750585bba6115f5203c5970e7b1dfdd190393dc"
     },
     {
-      "bytes": 18320,
+      "bytes": 20495,
       "path": "code/rust/checks/checks_g03/dag_v2/model.rs",
-      "sha256": "cf995049b9baf5e7550802fc2c595de4dd0679ca63d41ac3579d41b1859e1565"
+      "sha256": "15ceb17108f4c84a6cd4ded6fdf83144628105dee85565d4e380415f8cf0ab60"
     },
     {
       "bytes": 17550,
       "path": "code/rust/checks/checks_g03/dag_v2/store.rs",
       "sha256": "00274bc2932ff0bd9187a26dbde10f88067fcaa46c4ae5054d38e580d50022fd"
+    },
+    {
+      "bytes": 14619,
+      "path": "code/rust/checks/checks_g03/dag_v2/terms_supply.rs",
+      "sha256": "0c5c5cedaba0acbe4ae833804b99fca23a61bf68c713ea7129f1155f90523cce"
     },
     {
       "bytes": 7824,
@@ -2251,9 +2261,9 @@
       "sha256": "13753dc327a2f5889b6f988011323377996fcd3968ea53f062479b652260ebd6"
     },
     {
-      "bytes": 44951,
+      "bytes": 75106,
       "path": "code/rust/checks/checks_g03/tests/test_dag_v2_gate.rs",
-      "sha256": "e679bd70a8f651c33a38224bc725bdb6e14d874ec03244c8d7e343033b866fdd"
+      "sha256": "dba72331d451826bb8357966ac04035b2199eb3c10eb6f0941ba3d1b98aff05d"
     },
     {
       "bytes": 62840,
@@ -24255,8 +24265,8 @@
   "membership": {
     "declared_roots": 1309,
     "issues": 163,
-    "reference_edges": 3523,
-    "referenced_files": 4595,
+    "reference_edges": 3525,
+    "referenced_files": 4597,
     "without_target_reference": 120
   },
   "package_count": 92,
@@ -24264,14 +24274,14 @@
     "benchmark": 1,
     "build_hook": 21,
     "example": 68,
-    "implementation": 3366,
+    "implementation": 3368,
     "integration_test": 959,
     "unknown": 300
   },
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "d158bc5b1b43e1e82a5d959fa6387a44b9440a84",
+  "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a",
   "status": "complete",
   "target_count": 1309,
   "tool_inputs": [

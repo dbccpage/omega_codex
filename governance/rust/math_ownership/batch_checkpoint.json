@@ -1,0 +1,46 @@
+{
+  "batch_snapshots": [
+    {
+      "accepted": 508,
+      "batch": "checks.jsonl",
+      "sha256": "1630cb81edbcd9d1f12a18e5c405446dd7d8bac26c273e70e65d2d0274f8bea7",
+      "total": 516
+    },
+    {
+      "accepted": 301,
+      "batch": "mathematics.jsonl",
+      "sha256": "b13d89ce905cc9908728f84a269db6039fa2a529890ded16ef5dac05ef0d7540",
+      "total": 301
+    },
+    {
+      "accepted": 274,
+      "batch": "sciences.jsonl",
+      "sha256": "1132f4224949baff3df55eec70a3aefe3ee81ea65e50824c7ab33818960ad868",
+      "total": 274
+    },
+    {
+      "accepted": 271,
+      "batch": "systems.jsonl",
+      "sha256": "afb56b8c1def71a9a518e234cc012f3f9f7a49abbfa1b6a92f41c3640d743c0a",
+      "total": 271
+    }
+  ],
+  "dirty": 324,
+  "pending": 3357,
+  "reviewed": 1360,
+  "rust_tree": "138d0d2fdedeecc425dd1d9b6426f4ca8bc0be99",
+  "source_changes_by_this_checkpoint": [],
+  "source_revision": "1982d6f7e27ef47f9f51dc77e5c173e7ff59ea2a",
+  "stale_decisions_excluded": [
+    "code/rust/checks/checks_g02/bin/omega_comparator.rs",
+    "code/rust/checks/checks_g02/comparator.rs",
+    "code/rust/checks/checks_g02/tests/test_omega_comparator.rs",
+    "code/rust/checks/checks_g03/bin/dag_v2_gate.rs",
+    "code/rust/checks/checks_g03/dag_v2/gate.rs",
+    "code/rust/checks/checks_g03/dag_v2/locators.rs",
+    "code/rust/checks/checks_g03/dag_v2/mod.rs",
+    "code/rust/checks/checks_g03/dag_v2/model.rs"
+  ],
+  "validation": "inspection.build_view passed against every frozen Rust/Cargo blob; inspection collection regenerated the view with on-disk census/source/provider checks; all nine focused integrity tests passed",
+  "workflow_note": "The legacy paper republication checklist command is absent in this repository; its external read-only validator reports CODEX_RESEARCH_PACKAGE_ABSENT for the retired atlas/research layout. No paper/checklist files are changed; Rust ownership integrity tests and source-bound collection are the applicable checks."
+}
