@@ -95,6 +95,16 @@
       "repo_path": "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
       "sha256_lf": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
       "origin": "maintained_omega_codex"
+    },
+    "ReportCollision.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ReportCollision.lean",
+      "sha256_lf": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
+      "origin": "maintained_omega_codex"
+    },
+    "ReportCollisionCompat.lean": {
+      "repo_path": "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "sha256_lf": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
+      "origin": "maintained_omega_codex"
     }
   },
   "verification_artifacts": {
@@ -177,6 +187,14 @@
     "pointed_occurrence_compat_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
       "sha256_lf": "4dd18e9e179829cfd3e5ca1a7b39a15de0ae0b57a2c7f67487c0f234bc588d2c"
+    },
+    "report_collision_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json",
+      "sha256_lf": "37e034759baf9e330c54ad8c81b418e1fd8b4e950b1c72d122e14c4829f963d8"
+    },
+    "report_collision_compat_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json",
+      "sha256_lf": "956477be4b69cc34850066e6b7357af0e0ed23d994ebbedf2f3187be738e468c"
     }
   },
   "sealed_source_inventory": {
@@ -456,6 +474,25 @@
       ],
       "finite_checks": [
         "pointed_occurrence"
+      ]
+    },
+    {
+      "id": "s2_3",
+      "title": "Can the record tell you how many times you tried?",
+      "lesson": "Report_Collision.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.ReportCollision.pair_criterion",
+        "OmegaCodexEschaton.ReportCollision.pair_decoder",
+        "OmegaCodexEschaton.ReportCollision.no_decoder_of_collision",
+        "OmegaCodexEschaton.ReportCollision.supplied_factor_agrees",
+        "OmegaCodexEschaton.ReportCollision.two_deep_positions_iff",
+        "OmegaCodexEschaton.ReportCollisionCompat.silent_cannot_count",
+        "OmegaCodexEschaton.ReportCollisionCompat.counted_pair_has_decoder",
+        "OmegaCodexEschaton.ReportCollisionCompat.sealed_radius_one_collision",
+        "OmegaCodexEschaton.ReportCollisionCompat.depth_cannot_recover_position"
+      ],
+      "finite_checks": [
+        "report_collision"
       ]
     }
   ]
