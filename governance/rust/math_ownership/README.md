@@ -216,3 +216,10 @@ Only this governance directory changes in Slice 1. Existing Rust implementations
 Cargo manifests, lockfiles, and historical inventories retain their bytes.
 Workspace compilation, theorem replay, and the 85 percent unit-coverage floor
 are not outcomes of this slice.
+
+The independent [standard-form LP pairing batch](SLICE_3_STANDARD_LP_DOT.md)
+retires a newly identified generic dot duplicate while preserving the solver's
+equality/minimization and unrestricted-dual contract. Its [receipt](slice3_standard_lp_dot_receipt.json)
+keeps native verification pending until the seven solver unit methods and the
+existing canonical provider method execute. This is separate from the new
+max-form API and introduces no dependency.
