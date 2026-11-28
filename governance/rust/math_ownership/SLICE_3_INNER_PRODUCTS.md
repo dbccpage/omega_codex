@@ -35,7 +35,10 @@ build resumes after the recorded disk stop.
 
 Re-review all changed source, refresh discovery and ownership, rescan for both
 removed helpers and all seven direct provider calls, and verify raw Git bytes.
-Keep both findings open until the actual focused commands pass. Historical
+The focused commands passed at head `056668fb3`: one provider unit test,
+seven certifier unit tests, four Lorentz unit tests and both integration
+targets (18 and 9 tests), with no selected failures or ignores. Both dot
+findings now have verified remediation and are resolved. Historical
 receipts remain frozen. These tests do not discharge theorem obligations or
 measure the per-file 85 percent unit-only coverage floor.
 
