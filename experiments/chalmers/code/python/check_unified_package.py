@@ -165,6 +165,7 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/many_shadows_unified_carrier.py",
     "experiments/chalmers/code/python/qualia_three_way_verdict_audit.py",
     "experiments/chalmers/code/python/test_review_524_preflight.py",
+    "experiments/chalmers/code/python/verify_capstone_recertification.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
 
@@ -176,6 +177,8 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/docs/capstone_contract.md",
+    "experiments/chalmers/capstone_manifest.json",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
@@ -215,6 +218,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/docs/qualia_three_way_verdict.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+    "experiments/chalmers/docs/capstone_contract.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -225,6 +229,8 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/docs/capstone_contract.md",
+    "experiments/chalmers/capstone_manifest.json",
     "experiments/chalmers/lean4/ChalmersCore.lean",
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
@@ -279,6 +285,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
     "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
     "experiments/chalmers/code/python/promote_verified_swarm_packets.py",
+    "experiments/chalmers/code/python/verify_capstone_recertification.py",
     "experiments/chalmers/code/python/check_unified_package.py",
     "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
     "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
@@ -1773,7 +1780,10 @@ def scan_claim_hygiene_and_terms() -> dict[str, object]:
     }
 
 
-def run_all_python_suites(verify_history: bool) -> dict[str, object]:
+def run_all_python_suites(
+    verify_history: bool,
+    verify_capstone_receipt: bool = True,
+) -> dict[str, object]:
     py = sys.executable
     commands: list[tuple[str, list[str]]] = [
         (
@@ -1929,6 +1939,15 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     "--verify-receipt",
                 ],
             ),
+            (
+                "verify_capstone_recertification.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/verify_capstone_recertification.py",
+                    "--self-test",
+                    *(["--verify-receipt"] if verify_capstone_receipt else []),
+                ],
+            ),
         ]
     )
 
@@ -1979,6 +1998,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "many_shadows_unified_carrier.py": 10,
         "qualia_three_way_verdict_audit.py": 10,
         "test_review_524_preflight.py": 5,
+        "verify_capstone_recertification.py": 7,
     }
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
@@ -1993,6 +2013,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
             if not ran_matches or int(ran_matches[-1]) != exp_n or "skipped" in combined_out.lower():
                 raise PackageGateError(
                     f"Expected {exp_n} non-skipped tests in {label} replay, got:\n{combined_out[-300:]}"
+                )
+            if (
+                label == "verify_capstone_recertification.py"
+                and verify_capstone_receipt
+                and "CAPSTONE_RECERTIFICATION_RECEIPT: PASS" not in combined_out
+            ):
+                raise PackageGateError(
+                    "verify_capstone_recertification.py did not verify capstone_recertification_receipt.json"
                 )
             ran_n = int(ran_matches[-1])
             if label == "self_awareness_revision_audit.py":
@@ -2205,7 +2233,10 @@ def main(argv: list[str] | None = None) -> int:
             pending_receipt_path=pending_receipt
         )
         hygiene_summary = scan_claim_hygiene_and_terms()
-        python_suites = run_all_python_suites(verify_history=args.verify_history)
+        python_suites = run_all_python_suites(
+            verify_history=args.verify_history,
+            verify_capstone_receipt=(pending_receipt is None and not args.write_lean_receipt),
+        )
         wave2_receipts = verify_wave2_python_receipts(
             sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"]),
             sd_replay_tests_ran=int(python_suites["sustained_difference_replay_tests_ran"]),
