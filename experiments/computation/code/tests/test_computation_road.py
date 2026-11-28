@@ -22,8 +22,9 @@ import sys
 import unittest
 from typing import Any
 
-CODE_DIR = Path(__file__).resolve().parent
-PACKAGE_DIR = CODE_DIR.parent
+SUITE_DIR = Path(__file__).resolve().parent
+CODE_DIR = SUITE_DIR.parent
+PACKAGE_DIR = CODE_DIR.parent / "from_u0_to_computation"
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("evidence", "python_suite_receipt.json")
 
 WORKER_MODULES = (
@@ -93,9 +94,12 @@ def load_sibling_module(module_name: str) -> Any:
 
 
 def discover_code_py_files() -> list[Path]:
-    return sorted(
-        p for p in CODE_DIR.rglob("*.py") if "__pycache__" not in p.parts
+    names = [CODE_DIR / f"{name}.py" for name in WORKER_MODULES]
+    names.extend(
+        SUITE_DIR / name
+        for name in ("__init__.py", "test_computation_road.py", "test_computation_road_suite.py")
     )
+    return sorted(names)
 
 
 def scan_source_ast_exactness(source: str, filename: str = "<memory>") -> list[dict[str, Any]]:

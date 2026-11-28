@@ -14,7 +14,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-PACKAGE_DIR = Path(__file__).resolve().parent.parent
+PACKAGE_DIR = Path(__file__).resolve().parents[1] / "from_u0_to_computation"
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("evidence", "quantum_bridge_receipt.json")
 
 GI = tuple[int, int]

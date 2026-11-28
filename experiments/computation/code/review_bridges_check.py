@@ -15,7 +15,7 @@ from pathlib import Path
 import sys
 from typing import Any
 
-PACKAGE_DIR = Path(__file__).resolve().parent.parent
+PACKAGE_DIR = Path(__file__).resolve().parents[1] / "witnessed_difference_erasure"
 DEFAULT_OUTPUT_PATH = PACKAGE_DIR.joinpath("evidence", "review_bridges_receipt.json")
 
 

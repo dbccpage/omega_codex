@@ -9,7 +9,7 @@ import importlib.util
 from pathlib import Path
 import sys
 
-CODE_DIR = Path(__file__).resolve().parent.parent
+CODE_DIR = Path(__file__).resolve().parent
 
 
 def _load_suite_module():

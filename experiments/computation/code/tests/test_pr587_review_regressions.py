@@ -9,9 +9,12 @@ import sys
 import tempfile
 import unittest
 
-PKG_ROOT = Path(__file__).resolve().parents[1]
-if str(PKG_ROOT) not in sys.path:
-    sys.path.insert(0, str(PKG_ROOT))
+_HERE = Path(__file__).resolve()
+REPO_ROOT = _HERE.parents[4]
+PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
+CODE_ROOT = REPO_ROOT / "experiments" / "computation" / "code"
+if str(CODE_ROOT) not in sys.path:
+    sys.path.insert(0, str(CODE_ROOT))
 
 from pfp_cc.canonical import canonical_json_bytes, sha256_bytes
 from pfp_cc.oracles import evaluate_raw_reply, grade_task_reply

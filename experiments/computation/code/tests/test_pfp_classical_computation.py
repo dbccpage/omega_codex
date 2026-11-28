@@ -12,9 +12,12 @@ import tempfile
 import unittest
 from pathlib import Path
 
-PKG_ROOT = Path(__file__).resolve().parents[1]
-if str(PKG_ROOT) not in sys.path:
-    sys.path.insert(0, str(PKG_ROOT))
+_HERE = Path(__file__).resolve()
+REPO_ROOT = _HERE.parents[4]
+PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
+CODE_ROOT = REPO_ROOT / "experiments" / "computation" / "code"
+if str(CODE_ROOT) not in sys.path:
+    sys.path.insert(0, str(CODE_ROOT))
 
 from pfp_cc.canonical import (
     check_zero_float_ast,
@@ -50,7 +53,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
     def test_zero_float_in_exact_modules(self) -> None:
         """All exact evaluation/immune/operad/oracle Python modules contain zero floats."""
         for name in ("canonical.py", "oracles.py", "transition_verifier.py", "operad_runner.py", "immune.py", "prompt_family.py"):
-            hits = check_zero_float_ast(PKG_ROOT / "pfp_cc" / name)
+            hits = check_zero_float_ast(CODE_ROOT / "pfp_cc" / name)
             self.assertEqual(hits, [], f"Float AST violation in {name}: {hits}")
 
     def test_strict_json_and_boolean_type_guards(self) -> None:
@@ -1268,7 +1271,7 @@ class TestPfpClassicalComputation(unittest.TestCase):
             PKG_ROOT.parent.parent / "computation" / "from_u0_to_computation" / "sources" / "what_is_a_classical_computation.md",
             PKG_ROOT.parent / "witnessed_internal_transition.md",
             PKG_ROOT / "README.md",
-            PKG_ROOT / "pfp_cc" / "transition_verifier.py",
+            CODE_ROOT / "pfp_cc" / "transition_verifier.py",
             PKG_ROOT / "yaml" / "workflow_classical_computation.yaml",
         ]
         for t in targets:

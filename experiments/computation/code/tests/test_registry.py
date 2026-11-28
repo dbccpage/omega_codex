@@ -1,9 +1,12 @@
 """Regression controls for historical evidence and checkout-independent source identity."""
 import json
+import sys
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from custody import ROOT, relative
 from registry import first_difference, published_record

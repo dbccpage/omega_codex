@@ -27,8 +27,8 @@ from .prompt_family import (
 from .providers import BudgetLedger, call_provider, estimate_usage_microusd
 from .transition_verifier import ResidualLedger
 
-PKG_ROOT = Path(__file__).resolve().parents[1]
-REPO_ROOT = PKG_ROOT.parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[4]
+PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
 RUNS_DIR = PKG_ROOT / "runs"
 EVIDENCE_DIR = PKG_ROOT / "evidence"
 YAML_DIR = PKG_ROOT / "yaml"

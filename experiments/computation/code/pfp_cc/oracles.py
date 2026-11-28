@@ -27,8 +27,8 @@ from .canonical import (
 )
 from .transition_verifier import grade_witnessed_transition_reply
 
-PKG_ROOT = Path(__file__).resolve().parents[1]
-REPO_ROOT = PKG_ROOT.parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[4]
+PKG_ROOT = REPO_ROOT / "experiments" / "z_jhc" / "pfp_classical_computation"
 YAML_PACKETS_DIR = PKG_ROOT / "yaml" / "packets"
 
 _TASK_PACKET_CACHE: dict[str, dict[str, Any]] | None = None

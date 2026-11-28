@@ -84,7 +84,7 @@ def validate_claims(graph, sources, claims, records):
 
 def run(mode, check_pdf_blobs=False):
     claims = json.loads((ROOT / "code/claims.json").read_bytes())
-    historical = {p.relative_to(ROOT).as_posix() for p in (ROOT / "derivations").glob("*.json")}
+    historical = {f"derivations/{p.name}" for p in (ROOT / "derivations").glob("*.json")}
     native_path = claims["@native"]["result"]
     historical.discard(native_path)
     require(historical == {k for k, c in claims.items() if c.get("record") == k},

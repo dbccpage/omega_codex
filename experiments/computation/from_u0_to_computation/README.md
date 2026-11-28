@@ -47,15 +47,16 @@ Run from the repository root (`from_u0_to_computation`):
 lake -d experiments/computation/from_u0_to_computation/lean4 build
 
 # 2. Replay with standard and optimized Python
-py -3.12 experiments/computation/from_u0_to_computation/code/test_computation_road.py --check
-py -3.12 -O experiments/computation/from_u0_to_computation/code/test_computation_road.py --check
-py -3.12 -m unittest discover -s experiments/computation/from_u0_to_computation/code/tests -p "test_*.py"
+# python_suite_receipt.json still lists the pre-move files_scanned paths, so --check reports a receipt mismatch.
+py -3.12 experiments/computation/code/tests/test_computation_road.py --check
+py -3.12 -O experiments/computation/code/tests/test_computation_road.py --check
+py -3.12 -m unittest discover -s experiments/computation/code/tests -p "test_computation_road_suite.py"
 
 # 3. Verify each of the 6 worker scripts independently in check mode
-py -3.12 experiments/computation/from_u0_to_computation/code/multiway_causal_check.py --check
-py -3.12 experiments/computation/from_u0_to_computation/code/ca_shortcut_and_hierarchy.py --check
-py -3.12 experiments/computation/from_u0_to_computation/code/prefix_complexity_census.py --check
-py -3.12 experiments/computation/from_u0_to_computation/code/toffoli_and_ski_check.py --check
-py -3.12 experiments/computation/from_u0_to_computation/code/exact_qi_circuit_replay.py --check
-py -3.12 experiments/computation/from_u0_to_computation/code/dag_computation_census.py --check
+py -3.12 experiments/computation/code/multiway_causal_check.py --check
+py -3.12 experiments/computation/code/ca_shortcut_and_hierarchy.py --check
+py -3.12 experiments/computation/code/prefix_complexity_census.py --check
+py -3.12 experiments/computation/code/toffoli_and_ski_check.py --check
+py -3.12 experiments/computation/code/exact_qi_circuit_replay.py --check
+py -3.12 experiments/computation/code/dag_computation_census.py --check
 ```

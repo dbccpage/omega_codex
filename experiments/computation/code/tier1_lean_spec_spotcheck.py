@@ -17,7 +17,7 @@ import sys
 import tempfile
 from typing import Any
 
-COMP_DIR = Path(__file__).resolve().parent
+COMP_DIR = Path(__file__).resolve().parents[1]
 REPO_ROOT = COMP_DIR.parent.parent
 DEFAULT_OUTPUT_PATH = COMP_DIR.joinpath("tier1_lean_spec_spotcheck_receipt.json")
 DEFAULT_MATH_LEAN_ROOT = Path(os.environ.get("OMEGA_MATH_LEAN_ROOT", r"C:\Users\a343o\source\repos\math\lean"))
