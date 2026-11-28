@@ -2,13 +2,13 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-27T23:29:57Z",
+  "generated_at_utc": "2026-11-28T00:29:13Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
   "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
   "tracked_file_count": 20,
   "tracked_sha256": {
     "experiments/chalmers/docs/capstone_contract.md": "bb9bfcf0c8da6802e851bb6900d297285adf73afcde541c41148b022720dc01d",
-    "experiments/chalmers/capstone_manifest.json": "f3dd912034739e47951a282897149672aadbc906a87f3f122052a56c3ae8eff8",
+    "experiments/chalmers/capstone_manifest.json": "6b51d836295b6bedd96f43d6d5f3716b080c9260a137e4fc06de48ec565d3f77",
     "experiments/chalmers/paper.md": "5c0e7ba9728fc04e5f34458747046421d01fb4d0cf3b70fa4c5c1ddef5c07995",
     "experiments/chalmers/paper_claim_ledger.md": "94cc69f609fe981df675ee22c24dffba8e37e36079c57ea40ace50dc4b33ffd8",
     "experiments/chalmers/paper_change_log.md": "47f418fabae87e2a0d790a58bc7ec371066149b9bb4a89093129d858af40caa0",
@@ -20,7 +20,7 @@
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md": "9130817e2eb0e46bfe62103bb7096db716de4725399aeeef23d33202fe12caf0",
     "experiments/chalmers/docs/Chalmers_condensed.md": "b5cb52907a438ef60c0f073112a6fba13ad9b8e33c3b5e0f969e8bcea4c6637e",
     "experiments/chalmers/docs/qualia_three_way_verdict.md": "2513c872bf77222ac9b9c4a8cc1b824a9625712ebc78521fe51d3c4442dd4a5e",
-    "experiments/chalmers/code/python/verify_capstone_recertification.py": "04269aec5debf62d9744e26383bafee44a60f366423295f337bafe61b97b5b14",
+    "experiments/chalmers/code/python/verify_capstone_recertification.py": "e90cb34389c6e8975c34b40389ea7454cdd0c4ede59bb3827cd245ce427c73c8",
     "experiments/chalmers_gr_sr_qm_qualia_review/Chalmers_ToE_Survival_and_GR_Salvage_Synthesis.md": "896045f29b45d80e056bf6ae2e1a989d022a6df7885c52f9963c6ca26ee8ed95",
     "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269",
     "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean": "34bd3beb02101abbe0882885fcd55e55273fecb71b99169f17c1d80d5f089ebe",
@@ -29,8 +29,8 @@
     "experiments/chalmers_gr_sr_qm_qualia_review/lean4/ForkCNonCircularIndependence.lean": "bb0484d6b59aea75ac8b9d4d7feaf1331ee803753ab166d38961980e110b7d4b"
   },
   "bound_receipts_sha256": {
-    "experiments/chalmers/evidence/unified_package_receipt.json": "bc49e50cb9b0b1c62a820d05da580e858a660f37f65e7972fe046d33ffde58d6",
-    "experiments/chalmers/evidence/unified_lean4_receipt.json": "c87f46f39255a1e27e7e30bbc71150b72f112e858fa40486aae6d44453fdbe98",
+    "experiments/chalmers/evidence/unified_package_receipt.json": "0511700032265019d6e16c6ac4d61536155d33ca906c3257ddcf6397e33ce06b",
+    "experiments/chalmers/evidence/unified_lean4_receipt.json": "44aac73e33f34676bd4d5d7cecd5d15093ec88c16fe8a1ef1b4be95240c42a47",
     "experiments/chalmers_gr_sr_qm_qualia_review/evidence/survival_lean4_compilation_receipt.json": "fb4bc629573da810ed6c83b7d28d1c8a244af2d7d1718acbacffaf2cbff286f9",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_metric_induced_regge_holonomy_verification.json": "06557b681efe1d14d1a53f48226a0d06d833a6e26f31d630819fb0b09175034e",
     "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json": "19c1ee31f98fe4a4907e5e771239c106cf9d9a791af9d4f860faf328f611a866"
@@ -38,6 +38,7 @@
   "verification_summary": {
     "manifest_integrity": {
       "gate_count": 8,
+      "adapter_count": 5,
       "promoted_mainline_nodes": 9,
       "ledger_claims_matched": 62,
       "current_disposition": "UNRESOLVED"

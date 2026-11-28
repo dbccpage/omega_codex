@@ -20,6 +20,7 @@ zero network calls. Verifies:
 from __future__ import annotations
 
 import argparse
+import copy
 from datetime import datetime, timezone
 import hashlib
 import json
@@ -164,44 +165,99 @@ def check_f02_f03_texts(
     sd08b = rows["SD-08B"]
     if sd08b["status"] != "LEAN4_CHECKED":
         raise RecertificationError("SD-08B must remain LEAN4_CHECKED")
-    if "FlatBoard" not in sd08b["statement"]:
-        raise RecertificationError("F02 failed: SD-08B missing FlatBoard requirement")
+    if re.search(
+        r"`?2[x\u00d7]2`?\s+grids\s+factor\s+as\s+(?:pure\s+)?coboundaries",
+        sd08b["statement"],
+        flags=re.IGNORECASE,
+    ):
+        raise RecertificationError("F02 failed: SD-08B makes unguarded 2x2 coboundary claim without FlatBoard")
+    if not re.search(
+        r"`?2x2`?\s+grids\s+satisfying\s+`?FlatBoard`?\s*\([^)]*zero\s+plaquette\s+cell\s+holonomy[^)]*\)\s+factor\s+as\s+coboundaries",
+        sd08b["statement"],
+        flags=re.IGNORECASE,
+    ):
+        raise RecertificationError("F02 failed: SD-08B missing FlatBoard premise on 2x2 coboundary assertion")
     if "thomas_wigner_flat_holonomy_factors_as_pure_coboundary" not in (
         sd08b["statement"] + " " + sd08b["evidence"]
     ):
         raise RecertificationError(
             "F02 failed: SD-08B must cite thomas_wigner_flat_holonomy_factors_as_pure_coboundary"
         )
-    if "FlatBoard" not in paper_text or "thomas_wigner_flat_holonomy_factors_as_pure_coboundary" not in paper_text:
+    if re.search(
+        r"`?2[x\u00d7]2`?\s+(?:Wigner|Thomas-Wigner\s+)?(?:grids\s+)?factor\s+as\s+(?:pure\s+)?coboundaries",
+        paper_text,
+        flags=re.IGNORECASE,
+    ) or not re.search(
+        r"`?FlatBoard`?-conditional\s+`?2[x\u00d7]2`?\s+Wigner\s+coboundary",
+        paper_text,
+        flags=re.IGNORECASE,
+    ) or "thomas_wigner_flat_holonomy_factors_as_pure_coboundary" not in paper_text:
         raise RecertificationError(
-            "F02 failed: paper.md must include FlatBoard and thomas_wigner_flat_holonomy_factors_as_pure_coboundary"
+            "F02 failed: paper.md must state FlatBoard-conditional 2x2 Wigner coboundary and cite theorem"
         )
-    if "FlatBoard" not in lean_readme_text:
-        raise RecertificationError("F02 failed: lean4/README.md missing FlatBoard")
+    if re.search(
+        r"`?2[x\u00d7]2`?\s+grids\s+factor\s+as\s+(?:pure\s+)?coboundaries",
+        lean_readme_text,
+        flags=re.IGNORECASE,
+    ) or not re.search(
+        r"`?FlatBoard`?-conditional\s+`?2[x\u00d7]2`?\s+Thomas-Wigner\s+coboundary",
+        lean_readme_text,
+        flags=re.IGNORECASE,
+    ):
+        raise RecertificationError(
+            "F02 failed: lean4/README.md must state FlatBoard-conditional 2x2 Thomas-Wigner coboundary"
+        )
 
     sd02a = rows["SD-02A"]
     sd02b = rows["SD-02B"]
     if sd02a["status"] != "LEAN4_CHECKED" or sd02b["status"] != "EXACT_PY_CHECKED":
         raise RecertificationError("SD-02A/B statuses invalid")
-    if "{1, -i, -1, i}" not in sd02a["statement"] or "clock_record_visibility_exact_angles" not in (
-        sd02a["statement"] + " " + sd02a["evidence"]
+    if not re.search(
+        r"`?clockVisibilityNum4`?[^;\n]*at\s+the\s+`?4`?\s+exact\s+Gaussian-integer\s+phases\s+`?\{1,\s*-i,\s*-1,\s*i\}`?\s+via\s+`?clock_record_visibility_exact_angles`?",
+        sd02a["statement"],
+    ) or not re.search(
+        r"`?6`?\s+exact\s+angles\s+belong\s+to\s+`?EXACT_PY_CHECKED`?\s+row\s+\[`?SD-02B`?\]",
+        sd02a["statement"],
     ):
         raise RecertificationError(
-            "F03a failed: SD-02A must specify 4 phases {1, -i, -1, i} and clock_record_visibility_exact_angles"
+            "F03a failed: SD-02A must restrict clock_record_visibility_exact_angles to 4 phases {1, -i, -1, i} and assign 6 exact angles to SD-02B"
         )
-    if re.search(r"cos\^2\(w\*dt/2\)\s+at\s+`?6`?\s+exact\s+angles", sd02a["statement"], flags=re.IGNORECASE):
+    if re.search(
+        r"(?:cos\^2\(w\*dt/2\)|`?clock_record_visibility_exact_angles`?)[^;\n(]*?\bat\s+(?:all\s+)?`?6`?\s+exact\s+angles",
+        sd02a["statement"],
+        flags=re.IGNORECASE,
+    ) or re.search(
+        r"\bat\s+(?:all\s+)?`?6`?\s+exact\s+angles\s+(?:via|in)\s+`?clock_record_visibility_exact_angles`?",
+        sd02a["statement"],
+        flags=re.IGNORECASE,
+    ):
         raise RecertificationError(
-            "F03a failed: SD-02A still claims Lean covers 6 exact angles"
+            "F03a failed: SD-02A pairs Lean clock_record_visibility_exact_angles / cos^2 directly with 6 exact angles"
         )
-    if "6" not in sd02b["statement"] or "{0, pi/4, pi/3, pi/2, 2pi/3, pi}" not in sd02b["statement"]:
+    if not re.search(
+        r"all\s+`?6`?\s+exact\s+angles\s+`?\{0,\s*pi/4,\s*pi/3,\s*pi/2,\s*2pi/3,\s*pi\}`?",
+        sd02b["statement"],
+    ):
         raise RecertificationError(
             "F03a failed: SD-02B must carry the 6 exact angles scope"
         )
-    if "{1, -i, -1, i}" not in paper_text or "{0, pi/4, pi/3, pi/2, 2pi/3, pi}" not in paper_text:
+    if not re.search(
+        r"`?SD-02A`?\s+Lean\s+`?clock_record_visibility_exact_angles`?[^;\n]*`?4`?\s+exact\s+Gaussian-integer\s+phases\s+`?\{1,\s*-i,\s*-1,\s*i\}`?",
+        paper_text,
+    ) or not re.search(
+        r"`?SD-02B`?[^;\n]*at\s+all\s+`?6`?\s+exact\s+angles\s+`?\{0,\s*pi/4,\s*pi/3,\s*pi/2,\s*2pi/3,\s*pi\}`?",
+        paper_text,
+    ):
         raise RecertificationError(
             "F03a failed: paper.md must separate 4-phase Lean SD-02A from 6-angle Python SD-02B"
         )
-    if "{1, -i, -1, i}" not in sd_doc_text or "{0, pi/4, pi/3, pi/2, 2pi/3, pi}" not in sd_doc_text:
+    if not re.search(
+        r"`?clock_record_visibility_exact_angles`?[^;\n]*at\s+the\s+`?4`?\s+Gaussian-integer\s+phases\s+`?\{1,\s*-i,\s*-1,\s*i\}`?",
+        sd_doc_text,
+    ) or not re.search(
+        r"`?SD-02B`?\)?\s+checks[^;\n]*all\s+`?6`?\s+exact\s+angles\s+`?\{0,\s*pi/4,\s*pi/3,\s*pi/2,\s*2pi/3,\s*pi\}`?",
+        sd_doc_text,
+    ):
         raise RecertificationError(
             "F03a failed: sustained_witnessed_difference_program.md must separate 4-phase Lean from 6-angle Python"
         )
@@ -209,15 +265,30 @@ def check_f02_f03_texts(
     ch03 = rows["CH-03"]
     if ch03["status"] != "LEAN4_CHECKED":
         raise RecertificationError("CH-03 must remain LEAN4_CHECKED")
-    if "twoBreidbartOp" not in ch03["statement"] or "analytic Helstrom" not in ch03["statement"]:
+    if not re.search(
+        r"exact\s+attainment[^;\n]*by\s+fixed\s+`?twoBreidbartOp`?",
+        ch03["statement"],
+    ) or not re.search(
+        r"general\s+cut-blind\s+POVM\s+upper\s+bound[^;\n]*separate\s+analytic\s+Helstrom\s+argument[^;\n]*rather\s+than\s+an\s+all-POVM\s+quantifier\s+inside\s+`?GhzBellSeparation\.lean`?",
+        ch03["statement"],
+    ):
         raise RecertificationError(
-            "F03b failed: CH-03 must distinguish fixed twoBreidbartOp attainment from analytic Helstrom optimality"
+            "F03b failed: CH-03 must state fixed twoBreidbartOp attainment and separate analytic Helstrom bound outside GhzBellSeparation.lean"
         )
-    if "twoBreidbartOp" not in paper_text or "analytic Helstrom" not in paper_text:
+    if not re.search(
+        r"fixed\s+`?twoBreidbartOp`?",
+        paper_text,
+    ) or not re.search(
+        r"separate\s+analytic\s+Helstrom\s+argument[^;\n]*not\s+an\s+all-POVM\s+quantifier\s+inside\s+`?GhzBellSeparation\.lean`?",
+        paper_text,
+    ):
         raise RecertificationError(
             "F03b failed: paper.md must distinguish fixed twoBreidbartOp attainment from analytic Helstrom"
         )
-    if "twoBreidbartOp" not in lean_readme_text or "analytic Helstrom" not in lean_readme_text:
+    if not re.search(
+        r"verified\s+in\s+Lean\s+for\s+`?twoBreidbartOp`?,\s+matching\s+the\s+separate\s+analytic\s+Helstrom",
+        lean_readme_text,
+    ):
         raise RecertificationError(
             "F03b failed: lean4/README.md must distinguish fixed twoBreidbartOp attainment from analytic Helstrom"
         )
@@ -282,7 +353,54 @@ def check_synthesis_and_indexes(
     }
 
 
+EXPECTED_GATE_IDS = ("G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8")
+ALLOWED_GATE_STATUSES = frozenset(
+    {
+        "OPEN",
+        "PARTIAL",
+        "ESTABLISHED_PER_SECTOR",
+        "OPEN_UNDERDETERMINATION_SCOPED",
+        "REALIZED_ON_T",
+        "OBSTRUCTED_ON_T",
+    }
+)
+REQUIRED_ADAPTER_IDS = frozenset(
+    {
+        "ADAPTER-ENACTED-CARRIER",
+        "ADAPTER-SPINOR-BACKREACTION",
+        "ADAPTER-RESIDUAL-TO-4D-COMPLEX",
+        "ADAPTER-PRESHEAF-TO-METRIC",
+        "ADAPTER-FORKC-ENCOUNTER-TERMS",
+    }
+)
+
+
+def _require_nonempty_str(obj: dict[str, object], key: str, ctx: str) -> str:
+    val = obj.get(key)
+    if not isinstance(val, str) or not val.strip():
+        raise RecertificationError(f"{ctx} missing non-empty string field {key!r}")
+    return val
+
+
+def _validate_gate_ref_list(raw: object, ctx: str) -> list[str]:
+    valid_set = frozenset(EXPECTED_GATE_IDS)
+    if not isinstance(raw, list) or not raw:
+        raise RecertificationError(f"{ctx} must have non-empty list of gate references")
+    seen_refs: set[str] = set()
+    out: list[str] = []
+    for gid in raw:
+        if not isinstance(gid, str) or gid not in valid_set:
+            raise RecertificationError(f"{ctx} contains invalid gate reference {gid!r}")
+        if gid in seen_refs:
+            raise RecertificationError(f"{ctx} contains duplicate gate reference {gid!r}")
+        seen_refs.add(gid)
+        out.append(gid)
+    return out
+
+
 def check_manifest_integrity(manifest_obj: dict[str, object], ledger_text: str) -> dict[str, object]:
+    if not isinstance(manifest_obj, dict):
+        raise RecertificationError("manifest root must be a JSON object")
     if manifest_obj.get("AuthorityEffect") != "None":
         raise RecertificationError("manifest AuthorityEffect != 'None'")
     if manifest_obj.get("schema") != "omega_codex.chalmers.capstone_manifest.v1":
@@ -290,29 +408,91 @@ def check_manifest_integrity(manifest_obj: dict[str, object], ledger_text: str) 
     if manifest_obj.get("current_disposition") != "UNRESOLVED":
         raise RecertificationError("current_disposition must be UNRESOLVED")
 
+    counts = manifest_obj.get("estate_counts")
+    if not isinstance(counts, dict):
+        raise RecertificationError("manifest missing estate_counts object")
+    expected_counts = {
+        "ledger_rows": 62,
+        "standalone_lean_modules": 13,
+        "standalone_lean_theorems": 308,
+        "zero_float_python_verifiers": 16,
+        "python_suites": 20,
+        "live_human_or_hardware_trials": 0,
+    }
+    for ck, cv in expected_counts.items():
+        actual = counts.get(ck)
+        if isinstance(actual, bool) or actual != cv:
+            raise RecertificationError(f"manifest estate_counts[{ck!r}] != {cv} (got {actual!r})")
+
     gates = manifest_obj.get("capstone_gates")
     if not isinstance(gates, list) or len(gates) != 8:
         raise RecertificationError("capstone_manifest.json must contain 8 gates G1..G8")
+    seen_gate_ids: list[str] = []
+    for idx, gate in enumerate(gates):
+        if not isinstance(gate, dict):
+            raise RecertificationError(f"capstone_gates[{idx}] must be an object, got {type(gate).__name__}")
+        gid = _require_nonempty_str(gate, "id", f"capstone_gates[{idx}]")
+        _require_nonempty_str(gate, "title", f"capstone_gates[{gid}]")
+        gstatus = _require_nonempty_str(gate, "status", f"capstone_gates[{gid}]")
+        if gstatus not in ALLOWED_GATE_STATUSES:
+            raise RecertificationError(f"capstone_gates[{gid}] invalid status {gstatus!r}")
+        _require_nonempty_str(gate, "required_evidence", f"capstone_gates[{gid}]")
+        _require_nonempty_str(gate, "defeating_control", f"capstone_gates[{gid}]")
+        if gid in seen_gate_ids:
+            raise RecertificationError(f"Duplicate capstone gate ID: {gid}")
+        seen_gate_ids.append(gid)
+    if tuple(seen_gate_ids) != EXPECTED_GATE_IDS:
+        raise RecertificationError(
+            f"capstone_gates IDs must be {list(EXPECTED_GATE_IDS)}, got {seen_gate_ids}"
+        )
+
+    adapters = manifest_obj.get("missing_adapters")
+    if not isinstance(adapters, list) or not adapters:
+        raise RecertificationError("capstone_manifest.json must contain non-empty missing_adapters list")
+    seen_adapters: set[str] = set()
+    for idx, adapter in enumerate(adapters):
+        if not isinstance(adapter, dict):
+            raise RecertificationError(f"missing_adapters[{idx}] must be an object")
+        aid = _require_nonempty_str(adapter, "id", f"missing_adapters[{idx}]")
+        if aid in seen_adapters:
+            raise RecertificationError(f"Duplicate missing_adapter ID: {aid}")
+        seen_adapters.add(aid)
+        _require_nonempty_str(adapter, "from", f"missing_adapters[{aid}]")
+        _require_nonempty_str(adapter, "to", f"missing_adapters[{aid}]")
+        _require_nonempty_str(adapter, "gap", f"missing_adapters[{aid}]")
+        _validate_gate_ref_list(adapter.get("target_gates"), f"missing_adapters[{aid}].target_gates")
+    missing_req_adapters = sorted(REQUIRED_ADAPTER_IDS - seen_adapters)
+    if missing_req_adapters:
+        raise RecertificationError(f"Missing required adapter records: {missing_req_adapters}")
 
     promoted = manifest_obj.get("promoted_mainline_nodes")
     if not isinstance(promoted, list) or len(promoted) != 9:
         raise RecertificationError("capstone_manifest.json must contain 9 promoted mainline DER nodes")
-    for entry in promoted:
-        lean_p = REPO_ROOT / str(entry["lean_file"])
-        rcpt_p = REPO_ROOT / str(entry["receipt"])
-        if not lean_p.is_file():
-            raise RecertificationError(f"Missing mainline Lean file: {entry['lean_file']}")
-        if not rcpt_p.is_file():
-            raise RecertificationError(f"Missing mainline receipt: {entry['receipt']}")
+    seen_promoted: set[str] = set()
+    for idx, entry in enumerate(promoted):
+        if not isinstance(entry, dict):
+            raise RecertificationError(f"promoted_mainline_nodes[{idx}] must be an object")
+        nid = _require_nonempty_str(entry, "id", f"promoted_mainline_nodes[{idx}]")
+        if nid in seen_promoted:
+            raise RecertificationError(f"Duplicate promoted_mainline_nodes ID: {nid}")
+        seen_promoted.add(nid)
+        lean_rel = _require_nonempty_str(entry, "lean_file", f"promoted_mainline_nodes[{nid}]")
+        rcpt_rel = _require_nonempty_str(entry, "receipt", f"promoted_mainline_nodes[{nid}]")
+        if not (REPO_ROOT / lean_rel).is_file():
+            raise RecertificationError(f"Missing mainline Lean file: {lean_rel}")
+        if not (REPO_ROOT / rcpt_rel).is_file():
+            raise RecertificationError(f"Missing mainline receipt: {rcpt_rel}")
         rust_p = entry.get("rust_test")
-        if rust_p is not None and not (REPO_ROOT / str(rust_p)).is_file():
-            raise RecertificationError(f"Missing mainline Rust test: {rust_p}")
+        if rust_p is not None:
+            if not isinstance(rust_p, str) or not rust_p.strip() or not (REPO_ROOT / rust_p).is_file():
+                raise RecertificationError(f"Missing mainline Rust test: {rust_p!r}")
+        _validate_gate_ref_list(entry.get("capstone_gates"), f"promoted_mainline_nodes[{nid}].capstone_gates")
 
     disamb = manifest_obj.get("obligation_disambiguation")
     if not isinstance(disamb, dict):
         raise RecertificationError("Missing obligation_disambiguation in manifest")
     owe117 = disamb.get("OWE-117", {})
-    if owe117.get("holds_on") != ["external_witness_selD"] or owe117.get("distinct_from_fork_c") is not True:
+    if not isinstance(owe117, dict) or owe117.get("holds_on") != ["external_witness_selD"] or owe117.get("distinct_from_fork_c") is not True:
         raise RecertificationError("Manifest OWE-117 disambiguation invalid")
     if "OWE-11005" not in disamb or "OWE-10710" not in disamb or "OWE-10711" not in disamb:
         raise RecertificationError("Manifest missing OWE-11005, OWE-10710, or OWE-10711")
@@ -322,16 +502,36 @@ def check_manifest_integrity(manifest_obj: dict[str, object], ledger_text: str) 
     if not isinstance(manifest_claims, list) or len(manifest_claims) != 62:
         raise RecertificationError("manifest ledger_claims must contain 62 rows")
     seen: set[str] = set()
-    for mc in manifest_claims:
-        cid = str(mc["id"])
+    for idx, mc in enumerate(manifest_claims):
+        if not isinstance(mc, dict):
+            raise RecertificationError(f"ledger_claims[{idx}] must be an object")
+        cid = _require_nonempty_str(mc, "id", f"ledger_claims[{idx}]")
         if cid in seen or cid not in rows:
             raise RecertificationError(f"Invalid/duplicate claim ID in manifest: {cid}")
-        if mc.get("status") != rows[cid]["status"]:
+        row = rows[cid]
+        if mc.get("anchor") != row["anchor"]:
+            raise RecertificationError(f"Anchor mismatch for {cid} between manifest and ledger")
+        if mc.get("status") != row["status"]:
             raise RecertificationError(f"Status mismatch for {cid} between manifest and ledger")
+        if mc.get("verification_tier") != row["status"]:
+            raise RecertificationError(f"verification_tier mismatch for {cid} (expected {row['status']!r}, got {mc.get('verification_tier')!r})")
+        ev = _require_nonempty_str(mc, "evidence", f"ledger_claims[{cid}]")
+        if ev != row["evidence"]:
+            raise RecertificationError(f"Evidence mismatch for {cid} between manifest and ledger")
+        df = _require_nonempty_str(mc, "defeater", f"ledger_claims[{cid}]")
+        if df != row["defeater"]:
+            raise RecertificationError(f"Defeater mismatch for {cid} between manifest and ledger")
+        if "statement_summary" in mc:
+            raise RecertificationError(f"Deprecated truncated statement_summary present on {cid}")
+        stmt = _require_nonempty_str(mc, "statement", f"ledger_claims[{cid}]")
+        if stmt != row["statement"]:
+            raise RecertificationError(f"Full statement mismatch/truncation for {cid} between manifest and ledger")
+        _validate_gate_ref_list(mc.get("capstone_gates"), f"ledger_claims[{cid}].capstone_gates")
         seen.add(cid)
 
     return {
         "gate_count": len(gates),
+        "adapter_count": len(adapters),
         "promoted_mainline_nodes": len(promoted),
         "ledger_claims_matched": len(seen),
         "current_disposition": manifest_obj["current_disposition"],
@@ -563,22 +763,31 @@ class CapstoneRecertificationTests(unittest.TestCase):
             REPO_ROOT / "experiments/chalmers/docs/sustained_witnessed_difference_program.md"
         ).read_text(encoding="utf-8")
 
-        # Mutant A (F02): drop FlatBoard requirement from SD-08B
-        m_ledger_f02 = ledger.replace("FlatBoard", "PlaneBoard")
+        # Mutant A (F02): drop FlatBoard premise from the coboundary assertion while keeping heading & theorem name intact
+        m_ledger_f02 = ledger.replace(
+            "`2x2` grids satisfying `FlatBoard` (zero plaquette cell holonomy across every cell) factor as coboundaries",
+            "`2x2` grids factor as coboundaries",
+        )
+        self.assertNotEqual(m_ledger_f02, ledger)
+        self.assertIn("FlatBoard", m_ledger_f02)
         with self.assertRaises(RecertificationError):
             check_f02_f03_texts(m_ledger_f02, paper, lean_readme, sd_doc)
 
-        # Mutant B (F03a): claim 6 exact angles inside SD-02A
+        # Mutant B (F03a): weaken SD-02A to 6 exact angles via clock_record_visibility_exact_angles while keeping {1, -i, -1, i} in defeater
         m_ledger_f03a = ledger.replace(
-            "{1, -i, -1, i}", "BAD_PHASES"
-        ).replace(
-            "`4` exact Gaussian-integer phases", "V^2=cos^2(w*dt/2) at `6` exact angles"
+            "at the `4` exact Gaussian-integer phases `{1, -i, -1, i}` via `clock_record_visibility_exact_angles`",
+            "at `6` exact angles via `clock_record_visibility_exact_angles`",
         )
+        self.assertNotEqual(m_ledger_f03a, ledger)
         with self.assertRaises(RecertificationError):
             check_f02_f03_texts(m_ledger_f03a, paper, lean_readme, sd_doc)
 
-        # Mutant C (F03b): hide fixed twoBreidbartOp vs analytic Helstrom split in CH-03
-        m_ledger_f03b = ledger.replace("twoBreidbartOp", "genericOperator")
+        # Mutant C (F03b): delete the negative all-POVM boundary clause in CH-03 while keeping both header tokens
+        m_ledger_f03b = ledger.replace(
+            "rather than an all-POVM quantifier inside `GhzBellSeparation.lean`",
+            "inside `GhzBellSeparation.lean`",
+        )
+        self.assertNotEqual(m_ledger_f03b, ledger)
         with self.assertRaises(RecertificationError):
             check_f02_f03_texts(m_ledger_f03b, paper, lean_readme, sd_doc)
 
@@ -603,6 +812,85 @@ class CapstoneRecertificationTests(unittest.TestCase):
         self.assertEqual(res["erased_vs_joint_loop_cost"], [0, 1])
         self.assertEqual(res["action8_central_diff_123"], [0, 0, 4])
         self.assertTrue(res["contractible_chain_multiplicative_curvature_nonzero"])
+
+    def test_05_manifest_schema_and_parity_mutants_rejected(self) -> None:
+        ledger = (REPO_ROOT / "experiments/chalmers/paper_claim_ledger.md").read_text(encoding="utf-8")
+        base = json.loads((REPO_ROOT / MANIFEST_RELPATH).read_text(encoding="utf-8"))
+
+        # 1. Null gates array
+        m_null_gates = copy.deepcopy(base)
+        m_null_gates["capstone_gates"] = [None] * 8
+        with self.assertRaises(RecertificationError):
+            check_manifest_integrity(m_null_gates, ledger)
+
+        # 2. Duplicate G1 replacing G2
+        m_dup_gate = copy.deepcopy(base)
+        m_dup_gate["capstone_gates"][1]["id"] = "G1"
+        with self.assertRaises(RecertificationError):
+            check_manifest_integrity(m_dup_gate, ledger)
+
+        # 3. Empty missing_adapters
+        m_empty_adapters = copy.deepcopy(base)
+        m_empty_adapters["missing_adapters"] = []
+        with self.assertRaises(RecertificationError):
+            check_manifest_integrity(m_empty_adapters, ledger)
+
+        # 4. Individual claim parity and gate-reference corruptions on CH-01 and CH-03
+        for mutator in (
+            lambda c: c.update({"verification_tier": "LEAN4_CHECKED"}),
+            lambda c: c.update({"evidence": ""}),
+            lambda c: c.update({"defeater": ""}),
+            lambda c: c.update({"capstone_gates": ["G99"]}),
+            lambda c: c.update({"statement": c["statement"][:40]}),
+        ):
+            m_claim = copy.deepcopy(base)
+            ch01 = next(item for item in m_claim["ledger_claims"] if item["id"] == "CH-01")
+            mutator(ch01)
+            with self.assertRaises(RecertificationError):
+                check_manifest_integrity(m_claim, ledger)
+
+        # 5. Promoted mainline node invalid gate reference
+        m_node = copy.deepcopy(base)
+        m_node["promoted_mainline_nodes"][0]["capstone_gates"] = ["G99"]
+        with self.assertRaises(RecertificationError):
+            check_manifest_integrity(m_node, ledger)
+
+    def test_06_receipt_tamper_mutants_rejected(self) -> None:
+        summary = run_all_checks()
+        tracked, receipts = compute_digests()
+        base_payload = {
+            "AuthorityEffect": "None",
+            "schema": "omega_codex.chalmers.capstone_recertification_receipt.v1",
+            "status": "PASS",
+            "generated_at_utc": "2026-11-27T00:00:00Z",
+            "command_line": "py -3.12 experiments/chalmers/code/python/verify_capstone_recertification.py --write-receipt",
+            "pinned_git_revision": "e62b834471eaa85453fb23fa0e4a9fc5ec48e070",
+            "tracked_file_count": len(tracked),
+            "tracked_sha256": tracked,
+            "bound_receipts_sha256": receipts,
+            "verification_summary": summary,
+        }
+        with tempfile.TemporaryDirectory() as tmpdir:
+            tmp_root = Path(tmpdir)
+            good_p = tmp_root / "good_receipt.json"
+            good_p.write_text(json.dumps(base_payload, indent=2) + "\n", encoding="utf-8", newline="\n")
+            verify_receipt_file(good_p)
+
+            bad_status = copy.deepcopy(base_payload)
+            bad_status["status"] = "FAIL"
+            bad_status_p = tmp_root / "bad_status.json"
+            bad_status_p.write_text(json.dumps(bad_status, indent=2) + "\n", encoding="utf-8", newline="\n")
+            with self.assertRaises(RecertificationError):
+                verify_receipt_file(bad_status_p)
+
+            bad_hash = copy.deepcopy(base_payload)
+            orig = bad_hash["tracked_sha256"]["lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean"]
+            flipped = ("1" if orig[0] != "1" else "2") + orig[1:]
+            bad_hash["tracked_sha256"]["lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean"] = flipped
+            bad_hash_p = tmp_root / "bad_hash.json"
+            bad_hash_p.write_text(json.dumps(bad_hash, indent=2) + "\n", encoding="utf-8", newline="\n")
+            with self.assertRaises(RecertificationError):
+                verify_receipt_file(bad_hash_p)
 
 
 def main(argv: list[str] | None = None) -> int:

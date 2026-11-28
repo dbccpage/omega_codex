@@ -314,7 +314,7 @@
       ],
       "evidence": "[`paper.md`][paper] §§1, 5.2; [`ContinuingCorrectionJunction`][lean-m1b] (`two_look_junction_uncurried_half_score_vs_carried_locus`); [`m1b_audit.py`][py-m1b]; [`m5_harness.py`][py-m5]; [`PreregisteredTabletopSeal`][lean-m5]; [`m5_receipt.json`][rcpt-m5]; [`paper_v1.md`][src-v1] §§1, 6",
       "defeater": "Zero live-vs-occluded sensitivity in human trials, local map `> 1/2` without locus state, treating stipulated `Touch` as generated, or mutated/empty schedules.",
-      "statement_summary": "Pink-squares lexical revision (`\"glowed\"` -> `\"haloed\"`, never bodily recoil per `AB-PHEN-01`) with `LEAN4_CHECKED` two-look `DER-9167` junction (*task:* classify `Touch in {pathFill, freshFill}` on `(\"glowed\",\"haloed\",true)`; *classes:* un"
+      "statement": "Pink-squares lexical revision (`\"glowed\"` -> `\"haloed\"`, never bodily recoil per `AB-PHEN-01`) with `LEAN4_CHECKED` two-look `DER-9167` junction (*task:* classify `Touch in {pathFill, freshFill}` on `(\"glowed\",\"haloed\",true)`; *classes:* uncarried local-reading maps vs `Prod.snd` reading stipulated `1`-bit `Touch`; *score:* `1/2` vs `1`, `U x Bool` trace-invariant; independent cross-look `Touch` generation stays `EMPIRICAL_HYPOTHESIS`) and randomized `C-RIM-FRESH` protocol (`IssuedSchedule` `R1`–`R7`: row digests, non-empty rows, anchor digests, `cannotTell` in `N`, `n=1` rejection, `>=2`-condition cells; anchored live schedule & human trials open)."
     },
     {
       "id": "CH-02",
@@ -327,7 +327,7 @@
       ],
       "evidence": "[`correction_carriers.py`](code/python/correction_carriers.py); [`classical_control.py`](code/python/classical_control.py); [`correction_carriers.md`](docs/correction_carriers.md); [`ghz_receipt.json`][rcpt-ghz]",
       "defeater": "Smaller subset beating bound at `tau in {2,4,12}`, `t`/`u` discrepancy, or mismatch among `3,584` laws.",
-      "statement_summary": "Three-qubit `A-B-C` carrier minima under static Schwarzschild lapse `2/3` (`4L/3`, `16L/7`, `t`/`u` invariant): (*task:* zero-error `s XOR q` recovery across `4` fair `(s,q)`; *class:* `M <= {A,B,C}` via `X`/`Z` CNOT or reduced states; *cos"
+      "statement": "Three-qubit `A-B-C` carrier minima under static Schwarzschild lapse `2/3` (`4L/3`, `16L/7`, `t`/`u` invariant): (*task:* zero-error `s XOR q` recovery across `4` fair `(s,q)`; *class:* `M <= {A,B,C}` via `X`/`Z` CNOT or reduced states; *cost:* `abs(M)`) yields `(1,3,1)` at readout `tau in {2,4,12}` and `(2,3,3)` across cuts; `2`-bit/site classical control matches all `3,584` `X/Z` laws."
     },
     {
       "id": "CH-03",
@@ -340,7 +340,7 @@
       ],
       "evidence": "[`GhzBellSeparation`][lean-ghz] (`hidden_cut_clock_hierarchy`, `fixed_port_mixture_three_quarters`, `revealed_cut_hits_unity`, `clock_carries_zero_cue_bias`, `twoBreidbartOp`); [`ghz_probe.py`][py-ghz]; [`paper.md`][paper] §2.3; [`unified_lean4_receipt.json`][rcpt-lean]",
       "defeater": "Cut-blind `X/Z` `> 3/4`, cut-blind POVM `> (2+sqrt(2))/4`, or nonzero cue bias from cut label.",
-      "statement_summary": "Hidden-cut clock decoding at `tau in {5 (X_B), 7 (Z_B)}`: (*task:* single-trial `s XOR q` recovery across equiprobable cuts & fair `(s,q)`; *classes:* cut-blind `X/Z` port mixtures, cut-blind POVMs [Lean fixed `twoBreidbartOp` attainment vs"
+      "statement": "Hidden-cut clock decoding at `tau in {5 (X_B), 7 (Z_B)}`: (*task:* single-trial `s XOR q` recovery across equiprobable cuts & fair `(s,q)`; *classes:* cut-blind `X/Z` port mixtures, cut-blind POVMs [Lean fixed `twoBreidbartOp` attainment vs. analytic Helstrom optimality ceiling], cut-informed basis; *score:* win rate) obeys `3/4 < (2+sqrt(2))/4 < 1`, where `GhzBellSeparation.hidden_cut_clock_hierarchy` verifies `3/4` (`fixed_port_mixture_three_quarters`), exact attainment `(2+sqrt(2))/4` by fixed `twoBreidbartOp` on both cuts `5` and `7`, and `1` (`revealed_cut_hits_unity`) with `I(t;s)=0` (`AB-WAVE2-03`), while the general cut-blind POVM upper bound `(2+sqrt(2))/4` rests on the separate analytic Helstrom argument in [`paper.md`][paper] §2.3 rather than an all-POVM quantifier inside `GhzBellSeparation.lean`."
     },
     {
       "id": "CH-04",
@@ -353,7 +353,7 @@
       ],
       "evidence": "[`GhzBellSeparation`][lean-ghz] (`hidden_cut`/`ghz_deterministic_zero_fallback_loss_reversal_and_threshold`, `s_blind_two_hop_probe_bounded_by_three_quarters`, `ghz_zzx_setting_erases_cue_sign`); [`ghz_probe.py`][py-ghz]",
       "defeater": "Quoting `(5+sqrt(2))/8` without `eta=1`/`0.739780` (`AB-WAVE2-09`), local/`s`-blind `> 3/4`, leaking `y` to Charlie, or reusing `(Z,Z,X)` copies.",
-      "statement_summary": "Closing the `3,584`-case gap on `C-CHAIN-GHZ` (`tau=4`, `GHZ_s`) via `D=(Z-X)/sqrt(2)`: (*task:* satisfy `4` `s`-indexed parity equations on uniform `(x,y)` across all issued slots; *class:* noncommunicating local mixtures over `32` strateg"
+      "statement": "Closing the `3,584`-case gap on `C-CHAIN-GHZ` (`tau=4`, `GHZ_s`) via `D=(Z-X)/sqrt(2)`: (*task:* satisfy `4` `s`-indexed parity equations on uniform `(x,y)` across all issued slots; *class:* noncommunicating local mixtures over `32` strategies; *score:* win rate) gives `P_L <= 3/4` vs ideal `P_Q(eta=1)=(5+sqrt(2))/8 ~ 0.801777`; at `eta=9/10` with bit-`0` (`-> +1`, `R_i=I_i K_i+(1-I_i)`) fallback, all-issued win drops to `483/800+(1539/16000)sqrt(2) ~ 0.739780 < 3/4` for both `s` (`eta_* ~ 91.82%`, `AB-WAVE2-09`); strict 2-hop sequential `A->B->C` (`c=lam3`, no `x,y`) hits `P_seq=1` on fixed/stamped `s` vs `<= 3/4` across `16,384` `s`-blind strategies (`AB-WAVE2-08`, `3/4` blocked); unconditioned `s`-mixing gives `(10+sqrt(2))/16 < 3/4`; `(Z_A,Z_B,X_C)` erases `s` (`1/2` downstream ceiling)."
     },
     {
       "id": "CH-05",
@@ -365,7 +365,7 @@
       ],
       "evidence": "[`verify_paper.py`](code/python/verify_paper.py); [`paper_v1.md`][src-v1] §3; [`protocol.md`][doc-proto] §3.4",
       "defeater": "Factorized product state with error `< r`, or conflating product states with convex mixtures.",
-      "statement_summary": "Five-spin Ising ring `rho` vs `Pi(rho)=I_32/32`: identical `I_4/4` on `10` two-spin marginals, `-1` vs `0` on `K_j`, vertex-gauge residual `>= 1` (*task:* cancel `(-1)^5`; *class:* `R^5` vertex potentials; *cost:* mean abs residual), and pr"
+      "statement": "Five-spin Ising ring `rho` vs `Pi(rho)=I_32/32`: identical `I_4/4` on `10` two-spin marginals, `-1` vs `0` on `K_j`, vertex-gauge residual `>= 1` (*task:* cancel `(-1)^5`; *class:* `R^5` vertex potentials; *cost:* mean abs residual), and product bound `1 <= d+d^3` (`r ~ 0.682328`; *task:* match `15` `X_j,Z_j,K_j` expectations; *class:* factorized `5`-spin product states; *cost:* max error `d`)."
     },
     {
       "id": "CH-06",
@@ -377,7 +377,7 @@
       ],
       "evidence": "[`verify_paper.py`](code/python/verify_paper.py); [`three_family_section_skeleton.md`](sources/chalmers_v1/three_family_section_skeleton.md) §I; [`reviews/README.md`][rev-readme]",
       "defeater": "Arithmetic failure in `verify_paper.py`, or claiming graviton mediation without a mediator model.",
-      "statement_summary": "Held-branch Newtonian QGEM rate `nu_e = abs(E_00-E_01-E_10+E_11)/(2 hbar)`: `1/24` at `a=1,d=3,G m_A m_B/hbar=1`, `C=1`, `D_e=3/2` at `t=12 pi`, and `D_e(t) >= nu_e t - 24 g^2 t^2` (`D(2.50 s) >= 0.00913` in review model)."
+      "statement": "Held-branch Newtonian QGEM rate `nu_e = abs(E_00-E_01-E_10+E_11)/(2 hbar)`: `1/24` at `a=1,d=3,G m_A m_B/hbar=1`, `C=1`, `D_e=3/2` at `t=12 pi`, and `D_e(t) >= nu_e t - 24 g^2 t^2` (`D(2.50 s) >= 0.00913` in review model)."
     },
     {
       "id": "CH-07",
@@ -390,7 +390,7 @@
       ],
       "evidence": "[`verify_paper.py`](code/python/verify_paper.py); [`ghz_probe.py`][py-ghz]; [`ghz_receipt.json`][rcpt-ghz]",
       "defeater": "`2`-lab `> 1/2`, `1`-copy `> 5/8`, or `2`-copy `> (9+3*sqrt(2))/16` under local `N_v`-commuting POVMs.",
-      "statement_summary": "Entangled clock reunion (`1/2 -> 1` with route bit) and 3-lab clock triangle `H_0` vs `H_pi`: (*task:* equal-prior `H_0` vs `H_pi`; *class:* `N_v`-commuting local POVMs + pooling; *score:* success probability) gives `2`-lab `<= 1/2`, `1`-co"
+      "statement": "Entangled clock reunion (`1/2 -> 1` with route bit) and 3-lab clock triangle `H_0` vs `H_pi`: (*task:* equal-prior `H_0` vs `H_pi`; *class:* `N_v`-commuting local POVMs + pooling; *score:* success probability) gives `2`-lab `<= 1/2`, `1`-copy `5/8`, and `2`-copy `12`-qubit `(9+3*sqrt(2))/16` across `19` sectors via `D_A=diag(1,i)`."
     },
     {
       "id": "CH-08",
@@ -403,7 +403,7 @@
       ],
       "evidence": "[`UnifiedPullbackObstruction`][lean-up] (`no_compatible_null_lift_iff_not_in_image`, `finite_inhabited_pullback_coexistence_and_exclusion`, `fiber_disjoint_iff_bool_extractor`)",
       "defeater": "Null lift when `r(u) not in s(V_0)`, or conflating uniform subtraction with single-history null lift (`AB-PHEN-02`).",
-      "statement_summary": "Pointwise pullback `U x_X V` (`Prop. 1`): at inhabited `(u,v_1)` (`AB-MINED-02`), no null lift exists over `u` iff `r(u) not in s(V_0)`; globally `Q(Z_0) intersect Q(Z_1) = empty` iff `E` factors on `im(Q)` (constructive `Bool` extractor, `"
+      "statement": "Pointwise pullback `U x_X V` (`Prop. 1`): at inhabited `(u,v_1)` (`AB-MINED-02`), no null lift exists over `u` iff `r(u) not in s(V_0)`; globally `Q(Z_0) intersect Q(Z_1) = empty` iff `E` factors on `im(Q)` (constructive `Bool` extractor, `0 Classical.choice`)."
     },
     {
       "id": "CH-09",
@@ -416,7 +416,7 @@
       ],
       "evidence": "[`UnifiedPullbackObstruction`][lean-up] (`strict_mirroring_excludes_bot`, `finite_weak_monotonicity_collapse_witness`, `presence_premise_boundary_separation`); [`sa_audit.py`][py-sa]",
       "defeater": "`phi(O)=bot` under `SM` with `v(c)<v(O)`, or treating duplicate spoken tokens as deriving `P_D`.",
-      "statement_summary": "Strict Mirroring (`SM`) vs Weak Monotonicity (`WM`) into `Q_bot`: `SM` excludes `bot` (`4/64` lifts), `WM` admits constant `bot` (`20/64`), and `presence_premise_boundary_separation` separates physical ratings and duplicate tokens from `Pre"
+      "statement": "Strict Mirroring (`SM`) vs Weak Monotonicity (`WM`) into `Q_bot`: `SM` excludes `bot` (`4/64` lifts), `WM` admits constant `bot` (`20/64`), and `presence_premise_boundary_separation` separates physical ratings and duplicate tokens from `PresenceBridge` (`AB-PHEN-04`)."
     },
     {
       "id": "CH-10",
@@ -428,7 +428,7 @@
       ],
       "evidence": "[`UnifiedPullbackObstruction`][lean-up] (`dark_copy_preserves_all_protocol_distributions`); [`ManyShadowsUnifiedCarrier`][lean-m3] (`pi_kraus_product_lift_preserves_all_branch_weights`, `pi_kraus_factors_iff_full_selective_trace_invariant`); [`sa_audit.py`][py-sa]; [`m3_carrier.py`][py-m3]",
       "defeater": "Claiming GHZ, holonomy, or `EnactedCarrierPi`-factoring Kraus maps refute `U x {0,1}` without a constitutive bridge (`AB-PHEN-03`).",
-      "statement_summary": "`Prop. 2` dark-copy extension `U x {0,1}`: `(u,e) -> (T(u),e)` with `U`-factored readouts preserves all adaptive distributions across `e in {0,1}` (`32/32` Python), extended to ordered-branch weighted kernels on `EnactedCarrierPi x Bool` (`"
+      "statement": "`Prop. 2` dark-copy extension `U x {0,1}`: `(u,e) -> (T(u),e)` with `U`-factored readouts preserves all adaptive distributions across `e in {0,1}` (`32/32` Python), extended to ordered-branch weighted kernels on `EnactedCarrierPi x Bool` (`PiFactors <-> PiFullTraceInvariant`, PR `#517` Gap 3)."
     },
     {
       "id": "CH-11",
@@ -440,7 +440,7 @@
       ],
       "evidence": "[`paper.md`][paper] §§5.1–5.3; [`Prop2DarkCopyResolution`][lean-prop2]; [`prop2_doc.md`][doc-prop2]; [`paper_v1.md`][src-v1] §§6–8; [`chalmers_no_zombie.md`](sources/chalmers_v1/chalmers_no_zombie.md) §3",
       "defeater": "Non-circular modal bridge excluding `(u,0)` or coherent model realizing `omega_1` with `v_0 in V_0`.",
-      "statement_summary": "Constitutive shared-stalk coupling conjecture (`r(u)=1_X not in s(V_0)={0_X}` on `omega_1`): whether shared-stalk presentation or `SM` constrains metaphysically possible histories against `(u,0)` stays open."
+      "statement": "Constitutive shared-stalk coupling conjecture (`r(u)=1_X not in s(V_0)={0_X}` on `omega_1`): whether shared-stalk presentation or `SM` constrains metaphysically possible histories against `(u,0)` stays open."
     },
     {
       "id": "CH-12",
@@ -452,7 +452,7 @@
       ],
       "evidence": "[`QualiaThreeWayVerdict`][lean-m4] (`qualia_three_way_pairwise_exclusive`, `qualia_three_way_exhaustion_and_conditional_independence_on_pi`, `fork_a_four_gate_characterization`, `deceptive_red_green_candidate_rejected_by_survives_nt`, `fiber_preserving_fixed_point_free_admits_inverted_twin`, `flat_true_tidal_false_not_fiber_bivalent`); [`m4_audit.py`][py-m4]; [`m4_doc.md`][doc-m4]; [`m4_receipt.json`][rcpt-m4]",
       "defeater": "Claiming Fork A/B/C choice is resolved without `Terms`, feeding `E.present` into Fork A, dropping `not ReflectiveBivalence E` from Fork B, conflating coarse presence with `FiniteFiberBivalence`, or ignoring `AB-PHEN-17`/`18` and `AB-W1-01`.",
-      "statement_summary": "Fork A/B/C mutual exclusion (`qualia_three_way_pairwise_exclusive`), 3-way exhaustion (`qualia_three_way_exhaustion_and_conditional_independence_on_pi`), and 4-gate verdict on `EnactedCarrierPi`: Fork A (*task:* sync noticing with endpoint-"
+      "statement": "Fork A/B/C mutual exclusion (`qualia_three_way_pairwise_exclusive`), 3-way exhaustion (`qualia_three_way_exhaustion_and_conditional_independence_on_pi`), and 4-gate verdict on `EnactedCarrierPi`: Fork A (*task:* sync noticing with endpoint-flipping replacement chain on fixed `base`; *class:* `EnactedCarrierPi x Bool -> Bool` maps & step counts `N`; *score:* cross-fiber inequality / `N >= 1`) satisfies `fork_a_four_gate_characterization` with hardened `SurvivesNTBijection` non-null symmetry (`deceptive_red_green_candidate_rejected_by_survives_nt`); Fork B separates forward non-projectability from wrong `stepU`, twisted deck inversion (`fiber_preserving_fixed_point_free_admits_inverted_twin`, `AB-PHEN-17`), `StrongBlock <-> TrivialVertical /\\ QuiddityCoupled`, closed section `Iso` vs transient stalks (`AB-PHEN-18`), and `FiniteFiberBivalence` vs coarse presence (`1,554` Python models, `0` overlaps); selection among Forks A, B, C stays `OPEN_BRIDGE` ([`CH-11`][ch11], [`UM-07`][um07], [`SD-08A`][sd08a])."
     },
     {
       "id": "CS-01",
@@ -465,7 +465,7 @@
       ],
       "evidence": "[`WitnessedSecondEndErasure`][lean-cs01] (`p_equals_np_iff_second_end_erasure`, `boundedQuery_outputLength_inNP_not_inP`, `shared_first_end_section_exists_no_swap_equivariant_section`); [`cs01_audit.py`][py-cs01]; [`cs01_doc.md`][doc-cs01]; [`cs01_receipt.json`][rcpt-cs01]",
       "defeater": "Axioms on `p_equals_np_iff_second_end_erasure`, `Classical.choice` in `WitnessedSecondEndErasure.lean`, claiming run charge alone decides `PEqualsNP`, or claiming bounded-query separation settles `OWE-51`.",
-      "statement_summary": "Computation second-end erasure & grammar-vs-charge `Terms` independence: (a) `p_equals_np_iff_second_end_erasure` (`[]`); (b) on shared `BitWord`/`tpair`/output-length charge, `fnModel` gives `InP = InNP` while `bqModel diagOracle` puts `L_"
+      "statement": "Computation second-end erasure & grammar-vs-charge `Terms` independence: (a) `p_equals_np_iff_second_end_erasure` (`[]`); (b) on shared `BitWord`/`tpair`/output-length charge, `fnModel` gives `InP = InNP` while `bqModel diagOracle` puts `L_diag in InNP \\ InP` (*task:* decide `L_diag` from `x` at `n=diagInputLen(p)`; *class:* `BoundedQueryProg` with `q < 2^n`; *score:* zero-error decision under output-length charge), keeping `OWE-51` `OPEN`; (c) on `SharedFirstEndOcc`, lift preservation holds under `occSwap` while (*task:* select occurrence from `()`; *class:* `Unit -> SharedFirstEndOcc` sections; *score:* `0/2` `occSwap`-equivariant sections) instantiates `LocalGlobalObstructionSchema`."
     },
     {
       "id": "GR-01",
@@ -478,7 +478,7 @@
       ],
       "evidence": "[`ReportDescent.lean`][main-rd]; [`EngineObstructionGate.lean`][main-eog]; [`ChshRepairFloor.lean`][main-chsh]; [`code/rust/README.md`][rust-readme]; [`src_gr_ledger`][src-gr-ledger] (`#gr-rd`, `#gr-side`)",
       "defeater": "Deterministic decoder splitting a colliding fiber without side input, or `TV < (abs(S)-2)/8`.",
-      "statement_summary": "Mainline `ReportDescent` (`DER-13002`), `SequentialRetention`, `SideRecordMinimum` (*task:* exact `s` recovery on `X` given `C`; *class:* `b`-bit side encoders; *cost:* `b >= ceil(log2(maxMult))`), `ResidueRefinement` (`DER-15020..15022`), "
+      "statement": "Mainline `ReportDescent` (`DER-13002`), `SequentialRetention`, `SideRecordMinimum` (*task:* exact `s` recovery on `X` given `C`; *class:* `b`-bit side encoders; *cost:* `b >= ceil(log2(maxMult))`), `ResidueRefinement` (`DER-15020..15022`), `EngineObstructionGate` (`DER-15050`), and `ChshRepairFloor` (`DER-200`, `TV >= (abs(S)-2)/8`)."
     },
     {
       "id": "GR-02",
@@ -491,7 +491,7 @@
       ],
       "evidence": "[`EncounterClocks.lean`][main-ec]; [`er/README.md`][main-er]; [`tally.md`][src-gr-tally]",
       "defeater": "Claiming counts force `(10,8)` without `u*v`, or treating `.bwd` negation as physical return travel.",
-      "statement_summary": "Mainline legwise calibration (`DER-16570`, `OWE-11003`): `calibrated_iff_forward_elapsed`; twin counts `[(5,5),(5,5)]` vs `[(2,8),(8,2)]` give `(10,4),(10,10),(10,16)` vs `(10,8)` under Lorentzian `u*v` (`twin_supplied_rate`)."
+      "statement": "Mainline legwise calibration (`DER-16570`, `OWE-11003`): `calibrated_iff_forward_elapsed`; twin counts `[(5,5),(5,5)]` vs `[(2,8),(8,2)]` give `(10,4),(10,10),(10,16)` vs `(10,8)` under Lorentzian `u*v` (`twin_supplied_rate`)."
     },
     {
       "id": "GR-03",
@@ -504,7 +504,7 @@
       ],
       "evidence": "[`EncounterTestimony.lean`][main-et]; [`er/README.md`][main-er]; [`tally.md`][src-gr-tally]",
       "defeater": "Treating any `(F,S)` proxy as equivalent to `A`'s confirmed sealed self-report.",
-      "statement_summary": "Mainline sealed self-report testimony (`DER-16571`, `OWE-11004`): `A` seals uncertainty prior to `S` (`account_controls`); `S` resolves delivery (`adding_pulse_identifies_delivery`), (*task:* distinguish all `4` histories sharing coarse `F`"
+      "statement": "Mainline sealed self-report testimony (`DER-16571`, `OWE-11004`): `A` seals uncertainty prior to `S` (`account_controls`); `S` resolves delivery (`adding_pulse_identifies_delivery`), (*task:* distinguish all `4` histories sharing coarse `F`; *classes:* predetermined proxies on `(F,S)` vs `(F,S)` + `A`'s confirmed sealed answer; *score:* `0/4` vs `4/4` full recovery via `proxy_disagrees` and `sharing_answer_recovers`)."
     },
     {
       "id": "GR-04",
@@ -517,7 +517,7 @@
       ],
       "evidence": "[`src_gr_paper`][src-gr-paper] §2; [`replay.py`][src-gr-replay]; [`src_gr_ledger`][src-gr-ledger] (`#gr-v`, `#gr-h`, `#gr-hover`, `#gr-lab-b1`)",
       "defeater": "Applying static hover bounds to moving worldlines, or mixing Case V and Case H numbers.",
-      "statement_summary": "Stationary Schwarzschild camera/hover benchmarks (`Case V`: `R=175,320`; `Case H`: `R=20`; `B1`: `5/6`, `540->648 nm`), exposure collisions, and hover bound (*task:* realize stationary `R > 1`; *class:* static radial segments `a(ell) <= a_m"
+      "statement": "Stationary Schwarzschild camera/hover benchmarks (`Case V`: `R=175,320`; `Case H`: `R=20`; `B1`: `5/6`, `540->648 nm`), exposure collisions, and hover bound (*task:* realize stationary `R > 1`; *class:* static radial segments `a(ell) <= a_max`; *cost:* `D_1 >= c^2 ln(R)/a_max`)."
     },
     {
       "id": "GR-05",
@@ -530,7 +530,7 @@
       ],
       "evidence": "[`T06Verified.lean`](sources/gerunds_reunion_astra/lean4/T06Verified.lean); [`EncounterPayoff.lean`](sources/gerunds_reunion_astra/lean4/EncounterPayoff.lean); [`replay.py`][src-gr-replay]",
       "defeater": "Postselecting refusals (`AB-PHYS-09`), violating input isolation, or equating `17/20` with `cos^2(pi/8)`.",
-      "statement_summary": "Case M (`T06` `S=14/5` on `Phi^+`): `17/20 = 68/80` across all issued slots (`197 s` / `205 s` margins) vs `3/4` (*task:* win `a XOR b = x*y` on uniform settings across scheduled slots; *class:* noncommunicating local strategies; *score:* w"
+      "statement": "Case M (`T06` `S=14/5` on `Phi^+`): `17/20 = 68/80` across all issued slots (`197 s` / `205 s` margins) vs `3/4` (*task:* win `a XOR b = x*y` on uniform settings across scheduled slots; *class:* noncommunicating local strategies; *score:* win rate), with `l1 >= 4/5`, `TV >= 1/10`, `negMass >= 1/5`, and `S_post=4` vs `S_all=3/2`."
     },
     {
       "id": "GR-06",
@@ -543,7 +543,7 @@
       ],
       "evidence": "[`ghz_probe.py`][py-ghz]; [`replay.py`][src-gr-replay]; [`code/rust/README.md`][rust-readme]",
       "defeater": "Applying `23/32` to cue-dependent choice (`83/160`), omitting accelerometer calibration, or conflating understanding with consent.",
-      "statement_summary": "Living Decision (`100,200,400 r_s`): (*task:* separate opposite branch cutoffs under uncalibrated `delta in {0,1}` and affine rate `805/807` vs `1`; *class:* pretrial calibration-symbol decoders; *cost:* `k >= 2` calibration symbols); accel"
+      "statement": "Living Decision (`100,200,400 r_s`): (*task:* separate opposite branch cutoffs under uncalibrated `delta in {0,1}` and affine rate `805/807` vs `1`; *class:* pretrial calibration-symbol decoders; *cost:* `k >= 2` calibration symbols); accelerometer `<= 0.18 m/s^2` around `0.56 m/s^2` separates `0.3757` from flat mimics `>= 0.7518 m/s^2` (*task:* match reciprocal `C-L` transfers; *class:* common-boost flat triples; *cost:* crew acceleration); binary-qubit POVM minimax floors (*task:* max worst-branch win rate; *class:* `(I+-M)/2` qubit POVMs; *score:* worst-case win rate) equal `11/16`, `13/18`, `203/288`, `23/32`, plus consent (`6` vs `3`)."
     },
     {
       "id": "GR-07",
@@ -556,7 +556,7 @@
       ],
       "evidence": "[`ReflectiveRevisionBoundary`][lean-rrb] (`no_bool_summary_suffices_for_reset`, `retention_signature_counts_2_4_8`); [`sa_audit.py`][py-sa]",
       "defeater": "`1`-bit summary surviving `p:=0`, or violating `D perp K` (`AB-PHYS-12`).",
-      "statement_summary": "Eight-packet `(p,g,c)` retention (`L7`) & choice law (`P1/L4`): (*task:* zero-error `p XOR g XOR c` recovery under `M`; *class:* `Packet8 -> Sigma` commuting with `M`; *cost:* `abs(Sigma)`) forces `2, 4, 8` states (`empty`, `{p:=0}*`, `{p:="
+      "statement": "Eight-packet `(p,g,c)` retention (`L7`) & choice law (`P1/L4`): (*task:* zero-error `p XOR g XOR c` recovery under `M`; *class:* `Packet8 -> Sigma` commuting with `M`; *cost:* `abs(Sigma)`) forces `2, 4, 8` states (`empty`, `{p:=0}*`, `{p:=0,g:=0,c:=0}*`); choice law gives `43/50` (`v=9/10, C=4/5`) vs `1/2` (`v=0` or `48` missing-bit policies)."
     },
     {
       "id": "GR-08",
@@ -568,7 +568,7 @@
       ],
       "evidence": "[`protocol.md`][doc-proto] §4.2; [`m5_guide.md`][doc-m5]; [`m5_harness.py`][py-m5]; [`PreregisteredTabletopSeal`][lean-m5]; [`m5_receipt.json`][rcpt-m5]; [`lab_tests.md`][src-gr-lab]; [`src_gr_ledger`][src-gr-ledger]",
       "defeater": "Reporting synthetic runs as live trials, cloning/emptying schedule rows, mutating metadata, `n=1` covariance, or calling tabletop phase shifters gravity sensors (`AB-WAVE2-05`).",
-      "statement_summary": "Prospective `L1`–`L8`, `P1`, `S1` protocols (`AB-PHYS-06` posture guard, optical pre-calibration, remote extension; `IssuedSchedule` `R1`–`R7` custody checks row digests, non-empty rows, anchor digests, `cannotTell`, `SD-04B` replay traces,"
+      "statement": "Prospective `L1`–`L8`, `P1`, `S1` protocols (`AB-PHYS-06` posture guard, optical pre-calibration, remote extension; `IssuedSchedule` `R1`–`R7` custody checks row digests, non-empty rows, anchor digests, `cannotTell`, `SD-04B` replay traces, `n>=2` covariance, `>=2`-condition cells; anchored live issuance & trials open)."
     },
     {
       "id": "GR-09",
@@ -580,7 +580,7 @@
       ],
       "evidence": "[`check_paper.py`](sources/gerunds_reunion_astra/tools/check_paper.py); [`check_unified_package.py`][py-gate]; [`src_gr_ledger`][src-gr-ledger] (`#gr-foil`, `#gr-def1`..`#gr-def6`)",
       "defeater": "Byte drift in `sources/gerunds_reunion_astra/**`, attributing `GR-FOIL` to Jeremy, or citing `$g06FoilBitDecodes` (`AB-WAVE2-06`).",
-      "statement_summary": "Byte-preserved Reunion custody (`96` rows, `20` files + Git blob check), `GR-FOIL` quarantine (`G02/G03`, `G06`, `T10` not Jeremy's), and `.ps1` defect quarantine (`GR-DEF1..6`)."
+      "statement": "Byte-preserved Reunion custody (`96` rows, `20` files + Git blob check), `GR-FOIL` quarantine (`G02/G03`, `G06`, `T10` not Jeremy's), and `.ps1` defect quarantine (`GR-DEF1..6`)."
     },
     {
       "id": "QP-01",
@@ -593,7 +593,7 @@
       ],
       "evidence": "[`ghz_probe.py`][py-ghz]; [`ghz_receipt.json`][rcpt-ghz]; [`task2_answer.md`](sources/qualia_qm_gr_probe/task2_answer.md)",
       "defeater": "Mixing hover `sqrt(1-2m/r)` with geodesic `sqrt(1-3m/r)`, `r <= 6m`, or overlapping enclosures.",
-      "statement_summary": "Equatorial circular Schwarzschild geodesic clocks at `r_A=16m, r_B=8m > 6m` vs polar `r_0=10^5 m`: exact ordering `G > G_N > F` checked via disjoint `10^-10` rational enclosures (`AB-PHYS-05`)."
+      "statement": "Equatorial circular Schwarzschild geodesic clocks at `r_A=16m, r_B=8m > 6m` vs polar `r_0=10^5 m`: exact ordering `G > G_N > F` checked via disjoint `10^-10` rational enclosures (`AB-PHYS-05`)."
     },
     {
       "id": "QP-02",
@@ -606,7 +606,7 @@
       ],
       "evidence": "[`ReflectiveRevisionBoundary`][lean-rrb] (`four_case_matched_movie_separates_joint_from_motor_and_frames`, `raw_ballot_same_51_100_hides_phase`); [`GhzBellSeparation`][lean-ghz] (`missed_click_fallback_offset_vs_fair_attenuation`, `state_dependent_loss_breaks_fair_fallback_attenuation`); [`ghz_probe.py`][py-ghz]; [`switched_pad.py`](sources/gerunds_reunion_astra/code/python/switched_pad.py)",
       "defeater": "`2`-case `b=d` subset (`AB-PHYS-14`), omitting outcome-independence (`AB-PHYS-15`), unaccounted `+1` fallback, omitting `Cov=0` (`AB-PHYS-13`), or conflating `2WV` with `2|W|`.",
-      "statement_summary": "Main `M-ORB-PAD`/`L9` active pad model: 4-case `(h,b,d)` prediction (*task:* predict `b` before fresh positive push across `8` encounters; *classes:* movement-only `d`, passive 5-frame, joint `d*sgn(c_2-c_1)`; *score:* accuracy) gives `1/2`"
+      "statement": "Main `M-ORB-PAD`/`L9` active pad model: 4-case `(h,b,d)` prediction (*task:* predict `b` before fresh positive push across `8` encounters; *classes:* movement-only `d`, passive 5-frame, joint `d*sgn(c_2-c_1)`; *score:* accuracy) gives `1/2` vs `1/2` vs `1` across all `delta` (`AB-PHYS-14`); under outcome-independent losses + independent fair fallback (`E_rec=eta_A*eta_B*E_ideal`, vs `AB-PHYS-15` countermodel `1/4` and `+1` offset `6627/390625`), `Cov(r_A,r_B|h,b)=0` (`AB-PHYS-13`), and Markovian ballot transfer, `P(D=SAME)=51/100` for all `delta` while `C_D = eta_A*eta_B*2*sqrt(2)*W*V*cos(delta-delta_*)` (`2.351246` at `eta=1`, `1.904509` at `eta=9/10`) beats general Bell-local ceiling `2*abs(W)=1.696512` (*task:* max `abs(C_D)` under independent switches & calibrated channel; *class:* setting-independent local shared-randomness spin models; *score:* `abs(C_D) <= 2*abs(W)`), noisy rotor `1.662582`, flat `F` (`0`), and pad ablations (`0`)."
     },
     {
       "id": "QP-03",
@@ -619,7 +619,7 @@
       ],
       "evidence": "[`protocol.md`][doc-proto] §§1.1, 4.1; [`m5_guide.md`][doc-m5]; [`m5_harness.py`][py-m5]; [`PreregisteredTabletopSeal`][lean-m5]; [`m5_receipt.json`][rcpt-m5]; [`lab_tests.md`][src-gr-lab] `#l9`",
       "defeater": "Non-zero covariance or `n=1` cells (`AB-PHYS-13`), `1`-condition cells, schedule cloning (`R6`)/empty rows (`R7`), postselection (`AB-PHYS-09`), or failing `> 1/2`.",
-      "statement_summary": "Prospective `M-ORB-PAD`/`L9` human trial: testing `> 1/2` 4-case pre-push predictions, zero held-out `Cov(r_A,r_B|h,b)` (`n>=2`/cell), zero within-cell pad leakage (`>=2` conditions/cell), `C_D(eta_A,eta_B)`, and `DER-16571` sealed account "
+      "statement": "Prospective `M-ORB-PAD`/`L9` human trial: testing `> 1/2` 4-case pre-push predictions, zero held-out `Cov(r_A,r_B|h,b)` (`n>=2`/cell), zero within-cell pad leakage (`>=2` conditions/cell), `C_D(eta_A,eta_B)`, and `DER-16571` sealed account (`IssuedSchedule` `R1`–`R7` custody checked; live anchored issuance & human trials open)."
     },
     {
       "id": "QP-04",
@@ -632,7 +632,7 @@
       ],
       "evidence": "[`sa_audit.py`][py-sa]; [`synthesis.md`][doc-um] §4.4.4; [`src_gr_ledger`][src-gr-ledger] `#gr-bind`",
       "defeater": "Claiming flat bags separate swapped pairs, or claiming tuple tables establish lived appearance.",
-      "statement_summary": "Relational tuple binding (`GR-BIND`): ungrouped bags collide `{(red,square),(blue,circle)}` with `{(blue,square),(red,circle)}` while tuple incidence separates them without establishing acquaintance (`AB-PHEN-07`, `AB-MINED-04`)."
+      "statement": "Relational tuple binding (`GR-BIND`): ungrouped bags collide `{(red,square),(blue,circle)}` with `{(blue,square),(red,circle)}` while tuple incidence separates them without establishing acquaintance (`AB-PHEN-07`, `AB-MINED-04`)."
     },
     {
       "id": "QP-05",
@@ -644,7 +644,7 @@
       ],
       "evidence": "[`ReflectiveRevisionBoundary`][lean-rrb] (`nt_bijection_preserves_public_joint_marginals`, `inverted_private_labels_preserve_all_public_marginals`); [`sa_audit.py`][py-sa]",
       "defeater": "Conflating `NT` on `abs(E)>=2` with `Prop. 2` `U x {0,1}`, or claiming `NT` makes experience zero.",
-      "statement_summary": "Non-Transfer (`NT`) bijection invariance: pushing priors by `f in Sym(E)` (`abs(E)>=2`) and pulling report kernels back by `f^-1` preserves all public marginals (`24/24` Python permutations), distinct from `Prop. 2` `U x {0,1}` (`AB-PHEN-08"
+      "statement": "Non-Transfer (`NT`) bijection invariance: pushing priors by `f in Sym(E)` (`abs(E)>=2`) and pulling report kernels back by `f^-1` preserves all public marginals (`24/24` Python permutations), distinct from `Prop. 2` `U x {0,1}` (`AB-PHEN-08`, `AB-MINED-05`)."
     },
     {
       "id": "UM-01",
@@ -657,7 +657,7 @@
       ],
       "evidence": "[`Beginning.lean`](../../lean4/WitnessedDifference/Beginning.lean); [`PrimitiveDifference.lean`](../../lean4/PrimitiveDifference.lean); [`synthesis.md`][doc-um] §§2.1, 3.1",
       "defeater": "Treating formal sort tokens as lived events, or claiming `Irrefl` forces a third vertex or refusal.",
-      "statement_summary": "Formal baseline (`DER-333` `oneOcc`, `DER-01` `PrimitiveDifference`): `beginning_embeds`, `merge_makes_loop`, and `static_relation_does_not_force_refusal`."
+      "statement": "Formal baseline (`DER-333` `oneOcc`, `DER-01` `PrimitiveDifference`): `beginning_embeds`, `merge_makes_loop`, and `static_relation_does_not_force_refusal`."
     },
     {
       "id": "UM-02",
@@ -670,7 +670,7 @@
       ],
       "evidence": "[`ContinuingCorrectionJunction`][lean-m1b] (`continuing_correction_gate_separates_from_static_homeostat`, `repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant`); [`m1b_audit.py`][py-m1b]; [`m1b_receipt.json`][rcpt-m1b]; [`m1b_doc.md`][doc-m1b]; [`dossier_v2.md`][src-dossier] §10",
       "defeater": "Gate-blind homeostat `> 1/3`, audit-blind repair `> 16/24`, claiming `selfAudit` alone repairs `rho`, or claiming open-ended/phenomenal closure (`AB-PHEN-03`).",
-      "statement_summary": "Narrowed finite policy identification & repair for Dossier §10: (*task:* `16->4->2->1` at `direct`, identify active `rho in {direct,inverted,faultZ}` under fixed `announcedCmd=direct` without `DER-16412` halt collapse, and match `externalWa"
+      "statement": "Narrowed finite policy identification & repair for Dossier §10: (*task:* `16->4->2->1` at `direct`, identify active `rho in {direct,inverted,faultZ}` under fixed `announcedCmd=direct` without `DER-16412` halt collapse, and match `externalWarrantVerdict(targetPol,x)` across `24` trials; *classes:* gate-blind homeostats/copiers vs `2`-query `selfAudit`, and always-`direct` / un-repaired `selfAudit` / `16` audit-blind relative policies vs `selfAudit -> repairFromAudit`; *score:* `3/3` vs `<= 1/3` and `24/24` vs `12/24` / `<= 16/24`), `U x Bool` trace-invariant, leaving open-ended correction & acquaintance (`UM-07`) open."
     },
     {
       "id": "UM-03",
@@ -683,7 +683,7 @@
       ],
       "evidence": "[`ReflectiveRevisionBoundary`][lean-rrb] (`policy_census_16_4_2_1`, `unique_warrant_sensitive_function`, `static_four_packet_allows_lookup_mimic`); [`sa_audit.py`][py-sa]",
       "defeater": "Claiming static `P_4` compliance checks memory/deliberation, or an error in `(16,4,2,1)`.",
-      "statement_summary": "Four-packet warrant revision `(16,4,2,1)` isolating `f(x,z)=x`, with minimal static mimic `M_3` (*task:* match `f(x,z)=x` on `P_4`; *class:* deterministic Mealy transducers; *cost:* `abs(S)=1` / `0` bits, `4` entries) failing `0/4` after oc"
+      "statement": "Four-packet warrant revision `(16,4,2,1)` isolating `f(x,z)=x`, with minimal static mimic `M_3` (*task:* match `f(x,z)=x` on `P_4`; *class:* deterministic Mealy transducers; *cost:* `abs(S)=1` / `0` bits, `4` entries) failing `0/4` after occluded warrant inversion (`AB-PHEN-06`)."
     },
     {
       "id": "UM-04",
@@ -696,7 +696,7 @@
       ],
       "evidence": "[`ReflectiveRevisionBoundary`][lean-rrb] (`rung4_two_state_last_answer_mimic_minimal`, `secret_gate_fault_separates_internal_probe_from_command_copier`); [`sa_audit.py`][py-sa]; [`sa_receipt.json`][rcpt-sa]",
       "defeater": "`1`-state Rung-4 in-sample `4/4`, `< 9`-state `Sigma_6` realization, claiming named `PERTURB` tests internal probing, or inflating `3`-mode probing.",
-      "statement_summary": "Six-rung transducer ladder (`M_refl` Myhill-Nerode minimality & secret gate-fault trial): (*task:* realize `{DIRECT,INVERTED,FAULT_Z}` under `PERTURB` & sync `self_tag=rho` on `SELF_AUDIT`; *class:* deterministic Mealy transducers on `12`-s"
+      "statement": "Six-rung transducer ladder (`M_refl` Myhill-Nerode minimality & secret gate-fault trial): (*task:* realize `{DIRECT,INVERTED,FAULT_Z}` under `PERTURB` & sync `self_tag=rho` on `SELF_AUDIT`; *class:* deterministic Mealy transducers on `12`-symbol `Sigma_6`; *cost:* `abs(S)`) forces `abs(S) >= 9` (`4` bits, `108` transitions), separating from `1`-state `M_3`, `2`-state Rung-4 repeater `M_4` (`4/4` in-sample, `0/4` held-out; `AB-PHEN-11`), `2`-state `M_5b`, and `6`-state `M_5`; `9`-state command-ID copier matches all `108` named-`PERTURB` steps and is separated (`3/3` vs `1/3`, `0/2` faults) by `2`-query `SELF_AUDIT` under secret faults (`AB-PHEN-10`, `AB-MINED-06`)."
     },
     {
       "id": "UM-05",
@@ -709,7 +709,7 @@
       ],
       "evidence": "[`FiniteCorrespondenceGate.lean`](../../lean4/WitnessedDifference/FiniteCorrespondenceGate.lean); [`ManyShadowsUnifiedCarrier`][lean-m3] (`n2_five_row_anti_collapse_matrix`); [`QualiaThreeWayVerdict`][lean-m4] (`qualia_n2_five_row_anti_collapse_matrix`); [`sa_audit.py`][py-sa]; [`antibody_catalog.md`][doc-ab] (`AB-PHEN-05`, `AB-MINED-03`)",
       "defeater": "Claiming QM/GR/Mind/Qualia are operationally isomorphic or deriving Hilbert/Riemann structure from parity cycles.",
-      "statement_summary": "`N2` non-collapse gate (`DER-15009`, `FiniteCorrespondenceGate`) + `8`-state classical baseline (`{0,1}^2 x {0,1}`, *task:* simultaneous descent collision, non-semigroup `R_1 o R_1 != R_2`, `3`-patch `Z/2` holonomy; *class:* finite overlap "
+      "statement": "`N2` non-collapse gate (`DER-15009`, `FiniteCorrespondenceGate`) + `8`-state classical baseline (`{0,1}^2 x {0,1}`, *task:* simultaneous descent collision, non-semigroup `R_1 o R_1 != R_2`, `3`-patch `Z/2` holonomy; *class:* finite overlap systems; *cost:* `8` states, `4` public classes) + 5-row `EnactedCarrierPi`/`FirstPersonEncounterTerms` `N2` anti-collapse matrix (`qmPhaseTerms`, `srCausalTerms`, `grHolonomyTerms`, `mindLocusTerms`, `FirstPersonEncounterTerms`): coarse `SystemTranslation` holds while collisions block domain-tag, abelian shadow (`Fin 5`/`V4`), graph-cut (`W_6`/`K_5` Heron `1/4,3/4`, `380` HaPPY cuts), and stripped-view collapse."
     },
     {
       "id": "UM-06",
@@ -722,7 +722,7 @@
       ],
       "evidence": "[`synthesis.md`][doc-um] §§3–5; [`m4_doc.md`][doc-m4]; [`ChalmersCore`][lean-core] (`LocalGlobalObstructionSchema`, `FirstPersonEncounterTerms`, `core_qualia_stalk_schema_and_encounter_terms`); [`QualiaThreeWayVerdict`][lean-m4] (`um06_four_pillar_qualia_stalk_and_local_global_obstruction`, `qualia_n2_five_row_anti_collapse_matrix`); [`m4_audit.py`][py-m4]; [`m4_receipt.json`][rcpt-m4]",
       "defeater": "Omitting external `Terms`, claiming stalk closure without `closedEncounterTerms`, comparator panpsychism on `comparatorPiFlat`, or `LocalGlobalObstructionSchema` violation.",
-      "statement_summary": "Four-pillar architecture (*Perspectival Projection Obstructions on Local Terms*) **on declared external four-pillar `Terms`**: shared `LocalGlobalObstructionSchema` paired with external QM, GR, Mind, and Qualia `FirstPersonEncounterTerms` +"
+      "statement": "Four-pillar architecture (*Perspectival Projection Obstructions on Local Terms*) **on declared external four-pillar `Terms`**: shared `LocalGlobalObstructionSchema` paired with external QM, GR, Mind, and Qualia `FirstPersonEncounterTerms` + `QualiaShadowView` (`um06_four_pillar_qualia_stalk_and_local_global_obstruction`, Row 5 `drop_encounter_terms_collapses_qualia_stalk`, and `qualia_n2_five_row_anti_collapse_matrix`, paired with [`UM-06A`][um06a]). *Scope note:* `FirstPersonEncounterTerms.closesStalk` is a 3-`Bool` external flag conjunction (`sealedAccountConfirmed && excludesTwoStateComparator && allNullExcluded && isEnactedReflectivePi pi`)."
     },
     {
       "id": "UM-06A",
@@ -737,7 +737,7 @@
       ],
       "evidence": "[`ChalmersCore`][lean-core] (`EnactedCarrierPi`, `PiShadowTerms`, `core_enacted_carrier_pi_shadow_commutation_and_erasure`, `core_bare_shadow_terms_zero_leak`); [`ManyShadowsUnifiedCarrier`][lean-m3] (`pi_concrete_inhabited_and_well_typed`, `mind_locus_write_preserves_qm_nosignaling`, `valid_timelike_sr_factors`, `bare_shadow_terms_full_trace_zero_leak`, `n2_five_row_anti_collapse_matrix`, `erase_gr_connection_loses_holonomy_and_readout_recovery`, `pi_kraus_factors_iff_full_selective_trace_invariant`); [`m3_carrier.py`][py-m3]; [`m3_receipt.json`][rcpt-m3]; [`m3_swarm_receipt.json`][rcpt-m3-swarm]; [`m3_bundle.tar.gz`][bndl-m3]; [`m3_doc.md`][doc-m3]",
       "defeater": "Cross-shadow signaling or `S_3^4` corruption, non-`ChalmersCore` carrier redefinition, `bareShadowTerms` field leakage (`AB-W1-02`), single-view recovery on colliding pairs, ignoring `valid_timelike_sr_factors` (`AB-W1-03`), claiming connection erasure forces zero curvature, or conflating `UM-06A` with `UM-06`.",
-      "statement_summary": "Operational 4-shadow carrier `Chalmers.Core.EnactedCarrierPi` (`projectQM`, `projectSR`, `projectGR` with `erasedLoop` gated on `srCausalTerms && qmPhaseTerms`, `projectMind`, `PiShadowTerms`): simultaneous 4-shadow inhabitation, zero-leak "
+      "statement": "Operational 4-shadow carrier `Chalmers.Core.EnactedCarrierPi` (`projectQM`, `projectSR`, `projectGR` with `erasedLoop` gated on `srCausalTerms && qmPhaseTerms`, `projectMind`, `PiShadowTerms`): simultaneous 4-shadow inhabitation, zero-leak `bareShadowTerms` trace (`core_bare_shadow_terms_zero_leak`, `bare_shadow_terms_full_trace_zero_leak`, `AB-W1-02`), cross-shadow non-interference (`0` QM signaling from Mind writes, `1,296/1,296` `S_3^4` regauging invariance, disjoint commutation), 5-row `N2` term-erasure non-recovery (`n2_five_row_anti_collapse_matrix`, *task:* recover `qmGhzQuantumNum8`, `properTimeDiff`, `S_3` holonomy/`4*p_+`, `locusAStamp`/`carriedTouch`/`reflState.rho`, or `enactedStalkPresent` on colliding pairs from stripped views; *class:* maps out of single stripped views; *score:* `0/1` on every stated individual view; *scope note:* `srWitnessB.holdLeg := <65, -25, 52>` has `validTimelike = false`, `65^2 - 25^2 = 3600 != 52^2 = 2704`, and `valid_timelike_sr_factors` establishes that `ValidTimelikePi` records already factor `properTimeDiff` through `coordSpans`, so SR recovery tests stored-field algebra rather than two colliding physical timelike trajectories; `erase_gr_connection_loses_holonomy_and_readout_recovery` keeps [`SD-08D`][sd08d] open), and `EnactedCarrierPi x Bool` weighted-kernel invariance (`PiFactors <-> PiFullTraceInvariant`, PR `#517` Gap 3, keeping `CH-11`, `UM-07`, `SD-08A/C/D` open)."
     },
     {
       "id": "UM-07",
@@ -749,7 +749,7 @@
       ],
       "evidence": "[`synthesis.md`][doc-um] §§2.1, 2.5, 4.4, 6; [`UnifiedPullbackObstruction`][lean-up]; [`Prop2DarkCopyResolution`][lean-prop2]; [`prop2_doc.md`][doc-prop2]",
       "defeater": "Non-circular constitutive bridge on `U x_X V` or countermodel separating enactment from transition tables.",
-      "statement_summary": "Enactment & duplicate-acquaintance boundary: neither `9`-state `M_refl`, nor `GR-BIND`, nor `C_D ~ 2.351246` settles lived enactment or excludes `P_D=False` on a physical duplicate without an added constitutive law."
+      "statement": "Enactment & duplicate-acquaintance boundary: neither `9`-state `M_refl`, nor `GR-BIND`, nor `C_D ~ 2.351246` settles lived enactment or excludes `P_D=False` on a physical duplicate without an added constitutive law."
     },
     {
       "id": "UM-08",
@@ -762,7 +762,7 @@
       ],
       "evidence": "[`ReflectiveRevisionBoundary`][lean-rrb] (`token_only_witness_indistinguishable_on_reread_vs_fresh`, `write_on_read_locus_stamp_separates_fresh_from_reread`, `one_freshness_bit_necessary_and_sufficient_on_second_read`); [`sa_audit.py`][py-sa]; [`paper.md`][paper] §1.3",
       "defeater": "Token-only separation on `[a,a]`, or omitting the locus-write / gap / `1`-bit freshness term.",
-      "statement_summary": "Occurrence freshness vs rereading (`[a,a]` from `[o_0,o_0]` vs `[o_0,o_1]`, anchored in `OWE-203`/`DER-800`, `DER-14201`, `DER-209`): (*task:* output `1` on `[o_0,o_0]` and `2` on `[o_0,o_1]` with `markOf=a`; *classes:* token-only maps, `re"
+      "statement": "Occurrence freshness vs rereading (`[a,a]` from `[o_0,o_0]` vs `[o_0,o_1]`, anchored in `OWE-203`/`DER-800`, `DER-14201`, `DER-209`): (*task:* output `1` on `[o_0,o_0]` and `2` on `[o_0,o_1]` with `markOf=a`; *classes:* token-only maps, `readAndStampStep` vs `passiveReadStep`, `onsetEdgeStep`, `b`-bit encoders; *cost:* recovery & side bits) gives `0/64` 2-state and `0/729` 3-state token-only separation, `(1,2)` under locus-write or `none`-gap, and `1` side bit (`0` fails; `AB-PHEN-09`)."
     },
     {
       "id": "UM-09",
@@ -774,7 +774,7 @@
       ],
       "evidence": "[`QualiaThreeWayVerdict`][lean-m4] (`phenomenal_presence_independent_of_public_operational_theory`, `phenomenal_presence_independent_unrestricted`, `first_person_encounter_terms_uniquely_close_stalk`, `separating_predicate_implies_relabel_invariant`, `disguised_acquaintance_index_is_equivalent_to_external_terms_row`); [`m4_audit.py`][py-m4]; [`m4_doc.md`][doc-m4]; [`m4_receipt.json`][rcpt-m4]",
       "defeater": "Public trace map recovering `enactedStalkPresent`, closing stalk under `publicOnlyEncounterTerms`, or claiming traces resolve `UM-07`/`CH-11`/`SD-08A`.",
-      "statement_summary": "Conditional independence of stalk presence on `PublicOperationalTracePi` and `AB-PHEN-08` equivalence on `EnactedCarrierPi`: zero maps `PublicOperationalTracePi -> Bool` recover `enactedStalkPresent` (`phenomenal_presence_independent_of_pub"
+      "statement": "Conditional independence of stalk presence on `PublicOperationalTracePi` and `AB-PHEN-08` equivalence on `EnactedCarrierPi`: zero maps `PublicOperationalTracePi -> Bool` recover `enactedStalkPresent` (`phenomenal_presence_independent_of_public_operational_theory`, `phenomenal_presence_independent_unrestricted`); `closedEncounterTerms` (`3`-`Bool` flag row) uniquely closes `QualiaShadowView` on `piStarFlat`; `darkOnlyExtension` refutes uncertified `ReflectiveBivalence`; and `(SeparatingPredicate P /\\ RelabelInvariantPredicate P)` on `U x Bool` is constructively equivalent to `T : U -> FirstPersonEncounterTerms` (`disguised_acquaintance_index_is_equivalent_to_external_terms_row`, `separating_predicate_implies_relabel_invariant`), keeping [`CH-11`][ch11], [`UM-07`][um07], [`SD-08A`][sd08a] `OPEN_BRIDGE`."
     },
     {
       "id": "PI-01",
@@ -787,7 +787,7 @@
       ],
       "evidence": "[`src_pi_paper`][src-pi]; [`finite_projection.py`](sources/qm_path_integral_projection/code/finite_projection.py); [`test_fp.py`][src-pi-test]",
       "defeater": "Any local density entry mismatching `partial_trace` vs doubled history sum.",
-      "statement_summary": "Doubled partial-trace path-sum weighting for finite graph preparations over common external words matches `partial_trace` in exact `Fraction` arithmetic (archived `QP-01`, `QP-02`)."
+      "statement": "Doubled partial-trace path-sum weighting for finite graph preparations over common external words matches `partial_trace` in exact `Fraction` arithmetic (archived `QP-01`, `QP-02`)."
     },
     {
       "id": "PI-02A",
@@ -800,7 +800,7 @@
       ],
       "evidence": "[`FiniteProjection`][lean-fp] (`report_shape`, `action_marginals`, `equal_reports`, `stabilizer_values`; exempt `import Std`)",
       "defeater": "Deviation among the `180` `q_{<=2}` entries or `K_j != +1` in the `+1` convention.",
-      "statement_summary": "Five-cycle `C_5` `+1` graph state `prod CZ H^5 ket0^5`: `15` one-/two-qubit marginals (`180` entries) equal `I_32/32`, while all five `K_j` take `+1` (`32` unnormalized; archived `QP-03`, `QP-04`)."
+      "statement": "Five-cycle `C_5` `+1` graph state `prod CZ H^5 ket0^5`: `15` one-/two-qubit marginals (`180` entries) equal `I_32/32`, while all five `K_j` take `+1` (`32` unnormalized; archived `QP-03`, `QP-04`)."
     },
     {
       "id": "PI-02B",
@@ -812,7 +812,7 @@
       ],
       "evidence": "[`sd_calc.py`][py-sd] (`test_advance1_echo_and_presentation_hierarchy`)",
       "defeater": "Amplitude or `q_{<=2}` mismatch under `Z^{otimes 5}` conjugation.",
-      "statement_summary": "Exact `Z^{otimes 5}` bridge: conjugating `+1` `C_5` state by `Z^{otimes 5}` flips `K_j: +1 -> -1` and matches `CH-05` across all `32` amplitudes with invariant `180` `q_{<=2}` entries (`AB-SD-02`)."
+      "statement": "Exact `Z^{otimes 5}` bridge: conjugating `+1` `C_5` state by `Z^{otimes 5}` flips `K_j: +1 -> -1` and matches `CH-05` across all `32` amplitudes with invariant `180` `q_{<=2}` entries (`AB-SD-02`)."
     },
     {
       "id": "PI-02C",
@@ -824,7 +824,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`c5_bell_local_ceiling_four_vs_quantum_six`); [`sd_calc.py`][py-sd]",
       "defeater": "Local `X/Z` vertex `> 4`, omitting all-`X` context or no-postselection terms, or quoting `v <= 2/3`.",
-      "statement_summary": "Five-cycle `C_5` Bell-local separation `B = sum <K_j> - <X^{otimes 5}>`: (*task:* max `B` across local `X/Z` settings on `5` spacelike sites, zero postselection; *class:* `1,024` local `X/Z` hidden-variable vertices; *score:* `B`) gives `B "
+      "statement": "Five-cycle `C_5` Bell-local separation `B = sum <K_j> - <X^{otimes 5}>`: (*task:* max `B` across local `X/Z` settings on `5` spacelike sites, zero postselection; *class:* `1,024` local `X/Z` hidden-variable vertices; *score:* `B`) gives `B <= 4` vs `B_Q = 6` (`v > 2/3`, `4` contexts)."
     },
     {
       "id": "PI-03A",
@@ -837,7 +837,7 @@
       ],
       "evidence": "[`FiniteProjection`][lean-fp] (`no_stabilizer_from_report`; exempt `import Std`)",
       "defeater": "Deterministic map factoring `K_j` through `q_{<=2}` on `{rho_{C_5}, I_32/32}`.",
-      "statement_summary": "Five-cycle `q_{<=2}` stabilizer non-factorization: (*task:* recover `Tr(K_j sigma)` from `180`-entry `q_{<=2}(sigma)` across `{rho_{C_5}, I_32/32}`; *class:* deterministic functions `f(q_{<=2})`; *score:* `0/1` separation because `q_{<=2}(r"
+      "statement": "Five-cycle `q_{<=2}` stabilizer non-factorization: (*task:* recover `Tr(K_j sigma)` from `180`-entry `q_{<=2}(sigma)` across `{rho_{C_5}, I_32/32}`; *class:* deterministic functions `f(q_{<=2})`; *score:* `0/1` separation because `q_{<=2}(rho_{C_5}) = q_{<=2}(I_32/32)` while `K_j` values differ, archived `QP-04`)."
     },
     {
       "id": "PI-03B",
@@ -850,7 +850,7 @@
       ],
       "evidence": "[`test_fp.py`][src-pi-test]; [`sd_program.md`][doc-sd] §2.2",
       "defeater": "Function of `q_{<=2}` with worst-case error `< 1/2`, or conflating `1/2` with `r ~ 0.682328`.",
-      "statement_summary": "Marginal worst-case error floors: (*task:* predict `Tr(K_j sigma)` on `{rho_{C_5}, I_32/32}` from `q_{<=2}`, or `X tensor X` on Bell `Phi_+, Phi_-` from `1`-site marginals; *class:* real functions of those marginals; *cost:* worst-case abs "
+      "statement": "Marginal worst-case error floors: (*task:* predict `Tr(K_j sigma)` on `{rho_{C_5}, I_32/32}` from `q_{<=2}`, or `X tensor X` on Bell `Phi_+, Phi_-` from `1`-site marginals; *class:* real functions of those marginals; *cost:* worst-case abs error) enforces `>= 1/2` (`C_5`) and `>= 1` (Bell), distinct from `CH-05`'s `r ~ 0.682328` (`AB-SD-02`)."
     },
     {
       "id": "PI-04",
@@ -862,7 +862,7 @@
       ],
       "evidence": "[`FiniteProjection`][lean-fp] (`future_factors_iff`; exempt `import Std`); [`test_fp.py`][src-pi-test]",
       "defeater": "Fiber-constant future failing constructive factorization given a section on `Reached q`.",
-      "statement_summary": "Constructive factor-through iff on `Reached q`: given section `r -> {x // q x = r}`, `future` factors iff fiber-constant, paired with `1`-bit opened-cycle Walsh parity control (archived `QP-05`)."
+      "statement": "Constructive factor-through iff on `Reached q`: given section `r -> {x // q x = r}`, `future` factors iff fiber-constant, paired with `1`-bit opened-cycle Walsh parity control (archived `QP-05`)."
     },
     {
       "id": "PI-05",
@@ -875,7 +875,7 @@
       ],
       "evidence": "[`test_fp.py`][src-pi-test]; [`src_pi_paper`][src-pi]",
       "defeater": "Single-qubit Clifford equating Bell marginals with joint parity.",
-      "statement_summary": "Heisenberg Bell decoder `D=(H tensor I)CNOT`: pulls `Z_A, Z_B` back to `X_A X_B, Z_A Z_B`; single-qubit Cliffords preserve non-factorization (archived `QP-06`)."
+      "statement": "Heisenberg Bell decoder `D=(H tensor I)CNOT`: pulls `Z_A, Z_B` back to `X_A X_B, Z_A Z_B`; single-qubit Cliffords preserve non-factorization (archived `QP-06`)."
     },
     {
       "id": "PI-06",
@@ -887,7 +887,7 @@
       ],
       "evidence": "[`test_fp.py`][src-pi-test]; [`sources.md`](sources/qm_path_integral_projection/docs/sources.md)",
       "defeater": "Order dependence on disjoint supports, or unverified promotion to continuum QFT.",
-      "statement_summary": "Disjoint causal-swap integrability (`H_a CNOT_{bc}`) vs unverified interacting/continuum QFT bridge (archived `QP-07`, `QP-08`)."
+      "statement": "Disjoint causal-swap integrability (`H_a CNOT_{bc}`) vs unverified interacting/continuum QFT bridge (archived `QP-07`, `QP-08`)."
     },
     {
       "id": "SD-01",
@@ -900,7 +900,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`cnot_echo_endpoint_identity_and_intermediate_collision`, `disjoint_swap_preserves_incidence_and_channel`); [`sd_calc.py`][py-sd]",
       "defeater": "Input violating `CNOT^2=I_4`, or conflating signed path summands with enacted occurrences.",
-      "statement_summary": "Advance 1 — `CNOT^2 = I_4` on all `GaussInt` `GMat4` (`16` Paulis replayed) collides `[I,I]` vs `[CNOT,CNOT]` on endpoints while separating `<Z_Q Z_W> = 0` vs `+1`; disjoint swaps commute across `6/6` linearizations, distinct from Walsh can"
+      "statement": "Advance 1 — `CNOT^2 = I_4` on all `GaussInt` `GMat4` (`16` Paulis replayed) collides `[I,I]` vs `[CNOT,CNOT]` on endpoints while separating `<Z_Q Z_W> = 0` vs `+1`; disjoint swaps commute across `6/6` linearizations, distinct from Walsh cancellation (`AB-SD-01`)."
     },
     {
       "id": "SD-02A",
@@ -913,7 +913,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`phase_echo_actual_vs_projected_gap`, `branch_flag_preserves_visibility_vs_which_way_erasure`, `clock_record_visibility_exact_angles`, `rindler_vs_schwarzschild_static_hold_clock_collision`); [`ClosedInterferometerRegge`][lean-m2]",
       "defeater": "Flag `F` reducing `V^2 < 1`, failing `clockVisibilityNum4` at `{1, -i, -1, i}`, claiming `clock_record_visibility_exact_angles` covers `6` angles in Lean, or claiming static-hold `V^2=1/2` includes travel legs.",
-      "statement_summary": "Advance 2 (Lean) — Phase echo `<Y_Q>=+1` vs `0`; branch flag `F:0->1` keeps `V^2=1` (`Z_F=-1`) vs `V^2=0` `W` (`AB-SD-03`); `V^2=cos^2(w*dt/2)` (`clockVisibilityNum4` = `4, 2, 0, 2`) at the `4` exact Gaussian-integer phases `{1, -i, -1, i}`"
+      "statement": "Advance 2 (Lean) — Phase echo `<Y_Q>=+1` vs `0`; branch flag `F:0->1` keeps `V^2=1` (`Z_F=-1`) vs `V^2=0` `W` (`AB-SD-03`); `V^2=cos^2(w*dt/2)` (`clockVisibilityNum4` = `4, 2, 0, 2`) at the `4` exact Gaussian-integer phases `{1, -i, -1, i}` via `clock_record_visibility_exact_angles` (while the `6` exact angles belong to `EXACT_PY_CHECKED` row [`SD-02B`](#sd-02b)); calculated static-hold Rindler (`a_2/a_1=2/3, K=0`) collides with Schwarzschild (`a_2/a_1=49/216, K_1=2187/1024`) at `dtau=1/4, V^2=1/2` (separated under assigned `S_3` connection + `95/512` benchmark in [`SD-08B`][sd08b]; [`SD-08D`][sd08d] open)."
     },
     {
       "id": "SD-02B",
@@ -926,7 +926,7 @@
       ],
       "evidence": "[`sd_calc.py`][py-sd] (`test_advance2_unified_three_qubit_phase_record_clock_carrier`)",
       "defeater": "Discrepancy between `8x8` `QSqrt2I` traces and Lean `SD-02A`, failing any of the `6` angles, or mixing `mu_8` kets with rational cosines.",
-      "statement_summary": "Advance 2 (`8x8` `QSqrt2I` replay) — Exact `8x8` replay of `(Q,W,F)` echo, all `6` exact angles `{0, pi/4, pi/3, pi/2, 2pi/3, pi}` (`mu_8` `QSqrt2I` kets vs rational cosine entries), and static-hold `V^2=1/2` collision."
+      "statement": "Advance 2 (`8x8` `QSqrt2I` replay) — Exact `8x8` replay of `(Q,W,F)` echo, all `6` exact angles `{0, pi/4, pi/3, pi/2, 2pi/3, pi}` (`mu_8` `QSqrt2I` kets vs rational cosine entries), and static-hold `V^2=1/2` collision."
     },
     {
       "id": "SD-03A",
@@ -939,7 +939,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`backward_closure_plateau_permanent_and_minimal`, `two_qubit_selective_measurement_separates_unitary_only_blind_pair`)",
       "defeater": "Chain taking `> D - dim W_0` steps, adaptive mismatch, or claiming unitary-only handles selective measurements.",
-      "statement_summary": "Advance 3 (Target A Lean) — (*task:* minimal `F`-closed subspace containing `W_0` in dim `D`; *class:* inflationary ascending chains; *cost:* strict steps `r`) stabilizes permanently in `r <= D - dim W_0`, preserves adaptive leaf probabilit"
+      "statement": "Advance 3 (Target A Lean) — (*task:* minimal `F`-closed subspace containing `W_0` in dim `D`; *class:* inflationary ascending chains; *cost:* strict steps `r`) stabilizes permanently in `r <= D - dim W_0`, preserves adaptive leaf probabilities, gives `Phi_CNOT^*(Y_Q tensor I_W) = Y_Q tensor X_W`, and separates selective `{H_Q,CNOT,P_0^Q,P_1^Q}` from unitary-only on `rho_+-`."
     },
     {
       "id": "SD-03B",
@@ -951,7 +951,7 @@
       ],
       "evidence": "[`sd_calc.py`][py-sd] (`test_advance3_target_a_backward_span_and_target_b_defect`, `test_semantic_mutants_rejected`)",
       "defeater": "Adaptive tree diverging across `ker(W_sel^perp)` or work-counter mismatch.",
-      "statement_summary": "Advance 3 (Exact Pauli Closure) — Exact `Fraction` closure from `span{II,ZI}`: Z-dephasing `[2]` (`2`/`512`), unitary-only `[2,3,4,5]` (`28`/`7,168`), selective `[2,3,4,5,6]` (`80`/`20,480`) with adaptive tree agreeing on `I tensor Z`, and "
+      "statement": "Advance 3 (Exact Pauli Closure) — Exact `Fraction` closure from `span{II,ZI}`: Z-dephasing `[2]` (`2`/`512`), unitary-only `[2,3,4,5]` (`28`/`7,168`), selective `[2,3,4,5,6]` (`80`/`20,480`) with adaptive tree agreeing on `I tensor Z`, and Clifford+`CNOT` `[2,3,5,9,13,15,16]` (`315`/`80,640`)."
     },
     {
       "id": "SD-04A",
@@ -964,7 +964,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`linear_continuation_defect_factorization_and_covariance`, `marginal_product_nonlinear_yet_locally_covariant`, `active_syndrome_repair_sustains_capacity_vs_passive_trace`); [`sd_calc.py`][py-sd]",
       "defeater": "Invertible gauge failing `H_2 D H_0^-1`, claiming sections preserve rank, linearizing `Pi`, or omitting noise limits.",
-      "statement_summary": "Advance 3 (Target B Defect, Nonlinear `Pi` & Active Repair) — Linear `D = p_2 U_{21}(I - i_1 p_1) U_{10} i_0` transforms as `H_2 D H_0^-1` under invertible gauges while sections shift rank (`1` vs `0`); nonlinear `Pi` commutes with local un"
+      "statement": "Advance 3 (Target B Defect, Nonlinear `Pi` & Active Repair) — Linear `D = p_2 U_{21}(I - i_1 p_1) U_{10} i_0` transforms as `H_2 D H_0^-1` under invertible gauges while sections shift rank (`1` vs `0`); nonlinear `Pi` commutes with local unitaries on `|00><00|` (`badPiDephase` rejected, `AB-SD-04`); active 2-probe repair hits `1` vs `1/2` passive (`1/2` independent drift; `41/50` at `p=1/10`)."
     },
     {
       "id": "SD-04B",
@@ -977,7 +977,7 @@
       ],
       "evidence": "[`sd_program.md`][doc-sd] Part IV; [`m5_guide.md`][doc-m5]; [`m5_harness.py`][py-m5]; [`PreregisteredTabletopSeal`][lean-m5]; [`m5_receipt.json`][rcpt-m5]",
       "defeater": "Live trials showing zero active-vs-yoked separation, missing replay traces (`R1`/`R7`), unbound `forecastTick`/`postShiftSign`, mutated metadata, or reporting design as data.",
-      "statement_summary": "Advance 3 (Prospective Active-Maintenance Protocol) — Tabletop `M-ORB-PAD` extension with unannounced coupling sign shift + `DER-16571` sealed accounts (`IssuedSchedule` `R1`–`R7` custody enforces `sd04bScheduleRowsComplete`, `forecastTick`"
+      "statement": "Advance 3 (Prospective Active-Maintenance Protocol) — Tabletop `M-ORB-PAD` extension with unannounced coupling sign shift + `DER-16571` sealed accounts (`IssuedSchedule` `R1`–`R7` custody enforces `sd04bScheduleRowsComplete`, `forecastTick`, and `postShiftSign` via `regression_la03_sd04b_forecast_tick_and_post_shift_sign_rejected`, rejecting `1`-slot/empty rows and unblinded leakage; live anchored schedule & human trials open)."
     },
     {
       "id": "SD-05A",
@@ -990,7 +990,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`enacted_interferometer_full_compatibility_and_gauge_invariance`, `enacted_interferometer_commutator_vs_shadow_and_mutant_rejection`, `five_way_transport_diagnostic_separation`); [`ClosedInterferometerRegge`][lean-m2]",
       "defeater": "Non-bijective `Perm3`, decoupled readout, passing broken mutants, or colliding `5` transport signatures.",
-      "statement_summary": "Advance 4 (`12`-Dim `EnactedInterferometerProcess`, `S_3`, `5`-Way Transport) — Genuine `6`-element `S_3` (`repS3_orthogonal`, `[s_{01},s_{12}]=c_{021}`); typed `12`-dim `(Q_path,Qutrit_S3,F)` interferometer (`S_3 x S_3` & `S_3^4` invarianc"
+      "statement": "Advance 4 (`12`-Dim `EnactedInterferometerProcess`, `S_3`, `5`-Way Transport) — Genuine `6`-element `S_3` (`repS3_orthogonal`, `[s_{01},s_{12}]=c_{021}`); typed `12`-dim `(Q_path,Qutrit_S3,F)` interferometer (`S_3 x S_3` & `S_3^4` invariance, forward=backward `p_+`, causal swap, `4*p_+=2` vs `4` shadow, `Z_F=-1`, `AB-SD-05`); `5`-bit `diagnoseWitness` separating `5` chosen witnesses."
     },
     {
       "id": "SD-05B",
@@ -1003,7 +1003,7 @@
       ],
       "evidence": "[`sd_calc.py`][py-sd] (`test_advance4_and_5_enacted_process_transport_and_action`, `test_semantic_mutants_rejected`); [`m2_audit.py`][py-m2]",
       "defeater": "Regauging altering `p_+`/`Z_F`, broken mutant passing, or Lean/Python schema drift.",
-      "statement_summary": "Advance 4 (`12x12` `QSqrt2I` Replay & Cone Calibration) — Full `12x12` replay across `36` `S_3 x S_3` and `1,296` `S_3^4` regaugings (`p_+=1/2` vs `1` shadow, `Z_F=-1`, swap/`i`-phase controls in [`SD-08B`][sd08b]), mutants, `5`-way transpo"
+      "statement": "Advance 4 (`12x12` `QSqrt2I` Replay & Cone Calibration) — Full `12x12` replay across `36` `S_3 x S_3` and `1,296` `S_3^4` regaugings (`p_+=1/2` vs `1` shadow, `Z_F=-1`, swap/`i`-phase controls in [`SD-08B`][sd08b]), mutants, `5`-way transport, and `ConeIntervalCalibration`."
     },
     {
       "id": "SD-06A",
@@ -1015,7 +1015,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`coupled_stiffness_action_vs_zero_stiffness_degeneracy`)",
       "defeater": "Claiming `alpha > 0` gives integer existence without divisibility, or inflating scalar stiffness into 3+1D GR (`AB-SD-06`).",
-      "statement_summary": "Advance 5 (Integer Stiffness Dichotomy) — On `S_total(kappa)=(alpha/2)(kappa-kappa_0)^2 + g*kappa*tau + S_matter` over `Int`, `alpha > 0` forces uniqueness while integer existence requires divisibility (`8k+4 != 0`), contrasting with `alpha"
+      "statement": "Advance 5 (Integer Stiffness Dichotomy) — On `S_total(kappa)=(alpha/2)(kappa-kappa_0)^2 + g*kappa*tau + S_matter` over `Int`, `alpha > 0` forces uniqueness while integer existence requires divisibility (`8k+4 != 0`), contrasting with `alpha=0` (`OWE-10705`)."
     },
     {
       "id": "SD-06B",
@@ -1027,7 +1027,7 @@
       ],
       "evidence": "[`ClosedInterferometerRegge`][lean-m2] (`bianchi_im_bt_kernel_witness_and_load_distinguishability`, `multi_hinge_preserves_owe10704_scale_freedom_and_owe10705_zero_alpha_degeneracy`); [`m2_audit.py`][py-m2]; [`sd_calc.py`][py-sd]; [`m2_doc.md`][doc-m2]",
       "defeater": "`bianchi (d0 phi) != 0`, distinguishing `im B^T`-equivalent loads, omitting `m_a, m_b != 0`, or claiming bare scale selection (`OWE-10704`, `AB-SD-06`).",
-      "statement_summary": "Advance 5 (3-Hinge Modulo `im B^T`, 4-Simplex `d^2=0`, Nonzero-Mass Scalar Ratio) — (a) On 3-hinge `MultiHingeReggeComplex` (`B=(1,1,1)`), `bianchi (d0 phi)=0` and (*task:* distinguish two matter loads `T_1, T_2` via Bianchi-stationary `k`;"
+      "statement": "Advance 5 (3-Hinge Modulo `im B^T`, 4-Simplex `d^2=0`, Nonzero-Mass Scalar Ratio) — (a) On 3-hinge `MultiHingeReggeComplex` (`B=(1,1,1)`), `bianchi (d0 phi)=0` and (*task:* distinguish two matter loads `T_1, T_2` via Bianchi-stationary `k`; *class:* `BianchiStationary3` under `alpha_i > 0`; *score:* `k_1 != k_2` iff `T_1 - T_2 notin im B^T`, `(0,0,0)` vs `(1,1,1)` collision); (b) `10`-hinge `4`-simplex `d_2 o d_1 = 0`; (c) nonzero-mass scalar ratio (`m_a, m_b != 0`: `1/2=1/2` vs `1/200 != 1/2` at `m_b=600`), keeping `OWE-10704` & `OWE-10705` intact."
     },
     {
       "id": "SD-07",
@@ -1040,7 +1040,7 @@
       ],
       "evidence": "[`EnactedProcessCalculus`][lean-epc] (`branching_fission_not_equivalence`, `report_copy_vs_fresh_use_occurrence`, `scalar_summary_collides_adverbial_modes`); [`ContinuingCorrectionJunction`][lean-m1b] (`bool_pair_split_report_minimal_four_to_two`, `two_look_junction_uncurried_half_score_vs_carried_locus`); [`sd_calc.py`][py-sd]; [`m1b_audit.py`][py-m1b]",
       "defeater": "Calling fission \"non-transitive\", `Fin 3` involution or `abs(R)<=3` disjoint split, omitting `ret : Bool`, treating stipulated `Touch` as generated, or fitting `3` modes into `2` values.",
-      "statement_summary": "Advance 6 — Fission `{(O,L),(O,R)}` is vacuously transitive, asymmetric (`512` relations, `AB-SD-07`); merge recovery iff `ker(merge) <= ker(origin)` (`4/16`); `Fin 3` has `0/8` involutions (`0/27` equivariant on `pathFill`), while (*task:*"
+      "statement": "Advance 6 — Fission `{(O,L),(O,R)}` is vacuously transitive, asymmetric (`512` relations, `AB-SD-07`); merge recovery iff `ker(merge) <= ker(origin)` (`4/16`); `Fin 3` has `0/8` involutions (`0/27` equivariant on `pathFill`), while (*task:* end-exchange-equivariant opposite-pole separation & `4->2` `(Bool,not)` reduction; *class:* `Fin 0..3`, `256` `Bool x Bool` maps, `Pole Bool -> Bool`; *cost:* `abs(R) >= 4` & `ret : Bool`) fails for `<= 3`, hits `16/256` at `4`, and yields `2` splitters (`2/2` `Prod.snd` recovery uses stipulated `Touch`; independent generation stays `EMPIRICAL_HYPOTHESIS`); `0/32` (`0/16` fixed-`s_0`) 2-state token machines separate freshness vs `1+1` locus-write; freeze-thaw separates from reload; binary scalars collide `3` adverbial modes."
     },
     {
       "id": "SD-08A",
@@ -1052,7 +1052,7 @@
       ],
       "evidence": "[`sd_program.md`][doc-sd] Part I; [`prop2_doc.md`][doc-prop2]; [`Prop2DarkCopyResolution`][lean-prop2]; [`ManyShadowsUnifiedCarrier`][lean-m3]; [`m3_doc.md`][doc-m3]; [`sd_audit.yaml`][pkt-sd]",
       "defeater": "Non-circular constitutive bridge excluding `(u,0)` or countermodel showing independence.",
-      "statement_summary": "Constitutive Enacted-Process Dark-Copy Frontier: whether `(Q,W,F)` enactment pairs with a non-circular constitutive law ruling out `(u,0)` (`AB-SD-08`; `EnactedCarrierPi x Bool` weighted-kernel `PiFactors <-> PiFullTraceInvariant` checked i"
+      "statement": "Constitutive Enacted-Process Dark-Copy Frontier: whether `(Q,W,F)` enactment pairs with a non-circular constitutive law ruling out `(u,0)` (`AB-SD-08`; `EnactedCarrierPi x Bool` weighted-kernel `PiFactors <-> PiFullTraceInvariant` checked in `ManyShadowsUnifiedCarrier.lean`, keeping constitutive bridge open)."
     },
     {
       "id": "SD-08B",
@@ -1065,7 +1065,7 @@
       ],
       "evidence": "[`ClosedInterferometerRegge`][lean-m2] (`closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings`, `erased_connection_loses_holonomy_and_detector_readout_recovery`, `carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512`, `schwarzschild_zero_denominator_rejected`, `thomas_wigner_flat_holonomy_factors_as_pure_coboundary`, `tagged_pi_alias_and_orientation_boundary`); [`m2_audit.py`][py-m2]; [`m2_doc.md`][doc-m2]; [`m2_receipt.json`][rcpt-m2]",
       "defeater": "Claiming `ClosedInterferometerLoop` derives `S_3` from legs without [`SD-08D`][sd08d], recovery through `eraseConnection`, `S_3^4` killing `c021`, zero-denominator lapse specs (`AB-W1-03`), claiming `2x2` grids factor without `FlatBoard`, misreporting `95/512` or `-9/41`, or omitting frame tags at `pi`.",
-      "statement_summary": "Closed-Interferometer Holonomy Separation under Assigned Connection, Controls, Carroll `95/512` Benchmark, `FlatBoard` `2x2` Wigner Coboundary & `NoPiAlias`: under assigned `S_3` connection & calibrated phase, `srBoostDiamondLoop` (`K=e, 4*"
+      "statement": "Closed-Interferometer Holonomy Separation under Assigned Connection, Controls, Carroll `95/512` Benchmark, `FlatBoard` `2x2` Wigner Coboundary & `NoPiAlias`: under assigned `S_3` connection & calibrated phase, `srBoostDiamondLoop` (`K=e, 4*p_+=4`) separates from `grTidalPlaquetteLoop` (`c021, 4*p_+=2`) across `1,296` `S_3^4` regaugings; swap/`i`-phase/`eraseConnection` controls confirm `p_+` reads assigned `conn`/`phase` (`SD-08D` open); radial boost rectangle gives `0` (Rindler) vs `95/512` (Schwarzschild; `SchwarzschildStaticHoldSpec.lapsesCertified` enforces `0 < r1Den, r2Den, n1Den, n2Den` via `schwarzschild_zero_denominator_rejected`); `2x2` grids satisfying `FlatBoard` (zero plaquette cell holonomy across every cell) factor as coboundaries (`thomas_wigner_flat_holonomy_factors_as_pure_coboundary`, `SO^+(1,2)` `(40/41,-9/41)`, whereas contractibility alone does not force coboundary factorization when plaquette curvature is nonzero); `NoPiAlias` (*task:* separate `+a` from `-a` under `pi` inversion; *class:* tagged `(SignedContrast x T)` readouts; *score:* zero alias collisions) holds iff `a != .zero` and `(free=false \\/ tag false != tag true)`."
     },
     {
       "id": "SD-08C",
@@ -1077,7 +1077,7 @@
       ],
       "evidence": "[`ClosedInterferometerRegge`][lean-m2] (`refinements_share_coarse_holonomy_and_bianchi`, `refinements_diverge_on_quadratic_curvature_energy`); [`m2_audit.py`][py-m2]; [`m2_doc.md`][doc-m2]; [`sd_program.md`][doc-sd] Part I",
       "defeater": "Admissible continuum refinement measure & convergence derivation on regulator `Terms`, or refuting countermodel.",
-      "statement_summary": "Continuum 3+1D Gravity & QFT Refinement Limit (`OWE-10706`): 4-hinge fans `[8,8,8,8]` vs `[4,8,12,8]` share `(8,8)` projection & `RefinementBianchi` yet diverge on bare quadratic energy (`16 < 18` ticks^2; `1/64 < 9/512` turns^2) without ex"
+      "statement": "Continuum 3+1D Gravity & QFT Refinement Limit (`OWE-10706`): 4-hinge fans `[8,8,8,8]` vs `[4,8,12,8]` share `(8,8)` projection & `RefinementBianchi` yet diverge on bare quadratic energy (`16 < 18` ticks^2; `1/64 < 9/512` turns^2) without external UV regulator `Terms` (`AB-SD-08`)."
     },
     {
       "id": "SD-08D",
@@ -1089,7 +1089,7 @@
       ],
       "evidence": "[`ClosedInterferometerRegge`][lean-m2] (`interferometer_reads_assigned_connection_and_phase_controls`, `erased_connection_loses_holonomy_and_detector_readout_recovery`, `carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512`); [`m2_audit.py`][py-m2]; [`m2_doc.md`][doc-m2]",
       "defeater": "Constructive geometry-to-connection derivation on explicit `Terms` or countermodel obstructing unique lifting.",
-      "statement_summary": "Geometry-to-Transport Two-Arm Interferometer Derivation & Detector-Phase Calibration: deriving two-arm timelike frame & phase transport directly from Lorentzian/curved geometry (carrying `95/512` through physical arms without stipulating ed"
+      "statement": "Geometry-to-Transport Two-Arm Interferometer Derivation & Detector-Phase Calibration: deriving two-arm timelike frame & phase transport directly from Lorentzian/curved geometry (carrying `95/512` through physical arms without stipulating edge `S_3` labels) and calibrating detector phase."
     }
   ]
 }
