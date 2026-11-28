@@ -5,8 +5,10 @@ search. Its sole caller, square-shell inversion, now calls the existing
 number-theory checked_integer_sqrt API directly and converts the result back
 with checked to_u128. The [pre-edit routine](slice3_canonical_word_root_routine.json)
 was committed before implementation. The
-[receipt](slice3_canonical_word_root_receipt.json) records source checks and
-pending native execution; the ownership finding remains open.
+[original receipt](slice3_canonical_word_root_receipt.json) records the source
+checks and native execution still pending at publication. It remains frozen.
+The [local verification](canonical_word_root_local_verification.json) records
+seven passing unit methods at the published head and closes this finding.
 
 Inputs widen losslessly from u128 to BigInt. A floor root needs at most 64 bits,
 so the checked conversion preserves the full old input range without signed
@@ -36,17 +38,21 @@ theory. The provider source, exports, dependencies and tests are unchanged.
 
 CI retains all 15 previous Rust commands and selects three existing provider
 integer-root unit methods and four caller unit methods, including the two new
-ones. All seven selected executions are UNRUN at publication. Rust/YAML parsing
-and metadata resolution do not establish native compilation or test success.
+ones. All seven selected executions were UNRUN at publication. On 2026-11-28,
+the three provider and four caller unit methods passed locally with zero failed
+or ignored, using offline locked Cargo, one job, the existing shared cache,
+debug information disabled and incremental output disabled.
 
 Discovery and complete ownership data are regenerated at the committed source
 revision. The five census artifacts and raw Git inputs are checked. Only one
-source review changes; the existing provider catalog entry is reused unchanged.
+source review changes; the existing provider entry now records scoped execution.
 Historical receipts, pre-edit plans and mutation metadata stay frozen. The file
-remains pure_math and dirty pending native verification. Other remediation PRs
+remains pure_math and is clean for this finding. Other remediation PRs
 are independent snapshots and are not resealed by this batch.
 
-CircleCI reports exhausted free-plan credits for currently published jobs. The
-CI-route choice remains pending and no local native build resumed after the disk
-stop. Per-file 85% unit-only executable-line coverage remains unmeasured; no full
+CircleCI reports exhausted free-plan credits for the published jobs; they did not
+execute tests. Jeremy's 2026-11-28 instruction selects local Rust verification
+and permits local builds with disposable output kept pruned. These passing local
+results supply the execution gate. Per-file 85% unit-only executable-line
+coverage remains unmeasured; no full
 workspace test, general computation theorem or authority result is claimed.
