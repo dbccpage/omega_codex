@@ -10771,9 +10771,16 @@
           "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
-          "dag/derivations/integration/mark_i_mark_ii_witness/README.md"
+          "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/primitive_witness_compat.json"
         ],
-        "lean_module": "PrimitiveDifference"
+        "lean_module": "PrimitiveDifference",
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/PrimitiveWitness.lean",
+          "lean4/OmegaCodexEschaton/PrimitiveWitnessCompat.lean"
+        ]
       },
       "holds_on": [
         "S0_lean_core_host",
@@ -10957,11 +10964,18 @@
         "doc_refs": [
           "dag/derivations/01_pregenesis/der_04/evidence/mirror_non_identification.md",
           "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_priced_containers.md",
-          "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md"
+          "dag/derivations/01_pregenesis/der_04_n11_mirror_non_identification.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Report_Collision.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json"
         ],
         "lean_module": "MirrorNonIdentification",
         "rust_modules": [
           "code/rust/src/spine/distinction.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ReportCollision.lean",
+          "lean4/OmegaCodexEschaton/ReportCollisionCompat.lean"
         ]
       },
       "holds_on": [
@@ -11079,7 +11093,10 @@
           "education/4_genesis_primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
           "education/4_genesis_primitives/omega_codex_eschaton/coverage_ledger.json",
           "education/4_genesis_primitives/omega_codex_eschaton/verification/observation.json",
-          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json"
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/observation_compat.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/Stage_Refinement.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/stage_refinement_compat.json"
         ],
         "lean_module": "ZeroEquivalence",
         "rust_modules": [
@@ -11088,7 +11105,9 @@
         "lean_files": [
           "lean4/OmegaCodexEschaton/ObsDescentBridge.lean",
           "lean4/OmegaCodexEschaton/Observation.lean",
-          "lean4/OmegaCodexEschaton/ObservationCompat.lean"
+          "lean4/OmegaCodexEschaton/ObservationCompat.lean",
+          "lean4/OmegaCodexEschaton/StageRefinement.lean",
+          "lean4/OmegaCodexEschaton/StageRefinementCompat.lean"
         ]
       },
       "holds_on": [
@@ -31373,10 +31392,18 @@
           "code/rust/tests/spine/floor.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json"
         ],
         "rust_modules": [
           "code/rust/src/spine/floor.rs"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
+          "lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean"
         ]
       }
     },
@@ -33543,7 +33570,13 @@
           "code/rust/src/checks/checks_g09/tests/test_natural_section_holonomy_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/integration/der_132_natural_section_fidelity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Network_Fidelity.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/network_fidelity.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/NetworkFidelity.lean"
         ]
       }
     },
@@ -67697,7 +67730,15 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "atlas/eschaton/owe_3568_relative_compression.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Relative_Compression.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/relative_compression_compat.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/RelativeCompression.lean",
+          "lean4/OmegaCodexEschaton/RelativeCompressionCompat.lean"
         ]
       }
     },
@@ -144525,7 +144566,15 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/shortlist_44/README.md"
+          "dag/derivations/integration/shortlist_44/README.md",
+          "dag/derivations/integration/shortlist_44/der_16405_common_refinement.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Closure_Continuation.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/closure_continuation.json"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+          "lean4/OmegaCodexEschaton/ClosureContinuation.lean"
         ]
       }
     },
@@ -161431,7 +161480,10 @@
           "code/rust/src/checks/checks_g05/tests/test_grade_one_pairs.rs"
         ],
         "doc_refs": [
-          "dag/derivations/integration/grade_one_agent_1/paired/README.md"
+          "dag/derivations/integration/grade_one_agent_1/paired/README.md",
+          "dag/derivations/integration/grade_one_agent_1/paired/der_16822_supply_and_demand.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Supply_and_Demand.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/verification/supply_and_demand.json"
         ],
         "lean_file": "lean4/Reasoning/GradeOneRetained.lean",
         "lean_module": "Reasoning.GradeOneRetained",
@@ -161439,6 +161491,9 @@
         "lean_theorems": [
           "supply_no_op",
           "genesis_underivable"
+        ],
+        "lean_files": [
+          "lean4/OmegaCodexEschaton/SupplyAndDemand.lean"
         ]
       }
     },
