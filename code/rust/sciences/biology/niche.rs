@@ -83,14 +83,7 @@ impl std::fmt::Display for NicheGrowthError {
 
 impl std::error::Error for NicheGrowthError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 impl NicheGrowthWitness {
     pub fn try_for_niche(
@@ -124,10 +117,23 @@ impl NicheGrowthWitness {
             .rate_denominator
             .checked_mul(self.capacity)
             .ok_or(NicheGrowthError::Overflow)?;
-        let divisor = gcd_u64(numerator, denominator);
+        let divisor = engine_number_theory::rational::gcd_u64(numerator, denominator).max(1);
         Ok((
             numerator.checked_div(divisor).ok_or(NicheGrowthError::Overflow)?,
             denominator.checked_div(divisor).ok_or(NicheGrowthError::Overflow)?,
         ))
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let niche = Niche::new(10, "growth");
+        assert_eq!(NicheGrowthWitness::try_for_niche(&niche, 4, 3, 2).unwrap().increment(), Ok((18, 5)));
+        assert_eq!(NicheGrowthWitness::try_for_niche(&niche, 0, 3, 2).unwrap().increment(), Ok((0, 1)));
+        assert!(matches!(NicheGrowthWitness::try_for_niche(&niche, 4, 3, 0), Err(NicheGrowthError::ZeroRateDenominator)));
     }
 }

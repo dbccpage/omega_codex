@@ -82,14 +82,7 @@ impl std::fmt::Display for GiniError {
 
 impl std::error::Error for GiniError {}
 
-fn gcd_u64(mut a: u64, mut b: u64) -> u64 {
-    while b != 0 {
-        let next = a % b;
-        a = b;
-        b = next;
-    }
-    if a == 0 { 1 } else { a }
-}
+
 
 fn accumulate_income_pairs(incomes: &[i64]) -> Result<(u64, u64), GiniError> {
     let mut total = 0u64;
@@ -134,7 +127,7 @@ impl GiniWitness {
             .checked_mul(2)
             .and_then(|value| value.checked_mul(total))
             .ok_or(GiniError::Overflow)?;
-        let divisor = gcd_u64(numerator, denominator);
+        let divisor = engine_number_theory::rational::gcd_u64(numerator, denominator).max(1);
         Ok(Self {
             numerator: numerator.checked_div(divisor).ok_or(GiniError::Overflow)?,
             denominator: denominator.checked_div(divisor).ok_or(GiniError::Overflow)?,
@@ -143,5 +136,18 @@ impl GiniWitness {
 
     pub fn coefficient(&self) -> (u64, u64) {
         (self.numerator, self.denominator)
+    }
+}
+
+#[cfg(test)]
+mod math_ownership_unsigned_gcd {
+    use super::*;
+
+    #[test]
+    fn canonical_gcd_preserves_reduction_and_domain_guards() {
+        let model = DevelopmentEconomics::new(2, "income");
+        assert_eq!(GiniWitness::try_for_incomes(&model, &[0, 10]).unwrap().coefficient(), (1, 2));
+        assert_eq!(GiniWitness::try_for_incomes(&model, &[5, 5]).unwrap().coefficient(), (0, 1));
+        assert!(matches!(GiniWitness::try_for_incomes(&model, &[0, 0]), Err(GiniError::ZeroTotalIncome)));
     }
 }

@@ -2168,6 +2168,7 @@ dependencies = [
 name = "omega_biology"
 version = "0.1.0"
 dependencies = [
+ "engine_number_theory",
  "omega_chemistry",
 ]
 
@@ -2177,6 +2178,7 @@ version = "0.1.0"
 dependencies = [
  "engine_combinatorics",
  "engine_homology",
+ "engine_number_theory",
  "nalgebra",
 ]
 
@@ -2195,6 +2197,9 @@ dependencies = [
 [[package]]
 name = "omega_economics"
 version = "0.1.0"
+dependencies = [
+ "engine_number_theory",
+]
 
 [[package]]
 name = "omega_epistemic_immune_system"
@@ -2246,6 +2251,9 @@ dependencies = [
 [[package]]
 name = "omega_machine_learning"
 version = "0.1.0"
+dependencies = [
+ "engine_number_theory",
+]
 
 [[package]]
 name = "omega_mub"
