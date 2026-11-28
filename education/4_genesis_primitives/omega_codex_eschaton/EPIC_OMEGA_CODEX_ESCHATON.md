@@ -158,6 +158,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S6.4 lesson](Observer_Visibility.md) tests how large a difference a zero report can hide and completes the pinned research inventory.
 
+[The S6.5 lesson](Witness_Erasure_and_Budget.md) connects marked triples, second-end erasure and exact unary credit preparation.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

@@ -141576,7 +141576,8 @@
         ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/08_spine/obligation_derivations/computation.md"
+          "dag/derivations/08_spine/obligation_derivations/computation.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -174408,7 +174409,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
-          "experiments/computation/witnessed_difference_erasure/paper.md"
+          "experiments/computation/witnessed_difference_erasure/paper.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
@@ -174906,7 +174908,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
-          "experiments/computation/witnessed_difference_erasure/paper.md"
+          "experiments/computation/witnessed_difference_erasure/paper.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md"
         ]
       }
     },
