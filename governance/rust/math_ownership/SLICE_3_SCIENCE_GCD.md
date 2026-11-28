@@ -40,3 +40,22 @@ until the actual provider and consumer commands pass. At reviewed head
 zero selected failures or ignores. All 14 findings now have verified routines
 and are resolved. These scoped tests do not
 measure the outstanding per-file 85 percent unit-only coverage floor.
+
+
+Current local integration
+
+The [current integration record](science_gcd_current_integration_local_verification.json)
+reuses the 43 science unit passes at `d42227601101dc0ec22bf27ca9923121d2c41b07`.
+The 15 raw command logs are published reversibly alongside that record. All
+13 workspace packages in the five tested roots' dependency closures have
+identical source, and all 68 resolved dependency lock entries, profiles,
+workspace dependency settings and ancestor Cargo/toolchain configuration match.
+No new native build was started for this integration. The seven canonical-root
+and 30 RREF passes in the original reconciliation remain results at that
+original source. Both original records and the pre-edit routines stay frozen.
+
+Current main's probability-power, Farkas and diagonal-state resolutions remain
+resolved. The current ownership totals come from review_progress.json. The
+user's local Rust/review gate governs merging; CircleCI free-plan failures and
+the app's goal status are outside that gate. Per-file unit-only line coverage
+remains unmeasured.

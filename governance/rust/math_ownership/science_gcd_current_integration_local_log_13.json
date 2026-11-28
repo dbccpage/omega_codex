@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 557,
+  "raw_stdout_sha256": "ff400f1b2f57ae48cf78189aa73fee01872e8583a9bd80da5948ae324a5f77f7",
+  "stdout": "    Finished `test` profile [unoptimized] target(s) in 0.20s\n     Running unittests lib.rs (C:/Users/a343o/source/repos/omega_codex/code/rust/target\\debug\\deps\\omega_economics-56fae9ab1ee8dd1e.exe)\n\nrunning 3 tests\ntest poverty_measure::headcount_witness::four_of_six_reduces_to_two_of_three ... ok\ntest poverty_measure::math_ownership_unsigned_gcd::canonical_gcd_preserves_reduction_and_domain_guards ... ok\ntest poverty_measure::tests::new_and_fence ... ok\n\ntest result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 167 filtered out; finished in 0.00s\n\n"
+}

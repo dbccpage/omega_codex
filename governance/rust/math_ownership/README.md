@@ -120,7 +120,9 @@ joins verified parents without changing their mathematical source bodies. Its
 bindings used before the combined run. Its [execution record](science_post_inner_products_verification.json) gives the subsequent results. The [final dot-publication verification](inner_product_publication_verification.json)
 records PR #641's repeated 39-test pass and observed merge.
 
-The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The current integration record separately states which unchanged dependency closures permit reuse.
+The [science reconciliation](science_gcd_reconciliation_verification.json) records 80 local unit passes at its original combined source: 43 science, seven canonical-root and 30 empty-RREF methods. The [current integration record](science_gcd_current_integration_local_verification.json)
+separately proves the unchanged dependency closures and reuses the 43 science
+unit passes.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
