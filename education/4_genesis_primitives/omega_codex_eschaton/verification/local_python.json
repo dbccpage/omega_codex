@@ -1,7 +1,7 @@
 {
   "schema": "omega_codex_eschaton_local_python_v1",
   "status": "PASS",
-  "check_count": 24,
+  "check_count": 25,
   "checks": [
     {
       "check": "lesson_000_raw_delta_vs_zero",
@@ -195,9 +195,23 @@
       "ordered_three_code_tables_including_duplicates": 512
     },
     {
+      "check": "reading_f_classes",
+      "status": "PASS",
+      "valid_placements_by_arity": [
+        2,
+        8,
+        26
+      ],
+      "output_classes_by_arity": [
+        1,
+        4,
+        13
+      ]
+    },
+    {
       "check": "source_and_receipt_hash_audit",
       "status": "PASS",
-      "verified_files_count": 53,
+      "verified_files_count": 54,
       "derivation_census_counts_consistent": "62 umbrella + 1 transitive (LocalStrategy) + 12 ParkedAudit = 75 (metadata list-length check; upstream tree enumeration belongs to Coverage Ledger)"
     }
   ]

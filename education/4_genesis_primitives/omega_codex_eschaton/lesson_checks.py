@@ -734,6 +734,34 @@ def check_interpreter_limits() -> dict[str, object]:
             "ordered_three_code_tables_including_duplicates": ordered_tables}
 
 
+def check_reading_f_classes() -> dict[str, object]:
+    swap = {0: 0, 1: 2, 2: 1}
+    counts = []
+    named = {(1,), (1, 1), (1, 2), (1, 0), (0, 1)}
+
+    def canonical(row):
+        return min(row, tuple(swap[x] for x in row))
+
+    for arity in (1, 2, 3):
+        questions = [q for q in product((None, 0, 1, 2), repeat=arity) if None in q]
+        valid = []
+        for row in product(range(3), repeat=arity):
+            def matches(question, value):
+                return tuple(value if x is None else x for x in question) == row
+            if any(matches(q, 1) != matches(q, 2) for q in questions):
+                valid.append(row)
+        classes = {canonical(row) for row in valid}
+        counts.append((len(valid), len(classes)))
+        if arity <= 2:
+            assert classes == {canonical(row) for row in named if len(row) == arity}
+        else:
+            assert (1, 1, 1) in classes and (1, 1, 1) not in named
+    assert counts == [(2, 1), (8, 4), (26, 13)]
+    return {"check": "reading_f_classes", "status": "PASS",
+            "valid_placements_by_arity": [n for n, _ in counts],
+            "output_classes_by_arity": [n for _, n in counts]}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -801,6 +829,7 @@ def run_all_checks() -> dict[str, object]:
         check_passage_attachment(),
         check_boundary_weights(),
         check_interpreter_limits(),
+        check_reading_f_classes(),
         check_source_and_receipt_hashes(),
     ]
     return {

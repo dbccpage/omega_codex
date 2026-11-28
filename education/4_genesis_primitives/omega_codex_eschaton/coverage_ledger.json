@@ -9679,6 +9679,153 @@
       "dag": [
         "DER-17"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1634e516c6089e19ab80facf7cf6f7e625d0bdc",
+      "path": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "git_blob": "ae01971c029c7f933fc6375febf90ce1caf7df87",
+      "sha256_lf": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
+      "imports": [
+        "FClassDistinctness",
+        "OmegaCodexEschaton.ResponsePrices"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.ReadingFClasses.ternaryDelta": {
+          "line": 10,
+          "source_signature": "def ternaryDelta : List Item"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternaryResult": {
+          "line": 12,
+          "source_signature": "def ternaryResult : Regime"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_applies": {
+          "line": 14,
+          "source_signature": "theorem ternary_applies : applyDelta R2F ternaryDelta = some ternaryResult"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_valid": {
+          "line": 16,
+          "source_signature": "theorem ternary_valid : validResponse R2F 1 2 ternaryDelta"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_item_minimum": {
+          "line": 20,
+          "source_signature": "theorem ternary_item_minimum :\n    (ternaryDelta.length, aritySum ternaryDelta) = (2, 3) ∧\n    ∀ δ, validResponse R2F 1 2 δ → ternaryDelta.length ≤ δ.length"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.catalog": {
+          "line": 25,
+          "source_signature": "def catalog : List Regime"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.catalog_arities": {
+          "line": 27,
+          "source_signature": "theorem catalog_arities (s : Regime) (h : s ∈ catalog) :\n    s.forms = [1] ∨ s.forms = [2]"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.ternary_outside": {
+          "line": 32,
+          "source_signature": "theorem ternary_outside (s : Regime) (h : s ∈ catalog) :\n    ¬ Nonempty (Iso ternaryResult s)"
+        },
+        "OmegaCodexEschaton.ReadingFClasses.catalog_not_exhaustive": {
+          "line": 42,
+          "source_signature": "theorem catalog_not_exhaustive :\n    ∃ δ s, δ.length = 2 ∧ validResponse R2F 1 2 δ ∧ applyDelta R2F δ = some s ∧\n      ∀ t ∈ catalog, ¬ Nonempty (Iso s t)"
+        }
+      },
+      "holds_on": [
+        "R2F, pair (1,2), full item grammar, item-only cost"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/ReadingFClasses.lean",
+      "correspondence": "counterexample",
+      "decision": "A ternary two-item valid output has no isomorphism into any of the five named outputs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Reading_F_Classes.md",
+      "story": "S6.1",
+      "dag": [
+        "OWE-6191"
+      ],
+      "evidence": "verification/reading_f_classes.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "e1634e516c6089e19ab80facf7cf6f7e625d0bdc",
+      "path": "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+      "sha256_lf": "0684cd59bce9932f688b965c540c9961dd163f97b638cc2ea2fdca8b30a8c324",
+      "imports": [
+        "Derivation.Minimality",
+        "Derivation.MinimalityF"
+      ],
+      "declarations": {
+        "FClassDistinctness.one_form_fmap": {
+          "line": 105,
+          "source_signature": "theorem one_form_fmap {r s : Regime} (iso : Iso r s)\n    (hr : r.forms.length = 1) (hs : s.forms.length = 1) :\n    iso.fmap 0 = 0"
+        },
+        "FClassDistinctness.five_classes_pairwise_noniso": {
+          "line": 212,
+          "source_signature": "theorem five_classes_pairwise_noniso :\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        },
+        "FClassDistinctness.validResponse_R2F": {
+          "line": 230,
+          "source_signature": "theorem validResponse_R2F (δ : List Item) (s : Regime)\n    (happ : applyDelta R2F δ = some s) (hsep : separable s 1 2) :\n    validResponse R2F 1 2 δ"
+        },
+        "FClassDistinctness.five_valid_pairwise_noniso": {
+          "line": 278,
+          "source_signature": "theorem five_valid_pairwise_noniso :\n    validResponse R2F 1 2 deltaMarkF ∧\n    validResponse R2F 1 2 deltaDiagF ∧\n    validResponse R2F 1 2 deltaLinkF ∧\n    validResponse R2F 1 2 deltaOutF ∧\n    validResponse R2F 1 2 deltaInF ∧\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        }
+      },
+      "holds_on": [
+        "five named unary or binary representatives on R2F"
+      ],
+      "omega_owner": "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "correspondence": "equality",
+      "decision": "Reuse of the upstream theorem as written. The pairwise comparisons quantify over five outputs.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Reading_F_Classes.md",
+      "story": "S6.1",
+      "dag": [
+        "OWE-6191"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+      "sha256_lf": "0684cd59bce9932f688b965c540c9961dd163f97b638cc2ea2fdca8b30a8c324",
+      "imports": [
+        "Derivation.Minimality",
+        "Derivation.MinimalityF"
+      ],
+      "declarations": {
+        "FClassDistinctness.one_form_fmap": {
+          "line": 105,
+          "source_signature": "theorem one_form_fmap {r s : Regime} (iso : Iso r s)\n    (hr : r.forms.length = 1) (hs : s.forms.length = 1) :\n    iso.fmap 0 = 0"
+        },
+        "FClassDistinctness.five_classes_pairwise_noniso": {
+          "line": 212,
+          "source_signature": "theorem five_classes_pairwise_noniso :\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        },
+        "FClassDistinctness.validResponse_R2F": {
+          "line": 230,
+          "source_signature": "theorem validResponse_R2F (δ : List Item) (s : Regime)\n    (happ : applyDelta R2F δ = some s) (hsep : separable s 1 2) :\n    validResponse R2F 1 2 δ"
+        },
+        "FClassDistinctness.five_valid_pairwise_noniso": {
+          "line": 278,
+          "source_signature": "theorem five_valid_pairwise_noniso :\n    validResponse R2F 1 2 deltaMarkF ∧\n    validResponse R2F 1 2 deltaDiagF ∧\n    validResponse R2F 1 2 deltaLinkF ∧\n    validResponse R2F 1 2 deltaOutF ∧\n    validResponse R2F 1 2 deltaInF ∧\n    (Iso MarkF LinkF → False) ∧\n    (Iso MarkF DiagF → False) ∧\n    (Iso MarkF OutF → False) ∧\n    (Iso MarkF InF → False) ∧\n    (Iso LinkF DiagF → False) ∧\n    (Iso LinkF OutF → False) ∧\n    (Iso LinkF InF → False) ∧\n    (Iso DiagF OutF → False) ∧\n    (Iso DiagF InF → False) ∧\n    (Iso OutF InF → False)"
+        }
+      },
+      "holds_on": [
+        "five named unary or binary representatives on R2F"
+      ],
+      "omega_owner": "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "correspondence": "equality",
+      "decision": "Reuse of the upstream theorem as written. The pairwise comparisons quantify over five outputs.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Reading_F_Classes.md",
+      "story": "S6.1",
+      "dag": [
+        "OWE-6191"
+      ]
     }
   ],
   "later_queue": {
@@ -9738,6 +9885,13 @@
       "git_blob": "1fa8becce211eb621fb72be34863bb234b5bb158",
       "story": "S4.1",
       "decision": "Prints the dependencies of five named theorems and lists them in its executable output."
+    },
+    {
+      "path": "research/f_class_distinctness/lean/FClassDistinctness.lean",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "git_blob": "9eb0751c2c0d4cd321f08d18d0c3d0baf5cd90b6",
+      "story": "S6.1",
+      "decision": "Reuses the exact five archived Reading F representatives, their validity and pair comparisons, and the one-form arity lemma. The ternary witness is a separate construction."
     }
   ],
   "parked_audit_review": [
@@ -9824,6 +9978,32 @@
       "sha256_lf": "49062bf53fffa9684dccc08bcec06d73b73c94c371888161a8c7cbeb50606cb3",
       "disposition": "historical_probe",
       "decision": "Imports `Derivation` with `IsoCollapse` to check joint elaboration."
+    }
+  ],
+  "research_content_reviews": [
+    {
+      "story": "S6.1",
+      "file": "research_readings/s6_1.json",
+      "directories": [
+        "research/admission_sign_shadow",
+        "research/diagonal_identity",
+        "research/f_class_distinctness",
+        "research/g010_primitive_removal",
+        "research/g012_typed_translation",
+        "research/g014_observer_descent",
+        "research/higher_order_diagonalization",
+        "research/iso_sound",
+        "research/iso_sound_lean",
+        "research/m104_equality_order",
+        "research/primitive_difference_tower",
+        "research/reading_f_iso",
+        "research/s9_obligations",
+        "research/setting_translation",
+        "research/side_free",
+        "research/symmetry_floor",
+        "research/typed_translation",
+        "research/uncollapse"
+      ]
     }
   ]
 }

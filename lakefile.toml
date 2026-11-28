@@ -1655,3 +1655,13 @@ roots = ["Derivation.G1Class"]
 name = "EschatonInterpreterLimits"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.InterpreterLimits"]
+
+[[lean_lib]]
+name = "EschatonResearchFClass"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/f_class_distinctness/lean"
+roots = ["FClassDistinctness"]
+
+[[lean_lib]]
+name = "EschatonReadingFClasses"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ReadingFClasses"]
