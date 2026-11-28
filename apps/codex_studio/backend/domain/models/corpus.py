@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+import hashlib
+import json
+from dataclasses import asdict, dataclass, field, fields
 
 from apps.codex_studio.backend.domain.models.relvars import (
     BucketCode,
@@ -86,11 +88,11 @@ class CorpusTermRecord:
     """Cataloged Term identity mapped into codex_studio.term."""
 
     term_id: str
-    statement: str
+    defining_dag_id: str
 
     def __post_init__(self) -> None:
         _require_nonempty_str(self.term_id, "term_id")
-        _require_nonempty_str(self.statement, "statement")
+        _require_nonempty_str(self.defining_dag_id, "defining_dag_id")
 
 
 @dataclass(frozen=True, slots=True)
@@ -135,7 +137,7 @@ class CorpusProofAnchorRecord:
     dag_id: str
     anchor_kind: str
     target_ref: str
-    source_sha256: Sha256Digest
+    locator_sha256: Sha256Digest
 
     def __post_init__(self) -> None:
         _require_nonempty_str(self.anchor_id, "anchor_id")
@@ -161,7 +163,6 @@ class CorpusArtifactRecord:
 class CorpusSnapshot:
     """Complete deterministic snapshot ready for SCD Type 2 database ingestion."""
 
-    snapshot_sha256: Sha256Digest
     toolchain_sha256: Sha256Digest
     nodes: tuple[CorpusNodeRecord, ...]
     edges: tuple[CorpusEdgeRecord, ...]
@@ -171,6 +172,18 @@ class CorpusSnapshot:
     proof_anchors: tuple[CorpusProofAnchorRecord, ...]
     artifacts: tuple[CorpusArtifactRecord, ...]
     atlas_documents: tuple[AtlasFileDescriptor, ...]
+    stage_mapping_version: str = "provisional-v1"
+    snapshot_sha256: Sha256Digest = field(init=False)
+
+    def __post_init__(self) -> None:
+        payload = {"schema": "codex_studio.snapshot.v2"}
+        for definition in fields(self):
+            if definition.name != "snapshot_sha256":
+                payload[definition.name] = getattr(self, definition.name)
+        raw = json.dumps(
+            payload, default=asdict, sort_keys=True, separators=(",", ":"), ensure_ascii=True
+        ).encode("ascii")
+        object.__setattr__(self, "snapshot_sha256", Sha256Digest(hashlib.sha256(raw).hexdigest()))
 
 
 @dataclass(frozen=True, slots=True)

@@ -15,7 +15,13 @@ from apps.codex_studio.backend.domain.models import (
     SchemaInvariantReport,
     StageRollupRow,
 )
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
 
 
 @dataclass(frozen=True, slots=True)

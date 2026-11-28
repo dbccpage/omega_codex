@@ -86,75 +86,46 @@ in the GitHub skill is not present in this checkout, so it was not run.
   more than one closed `artifact` interval; `kwik_kwio_as_of` returning the
   pre-change statement.
 
-## Known limitations for the adversarial pass
+## Repair review
 
-These are present on purpose or not yet addressed. Please confirm, dispute
-or extend them.
+The [original repair handoff](CODEX_REPAIR_HANDOFF.md) records the findings
+against the reviewed head. The repair candidate follows the
+[Plan 04](../dag_v2/plan_04_codex_adversarial_review_workflow.md) dispositions
+below. The source for this slice is the tracked monolithic DAG and the
+immediate Atlas files. PostgreSQL is a rebuildable view of those inputs.
 
-1. **Stage and readiness mapping is unreviewed.** `_LAYER_TO_STAGE` and
-   `_STATUS_TO_READINESS_AND_BUCKET` in `corpus_mapper.py` were chosen by the
-   implementing agent. The author has not approved them. For example,
-   `6_WDP_CANONICAL_CHAPTER` maps to `s09_finite_physics_quantum`.
-2. **Readiness colours come from labels, not receipts.** A node marked
-   `LEAN4_VERIFIED` is green on ingest. No Lean or Cargo receipt is recorded.
-3. **Closure digests cover the DAG JSON, not the sources.** A node's content
-   hash covers its title, statement, status and artifact path strings. A
-   change to a Lean or Rust file does not change any digest.
-4. **`proof_anchor.source_sha256` is not a file digest.** It is a SHA-256 of
-   `[anchor_kind, target_ref]`.
-5. **Term statements are placeholders.** `term.statement` is generated text
-   naming the defining node. `term` uses `ON CONFLICT DO NOTHING`, so a later
-   change is ignored.
-6. **Nodes are never retired.** `dag_node` has no validity interval. A node
-   removed from the JSON keeps its row. `v_corpus_parity_summary.node_count`
-   counts every node ever ingested.
-7. **Closure parents use only `derives`, `supplies_terms` and `proves` edges.**
-   `extends_to` and `motivates_bridge` do not affect staleness.
-8. **Atlas files are registered, not stored.** `atlas_document` records path,
-   media kind, size and SHA-256. The bytes stay in `atlas/`.
-9. **No concurrency control.** Two simultaneous ingests are not serialized by
-   an advisory lock. A non-increasing `recorded_at` is refused.
-10. **Idempotency trusts the snapshot digest.** A matching `rev_sha256`
-    returns early even if table rows were edited by hand.
-11. **Dynamic SQL.** `ingest_repository.py` builds statements with f-strings
-    from internal constants. No caller input reaches those names.
-12. **Migration `0002` downgrade is not exact and is untested.** It does not
-    restore the original `edge_kind_catalog` check or remove the inserted
-    rows.
-13. **Fixed receipt partitions.** `0001` creates monthly partitions for
-    October 2026 to January 2027 plus a default partition.
-14. **Wording.** `bucket_catalog` row `A1` reads `Axiom / Base Principle`.
-    That may conflict with the Terms wording rule in AGENTS.md. The mapper
-    does not assign `A1`.
-15. **Weak bounds in one test.** The mutation test checks
-    `rows_closed >= 2` and closed artifacts `> 1`, not the exact affected
-    set.
+| Finding | Disposition and regression |
+| --- | --- |
+| P1-1 historical reuse | ACCEPT_AND_FIX. Tip equality alone permits reuse. The tests replay A, publish B, restore A and verify the revision chain and effective projection. |
+| P1-2 artifact object | ACCEPT_AND_FIX. Hash the canonical object and project nested and legacy locators. The DER-05 control checks Lean locators and the exact affected closure set after a document reference edit. |
+| P1-3 partial digest | ACCEPT_AND_FIX. Serialize all normalized snapshot fields with a version tag. Tests mutate a source layer and the TFQ-0537 Lean module. |
+| P1-4 concurrency | ACCEPT_AND_FIX. Take the advisory transaction lock before reading the tip. A lock holder witnesses both contenders waiting, then the test compares the chain and live node IDs. |
+| P2-5 malformed Terms | ACCEPT_AND_FIX. Validate field types before normalization. Null defines_terms is the export's compatible empty value. |
+| P2-6 mismatched owner | ACCEPT_AND_FIX. Both reads use one time-scoped lookup keyed by artifact and node. A receipt from the wrong owner and a future receipt exercise the boundary. |
+| P2-7 COPY escape | ACCEPT_AND_FIX. Catch psycopg errors after transaction rollback. The NUL control checks there is no revision or node presence after the refusal and a retry succeeds. |
+| Identifier regex and UTF-8 | ACCEPT_AND_FIX. Test terminal newlines through both public entry points and test an invalid UTF-8 file. |
+| ORM generated columns | ACCEPT_AND_FIX. A real flush inserts stage and statement rows and reads the server-generated values. |
+| Migration whitelist and downgrade | ACCEPT_AND_FIX. Restore the original edge kinds on empty downgrade, then upgrade and check the description constraint. Existing edges of the additional kinds block downgrade. |
+| Node retirement and term ownership | ACCEPT_AND_FIX. Temporal presence drives live and historical node reads. Test that removed nodes disappear and definition ownership returns on restore. |
+| Ambiguous proof anchor hash | ACCEPT_AND_FIX. The persisted field is locator_sha256, as exercised by PostgreSQL and mapper tests. |
+| Statement edit closure coverage | ACCEPT_AND_FIX. Compute the expected descendants independently and compare exact closed statement and artifact sets. |
+| Stage mapping | UNRESOLVED_DECISION. The source layer is preserved and the projected mapping is provisional. Approval requires reviewing the map against the planned stages. |
+| A1 wording | ACCEPT_AND_FIX. The stable code displays as “Base”. |
+| Receipt partitions | DEFER_WITH_SCOPE. A default partition accepts out-of-window dates. Partition maintenance belongs to a persistent-store slice. |
 
-The zero-`NULL`, no-array and no-trigger checks are schema-style checks.
-They are not evidence of graph soundness, correct Terms supply or recovery
-behavior (Plan 04, section 4).
+Local repair verification used Python 3.12, PostgreSQL 19 with pgvector,
+and Ruff 0.17.6. The Studio suite passed 41 tests. The three CircleCI jobs
+on the prior PR head and on current main show no job start and report
+“Task information unavailable”. Vercel records a deployment quota failure.
 
-## Suggested review focus
-
-- SCD close and insert logic in `_sync_temporal_relvar` and the all-key
-  branch: interval boundaries, re-adding a removed key, and changes inside
-  a single transaction.
-- Whether `v_kwik_node_knowledge` and `kwik_kwio_as_of` agree for the same
-  instant.
-- Refusal paths that return inside `engine.begin()`: confirm none commits a
-  partial revision.
-- Mapper validation gaps against the live JSON shape, such as non-string
-  artifacts or `null` fields.
-- Clean Architecture boundaries against the repository rules.
-
-## Response protocol
-
-Report each finding with the claim or invariant, the exact file and head,
-the trigger, the observed behavior and a minimal reproducer. The author's
-swarm will respond with `ACCEPT_AND_FIX`, `DISPUTE_WITH_EVIDENCE`,
-`DEFER_WITH_SCOPE` or `UNRESOLVED_DECISION`. Fixes will be batched and the
-changed head re-reviewed. The default budget is one review, one repair
-round and one decision checkpoint.
+The imported readiness color comes from the source status. The effective
+projection can downgrade a green node with a missing, failed or stale
+receipt. Ingest registers locators and does not execute proof/check code
+or insert verification receipts. Only derives, supplies_terms and proves
+affect closure propagation. Atlas metadata identifies on-disk bytes.
+Semantic correspondence, full graph v2 publication and approval of the
+stage mapping remain separate work. Under direct database edits, matching
+the tip digest cannot detect projection drift.
 
 ## Next slice (not in this PR)
 

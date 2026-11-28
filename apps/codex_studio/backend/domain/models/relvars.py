@@ -2,11 +2,17 @@
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from enum import StrEnum
-import re
 
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
 
 _DAG_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._:-]{1,127}$")
 _SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
@@ -110,12 +116,12 @@ class DagId:
     value: str
 
     def __post_init__(self) -> None:
-        if not isinstance(self.value, str) or not _DAG_ID_RE.match(self.value) or ".." in self.value:
+        if not isinstance(self.value, str) or not _DAG_ID_RE.fullmatch(self.value) or ".." in self.value:
             raise ValueError(f"Invalid DagId: {self.value!r}")
 
     @classmethod
     def parse(cls, raw: object) -> Result[DagId, Refusal]:
-        if not isinstance(raw, str) or not _DAG_ID_RE.match(raw) or ".." in raw:
+        if not isinstance(raw, str) or not _DAG_ID_RE.fullmatch(raw) or ".." in raw:
             return Err(Refusal(StudioErrorCode.INVALID_DAG_ID, f"Invalid DagId: {raw!r}", subject=str(raw)))
         return Ok(cls(raw))
 
@@ -127,12 +133,12 @@ class Sha256Digest:
     value: str
 
     def __post_init__(self) -> None:
-        if not isinstance(self.value, str) or not _SHA256_RE.match(self.value):
+        if not isinstance(self.value, str) or not _SHA256_RE.fullmatch(self.value):
             raise ValueError(f"Invalid Sha256Digest: {self.value!r}")
 
     @classmethod
     def parse(cls, raw: object) -> Result[Sha256Digest, Refusal]:
-        if not isinstance(raw, str) or not _SHA256_RE.match(raw):
+        if not isinstance(raw, str) or not _SHA256_RE.fullmatch(raw):
             return Err(
                 Refusal(
                     StudioErrorCode.INVALID_SHA256,

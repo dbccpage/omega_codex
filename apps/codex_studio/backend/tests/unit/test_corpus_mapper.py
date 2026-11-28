@@ -5,7 +5,14 @@ from __future__ import annotations
 import hashlib
 from pathlib import Path
 
-from apps.codex_studio.backend.domain.models import AtlasFileDescriptor, Sha256Digest, StageKey
+import pytest
+
+from apps.codex_studio.backend.domain.models import (
+    AtlasFileDescriptor,
+    DagId,
+    Sha256Digest,
+    StageKey,
+)
 from apps.codex_studio.backend.domain.rop import StudioErrorCode
 from apps.codex_studio.backend.domain.services import build_corpus_snapshot
 from apps.codex_studio.backend.infrastructure.filesystem import LocalRepoCorpusSource
@@ -28,7 +35,7 @@ def _minimal_valid_raw() -> dict[str, object]:
                 "statement": "Finite Hilbert reconstruction core.",
                 "holds_on": ["T_CORE"],
                 "defines_terms": ["T_CORE"],
-                "artifacts": ["lean4/Root.lean"],
+                "artifacts": {"lean_module": "OmegaCodex.Root", "doc_refs": ["docs/root.md"]},
                 "lean_module": "OmegaCodex.Root",
                 "rust_module": "omega_root",
             },
@@ -42,7 +49,7 @@ def _minimal_valid_raw() -> dict[str, object]:
                 "statement": "Awaiting completion.",
                 "holds_on": ["T_CORE"],
                 "defines_terms": [],
-                "artifacts": [],
+                "artifacts": {},
             },
         ],
         "edges": [
@@ -126,3 +133,87 @@ def test_live_repo_corpus_mapping_determinism_and_counts() -> None:
     assert {(e.parent_dag_id, e.child_dag_id, e.edge_kind.value) for e in snap1.edges} == expected_edge_keys
     assert {t.term_id for t in snap1.terms} == set(raw_terms)
     assert len(snap1.atlas_documents) == len(expected_atlas)
+
+
+@pytest.mark.parametrize(
+    ("field", "value"),
+    [
+        *[("holds_on", v) for v in (None, False, 0, "", {}, [1])],
+        *[("defines_terms", v) for v in (False, 0, "", {}, [1])],
+        ("title", 1), ("statement", "bad\0text"), ("code", {}), ("layer", False),
+        ("artifacts", []), ("artifacts", {"doc_refs": [1]}),
+    ],
+)
+def test_mapper_refuses_malformed_fields(field: str, value: object) -> None:
+    raw = _minimal_valid_raw()
+    raw["nodes"][0][field] = value
+    refusal = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap_err()
+    assert refusal.code is StudioErrorCode.INVALID_CORPUS_PAYLOAD
+    assert refusal.subject == "N-1"
+
+
+def test_mapper_accepts_null_defines_terms() -> None:
+    raw = _minimal_valid_raw()
+    raw["nodes"][1]["defines_terms"] = None
+    snapshot = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    assert snapshot.snapshot_sha256 == build_corpus_snapshot(
+        _minimal_valid_raw(), (), TOOLCHAIN_SHA
+    ).unwrap().snapshot_sha256
+
+
+@pytest.mark.parametrize(
+    ("factory", "raw"), [(DagId, "N-1\n"), (Sha256Digest, "0" * 64 + "\n")],
+)
+def test_identifier_parses_the_entire_string(factory, raw: str) -> None:
+    assert factory.parse(raw).is_err
+    with pytest.raises(ValueError):
+        factory(raw)
+
+
+def test_source_refuses_invalid_utf8(tmp_path: Path) -> None:
+    dag_dir = tmp_path / "dag"
+    dag_dir.mkdir()
+    (dag_dir / "derivation_dag.json").write_bytes(b"\xff")
+    assert LocalRepoCorpusSource(tmp_path).load_raw_dag().unwrap_err().code is (
+        StudioErrorCode.INVALID_CORPUS_PAYLOAD
+    )
+
+
+def test_live_artifacts_and_snapshot_digest_cover_projection() -> None:
+    source = LocalRepoCorpusSource(REPO_ROOT)
+    raw = source.load_raw_dag().unwrap()
+    base = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    nodes = {n["id"]: n for n in raw["nodes"]}
+    der05 = nodes["DER-05"]
+    assert {a.target_ref for a in base.proof_anchors if a.dag_id == "DER-05"} >= {
+        der05["artifacts"]["lean_module"], der05["artifacts"]["lean_file"]
+    }
+
+    der05["artifacts"]["doc_refs"].append("test/changed.md")
+    changed = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    expected = {"DER-05"}
+    frontier = ["DER-05"]
+    while frontier:
+        parent = frontier.pop()
+        for edge in raw["edges"]:
+            if edge["kind"] in {"derives", "proves", "supplies_terms"} and edge["from"] == parent:
+                child = edge["to"]
+                if child not in expected:
+                    expected.add(child)
+                    frontier.append(child)
+    assert {a.dag_id for a, b in zip(base.artifacts, changed.artifacts, strict=True)
+            if a.closure_sha256 != b.closure_sha256} == expected
+    assert changed.snapshot_sha256 != base.snapshot_sha256
+
+    raw = source.load_raw_dag().unwrap()
+    owe01 = next(n for n in raw["nodes"] if n["id"] == "OWE-01")
+    owe01["layer"] = "6_OWED_BRIDGES" if owe01["layer"] != "6_OWED_BRIDGES" else "8_ONE_WAY_OF_SEEING_SEAM"
+    changed = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    assert changed.snapshot_sha256 != base.snapshot_sha256
+
+    raw = source.load_raw_dag().unwrap()
+    tfq = next(n for n in raw["nodes"] if n["id"] == "TFQ-0537")
+    tfq["lean_module"] = "Tests.ChangedModule"
+    changed = build_corpus_snapshot(raw, (), TOOLCHAIN_SHA).unwrap()
+    assert changed.snapshot_sha256 != base.snapshot_sha256
+    assert any(a.target_ref == "Tests.ChangedModule" for a in changed.proof_anchors)

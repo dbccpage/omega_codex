@@ -6,7 +6,13 @@ from dataclasses import dataclass
 
 from apps.codex_studio.backend.domain.models import SchemaInvariantReport
 from apps.codex_studio.backend.domain.ports import StudioSchemaAuditPort
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
 
 
 @dataclass(frozen=True, slots=True)

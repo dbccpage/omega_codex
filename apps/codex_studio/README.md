@@ -22,6 +22,32 @@ Unified Clean Architecture application consolidating the derivation reader, sear
 
 ```powershell
 $env:PYTHONPATH = "$PWD"
-py -3.12 -m ruff check apps/codex_studio
+uvx ruff@0.17.6 check apps/codex_studio
 py -3.12 -m pytest --basetemp=.tmp_verify apps/codex_studio/backend/tests -v
 ```
+
+
+## Snapshot contract
+
+The version 2 digest covers every normalized snapshot field. Artifact objects
+are hashed as canonical JSON. Lean and Rust locators are collected from the
+nested object and the legacy top-level fields. The resulting locator hashes
+identify references; the import does not reopen or verify the referenced files.
+
+The stage mapping is `provisional-v1`. `node_source_layer` preserves the source
+layer label. The stable bucket code `A1` displays as “Base”. `holds_on` requires
+a list of strings. `defines_terms` accepts a list of strings or an empty value
+represented by null or an absent field. The term ID supplies the immutable
+label; `term_definer` records the changing node relationship.
+
+A replay reuses the tip when its digest matches. Restoring a previously recorded
+snapshot makes a new revision. Writers through this adapter serialize through a
+PostgreSQL transaction advisory lock. A different snapshot requires a strictly
+later finite effective time. Live views show data effective at the transaction
+time, and receipts must match both the artifact and its owner by that time.
+A removed node remains available in its earlier intervals.
+
+Migrations 0001 and 0002 were revised on the unmerged feature branch for
+fresh databases. Migration 0002 rejects downgrade while stored edges reference
+the three kinds it introduced. Rebuild disposable databases from the repaired
+head before comparing results.

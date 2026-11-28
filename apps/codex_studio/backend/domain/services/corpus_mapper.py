@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from collections.abc import Mapping, Sequence
 import hashlib
 import json
+from collections.abc import Mapping, Sequence
 
 from apps.codex_studio.backend.domain.models import (
     AtlasFileDescriptor,
@@ -26,8 +26,16 @@ from apps.codex_studio.backend.domain.models import (
     StageKey,
     StatusDetail,
 )
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
-from apps.codex_studio.backend.domain.services.closure_hasher import compute_transitive_closures
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
+from apps.codex_studio.backend.domain.services.closure_hasher import (
+    compute_transitive_closures,
+)
 
 _LAYER_TO_STAGE: dict[str, StageKey] = {
     "0_HOST_AND_ADMISSIONS": StageKey.S01_FLOOR,
@@ -91,6 +99,14 @@ def _sha256_canonical(obj: object) -> Sha256Digest:
     return Sha256Digest(hashlib.sha256(raw).hexdigest())
 
 
+def _valid_text(value: object) -> bool:
+    return (
+        isinstance(value, str)
+        and "\0" not in value
+        and not any(0xD800 <= ord(ch) <= 0xDFFF for ch in value)
+    )
+
+
 def _resolve_stage_key(layer: str) -> StageKey:
     mapped = _LAYER_TO_STAGE.get(layer)
     if mapped is not None:
@@ -123,26 +139,20 @@ def build_corpus_snapshot(
         )
 
     terms: list[CorpusTermRecord] = []
-    known_term_ids: set[str] = set()
-    for term_id_obj, definer_obj in sorted(raw_terms_catalog.items(), key=lambda kv: str(kv[0])):
-        term_id = str(term_id_obj).strip()
-        if not term_id:
-            return Err(Refusal(StudioErrorCode.INVALID_CORPUS_PAYLOAD, "Empty term_id in terms_catalog"))
-        known_term_ids.add(term_id)
-        definer = str(definer_obj).strip() if definer_obj is not None else "unspecified"
-        terms.append(
-            CorpusTermRecord(
-                term_id=term_id,
-                statement=f"Catalog term {term_id} (defined at {definer})",
-            )
-        )
+    for term_id, definer in raw_terms_catalog.items():
+        if not _valid_text(term_id) or not term_id.strip():
+            return Err(Refusal(StudioErrorCode.INVALID_CORPUS_PAYLOAD, "Invalid terms_catalog key"))
+        definer_res = DagId.parse(definer)
+        if isinstance(definer_res, Err):
+            return Err(definer_res.error)
+        terms.append(CorpusTermRecord(term_id=term_id, defining_dag_id=definer_res.unwrap().value))
+    known_term_ids = {term.term_id for term in terms}
 
     nodes: list[CorpusNodeRecord] = []
     seen_dag_ids: set[str] = set()
     term_links_set: set[tuple[str, str, str]] = set()
     obligations: list[CorpusObligationRecord] = []
     proof_anchors: list[CorpusProofAnchorRecord] = []
-    seen_anchors: set[str] = set()
     closure_inputs: dict[str, ClosureInput] = {}
     node_content_hashes: dict[str, Sha256Digest] = {}
     node_holds_on: dict[str, tuple[str, ...]] = {}
@@ -163,7 +173,7 @@ def build_corpus_snapshot(
 
         raw_bucket = raw_node.get("bucket")
         try:
-            source_bucket = SourceBucket(str(raw_bucket))
+            source_bucket = SourceBucket(raw_bucket)
         except ValueError:
             return Err(
                 Refusal(
@@ -175,7 +185,7 @@ def build_corpus_snapshot(
 
         raw_status = raw_node.get("status_detail")
         try:
-            status_detail = StatusDetail(str(raw_status))
+            status_detail = StatusDetail(raw_status)
         except ValueError:
             return Err(
                 Refusal(
@@ -185,18 +195,17 @@ def build_corpus_snapshot(
                 )
             )
 
-        title = str(raw_node.get("title") or "").strip()
-        statement = str(raw_node.get("statement") or "").strip()
-        node_code = str(raw_node.get("code") or "").strip() or dag_id
-        source_layer = str(raw_node.get("layer") or "").strip()
-        if not title or not statement or not source_layer:
+        text_keys = ("title", "statement", "code", "layer")
+        node_text = [raw_node.get(key) for key in text_keys]
+        if any(not _valid_text(value) or not value.strip() for value in node_text):
             return Err(
                 Refusal(
                     StudioErrorCode.INVALID_CORPUS_PAYLOAD,
-                    f"Node {dag_id!r} missing non-empty title, statement, or layer",
+                    f"Node {dag_id!r} requires non-empty text for title, statement, code and layer",
                     subject=dag_id,
                 )
             )
+        title, statement, node_code, source_layer = (value.strip() for value in node_text)
 
         stage_key = _resolve_stage_key(source_layer)
         readiness_color, bucket_code = _STATUS_TO_READINESS_AND_BUCKET[status_detail]
@@ -219,20 +228,22 @@ def build_corpus_snapshot(
             )
         )
 
-        holds_list_raw = raw_node.get("holds_on") or []
-        defines_list_raw = raw_node.get("defines_terms") or []
-        if not isinstance(holds_list_raw, list) or not isinstance(defines_list_raw, list):
-            return Err(
-                Refusal(
-                    StudioErrorCode.INVALID_CORPUS_PAYLOAD,
-                    f"holds_on/defines_terms must be lists on {dag_id!r}",
-                    subject=dag_id,
+        holds_list_raw = raw_node.get("holds_on")
+        defines_list_raw = raw_node.get("defines_terms")
+        if defines_list_raw is None:
+            defines_list_raw = []
+        for field, values in (("holds_on", holds_list_raw), ("defines_terms", defines_list_raw)):
+            if not isinstance(values, list) or any(not _valid_text(value) for value in values):
+                return Err(
+                    Refusal(
+                        StudioErrorCode.INVALID_CORPUS_PAYLOAD,
+                        f"{field} must be a list of strings on {dag_id!r}",
+                        subject=dag_id,
+                    )
                 )
-            )
 
         holds_clean: list[str] = []
-        for t in holds_list_raw:
-            tid = str(t)
+        for tid in holds_list_raw:
             if tid not in known_term_ids:
                 return Err(
                     Refusal(
@@ -245,8 +256,7 @@ def build_corpus_snapshot(
             holds_clean.append(tid)
             term_links_set.add((dag_id, tid, "holds_on"))
 
-        for t in defines_list_raw:
-            tid = str(t)
+        for tid in defines_list_raw:
             if tid not in known_term_ids:
                 return Err(
                     Refusal(
@@ -271,44 +281,98 @@ def build_corpus_snapshot(
                 )
             )
 
-        for anchor_kind, field_name in (("lean4", "lean_module"), ("rust", "rust_module")):
-            mod_val = raw_node.get(field_name)
-            if isinstance(mod_val, str) and mod_val.strip():
-                target_ref = mod_val.strip()
-                anchor_id = f"{dag_id}:{anchor_kind}:{target_ref}"
-                if anchor_id not in seen_anchors:
-                    seen_anchors.add(anchor_id)
-                    proof_anchors.append(
-                        CorpusProofAnchorRecord(
-                            anchor_id=anchor_id,
-                            dag_id=dag_id,
-                            anchor_kind=anchor_kind,
-                            target_ref=target_ref,
-                            source_sha256=_sha256_canonical([anchor_kind, target_ref]),
+        artifacts_raw = raw_node.get("artifacts", {})
+        if not isinstance(artifacts_raw, dict) or any(
+            not _valid_text(key)
+            or not (
+                value is None
+                or _valid_text(value)
+                or (isinstance(value, list) and all(_valid_text(item) for item in value))
+            )
+            for key, value in artifacts_raw.items()
+        ):
+            return Err(
+                Refusal(
+                    StudioErrorCode.INVALID_CORPUS_PAYLOAD,
+                    f"Invalid artifacts object on {dag_id!r}",
+                    subject=dag_id,
+                )
+            )
+
+        anchors: set[tuple[str, str]] = set()
+        for anchor_kind, fields in (
+            ("lean4", ("lean_module", "lean_file", "lean_files", "lean_theorems")),
+            ("rust", ("rust_module", "rust_modules", "rust_checks", "rust_diagnostics", "rust_adapters")),
+        ):
+            for field in fields:
+                values = artifacts_raw.get(field)
+                if isinstance(values, str):
+                    values = [values]
+                if values:
+                    anchors.update((anchor_kind, value.strip()) for value in values if value.strip())
+                legacy = raw_node.get(field)
+                if legacy is None:
+                    continue
+                valid = _valid_text(legacy) or (
+                    field == "lean_theorems"
+                    and isinstance(legacy, list)
+                    and all(_valid_text(value) for value in legacy)
+                )
+                if not valid:
+                    return Err(
+                        Refusal(
+                            StudioErrorCode.INVALID_CORPUS_PAYLOAD,
+                            f"Invalid top-level {field} on {dag_id!r}",
+                            subject=dag_id,
                         )
                     )
+                values = [legacy] if isinstance(legacy, str) else legacy
+                anchors.update((anchor_kind, value.strip()) for value in values if value.strip())
 
-        artifacts_raw = raw_node.get("artifacts") or []
+        proof_anchors.extend(
+            CorpusProofAnchorRecord(
+                anchor_id=f"{dag_id}:{anchor_kind}:{target_ref}",
+                dag_id=dag_id,
+                anchor_kind=anchor_kind,
+                target_ref=target_ref,
+                locator_sha256=_sha256_canonical([anchor_kind, target_ref]),
+            )
+            for anchor_kind, target_ref in sorted(anchors)
+        )
         node_content_hashes[dag_id] = _sha256_canonical(
             {
                 "dag_id": dag_id,
                 "title": title,
                 "statement": statement,
                 "status_detail": status_detail.value,
-                "artifacts": sorted(str(a) for a in artifacts_raw)
-                if isinstance(artifacts_raw, list)
-                else [],
+                "artifacts": artifacts_raw,
+                "proof_anchors": sorted(anchors),
             }
         )
+
+    for term in terms:
+        if term.defining_dag_id not in seen_dag_ids:
+            return Err(
+                Refusal(
+                    StudioErrorCode.INVALID_CORPUS_PAYLOAD,
+                    f"Term {term.term_id!r} names missing definer {term.defining_dag_id!r}",
+                    subject=term.term_id,
+                )
+            )
 
     edges_set: set[tuple[str, str, EdgeKind]] = set()
     closure_parents: dict[str, list[str]] = {n.dag_id: [] for n in nodes}
     for raw_edge in raw_edges:
         if not isinstance(raw_edge, Mapping):
             return Err(Refusal(StudioErrorCode.INVALID_CORPUS_PAYLOAD, "Each edge entry must be a mapping"))
-        parent_id = str(raw_edge.get("from") or "")
-        child_id = str(raw_edge.get("to") or "")
-        if parent_id not in seen_dag_ids or child_id not in seen_dag_ids:
+        parent_id = raw_edge.get("from")
+        child_id = raw_edge.get("to")
+        if (
+            not isinstance(parent_id, str)
+            or not isinstance(child_id, str)
+            or parent_id not in seen_dag_ids
+            or child_id not in seen_dag_ids
+        ):
             return Err(
                 Refusal(
                     StudioErrorCode.DANGLING_EDGE,
@@ -324,14 +388,14 @@ def build_corpus_snapshot(
                     subject=parent_id,
                 )
             )
-        raw_kind = str(raw_edge.get("kind") or "")
-        edge_kind = _EDGE_KIND_MAP.get(raw_kind)
+        raw_kind = raw_edge.get("kind")
+        edge_kind = _EDGE_KIND_MAP.get(raw_kind) if isinstance(raw_kind, str) else None
         if edge_kind is None:
             return Err(
                 Refusal(
                     StudioErrorCode.INVALID_EDGE_KIND,
                     f"Unknown edge kind {raw_kind!r} on {parent_id} -> {child_id}",
-                    subject=raw_kind,
+                    subject=repr(raw_kind),
                 )
             )
         edges_set.add((parent_id, child_id, edge_kind))
@@ -378,34 +442,8 @@ def build_corpus_snapshot(
     sorted_anchors = tuple(sorted(proof_anchors, key=lambda r: r.anchor_id))
     sorted_atlas = tuple(sorted(atlas_files, key=lambda r: r.rel_path))
 
-    snapshot_sha256 = _sha256_canonical(
-        {
-            "toolchain_sha256": toolchain_digest.value,
-            "nodes": [
-                [
-                    n.dag_id,
-                    n.node_code,
-                    n.stage_key.value,
-                    n.bucket_code.value,
-                    n.source_bucket.value,
-                    n.status_detail.value,
-                    n.readiness_color.value,
-                    n.title,
-                    n.statement,
-                ]
-                for n in sorted_nodes
-            ],
-            "edges": [[e.parent_dag_id, e.child_dag_id, e.edge_kind.value] for e in sorted_edges],
-            "terms": [[t.term_id, t.statement] for t in sorted_terms],
-            "term_links": [[tl.dag_id, tl.term_id, tl.role_kind] for tl in sorted_term_links],
-            "artifacts": [[a.artifact_id, a.closure_sha256.value] for a in artifacts],
-            "atlas": [[af.rel_path, af.byte_size, af.content_sha256.value] for af in sorted_atlas],
-        }
-    )
-
     return Ok(
         CorpusSnapshot(
-            snapshot_sha256=snapshot_sha256,
             toolchain_sha256=toolchain_digest,
             nodes=sorted_nodes,
             edges=sorted_edges,

@@ -10,7 +10,7 @@ from apps.codex_studio.backend.domain.models import (
     SchemaInvariantReport,
     StageRollupRow,
 )
-from apps.codex_studio.backend.domain.rop import Result, Refusal
+from apps.codex_studio.backend.domain.rop import Refusal, Result
 
 
 class StudioSchemaAuditPort(Protocol):

@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Any
 
-from sqlalchemy import Engine, text
+import psycopg
+from sqlalchemy import Connection, Engine, text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session, sessionmaker
 
@@ -15,7 +15,13 @@ from apps.codex_studio.backend.domain.models import (
     CorpusSnapshot,
     IngestReceipt,
 )
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
 
 
 @dataclass(frozen=True, slots=True)
@@ -24,13 +30,12 @@ class _RelvarSyncSpec:
 
     table_name: str
     temp_name: str
-    columns_ddl: str
     key_columns: tuple[str, ...]
     value_columns: tuple[str, ...]
 
 
 def _load_temp_table(
-    raw_cur: Any,
+    raw_cur: psycopg.Cursor,
     temp_name: str,
     columns_ddl: str,
     column_names: tuple[str, ...],
@@ -46,14 +51,14 @@ def _load_temp_table(
 
 
 def _sync_temporal_relvar(
-    sa_conn: Any,
+    sa_conn: Connection,
     spec: _RelvarSyncSpec,
     rev_seq: int,
     ts_iso: str,
 ) -> tuple[int, int]:
     all_cols = spec.key_columns + spec.value_columns
     key_join = " AND ".join(f"tgt.{c} = src.{c}" for c in spec.key_columns)
-    val_join = " AND ".join(f"tgt.{c} = src.{c}" for c in spec.value_columns)
+    row_join = " AND ".join(f"tgt.{c} = src.{c}" for c in all_cols)
     src_select = ", ".join(f"src.{c}" for c in all_cols)
     all_col_list = ", ".join(all_cols)
 
@@ -63,7 +68,7 @@ def _sync_temporal_relvar(
         WHERE tgt.is_current
           AND NOT EXISTS (
               SELECT 1 FROM {spec.temp_name} AS src
-              WHERE {key_join} AND {val_join}
+              WHERE {row_join}
           )
     """
     closed_res = sa_conn.execute(text(close_sql), {"ts": ts_iso})
@@ -96,21 +101,24 @@ class PostgresCorpusIngestRepository:
         """Apply idempotent bulk COPY + SQL SCD Type 2 diff for the full snapshot."""
         try:
             with self.engine.begin() as sa_conn:
-                existing_rev = sa_conn.execute(
+                # Serialize the revision tip read and publication in this database.
+                sa_conn.execute(text("SELECT pg_advisory_xact_lock(712438201, 1)"))
+                latest_row = sa_conn.execute(
                     text(
                         """
-                        SELECT rev_seq
+                        SELECT rev_seq, rev_sha256,
+                               recorded_at >= CAST(:ts AS TIMESTAMPTZ) AS non_monotonic
                         FROM codex_studio.snapshot_rev
-                        WHERE rev_sha256 = :sha
+                        ORDER BY rev_seq DESC LIMIT 1
                         """
                     ),
-                    {"sha": snapshot.snapshot_sha256.value},
-                ).scalar_one_or_none()
+                    {"ts": recorded_at_iso},
+                ).one_or_none()
 
-                if existing_rev is not None:
+                if latest_row is not None and latest_row.rev_sha256 == snapshot.snapshot_sha256.value:
                     return Ok(
                         IngestReceipt(
-                            rev_seq=int(existing_rev),
+                            rev_seq=int(latest_row.rev_seq),
                             snapshot_sha256=snapshot.snapshot_sha256,
                             reused_existing_rev=True,
                             node_count=len(snapshot.nodes),
@@ -122,18 +130,7 @@ class PostgresCorpusIngestRepository:
                         )
                     )
 
-                latest_row = sa_conn.execute(
-                    text(
-                        """
-                        SELECT
-                            COALESCE(MAX(rev_seq), 0) AS max_rev,
-                            (MAX(recorded_at) >= CAST(:ts AS TIMESTAMPTZ)) AS non_monotonic
-                        FROM codex_studio.snapshot_rev
-                        """
-                    ),
-                    {"ts": recorded_at_iso},
-                ).one()
-                if bool(latest_row.non_monotonic):
+                if latest_row is not None and latest_row.non_monotonic:
                     return Err(
                         Refusal(
                             StudioErrorCode.PERSISTENCE_ERROR,
@@ -152,7 +149,7 @@ class PostgresCorpusIngestRepository:
                         )
                     )
 
-                parent_rev_seq = int(latest_row.max_rev)
+                parent_rev_seq = int(latest_row.rev_seq) if latest_row is not None else 0
                 rev_seq = int(
                     sa_conn.execute(
                         text(
@@ -181,9 +178,9 @@ class PostgresCorpusIngestRepository:
                     _load_temp_table(
                         raw_cur,
                         "tmp_term",
-                        "term_id TEXT NOT NULL, statement TEXT NOT NULL",
-                        ("term_id", "statement"),
-                        [(t.term_id, t.statement) for t in snapshot.terms],
+                        "term_id TEXT NOT NULL, defining_dag_id TEXT NOT NULL",
+                        ("term_id", "defining_dag_id"),
+                        [(t.term_id, t.defining_dag_id) for t in snapshot.terms],
                     )
                     _load_temp_table(
                         raw_cur,
@@ -280,11 +277,11 @@ class PostgresCorpusIngestRepository:
                         "tmp_proof_anchor",
                         (
                             "anchor_id TEXT NOT NULL, dag_id TEXT NOT NULL, "
-                            "anchor_kind TEXT NOT NULL, target_ref TEXT NOT NULL, source_sha256 TEXT NOT NULL"
+                            "anchor_kind TEXT NOT NULL, target_ref TEXT NOT NULL, locator_sha256 TEXT NOT NULL"
                         ),
-                        ("anchor_id", "dag_id", "anchor_kind", "target_ref", "source_sha256"),
+                        ("anchor_id", "dag_id", "anchor_kind", "target_ref", "locator_sha256"),
                         [
-                            (a.anchor_id, a.dag_id, a.anchor_kind, a.target_ref, a.source_sha256.value)
+                            (a.anchor_id, a.dag_id, a.anchor_kind, a.target_ref, a.locator_sha256.value)
                             for a in snapshot.proof_anchors
                         ],
                     )
@@ -348,7 +345,7 @@ class PostgresCorpusIngestRepository:
                     text(
                         """
                         INSERT INTO codex_studio.term (term_id, statement, source_rev_seq, created_at)
-                        SELECT term_id, statement, :rev_seq, CAST(:ts AS TIMESTAMPTZ) FROM tmp_term
+                        SELECT term_id, term_id, :rev_seq, CAST(:ts AS TIMESTAMPTZ) FROM tmp_term
                         ON CONFLICT (term_id) DO NOTHING
                         """
                     ),
@@ -357,104 +354,67 @@ class PostgresCorpusIngestRepository:
                 total_inserted += int(term_ins.rowcount or 0)
 
                 specs = (
-                    _RelvarSyncSpec("node_stage", "tmp_node_stage", "", ("dag_id",), ("stage_key",)),
-                    _RelvarSyncSpec("node_statement", "tmp_node_statement", "", ("dag_id",), ("statement",)),
-                    _RelvarSyncSpec("node_bucket", "tmp_node_bucket", "", ("dag_id",), ("bucket_code",)),
+                    _RelvarSyncSpec("node_presence", "tmp_dag_node", ("dag_id",), ()),
+                    _RelvarSyncSpec("term_definer", "tmp_term", ("term_id",), ("defining_dag_id",)),
+                    _RelvarSyncSpec("node_stage", "tmp_node_stage", ("dag_id",), ("stage_key",)),
+                    _RelvarSyncSpec("node_statement", "tmp_node_statement", ("dag_id",), ("statement",)),
+                    _RelvarSyncSpec("node_bucket", "tmp_node_bucket", ("dag_id",), ("bucket_code",)),
                     _RelvarSyncSpec(
                         "node_readiness",
                         "tmp_node_readiness",
-                        "",
                         ("dag_id",),
                         ("readiness_color", "rationale"),
                     ),
-                    _RelvarSyncSpec("node_title", "tmp_node_title", "", ("dag_id",), ("title",)),
-                    _RelvarSyncSpec("node_code", "tmp_node_code", "", ("dag_id",), ("node_code",)),
+                    _RelvarSyncSpec("node_title", "tmp_node_title", ("dag_id",), ("title",)),
+                    _RelvarSyncSpec("node_code", "tmp_node_code", ("dag_id",), ("node_code",)),
                     _RelvarSyncSpec(
-                        "node_source_layer", "tmp_node_source_layer", "", ("dag_id",), ("source_layer",)
+                        "node_source_layer", "tmp_node_source_layer", ("dag_id",), ("source_layer",)
                     ),
                     _RelvarSyncSpec(
-                        "node_status_detail", "tmp_node_status_detail", "", ("dag_id",), ("status_detail",)
+                        "node_status_detail", "tmp_node_status_detail", ("dag_id",), ("status_detail",)
                     ),
                     _RelvarSyncSpec(
-                        "node_source_bucket", "tmp_node_source_bucket", "", ("dag_id",), ("source_bucket",)
+                        "node_source_bucket", "tmp_node_source_bucket", ("dag_id",), ("source_bucket",)
                     ),
                     _RelvarSyncSpec(
                         "dag_edge",
                         "tmp_dag_edge",
-                        "",
                         ("parent_dag_id", "child_dag_id", "edge_kind"),
                         (),
                     ),
                     _RelvarSyncSpec(
                         "node_term_link",
                         "tmp_node_term_link",
-                        "",
                         ("dag_id", "term_id", "role_kind"),
                         (),
                     ),
                     _RelvarSyncSpec(
                         "node_obligation",
                         "tmp_node_obligation",
-                        "",
                         ("obligation_id",),
                         ("dag_id", "deficit_kind", "blocking_reason", "priority_rank"),
                     ),
                     _RelvarSyncSpec(
                         "proof_anchor",
                         "tmp_proof_anchor",
-                        "",
                         ("anchor_id",),
-                        ("dag_id", "anchor_kind", "target_ref", "source_sha256"),
+                        ("dag_id", "anchor_kind", "target_ref", "locator_sha256"),
                     ),
                     _RelvarSyncSpec(
                         "artifact",
                         "tmp_artifact",
-                        "",
                         ("artifact_id",),
                         ("dag_id", "artifact_kind", "content_sha256", "closure_sha256", "toolchain_sha256"),
                     ),
                     _RelvarSyncSpec(
                         "atlas_document",
                         "tmp_atlas_document",
-                        "",
                         ("rel_path",),
                         ("media_kind", "byte_size", "content_sha256"),
                     ),
                 )
                 for spec in specs:
-                    if not spec.value_columns:
-                        # All-key relation (6NF edge/link): close missing keys, insert brand new keys
-                        key_join = " AND ".join(f"tgt.{c} = src.{c}" for c in spec.key_columns)
-                        all_col_list = ", ".join(spec.key_columns)
-                        src_select = ", ".join(f"src.{c}" for c in spec.key_columns)
-                        c_res = sa_conn.execute(
-                            text(
-                                f"""
-                                UPDATE codex_studio.{spec.table_name} AS tgt
-                                SET valid_during = tstzrange(lower(tgt.valid_during), CAST(:ts AS TIMESTAMPTZ), '[)')
-                                WHERE tgt.is_current
-                                  AND NOT EXISTS (SELECT 1 FROM {spec.temp_name} AS src WHERE {key_join})
-                                """
-                            ),
-                            {"ts": recorded_at_iso},
-                        )
-                        i_res = sa_conn.execute(
-                            text(
-                                f"""
-                                INSERT INTO codex_studio.{spec.table_name} ({all_col_list}, rev_seq, valid_during)
-                                SELECT {src_select}, :rev_seq, tstzrange(CAST(:ts AS TIMESTAMPTZ), 'infinity', '[)')
-                                FROM {spec.temp_name} AS src
-                                WHERE NOT EXISTS (
-                                    SELECT 1 FROM codex_studio.{spec.table_name} AS tgt
-                                    WHERE tgt.is_current AND {key_join}
-                                )
-                                """
-                            ),
-                            {"rev_seq": rev_seq, "ts": recorded_at_iso},
-                        )
-                        ins_n, cls_n = int(i_res.rowcount or 0), int(c_res.rowcount or 0)
-                    else:
-                        ins_n, cls_n = _sync_temporal_relvar(sa_conn, spec, rev_seq, recorded_at_iso)
+                    ins_n, cls_n = _sync_temporal_relvar(sa_conn, spec, rev_seq, recorded_at_iso)
                     total_inserted += ins_n
                     total_closed += cls_n
 
@@ -471,7 +431,7 @@ class PostgresCorpusIngestRepository:
                         rows_closed=total_closed,
                     )
                 )
-        except SQLAlchemyError as exc:
+        except (SQLAlchemyError, psycopg.Error) as exc:
             return Err(
                 Refusal(
                     StudioErrorCode.PERSISTENCE_ERROR,

@@ -4,9 +4,18 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from datetime import datetime
-from typing import Any
+from typing import Any, ClassVar
 
-from sqlalchemy import BigInteger, Boolean, DateTime, ForeignKey, Integer, Text, func
+from sqlalchemy import (
+    BigInteger,
+    Boolean,
+    Computed,
+    DateTime,
+    ForeignKey,
+    Integer,
+    Text,
+    func,
+)
 from sqlalchemy.dialects.postgresql import TSTZRANGE, TSVECTOR, UUID
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 from sqlalchemy.types import UserDefinedType
@@ -50,7 +59,7 @@ class StudioBase(DeclarativeBase):
 
 class StageCatalogRow(StudioBase):
     __tablename__ = "stage_catalog"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     stage_key: Mapped[str] = mapped_column(Text, primary_key=True)
     display_name: Mapped[str] = mapped_column(Text, nullable=False)
@@ -61,10 +70,10 @@ class StageCatalogRow(StudioBase):
 
 class SnapshotRevRow(StudioBase):
     __tablename__ = "snapshot_rev"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     rev_seq: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
-    rev_sha256: Mapped[str] = mapped_column(Text, nullable=False, unique=True)
+    rev_sha256: Mapped[str] = mapped_column(Text, nullable=False, index=True)
     parent_rev_seq: Mapped[int] = mapped_column(BigInteger, nullable=False)
     recorded_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), nullable=False, server_default=func.now()
@@ -73,7 +82,7 @@ class SnapshotRevRow(StudioBase):
 
 class DagNodeRow(StudioBase):
     __tablename__ = "dag_node"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     dag_id: Mapped[str] = mapped_column(Text, primary_key=True)
     created_at: Mapped[datetime] = mapped_column(
@@ -83,7 +92,7 @@ class DagNodeRow(StudioBase):
 
 class NodeStageRow(StudioBase):
     __tablename__ = "node_stage"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
     dag_id: Mapped[str] = mapped_column(
@@ -96,29 +105,35 @@ class NodeStageRow(StudioBase):
         BigInteger, ForeignKey("codex_studio.snapshot_rev.rev_seq"), nullable=False
     )
     valid_during: Mapped[Any] = mapped_column(TSTZRANGE, nullable=False)
-    is_current: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    is_current: Mapped[bool] = mapped_column(
+        Boolean, Computed("upper(valid_during) = 'infinity'::timestamptz", persisted=True), nullable=False
+    )
 
 
 class NodeStatementRow(StudioBase):
     __tablename__ = "node_statement"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
     dag_id: Mapped[str] = mapped_column(
         Text, ForeignKey("codex_studio.dag_node.dag_id"), nullable=False
     )
     statement: Mapped[str] = mapped_column(Text, nullable=False)
-    statement_tsv: Mapped[Any] = mapped_column(TSVECTOR, nullable=False)
+    statement_tsv: Mapped[Any] = mapped_column(
+        TSVECTOR, Computed("to_tsvector('english', statement)", persisted=True), nullable=False
+    )
     rev_seq: Mapped[int] = mapped_column(
         BigInteger, ForeignKey("codex_studio.snapshot_rev.rev_seq"), nullable=False
     )
     valid_during: Mapped[Any] = mapped_column(TSTZRANGE, nullable=False)
-    is_current: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    is_current: Mapped[bool] = mapped_column(
+        Boolean, Computed("upper(valid_during) = 'infinity'::timestamptz", persisted=True), nullable=False
+    )
 
 
 class NodeEmbeddingRow(StudioBase):
     __tablename__ = "node_embedding"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     id: Mapped[int] = mapped_column(BigInteger, primary_key=True, autoincrement=True)
     dag_id: Mapped[str] = mapped_column(
@@ -130,12 +145,14 @@ class NodeEmbeddingRow(StudioBase):
         BigInteger, ForeignKey("codex_studio.snapshot_rev.rev_seq"), nullable=False
     )
     valid_during: Mapped[Any] = mapped_column(TSTZRANGE, nullable=False)
-    is_current: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    is_current: Mapped[bool] = mapped_column(
+        Boolean, Computed("upper(valid_during) = 'infinity'::timestamptz", persisted=True), nullable=False
+    )
 
 
 class ReceiptRow(StudioBase):
     __tablename__ = "receipt"
-    __table_args__ = {"schema": "codex_studio"}
+    __table_args__: ClassVar[dict[str, str]] = {"schema": "codex_studio"}
 
     receipt_id: Mapped[Any] = mapped_column(UUID(as_uuid=True), primary_key=True)
     verified_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), primary_key=True)

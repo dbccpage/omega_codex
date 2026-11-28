@@ -2,16 +2,17 @@
 
 from __future__ import annotations
 
-from collections.abc import Generator
 import os
-from pathlib import Path
 import socket
 import subprocess
+from collections.abc import Generator
+from pathlib import Path
+from uuid import uuid4
 
+import pytest
 from alembic import command
 from alembic.config import Config as AlembicConfig
-import pytest
-from sqlalchemy import Engine
+from sqlalchemy import Engine, create_engine, text
 
 from apps.codex_studio.backend.infrastructure.persistence import (
     PersistenceConfig,
@@ -207,3 +208,27 @@ def corpus_ingest_repo(pg_corpus_engine: Engine) -> PostgresCorpusIngestReposito
         engine=pg_corpus_engine,
         session_factory=create_session_factory(pg_corpus_engine),
     )
+
+
+@pytest.fixture
+def clean_corpus_engine(pg_database_url: str) -> Generator[Engine, None, None]:
+    """Clone a clean Alembic head for tests whose transactions must be independent."""
+    db_root = pg_database_url.rsplit("/", 1)[0]
+    admin = create_engine(db_root + "/postgres", isolation_level="AUTOCOMMIT")
+    template_url = db_root + "/codex_studio_template"
+    name = f"studio_check_{uuid4().hex}"
+    with admin.connect() as conn:
+        if not conn.scalar(text("SELECT 1 FROM pg_database WHERE datname = 'codex_studio_template'")):
+            conn.execute(text("CREATE DATABASE codex_studio_template"))
+            cfg = AlembicConfig(str(ALEMBIC_INI_PATH))
+            cfg.set_main_option("sqlalchemy.url", template_url)
+            command.upgrade(cfg, "head")
+        conn.execute(text(f"CREATE DATABASE {name} TEMPLATE codex_studio_template"))
+    engine = create_studio_engine(PersistenceConfig(database_url=f"{db_root}/{name}"))
+    try:
+        yield engine
+    finally:
+        engine.dispose()
+        with admin.connect() as conn:
+            conn.execute(text(f"DROP DATABASE {name}"))
+        admin.dispose()

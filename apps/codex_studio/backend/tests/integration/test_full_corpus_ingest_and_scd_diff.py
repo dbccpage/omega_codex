@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-from collections import Counter
 import copy
 import hashlib
+from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from sqlalchemy import Engine, text
@@ -144,21 +144,25 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
     mutated_snap = build_corpus_snapshot(raw_mutated, atlas_files, TOOLCHAIN_SHA).unwrap()
     receipt2 = corpus_ingest_repo.ingest_snapshot(mutated_snap, t2).unwrap()
     assert receipt2.reused_existing_rev is False
-    assert receipt2.rows_closed >= 2  # at least OWE-01 statement + OWE-01/downstream artifact closures
+    children = defaultdict(set)
+    for edge in exp_edges:
+        if edge["kind"] in {"derives", "supplies_terms", "proves"}:
+            children[edge["from"]].add(edge["to"])
+    expected = {"OWE-01"}
+    frontier = deque(expected)
+    while frontier:
+        for child in children[frontier.popleft()] - expected:
+            expected.add(child)
+            frontier.append(child)
+    assert receipt2.rows_closed == 1 + len(expected)
 
     with pg_corpus_engine.connect() as conn:
-        stmt_total = int(
-            conn.execute(text("SELECT COUNT(*) FROM codex_studio.node_statement")).scalar_one()
-        )
-        assert stmt_total == exp_node_count + 1
-
-        art_closed = int(
-            conn.execute(
-                text("SELECT COUNT(*) FROM codex_studio.artifact WHERE NOT is_current")
-            ).scalar_one()
-        )
-        # OWE-01 supplies_terms to downstream nodes, so transitive closure updates >1 artifact
-        assert art_closed > 1
+        assert set(conn.scalars(text(
+            "SELECT dag_id FROM codex_studio.node_statement WHERE NOT is_current"
+        ))) == {"OWE-01"}
+        assert set(conn.scalars(text(
+            "SELECT dag_id FROM codex_studio.artifact WHERE NOT is_current"
+        ))) == expected
 
         live_owe01 = conn.execute(
             text(
@@ -182,3 +186,15 @@ def test_full_corpus_ingest_idempotency_single_node_diff_and_as_of(
             {"ts": t_as_of},
         ).scalar_one()
         assert as_of_owe01 == original_owe01_stmt
+
+
+    originals = build_corpus_snapshot(raw_expected, atlas_files, TOOLCHAIN_SHA).unwrap()
+    receipt3 = corpus_ingest_repo.ingest_snapshot(originals, "2026-11-28T02:00:00+00:00").unwrap()
+    assert receipt3.rev_seq > receipt2.rev_seq
+    assert receipt3.snapshot_sha256 == receipt1.snapshot_sha256
+    assert not receipt3.reused_existing_rev
+    assert receipt3.rows_closed == 1 + len(expected)
+    with pg_corpus_engine.connect() as conn:
+        assert conn.scalar(text(
+            "SELECT statement FROM codex_studio.v_kwik_node_knowledge WHERE dag_id = 'OWE-01'"
+        )) == original_owe01_stmt

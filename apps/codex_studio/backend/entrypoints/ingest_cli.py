@@ -3,11 +3,11 @@
 from __future__ import annotations
 
 import argparse
-from datetime import UTC, datetime
 import hashlib
 import json
-from pathlib import Path
 import sys
+from datetime import UTC, datetime
+from pathlib import Path
 
 from apps.codex_studio.backend.application import IngestCorpusSnapshotUseCase
 from apps.codex_studio.backend.domain.rop import Err

@@ -10,9 +10,15 @@ from sqlalchemy import Engine, text
 from sqlalchemy.exc import IntegrityError
 
 from apps.codex_studio.backend.application import VerifySchemaInvariantsUseCase
-from apps.codex_studio.backend.domain.models import ClosureInput, ReadinessColor, Sha256Digest
+from apps.codex_studio.backend.domain.models import (
+    ClosureInput,
+    ReadinessColor,
+    Sha256Digest,
+)
 from apps.codex_studio.backend.domain.services import compute_transitive_closures
-from apps.codex_studio.backend.infrastructure.persistence import PostgresStudioRepository
+from apps.codex_studio.backend.infrastructure.persistence import (
+    PostgresStudioRepository,
+)
 
 
 def _hex(label: str) -> str:
@@ -83,60 +89,57 @@ def test_db_constraints_reject_overlapping_intervals_nulls_and_invalid_catalog_k
         )
 
         # 1. Overlapping btree_gist exclusion constraint must fail
-        with pytest.raises(IntegrityError):
-            with conn.begin_nested():
-                conn.execute(
-                    text(
-                        """
-                        INSERT INTO codex_studio.node_stage (dag_id, stage_key, rev_seq, valid_during)
-                        VALUES (
-                            'neg.node.a',
-                            's02_distinction',
-                            :rev_seq,
-                            tstzrange('2026-11-10 00:00:00+00', 'infinity', '[)')
-                        )
-                        """
-                    ),
-                    {"rev_seq": rev_seq},
-                )
+        with pytest.raises(IntegrityError), conn.begin_nested():
+            conn.execute(
+                text(
+                    """
+                    INSERT INTO codex_studio.node_stage (dag_id, stage_key, rev_seq, valid_during)
+                    VALUES (
+                        'neg.node.a',
+                        's02_distinction',
+                        :rev_seq,
+                        tstzrange('2026-11-10 00:00:00+00', 'infinity', '[)')
+                    )
+                    """
+                ),
+                {"rev_seq": rev_seq},
+            )
 
         # 2. NULL insertion into base column must fail
-        with pytest.raises(IntegrityError):
-            with conn.begin_nested():
-                conn.execute(
-                    text(
-                        """
-                        INSERT INTO codex_studio.node_bucket (dag_id, bucket_code, rev_seq, valid_during)
-                        VALUES (
-                            'neg.node.b',
-                            NULL,
-                            :rev_seq,
-                            tstzrange('2026-11-01 00:00:00+00', 'infinity', '[)')
-                        )
-                        """
-                    ),
-                    {"rev_seq": rev_seq},
-                )
+        with pytest.raises(IntegrityError), conn.begin_nested():
+            conn.execute(
+                text(
+                    """
+                    INSERT INTO codex_studio.node_bucket (dag_id, bucket_code, rev_seq, valid_during)
+                    VALUES (
+                        'neg.node.b',
+                        NULL,
+                        :rev_seq,
+                        tstzrange('2026-11-01 00:00:00+00', 'infinity', '[)')
+                    )
+                    """
+                ),
+                {"rev_seq": rev_seq},
+            )
 
         # 3. Unknown catalog FK + self-loop edge must fail
-        with pytest.raises(IntegrityError):
-            with conn.begin_nested():
-                conn.execute(
-                    text(
-                        """
-                        INSERT INTO codex_studio.dag_edge (
-                            parent_dag_id, child_dag_id, edge_kind, rev_seq, valid_during
-                        ) VALUES (
-                            'neg.node.a',
-                            'neg.node.a',
-                            'proves',
-                            :rev_seq,
-                            tstzrange('2026-11-01 00:00:00+00', 'infinity', '[)')
-                        )
-                        """
-                    ),
-                    {"rev_seq": rev_seq},
-                )
+        with pytest.raises(IntegrityError), conn.begin_nested():
+            conn.execute(
+                text(
+                    """
+                    INSERT INTO codex_studio.dag_edge (
+                        parent_dag_id, child_dag_id, edge_kind, rev_seq, valid_during
+                    ) VALUES (
+                        'neg.node.a',
+                        'neg.node.a',
+                        'proves',
+                        :rev_seq,
+                        tstzrange('2026-11-01 00:00:00+00', 'infinity', '[)')
+                    )
+                    """
+                ),
+                {"rev_seq": rev_seq},
+            )
 
         # Roll back test fixture writes cleanly at end of test block by exiting or leaving isolated node ids
         conn.rollback()
@@ -188,6 +191,16 @@ def test_transitive_staleness_partitioned_receipts_as_of_fts_and_pgvector(
                 """
             ),
             {"ts": t1},
+        )
+        conn.execute(
+            text(
+                """
+                INSERT INTO codex_studio.node_presence (dag_id, rev_seq, valid_during)
+                SELECT dag_id, :rev1, tstzrange(CAST(:ts AS TIMESTAMPTZ), 'infinity', '[)')
+                FROM codex_studio.dag_node WHERE dag_id IN ('stage2.distinct_core', 'stage9.born_measure')
+                """
+            ),
+            {"rev1": rev1, "ts": t1},
         )
         conn.execute(
             text(
@@ -269,7 +282,7 @@ def test_transitive_staleness_partitioned_receipts_as_of_fts_and_pgvector(
         conn.execute(
             text(
                 """
-                INSERT INTO codex_studio.proof_anchor (anchor_id, dag_id, anchor_kind, target_ref, source_sha256, rev_seq, valid_during) VALUES
+                INSERT INTO codex_studio.proof_anchor (anchor_id, dag_id, anchor_kind, target_ref, locator_sha256, rev_seq, valid_during) VALUES
                     ('anc.quantum.lean', 'stage9.born_measure', 'lean4', 'OmegaCodex.Quantum.born_measure', :src_sha, :rev1, tstzrange(CAST(:ts AS TIMESTAMPTZ), 'infinity', '[)'))
                 """
             ),

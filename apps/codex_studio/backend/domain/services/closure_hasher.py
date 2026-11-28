@@ -2,13 +2,23 @@
 
 from __future__ import annotations
 
-from collections import deque
-from collections.abc import Mapping
 import hashlib
 import json
+from collections import deque
+from collections.abc import Mapping
 
-from apps.codex_studio.backend.domain.models import ClosureDigest, ClosureInput, Sha256Digest
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
+from apps.codex_studio.backend.domain.models import (
+    ClosureDigest,
+    ClosureInput,
+    Sha256Digest,
+)
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
 
 
 def compute_transitive_closures(

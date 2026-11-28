@@ -19,22 +19,8 @@ def upgrade() -> None:
     """Extend edge_kind_catalog, add corpus DKNF catalogs, 6NF relvars, and parity view."""
     op.execute(
         """
-        DO $$
-        DECLARE
-            cname TEXT;
-        BEGIN
-            FOR cname IN
-                SELECT conname
-                FROM pg_constraint
-                WHERE conrelid = 'codex_studio.edge_kind_catalog'::regclass
-                  AND contype = 'c'
-            LOOP
-                EXECUTE format(
-                    'ALTER TABLE codex_studio.edge_kind_catalog DROP CONSTRAINT %I',
-                    cname
-                );
-            END LOOP;
-        END $$;
+        ALTER TABLE codex_studio.edge_kind_catalog
+            DROP CONSTRAINT chk_edge_kind_catalog_allowed;
 
         ALTER TABLE codex_studio.edge_kind_catalog
             ADD CONSTRAINT chk_edge_kind_catalog_allowed
@@ -95,6 +81,18 @@ def upgrade() -> None:
             ('UNRECONSTRUCTED_EMPIRICAL_WORKFLOW', 'gray', 'Empirical workflow awaiting full reconstruction'),
             ('LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS', 'green', 'Lean 4 proof paired with Rust artifact checks'),
             ('UNFREEZING_CHOICE', 'yellow', 'Explicit choice unfreezing construction branch');
+
+        CREATE TABLE codex_studio.term_definer (
+            id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+            term_id TEXT NOT NULL REFERENCES codex_studio.term(term_id),
+            defining_dag_id TEXT NOT NULL REFERENCES codex_studio.dag_node(dag_id),
+            rev_seq BIGINT NOT NULL REFERENCES codex_studio.snapshot_rev(rev_seq),
+            valid_during TSTZRANGE NOT NULL CHECK (
+                NOT isempty(valid_during) AND lower_inc(valid_during) AND NOT upper_inc(valid_during)
+            ),
+            is_current BOOLEAN GENERATED ALWAYS AS (upper(valid_during) = 'infinity'::timestamptz) STORED NOT NULL,
+            CONSTRAINT uq_term_definer_temporal EXCLUDE USING gist (term_id WITH =, valid_during WITH &&)
+        );
 
         CREATE TABLE codex_studio.node_title (
             id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -172,28 +170,29 @@ def upgrade() -> None:
 
         CREATE VIEW codex_studio.v_corpus_parity_summary AS
         SELECT
-            (SELECT COUNT(*)::INTEGER FROM codex_studio.dag_node) AS node_count,
-            (SELECT COUNT(*)::INTEGER FROM codex_studio.dag_edge WHERE is_current) AS edge_count,
-            (SELECT COUNT(*)::INTEGER FROM codex_studio.term) AS term_count,
-            (SELECT COUNT(*)::INTEGER FROM codex_studio.node_term_link WHERE is_current) AS term_link_count,
-            (SELECT COUNT(*)::INTEGER FROM codex_studio.atlas_document WHERE is_current) AS atlas_file_count,
-            (SELECT COUNT(*)::INTEGER FROM codex_studio.node_obligation WHERE is_current) AS open_obligation_count,
+            (SELECT COUNT(*)::INTEGER FROM codex_studio.node_presence WHERE valid_during @> now()) AS node_count,
+            (SELECT COUNT(*)::INTEGER FROM codex_studio.dag_edge WHERE valid_during @> now()) AS edge_count,
+            (SELECT COUNT(*)::INTEGER FROM codex_studio.term_definer WHERE valid_during @> now()) AS term_count,
+            (SELECT COUNT(*)::INTEGER FROM codex_studio.node_term_link WHERE valid_during @> now()) AS term_link_count,
+            (SELECT COUNT(*)::INTEGER FROM codex_studio.atlas_document WHERE valid_during @> now()) AS atlas_file_count,
+            (SELECT COUNT(*)::INTEGER FROM codex_studio.node_obligation WHERE valid_during @> now()) AS open_obligation_count,
             (SELECT COUNT(*) FILTER (WHERE source_bucket = 'DERIVED')::INTEGER
-             FROM codex_studio.node_source_bucket WHERE is_current) AS derived_count,
+             FROM codex_studio.node_source_bucket WHERE valid_during @> now()) AS derived_count,
             (SELECT COUNT(*) FILTER (WHERE source_bucket = 'OWED')::INTEGER
-             FROM codex_studio.node_source_bucket WHERE is_current) AS owed_count,
+             FROM codex_studio.node_source_bucket WHERE valid_during @> now()) AS owed_count,
             (SELECT COUNT(*) FILTER (WHERE source_bucket = 'IMAGINED')::INTEGER
-             FROM codex_studio.node_source_bucket WHERE is_current) AS imagined_count;
+             FROM codex_studio.node_source_bucket WHERE valid_during @> now()) AS imagined_count;
         """
     )
 
 
 def downgrade() -> None:
-    """Revert corpus extension tables and parity view cleanly."""
+    """Revert the schema when no DAG edges reference the added kinds."""
     op.execute(
         """
         DROP VIEW IF EXISTS codex_studio.v_corpus_parity_summary;
         DROP TABLE IF EXISTS codex_studio.atlas_document;
+        DROP TABLE IF EXISTS codex_studio.term_definer;
         DROP TABLE IF EXISTS codex_studio.node_source_bucket;
         DROP TABLE IF EXISTS codex_studio.node_status_detail;
         DROP TABLE IF EXISTS codex_studio.node_source_layer;
@@ -201,5 +200,15 @@ def downgrade() -> None:
         DROP TABLE IF EXISTS codex_studio.node_title;
         DROP TABLE IF EXISTS codex_studio.status_detail_catalog;
         DROP TABLE IF EXISTS codex_studio.source_bucket_catalog;
+
+        DELETE FROM codex_studio.edge_kind_catalog
+        WHERE edge_kind IN ('derives', 'extends_to', 'motivates_bridge');
+
+        ALTER TABLE codex_studio.edge_kind_catalog
+            DROP CONSTRAINT chk_edge_kind_catalog_allowed,
+            ADD CONSTRAINT chk_edge_kind_catalog_allowed
+            CHECK (edge_kind IN (
+                'proves', 'supplies_terms', 'refines', 'obstructs', 'next_in_spine', 'cites'
+            ));
         """
     )

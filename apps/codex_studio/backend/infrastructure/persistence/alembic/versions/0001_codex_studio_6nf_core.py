@@ -69,7 +69,7 @@ def upgrade() -> None:
         );
 
         INSERT INTO codex_studio.bucket_catalog (bucket_code, description) VALUES
-            ('A1', 'Axiom / Base Principle'),
+            ('A1', 'Base'),
             ('A2', 'Canonical Definition'),
             ('A3', 'Terms Declaration'),
             ('B1', 'Primary Theorem'),
@@ -81,7 +81,7 @@ def upgrade() -> None:
             ('U1', 'Unplaced Intake Node');
 
         CREATE TABLE codex_studio.edge_kind_catalog (
-            edge_kind TEXT PRIMARY KEY CHECK (edge_kind IN (
+            edge_kind TEXT PRIMARY KEY CONSTRAINT chk_edge_kind_catalog_allowed CHECK (edge_kind IN (
                 'proves', 'supplies_terms', 'refines', 'obstructs', 'next_in_spine', 'cites'
             )),
             description TEXT NOT NULL CHECK (description <> '')
@@ -124,10 +124,12 @@ def upgrade() -> None:
         -- 2. Entity & Revision Identity
         CREATE TABLE codex_studio.snapshot_rev (
             rev_seq BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-            rev_sha256 TEXT NOT NULL UNIQUE CHECK (rev_sha256 ~ '^[0-9a-f]{64}$'),
+            rev_sha256 TEXT NOT NULL CHECK (rev_sha256 ~ '^[0-9a-f]{64}$'),
             parent_rev_seq BIGINT NOT NULL CHECK (parent_rev_seq >= 0),
-            recorded_at TIMESTAMPTZ NOT NULL DEFAULT now()
+            recorded_at TIMESTAMPTZ NOT NULL DEFAULT now() CHECK (isfinite(recorded_at))
         );
+
+        CREATE INDEX ix_snapshot_rev_sha256 ON codex_studio.snapshot_rev (rev_sha256);
 
         CREATE TABLE codex_studio.dag_node (
             dag_id TEXT PRIMARY KEY CHECK (
@@ -144,6 +146,17 @@ def upgrade() -> None:
         );
 
         -- 3. 6NF Temporal Relvars (SCD Type 2 via valid_during TSTZRANGE + btree_gist EXCLUDE)
+        CREATE TABLE codex_studio.node_presence (
+            id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+            dag_id TEXT NOT NULL REFERENCES codex_studio.dag_node(dag_id),
+            rev_seq BIGINT NOT NULL REFERENCES codex_studio.snapshot_rev(rev_seq),
+            valid_during TSTZRANGE NOT NULL CHECK (
+                NOT isempty(valid_during) AND lower_inc(valid_during) AND NOT upper_inc(valid_during)
+            ),
+            is_current BOOLEAN GENERATED ALWAYS AS (upper(valid_during) = 'infinity'::timestamptz) STORED NOT NULL,
+            CONSTRAINT uq_node_presence_temporal EXCLUDE USING gist (dag_id WITH =, valid_during WITH &&)
+        );
+
         CREATE TABLE codex_studio.node_stage (
             id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
             dag_id TEXT NOT NULL REFERENCES codex_studio.dag_node(dag_id),
@@ -265,7 +278,7 @@ def upgrade() -> None:
             dag_id TEXT NOT NULL REFERENCES codex_studio.dag_node(dag_id),
             anchor_kind TEXT NOT NULL CHECK (anchor_kind IN ('lean4', 'rust', 'python', 'paper')),
             target_ref TEXT NOT NULL CHECK (target_ref <> ''),
-            source_sha256 TEXT NOT NULL CHECK (source_sha256 ~ '^[0-9a-f]{64}$'),
+            locator_sha256 TEXT NOT NULL CHECK (locator_sha256 ~ '^[0-9a-f]{64}$'),
             rev_seq BIGINT NOT NULL REFERENCES codex_studio.snapshot_rev(rev_seq),
             valid_during TSTZRANGE NOT NULL CHECK (
                 NOT isempty(valid_during) AND lower_inc(valid_during) AND NOT upper_inc(valid_during)
@@ -321,10 +334,24 @@ def upgrade() -> None:
             DEFAULT;
 
         CREATE INDEX ix_receipt_artifact_verified_at
-            ON codex_studio.receipt (artifact_id, verified_at DESC);
+            ON codex_studio.receipt (artifact_id, dag_id, verified_at DESC, receipt_id DESC);
 
         -- 5. Zero-NULL Operational Views & AS OF Time-Travel Function
-        CREATE VIEW codex_studio.v_artifact_receipt_freshness AS
+        CREATE FUNCTION codex_studio.artifact_receipt_freshness_at(p_as_of TIMESTAMPTZ)
+        RETURNS TABLE (
+            artifact_id TEXT,
+            dag_id TEXT,
+            artifact_kind TEXT,
+            expected_closure_sha256 TEXT,
+            expected_toolchain_sha256 TEXT,
+            verified_closure_sha256 TEXT,
+            verified_toolchain_sha256 TEXT,
+            latest_status TEXT,
+            freshness_state TEXT,
+            is_fresh BOOLEAN
+        )
+        LANGUAGE SQL STABLE
+        AS $$
         SELECT
             a.artifact_id,
             a.dag_id,
@@ -352,48 +379,75 @@ def upgrade() -> None:
             SELECT rec.receipt_id, rec.status_code, rec.verified_closure_sha256, rec.toolchain_sha256
             FROM codex_studio.receipt rec
             WHERE rec.artifact_id = a.artifact_id
-            ORDER BY rec.verified_at DESC
+              AND rec.dag_id = a.dag_id
+              AND rec.verified_at <= p_as_of
+            ORDER BY rec.verified_at DESC, rec.receipt_id DESC
             LIMIT 1
         ) r ON TRUE
-        WHERE a.is_current;
+        WHERE a.valid_during @> p_as_of;
+        $$;
+
+        CREATE VIEW codex_studio.v_artifact_receipt_freshness AS
+        SELECT * FROM codex_studio.artifact_receipt_freshness_at(now());
+
+        CREATE FUNCTION codex_studio.kwik_kwio_as_of(p_as_of TIMESTAMPTZ)
+        RETURNS TABLE (
+            dag_id TEXT,
+            stage_key TEXT,
+            bucket_code TEXT,
+            readiness_color TEXT,
+            statement TEXT,
+            proof_anchor_count INTEGER,
+            fresh_receipt_count INTEGER,
+            stale_receipt_count INTEGER
+        )
+        LANGUAGE SQL
+        STABLE
+        AS $$
+            WITH artifact_agg AS (
+                SELECT
+                    dag_id,
+                    COUNT(*) FILTER (WHERE is_fresh)::INTEGER AS fresh_count,
+                    COUNT(*) FILTER (WHERE NOT is_fresh)::INTEGER AS stale_count
+                FROM codex_studio.artifact_receipt_freshness_at(p_as_of)
+                GROUP BY dag_id
+            ),
+            anchor_agg AS (
+                SELECT dag_id, COUNT(*)::INTEGER AS anchor_count
+                FROM codex_studio.proof_anchor
+                WHERE valid_during @> p_as_of
+                GROUP BY dag_id
+            )
+            SELECT
+                dn.dag_id,
+                COALESCE(ns.stage_key, 'x04_intake') AS stage_key,
+                COALESCE(nb.bucket_code, 'U1') AS bucket_code,
+                CASE
+                    WHEN COALESCE(nr.readiness_color, 'gray') = 'green'
+                     AND COALESCE(aa.stale_count, 0) > 0 THEN 'yellow'
+                    ELSE COALESCE(nr.readiness_color, 'gray')
+                END AS readiness_color,
+                COALESCE(nst.statement, '(unrecorded statement)') AS statement,
+                COALESCE(anc.anchor_count, 0)::INTEGER AS proof_anchor_count,
+                COALESCE(aa.fresh_count, 0)::INTEGER AS fresh_receipt_count,
+                COALESCE(aa.stale_count, 0)::INTEGER AS stale_receipt_count
+            FROM codex_studio.node_presence dn
+            LEFT JOIN codex_studio.node_stage ns
+                ON ns.dag_id = dn.dag_id AND ns.valid_during @> p_as_of
+            LEFT JOIN codex_studio.node_bucket nb
+                ON nb.dag_id = dn.dag_id AND nb.valid_during @> p_as_of
+            LEFT JOIN codex_studio.node_readiness nr
+                ON nr.dag_id = dn.dag_id AND nr.valid_during @> p_as_of
+            LEFT JOIN codex_studio.node_statement nst
+                ON nst.dag_id = dn.dag_id AND nst.valid_during @> p_as_of
+            LEFT JOIN anchor_agg anc ON anc.dag_id = dn.dag_id
+            LEFT JOIN artifact_agg aa ON aa.dag_id = dn.dag_id
+            WHERE dn.valid_during @> p_as_of
+            ORDER BY dn.dag_id ASC;
+        $$;
 
         CREATE VIEW codex_studio.v_kwik_node_knowledge AS
-        SELECT
-            dn.dag_id,
-            COALESCE(ns.stage_key, 'x04_intake') AS stage_key,
-            COALESCE(nb.bucket_code, 'U1') AS bucket_code,
-            CASE
-                WHEN COALESCE(nr.readiness_color, 'gray') = 'green'
-                 AND COALESCE(arf.stale_count, 0) > 0 THEN 'yellow'
-                ELSE COALESCE(nr.readiness_color, 'gray')
-            END AS readiness_color,
-            COALESCE(nst.statement, '(unrecorded statement)') AS statement,
-            COALESCE(pa.anchor_count, 0)::INTEGER AS proof_anchor_count,
-            COALESCE(arf.fresh_count, 0)::INTEGER AS fresh_receipt_count,
-            COALESCE(arf.stale_count, 0)::INTEGER AS stale_receipt_count
-        FROM codex_studio.dag_node dn
-        LEFT JOIN codex_studio.node_stage ns
-            ON ns.dag_id = dn.dag_id AND ns.is_current
-        LEFT JOIN codex_studio.node_bucket nb
-            ON nb.dag_id = dn.dag_id AND nb.is_current
-        LEFT JOIN codex_studio.node_readiness nr
-            ON nr.dag_id = dn.dag_id AND nr.is_current
-        LEFT JOIN codex_studio.node_statement nst
-            ON nst.dag_id = dn.dag_id AND nst.is_current
-        LEFT JOIN (
-            SELECT dag_id, COUNT(*)::INTEGER AS anchor_count
-            FROM codex_studio.proof_anchor
-            WHERE is_current
-            GROUP BY dag_id
-        ) pa ON pa.dag_id = dn.dag_id
-        LEFT JOIN (
-            SELECT
-                dag_id,
-                COUNT(*) FILTER (WHERE is_fresh)::INTEGER AS fresh_count,
-                COUNT(*) FILTER (WHERE NOT is_fresh)::INTEGER AS stale_count
-            FROM codex_studio.v_artifact_receipt_freshness
-            GROUP BY dag_id
-        ) arf ON arf.dag_id = dn.dag_id;
+        SELECT * FROM codex_studio.kwik_kwio_as_of(now());
 
         CREATE VIEW codex_studio.v_kwio_node_obligations AS
         SELECT
@@ -404,8 +458,8 @@ def upgrade() -> None:
             no_tbl.priority_rank
         FROM codex_studio.node_obligation no_tbl
         LEFT JOIN codex_studio.node_stage ns
-            ON ns.dag_id = no_tbl.dag_id AND ns.is_current
-        WHERE no_tbl.is_current
+            ON ns.dag_id = no_tbl.dag_id AND ns.valid_during @> now()
+        WHERE no_tbl.valid_during @> now()
         UNION ALL
         SELECT
             v.dag_id,
@@ -415,7 +469,7 @@ def upgrade() -> None:
             2 AS priority_rank
         FROM codex_studio.v_artifact_receipt_freshness v
         LEFT JOIN codex_studio.node_stage ns
-            ON ns.dag_id = v.dag_id AND ns.is_current
+            ON ns.dag_id = v.dag_id AND ns.valid_during @> now()
         WHERE NOT v.is_fresh;
 
         CREATE VIEW codex_studio.v_kwio_llm_gap_queue AS
@@ -448,84 +502,6 @@ def upgrade() -> None:
         GROUP BY sc.stage_key, sc.sort_order, ob.open_obligation_count
         ORDER BY sc.sort_order ASC;
 
-        CREATE FUNCTION codex_studio.kwik_kwio_as_of(p_as_of TIMESTAMPTZ)
-        RETURNS TABLE (
-            dag_id TEXT,
-            stage_key TEXT,
-            bucket_code TEXT,
-            readiness_color TEXT,
-            statement TEXT,
-            proof_anchor_count INTEGER,
-            fresh_receipt_count INTEGER,
-            stale_receipt_count INTEGER
-        )
-        LANGUAGE SQL
-        STABLE
-        AS $$
-            WITH artifact_at AS (
-                SELECT
-                    a.artifact_id,
-                    a.dag_id,
-                    a.closure_sha256,
-                    a.toolchain_sha256,
-                    (
-                        r.receipt_id IS NOT NULL
-                        AND r.status_code = 'PASS'
-                        AND r.verified_closure_sha256 = a.closure_sha256
-                        AND r.toolchain_sha256 = a.toolchain_sha256
-                    ) AS is_fresh
-                FROM codex_studio.artifact a
-                LEFT JOIN LATERAL (
-                    SELECT rec.receipt_id, rec.status_code, rec.verified_closure_sha256, rec.toolchain_sha256
-                    FROM codex_studio.receipt rec
-                    WHERE rec.artifact_id = a.artifact_id
-                      AND rec.verified_at <= p_as_of
-                    ORDER BY rec.verified_at DESC
-                    LIMIT 1
-                ) r ON TRUE
-                WHERE a.valid_during @> p_as_of
-            ),
-            artifact_agg AS (
-                SELECT
-                    dag_id,
-                    COUNT(*) FILTER (WHERE is_fresh)::INTEGER AS fresh_count,
-                    COUNT(*) FILTER (WHERE NOT is_fresh)::INTEGER AS stale_count
-                FROM artifact_at
-                GROUP BY dag_id
-            ),
-            anchor_agg AS (
-                SELECT dag_id, COUNT(*)::INTEGER AS anchor_count
-                FROM codex_studio.proof_anchor
-                WHERE valid_during @> p_as_of
-                GROUP BY dag_id
-            )
-            SELECT
-                dn.dag_id,
-                COALESCE(ns.stage_key, 'x04_intake') AS stage_key,
-                COALESCE(nb.bucket_code, 'U1') AS bucket_code,
-                CASE
-                    WHEN COALESCE(nr.readiness_color, 'gray') = 'green'
-                     AND COALESCE(aa.stale_count, 0) > 0 THEN 'yellow'
-                    ELSE COALESCE(nr.readiness_color, 'gray')
-                END AS readiness_color,
-                COALESCE(nst.statement, '(unrecorded statement)') AS statement,
-                COALESCE(anc.anchor_count, 0)::INTEGER AS proof_anchor_count,
-                COALESCE(aa.fresh_count, 0)::INTEGER AS fresh_receipt_count,
-                COALESCE(aa.stale_count, 0)::INTEGER AS stale_receipt_count
-            FROM codex_studio.dag_node dn
-            LEFT JOIN codex_studio.node_stage ns
-                ON ns.dag_id = dn.dag_id AND ns.valid_during @> p_as_of
-            LEFT JOIN codex_studio.node_bucket nb
-                ON nb.dag_id = dn.dag_id AND nb.valid_during @> p_as_of
-            LEFT JOIN codex_studio.node_readiness nr
-                ON nr.dag_id = dn.dag_id AND nr.valid_during @> p_as_of
-            LEFT JOIN codex_studio.node_statement nst
-                ON nst.dag_id = dn.dag_id AND nst.valid_during @> p_as_of
-            LEFT JOIN anchor_agg anc ON anc.dag_id = dn.dag_id
-            LEFT JOIN artifact_agg aa ON aa.dag_id = dn.dag_id
-            WHERE dn.created_at <= p_as_of
-            ORDER BY dn.dag_id ASC;
-        $$;
         """
     )
 

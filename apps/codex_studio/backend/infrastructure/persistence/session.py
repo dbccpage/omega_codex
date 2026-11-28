@@ -5,7 +5,9 @@ from __future__ import annotations
 from sqlalchemy import Engine, create_engine, event
 from sqlalchemy.orm import Session, sessionmaker
 
-from apps.codex_studio.backend.infrastructure.persistence.config import PersistenceConfig
+from apps.codex_studio.backend.infrastructure.persistence.config import (
+    PersistenceConfig,
+)
 
 
 def create_studio_engine(config: PersistenceConfig) -> Engine:

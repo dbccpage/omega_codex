@@ -2,13 +2,19 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass
 import hashlib
 import json
+from dataclasses import dataclass
 from pathlib import Path
 
 from apps.codex_studio.backend.domain.models import AtlasFileDescriptor, Sha256Digest
-from apps.codex_studio.backend.domain.rop import Err, Ok, Refusal, Result, StudioErrorCode
+from apps.codex_studio.backend.domain.rop import (
+    Err,
+    Ok,
+    Refusal,
+    Result,
+    StudioErrorCode,
+)
 
 _EXT_TO_MEDIA: dict[str, str] = {
     ".md": "markdown",
@@ -42,11 +48,11 @@ class LocalRepoCorpusSource:
                     subject=str(dag_path),
                 )
             )
-        except json.JSONDecodeError as exc:
+        except (json.JSONDecodeError, UnicodeDecodeError) as exc:
             return Err(
                 Refusal(
                     StudioErrorCode.INVALID_CORPUS_PAYLOAD,
-                    f"Malformed JSON in {dag_path}: {exc}",
+                    f"Invalid UTF-8 or JSON in {dag_path}: {exc}",
                     subject=str(dag_path),
                 )
             )

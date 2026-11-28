@@ -1,6 +1,8 @@
 """PostgreSQL 6NF persistence adapter package."""
 
-from apps.codex_studio.backend.infrastructure.persistence.config import PersistenceConfig
+from apps.codex_studio.backend.infrastructure.persistence.config import (
+    PersistenceConfig,
+)
 from apps.codex_studio.backend.infrastructure.persistence.ingest_repository import (
     PostgresCorpusIngestRepository,
 )
