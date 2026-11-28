@@ -70,6 +70,13 @@ selected dot findings have verified remediation and are resolved. A
 separate generic max-form LP ownership finding remains open in the certifier,
 which stays dirty after dot remediation.
 
+The [diagonal-state probability batch](SLICE_3_DIAGONAL_PROBABILITY.md) replaces
+GS-003's private simplex validation and half-L1 distance with the existing exact
+finite-probability APIs. Five new caller unit methods, three existing provider
+unit methods and five port integration methods are selected but unrun. Its
+[receipt](slice3_diagonal_probability_receipt.json) keeps the finding open pending
+native verification; physical interpretation remains in quantum physics.
+
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
 
