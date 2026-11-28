@@ -48226,7 +48226,8 @@
         ],
         "rust_receipt_json": "dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json",
         "doc_refs": [
-          "dag/derivations/06_wdp/clock_comparison/README.md"
+          "dag/derivations/06_wdp/clock_comparison/README.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md"
         ]
       }
     },
@@ -133791,7 +133792,9 @@
           "code/rust/src/checks/checks_g09/tests/test_relativity_stage7_mutations.rs"
         ],
         "doc_refs": [
-          "dag/derivations/08_spine/der_14700_relativity_stage7.md"
+          "dag/derivations/08_spine/der_14700_relativity_stage7.md",
+          "education/4_genesis_primitives/omega_codex_eschaton/Clock_and_Cone.md",
+          "dag/derivations/08_spine/der_14700_eschaton_calibration.md"
         ],
         "rust_correspondence": "Exhaustively scans all 6,561 integer 2x2 matrices on {-4..4}^4 over 361 reduced rational displacements, all 729 binary quadratic forms quad11 on {-4..4}^3, and the dilate(2) and t^4 - x^4 cone-only countermodels.",
         "rust_modules": [

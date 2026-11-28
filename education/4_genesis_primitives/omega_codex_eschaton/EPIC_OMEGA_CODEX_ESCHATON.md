@@ -160,6 +160,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S6.5 lesson](Witness_Erasure_and_Budget.md) connects marked triples, second-end erasure and exact unary credit preparation.
 
+[The S7.1 lesson](Clock_and_Cone.md) synchronize three clocks and compare two rules that agree on the null cone.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

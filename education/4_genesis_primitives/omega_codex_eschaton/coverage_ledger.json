@@ -10238,6 +10238,91 @@
       "dag": [
         "DER-16238"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b632294c2f784c4687796ae0e89e89a0bb67b3ed",
+      "path": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "git_blob": "62b91aafdc7ecfd91e0c898abb29f8f2af7e518c",
+      "sha256_lf": "9fe25aafac4a6b2f6ffa8bd756685d1c2f37bc7a689646839e8e3d99d4e08b04",
+      "imports": [
+        "WitnessedDifference.ConeDilation"
+      ],
+      "declarations": {
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel": {
+          "line": 502,
+          "source_signature": "theorem dilate_two_cone_countermodel :\n    (∀ t x : Q, FutureCausal (dilate 2 t x).1 (dilate 2 t x).2 ↔ FutureCausal t x) ∧\n    squaredInterval (dilate 2 1 0).1 (dilate 2 1 0).2 = 4 ∧\n    squaredInterval 1 0 = 1"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval": {
+          "line": 490,
+          "source_signature": "theorem quad11_calibrated_eq_squaredInterval {A B C : Q}\n    (h1 : quad11 A B C 1 1 = 0) (h2 : quad11 A B C 1 (-1) = 0)\n    (hclock : quad11 A B C 1 0 = 1) (t x : Q) :\n    quad11 A B C t x = squaredInterval t x"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_null_iff": {
+          "line": 519,
+          "source_signature": "theorem quarticConeReadout_null_iff (t x : Q) :\n    quarticConeReadout t x = 0 ↔ squaredInterval t x = 0"
+        },
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_not_boost_invariant": {
+          "line": 588,
+          "source_signature": "theorem quarticConeReadout_not_boost_invariant :\n    Normalized (5 / 3) (4 / 3) ∧\n    quarticConeReadout 1 0 = 1 ∧\n    quarticConeReadout (boost (5 / 3) (4 / 3) 1 0).1 (boost (5 / 3) (4 / 3) 1 0).2 = 369 / 81 ∧\n    quarticConeReadout (boost (5 / 3) (4 / 3) 1 0).1 (boost (5 / 3) (4 / 3) 1 0).2 ≠\n      quarticConeReadout 1 0"
+        }
+      },
+      "holds_on": [
+        "rational 1+1 plane, two null directions",
+        "quadratic candidate class and reference (1,0) for uniqueness"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ConeIntervalCalibration.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Scale-two dilation and a non-invariant quartic separate the null and calibration tests.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Clock_and_Cone.md",
+      "story": "S7.1",
+      "dag": [
+        "DER-14700"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "b632294c2f784c4687796ae0e89e89a0bb67b3ed",
+      "path": "lean4/WitnessedDifference/ClockComparison.lean",
+      "git_blob": "aec9631384dd44b9be18a00748debf31bc43babd",
+      "sha256_lf": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621",
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization",
+        "WitnessedDifference.Observer",
+        "WitnessedDifference.Succession"
+      ],
+      "declarations": {
+        "WitnessedDifference.ClockComparison.finite_connected_potential_iff": {
+          "line": 188,
+          "source_signature": "theorem finite_connected_potential_iff {n : Nat} (g : Graph (Fin n)) {root : Fin n}\n    (connected : ∀ v, Nonempty (g.Walk root v)) :\n    (∃ p, g.Potential p) ↔ ∀ v (w : g.Walk v v), g.sum w = 0"
+        },
+        "WitnessedDifference.ClockComparison.potentials_differ_by_constant": {
+          "line": 199,
+          "source_signature": "theorem potentials_differ_by_constant {V : Type} (g : Graph V) {root : V}\n    (connected : ∀ v, Nonempty (g.Walk root v)) {p q : V → Q}\n    (hp : g.Potential p) (hq : g.Potential q) :\n    ∀ v, q v = p v + (q root - p root)"
+        },
+        "WitnessedDifference.ClockComparison.triangle_cycle_sum": {
+          "line": 291,
+          "source_signature": "theorem triangle_cycle_sum : triangle.sum triangleWalk = 13 / 12"
+        },
+        "WitnessedDifference.ClockComparison.triangle_inconsistent": {
+          "line": 303,
+          "source_signature": "theorem triangle_inconsistent : ¬ ∃ p, triangle.Potential p"
+        }
+      },
+      "holds_on": [
+        "finite connected comparison graph, rational offsets, reversal negates offset"
+      ],
+      "omega_owner": "lean4/WitnessedDifference/ClockComparison.lean",
+      "correspondence": "maintained_owner_reused",
+      "decision": "Vanishing closed sums classify consistent clocks, whose potentials differ by a constant.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Clock_and_Cone.md",
+      "story": "S7.1",
+      "dag": [
+        "DER-384"
+      ]
     }
   ],
   "later_queue": {

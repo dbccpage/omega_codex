@@ -901,6 +901,26 @@ def check_witness_erasure() -> dict[str, object]:
             "declarations_in_retained_receipts": checked}
 
 
+def check_clock_calibration() -> dict[str, object]:
+    half, third = Fraction(1, 2), Fraction(1, 3)
+    assert half + third + Fraction(1, 4) == Fraction(13, 12)
+    p = (0, half, half + third)
+    for shift in (-3, 0, 5):
+        a, b, c = (x + shift for x in p)
+        assert (b - a, c - b, a - c) == (half, third, -half - third)
+    for k in range(8):
+        assert (7 + 2 * k) - 7 == 2 * ((11 + k) - 11)
+    for t, x in product(range(-3, 4), repeat=2):
+        q, quartic = t * t - x * x, t ** 4 - x ** 4
+        assert (q == 0) == (quartic == 0) and (q < 0) == (quartic < 0)
+        assert (2 * t) ** 2 - (2 * x) ** 2 == 4 * q
+    a, b = Fraction(5, 3), Fraction(4, 3)
+    assert a * a - b * b == 1 and a ** 4 - b ** 4 == Fraction(369, 81)
+    assert a ** 4 - b ** 4 != 1
+    return {"check": "clock_calibration", "status": "PASS", "integer_plane_points": 49,
+            "boost_quartic_value": str(a ** 4 - b ** 4), "inconsistent_loop": "13/12"}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -973,6 +993,7 @@ def run_all_checks() -> dict[str, object]:
         check_transport_obstruction(),
         check_observer_visibility(),
         check_witness_erasure(),
+        check_clock_calibration(),
         check_source_and_receipt_hashes(),
     ]
     return {

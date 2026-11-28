@@ -267,6 +267,14 @@
     "unary_budget_receipt": {
       "repo_path": "dag/derivations/08_spine/obligation_derivations/evidence/UnaryWitnessBudget.json",
       "sha256_lf": "a02de47403ef245c47bf99be778b7c994c6c72d7272768d68c2541063791b681"
+    },
+    "wdp_cone_interval_calibration_verification_binding": {
+      "repo_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cone_interval_calibration_verification.json",
+      "sha256_lf": "a21306f0cd5d4a3f8d2b8ea4cb67b26097cc5e3a3ffdcef230df88b803a38828"
+    },
+    "clock_comparison_binding": {
+      "repo_path": "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
+      "sha256_lf": "d508693d8bea0eb7b9f0a05b11bc396d51d6c7f9639e3dfa4bc582b8d5e86fd8"
     }
   },
   "sealed_source_inventory": {
@@ -820,6 +828,24 @@
       ],
       "finite_checks": [
         "witness_erasure"
+      ]
+    },
+    {
+      "id": "s7_1",
+      "title": "What would calibrate a clock?",
+      "lesson": "Clock_and_Cone.md",
+      "lean_declarations": [
+        "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel",
+        "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval",
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_null_iff",
+        "WitnessedDifference.ConeIntervalCalibration.quarticConeReadout_not_boost_invariant",
+        "WitnessedDifference.ClockComparison.finite_connected_potential_iff",
+        "WitnessedDifference.ClockComparison.potentials_differ_by_constant",
+        "WitnessedDifference.ClockComparison.triangle_cycle_sum",
+        "WitnessedDifference.ClockComparison.triangle_inconsistent"
+      ],
+      "finite_checks": [
+        "clock_calibration"
       ]
     }
   ]
