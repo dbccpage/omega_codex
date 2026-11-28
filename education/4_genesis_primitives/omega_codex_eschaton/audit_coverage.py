@@ -57,6 +57,7 @@ def audit_research_partition(ledger, genesis, reviewed_dirs, source_dir, nodes):
         require(row["files"] == sum(p.startswith(directory + "/") for p in leaves), directory)
         require(row["dag"] and set(row["dag"]) <= nodes and row["finding"].strip() and row["disposition"].strip(), directory)
         source = row["source"]
+        require(source in leaves, f"Support citation must point to a tracked file: {source}")
         require(source.startswith(directory + "/") and row["git_blob"] == genesis[source]["sha"], source)
         require(row["line"] >= 1 and row["anchor"].strip(), source)
         if source_dir is not None:
