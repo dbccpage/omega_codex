@@ -11,6 +11,7 @@ Can an institution use an answer that its source can always retrieve? This inves
 | Foundation and scope | [Five candidate claims](audit/protocol/Attribution.md) · [Formal audit](audit/formal/README.md) · [Eight-paper source audit](audit/lggr/sources.json) · [Companion manuscripts](audit/applications/inventory.json) |
 | Performed checks | [Encounter models](audit/encounters/Model.md) · [Independent adversarial audit](audit/adversary/README.md) · [Formal proof receipt](receipts/formal_new.json) · [Validation report](validation_report.json) |
 | Provenance | [Source manifest](source_manifest.json) · [Working and named editions](receipts/editions.json) · [Historical LGGR references and cycles](audit/lggr/raw_dependencies.json) |
+| Synthesis | [Maintained synthesis report](synthesis_report.md) |
 
 ## Reading the evidence
 
