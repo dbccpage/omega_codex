@@ -4,12 +4,12 @@ Slice 1 records every authored Rust file under code/rust. It does not classify
 mathematics, mark ownership violations, remove implementations, or measure
 coverage. Those are the later slices in [the Phase 1 plan](PHASE_1.md).
 
-The current census contains **4,717 Rust files** and **1,309 Cargo targets**
-across **92 workspace packages**. All 4,717 Rust paths are tracked; there were no
+The current census contains **4,718 Rust files** and **1,310 Cargo targets**
+across **92 workspace packages**. All 4,718 Rust paths are tracked; there were no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
-encountered. The graph records target routes for 4,631 files, with 86 files
+encountered. The graph records target routes for 4,633 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `8ff995268`, not every checkout. The earlier merged-main
+describe source revision `3ef8ff166`, not every checkout. The earlier merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records the
 subsequent source changes without discarding historical decisions.
 
@@ -32,6 +32,12 @@ The [quantum module-route prerequisite](QM_MODULE_ROUTES.md) repairs 34
 flattening-related paths and adds an explicit quantum-library check to CI.
 Its [receipt](quantum_module_routes_receipt.json) records native compilation,
 source and graph changes; all four affected math findings remain open.
+
+The [checked-GCD batch](SLICE_3_GCD.md) defines 27 source-bound remediation
+routines and adds a combined consumer test target. The provider unit tests
+passed; consumer execution is pending in hosted CI. Its
+[receipt](slice3_gcd_receipt.json) records the actual verification state.
+All 27 selected findings remain open until consumer checks pass.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
