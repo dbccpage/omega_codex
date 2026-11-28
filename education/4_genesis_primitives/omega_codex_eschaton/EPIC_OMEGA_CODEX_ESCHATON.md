@@ -146,6 +146,8 @@ Schedule a separate DAG maintenance PR for the retired WDP receipt path and DER-
 
 [The S5.1 lesson](Passage_Attachment.md) counts the separately supplied attachment blocks along a mixed passage trace.
 
+[The S5.2 lesson](Boundary_Weights.md) traces both deletion orders and compares the balanced and least-cost residuals.
+
 ---
 
 ### Saga 4 — The Little Genesis Machine: Inertia, Challenge 3 Minimality, Counting & Parked Audit

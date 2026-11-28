@@ -231,6 +231,10 @@
     "passage_attachment_receipt": {
       "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/passage_attachment.json",
       "sha256_lf": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58"
+    },
+    "boundary_weights_receipt": {
+      "repo_path": "education/4_genesis_primitives/omega_codex_eschaton/verification/boundary_weights.json",
+      "sha256_lf": "53fda9bb50bb113b5f82fa02a95132575448b78ae1159d206f2fc1f044db4fa7"
     }
   },
   "sealed_source_inventory": {
@@ -663,6 +667,26 @@
       ],
       "finite_checks": [
         "passage_attachment"
+      ]
+    },
+    {
+      "id": "s5_2",
+      "title": "Why do the corners cancel?",
+      "lesson": "Boundary_Weights.md",
+      "lean_declarations": [
+        "OmegaCodexEschaton.BoundaryWeights.twice",
+        "OmegaCodexEschaton.BoundaryWeights.same_coefficient",
+        "OmegaCodexEschaton.BoundaryWeights.weightedTwice",
+        "OmegaCodexEschaton.BoundaryWeights.weighted_cancellation",
+        "OmegaCodexEschaton.BoundaryWeights.triangle_sign_control",
+        "OmegaCodexEschaton.BoundaryWeights.sign_blind_iff",
+        "OmegaCodexEschaton.BoundaryWeights.shared_edge_gap",
+        "OmegaCodexEschaton.BoundaryWeights.triangle_optimum",
+        "OmegaCodexEschaton.BoundaryWeights.normalized_replay",
+        "OmegaCodexEschaton.BoundaryWeights.equal_replay_distinct_forms"
+      ],
+      "finite_checks": [
+        "boundary_weights"
       ]
     }
   ]

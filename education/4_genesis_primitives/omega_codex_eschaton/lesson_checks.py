@@ -683,6 +683,38 @@ def check_passage_attachment() -> dict[str, object]:
             "realizable_gate_rows": len(gates), "four_vertex_parent_choices": len(shapes)}
 
 
+def check_boundary_weights() -> dict[str, object]:
+    from collections import Counter
+
+    def twice(cell, signed):
+        total = Counter()
+        for i in range(len(cell)):
+            edge = cell[:i] + cell[i + 1:]
+            for j in range(len(edge)):
+                face = edge[:j] + edge[j + 1:]
+                total[face] += (-1) ** (i + j) if signed else 1
+        return total
+
+    count = 0
+    for size in range(6):
+        for cell in product(range(3), repeat=size):
+            assert all(v == 0 for v in twice(cell, True).values())
+            count += 1
+    assert twice((0, 1, 2), False) == {(0,): 2, (1,): 2, (2,): 2}
+    assert twice((0, 0, 1), False)[(0,)] == 4
+    assert {(x + y) ** 2 for x, y in [(1, 1), (1, -1)]} == {0, 4}
+    # Hold the first potential at zero. All residuals use differences.
+    for c in range(-2, 3):
+        candidates = []
+        for u, v, w in product(range(-4, 5), repeat=3):
+            residual = (4*c-u, u-v, v, u-w, w)
+            candidates.append(sum(abs(x) for x in residual))
+        assert min(candidates) == 4 * abs(c)
+        assert 6 * abs(c) - min(candidates) == 2 * abs(c)
+    return {"check": "boundary_weights", "status": "PASS", "signed_lists": count,
+            "sampled_shared_edge_potentials": 5 * 9**3}
+
+
 def check_source_and_receipt_hashes() -> dict[str, object]:
     if not CONTEXT_PATH.is_file():
         raise FileNotFoundError(f"Missing machine_context.json at {CONTEXT_PATH}")
@@ -748,6 +780,7 @@ def run_all_checks() -> dict[str, object]:
         check_response_prices(),
         check_window_capacity(),
         check_passage_attachment(),
+        check_boundary_weights(),
         check_source_and_receipt_hashes(),
     ]
     return {

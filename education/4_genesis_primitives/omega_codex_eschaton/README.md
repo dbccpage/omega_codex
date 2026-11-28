@@ -32,6 +32,7 @@ python education/4_genesis_primitives/omega_codex_eschaton/audit_coverage.py gen
 - **[What does it cost to tell two data apart?](Response_Prices.md)** — Compares item-only and arity prices on the two supplied separation tasks.
 - **[When do all local readers miss the same distinction?](Window_Capacity.md)** — Counts common windows and records the disposition of all twelve parked files.
 - **[Can repairing a view add a vertex?](Passage_Attachment.md)** — Counts the separately supplied attachment blocks along a mixed passage trace.
+- **[Why do the corners cancel?](Boundary_Weights.md)** — Traces both deletion orders and compares the balanced and least-cost residuals.
 - **[Classroom checks](lesson_checks.py)** — Run the finite examples and packet hash audit. The [committed report](verification/local_python.json) lists each check and its result.
 - **[machine_context.json](machine_context.json)** — Pinned source/receipt SHA-256 digests, 75-file `Derivation/` census (62 umbrella + `LocalStrategy` + 12 `ParkedAudit`), and lesson declaration map.
 - **[verification/local_python.json](verification/local_python.json)** — Deterministic output of `python lesson_checks.py`.

@@ -8238,6 +8238,767 @@
       "dag": [
         "DER-17119"
       ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "git_blob": "45789a4ebc170e7b67c16e271e09511b246c4097",
+      "sha256_lf": "83839058f58818e1c1f1027d9e5565c13cd5a5e26d68fc7049415becbcf7d9ca",
+      "imports": [
+        "Derivation.BoundaryCancellation",
+        "Derivation.RenamingStructure",
+        "Derivation.WeightProfile",
+        "Derivation.TraceAlgebra",
+        "OmegaCodex.Core",
+        "WitnessedDifference.GeneralBoundaryCancellation",
+        "WitnessedDifference.HarmonicResidualL1"
+      ],
+      "declarations": {
+        "OmegaCodexEschaton.BoundaryWeights.twice": {
+          "line": 13,
+          "source_signature": "def twice (cell : List Nat) : Staging (List Nat)"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.same_coefficient": {
+          "line": 17,
+          "source_signature": "theorem same_coefficient (cell face : List Nat) :\n    twice cell face = WitnessedDifference.GeneralBoundaryCancellation.coeffN face\n      (WitnessedDifference.GeneralBoundaryCancellation.pushN\n        (WitnessedDifference.GeneralBoundaryCancellation.bdN cell))"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.weightedTwice": {
+          "line": 23,
+          "source_signature": "def weightedTwice : List (Int × List Nat) → Staging (List Nat)\n  | [] => vzero\n  | (w, cell) :: rest => vadd (vsmul w (twice cell)) (weightedTwice rest)"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.weighted_cancellation": {
+          "line": 27,
+          "source_signature": "theorem weighted_cancellation (cells : List (Int × List Nat)) :\n    weightedTwice cells = vzero"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.triangle_sign_control": {
+          "line": 37,
+          "source_signature": "theorem triangle_sign_control :\n    twice [0,1,2] [0] = 0 ∧ LadderGeneral.coeffN [0]\n      (BoundaryCancellation.pushNoSign (BoundaryCancellation.bdNoSign [0,1,2])) = 2"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.sign_blind_iff": {
+          "line": 43,
+          "source_signature": "theorem sign_blind_iff (a b : Int) :\n    (∀ x y x' y', WeightProfile.ModulusBlind x y x' y' →\n      WeightProfile.readOut a b x y * WeightProfile.readOut a b x y =\n      WeightProfile.readOut a b x' y' * WeightProfile.readOut a b x' y') ↔ a*b = 0"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.shared_edge_gap": {
+          "line": 53,
+          "source_signature": "theorem shared_edge_gap (c : Int) :\n    twoCost (2*c,c,c,c,c) = twoCost (twoResidual (4*c) 0 0 0 0) + 2*c.natAbs ∧\n    ∀ a b d e : Int, twoCost (twoResidual (4*c) 0 0 0 0) ≤ twoCost (twoResidual (4*c) a b d e)"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.triangle_optimum": {
+          "line": 59,
+          "source_signature": "theorem triangle_optimum (c a b d : Int) :\n    triCost (c,c,c) ≤ triCost (triResidual (3*c) a b d)"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.normalized_replay": {
+          "line": 66,
+          "source_signature": "theorem normalized_replay (events : List PEvent) (s : PState) :\n    replayP (TraceAlgebra.nf events) s = replayP events s"
+        },
+        "OmegaCodexEschaton.BoundaryWeights.equal_replay_distinct_forms": {
+          "line": 69,
+          "source_signature": "theorem equal_replay_distinct_forms :\n    (∀ s, replayP [PEvent.setBudget 1, PEvent.setBudget 2] s = replayP [.setBudget 2] s) ∧\n    TraceAlgebra.nf [.setBudget 1, .setBudget 2] ≠ TraceAlgebra.nf [.setBudget 2]"
+        }
+      },
+      "holds_on": [
+        "ordered list cells and alternating signs",
+        "integer coefficients, pointwise addition and scaling",
+        "declared readouts and integer potential costs"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "model_specialization",
+      "decision": "Aggregates weighted double boundaries on the native staging and proves the exact shared-edge cost gap.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ],
+      "evidence": "verification/boundary_weights.json"
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "lean4/OmegaCodex/Core.lean",
+      "git_blob": "3f6319b1d604333f21d450a51040dc6e8d725672",
+      "sha256_lf": "cd502784359310a36602bf30de4063f223703ed93b23e6d303e917fa94fb7182",
+      "imports": [],
+      "declarations": {
+        "OmegaCodex.Core.Staging": {
+          "line": 22,
+          "source_signature": "abbrev Staging (S : Type)"
+        },
+        "OmegaCodex.Core.vadd": {
+          "line": 24,
+          "source_signature": "def vadd {S : Type} (u v : Staging S) : Staging S"
+        },
+        "OmegaCodex.Core.vsmul": {
+          "line": 27,
+          "source_signature": "def vsmul {S : Type} (t : Int) (u : Staging S) : Staging S"
+        },
+        "OmegaCodex.Core.vzero": {
+          "line": 28,
+          "source_signature": "def vzero {S : Type} : Staging S"
+        }
+      },
+      "holds_on": [
+        "supplied signed integer staging, cell arithmetic or graph and potential as in the declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the maintained arithmetic and finite graph owners.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "lean4/WitnessedDifference/GeneralBoundaryCancellation.lean",
+      "git_blob": "4e7405c51a611d6121f9b8c8b6eee24be1c5f24c",
+      "sha256_lf": "1ab6c8a37ec51b2dd04bc34d46ed840c30765c7e310c4d467228a33d9b8618c8",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.GeneralBoundaryCancellation.sgn": {
+          "line": 69,
+          "source_signature": "def sgn (i : Nat) : Int"
+        },
+        "WitnessedDifference.GeneralBoundaryCancellation.bdN": {
+          "line": 82,
+          "source_signature": "def bdN (σ : List Nat) : List (Int × List Nat)"
+        },
+        "WitnessedDifference.GeneralBoundaryCancellation.pushN": {
+          "line": 86,
+          "source_signature": "def pushN (ch : List (Int × List Nat)) : List (Int × List Nat)"
+        },
+        "WitnessedDifference.GeneralBoundaryCancellation.coeffN": {
+          "line": 90,
+          "source_signature": "def coeffN (τ : List Nat) (ch : List (Int × List Nat)) : Int"
+        },
+        "WitnessedDifference.GeneralBoundaryCancellation.d2_zero_unrestricted": {
+          "line": 365,
+          "source_signature": "theorem d2_zero_unrestricted (σ τ : List Nat) :\n    coeffN τ (pushN (bdN σ)) = 0"
+        }
+      },
+      "holds_on": [
+        "supplied signed integer staging, cell arithmetic or graph and potential as in the declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the maintained arithmetic and finite graph owners.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "lean4/WitnessedDifference/HarmonicResidualL1.lean",
+      "git_blob": "9ed477f6a83d8c0abaffd4f92cf6da2665a27f13",
+      "sha256_lf": "e73d93f0d0f0eab4bf24fb5dd5f6368ea35c6798225639bf209dc3562fa8fa01",
+      "imports": [],
+      "declarations": {
+        "WitnessedDifference.HarmonicResidualL1.tri_harmonic_is_l1_minimal": {
+          "line": 75,
+          "source_signature": "theorem tri_harmonic_is_l1_minimal (c a b d : Int) :\n    triCost (c, c, c) ≤ triCost (triResidual (3 * c) a b d)"
+        },
+        "WitnessedDifference.HarmonicResidualL1.twoResidual": {
+          "line": 88,
+          "source_signature": "def twoResidual (w u0 u1 u2 u3 : Int) : R5"
+        },
+        "WitnessedDifference.HarmonicResidualL1.two_harmonic_cost": {
+          "line": 131,
+          "source_signature": "theorem two_harmonic_cost (c : Int) : twoCost (2 * c, c, c, c, c) = 6 * c.natAbs"
+        },
+        "WitnessedDifference.HarmonicResidualL1.two_lower_bound": {
+          "line": 136,
+          "source_signature": "theorem two_lower_bound (c u0 u1 u2 u3 : Int) :\n    4 * c.natAbs ≤ twoCost (twoResidual (4 * c) u0 u1 u2 u3)"
+        },
+        "WitnessedDifference.HarmonicResidualL1.two_attained": {
+          "line": 142,
+          "source_signature": "theorem two_attained (c : Int) : twoCost (twoResidual (4 * c) 0 0 0 0) = 4 * c.natAbs"
+        },
+        "WitnessedDifference.HarmonicResidualL1.two_no_balanced_minimiser": {
+          "line": 153,
+          "source_signature": "theorem two_no_balanced_minimiser (c u0 u1 u2 u3 : Int) (hc : c ≠ 0)\n    (h : TwoBalanced (twoResidual (4 * c) u0 u1 u2 u3)) :\n    twoCost (twoResidual (4 * c) 0 0 0 0) < twoCost (twoResidual (4 * c) u0 u1 u2 u3)"
+        }
+      },
+      "holds_on": [
+        "supplied signed integer staging, cell arithmetic or graph and potential as in the declaration"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Reuses the maintained arithmetic and finite graph owners.",
+      "disposition": "maintained_owner_reused",
+      "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/HigherStructure.lean",
+      "git_blob": "05164594f580ecd8e709f7e1791bd59d7827fd27",
+      "sha256_lf": "5a14d7c157e19680580cfa2d4d5dc91258273a1a2c78309e2bc071e1bec4cd51",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "HigherStructure.bd2": {
+          "line": 768,
+          "source_signature": "def bd2 (t : Nat × Nat × Nat) : List (Int × (Nat × Nat))"
+        },
+        "HigherStructure.d2_zero_tet": {
+          "line": 801,
+          "source_signature": "theorem d2_zero_tet :\n    (k4.c1.all (fun e =>\n      coeffE e (push2 (bd3 (0, 1, 2, 3))) == 0)) = true"
+        },
+        "HigherStructure.boundary_not_forced": {
+          "line": 808,
+          "source_signature": "theorem boundary_not_forced :\n    bd2 (0, 1, 2) ≠ bd2' (0, 1, 2) ∧\n    (k4.c0.all (fun v =>\n      coeffV v (push1 (bd2 (0, 1, 2))) == 0)) = true ∧\n    (k4.c0.all (fun v =>\n      coeffV v (push1 (bd2' (0, 1, 2))) == 0)) = true"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Two different triangle conventions pass the double-boundary check.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/HigherStructure.lean",
+      "git_blob": "05164594f580ecd8e709f7e1791bd59d7827fd27",
+      "sha256_lf": "5a14d7c157e19680580cfa2d4d5dc91258273a1a2c78309e2bc071e1bec4cd51",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "HigherStructure.bd2": {
+          "line": 768,
+          "source_signature": "def bd2 (t : Nat × Nat × Nat) : List (Int × (Nat × Nat))"
+        },
+        "HigherStructure.d2_zero_tet": {
+          "line": 801,
+          "source_signature": "theorem d2_zero_tet :\n    (k4.c1.all (fun e =>\n      coeffE e (push2 (bd3 (0, 1, 2, 3))) == 0)) = true"
+        },
+        "HigherStructure.boundary_not_forced": {
+          "line": 808,
+          "source_signature": "theorem boundary_not_forced :\n    bd2 (0, 1, 2) ≠ bd2' (0, 1, 2) ∧\n    (k4.c0.all (fun v =>\n      coeffV v (push1 (bd2 (0, 1, 2))) == 0)) = true ∧\n    (k4.c0.all (fun v =>\n      coeffV v (push1 (bd2' (0, 1, 2))) == 0)) = true"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Two different triangle conventions pass the double-boundary check.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/LadderGeneral.lean",
+      "git_blob": "abd19eefffa52961a9a213ccc6b67fd5202c77da",
+      "sha256_lf": "04d5ea0690ff6c5ba3145a9565de3856d9b69e306b1e50c94735765e7c856aa1",
+      "imports": [
+        "Derivation.HigherStructure"
+      ],
+      "declarations": {
+        "LadderGeneral.sgn": {
+          "line": 299,
+          "source_signature": "def sgn (i : Nat) : Int"
+        },
+        "LadderGeneral.bdN": {
+          "line": 302,
+          "source_signature": "def bdN (σ : List Nat) : List (Int × List Nat)"
+        },
+        "LadderGeneral.pushN": {
+          "line": 306,
+          "source_signature": "def pushN (ch : List (Int × List Nat)) : List (Int × List Nat)"
+        },
+        "LadderGeneral.coeffN": {
+          "line": 310,
+          "source_signature": "def coeffN (τ : List Nat) (ch : List (Int × List Nat)) : Int"
+        },
+        "LadderGeneral.d4_guard_load_bearing": {
+          "line": 292,
+          "source_signature": "theorem d4_guard_load_bearing :\n    (nreplay d4MissingEvents emptyN).cells 4 = []"
+        },
+        "LadderGeneral.d2_zero_dims_2_3_4": {
+          "line": 318,
+          "source_signature": "theorem d2_zero_dims_2_3_4 :\n    ((combs 5 2).all fun t =>\n      (facets t).all fun e => coeffN e (pushN (bdN t)) == 0) = true ∧\n    ((combs 5 3).all fun q =>\n      (facets q).all fun t2 =>\n        coeffN t2 (pushN (bdN q)) == 0) = true ∧\n    ((facets [0, 1, 2, 3, 4]).all fun q =>\n      (facets q).all fun t2 =>\n        coeffN t2 (pushN (bdN [0, 1, 2, 3, 4])) == 0) = true"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Supplies the list and sign operations and finite ladder computations.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/LadderGeneral.lean",
+      "git_blob": "abd19eefffa52961a9a213ccc6b67fd5202c77da",
+      "sha256_lf": "04d5ea0690ff6c5ba3145a9565de3856d9b69e306b1e50c94735765e7c856aa1",
+      "imports": [
+        "Derivation.HigherStructure"
+      ],
+      "declarations": {
+        "LadderGeneral.sgn": {
+          "line": 299,
+          "source_signature": "def sgn (i : Nat) : Int"
+        },
+        "LadderGeneral.bdN": {
+          "line": 302,
+          "source_signature": "def bdN (σ : List Nat) : List (Int × List Nat)"
+        },
+        "LadderGeneral.pushN": {
+          "line": 306,
+          "source_signature": "def pushN (ch : List (Int × List Nat)) : List (Int × List Nat)"
+        },
+        "LadderGeneral.coeffN": {
+          "line": 310,
+          "source_signature": "def coeffN (τ : List Nat) (ch : List (Int × List Nat)) : Int"
+        },
+        "LadderGeneral.d4_guard_load_bearing": {
+          "line": 292,
+          "source_signature": "theorem d4_guard_load_bearing :\n    (nreplay d4MissingEvents emptyN).cells 4 = []"
+        },
+        "LadderGeneral.d2_zero_dims_2_3_4": {
+          "line": 318,
+          "source_signature": "theorem d2_zero_dims_2_3_4 :\n    ((combs 5 2).all fun t =>\n      (facets t).all fun e => coeffN e (pushN (bdN t)) == 0) = true ∧\n    ((combs 5 3).all fun q =>\n      (facets q).all fun t2 =>\n        coeffN t2 (pushN (bdN q)) == 0) = true ∧\n    ((facets [0, 1, 2, 3, 4]).all fun q =>\n      (facets q).all fun t2 =>\n        coeffN t2 (pushN (bdN [0, 1, 2, 3, 4])) == 0) = true"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Supplies the list and sign operations and finite ladder computations.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/RenamingStructure.lean",
+      "git_blob": "f278bb8f1e3fcd6fca0e9a212a20a01d3965902a",
+      "sha256_lf": "9600c8c7fc5f6263213727128cfaf5a8dc48f7beecc4feab0b76376c4bc3d276",
+      "imports": [
+        "Derivation.Attachment"
+      ],
+      "declarations": {
+        "RenamingStructure.collapse_pushforward_ill_formed": {
+          "line": 397,
+          "source_signature": "theorem collapse_pushforward_ill_formed :\n    rawRenamePairs collapseMap (treeAt pathPolL 2).wit\n      = [(0, 0), (0, 0)] ∧\n    (∀ pr ∈ rawRenamePairs collapseMap (treeAt pathPolL 2).wit,\n      pr.1 = pr.2) ∧\n    (∀ pr ∈ (treeAt pathPolL 2).wit, pr.1 ≠ pr.2)"
+        },
+        "RenamingStructure.equal_size_supplies_no_law": {
+          "line": 411,
+          "source_signature": "theorem equal_size_supplies_no_law :\n    (upFamily (treeAt starPolL 2) = upFamily (treeAt pathPolL 2)) ∧\n    ∀ (n : Nat) (σ : Renaming n),\n      act σ (treeAt starPolL 2) ≠ treeAt pathPolL 2"
+        },
+        "RenamingStructure.equal_cost_supplies_no_law": {
+          "line": 420,
+          "source_signature": "theorem equal_cost_supplies_no_law :\n    (upBlock (treeAt pathPolL 2) 1 ∈ upFamily (treeAt pathPolL 2)) ∧\n    (upBlock (treeAt pathPolL 2) 2 ∈ upFamily (treeAt pathPolL 2)) ∧\n    ((upBlock (treeAt pathPolL 2) 1).length\n      = (upBlock (treeAt pathPolL 2) 2).length) ∧\n    ((tuples4.all fun t => !(isoMatch t\n        (replayP (upBlock (treeAt pathPolL 2) 1)\n          (treeAt pathPolL 2)).wit\n        (replayP (upBlock (treeAt pathPolL 2) 2)\n          (treeAt pathPolL 2)).wit)) = true)"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Renamings require hypotheses stronger than a cardinality or price coincidence.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/RenamingStructure.lean",
+      "git_blob": "f278bb8f1e3fcd6fca0e9a212a20a01d3965902a",
+      "sha256_lf": "9600c8c7fc5f6263213727128cfaf5a8dc48f7beecc4feab0b76376c4bc3d276",
+      "imports": [
+        "Derivation.Attachment"
+      ],
+      "declarations": {
+        "RenamingStructure.collapse_pushforward_ill_formed": {
+          "line": 397,
+          "source_signature": "theorem collapse_pushforward_ill_formed :\n    rawRenamePairs collapseMap (treeAt pathPolL 2).wit\n      = [(0, 0), (0, 0)] ∧\n    (∀ pr ∈ rawRenamePairs collapseMap (treeAt pathPolL 2).wit,\n      pr.1 = pr.2) ∧\n    (∀ pr ∈ (treeAt pathPolL 2).wit, pr.1 ≠ pr.2)"
+        },
+        "RenamingStructure.equal_size_supplies_no_law": {
+          "line": 411,
+          "source_signature": "theorem equal_size_supplies_no_law :\n    (upFamily (treeAt starPolL 2) = upFamily (treeAt pathPolL 2)) ∧\n    ∀ (n : Nat) (σ : Renaming n),\n      act σ (treeAt starPolL 2) ≠ treeAt pathPolL 2"
+        },
+        "RenamingStructure.equal_cost_supplies_no_law": {
+          "line": 420,
+          "source_signature": "theorem equal_cost_supplies_no_law :\n    (upBlock (treeAt pathPolL 2) 1 ∈ upFamily (treeAt pathPolL 2)) ∧\n    (upBlock (treeAt pathPolL 2) 2 ∈ upFamily (treeAt pathPolL 2)) ∧\n    ((upBlock (treeAt pathPolL 2) 1).length\n      = (upBlock (treeAt pathPolL 2) 2).length) ∧\n    ((tuples4.all fun t => !(isoMatch t\n        (replayP (upBlock (treeAt pathPolL 2) 1)\n          (treeAt pathPolL 2)).wit\n        (replayP (upBlock (treeAt pathPolL 2) 2)\n          (treeAt pathPolL 2)).wit)) = true)"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Renamings require hypotheses stronger than a cardinality or price coincidence.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/BoundaryCancellation.lean",
+      "git_blob": "c1ce50779e64d1d047954e68e0513261fc8621fb",
+      "sha256_lf": "669de56247a20536c17ae6ca4dd5674f9a098c3ec4c2d5973c443ecaa400f0e5",
+      "imports": [
+        "Derivation.LadderGeneral"
+      ],
+      "declarations": {
+        "BoundaryCancellation.d2_zero_unrestricted": {
+          "line": 377,
+          "source_signature": "theorem d2_zero_unrestricted (σ τ : List Nat) :\n    coeffN τ (pushN (bdN σ)) = 0"
+        },
+        "BoundaryCancellation.signless_countermodel": {
+          "line": 607,
+          "source_signature": "theorem signless_countermodel :\n    ascB [0, 1, 2] = true ∧\n    coeffN [0] (pushNoSign (bdNoSign [0, 1, 2])) = 2 ∧\n    coeffN [1] (pushNoSign (bdNoSign [0, 1, 2])) = 2 ∧\n    coeffN [2] (pushNoSign (bdNoSign [0, 1, 2])) = 2 ∧\n    coeffN [0] (pushN (bdN [0, 1, 2])) = 0 ∧\n    coeffN [1] (pushN (bdN [0, 1, 2])) = 0 ∧\n    coeffN [2] (pushN (bdN [0, 1, 2])) = 0"
+        },
+        "BoundaryCancellation.illformed_countermodel": {
+          "line": 648,
+          "source_signature": "theorem illformed_countermodel :\n    ascB [0, 0, 1] = false ∧\n    ([0, 0, 1] : List Nat).eraseIdx 0\n      = ([0, 0, 1] : List Nat).eraseIdx 1 ∧\n    [0, 1] ∈ facets [0, 0, 1] ∧\n    coeffN [0, 1] (bdN [0, 0, 1]) = 0 ∧\n    ((pushN (bdN [0, 0, 1])).filter (fun p => p.2 == [0])).length = 4 ∧\n    ((pushN (bdN [0, 1, 2])).filter (fun p => p.2 == [0])).length = 2 ∧\n    coeffN [0] (pushN (bdN [0, 0, 1])) = 0 ∧\n    coeffN [1] (pushN (bdN [0, 0, 1])) = 0"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Proves the arbitrary list-cell identity and explicit altered-sign and repeated-label controls.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/BoundaryCancellation.lean",
+      "git_blob": "c1ce50779e64d1d047954e68e0513261fc8621fb",
+      "sha256_lf": "669de56247a20536c17ae6ca4dd5674f9a098c3ec4c2d5973c443ecaa400f0e5",
+      "imports": [
+        "Derivation.LadderGeneral"
+      ],
+      "declarations": {
+        "BoundaryCancellation.d2_zero_unrestricted": {
+          "line": 377,
+          "source_signature": "theorem d2_zero_unrestricted (σ τ : List Nat) :\n    coeffN τ (pushN (bdN σ)) = 0"
+        },
+        "BoundaryCancellation.signless_countermodel": {
+          "line": 607,
+          "source_signature": "theorem signless_countermodel :\n    ascB [0, 1, 2] = true ∧\n    coeffN [0] (pushNoSign (bdNoSign [0, 1, 2])) = 2 ∧\n    coeffN [1] (pushNoSign (bdNoSign [0, 1, 2])) = 2 ∧\n    coeffN [2] (pushNoSign (bdNoSign [0, 1, 2])) = 2 ∧\n    coeffN [0] (pushN (bdN [0, 1, 2])) = 0 ∧\n    coeffN [1] (pushN (bdN [0, 1, 2])) = 0 ∧\n    coeffN [2] (pushN (bdN [0, 1, 2])) = 0"
+        },
+        "BoundaryCancellation.illformed_countermodel": {
+          "line": 648,
+          "source_signature": "theorem illformed_countermodel :\n    ascB [0, 0, 1] = false ∧\n    ([0, 0, 1] : List Nat).eraseIdx 0\n      = ([0, 0, 1] : List Nat).eraseIdx 1 ∧\n    [0, 1] ∈ facets [0, 0, 1] ∧\n    coeffN [0, 1] (bdN [0, 0, 1]) = 0 ∧\n    ((pushN (bdN [0, 0, 1])).filter (fun p => p.2 == [0])).length = 4 ∧\n    ((pushN (bdN [0, 1, 2])).filter (fun p => p.2 == [0])).length = 2 ∧\n    coeffN [0] (pushN (bdN [0, 0, 1])) = 0 ∧\n    coeffN [1] (pushN (bdN [0, 0, 1])) = 0"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Proves the arbitrary list-cell identity and explicit altered-sign and repeated-label controls.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/WeightProfile.lean",
+      "git_blob": "22e1f3d251909d17e6b4800883c5cc3e11159139",
+      "sha256_lf": "f0cc62611e0ad1ad0de576f407aaf984bfc98670945457acfa38b452e338610f",
+      "imports": [
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "WeightProfile.SameProfile": {
+          "line": 121,
+          "source_signature": "def SameProfile (l : List Nat) (w v : Weights) : Prop"
+        },
+        "WeightProfile.profile_iff_ray": {
+          "line": 198,
+          "source_signature": "theorem profile_iff_ray (l : List Nat) (w v : Weights)\n    (hw : 0 < total l w) (hv : 0 < total l v) :\n    SameProfile l w v ↔\n      ∃ a b, 0 < a ∧ 0 < b ∧ ∀ p ∈ l, a * w p = b * v p"
+        },
+        "WeightProfile.zero_scale_boundary": {
+          "line": 184,
+          "source_signature": "theorem zero_scale_boundary (l : List Nat) (w : Weights)\n    (_hw : 0 < total l w) :\n    SameProfile l (fun _ => 0) w ∧\n      total l (fun _ => 0) = 0 ∧ ¬ 0 < total l (fun _ => 0)"
+        },
+        "WeightProfile.readOut": {
+          "line": 414,
+          "source_signature": "def readOut (a b x y : Int) : Int"
+        },
+        "WeightProfile.ModulusBlind": {
+          "line": 417,
+          "source_signature": "def ModulusBlind (x y x' y' : Int) : Prop"
+        },
+        "WeightProfile.descent_iff_subsingleton_support": {
+          "line": 442,
+          "source_signature": "theorem descent_iff_subsingleton_support (a b : Int) :\n    (∀ x y x' y', ModulusBlind x y x' y' →\n      readOut a b x y * readOut a b x y\n        = readOut a b x' y' * readOut a b x' y')\n    ↔ a * b = 0"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Positive totals support rational profile comparisons by cross multiplication. Integer readouts retain the sign-mixing obstruction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/WeightProfile.lean",
+      "git_blob": "22e1f3d251909d17e6b4800883c5cc3e11159139",
+      "sha256_lf": "f0cc62611e0ad1ad0de576f407aaf984bfc98670945457acfa38b452e338610f",
+      "imports": [
+        "Derivation.Compression"
+      ],
+      "declarations": {
+        "WeightProfile.SameProfile": {
+          "line": 121,
+          "source_signature": "def SameProfile (l : List Nat) (w v : Weights) : Prop"
+        },
+        "WeightProfile.profile_iff_ray": {
+          "line": 198,
+          "source_signature": "theorem profile_iff_ray (l : List Nat) (w v : Weights)\n    (hw : 0 < total l w) (hv : 0 < total l v) :\n    SameProfile l w v ↔\n      ∃ a b, 0 < a ∧ 0 < b ∧ ∀ p ∈ l, a * w p = b * v p"
+        },
+        "WeightProfile.zero_scale_boundary": {
+          "line": 184,
+          "source_signature": "theorem zero_scale_boundary (l : List Nat) (w : Weights)\n    (_hw : 0 < total l w) :\n    SameProfile l (fun _ => 0) w ∧\n      total l (fun _ => 0) = 0 ∧ ¬ 0 < total l (fun _ => 0)"
+        },
+        "WeightProfile.readOut": {
+          "line": 414,
+          "source_signature": "def readOut (a b x y : Int) : Int"
+        },
+        "WeightProfile.ModulusBlind": {
+          "line": 417,
+          "source_signature": "def ModulusBlind (x y x' y' : Int) : Prop"
+        },
+        "WeightProfile.descent_iff_subsingleton_support": {
+          "line": 442,
+          "source_signature": "theorem descent_iff_subsingleton_support (a b : Int) :\n    (∀ x y x' y', ModulusBlind x y x' y' →\n      readOut a b x y * readOut a b x y\n        = readOut a b x' y' * readOut a b x' y')\n    ↔ a * b = 0"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Positive totals support rational profile comparisons by cross multiplication. Integer readouts retain the sign-mixing obstruction.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/TransitionAlphabet.lean",
+      "git_blob": "403c929c1dce8d93dd6a3989b0ceada2b51a1170",
+      "sha256_lf": "3a880489778eecf23aa773b05a649f0253ad3748ea6d065205e7cc71b84249c5",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "TransitionAlphabet.declared_codebook_size": {
+          "line": 1613,
+          "source_signature": "theorem declared_codebook_size :\n    (dedup (allClasses.map classSig)).length = 13"
+        },
+        "TransitionAlphabet.internal_family_env_only_unit_funding": {
+          "line": 1807,
+          "source_signature": "theorem internal_family_env_only_unit_funding (s : PState) (b : List PEvent)\n    (hb : b ∈ nextFamilyP s) (e : PEvent) (he : e ∈ b)\n    (hen : isEnvOwned e = true) : e = PEvent.setBudget 1"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Counts the declared one-event signatures and identifies the unit funding event among internal menu events classified as environment-owned.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/TransitionAlphabet.lean",
+      "git_blob": "403c929c1dce8d93dd6a3989b0ceada2b51a1170",
+      "sha256_lf": "3a880489778eecf23aa773b05a649f0253ad3748ea6d065205e7cc71b84249c5",
+      "imports": [
+        "Derivation.PrimitivePassage"
+      ],
+      "declarations": {
+        "TransitionAlphabet.declared_codebook_size": {
+          "line": 1613,
+          "source_signature": "theorem declared_codebook_size :\n    (dedup (allClasses.map classSig)).length = 13"
+        },
+        "TransitionAlphabet.internal_family_env_only_unit_funding": {
+          "line": 1807,
+          "source_signature": "theorem internal_family_env_only_unit_funding (s : PState) (b : List PEvent)\n    (hb : b ∈ nextFamilyP s) (e : PEvent) (he : e ∈ b)\n    (hen : isEnvOwned e = true) : e = PEvent.setBudget 1"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Counts the declared one-event signatures and identifies the unit funding event among internal menu events classified as environment-owned.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "19L57G1",
+      "revision": "f7bc4af97ed616c9f03c791dc038ae65146bd9ff",
+      "path": "lean4/Derivation/TraceAlgebra.lean",
+      "git_blob": "d3d1a9a7e5663c18b8da3f5f86f5589d80aca073",
+      "sha256_lf": "f55f94af1c85460e3671ff22091955f8c8bd868a93ecc255776e0792222cf438",
+      "imports": [
+        "Derivation.TransitionAlphabet"
+      ],
+      "declarations": {
+        "TraceAlgebra.nf": {
+          "line": 801,
+          "source_signature": "def nf : List PEvent → List PEvent\n  | [] => []\n  | e :: rest => if e = PEvent.halt then [PEvent.halt] else consNF e (nf rest)"
+        },
+        "TraceAlgebra.nf_sound": {
+          "line": 974,
+          "source_signature": "theorem nf_sound (l : List PEvent) (s : PState) :\n    replayP (nf l) s = replayP l s"
+        },
+        "TraceAlgebra.rewrite_not_complete": {
+          "line": 984,
+          "source_signature": "theorem rewrite_not_complete :\n    (∀ s : PState, replayP [PEvent.setBudget 1, PEvent.setBudget 2] s\n      = replayP [PEvent.setBudget 2] s) ∧\n    nf [PEvent.setBudget 1, PEvent.setBudget 2] ≠ nf [PEvent.setBudget 2]"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Rewriting preserves the final state universally but can distinguish extensionally equal budget-write sequences.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
+    },
+    {
+      "repository": "omega_codex",
+      "revision": "2f9e651f26df8cb82f5e308d031b7a90de8874dc",
+      "path": "atlas/archive/030_genesis/lean4/Derivation/TraceAlgebra.lean",
+      "git_blob": "d3d1a9a7e5663c18b8da3f5f86f5589d80aca073",
+      "sha256_lf": "f55f94af1c85460e3671ff22091955f8c8bd868a93ecc255776e0792222cf438",
+      "imports": [
+        "Derivation.TransitionAlphabet"
+      ],
+      "declarations": {
+        "TraceAlgebra.nf": {
+          "line": 801,
+          "source_signature": "def nf : List PEvent → List PEvent\n  | [] => []\n  | e :: rest => if e = PEvent.halt then [PEvent.halt] else consNF e (nf rest)"
+        },
+        "TraceAlgebra.nf_sound": {
+          "line": 974,
+          "source_signature": "theorem nf_sound (l : List PEvent) (s : PState) :\n    replayP (nf l) s = replayP l s"
+        },
+        "TraceAlgebra.rewrite_not_complete": {
+          "line": 984,
+          "source_signature": "theorem rewrite_not_complete :\n    (∀ s : PState, replayP [PEvent.setBudget 1, PEvent.setBudget 2] s\n      = replayP [PEvent.setBudget 2] s) ∧\n    nf [PEvent.setBudget 1, PEvent.setBudget 2] ≠ nf [PEvent.setBudget 2]"
+        }
+      },
+      "holds_on": [
+        "source event grammar, list operations, sign convention, costs or readout as indicated"
+      ],
+      "omega_owner": "lean4/OmegaCodexEschaton/BoundaryWeights.lean",
+      "correspondence": "specialization",
+      "decision": "Rewriting preserves the final state universally but can distinguish extensionally equal budget-write sequences.",
+      "disposition": "correspondence_verified",
+      "ambient_binders": "Frozen variables range over Type 0.",
+      "lesson": "Boundary_Weights.md",
+      "story": "S5.2",
+      "dag": [
+        "DER-91"
+      ]
     }
   ],
   "later_queue": {
