@@ -39,6 +39,16 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-17: Effectual-Outside Dichotomy, Panel Equivalence, and Interpreter Diagonal Non-Exhaustion
 
+- **Statement** On the sealed 64-code constitution, the all-on description reproduces operational replay for every supplied event list. Two total interpreters on optional descriptions agree on every coded input and differ on the extra code. One assigns it the ordinary kernel, and the other assigns a behaviour missed by every coded description. The archived partial evaluator returns a typed refusal there.
+
+- **Holds On (Terms)** The primary term is `S0_lean_core_host`. S5.3 supplies six Boolean guards, the family evaluator, six compliance probes, an event type, an initial world and an input history. The represented tower supplies its policy. The local-window result fixes a radius and a uniform finite alphabet across chain lengths.
+
+- **Discharges / Extends** The new bridge relates single-step interpretation to list replay, constructs incompatible total extensions from the archived indexed-world diagonal, and joins global nonuniqueness of strict simulations with agreement on reachable states. The original DER-17 finite-code construction uses a separate test at genesis. These formulations retain their own evaluator types.
+
+- **Counterexamples / Excluded Scope** countermodel: Two total extensions have identical behaviour on every represented description and differ at the uncoded input. A list of three duplicate token events also has the same replay as a singleton. obstructs: Agreement on a complete finite list of codes cannot select a unique semantics for the extra input. A longer legal history need not make progress, and a scheduled singleton menu does not generate its own policy.
+
+- **Lean / Rust / Receipt Pointers** [Interpreter bridge](../../../lean4/OmegaCodexEschaton/InterpreterLimits.lean) · [Compiler audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/interpreter_limits.json) · [Table lesson](../../../education/4_genesis_primitives/omega_codex_eschaton/Interpreter_Limits.md). The archived Rust pointers in the opening Atlas packet did not supply a current replay for DER-17 or DER-100.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

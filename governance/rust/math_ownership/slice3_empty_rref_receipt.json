@@ -1,0 +1,186 @@
+{
+  "audit_verification": {
+    "all_five_manifest_artifacts_bound": true,
+    "census_check": "PASS",
+    "census_generation": "PASS",
+    "changed_review_rows": 1,
+    "findings_resolved": 0,
+    "ownership_check": "PASS: inspection --check --require-complete",
+    "ownership_generation": "PASS",
+    "pre_edit_routine_frozen": true,
+    "raw_git_inputs": 4842,
+    "unique_blob_objects": 4819
+  },
+  "base_revision": "a6a64bc71adb5b74dc6511b4c9bb77020e42383f",
+  "batch": "slice3-empty-rational-rref",
+  "bindings": {
+    ".circleci/config.yml": {
+      "bytes": 5894,
+      "sha256": "5e24beb40990aebd29c0d3fbb0e56333e609bf48bf96ace3ed8d4d6cf79584fa"
+    },
+    "code/rust/linear_algebra/Cargo.toml": {
+      "bytes": 604,
+      "sha256": "61f13c88735f6ce48a9d64f8434d72c7c2bb61ef34b117a2daeb0a1d62584e84"
+    },
+    "code/rust/linear_algebra/backend/basic_matrix.rs": {
+      "bytes": 49891,
+      "sha256": "0d2702201308842075ea426296a7f5ee2a130f2cd3886aabdb8f5a7c508b7d48"
+    },
+    "code/rust/linear_algebra/image_kernel.rs": {
+      "bytes": 3675,
+      "sha256": "7de448d4baebfe6a176e2c8444031b04d37663f8e20de9f3151d2dc49b902f13"
+    },
+    "code/rust/linear_algebra/linear_algebra/image_kernel.rs": {
+      "bytes": 36985,
+      "sha256": "cc30c6c38b0f3345260c7f33d0dd250d50f720c8a5290adae1994206c6f7f502"
+    },
+    "code/rust/linear_algebra/scalars.rs": {
+      "bytes": 10935,
+      "sha256": "861c74e17b84a5641b1e199246148be5d02f23e8304f6e046421ef0a2c5f14e8"
+    },
+    "governance/rust/math_ownership/README.md": {
+      "bytes": 13517,
+      "sha256": "2c8643633db8ee85093476463ad002fa504e26eaf1fa763a79b945bdf6e6f197"
+    },
+    "governance/rust/math_ownership/SLICE_3_EMPTY_RREF.md": {
+      "bytes": 1598,
+      "sha256": "1d6f9ed60360a353299b05174d60ef79875b2401f4ec9ed1268206672933dfef"
+    },
+    "governance/rust/math_ownership/cargo_references.jsonl": {
+      "bytes": 750527,
+      "sha256": "b5ca038f56de68dd3506dd6dbeaf10581c674254c5ac69c0f7b360c087e29829"
+    },
+    "governance/rust/math_ownership/cargo_targets.jsonl": {
+      "bytes": 300884,
+      "sha256": "4bec337f2e6943a6ca15de254fe7d5c60c0feb7613435d7e440607222c5c3555"
+    },
+    "governance/rust/math_ownership/census.py": {
+      "bytes": 26542,
+      "sha256": "989b60840c101610e3fa9388097e13210dfa96c23481f32f11c98760d193bc62"
+    },
+    "governance/rust/math_ownership/census_manifest.json": {
+      "bytes": 919070,
+      "sha256": "a5372f026d5d4bbdaf1563ea3f6cd0dfc45229d009162fbf5cb54e7d19dbe0a4"
+    },
+    "governance/rust/math_ownership/ci_credit_blockage_20261128.json": {
+      "bytes": 5652,
+      "sha256": "0764ddcd97f45198b16a0f0e2d04a88d156fa746ced68cc9b64e2d049a54d2ef"
+    },
+    "governance/rust/math_ownership/file_record.schema.json": {
+      "bytes": 9108,
+      "sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a"
+    },
+    "governance/rust/math_ownership/files.jsonl": {
+      "bytes": 3613046,
+      "sha256": "bde36ae2d8e94c05cd6ffddafead5d374494e1b1394733fc86733ebf273df534"
+    },
+    "governance/rust/math_ownership/git_census.jsonl": {
+      "bytes": 428939,
+      "sha256": "14cfc8dca8075c92add6935d5bbf134043073c48df571ecdc21d6bfa4f507938"
+    },
+    "governance/rust/math_ownership/inspection.py": {
+      "bytes": 12372,
+      "sha256": "2df2dc671a39887ba662ac51d29bd75fa58f0a1f52196174efcc030ff64f46b6"
+    },
+    "governance/rust/math_ownership/inspection_tests/test_inspection.py": {
+      "bytes": 14656,
+      "sha256": "4ba631e80c2185e484b838e8e94c0202463595272f4b998e13bf09cf9bc963cf"
+    },
+    "governance/rust/math_ownership/membership_issues.jsonl": {
+      "bytes": 17183,
+      "sha256": "d3c0893c8a1729069335200272a5a93529fe42cb8293a364b52bc024da90a7b2"
+    },
+    "governance/rust/math_ownership/ownership.jsonl": {
+      "bytes": 6319638,
+      "sha256": "291e4c7e376f55341917ae075cf3074317e667c99d1b1807da9072455f2cde13"
+    },
+    "governance/rust/math_ownership/providers.jsonl": {
+      "bytes": 33183,
+      "sha256": "6a153fe8ab096e0a5a707409aacfbfa5050e92474e7e953d507f6501b9fb8c0c"
+    },
+    "governance/rust/math_ownership/requirements.txt": {
+      "bytes": 64,
+      "sha256": "d97a22ba1117f2b4f0144aebf734eaae70b29bcc88e03ff6cef83a2ec56e357d"
+    },
+    "governance/rust/math_ownership/review_progress.json": {
+      "bytes": 1069,
+      "sha256": "447ade22e84aed5c8d0dad56166064d3e8a4449bf34e5b2cff8b59c1dba9aea8"
+    },
+    "governance/rust/math_ownership/reviews.jsonl": {
+      "bytes": 4464126,
+      "sha256": "deffa0a2a8bd0605d5f79eb5b204d37d4677eca40e4ecd7bb2c0661ade148c47"
+    },
+    "governance/rust/math_ownership/slice3_empty_rref_routine.json": {
+      "bytes": 3581,
+      "sha256": "fd2e93d1a55117255d4b8920f4becb70cc6c72e132d64e5eddd4dceb2de785c7"
+    },
+    "governance/rust/math_ownership/tests/test_census.py": {
+      "bytes": 10397,
+      "sha256": "9a12537137c67b457f10fafc8bc89bd55770354f06ceaa6c324d683c3458db26"
+    },
+    "governance/rust/math_ownership/tests/test_graph_regressions.py": {
+      "bytes": 4676,
+      "sha256": "49186008c6106597b6b2e19bd57362de5bcad5205a4bb481dd282c5c0d1808ef"
+    },
+    "governance/rust/math_ownership/tests/test_graph_residuals.py": {
+      "bytes": 6889,
+      "sha256": "be6bb9bfaa7e49e9f9723aebeefb95239e9b59acb506c861bd04d34d03123245"
+    },
+    "governance/rust/math_ownership/tests/test_identity_regressions.py": {
+      "bytes": 2965,
+      "sha256": "aa96dc7db052baf0be06aeb8ba3560a1941237f22bce2c56bddb2a508a4210f2"
+    },
+    "governance/rust/math_ownership/tests/test_refresh_regressions.py": {
+      "bytes": 4822,
+      "sha256": "781df6f7afed8285c283af3e633aee33a9a1cfd9b556e93dcf7c28c574e7588a"
+    }
+  },
+  "counts": {
+    "catalog_entries": 27,
+    "dirty": 1542,
+    "non_math": 3045,
+    "open_findings": 1551,
+    "pending": 0,
+    "pure_math": 1673,
+    "reviewed": 4718,
+    "total_files": 4718
+  },
+  "limits": [
+    "This is source-inspected, not native-verified. No assertion is made that the new regression has compiled or run.",
+    "The guard motion changes only control work after all rows have pivots; all nonempty scalar operations/refusal order and 59 other function bodies are preserved by byte comparison.",
+    "The chosen public API is sealed to the two rational types. Raw Ratio validation, generic field-family consolidation, PO carrier migration and topological basis identity remain separate obligations.",
+    "Per-file 85 percent unit-only executable-line coverage remains unmeasured. No theorem, full-workspace test or authority result is inferred."
+  ],
+  "native_verification": {
+    "billing_changes": false,
+    "blocker": "free-plan-no-credits-available",
+    "blocker_evidence": "governance/rust/math_ownership/ci_credit_blockage_20261128.json",
+    "commands": [
+      "cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p linear_algebra --lib linear_algebra::image_kernel::"
+    ],
+    "local_native_builds": false,
+    "new_regression_input_cases": 6,
+    "new_unit_methods": 1,
+    "new_workflow_started": false,
+    "result": "UNRUN",
+    "runner_changes": false,
+    "selected_scope": "Existing canonical rational reduction unit group, including the new bounded regression.",
+    "worker_receive_deadline_seconds": 5
+  },
+  "routine": "governance/rust/math_ownership/slice3_empty_rref_routine.json",
+  "schema": "omega.rust-math-ownership.prerequisite-receipt/v1",
+  "scope": "Move the existing completion guard before a rational RREF pivot search; bounded zero-area unit regression. Existing canonical API prerequisite only; no PO migration or ownership finding resolution.",
+  "source_review": {
+    "Rust_and_YAML_parse": "PASS",
+    "dependencies_changed": 0,
+    "locked_metadata_packages": 369,
+    "native_result": "UNRUN: CircleCI free-plan-no-credits-available; no local native build.",
+    "new_unit_methods": 1,
+    "only_existing_function_change": "Move existing completion guard before the pivot search; deleting that guard makes old/new bodies byte-identical.",
+    "other_existing_function_bodies_byte_identical": 59,
+    "test_cases": "Three zero-area shapes for each of Rational64 and BigRational; worker/5-second receive deadline bounds nontermination.",
+    "workspace_members": 92
+  },
+  "source_revision": "37c7d957e0c3ca4f7f459731f955f35d097dbccb",
+  "status": "in_progress"
+}

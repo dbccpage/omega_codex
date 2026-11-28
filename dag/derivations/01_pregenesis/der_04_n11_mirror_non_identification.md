@@ -51,6 +51,16 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-04: Mirror Non-Identification and Internal-vs-External Asymmetry
 
+- **Statement** The two mirror assignments agree on their full accessible observation and differ on the referent-identity answer. A decoder from that observation alone cannot give the correct answer on both assignments. S2.3 applies the same collision test to refused duplicate inputs and finite chain profiles.
+- **Holds On (Terms)** DER-04 holds on `S0_lean_core_host` and `S2_symmetric_closure`. The collision argument needs equality of the two reports and inequality of the required answers. The constructive two-case decoder uses decidable equality on the report type.
+- **Discharges / Extends** The comparison specializes maintained MirrorNonIdentification and ReadoutDescent proofs to the frozen Refusal, RefusalFrontier, Generator and SeparationCapacity examples. Counting refusals distinguishes the selected two histories. At `2*d+3 ≤ n` no function of the radius-`d` report recovers every represented index of the chain.
+- **Counterexamples / Excluded Scope** Two histories of lengths one and two can reach the same silent state. Positions 2 and 3 merge in the radius-one profile on positions 0 through 5. The stated cutoff concerns two strictly deep positions. The Paper 0 authorization dossier retains its supplied factorization and open bridge.
+- **Lean / Rust / Receipt Pointers** [Native Lean](../../../lean4/OmegaCodexEschaton/ReportCollision.lean) · [Frozen comparison](../../../lean4/OmegaCodexEschaton/ReportCollisionCompat.lean) · [Native audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision.json) · [Comparison audit](../../../education/4_genesis_primitives/omega_codex_eschaton/verification/report_collision_compat.json) · [Lesson](../../../education/4_genesis_primitives/omega_codex_eschaton/Report_Collision.md).
+
+countermodel: Silently presenting token 0 twice produces precisely the same data, tags and refusal count as presenting it once. The required history lengths are 2 and 1.
+
+obstructs: The length of every input history cannot be reconstructed by a deterministic function of this silent state.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

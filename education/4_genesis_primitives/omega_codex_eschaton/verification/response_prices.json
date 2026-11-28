@@ -1,0 +1,84 @@
+{
+  "target": "EschatonResponsePrices",
+  "lean_toolchain": "leanprover/lean4:v4.33.0",
+  "commands": [
+    [
+      "lake",
+      "build",
+      "EschatonResponsePrices"
+    ],
+    [
+      "lake",
+      "env",
+      "lean",
+      "lean4/OmegaCodexEschaton/ResponsePrices.lean"
+    ]
+  ],
+  "exit_codes": [
+    0,
+    0
+  ],
+  "sources_sha256_lf": {
+    "lean4/OmegaCodexEschaton/ResponsePrices.lean": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/MinimalityF.lean": "04ce2ef3fb6b036f885e1595322824ceeaea03123bd29e36817c33af50c05fc6",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Minimality.lean": "647e56fee0f00f27e60fbe70bc8296083f075c48b40009979064c443744bc778",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "1520b392f4061af568e00ca4fd235feb03facf6d3612c030c1d60018539e3eed",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "c62615cb3757474d20348f6507b8dea4e2de3e3a02268909194a2d0736bbe5ce",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Mention.lean": "68722b804252dd95129d8619db0b2e11ac36d4245747aab1acddea52172f6f03",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/RuleBridge.lean": "909ac832299f4b2fe9fa3dc9c10ec74503fb390180d6d38657dde5cd8cae634d",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Progress.lean": "9f49ca4646b68a93c966b324402d33a033fedb143dc7eea98ec8c8c4c455e3f5",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean": "5ac8d7c851033bbe43b7f2aa990aaccf6f676a903afd6f9f16e0481f97d3da29",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/CountTransport.lean": "42834f932042070c8ddcce677ada42a032297243f376227b50063bec6a11d2c1",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Rounds.lean": "f81985bbff91318e4cab5073c7f2adb9c22d3c719cffb586f50549d7ef2e918d",
+    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Counting.lean": "6db7f0d5a8528eadae7678c447fb7d27083ce1ce9ca910ab83cd4524d1ddd5aa"
+  },
+  "lakefile_sha256_lf": "66a0e368186205fdfb66910d81c8337c7b933b3afbd66c239fe62fb89f5d7f90",
+  "compiler_output": [
+    "'OmegaCodexEschaton.ResponsePrices.zero_arity_stores' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.price_floor' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.both_attain' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.item_ties' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.minimum_classes' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.outside_fails' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.cheaper_without_rules' depends on axioms: [propext]",
+    "'OmegaCodexEschaton.ResponsePrices.fresh_response' depends on axioms: [propext, Quot.sound]",
+    "'OmegaCodexEschaton.ResponsePrices.closed_capacity' depends on axioms: [propext, Quot.sound]"
+  ],
+  "axioms": {
+    "OmegaCodexEschaton.ResponsePrices.zero_arity_stores": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.price_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.both_attain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.item_ties": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.minimum_classes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.outside_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.cheaper_without_rules": [
+      "propext"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.fresh_response": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OmegaCodexEschaton.ResponsePrices.closed_capacity": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

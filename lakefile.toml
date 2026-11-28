@@ -1445,3 +1445,213 @@ roots = ["OmegaCodexEschaton.ObserverPairs"]
 name = "EschatonObserverPairsCompat"
 srcDir = "lean4"
 roots = ["OmegaCodexEschaton.ObserverPairsCompat"]
+
+[[lean_lib]]
+name = "EschatonSignatureOwner"
+srcDir = "lean4"
+roots = ["Reasoning.ObserverResolution"]
+
+[[lean_lib]]
+name = "EschatonRelativeCompression"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.RelativeCompression"]
+
+[[lean_lib]]
+name = "EschatonRelativeCompressionCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.RelativeCompressionCompat"]
+
+[[lean_lib]]
+name = "EschatonPrimitiveWitness"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PrimitiveWitness"]
+
+[[lean_lib]]
+name = "EschatonPrimitiveWitnessCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PrimitiveWitnessCompat"]
+
+[[lean_lib]]
+name = "EschatonLocalPorts"
+srcDir = "lean4"
+roots = ["WitnessedDifference.EdgeWithoutNodes"]
+
+[[lean_lib]]
+name = "EschatonPointedOccurrence"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PointedOccurrence"]
+
+[[lean_lib]]
+name = "EschatonPointedOccurrenceCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PointedOccurrenceCompat"]
+
+[[lean_lib]]
+name = "EschatonReportCollision"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ReportCollision"]
+
+[[lean_lib]]
+name = "EschatonFrozenSeparationCapacity"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.SeparationCapacity"]
+
+[[lean_lib]]
+name = "EschatonReportCollisionCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ReportCollisionCompat"]
+
+[[lean_lib]]
+name = "EschatonStageRefinement"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.StageRefinement"]
+
+[[lean_lib]]
+name = "EschatonStageRefinementCompat"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.StageRefinementCompat"]
+
+[[lean_lib]]
+name = "EschatonThreePointMapInvalidation"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ThreePointMapInvalidation"]
+
+[[lean_lib]]
+name = "EschatonClosureContinuation"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ClosureContinuation"]
+
+[[lean_lib]]
+name = "EschatonFrozenNoOutsideFidelity"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.NoOutsideFidelity"]
+
+[[lean_lib]]
+name = "EschatonFrozenFidelityGenerator"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.EndogenousFidelityGenerator"]
+
+[[lean_lib]]
+name = "EschatonNetworkFidelity"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.NetworkFidelity"]
+
+[[lean_lib]]
+name = "EschatonFrozenMention"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Mention"]
+
+[[lean_lib]]
+name = "EschatonFrozenTraceAlgebra"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.TraceAlgebra"]
+
+[[lean_lib]]
+name = "EschatonResearchLocalReuse"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/local_reuse/lean"
+roots = ["LocalReuse"]
+
+[[lean_lib]]
+name = "EschatonResearchIgnition"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/ignition/lean"
+roots = ["Ignition"]
+
+[[lean_lib]]
+name = "EschatonResearchStepping"
+srcDir = "atlas/eschaton/sources/f7bc4af9/research/g015_autonomous_stepping/lean"
+roots = ["AutonomousStepping"]
+
+[[lean_lib]]
+name = "EschatonSupplyAndDemand"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.SupplyAndDemand"]
+
+[[lean_lib]]
+name = "EschatonFrozenMinimalityF"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.MinimalityF"]
+
+[[lean_lib]]
+name = "EschatonResponsePrices"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.ResponsePrices"]
+
+[[lean_lib]]
+name = "EschatonFrozenQuot"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Quot"]
+
+[[lean_lib]]
+name = "EschatonFrozenPigeonhole"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Pigeonhole"]
+
+[[lean_lib]]
+name = "EschatonFrozenCapacityBound"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.CapacityBound"]
+
+[[lean_lib]]
+name = "EschatonFrozenObserverInventory"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.ObserverInventory"]
+
+[[lean_lib]]
+name = "EschatonWindowCapacity"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.WindowCapacity"]
+
+[[lean_lib]]
+name = "EschatonFrozenHorizon"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.Horizon"]
+
+[[lean_lib]]
+name = "EschatonPassageAttachment"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.PassageAttachment"]
+
+[[lean_lib]]
+name = "EschatonFrozenLadderGeneral"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.LadderGeneral"]
+
+[[lean_lib]]
+name = "EschatonFrozenBoundaryCancellation"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.BoundaryCancellation"]
+
+[[lean_lib]]
+name = "EschatonFrozenRenamingStructure"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.RenamingStructure"]
+
+[[lean_lib]]
+name = "EschatonFrozenWeightProfile"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.WeightProfile"]
+
+[[lean_lib]]
+name = "EschatonBoundaryWeights"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.BoundaryWeights"]
+
+[[lean_lib]]
+name = "EschatonFrozenInterpreterBoundary"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.InterpreterBoundary"]
+
+[[lean_lib]]
+name = "EschatonFrozenLocalStrategy"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.LocalStrategy"]
+
+[[lean_lib]]
+name = "EschatonFrozenG1Class"
+srcDir = "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4"
+roots = ["Derivation.G1Class"]
+
+[[lean_lib]]
+name = "EschatonInterpreterLimits"
+srcDir = "lean4"
+roots = ["OmegaCodexEschaton.InterpreterLimits"]

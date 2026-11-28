@@ -66,7 +66,35 @@ def audit(tree_file, emit):
     indexed_lean = {p for repo, p in inventory if repo == "19L57G1" and p.endswith(".lean")}
     require(indexed_lean == set(source_index), "Frozen Lean coverage drift")
     require(all(genesis[p]["sha"] == r["git_blob"] for p, r in source_index.items()), "Index blob drift")
+    # A research module can keep its upstream import name and original bytes.
+    research_root = ROOT / ledger["research_source_root"]
+    research_paths = set()
+    for row in ledger["reviewed_research_sources"]:
+        path = row["path"]
+        require(path.startswith("research/") and path not in research_paths, path)
+        data = (research_root / path).read_bytes()
+        blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+        require(blob == row["git_blob"] == genesis[path]["sha"], f"Research source drift: {path}")
+        require(row["revision"] == revisions["19L57G1"] and row["decision"].strip(), path)
+        research_paths.add(path)
+
     recovered = ROOT / ledger["recovered_root"]
+    parked = ledger["parked_audit_review"]
+    root_blob = genesis["lean4/ParkedAudit.lean"]["sha"]
+    root_text = git("cat-file", "blob", root_blob).decode("utf-8")
+    required = [line.split(".")[1] for line in root_text.splitlines()
+                if line.startswith("import Derivation.")]
+    require([row["module"] for row in parked] == required, "Parked module census drift")
+    for row in parked:
+        module = row["module"]
+        path = f"lean4/Derivation/{module}.lean"
+        require(row["git_blob"] == genesis[path]["sha"], path)
+        require(row["disposition"] in {"reuse", "counterexample", "historical_probe"}, module)
+        require(row["decision"].strip(), module)
+        text = (recovered / "Derivation" / (module + ".lean")).read_text(encoding="utf-8")
+        historical = git("cat-file", "blob", row["git_blob"]).replace(b"\r\n", b"\n")
+        require(historical == text.encode() and hashlib.sha256(historical).hexdigest() == row["sha256_lf"],
+                path)
     for family in ledger["reviewed_declaration_families"]:
         require(family["disposition"] in ledger["dispositions"], "Unknown family disposition")
         for decl in family["declarations"].values():
@@ -80,7 +108,11 @@ def audit(tree_file, emit):
             require(set(family["declarations"]) <= evidence["axioms"].keys(), "Missing declaration audit")
         if family["repository"] == "19L57G1":
             obj = genesis[path]["sha"]
-            data = (recovered / path.removeprefix("lean4/")).read_bytes()
+            if path.startswith("research/"):
+                require(path in research_paths, f"Unregistered research source: {path}")
+                data = (research_root / path).read_bytes()
+            else:
+                data = (recovered / path.removeprefix("lean4/")).read_bytes()
         else:
             revpath = family["revision"] + ":" + path
             obj = git("rev-parse", revpath).decode().strip()

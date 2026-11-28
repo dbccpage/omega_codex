@@ -10,7 +10,7 @@
     },
     "files.jsonl": {
       "bytes": 3613046,
-      "sha256": "c8f7f83ab4a0edcb71e1625f40a22b63cb4cff509120aded7eceac5857c64cb9"
+      "sha256": "dccb30a619f7d6c5c697a4d92e8a96347a85cb22a8be15e13e8b9ec2bd61d570"
     },
     "git_census.jsonl": {
       "bytes": 428939,
@@ -46,9 +46,9 @@
   },
   "inputs": [
     {
-      "bytes": 86626,
+      "bytes": 86651,
       "path": "code/rust/Cargo.lock",
-      "sha256": "db0b04f13b791177f397e72e44a111c99e92dd888013159d6e2d4d628e9e451f"
+      "sha256": "910cf4ba77fd0ef78d0a7af5e70f65bfec1713ff529924bd9392d7e38ed31ede"
     },
     {
       "bytes": 5933,
@@ -8311,9 +8311,9 @@
       "sha256": "7ae8c12f2f72ee4fe6f6e23dc5cec164e3fcc8e1911a7ea62967f7f5c8cdeaee"
     },
     {
-      "bytes": 3443,
+      "bytes": 3499,
       "path": "code/rust/core/omega_codex_kernels/Cargo.toml",
-      "sha256": "6d14cd30cb8683b012afff1b40f1173dc9636a71896af49352b92d13d5bc19be"
+      "sha256": "c64225e1c993626d7c74811a9a956c9bc42e7b47bb38d389c195c7ef32232bfb"
     },
     {
       "bytes": 1333,
@@ -10336,9 +10336,9 @@
       "sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f"
     },
     {
-      "bytes": 27840,
+      "bytes": 29485,
       "path": "code/rust/finite_probability/simplex.rs",
-      "sha256": "d9b7a9685065a3a20d42894ca5808770a49fc958db3c331d25d33904fdebfca5"
+      "sha256": "7ec36e1597ec7ed93b551bf3ad822de26a793cad20be24548eb54fd92a7b8229"
     },
     {
       "bytes": 6288,
@@ -12476,9 +12476,9 @@
       "sha256": "512cd6a7da5ac635b7c94c1b2ed437b2dc694a7b0740e09e97ca57668b0232c4"
     },
     {
-      "bytes": 35625,
+      "bytes": 36985,
       "path": "code/rust/linear_algebra/linear_algebra/image_kernel.rs",
-      "sha256": "5b8bf56705099001c6843cf01fb875a7af2c6466a53af2b2b44ebb952e6b194e"
+      "sha256": "cc30c6c38b0f3345260c7f33d0dd250d50f720c8a5290adae1994206c6f7f502"
     },
     {
       "bytes": 5682,
@@ -20906,9 +20906,9 @@
       "sha256": "9fc5b9ea7113ac17db011eabc850c175012b10644b990e1382a6c53b83055189"
     },
     {
-      "bytes": 18950,
+      "bytes": 19685,
       "path": "code/rust/spine/succession/canonical_start_word.rs",
-      "sha256": "c6ae5e43045a5695672634168aeb122096bef2744eeb14267d11079f331820db"
+      "sha256": "b339641095f6b82d3be4b55c8728bd6764b895cf62c301d9155183c517c165d0"
     },
     {
       "bytes": 10111,
@@ -24286,7 +24286,7 @@
   "schema": "omega.rust-math-ownership.census/v1",
   "schema_sha256": "24ffd624cf07aee84280576b6b16244b87c1e60ca26d9b58499e3b7fc0ed202a",
   "scope": "code/rust",
-  "source_revision": "13e050e502e30ab215362f194c60c55c4da2f860",
+  "source_revision": "b84b976a32a4ef8bd07c34bffa80cefa46f0f0ca",
   "status": "complete",
   "target_count": 1310,
   "tool_inputs": [
