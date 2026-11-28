@@ -1,0 +1,6 @@
+{
+  "encoding": "utf-8",
+  "raw_stdout_bytes": 376,
+  "raw_stdout_sha256": "2601bd8b13e8b3e97b3b9d29693414283100e5652796dcfb71bb39e855db6d2c",
+  "stdout": "    Finished `test` profile [unoptimized] target(s) in 0.29s\n     Running unittests lib.rs (C:\\Users\\a343o\\source\\repos\\omega_codex\\code\\rust\\target\\debug\\deps\\engine_number_theory-e24c8a8a0896e874.exe)\n\nrunning 1 test\ntest scalar::tests::gaussian_rationals_form_a_field ... ok\n\ntest result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 273 filtered out; finished in 0.00s\n\n"
+}

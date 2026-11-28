@@ -2958,6 +2958,7 @@
 {"destination":"code/rust/spine/check_search_cost.rs","kind":"module","line":16,"source":"code/rust/spine/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/spine/certificate_verifier.rs","kind":"module","line":17,"source":"code/rust/spine/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/spine/sign_cancellation.rs","kind":"module","line":18,"source":"code/rust/spine/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
+{"destination":"code/rust/spine/signed_tensor_crossing.rs","kind":"module","line":19,"source":"code/rust/spine/mod.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/spine/succession/regime4_no_return.rs","kind":"module","line":10,"source":"code/rust/spine/succession.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/spine/succession/relational_retention.rs","kind":"module","line":11,"source":"code/rust/spine/succession.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
 {"destination":"code/rust/spine/succession/naturals.rs","kind":"module","line":12,"source":"code/rust/spine/succession.rs","status":"syntactic_reference_cfg_and_macros_not_evaluated"}
