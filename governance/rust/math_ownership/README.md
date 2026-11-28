@@ -10,7 +10,7 @@ no
 ignored or untracked Rust paths in this checkout. No cache roots or links were
 encountered. The graph records target routes for 4,637 files, with 85 files
 without a discovered route and 130 explicit membership issues. These counts
-describe source revision `e9461ea23`, not every checkout. The earlier
+describe source revision `24bb96ed0`, not every checkout. The earlier
 merged-main
 census had 4,715 files; the [refresh delta](census_refresh_delta.json) records
 the
@@ -204,6 +204,12 @@ passed, zero failed or ignored, including four new caller regressions. Its
 source-bound plans and publication evidence. Sixteen other original function
 bodies are unchanged; only one direct existing-package dependency edge is added.
 Unit-only coverage remains unmeasured.
+
+The [mutation-suite ratio GCD batch](SLICE_3_MUTATION_RATIO_GCD.md) retires one
+private u64 kernel using the existing number-theory API. It retains
+zero-denominator string 0, full-width ratio spelling and all nine other original
+functions. Source-bound routines precede editing; seven focused local unit
+methods are pending and the finding remains open.
 
 The Slice 2 checkpoint and repair receipts remain historical snapshots.
 [review_progress.json](review_progress.json) gives current aggregate counts.
